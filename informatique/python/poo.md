@@ -1,4 +1,10 @@
-
+---
+titre: La Programmation Orientée Objet en Python
+tags: [python, poo, classes, héritage, encapsulation]
+niveau: debutant
+ordre: 1
+resume: Classes, héritage, encapsulation, typage et injection de dépendance.
+---
 
 - [1. La Programmation Orientée Objet (POO) en Python](#1-la-programmation-orientée-objet-poo-en-python)
   - [1.1. Liens vers des Cours](#11-liens-vers-des-cours)
@@ -220,7 +226,7 @@ d\'instance ou de classe.
 -   Le polymorphisme permet à une même méthode de se comporter
     différemment selon l\'objet auquel elle est appliquée.
 
-![image.png](./img/heritage.png)
+![image.png](./img/poo-heritage.png)
 
 ``` python
 class Oiseau(Animal):
