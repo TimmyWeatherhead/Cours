@@ -1,0 +1,23 @@
+@startuml
+actor Client
+participant ": DAB" as DAB
+participant ": SystemeBancaire" as SB
+
+Client -> DAB : insérerCarte()
+loop au plus 3 fois
+  DAB -> Client : demanderCode()
+  Client -> DAB : saisirCode(code)
+  DAB -> SB : verifierCode(code)
+  SB --> DAB : valide
+  break non valide && 3e tentative
+    DAB -> Client : retenueCarte()
+  end
+end
+alt solde suffisant
+  DAB -> SB : debiter(montant)
+  DAB -> Client : délivrerBillets()
+else solde insuffisant
+  DAB -> Client : messageErreur()
+end
+DAB -> Client : restituerCarte()
+@enduml
