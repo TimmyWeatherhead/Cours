@@ -1,13 +1,13 @@
 ---
 titre: UML 2 par la pratique — de débutant à expert
 tags: [uml, modelisation, analyse, conception, architecture]
-niveau: debutant à expert
-ordre: 3
+niveau: debutant-expert
+ordre: 1
 resume: Les 14 diagrammes UML 2.5 par la pratique, la démarche par études de cas de Pascal Roques, les bonnes pratiques Agile Modeling et les outils modernes.
 source: cours inspiré de P. Roques, « UML 2 par la pratique », Eyrolles (6e éd., 2021)
 ---
 
-# 1. Introduction : qu'est-ce qu'UML ?
+# Introduction : qu'est-ce qu'UML ?
 
 **UML** (*Unified Modeling Language*) est un **langage de modélisation graphique** destiné à comprendre, spécifier, concevoir et documenter les systèmes logiciels. Ce n'est **pas une méthode** : UML dit *comment dessiner*, pas *quoi dessiner ni dans quel ordre*. C'est le rôle de la démarche — celle que Pascal Roques enseigne depuis plus de 25 ans à travers son ouvrage de référence, *UML 2 par la pratique* (Eyrolles, 6e édition, couvrant UML 2.5).
 
@@ -27,7 +27,7 @@ source: cours inspiré de P. Roques, « UML 2 par la pratique », Eyrolles (6e �
 
 **La leçon de Roques, d'entrée** : on ne dessine pas *tous* les diagrammes pour *tous* les projets. Un projet typique utilise 4 à 6 types de diagrammes, choisis selon la question à laquelle on veut répondre. C'est la thèse centrale de *UML 2 par la pratique* : **la modélisation est pilotée par les questions, pas par la checklist**.
 
-## 1.1. La taxonomie des 14 diagrammes (UML 2.5)
+## La taxonomie des 14 diagrammes (UML 2.5)
 
 ![Taxonomie des diagrammes UML 2.5](./img/taxonomie-uml.svg)
 
@@ -36,7 +36,7 @@ Deux grandes familles :
 - **Diagrammes de structure** (*statiques*) : ce que le système **est** — classes, objets, paquetages, composants, déploiement, structure composite, profil.
 - **Diagrammes de comportement** (*dynamiques*) : ce que le système **fait** — cas d'utilisation, activités, états-transitions, et les 4 diagrammes d'**interactions** (séquence, communication, aperçu d'interaction, timing).
 
-## 1.2. La démarche « par la pratique » (Roques)
+## La démarche « par la pratique » (Roques)
 
 Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les diagrammes **dans l'ordre d'un vrai projet** :
 
@@ -49,13 +49,13 @@ Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les 
 
 > **Principe directeur** : commencez toujours par les **cas d'utilisation** (le besoin), puis les **classes** (le domaine). Un diagramme sans question posée est un diagramme jetable.
 
-# 2. Diagramme de cas d'utilisation
+# Diagramme de cas d'utilisation
 
 **Intention** : représenter ce que le système doit faire du point de vue de ses **utilisateurs** (acteurs) — la frontière fonctionnelle du système.
 
 ![Diagramme de cas d'utilisation — DAB](./img/cas-utilisation.svg)
 
-## 2.1. Éléments de notation
+## Éléments de notation
 
 | Élément | Notation | Rôle |
 |---|---|---|
@@ -69,7 +69,7 @@ Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les 
 
 **Sens de la flèche — le piège n°1 du débutant** : `«include»` part du cas **de base** vers le cas inclus (« Retirer » --include--> « S'authentifier ») ; `«extend»` part du cas **d'extension** vers le cas de base (« Retenir la carte » --extend--> « S'authentifier »). Moyen mnémotechnique : dans les deux cas, **la flèche pointe vers ce qui est réutilisé ou enrichi**.
 
-``` plantuml
+```plantuml
 @startuml
 left to right direction
 actor Client
@@ -91,7 +91,7 @@ RET --> SB
 
 ![Version rendue du diagramme de cas d'utilisation](./img/cas-utilisation-plantuml.svg)
 
-## 2.2. Règles d'or (Roques + bonnes pratiques modernes)
+## Règles d'or (Roques + bonnes pratiques modernes)
 
 1. **Pas de décomposition fonctionnelle** : les cas d'utilisation ne sont pas un organigramme. « Saisir le code », « Vérifier le code » ne sont **pas** des cas — ce sont des étapes de la description textuelle d'un seul cas « S'authentifier ».
 2. **Nom à l'infinitif**, une action observable : « Retirer de l'argent », pas « Retrait ».
@@ -101,15 +101,15 @@ RET --> SB
 6. **Limitez à 10-15 cas par diagramme** ; au-delà, regroupez par paquetages ou par acteurs.
 7. **Pratique agile (Ambler, *Agile Modeling*)** : « modélisez juste assez » — un diagramme de cas d'utilisation global à main levée + les descriptions textuelles des cas *prioritaires* seulement. Les autres s'écriront quand on les développera.
 
-# 3. Diagramme de classes
+# Diagramme de classes
 
 **Intention** : la pierre angulaire d'UML — représenter les **concepts du domaine** (analyse) ou les **classes du code** (conception), leurs **données** (attributs), leur **comportement** (opérations) et leurs **relations**.
 
 ![Diagramme de classes — banque](./img/diagramme-classes.svg)
 
-## 3.1. La classe : trois compartiments
+## La classe : trois compartiments
 
-``` text
+```text
 ┌──────────────────────────────┐
 │        NomDeLaClasse         │   «stéréotype» / {abstract} au-dessus
 ├──────────────────────────────┤
@@ -121,7 +121,7 @@ RET --> SB
 └──────────────────────────────┘
 ```
 
-## 3.2. Les relations — le cœur du diagramme
+## Les relations — le cœur du diagramme
 
 | Relation | Notation | Sémantique | Exemple |
 |---|---|---|---|
@@ -135,14 +135,14 @@ RET --> SB
 
 **Multiplicités** (à chaque extrémité d'association) : `1`, `0..1`, `0..*` (étoile = n'importe quel nombre), `1..*`, `3..7`. Une association peut porter des **rôles** (`emprunteur`, `preteur`) et devenir une **classe d'association** (une `Réservation` entre un `Membre` et un `Créneau`).
 
-## 3.3. Agrégation ou composition ? Le test décisif
+## Agrégation ou composition ? Le test décisif
 
 - **Composition** : si le contenant disparaît, le contenu disparaît. `Commande` et ses `LigneCommande` : supprimer la commande supprime ses lignes. **Losange noir**.
 - **Agrégation** : le contenu peut exister seul ou être réaffecté. `Equipe` et `Joueur` : dissoudre l'équipe ne supprime pas les joueurs. **Losange blanc**.
 
 > En pratique : la plupart des associations UML « weak » deviennent en code des attributs simples ; la composition se traduit souvent par `cascade delete` ou par des objets créés et détruits ensemble. Le choix UML est **une décision métier** avant d'être une décision technique.
 
-## 3.4. De l'analyse à la conception : les trois vues d'un diagramme de classes
+## De l'analyse à la conception : les trois vues d'un diagramme de classes
 
 Roques distingue trois niveaux d'un même diagramme — une pratique essentielle :
 
@@ -152,7 +152,7 @@ Roques distingue trois niveaux d'un même diagramme — une pratique essentielle
 
 **Bonne pratique moderne** : ne maintenez que la **vue domaine** comme référence durable ; les vues conception/implémentation sont des instantanés qui vieillissent vite — le code, lui, ne ment jamais (*UML Distilled*, Fowler : « le diagramme le plus utile est celui qui vient d'être jeté après avoir servi à décider »).
 
-``` plantuml
+```plantuml
 @startuml
 skinparam classAttributeIconSize 0
 class Client {
@@ -174,11 +174,11 @@ CompteBancaire <|-- CompteEpargne
 
 ![Version rendue du diagramme de classes](./img/diagramme-classes-plantuml.svg)
 
-## 3.5. Diagramme d'objets
+## Diagramme d'objets
 
 **Intention** : un **instantané** du diagramme de classes à un instant donné — des instances avec leurs valeurs. Utile pour valider la compréhension des multiplicités et illustrer un scénario.
 
-``` text
+```text
 client1 : Client          compte1 : CompteEpargne
   nom = "Dupont"            solde = 1250.00
                             taux = 0.02
@@ -186,11 +186,11 @@ client1 : Client          compte1 : CompteEpargne
 
 Notation : `nomObjet : Classe` souligné, attributs = `nom = valeur`. Un objet sans nom (`: Compte`) est anonyme.
 
-# 4. Les diagrammes d'interactions
+# Les diagrammes d'interactions
 
 Les **4 diagrammes d'interaction** (séquence, communication, aperçu d'interaction, timing) montrent la **même information** sous des angles différents. Le **diagramme de séquence** est de loin le plus utilisé — les trois autres le complètent occasionnellement.
 
-## 4.1. Diagramme de séquence
+## Diagramme de séquence
 
 **Intention** : montrer les **échanges de messages entre objets dans l'ordre chronologique** — la vision dynamique de la collaboration.
 
@@ -220,7 +220,7 @@ Un **fragment** (`cadre` avec un opérateur en coin) permet d'exprimer la logiqu
 | `ref` | référence | pointe vers un autre diagramme d'interaction (factorisation) |
 | `sd` | frame englobante | cadre global du diagramme |
 
-``` plantuml
+```plantuml
 @startuml
 actor Client
 participant ": DAB" as DAB
@@ -256,16 +256,16 @@ DAB -> Client : restituerCarte()
 4. **Pratique experte** : distinguez les niveaux — séquence *système* (analyse, acteur vs système) vs séquence *d'objet* (conception, objets internes). Ne mélangez pas.
 5. **Asynchrone et concurrence** : le fragment `par` et les messages asynchrones documentent les architectures événementielles — crucial pour l'expert (microservices, `asyncio`).
 
-## 4.2. Diagramme de communication
+## Diagramme de communication
 
 **Version « topologique » du séquence** : objets reliés par leurs liens (issus du diagramme de classes), messages numérotés sur les liens : `1.1 : verifier()`. Utile pour voir **qui connaît qui** (structure), pas **quand** (ordre). En agile, on l'utilise rarement — mais il force une bonne question : *cet objet a-t-il vraiment besoin de connaître celui-là ?* (couplage).
 
-## 4.3. Aperçu d'interaction et diagramme de timing
+## Aperçu d'interaction et diagramme de timing
 
 - **Aperçu d'interaction** : un « organigramme de diagrammes de séquence » — fragments `alt`/`opt` qui référencent des `sd` via `ref`. Utile pour les scénarios à nombreux embranchements.
 - **Timing** : contraintes temporelles sur l'évolution d'une valeur (domaine temps-réel/embedded). Hors périmètre du développement applicatif classique.
 
-# 5. Diagramme d'états-transitions (machine à états)
+# Diagramme d'états-transitions (machine à états)
 
 **Intention** : décrire le **cycle de vie d'une entité** — les états qu'elle traverse et les transitions (événements) qui les relient. **Un seul diagramme = une seule entité.**
 
@@ -282,7 +282,7 @@ DAB -> Client : restituerCarte()
 - **États composés** : un état peut contenir des sous-états (hiérarchie) et des régions **parallèles** (concurrence : un `DAB` peut être simultanément en état `Réseau{connecté|coupé}` et état `Tiroir{ouvert|fermé}`).
 - **Pseudo-états** : choix (losange), jonction, historique `H` (retour au dernier sous-état visité), fork/join.
 
-``` plantuml
+```plantuml
 @startuml
 [*] --> EnAttente
 EnAttente : entry / notifierClient()
@@ -301,7 +301,7 @@ Payee --> [*]
 
 **Règles d'or** : transitions interdites = absentes du diagramme (pas d'exception à gérer) ; chaque état doit être **justifiable en une phrase métier** ; vérifiez que chaque chemin mène à un état final ou reste volontairement cyclique.
 
-# 6. Diagramme d'activités
+# Diagramme d'activités
 
 **Intention** : modéliser un **flux de travail** — une logique de processus avec actions, décisions, parallélisme, échanges entre acteurs. C'est le diagramme le plus proche de l'organigramme, généralisé (jetons, concurrent, interruptions).
 
@@ -323,15 +323,15 @@ Payee --> [*]
 
 **Usages modernes** : processus métier (BPMN est le concurrent spécialisé — plus riche côté métier, voir §10), algorithmes à branches, workflows d'approbation. En code : les moteurs de workflow (Camunda, Temporal) implémentent ces sémantiques ; le **pattern Strategy** et la **Chain of Responsibility** (cours *design patterns*) en sont les versions orientées objets.
 
-# 7. Diagrammes d'implémentation : paquetages, composants, déploiement
+# Diagrammes d'implémentation : paquetages, composants, déploiement
 
-## 7.1. Diagramme de paquetages
+## Diagramme de paquetages
 
 **Intention** : organiser les éléments du modèle en **paquetages** (dossiers logiques) et documenter leurs dépendances.
 
 Notation : dossier à onglet ; dépendance pointillée fléchée `A ..> B` signifie « A a besoin de B » ; `«import»` fusionne les éléments publics. **Règle d'or** : les dépendances ne doivent **jamais** former de cycle (sinon paquetages à fusionner ou interface à extraire). C'est l'outil des règles d'architecture (« la couche domaine ne dépend de rien », cf. architecture hexagonale, cours *design patterns* §9).
 
-## 7.2. Diagramme de composants
+## Diagramme de composants
 
 **Intention** : représenter les **briques logicielles remplaçables** (composants) et leurs **interfaces** — la vue architecturale modulaire.
 
@@ -340,7 +340,7 @@ Notation : dossier à onglet ; dépendance pointillée fléchée `A ..> B` signi
 - **Interface requise** (`socket` — demi-cercle) : les services consommés.
 - **Assemblage** : une interface requise se branche sur une interface fournie de même nom.
 
-``` plantuml
+```plantuml
 @startuml
 component [ServiceCommande] as SC
 component [ServiceStock] as SS
@@ -356,7 +356,7 @@ SC -( IQ
 
 > **Lien avec le code** : interface fournie = module `__init__.py` public / API REST ; interface requise = port injecté (DIP). Un composant ne connaît que les **interfaces** des autres — c'est la condition du remplacement (et du mock en test, cf. cours *analyse du besoin* §12).
 
-## 7.3. Diagramme de déploiement
+## Diagramme de déploiement
 
 **Intention** : représenter le **matériel** (nœuds) et le **logiciel déployé** — la vue physique.
 
@@ -364,7 +364,7 @@ SC -( IQ
 - **Artefacts** (`«artifact»`) : fichiers exécutables/bibliothèques déployés dans les nœuds.
 - **Canaux de communication** : lignes entre nœuds étiquetées (HTTPS, AMQP…).
 
-``` plantuml
+```plantuml
 @startuml
 node "VPS" {
   node "Docker" {
@@ -384,12 +384,12 @@ node "Cloud managé" {
 
 **Pratique moderne** : en environnement cloud/conteneurs, le diagramme de déploiement UML cède souvent la place aux schémas d'architecture (C4 *Container*, §9) — mais la sémantique (nœuds, artefacts, canaux) reste le vocabulaire à connaître.
 
-## 7.4. Structure composite et profils (niveau avancé)
+## Structure composite et profils (niveau avancé)
 
 - **Structure composite** : la structure interne d'un composant (parts, ports, connecteurs) — précieux pour concevoir un composant réellement décomposable, rarement utilisé en pratique.
 - **Profils** (`«profile»` + stéréotypes, contraintes, tagged values) : l'extension légère d'UML pour un domaine (SysML pour les systèmes embarqués en est le plus grand descendant). À utiliser avec parcimonie : un stéréotype non outillé n'est qu'un label.
 
-# 8. Quel diagramme pour quelle question ? (synthèse Roques)
+# Quel diagramme pour quelle question ? (synthèse Roques)
 
 | Question | Diagramme |
 |---|---|
@@ -403,9 +403,9 @@ node "Cloud managé" {
 | Où tourne le logiciel ? | **Déploiement** |
 | Quel est l'état du domaine à un instant donné ? | **Objets** |
 
-# 9. Bonnes pratiques modernes : UML à l'ère de l'agile
+# Bonnes pratiques modernes : UML à l'ère de l'agile
 
-## 9.1. Agile Modeling (Scott Ambler)
+## Agile Modeling (Scott Ambler)
 
 Les cinq pratiques qui rendent UML vivant dans une équipe agile :
 
@@ -415,11 +415,11 @@ Les cinq pratiques qui rendent UML vivant dans une équipe agile :
 4. **Multiple models in parallel** — passez du statique au dynamique : c'est en les confrontant (le séquence révèle les attributs manquants du diagramme de classes) qu'on découvre les trous.
 5. **Active stakeholder participation** — les diagrammes de cas d'utilisation et d'activités se valident **avec le métier**, pas entre développeurs.
 
-## 9.2. Diagrammes as code : PlantUML et Mermaid
+## Diagrammes as code : PlantUML et Mermaid
 
 La pratique devenue standard dans les équipes d'ingénierie : **versionner les diagrammes dans le dépôt git**, comme le code. Avantages : diff, revue de code, régénération, cohérence.
 
-``` text
+```text
 + PlantUML : couvre presque tout UML 2.5, syntaxe déclarative (utilisé dans ce cours)
 + Mermaid : intégré nativement dans GitHub/GitLab Markdown — séquence, états, classes, activité
 + Structurizr / C4 : architectures logicielles (§9.3)
@@ -430,7 +430,7 @@ La pratique devenue standard dans les équipes d'ingénierie : **versionner les 
 
 **Ce cours applique lui-même cette pratique** : les sources PlantUML de tous ses diagrammes sont fournies dans le dossier `puml\` — modifiez une source, relancez le rendu, et le `.svg` correspondant dans `img\` se régénère. Chaque diagramme du cours est ainsi présent **deux fois** : le code source (modifiable, diffable en revue de code) et son rendu graphique (ce que le lecteur voit).
 
-## 9.3. Le modèle C4 (Simon Brown) — complément moderne d'UML
+## Le modèle C4 (Simon Brown) — complément moderne d'UML
 
 Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Components, Code) a largement remplacé les diagrammes de déploiement/composants UML, car il propose des **niveaux de zoom** normalisés pour un public varié :
 
@@ -443,14 +443,14 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 
 > **Positionnement expert** : UML reste la référence pour les **détails de conception** (classes, interactions, états) et l'**analyse du besoin** (cas d'utilisation) ; C4 excelle pour la **communication d'architecture**. Les deux se complètent : C1/C2 en C4, C3/C4 en UML.
 
-## 9.4. UML et les tests (boucle avec l'analyse du besoin)
+## UML et les tests (boucle avec l'analyse du besoin)
 
 - Cas d'utilisation + descriptions textuelles → scénarios **Gherkin** (cf. cours *analyse du besoin*, §10).
 - Diagramme d'états → **couverture des transitions** : chaque transition = au moins un test ; chaque [garde] = une classe d'équivalence.
 - Séquence `alt`/`loop` → matrice de chemins de test (chaque branche d'un `alt`, itérations 0/1/n).
 - Diagramme d'activités → tests d'intégration de bout en bout (chemins nominaux et d'exception).
 
-## 9.5. Erreurs fréquentes (revue de modèles)
+## Erreurs fréquentes (revue de modèles)
 
 | Erreur | Symptôme | Remède |
 |---|---|---|
@@ -461,9 +461,9 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 | Machine à états de processus | Un état par étape du workflow | États = statuts de l'entité ; processus = diagramme d'activités |
 | Diagramme-musée | Modèles maintenus « pour la documentation » | Travel light : garder le modèle qui guide les décisions, archiver le reste |
 
-# 10. Exercices corrigés
+# Exercices corrigés
 
-### Exercice 1 — Débutant : lire un diagramme de classes
+## Exercice 1 — Débutant : lire un diagramme de classes
 
 **Énoncé.** Soit le diagramme : `Adherent "1" -- "0..*" Emprunt -- "1" Livre`. Répondez : un adhérent peut-il avoir 0 emprunt ? Un livre peut-il apparaître dans 2 emprunts simultanés ? Quelle relation ajouterait-on si la bibliothèque devait enregistrer, pour chaque emprunt, le **bibliothécaire** qui l'a enregistré ?
 
@@ -471,7 +471,7 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 
 **Solution.** Oui (`0..*` autorise zéro). Non : la multiplicité `1` côté Livre impose **un** emprunt par livre à tout instant (il faudrait `0..*` côté Livre pour les multiples). Pour le bibliothécaire : association ternaire → on modélise `Emprunt` comme **classe d'association** (ou classe à part entière) portant l'association Adhérent–Livre **plus** l'association vers `Bibliothecaire`.
 
-### Exercice 2 — Intermédiaire : séquence avec fragments
+## Exercice 2 — Intermédiaire : séquence avec fragments
 
 **Énoncé.** À partir de la description textuelle du cas « Effectuer un virement » (cours *analyse du besoin*), dessinez le diagramme de séquence **système** couvrant : le scénario nominal, l'alternative « code erroné (3 tentatives) » et l'exception « vérification du solde impossible ». Utilisez au moins les fragments `loop`, `break` et `alt`.
 
@@ -479,7 +479,7 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 
 **Solution (PlantUML).**
 
-``` plantuml
+```plantuml
 @startuml
 actor Client
 participant ": DAB" as DAB
@@ -511,7 +511,7 @@ DAB -> Client : restituerCarte()
 
 **Points de contrôle** : le `break` (3 erreurs) **sort de la boucle** — il exprime la fin de l'alternative de la description ; l'exception « vérification impossible » est la seconde branche de l'`alt` (pas un `break`, car le scénario continue jusqu'à la restitution de carte) ; la restitution est **hors** de l'`alt` car elle est une postcondition garantie des deux chemins.
 
-### Exercice 3 — Expert : machine à états d'un compte en découvert autorisé
+## Exercice 3 — Expert : machine à états d'un compte en découvert autorisé
 
 **Énoncé.** Un compte bancaire a un découvert autorisé de 500 €. Un débit est refusé s'il conduit le solde sous −500 €. Un compte en découvert depuis plus de 90 jours d'affilée est clôturé d'office. Modélisez la machine à états complète (états, gardes, actions internes, état composé si pertinent), puis indiquez le pattern de code correspondant et la stratégie de test.
 
@@ -530,7 +530,7 @@ DAB -> Client : restituerCarte()
 
 **Tests dérivés** : couverture de transitions (une passe par transition), couverture de gardes (débit à −499,99 acceptable, à −500,01 refusé), test du timeout (avancer l'horloge de 91 jours → clôture), et test de la **non-transition** (débit interdit : état inchangé — souvent oublié).
 
-### Exercice 4 — Expert : d'un brief métier au jeu complet de diagrammes
+## Exercice 4 — Expert : d'un brief métier au jeu complet de diagrammes
 
 **Énoncé.** Brief : *« Une plateforme de tickets support : le client ouvre un ticket ; un agent le traite par priorité ; le client peut le rouvrir sous 7 jours après clôture ; les agents voient la file par équipe ; un ticket critiques déclenche une notification au manager. Le système doit rester réactif avec 10 000 tickets ouverts. »* Produisez : 1) le diagramme de cas d'utilisation (avec include/extend), 2) le diagramme de classes domaine, 3) la machine à états du ticket, 4) un séquence système pour « Rouvrir un ticket », 5) les exigences non fonctionnelles tracées.
 
@@ -550,7 +550,7 @@ DAB -> Client : restituerCarte()
 
 > **Critère de réussite expert** : chaque exigence du brief apparaît dans **au moins un diagramme**, chaque garde de la machine à états est réutilisée dans le séquence correspondant, et les multiplicités du domaine justifient les règles d'unicité. La cohérence **entre** diagrammes est le vrai produit de la modélisation.
 
-# 11. Antisèche
+# Antisèche
 
 | Notation | Signification |
 |---|---|
@@ -574,7 +574,7 @@ DAB -> Client : restituerCarte()
 | Cercle / demi-cercle | Interface fournie / requise (composants) |
 | Cube (3D) | Nœud de déploiement |
 
-# 12. Ressources
+# Ressources
 
 ## Livres de référence
 

@@ -1,15 +1,15 @@
 ---
 titre: La Programmation Orientée Objet en Python
 serie: poo
-niveau: debutant
+niveau: debutant-avance
 tags: [python, poo, classes, héritage, encapsulation]
 ordre: 1
 resume: Classes, méthodes, encapsulation, héritage, polymorphisme, méthodes magiques, dataclasses, typage et injection de dépendance.
 ---
 
-# 1. Introduction à la Programmation Orientée Objet (POO)
+# Introduction à la Programmation Orientée Objet (POO)
 
-## 1.1. Qu'est-ce que la POO ?
+## Qu'est-ce que la POO ?
 
 La programmation orientée objet (POO) est un paradigme de programmation basé sur la conception de logiciels en termes d'objets, qui sont des instances de classes. En Python, la POO permet une approche plus modulaire, réutilisable et facile à maintenir.
 
@@ -22,7 +22,7 @@ L'intérêt de la POO apparaît dès qu'un programme grandit :
 
 Ce cours explore la POO en Python avec des exemples pratiques et les meilleures pratiques.
 
-## 1.2. Le vocabulaire de base
+## Le vocabulaire de base
 
 Avant de commencer, fixons le vocabulaire — tout le reste du cours s'appuie dessus :
 
@@ -37,7 +37,7 @@ Avant de commencer, fixons le vocabulaire — tout le reste du cours s'appuie de
 
 > **À retenir** : la classe est le plan, l'objet est la maison construite à partir du plan. On peut construire autant de maisons (objets) qu'on veut à partir du même plan (classe).
 
-## 1.3. Les quatre piliers de la POO
+## Les quatre piliers de la POO
 
 La POO repose sur quatre concepts fondamentaux, chacun couvert par une section de ce cours :
 
@@ -46,15 +46,15 @@ La POO repose sur quatre concepts fondamentaux, chacun couvert par une section d
 3. **L'héritage** (section 5) : créer de nouvelles classes à partir de classes existantes.
 4. **Le polymorphisme** (section 6) : faire réagir différemment des objets différents à un même appel.
 
-# 2. Premières classes
+# Premières classes
 
-## 2.1. Définir une classe et créer des objets
+## Définir une classe et créer des objets
 
 Les classes sont des modèles à partir desquels les objets sont créés. Chaque objet est une instance d'une classe.
 
 **Exemple : classe minimale**
 
-``` python
+```python
 class MaClasse:
     pass
 
@@ -68,11 +68,11 @@ print(monInstance.__dict__)  # {'attribut1': 'valeur1', 'attribut2': 123}
 
 Ici, les attributs sont définis à la volée sur l'objet. Cela fonctionne, mais ce n'est pas la bonne pratique : on préfère définir les attributs dans le constructeur.
 
-## 2.2. Le constructeur `__init__` et le mot-clé `self`
+## Le constructeur `__init__` et le mot-clé `self`
 
 **Exemple : classe avec constructeur**
 
-``` python
+```python
 class Animal:
 
     nbAnimal = 0  # attribut de classe (partagé par toutes les instances)
@@ -94,7 +94,7 @@ class Animal:
         cls.nbAnimal += 1
 ```
 
-``` python
+```python
 chat = Animal("Félix", "Chat")
 chat.se_deplacer()  # Félix se déplace.
 chat.estAnimal()    # Est un animal
@@ -113,7 +113,7 @@ Points clés :
 
 > **Piège classique** : oublier `self` dans la signature d'une méthode d'instance. `def se_deplacer():` lèvera un `TypeError` à l'appel, car Python passe l'instance en premier argument.
 
-## 2.3. Le processus d'instanciation : `__new__` et `__init__`
+## Le processus d'instanciation : `__new__` et `__init__`
 
 Lorsque vous créez une instance d'une classe, Python appelle d'abord la méthode `__new__()` pour créer l'objet, puis la méthode `__init__()` pour initialiser les attributs de l'objet. La méthode `__new__()` est une méthode statique de la classe `object`. Elle a la signature suivante :
 
@@ -122,7 +122,7 @@ Lorsque vous créez une instance d'une classe, Python appelle d'abord la méthod
 - Les paramètres \*args et \*\*kwargs doivent correspondre aux paramètres de la méthode `__init__()` de la classe.
     - Plus d'infos sur ces arguments : [args-kwargs-python - GeeksforGeeks](https://www.geeksforgeeks.org/args-kwargs-python/)
 
-``` python
+```python
 class Person:
     def __init__(self, name):
         self.name = name
@@ -141,14 +141,14 @@ On voit que `__new__` crée l'objet vide (dictionnaire d'attributs vide), et que
 
 Pour plus d'informations : [python-`__new__` - Python Tutorial](https://www.pythontutorial.net/python-oop/python-__new__/)
 
-## 2.4. Attributs de classe vs attributs d'instance
+## Attributs de classe vs attributs d'instance
 
 C'est une distinction essentielle pour un débutant :
 
 - Un **attribut d'instance** est défini avec `self.attribut = ...` : chaque objet possède sa propre copie.
 - Un **attribut de classe** est défini directement dans le corps de la classe : il est **partagé** par toutes les instances.
 
-``` python
+```python
 class Compteur:
     total = 0            # attribut de classe
 
@@ -167,23 +167,23 @@ print(a.total)         # 2          (accessible via l'instance, mais c'est le m�
 
 > **Piège n°2** : n'utilisez jamais un objet mutable (liste, dict…) comme valeur par défaut d'un attribut de classe partagé si vous ne voulez pas qu'il soit commun à toutes les instances. Préférez l'initialiser dans `__init__` avec `self.ma_liste = []`.
 
-# 3. Les trois types de méthodes
+# Les trois types de méthodes
 
 Plus d'infos : [python-cls - Built In](https://builtin.com/software-engineering-perspectives/python-cls)
 
-## 3.1. Méthodes d'instance et `self`
+## Méthodes d'instance et `self`
 
 **self** : référence à l'instance actuelle de la classe, utilisée pour accéder aux variables et méthodes appartenant à la classe. Si on instancie la classe, cela correspond à `Instance_de_ma_classe_1.attribut`.
 
 C'est le type de méthode le plus courant : il opère sur les données d'un objet précis.
 
-## 3.2. Méthodes de classe et `cls`
+## Méthodes de classe et `cls`
 
-[**\@classmethod**](https://diveintopython.org/fr/learn/classes/class-decorator) : le décorateur de méthode de classe est utilisé pour définir une méthode qui est liée à la classe et non à l'instance de la classe. Il prend un paramètre *cls* au lieu de *self*.
+[**@classmethod**](https://diveintopython.org/fr/learn/classes/class-decorator) : le décorateur de méthode de classe est utilisé pour définir une méthode qui est liée à la classe et non à l'instance de la classe. Il prend un paramètre *cls* au lieu de *self*.
 
 **cls** : mot-clé utilisé pour accéder à une méthode de classe, qui est un modèle de code pour la création d'objets.
 
-``` python
+```python
 class Animal:
     nbAnimal = 0
 
@@ -195,11 +195,11 @@ Animal.compteAnimal()   # appelable directement sur la classe
 print(Animal.nbAnimal)  # 1
 ```
 
-## 3.3. Méthodes statiques
+## Méthodes statiques
 
-[**\@staticmethod**](https://www.pythonpool.com/python-cls-vs-self/) : une méthode statique peut être appelée sans l'objet de la classe. Nous utilisons le décorateur *\@staticmethod* pour déclarer une méthode statique. Cette méthode ne nécessite ni la référence *self* ni la référence *cls* car elle ne dépend d'aucun attribut d'instance ou de classe.
+[**@staticmethod**](https://www.pythonpool.com/python-cls-vs-self/) : une méthode statique peut être appelée sans l'objet de la classe. Nous utilisons le décorateur *@staticmethod* pour déclarer une méthode statique. Cette méthode ne nécessite ni la référence *self* ni la référence *cls* car elle ne dépend d'aucun attribut d'instance ou de classe.
 
-``` python
+```python
 class MathUtils:
     @staticmethod
     def pi():
@@ -208,7 +208,7 @@ class MathUtils:
 print(MathUtils.pi())  # 3.14
 ```
 
-## 3.4. Quelle méthode choisir ?
+## Quelle méthode choisir ?
 
 La différence entre les mots-clés **self** et **cls** réside uniquement dans le type de méthode :
 
@@ -226,11 +226,11 @@ La différence entre les mots-clés **self** et **cls** réside uniquement dans 
 
 En cas de doute : utilisez une méthode d'instance, c'est le cas le plus fréquent.
 
-## 3.5. Constructeurs alternatifs avec `@classmethod`
+## Constructeurs alternatifs avec `@classmethod`
 
 Les méthodes de classe sont très utilisées comme **fabriques** (factory methods) : elles créent des instances pré-configurées. Voir l'exemple complet dans la section 5.2 (`Oiseau.Pigeon(...)`).
 
-## 3.6. Méthodes de classe vs méthodes d'instance en pratique
+## Méthodes de classe vs méthodes d'instance en pratique
 
 - Les méthodes de classe sont appelées sur la classe elle-même plutôt que sur une instance. Elles sont définies avec le décorateur `@classmethod`.
 
@@ -238,7 +238,7 @@ Les méthodes de classe sont très utilisées comme **fabriques** (factory metho
 
 Pour plus d'infos : [Méthodes de classes et statiques - PythonForge](https://pythonforge.com/methodes-de-classes-et-statiques/)
 
-``` python
+```python
 class MathUtils:
     @classmethod
     def carre(cls, x):
@@ -256,7 +256,7 @@ print(instance.carre(3))   # 9
 print(instance.pi())       # 3.14
 ```
 
-# 4. Encapsulation
+# Encapsulation
 
 Plus d'infos : [Attributs et méthodes privés - PythonForge](https://pythonforge.com/attributs-et-methodes-prives/)
 
@@ -264,7 +264,7 @@ L'encapsulation est une technique qui restreint l'accès direct à certaines don
 
 L'encapsulation agit comme une couche de protection qui empêche l'accès aux données encapsulées par un code défini en dehors de la classe dans laquelle elles sont définies. Elle assure donc la sécurité en cachant les données du monde extérieur.
 
-## 4.1. Attributs privés : les conventions `_` et `__`
+## Attributs privés : les conventions `_` et `__`
 
 En Python, il n'existe pas de « privé » strict comme en Java ou C++ : ce sont des **conventions**, renforcées par un mécanisme de renaming (name mangling) :
 
@@ -273,7 +273,7 @@ En Python, il n'existe pas de « privé » strict comme en Java ou C++ : ce sont
 
 **Exemple : attributs privés**
 
-``` python
+```python
 class CompteBancaire:
 
     def __init__(self, solde):
@@ -286,12 +286,12 @@ class CompteBancaire:
         return self.__solde
 ```
 
-``` python
+```python
 monCompteBancaire = CompteBancaire(3000)
 monCompteBancaire.get_solde()  # 3000
 ```
 
-``` python
+```python
 monCompteBancaire = CompteBancaire(3000)
 print(monCompteBancaire.__solde)
 
@@ -307,11 +307,11 @@ L'attribut `__solde` (**avec 2 tirets du 8**) est considéré comme privé et n'
 
 > **Bonne pratique** : utilisez `_attribut` (un seul underscore) par défaut, et `__attribut` uniquement quand vous voulez vraiment empêcher l'accès (notamment en héritage). L'accès se fait alors par des méthodes ou des properties, jamais par un contournement du type `obj._CompteBancaire__solde`.
 
-## 4.2. Le décorateur `@property`
+## Le décorateur `@property`
 
-[**\@property**](https://pythonforge.com/property/) est un décorateur intégré au langage Python qui est utilisé pour faire en sorte que des fonctions telles que les getters et les setters dans une classe se comportent comme des propriétés de classe.
+[**@property**](https://pythonforge.com/property/) est un décorateur intégré au langage Python qui est utilisé pour faire en sorte que des fonctions telles que les getters et les setters dans une classe se comportent comme des propriétés de classe.
 
-``` python
+```python
 class CompteBancaire:
     def __init__(self, solde):
         self.__solde = solde
@@ -332,7 +332,7 @@ class CompteBancaire:
         print(f"Mon solde est de {self.__solde}")
 ```
 
-``` python
+```python
 monCompte = CompteBancaire(3000)
 print(monCompte.Solde)
 monCompte.Solde = -250
@@ -348,7 +348,7 @@ print(monCompte.Solde)
 
 C'est dans un setter que l'encapsulation prend tout son sens : on peut y ajouter une **validation**. Exemple plus réaliste :
 
-``` python
+```python
 class CompteBancaire:
     def __init__(self, solde):
         self.solde = solde  # passe par le setter ci-dessous
@@ -369,7 +369,7 @@ compte.solde = -50  # ValueError: Le solde ne peut pas être négatif
 
 Une property peut aussi être en **lecture seule** : définissez uniquement le getter, sans setter. Toute tentative d'affectation lèvera alors une `AttributeError`.
 
-``` python
+```python
 class Rectangle:
     def __init__(self, largeur, hauteur):
         self.largeur = largeur
@@ -384,9 +384,9 @@ print(r.aire)  # 50
 r.aire = 100   # AttributeError: can't set attribute
 ```
 
-# 5. Héritage
+# Héritage
 
-## 5.1. Le principe
+## Le principe
 
 L'héritage permet de créer de nouvelles classes (classes **filles**, ou dérivées) basées sur des classes existantes (classes **mères**, ou de base). La classe fille récupère automatiquement tous les attributs et méthodes de la classe mère, et peut :
 
@@ -394,7 +394,7 @@ L'héritage permet de créer de nouvelles classes (classes **filles**, ou dériv
 - **redéfinir** (override) des méthodes existantes pour les adapter ;
 - **étendre** des méthodes existantes en appelant `super()`.
 
-``` python
+```python
 class Animal:
     def __init__(self, nom, espece):
         self.nom = nom
@@ -414,17 +414,17 @@ medor.aboyer()       # Médor aboie : Wouf !     ← propre à Chien
 
 Pour tester la relation entre classes, Python fournit `isinstance()` (l'objet est-il une instance de cette classe ou d'une de ses filles ?) et `issubclass()` :
 
-``` python
+```python
 print(isinstance(medor, Animal))    # True
 print(isinstance(medor, Chien))     # True
 print(issubclass(Chien, Animal))    # True
 ```
 
-## 5.2. Redéfinition, `super()` et constructeurs alternatifs
+## Redéfinition, `super()` et constructeurs alternatifs
 
 **Exemple complet : héritage et polymorphisme**
 
-``` python
+```python
 class Oiseau(Animal):
 
     # Redéfinition du constructeur dans la classe fille en ajoutant un nouvel attribut couleurPlume
@@ -452,7 +452,7 @@ class Oiseau(Animal):
         print("cet animal est un oiseau")
 ```
 
-``` python
+```python
 chien = Animal("médor", "chien")
 chien.estAnimal()
 print("")
@@ -493,11 +493,11 @@ Dans l'exemple ci-dessus, la classe `Oiseau` possède une méthode de classe `Pi
 
 Pour proposer plusieurs façons de construire un objet, on utilise des méthodes de classe (comme `Pigeon` ci-dessus) comme **constructeurs alternatifs**. Le module functools fournit aussi le décorateur `@functools.singledispatchmethod`, qui permet à une méthode de se comporter différemment en fonction du type d'un argument particulier.
 
-## 5.3. Héritage multiple et MRO
+## Héritage multiple et MRO
 
 Une classe peut hériter de plusieurs classes mères. Dans ce cas, Python doit décider dans quel ordre chercher une méthode : c'est le **MRO** (Method Resolution Order), calculé par l'algorithme C3 et consultable via `Classe.__mro__` ou `Classe.mro()`.
 
-``` python
+```python
 class Volant:
     def deplacement(self):
         print("Je vole")
@@ -518,14 +518,14 @@ print(Canard.mro())
 
 Règle simple : Python cherche la méthode dans la classe, puis dans ses parents **de gauche à droite et de haut en bas**. Utilisez l'héritage multiple avec parcimonie, et appelez toujours `super()` dans les constructeurs pour que chaque classe de la chaîne soit correctement initialisée.
 
-## 5.4. Composition plutôt qu'héritage
+## Composition plutôt qu'héritage
 
 Hériter n'est pas toujours la bonne réponse. Une règle d'or :
 
 - **« est un »** → héritage : un `Chien` *est un* `Animal`.
 - **« a un »** → composition : une `Voiture` *a un* `Moteur`.
 
-``` python
+```python
 class Moteur:
     def __init__(self, puissance):
         self.puissance = puissance
@@ -550,13 +550,13 @@ v.demarrer()
 
 La composition est souvent plus flexible : on peut changer le composant à la volée (un autre `Moteur`), la tester facilement (injecter un faux composant, cf. section 12) et éviter les chaînes d'héritage complexes.
 
-# 6. Polymorphisme
+# Polymorphisme
 
 Le polymorphisme permet à une même méthode de se comporter différemment selon l'objet auquel elle est appliquée. C'est la conséquence naturelle de l'héritage et de la redéfinition : un code unique manipule des objets de types différents, chacun réagissant à sa manière.
 
 **Exemple classique**
 
-``` python
+```python
 class Animal:
     def speak(self):
         raise NotImplementedError("Subclass must implement this method")
@@ -585,7 +585,7 @@ Autres exemples sur le polymorphisme :
 - [python_polymorphism - W3Schools](https://www.w3schools.com/PYTHON/python_polymorphism.asp)
 - [polymorphism-in-python - GeeksforGeeks](https://www.geeksforgeeks.org/polymorphism-in-python/)
 
-## 6.1. Le duck typing : le polymorphisme « à la Python »
+## Le duck typing : le polymorphisme « à la Python »
 
 En Python, l'héritage n'est même pas nécessaire pour faire du polymorphisme. La philosophie du *duck typing* :
 
@@ -593,7 +593,7 @@ En Python, l'héritage n'est même pas nécessaire pour faire du polymorphisme. 
 
 Autrement dit : ce qui compte, ce n'est pas le type de l'objet, mais les **méthodes qu'il possède**. Toute la stdlib Python repose sur ce principe.
 
-``` python
+```python
 class Chien:
     def speak(self):
         return "Woof!"
@@ -610,7 +610,7 @@ for thing in [Chien(), Robot()]:
 
 > **À retenir** : en Python, on ne demande pas « quel est ton type ? » mais « sais-tu faire ? ». C'est pourquoi on écrit rarement des hiérarchies de classes profondes : des objets simples qui exposent les mêmes méthodes suffisent souvent.
 
-# 7. Abstraction
+# Abstraction
 
 - L'abstraction consiste à définir des interfaces et à masquer les détails de l'implémentation.
 
@@ -622,7 +622,7 @@ Une **classe abstraite** ne peut pas être instanciée directement : elle sert d
 
 **Exemple : classe abstraite**
 
-``` python
+```python
 from abc import ABC, abstractmethod
 
 class Forme(ABC):  # classe abstraite
@@ -655,7 +655,7 @@ Ici, `Forme` est une classe abstraite, et `Cercle`, `Carre` implémentent la mé
 
 > **Quand l'utiliser ?** Quand vous voulez **imposer un contrat** : « toutes mes formes savent calculer leur aire ». C'est plus strict que le duck typing, et cela se combine bien avec le polymorphisme (boucle sur des objets de types différents).
 
-# 8. Les méthodes magiques (dunder methods)
+# Les méthodes magiques (dunder methods)
 
 Les méthodes magiques sont des méthodes spéciales avec des noms entourés de double underscore, comme `__init__`, `__str__`, `__repr__`, etc. Elles permettent de définir le comportement des objets dans différents contextes (affichage, comparaison, opérateurs, itération…).
 
@@ -665,7 +665,7 @@ Plus d'infos :
 - [Les méthodes magiques en POO Python - Très Facile](https://www.tresfacile.net/les-methodes-magiques-en-poo-python/)
 - [Explore the Magic Methods in Python - Analytics Vidhya](https://www.analyticsvidhya.com/blog/2021/08/explore-the-magic-methods-in-python/)
 
-## 8.1. `__str__` et `__repr__`
+## `__str__` et `__repr__`
 
 - `__str__` fournit la représentation informelle d'un objet sous forme de chaîne de caractères, à l'intention de l'utilisateur (appelée par `print()` et `str()`).
 
@@ -673,7 +673,7 @@ Plus d'infos :
 
     Plus d'info : [python-repr-vs-str - Real Python](https://realpython.com/python-repr-vs-str/)
 
-``` python
+```python
 class Personne:
     def __init__(self, nom, age):
         self.nom = nom
@@ -692,7 +692,7 @@ print(repr(p))  # Personne('Alice', 30)
 
 > **Conseil** : définissez toujours `__repr__` (c'est le filet de sécurité utilisé partout, y compris dans les listes), et ajoutez `__str__` seulement si vous voulez un affichage plus joli pour l'utilisateur.
 
-## 8.2. Surcharge des opérateurs
+## Surcharge des opérateurs
 
 En Python, il est possible de surcharger les opérateurs (comme `+`, `-`, `<`, `=`, etc.) en définissant des méthodes spéciales dans les classes.
 
@@ -700,7 +700,7 @@ Pour plus d'infos sur les méthodes magiques des opérateurs : <https://rszalski
 
 **Exemple : surcharge de l'opérateur +**
 
-``` python
+```python
 class Vecteur:
     def __init__(self, x, y):
         self.x = x
@@ -720,7 +720,7 @@ v1.get_x()
 print(v3.x, v3.y)  # 4 6
 ```
 
-## 8.3. Autres méthodes magiques utiles
+## Autres méthodes magiques utiles
 
 | Méthode | Déclenchée par | Rôle |
 |---|---|---|
@@ -732,7 +732,7 @@ print(v3.x, v3.y)  # 4 6
 | `__iter__` / `__next__` | boucle `for` | rende l'objet itérable |
 | `__call__(self, ...)` | `obj(...)` | rende l'objet appelable comme une fonction |
 
-``` python
+```python
 class Panier:
     def __init__(self):
         self.articles = []
@@ -759,11 +759,11 @@ print("pommes" in panier) # True
 
 > **Conseil** : si vous définissez `__eq__`, pensez aussi à `__hash__` si vos objets doivent servir de clés de dictionnaire ou vivre dans des ensembles (l'égalité et le hash doivent être cohérents).
 
-# 9. Les dataclasses
+# Les dataclasses
 
 Les dataclasses, introduites en Python 3.7, génèrent automatiquement `__init__`, `__repr__` et `__eq__` à partir d'annotations de type. Elles sont idéales pour les classes qui servent surtout à **porter des données** (et évitent d'écrire du code répétitif).
 
-``` python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -782,7 +782,7 @@ Options utiles :
 - `@dataclass(frozen=True)` : objets immuables (aucun attribut modifiable).
 - `field(default_factory=list)` : valeur par défaut mutable sans piège de partage.
 
-``` python
+```python
 from dataclasses import dataclass, field
 
 @dataclass
@@ -792,17 +792,17 @@ class Panier:
 
 Pour ajouter des validations à une dataclass, on utilise la méthode spéciale `__post_init__`, appelée automatiquement après l'initialisation (voir section 10.5).
 
-# 10. Typage statique
+# Typage statique
 
 En Python, les variables ne sont pas typées statiquement comme dans certains langages (C++, Java). Cependant, il est possible de contraindre le type des variables d'attributs de classe à l'aide de plusieurs techniques : les annotations de type, les vérifications manuelles dans les méthodes, ou l'utilisation de bibliothèques spécialisées telles que pydantic.
 
-## 10.1. Utilisation des annotations de type (type hinting)
+## Utilisation des annotations de type (type hinting)
 
 Depuis Python 3.5, on peut utiliser les annotations de type pour indiquer les types d'attributs, bien qu'elles ne soient pas strictement appliquées au moment de l'exécution. Elles servent principalement à des fins de documentation et sont vérifiées par des outils comme mypy.
 
 Exemple d'annotation de type :
 
-``` python
+```python
 class Personne:
     nom: str
     age: int
@@ -814,13 +814,13 @@ class Personne:
 
 Ici, `nom` doit être une chaîne de caractères et `age` un entier. Cependant, Python ne lèvera pas d'erreur si les types ne correspondent pas. Pour cette raison, il faut souvent utiliser un validateur manuel ou des outils externes pour une vérification stricte.
 
-## 10.2. Vérifications manuelles des types dans le constructeur
+## Vérifications manuelles des types dans le constructeur
 
 On peut ajouter des vérifications dans la méthode `__init__` pour garantir que les types passés à un attribut sont corrects.
 
 Exemple de validation de type dans `__init__` :
 
-``` python
+```python
 class Personne:
     def __init__(self, nom: str, age: int):
         if not isinstance(nom, str):
@@ -840,13 +840,13 @@ p = Personne("Alice", "trente")  # Lève une erreur TypeError
 
 Cette méthode vous permet de vérifier explicitement le type des variables au moment de la création de l'objet.
 
-## 10.3. Utilisation des propriétés pour valider le type
+## Utilisation des propriétés pour valider le type
 
 Une autre approche consiste à utiliser des propriétés pour intercepter l'accès aux attributs et vérifier les types lorsque les valeurs sont définies.
 
 Exemple avec propriétés :
 
-``` python
+```python
 class Personne:
     def __init__(self, nom: str, age: int):
         self.__nom = None
@@ -883,13 +883,13 @@ p.nom = 123  # Lève une TypeError
 
 Dans cet exemple, chaque tentative de modification de `nom` ou `age` est validée via le setter de la propriété, garantissant que les types sont conformes aux attentes.
 
-## 10.4. Utilisation de la bibliothèque pydantic
+## Utilisation de la bibliothèque pydantic
 
 Si vous souhaitez appliquer des contraintes de type plus strictes avec des vérifications automatiques au moment de l'instanciation, vous pouvez utiliser la bibliothèque pydantic. C'est une bibliothèque qui permet de valider et d'annoter des types avec des contraintes fortes.
 
 Exemple avec pydantic :
 
-``` python
+```python
 from pydantic import BaseModel
 
 class Personne(BaseModel):
@@ -903,13 +903,13 @@ p = Personne(nom="Alice", age=30)
 p = Personne(nom="Alice", age="trente")  # Lève une ValidationError
 ```
 
-## 10.5. Utilisation des dataclasses avec `__post_init__`
+## Utilisation des dataclasses avec `__post_init__`
 
 Les dataclasses simplifient la création de classes. Vous pouvez également y ajouter des vérifications de type avec la méthode spéciale `__post_init__`, qui est appelée après l'initialisation de l'objet.
 
 Exemple avec dataclass :
 
-``` python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -930,7 +930,7 @@ p = Personne("Alice", 30)
 p = Personne("Alice", "trente")  # Lève une TypeError
 ```
 
-## 10.6. Conclusion
+## Conclusion
 
 Voici un résumé des différentes techniques pour contraindre le type des attributs dans une classe en Python :
 
@@ -946,15 +946,15 @@ Voici un résumé des différentes techniques pour contraindre le type des attri
 
 Selon le besoin, vous pouvez choisir la méthode la plus appropriée pour vos projets, en gardant à l'esprit que Python reste un langage dynamique et que ces solutions ajoutent souvent une forme de validation à l'exécution.
 
-# 11. Inspecter un objet : `vars()`, `__dict__` et `dir()`
+# Inspecter un objet : `vars()`, `__dict__` et `dir()`
 
 Pour afficher tous les attributs d'une instance de classe en Python, on peut utiliser la fonction intégrée `vars()` ou `__dict__`. Ces deux méthodes retournent un dictionnaire contenant les attributs d'instance de l'objet avec leurs valeurs respectives. Voici plusieurs façons de procéder :
 
-## 11.1. Utilisation de `vars()`
+## Utilisation de `vars()`
 
 La fonction `vars()` renvoie un dictionnaire contenant les attributs de l'objet.
 
-``` python
+```python
 class Personne:
     def __init__(self, nom, age):
         self.nom = nom
@@ -966,20 +966,20 @@ print(vars(p))  # Affiche {'nom': 'Alice', 'age': 30}
 
 `vars(p)` retourne un dictionnaire avec tous les attributs de l'instance `p`.
 
-## 11.2. Accès direct avec `__dict__`
+## Accès direct avec `__dict__`
 
 Chaque instance d'objet a un attribut `__dict__` qui contient les attributs d'instance sous forme de dictionnaire.
 
-``` python
+```python
 p = Personne("Alice", 30)
 print(p.__dict__)  # {'nom': 'Alice', 'age': 30}
 ```
 
-## 11.3. Utilisation de `dir()`
+## Utilisation de `dir()`
 
 La fonction `dir()` renvoie une liste de tous les attributs et méthodes d'un objet, y compris ceux hérités. C'est utile si vous souhaitez voir à la fois les attributs d'instance et les méthodes, mais cela inclut également des attributs spéciaux (précédés de `__`).
 
-``` python
+```python
 p = Personne("Alice", 30)
 print(dir(p))  # Affiche tous les attributs et méthodes (y compris hérités et spéciaux)
 # ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', ..., 'age', 'nom']
@@ -988,11 +988,11 @@ print(', '.join(i for i in dir(p) if not i.startswith('__')))
 # age, nom
 ```
 
-## 11.4. Lister les attributs sans les méthodes
+## Lister les attributs sans les méthodes
 
 Si vous souhaitez obtenir uniquement les attributs d'instance (et exclure les méthodes), vous pouvez filtrer avec `vars()` ou `__dict__`.
 
-``` python
+```python
 class Personne:
     def __init__(self, nom, age):
         self.nom = nom
@@ -1011,7 +1011,7 @@ for attr, value in vars(p).items():
 
 Ici, on affiche les attributs et leurs valeurs, en excluant les méthodes comme `saluer`.
 
-## 11.5. Conclusion
+## Conclusion
 
 - `vars(obj)` : renvoie un dictionnaire contenant les attributs de l'instance.
 - `obj.__dict__` : fournit directement l'accès au dictionnaire interne des attributs de l'instance.
@@ -1019,15 +1019,15 @@ Ici, on affiche les attributs et leurs valeurs, en excluant les méthodes comme 
 
 Ces approches sont simples et efficaces pour inspecter les attributs d'une instance.
 
-# 12. Injection de dépendance sans bibliothèque
+# Injection de dépendance sans bibliothèque
 
 En Python, vous pouvez implémenter une injection de dépendance (DI) manuellement, sans utiliser de bibliothèque tierce. L'idée est de passer les dépendances d'une classe sous forme d'arguments, plutôt que de les créer directement dans la classe elle-même. Cela permet une meilleure flexibilité, testabilité et séparation des préoccupations. Voici un exemple simple pour illustrer le concept.
 
-## 12.1. Exemple de base (sans injection)
+## Exemple de base (sans injection)
 
 Prenons un scénario classique où une classe `Service` dépend d'un `Repository` pour fonctionner. Sans injection de dépendance, vous auriez quelque chose comme :
 
-``` python
+```python
 class Repository:
     def get_data(self):
         return "Données du repository"
@@ -1045,11 +1045,11 @@ service = Service()
 service.process()
 ```
 
-## 12.2. Version avec injection de dépendance
+## Version avec injection de dépendance
 
 Avec l'injection de dépendance, vous fournissez l'objet `Repository` à la classe `Service` de l'extérieur, plutôt que de le créer à l'intérieur de la classe. Cela permet de tester ou de remplacer facilement le `Repository` si nécessaire (par exemple, pour des tests unitaires).
 
-``` python
+```python
 class Repository:
     def get_data(self):
         return "Données du repository"
@@ -1068,17 +1068,17 @@ service = Service(repository)  # On injecte l'instance de Repository
 service.process()
 ```
 
-## 12.3. Avantages de cette approche
+## Avantages de cette approche
 
 - **Testabilité** : il est plus facile de tester la classe `Service` en injectant un faux `Repository` (mock).
 - **Flexibilité** : vous pouvez changer l'implémentation de `Repository` sans modifier `Service`.
 - **Responsabilité unique** : `Service` ne s'occupe plus de créer ses dépendances, il se concentre uniquement sur son travail.
 
-## 12.4. Exemple avec un faux objet (mock)
+## Exemple avec un faux objet (mock)
 
 En tests unitaires, vous pouvez utiliser un faux objet pour simuler le comportement de `Repository` :
 
-``` python
+```python
 class FakeRepository:
     def get_data(self):
         return "Données simulées pour les tests"
@@ -1091,13 +1091,13 @@ service.process()  # Cela affichera "Traitement des données: Données simulées
 
 En résumé, pour faire une injection de dépendance en Python sans bibliothèque supplémentaire, il suffit de passer vos dépendances en paramètre à vos classes, ce qui vous offre plus de flexibilité et améliore la maintenabilité de votre code.
 
-# 13. Le design pattern Singleton
+# Le design pattern Singleton
 
 Le design pattern Singleton assure qu'une classe n'ait qu'une seule instance et fournit un point d'accès global à cette instance. C'est le cas d'usage type pour une configuration, une connexion de base de données ou un gestionnaire de cache.
 
 Exemple :
 
-``` python
+```python
 class Singleton:
     _instance = None
 
@@ -1115,15 +1115,15 @@ Notez que l'implémentation s'appuie sur `__new__` (section 2.3) : c'est à ce n
 
 > **À connaître, à utiliser avec modération** : le Singleton rend le code plus difficile à tester (état global) et masque les dépendances. Souvent, une simple variable au niveau du module ou une injection de dépendance (section 12) est préférable.
 
-# 14. Arguments optionnels d'un constructeur
+# Arguments optionnels d'un constructeur
 
 En Python, vous pouvez rendre les arguments d'un constructeur optionnels en leur assignant des valeurs par défaut dans la définition de la méthode `__init__`. Cela permet de créer des objets de la classe avec ou sans certains arguments, selon les besoins.
 
-## 14.1. Utilisation de valeurs par défaut
+## Utilisation de valeurs par défaut
 
 L'approche la plus simple consiste à attribuer une valeur par défaut à un argument dans la signature de la méthode. Si l'argument n'est pas fourni lors de l'instanciation de l'objet, la valeur par défaut sera utilisée.
 
-``` python
+```python
 class MyClass:
     def __init__(self, arg1, arg2=None):
         self.arg1 = arg1
@@ -1139,11 +1139,11 @@ print(obj1.arg1, obj1.arg2)  # Output: valeur1 None
 print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
 ```
 
-## 14.2. Utilisation de None pour indiquer une absence de valeur
+## Utilisation de None pour indiquer une absence de valeur
 
 Utiliser `None` comme valeur par défaut permet d'indiquer qu'un argument est optionnel tout en laissant la possibilité de faire une vérification ou de mettre en place un comportement alternatif dans le constructeur.
 
-``` python
+```python
 class MyClass:
     def __init__(self, arg1, arg2=None):
         self.arg1 = arg1
@@ -1163,11 +1163,11 @@ print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
 
 > **Piège classique** : n'utilisez jamais une valeur mutable (liste, dict) comme valeur par défaut dans `__init__` : `def __init__(self, items=[])` partage la **même liste** entre toutes les instances. Utilisez `items=None` puis `self.items = items if items is not None else []`.
 
-## 14.3. Utilisation d'arguments nommés avec \*\*kwargs
+## Utilisation d'arguments nommés avec \*\*kwargs
 
 Parfois, il peut être utile d'accepter un nombre variable d'arguments optionnels sans les lister explicitement. Dans ce cas, vous pouvez utiliser `**kwargs`, qui capture tous les arguments nommés supplémentaires dans un dictionnaire.
 
-``` python
+```python
 class MyClass:
     def __init__(self, arg1, **kwargs):
         self.arg1 = arg1
@@ -1182,11 +1182,11 @@ print(obj1.arg1, obj1.arg2, obj1.arg3)  # Output: valeur1 Valeur par défaut Aut
 print(obj2.arg1, obj2.arg2, obj2.arg3)  # Output: valeur1 valeur2 Autre valeur par défaut
 ```
 
-## 14.4. Utilisation de dataclass pour des arguments optionnels (Python 3.7+)
+## Utilisation de dataclass pour des arguments optionnels (Python 3.7+)
 
 Avec les dataclasses, vous pouvez définir facilement des classes avec des arguments optionnels sans avoir à implémenter vous-même un constructeur. Les valeurs par défaut sont définies directement dans la classe.
 
-``` python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -1202,13 +1202,13 @@ print(obj1.arg1, obj1.arg2)  # Output: valeur1 Valeur par défaut
 print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
 ```
 
-## 14.5. Résumé
+## Résumé
 
 - Utilisez `None` ou des valeurs par défaut dans la signature pour des arguments optionnels classiques.
 - `**kwargs` permet de gérer des arguments nommés optionnels et flexibles.
 - Les dataclasses simplifient la gestion des arguments optionnels à partir de Python 3.7.
 
-# 15. Bonnes pratiques de la POO en Python
+# Bonnes pratiques de la POO en Python
 
 1. Utiliser l'encapsulation : protégez les données en utilisant des attributs privés et des méthodes pour y accéder.
 
@@ -1230,7 +1230,7 @@ print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
 
 10. Tester vos classes et méthodes : utilisez des tests unitaires pour valider le bon fonctionnement des différentes classes et méthodes. ([unittest](https://gayerie.dev/docs/python/python3/unittest.html), [Pytest](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest))
 
-# 16. Erreurs classiques du débutant
+# Erreurs classiques du débutant
 
 Quelques pièges rencontrés par presque tous les débutants en POO Python — les connaître évite des heures de débogage :
 
@@ -1250,7 +1250,7 @@ Quelques pièges rencontrés par presque tous les débutants en POO Python — l
 
 8. **Accéder à un attribut « privé » de l'extérieur** : si vous devez écrire `obj._Classe__attribut`, c'est que la conception est à revoir — ajoutez une méthode ou une property.
 
-# 17. Exercices corrigés
+# Exercices corrigés
 
 Mettez en pratique les concepts du cours. Essayez chaque exercice avant de regarder la solution.
 
@@ -1264,7 +1264,7 @@ Créez une classe `Point` avec des coordonnées `x` et `y`, qui sait :
 
 **Solution**
 
-``` python
+```python
 import math
 
 class Point:
@@ -1297,7 +1297,7 @@ Reprenez la classe `CompteBancaire` (section 4) et ajoutez :
 
 **Solution**
 
-``` python
+```python
 class CompteBancaire:
     def __init__(self, solde):
         self.__solde = solde
@@ -1329,7 +1329,7 @@ Créez une classe abstraite `Forme` avec une méthode abstraite `aire()`. Implé
 
 **Solution**
 
-``` python
+```python
 from abc import ABC, abstractmethod
 
 class Forme(ABC):
@@ -1365,7 +1365,7 @@ Créez deux classes : `Maitre` (nom) et `Chien` (nom, maitre). Le chien **a un**
 
 **Solution**
 
-``` python
+```python
 class Maitre:
     def __init__(self, nom):
         self.nom = nom
@@ -1383,7 +1383,7 @@ rex = Chien("Rex", alice)
 rex.se_presenter()  # Je suis Rex, le chien de Alice.
 ```
 
-# 18. Récapitulatif / antisèche
+# Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil Python | Section |
 |---|---|---|
@@ -1407,7 +1407,7 @@ rex.se_presenter()  # Je suis Rex, le chien de Alice.
 | Découpler et tester facilement | injection de dépendance | 12 |
 | Une seule instance garantie | Singleton (`__new__`) | 13 |
 
-# 19. Ressources et liens
+# Ressources et liens
 
 ## Général
 
