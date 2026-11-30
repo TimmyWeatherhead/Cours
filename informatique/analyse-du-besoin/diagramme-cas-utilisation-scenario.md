@@ -1,7 +1,7 @@
 ---
 titre: Description textuelle d'un scénario (cas d'utilisation)
 tags: [uml, analyse, cas-utilisation, scénario, bdd, exigences]
-niveau: intermediaire à expert
+niveau: debutant-avance
 source: 01.Diagramme_Cas_Utilisation__Scenario.pdf
 ---
 
@@ -24,7 +24,7 @@ Un cas d'utilisation se décrit textuellement en **3 parties** :
 
 ## Partie 1 — Les fondamentaux
 
-### 1. Identification du cas
+### Identification du cas
 
 | Rubrique | Contenu |
 |---|---|
@@ -36,7 +36,7 @@ Un cas d'utilisation se décrit textuellement en **3 parties** :
 | **Responsable** | Le nom des responsables |
 | **Version** | Le numéro de version |
 
-### 2. Description du cas
+### Description du cas
 
 - **Les préconditions** : elles décrivent dans quel état doit être le système (l'application) avant que ce cas d'utilisation puisse être déclenché.
 
@@ -48,7 +48,7 @@ Un cas d'utilisation se décrit textuellement en **3 parties** :
 
 - **Les postconditions** : elles décrivent l'état du système à l'issue des différents scénarios.
 
-### 3. Spécifications non fonctionnelles
+### Spécifications non fonctionnelles
 
 - **Besoins techniques** : contraintes de performance, sécurité, environnement d'exécution…
 - **Besoins UI** : contraintes sur l'interface utilisateur.
@@ -59,7 +59,7 @@ Un cas d'utilisation se décrit textuellement en **3 parties** :
 
 > Cette partie étend le document source avec les pratiques professionnelles de l'ingénierie des exigences.
 
-### 4. Le format tabulaire normalisé
+### Le format tabulaire normalisé
 
 En contexte professionnel, la description libre est souvent remplacée par un **format tabulaire** — plus facile à versionner, tracer et tester. Voici le cas « Effectuer un virement » sous cette forme :
 
@@ -83,7 +83,7 @@ En contexte professionnel, la description libre est souvent remplacée par un **
 
 > **Points expert** : un **identifiant stable** (`UC-xxx-001`) est indispensable pour la traceabilité ; distinguer les postconditions **garanties** (même en cas d'échec) des postconditions **de succès** évite les ambiguïtés ; le **déclencheur** explicite le point d'entrée du cas.
 
-### 5. Scénario nominal : règles de rédaction professionnelles
+### Scénario nominal : règles de rédaction professionnelles
 
 Le scénario nominal de l'exemple, réécrit selon les bonnes pratiques :
 
@@ -109,7 +109,7 @@ Le scénario nominal de l'exemple, réécrit selon les bonnes pratiques :
 5. **Tournure active et vérifiable** — « Le système enregistre le mouvement » plutôt que « le mouvement est enregistré ». On doit pouvoir écrire un test qui échoue si l'action n'a pas eu lieu.
 6. **Numéroter les étapes** et référencer les alternatives **par numéro d'étape** (`En (7)…`), jamais par « si… » glissé dans le nominal.
 
-### 6. Alternatives et exceptions : la distinction qui compte
+### Alternatives et exceptions : la distinction qui compte
 
 | Type | Définition | Conséquence sur le nominal | Exemple du cas virement |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Le scénario nominal de l'exemple, réécrit selon les bonnes pratiques :
 - Expliciter l'**état final** de chaque chemin : après E1, la carte est restituée mais **aucun transfert n'a eu lieu** — la postcondition « comptes crédités/débités » ne s'applique pas. C'est pourquoi on sépare postconditions garanties / de succès (cf. § 4).
 - Ne pas multiplier les alternatives (« ne pas prendre en compte trop de cas ») : un cas d'utilisation qui dépasse ~10 chemins doit être **décomposé** (cf. § 8) ou ses variantes externalisées en **règles de gestion** paramétrables.
 
-### 7. Règles de gestion : extraire la logique métier
+### Règles de gestion : extraire la logique métier
 
 Les décisions métier noyées dans les étapes doivent être extraites, identifiées et versionnées séparément — elles changent plus souvent que le scénario lui-même :
 
@@ -135,7 +135,7 @@ Les décisions métier noyées dans les étapes doivent être extraites, identif
 
 > **Point expert** : la règle « (7) … si montant >= 30 » du document source est ambiguë (30 quoi ? euros ? plancher ?). Une règle de gestion rédigée correctement est **sans ambiguïté, atomique, testable et datée**. L'atomicité de RG-04 (débit/crédit) n'était même pas mentionnée dans le PDF : c'est le genre d'exigence implicite qui cause les incidents en production — sur une transaction bancaire, on parle de **transaction de base de données** (commit/rollback).
 
-### 8. Relations entre cas d'utilisation : `include`, `extend`, généralisation
+### Relations entre cas d'utilisation : `include`, `extend`, généralisation
 
 Quand le modèle grandit, il faut structurer les cas entre eux :
 
@@ -153,7 +153,7 @@ Quand le modèle grandit, il faut structurer les cas entre eux :
 
 > **Règle de décision** : `include` pour **factoriser** (éviter la duplication entre cas), `extend` pour **optionnaliser** (isoler ce qui n'arrive que parfois). Si vous hésitez, demandez-vous : le cas inclus s'exécute-t-il *toujours* (include) ou *parfois* (extend) ?
 
-### 9. Spécifications non fonctionnelles : le niveau expert
+### Spécifications non fonctionnelles : le niveau expert
 
 Les « besoins techniques » et « besoins UI » se spécifient par catégories, avec des **critères mesurables** :
 
@@ -170,11 +170,11 @@ Les « besoins techniques » et « besoins UI » se spécifient par catégories,
 
 > **Point expert** : une exigence non fonctionnelle sans **critère mesurable** n'est pas une exigence (« le système doit être rapide » n'est pas testable ; « p95 < 2 s » l'est). C'est le cœur de la méthode SMART appliquée aux exigences.
 
-### 10. Du scénario aux tests : BDD et Gherkin
+### Du scénario aux tests : BDD et Gherkin
 
 Le scénario nominal et les alternatives sont le **matériau direct des tests d'acceptation** (méthode BDD — Behavior Driven Development). Chaque chemin (nominal, alternative, exception) devient un scénario Gherkin :
 
-``` gherkin
+```gherkin
 # Chemin nominal
 Fonctionnalité: Effectuer un virement
   En tant que client de la banque
@@ -219,7 +219,7 @@ Fonctionnalité: Effectuer un virement
 
 > **Point expert** : si un chemin du cas d'utilisation n'a pas de test, il est *non spécifié de fait* (specification by example). La couverture des chemins est le premier indicateur de complétude du cas.
 
-### 11. Traceabilité et cycle de vie
+### Traceabilité et cycle de vie
 
 En environnement professionnel, le cas d'utilisation vit dans un référentiel d'exigences et reste lié à ses réalisations :
 
@@ -236,7 +236,7 @@ Exigence métier (EX-01)
 - **Tracer** chaque exigence jusqu'au test : en cas de régression, on sait quel cas, quelle règle et quel ticket sont impactés.
 - **Statuts** : `brouillon` → `validé` (par le métier) → `implémenté` → `testé` → `livré`. Un cas non validé par le métier n'est pas une base de développement.
 
-### 12. Anti-patterns fréquents (revue de cas d'utilisation)
+### Anti-patterns fréquents (revue de cas d'utilisation)
 
 | Anti-pattern | Problème | Correction |
 |---|---|---|
@@ -249,7 +249,7 @@ Exigence métier (EX-01)
 | Postcondition « le virement est effectué » | Reprend l'objectif, n'apporte rien | Décrire **l'état du système** : soldes modifiés, journal écrit |
 | Absence d'exceptions techniques | Le code réel devra inventer les comportements d'erreur | Expliciter E1 (indisponibilité), timeout, etc. |
 
-### 13. Passage à la conception : le cas d'utilisation ne suffit pas
+### Passage à la conception : le cas d'utilisation ne suffit pas
 
 Un cas d'utilisation décrit le **quoi** (comportement observable). La conception ajoute le **comment** :
 
@@ -502,7 +502,7 @@ Rédigez le **dossier complet** du cas « Réserver un créneau » : identificat
 
 **Scénario Gherkin (chemin nominal + contention) :**
 
-``` gherkin
+```gherkin
 Fonctionnalité: Réserver un créneau
   En tant que membre du centre
   Je veux réserver une place dans un créneau

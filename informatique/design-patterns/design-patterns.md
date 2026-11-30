@@ -1,12 +1,12 @@
 ---
 titre: Les Design Patterns — de débutant à expert
 tags: [python, design-patterns, gof, solid, architecture]
-niveau: debutant à expert
-ordre: 2
+niveau: debutant-expert
+ordre: 1
 resume: Les 23 patterns du Gang of Four, les principes SOLID, les patterns idiomatiques Python, les anti-patterns et les patterns d'architecture.
 ---
 
-# 1. Introduction : qu'est-ce qu'un design pattern ?
+# Introduction : qu'est-ce qu'un design pattern ?
 
 Un **design pattern** (motif de conception) est une **solution éprouvée et réutilisable à un problème récurrent de conception logicielle**, dans un contexte donné. Ce n'est ni une bibliothèque, ni un morceau de code à copier-coller : c'est un *plan de conception* que l'on adapte.
 
@@ -27,7 +27,7 @@ Le concept vient de l'architecture (Christopher Alexander, *A Pattern Language*)
 - *« Les patterns sont figés »* : le GoF décrit une *intention* ; l'implémentation varie selon le langage — parfois radicalement en Python (section 7).
 - *« Les patterns remplacent la conception »* : ils outillent la conception, ils ne la remplacent pas. Comprendre **pourquoi** un pattern existe est plus important que mémoriser son code.
 
-## 1.1. Comment lire ce cours
+## Comment lire ce cours
 
 - Les **sections 2 à 6** couvrent les fondations (SOLID) puis les 23 patterns GoF, famille par famille. Chaque pattern suit le même gabarit : *Intention* → *Quand l'utiliser* → *Exemple Python* → *Pièges et conseils*.
 - La **section 7** montre ce que Python simplifie ou remplace nativement.
@@ -35,17 +35,17 @@ Le concept vient de l'architecture (Christopher Alexander, *A Pattern Language*)
 - La **section 9** monte en expertise : patterns d'architecture (Fowler), DDD, concurrence.
 - Les **exercices corrigés** (section 11) couvrent les quatre niveaux.
 
-# 2. Fondations : les principes SOLID
+# Fondations : les principes SOLID
 
 Les patterns ne tombent pas du ciel : ils incarnent des principes de conception. Les cinq principes **SOLID** (popularisés par Robert C. Martin, *Uncle Bob*) sont le socle — comprendre les patterns, c'est comprendre **quel principe** chacun sert.
 
 ![Les 5 principes SOLID](./img/solid.svg)
 
-## 2.1. S — Single Responsibility Principle (SRP)
+## S — Single Responsibility Principle (SRP)
 
 Une classe ne doit avoir **qu'une seule raison de changer**.
 
-``` python
+```python
 # MAUVAIS : cette classe change si le calcul change OU si le format change
 class Rapport:
     def calculer_totaux(self): ...
@@ -59,11 +59,11 @@ class RapportPDF:  # ne change que si le format change
     def exporter(self, rapport): ...
 ```
 
-## 2.2. O — Open/Closed Principle (OCP)
+## O — Open/Closed Principle (OCP)
 
 **Ouvert à l'extension, fermé à la modification** : on ajoute des comportements en ajoutant du code, pas en modifiant l'existant.
 
-``` python
+```python
 # MAUVAIS : chaque nouvelle forme impose de modifier aire()
 def aire(forme):
     if forme.type == "cercle":
@@ -77,11 +77,11 @@ class Forme(ABC):
     def aire(self): ...
 ```
 
-## 2.3. L — Liskov Substitution Principle (LSP)
+## L — Liskov Substitution Principle (LSP)
 
 Une classe fille doit pouvoir remplacer sa mère **sans casser le code client**. Le classique de la violation :
 
-``` python
+```python
 class Oiseau:
     def voler(self): ...
 
@@ -92,11 +92,11 @@ class Pingouin(Oiseau):
 
 Correction : la hiérarchie est fausse. Il faut séparer `Oiseau` et `OiseauVolant` — le pattern **Composite** (section 5) et le refactoring « Pull Up / Push Down » traitent ce genre de cas.
 
-## 2.4. I — Interface Segregation Principle (ISP)
+## I — Interface Segregation Principle (ISP)
 
 Pas de « grosses interfaces » qui forcent les clients à implémenter ce qu'ils n'utilisent pas :
 
-``` python
+```python
 # MAUVAIS : une imprimante basique doit implémenter fax() et scan()
 class MachineToutEnUn(Protocol):
     def imprimer(self): ...
@@ -111,11 +111,11 @@ class Scanner(Protocol):
     def scanner(self): ...
 ```
 
-## 2.5. D — Dependency Inversion Principle (DIP)
+## D — Dependency Inversion Principle (DIP)
 
 Les modules de haut niveau doivent dépendre d'**abstractions**, pas de détails. C'est le fondement de l'**injection de dépendance** (voir votre cours POO, section 12) et du pattern **Strategy** :
 
-``` python
+```python
 # MAUVAIS : Notification dépend de EmailSender (détail concret)
 class Notification:
     def __init__(self):
@@ -129,7 +129,7 @@ class Notification:
 
 > **Fil rouge du cours** : presque chaque pattern GoF est la réponse mécanique à un principe SOLID violé. Factory Method → OCP. Strategy → OCP + DIP. Facade → SRP. Adapter → LSP/ISP. Observer → DIP…
 
-# 3. Vue d'ensemble des 23 patterns
+# Vue d'ensemble des 23 patterns
 
 | Famille | Pattern | Intention en une phrase | Fréquence en entreprise |
 |---|---|---|---|
@@ -157,15 +157,15 @@ class Notification:
 | Comportement | Template Method | Squelette d'algorithme dans une classe mère | ★★★☆☆ |
 | Comportement | Visitor | Ajouter des opérations à une hiérarchie | ★★☆☆☆ |
 
-# 4. Patterns de création
+# Patterns de création
 
-## 4.1. Singleton
+## Singleton
 
 **Intention** : garantir qu'une classe n'a qu'**une seule instance** et fournir un point d'accès global.
 
 **Quand l'utiliser** : configuration globale, pool de connexions, logger.
 
-``` python
+```python
 class Singleton:
     _instance = None
 
@@ -184,7 +184,7 @@ print(s1 is s2)  # True
 - L'implémentation ci-dessus n'est **pas thread-safe** : deux threads peuvent créer deux instances simultanément. En environnement multi-thread, protégez avec un `threading.Lock` dans `__new__`.
 - Le Singleton est un **état global** : il casse la testabilité (les tests se partagent l'instance) et masque les dépendances. Alternative souvent meilleure : un module Python (nativement singleton) ou une injection de dépendance.
 
-## 4.2. Factory Method
+## Factory Method
 
 **Intention** : définir une interface pour créer un objet, en laissant les sous-classes **décider de la classe à instancier**.
 
@@ -192,7 +192,7 @@ print(s1 is s2)  # True
 
 **Quand l'utiliser** : le code client doit être découplé des classes concrètes ; le type d'objet dépend du contexte.
 
-``` python
+```python
 from abc import ABC, abstractmethod
 
 class Exportateur(ABC):
@@ -218,13 +218,13 @@ for exportateur in [ExportateurPDF(), ExportateurHTML()]:
 
 **Pièges et conseils** : ne pas confondre avec une simple « factory function ». Le pattern est utile quand la **création s'accompagne d'un comportement** (ici, `exporter`). En Python, une simple fonction ou un dict de classes suffit souvent si le comportement est trivial (cf. section 7).
 
-## 4.3. Abstract Factory
+## Abstract Factory
 
 **Intention** : créer des **familles d'objets liés** sans spécifier leurs classes concrètes — garantir la cohérence de la famille.
 
 **Quand l'utiliser** : plusieurs « thèmes » interopérables (UI Windows/Mac, exportateurs Office/PDF…).
 
-``` python
+```python
 class FabriqueUI(ABC):
     @abstractmethod
     def bouton(self): ...
@@ -246,13 +246,13 @@ app = Application(FabriqueMac())
 
 **Pièges et conseils** : ajouter un nouveau *type* d'objet (une `case_à_cocher`) impose de modifier **toutes** les fabriques → viol du principe OCP. Si les familles évoluent souvent sur un axe, préférez **Builder** ou **Bridge**.
 
-## 4.4. Builder
+## Builder
 
 **Intention** : construire un objet complexe **étape par étape**, en séparant la construction de la représentation.
 
 **Quand l'utiliser** : constructeur avec trop de paramètres optionnels (« telescoping constructor »), objets immuables à champs multiples.
 
-``` python
+```python
 class RequeteHTTP:
     def __init__(self):
         self.methode = "GET"
@@ -289,11 +289,11 @@ requete = (RequeteBuilder()
 
 **Pièges et conseils** : en Python, les **dataclasses** et les paramètres nommés couvrent une grande partie des besoins (cf. section 7). Le Builder reste pertinent pour la **validation étape par étape** et les objets immuables complexes. Variante avancée : le *fluent builder* type-safe avec annotations de type.
 
-## 4.5. Prototype
+## Prototype
 
 **Intention** : créer de nouveaux objets par **clonage** d'un objet existant, plutôt que par instanciation coûteuse.
 
-``` python
+```python
 import copy
 
 class Graphe:
@@ -309,15 +309,15 @@ clone.noeuds.append("nouveau")
 
 **Pièges et conseils** : bien distinguer `copy.copy` (superficiel — les objets internes sont **partagés**) et `copy.deepcopy` (complet). Le piège classique est le clonage superficiel d'un objet contenant des listes mutables. Cas d'usage réels : undo, caches d'objets coûteux, configuration par défaut variabilisée.
 
-# 5. Patterns de structure
+# Patterns de structure
 
-## 5.1. Adapter
+## Adapter
 
 **Intention** : **convertir l'interface d'une classe** en une autre attendue par le client — faire collaborer des classes incompatibles.
 
 **Quand l'utiliser** : intégrer une bibliothèque tierce, du code legacy, des API hétérogènes.
 
-``` python
+```python
 class SystemePaiementExterne:
     """API tierce : interface fixée, non modifiable."""
     def effectuer_paiement(self, montant_cents, carte):
@@ -339,13 +339,13 @@ caisse.encaisser(49.99, carte)
 
 **Pièges et conseils** : c'est LE pattern d'intégration — il isole le code métier des détails externes et facilite les tests (injecter un faux adaptateur). Bien choisir entre *adapter d'objet* (composition, comme ici — à privilégier) et *adapter de classe* (héritage multiple, rarement pertinent).
 
-## 5.2. Bridge
+## Bridge
 
 **Intention** : séparer une **abstraction** de son **implémentation** pour qu'elles puissent évoluer indépendamment.
 
 **Quand l'utiliser** : quand deux axes de variation se croisent (formes × moteurs de rendu, messages × canaux d'envoi) et que l'héritage exploserait en combinatoire.
 
-``` python
+```python
 # MAUVAIS : héritage à 2 axes → 2 × 3 classes
 # CercleVectoriel, CercleRaster, CarreVectoriel, CarreRaster...
 
@@ -373,13 +373,13 @@ Cercle(RenduRaster()).dessiner()
 
 **Pièges et conseils** : Bridge est souvent confondu avec Adapter. Différence : Adapter se brise *après coup* sur des interfaces existantes incompatibles ; Bridge se conçoit *en amont* pour découpler deux axes. On le rencontre rarement explicitement — mais le principe (préférer la composition à l'héritage multiple sur 2 axes) est fondamental.
 
-## 5.3. Composite
+## Composite
 
 **Intention** : composer les objets en **arbres** et traiter objets individuels et compositions **de manière uniforme**.
 
 **Quand l'utiliser** : structures hiérarchiques — GUI (panneau contenant des widgets), fichiers/dossiers, catégories de produits, RH (équipe contenant des équipes).
 
-``` python
+```python
 class Composant(ABC):
     @abstractmethod
     def taille(self): ...
@@ -409,7 +409,7 @@ print(racine.taille())  # 1200 — même appel qu'un simple Fichier
 
 **Pièges et conseils** : le client ne fait plus de `isinstance` pour distinguer feuilles et composites — c'est tout l'intérêt. Attention aux structures très profondes (récursion) et au fait que les feuilles n'ont pas toujours de sens pour toutes les opérations du composant (principe de ségrégation d'interfaces à surveiller).
 
-## 5.4. Decorator
+## Decorator
 
 **Intention** : **attacher dynamiquement des responsabilités** à un objet — envelopper l'objet dans des décorateurs qui ajoutent un comportement avant/après.
 
@@ -417,7 +417,7 @@ print(racine.taille())  # 1200 — même appel qu'un simple Fichier
 
 **Quand l'utiliser** : ajouter des fonctionnalités optionnelles sans sous-classer à l'infini ; ajouter des comportements transverses (log, cache, métriques, retry).
 
-``` python
+```python
 class Cafe(ABC):
     @abstractmethod
     def prix(self): ...
@@ -448,13 +448,13 @@ print(commande.description(), commande.prix())  # Café + lait + chantilly 3.3
 
 **Pièges et conseils** : en Python, le **décorateur de fonction** (`@memoize`, `@lru_cache`, `@app.route`) est une application directe et idiomatique de ce pattern — votre cours POO (section 3) en montre déjà (`@classmethod`, `@staticmethod`, `@property`). Attention à l'ordre d'empilement des décorateurs (du plus proche de l'objet au plus externe) et à l'identité des objets enveloppés (les décorateurs en cascade cassent `is` et parfois `type()`).
 
-## 5.5. Facade
+## Facade
 
 **Intention** : fournir une **interface unifiée et simplifiée** à un sous-système complexe.
 
 **Quand l'utiliser** : masquer la complexité interne ; réduire le couplage du code client au sous-système.
 
-``` python
+```python
 class ConversionFichiers:
     def decoder(self, source): ...
 class Compression:
@@ -483,13 +483,13 @@ ConvertisseurFacade().convertir("video.mkv", "video.mp4", cle)
 
 **Pièges et conseils** : la Facade ne doit pas devenir une « classe Dieu » qui absorbe toute la logique (cf. bonnes pratiques, votre cours POO §15). Facade ≠ Proxy : la Facade **simplifie** une interface ; le Proxy **préserve** l'interface et contrôle l'accès.
 
-## 5.6. Flyweight
+## Flyweight
 
 **Intention** : **partager l'état intrinsèque** (commun) entre de nombreux objets pour économiser la mémoire — l'état extrinsèque (propre au contexte) est passé en paramètres.
 
 **Quand l'utiliser** : des millions d'objets quasi identiques : particules, arbres d'une carte, glyphes d'un éditeur, cellules d'un tableur.
 
-``` python
+```python
 class TypeArbre:
     """Flyweight : état intrinsèque partagé (lourd, immuable)."""
     def __init__(self, nom, couleur, texture):
@@ -515,13 +515,13 @@ for arbre_type, x, y in arbres:
 
 **Pièges et conseils** : le Flyweight doit être **immuable** (il est partagé !). En Python, l'`interning` des petites chaînes et le partage des entiers sont des Flyweights natifs. Rarement nécessaire explicitement — mais crucial à connaître pour l'optimisation mémoire.
 
-## 5.7. Proxy
+## Proxy
 
 **Intention** : fournir un **substitut** à un objet pour **contrôler son accès** (lazy loading, contrôle des droits, cache, accès distant).
 
 **Quand l'utiliser** : objet coûteux à créer, accès distant (RPC), sécurité, cache.
 
-``` python
+```python
 class ImageReelle:
     def __init__(self, chemin):
         self.chemin = chemin
@@ -548,15 +548,15 @@ img.afficher()                 # affichage seulement
 
 **Pièges et conseils** : Proxy et Decorator ont la **même structure** ; la différence est d'intention — le Proxy **contrôle l'accès**, le Decorator **ajoute des responsabilités**. En Python, `functools.lru_cache` est un proxy de mise en cache ; les `__getattr__` sont des proxys dynamiques ; les ORMs utilisent des proxys pour le lazy loading des relations.
 
-# 6. Patterns de comportement
+# Patterns de comportement
 
-## 6.1. Chain of Responsibility
+## Chain of Responsibility
 
 **Intention** : faire circuler une requête le long d'une **chaîne de gestionnaires** — chacun la traite ou la passe au suivant.
 
 **Quand l'utiliser** : middleware (web), validation en cascade, support à plusieurs niveaux, traitement d'événements.
 
-``` python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -595,13 +595,13 @@ print(chaine.traiter(Requete(gravite=2)))  # Résolu par le niveau 2
 
 **Pièges et conseils** : garantir qu'un maillon traite **toujours** la requête en fin de chaîne (sinon requête perdue silencieusement). Les middlewares Django/Flask et les pipelines de validation sont des chaînes. Variante : la chaîne peut **interrompre** la propagation (comme `event.stopPropagation()`).
 
-## 6.2. Command
+## Command
 
 **Intention** : **encapsuler une requête en objet** — permettre de la paramétrer, la journaliser, l'annuler (undo), la mettre en file.
 
 **Quand l'utiliser** : undo/redo, files de tâches, macros, audit.
 
-``` python
+```python
 class Commande(ABC):
     @abstractmethod
     def executer(self): ...
@@ -634,13 +634,13 @@ historique.annuler_derniere()              # solde : 100
 
 **Pièges et conseils** : l'undo est la valeur ajoutée majeure — il exige que chaque commande sache s'inverser (ou qu'on archive un **Memento** avant exécution, cf. §6.6). Les files de tâches (Celery), les transactions et les systèmes d'audit reposent sur ce pattern.
 
-## 6.3. Interpreter
+## Interpreter
 
 **Intention** : définir une **grammaire** et un interpréteur pour ce langage.
 
 **Quand l'utiliser** : expressions régulières, SQL, formats de configuration, DSL. En pratique, on utilise presque toujours des bibliothèques (`re`, `sqlite3`, `pyparsing`, `lark`) plutôt que d'implémenter le pattern — retenez surtout l'idée : représenter des règles en arbre d'objets évaluables récursivement. Exemple minimal d'arbre d'expression :
 
-``` python
+```python
 class Expression(ABC):
     @abstractmethod
     def evaluer(self, contexte): ...
@@ -661,13 +661,13 @@ expr = Addition(Nombre(10), Variable("x"))
 print(expr.evaluer({"x": 5}))  # 15
 ```
 
-## 6.4. Iterator
+## Iterator
 
 **Intention** : parcourir une collection **sans exposer sa structure interne**.
 
 En Python, le pattern est **natif** : le protocole d'itération (`__iter__` / `__next__`) et le mot-clé `for` l'incarnent. On n'écrit presque jamais d'itérateur à la main — un **générateur** (`yield`) le remplace :
 
-``` python
+```python
 class ArbreBinaire:
     def __init__(self, valeur):
         self.valeur = valeur
@@ -688,13 +688,13 @@ print(list(racine))  # [1, 2, 3] — le client ignore tout de la structure
 
 **Conseil** : savoir que `iter()` / `next()` existent, que les générateurs sont des itérateurs « paresseux » (économie mémoire sur les grands volumes), et que `zip`, `enumerate`, `itertools` sont des itérateurs composables.
 
-## 6.5. Mediator
+## Mediator
 
 **Intention** : réduire les dépendances directes entre objets en **centralisant leurs communications** dans un médiateur (les objets ne se connaissent plus entre eux).
 
 **Quand l'utiliser** : dialogues GUI (les champs interagissent), systèmes de chat, orchestration de composants.
 
-``` python
+```python
 class Mediateur(ABC):
     @abstractmethod
     def notifier(self, expediteur, evenement): ...
@@ -727,13 +727,13 @@ alice.envoyer("Bonjour !")  # Bob : Bonjour !
 
 **Pièges et conseils** : le médiateur peut devenir une classe Dieu s'il absorbe trop de logique. Combiné à Observer : le Mediator coordonne, l'Observer diffuse.
 
-## 6.6. Memento
+## Memento
 
 **Intention** : **sauvegarder et restaurer** l'état d'un objet **sans violer son encapsulation**.
 
 **Quand l'utiliser** : undo/redo, snapshots, points de restauration, sauvegardes de partie.
 
-``` python
+```python
 from dataclasses import dataclass
 
 @dataclass(frozen=True)  # immuable : le memento n'est jamais modifié
@@ -767,7 +767,7 @@ print(editeur.texte)  # Bonjour
 
 **Pièges et conseils** : le Caretaker ne doit **jamais** inspecter le memento (l'encapsulation est le cœur du pattern). Pour les gros états, attention à la mémoire — archiver sur disque ou limiter la profondeur de la pile.
 
-## 6.7. Observer
+## Observer
 
 **Intention** : définir une relation **un-à-plusieurs** : quand un objet change d'état, **tous ses abonnés sont notifiés** automatiquement.
 
@@ -775,7 +775,7 @@ print(editeur.texte)  # Bonjour
 
 **Quand l'utiliser** : événements d'UI, notifications, pub/sub, synchronisation de vues et de modèles (MVC), webhooks.
 
-``` python
+```python
 class Sujet:
     def __init__(self):
         self._observateurs = []
@@ -814,13 +814,13 @@ modele.changer_prix(160)
 - **Réentrance** : un observateur qui modifie le sujet pendant la notification crée des boucles — figez un instantané de la liste ou mettez la notification en file.
 - En Python, les **signals Django**, les événements `asyncio` et les bibliothèques `RxPY` (reactive) sont des Observers industrialisés.
 
-## 6.8. State
+## State
 
 **Intention** : faire varier le comportement d'un objet **selon son état interne** — remplacer les monceaux de `if état == ...` par des classes d'état.
 
 **Quand l'utiliser** : machines à états — commande (panier → payée → expédiée), lecteur audio, workflows.
 
-``` python
+```python
 class EtatCommande(ABC):
     @abstractmethod
     def payer(self, commande): ...
@@ -864,7 +864,7 @@ c.annuler()   # Remboursement lancé
 
 **Pièges et conseils** : State et Strategy ont la **même structure** (une interface, des implémentations, une délégation) ; la différence est que les états **se remplacent mutuellement** (le State connaît ses transitions) alors que les stratégies sont indépendantes. Documentez les **transitions autorisées** dans un tableau — c'est votre spécification de test.
 
-## 6.9. Strategy
+## Strategy
 
 **Intention** : définir une **famille d'algorithmes**, encapsuler chacun, et les rendre **interchangeables** à l'exécution.
 
@@ -872,7 +872,7 @@ c.annuler()   # Remboursement lancé
 
 **Quand l'utiliser** : algorithmes de tri/prix/route interchangeables, modes de paiement, politiques de compression, stratégies de test.
 
-``` python
+```python
 class StrategiePaiement(ABC):
     @abstractmethod
     def payer(self, montant): ...
@@ -904,13 +904,13 @@ panier.payer()  # Paiement de ...€ via PayPal (alice@mail.com)
 
 **Pièges et conseils** : c'est le pattern le plus utile au quotidien — il matérialise le **principe OCP** (ajouter un moyen de paiement = ajouter une classe, zéro modification du `Panier`) et le **DIP**. En Python, une fonction passée en paramètre est souvent une stratégie suffisante (cf. section 7) ; la classe devient nécessaire quand la stratégie a un état ou plusieurs méthodes.
 
-## 6.10. Template Method
+## Template Method
 
 **Intention** : définir le **squelette d'un algorithme** dans une classe mère, en laissant les sous-classes redéfinir certaines étapes — sans changer la structure.
 
 **Quand l'utiliser** : pipelines à étapes fixes, génération de rapports, frameworks (le framework appelle *votre* code — Hollywood : « ne nous appelez pas, nous vous appellerons »).
 
-``` python
+```python
 class TraitementDonnees(ABC):
     def executer(self):          # TEMPLATE METHOD : le squelette est fixé
         donnees = self.charger()
@@ -943,13 +943,13 @@ class TraitementAPI(TraitementDonnees):
 
 **Pièges et conseils** : Template Method = **héritage** (le comportement se spécialise à la compilation de la classe) ; Strategy = **composition** (l'algorithme change à l'exécution). Préférez Strategy quand la variation doit être dynamique — « favoriser la composition plutôt que l'héritage » (bonne pratique n°3 de votre cours POO).
 
-## 6.11. Visitor
+## Visitor
 
 **Intention** : **ajouter des opérations** à une hiérarchie de classes **sans les modifier** — l'opération est externalisée dans un visiteur.
 
 **Quand l'utiliser** : hiérarchie **stable** (les types ne changent pas) mais opérations **évolutives** : calcul de coûts, export, compilation, pretty-printing d'un AST.
 
-``` python
+```python
 class Element(ABC):
     @abstractmethod
     def accepter(self, visiteur): ...
@@ -983,7 +983,7 @@ for el in elements:
 
 **Pièges et conseils** : le **double dispatch** (`el.accepter(visiteur)` qui appelle `visiteur.visiter_X(self)`) est le mécanisme qui sélectionne la bonne méthode selon **deux** types. Le coût : ajouter un nouveau *type* d'élément impose de modifier tous les visiteurs (viol du OCP sur cet axe). Règle de choix : Visitor si les **opérations** évoluent, hiérarchie polymorphe classique si les **types** évoluent. En Python, `ast.NodeVisitor` de la stdlib en est l'exemple canonique.
 
-# 7. Patterns en Python idiomatique : ce que le langage remplace
+# Patterns en Python idiomatique : ce que le langage remplace
 
 Le GoF a écrit pour C++ (pas de fonctions de première classe, pas de modules). **Python remplace nativement plusieurs patterns** — les connaître évite du code verbeux et « javaïsé » :
 
@@ -1001,7 +1001,7 @@ Le GoF a écrit pour C++ (pas de fonctions de première classe, pas de modules).
 | Proxy | `functools.lru_cache`, `__getattr__`, `property` (proxy de validation) |
 | Template Method | Souvent mieux servi par des **fonctions d'ordre supérieur** (passer les étapes en paramètres) |
 
-``` python
+```python
 # Factory "javaïse" (valide, mais verbeux) :
 class FabriqueExporteurs:
     @staticmethod
@@ -1014,7 +1014,7 @@ exportateur = EXPORTATEURS[fmt]()
 
 > **Conseil expert** : en Python, remplacez un pattern par une construction du langage **quand c'est possible**, mais gardez le pattern quand il apporte de la **structure** (comportement + état + polymorphisme). La connaissance du GoF reste indispensable pour *lire* les frameworks et *concevoir* les architectures.
 
-# 8. Anti-patterns : les pièges de l'expert
+# Anti-patterns : les pièges de l'expert
 
 Connaître les patterns sans savoir quand s'en **abstenir** est plus dangereux que de ne pas les connaître.
 
@@ -1032,9 +1032,9 @@ Connaître les patterns sans savoir quand s'en **abstenir** est plus dangereux q
 
 > **Heuristique de décision** : n'introduisez un pattern que si vous pouvez nommer **le principe SOLID violé** ou **le changement futur** qu'il anticipe. Un pattern introduit « au cas où » est une dette, pas un investissement.
 
-# 9. Niveau expert : au-delà du GoF
+# Niveau expert : au-delà du GoF
 
-## 9.1. Patterns d'architecture (Fowler, *Patterns of Enterprise Application Architecture*)
+## Patterns d'architecture (Fowler, *Patterns of Enterprise Application Architecture*)
 
 Les patterns GoF s'appliquent **à l'intérieur d'une application**. Les patterns d'architecture (Martin Fowler) organisent **l'application entière** :
 
@@ -1047,7 +1047,7 @@ Les patterns GoF s'appliquent **à l'intérieur d'une application**. Les pattern
 | **Service Layer** | Définir les opérations applicatives, orchestrer le domaine | Une classe `ServiceInscription` qui orchestre validation + persistance + notification |
 | **DTO** | Objet de transfert entre couches, sans comportement | Les schémas Pydantic de FastAPI |
 
-``` python
+```python
 # Repository + Dependency Inversion : le domaine ignore la base de données
 class UtilisateurRepository(ABC):
     @abstractmethod
@@ -1070,7 +1070,7 @@ class ServiceInscription:                       # Service Layer
 # En tests :     InMemoryUtilisateurRepository
 ```
 
-## 9.2. Domain-Driven Design (Evans) — les patterns stratégiques
+## Domain-Driven Design (Evans) — les patterns stratégiques
 
 Eric Evans (*Domain-Driven Design*, 2003) systematise la conception pilotée par le domaine :
 
@@ -1079,14 +1079,14 @@ Eric Evans (*Domain-Driven Design*, 2003) systematise la conception pilotée par
 - **Aggregates** : clusters d'objets cohérents avec une racine unique contrôlant les invariants (le pattern **Composite** + les règles du §7 de votre cours d'analyse).
 - **Anemic Domain Model, revisité** : l'anti-pattern §8 disparaît quand les invariants vivent dans l'agrégat (`Compte.debiter()` refuse le découvert, plutôt qu'un service externe qui modifie `compte.solde`).
 
-## 9.3. Patterns de concurrence (schémas complémentaires)
+## Patterns de concurrence (schémas complémentaires)
 
 - **Producer/Consumer** avec `queue.Queue` : découpler producteurs et consommateurs (Observer + Command mis en file).
 - **Thread Pool / Worker Pool** : réutiliser des workers au lieu de créer des threads (Flyweight appliqué aux exécutions).
 - **Readers-Writer Lock** : partager la lecture, sérialiser l'écriture.
 - En Python, retenez le **GIL** : la vraie concurrence CPU passe par `multiprocessing` ou les workers, la concurrence I/O par `asyncio` — le pattern **Reactor** (boucle d'événements) que `asyncio` implémente.
 
-## 9.4. Les patterns dans les frameworks modernes (lecture experte)
+## Les patterns dans les frameworks modernes (lecture experte)
 
 | Framework / outil | Patterns que vous y verrez |
 |---|---|
@@ -1097,7 +1097,7 @@ Eric Evans (*Domain-Driven Design*, 2003) systematise la conception pilotée par
 | pytest | Fixture (builder), Chain of Responsibility (hooks/plugins) |
 | asyncio | Reactor, Producer/Consumer, Proxy (futures) |
 
-# 10. Choisir le bon pattern : arbres de décision
+# Choisir le bon pattern : arbres de décision
 
 **« Je dois créer un objet… »**
 
@@ -1130,9 +1130,9 @@ Eric Evans (*Domain-Driven Design*, 2003) systematise la conception pilotée par
 - Des opérations sur une hiérarchie stable → **Visitor**
 - Le parcours d'une structure cachée → **Iterator**
 
-# 11. Exercices corrigés
+# Exercices corrigés
 
-### Exercice 1 — Débutant : reconnaître les patterns
+## Exercice 1 — Débutant : reconnaître les patterns
 
 **Énoncé.** Pour chaque situation, nommez le pattern adapté et justifiez en une phrase :
 a) Une application doit afficher les mêmes données dans un tableau ET un graphique, qui se mettent à jour ensemble.
@@ -1148,11 +1148,11 @@ b) **Builder** : construction pas à pas d'un objet à multiples paramètres opt
 c) **Factory Method** (ou Abstract Factory si les exports forment des familles) : le client dépend de l'interface `Exportateur`, les fabriques décident de la classe.
 d) **Adapter** : traduire l'interface tierce vers l'interface attendue par le code client.
 
-### Exercice 2 — Intermédiaire : refactoring vers Strategy
+## Exercice 2 — Intermédiaire : refactoring vers Strategy
 
 **Énoncé.** Cette classe fonctionne mais viole deux principes SOLID. Lesquels ? Refactorez-la avec le pattern adapté.
 
-``` python
+```python
 class CalculateurRemise:
     def calculer(self, montant, type_client):
         if type_client == "premium":
@@ -1168,7 +1168,7 @@ class CalculateurRemise:
 
 **Solution.** Violations : **OCP** (chaque nouveau type client = modifier la méthode) et **SRP** (la classe connaît tous les tarifs). Refactoring :
 
-``` python
+```python
 class StrategieRemise(ABC):
     @abstractmethod
     def appliquer(self, montant): ...
@@ -1194,7 +1194,7 @@ class CalculateurRemise:
 
 Ajouter « senior » = écrire une classe, sans toucher à l'existant. Bonus : les stratégies deviennent **testables isolément**.
 
-### Exercice 3 — Expert : Command + Memento (undo complet)
+## Exercice 3 — Expert : Command + Memento (undo complet)
 
 **Énoncé.** Concevez un éditeur de texte avec **undo/redo illimité**. Spécifiez les rôles (Command, Memento, Caretaker), écrivez le squelette, et traitez le cas des commandes *non réversibles* (coller depuis une ressource externe).
 
@@ -1206,7 +1206,7 @@ Ajouter « senior » = écrire une classe, sans toucher à l'existant. Bonus : l
 - **Memento** : pour les commandes non réversibles, la commande archive l'état du document **avant** exécution (Memento), au lieu de savoir s'inverser.
 - **Caretaker** : deux piles (undo / redo).
 
-``` python
+```python
 @dataclass(frozen=True)
 class Instantane:
     texte: str
@@ -1255,7 +1255,7 @@ class Historique:  # Caretaker : deux piles
 
 **Points expert** : `self._redo.clear()` à chaque nouvelle commande (comportement standard des éditeurs) ; le Caretaker ne lit jamais les Mementos ; la règle de choix réversible/irréversible est portée **par chaque commande**.
 
-### Exercice 4 — Expert : concevoir une architecture avec Repository + Unit of Work
+## Exercice 4 — Expert : concevoir une architecture avec Repository + Unit of Work
 
 **Énoncé.** Pour un service de commande en ligne, concevez (en pseudo-code Python structuré) l'architecture de `ServiceCommande.passer(commande)` qui doit : valider le stock, débiter le compte client, enregistrer la commande — **le tout de manière atomique** — en respectant : DIP, testabilité sans base de données, et logique métier dans le domaine (pas de modèle anémique).
 
@@ -1263,7 +1263,7 @@ class Historique:  # Caretaker : deux piles
 
 **Solution.**
 
-``` python
+```python
 # --- Domaine (logique métier, zéro dépendance technique) ---
 class Commande:                       # Aggregate root, modèle riche
     def __init__(self, lignes, client):
@@ -1308,7 +1308,7 @@ class EnMemoireUow(UniteDeTravail): ...    # tests : dictionnaire en mémoire
 
 **Points expert** : l'atomicité est portée par le **context manager** (`__exit__` commit/rollback) — un seul point de contrôle ; le service ne connaît ni SQL ni ORM (DIP) ; les tests injectent `EnMemoireUow` sans base de données (testabilité) ; les invariants sont dans `Commande.valider()` (domaine riche). C'est exactement l'architecture « ports & adapters » (hexagonale) appliquée aux patterns de Fowler.
 
-# 12. Antisèche
+# Antisèche
 
 | Besoin | Pattern | Famille |
 |---|---|---|
@@ -1338,7 +1338,7 @@ class EnMemoireUow(UniteDeTravail): ...    # tests : dictionnaire en mémoire
 
 **Principes associés :** chaque pattern sert un principe SOLID — vérifiez-le avant de l'introduire (section 8).
 
-# 13. Ressources
+# Ressources
 
 ## Livres fondateurs
 
