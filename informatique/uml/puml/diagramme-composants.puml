@@ -1,0 +1,9 @@
+@startuml
+component [ServiceCommande] as SC
+component [ServiceStock] as SS
+interface "IPassageCommande" as IP
+interface "IConsultationStock" as IQ
+SC -(0- IP
+SS -(0- IQ
+SC -( IQ
+@enduml
