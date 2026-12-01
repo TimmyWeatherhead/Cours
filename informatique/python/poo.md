@@ -1,6 +1,5 @@
 ---
 titre: La Programmation Orientée Objet en Python
-serie: poo
 niveau: debutant-avance
 tags: [python, poo, classes, héritage, encapsulation]
 ordre: 1
