@@ -29,6 +29,8 @@ Une seule requête ne remplace pas les validations. Plusieurs choix du site (pal
 ## Texte à copier
 
 ```text
+Construis, dans ce dépôt vide « site-cours », un site web statique de révision qui publie mes cours écrits en Markdown. Les cours sont dans le dépôt voisin « Cours » (chemin relatif ../Cours). Livre un site complet, testé, publié sur GitHub Pages, en suivant toutes les règles ci-dessous. Réponds-moi en français, en me tutoyant ; je suis développeur novice.
+
 # Mission : site statique de révision « site-cours »
 
 ## Rôle et contexte
