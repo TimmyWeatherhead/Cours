@@ -2,7 +2,6 @@
 titre: Description textuelle d'un scénario (cas d'utilisation)
 tags: [uml, analyse, cas-utilisation, scénario, bdd, exigences]
 niveau: debutant-avance
-source: 01.Diagramme_Cas_Utilisation__Scenario.pdf
 ---
 
 # Description textuelle d'un scénario (cas d'utilisation)

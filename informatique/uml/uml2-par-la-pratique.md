@@ -4,12 +4,11 @@ tags: [uml, modelisation, analyse, conception, architecture]
 niveau: debutant-expert
 ordre: 1
 resume: Les 14 diagrammes UML 2.5 par la pratique, la démarche par études de cas de Pascal Roques, les bonnes pratiques Agile Modeling et les outils modernes.
-source: cours inspiré de P. Roques, « UML 2 par la pratique », Eyrolles (6e éd., 2021)
 ---
 
 # Introduction : qu'est-ce qu'UML ?
 
-**UML** (*Unified Modeling Language*) est un **langage de modélisation graphique** destiné à comprendre, spécifier, concevoir et documenter les systèmes logiciels. Ce n'est **pas une méthode** : UML dit *comment dessiner*, pas *quoi dessiner ni dans quel ordre*. C'est le rôle de la démarche — celle que Pascal Roques enseigne depuis plus de 25 ans à travers son ouvrage de référence, *UML 2 par la pratique* (Eyrolles, 6e édition, couvrant UML 2.5).
+**UML** (*Unified Modeling Language*) est un **langage de modélisation graphique** destiné à comprendre, spécifier, concevoir et documenter les systèmes logiciels. Ce n'est **pas une méthode** : UML dit *comment dessiner*, pas *quoi dessiner ni dans quel ordre*. C'est le rôle de la démarche — celle que Pascal Roques enseigne depuis plus de 25 ans à travers son ouvrage de référence, *UML 2 par la pratique* (Eyrolles, 6e édition, 2021, couvrant UML 2.5).
 
 **Repères historiques** :
 
