@@ -1,0 +1,32 @@
+# Asks the site (repository site-cours) to publish again after each push on
+# main, so that a new or changed course appears online without anything else
+# to do. The site builds its content from this repository.
+#
+# Needs the secret SITE_COURS_TOKEN: a fine-grained token limited to the
+# site-cours repository, with "Contents: Read and write".
+name: Publish the site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    name: Ask site-cours to publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send cours-updated to site-cours
+        env:
+          GH_TOKEN: ${{ secrets.SITE_COURS_TOKEN }}
+          SITE_REPOSITORY: ${{ github.repository_owner }}/site-cours
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Secret SITE_COURS_TOKEN manquant : voir l'en-tête de ce fichier."
+            exit 1
+          fi
+          gh api "repos/$SITE_REPOSITORY/dispatches" -f event_type=cours-updated
+          echo "Publication demandée à $SITE_REPOSITORY."
