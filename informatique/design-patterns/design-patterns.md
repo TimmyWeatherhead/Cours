@@ -1,5 +1,5 @@
 ---
-titre: Les Design Patterns — de débutant à expert
+titre: Les Design Patterns
 tags: [python, design-patterns, gof, solid, architecture]
 niveau: debutant-expert
 ordre: 1
