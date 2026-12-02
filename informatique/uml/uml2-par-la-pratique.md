@@ -1,5 +1,5 @@
 ---
-titre: UML 2 par la pratique — de débutant à expert
+titre: UML 2 par la pratique
 tags: [uml, modelisation, analyse, conception, architecture]
 niveau: debutant-expert
 ordre: 1
