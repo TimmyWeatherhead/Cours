@@ -12,7 +12,36 @@ Un **design pattern** (motif de conception) est une **solution éprouvée et ré
 
 Le concept vient de l'architecture (Christopher Alexander, *A Pattern Language*) et a été transposé au logiciel par le **Gang of Four** (GoF) — Gamma, Helm, Johnson et Vlissides — dans *Design Patterns: Elements of Reusable Object-Oriented Software* (1994), qui formalise **23 patterns** répartis en **3 familles** :
 
-![Les 3 familles de patterns GoF](./img/familles-gof.svg)
+```mermaid
+flowchart TB
+  GoF["Les 23 patterns du Gang of Four"]
+  GoF --> C["Création (5) : comment créer les objets ?"]
+  GoF --> S["Structure (7) : comment composer les objets ?"]
+  GoF --> B["Comportement (11) : comment les objets collaborent-ils ?"]
+  C --> c["`Singleton
+  Factory Method
+  Abstract Factory
+  Builder
+  Prototype`"]
+  S --> s["`Adapter
+  Bridge
+  Composite
+  Decorator
+  Facade
+  Flyweight
+  Proxy`"]
+  B --> b["`Chain of Responsibility
+  Command
+  Interpreter
+  Iterator
+  Mediator
+  Memento
+  Observer
+  State
+  Strategy
+  Template Method
+  Visitor`"]
+```
 
 **Pourquoi apprendre les patterns ?**
 
@@ -39,7 +68,20 @@ Le concept vient de l'architecture (Christopher Alexander, *A Pattern Language*)
 
 Les patterns ne tombent pas du ciel : ils incarnent des principes de conception. Les cinq principes **SOLID** (popularisés par Robert C. Martin, *Uncle Bob*) sont le socle — comprendre les patterns, c'est comprendre **quel principe** chacun sert.
 
-![Les 5 principes SOLID](./img/solid.svg)
+```mermaid
+flowchart TB
+  SOLID["SOLID"]
+  SOLID --> S["`**S** · Single Responsibility
+  Une classe, une seule raison de changer`"]
+  SOLID --> O["`**O** · Open / Closed
+  Ouvert à l'extension, fermé à la modification`"]
+  SOLID --> L["`**L** · Liskov Substitution
+  Une sous-classe remplace sa classe mère sans rien casser`"]
+  SOLID --> I["`**I** · Interface Segregation
+  Des interfaces petites et spécialisées`"]
+  SOLID --> D["`**D** · Dependency Inversion
+  Dépendre des abstractions, pas des implémentations`"]
+```
 
 ## S — Single Responsibility Principle (SRP)
 
@@ -188,7 +230,37 @@ print(s1 is s2)  # True
 
 **Intention** : définir une interface pour créer un objet, en laissant les sous-classes **décider de la classe à instancier**.
 
-![Factory Method — structure](./img/factory-method.svg)
+```mermaid
+classDiagram
+  class Exportateur {
+    <<abstract>>
+    +creer_document()* Document
+    +exporter(donnees)
+  }
+  class ExportateurPDF {
+    +creer_document() Document
+  }
+  class ExportateurHTML {
+    +creer_document() Document
+  }
+  class Document {
+    <<interface>>
+    +rendre(donnees)
+  }
+  class DocumentPDF {
+    +rendre(donnees)
+  }
+  class DocumentHTML {
+    +rendre(donnees)
+  }
+  Exportateur <|-- ExportateurPDF
+  Exportateur <|-- ExportateurHTML
+  Document <|.. DocumentPDF
+  Document <|.. DocumentHTML
+  Exportateur ..> Document : utilise
+  ExportateurPDF ..> DocumentPDF : «create»
+  ExportateurHTML ..> DocumentHTML : «create»
+```
 
 **Quand l'utiliser** : le code client doit être découplé des classes concrètes ; le type d'objet dépend du contexte.
 
@@ -413,7 +485,36 @@ print(racine.taille())  # 1200 — même appel qu'un simple Fichier
 
 **Intention** : **attacher dynamiquement des responsabilités** à un objet — envelopper l'objet dans des décorateurs qui ajoutent un comportement avant/après.
 
-![Decorator — structure](./img/decorator.svg)
+```mermaid
+classDiagram
+  class Cafe {
+    <<abstract>>
+    +prix()*
+    +description()*
+  }
+  class CafeSimple {
+    +prix()
+    +description()
+  }
+  class DecorateurCafe {
+    -cafe : Cafe
+    +prix()
+    +description()
+  }
+  class AvecLait {
+    +prix()
+    +description()
+  }
+  class AvecChantilly {
+    +prix()
+    +description()
+  }
+  Cafe <|-- CafeSimple
+  Cafe <|-- DecorateurCafe
+  DecorateurCafe o-- "1" Cafe : enveloppe
+  DecorateurCafe <|-- AvecLait
+  DecorateurCafe <|-- AvecChantilly
+```
 
 **Quand l'utiliser** : ajouter des fonctionnalités optionnelles sans sous-classer à l'infini ; ajouter des comportements transverses (log, cache, métriques, retry).
 
@@ -771,7 +872,37 @@ print(editeur.texte)  # Bonjour
 
 **Intention** : définir une relation **un-à-plusieurs** : quand un objet change d'état, **tous ses abonnés sont notifiés** automatiquement.
 
-![Observer — structure](./img/observer.svg)
+```mermaid
+classDiagram
+  class ModeleStock {
+    -prix : int
+    +changer_prix(nouveau)
+  }
+  class Sujet {
+    -observateurs : list
+    +abonner(obs)
+    +desabonner(obs)
+    +notifier(donnees)
+  }
+  class Observateur {
+    <<interface>>
+    +mettre_a_jour(donnees)
+  }
+  class AffichageUI {
+    +mettre_a_jour(donnees)
+  }
+  class Journal {
+    +mettre_a_jour(donnees)
+  }
+  class Alerte {
+    +mettre_a_jour(donnees)
+  }
+  ModeleStock *-- "1" Sujet : sujet
+  Sujet o-- "0..*" Observateur : notifie
+  Observateur <|.. AffichageUI
+  Observateur <|.. Journal
+  Observateur <|.. Alerte
+```
 
 **Quand l'utiliser** : événements d'UI, notifications, pub/sub, synchronisation de vues et de modèles (MVC), webhooks.
 
@@ -803,8 +934,8 @@ modele.sujet.abonner(lambda p: print("[ALERTE] seuil dépassé !") if p > 150 el
 
 modele.changer_prix(160)
 # [UI] prix affiché : 160
-# [JOURNAL] 160 à ...
-# [ALERTE] seuil !
+# [JOURNAL] prix enregistré : 160
+# [ALERTE] seuil dépassé !
 ```
 
 **Pièges et conseils** :
@@ -868,7 +999,29 @@ c.annuler()   # Remboursement lancé
 
 **Intention** : définir une **famille d'algorithmes**, encapsuler chacun, et les rendre **interchangeables** à l'exécution.
 
-![Strategy — structure](./img/strategy.svg)
+```mermaid
+classDiagram
+  class Panier {
+    -strategie : StrategiePaiement
+    +changer_strategie(strategie)
+    +payer()
+  }
+  class StrategiePaiement {
+    <<abstract>>
+    +payer(montant)*
+  }
+  class PaiementCarte {
+    -numero
+    +payer(montant)
+  }
+  class PaiementPaypal {
+    -email
+    +payer(montant)
+  }
+  Panier o-- "1" StrategiePaiement : délègue à
+  StrategiePaiement <|-- PaiementCarte
+  StrategiePaiement <|-- PaiementPaypal
+```
 
 **Quand l'utiliser** : algorithmes de tri/prix/route interchangeables, modes de paiement, politiques de compression, stratégies de test.
 
