@@ -60,7 +60,7 @@ Un vérin pousse avec $\vec{F}(400 \,; 300)$ N et le plateau se déplace de $\ve
 
 > **Piège n°2** : croire que le produit scalaire donne un vecteur. Il donne un **nombre** (positif, négatif ou nul). Négatif = les vecteurs sont plus opposés que perpendiculaires ($\theta > 90°$) — une force qui freine a un travail négatif.
 
-> **Piège n°3** : tester l'orthogonalité avec les normes. $\lVert\vec{u} + \vec{v}\rVert = \lVert\vec{u}\rVert + \lVert\vec{v}\rVert$ n'est vrai que si les vecteurs sont **colinéaires de même sens** — jamais pour des perpendiculaires. Le test orthogonal, c'est $\vec{u} \cdot \vec{v} = 0$.
+> **Piège n°3** : additionner les normes. $\lVert\vec{u} + \vec{v}\rVert = \lVert\vec{u}\rVert + \lVert\vec{v}\rVert$ n'est vrai que si les vecteurs sont **colinéaires de même sens**. Pour deux vecteurs perpendiculaires, c'est Pythagore : $\lVert\vec{u} + \vec{v}\rVert^2 = \lVert\vec{u}\rVert^2 + \lVert\vec{v}\rVert^2$, ce qui équivaut à $\vec{u} \cdot \vec{v} = 0$.
 
 # Exercices corrigés
 
