@@ -91,11 +91,11 @@ Convertir : 90° en radians ; $\frac{5\pi}{6}$ rad en degrés ; 0,75 tour en rad
 
 1. $\omega_m = \dfrac{1450 \times 2\pi}{60} \approx 151{,}8$ rad/s.
 2. $v = 0{,}040 \times 151{,}8 \approx 6{,}07$ m/s.
-3. La broche a le même $v$ au rayon 0,10 m : $\omega_b = \frac{6{,}07}{0{,}10} = 60{,}7$ rad/s, soit $N_b = \frac{60{,}7 \times 60}{2\pi} \approx 580$ tr/min. Le rapport $\frac{580}{1450} = \frac{80}{200} = \frac{D_m}{D_b} = 0{,}4$ est le **rapport de transmission** : la grosse poulie réduit la vitesse (et multiplie le couple) — c'est le maillon qui mène aux engrenages et aux rapports de réduction du BUT.
+3. La broche a le même $v$ au rayon 0,10 m : $\omega_b = \frac{6{,}07}{0{,}10} = 60{,}7$ rad/s, soit $N_b = \frac{60{,}7 \times 60}{2\pi} \approx 580$ tr/min. Le rapport $\frac{580}{1450} = \frac{80}{200} = \frac{D_m}{D_b} = 0{,}4$ est le **rapport de transmission** $r$ ; son inverse, $1/r = 2{,}5$, est le **rapport de réduction**. La grosse poulie réduit la vitesse (et multiplie le couple) — c'est le maillon qui mène aux engrenages et aux rapports de réduction du BUT.
 
 # Ce qu'il faut retenir
 
-- Radian = angle-as-longueur : $\pi$ rad = 180°, 1 tour = $2\pi$ rad.
+- Radian = angle mesuré par une longueur d'arc : $\pi$ rad = 180°, 1 tour = $2\pi$ rad.
 - Le point tournant : $\cos\theta$ et $\sin\theta$ = projections, valables pour tout angle.
 - $\cos^2\theta + \sin^2\theta = 1$ ; formules d'addition → complexes.
 - $v = r\,\omega$ : la formule de la vitesse de coupe.
@@ -108,7 +108,7 @@ Convertir : 90° en radians ; $\frac{5\pi}{6}$ rad en degrés ; 0,75 tour en rad
 | Convertir degrés ↔ radians | ×π/180 ou ×180/π | Exercice 1 |
 | Convertir tr/min → rad/s | $\omega = \frac{N \cdot 2\pi}{60}$ | Exemple travaillé |
 | Vitesse de coupe | $v = r\,\omega$ | Exemple travaillé |
-| Calculer un rapport de transmission | $i = D_{\text{motrice}} / D_{\text{réceptrice}}$ | Exercice 2 |
+| Calculer un rapport de transmission | $r = N_{\text{sortie}} / N_{\text{entrée}} = D_{\text{motrice}} / D_{\text{réceptrice}}$ | Exercice 2 |
 | Simplifier avec le cercle | $\cos^2\theta + \sin^2\theta = 1$ | La formule |
 
 # Ressources et liens
