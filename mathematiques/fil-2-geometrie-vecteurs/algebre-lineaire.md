@@ -218,9 +218,37 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    Contrôle rapide : la somme des valeurs propres vaut la trace, $90 + (-10) = 80$ ✓, et leur produit vaut le déterminant, $90 \times (-10) = -900$ ✓.
 
-2. **Direction de $\sigma_1$** : on résout $(\sigma - 90\,I)\,\vec{v} = \vec{0}$. La première ligne donne $(80 - 90)\,x + 30\,y = 0$, soit $y = x/3$ et le vecteur $(3 \,; 1)$.
+2. **Direction de $\sigma_1$** : l'angle de 18,4° se calcule en trois temps.
+
+   **Ce qu'on cherche.** La direction principale est celle où la matière est seulement tirée, sans glisser. Dans cette direction, la matrice se contente de **multiplier** le vecteur par 90 : c'est un **vecteur propre** $\vec{v} = (x \,; y)$, qui vérifie
+
+   $$\sigma\,\vec{v} = 90\,\vec{v} \qquad \text{soit} \qquad (\sigma - 90\,I)\,\vec{v} = \vec{0}$$
+
+   **Résoudre le système.** On retire 90 sur la diagonale de $\sigma$ :
+
+   $$\sigma - 90\,I = \begin{pmatrix} 80 - 90 & 30 \\ 30 & 0 - 90 \end{pmatrix} = \begin{pmatrix} -10 & 30 \\ 30 & -90 \end{pmatrix}$$
+
+   La première ligne donne une équation :
+
+   $$-10\,x + 30\,y = 0 \qquad \text{donc} \qquad y = \frac{10}{30}\,x = \frac{x}{3}$$
+
+   La deuxième ligne, $30\,x - 90\,y = 0$, donne la même chose (elle vaut $-3$ fois la première) : c'est normal, puisque 90 est une valeur propre, le système a une infinité de solutions, toutes sur la même droite. On en choisit une simple : $x = 3$, d'où $y = 1$, et le vecteur $\vec{v} = (3 \,; 1)$.
+
+   **Passer du vecteur à l'angle.** Le vecteur $(3 \,; 1)$ avance de 3 selon l'axe de l'arbre et monte de 1. Dans le triangle rectangle qu'il forme avec l'axe $x$, la tangente de l'angle vaut côté opposé sur côté adjacent :
+
+   $$\tan\theta = \frac{1}{3}$$
 
    $$\theta = \arctan\frac{1}{3} \approx 18{,}4°$$
+
+   La deuxième direction principale, celle de $\sigma_2 = -10$, est **perpendiculaire** à la première, car la matrice est symétrique : c'est le vecteur $(-1 \,; 3)$, à $18{,}4° + 90° = 108{,}4°$ de l'axe.
+
+   **Contrôle avec la formule de RDM.** En résistance des matériaux, on trouve cet angle directement par
+
+   $$\tan 2\theta = \frac{2\,\tau}{\sigma_x - \sigma_y} = \frac{2 \times 30}{80 - 0} = 0{,}75$$
+
+   $$2\theta \approx 36{,}9° \qquad \theta \approx 18{,}4° \;✓$$
+
+   Les deux méthodes donnent le même angle : la formule de RDM n'est que le calcul du vecteur propre, fait une fois pour toutes.
 
    C'est le dessin 3 : dans un repère tourné de 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
 
