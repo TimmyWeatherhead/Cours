@@ -28,7 +28,29 @@ resume: Les 14 diagrammes UML 2.5 par la pratique, la démarche par études de c
 
 ## La taxonomie des 14 diagrammes (UML 2.5)
 
-![Taxonomie des diagrammes UML 2.5](./img/taxonomie-uml.svg)
+```mermaid
+flowchart LR
+  UML["Diagrammes UML 2.5"]
+  UML --> S["Structure : ce que le système est"]
+  UML --> C["Comportement : ce que le système fait"]
+  S --> classes["Classes ★"]
+  S --> objets["Objets"]
+  S --> paquetages["Paquetages"]
+  S --> composants["Composants"]
+  S --> deploiement["Déploiement"]
+  S --> composite["Structure composite"]
+  S --> profil["Profil"]
+  C --> cu["Cas d'utilisation ★"]
+  C --> activites["Activités"]
+  C --> etats["États-transitions"]
+  C --> I["Interactions"]
+  I --> sequence["Séquence ★"]
+  I --> communication["Communication"]
+  I --> apercu["Aperçu d'interaction"]
+  I --> timing["Timing"]
+```
+
+★ : les trois diagrammes les plus utilisés.
 
 Deux grandes familles :
 
@@ -52,8 +74,6 @@ Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les 
 
 **Intention** : représenter ce que le système doit faire du point de vue de ses **utilisateurs** (acteurs) — la frontière fonctionnelle du système.
 
-![Diagramme de cas d'utilisation — DAB](./img/cas-utilisation.svg)
-
 ## Éléments de notation
 
 | Élément | Notation | Rôle |
@@ -64,31 +84,29 @@ Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les 
 | **Système** | Rectangle englobant | La frontière (nom du système en haut) |
 | **`«include»`** | Pointillé fléché vers le cas inclus | Le cas de base exécute **toujours** le cas inclus |
 | **`«extend»`** | Pointillé fléché **vers le cas de base** | Comportement **optionnel/conditionnel** |
-| **Généralisation** | Triangle plein | Spécialisation d'acteur ou de cas |
+| **Généralisation** | Ligne pleine, triangle **vide** vers le parent | Spécialisation d'acteur ou de cas |
 
 **Sens de la flèche — le piège n°1 du débutant** : `«include»` part du cas **de base** vers le cas inclus (« Retirer » --include--> « S'authentifier ») ; `«extend»` part du cas **d'extension** vers le cas de base (« Retenir la carte » --extend--> « S'authentifier »). Moyen mnémotechnique : dans les deux cas, **la flèche pointe vers ce qui est réutilisé ou enrichi**.
 
-```plantuml
-@startuml
-left to right direction
+```mermaid
+usecase-beta
+direction LR
 actor Client
-actor "Système bancaire" as SB
-rectangle "Distributeur de billets" {
-  usecase "S'authentifier" as AUTH
-  usecase "Retirer de l'argent" as RET
-  usecase "Effectuer un virement" as VIR
-  usecase "Retenir la carte" as RECU
-}
+actor SB("Système bancaire")
+systemBoundary DAB["Distributeur de billets"]
+  RET("Retirer de l'argent")
+  VIR("Effectuer un virement")
+  AUTH("S'authentifier")
+  RECU("Retenir la carte")
+end
 Client --> RET
 Client --> VIR
-RET ..> AUTH : <<include>>
-VIR ..> AUTH : <<include>>
-RECU ..> AUTH : <<extend>>
 RET --> SB
-@enduml
+VIR --> SB
+RET ..> : include AUTH
+VIR ..> : include AUTH
+RECU ..> : extend AUTH
 ```
-
-![Version rendue du diagramme de cas d'utilisation](./img/cas-utilisation-plantuml.svg)
 
 ## Règles d'or (Roques + bonnes pratiques modernes)
 
@@ -103,8 +121,6 @@ RET --> SB
 # Diagramme de classes
 
 **Intention** : la pierre angulaire d'UML — représenter les **concepts du domaine** (analyse) ou les **classes du code** (conception), leurs **données** (attributs), leur **comportement** (opérations) et leurs **relations**.
-
-![Diagramme de classes — banque](./img/diagramme-classes.svg)
 
 ## La classe : trois compartiments
 
@@ -151,27 +167,26 @@ Roques distingue trois niveaux d'un même diagramme — une pratique essentielle
 
 **Bonne pratique moderne** : ne maintenez que la **vue domaine** comme référence durable ; les vues conception/implémentation sont des instantanés qui vieillissent vite — le code, lui, ne ment jamais (*UML Distilled*, Fowler : « le diagramme le plus utile est celui qui vient d'être jeté après avoir servi à décider »).
 
-```plantuml
-@startuml
-skinparam classAttributeIconSize 0
-class Client {
-  - nom : String
-  + possede()
-}
-class CompteBancaire {
-  {abstract} - solde : Decimal
-  + debiter(m : Decimal)
-}
-class CompteEpargne {
-  - taux : Decimal
-  + calculerInterets()
-}
-Client "1" o-- "0..*" CompteBancaire : possède >
-CompteBancaire <|-- CompteEpargne
-@enduml
+```mermaid
+classDiagram
+  direction TB
+  class Client {
+    -nom : String
+    -adresse : String
+  }
+  class CompteBancaire {
+    <<abstract>>
+    -solde : Decimal
+    +debiter(m : Decimal)
+    +get_solde() Decimal
+  }
+  class CompteEpargne {
+    -tauxInteret : Decimal
+    +calculerInterets()
+  }
+  Client "1" o-- "0..*" CompteBancaire : possède
+  CompteBancaire <|-- CompteEpargne
 ```
-
-![Version rendue du diagramme de classes](./img/diagramme-classes-plantuml.svg)
 
 ## Diagramme d'objets
 
@@ -193,7 +208,19 @@ Les **4 diagrammes d'interaction** (séquence, communication, aperçu d'interact
 
 **Intention** : montrer les **échanges de messages entre objets dans l'ordre chronologique** — la vision dynamique de la collaboration.
 
-![Diagramme de séquence — retrait DAB](./img/diagramme-sequence.svg)
+```mermaid
+sequenceDiagram
+  autonumber
+  actor Client
+  participant DAB as : DAB
+  participant SB as : SystèmeBancaire
+  Client->>+DAB: retirer(montant)
+  DAB->>+SB: verifierSolde(compte, montant)
+  SB-->>-DAB: soldeSuffisant
+  DAB->>+SB: enregistrerDebit(compte, montant)
+  SB-->>-DAB: ok
+  DAB-->>-Client: billets, reçu et carte
+```
 
 **Éléments** :
 
@@ -215,37 +242,37 @@ Un **fragment** (`cadre` avec un opérateur en coin) permet d'exprimer la logiqu
 | `opt` | option | exécute si [garde] vraie |
 | `loop` | boucle | répétition `loop [n fois]` ou `loop [tant que garde]` |
 | `par` | parallèle | régions exécutées **en parallèle** (concurrence !) |
-| `break` | rupture | si [garde] vraie, exécute le fragment et **abandonne le reste** du séquence |
+| `break` | rupture | si [garde] vraie, exécute le fragment puis **abandonne le reste** du fragment qui le contient |
 | `ref` | référence | pointe vers un autre diagramme d'interaction (factorisation) |
 | `sd` | frame englobante | cadre global du diagramme |
 
-```plantuml
-@startuml
-actor Client
-participant ": DAB" as DAB
-participant ": SystemeBancaire" as SB
-
-Client -> DAB : insérerCarte()
-loop au plus 3 fois
-  DAB -> Client : demanderCode()
-  Client -> DAB : saisirCode(code)
-  DAB -> SB : verifierCode(code)
-  SB --> DAB : valide
-  break non valide && 3e tentative
-    DAB -> Client : retenueCarte()
+```mermaid
+sequenceDiagram
+  actor Client
+  participant DAB as : DAB
+  participant SB as : SystèmeBancaire
+  Client->>DAB: insérerCarte()
+  loop tant que le code est faux, 3 fois au plus
+    DAB->>Client: demanderCode()
+    Client->>DAB: saisirCode(code)
+    DAB->>SB: verifierCode(code)
+    SB-->>DAB: résultat
   end
-end
-alt solde suffisant
-  DAB -> SB : debiter(montant)
-  DAB -> Client : délivrerBillets()
-else solde insuffisant
-  DAB -> Client : messageErreur()
-end
-DAB -> Client : restituerCarte()
-@enduml
+  break code faux 3 fois
+    DAB->>Client: retenirCarte()
+  end
+  Client->>DAB: demanderRetrait(montant)
+  DAB->>SB: verifierSolde(montant)
+  SB-->>DAB: résultat
+  alt solde suffisant
+    DAB->>SB: debiter(montant)
+    SB-->>DAB: ok
+    DAB->>Client: délivrerBillets()
+  else solde insuffisant
+    DAB->>Client: messageErreur()
+  end
+  DAB->>Client: restituerCarte()
 ```
-
-![Version rendue — séquence avec fragments combinatoires](./img/diagramme-sequence-fragments.svg)
 
 **Règles d'or** :
 
@@ -268,8 +295,6 @@ DAB -> Client : restituerCarte()
 
 **Intention** : décrire le **cycle de vie d'une entité** — les états qu'elle traverse et les transitions (événements) qui les relient. **Un seul diagramme = une seule entité.**
 
-![Machine à états — Commande](./img/diagramme-etats.svg)
-
 **Éléments** :
 
 - **État initial** : point noir plein ; **état final** : point noir cerclé.
@@ -281,20 +306,22 @@ DAB -> Client : restituerCarte()
 - **États composés** : un état peut contenir des sous-états (hiérarchie) et des régions **parallèles** (concurrence : un `DAB` peut être simultanément en état `Réseau{connecté|coupé}` et état `Tiroir{ouvert|fermé}`).
 - **Pseudo-états** : choix (losange), jonction, historique `H` (retour au dernier sous-état visité), fork/join.
 
-```plantuml
-@startuml
-[*] --> EnAttente
-EnAttente : entry / notifierClient()
-EnAttente --> Payee : payer
-EnAttente --> Annulee : annuler [!payée]
-Payee --> Remboursee : annuler [payée]
-Remboursee --> [*]
-Annulee --> [*]
-Payee --> [*]
-@enduml
+```mermaid
+stateDiagram-v2
+  state "En attente" as EnAttente
+  state "Payée" as Payee
+  state "Annulée" as Annulee
+  state "Remboursée" as Remboursee
+  EnAttente : entry / notifierClient()
+  Payee : do / préparerExpédition()
+  [*] --> EnAttente
+  EnAttente --> Payee : payer
+  EnAttente --> Annulee : annuler
+  Payee --> Remboursee : annuler / rembourser()
+  Payee --> [*] : expédier
+  Annulee --> [*]
+  Remboursee --> [*]
 ```
-
-![Version rendue de la machine à états](./img/diagramme-etats-plantuml.svg)
 
 **Quand l'utiliser** : uniquement pour les entités **à cycle de vie riche** (commande, inscription, incident, connexion). Si une classe a un attribut `statut` et que le code trie dessus (`if statut == ...`), c'est le signal qu'un diagramme d'états est nécessaire — et qu'en conception, le **pattern State** (cf. cours *design patterns*, §6.8) traduira le diagramme en code.
 
@@ -304,12 +331,31 @@ Payee --> [*]
 
 **Intention** : modéliser un **flux de travail** — une logique de processus avec actions, décisions, parallélisme, échanges entre acteurs. C'est le diagramme le plus proche de l'organigramme, généralisé (jetons, concurrent, interruptions).
 
-![Diagramme d'activités — traitement commande](./img/diagramme-activite.svg)
+```mermaid
+flowchart TD
+  subgraph client ["Client"]
+    debut@{ shape: sm-circ, label: "Début" }
+    fusion{" "}
+    choisir("Choisir les articles")
+    corriger("Corriger le panier")
+  end
+  subgraph systeme ["Système"]
+    verifier("Vérifier le stock")
+    decision{"Stock suffisant ?"}
+    enregistrer("Enregistrer la commande")
+    fin@{ shape: fr-circ, label: "Fin" }
+  end
+  style debut fill:#8b5cf6,stroke:#8b5cf6
+  style fin fill:#8b5cf6,stroke:#8b5cf6
+  debut --> fusion --> choisir --> verifier --> decision
+  decision -- "[oui]" --> enregistrer --> fin
+  decision -- "[non]" --> corriger --> fusion
+```
 
 **Éléments** :
 
 - **Action** : rectangle aux coins arrondis (une étape, atomique).
-- **Nœud initial** (point noir) / **finals** : point noir cerclé (final de flux) ou cercle avec croix (final de *flow*, interrompt tout).
+- **Nœud initial** (point noir) / **nœuds finals** : point noir cerclé (final d'activité, arrête toute l'activité) ou cercle barré d'une croix (final de flux, arrête seulement ce chemin).
 - **Décision** : losange avec **[gardes]** obligatoires entre elles — `[oui]`, `[non]`, `[montant > 0]`.
 - **Fusion** : losange sans garde (reconvergence).
 - **Fork / Join** (barres épaisses) : **parallélisme** — plusieurs jetons, exécution concurrente, synchronisation.
@@ -339,19 +385,27 @@ Notation : dossier à onglet ; dépendance pointillée fléchée `A ..> B` signi
 - **Interface requise** (`socket` — demi-cercle) : les services consommés.
 - **Assemblage** : une interface requise se branche sur une interface fournie de même nom.
 
-```plantuml
-@startuml
-component [ServiceCommande] as SC
-component [ServiceStock] as SS
-interface "IPassageCommande" as IP
-interface "IConsultationStock" as IQ
-SC -(0- IP
-SS -(0- IQ
-SC -( IQ
-@enduml
+```mermaid
+classDiagram
+  direction LR
+  class ServiceCommande {
+    <<component>>
+  }
+  class ServiceStock {
+    <<component>>
+  }
+  class IPassageCommande {
+    <<interface>>
+  }
+  class IConsultationStock {
+    <<interface>>
+  }
+  ServiceCommande ..|> IPassageCommande : fournit
+  ServiceStock ..|> IConsultationStock : fournit
+  ServiceCommande ..> IConsultationStock : «use»
 ```
 
-![Version rendue du diagramme de composants](./img/diagramme-composants.svg)
+Mermaid ne dessine pas la boule et la douille : le schéma utilise la notation équivalente d'UML, où le composant **réalise** l'interface qu'il fournit (pointillé, triangle vide) et **utilise** celle qu'il requiert (dépendance `«use»`).
 
 > **Lien avec le code** : interface fournie = module `__init__.py` public / API REST ; interface requise = port injecté (DIP). Un composant ne connaît que les **interfaces** des autres — c'est la condition du remplacement (et du mock en test, cf. cours *analyse du besoin* §12).
 
@@ -363,23 +417,22 @@ SC -( IQ
 - **Artefacts** (`«artifact»`) : fichiers exécutables/bibliothèques déployés dans les nœuds.
 - **Canaux de communication** : lignes entre nœuds étiquetées (HTTPS, AMQP…).
 
-```plantuml
-@startuml
-node "VPS" {
-  node "Docker" {
-    artifact "app-web.war"
-    artifact "api-gateway"
-  }
-}
-node "Cloud managé" {
-  database "PostgreSQL"
-  artifact "Backup S3"
-}
-"app-web.war" --> "PostgreSQL" : JDBC (SSL)
-@enduml
+```mermaid
+flowchart TB
+  subgraph vps ["«device» VPS"]
+    subgraph docker ["«executionEnvironment» Docker"]
+      gw["«artifact» api-gateway"]
+      app["«artifact» app-web.war"]
+    end
+  end
+  subgraph cloud ["«executionEnvironment» Cloud managé"]
+    db[("PostgreSQL")]
+    backup[("Sauvegardes S3")]
+  end
+  gw -- "HTTPS" --> app
+  app -- "JDBC (TLS)" --> db
+  db -. "sauvegarde" .-> backup
 ```
-
-![Version rendue du diagramme de déploiement](./img/diagramme-deploiement.svg)
 
 **Pratique moderne** : en environnement cloud/conteneurs, le diagramme de déploiement UML cède souvent la place aux schémas d'architecture (C4 *Container*, §9) — mais la sémantique (nœuds, artefacts, canaux) reste le vocabulaire à connaître.
 
@@ -419,15 +472,15 @@ Les cinq pratiques qui rendent UML vivant dans une équipe agile :
 La pratique devenue standard dans les équipes d'ingénierie : **versionner les diagrammes dans le dépôt git**, comme le code. Avantages : diff, revue de code, régénération, cohérence.
 
 ```text
-+ PlantUML : couvre presque tout UML 2.5, syntaxe déclarative (utilisé dans ce cours)
-+ Mermaid : intégré nativement dans GitHub/GitLab Markdown — séquence, états, classes, activité
++ PlantUML : couvre presque tout UML 2.5, syntaxe déclarative
++ Mermaid : intégré nativement dans GitHub/GitLab Markdown — cas d'utilisation, séquence, états, classes, flux (utilisé dans ce cours)
 + Structurizr / C4 : architectures logicielles (§9.3)
 - Outils graphiques (draw.io, Enterprise Architect) : pour les schémas libres et les modèles outillés
 ```
 
 **Règle de gestion documentaire** : les fichiers `.puml`/`.mmd` vivent dans le dépôt (`docs/architecture/`), rendus en CI ; les `.svg` générés ne sont jamais édités à la main.
 
-**Ce cours applique lui-même cette pratique** : les sources PlantUML de tous ses diagrammes sont fournies dans le dossier `puml\` — modifiez une source, relancez le rendu, et le `.svg` correspondant dans `img\` se régénère. Chaque diagramme du cours est ainsi présent **deux fois** : le code source (modifiable, diffable en revue de code) et son rendu graphique (ce que le lecteur voit).
+**Ce cours applique lui-même cette pratique** : chaque diagramme est écrit en Mermaid directement dans le texte du cours, et le site le dessine à la publication. Le bouton « Code » d'un schéma montre sa source : modifiable, diffable en revue de code, toujours identique à ce que le lecteur voit.
 
 ## Le modèle C4 (Simon Brown) — complément moderne d'UML
 
@@ -468,7 +521,7 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 
 **Compétences visées.** Lire les multiplicités et identifier la classe d'association (§3.2).
 
-**Solution.** Oui (`0..*` autorise zéro). Non : la multiplicité `1` côté Livre impose **un** emprunt par livre à tout instant (il faudrait `0..*` côté Livre pour les multiples). Pour le bibliothécaire : association ternaire → on modélise `Emprunt` comme **classe d'association** (ou classe à part entière) portant l'association Adhérent–Livre **plus** l'association vers `Bibliothecaire`.
+**Solution.** Oui (`0..*` autorise zéro). Pour le livre, le diagramme ne permet pas de conclure : le `1` côté Livre dit seulement que **chaque emprunt porte sur un seul livre**. Le nombre d'emprunts d'un même livre se lit à l'autre bout, côté Emprunt, et cette multiplicité n'est pas écrite. Pour interdire deux emprunts en cours du même livre, il faudrait écrire `0..1` côté Emprunt. Pour le bibliothécaire : association ternaire → on modélise `Emprunt` comme **classe d'association** (ou classe à part entière) portant l'association Adhérent–Livre **plus** l'association vers `Bibliothecaire`.
 
 ## Exercice 2 — Intermédiaire : séquence avec fragments
 
@@ -476,39 +529,38 @@ Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Compo
 
 **Compétences visées.** Passer de la description textuelle au séquence système ; choisir les fragments combinatoires (§4.1).
 
-**Solution (PlantUML).**
+**Solution (Mermaid).**
 
-```plantuml
-@startuml
-actor Client
-participant ": DAB" as DAB
-participant ": SystemeBancaire" as SB
-Client -> DAB : insérerCarte()
-DAB -> Client : demanderCode()
-loop au plus 3 fois
-  Client -> DAB : saisirCode(code)
-  DAB -> SB : verifierCode(code)
-  SB --> DAB : valide
-  break code invalide && 3e tentative
-    DAB -> Client : message + retenueCarte()
+```mermaid
+sequenceDiagram
+  actor Client
+  participant DAB as : DAB
+  participant SB as : SystèmeBancaire
+  Client->>DAB: insérerCarte()
+  loop tant que le code est faux, 3 fois au plus
+    DAB->>Client: demanderCode()
+    Client->>DAB: saisirCode(code)
+    DAB->>SB: verifierCode(code)
+    SB-->>DAB: résultat
   end
-end
-Client -> DAB : demanderVirement(origine, dest, montant)
-DAB -> SB : verifierComptesEtSolde(...)
-alt comptes et solde OK
-  SB --> DAB : ok
-  DAB -> SB : enregistrerTransfert()
-  DAB -> Client : messageRéussite()
-else vérification impossible
-  DAB -> Client : messageProblème()
-end
-DAB -> Client : restituerCarte()
-@enduml
+  break code faux 3 fois
+    DAB->>Client: message + retenirCarte()
+  end
+  Client->>DAB: demanderVirement(origine, dest, montant)
+  DAB->>SB: verifierComptesEtSolde(origine, dest, montant)
+  alt comptes et solde vérifiés
+    SB-->>DAB: ok
+    DAB->>SB: enregistrerVirement()
+    SB-->>DAB: confirmé
+    DAB->>Client: messageRéussite()
+  else vérification impossible
+    SB-->>DAB: erreur
+    DAB->>Client: messageProblème()
+  end
+  DAB->>Client: restituerCarte()
 ```
 
-![Rendu du corrigé de l'exercice 2](./img/ex2-sequence-virement.svg)
-
-**Points de contrôle** : le `break` (3 erreurs) **sort de la boucle** — il exprime la fin de l'alternative de la description ; l'exception « vérification impossible » est la seconde branche de l'`alt` (pas un `break`, car le scénario continue jusqu'à la restitution de carte) ; la restitution est **hors** de l'`alt` car elle est une postcondition garantie des deux chemins.
+**Points de contrôle** : la boucle s'arrête dès que le code est bon (sa garde le dit) ; le `break` (3 erreurs) est placé **après** la boucle : il retient la carte et **met fin à tout le scénario**. Placé dans la boucle, il n'aurait abandonné que la boucle, et le virement aurait continué avec une carte retenue ; l'exception « vérification impossible » est la seconde branche de l'`alt` (pas un `break`, car le scénario continue jusqu'à la restitution de carte) ; la restitution est **hors** de l'`alt` car elle est une postcondition garantie des deux chemins.
 
 ## Exercice 3 — Expert : machine à états d'un compte en découvert autorisé
 
@@ -586,8 +638,8 @@ DAB -> Client : restituerCarte()
 ## Spécifications et outils
 
 - [Spécification officielle UML 2.5.1 — OMG](https://www.omg.org/spec/UML/2.5.1) — la norme complète
-- [PlantUML](https://plantuml.com/fr/) — diagrammes as code (utilisé dans ce cours)
-- [Mermaid](https://mermaid.js.org/) — diagrammes dans le Markdown (GitHub/GitLab natif)
+- [PlantUML](https://plantuml.com/fr/) — diagrammes as code
+- [Mermaid](https://mermaid.js.org/) — diagrammes dans le Markdown (GitHub/GitLab natif, utilisé dans ce cours)
 - [StarUML](https://staruml.io/) — outil de modélisation UML 2.5
 - [draw.io / diagrams.net](https://www.drawio.com/) — schémas libres
 
