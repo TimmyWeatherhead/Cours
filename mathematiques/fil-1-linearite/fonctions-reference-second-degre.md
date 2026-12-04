@@ -13,20 +13,20 @@ resume: Les quatre courbes à reconnaître (x², 1/x, √x, x³), puis la parabo
 La fonction affine faisait une droite : la même pente partout. Les autres dépendances de la mécanique ne sont pas droites : une énergie grimpe comme un **carré**, une vitesse de rotation **diminue** quand le diamètre augmente, un volume grandit comme un **cube**. Quatre courbes suffisent à reconnaître la plupart de ces formes.
 
 ```mermaid
-flowchart LR
-    X["x"] --> C["x² : carré<br/>parabole en U<br/>énergie ½mv², aire πd²/4"]
-    X --> I["1/x : inverse<br/>hyperbole qui descend<br/>N = 1000·Vc / (π·D)"]
-    X --> R["√x : racine<br/>monte de moins en moins<br/>v = √(2gh)"]
-    X --> K["x³ : cube<br/>monte très vite<br/>volume, masse"]
+flowchart TB
+    X["x"] --> C["x² · carré<br/>courbe en U<br/>ex. énergie ½mv²"]
+    X --> I["1/x · inverse<br/>descend toujours<br/>ex. pression F / S"]
+    X --> R["√x · racine<br/>monte de moins en moins<br/>ex. v = √(2gh)"]
+    X --> K["x³ · cube<br/>monte très vite<br/>ex. volume a³"]
 ```
 
 Le **second degré** généralise le carré : toute fonction $f(x) = ax^2 + bx + c$ dessine une **parabole**, la même courbe en U, déplacée, étirée et parfois retournée.
 
 ```mermaid
-flowchart LR
-    F["f(x) = ax² + bx + c"] --> S["Signe de a :<br/>a > 0 : U ouvert vers le haut (minimum)<br/>a < 0 : U retourné (maximum)"]
-    F --> T["Sommet : x = −b / (2a)<br/>là où se trouve l'extremum"]
-    F --> D["Discriminant Δ = b² − 4ac :<br/>combien de fois la parabole<br/>coupe l'axe (0, 1 ou 2)"]
+flowchart TB
+    F["f(x) = ax² + bx + c"] --> S["Signe de a<br/>a > 0 : minimum<br/>a < 0 : maximum"]
+    F --> T["Sommet<br/>x = −b / (2a)<br/>le meilleur point"]
+    F --> D["Discriminant<br/>Δ = b² − 4ac<br/>0, 1 ou 2 racines"]
 ```
 
 > **À retenir** : reconnaître la **forme** d'une dépendance (droite, U, hyperbole, racine, cube) dit déjà l'essentiel : où elle monte, où elle descend, où se trouve son meilleur point.
@@ -62,11 +62,12 @@ En classe : les fonctions de référence et la forme canonique se voient en **2n
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Proportionnalité, affine<br/>(3ème) : la droite"] --> N["Fonctions de référence,<br/>second degré (2nde-1ère)"] --> E1["Dérivation (1ère) :<br/>le sommet par f′(x) = 0"]
-    N --> E2["Exponentielle (1ère-Tle) :<br/>une 5e courbe de référence"]
-    N --> E3["Dichotomie (fil 5) : quand<br/>Δ ne suffit plus (degré 3…)"]
-    E1 --> E4["Optimisation, EDO (BUT)"]
+flowchart TB
+    P["Droite (3ème)<br/>linéaire, affine"] --> N["Courbes<br/>(2nde, 1ère)<br/>référence<br/>second degré"]
+    N --> E1["Dérivation (1ère)<br/>sommet : f′(x) = 0"]
+    N --> E2["Exponentielle<br/>une 5e courbe"]
+    N --> E3["Dichotomie (fil 5)<br/>si Δ ne suffit pas"]
+    E1 --> E4["Optimisation<br/>EDO (BUT)"]
 ```
 
 La droite avait une pente constante ; la parabole a une pente qui **change**, et son sommet est le point où elle s'annule. La dérivation (1ère) dira exactement cela : $f'(\alpha) = 0$ au sommet. Le second degré est le dernier degré qu'on résout toujours avec une formule simple : dès le degré 3, on passe aux méthodes numériques du fil 5.
@@ -77,7 +78,10 @@ La droite avait une pente constante ; la parabole a une pente qui **change**, et
 
 1. **Équation** : $0{,}01\,v^2 + 0{,}2\,v = 3 \iff 0{,}01\,v^2 + 0{,}2\,v - 3 = 0$.
 2. **Discriminant** : $\Delta = 0{,}2^2 - 4 \times 0{,}01 \times (-3) = 0{,}04 + 0{,}12 = 0{,}16$, donc $\sqrt{\Delta} = 0{,}4$.
-3. **Racines** : $v_1 = \dfrac{-0{,}2 + 0{,}4}{0{,}02} = 10$ et $v_2 = \dfrac{-0{,}2 - 0{,}4}{0{,}02} = -30$.
+3. **Racines** :
+
+$$v_1 = \frac{-0{,}2 + 0{,}4}{0{,}02} = 10 \qquad v_2 = \frac{-0{,}2 - 0{,}4}{0{,}02} = -30$$
+
 4. **Lecture** : une vitesse est positive, on garde $v = 10$ m/min. Comme $d$ est croissante pour $v \ge 0$, la distance reste sous 3 cm tant que $v \le 10$ m/min.
 5. **Vérification** : $d(10) = 0{,}01 \times 100 + 0{,}2 \times 10 = 1 + 2 = 3$ cm ✓.
 
@@ -100,13 +104,13 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 Comparer, en utilisant seulement le sens de variation des fonctions de référence :
 
 1. $2{,}3^2$ et $2{,}4^2$ ;
-2. $\dfrac{1}{0{,}8}$ et $\dfrac{1}{0{,}9}$ ;
+2. $\frac{1}{0{,}8}$ et $\frac{1}{0{,}9}$ ;
 3. $\sqrt{50}$ et $7$.
 
 **Solution**
 
 1. $0 \le 2{,}3 < 2{,}4$ et le carré est croissant sur $[0 \,; +\infty[$ : $2{,}3^2 < 2{,}4^2$.
-2. $0 < 0{,}8 < 0{,}9$ et l'inverse est décroissante sur $]0 \,; +\infty[$ : $\dfrac{1}{0{,}8} > \dfrac{1}{0{,}9}$.
+2. $0 < 0{,}8 < 0{,}9$ et l'inverse est décroissante sur $]0 \,; +\infty[$ : $\frac{1}{0{,}8} > \frac{1}{0{,}9}$.
 3. $7 = \sqrt{49}$ et $49 < 50$ ; la racine est croissante : $\sqrt{50} > 7$.
 
 ## Exercice 2 — Forme canonique et racines
@@ -119,9 +123,19 @@ Soit $f(x) = 2x^2 - 12x + 10$.
 
 **Solution**
 
-1. $\alpha = -\dfrac{-12}{2 \times 2} = 3$ et $\beta = f(3) = 18 - 36 + 10 = -8$. Forme canonique : $f(x) = 2(x - 3)^2 - 8$, sommet $S(3 \,; -8)$, un minimum car $a = 2 > 0$.
-2. $\Delta = 144 - 80 = 64$, $\sqrt{\Delta} = 8$ : $x_1 = \dfrac{12 - 8}{4} = 1$ et $x_2 = \dfrac{12 + 8}{4} = 5$. Forme factorisée : $f(x) = 2(x - 1)(x - 5)$. Le sommet ($x = 3$) est bien au milieu de 1 et 5.
-3. La parabole est en U (a > 0) : elle est sous l'axe entre ses racines, donc $f(x) \le 0$ sur $[1 \,; 5]$.
+1. **Sommet** :
+
+   $$\alpha = -\frac{-12}{2 \times 2} = 3 \qquad \beta = f(3) = 18 - 36 + 10 = -8$$
+
+   Forme canonique : $f(x) = 2(x - 3)^2 - 8$. Sommet $S(3 \,; -8)$, un minimum car $a = 2 > 0$.
+
+2. **Racines** : $\Delta = 144 - 80 = 64$, donc $\sqrt{\Delta} = 8$.
+
+   $$x_1 = \frac{12 - 8}{4} = 1 \qquad x_2 = \frac{12 + 8}{4} = 5$$
+
+   Forme factorisée : $f(x) = 2(x - 1)(x - 5)$. Le sommet ($x = 3$) est bien au milieu de 1 et 5.
+
+3. **Signe** : la parabole est en U (a > 0) : elle est sous l'axe entre ses racines, donc $f(x) \le 0$ sur $[1 \,; 5]$.
 
 ## Exercice 3 — Plier une tôle en gouttière (exercice pivot : conception)
 
@@ -133,9 +147,25 @@ Soit $f(x) = 2x^2 - 12x + 10$.
 
 **Solution**
 
-1. Le fond mesure $30 - 2x$ cm, donc $S(x) = x\,(30 - 2x) = -2x^2 + 30x$ (cm²). Il faut $x > 0$ et $30 - 2x > 0$ : $0 < x < 15$.
-2. $a = -2 < 0$ : la parabole a un **maximum** au sommet $\alpha = -\dfrac{30}{2 \times (-2)} = 7{,}5$ cm. $S(7{,}5) = 7{,}5 \times 15 = 112{,}5$ cm² : plis de 7,5 cm et fond de 15 cm (la section idéale est deux fois plus large que haute).
-3. $-2x^2 + 30x \ge 100 \iff -2x^2 + 30x - 100 \ge 0 \iff x^2 - 15x + 50 \le 0$. $\Delta = 225 - 200 = 25$, racines $\dfrac{15 \pm 5}{2}$, soit 5 et 10. La parabole $x^2 - 15x + 50$ est en U, négative entre ses racines : **$5 \le x \le 10$ cm**. C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges, parce qu'une parabole est plate près de son sommet.
+1. **Aire** : le fond mesure $30 - 2x$ cm, donc
+
+   $$S(x) = x\,(30 - 2x) = -2x^2 + 30x \ (\text{cm}^2)$$
+
+   Il faut $x > 0$ et $30 - 2x > 0$ : $0 < x < 15$.
+
+2. **Maximum** : $a = -2 < 0$, la parabole a un maximum au sommet.
+
+   $$\alpha = -\frac{30}{2 \times (-2)} = 7{,}5 \text{ cm} \qquad S(7{,}5) = 7{,}5 \times 15 = 112{,}5 \text{ cm}^2$$
+
+   Plis de 7,5 cm et fond de 15 cm : la section idéale est deux fois plus large que haute.
+
+3. **Contrainte** : on réécrit l'inéquation.
+
+   $$-2x^2 + 30x \ge 100 \iff -2x^2 + 30x - 100 \ge 0 \iff x^2 - 15x + 50 \le 0$$
+
+   $\Delta = 225 - 200 = 25$, racines $\frac{15 \pm 5}{2}$, soit 5 et 10. La parabole $x^2 - 15x + 50$ est en U, négative entre ses racines : **$5 \le x \le 10$ cm**.
+
+   C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges, parce qu'une parabole est plate près de son sommet.
 
 # Ce qu'il faut retenir
 
