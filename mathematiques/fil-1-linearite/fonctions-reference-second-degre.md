@@ -169,8 +169,15 @@ Soit $f(x) = 2x^2 - 12x + 10$.
 
 # Ce qu'il faut retenir
 
-- Quatre formes à reconnaître : $x^2$ (U), $1/x$ (hyperbole), $\sqrt{x}$ (monte de moins en moins), $x^3$ (monte vite).
-- Second degré : sommet en $\alpha = -\frac{b}{2a}$, racines par $\Delta = b^2 - 4ac$, signe de $a$ = sens du U.
+- Quatre formes à reconnaître :
+  - $\boldsymbol{x^2}$ : courbe en U
+  - $\boldsymbol{1/x}$ : hyperbole, descend toujours
+  - $\boldsymbol{\sqrt{x}}$ : monte de moins en moins
+  - $\boldsymbol{x^3}$ : monte vite
+- Second degré $\boldsymbol{f(x) = ax^2 + bx + c}$ :
+  - sommet en $\boldsymbol{\alpha = -\dfrac{b}{2a}}$
+  - racines par $\boldsymbol{\Delta = b^2 - 4ac}$
+  - signe de $a$ = sens du U.
 - Une parabole est plate près de son sommet : un optimum tolère de petits écarts.
 - Image mentale : la gouttière qu'on plie, trop basse ou trop haute, et le bon pli au milieu.
 - En GMP : énergies et sections (carré), vitesses de rotation (inverse), pliage et optimisation (second degré).
