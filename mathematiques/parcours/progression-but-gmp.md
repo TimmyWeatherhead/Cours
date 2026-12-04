@@ -118,14 +118,14 @@ $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\
 
 - **Prérequis** : matrices (P2.8), changement de base (voir [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)).
 - **Extension** : fonctions de plusieurs variables (F311), courbes (F411), mécanique (torseurs, RDM).
-- **Application GMP** : changements de repères en 3D, systèmes linéaires d'équilibre (IsoStat), résistance des matériaux.
+- **Application GMP** : changements de repères en 3D, systèmes linéaires d'équilibre (PFS), résistance des matériaux.
 - **Programme officiel** : **espaces vectoriels** (opérations, sous-espaces, **bases**) ; opérations sur les **matrices** (addition, multiplication, produit, **inversion**) ; **réduction d'une matrice** (diagonalisation).
 - **Formules clés** :
 
 $$\vec{v}' = R\,\vec{v} \qquad A\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\vec{b} \ (\text{si } \det A \ne 0) \qquad A = P\,D\,P^{-1}$$
 
 - **Schéma à produire** : le chapitre pivot [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (bases = flèches) prolongé en 3D : trois flèches $(\vec{i}, \vec{j}, \vec{k})$ tournées par une matrice $3 \times 3$, et la diagonalisation comme "trouver la base dans laquelle la matrice ne fait qu'allonger".
-- **Exercice pivot** : trois appuis exercent les réactions $R_1, R_2, R_3$ sur une plaque ; l'IsoStat donne $R_1 + R_2 + R_3 = 900$ N, $2R_1 + R_2 = 1200$ N, $R_2 + 3R_3 = 1500$ N. Résoudre par la matrice inverse. *Rép. : $R_1 = 375$, $R_2 = 450$, $R_3 = 75$ N.*
+- **Exercice pivot** : trois appuis exercent les réactions $R_1, R_2, R_3$ sur une plaque ; le PFS donne $R_1 + R_2 + R_3 = 900$ N, $2R_1 + R_2 = 1200$ N, $R_2 + 3R_3 = 1500$ N. Résoudre par la matrice inverse. *Rép. : $R_1 = 375$, $R_2 = 450$, $R_3 = 75$ N.*
 
 # F311 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4)*
 
@@ -180,7 +180,7 @@ Le PPN place certains outils mathématiques dans les **modules utilisateurs** pl
 > **Cours** : [Torseurs et statique : les vecteurs qui poussent et qui tournent](../fil-2-geometrie-vecteurs/torseurs-statique.md)
 
 - **Prérequis** : F212 (systèmes linéaires), produit scalaire (P2.6), espace (P2.7).
-- **Formule clé** : $\mathcal{T} = \begin{Bmatrix} \vec{R} \\ \vec{M}(O) \end{Bmatrix}_B$, IsoStat : $\sum \vec{R} = \vec{0}$, $\sum \vec{M}(O) = \vec{0}$.
+- **Formule clé** : $\mathcal{T} = \begin{Bmatrix} \vec{R} \\ \vec{M}(O) \end{Bmatrix}_B$, PFS : $\sum \vec{R} = \vec{0}$, $\sum \vec{M}(O) = \vec{0}$.
 - **Schéma à produire** : solide avec résultante (flèche glissante) + moment (flèche tournante) ; changement de point $\vec{M}(P) = \vec{M}(O) + \vec{OP} \wedge \vec{R}$.
 
 ## MSP et capabilité *(via métrologie-qualité — fil 4)*

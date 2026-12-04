@@ -10,7 +10,7 @@ resume: Passer du plan à l'espace — les coordonnées prennent une troisième 
 
 # Ce que la notion représente
 
-En 3D, les coordonnées gagnent une cote $(x \,; y \; z)$ — les trois axes des machines-outils. Et un **plan** entier se résume à un point + une seule flèche : le **vecteur normal** $\vec{n}$, perpendiculaire au plan.
+En 3D, les coordonnées gagnent une cote $(x \,; y \,; z)$ — les trois axes des machines-outils. Et un **plan** entier se résume à un point + une seule flèche : le **vecteur normal** $\vec{n}$, perpendiculaire au plan.
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Distance d'un point $M$ au plan : $d(M, P) = \dfrac{|\vec{n} \cdot \vec{AM}|}{\l
 
 ```mermaid
 flowchart LR
-    P["Produit scalaire :<br/>projeter (1ère)"] --> N["Espace : plans et<br/>normales (Tle)"] --> E1["Matrices : tourner<br/>en 3D (Tle)"]
+    P["Produit scalaire :<br/>projeter (1ère)"] --> N["Espace : plans et<br/>normales (Tle)"] --> E1["Matrices : tourner<br/>(Tle maths expertes)"]
     N --> E2["Changement de base :<br/>eⁱᶿ puis 3×3 (Tle-BUT)"]
     N --> E3["Torseurs : mise en position,<br/>statique 3D (BUT)"]
 ```
@@ -58,11 +58,11 @@ La surface d'appui d'une pièce a pour équation $2x - y + z - 5 = 0$.
 
 # Pièges classiques
 
-> **Piège classique** : chercher "le" vecteur normal d'un plan. Tous les multiples $k\,\vec{n}$ sont des normales valables : le plan $2x - y + z - 5 = 0$ a pour normales $(2 \,; -1 \; 1)$, $(4 \,; -2 \,; 2)$… On en choisit un et on reste cohérent.
+> **Piège classique** : chercher "le" vecteur normal d'un plan. Tous les multiples $k\,\vec{n}$ sont des normales valables : le plan $2x - y + z - 5 = 0$ a pour normales $(2 \,; -1 \,; 1)$, $(4 \,; -2 \,; 2)$… On en choisit un et on reste cohérent.
 
 > **Piège n°2** : confondre un vecteur **du** plan et le vecteur **normal**. Deux vecteurs directeurs du plan vérifient $\vec{u} \cdot \vec{n} = 0$ — ils sont perpendiculaires à $\vec{n}$, pas égaux à lui.
 
-> **Piège n°3** : oublier le $-1$ pour la distance. $d = \frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ contient une **valeur absolue** : sans elle, un point "sous" le plan donnerait une distance négative.
+> **Piège n°3** : oublier la valeur absolue dans la distance. $d = \frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ contient une **valeur absolue** : sans elle, un point "sous" le plan donnerait une distance négative.
 
 # Exercices corrigés
 
@@ -74,11 +74,11 @@ Un plan d'usinage passe par A(1 ; 2 ; 0) et a pour vecteur normal $\vec{n}(1 \,;
 
 **Solution**
 
-$\vec{n} \cdot \vec{AM} = 0 \iff x - 1 + 3z = 0 \iff x + 3z - 1 = 0$. Pour B : $4 + 3 - 1 = 6 \ne 0$ — B n'est pas dans le plan (il flotte à $\frac{6}{\sqrt{10}} \approx 1{,}9$ unités au-dessus).
+$\vec{n} \cdot \vec{AM} = 0 \iff x - 1 + 3z = 0 \iff x + 3z - 1 = 0$. Pour B : $4 + 3 - 1 = 6 \ne 0$ — B n'est pas dans le plan (il est à $\frac{6}{\sqrt{10}} \approx 1{,}9$ unité du plan, du côté vers lequel pointe $\vec{n}$).
 
 ## Exercice 2 — Surface d'appui et mise en position (exercice pivot : statique)
 
-**Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$. Une force d'usinage $\vec{F}(300 \,; 600 \,; 600)$ N s'applique sur la pièce.
+**Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$. Une force d'usinage $\vec{F}(300 \,; 600 \,; 0)$ N s'applique sur la pièce.
 
 1. Donner $\vec{n}$ et $\lVert\vec{n}\rVert$.
 2. Calculer la composante de $\vec{F}$ **perpendiculaire** au plan (projection sur $\vec{n}$) et celle qui **glisse** dans le plan.
@@ -87,8 +87,8 @@ $\vec{n} \cdot \vec{AM} = 0 \iff x - 1 + 3z = 0 \iff x + 3z - 1 = 0$. Pour B : $
 **Solution**
 
 1. $\vec{n}(1 \,; 2 \,; 2)$, $\lVert\vec{n}\rVert = 3$.
-2. $\vec{F} \cdot \vec{n} = 300 + 1200 + 1200 = 2700$. Projection : $\vec{F}_\perp = \frac{2700}{9}\,\vec{n} = 300\,(1 \,; 2 \,; 2) = (300 \,; 600 \,; 600)$ — toute la force est perpendiculaire au plan ($\vec{F}$ est colinéaire à $\vec{n}$). Composante tangentielle : $\vec{0}$.
-3. Oui : 2700 N d'effort normal, entièrement repris par l'appui plan. **C'est le cas favorable en mise en position** : un effort aligné avec la normale de l'appui ne génère ni glissement ni moment de basculement — quand $\vec{F}$ n'est pas colinéaire à $\vec{n}$, la composante tangentielle doit être reprise par des appuis latéraux ou du bridage.
+2. $\vec{F} \cdot \vec{n} = 300 + 1200 + 0 = 1500$. Composante normale : $\vec{F}_\perp = \frac{1500}{\lVert\vec{n}\rVert^2}\,\vec{n} = \frac{1500}{9}(1 \,; 2 \,; 2) \approx (166{,}7 \,; 333{,}3 \,; 333{,}3)$, d'intensité $\frac{1500}{3} = 500$ N. Composante tangentielle : $\vec{F} - \vec{F}_\perp \approx (133{,}3 \,; 266{,}7 \,; -333{,}3)$, d'intensité $\sqrt{670{,}8^2 - 500^2} \approx 447$ N (avec $\lVert\vec{F}\rVert = \sqrt{450\,000} \approx 670{,}8$ N).
+3. La composante normale (500 N) est reprise par l'appui plan, si elle presse la pièce contre lui. La composante tangentielle (≈ 447 N) tend à faire **glisser** la pièce sur l'appui : elle doit être reprise par des butées latérales, du bridage ou le frottement. **C'est le calcul de base de la mise en position** : séparer ce que l'appui reprend de ce qu'il faut retenir autrement.
 
 # Ce qu'il faut retenir
 
@@ -105,8 +105,8 @@ $\vec{n} \cdot \vec{AM} = 0 \iff x - 1 + 3z = 0 \iff x + 3z - 1 = 0$. Pour B : $
 | Lire une équation de plan | coefficients = vecteur normal $\vec{n}$ | La formule |
 | Écrire l'équation d'un plan | $\vec{n} \cdot \vec{AM} = 0$ | Exercice 1 |
 | Tester l'appartenance | $ax + by + cz + d \stackrel{?}{=} 0$ | Exemple travaillé |
-| Distance point-plan | $\frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ | Pièges classiques |
-| Décomposer un effort sur un appui | projection sur $\vec{n}$ (F⊥) et sur le plan | Exercice 2 |
+| Distance point-plan | $\frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ | La formule |
+| Décomposer un effort sur un appui | $\vec{F}_\perp = \frac{\vec{F}\cdot\vec{n}}{\lVert\vec{n}\rVert^2}\,\vec{n}$, puis $\vec{F} - \vec{F}_\perp$ | Exercice 2 |
 
 # Ressources et liens
 
