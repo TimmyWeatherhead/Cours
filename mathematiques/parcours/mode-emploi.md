@@ -16,8 +16,8 @@ Chaque notion est visualisée (schéma de ce qu'elle *représente*), reliée à 
 
 Une notion n'est acquise que si les 4 conditions sont remplies :
 
-1. **Savoir la calculer** (formules en KaTeX, manipulations symboliques) ;
-2. **Savoir la dessiner** (schéma Mermaid : ce que la formule *représente* géométriquement) ;
+1. **Savoir la calculer** (formules, calcul littéral) ;
+2. **Savoir la dessiner** (un schéma de ce que la formule *représente*) ;
 3. **Savoir la relier** (de quels prérequis elle est l'extension, vers quelle extension elle mène) ;
 4. **Avoir fait son exercice pivot** (un exercice concret de GMP où la notion sert vraiment).
 
@@ -106,7 +106,7 @@ Chaque fichier de palier contient, pour chaque notion :
 - **Extension** : vers quoi elle *mène* (palier suivant) ;
 - **Application GMP** : où elle sert dans le métier ;
 - **Formule clé** : en KaTeX ;
-- **Schéma à produire** : la visualisation Mermaid qui la représente ;
+- **Schéma signature** : le schéma qui la représente ;
 - **Exercice pivot** : l'exercice concret qui valide la notion.
 
 Sur le site, chaque fil rouge est un chapitre de la matière Mathématiques, et ses cours y sont rangés dans l'ordre du fil, de la 3ème au BUT : la classe de chaque cours est sa première étiquette. Les pages de progression de ce chapitre « Parcours » relient les cours entre eux, palier par palier.
