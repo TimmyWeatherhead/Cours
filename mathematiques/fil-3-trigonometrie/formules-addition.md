@@ -10,7 +10,11 @@ resume: cos(a + b) et sin(a + b) vus comme deux rotations enchaînées, les form
 
 # Ce que la notion représente
 
-Sur le cercle trigonométrique, un point tourne d'un angle $a$, puis encore d'un angle $b$. Il arrive au même endroit qu'après une seule rotation de $a + b$. Les formules d'addition disent comment calculer ses nouvelles projections ($\cos$ et $\sin$ de $a + b$) à partir des anciennes.
+## Un point qui tourne deux fois
+
+Sur le cercle trigonométrique (rayon 1), un point qui a tourné d'un angle $a$ depuis $(1 \,; 0)$ se trouve en $(\cos a \,; \sin a)$ : le cosinus est sa projection sur l'axe horizontal, le sinus sa projection sur l'axe vertical.
+
+Faisons-le tourner une deuxième fois, d'un angle $b$. Il arrive au même endroit qu'après une seule rotation de $a + b$, donc en $(\cos(a + b) \,; \sin(a + b))$. La question des formules d'addition est simple : **peut-on calculer ces nouvelles projections à partir de $\cos a$, $\sin a$, $\cos b$ et $\sin b$ ?** La réponse est oui, et c'est très utile : on connaît les valeurs exactes pour 30°, 45° et 60°, et les formules en donnent beaucoup d'autres.
 
 ```mermaid
 flowchart TB
@@ -19,29 +23,90 @@ flowchart TB
     A -. "une rotation de a + b" .-> C
 ```
 
+## Les angles s'additionnent, les cosinus non
+
+Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux, et on le voit tout de suite : un cosinus ne dépasse jamais 1, alors que $\cos 0 + \cos 0 = 2$. Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+
+## Une rotation est une machine linéaire
+
+Pour trouver la formule, il suffit de savoir ce que la rotation de $b$ fait aux deux flèches de base (dessin 2 ci-dessous) :
+
+- la flèche $(1 \,; 0)$ tourne de $b$ et devient $(\cos b \,; \sin b)$ ;
+- la flèche $(0 \,; 1)$, qui est un quart de tour plus loin, devient $(-\sin b \,; \cos b)$.
+
+Or le point de départ s'écrit avec ces deux flèches : $(\cos a \,; \sin a)$, c'est « $\cos a$ fois la première, plus $\sin a$ fois la deuxième ». Une rotation **respecte** ce genre de combinaison : tourner une somme de flèches, c'est faire la somme des flèches tournées. On l'a vu en [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) : c'est ce qu'on appelle une transformation **linéaire**.
+
+![1. Sur le cercle trigonométrique, le point part de (1 ; 0), tourne de a jusqu'à (cos a ; sin a), puis de b jusqu'à (cos(a+b) ; sin(a+b)), dont on lit les projections. 2. La rotation de b envoie la flèche (1 ; 0) sur (cos b ; sin b) et la flèche (0 ; 1) sur (−sin b ; cos b)](img/formules-addition-rotations.svg)
+
+## Deux vibrations font une seule vibration
+
+La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière s'écrit $A\cos(\omega t)$ ou $B\sin(\omega t)$ : une sinusoïde d'amplitude $A$ ou $B$ et de pulsation $\omega$. Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Elles disent surtout que la nouvelle amplitude n'est pas la somme des deux.
+
 > **À retenir** : $\cos(a + b)$ n'est **pas** $\cos a + \cos b$. Les angles s'additionnent, les cosinus non : il faut la formule, qui mélange les cos et les sin des deux angles.
 
 # Les formules
 
-**Addition et soustraction** :
+## Addition : la démonstration en une ligne
 
-$$\cos(a + b) = \cos a \cos b - \sin a \sin b \qquad \cos(a - b) = \cos a \cos b + \sin a \sin b$$
+On applique la rotation de $b$ au point $(\cos a \,; \sin a)$, écrit avec les deux flèches de base :
 
-$$\sin(a + b) = \sin a \cos b + \cos a \sin b \qquad \sin(a - b) = \sin a \cos b - \cos a \sin b$$
+$$\cos a \begin{pmatrix} \cos b \\ \sin b \end{pmatrix} + \sin a \begin{pmatrix} -\sin b \\ \cos b \end{pmatrix} = \begin{pmatrix} \cos a \cos b - \sin a \sin b \\ \cos a \sin b + \sin a \cos b \end{pmatrix}$$
 
-**Duplication** (le cas $b = a$) :
+Ce point est aussi $(\cos(a + b) \,; \sin(a + b))$. On lit les deux coordonnées :
 
-$$\sin 2a = 2 \sin a \cos a \qquad \cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$$
+$$\cos(a + b) = \cos a \cos b - \sin a \sin b$$
 
-**Somme de deux sinusoïdes de même pulsation** (avec $R = \sqrt{A^2 + B^2}$, $\cos\varphi = \frac{A}{R}$, $\sin\varphi = \frac{B}{R}$) :
+$$\sin(a + b) = \sin a \cos b + \cos a \sin b$$
 
-$$A\cos(\omega t) + B\sin(\omega t) = R\cos(\omega t - \varphi)$$
+Le signe **moins** dans le cosinus vient de la flèche $(-\sin b \,; \cos b)$ : en tournant, la deuxième flèche part vers la gauche.
+
+## Soustraction
+
+Tourner de $-b$, c'est tourner de $b$ dans l'autre sens. Comme $\cos(-b) = \cos b$ et $\sin(-b) = -\sin b$, il suffit de changer le signe des termes qui contiennent $\sin b$ :
+
+$$\cos(a - b) = \cos a \cos b + \sin a \sin b$$
+
+$$\sin(a - b) = \sin a \cos b - \cos a \sin b$$
+
+## Duplication
+
+Avec $b = a$, on tourne deux fois du même angle. Les formules d'addition donnent :
+
+$$\sin 2a = 2 \sin a \cos a$$
+
+$$\cos 2a = \cos^2 a - \sin^2 a$$
+
+Comme $\cos^2 a + \sin^2 a = 1$ (Pythagore sur le cercle de rayon 1), on peut remplacer l'un des deux carrés par l'autre, ce qui donne deux autres écritures utiles :
+
+$$\cos 2a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$$
+
+En les retournant, on obtient la **linéarisation**, qui remplace un carré par un cosinus simple :
+
+$$\cos^2 a = \frac{1 + \cos 2a}{2}$$
+
+## Somme de deux sinusoïdes de même pulsation
+
+On veut écrire $A\cos(\omega t) + B\sin(\omega t)$ comme une seule sinusoïde $R\cos(\omega t - \varphi)$. On développe la forme cherchée avec la formule de $\cos(a - b)$ :
+
+$$R\cos(\omega t - \varphi) = R\cos\varphi\,\cos(\omega t) + R\sin\varphi\,\sin(\omega t)$$
+
+Pour que ce soit égal à $A\cos(\omega t) + B\sin(\omega t)$ à chaque instant, il faut les mêmes coefficients devant $\cos(\omega t)$ et devant $\sin(\omega t)$ :
+
+$$R\cos\varphi = A \qquad R\sin\varphi = B$$
+
+Ce sont les coordonnées d'un point à la distance $R$ de l'origine, dans la direction $\varphi$. Par Pythagore :
+
+$$R = \sqrt{A^2 + B^2}$$
+
+$$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = \frac{B}{R}$$
+
+Image à garder : chaque vibration est une **flèche** (longueur = amplitude, direction = phase), et la somme des vibrations est la somme des flèches. On appelle cela la représentation de **Fresnel**.
 
 | Formule | Ce qu'elle fait | Exemple GMP |
 |---|---|---|
 | addition | valeurs exactes d'angles composés (15°, 75°…) | angles de cotation, pentes |
 | duplication | passer de l'angle $a$ à $2a$ | bielle-manivelle, efforts sur une came |
-| linéarisation $\cos^2 a = \frac{1 + \cos 2a}{2}$ | supprimer un carré | puissance moyenne d'un signal |
+| linéarisation | supprimer un carré | puissance moyenne d'un signal |
 | somme de sinusoïdes | deux vibrations → une seule | amplitude réelle d'une machine |
 
 Ces formules se voient en Terminale selon les options suivies, et reviennent au BUT avec les fonctions trigonométriques (F111) et les vibrations.
@@ -56,19 +121,25 @@ flowchart TB
     E1 --> E3["Rotations (fil 2)<br/>matrices R(a)"]
 ```
 
-Le cercle trigonométrique donnait la position d'**un** point tournant. Les formules d'addition enchaînent **deux** rotations : c'est exactement ce que fera, en une seule multiplication, l'exponentielle complexe du maillon suivant. Et le produit de deux matrices de rotation $R(a)\,R(b) = R(a + b)$ ([matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md), fil 2) contient ces mêmes formules, case par case.
+Le cercle trigonométrique donnait la position d'**un** point tournant. Les formules d'addition enchaînent **deux** rotations. La démonstration ci-dessus n'est rien d'autre que le produit de deux matrices de rotation, $R(a)\,R(b) = R(a + b)$ ([matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md), fil 2), lu case par case.
+
+Le maillon suivant, les [nombres complexes](nombres-complexes.md), fait encore mieux : il code un point tournant par un seul nombre $e^{ia}$, et enchaîner deux rotations devient une simple multiplication, $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Les formules d'addition y sont cachées, et on n'a plus besoin de les retenir.
 
 # Exemple travaillé
 
 **Valeur exacte de $\cos 15°$**, sans calculatrice.
 
-1. **Décomposer** l'angle en angles connus : $15° = 45° - 30°$.
+**Étape 1, décomposer.** On cherche deux angles dont on connaît les valeurs exactes et dont la somme ou la différence vaut 15° : $15° = 45° - 30°$.
 
-2. **Appliquer** $\cos(a - b) = \cos a \cos b + \sin a \sin b$ :
+**Étape 2, choisir la formule.** C'est une différence, on prend $\cos(a - b) = \cos a \cos b + \sin a \sin b$ avec $a = 45°$ et $b = 30°$.
 
-   $$\cos 15° = \cos 45° \cos 30° + \sin 45° \sin 30° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+**Étape 3, remplacer.** Avec $\cos 45° = \sin 45° = \frac{\sqrt{2}}{2}$, $\cos 30° = \frac{\sqrt{3}}{2}$ et $\sin 30° = \frac{1}{2}$ :
 
-3. **Vérifier** à la calculatrice (en degrés) : $\frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}9659$ et $\cos 15° \approx 0{,}9659$ ✓.
+$$\cos 15° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
+
+$$\cos 15° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+
+**Étape 4, vérifier** à la calculatrice (en degrés) : $\frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}9659$ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit angle, son cosinus doit être proche de 1.
 
 # Pièges classiques
 
@@ -88,17 +159,21 @@ Calculer les valeurs exactes de $\sin 75°$ et $\cos 75°$.
 
 **Solution**
 
-On décompose : $75° = 45° + 30°$.
+On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'addition.
 
-1. **Sinus** :
+1. **Sinus.** On applique $\sin(a + b) = \sin a \cos b + \cos a \sin b$ :
 
-   $$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2} = \frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}966$$
+   $$\sin 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
-2. **Cosinus** :
+   $$\sin 75° = \frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}966$$
 
-   $$\cos 75° = \cos 45° \cos 30° - \sin 45° \sin 30° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
+2. **Cosinus.** On applique $\cos(a + b) = \cos a \cos b - \sin a \sin b$ :
 
-On retrouve $\sin 75° = \cos 15°$ : deux angles complémentaires échangent sinus et cosinus.
+   $$\cos 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
+
+   $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
+
+On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur somme fait 90°) échangent sinus et cosinus, car tourner de 90° échange les deux axes.
 
 ## Exercice 2 — Duplication
 
@@ -106,14 +181,31 @@ Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\c
 
 **Solution**
 
-1. **Sinus** : $\sin^2 a = 1 - 0{,}64 = 0{,}36$ et $a$ est aigu, donc $\sin a = 0{,}6$.
-2. **Sinus double** : $\sin 2a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$.
-3. **Cosinus double** : $\cos 2a = 0{,}8^2 - 0{,}6^2 = 0{,}64 - 0{,}36 = 0{,}28$.
-4. **Contrôle** : $\sin^2 2a + \cos^2 2a = 0{,}9216 + 0{,}0784 = 1$ ✓.
+1. **Sinus.** On utilise $\cos^2 a + \sin^2 a = 1$ :
+
+   $$\sin^2 a = 1 - 0{,}8^2 = 1 - 0{,}64 = 0{,}36$$
+
+   Deux valeurs sont possibles, $0{,}6$ et $-0{,}6$. L'angle est aigu (entre 0° et 90°), son sinus est positif : $\sin a = 0{,}6$.
+
+2. **Sinus double.**
+
+   $$\sin 2a = 2 \sin a \cos a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$$
+
+3. **Cosinus double.**
+
+   $$\cos 2a = \cos^2 a - \sin^2 a = 0{,}64 - 0{,}36 = 0{,}28$$
+
+4. **Contrôle.** Le point $(\cos 2a \,; \sin 2a)$ doit être sur le cercle :
+
+   $$0{,}28^2 + 0{,}96^2 = 0{,}0784 + 0{,}9216 = 1 \;✓$$
+
+On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le sinus ne double pas quand l'angle double.
 
 ## Exercice 3 — Deux vibrations sur une machine (exercice pivot : maintenance)
 
-**Énoncé.** Sur le bâti d'une machine, deux sources vibrent à la même fréquence : un balourd donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$ (en µm).
+**Énoncé.** Sur le bâti d'une machine, deux sources vibrent à la même fréquence : un balourd (une masse mal répartie sur un rotor) donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$, en µm. Un capteur posé sur le bâti mesure la vibration totale.
+
+![1. Le bâti porte un rotor avec un balourd (x₁ = 3 cos ωt) et un moteur voisin (x₂ = 4 sin ωt) ; un capteur mesure la somme. 2. Les deux vibrations dans le temps, de 3 et 4 µm, et leur somme qui culmine à 5 µm. 3. Le triangle des amplitudes : 3 à l'horizontale, 4 à la verticale, 5 en hypoténuse, avec un angle φ de 53,1°](img/formules-addition-vibrations.svg)
 
 1. Écrire la vibration totale $x(t) = x_1(t) + x_2(t)$ sous la forme $R\cos(\omega t - \varphi)$.
 2. Quelle est l'amplitude réelle mesurée par le capteur ? Pourquoi n'est-ce pas $3 + 4 = 7$ µm ?
@@ -121,17 +213,33 @@ Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\c
 
 **Solution**
 
-1. **Forme unique** : $A = 3$ et $B = 4$, donc $R = \sqrt{9 + 16} = 5$, $\cos\varphi = 0{,}6$ et $\sin\varphi = 0{,}8$, soit $\varphi \approx 53{,}1°$.
+1. **Forme unique.** On identifie $A = 3$ (devant le cosinus) et $B = 4$ (devant le sinus). L'amplitude :
+
+   $$R = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = 5$$
+
+   Le déphasage :
+
+   $$\cos\varphi = \frac{3}{5} = 0{,}6 \qquad \sin\varphi = \frac{4}{5} = 0{,}8$$
+
+   Le sinus est positif, l'angle est donc entre 0° et 180°, et $\varphi = \arccos 0{,}6 \approx 53{,}1°$. D'où :
 
    $$x(t) = 5\cos(\omega t - 53{,}1°)$$
 
-   Vérification par la formule de $\cos(a - b)$ :
+   **Vérification** par la formule de $\cos(a - b)$ :
 
-   $$5\cos(\omega t - \varphi) = 5\cos\varphi\cos(\omega t) + 5\sin\varphi\sin(\omega t) = 3\cos(\omega t) + 4\sin(\omega t) \ ✓$$
+   $$5\cos(\omega t - \varphi) = 5\cos\varphi\cos(\omega t) + 5\sin\varphi\sin(\omega t)$$
 
-2. **Amplitude** : **5 µm**. Les deux vibrations sont **déphasées** d'un quart de période : quand l'une est à son maximum, l'autre passe par zéro. Les amplitudes s'ajoutent comme les côtés d'un triangle rectangle (Pythagore), pas comme des nombres.
+   $$5\cos(\omega t - \varphi) = 3\cos(\omega t) + 4\sin(\omega t) \;✓$$
 
-3. **En phase** : les maximums tombent en même temps, $x(t) = 7\cos(\omega t)$, amplitude **7 µm**. **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie** : c'est pourquoi l'analyse vibratoire mesure les phases, pas seulement les amplitudes.
+2. **Amplitude : 5 µm.** Le cosinus et le sinus sont **déphasés** d'un quart de période : quand l'un est à son maximum, l'autre passe par zéro (dessin 2). Les deux maximums n'arrivent jamais en même temps, donc la somme ne monte jamais à 7. Dans le dessin 3, les deux vibrations sont deux flèches perpendiculaires : elles s'ajoutent comme les côtés d'un triangle rectangle (Pythagore), pas comme des nombres.
+
+3. **En phase.** Si $x_2 = 4\cos(\omega t)$, les deux maximums tombent en même temps, les flèches sont dans la même direction et
+
+   $$x(t) = 3\cos(\omega t) + 4\cos(\omega t) = 7\cos(\omega t)$$
+
+   L'amplitude vaut **7 µm**. À l'inverse, en opposition de phase ($x_2 = -4\cos(\omega t)$), il ne resterait que 1 µm.
+
+   **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie.** C'est pourquoi l'analyse vibratoire mesure les phases, pas seulement les amplitudes, et pourquoi on équilibre un rotor en ajoutant une masse placée **à l'opposé** du balourd.
 
 # Ce qu'il faut retenir
 
