@@ -10,7 +10,33 @@ resume: La forme algébrique a + ib, le module et l'argument, la forme exponenti
 
 # Ce que la notion représente
 
-Un nombre complexe $z = a + ib$ est un **point du plan** (ou une flèche depuis l'origine) : $a$ se lit sur l'axe horizontal, $b$ sur l'axe vertical. Sa nouveauté : on sait le **multiplier**. Et multiplier deux complexes, c'est multiplier leurs longueurs et **additionner leurs angles**.
+## Un nombre qui est aussi un point
+
+Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe se place dans un **plan** : $z = a + ib$ est le point de coordonnées $(a \,; b)$, ou la flèche qui va de l'origine à ce point. Le nombre $a$ se lit sur l'axe horizontal (la **partie réelle**), $b$ sur l'axe vertical (la **partie imaginaire**).
+
+Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et cette multiplication a un sens géométrique très simple. C'est ce qui les rend si pratiques pour tout ce qui tourne.
+
+## Le nombre i : un quart de tour
+
+Le nombre $i$ est le point $(0 \,; 1)$, un cran au-dessus de l'origine. On décide que **multiplier par $i$ fait tourner d'un quart de tour** dans le sens direct. En partant de 1 et en multipliant plusieurs fois par $i$, on fait le tour : $1 \to i \to -1 \to -i \to 1$.
+
+Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1 sur $-1$. D'où la règle qui surprend au début :
+
+$$i^2 = -1$$
+
+Ce n'est pas une bizarrerie : c'est exactement ce que fait un demi-tour. Aucun nombre réel n'a un carré négatif, mais un nombre qui **tourne** le peut.
+
+## La flèche : une longueur et un angle
+
+Une flèche peut aussi se décrire par sa **longueur** et sa **direction**. La longueur s'appelle le **module**, $r = |z|$ ; c'est l'hypoténuse d'un triangle rectangle de côtés $a$ et $b$. L'angle avec l'axe horizontal s'appelle l'**argument**, $\theta$. On passe d'une description à l'autre par la trigonométrie : $a = r\cos\theta$ et $b = r\sin\theta$.
+
+![1. Le point z = a + ib dans le plan, avec ses coordonnées a et b, sa longueur r et son angle θ. 2. Multiplier par i fait tourner d'un quart de tour : 1, i, −1, −i, puis retour à 1. 3. Le produit de z₁ (longueur 2, angle 15°) et z₂ (longueur 1,5, angle 40°) est une flèche de longueur 3 et d'angle 55°](img/nombres-complexes-plan.svg)
+
+## Multiplier, c'est allonger et tourner
+
+Voici la propriété centrale : pour multiplier deux complexes, on **multiplie leurs longueurs** et on **additionne leurs angles** (dessin 3). Multiplier par $i$ (longueur 1, angle 90°) ne change pas la longueur et ajoute 90° : c'est bien le quart de tour.
+
+Pour écrire cela simplement, on note $e^{i\theta}$ la flèche de longueur 1 et d'angle $\theta$. La règle « les angles s'additionnent quand on multiplie » devient $e^{ia} \cdot e^{ib} = e^{i(a + b)}$, la même règle que pour les puissances ordinaires. Tout complexe s'écrit alors $z = r\,e^{i\theta}$ : une longueur $r$ fois une direction $e^{i\theta}$.
 
 ```mermaid
 flowchart TB
@@ -21,25 +47,63 @@ flowchart TB
     E --> P["Produit z₁·z₂<br/>longueurs ×<br/>angles +"]
 ```
 
-Le nombre $i$ vérifie $i^2 = -1$. Géométriquement, multiplier par $i$ fait tourner d'un quart de tour : $1 \to i \to -1 \to -i \to 1$.
+## Pourquoi un mécanicien s'en sert
+
+Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration (amplitude et phase). Avec les complexes, faire tourner devient multiplier, et additionner deux vibrations devient additionner deux flèches. Les calculs de trigonométrie, longs et piégeux, se réduisent à de l'algèbre.
 
 > **À retenir** : un complexe a deux écritures. La forme **algébrique** $a + ib$ sert à additionner ; la forme **exponentielle** $r e^{i\theta}$ sert à multiplier et à tourner.
 
 # Les formules
 
-**Forme algébrique** $z = a + ib$ ($a$ partie réelle, $b$ partie imaginaire) :
+## Calculer en forme algébrique
 
-$$(a + ib) + (c + id) = (a + c) + i(b + d) \qquad (a + ib)(c + id) = (ac - bd) + i(ad + bc)$$
+On calcule comme avec des expressions littérales, en remplaçant $i^2$ par $-1$ dès qu'il apparaît. Pour l'addition, on ajoute les parties réelles entre elles et les parties imaginaires entre elles, comme on additionne deux vecteurs :
 
-$$\bar{z} = a - ib \ (\text{conjugué}) \qquad z\,\bar{z} = a^2 + b^2 \qquad \frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
+$$(a + ib) + (c + id) = (a + c) + i(b + d)$$
 
-**Module, argument, forme exponentielle** :
+Pour le produit, on développe, puis $i \cdot i = -1$ fait passer le terme $bd$ dans la partie réelle :
 
-$$|z| = r = \sqrt{a^2 + b^2} \qquad \cos\theta = \frac{a}{r}, \ \sin\theta = \frac{b}{r} \qquad z = r\,e^{i\theta} = r(\cos\theta + i\sin\theta)$$
+$$(a + ib)(c + id) = ac + iad + ibc + i^2 bd = (ac - bd) + i(ad + bc)$$
 
-$$r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)} \qquad \left(r e^{i\theta}\right)^n = r^n e^{in\theta} \ (\text{Moivre})$$
+## Le conjugué, pour diviser
 
-**Équation du second degré** à coefficients réels avec $\Delta < 0$ : deux racines complexes conjuguées
+Le **conjugué** de $z = a + ib$ est son symétrique par rapport à l'axe horizontal, $\bar{z} = a - ib$. Son intérêt : un complexe multiplié par son conjugué donne un nombre **réel**, le carré de la longueur :
+
+$$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
+
+Pour diviser, on multiplie en haut et en bas par le conjugué du dénominateur. Le bas devient réel, et on sait diviser par un réel :
+
+$$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
+
+## Module, argument, forme exponentielle
+
+Le module est la longueur de la flèche, par Pythagore :
+
+$$|z| = r = \sqrt{a^2 + b^2}$$
+
+L'argument se trouve avec le cosinus **et** le sinus, pour être sûr du quadrant :
+
+$$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
+
+La forme exponentielle rassemble les deux, et la relation d'Euler fait le lien avec la forme algébrique :
+
+$$z = r\,e^{i\theta} = r(\cos\theta + i\sin\theta)$$
+
+## Multiplier et élever à une puissance
+
+En forme exponentielle, le produit se lit directement : longueurs multipliées, angles additionnés.
+
+$$r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}$$
+
+Pourquoi est-ce vrai ? En développant $(\cos a + i\sin a)(\cos b + i\sin b)$, la partie réelle vaut $\cos a\cos b - \sin a\sin b$ et la partie imaginaire $\sin a\cos b + \cos a\sin b$ : ce sont exactement les [formules d'addition](formules-addition.md), soit $\cos(a + b)$ et $\sin(a + b)$.
+
+Une puissance $n$, c'est $n$ fois le même produit : la longueur est élevée à la puissance $n$, l'angle est multiplié par $n$ (formule de Moivre).
+
+$$\left(r e^{i\theta}\right)^n = r^n e^{in\theta}$$
+
+## Le second degré quand Δ < 0
+
+Dans les réels, $\Delta < 0$ voulait dire « pas de solution », parce qu'on ne savait pas prendre la racine d'un nombre négatif. Avec $i^2 = -1$, on le sait : $\Delta = i^2 \times (-\Delta)$, donc $\Delta$ est le carré de $i\sqrt{-\Delta}$. La formule habituelle donne deux racines **conjuguées** :
 
 $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 
@@ -62,25 +126,43 @@ flowchart TB
     N --> E2["Vibrations (BUT)<br/>une sinusoïde<br/>= une flèche"]
 ```
 
-Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$. Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes.
+Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$.
+
+Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Ce n'est pas un jeu : en BUT, l'équation d'un système masse-ressort-amortisseur est un second degré, et des racines complexes y signifient que la pièce **vibre** (la partie imaginaire donne la fréquence des oscillations).
+
+Dans le fil 2, multiplier par $e^{i\theta}$ servira à [changer de repère](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) : tourner les axes revient à tourner les points dans l'autre sens.
 
 # Exemple travaillé
 
-Soit $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$.
+Soit $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$. Calculer la somme, le produit, le quotient et les modules.
 
-1. **Somme** : $z_1 + z_2 = 4 + 2i$.
+**Étape 1, somme.** On additionne parties réelles et parties imaginaires séparément :
 
-2. **Produit** :
+$$z_1 + z_2 = (3 + 1) + i(4 - 2) = 4 + 2i$$
 
-   $$z_1 z_2 = 3 - 6i + 4i - 8i^2 = 3 + 8 - 2i = 11 - 2i$$
+**Étape 2, produit.** On développe les quatre termes, puis on remplace $i^2$ par $-1$ :
 
-3. **Quotient** (multiplier par le conjugué du dénominateur) :
+$$z_1 z_2 = 3 - 6i + 4i - 8i^2$$
 
-   $$\frac{z_1}{z_2} = \frac{(3 + 4i)(1 + 2i)}{(1 - 2i)(1 + 2i)} = \frac{3 + 6i + 4i + 8i^2}{1 + 4} = \frac{-5 + 10i}{5} = -1 + 2i$$
+$$z_1 z_2 = 3 + 8 - 2i = 11 - 2i$$
 
-4. **Vérification** : $(-1 + 2i)(1 - 2i) = -1 + 2i + 2i - 4i^2 = 3 + 4i$ ✓.
+**Étape 3, quotient.** Le conjugué de $z_2 = 1 - 2i$ est $1 + 2i$. On multiplie en haut et en bas :
 
-5. **Module** : $|z_1| = \sqrt{9 + 16} = 5$ et $|z_2| = \sqrt{5}$. Puis $|z_1 z_2| = |11 - 2i| = \sqrt{125} = 5\sqrt{5}$ : les modules se multiplient ✓.
+$$\frac{z_1}{z_2} = \frac{(3 + 4i)(1 + 2i)}{(1 - 2i)(1 + 2i)}$$
+
+En bas, $1^2 + 2^2 = 5$ (le carré du module). En haut, on développe :
+
+$$\frac{z_1}{z_2} = \frac{3 + 6i + 4i + 8i^2}{5} = \frac{-5 + 10i}{5} = -1 + 2i$$
+
+**Étape 4, vérifier** le quotient en le multipliant par $z_2$ : on doit retrouver $z_1$.
+
+$$(-1 + 2i)(1 - 2i) = -1 + 2i + 2i - 4i^2 = 3 + 4i \;✓$$
+
+**Étape 5, modules.** $|z_1| = \sqrt{9 + 16} = 5$ et $|z_2| = \sqrt{1 + 4} = \sqrt{5}$. Le produit doit avoir pour module $5\sqrt{5}$ :
+
+$$|z_1 z_2| = |11 - 2i| = \sqrt{121 + 4} = \sqrt{125} = 5\sqrt{5} \;✓$$
+
+Les modules se sont bien multipliés, comme les longueurs des flèches.
 
 # Pièges classiques
 
@@ -100,13 +182,25 @@ Résoudre dans $\mathbb{C}$ l'équation $z^2 + 2z + 5 = 0$.
 
 **Solution**
 
-1. **Discriminant** : $\Delta = 4 - 20 = -16 < 0$, donc $\sqrt{-\Delta} = 4$.
+On lit $a = 1$, $b = 2$, $c = 5$.
 
-2. **Racines** :
+1. **Discriminant.**
+
+   $$\Delta = 2^2 - 4 \times 1 \times 5 = 4 - 20 = -16$$
+
+   $\Delta < 0$ : pas de racine réelle, mais deux racines complexes conjuguées. On a $-\Delta = 16$, donc $\sqrt{-\Delta} = 4$.
+
+2. **Racines.**
 
    $$z_{1,2} = \frac{-2 \pm 4i}{2} = -1 \pm 2i$$
 
-3. **Vérification** pour $-1 + 2i$ : $(-1 + 2i)^2 = 1 - 4i - 4 = -3 - 4i$, puis $-3 - 4i + 2(-1 + 2i) + 5 = 0$ ✓.
+3. **Vérification** pour $z_1 = -1 + 2i$. On calcule d'abord le carré :
+
+   $$(-1 + 2i)^2 = 1 - 4i + 4i^2 = -3 - 4i$$
+
+   Puis on remplace dans l'équation :
+
+   $$-3 - 4i + 2(-1 + 2i) + 5 = -3 - 2 + 5 + i(-4 + 4) = 0 \;✓$$
 
 ## Exercice 2 — Forme exponentielle et puissance
 
@@ -117,21 +211,39 @@ Soit $z = -2 + 2i$.
 
 **Solution**
 
-1. **Module et argument** : $r = \sqrt{4 + 4} = 2\sqrt{2}$.
+1. **Module et argument.** La longueur :
 
-   $$\cos\theta = \frac{-2}{2\sqrt{2}} = -\frac{\sqrt{2}}{2} \qquad \sin\theta = \frac{\sqrt{2}}{2}$$
+   $$r = \sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
 
-   Donc $\theta = \frac{3\pi}{4}$ (135°) et $z = 2\sqrt{2}\,e^{i\,3\pi/4}$.
+   L'angle, avec le cosinus et le sinus :
 
-2. **Puissance** (Moivre), avec $\frac{9\pi}{4} = 2\pi + \frac{\pi}{4}$ :
+   $$\cos\theta = \frac{-2}{2\sqrt{2}} = -\frac{\sqrt{2}}{2} \qquad \sin\theta = \frac{2}{2\sqrt{2}} = \frac{\sqrt{2}}{2}$$
 
-   $$z^3 = (2\sqrt{2})^3\,e^{i\,9\pi/4} = 16\sqrt{2}\,e^{i\pi/4} = 16\sqrt{2}\left(\frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}\right) = 16 + 16i$$
+   Cosinus négatif et sinus positif : la flèche pointe en haut à gauche, dans le deuxième quart. Donc $\theta = \frac{3\pi}{4}$ (135°) et $z = 2\sqrt{2}\,e^{i\,3\pi/4}$.
 
-   **Calcul direct** : $z^2 = 4 - 8i + 4i^2 = -8i$, puis $z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i$ ✓.
+2. **Puissance** par Moivre : la longueur au cube, l'angle multiplié par 3.
+
+   $$z^3 = (2\sqrt{2})^3\,e^{i\,9\pi/4}$$
+
+   $(2\sqrt{2})^3 = 8 \times 2\sqrt{2} = 16\sqrt{2}$. Et $\frac{9\pi}{4} = 2\pi + \frac{\pi}{4}$ : un tour complet ne change rien, il reste $\frac{\pi}{4}$.
+
+   $$z^3 = 16\sqrt{2}\,e^{i\pi/4} = 16\sqrt{2}\left(\frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}\right) = 16 + 16i$$
+
+   **Calcul direct** pour vérifier :
+
+   $$z^2 = (-2 + 2i)^2 = 4 - 8i + 4i^2 = -8i$$
+
+   $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
+
+   La forme exponentielle demande moins de calculs, et la différence grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
 
 ## Exercice 3 — Deux vibrations en une flèche (exercice pivot : maintenance)
 
-**Énoncé.** On reprend les deux vibrations de l'exercice 3 des [formules d'addition](formules-addition.md) : $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t)$ (µm). On représente une vibration $R\cos(\omega t + \varphi)$ par la flèche complexe $R\,e^{i\varphi}$ (son « amplitude complexe »).
+**Énoncé.** On reprend les deux vibrations de l'exercice 3 des [formules d'addition](formules-addition.md) : sur le bâti d'une machine, un balourd donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$ (µm).
+
+Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'une flèche de longueur $R$ qui tourne à la vitesse $\omega$ (dessin 1). Comme toutes les flèches tournent ensemble, on peut les figer à l'instant $t = 0$ : on représente la vibration par la flèche complexe $R\,e^{i\varphi}$, son **amplitude complexe**.
+
+![1. Une flèche de longueur R tourne à la vitesse ω ; sa projection sur l'axe réel est la vibration x(t) = R cos(ωt + φ). 2. Les flèches des deux vibrations, 3 sur l'axe réel et −4i vers le bas, s'ajoutent en une flèche 3 − 4i de longueur 5 et d'angle −53,1°](img/nombres-complexes-vibrations.svg)
 
 1. Donner l'amplitude complexe de $x_1$, puis celle de $x_2$ (on écrira $\sin(\omega t) = \cos(\omega t - 90°)$).
 2. Additionner les deux flèches et en déduire l'amplitude et la phase de la vibration totale.
@@ -139,15 +251,27 @@ Soit $z = -2 + 2i$.
 
 **Solution**
 
-1. **Flèches** : $x_1 = 3\cos(\omega t)$ donne la flèche $3$. $x_2 = 4\cos(\omega t - 90°)$ donne la flèche $4\,e^{-i\pi/2} = -4i$.
+1. **Flèches.** $x_1 = 3\cos(\omega t)$ a pour amplitude 3 et pour phase 0 : sa flèche est le réel $3$.
 
-2. **Somme** : $3 - 4i$, de module $\sqrt{9 + 16} = 5$. Son argument $\varphi$ vérifie $\cos\varphi = 0{,}6$ et $\sin\varphi = -0{,}8$, soit $\varphi \approx -53{,}1°$.
+   Pour $x_2$, on transforme le sinus en cosinus : un sinus est un cosinus en retard d'un quart de tour, $\sin(\omega t) = \cos(\omega t - 90°)$. Amplitude 4, phase $-90°$ :
+
+   $$4\,e^{-i\pi/2} = 4(\cos(-90°) + i\sin(-90°)) = -4i$$
+
+2. **Somme.** Les flèches s'additionnent comme des vecteurs (dessin 2) :
+
+   $$3 + (-4i) = 3 - 4i$$
+
+   Sa longueur donne l'amplitude :
+
+   $$|3 - 4i| = \sqrt{9 + 16} = 5$$
+
+   Son angle donne la phase : $\cos\varphi = 0{,}6$ et $\sin\varphi = -0{,}8$, flèche vers le bas à droite, donc $\varphi \approx -53{,}1°$.
 
    $$x(t) = 5\cos(\omega t - 53{,}1°)$$
 
    Amplitude **5 µm**, comme avec les formules d'addition.
 
-3. **Ce qu'on gagne** : le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit directement comme un angle.
+3. **Ce qu'on gagne.** Le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. Avec trois, quatre ou dix sources, la méthode reste la même : on additionne les flèches. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit directement comme un angle.
 
 # Ce qu'il faut retenir
 
