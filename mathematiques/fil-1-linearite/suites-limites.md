@@ -2,7 +2,7 @@
 titre: Suites arithmétiques, géométriques et limites
 niveau: intermediaire
 tags: [terminale, suites, arithmétique, géométrique, limites, convergence, production]
-ordre: 3
+ordre: 4
 resume: Compter ce qui se répète — ajout constant ou multiplication constante — et savoir si un processus s'envole ou se stabilise (convergence).
 ---
 
