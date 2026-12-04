@@ -99,13 +99,13 @@ Calculer : $\int_0^1 x\,e^{2x}\,\mathrm{d}x$ et $\int_0^2 x\,e^{x^2}\,\mathrm{d}
 
 1. Quelle est son intégrale de durée de vie $\int_0^{+\infty} R(t)\,\mathrm{d}t$ ? Que représente-t-elle ?
 2. Vérifier la convergence : pourquoi l'intégrale est-elle finie alors que la borne est infinie ?
-3. Une variante moins fiable a $R(t) = e^{-t/8000} + \dfrac{0{,}02}{t+1}$ (défaillances précoces en excès). Son espérance de vie est-elle encore finie ? Conclusion pour le fournisseur ?
+3. Un autre fournisseur propose un modèle de fiabilité $R_2(t) = \dfrac{1}{1 + t/1000}$, et un troisième $R_3(t) = \dfrac{1}{(1 + t/1000)^2}$. Leurs durées de vie moyennes $\int_0^{+\infty} R(t)\,\mathrm{d}t$ sont-elles finies ? Conclusion ?
 
 **Solution**
 
 1. $\int_0^{+\infty} e^{-t/8000}\,\mathrm{d}t = \left[-8000\,e^{-t/8000}\right]_0^{+\infty} = 8000$ h : c'est la **MTBF** — la durée moyenne de bon fonctionnement.
 2. $e^{-t/8000}$ décroît **exponentiellement** : sa queue est intégrable ($\int_1^{+\infty} e^{-t/k}\,\mathrm{d}t = k\,e^{-1/k}$, finie). L'aire accumulée de 0 à l'infini tend vers 8000, pas vers l'infini.
-3. $\int_0^{+\infty} \frac{0{,}02}{t+1}\,\mathrm{d}t = 0{,}02\,[\ln(t+1)]_0^{+\infty} = +\infty$ : **divergence** ($p = 1$ cas limite). L'espérance de vie de cette variante est **infinie** — mathématiquement, le modèle n'a pas de MTBF : une file de défaillances précoces en loi de puissance rend la moyenne non calculable. **Conclusion : exiger du fournisseur une courbe de défaillance décroissant au moins exponentiellement (Weibull $\beta \ge 1$) — la convergence du modèle est un critère de validation, pas un détail.**
+3. Pour $R_2$ : $\int_0^{+\infty} \frac{\mathrm{d}t}{1 + t/1000} = 1000\,[\ln(1 + t/1000)]_0^{+\infty} = +\infty$ : **divergence**, car la queue décroît en $1/t$ ($p = 1$, cas limite). Pour $R_3$ : $\int_0^{+\infty} \frac{\mathrm{d}t}{(1 + t/1000)^2} = 1000\left[-\frac{1}{1 + t/1000}\right]_0^{+\infty} = 1000$ h : **convergence** ($p = 2 > 1$). Le modèle $R_2$ n'a pas de MTBF : il prédit trop de capteurs qui ne tombent « jamais » en panne, ce qui est irréaliste. **Conclusion : avant d'utiliser un modèle de durée de vie, on vérifie que sa queue décroît assez vite pour que la MTBF existe ; la convergence est un critère de validation, pas un détail.**
 
 # Ce qu'il faut retenir
 
