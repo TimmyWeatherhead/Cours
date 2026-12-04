@@ -135,9 +135,15 @@ Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\c
 
 # Ce qu'il faut retenir
 
-- $\cos(a + b) = \cos a \cos b - \sin a \sin b$ et $\sin(a + b) = \sin a \cos b + \cos a \sin b$ : deux rotations enchaînées.
-- Duplication : $\sin 2a = 2\sin a\cos a$, $\cos 2a = \cos^2 a - \sin^2 a$.
-- Deux sinusoïdes de même fréquence font une seule sinusoïde : $A\cos + B\sin = R\cos(\omega t - \varphi)$, $R = \sqrt{A^2 + B^2}$.
+- Deux rotations enchaînées :
+  - $\boldsymbol{\cos(a + b) = \cos a \cos b - \sin a \sin b}$
+  - $\boldsymbol{\sin(a + b) = \sin a \cos b + \cos a \sin b}$
+- Duplication :
+  - $\boldsymbol{\sin 2a = 2\sin a\cos a}$
+  - $\boldsymbol{\cos 2a = \cos^2 a - \sin^2 a}$
+- Deux sinusoïdes de même fréquence font une seule sinusoïde :
+  - $\boldsymbol{A\cos(\omega t) + B\sin(\omega t) = R\cos(\omega t - \varphi)}$
+  - $\boldsymbol{R = \sqrt{A^2 + B^2}}$
 - Image mentale : le point qui tourne de $a$, puis de $b$.
 - En GMP : valeurs exactes d'angles, bielle-manivelle, amplitude et phase des vibrations.
 
