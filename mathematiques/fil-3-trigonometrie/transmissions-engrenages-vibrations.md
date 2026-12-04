@@ -2,7 +2,7 @@
 titre: Transmissions, engrenages et vibrations : l'angle partout
 niveau: avance
 tags: [but-gmp, engrenages, rapport de transmission, vibrations, Bézier]
-ordre: 3
+ordre: 5
 resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et courbes de Bézier : le radian et la trigo deviennent les outils de la conception mécanique.
 ---
 
