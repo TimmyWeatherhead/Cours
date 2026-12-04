@@ -14,7 +14,7 @@ On ne mesure jamais toute la production : on mesure un **échantillon**, et on d
 
 ```mermaid
 flowchart LR
-    E["Échantillon de n pièces<br/>mesurées"] --> P["Paramètres : x̄, s"]
+    E["Échantillon de n pièces<br/>mesurées"] --> P["Estimations : x̄, s"]
     P --> I["Intervalle de confiance<br/>sur μ : x̄ ± z·s/√n"]
     I --> T{"Test : μ = cible ?<br/>comparer 2 machines ?"}
     T -- "cible dans l'intervalle" --> OK["Décision : process conforme"]
@@ -27,7 +27,7 @@ flowchart LR
 
 **Intervalle de confiance à 95 % sur la moyenne** ($\sigma$ connu, ou $n$ grand) :
 
-$$IC = \left[\bar{x} - z_{\alpha}\frac{\sigma}{\sqrt{n}} \ ; \ \bar{x} + z_{\alpha}\frac{\sigma}{\sqrt{n}}\right] \qquad z_{95\%} = 1{,}96 \ ; \ z_{99\%} = 2{,}58$$
+$$IC = \left[\bar{x} - z\frac{\sigma}{\sqrt{n}} \ ; \ \bar{x} + z\frac{\sigma}{\sqrt{n}}\right] \qquad z = 1{,}96 \text{ à } 95\ \% \ ; \ z = 2{,}58 \text{ à } 99\ \%$$
 
 **Estimation de la variance** (échantillon) : $s^2 = \dfrac{1}{n-1}\sum(x_i - \bar{x})^2$.
 
@@ -38,12 +38,12 @@ $$Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}} \qquad \begin{cases} |Z| \le 1{,}9
 | Symbole | Signification | Remarque |
 |---|---|---|
 | $\bar{x}$, $s$ | moyenne et écart-type **de l'échantillon** | estimation de $\mu$, $\sigma$ |
-| $z_{\alpha}$ | quantile de la loi normale | dépend du niveau de confiance |
+| $z$ | quantile de la loi normale | dépend du niveau de confiance |
 | $n - 1$ | au dénominateur de $s^2$ | on "perd" un degré de liberté |
 | $H_0$ | l'hypothèse par défaut | "la machine est bien réglée" |
 | seuil 5 % | risque de fausse alerte accepté | rejeter à tort une machine correcte |
 
-Le PPN demande d'appliquer ces outils **avec un tableur** : moyenne (`MOYENNE`), écart-type (`ECARTYPE.STANDARD`), intervalles et tests (`TEST.Z`, `MOYENNE.INCERTITUDE` selon les versions).
+Le PPN demande d'appliquer ces outils **avec un tableur** : moyenne (`MOYENNE`), écart-type (`ECARTYPE.STANDARD`), demi-largeur de l'intervalle de confiance (`INTERVALLE.CONFIANCE.NORMAL`, ou `INTERVALLE.CONFIANCE.STUDENT` pour un petit échantillon).
 
 # Le lien dans le fil rouge
 
@@ -73,7 +73,7 @@ $$IC = 25{,}03 \pm 1{,}96 \times 0{,}002 = [25{,}026 \ ; \ 25{,}034] \text{ mm}$
 
 > **Piège n°2** : croire qu'un IC à 95 % signifie "μ a 95 % de chances d'être dedans". Signification exacte : si l'on répétait l'échantillonnage très souvent, 95 % des intervalles calculés contiendraient μ. L'intervalle est aléatoire, pas le paramètre.
 
-> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'IC normal suppose $n$ assez grand (règle usuelle $n \ge 30$) ou σ connu. Pour un petit échantillon, c'est la loi de Student (et $t_{\alpha}$ à la place de $z_{\alpha}$) qu'il faut utiliser.
+> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'IC normal suppose $n$ assez grand (règle usuelle $n \ge 30$) ou σ connu. Pour un petit échantillon, c'est la loi de Student (et $t$ à la place de $z$) qu'il faut utiliser.
 
 # Exercices corrigés
 
@@ -103,12 +103,12 @@ Sur 400 pièces, 28 sont défectueuses. Donner la fréquence observée et son in
 **Solution**
 
 1. $\sigma_{\bar{X}} = 0{,}010/\sqrt{50} \approx 0{,}0014$ mm. IC(X) $= 18{,}002 \pm 1{,}96 \times 0{,}0014 = [17{,}999 \ ; \ 18{,}005]$ ; IC(Y) $= 18{,}012 \pm 0{,}003 = [18{,}009 \ ; \ 18{,}015]$.
-2. La cible 18,000 est dans l'IC de X et **hors** de celui de Y : X est centrée, Y est décentrée de ~+0,012 mm (test : $Z = \frac{0{,}012}{0{,}0014} \approx 8{,}6 \gg 1{,}96$, décentrage très significatif).
+2. La cible 18,000 est dans l'IC de X et **hors** de celui de Y : X est centrée, Y est décentrée de ~+0,012 mm (test : $Z = \frac{0{,}012}{0{,}0014} \approx 8{,}5 \gg 1{,}96$, décentrage très significatif).
 3. Un **décentrage se corrige** en déplaçant le zéro programme (réglage) ; une **dispersion excessive** ne se corrige pas par réglage — elle exige une maintenance ou un changement de machine. C'est pour cela qu'on juge d'abord la dispersion (capabilité), puis le centrage : ce sera l'objet du chapitre suivant.
 
 # Ce qu'il faut retenir
 
-- $IC = \bar{x} \pm z_{\alpha}\,\sigma/\sqrt{n}$ : la formule décisionnelle du fil rouge 4.
+- $IC = \bar{x} \pm z\,\sigma/\sqrt{n}$ : la formule décisionnelle du fil rouge 4.
 - Estimer une moyenne, une variance ($s^2$ à $n-1$), une fréquence — c'est le programme de la fiche F115.
 - Un test d'hypothèse compare la cible à l'intervalle : $|Z| > 1{,}96$ → on rejette $H_0$.
 - En GMP : réception de machine, réglage, tableur qualité — et fondation de la MSP.
