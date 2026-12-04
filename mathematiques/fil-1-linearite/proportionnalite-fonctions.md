@@ -96,7 +96,7 @@ Une pièce de 240 mm est représentée sur un plan à l'échelle 1:2,5.
 
 1. $C(n) = 2{,}4n + 12\,000$ ; $p(n) = 2{,}4 + \dfrac{12\,000}{n}$.
 2. $C(5000) = 24\,000$ € ; $p(5000) = 4{,}80$ €/pièce.
-3. Comparer $2{,}4n + 12\,000 \le 3{,}1n + 4\,000 \iff 8\,000 \le 0{,}7n \iff n \ge 11\,429$. **À partir d'environ 11 429 pièces, le gros outillage gagne** : c'est le raisonnement de choix de procédé à chaque lancement de série.
+3. Comparer $2{,}4n + 12\,000 \le 3{,}1n + 4\,000 \iff 8\,000 \le 0{,}7n \iff n \ge 11\,429$. **À partir d'environ 11 429 pièces, le gros outillage gagne** : c'est le raisonnement de choix de procédé à chaque lancement de série. Pour les 5 000 pièces commandées, c'est donc le second qui est le moins cher : $3{,}1 \times 5\,000 + 4\,000 = 19\,500$ € contre 24 000 €.
 
 # Ce qu'il faut retenir
 

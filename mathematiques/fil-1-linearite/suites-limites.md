@@ -15,9 +15,9 @@ Une suite, c'est une fonction qui n'existe que sur les **entiers** : le mois $n$
 ```mermaid
 flowchart LR
     A["Arithmétique :<br/>u(n+1) = u(n) + r<br/>escalier régulier<br/>(+8 pièces/h chaque mois)"] --> L{"À long terme ?"}
-    G["Géométrique :<br/>u(n+1) = q × u(n)<br/>escalier qui s'élargisit ou s'écrase<br/>(× 1,08 chaque heure)"] --> L
-    L -- "q > 1 ou r croissant" --> E["diverge : ça s'envole"]
-    L -- "0 < q < 1" --> C["converge : ça se stabilise<br/>vers une limite"]
+    G["Géométrique :<br/>u(n+1) = q × u(n)<br/>escalier qui s'élargit ou s'écrase<br/>(× 1,08 chaque heure)"] --> L
+    L -- "q > 1 ou r > 0" --> E["diverge : ça s'envole"]
+    L -- "0 < q < 1" --> C["converge : ça s'écrase<br/>vers 0"]
 ```
 
 > **À retenir** : ajouter une constante = escalier régulier ; multiplier par une constante = escalier qui change de marche de plus en plus (ou de moins en moins) large.
@@ -95,7 +95,7 @@ Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure pendant 6
 
 1. $100\,000 \times 0{,}88^5 \approx 52\,770$ € ; $100\,000 \times 0{,}88^{10} \approx 27\,850$ €.
 2. $0{,}88^n \to 0$ car $-1 < 0{,}88 < 1$ : la valeur converge vers **0**. L'équipement ne vaut rien à l'infini.
-3. Oui : à 12 ans, la valeur théorique est $100\,000 \times 0{,}88^{12} \approx 21\,510$ ? Non — calculons : $0{,}88^{12} \approx 0{,}215$, soit ≈ 21 500 €. **L'approximation à 0 € n'est PAS cohérente** : l'équipement garde ~21 % de sa valeur après 12 ans. La convergence vers 0 est lente (il faut $n \approx 35$ ans pour descendre sous 1 %) : la limite donne le bon ordre de grandeur pour trancher le débat comptable.
+3. Non : à 12 ans, $0{,}88^{12} \approx 0{,}216$, la valeur théorique est encore d'environ 21 600 €. **L'arrondi à 0 € n'est pas cohérent avec le modèle** : l'équipement garde environ 22 % de sa valeur. La convergence vers 0 est lente : il faut $n \ge 37$ ans pour descendre sous 1 % ($0{,}88^n < 0{,}01 \iff n > \ln 0{,}01 / \ln 0{,}88 \approx 36{,}0$). La limite dit où l'on va, pas quand on y arrive.
 
 # Ce qu'il faut retenir
 

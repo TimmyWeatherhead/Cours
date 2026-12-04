@@ -22,7 +22,7 @@ flowchart LR
     I["Mesure x, incertitude dx"] --> D["df = f′(x)·dx<br/>l'incertitude se propage<br/>au rythme de la dérivée"]
 ```
 
-> **À retenir** : près d'un point, **tout processus régulier est linéaire** — c'est le principe de linéarisation, utilisé partout en métrologie et en automatisme.
+> **À retenir** : près d'un point, **toute fonction dérivable se comporte comme une fonction affine** (sa tangente) — c'est le principe de linéarisation, utilisé partout en métrologie et en automatisme.
 
 # La formule
 
@@ -43,7 +43,7 @@ $$(\arcsin x)' = \frac{1}{\sqrt{1 - x^2}} \qquad (\arctan x)' = \frac{1}{1 + x^2
 | $\mathrm{d}y$ | variation petite de $y$ | incertitude sur la grandeur calculée |
 | $\mathrm{d}x$ | incertitude de mesure | tolérance du micromètre |
 | $h$ | petit écart au point $a$ | petit écart de réglage |
-| $\cosh$, $\sinh$ | cosinus/sinus hyperboliques | câbles suspendus (chaînette), géométrie des engrenages |
+| $\cosh$, $\sinh$ | cosinus/sinus hyperboliques | câble ou chaîne suspendus (chaînette) |
 
 # Le lien dans le fil rouge
 
@@ -96,7 +96,7 @@ Dériver : $f(x) = \arcsin(2x)$ ; $g(x) = \cosh(3x)$ ; $h(x) = \ln(\cosh x)$.
 
 **Solution**
 
-1. $\mathrm{d}V = \pi \frac{D}{2} L\,\mathrm{d}D + \pi \frac{D^2}{4}\,\mathrm{d}L$ (dérivées partielles vue séparément — généralisation en F311).
+1. $\mathrm{d}V = \pi \frac{D}{2} L\,\mathrm{d}D + \pi \frac{D^2}{4}\,\mathrm{d}L$ (on dérive par rapport à chaque cote, l'autre étant fixée : ce sont les dérivées partielles de la fiche F311).
 2. $\pi \frac{40}{2} \times 120 \times 0{,}05 + \pi \frac{1600}{4} \times 0{,}2 \approx 377 + 251 = 628$ mm³. Numériquement $V = \pi \times 400 \times 120 \approx 150\,800$ mm³, soit $\Delta V/V \approx 0{,}42\ \%$.
 3. Le diamètre : en relatif $\frac{\mathrm{d}V}{V} = 2\frac{\mathrm{d}D}{D} + \frac{\mathrm{d}L}{L} = 2 \times 0{,}125\ \% + 0{,}17\ \%$ — le diamètre pèse double à cause du carré. **Conclusion de contrôle : c'est sur le diamètre qu'il faut investir en précision de mesure** (micromètre plutôt que pied à coulisse) — décision type de plan de contrôle, obtenue par la différentielle.
 
