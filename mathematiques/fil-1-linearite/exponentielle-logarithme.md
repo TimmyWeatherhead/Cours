@@ -2,7 +2,7 @@
 titre: Exponentielle et logarithme
 niveau: intermediaire
 tags: [terminale, exponentielle, logarithme, refroidissement, népérien, croissance]
-ordre: 4
+ordre: 5
 resume: Quand le temps devient continu — la suite géométrique devient eᵏᵗ — et l'outil inverse, le logarithme, pour retrouver le temps.
 ---
 

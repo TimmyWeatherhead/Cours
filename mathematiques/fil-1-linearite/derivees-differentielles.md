@@ -2,7 +2,7 @@
 titre: Dérivées et différentielles (F111)
 niveau: avance
 tags: [but-gmp, F111, différentielle, développement limité, hyperbolique, arcsin, incertitude]
-ordre: 6
+ordre: 7
 resume: La dérivation du lycée élargie au programme du PPN — différentielle, développement au voisinage d'un point, fonctions trigonométriques inverses et hyperboliques — l'outil de la propagation d'incertitudes.
 ---
 
