@@ -17,8 +17,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="318" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">C : torsion</text>
 <circle cx="100" cy="175" r="6" fill="#059669"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="162" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">M</text>
-<path d="M 100 168 L 100 84 L 410 84 L 410 152" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250" y="77" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">zoom sur M</text>
+<path d="M 100 166 C 100 70, 330 30, 405 122" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="108" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">zoom sur M</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="350" font-size="14" fill="#374151" text-anchor="middle">Encastré à gauche, chargé à droite.</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="368" font-size="14" fill="#374151" text-anchor="middle">M est à la surface, près de l'encastrement :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="386" font-size="14" fill="#374151" text-anchor="middle">c'est là que la matière travaille le plus.</text>
