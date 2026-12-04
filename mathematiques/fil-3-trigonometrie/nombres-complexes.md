@@ -151,10 +151,15 @@ Soit $z = -2 + 2i$.
 
 # Ce qu'il faut retenir
 
-- $z = a + ib$ avec $i^2 = -1$ : un point du plan qu'on sait multiplier.
-- Module $|z| = \sqrt{a^2 + b^2}$ (longueur), argument $\theta$ (angle), forme $z = r e^{i\theta}$.
+- Un point du plan qu'on sait multiplier :
+  - $\boldsymbol{z = a + ib}$, avec $\boldsymbol{i^2 = -1}$
+- Module (longueur), argument (angle), forme exponentielle :
+  - $\boldsymbol{|z| = \sqrt{a^2 + b^2}}$
+  - $\boldsymbol{z = r\,e^{i\theta}}$
 - Multiplier : modules multipliés, arguments additionnés. Diviser : multiplier par le conjugué.
-- $\Delta < 0$ : deux racines complexes conjuguées $\frac{-b \pm i\sqrt{-\Delta}}{2a}$.
+  - $\boldsymbol{r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}}$
+- $\Delta < 0$ : deux racines complexes conjuguées.
+  - $\boldsymbol{z_{1,2} = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}}$
 - Image mentale : la flèche qui s'allonge et tourne.
 - En GMP : vibrations et phases, électricité, rotations et changements de repère.
 
