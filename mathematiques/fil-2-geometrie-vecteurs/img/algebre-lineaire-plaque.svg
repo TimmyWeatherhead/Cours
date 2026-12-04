@@ -5,13 +5,13 @@
 <rect x="68.0" y="98.0" width="444.0" height="324.0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
 <line x1="110" y1="380" x2="554.0" y2="380" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ar)"/>
 <line x1="110" y1="380" x2="110" y2="56.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="385" font-size="16" fill="#6b7280">x (m)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96" y="46.0" font-size="16" fill="#6b7280">y (m)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="446" font-size="14" fill="#6b7280" text-anchor="middle">1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="446" font-size="14" fill="#6b7280" text-anchor="middle">2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="446" font-size="14" fill="#6b7280" text-anchor="middle">3</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52" y="265" font-size="14" fill="#6b7280" text-anchor="middle">1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52" y="145" font-size="14" fill="#6b7280" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="385" font-size="16" fill="#374151">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96" y="46.0" font-size="16" fill="#374151">y (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="446" font-size="15" fill="#374151" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="446" font-size="15" fill="#374151" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="446" font-size="15" fill="#374151" text-anchor="middle">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52" y="265" font-size="15" fill="#374151" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52" y="145" font-size="15" fill="#374151" text-anchor="middle">2</text>
 <polygon points="110,380 470,260 230,140" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 5"/>
 <polygon points="110,367 98,389 122,389" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126" y="406" font-size="17" fill="#2563eb" font-weight="bold" text-anchor="start">A (0 ; 0)</text>
