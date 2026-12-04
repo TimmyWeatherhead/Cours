@@ -10,7 +10,9 @@ resume: La cloche de Gauss — la loi des processus industriels — la standardi
 
 # Ce que la notion représente
 
-Une machine qui usine ne donne pas toujours le même résultat : les cotes se répartissent **autour du réglage**, avec de petites écarts fréquents et de grands écarts rares. C'est la **courbe en cloche** de Gauss — la loi de presque tous les processus industriels.
+Une machine qui usine ne donne pas toujours le même résultat : les cotes se répartissent **autour du réglage**, avec de petits écarts fréquents et de grands écarts rares. C'est la **courbe en cloche** de Gauss, le modèle de la plupart des processus d'usinage stables.
+
+> **Programme** : la loi normale n'est plus au programme de la spécialité de Terminale générale (depuis 2020) ; on la retrouve en BUT (fiche F115). Ce cours fait le pont.
 
 ```mermaid
 flowchart LR

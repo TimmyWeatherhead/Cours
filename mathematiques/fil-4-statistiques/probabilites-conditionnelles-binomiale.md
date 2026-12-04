@@ -58,7 +58,7 @@ flowchart LR
     E1 --> E3["Estimation et tests (F115),<br/>MSP (BUT)"]
 ```
 
-En 3ème, une probabilité décrivait **un** tirage. Ici, on enchaîne : la pièce vient d'une machine **puis** est contrôlée, ou on prélève $n$ pièces **une par une**. Ces deux idées (conditionner, répéter) sont les deux seules briques dont le contrôle qualité aura jamais besoin — jusqu'à la loi normale qui les fait "déborder" en continu.
+En 3ème, une probabilité décrivait **un** tirage. Ici, on enchaîne : la pièce vient d'une machine **puis** est contrôlée, ou on prélève $n$ pièces **une par une**. Ces deux idées (conditionner, répéter) sont les briques de base du contrôle qualité ; la loi normale les prolongera quand on passera du comptage à la mesure continue.
 
 # Exemple travaillé
 
@@ -74,7 +74,7 @@ Soit environ 9,2 %. Et l'espérance : $E(X) = 5 \times 0{,}02 = 0{,}1$ défectue
 
 > **Piège n°2** : utiliser la binomiale quand les tirages ne sont pas indépendants ou que $p$ change. Prélever **sans remise** dans un petit lot change $p$ à chaque tirage : la binomiale ne s'applique plus telle quelle.
 
-> **Piège n°3** : confondre $P(X = 1)$ et $P(X \ge 1)$. "Au moins une pièce défectueuse" se calcule par le contraire : $P(X \ge 1) = 1 - P(X = 0) = 1 - (0{,}98)^5 \approx 0{,}096$ — plus du double de $P(X = 1)$ ici.
+> **Piège n°3** : confondre $P(X = 1)$ et $P(X \ge 1)$. "Au moins une pièce défectueuse" se calcule par le contraire : $P(X \ge 1) = 1 - P(X = 0) = 1 - (0{,}98)^5 \approx 0{,}096$, un peu plus que $P(X = 1) \approx 0{,}092$ : la différence vient des cas à 2, 3, 4 ou 5 défectueuses.
 
 # Exercices corrigés
 
