@@ -33,12 +33,12 @@ flowchart TD
 
 $$b_n - a_n = \frac{b-a}{2^n} \qquad \text{précision visée } \varepsilon : \quad n \geq \log_2\!\left(\frac{b-a}{\varepsilon}\right)$$
 
-| Tour | Intervalle restant | Précision |
-|---|---|---|
-| 0 | longueur 1 | — |
-| 3 | 1/8 | ±0,125 |
-| 10 | 1/1024 | ±0,001 |
-| 20 | 1/10⁶ | ±10⁻⁶ |
+| Tour | Largeur de l'intervalle (départ : 1) |
+|---|---|
+| 0 | 1 |
+| 3 | 1/8 = 0,125 |
+| 10 | 1/1024 ≈ 0,001 |
+| 20 | 1/1 048 576 ≈ 10⁻⁶ |
 
 # Le lien dans le fil rouge
 
@@ -48,11 +48,11 @@ flowchart LR
     S["Limites et continuité<br/>(fil 1, Tle)"] --> N
 ```
 
-La boucle à pas fixe (2nde) approchait en avançant toujours ; la dichotomie approche en **éliminant la moitié** de ce qui reste. Le fil 1 fournit le fondement théorique (continuité = pas de saut, donc la fonction ne peut pas passer de − à + sans couvrir 0). Au BUT, quand il n'y a **aucune** formule à inverser — juste des données bruitées — le moindres carrés prend le relais : on ne résout plus, on **ajuste**.
+La boucle à pas fixe (2nde) approchait en avançant toujours ; la dichotomie approche en **éliminant la moitié** de ce qui reste. Le fil 1 fournit le fondement théorique (continuité = pas de saut, donc la fonction ne peut pas passer de − à + sans couvrir 0). Au BUT, quand il n'y a **aucune** formule à inverser — juste des données bruitées — la méthode des moindres carrés prend le relais : on ne résout plus, on **ajuste**.
 
 # Exemple travaillé
 
-**Résoudre $x^3 - 20 = 0$** (question d'usinage : quelle arête pour un volume de copeaux de 20 cm³ ?), précision 0,01.
+**Résoudre $x^3 - 20 = 0$** (quelle arête donne un cube de 20 cm³ ? On sait calculer $\sqrt[3]{20}$, ce qui permet de vérifier la méthode), précision 0,01.
 
 $f(x) = x^3 - 20$ est continue, $f(2) = -12 < 0$, $f(3) = 7 > 0$ : racine dans [2, 3].
 
@@ -60,13 +60,16 @@ $f(x) = x^3 - 20$ est continue, $f(2) = -12 < 0$, $f(3) = 7 > 0$ : racine dans [
 |---|---|---|---|---|---|
 | 1 | 2 | 3 | 2,5 | −4,375 | a ← 2,5 |
 | 2 | 2,5 | 3 | 2,75 | +0,797 | b ← 2,75 |
-| 3 | 2,5 | 2,75 | 2,625 | −1,924 | a ← 2,625 |
-| 4 | 2,625 | 2,75 | 2,6875 | −0,603 | a ← 2,6875 |
-| 5 | 2,6875 | 2,75 | 2,71875 | −0,090 | a ← 2,6875→garde b |
+| 3 | 2,5 | 2,75 | 2,625 | −1,912 | a ← 2,625 |
+| 4 | 2,625 | 2,75 | 2,6875 | −0,589 | a ← 2,6875 |
+| 5 | 2,6875 | 2,75 | 2,71875 | +0,096 | b ← 2,71875 |
 
-Après 5 tours, l'intervalle [2,6875 ; 2,71875] a une largeur $\frac{1}{2^5} \approx 0{,}031$ ; après 7 tours, 0,0078 < 0,01 : **x ≈ 2,71**. En Python :
+Après 5 tours, l'intervalle [2,6875 ; 2,71875] a une largeur $\frac{1}{2^5} \approx 0{,}031$ ; après 7 tours, l'intervalle [2,7109 ; 2,7188] a une largeur de 0,0078 < 0,01 : **x ≈ 2,71** (la valeur exacte est $\sqrt[3]{20} \approx 2{,}7144$). En Python :
 
 ```python
+def f(x):
+    return x**3 - 20
+
 a, b = 2.0, 3.0
 while b - a > 0.01:
     m = (a + b) / 2
@@ -74,6 +77,7 @@ while b - a > 0.01:
         b = m
     else:
         a = m
+print(a, b)    # 2.7109375 2.71875
 ```
 
 # Pièges classiques
@@ -94,9 +98,9 @@ while b - a > 0.01:
 
 $n \geq \log_2(1/0{,}001) = \log_2 1000 \approx 9{,}97$ → **10 tours**. Pour 10⁻⁶ : $\log_2 10^6 \approx 19{,}9$ → **20 tours**. Multiplier la précision par 1000 ne coûte que 10 tours : c'est la puissance du facteur 2.
 
-## Exercice 2 — Volume d'copeaux (exercice pivot)
+## Exercice 2 — Débit de copeaux (exercice pivot)
 
-**Énoncé.** Le volume de copeaux enlevés par minute en fraisage est modélisé $V(x) = 4x^3 - 40$ (cm³, x = épaisseur de passe en mm).
+**Énoncé.** Dans un modèle simplifié, le débit de copeaux en fraisage vaut $4x^3$ cm³/min, où $x$ est l'épaisseur de passe en mm. On cherche la passe qui donne un débit de 40 cm³/min, c'est-à-dire la solution de $V(x) = 4x^3 - 40 = 0$.
 
 1. Montrer qu'une solution existe dans [2 ; 3].
 2. Faire deux tours de dichotomie.
@@ -105,16 +109,16 @@ $n \geq \log_2(1/0{,}001) = \log_2 1000 \approx 9{,}97$ → **10 tours**. Pour 1
 **Solution**
 
 1. $V$ est continue (polynôme) ; $V(2) = -8 < 0$, $V(3) = 68 > 0$ → TVI : solution dans [2, 3].
-2. m = 2,5 : $V(2,5) = 22{,}5 > 0$ → b ← 2,5, intervalle [2 ; 2,5]. m = 2,25 : $V(2{,}25) = 5{,}64 > 0$ → b ← 2,25, intervalle [2 ; 2,25].
-3. La CN peut **itérer** pour trouver la passe qui donne le volume cible, sans formule inversée dans le programme : c'est exactement ce que font les calculateurs de conditions de coupe embarqués.
+2. m = 2,5 : $V(2,5) = 22{,}5 > 0$ → b ← 2,5, intervalle [2 ; 2,5]. m = 2,25 : $V(2{,}25) \approx 5{,}56 > 0$ → b ← 2,25, intervalle [2 ; 2,25].
+3. La CN peut **itérer** pour trouver la passe qui donne le volume cible, sans formule inversée dans le programme : c'est le principe des calculs itératifs des logiciels de conditions de coupe.
 
 ## Exercice 3 — Comparer avec la boucle à pas fixe
 
-**Énoncé.** Pour la même racine de $x^3 - 20$ sur [2 ; 3] avec précision 0,01, combien de tours faudrait-il à la boucle à pas fixe de l'exercice 3 du chapitre 2nde (pas 0,01) ? Combien à la dichotomie ?
+**Énoncé.** Pour la même racine de $x^3 - 20$ sur [2 ; 3] avec précision 0,01, combien de tests faudrait-il à la boucle à pas fixe du chapitre précédent, avec un pas de 0,01 ? Combien à la dichotomie ?
 
 **Solution**
 
-Pas fixe : $(3-2)/0{,}01 = $ **100 tests**. Dichotomie : $n \geq \log_2(1/0{,}01) \approx 6{,}6$ → **7 tours**. Rapport 14 à 1 : chaque tour de dichotomie "vaut" environ 14 tests à pas fixe. La stratégie de recherche compte autant que la vitesse de la machine.
+Pas fixe : jusqu'à $(3-2)/0{,}01 = $ **100 tests** dans le pire cas (ici 72, puisque la racine est vers 2,71). Dichotomie : $n \geq \log_2(1/0{,}01) \approx 6{,}6$ → **7 tours**. Rapport 14 à 1 : chaque tour de dichotomie "vaut" environ 14 tests à pas fixe. La stratégie de recherche compte autant que la vitesse de la machine.
 
 # Ce qu'il faut retenir
 
@@ -137,5 +141,5 @@ Pas fixe : $(3-2)/0{,}01 = $ **100 tests**. Dichotomie : $n \geq \log_2(1/0{,}01
 # Ressources et liens
 
 - [Yvan Monka — Théorème des valeurs intermédiaires](https://www.youtube.com/results?search_query=yvan+monka+th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires)
-- [Maths-cours — Algorithmes de recherche](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
+- [Yvan Monka — Algorithme de dichotomie](https://www.youtube.com/results?search_query=yvan+monka+algorithme+dichotomie)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
