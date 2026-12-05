@@ -6,7 +6,7 @@ ordre: 7
 resume: Les bases représentées par des flèches, la rotation comme multiplication par eⁱᶿ, le passage repère pièce ↔ repère machine, et le lien vers la matrice de rotation.
 ---
 
-> **Fil rouge** : 2 (géométrie & vecteurs) + 3 (trigonométrie) · **Vient de** : repères et coordonnées · cercle trigonométrique · complexes forme exponentielle · **Sert à** : matrices de rotation → algèbre linéaire, changements de repère, torseurs (BUT GMP)
+> **Fil rouge** : 2 (géométrie & vecteurs) + 3 (trigonométrie) · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) · complexes sous forme exponentielle (Tle maths expertes) · **Sert à** : matrices de rotation → algèbre linéaire, changements de repère, torseurs (BUT GMP)
 
 # Ce que la notion représente : une base, c'est deux flèches
 
@@ -27,12 +27,12 @@ flowchart LR
     R --> B2
 ```
 
-Changer de base, ce n'est **pas** déformer le plan : c'est faire tourner la boussole. Le point $M$ ne bouge pas ; **ce sont ses coordonnées qui changent** selon la boussole utilisée.
+Changer de base, ce n'est **pas** déformer le plan : c'est faire tourner la boussole. Le point $M$ ne bouge pas ; **ce sont ses coordonnées qui changent** selon la boussole utilisée. Dans la suite, la base 1 est celle de la machine, la base 2 (tournée de $\theta$) celle de la pièce.
 
 ```mermaid
 flowchart LR
-    M["Point M, lu dans la base 1 :<br/>z = x + i·y"] -- "× eⁱᶿ : on tourne la boussole de θ" --> M2["Le MÊME point, lu dans la base 2 :<br/>z′ = x′ + i·y′"]
-    M2 -- "× e⁻ⁱᶿ : on tourne en arrière" --> M
+    M["Point M, lu dans la base 2 (tournée) :<br/>z = x + i·y"] -- "× eⁱᶿ" --> M2["Le MÊME point, lu dans la base 1 :<br/>z′ = x′ + i·y′"]
+    M2 -- "× e⁻ⁱᶿ" --> M
     N["Le point n'a jamais bougé.<br/>Seule la lecture (la base) a changé."]
 ```
 
@@ -46,17 +46,17 @@ $$\vec{e_1}' = e^{i\theta}\,\vec{e_1} = (\cos\theta + i \sin\theta) \times 1 = \
 
 $$\vec{e_2}' = e^{i\theta}\,\vec{e_2} = (\cos\theta + i \sin\theta) \times i = -\sin\theta + i\cos\theta$$
 
-Et pour **un point** $M$ de coordonnées $(x \,; y)$ dans la base de départ, c'est-à-dire d'affixe $z = x + iy$ :
+Et pour **un point** $M$ de coordonnées $(x \,; y)$ dans la base **tournée** : $M = x\,\vec{e_1}' + y\,\vec{e_2}' = x\,e^{i\theta} + y\,i\,e^{i\theta} = (x + iy)\,e^{i\theta}$. Son affixe dans la base de départ est donc :
 
 $$\boxed{\ z' = z \cdot e^{i\theta}\ } \qquad \text{soit} \qquad \begin{cases} x' = x\cos\theta - y\sin\theta \\ y' = x\sin\theta + y\cos\theta \end{cases}$$
 
 | Symbole | Signification | Remarque |
 |---|---|---|
-| $z = x + iy$ | le point $M$ lu dans la base de départ | affixe |
+| $z = x + iy$ | le point $M$ lu dans la base tournée (pièce) | affixe |
 | $e^{i\theta} = \cos\theta + i\sin\theta$ | **l'opérateur de rotation** | multiplier par lui = tourner de $\theta$ |
-| $z'$ | le même point, lu dans la base tournée | |
+| $z'$ | le même point, lu dans la base de départ (machine) | |
 | $\lvert e^{i\theta} \rvert = 1$ | une rotation n'allonge rien | les distances sont conservées |
-| $e^{-i\theta}$ | l'opération inverse | revenir à la base de départ : $z = z' \cdot e^{-i\theta}$ |
+| $e^{-i\theta}$ | l'opération inverse | passer de la base de départ à la base tournée : $z = z' \cdot e^{-i\theta}$ |
 
 # Pourquoi ça marche : $i$ est déjà un quart de tour
 
@@ -70,7 +70,7 @@ C'est **le principe fondamental du changement de repère en mécanique** : une p
 
 ```mermaid
 flowchart LR
-    P["Repères et<br/>coordonnées (3ème)"] --> Q["Cercle trigo et<br/>complexes (Tle)"] --> N["Changement de base<br/>par eⁱᶿ"] --> E1["Matrice de rotation<br/>R(θ) en 2D et 3D"]
+    P["Repères et<br/>vecteurs (2nde)"] --> Q["Cercle trigo et<br/>complexes (Tle)"] --> N["Changement de base<br/>par eⁱᶿ"] --> E1["Matrice de rotation<br/>R(θ) en 2D et 3D"]
     E1 --> E2["Changements de repère<br/>FAO / robotique (BUT)"]
     E1 --> E3["Torseurs (BUT)"]
 ```
@@ -79,7 +79,7 @@ En Terminale, les complexes donnent l'outil de rotation "en une multiplication".
 
 # Exemple travaillé
 
-Le repère machine est tourné de $\theta = 90°$ par rapport au repère pièce. Un trou est programmé à $z = 3 + 2i$ dans le repère pièce.
+Le repère pièce est tourné de $\theta = 90°$ par rapport au repère machine. Un trou est programmé à $z = 3 + 2i$ dans le repère pièce.
 
 1. Opérateur de rotation : $e^{i\,90°} = i$.
 2. Application :
@@ -92,11 +92,11 @@ $$z' = z \cdot i = (3 + 2i)\,i = 3i + 2i^2 = -2 + 3i$$
 
 # Pièges classiques
 
-> **Piège classique** : confondre le sens de la rotation. $z' = z \cdot e^{i\theta}$ passe de la base de départ vers la base tournée de $+\theta$ (sens trigonométrique, anti-horaire). Pour revenir, il faut **diviser** : $z = z' \cdot e^{-i\theta}$ — multiplier encore par $e^{i\theta}$ double l'angle au lieu de l'annuler.
+> **Piège classique** : se tromper de sens. $z' = z \cdot e^{i\theta}$ passe des coordonnées dans la base tournée de $+\theta$ (sens trigonométrique) aux coordonnées dans la base de départ. Dans l'autre sens, il faut **diviser** : $z = z' \cdot e^{-i\theta}$ ; multiplier encore par $e^{i\theta}$ double l'angle au lieu de l'annuler. Pour vérifier, prendre $\theta = 90°$ et le point $(1 \,; 0)$ de la base tournée : on doit retrouver $\vec{e_1}' = (0 \,; 1)$.
 
 > **Piège n°2** : oublier de convertir les degrés en radians. $e^{i\theta}$ attend un $\theta$ en radians : $\theta = 30°$ s'écrit $\pi/6$ dans les formules, et $\cos 30$ (calculatrice en radians) n'est **pas** $\cos 30°$.
 
-> **Piège n°3** : croire que $e^{i\theta}$ déplace le point. Il ne change ni la distance à l'origine ($|z' | = |z|$), ni la forme de l'objet : il change seulement la **lecture** (les coordonnées). Si les coordonnées changent sans rotation prévue, c'est qu'on a multiplié par un complexe de module $\ne 1$.
+> **Piège n°3** : mélanger les deux lectures. Multiplier par $e^{i\theta}$ peut **tourner un point** (le point bouge, comme la pince du robot de l'exercice 3) ou **changer de base** (le point reste, ses coordonnées changent). Le calcul est le même, mais il faut dire laquelle on fait. Dans les deux cas, la distance à l'origine ne change pas ($|z'| = |z|$) ; si elle change, c'est qu'on a multiplié par un complexe de module $\ne 1$.
 
 # Exercices corrigés
 
@@ -150,7 +150,7 @@ Le point garde son module 5 et se retrouve à l'angle $-10°$. Une seule rotatio
 # Ce qu'il faut retenir
 
 - Une base = deux flèches ; changer de base = tourner la boussole, pas le point.
-- **Multiplier par $e^{i\theta}$ = tourner de $\theta$** : $z' = z\,e^{i\theta}$, et $e^{-i\theta}$ pour revenir.
+- **Multiplier par $e^{i\theta}$ = tourner de $\theta$** : $z' = z\,e^{i\theta}$ passe de la base tournée à la base de départ, et $e^{-i\theta}$ fait le chemin inverse.
 - Module $r$ = longueur de la flèche, argument $\theta$ = son orientation ; multiplier par $r e^{i\theta}$ allonge de $r$ et tourne de $\theta$.
 - Enchaîner les rotations = **additionner les arguments** : c'est ce qui rend les complexes (puis les matrices) l'outil naturel des changements de repères en FAO et en robotique.
 
@@ -159,9 +159,9 @@ Le point garde son module 5 et se retrouve à l'angle $-10°$. Une seule rotatio
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Placer un point dans une base | coordonnées $(x \,; y)$, affixe $z = x + iy$ | Ce que la notion représente |
-| Tourner la base de $\theta$ | $z' = z \cdot e^{i\theta}$ | La formule |
-| Revenir à la base de départ | $z = z' \cdot e^{-i\theta}$ | Pièges classiques |
-| Passer en forme exponentielle | $r = \sqrt{a^2+b^2}$, $\theta = \arctan(b/a)$ | Exercice 1 |
+| Passer de la base tournée de $\theta$ à la base de départ | $z' = z \cdot e^{i\theta}$ | La formule |
+| Passer de la base de départ à la base tournée | $z = z' \cdot e^{-i\theta}$ | Pièges classiques |
+| Passer en forme exponentielle | $r = \sqrt{a^2+b^2}$, $\theta = \arctan(b/a)$ si $a > 0$ | Exercice 1 |
 | Enchaîner deux rotations | additionner les arguments : $e^{i\theta} \cdot e^{i\varphi} = e^{i(\theta+\varphi)}$ | Exercice 3 |
 | Écrire la rotation en 2D matriciel | $R(\theta) = \begin{pmatrix}\cos\theta & -\sin\theta \\ \sin\theta & \cos\theta\end{pmatrix}$ | Exercice 2 |
 | Passer en 3D | matrice $3 \times 3$ de rotation (algèbre linéaire, BUT) | Le lien dans le fil rouge |
