@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Contournage : direction d’avance et effort de coupe</title>
+<rect x="1" y="1" width="718" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="120.0,310.0 560.0,310.0 560.0,142.5 330.0,142.5 120.0,300.0" fill="#9ca3af" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<rect x="150" y="318" width="50" height="22" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="500" y="318" width="50" height="22" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="360" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">bride</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="525" y="360" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">bride</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="250" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">pièce</text>
+<circle cx="185.6" cy="220.8" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.6" y="194.8" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">fraise</text>
+<line x1="185.6" y1="220.8" x2="305.6" y2="130.8" stroke="#059669" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.5998285037614" y="124.79977133877401" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">avance e (36,9°)</text>
+<line x1="200.0" y1="240.0" x2="335.0" y2="285.0" stroke="#ea580c" stroke-width="4" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.0" y="291.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = (300 ; −100) N</text>
+<circle cx="200" cy="240" r="4" fill="#1f2937"/>
+<line x1="60.0" y1="70.0" x2="110.0" y2="70.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60.0" y1="70.0" x2="60.0" y2="20.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116" y="75" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66" y="22" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+</svg>
