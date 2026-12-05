@@ -2,12 +2,12 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 645 tests**, tous verts le 2026-12-06.
+**En tout : 648 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 72 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
-| Cours | vérification des cours `tools/check_format.py` | 49 cours, 295 dessins | `python3 tools/check_format.py .` | `check-format.yml` |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 75 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérification des cours `tools/check_format.py` | tous les cours et dessins | `python3 tools/check_format.py .` | `check-format.yml` |
 | site-cours | tests unitaires et de composants (Vitest) | 573 dans 79 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code | `npm run type-check` et `npm run lint` | `ci.yml` |
@@ -47,7 +47,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Le chapitre modèle ne déclenche rien | — |
 | Code de sortie | — |
 
-### Règles communes à tous les cours (10)
+### Règles communes à tous les cours (dont les liens entre cours) (13)
 
 | Test | Code vérifié |
 |---|---|
@@ -60,6 +60,9 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Pourcent échappé permis | — |
 | Bloc katex non fermé | `katex-bloc-ouvert` |
 | Image sans texte alternatif | `image-alt` |
+| Lien vers un cours introuvable | — |
+| Lien avec ancre vers un cours present | — |
+| Lien externe non verifie ici | — |
 | Un bloc de code n'est pas lu comme du texte | — |
 
 ### En-tête des cours de maths (8)
@@ -166,7 +169,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 
 Le détail de chaque règle et son message sont dans `tools/check_format.py`. En résumé :
 
-- **tous les cours** : en-tête complet (titre, niveau, tags, ordre, resume) ; pas de niveau dans le titre ; pas de titre répété ; pas de saut de niveau de titre ; `%` échappé dans KaTeX ; blocs `$$` fermés ; texte alternatif sur chaque image ;
+- **tous les cours** : en-tête complet (titre, niveau, tags, ordre, resume) ; pas de niveau dans le titre ; pas de titre répété ; pas de saut de niveau de titre ; `%` échappé dans KaTeX ; blocs `$$` fermés ; texte alternatif sur chaque image ; chaque lien vers un autre cours mène à un fichier qui existe (`lien-cours`) ;
 - **cours de maths** : classe en première étiquette et niveau cohérent avec elle ; fiche (F111…) en étiquette ; pas de KaTeX dans le titre et le résumé ; « Point de départ du fil » ; les 9 sections dans l'ordre ; « Ce que la notion représente » détaillé ; « À retenir » en citation ; dans « Les formules », chaque formule expliquée par « **Ce que cela représente.** » avec un dessin ; tableau des symboles (avertissement) ; schéma Mermaid du fil rouge ; exemple travaillé ; pièges ; trois exercices numérotés, le dernier « exercice pivot » avec un dessin de la pièce avant la solution, chaque correction finie par un graphe exact et « **Sur le graphe.** » ; « Ce qu'il faut retenir » une formule en gras par ligne ; antisèche ; ressources et vidéo ; calculs à fraction sur leur propre ligne ; espaces autour de `=` ; virgule décimale `{,}` ;
 - **Mermaid** : de haut en bas (TB/TD) ; pas de KaTeX dans un schéma ; lignes courtes (avertissement) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.

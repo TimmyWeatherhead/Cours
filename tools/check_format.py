@@ -24,6 +24,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from urllib.parse import unquote
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
@@ -232,6 +233,17 @@ def verifier_commun(cours: Cours, rapport: Rapport) -> None:
             if not alt.strip():
                 rapport.erreur('image-alt', nom, n, f'image sans texte alternatif : {cible}')
 
+    # Liens vers d'autres cours : la cible doit exister. Règle vérifiée à
+    # chaque mise à jour du site (un cours renommé ou supprimé casse les liens).
+    for n, ligne in cours.texte:
+        sans_code = re.sub(r'`[^`]*`', '', ligne)
+        for texte_lien, cible in LIEN_TEXTE.findall(sans_code):
+            if re.match(r'^(?:[a-z][a-z0-9+.-]*:|#|/)', cible, re.I):
+                continue
+            chemin_cible = unquote(cible.split('#', 1)[0])
+            if chemin_cible and not (cours.chemin.parent / chemin_cible).exists():
+                rapport.erreur('lien-cours', nom, n, f'lien « {texte_lien} » vers {cible} : fichier introuvable')
+
 
 # --- Règles des chapitres de maths -------------------------------------------
 
@@ -309,6 +321,8 @@ def fraction_chiffree(formule: str) -> bool:
 
 
 #: Une image SVG ; le texte alternatif peut contenir des crochets (« sur [0 ; 10] »).
+#: Lien Markdown qui n'est pas une image : [texte](cible).
+LIEN_TEXTE = re.compile(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
 IMAGE_SVG = re.compile(r'!\[.*\]\(([^)\s]+\.svg)\)')
 #: Le paragraphe qui lit un graphe : « **Sur le graphe.** », « **Sur les graphes.** »,
 #: ou « **Sur le graphe** (dessin 3). ».
