@@ -2,7 +2,7 @@
 titre: La dérivation : de la vitesse moyenne à la vitesse instantanée
 niveau: intermediaire
 tags: [premiere, dérivation, tangente, vitesse, modélisation]
-ordre: 2
+ordre: 3
 resume: Le nombre dérivé comme pente de la tangente, la sécante qui devient tangente, vitesse et accélération, avec l'exemple de la vitesse d'avance d'une table d'usinage.
 ---
 
