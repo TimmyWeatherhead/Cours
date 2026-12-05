@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<title>Vélocité des sprints 5 à 8 : compte honnête (13 points) contre compte gonflé (26 points) au sprint 8</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:17px;font-weight:bold;}
+.ax{font-size:12px;fill:#6b7280;}
+.v{font-size:14px;font-weight:bold;}
+.n{font-size:13px;fill:#374151;}
+</style>
+<rect x="4" y="4" width="912" height="452" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. Sprint 8 : compter honnêtement (DoD) ou gonfler la vélocité ?</text>
+
+<line x1="90" y1="80" x2="90" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="380" x2="850" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="305" x2="850" y2="305" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="230" x2="850" y2="230" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="155" x2="850" y2="155" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="80" x2="850" y2="80" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="384" class="ax" text-anchor="end">0</text>
+<text x="80" y="309" class="ax" text-anchor="end">10</text>
+<text x="80" y="234" class="ax" text-anchor="end">20</text>
+<text x="80" y="159" class="ax" text-anchor="end">30</text>
+<text x="80" y="84" class="ax" text-anchor="end">40</text>
+
+<rect x="120" y="155" width="60" height="225" fill="#2563eb"/>
+<rect x="280" y="125" width="60" height="255" fill="#2563eb"/>
+<rect x="440" y="132.5" width="60" height="247.5" fill="#2563eb"/>
+<rect x="600" y="282.5" width="60" height="97.5" fill="#2563eb"/>
+<rect x="760" y="185" width="60" height="195" fill="#ffffff" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="150" y="147" class="v" text-anchor="middle">30</text>
+<text x="310" y="117" class="v" text-anchor="middle">34</text>
+<text x="470" y="125" class="v" text-anchor="middle">33</text>
+<text x="630" y="275" class="v" text-anchor="middle">13</text>
+<text x="790" y="177" class="v" text-anchor="middle" fill="#ea580c">26</text>
+
+<line x1="90" y1="149" x2="850" y2="149" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="90" y1="174" x2="850" y2="174" stroke="#6b7280" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="690" y="145" class="n" fill="#ea580c" font-weight="bold">30,75</text>
+<text x="690" y="192" class="n" font-weight="bold">27,5</text>
+<text x="95" y="72" class="n">gris : moyenne honnête (30+34+33+13)÷4 = 27,5 · orange : moyenne gonflée (30+34+33+26)÷4 = 30,75</text>
+
+<text x="150" y="400" class="ax" text-anchor="middle">Sprint 5</text>
+<text x="310" y="400" class="ax" text-anchor="middle">Sprint 6</text>
+<text x="470" y="400" class="ax" text-anchor="middle">Sprint 7</text>
+<text x="630" y="400" class="ax" text-anchor="middle">Sprint 8 (réel)</text>
+<text x="790" y="400" class="ax" text-anchor="middle">Sprint 8 (gonflé)</text>
+<text x="30" y="432" class="n">La story C (13 points, 12 tests en échec) n'est pas Terminée. La compter promet le backlog de 85 points</text>
+<text x="30" y="452" class="n">en 3 sprints (85 ÷ 30,75 = 2,76) au lieu de 4 (85 ÷ 27,5 = 3,09) : une semaine de retard annoncée d'office.</text>
+</svg>

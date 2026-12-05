@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="355" viewBox="0 0 920 355">
+  <title>Exercice 3 : le jalon GO / NO-GO de M3 et ses trois sorties possibles</title>
+  <defs>
+    <marker id="flA" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L8,4.5 L0,9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="flB2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L8,4.5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="flC" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L8,4.5 L0,9 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="335" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3 : la porte GO / NO-GO de M3, trois sorties possibles</text>
+
+  <!-- jalon -->
+  <polygon points="130,128 195,180 130,232 65,180" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="130" y="177" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed">GO /</text>
+  <text x="130" y="193" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed">NO-GO</text>
+  <text x="130" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">jalon de fin de cadrage (M3)</text>
+
+  <!-- flèches vers les options -->
+  <path d="M 200 162 C 290 105 350 95 424 95" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#flA)"/>
+  <text x="300" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">A</text>
+  <path d="M 200 180 C 300 180 340 180 424 180" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#flB2)"/>
+  <text x="300" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">B</text>
+  <path d="M 200 198 C 290 255 350 265 424 265" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#flC)"/>
+  <text x="300" y="262" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">C</text>
+
+  <!-- option A -->
+  <rect x="430" y="60" width="450" height="70" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="448" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Option A — GO immédiat</text>
+  <text x="448" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">si le risque WMS se réalise (p = 0,45) : +90 k€ et +3 mois</text>
+
+  <!-- option B -->
+  <rect x="430" y="145" width="450" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="448" y="169" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Option B — recadrer : étudier un WMS alternatif</text>
+  <text x="448" y="191" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">+25 k€ certains ; risque résiduel p = 0,05 (même impact)</text>
+
+  <!-- option C -->
+  <rect x="430" y="230" width="450" height="70" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1.8"/>
+  <text x="448" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Option C — NO-GO : arrêter le projet</text>
+  <text x="448" y="276" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">45 k€ de cadrage déjà engagés, perdus ; aucun bénéfice</text>
+
+  <text x="460" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">Le cadrage a révélé le risque : le seul prestataire WMS du marché est en surcharge.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, sans-serif">
+  <title>Dessin 4 — La cascade des paiements liés aux jalons validés</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 4 — La cascade des paiements : chaque virement suit un livrable validé</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Forfait 320 k€ : 10 % commande, 15 % spécifications, 25 % prototype, 30 % qualification, 15 % recette, 5 % garantie</text>
+  <line x1="90" y1="120" x2="858" y2="120" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="200" y="112" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">contrat : 320 k€</text>
+  <rect x="90" y="336" width="120" height="24" fill="#2563eb"/>
+  <rect x="218" y="300" width="120" height="36" fill="#2563eb"/>
+  <rect x="346" y="240" width="120" height="60" fill="#2563eb"/>
+  <rect x="474" y="168" width="120" height="72" fill="#2563eb"/>
+  <rect x="602" y="132" width="120" height="36" fill="#2563eb"/>
+  <rect x="730" y="120" width="120" height="12" fill="#059669"/>
+  <text x="150" y="328" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">+32 (10 %)</text>
+  <text x="278" y="292" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">+48 (15 %)</text>
+  <text x="406" y="232" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">+80 (25 %)</text>
+  <text x="534" y="160" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">+96 (30 %)</text>
+  <text x="662" y="124" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">+48 (15 %)</text>
+  <text x="794" y="112" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">+16 (5 %)</text>
+  <text x="80" y="384" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <text x="80" y="244" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">160</text>
+  <text x="80" y="124" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">320</text>
+  <line x1="90" y1="360" x2="858" y2="360" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="150" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Commande</text>
+  <text x="278" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Spécifications</text>
+  <text x="278" y="394" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">validées</text>
+  <text x="406" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Prototype</text>
+  <text x="534" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Qualification</text>
+  <text x="662" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Recette</text>
+  <text x="790" y="378" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Garantie</text>
+  <text x="790" y="394" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">libérée</text>
+  <text x="460" y="420" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">32 + 48 + 80 + 96 + 48 + 16 = 320 k€ — les 16 k€ (5 %) restent bloqués pendant les 12 mois de garantie</text>
+</svg>

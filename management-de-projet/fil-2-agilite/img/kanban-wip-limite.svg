@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="448" viewBox="0 0 920 448" font-family="Arial, Helvetica, sans-serif">
+  <title>Comparaison : 16 tickets démarrés sans limite contre 12 avec une limite de WIP</title>
+  <rect x="6" y="6" width="908" height="436" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">La limite de WIP : un couloir à nombre de places limité</text>
+
+  <text x="40" y="84" font-size="14" font-weight="bold" fill="#1f2937">1. Sans limite : tout est démarré</text>
+  <rect x="30" y="96" width="400" height="260" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="230" y="120" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">En cours — sans limite</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="44" y="134" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="150" fill="#ffffff">T-01</text>
+    <rect x="44" y="161" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="177" fill="#ffffff">T-02</text>
+    <rect x="44" y="188" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="204" fill="#ffffff">T-03</text>
+    <rect x="44" y="215" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="231" fill="#ffffff">T-04</text>
+    <rect x="44" y="242" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="258" fill="#ffffff">T-05</text>
+    <rect x="44" y="269" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="285" fill="#ffffff">T-06</text>
+    <rect x="44" y="296" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="312" fill="#ffffff">T-07</text>
+    <rect x="44" y="323" width="170" height="23" rx="4" fill="#2563eb"/><text x="129" y="339" fill="#ffffff">T-08</text>
+    <rect x="226" y="134" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="150" fill="#ffffff">T-09</text>
+    <rect x="226" y="161" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="177" fill="#ffffff">T-10</text>
+    <rect x="226" y="188" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="204" fill="#ffffff">T-11</text>
+    <rect x="226" y="215" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="231" fill="#ffffff">T-12</text>
+    <rect x="226" y="242" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="258" fill="#ffffff">T-13</text>
+    <rect x="226" y="269" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="285" fill="#ffffff">T-14</text>
+    <rect x="226" y="296" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="312" fill="#ffffff">T-15</text>
+    <rect x="226" y="323" width="170" height="23" rx="4" fill="#2563eb"/><text x="311" y="339" fill="#ffffff">T-16</text>
+  </g>
+  <text x="230" y="384" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">WIP = 16 · débit = 4/jour · temps de cycle = 16 ÷ 4 = 4,0 jours</text>
+  <text x="230" y="404" font-size="12" fill="#6b7280" text-anchor="middle">chacun a trois tickets entamés : tout avance un peu, rien ne sort vite</text>
+
+  <text x="490" y="84" font-size="14" font-weight="bold" fill="#1f2937">2. Avec limite : WIP ≤ 12</text>
+  <rect x="480" y="96" width="410" height="260" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="554" y="120" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">À faire</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="494" y="134" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="150" fill="#374151">T-13</text>
+    <rect x="494" y="161" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="177" fill="#374151">T-14</text>
+    <rect x="494" y="188" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="204" fill="#374151">T-15</text>
+    <rect x="494" y="215" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="231" fill="#374151">T-16</text>
+    <rect x="494" y="242" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="258" fill="#374151">T-17</text>
+    <rect x="494" y="269" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="285" fill="#374151">T-18</text>
+    <rect x="494" y="296" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="312" fill="#374151">T-19</text>
+    <rect x="494" y="323" width="120" height="23" rx="4" fill="#f3f4f6" stroke="#9ca3af"/><text x="554" y="339" fill="#374151">T-20</text>
+  </g>
+  <text x="751" y="120" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">En cours · WIP ≤ 12</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="638" y="134" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="150" fill="#ffffff">T-01</text>
+    <rect x="638" y="161" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="177" fill="#ffffff">T-02</text>
+    <rect x="638" y="188" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="204" fill="#ffffff">T-03</text>
+    <rect x="638" y="215" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="231" fill="#ffffff">T-04</text>
+    <rect x="638" y="242" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="258" fill="#ffffff">T-05</text>
+    <rect x="638" y="269" width="112" height="23" rx="4" fill="#2563eb"/><text x="694" y="285" fill="#ffffff">T-06</text>
+    <rect x="758" y="134" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="150" fill="#ffffff">T-07</text>
+    <rect x="758" y="161" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="177" fill="#ffffff">T-08</text>
+    <rect x="758" y="188" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="204" fill="#ffffff">T-09</text>
+    <rect x="758" y="215" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="231" fill="#ffffff">T-10</text>
+    <rect x="758" y="242" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="258" fill="#ffffff">T-11</text>
+    <rect x="758" y="269" width="112" height="23" rx="4" fill="#2563eb"/><text x="814" y="285" fill="#ffffff">T-12</text>
+  </g>
+  <text x="685" y="384" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">WIP = 12 · débit = 4/jour · temps de cycle = 12 ÷ 4 = 3,0 jours</text>
+  <text x="685" y="404" font-size="12" fill="#6b7280" text-anchor="middle">au-delà de 12, les tickets attendent en « À faire » — la file devient visible</text>
+
+  <text x="460" y="430" font-size="13" fill="#374151" text-anchor="middle">Même équipe, même arrivée : la limite ne fait pas travailler plus vite, elle fait attendre la file au bon endroit.</text>
+</svg>

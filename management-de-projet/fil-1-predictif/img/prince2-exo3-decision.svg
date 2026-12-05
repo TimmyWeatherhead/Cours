@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
+  <title>Exercice 3 — Décision au comité : trois options comparées sur le payback et la capacité, avec le seuil de 6,5 ans</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Rapport d'exception : quelle option tient le business case ?</text>
+  <rect x="70" y="60" width="250" height="180" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="195" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Option A — Re-planifier</text>
+  <text x="82" y="110" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Étape 3 resserrée à 1,00 M€</text>
+  <text x="82" y="132" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CAPEX : 3,72 M€</text>
+  <text x="82" y="154" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">payback : 6,10 ans ✓</text>
+  <text x="82" y="176" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">capacité : 48 300 u/an ✓ (+15 %)</text>
+  <text x="82" y="204" text-anchor="start" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">Périmètre et objectif intacts</text>
+  <rect x="335" y="60" width="250" height="180" rx="10" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="460" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Option B — Réduire le périmètre</text>
+  <text x="347" y="110" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Retirer la 2e cellule robotisée</text>
+  <text x="347" y="132" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CAPEX : 3,27 M€ ; gains : 520 k€/an</text>
+  <text x="347" y="154" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">payback : 6,29 ans ✓</text>
+  <text x="347" y="176" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">capacité : 46 200 u/an ✗ (cible 48 300)</text>
+  <text x="347" y="204" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">Objectif de capacité cassé</text>
+  <rect x="600" y="60" width="250" height="180" rx="10" fill="#e5e7eb" stroke="#6b7280"/>
+  <text x="725" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Option C — Arrêter</text>
+  <text x="612" y="110" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">À la porte d'étape 2</text>
+  <text x="612" y="132" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1,10 M€ engagés irrécupérables</text>
+  <text x="612" y="154" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">gains : 0 k€/an</text>
+  <text x="612" y="176" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">objectif de capacité abandonné</text>
+  <text x="612" y="204" text-anchor="start" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Perte sèche garantie</text>
+  <line x1="90" y1="340" x2="850" y2="340" stroke="#6b7280" stroke-width="2"/>
+  <line x1="495" y1="325" x2="495" y2="355" stroke="#dc2626" stroke-width="2"/>
+  <text x="495" y="372" text-anchor="middle" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">seuil 6,5 ans</text>
+  <circle cx="270" cy="340" r="6" fill="#6b7280"/>
+  <text x="270" y="368" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">cas de base 5,00</text>
+  <circle cx="438" cy="340" r="6" fill="#2563eb"/>
+  <text x="438" y="326" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">A : 6,10</text>
+  <circle cx="457.2" cy="340" r="6" fill="#ea580c"/>
+  <text x="472" y="368" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">B : 6,29</text>
+  <text x="90" y="326" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">payback (ans) →</text>
+  <path d="M 300 415 Q 250 415 220 248" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="218,243 214,253 224,253" fill="#059669"/>
+  <text x="315" y="412" text-anchor="start" font-size="13" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">Décision du comité : option A — une dérive de tolérance se règle,</text>
+  <text x="315" y="432" text-anchor="start" font-size="13" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">pas l'objectif stratégique du business case.</text>
+</svg>

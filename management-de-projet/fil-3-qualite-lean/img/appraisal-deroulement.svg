@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
+  <title>Déroulement d'une évaluation benchmark appraisal en cinq phases, validité de trois ans</title>
+  <defs>
+    <marker id="arrb" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrv" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="5" y="5" width="910" height="390" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">3. Déroulement d'une évaluation benchmark (ex-SCAMPI A)</text>
+
+  <!-- durées -->
+  <text x="115" y="102" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">2 sem.</text>
+  <text x="295" y="102" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">1 sem.</text>
+  <text x="475" y="102" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">4 à 6 sem.</text>
+  <text x="655" y="102" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">2 sem.</text>
+  <text x="835" y="102" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">1 sem.</text>
+
+  <!-- boîtes -->
+  <rect x="40" y="110" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="220" y="110" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="400" y="110" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="580" y="110" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="760" y="110" width="150" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+
+  <text x="115" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Choix du périmètre</text>
+  <text x="115" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">unités organisationnelles</text>
+  <text x="115" y="166" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">et projets évalués</text>
+
+  <text x="295" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">2. Plan d'évaluation</text>
+  <text x="295" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">preuves attendues,</text>
+  <text x="295" y="166" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">entretiens prévus</text>
+
+  <text x="475" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">3. Collecte</text>
+  <text x="475" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">artefacts datés</text>
+  <text x="475" y="166" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">et entretiens équipes</text>
+
+  <text x="655" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Consolidation</text>
+  <text x="655" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">constats et écarts</text>
+  <text x="655" y="166" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">par aire de pratique</text>
+
+  <text x="835" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">5. Notation</text>
+  <text x="835" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">par le lead appraiser</text>
+  <text x="835" y="166" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">et rapport</text>
+
+  <!-- flèches -->
+  <line x1="192" y1="145" x2="216" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arrb)"/>
+  <line x1="372" y1="145" x2="396" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arrb)"/>
+  <line x1="552" y1="145" x2="576" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arrb)"/>
+  <line x1="732" y1="145" x2="756" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arrb)"/>
+
+  <!-- flèche de retour : validité 3 ans -->
+  <path d="M 835 185 C 835 300, 115 300, 115 192" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrv)"/>
+  <text x="475" y="308" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">validité du niveau : 3 ans, puis réévaluation</text>
+
+  <text x="460" y="358" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Sur l'exemple du chapitre : 25 entretiens, 6 semaines de preuves, équipe dirigée par un lead appraiser accrédité.</text>
+</svg>

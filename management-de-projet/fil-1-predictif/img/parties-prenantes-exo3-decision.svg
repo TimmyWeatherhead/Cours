@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" font-family="Arial, sans-serif">
+  <title>Dessin — Exercice 3 : trois options face au client pilote qui menace de bloquer le lancement série</title>
+  <rect x="4" y="4" width="912" height="402" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Décision : le client pilote clé menace de bloquer au jalon de lancement</text>
+  <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Blocage au jalon : 15 jours × 12 k€/jour = 180 k€ — jalon dans 4 semaines</text>
+  <!-- carte A -->
+  <rect x="40" y="80" width="260" height="240" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="170" y="110" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">Option A — tout consulter</text>
+  <text x="170" y="140" text-anchor="middle" font-size="13" fill="#374151">Réunions avec les 5 clients pilotes :</text>
+  <text x="170" y="160" text-anchor="middle" font-size="13" fill="#374151">consensus en 10 jours ouvrés de plus</text>
+  <text x="170" y="190" text-anchor="middle" font-size="15" font-weight="bold" fill="#374151">120 k€ certains</text>
+  <text x="170" y="216" text-anchor="middle" font-size="12" fill="#374151">10 j × 12 k€ = 120 k€</text>
+  <text x="170" y="240" text-anchor="middle" font-size="12" fill="#374151">jalon glisse de 2 semaines</text>
+  <text x="170" y="264" text-anchor="middle" font-size="12" fill="#6b7280">risque de blocage : 0 %</text>
+  <text x="170" y="292" text-anchor="middle" font-size="12" fill="#374151">problème résolu… trop tard</text>
+  <!-- carte B -->
+  <rect x="330" y="80" width="260" height="240" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
+  <text x="460" y="110" text-anchor="middle" font-size="14" font-weight="bold" fill="#059669">Option B — atelier ciblé</text>
+  <text x="460" y="140" text-anchor="middle" font-size="13" fill="#374151">2 jours avec le client clé + essais :</text>
+  <text x="460" y="160" text-anchor="middle" font-size="13" fill="#374151">probabilité de blocage 30 % → 5 %</text>
+  <text x="460" y="190" text-anchor="middle" font-size="15" font-weight="bold" fill="#059669">15 k€ attendus</text>
+  <text x="460" y="216" text-anchor="middle" font-size="12" fill="#374151">6 k€ + 5 % × 180 = 9 k€</text>
+  <text x="460" y="240" text-anchor="middle" font-size="12" fill="#374151">soit 6 + 9 = 15 k€</text>
+  <text x="460" y="264" text-anchor="middle" font-size="12" fill="#374151">jalon tenu</text>
+  <rect x="395" y="284" width="130" height="24" rx="12" fill="#059669"/>
+  <text x="460" y="301" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">DÉCISION RETENUE</text>
+  <!-- carte C -->
+  <rect x="620" y="80" width="260" height="240" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="750" y="110" text-anchor="middle" font-size="14" font-weight="bold" fill="#ea580c">Option C — ne rien faire</text>
+  <text x="750" y="140" text-anchor="middle" font-size="13" fill="#374151">On traite l'objection au jalon,</text>
+  <text x="750" y="160" text-anchor="middle" font-size="13" fill="#374151">sous pression, sans levier</text>
+  <text x="750" y="190" text-anchor="middle" font-size="15" font-weight="bold" fill="#ea580c">54 k€ attendus</text>
+  <text x="750" y="216" text-anchor="middle" font-size="12" fill="#374151">30 % × 180 = 54 k€</text>
+  <text x="750" y="240" text-anchor="middle" font-size="12" fill="#374151">jalon tenu… si le client suit</text>
+  <text x="750" y="264" text-anchor="middle" font-size="12" fill="#6b7280">au pire : 180 k€</text>
+  <text x="750" y="292" text-anchor="middle" font-size="12" fill="#374151">l'espérance n'est pas le pire</text>
+  <!-- bas -->
+  <text x="460" y="356" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Classement : B (15 k€) &lt; C (54 k€) &lt; A (120 k€) — on décide avant le jalon, pas au jalon.</text>
+</svg>

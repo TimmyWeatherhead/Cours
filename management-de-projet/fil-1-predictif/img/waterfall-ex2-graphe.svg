@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 2 : marge du câblage qui descend de 4 à 2 jours, retard critique de l'automatisme qui décale la fin de 70 à 71 jours</title>
+  <rect x="2" y="2" width="916" height="436" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">6. Exercice 2 — la marge absorbe, la critique décale</text>
+
+  <line x1="100" y1="140" x2="860" y2="140" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="100" y1="260" x2="860" y2="260" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="259" y1="80" x2="259" y2="380" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="418" y1="80" x2="418" y2="380" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="577" y1="80" x2="577" y2="380" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="736" y1="80" x2="736" y2="380" stroke="#f3f4f6" stroke-width="1"/>
+
+  <polyline points="100,140 462,140 462,260 860,260" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="100" y1="380" x2="860" y2="380" stroke="#dc2626" stroke-width="3"/>
+  <line x1="100" y1="80" x2="860" y2="80" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <circle cx="462" cy="140" r="6" fill="#2563eb"/>
+  <text x="470" y="132" font-size="13" fill="#2563eb" font-weight="bold">jour 53 : câblage +2 j ; marge 4 → 2 ; fin inchangée à 70 j</text>
+  <circle cx="636" cy="380" r="6" fill="#dc2626"/>
+  <text x="644" y="368" font-size="13" fill="#dc2626" font-weight="bold">jour 57 : automatisme (critique) +1 j → fin 71 j</text>
+  <text x="854" y="74" font-size="12" fill="#6b7280" text-anchor="end">marge = 4 jours (départ)</text>
+
+  <line x1="100" y1="380" x2="100" y2="80" stroke="#1f2937" stroke-width="2"/>
+  <line x1="100" y1="380" x2="860" y2="380" stroke="#1f2937" stroke-width="1"/>
+  <text x="90" y="144" font-size="12" fill="#6b7280" text-anchor="end">4 j</text>
+  <text x="90" y="264" font-size="12" fill="#6b7280" text-anchor="end">2 j</text>
+  <text x="90" y="384" font-size="12" fill="#6b7280" text-anchor="end">0 j</text>
+  <text x="100" y="402" font-size="12" fill="#6b7280" text-anchor="middle">45</text>
+  <text x="259" y="402" font-size="12" fill="#6b7280" text-anchor="middle">47</text>
+  <text x="418" y="402" font-size="12" fill="#6b7280" text-anchor="middle">49</text>
+  <text x="577" y="402" font-size="12" fill="#6b7280" text-anchor="middle">51</text>
+  <text x="736" y="402" font-size="12" fill="#6b7280" text-anchor="middle">53</text>
+  <text x="860" y="402" font-size="12" fill="#6b7280" text-anchor="middle">55 j</text>
+
+  <text x="480" y="426" font-size="12" fill="#374151" text-anchor="middle">La marge du câblage encaisse 2 jours en silence ; le premier jour de retard critique se paie cash sur la date de fin.</text>
+</svg>

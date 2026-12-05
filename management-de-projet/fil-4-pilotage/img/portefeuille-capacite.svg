@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+  <title>Capacité : la barre des charges demandées 3 120 j-h dépasse la ligne de capacité 2 400 j-h de 720 j-h</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+  </defs>
+  <rect x="4" y="4" width="912" height="552" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 3 · La capacité d'abord : 3 120 j-h demandés pour 2 400 disponibles</text>
+
+  <!-- barre empilée des charges (échelle 0,11 px par j-h) -->
+  <rect x="150" y="100" width="120" height="68" fill="#2563eb"/>
+  <rect x="150" y="168" width="120" height="59" fill="#3b82f6"/>
+  <rect x="150" y="227" width="120" height="53" fill="#60a5fa"/>
+  <rect x="150" y="280" width="120" height="46" fill="#93c5fd"/>
+  <rect x="150" y="326" width="120" height="33" fill="#bfdbfe"/>
+  <rect x="150" y="359" width="120" height="84" fill="#fca5a5"/>
+
+  <text class="t h b" x="210" y="90" text-anchor="middle">3 120 j-h demandés</text>
+  <text class="s h" x="210" y="465" text-anchor="middle">somme des 6 dossiers au-dessus du seuil</text>
+
+  <!-- étiquettes des tranches -->
+  <text class="t h" x="285" y="138">A — conditionnement : 620 j-h</text>
+  <text class="t h" x="285" y="201">B — soudure : 540 j-h</text>
+  <text class="t h" x="285" y="257">E — palettisation : 480 j-h</text>
+  <text class="t h" x="285" y="307">D — stockage : 420 j-h</text>
+  <text class="t h" x="285" y="346">C — traçabilité : 300 j-h</text>
+  <text class="t h" x="285" y="405" fill="#dc2626">G — export : 760 j-h</text>
+  <text class="s h" x="285" y="423">(au-delà de la capacité)</text>
+
+  <!-- ligne de capacité -->
+  <line x1="130" y1="364" x2="600" y2="364" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text class="t h b" x="610" y="360" fill="#dc2626">Capacité : 2 400 j-h</text>
+  <text class="s h" x="610" y="378">6 chefs × 400 j</text>
+
+  <!-- encadré de calcul -->
+  <rect x="640" y="120" width="250" height="170" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="655" y="148">Somme des charges</text>
+  <text class="t h" x="655" y="170">3 120 j-h</text>
+  <text class="t h b" x="655" y="200">Capacité disponible</text>
+  <text class="t h" x="655" y="222">2 400 j-h</text>
+  <text class="t h b" x="655" y="252" fill="#dc2626">Dépassement</text>
+  <text class="t h" x="655" y="274" fill="#dc2626">3 120 − 2 400 = 720 j-h</text>
+
+  <text class="t h" x="460" y="505" text-anchor="middle">Le budget n'est pas la contrainte : avec 720 j-h de trop, un dossier ne peut pas entrer —</text>
+  <text class="t h" x="460" y="525" text-anchor="middle">c'est le rôle du comité de choisir lequel, avec des chiffres.</text>
+</svg>

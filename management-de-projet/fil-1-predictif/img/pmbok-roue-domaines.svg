@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
+  <title>Dessin 2 — La roue des 8 domaines de performance du PMBOK autour du projet</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — Les 8 domaines de performance : ce que le chef de projet regarde</text>
+  <line x1="460" y1="245" x2="460" y2="69" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="695" y2="125" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="795" y2="245" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="695" y2="365" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="460" y2="421" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="225" y2="365" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="125" y2="245" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="460" y1="245" x2="225" y2="125" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="460" cy="245" r="80" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="460" y="238" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Le projet</text>
+  <text x="460" y="258" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">8 domaines de</text>
+  <text x="460" y="276" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">performance</text>
+  <rect x="355" y="44" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="460" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">1. Parties prenantes</text>
+  <text x="460" y="83" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">qui gagne, qui peut bloquer ?</text>
+  <rect x="590" y="100" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="695" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">2. Équipe</text>
+  <text x="695" y="139" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">quelles compétences, quel rythme ?</text>
+  <rect x="690" y="220" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="795" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">3. Approche et cycle de vie</text>
+  <text x="795" y="259" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">prédictif, itératif, hybride ?</text>
+  <rect x="590" y="340" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="695" y="360" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">4. Planification</text>
+  <text x="695" y="379" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">séquence, budget, marges ?</text>
+  <rect x="355" y="396" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="460" y="416" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">5. Travail du projet</text>
+  <text x="460" y="435" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">comment exécuter et acheter ?</text>
+  <rect x="120" y="340" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="225" y="360" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">6. Livraison</text>
+  <text x="225" y="379" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">est-ce conforme au besoin ?</text>
+  <rect x="20" y="220" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="125" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">7. Mesure</text>
+  <text x="125" y="259" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">où en est-on, en valeur ?</text>
+  <rect x="120" y="100" width="210" height="50" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="225" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">8. Incertitude</text>
+  <text x="225" y="139" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">quels risques, quelles réserves ?</text>
+</svg>

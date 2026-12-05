@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>Exercice 2 : histogramme Monte Carlo (5000 tirages), repères 130, 136, 147 et queue vers 170</title>
+  <rect x="5" y="5" width="910" height="350" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 2 — l'histogramme Monte Carlo : 5000 tirages des 12 lots</text>
+
+  <!-- Axes : x de 115 a 175 j-h -> x = 100 + (v-115)*12 ; base y=290 ; hauteurs ∝ densité normale N(136;6,56), pic 240 px
+       classes de 4 j-h : centres 117,121,125,129,133,137,141,145,149,153,157,161,165,169
+       h = 240*exp(-((v-136)^2)/86,07) : 117:exp(-4,303)=0,0135->3 ; 121:exp(-2,557)=0,0776->19 ; 125:exp(-1,394)=0,248->60 ; 129:exp(-0,604)=0,547->131 ; 133:exp(-0,093)=0,911->219 ; 137:exp(-0,012)=0,989->237 ; 141:exp(-0,255)=0,775->186 ; 145:exp(-0,844)=0,430->103 ; 149:exp(-1,788)=0,167->40 ; 153:exp(-3,086)=0,0457->11 ; 157:exp(-4,737)=0,0088->2 ; 161+: ~0 -->
+  <!-- Barres largeur 44, espace 4 : x1 = 100 + (centre-115)*12 - 22 -->
+  <g fill="#2563eb" opacity="0.8">
+    <rect x="86" y="287" width="44" height="3"/>
+    <rect x="134" y="271" width="44" height="19"/>
+    <rect x="182" y="230" width="44" height="60"/>
+    <rect x="230" y="159" width="44" height="131"/>
+    <rect x="278" y="71" width="44" height="219"/>
+    <rect x="326" y="53" width="44" height="237"/>
+    <rect x="374" y="104" width="44" height="186"/>
+    <rect x="422" y="187" width="44" height="103"/>
+    <rect x="470" y="250" width="44" height="40"/>
+    <rect x="518" y="279" width="44" height="11"/>
+    <rect x="566" y="288" width="44" height="2"/>
+  </g>
+  <!-- Zone au-dela de 147 hachee : barres de 149 et 153 -->
+  <g fill="#ea580c" opacity="0.35">
+    <rect x="470" y="250" width="44" height="40"/>
+    <rect x="518" y="279" width="44" height="11"/>
+  </g>
+
+  <!-- Axe -->
+  <line x1="80" y1="290" x2="880" y2="290" stroke="#374151" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="112" y="312">120</text><text x="304" y="312">136</text><text x="520" y="312">152</text><text x="736" y="312">168</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="112" y1="287" x2="112" y2="293"/><line x1="304" y1="287" x2="304" y2="293"/><line x1="520" y1="287" x2="520" y2="293"/><line x1="736" y1="287" x2="736" y2="293"/>
+  </g>
+  <text x="45" y="180" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 45 180)">fréquence des tirages</text>
+
+  <!-- Repères -->
+  <line x1="256" y1="60" x2="256" y2="290" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="264" y="72" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" font-weight="bold">130 : somme des m (18 % au-delà)</text>
+  <line x1="310" y1="46" x2="310" y2="290" stroke="#059669" stroke-width="2.5"/>
+  <text x="318" y="56" font-family="Arial, sans-serif" font-size="13" fill="#059669" font-weight="bold">136 : P50 calculé</text>
+  <!-- P90 = 147 -> x = 100 + 32*12 = 484 -->
+  <line x1="484" y1="60" x2="484" y2="290" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <text x="492" y="56" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" font-weight="bold">147 : P90 (zone orange = 10 %)</text>
+
+  <!-- Pires cas jamais tires -->
+  <text x="640" y="150" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">somme des pires cas : 211 j-h</text>
+  <text x="640" y="167" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="bold">jamais tirée en 5000 échantillons</text>
+  <path d="M 700 172 Q 640 210 570 282" fill="none" stroke="#dc2626" stroke-width="2"/>
+</svg>

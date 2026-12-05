@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
+  <title>Scénario combiné R2 × R4 : probabilité conjointe 0,15 → 0,21, impact 72 → 97 k€, la queue s'épaissit</title>
+  <rect x="5" y="5" width="910" height="370" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Second ordre : quand R2 entraîne R4, la queue s'épaissit</text>
+
+  <!-- Panneau 1 : independance -->
+  <rect x="60" y="60" width="380" height="250" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="250" y="88" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">1. Hypothèse d'indépendance</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    <text x="80" y="120">P(R2 ∩ R4) = 0,30 × 0,50 = 0,15</text>
+    <text x="80" y="142">impact total : 60 + 12 = 72 k€</text>
+    <text x="80" y="164">espérance : 0,15 × 72 ≈ 11 k€</text>
+  </g>
+  <!-- deux sinistres separes -->
+  <rect x="100" y="210" width="70" height="60" fill="#ea580c" opacity="0.6"/>
+  <text x="135" y="200" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle">60</text>
+  <rect x="190" y="238" width="70" height="32" fill="#ea580c" opacity="0.6"/>
+  <text x="225" y="230" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle">12</text>
+  <line x1="90" y1="270" x2="300" y2="270" stroke="#374151" stroke-width="2"/>
+  <text x="250" y="294" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">deux sinistres séparés, gérables l'un après l'autre</text>
+
+  <!-- Fleche -->
+  <line x1="450" y1="185" x2="490" y2="185" stroke="#7c3aed" stroke-width="3"/>
+  <polygon points="490,185 478,179 478,191" fill="#7c3aed"/>
+  <text x="470" y="170" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">cause</text>
+  <text x="470" y="207" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">commune</text>
+
+  <!-- Panneau 2 : correlation -->
+  <rect x="500" y="60" width="380" height="250" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="690" y="88" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">2. Avec corrélation R2 → R4</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    <text x="520" y="120">P(R2 ∩ R4) = 0,30 × 0,70 = 0,21</text>
+    <text x="520" y="142">impact : 60 + 12 + 25 = 97 k€</text>
+    <text x="520" y="164">espérance : 0,21 × 97 ≈ 20 k€</text>
+  </g>
+  <!-- un seul sinistre plus haut -->
+  <rect x="600" y="150" width="90" height="120" fill="#dc2626" opacity="0.7"/>
+  <text x="645" y="142" font-family="Arial, sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">97</text>
+  <line x1="580" y1="270" x2="800" y2="270" stroke="#374151" stroke-width="2"/>
+  <text x="690" y="294" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">un sinistre unique de 97 k€ : la moyenne tient, la queue explose</text>
+
+  <!-- Conclusion -->
+  <text x="460" y="342" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">L'espérance bouge peu (11 → 20 k€) ; le P90 de la réserve monte de 108 à 120 k€.</text>
+  <text x="460" y="360" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">La somme des EMV dimensionne la moyenne ; les corrélations décident de la taille de la queue.</text>
+</svg>

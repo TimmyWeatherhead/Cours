@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" font-family="Arial, sans-serif">
+  <title>Dessin 3 — Les deux réserves en cascade : estimation, réserve pour imprévus, réserve de gestion</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 3 — Le budget en cascade : ligne de base et réserve de gestion</text>
+  <text x="460" y="58" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Budget total : 3 260 + 240 + 220 = 3 720 k€ — projet de modernisation d'usine</text>
+  <rect x="50" y="100" width="717" height="56" fill="#dbeafe" stroke="#2563eb"/>
+  <rect x="767" y="100" width="53" height="56" fill="#ffedd5" stroke="#ea580c"/>
+  <rect x="820" y="100" width="48" height="56" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="408" y="133" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Estimation des travaux : 3 260 k€</text>
+  <line x1="767" y1="84" x2="767" y2="252" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="767" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">ligne de base : 3 500 k€</text>
+  <line x1="793" y1="156" x2="793" y2="196" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="793" y="212" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve pour</text>
+  <text x="793" y="230" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">imprévus</text>
+  <text x="793" y="248" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">240 k€</text>
+  <line x1="844" y1="156" x2="844" y2="270" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="844" y="288" text-anchor="middle" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve de gestion</text>
+  <text x="844" y="306" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">220 k€</text>
+  <text x="60" y="200" text-anchor="start" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve pour imprévus = somme des EMV des risques identifiés :</text>
+  <text x="60" y="220" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">elle fait partie de la ligne de base et se consomme sur décision du chef de projet.</text>
+  <text x="60" y="248" text-anchor="start" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve de gestion = 220 k€, soit 6,3 % de la ligne de base (220 / 3 500) :</text>
+  <text x="60" y="268" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">hors ligne de base, elle couvre les risques inconnus et ne s'ouvre que sur décision</text>
+  <text x="60" y="288" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">de la direction — elle n'apparaît jamais dans le calcul du CPI.</text>
+  <text x="60" y="314" text-anchor="start" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">Confondre les deux réserves, c'est donner au chef de projet les clés de l'argent du sponsor.</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
+  <title>Diagramme de Gantt du chantier de conditionnement : barres critiques en rouge, marges en hachuré gris, 70 jours</title>
+  <rect x="2" y="2" width="916" height="556" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="30" font-size="16" font-weight="bold" fill="#1f2937">3. Gantt du chantier — 70 jours, marges visibles</text>
+
+  <line x1="215" y1="50" x2="215" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="320" y1="50" x2="320" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="425" y1="50" x2="425" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="530" y1="50" x2="530" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="635" y1="50" x2="635" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="740" y1="50" x2="740" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="845" y1="50" x2="845" y2="480" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="845" y1="50" x2="845" y2="480" stroke="#1f2937" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <text x="105" y="75" font-size="12" fill="#374151" text-anchor="end">A Préparation</text>
+  <rect x="110" y="62" width="105" height="22" fill="#2563eb"/>
+  <rect x="215" y="62" width="105" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="110" y="75" font-size="12" fill="#ffffff" text-anchor="middle">A</text>
+
+  <text x="105" y="109" font-size="12" fill="#374151" text-anchor="end">B Commande ⚑</text>
+  <rect x="110" y="96" width="315" height="22" fill="#dc2626"/>
+  <text x="267" y="112" font-size="12" fill="#ffffff" text-anchor="middle">B — critique</text>
+
+  <text x="105" y="143" font-size="12" fill="#374151" text-anchor="end">C Réception ⚑</text>
+  <rect x="425" y="130" width="52" height="22" fill="#dc2626"/>
+  <text x="451" y="146" font-size="12" fill="#ffffff" text-anchor="middle">C</text>
+
+  <text x="105" y="177" font-size="12" fill="#374151" text-anchor="end">D Génie civil</text>
+  <rect x="215" y="164" width="157" height="22" fill="#2563eb"/>
+  <rect x="372" y="164" width="105" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="293" y="180" font-size="12" fill="#ffffff" text-anchor="middle">D</text>
+
+  <text x="105" y="211" font-size="12" fill="#374151" text-anchor="end">E Montage ⚑</text>
+  <rect x="477" y="198" width="105" height="22" fill="#dc2626"/>
+  <text x="529" y="214" font-size="12" fill="#ffffff" text-anchor="middle">E</text>
+
+  <text x="105" y="245" font-size="12" fill="#374151" text-anchor="end">F Câblage</text>
+  <rect x="582" y="232" width="84" height="22" fill="#2563eb"/>
+  <rect x="666" y="232" width="42" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="624" y="248" font-size="12" fill="#ffffff" text-anchor="middle">F</text>
+
+  <text x="105" y="279" font-size="12" fill="#374151" text-anchor="end">G Automatisme ⚑</text>
+  <rect x="582" y="266" width="126" height="22" fill="#dc2626"/>
+  <text x="645" y="282" font-size="12" fill="#ffffff" text-anchor="middle">G</text>
+
+  <text x="105" y="313" font-size="12" fill="#374151" text-anchor="end">H Paramétrage ⚑</text>
+  <rect x="708" y="300" width="42" height="22" fill="#dc2626"/>
+  <text x="729" y="316" font-size="12" fill="#ffffff" text-anchor="middle">H</text>
+
+  <text x="105" y="347" font-size="12" fill="#374151" text-anchor="end">I QI ⚑</text>
+  <rect x="750" y="334" width="32" height="22" fill="#dc2626"/>
+  <text x="766" y="350" font-size="12" fill="#ffffff" text-anchor="middle">I</text>
+
+  <text x="105" y="381" font-size="12" fill="#374151" text-anchor="end">J QO ⚑</text>
+  <rect x="782" y="368" width="52" height="22" fill="#dc2626"/>
+  <text x="808" y="384" font-size="12" fill="#ffffff" text-anchor="middle">J</text>
+
+  <text x="105" y="415" font-size="12" fill="#374151" text-anchor="end">K Formation</text>
+  <rect x="750" y="402" width="42" height="22" fill="#2563eb"/>
+  <rect x="792" y="402" width="42" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="771" y="418" font-size="12" fill="#ffffff" text-anchor="middle">K</text>
+
+  <text x="105" y="449" font-size="12" fill="#374151" text-anchor="end">L Lancement ⚑</text>
+  <rect x="834" y="436" width="11" height="22" fill="#dc2626"/>
+
+  <text x="110" y="500" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="215" y="500" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="320" y="500" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
+  <text x="425" y="500" font-size="12" fill="#6b7280" text-anchor="middle">30</text>
+  <text x="530" y="500" font-size="12" fill="#6b7280" text-anchor="middle">40</text>
+  <text x="635" y="500" font-size="12" fill="#6b7280" text-anchor="middle">50</text>
+  <text x="740" y="500" font-size="12" fill="#6b7280" text-anchor="middle">60</text>
+  <text x="845" y="500" font-size="12" fill="#6b7280" text-anchor="middle">70</text>
+  <text x="480" y="522" font-size="12" fill="#374151" text-anchor="middle">Jours ouvrés — ⚑ : tâche critique (marge nulle) ; hachuré gris : marge totale (10 j pour A et D, 4 j pour F et K)</text>
+  <text x="480" y="542" font-size="12" fill="#374151" text-anchor="middle">La ligne verticale pointillée du jour 70 est la date de fin calculée par le réseau, pas choisie.</text>
+</svg>
