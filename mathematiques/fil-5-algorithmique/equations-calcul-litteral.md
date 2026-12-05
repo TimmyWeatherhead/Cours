@@ -56,7 +56,9 @@ $$ax = c - b$$
 
 $$x = \frac{c - b}{a}$$
 
-Par exemple, pour $2x + 5 = 13$ : $2x = 13 - 5 = 8$, puis $x = \frac{8}{2} = 4$.
+Par exemple, pour $2x + 5 = 13$ : $2x = 13 - 5 = 8$, puis
+
+$$x = \frac{8}{2} = 4$$
 
 **Ce que cela représente.** On trace la droite $y = ax + b$ et la ligne horizontale $y = c$. La solution est l'**abscisse du point où elles se croisent** : c'est l'entrée $x$ qui donne la sortie $c$. Pour $y = 2x + 5$ et $y = 13$, les deux se croisent en $x = 4$ (dessin). Résoudre, c'est lire la droite **à l'envers** : partir de la hauteur, rejoindre la droite, descendre sur l'axe.
 
@@ -136,7 +138,11 @@ print(f"vérification : Vc = {math.pi * D * N / 1000:.1f} m/min")
 
 ![La droite Vc = π × D × 1200 / 1000 ≈ 3,77 D pour D de 0 à 80 mm, et la ligne Vc = 180 m/min : elles se croisent en D ≈ 47,7 mm](img/equations-graphe-ex.svg)
 
-**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite de pente $\frac{\pi \times 1200}{1000} \approx 3{,}77$. On part de 180 sur l'axe vertical, on rejoint la droite, on descend : 47,7 mm. C'est exactement le calcul de l'étape 3, lu sur le dessin.
+**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite de pente
+
+$$\frac{\pi \times 1200}{1000} \approx 3{,}77$$
+
+On part de 180 sur l'axe vertical, on rejoint la droite, on descend : 47,7 mm. C'est exactement le calcul de l'étape 3, lu sur le dessin.
 
 **Étape 5, interpréter.** En tournage, le diamètre diminue à chaque passe. Si la fréquence reste à 1200 tr/min, la vitesse de coupe baisse avec lui. Sur une pièce de 30 mm, elle ne vaudrait plus que $3{,}77 \times 30 \approx 113$ m/min.
 
@@ -172,7 +178,9 @@ Résoudre :
 
    $$\frac{x}{4} = 9 - 2 = 7 \qquad x = 7 \times 4 = 28$$
 
-   Vérification : $\frac{28}{4} + 2 = 9$ ✓.
+   Vérification :
+
+   $$\frac{28}{4} + 2 = 9 \;✓$$
 
 3. **Défaire la multiplication par 5 en premier**, puisque c'est la dernière opération faite (la parenthèse est calculée avant) :
 
@@ -201,7 +209,11 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
 
    $$d = 4 \times x = 4 \times 7{,}2 = 28{,}8 \text{ mm}$$
 
-   Vérification en avant : $x = \frac{28{,}8}{4} = 7{,}2$ mm, puis $F = 25 \times 7{,}2 = 180$ N ✓.
+   Vérification en avant :
+
+   $$x = \frac{28{,}8}{4} = 7{,}2\text{ mm}$$
+
+   puis $F = 25 \times 7{,}2 = 180$ N ✓.
 
 ![1. La droite F = 25 x : l'effort 180 N correspond à x = 7,2 mm. 2. La droite x = d / 4 : l'allongement 7,2 mm correspond à d = 28,8 mm](img/equations-graphe-ex2.svg)
 

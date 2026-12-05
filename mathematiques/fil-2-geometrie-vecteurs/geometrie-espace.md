@@ -72,7 +72,9 @@ où $d$ se calcule en écrivant que $A$ vérifie l'équation.
 
 $$d(M, P) = \frac{\lvert \vec{n} \cdot \vec{AM} \rvert}{\lVert \vec{n} \rVert} = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
 
-**Ce que cela représente.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, où $H$ est le pied de la perpendiculaire. Sur le dessin, c'est le cas de l'exemple travaillé : $d = \frac{3}{\sqrt{6}} \approx 1{,}22$.
+**Ce que cela représente.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, où $H$ est le pied de la perpendiculaire. Sur le dessin, c'est le cas de l'exemple travaillé :
+
+$$d = \frac{3}{\sqrt{6}} \approx 1{,}22$$
 
 ![Le point M au-dessus du plan, le pied H de la perpendiculaire, et la distance MH, ombre de AM sur la direction de n](img/esp-distance-plan.svg)
 
@@ -115,7 +117,11 @@ $$2 \times 3 - 0 + 2 - 5 = 3$$
 
 $$d(B, P) = \frac{\lvert 3 \rvert}{\sqrt{6}} \approx 1{,}22 \text{ cm}$$
 
-**Étape 4, le pied de la perpendiculaire.** On recule de $B$ dans la direction de $\vec{n}$ de $\frac{3}{6} = 0{,}5$ fois $\vec{n}$ :
+**Étape 4, le pied de la perpendiculaire.** On recule de $B$ dans la direction de $\vec{n}$ de
+
+$$\frac{3}{6} = 0{,}5$$
+
+fois $\vec{n}$ :
 
 $$H = B - 0{,}5\,\vec{n} = (3 - 1 \,; 0 + 0{,}5 \,; 2 - 0{,}5) = (2 \,; 0{,}5 \,; 1{,}5)$$
 

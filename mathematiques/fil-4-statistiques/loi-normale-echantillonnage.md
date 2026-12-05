@@ -14,7 +14,7 @@ resume: La courbe en cloche de Gauss, modèle des cotes d'un processus stable ; 
 
 Une machine bien réglée ne donne pas deux fois la même cote. Si l'on mesure des centaines de pièces et qu'on trace leur histogramme, on obtient une forme en cloche : beaucoup de pièces près du réglage, de moins en moins à mesure qu'on s'en éloigne, et presque aucune très loin. Cette forme apparaît dès que la variation est la somme de nombreuses petites causes indépendantes (vibrations, température, usure de l'outil, jeu des glissières) : c'est la **loi normale**, ou loi de Gauss.
 
-> **Programme** : la loi normale n'est plus au programme de la spécialité mathématiques de terminale générale depuis 2020 ; elle revient en BUT (fiche F115). Ce cours fait le pont.
+**Programme.** La loi normale n'est plus au programme de la spécialité mathématiques de terminale générale depuis 2020 ; elle revient en BUT (fiche F115). Ce cours fait le pont.
 
 ## Deux paramètres : μ et σ
 
@@ -189,7 +189,15 @@ $X \sim \mathcal{N}(100 \,; 4^2)$. Calculer $P(X \leq 108)$ et $P(96 \leq X \leq
 
    $$P(X \leq 108) = P(Z \leq 2) \approx 0{,}977$$
 
-2. **$P(96 \leq X \leq 104)$.** Les bornes sont à $z = \frac{96 - 100}{4} = -1$ et $z = \frac{104 - 100}{4} = 1$ : c'est la bande $\pm\sigma$.
+2. **$P(96 \leq X \leq 104)$.** Les bornes sont à
+
+   $$z = \frac{96 - 100}{4} = -1$$
+
+   et
+
+   $$z = \frac{104 - 100}{4} = 1$$
+
+   c'est la bande $\pm\sigma$.
 
    $$P(96 \leq X \leq 104) = P(-1 \leq Z \leq 1) \approx 0{,}683$$
 
@@ -253,7 +261,11 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
 
    La dispersion n'a pas changé : un simple décalage du réglage multiplie les rebuts par plus de 50.
 
-3. **Décalage critique.** Pour un décalage $\delta$ vers le haut, presque tout le rebut est au-dessus de 20,06. On veut $P\left(Z > \frac{0{,}06 - \delta}{0{,}02}\right) = 0{,}01$, soit
+3. **Décalage critique.** Pour un décalage $\delta$ vers le haut, presque tout le rebut est au-dessus de 20,06. On veut
+
+   $$P\left(Z > \frac{0{,}06 - \delta}{0{,}02}\right) = 0{,}01$$
+
+   soit
 
    $$\frac{0{,}06 - \delta}{0{,}02} = 2{,}326 \qquad \delta = 0{,}06 - 0{,}0465 \approx 0{,}013 \text{ mm}$$
 

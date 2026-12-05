@@ -30,7 +30,11 @@ Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin
 
 ![1. Un point M(t) parcourt une ellipse x = 40 cos t, y = 20 sin t ; ses positions à t = 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5, et à chaque fois la flèche vitesse, tangente à la courbe. 2. Les deux fonctions x(t) = 40 cos t et y(t) = 20 sin t tracées en fonction de t](img/courbes-trajectoire.svg)
 
-**Ce que cela représente.** À gauche, la trajectoire dans le plan ; à droite, ce que fait chaque coordonnée au cours du temps. Le point de départ, en $t = 0$, est $(40 \cos 0 \,;\, 20 \sin 0) = (40 \,; 0)$ : le bout droit de l'ellipse. En $t = \frac{\pi}{2} \approx 1{,}57$, il est en $(0 \,; 20)$, en haut. La courbe de gauche se lit en suivant les deux courbes de droite en même temps.
+**Ce que cela représente.** À gauche, la trajectoire dans le plan ; à droite, ce que fait chaque coordonnée au cours du temps. Le point de départ, en $t = 0$, est $(40 \cos 0 \,;\, 20 \sin 0) = (40 \,; 0)$ : le bout droit de l'ellipse. En
+
+$$t = \frac{\pi}{2} \approx 1{,}57$$
+
+il est en $(0 \,; 20)$, en haut. La courbe de gauche se lit en suivant les deux courbes de droite en même temps.
 
 ## La longueur : additionner des petits segments
 
@@ -223,7 +227,11 @@ Avec 8 segments, on trouve 189,00 mm ; avec 10 000, 193,77 mm. Le contour mesure
 
 # Pièges classiques
 
-> **Piège classique** : prendre le paramètre $t$ pour l'angle polaire. Sur l'ellipse $x = 40\cos t$, $y = 20\sin t$, le point de paramètre $t = \frac{\pi}{4}$ est $(28{,}3 \,; 14{,}1)$, dont l'angle vu du centre vaut $\arctan\frac{14{,}1}{28{,}3} \approx 26{,}6°$, pas 45°. Sur un cercle les deux coïncident ; sur une ellipse, non.
+> **Piège classique** : prendre le paramètre $t$ pour l'angle polaire. Sur l'ellipse $x = 40\cos t$, $y = 20\sin t$, le point de paramètre $t = \frac{\pi}{4}$ est $(28{,}3 \,; 14{,}1)$, dont l'angle vu du centre vaut
+>
+> $$\arctan\frac{14{,}1}{28{,}3} \approx 26{,}6°$$
+>
+> pas 45°. Sur un cercle les deux coïncident ; sur une ellipse, non.
 
 > **Piège n°2** : additionner les vitesses au lieu de les combiner. La longueur se calcule avec $\sqrt{x'^2 + y'^2}$, jamais avec $|x'| + |y'|$ : on additionne les petits déplacements comme les côtés d'un triangle rectangle (Pythagore), pas comme des nombres.
 
@@ -279,9 +287,17 @@ Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ 
 
    En $x = 0$ : $R = 20$ mm.
 
-   En $x = 20$ : $1 + \frac{400}{400} = 2$, et $2^{3/2} = 2\sqrt{2} \approx 2{,}83$, donc $R \approx 56{,}6$ mm.
+   En $x = 20$ :
 
-   En $x = 30$ : $1 + \frac{900}{400} = 3{,}25$, et $3{,}25^{3/2} \approx 5{,}86$, donc $R \approx 117$ mm.
+   $$1 + \frac{400}{400} = 2$$
+
+   et $2^{3/2} = 2\sqrt{2} \approx 2{,}83$, donc $R \approx 56{,}6$ mm.
+
+   En $x = 30$ :
+
+   $$1 + \frac{900}{400} = 3{,}25$$
+
+   et $3{,}25^{3/2} \approx 5{,}86$, donc $R \approx 117$ mm.
 
 2. **Galet.** Le profil est le plus serré au fond, en $x = 0$, avec $R = 20$ mm : c'est le minimum de $R(x)$, car $1 + \frac{x^2}{400}$ est le plus petit en $x = 0$. Un galet de rayon 20 mm épouse juste le fond ; plus gros, il resterait coincé sur les flancs sans toucher le fond. Un galet de rayon **15 mm** convient : il touche le fond en un seul point et laisse une marge de 5 mm.
 
@@ -302,7 +318,11 @@ Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ 
 
 **Solution**
 
-1. **Équations.** Le cercle de rayon 10 s'écrit $x = 10\cos t$, $y = 10\sin t$. Pour monter de 2 mm quand $t$ fait un tour ($2\pi$), il faut $z = c\,t$ avec $c = \frac{2}{2\pi} = \frac{1}{\pi} \approx 0{,}318$ mm par radian :
+1. **Équations.** Le cercle de rayon 10 s'écrit $x = 10\cos t$, $y = 10\sin t$. Pour monter de 2 mm quand $t$ fait un tour ($2\pi$), il faut $z = c\,t$ avec
+
+   $$c = \frac{2}{2\pi} = \frac{1}{\pi} \approx 0{,}318\text{ mm par radian}$$
+
+   On en déduit :
 
    $$M(t) = \left(10\cos t \,;\; 10\sin t \,;\; \frac{t}{\pi}\right) \qquad 0 \le t \le 6\pi$$
 
@@ -352,7 +372,8 @@ En FAO, ce calcul donne le temps de cycle ; la courbure, proche de $1/10$, dit q
 - La courbure mesure à quel point la courbe tourne ; le rayon de courbure est son inverse.
   - $\boldsymbol{\kappa = \dfrac{|x'y'' - y'x''|}{(x'^2 + y'^2)^{3/2}}}$
   - $\boldsymbol{R = 1/\kappa}$
-- Hélice de rayon $a$ et de pas $p = 2\pi c$ :
+- Hélice de rayon $a$ et de pas $p$ :
+  - $\boldsymbol{p = 2\pi c}$
   - $\boldsymbol{\kappa = \dfrac{a}{a^2 + c^2}}$
   - $\boldsymbol{\tau = \dfrac{c}{a^2 + c^2}}$
 - Image mentale : le centre de la fraise qui suit sa trajectoire, et le cercle qui épouse la courbe dans chaque virage.

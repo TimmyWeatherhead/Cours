@@ -279,7 +279,7 @@ for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
   - $\boldsymbol{s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2}$
 - Intervalle de confiance d'une fréquence :
   - $\boldsymbol{IC_{95} = f \pm 1{,}96\sqrt{\frac{f(1-f)}{n}}}$
-- Test sur une moyenne, rejet de $H_0$ si $|Z| > 1{,}96$ :
+- Test sur une moyenne : on rejette $H_0$ si $\boldsymbol{|Z| > 1{,}96}$, avec :
   - $\boldsymbol{Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}}$
 - Image mentale : vingt intervalles qui bougent autour d'un réglage fixe ; dix-neuf le contiennent.
 - En GMP : vérifier un réglage, estimer un taux de rebut, recevoir une machine ; le décentrage se règle, la dispersion non.

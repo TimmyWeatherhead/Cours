@@ -242,7 +242,9 @@ for nom, l in lams.items():
 1. Sans préventif, quelle est la probabilité de casse avant 4 000 h ?
 2. On change la courroie toutes les 2 000 h. Probabilité de casse sur un intervalle ?
 3. Si l'on change la courroie tous les $T$ heures (ou à la casse si elle survient avant), le coût moyen par heure est
+
    $$C(T) = \frac{500\,R(T) + 8\,000\,F(T)}{\int_0^T R(t)\,\mathrm{d}t}$$
+
    Expliquer cette formule et comparer $C(2\,000)$ au coût sans préventif.
 4. Que donnerait le préventif si la courroie suivait une loi exponentielle ($\beta = 1$) ?
 

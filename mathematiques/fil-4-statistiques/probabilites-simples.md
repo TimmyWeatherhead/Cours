@@ -166,7 +166,9 @@ Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucun
 
    $$P(\text{bonne}) = 1 - 0{,}092 = 0{,}908 = 90{,}8\ \%$$
 
-   Vérification par le décompte : $8 + 15 = 23$ vis défectueuses, $250 - 23 = 227$ bonnes, et $\frac{227}{250} = 0{,}908$.
+   Vérification par le décompte : $8 + 15 = 23$ vis défectueuses, $250 - 23 = 227$ bonnes, et
+
+   $$\frac{227}{250} = 0{,}908$$
 
 ![Une grille de 25 × 10 cases représentant 250 vis : 8 orange (tête abîmée) et 15 bleues (trop longues), aucune case des deux couleurs ; défectueuse 23/250 = 0,092, bonne 227/250 = 0,908](img/prob-graphe-ex1.svg)
 
@@ -250,7 +252,7 @@ print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) 
   - $\boldsymbol{P(\bar{A}) = 1 - P(A)}$
 - Au moins un de deux événements :
   - $\boldsymbol{P(A \text{ ou } B) = P(A) + P(B) - P(A \text{ et } B)}$
-  - simple addition seulement si $A$ et $B$ sont incompatibles
+  - simple addition seulement si $\boldsymbol{A}$ et $\boldsymbol{B}$ sont incompatibles
 - Sur beaucoup d'essais, la fréquence observée se rapproche de la probabilité.
 - Image mentale : colorier les cases favorables dans la grille de toutes les issues.
 - En GMP : taux de rebut, pièces à reprendre, dimensionnement d'une production.

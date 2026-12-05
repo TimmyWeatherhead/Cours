@@ -84,7 +84,11 @@ Pour une décroissance, la **demi-vie** est le temps au bout duquel la grandeur 
 
 $$t_{1/2} = \frac{\ln 2}{|k|}$$
 
-**Ce que cela représente.** Avec $k = -0{,}02$ par minute, $t_{1/2} = \frac{0{,}693}{0{,}02} \approx 34{,}7$ min. Sur le dessin, partant de 100, on lit 50 à 34,7 min, 25 à 69,3 min, 12,5 à 104 min : chaque demi-vie divise par deux, **quel que soit le point de départ**. C'est la marque d'une exponentielle.
+**Ce que cela représente.** Avec $k = -0{,}02$ par minute,
+
+$$t_{1/2} = \frac{0{,}693}{0{,}02} \approx 34{,}7\text{ min}$$
+
+Sur le dessin, partant de 100, on lit 50 à 34,7 min, 25 à 69,3 min, 12,5 à 104 min : chaque demi-vie divise par deux, **quel que soit le point de départ**. C'est la marque d'une exponentielle.
 
 ![Décroissance 100 × e^(−0,02 t) : 50 à 34,7 min, 25 à 69,3 min, 12,5 à 104 min ; chaque demi-vie de 34,7 min divise la valeur par deux](img/expo-demivie.svg)
 
@@ -124,7 +128,9 @@ Avec un exposant imaginaire, $e^{i\theta}$ fait tourner les [nombres complexes](
 
 $$T(t) = 20 + 780\,e^{-0{,}02\,t}$$
 
-**Étape 1, lire le modèle.** $T_a = 20$ °C, écart initial $780$ °C, $k = 0{,}02$ par minute. L'écart est divisé par 2 toutes les $\frac{\ln 2}{0{,}02} \approx 34{,}7$ min.
+**Étape 1, lire le modèle.** $T_a = 20$ °C, écart initial $780$ °C, $k = 0{,}02$ par minute. L'écart est divisé par 2 toutes les
+
+$$\frac{\ln 2}{0{,}02} \approx 34{,}7\text{ min}$$
 
 **Étape 2, température après 1 h.**
 
@@ -275,7 +281,7 @@ for k in (0.03, 0.025):
   - $\boldsymbol{t = \dfrac{1}{k} \ln\dfrac{y}{y_0}}$
 - Refroidissement : c'est l'écart à l'ambiance qui décroît :
   - $\boldsymbol{T(t) = T_a + (T_0 - T_a)\,e^{-k t}}$
-- Image mentale : l'escalier de la suite lissé en courbe, et son reflet $\ln$ dans le miroir $y = x$.
+- Image mentale : l'escalier de la suite lissé en courbe, et son reflet $\ln$ dans le miroir de la première bissectrice, $\boldsymbol{y = x}$.
 
 # Récapitulatif / antisèche
 

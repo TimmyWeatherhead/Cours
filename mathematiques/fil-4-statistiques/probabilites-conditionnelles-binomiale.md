@@ -272,7 +272,8 @@ for p in (0.04, 0.20):
   - $\boldsymbol{P(X = k) = \binom{n}{k}\, p^k (1-p)^{n-k}}$
   - $\boldsymbol{E(X) = np}$
   - $\boldsymbol{\sigma(X) = \sqrt{np(1-p)}}$
-- « Au moins un » : $1 - P(X = 0)$.
+- « Au moins un » : on passe par le contraire.
+  - $\boldsymbol{P(X \geq 1) = 1 - P(X = 0)}$
 - Image mentale : l'arbre pour un parcours, les bâtons pour $n$ tirages.
 - En GMP : diagnostic de machine, taille d'échantillon, règle d'acceptation d'un lot.
 

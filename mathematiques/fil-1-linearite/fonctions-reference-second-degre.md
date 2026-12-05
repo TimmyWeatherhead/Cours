@@ -191,7 +191,11 @@ Le terme en $v^2$ domine aux grandes vitesses : doubler la vitesse fait bien plu
 
 > **Piège classique** : développer $(a + b)^2$ en $a^2 + b^2$. Il manque le double produit : $(a + b)^2 = a^2 + 2ab + b^2$. De même, $\sqrt{a + b} \ne \sqrt{a} + \sqrt{b}$ : $\sqrt{9 + 16} = 5$, pas $3 + 4 = 7$.
 
-> **Piège n°2** : dire que $1/x$ est décroissante sur $\mathbb{R}^*$. Elle l'est sur chaque morceau, mais pas d'un morceau à l'autre : $-1 < 1$ et pourtant $\frac{1}{-1} = -1 < \frac{1}{1} = 1$. On compare deux inverses seulement quand les nombres ont le **même signe**.
+> **Piège n°2** : dire que $1/x$ est décroissante sur $\mathbb{R}^*$. Elle l'est sur chaque morceau, mais pas d'un morceau à l'autre : $-1 < 1$ et pourtant
+>
+> $$\frac{1}{-1} = -1 < \frac{1}{1} = 1$$
+>
+> On compare deux inverses seulement quand les nombres ont le **même signe**.
 
 > **Piège n°3** : garder une racine qui n'a pas de sens physique. L'équation donne deux solutions, le problème parfois une seule (vitesse, longueur, durée positives). Toujours relire la question avant de conclure, comme pour $v_2 = -30$ dans l'exemple.
 
@@ -217,7 +221,15 @@ La méthode est la même à chaque fois : on repère la fonction, on vérifie qu
 
 ![Trois zooms : sur la courbe de x², 2,3 donne 5,29 et 2,4 donne 5,76 ; sur la courbe de 1/x, 0,8 donne 1,25 et 0,9 donne 1,11 ; sur la courbe de √x, 49 donne 7 et 50 donne 7,07](img/second-degre-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse, $\frac{1}{0{,}8} = 1{,}25$ et $\frac{1}{0{,}9} \approx 1{,}11$ : la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
+**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse,
+
+$$\frac{1}{0{,}8} = 1{,}25$$
+
+et
+
+$$\frac{1}{0{,}9} \approx 1{,}11$$
+
+la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
 
 ## Exercice 2 — Forme canonique et racines
 
@@ -311,7 +323,7 @@ On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
 - Second degré $\boldsymbol{f(x) = ax^2 + bx + c}$ :
   - sommet en $\boldsymbol{\alpha = -\dfrac{b}{2a}}$
   - racines par $\boldsymbol{\Delta = b^2 - 4ac}$
-  - signe de $a$ = sens du U.
+  - le signe de $\boldsymbol{a}$ donne le sens du U
 - Une parabole est plate près de son sommet : un optimum tolère de petits écarts.
 - Image mentale : la gouttière qu'on plie, trop basse ou trop haute, et le bon pli au milieu.
 - En GMP : énergies et sections (carré), vitesses de rotation (inverse), pliage et optimisation (second degré).
