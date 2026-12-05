@@ -1,0 +1,334 @@
+---
+titre: Formule de Taylor : remplacer une fonction par un polynôme
+niveau: avance
+tags: [but-gmp, F111, Taylor, développement limité, approximation, reste de Lagrange, FAO]
+ordre: 8
+resume: Un polynôme qui a la même valeur, la même pente, la même courbure… qu'une fonction en un point la copie autour de ce point. La formule de Taylor le construit et le reste de Lagrange dit de combien il se trompe. Application : la tolérance de corde d'un parcours d'outil en FAO.
+---
+
+> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1), approfondissement** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md), [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2)
+
+# Ce que la notion représente
+
+## Une calculatrice ne connaît que les quatre opérations
+
+Une calculatrice, un automate ou une commande numérique ne savent faire que des additions, des soustractions, des multiplications et des divisions. Pourtant, ils affichent $e^{0{,}2}$, $\sin 35°$ ou $\sqrt{102}$. Comment ? En remplaçant la fonction par un **polynôme**, c'est-à-dire une somme de puissances de $x$ multipliées par des nombres : un calcul fait seulement de multiplications et d'additions.
+
+Toute la question est de choisir les bons nombres. La formule de Taylor les donne, et elle dit en plus **de combien on se trompe**.
+
+## Copier une fonction en un point, dérivée par dérivée
+
+Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : une droite qui a, au point $a$, la même valeur et la même pente que la courbe. C'est un polynôme de degré 1.
+
+On peut aller plus loin. Une parabole peut avoir, en $a$, la même valeur, la même pente **et la même courbure** que la courbe (la courbure se mesure avec la dérivée seconde). Un polynôme de degré 3 peut recopier en plus la dérivée troisième, et ainsi de suite. **Plus le polynôme recopie de dérivées, plus il colle longtemps à la courbe quand on s'éloigne du point.**
+
+Le dessin montre $e^x$ et ses copies successives en 0 : $P_0 = 1$ ne recopie que la valeur, $P_1 = 1 + x$ ajoute la pente, $P_2$ la courbure, $P_3$ la dérivée troisième. À chaque ordre, la zone où le polynôme se confond avec $e^x$ s'élargit.
+
+![eˣ et ses polynômes de Taylor en 0 : P₀ = 1 (même valeur), P₁ = 1 + x (même pente), P₂ = 1 + x + x²/2 (même courbure), P₃ = P₂ + x³/6 ; chaque ordre colle plus loin à la courbe](img/tay-copie.svg)
+
+## Pourquoi des factorielles ?
+
+Prenons le terme $\dfrac{x^3}{6}$ de $P_3$. Si on le dérive trois fois, on obtient
+
+$$\frac{x^3}{6} \;\to\; \frac{3x^2}{6} \;\to\; \frac{6x}{6} \;\to\; \frac{6}{6} = 1$$
+
+Dériver $x^n$ $n$ fois fait sortir $n \times (n-1) \times \dots \times 1 = n!$ (« factorielle $n$ »). Diviser par $n!$ annule exactement ce facteur : le terme $\dfrac{f^{(n)}(a)}{n!}\,(x-a)^n$ a pour dérivée $n$-ième en $a$ la valeur $f^{(n)}(a)$, celle de la fonction. **La factorielle est là pour que chaque terme recopie une dérivée, et une seule.**
+
+## Le reste : l'erreur qu'on commet
+
+Un polynôme n'est jamais exactement la fonction (sauf si la fonction est elle-même un polynôme). L'écart s'appelle le **reste**. La formule de Taylor avec reste de Lagrange dit que ce reste ressemble au **premier terme qu'on a oublié**, avec une dérivée prise quelque part entre $a$ et $x$. En pratique, cela donne une **borne** : on sait de combien, au plus, le calcul est faux, sans connaître la vraie valeur. C'est ce qui permet à un bureau d'études d'écrire « approximation valable à 0,001 mm près ».
+
+```mermaid
+flowchart TB
+    F["Fonction f<br/>connue en a"] --> D["Dérivées en a :<br/>f(a), f′(a), f″(a)…"]
+    D --> P["Polynôme de Taylor :<br/>chaque terme recopie<br/>une dérivée"]
+    P --> C["Calcul avec + et ×<br/>seulement"]
+    P --> R["Reste de Lagrange :<br/>borne de l'erreur"]
+    R --> O["Choisir l'ordre<br/>qui tient la tolérance"]
+```
+
+> **À retenir** : le polynôme de Taylor d'ordre $n$ en $a$ a les mêmes $n$ premières dérivées que $f$ en $a$. Il copie la fonction autour de $a$, et l'erreur se borne avec le premier terme oublié.
+
+# Les formules
+
+## Le polynôme de Taylor
+
+Pour une fonction $f$ dérivable $n$ fois en $a$, le **polynôme de Taylor d'ordre $n$** est
+
+$$P_n(x) = f(a) + f'(a)\,(x-a) + \frac{f''(a)}{2!}\,(x-a)^2 + \dots + \frac{f^{(n)}(a)}{n!}\,(x-a)^n$$
+
+En écriture condensée, avec le symbole somme $\sum$ (« on additionne pour $k$ allant de 0 à $n$ ») :
+
+$$P_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\,(x-a)^k$$
+
+L'ordre 1 est la tangente du cours F111 ; l'ordre 2 est le développement limité « avec courbure » du même cours. Quand $a = 0$, on parle souvent de formule de Mac-Laurin.
+
+## Le reste de Lagrange : borner l'erreur
+
+Si $f$ est dérivable $n + 1$ fois entre $a$ et $x$, il existe un nombre $c$ entre $a$ et $x$ tel que
+
+$$f(x) - P_n(x) = \frac{f^{(n+1)}(c)}{(n+1)!}\,(x-a)^{n+1}$$
+
+On ne connaît pas $c$, mais on n'en a pas besoin : si $M$ est un majorant de $|f^{(n+1)}|$ entre $a$ et $x$,
+
+$$\big|f(x) - P_n(x)\big| \le M\,\frac{|x-a|^{n+1}}{(n+1)!}$$
+
+Chaque morceau de la borne se comprend : $|x - a|^{n+1}$ dit que l'erreur fond très vite quand on se rapproche de $a$ ; $(n+1)!$ grandit si vite que chaque ordre ajouté gagne beaucoup ; $M$ dit que plus la fonction « tourne » vite (grandes dérivées), plus il faut d'ordres.
+
+**Ce que cela représente.** La borne est la taille du premier terme oublié, calculée dans le pire des cas. Dans l'exemple travaillé, on la verra toujours **juste au-dessus** de l'erreur réelle : elle est sûre, et elle n'est pas pessimiste à l'excès.
+
+## Les développements à connaître (en 0)
+
+$$e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots + \frac{x^n}{n!} + \dots$$
+
+$$\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \dots$$
+
+$$\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \dots$$
+
+$$\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \dots \quad (-1 < x \le 1)$$
+
+$$(1 + x)^\alpha = 1 + \alpha x + \frac{\alpha(\alpha-1)}{2}\,x^2 + \dots \quad (-1 < x < 1)$$
+
+Le dernier contient $\sqrt{1+x}$ ($\alpha = \frac{1}{2}$) et $\frac{1}{1+x}$ ($\alpha = -1$). Toutes les dérivées de $e^x$ valent 1 en 0, d'où les coefficients $\frac{1}{n!}$. Celles de $\sin$ valent tour à tour 0, 1, 0, −1 : seules les puissances impaires restent, avec des signes alternés.
+
+**Ce que cela représente.** Le dessin montre $\sin x$ et ses polynômes d'ordre 1, 3, 5 et 7. L'ordre 1 ($x$) ne suit la courbe que près de 0. Chaque ordre ajouté recopie une ondulation de plus : à l'ordre 7, l'écart en $x = \pi$ n'est plus que de 0,08. Mais aucun polynôme ne suit $\sin x$ partout : il finit toujours par partir vers l'infini. **Taylor est une approximation locale.**
+
+![sin x et ses polynômes de Taylor en 0 d'ordre 1 (x), 3, 5 et 7 ; chacun suit la courbe un peu plus loin avant de s'en écarter ; à l'ordre 7, l'écart en x = π est de 0,08](img/tay-sin.svg)
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $a$ | point où l'on copie la fonction | rayon nominal, angle 0 |
+| $x - a$ | écart au point de copie | petit déplacement, petite corde |
+| $n!$ | factorielle : $1 \times 2 \times \dots \times n$ | $5! = 120$ |
+| $P_n$ | polynôme de Taylor d'ordre $n$ | calcul de $\cos$ dans une CN |
+| $M$ | majorant de la dérivée $(n+1)$-ième | $e^{0{,}2} < 1{,}25$ |
+| reste | $f(x) - P_n(x)$, l'erreur commise | flèche négligée d'une corde |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    D["Différentielle (F111) :<br/>ordre 1, la tangente"] --> T["Taylor :<br/>ordre n + reste"]
+    S["Suites :<br/>sommes de termes"] --> T
+    T --> I["Intégrer sans primitive :<br/>∫ e⁻ˣ² dx (loi normale)"]
+    T --> Q["Linéariser :<br/>sin θ ≈ θ (équa diff)"]
+    T --> V["Plusieurs variables (F311) :<br/>Taylor à 2 variables"]
+    T --> G["FAO :<br/>tolérance de corde"]
+```
+
+Le cours [dérivées et différentielles](derivees-differentielles.md) s'arrêtait à l'ordre 2 et chiffrait l'erreur avec « le premier terme négligé ». La formule de Taylor généralise les deux : n'importe quel ordre, et une borne sûre. Elle s'appuie sur les [suites](suites-limites.md) : un développement est une somme de termes de plus en plus petits.
+
+Elle sert ensuite partout où une fonction gêne :
+
+- **Intégrer une fonction sans primitive.** $e^{-x^2}$, la courbe de la [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md), n'a pas de primitive usuelle. On remplace $e^{-x^2}$ par $1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \dots$ et on intègre terme à terme : $\int_0^1 e^{-x^2}\,\mathrm{d}x \approx 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} - \frac{1}{1320} + \frac{1}{9360} \approx 0{,}74684$, pour une valeur exacte de 0,74682 ([calcul intégral](calcul-integral.md)).
+- **Linéariser une équation.** Dans les [équations différentielles](equations-differentielles.md), $\sin\theta \approx \theta$ rend linéaire l'équation d'un pendule ; Taylor dit jusqu'à quel angle c'est permis.
+- **Plusieurs variables.** La différentielle totale du cours [F311](fonctions-plusieurs-variables.md) est l'ordre 1 de Taylor pour une fonction de deux variables.
+- **Géométrie des parcours d'outil.** Remplacer un arc par des segments, c'est l'exercice pivot ; les [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) en sont la suite.
+
+# Exemple travaillé
+
+**Calculer $e^{0{,}2}$ avec seulement des multiplications et des additions, et garantir la précision.**
+
+**Étape 1, les dérivées en 0.** Toutes les dérivées de $e^x$ sont $e^x$, donc valent 1 en 0 :
+
+$$P_n(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \dots + \frac{x^n}{n!}$$
+
+**Étape 2, les approximations successives en $x = 0{,}2$.**
+
+$$P_1(0{,}2) = 1 + 0{,}2 = 1{,}2$$
+
+$$P_2(0{,}2) = 1{,}2 + \frac{0{,}04}{2} = 1{,}22$$
+
+$$P_3(0{,}2) = 1{,}22 + \frac{0{,}008}{6} \approx 1{,}221\,333$$
+
+**Étape 3, la borne de Lagrange.** La dérivée $(n+1)$-ième est encore $e^x$ ; entre 0 et 0,2 elle vaut au plus $e^{0{,}2}$. Sans calculatrice, on sait que $e < 3$, donc $e^{0{,}2} < 3^{0{,}2} \approx 1{,}246$ ; on prend $M = 1{,}25$.
+
+$$|R_1| \le 1{,}25 \times \frac{0{,}2^2}{2} = 0{,}025$$
+
+$$|R_2| \le 1{,}25 \times \frac{0{,}2^3}{6} \approx 0{,}001\,67$$
+
+$$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
+
+**Étape 4, comparer avec la vraie valeur.** $e^{0{,}2} = 1{,}221\,403$. Les erreurs réelles sont 0,0214 ; 0,0014 et 0,000 069 : **chacune est sous sa borne**. À l'ordre 3, on garantit 4 décimales justes avec trois multiplications.
+
+![1. eˣ, P₁ = 1 + x et P₂ = 1 + x + x²/2 entre −0,6 et 1, lecture en x = 0,2. 2. En échelle logarithmique, pour les ordres 1, 2 et 3 : borne de Lagrange 0,025 ; 0,0017 ; 0,00008 et erreur réelle 0,0214 ; 0,0014 ; 0,00007](img/tay-graphe-ex.svg)
+
+**Sur le graphe.** Panneau 1 : autour de 0,2, la tangente $P_1$ (orange) passe déjà près de $e^x$, et la parabole $P_2$ (vert) s'en écarte à peine jusqu'à 1. Panneau 2 : chaque barre bleue est l'erreur réelle en $x = 0{,}2$, chaque barre grise en pointillés la borne de Lagrange. L'échelle est logarithmique (chaque graduation est 10 fois plus petite que la précédente) : on voit chaque ordre gagner un facteur 15 à 20, et la borne rester toujours juste au-dessus de l'erreur.
+
+# Pièges classiques
+
+> **Piège classique** : oublier la factorielle. Le terme d'ordre 3 de $e^x$ est $\frac{x^3}{3!} = \frac{x^3}{6}$, pas $\frac{x^3}{3}$. Pour vérifier, dériver le terme trois fois : il doit rester $f'''(a)$, ici 1.
+
+> **Piège n°2** : utiliser le développement loin du point. Taylor est **local** : les polynômes de $\sin x$ en 0 partent à l'infini dès qu'on s'éloigne (dessin de $\sin$). Toujours borner le reste sur l'intervalle **réellement utilisé**, et recentrer en un autre point $a$ si besoin ($\sqrt{x}$ près de 100 se développe en $a = 100$, pas en 0).
+
+> **Piège n°3** : travailler en degrés. Les développements de $\sin$ et $\cos$ ne valent qu'en **radians** : $\sin 5° \approx 5$ est absurde, $\sin 0{,}0873 \approx 0{,}0873$ est juste.
+
+> **Piège n°4** : prendre un $M$ au hasard. $M$ doit majorer $|f^{(n+1)}|$ sur **tout** l'intervalle entre $a$ et $x$, pas seulement en $a$. Pour $\sqrt{x}$ entre 100 et 102, la dérivée troisième est la plus grande en 100 ; pour $e^x$ entre 0 et 0,2, elle est la plus grande en 0,2.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Racine carrée sans calculatrice
+
+On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a = 100$ (où la racine est connue).
+
+1. Calculer $f'$, $f''$, $f'''$ et leurs valeurs en 100.
+2. Écrire $P_1$ et $P_2$ en $a = 100$, puis calculer $P_1(102)$ et $P_2(102)$.
+3. Borner l'erreur de $P_2(102)$ avec le reste de Lagrange. Les 5 décimales sont-elles garanties ?
+
+**Solution**
+
+1. **Les dérivées.** $f(x) = x^{1/2}$ :
+
+   $$f'(x) = \frac{1}{2\sqrt{x}} \qquad f''(x) = -\frac{1}{4\,x^{3/2}} \qquad f'''(x) = \frac{3}{8\,x^{5/2}}$$
+
+   En 100 : $f(100) = 10$, $f'(100) = \frac{1}{20} = 0{,}05$, $f''(100) = -\frac{1}{4000} = -0{,}000\,25$.
+
+2. **Les polynômes**, avec $x - a = 2$ :
+
+   $$P_1(102) = 10 + 0{,}05 \times 2 = 10{,}1$$
+
+   $$P_2(102) = 10{,}1 + \frac{-0{,}000\,25}{2} \times 2^2 = 10{,}1 - 0{,}0005 = 10{,}0995$$
+
+3. **La borne.** $f'''$ décroît, donc entre 100 et 102 elle est au plus $f'''(100) = \frac{3}{8 \times 100\,000} = 0{,}000\,003\,75$ :
+
+   $$|R_2| \le 0{,}000\,003\,75 \times \frac{2^3}{3!} = 0{,}000\,005$$
+
+   L'erreur est d'au plus 0,000 005 : $\sqrt{102} \approx 10{,}0995$ à $5 \times 10^{-6}$ près. Les **5 décimales** sont garanties à une unité près sur la dernière. (Valeur exacte : 10,099 505, erreur réelle 0,000 004 9, juste sous la borne.)
+
+![1. √x entre 60 et 140 avec sa tangente P₁ et sa parabole P₂ en 100, confondues sur tout le tracé. 2. Zoom en x = 102 : P₁ = 10,1 est 0,0005 au-dessus ; P₂ = 10,0995 et √102 = 10,099505 sont séparés de 0,000005, invisible à cette échelle](img/tay-graphe-ex1.svg)
+
+**Sur le graphe.** Panneau 1 : entre 60 et 140, la tangente et la parabole en 100 restent si près de $\sqrt{x}$ qu'on les distingue à peine. Panneau 2 : en zoomant sur $x = 102$, la tangente ($P_1 = 10{,}1$) est 0,0005 au-dessus de la vraie valeur ; la parabole ($P_2 = 10{,}0995$) est cent fois plus proche, au point que les deux marques se superposent.
+
+## Exercice 2 — Combien de termes pour calculer un cosinus ?
+
+Une commande numérique calcule $\cos x$ pour $x$ entre 0 et $\frac{\pi}{4}$ (les autres angles s'y ramènent par symétrie) avec le polynôme
+
+$$P_{2m}(x) = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \dots \pm \frac{x^{2m}}{(2m)!}$$
+
+On exige une erreur inférieure à $10^{-9}$.
+
+1. Montrer que l'erreur est au plus $\dfrac{(\pi/4)^{2m+2}}{(2m+2)!}$.
+2. Calculer cette borne pour $2m = 2, 4, 6, 8, 10$. Combien de termes faut-il ?
+
+**Solution**
+
+1. **Majorant des dérivées.** Toutes les dérivées de $\cos$ sont $\pm\cos$ ou $\pm\sin$, donc $|f^{(k)}| \le 1$ : $M = 1$. Le terme en $x^{2m+1}$ est nul (puissance impaire), donc $P_{2m} = P_{2m+1}$, et on peut utiliser le reste d'ordre $2m + 1$ :
+
+   $$|R| \le 1 \times \frac{|x|^{2m+2}}{(2m+2)!} \le \frac{(\pi/4)^{2m+2}}{(2m+2)!}$$
+
+2. **Les bornes**, avec $\frac{\pi}{4} \approx 0{,}785$ :
+
+   | Dernier terme gardé | Borne de l'erreur | Tenu ? |
+   |---|---|---|
+   | $x^2$ | $\frac{0{,}785^4}{4!} \approx 0{,}016$ | non |
+   | $x^4$ | $\frac{0{,}785^6}{6!} \approx 3{,}3 \times 10^{-4}$ | non |
+   | $x^6$ | $\frac{0{,}785^8}{8!} \approx 3{,}6 \times 10^{-6}$ | non |
+   | $x^8$ | $\frac{0{,}785^{10}}{10!} \approx 2{,}5 \times 10^{-8}$ | non |
+   | $x^{10}$ | $\frac{0{,}785^{12}}{12!} \approx 1{,}2 \times 10^{-10}$ | **oui** |
+
+   Il faut aller jusqu'au terme en $x^{10}$, soit **6 termes** ($1$, $x^2$, $x^4$, $x^6$, $x^8$, $x^{10}$). C'est pour cela qu'on ramène l'angle entre 0 et $\frac{\pi}{4}$ : sur $[0 \,; \pi]$, il en faudrait bien plus.
+
+```python run
+from math import cos, pi, factorial
+x = pi / 4
+for m in range(1, 6):
+    P = sum((-1)**k * x**(2*k) / factorial(2*k) for k in range(m + 1))
+    borne = x**(2*m + 2) / factorial(2*m + 2)
+    print(f"jusqu'à x^{2*m:<2} : erreur réelle {abs(cos(x) - P):.1e}, borne {borne:.1e}")
+```
+
+![1. cos x, P₂ = 1 − x²/2 et P₄ entre 0 et π ; dans la zone utile [0 ; π/4], les trois courbes sont confondues. 2. Borne de l'erreur sur [0 ; π/4] en échelle log : 0,016 ; 3,3·10⁻⁴ ; 3,6·10⁻⁶ ; 2,5·10⁻⁸ ; 1,2·10⁻¹⁰ ; seule la dernière passe sous 10⁻⁹](img/tay-graphe-ex2.svg)
+
+**Sur le graphe.** Panneau 1 : dans la zone utile (bande bleue, de 0 à $\frac{\pi}{4}$), $P_2$ et $P_4$ sont déjà collés à $\cos x$ ; ils ne s'en écartent qu'au-delà de $\frac{\pi}{2}$. Panneau 2 : en échelle logarithmique, chaque paire de termes ajoutée fait descendre la borne de deux graduations environ ; seule la barre de $P_{10}$ (verte) passe sous la ligne rouge de $10^{-9}$.
+
+## Exercice 3 — Tolérance de corde d'un parcours d'outil (exercice pivot : FAO)
+
+**Énoncé.** Un logiciel de FAO transforme le contour d'une pièce en suite de segments (des déplacements G1) que la commande numérique exécute. Sur un congé en quart de cercle de rayon $R = 50$ mm, chaque segment est une **corde** de longueur $L$ ; entre la corde et l'arc, la matière laissée ou enlevée en trop est la **flèche** $e$. Le bureau des méthodes fixe une **tolérance de corde** $e \le 0{,}01$ mm.
+
+![1. Quart de cercle de rayon R = 50 remplacé par 4 cordes (dessin à l'échelle : L = 19,5 et e = 0,96). 2. Agrandissement d'une corde : triangle rectangle O, H, A avec OA = R, AH = L/2, OH = R − e ; la flèche e sépare le milieu H de la corde du milieu M de l'arc](img/tay-corde.svg)
+
+1. Avec le théorème de Pythagore dans le triangle $OHA$, montrer que $e = R - \sqrt{R^2 - \frac{L^2}{4}}$.
+2. Avec le développement de $\sqrt{1 - u}$ en 0, montrer que $e \approx \dfrac{L^2}{8R}$, et chiffrer le terme suivant.
+3. En déduire la longueur de corde maximale pour $e \le 0{,}01$ mm, puis le nombre de segments du quart de cercle. Que devient-il pour une tolérance de 0,001 mm ?
+
+**Solution**
+
+1. **Pythagore.** $H$ est le milieu de la corde, $OH \perp AB$ :
+
+   $$(R - e)^2 + \left(\frac{L}{2}\right)^2 = R^2$$
+
+   $$R - e = \sqrt{R^2 - \frac{L^2}{4}} \qquad e = R - \sqrt{R^2 - \frac{L^2}{4}}$$
+
+2. **Taylor.** On met $R$ en facteur, avec $u = \frac{L^2}{4R^2}$, petit :
+
+   $$e = R\left(1 - \sqrt{1 - u}\right)$$
+
+   Le développement de $(1 + x)^{1/2}$ avec $x = -u$ donne
+
+   $$\sqrt{1 - u} \approx 1 - \frac{u}{2} - \frac{u^2}{8}$$
+
+   $$e \approx R\left(\frac{u}{2} + \frac{u^2}{8}\right) = \frac{L^2}{8R} + \frac{L^4}{128\,R^3}$$
+
+   Le premier terme est la formule des ateliers, $e \approx \frac{L^2}{8R}$. Le second est minuscule : pour $L = 2$ mm et $R = 50$ mm, $\frac{16}{128 \times 125\,000} = 10^{-6}$ mm.
+
+3. **Longueur de corde et nombre de segments.**
+
+   $$\frac{L^2}{8R} \le 0{,}01 \quad\Longleftrightarrow\quad L \le \sqrt{8 \times 50 \times 0{,}01} = 2{,}00 \text{ mm}$$
+
+   Le quart de cercle mesure $\frac{\pi R}{2} \approx 78{,}54$ mm. Une corde de 2 mm couvre un arc à peine plus long ($2R \arcsin\frac{L}{2R} \approx 2{,}0001$ mm), donc
+
+   $$n = \frac{78{,}54}{2{,}0001} \approx 39{,}3 \quad\Rightarrow\quad 40 \text{ segments}$$
+
+   Pour $e \le 0{,}001$ mm : $L \le \sqrt{8 \times 50 \times 0{,}001} \approx 0{,}632$ mm, et $\frac{78{,}54}{0{,}632} \approx 124{,}2$, soit **125 segments**. Diviser la tolérance par 10 ne divise $L$ que par $\sqrt{10} \approx 3{,}16$ : le programme est 3 fois plus long, pas 10 fois.
+
+```python run
+from math import sqrt, pi, asin, ceil
+R = 50.0
+for e in (0.01, 0.001):
+    L = sqrt(8 * R * e)
+    exacte = R - sqrt(R**2 - L**2 / 4)
+    arc = 2 * R * asin(L / (2 * R))
+    print(f"e = {e} mm : L = {L:.3f} mm, flèche exacte {exacte:.6f} mm, {ceil(pi * R / 2 / arc)} segments")
+```
+
+![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)
+
+**Sur le graphe.** Panneau 1 : la flèche exacte (noir) et l'approximation de Taylor $\frac{L^2}{8R}$ (orange pointillé) restent confondues tant que la corde est petite devant le rayon ; elles ne se séparent visiblement qu'au-delà de 30 mm (à 40 mm : 4,17 contre 4,00). Panneau 2 : dans la zone utile, les deux courbes sont superposées ; elles coupent la ligne de tolérance de 0,01 mm en $L = 2{,}00$ mm.
+
+**Décision : on règle la FAO avec une tolérance de corde de 0,01 mm, soit des segments d'au plus 2 mm et 40 segments par quart de cercle de rayon 50. Pour une finition à 0,001 mm, on passe à 125 segments ; la formule $L = \sqrt{8Re}$, tirée de Taylor, suffit pour régler le logiciel.**
+
+# Ce qu'il faut retenir
+
+- Le polynôme de Taylor recopie les dérivées de $f$ en $a$ :
+  - $\boldsymbol{P_n(x) = \displaystyle\sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\,(x-a)^k}$
+- Le reste de Lagrange borne l'erreur :
+  - $\boldsymbol{|f(x) - P_n(x)| \le M\,\dfrac{|x-a|^{n+1}}{(n+1)!}}$
+- Les développements usuels en 0 :
+  - $\boldsymbol{e^x = 1 + x + \dfrac{x^2}{2} + \dfrac{x^3}{6} + \dots}$
+  - $\boldsymbol{\sin x = x - \dfrac{x^3}{6} + \dots}$
+  - $\boldsymbol{\cos x = 1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} - \dots}$
+  - $\boldsymbol{(1 + x)^\alpha = 1 + \alpha x + \dfrac{\alpha(\alpha - 1)}{2}\,x^2 + \dots}$
+- Flèche d'une corde (FAO) :
+  - $\boldsymbol{e \approx \dfrac{L^2}{8R}}$
+- Image mentale : un polynôme qui copie la courbe en un point, dérivée par dérivée, et colle de plus en plus loin.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Approcher une fonction près de $a$ | $P_n(x) = \sum \frac{f^{(k)}(a)}{k!}(x-a)^k$ | Exemple travaillé |
+| Garantir une précision | reste de Lagrange $M\frac{\lvert x-a\rvert^{n+1}}{(n+1)!}$ | Exemple, exercice 1 |
+| Choisir le point de développement | là où la fonction est connue ($\sqrt{100}$) | Exercice 1 |
+| Choisir le nombre de termes | borne sous la tolérance | Exercice 2 |
+| Régler une tolérance de corde | $e \approx \frac{L^2}{8R}$, $L = \sqrt{8Re}$ | Exercice 3 |
+| Intégrer une fonction sans primitive | intégrer le développement terme à terme | Le lien dans le fil rouge |
+
+# Ressources et liens
+
+- [YouTube — formule de Taylor, intuition géométrique](https://www.youtube.com/results?search_query=formule+de+Taylor+intuition+g%C3%A9om%C3%A9trique)
+- [YouTube — reste de Lagrange, exercices](https://www.youtube.com/results?search_query=Taylor+Lagrange+reste+exercice+corrig%C3%A9)
+- [YouTube — tolérance de corde FAO](https://www.youtube.com/results?search_query=tol%C3%A9rance+de+corde+FAO+usinage)
+- [L'Université Numérique — module maths](https://moodle.luniversitenumerique.fr/course/section.php?id=3291)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

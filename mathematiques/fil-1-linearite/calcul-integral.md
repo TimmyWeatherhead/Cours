@@ -2,11 +2,11 @@
 titre: Calcul intégral (F211)
 niveau: avance
 tags: [but-gmp, F211, par parties, changement de variable, intégrale impropre, moment quadratique, MTBF]
-ordre: 8
+ordre: 9
 resume: Trois outils pour intégrer les vraies courbes de l'atelier : par parties pour un produit, changement de variable pour une composée, passage à la limite pour une borne infinie. Énergie d'un démarrage, moment quadratique d'une poutre, durée de vie moyenne d'un capteur.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F211 (S2)** · **Vient de** : [intégrales (Tle)](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md) · **Sert à** : [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4)
+> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F211 (S2)** · **Vient de** : [intégrales (Tle)](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [formule de Taylor](formule-taylor.md) · **Sert à** : [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4)
 
 # Ce que la notion représente
 

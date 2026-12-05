@@ -2,7 +2,7 @@
 titre: Fonctions de plusieurs variables (F311)
 niveau: avance
 tags: [but-gmp, F311, dérivées partielles, gradient, différentielle totale, incertitudes, intégrale double, moment quadratique]
-ordre: 9
+ordre: 10
 resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gradient, différentielle totale pour propager les incertitudes de mesure, et intégrales doubles pour les sections, les centres de gravité et les moments quadratiques.
 ---
 
