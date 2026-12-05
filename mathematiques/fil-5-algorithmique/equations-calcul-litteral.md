@@ -1,121 +1,276 @@
 ---
-titre: Équations et calcul littéral : inverser les formules
+titre: Équations et calcul littéral : remonter une formule
 niveau: debutant
-tags: [3eme, équations, calcul littéral, inverse de formule, vitesse]
+tags: [3eme, équations, calcul littéral, inverser une formule, vitesse de coupe]
 ordre: 1
-resume: Une formule est une machine à double sens : on apprend à la remonter à l'envers, c'est le geste fondateur de l'algorithmique.
+resume: Une formule se lit dans les deux sens : dans l'un elle calcule, dans l'autre on la résout en défaisant les opérations dans l'ordre inverse. À l'atelier, c'est trouver la fréquence de broche ou le diamètre à partir d'une vitesse de coupe imposée.
 ---
 
-> **Fil rouge 5 (algorithmique & résolution)** · **Point de départ du fil** · **Sert à** : [boucles et organigrammes](algorithmique-boucles.md) (2nde), [dichotomie](dichotomie.md) (Tle), [moindres carrés](moindres-carres.md) (BUT)
+> **Fil rouge 5 (logique & algorithmique)** · **Point de départ du fil** · **Vient de** : [proportionnalité et fonctions](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [boucles et organigrammes](algorithmique-boucles.md) → [dichotomie](dichotomie.md) → [moindres carrés](moindres-carres.md), réglage des machines
 
 # Ce que la notion représente
 
-Une formule se lit dans les deux sens. Dans un sens, elle **calcule** ; dans l'autre, elle **se résout**. Résoudre, c'est remonter le film du calcul à l'envers, en défaisant une opération à la fois.
+## Une formule est une machine à calculer
+
+À l'atelier, la vitesse de coupe se calcule avec
+
+$$V_c = \frac{\pi \times D \times N}{1000}$$
+
+($V_c$ en m/min, $D$ le diamètre en mm, $N$ la fréquence de rotation en tr/min). On peut voir cette formule comme une **chaîne de machines** : on entre $D$, on multiplie par $\pi$, puis par $N$, puis on divise par 1000, et le résultat sort. Dans ce sens, il suffit de faire les opérations dans l'ordre.
+
+Mais souvent, la question est posée **à l'envers**. Le fabricant d'outils impose la vitesse de coupe ; la machine tourne à une fréquence donnée ; on cherche le diamètre. On connaît la sortie, on cherche l'entrée.
+
+## Résoudre, c'est faire marcher la machine à l'envers
+
+Pour remonter la chaîne, on **défait** chaque opération par l'opération contraire : une multiplication se défait par une division, une addition par une soustraction. Et on les défait **dans l'ordre inverse** : la dernière opération faite est la première défaite, comme on enlève d'abord ses chaussures avant ses chaussettes.
+
+![1. Le calcul en avant : D = 47,7 mm, × π, × 1200, ÷ 1000, donne Vc ≈ 180 m/min. 2. Le calcul à l'envers : Vc = 180, × 1000, ÷ 1200, ÷ π, redonne D ≈ 47,7 mm](img/equations-machine.svg)
+
+## Une équation est une balance
+
+Une équation dit que deux quantités sont **égales**, comme les deux plateaux d'une balance en équilibre. On peut faire n'importe quelle opération, à condition de la faire **sur les deux plateaux** : l'équilibre est conservé. Dans $2x + 5 = 13$, on retire 5 des deux côtés, puis on partage les deux côtés en deux : il reste $x = 4$.
+
+![La balance 2x + 5 = 13 : 1. deux boîtes x et 5 unités à gauche, 13 unités à droite. 2. On retire 5 unités de chaque côté : 2x = 8. 3. On partage chaque côté en deux : x = 4](img/equations-balance.svg)
 
 ```mermaid
-flowchart LR
-    D["Données (D, N)"] -->|"Vc = π·D·N / 1000<br/>calcule en avant"| R["Résultat Vc"]
-    R -->|"je connais Vc : je remonte<br/>en défaisant les opérations"| D
-    K["Méthode : défaire les opérations<br/>dans l'ordre inverse"]
+flowchart TB
+    F["Formule<br/>Vc = π D N / 1000"] --> A["En avant<br/>je calcule Vc"]
+    F --> R["À l'envers<br/>je cherche D ou N"]
+    R --> O["Défaire<br/>ordre inverse"]
+    R --> B["Balance<br/>deux côtés"]
+    O --> V["Vérifier<br/>en avant"]
+    B --> V
 ```
 
-> **À retenir** : la résolution n'est pas une recette magique, c'est le **parcours inverse** du calcul. Ce geste — "je connais le résultat, je cherche l'entrée" — est exactement ce qu'un algorithme fera à grande échelle avec la dichotomie au lycée.
+> **À retenir** : résoudre, ce n'est pas une recette magique, c'est **rembobiner le calcul**. Ce geste, « je connais le résultat, je cherche l'entrée », est le point de départ de tout le fil : quand on ne pourra plus rembobiner à la main, un algorithme le fera par essais.
 
-# La formule
+# Les formules
 
-Pour une équation du type $ax + b = c$ :
+## L'équation du premier degré
 
-$$ax + b = c \;\Longleftrightarrow\; ax = c - b \;\Longleftrightarrow\; x = \frac{c-b}{a}$$
+Pour une équation $ax + b = c$ (avec $a \neq 0$), on défait d'abord l'addition, puis la multiplication :
 
-**Règle d'or** : chaque opération faite sur un côté doit être faite sur l'autre. On défait dans l'**ordre inverse** des opérations (d'abord − b, puis ÷ a).
+$$ax + b = c$$
+
+$$ax = c - b$$
+
+$$x = \frac{c - b}{a}$$
+
+Par exemple, pour $2x + 5 = 13$ : $2x = 13 - 5 = 8$, puis $x = \frac{8}{2} = 4$.
+
+**Ce que cela représente.** On trace la droite $y = ax + b$ et la ligne horizontale $y = c$. La solution est l'**abscisse du point où elles se croisent** : c'est l'entrée $x$ qui donne la sortie $c$. Pour $y = 2x + 5$ et $y = 13$, les deux se croisent en $x = 4$ (dessin). Résoudre, c'est lire la droite **à l'envers** : partir de la hauteur, rejoindre la droite, descendre sur l'axe.
+
+![La droite y = 2x + 5 et la ligne y = 13 se croisent au point (4 ; 13) : la solution de 2x + 5 = 13 est x = 4](img/equations-droite.svg)
+
+## Inverser une formule à plusieurs lettres
+
+Une formule d'atelier relie plusieurs grandeurs. On peut l'inverser pour **n'importe laquelle** d'entre elles, avec la même méthode. Partant de $V_c = \frac{\pi D N}{1000}$, on multiplie les deux côtés par 1000, puis on divise par ce qui accompagne la lettre cherchée :
+
+$$N = \frac{1000 \times V_c}{\pi \times D}$$
+
+$$D = \frac{1000 \times V_c}{\pi \times N}$$
+
+**Ce que cela représente.** Pour une vitesse de coupe imposée, la formule de $N$ montre que **plus le diamètre est grand, plus il faut tourner lentement**. Le produit $D \times N$ reste constant : la courbe de $N$ en fonction de $D$ est une **hyperbole**. Pour $V_c = 180$ m/min, un outil de 20 mm doit tourner à environ 2865 tr/min, un outil de 50 mm à environ 1146 tr/min (dessin) :
+
+$$N = \frac{180\,000}{\pi \times 20} \approx 2865 \qquad N = \frac{180\,000}{\pi \times 50} \approx 1146$$
+
+![La courbe N = 180 000 / (π D) pour D de 10 à 100 mm, à Vc = 180 m/min : 2865 tr/min pour D = 20 mm, 1146 tr/min pour D = 50 mm](img/equations-hyperbole.svg)
 
 | Je connais | Je cherche | Je fais |
 |---|---|---|
-| N et D | Vc | calcul direct |
-| Vc et D | N | $N = \dfrac{V_c \times 1000}{\pi D}$ |
-| Vc et N | D | $D = \dfrac{V_c \times 1000}{\pi N}$ |
+| $D$ et $N$ | $V_c$ | calcul direct, $V_c = \frac{\pi D N}{1000}$ |
+| $V_c$ et $D$ | $N$ | $N = \frac{1000\,V_c}{\pi D}$ |
+| $V_c$ et $N$ | $D$ | $D = \frac{1000\,V_c}{\pi N}$ |
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $x$ | l'inconnue, la valeur cherchée | le diamètre à dresser |
+| $a$, $b$, $c$ | les nombres connus | coefficients d'une formule |
+| $V_c$ | vitesse de coupe (m/min) | 180 m/min pour un acier |
+| $N$ | fréquence de rotation (tr/min) | 1200 tr/min au mandrin |
+| $D$ | diamètre (mm) | diamètre de la pièce ou de la fraise |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Proportionnalité et<br/>produit en croix (fil 1, 3ème)"] --> N["Inverser les formules<br/>(3ème)"] --> B["Boucles : tester<br/>des valeurs (2nde)"]
-    B --> D["Dichotomie : inverser<br/>par essais (Tle)"]
-    D --> M["Moindres carrés : inverser<br/>par ajustement (BUT)"]
+flowchart TB
+    P["Proportionnalité<br/>(fil 1)"] --> N["Remonter<br/>une formule"]
+    N --> B["Boucles :<br/>essayer des valeurs"]
+    B --> D["Dichotomie :<br/>encadrer"]
+    D --> M["Moindres carrés :<br/>ajuster"]
 ```
 
-Le fil 1 donnait la proportionnalité — la formule la plus simple. Ici on l'inverse. Puis quand l'inversion exacte devient impossible (équation non inversible à la main), l'algorithme prend le relais : au lieu de défaire, **essayer** des valeurs et se rapprocher. C'est le même besoin, résolu par des moyens de plus en plus puissants.
+Le fil 1 a donné la [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md), la formule la plus simple ($y = kx$, qu'on inverse en $x = \frac{y}{k}$). Ce cours généralise le geste à toutes les formules qu'on sait défaire opération par opération.
+
+Mais certaines équations ne se défont pas à la main. La suite du fil répond au même besoin, « je connais la sortie, je cherche l'entrée », avec des moyens de plus en plus puissants : les [boucles](algorithmique-boucles.md) essaient des valeurs une à une, la [dichotomie](dichotomie.md) encadre la solution en coupant l'intervalle en deux, les [moindres carrés](moindres-carres.md) trouvent les paramètres d'un modèle à partir de mesures.
 
 # Exemple travaillé
 
-**Vitesse de coupe en tournage.** La formule usine est $V_c = \dfrac{\pi \times D \times N}{1000}$ (Vc en m/min, D en mm, N en tr/min).
+**Quel diamètre dresser ?** Un acier se tourne à $V_c = 180$ m/min. Le mandrin est réglé à $N = 1200$ tr/min. À quel diamètre la vitesse de coupe est-elle exactement celle demandée ?
 
-Un acier exige $V_c = 180$ m/min ; le mandrin tourne à $N = 1200$ tr/min. Quel diamètre faut-il dresser ?
+**Étape 1, écrire l'équation.** On remplace ce qu'on connaît :
 
-1. Je remonte : $180 = \dfrac{\pi D \times 1200}{1000}$.
-2. $180 \times 1000 = \pi D \times 1200$ → $180\,000 = 3770\,D$.
-3. $D = \dfrac{180\,000}{3770} \approx 47{,}7$ mm.
-4. **Vérification** : $\dfrac{\pi \times 47{,}7 \times 1200}{1000} \approx 179{,}9$ ✓. Le parcours inverse est exact.
+$$180 = \frac{\pi \times D \times 1200}{1000}$$
+
+**Étape 2, défaire la division par 1000.** On multiplie les deux côtés par 1000 :
+
+$$180\,000 = \pi \times 1200 \times D \approx 3770 \times D$$
+
+**Étape 3, défaire la multiplication.** On divise les deux côtés par $\pi \times 1200$ :
+
+$$D = \frac{180\,000}{\pi \times 1200} \approx 47{,}7 \text{ mm}$$
+
+**Étape 4, vérifier en avant.** On recalcule la vitesse de coupe avec $D = 47{,}7$ :
+
+$$V_c = \frac{\pi \times 47{,}7 \times 1200}{1000} \approx 179{,}8 \text{ m/min} \;✓$$
+
+L'écart de 0,2 m/min vient de l'arrondi de $D$ au dixième.
+
+```python run
+import math
+Vc, N = 180, 1200
+D = 1000 * Vc / (math.pi * N)
+print(f"D = {D:.2f} mm")
+print(f"vérification : Vc = {math.pi * D * N / 1000:.1f} m/min")
+```
+
+![La droite Vc = π × D × 1200 / 1000 ≈ 3,77 D pour D de 0 à 80 mm, et la ligne Vc = 180 m/min : elles se croisent en D ≈ 47,7 mm](img/equations-graphe-ex.svg)
+
+**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite de pente $\frac{\pi \times 1200}{1000} \approx 3{,}77$. On part de 180 sur l'axe vertical, on rejoint la droite, on descend : 47,7 mm. C'est exactement le calcul de l'étape 3, lu sur le dessin.
+
+**Étape 5, interpréter.** En tournage, le diamètre diminue à chaque passe. Si la fréquence reste à 1200 tr/min, la vitesse de coupe baisse avec lui. Sur une pièce de 30 mm, elle ne vaudrait plus que $3{,}77 \times 30 \approx 113$ m/min.
 
 # Pièges classiques
 
-> **Piège classique** : inverser dans le mauvais ordre. Dans $2x + 5 = 13$, diviser par 2 **avant** de soustraire 5 donne $x + 5 = 6{,}5$ — faux. On défait **d'abord la somme** (−5), **ensuite** le produit (÷2) : ordre inverse des opérations.
+> **Piège classique** : défaire dans le mauvais ordre. Dans $2x + 5 = 13$, diviser d'abord par 2 donne $x + 2{,}5 = 6{,}5$, donc $x = 4$ : ça marche, mais à condition de diviser **aussi** le 5. Celui qui écrit $x + 5 = 6{,}5$ trouve $x = 1{,}5$, faux. Défaire d'abord l'addition, puis la multiplication, évite le piège.
 
-> **Piège n°2** : oublier de faire l'opération des deux côtés. Écrire $ax = c - b$ en ne retirant b qu'à gauche : l'égalité est détruite. L'équation est une balance.
+> **Piège n°2** : ne faire l'opération que d'un côté. Passer de $3x - 7 = 14$ à $3x = 14$ en « effaçant » le $-7$ casse la balance et donne $x = 4{,}67$ au lieu de 7. Toute opération se fait sur les deux côtés : ici, ajouter 7 des deux côtés.
 
-> **Piège n°3** : erreurs d'unités en remontant. $V_c$ en m/min et D en mm : le facteur 1000 de la formule fait le pont. En inversant, le facteur 1000 change de côté et de rôle — le vérifier par un calcul direct (étape 4 de l'exemple).
+> **Piège n°3** : se tromper d'unités en remontant. $V_c$ est en m/min et $D$ en mm : c'est le facteur 1000 qui fait le pont. Si on l'oublie, on trouve $D \approx 0{,}048$, un diamètre en mètres pris pour des millimètres. Le contrôle : recalculer en avant, comme à l'étape 4.
 
 # Exercices corrigés
 
-## Exercice 1 — Équations simples
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-Résoudre : a) $3x - 7 = 14$ ; b) $\dfrac{x}{4} + 2 = 9$ ; c) $5(x + 3) = 40$.
+## Exercice 1 — Trois équations
 
-**Solution**
+Résoudre :
 
-a) $3x = 21$, $x = 7$. b) $\dfrac{x}{4} = 7$, $x = 28$. c) $x + 3 = 8$, $x = 5$ (on divise d'abord les deux côtés par 5 : défait la parenthèse sans la développer).
-
-## Exercice 2 — Fréquence de broche (exercice pivot)
-
-**Énoncé.** On fraise de l'aluminium avec une fraise de 12 mm ; le fabricant impose $V_c = 250$ m/min.
-
-1. Calculer N pour D = 12 mm.
-2. La fraise, réaffûtée, ne mesure plus que D = 11 mm. Recalculer N. Que remarque-t-on ?
+1. $3x - 7 = 14$
+2. $\frac{x}{4} + 2 = 9$
+3. $5(x + 3) = 40$
 
 **Solution**
 
-1. $N = \dfrac{250 \times 1000}{\pi \times 12} \approx 6631$ tr/min.
-2. $N = \dfrac{250\,000}{\pi \times 11} \approx 7234$ tr/min. Le diamètre a baissé de 8 %, mais la vitesse a dû monter de 9 % : la relation est **inverse** (N et D) pour une Vc imposée. En tournage, où le diamètre change à chaque passe, la commande numérique peut recalculer N en continu pour garder la même Vc (mode « vitesse de coupe constante »).
+1. **Défaire la soustraction, puis la multiplication.**
 
-## Exercice 3 — Remonter une chaîne de formules
+   $$3x = 14 + 7 = 21 \qquad x = \frac{21}{3} = 7$$
 
-**Énoncé.** Un ressort suit $F = k \cdot x$ avec k = 25 N/mm. On mesure F = 180 N.
+   Vérification : $3 \times 7 - 7 = 14$ ✓.
 
-1. Quel allongement x ?
-2. Si x est lui-même relié au débattement total par $x = \dfrac{d}{4}$, quel débattement d ?
+2. **Défaire l'addition, puis la division.**
+
+   $$\frac{x}{4} = 9 - 2 = 7 \qquad x = 7 \times 4 = 28$$
+
+   Vérification : $\frac{28}{4} + 2 = 9$ ✓.
+
+3. **Défaire la multiplication par 5 en premier**, puisque c'est la dernière opération faite (la parenthèse est calculée avant) :
+
+   $$x + 3 = \frac{40}{5} = 8 \qquad x = 8 - 3 = 5$$
+
+   Vérification : $5 \times (5 + 3) = 40$ ✓.
+
+![Trois graphes : 1. la droite y = 3x − 7 coupe y = 14 en x = 7. 2. la droite y = x/4 + 2 coupe y = 9 en x = 28. 3. la droite y = 5(x + 3) coupe y = 40 en x = 5](img/equations-graphe-ex1.svg)
+
+**Sur le graphe.** Chaque équation est une droite coupée par une ligne horizontale. On lit les trois solutions sur l'axe horizontal : 7, 28 et 5. La droite du panneau 2 monte lentement (pente $\frac{1}{4}$) : il faut aller loin, jusqu'à 28, pour atteindre la hauteur 9. Celle du panneau 3 monte vite (pente 5) : la solution arrive tôt.
+
+## Exercice 2 — Remonter une chaîne de formules
+
+Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesure un effort $F = 180$ N. Dans le mécanisme, l'allongement $x$ du ressort vaut le quart du débattement $d$ de la pédale : $x = \frac{d}{4}$.
+
+1. Calculer l'allongement $x$.
+2. En déduire le débattement $d$.
 
 **Solution**
 
-1. $x = F/k = 180/25 = 7{,}2$ mm. 2. $d = 4x = 28{,}8$ mm. On a inversé deux formules en chaîne — le schéma du parcours inverse s'applique à chaque étage.
+1. **Inverser la loi du ressort.** On divise les deux côtés par $k$ :
+
+   $$x = \frac{F}{k} = \frac{180}{25} = 7{,}2 \text{ mm}$$
+
+2. **Inverser la seconde formule.** On multiplie les deux côtés par 4 :
+
+   $$d = 4 \times x = 4 \times 7{,}2 = 28{,}8 \text{ mm}$$
+
+   Vérification en avant : $x = \frac{28{,}8}{4} = 7{,}2$ mm, puis $F = 25 \times 7{,}2 = 180$ N ✓.
+
+![1. La droite F = 25 x : l'effort 180 N correspond à x = 7,2 mm. 2. La droite x = d / 4 : l'allongement 7,2 mm correspond à d = 28,8 mm](img/equations-graphe-ex2.svg)
+
+**Sur le graphe.** On remonte deux droites l'une après l'autre. Panneau 1 : de 180 N sur l'axe vertical à 7,2 mm sur l'axe horizontal. Panneau 2 : ces 7,2 mm deviennent la hauteur de départ, et on descend sur 28,8 mm. Une chaîne de formules se remonte **étage par étage**, en commençant par le dernier.
+
+## Exercice 3 — Fréquence de broche d'une fraise réaffûtée (exercice pivot : usinage)
+
+**Énoncé.** On fraise de l'aluminium avec une fraise de diamètre 12 mm. Le fabricant impose $V_c = 250$ m/min. La broche de la machine ne dépasse pas 8000 tr/min.
+
+![1. La fraise neuve de 12 mm et la même fraise réaffûtée à 11 mm, avec la vitesse de coupe à la périphérie. 2. Le calcul à l'envers : Vc = 250 m/min, × 1000, ÷ π, ÷ D, donne N](img/equations-fraise.svg)
+
+1. Calculer la fréquence de rotation $N$ pour $D = 12$ mm.
+2. Réaffûtée, la fraise ne mesure plus que 11 mm. Recalculer $N$. Que remarque-t-on ?
+3. Jusqu'à quel diamètre peut-on réaffûter la fraise en gardant $V_c = 250$ m/min sur cette machine ?
+
+**Solution**
+
+1. **Fraise neuve.**
+
+   $$N = \frac{1000 \times 250}{\pi \times 12} \approx 6631 \text{ tr/min}$$
+
+2. **Fraise réaffûtée.**
+
+   $$N = \frac{250\,000}{\pi \times 11} \approx 7234 \text{ tr/min}$$
+
+   Le diamètre a baissé d'environ 8 %, et la fréquence a dû **monter** d'environ 9 % :
+
+   $$\frac{11}{12} \approx 0{,}917 \qquad \frac{7234}{6631} \approx 1{,}091$$
+
+   À vitesse de coupe imposée, $N$ et $D$ varient **en sens inverse** : leur produit reste constant.
+
+3. **Diamètre minimal.** On inverse la formule pour $D$, avec la fréquence maximale :
+
+   $$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
+
+   En dessous d'environ 10 mm, la broche ne tourne plus assez vite pour tenir 250 m/min. **Décision** : on peut réaffûter la fraise jusqu'à 10 mm ; plus petite, elle travaillera en dessous de la vitesse conseillée (moins bon état de surface en aluminium), ou elle ira sur une machine plus rapide.
+
+![La courbe N = 250 000 / (π D) pour D de 6 à 20 mm : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm ; la limite de broche 8000 tr/min coupe la courbe en D ≈ 9,95 mm](img/equations-graphe-ex3.svg)
+
+**Sur le graphe.** La courbe est l'hyperbole $N = \frac{250\,000}{\pi D}$. Les deux points calculés y sont : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm. La ligne violette est la limite de la broche, 8000 tr/min. Elle coupe la courbe en $D \approx 9{,}95$ mm : à gauche de ce point, la courbe passe au-dessus de la limite, et la machine ne suit plus.
+
+**Remonter une formule ne sert pas qu'à trouver une valeur : en y mettant les limites de la machine, on trouve les limites du réglage.**
 
 # Ce qu'il faut retenir
 
-- Résoudre = défaire le calcul, opération par opération, **ordre inverse**.
-- Règle d'or : toute opération des deux côtés (la balance).
-- Vérifier en recalculant en avant : c'est gratuit et il ne ment pas.
-- Image mentale : le film du calcul rembobiné.
+- Résoudre, c'est défaire le calcul, opération par opération, dans l'ordre inverse :
+  - $\boldsymbol{ax + b = c \iff x = \dfrac{c - b}{a}}$
+- Une équation est une balance : toute opération se fait des deux côtés.
+- Une formule s'inverse pour chacune de ses lettres :
+  - $\boldsymbol{V_c = \dfrac{\pi D N}{1000}}$
+  - $\boldsymbol{N = \dfrac{1000\,V_c}{\pi D}}$
+  - $\boldsymbol{D = \dfrac{1000\,V_c}{\pi N}}$
+- Vérifier en recalculant en avant : c'est rapide et ça ne ment pas.
+- Image mentale : le film du calcul rembobiné, ou la droite lue à l'envers.
+- En GMP : vitesse de coupe, fréquence de broche, ressorts, toutes les formules de dimensionnement.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Résoudre $ax + b = c$ | $x = \frac{c-b}{a}$ | La formule |
-| Trouver N à Vc imposée | $N = \frac{V_c \cdot 1000}{\pi D}$ | Exercice 2 |
-| Enchaîner des inversions | inverser étage par étage | Exercice 3 |
+| Résoudre $ax + b = c$ | $x = \frac{c - b}{a}$ | Les formules, exercice 1 |
+| Trouver un diamètre à $V_c$ et $N$ donnés | $D = \frac{1000\,V_c}{\pi N}$ | Exemple travaillé |
+| Trouver $N$ à $V_c$ imposée | $N = \frac{1000\,V_c}{\pi D}$ | Exercice 3 |
+| Remonter une chaîne de formules | inverser étage par étage, en commençant par le dernier | Exercice 2 |
 | Vérifier une résolution | recalculer en avant | Exemple travaillé |
 
 # Ressources et liens
 
-- [Yvan Monka — Équations 3ème](https://www.youtube.com/results?search_query=yvan+monka+%C3%A9quations+3%C3%A8me)
+- [YouTube — équations du premier degré, 3ème, cours et exemples](https://www.youtube.com/results?search_query=%C3%A9quations+premier+degr%C3%A9+3%C3%A8me+cours)
+- [YouTube — vitesse de coupe et fréquence de rotation](https://www.youtube.com/results?search_query=vitesse+de+coupe+fr%C3%A9quence+de+rotation+usinage)
 - [Mathovore — Équations](https://www.mathovore.fr/equations-3eme.php)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">T = 15 n pour n de 0 à 40 : 300 s au 20e trou, 600 s au 40e</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="100.0" y1="297.6" x2="690.0" y2="297.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="255.2" x2="690.0" y2="255.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="212.7" x2="690.0" y2="212.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="170.3" x2="690.0" y2="170.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="127.9" x2="690.0" y2="127.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="85.5" x2="690.0" y2="85.5" stroke="#e5e7eb" stroke-width="1"/>
+<polyline points="100.0,340.0 102.8,338.7 105.6,337.5 108.4,336.2 111.2,334.9 114.0,333.6 116.9,332.4 119.7,331.1 122.5,329.8 125.3,328.5 128.1,327.3 130.9,326.0 133.7,324.7 136.5,323.5 139.3,322.2 142.1,320.9 145.0,319.6 147.8,318.4 150.6,317.1 153.4,315.8 156.2,314.5 159.0,313.3 161.8,312.0 164.6,310.7 167.4,309.5 170.2,308.2 173.0,306.9 175.9,305.6 178.7,304.4 181.5,303.1 184.3,301.8 187.1,300.5 189.9,299.3 192.7,298.0 195.5,296.7 198.3,295.5 201.1,294.2 204.0,292.9 206.8,291.6 209.6,290.4 212.4,289.1 215.2,287.8 218.0,286.5 220.8,285.3 223.6,284.0 226.4,282.7 229.2,281.5 232.0,280.2 234.9,278.9 237.7,277.6 240.5,276.4 243.3,275.1 246.1,273.8 248.9,272.5 251.7,271.3 254.5,270.0 257.3,268.7 260.1,267.5 263.0,266.2 265.8,264.9 268.6,263.6 271.4,262.4 274.2,261.1 277.0,259.8 279.8,258.5 282.6,257.3 285.4,256.0 288.2,254.7 291.0,253.5 293.9,252.2 296.7,250.9 299.5,249.6 302.3,248.4 305.1,247.1 307.9,245.8 310.7,244.5 313.5,243.3 316.3,242.0 319.1,240.7 322.0,239.5 324.8,238.2 327.6,236.9 330.4,235.6 333.2,234.4 336.0,233.1 338.8,231.8 341.6,230.5 344.4,229.3 347.2,228.0 350.0,226.7 352.9,225.5 355.7,224.2 358.5,222.9 361.3,221.6 364.1,220.4 366.9,219.1 369.7,217.8 372.5,216.5 375.3,215.3 378.1,214.0 381.0,212.7 383.8,211.5 386.6,210.2 389.4,208.9 392.2,207.6 395.0,206.4 397.8,205.1 400.6,203.8 403.4,202.5 406.2,201.3 409.0,200.0 411.9,198.7 414.7,197.5 417.5,196.2 420.3,194.9 423.1,193.6 425.9,192.4 428.7,191.1 431.5,189.8 434.3,188.5 437.1,187.3 440.0,186.0 442.8,184.7 445.6,183.5 448.4,182.2 451.2,180.9 454.0,179.6 456.8,178.4 459.6,177.1 462.4,175.8 465.2,174.5 468.0,173.3 470.9,172.0 473.7,170.7 476.5,169.5 479.3,168.2 482.1,166.9 484.9,165.6 487.7,164.4 490.5,163.1 493.3,161.8 496.1,160.5 499.0,159.3 501.8,158.0 504.6,156.7 507.4,155.5 510.2,154.2 513.0,152.9 515.8,151.6 518.6,150.4 521.4,149.1 524.2,147.8 527.0,146.5 529.9,145.3 532.7,144.0 535.5,142.7 538.3,141.5 541.1,140.2 543.9,138.9 546.7,137.6 549.5,136.4 552.3,135.1 555.1,133.8 558.0,132.5 560.8,131.3 563.6,130.0 566.4,128.7 569.2,127.5 572.0,126.2 574.8,124.9 577.6,123.6 580.4,122.4 583.2,121.1 586.0,119.8 588.9,118.5 591.7,117.3 594.5,116.0 597.3,114.7 600.1,113.5 602.9,112.2 605.7,110.9 608.5,109.6 611.3,108.4 614.1,107.1 617.0,105.8 619.8,104.5 622.6,103.3 625.4,102.0 628.2,100.7 631.0,99.5 633.8,98.2 636.6,96.9 639.4,95.6 642.2,94.4 645.0,93.1 647.9,91.8 650.7,90.5 653.5,89.3 656.3,88.0 659.1,86.7 661.9,85.5" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="100.0" cy="340.0" r="3.2" fill="#2563eb"/>
+<circle cx="114.0" cy="333.6" r="3.2" fill="#2563eb"/>
+<circle cx="128.1" cy="327.3" r="3.2" fill="#2563eb"/>
+<circle cx="142.1" cy="320.9" r="3.2" fill="#2563eb"/>
+<circle cx="156.2" cy="314.5" r="3.2" fill="#2563eb"/>
+<circle cx="170.2" cy="308.2" r="3.2" fill="#2563eb"/>
+<circle cx="184.3" cy="301.8" r="3.2" fill="#2563eb"/>
+<circle cx="198.3" cy="295.5" r="3.2" fill="#2563eb"/>
+<circle cx="212.4" cy="289.1" r="3.2" fill="#2563eb"/>
+<circle cx="226.4" cy="282.7" r="3.2" fill="#2563eb"/>
+<circle cx="240.5" cy="276.4" r="3.2" fill="#2563eb"/>
+<circle cx="254.5" cy="270.0" r="3.2" fill="#2563eb"/>
+<circle cx="268.6" cy="263.6" r="3.2" fill="#2563eb"/>
+<circle cx="282.6" cy="257.3" r="3.2" fill="#2563eb"/>
+<circle cx="296.7" cy="250.9" r="3.2" fill="#2563eb"/>
+<circle cx="310.7" cy="244.5" r="3.2" fill="#2563eb"/>
+<circle cx="324.8" cy="238.2" r="3.2" fill="#2563eb"/>
+<circle cx="338.8" cy="231.8" r="3.2" fill="#2563eb"/>
+<circle cx="352.9" cy="225.5" r="3.2" fill="#2563eb"/>
+<circle cx="366.9" cy="219.1" r="3.2" fill="#2563eb"/>
+<circle cx="381.0" cy="212.7" r="3.2" fill="#2563eb"/>
+<circle cx="395.0" cy="206.4" r="3.2" fill="#2563eb"/>
+<circle cx="409.0" cy="200.0" r="3.2" fill="#2563eb"/>
+<circle cx="423.1" cy="193.6" r="3.2" fill="#2563eb"/>
+<circle cx="437.1" cy="187.3" r="3.2" fill="#2563eb"/>
+<circle cx="451.2" cy="180.9" r="3.2" fill="#2563eb"/>
+<circle cx="465.2" cy="174.5" r="3.2" fill="#2563eb"/>
+<circle cx="479.3" cy="168.2" r="3.2" fill="#2563eb"/>
+<circle cx="493.3" cy="161.8" r="3.2" fill="#2563eb"/>
+<circle cx="507.4" cy="155.5" r="3.2" fill="#2563eb"/>
+<circle cx="521.4" cy="149.1" r="3.2" fill="#2563eb"/>
+<circle cx="535.5" cy="142.7" r="3.2" fill="#2563eb"/>
+<circle cx="549.5" cy="136.4" r="3.2" fill="#2563eb"/>
+<circle cx="563.6" cy="130.0" r="3.2" fill="#2563eb"/>
+<circle cx="577.6" cy="123.6" r="3.2" fill="#2563eb"/>
+<circle cx="591.7" cy="117.3" r="3.2" fill="#2563eb"/>
+<circle cx="605.7" cy="110.9" r="3.2" fill="#2563eb"/>
+<circle cx="619.8" cy="104.5" r="3.2" fill="#2563eb"/>
+<circle cx="633.8" cy="98.2" r="3.2" fill="#2563eb"/>
+<circle cx="647.9" cy="91.8" r="3.2" fill="#2563eb"/>
+<circle cx="661.9" cy="85.5" r="3.2" fill="#2563eb"/>
+<line x1="96.0" y1="340.0" x2="704.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="344.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">n (trous)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">temps (s)</text>
+<line x1="240.5" y1="337.0" x2="240.5" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.47619047619048" y="358.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="381.0" y1="337.0" x2="381.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.95238095238096" y="358.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="521.4" y1="337.0" x2="521.4" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.4285714285714" y="358.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="661.9" y1="337.0" x2="661.9" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="661.9047619047619" y="358.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="97.0" y1="297.6" x2="103.0" y2="297.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="301.57575757575756" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="97.0" y1="255.2" x2="103.0" y2="255.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="259.1515151515151" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="97.0" y1="212.7" x2="103.0" y2="212.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="216.72727272727275" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="97.0" y1="170.3" x2="103.0" y2="170.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="174.3030303030303" font-size="12" fill="#374151" text-anchor="end">400</text>
+<line x1="97.0" y1="127.9" x2="103.0" y2="127.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="131.87878787878788" font-size="12" fill="#374151" text-anchor="end">500</text>
+<line x1="97.0" y1="85.5" x2="103.0" y2="85.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="89.45454545454547" font-size="12" fill="#374151" text-anchor="end">600</text>
+<line x1="381.0" y1="340.0" x2="381.0" y2="212.7" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="212.7" x2="381.0" y2="212.7" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="381.0" cy="212.7" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.95238095238096" y="202.72727272727275" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">300 s</text>
+<line x1="661.9" y1="340.0" x2="661.9" y2="85.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="85.5" x2="661.9" y2="85.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="661.9" cy="85.5" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="651.9047619047619" y="75.45454545454547" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">600 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="533.4285714285714" y="171.0909090909091" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">chaque tour : + 15 s</text>
+</svg>
