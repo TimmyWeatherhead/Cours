@@ -60,7 +60,11 @@ Avec $u = g(x)$, donc $\mathrm{d}u = g'(x)\,\mathrm{d}x$ :
 
 $$\int_a^b f\big(g(x)\big)\,g'(x)\,\mathrm{d}x = \int_{g(a)}^{g(b)} f(u)\,\mathrm{d}u$$
 
-**Ce que cela représente.** Panneau 1 : l'aire sous $x\,e^{x^2}$ de 0 à 2. Panneau 2 : l'aire sous $\frac{1}{2}e^u$ de 0 à 4. Ce sont deux découpages de la **même** aire, $\frac{e^4 - 1}{2} \approx 26{,}8$ : une tranche de largeur $\mathrm{d}x$ à gauche correspond à une tranche de largeur $\mathrm{d}u = 2x\,\mathrm{d}x$ à droite, plus large quand $x$ grandit, mais moins haute dans la même proportion.
+**Ce que cela représente.** Panneau 1 : l'aire sous $x\,e^{x^2}$ de 0 à 2. Panneau 2 : l'aire sous $\frac{1}{2}e^u$ de 0 à 4. Ce sont deux découpages de la **même** aire,
+
+$$\frac{e^4 - 1}{2} \approx 26{,}8$$
+
+une tranche de largeur $\mathrm{d}x$ à gauche correspond à une tranche de largeur $\mathrm{d}u = 2x\,\mathrm{d}x$ à droite, plus large quand $x$ grandit, mais moins haute dans la même proportion.
 
 ![1. L'aire sous x e^(x²) de 0 à 2. 2. L'aire sous ½ eᵘ de 0 à 4. Les deux valent (e⁴ − 1)/2 ≈ 26,8 : la borne 2 en x devient 4 en u](img/calc-chgt.svg)
 

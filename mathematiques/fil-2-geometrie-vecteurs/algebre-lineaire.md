@@ -74,6 +74,14 @@ $$\det(A - \lambda I) = 0 \qquad A = P\,D\,P^{-1} \qquad A^n = P\,D^n\,P^{-1}$$
 
 $D$ est diagonale (les $\lambda$), et les colonnes de $P$ sont les vecteurs propres. Pour une matrice $2 \times 2$, l'équation $\det(A - \lambda I) = 0$ est un **second degré**.
 
+**Ce que cela représente.** Le dessin suit une seule matrice, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, à travers les trois formules.
+
+- **Le produit** (panneau 1). Avec le vecteur $\vec{e}_1 = (1 \,; 0)$, la formule donne $(2 \times 1 + 1 \times 0 \,;\, 1 \times 1 + 2 \times 0) = (2 \,; 1)$ : la première colonne de $A$. De même, $A\,\vec{e}_2 = (1 \,; 2)$, la deuxième colonne. Les colonnes d'une matrice sont donc les **images des flèches de base** ; tout le reste s'en déduit, puisque $(x \,; y) = x\,\vec{e}_1 + y\,\vec{e}_2$.
+- **Le déterminant** (panneau 2). Le carré construit sur $\vec{e}_1$ et $\vec{e}_2$, d'aire 1, devient le parallélogramme construit sur $(2 \,; 1)$ et $(1 \,; 2)$. Son aire est le déterminant, $2 \times 2 - 1 \times 1 = 3$ : la matrice multiplie toutes les aires par 3. Un déterminant nul écraserait le parallélogramme sur une droite, et l'on ne pourrait plus revenir en arrière : c'est pour cela que l'inverse divise par $\det A$.
+- **Les valeurs propres** (panneau 3). L'équation $\det(A - \lambda I) = (2 - \lambda)^2 - 1 = 0$ donne $\lambda = 3$ ou $\lambda = 1$. Pour $\vec{v}_1 = (1 \,; 1)$, $A\,\vec{v}_1 = (3 \,; 3) = 3\,\vec{v}_1$ : même direction, trois fois plus long. Pour $\vec{v}_2 = (1 \,; -1)$, $A\,\vec{v}_2 = (2 - 1 \,;\, 1 - 2) = (1 \,; -1)$ : inchangé. Les autres flèches tournent, comme $\vec{e}_1$ qui part en $(2 \,; 1)$. Le produit des valeurs propres redonne l'aire, $3 \times 1 = 3 = \det A$.
+
+![Matrice A = (2 1 ; 1 2). 1. Les colonnes sont les images de e₁ et e₂ : (2 ; 1) et (1 ; 2). 2. Le carré unité devient un parallélogramme d'aire det A = 3. 3. Directions propres : (1 ; 1) allongé ×3, (1 ; −1) inchangé, e₁ tourne](img/algebre-lineaire-formules.svg)
+
 | Notion | Signification | Exemple GMP |
 |---|---|---|
 | $A\vec{x} = \vec{b}$ | inconnues liées par des équations | réactions d'appui (PFS) |
@@ -145,7 +153,15 @@ Les trois réactions sont des **fonctions affines** de $x$ : on les trace.
 
 ![Graphe des réactions en fonction de l'abscisse x de la charge : la droite orange RA = RC = 540 − 180x descend, la droite bleue RB = −180 + 360x monte ; elles valent 288 et 324 en x = 1,4 ; zone verte entre x = 0,5 et x = 3 où tout est positif](img/algebre-lineaire-graphe-ex.svg)
 
-**Sur le graphe.** La droite bleue $R_B$ coupe l'axe quand $-180 + 360\,x = 0$, soit $x = \frac{180}{360} = 0{,}5$. La droite orange coupe l'axe quand $540 - 180\,x = 0$, soit $x = \frac{540}{180} = 3$. Entre les deux (zone verte), toutes les réactions sont positives. Le trait pointillé en $x = 1{,}4$ retrouve nos valeurs : $540 - 180 \times 1{,}4 = 288$ et $-180 + 360 \times 1{,}4 = 324$. Les bornes 0,5 et 3 ne sont pas quelconques : à la hauteur $y = 1$, le côté AC du triangle passe par $x = 0{,}5$ (milieu de A (0 ; 0) et C (1 ; 2)) et le sommet B est en $x = 3$. Le graphe dit la même chose que le dessin : stable tant que G reste dans le triangle.
+**Sur le graphe.** La droite bleue $R_B$ coupe l'axe quand $-180 + 360\,x = 0$, soit
+
+$$x = \frac{180}{360} = 0{,}5$$
+
+La droite orange coupe l'axe quand $540 - 180\,x = 0$, soit
+
+$$x = \frac{540}{180} = 3$$
+
+Entre les deux (zone verte), toutes les réactions sont positives. Le trait pointillé en $x = 1{,}4$ retrouve nos valeurs : $540 - 180 \times 1{,}4 = 288$ et $-180 + 360 \times 1{,}4 = 324$. Les bornes 0,5 et 3 ne sont pas quelconques : à la hauteur $y = 1$, le côté AC du triangle passe par $x = 0{,}5$ (milieu de A (0 ; 0) et C (1 ; 2)) et le sommet B est en $x = 3$. Le graphe dit la même chose que le dessin : stable tant que G reste dans le triangle.
 
 # Pièges classiques
 
@@ -274,11 +290,23 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
 ![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ = 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, la parabole $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe exactement aux deux contraintes principales, $-10$ et $90$. Son sommet est au milieu des racines, en $\lambda = \frac{-10 + 90}{2} = 40$, la moitié de la trace $80$. À droite, le **cercle de Mohr**, l'outil graphique de la RDM, montre le même calcul. Son centre est en $\frac{\sigma_x + \sigma_y}{2} = \frac{80 + 0}{2} = 40$ ; il passe par le point $(\sigma_x \,;\, \tau) = (80 \,; 30)$, donc son rayon vaut
+**Sur le graphe.** À gauche, la parabole $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe exactement aux deux contraintes principales, $-10$ et $90$. Son sommet est au milieu des racines, en
+
+$$\lambda = \frac{-10 + 90}{2} = 40$$
+
+la moitié de la trace $80$. À droite, le **cercle de Mohr**, l'outil graphique de la RDM, montre le même calcul. Son centre est en
+
+$$\frac{\sigma_x + \sigma_y}{2} = \frac{80 + 0}{2} = 40$$
+
+il passe par le point $(\sigma_x \,;\, \tau) = (80 \,; 30)$, donc son rayon vaut
 
 $$R = \sqrt{(80 - 40)^2 + 30^2} = \sqrt{1\,600 + 900} = 50$$
 
-Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres. L'angle au centre entre l'axe et le point $(80 \,; 30)$ vérifie $\tan 2\theta = \frac{30}{80 - 40} = 0{,}75$ : c'est l'angle de 36,9°, le double de 18,4°. Sur le cercle, les angles sont doublés ; c'est pour cela que la formule de RDM donne $2\theta$.
+Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres. L'angle au centre entre l'axe et le point $(80 \,; 30)$ vérifie
+
+$$\tan 2\theta = \frac{30}{80 - 40} = 0{,}75$$
+
+c'est l'angle de 36,9°, le double de 18,4°. Sur le cercle, les angles sont doublés ; c'est pour cela que la formule de RDM donne $2\theta$.
 
 3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa admis. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
 

@@ -230,6 +230,8 @@ print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}")
 2. Laquelle est centrée sur la cible ?
 3. Comparer leurs dispersions $6s$ à l'intervalle de tolérance. Laquelle choisir ?
 
+![Une cote de 18,000 ± 0,030 mm, soit de 17,970 à 18,030 mm. Deux centres d'usinage, X et Y, usinent chacun 50 pièces d'essai : X donne une moyenne de 18,002 mm avec s = 0,010 mm, Y une moyenne de 18,012 mm avec s = 0,006 mm](img/est-pivot.svg)
+
 **Solution**
 
 1. **Intervalles de confiance.**
@@ -279,7 +281,7 @@ for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
   - $\boldsymbol{s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2}$
 - Intervalle de confiance d'une fréquence :
   - $\boldsymbol{IC_{95} = f \pm 1{,}96\sqrt{\frac{f(1-f)}{n}}}$
-- Test sur une moyenne, rejet de $H_0$ si $|Z| > 1{,}96$ :
+- Test sur une moyenne : on rejette $H_0$ si $\boldsymbol{|Z| > 1{,}96}$, avec :
   - $\boldsymbol{Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}}$
 - Image mentale : vingt intervalles qui bougent autour d'un réglage fixe ; dix-neuf le contiennent.
 - En GMP : vérifier un réglage, estimer un taux de rebut, recevoir une machine ; le décentrage se règle, la dispersion non.

@@ -235,7 +235,9 @@ print("retour     :", [round(c, 2) for c in retour])
   - $\boldsymbol{R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)}$
 - Enchaîner, c'est multiplier, de droite à gauche :
   - $\boldsymbol{B\,(A\,\vec{v}) = (B \times A)\,\vec{v}}$, et $\boldsymbol{A \times B \neq B \times A}$
-- Rotation : colonnes de longueur 1, perpendiculaires, $\det = 1$ ; miroir : $\det = -1$.
+- Rotation : colonnes de longueur 1 et perpendiculaires ; un miroir change le signe du déterminant :
+  - $\boldsymbol{\det R = 1 \text{ (rotation)}}$
+  - $\boldsymbol{\det M = -1 \text{ (miroir)}}$
 - Image mentale : les flèches $\vec{e}_1$, $\vec{e}_2$ et leurs images.
 - En GMP : repère pièce et repère machine, axes rotatifs, chaînes de robots.
 

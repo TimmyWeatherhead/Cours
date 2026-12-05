@@ -49,7 +49,11 @@ Le nombre dérivé est sa limite quand $h$ tend vers 0 :
 
 $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$$
 
-**Ce que cela représente.** Sur le dessin, la courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$. Pour $h = 1$, la sécante va jusqu'à $(3 \,; 24)$ et sa pente vaut 14. Pour $h = 0{,}5$, elle va jusqu'à $(2{,}5 \,; 16{,}25)$ et sa pente vaut $\frac{16{,}25 - 10}{0{,}5} = 12{,}5$. Pour $h = 0{,}1$, la pente vaut 11,3. On calcule ces pentes d'un coup :
+**Ce que cela représente.** Sur le dessin, la courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$. Pour $h = 1$, la sécante va jusqu'à $(3 \,; 24)$ et sa pente vaut 14. Pour $h = 0{,}5$, elle va jusqu'à $(2{,}5 \,; 16{,}25)$ et sa pente vaut
+
+$$\frac{16{,}25 - 10}{0{,}5} = 12{,}5$$
+
+Pour $h = 0{,}1$, la pente vaut 11,3. On calcule ces pentes d'un coup :
 
 $$\frac{x(2+h) - x(2)}{h} = \frac{3(2+h)^2 - (2+h) - 10}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
 
@@ -298,7 +302,9 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
 
    $$\frac{600}{T^2} \le 200 \;\Longrightarrow\; T \ge \sqrt{3} \approx 1{,}73 \text{ s}$$
 
-   La plus exigeante est la vitesse : $T_{\min} = 1{,}8$ s. À cette durée, $v_{\max} = 83{,}3$ mm/s (pile la limite) et $a_{\max} = \frac{600}{3{,}24} \approx 185$ mm/s².
+   La plus exigeante est la vitesse : $T_{\min} = 1{,}8$ s. À cette durée, $v_{\max} = 83{,}3$ mm/s (pile la limite) et
+
+   $$a_{\max} = \frac{600}{3{,}24} \approx 185\text{ mm/s²}$$
 
 ```python run
 for T in [2, 1.8, 1.5]:

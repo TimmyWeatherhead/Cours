@@ -34,7 +34,11 @@ Doubler le nombre de pièces ne double pas le coût, à cause des 1500 € fixes
 
 ## Les pourcentages sont des multiplications
 
-Augmenter un prix de 8 %, c'est le multiplier par $1 + \frac{8}{100} = 1{,}08$. Le baisser de 10 %, c'est le multiplier par 0,9. Un pourcentage est donc un coefficient de proportionnalité déguisé, et deux hausses successives se **multiplient** : $1{,}08 \times 1{,}08 = 1{,}1664$, soit +16,64 % et non +16 %.
+Augmenter un prix de 8 %, c'est le multiplier par
+
+$$1 + \frac{8}{100} = 1{,}08$$
+
+Le baisser de 10 %, c'est le multiplier par 0,9. Un pourcentage est donc un coefficient de proportionnalité déguisé, et deux hausses successives se **multiplient** : $1{,}08 \times 1{,}08 = 1{,}1664$, soit +16,64 % et non +16 %.
 
 ```mermaid
 flowchart TB
@@ -55,7 +59,11 @@ $$y = k\,x$$
 
 On trouve $k$ en divisant une valeur de $y$ par la valeur de $x$ correspondante : $k = \frac{y}{x}$. Ce quotient est le même pour toutes les colonnes d'un tableau de proportionnalité.
 
-**Ce que cela représente.** Panneau 1 du premier dessin : dans le tableau, chaque longueur sur le plan est 0,4 fois la longueur réelle ($\frac{40}{100} = \frac{80}{200} = \frac{96}{240} = 0{,}4$). Panneau 2 : les points sont alignés sur une droite issue de l'origine, et le triangle de pente montre qu'avancer de 100 mm fait monter de 40 mm.
+**Ce que cela représente.** Panneau 1 du premier dessin : dans le tableau, chaque longueur sur le plan est 0,4 fois la longueur réelle
+
+$$\frac{40}{100} = \frac{80}{200} = \frac{96}{240} = 0{,}4$$
+
+Panneau 2 : les points sont alignés sur une droite issue de l'origine, et le triangle de pente montre qu'avancer de 100 mm fait monter de 40 mm.
 
 ## La fonction affine
 
@@ -150,7 +158,11 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Solution**
 
-1. **Du réel au plan, on multiplie par $k$.** Pour 1:2,5, $k = \frac{1}{2{,}5} = 0{,}4$ ; pour 1:5, $k = 0{,}2$ :
+1. **Du réel au plan, on multiplie par $k$.** Pour 1:2,5,
+
+   $$k = \frac{1}{2{,}5} = 0{,}4$$
+
+   pour 1:5, $k = 0{,}2$ :
 
    $$240 \times 0{,}4 = 96 \text{ mm} \qquad 240 \times 0{,}2 = 48 \text{ mm}$$
 
@@ -210,7 +222,11 @@ L'acier d'un atelier coûte 1,20 €/kg. Il augmente de 8 % une première année
 
    $$C_A(5000) = 24\,000 \text{ €} \qquad C_B(5000) = 19\,500 \text{ €}$$
 
-   **B est moins cher.** Le prix de revient vaut $\frac{19\,500}{5000} = 3{,}90$ € par pièce (contre 4,80 € chez A).
+   **B est moins cher.** Le prix de revient vaut
+
+   $$\frac{19\,500}{5000} = 3{,}90\text{ €}$$
+
+   par pièce (contre 4,80 € chez A).
 
 3. **Le point de bascule.** A est moins cher quand $C_A(n) \le C_B(n)$ :
 

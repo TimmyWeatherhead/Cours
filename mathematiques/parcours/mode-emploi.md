@@ -51,10 +51,10 @@ flowchart TB
         A10["Algorithmique :<br/>variables, boucles"]
     end
 
-    subgraph P2["Palier 2 · 2nde → Terminale"]
+    subgraph P2["Palier 2 · 2nde →<br/>Terminale"]
         B1["Dérivation"]
         B2["Suites → limites"]
-        B3["Exponentielle · logarithme"]
+        B3["Exponentielle ·<br/>logarithme"]
         B4["Intégrales"]
         B5["Produit scalaire<br/>géométrie de l'espace"]
         B6["Radians · cercle trigo"]
@@ -65,14 +65,14 @@ flowchart TB
         B11["Algorithmique :<br/>fonctions, listes"]
     end
 
-    subgraph P3["Palier 3 · BUT GMP — fiches du PPN"]
+    subgraph P3["Palier 3 · BUT GMP —<br/>fiches du PPN"]
         C1["F111 · Dérivées et<br/>différentielles (S1)"]
         C2["F115 · Probas et<br/>statistiques (S1)"]
         C3["F211 · Calcul<br/>intégral (S2)"]
         C4["F212 · Algèbre<br/>linéaire (S2)"]
-        C5["F311 · Plusieurs variables,<br/>incertitudes (S3)"]
+        C5["F311 · Plusieurs<br/>variables,<br/>incertitudes (S3)"]
         C6["F411 · Courbes,<br/>CAO-FAO (S4)"]
-        C7["Via les modules utilisateurs :<br/>torseurs, MSP, fiabilité"]
+        C7["Via les modules<br/>utilisateurs :<br/>torseurs, MSP, fiabilité"]
     end
 
     A1 --> A2
