@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Décomposition de l’effort sur l’appui</title>
+<rect x="1" y="1" width="698" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="371.5,88.3 298.5,211.0 441.6,376.8 514.6,254.2" fill="#9ca3af" fill-opacity="0.18" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="501.8" y1="169.7" x2="578.0" y2="258.1" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="482.8" y1="320.9" x2="578.0" y2="258.1" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="406.6" y1="232.6" x2="501.8" y2="169.7" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<line x1="406.6" y1="232.6" x2="482.8" y2="320.9" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="406.6" y1="232.6" x2="578.0" y2="258.1" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<path d="M416.9,225.8 L426.1,236.4 L415.8,243.2" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="406.6" cy="232.6" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="511.8244923873009" y="163.7435448880019" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">normale : 500 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="492.7732596433778" y="336.8702326822206" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">tangentielle : 447 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="588.0294233629932" y="262.0571167386782" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">F : 670,8 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="396.5683286676855" y="252.55666083154432" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">(2 ; 1 ; 1)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.49386003108395" y="104.27331171645838" font-size="14" fill="#6b7280" text-anchor="end" font-weight="bold">appui</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="405" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">échelle : 1 dm pour 300 N ; 500² + 447² ≈ 450 000 = 670,8²</text>
+</svg>

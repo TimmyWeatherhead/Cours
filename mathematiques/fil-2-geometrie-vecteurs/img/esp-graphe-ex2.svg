@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quatre points palpés et leur plan, hauteurs exagérées</title>
+<rect x="1" y="1" width="758" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="150.0,330.0 389.2,402.8 518.2,319.6 279.0,246.8" fill="#9ca3af" fill-opacity="0.12" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="150.0,330.0 389.2,279.3 518.2,97.3 279.0,148.0" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="150.0" y1="330.0" x2="150.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="150.0" cy="330.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A : z = 10,00</text>
+<line x1="389.2" y1="402.8" x2="389.2" y2="279.3" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="389.2" cy="279.3" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="399.20000000000005" y="271.29999999999825" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B : z = 10,05</text>
+<line x1="279.0" y1="246.8" x2="279.0" y2="148.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="279.0" cy="148.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.96000000000004" y="140.0000000000021" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">C : z = 10,04</text>
+<line x1="518.2" y1="319.6" x2="518.2" y2="97.3" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="518.2" cy="97.3" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.1600000000001" y="89.30000000000038" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">D : z = 10,09</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.1600000000001" y="212.45000000000022" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">0,09 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="269.6" y="390.4" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">100 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.68" y="379.2" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">80 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="352.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">table z = 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="420" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">hauteurs exagérées 1 000 fois ; plan : −x − y + 2 000 z − 20 000 = 0</text>
+</svg>
