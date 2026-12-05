@@ -26,7 +26,7 @@ Le PPN prévoit aussi en début de S1 un **module d'adaptation (F135)** pour les
 > Esprit officiel du module : *"donner la maîtrise des outils mathématiques utiles aux modules utilisateurs"* — les exemples d'application sont puisés dans les autres disciplines, l'abstraction pure est écartée. C'est le principe d'exercice pivot de cette progression.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph S1["Semestre 1"]
         F111["F111 · Dérivées<br/>et différentielles"]
         F115["F115 · Probas<br/>et statistiques"]
@@ -36,7 +36,7 @@ flowchart LR
         F212["F212 · Algèbre<br/>linéaire"]
     end
     subgraph S3["Semestre 3"]
-        F311["F311 · Plusieurs variables,<br/>incertitudes"]
+        F311["F311 · Plusieurs<br/>variables,<br/>incertitudes"]
     end
     subgraph S4["Semestre 4"]
         F411["F411 · Courbes<br/>(CAO, FAO)"]
@@ -67,9 +67,9 @@ $$f(a + h) \approx f(a) + f'(a)\,h \qquad \mathrm{d}y = f'(x)\,\mathrm{d}x \qqua
 - **Schéma à produire** (l'approximation locale : la tangente remplace la courbe près du point de contact) :
 
 ```mermaid
-flowchart LR
-    C["Courbe f près de a"] --> T["Tangente en a :<br/>f(a) + f′(a)·h ≈ f(a + h)"]
-    T --> U["Usage : quand h est petit,<br/>calculer sur la tangente au lieu de la courbe"]
+flowchart TB
+    C["Courbe f près de a"] --> T["Tangente en a :<br/>f(a + h) ≈<br/>f(a) + f′(a)·h"]
+    T --> U["Usage : quand h<br/>est petit, calculer<br/>sur la tangente<br/>au lieu de la courbe"]
 ```
 
 - **Exercice pivot** : un rayon usiné vaut $R = 25{,}0$ mm à $\pm 0{,}1$ mm près. Estimer l'incertitude sur l'aire $A = \pi R^2$ par la différentielle. *Rép. : $\mathrm{d}A = 2\pi R\,\mathrm{d}R \approx 15{,}7$ mm², soit $\pm 0{,}1 \times 2\pi \times 25 \approx \pm 15{,}7$ mm² (±0,8 % de l'aire, car l'erreur relative double : $\mathrm{d}A/A = 2\,\mathrm{d}R/R$).*
@@ -89,12 +89,12 @@ $$\bar{x} = \frac{1}{n}\sum x_i \qquad s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2
 - **Schéma à produire** (de l'échantillon à la décision) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     E["Échantillon de n pièces<br/>mesurées"] --> P["Paramètres : x̄, s"]
-    P --> I["Intervalle de confiance sur μ"]
+    P --> I["Intervalle de<br/>confiance sur μ"]
     I --> T{"Test : μ = cible ?<br/>comparer 2 machines ?"}
-    T -- "oui" --> OK["Décision : process conforme"]
-    T -- "non" --> KO["Décision : régler / recentrer"]
+    T -- "oui" --> OK["Décision :<br/>process conforme"]
+    T -- "non" --> KO["Décision :<br/>régler, recentrer"]
 ```
 
 - **Exercice pivot** : sur 36 pièces, diamètre moyen 25,03 mm, écart-type 0,012 mm. Donner l'intervalle de confiance à 95 % de la moyenne et conclure sur la cible 25,00 mm. *Rép. : $25{,}03 \pm 1{,}96 \times 0{,}012/6 = 25{,}03 \pm 0{,}004$ → [25,026 ; 25,034], la cible 25,00 est hors intervalle : la machine est décentrée.*
@@ -116,6 +116,8 @@ $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\
 
 # F212 · Algèbre linéaire *(S2 — fil 2)*
 
+> **Cours** : [Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md)
+
 - **Prérequis** : matrices (P2.8), changement de base (voir [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)).
 - **Extension** : fonctions de plusieurs variables (F311), courbes (F411), mécanique (torseurs, RDM).
 - **Application GMP** : changements de repères en 3D, systèmes linéaires d'équilibre (PFS), résistance des matériaux.
@@ -129,6 +131,8 @@ $$\vec{v}' = R\,\vec{v} \qquad A\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\vec{b} \
 
 # F311 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4)*
 
+> **Cours** : [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md)
+
 - **Prérequis** : F111, F211, F212.
 - **Extension** : optimisation, métrologie, calcul de volumes et centres de gravité.
 - **Application GMP** : **incertitudes de mesure** (la variable dépend de plusieurs cotes), volume et centre de gravité d'une pièce, optimisation de paramètres d'usinage.
@@ -140,15 +144,17 @@ $$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\
 - **Schéma à produire** (l'incertitude qui se propage par les dérivées partielles) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Cote x, incertitude dx"] --> F["f(x ; y) : volume,<br/>masse, résistance…"]
     B["Cote y, incertitude dy"] --> F
-    F --> G["df = ∂f/∂x·dx + ∂f/∂y·dy<br/>chaque cote contribue à sa part"]
+    F --> G["df = ∂f/∂x·dx + ∂f/∂y·dy<br/>chaque cote<br/>contribue à sa part"]
 ```
 
 - **Exercice pivot** : un réservoir cylindrique a $r = 50 \pm 0{,}2$ mm et $h = 100 \pm 0{,}5$ mm. Incertitude sur le volume $V = \pi r^2 h$ ? *Rép. : $\partial V/\partial r = 2\pi r h$, $\partial V/\partial h = \pi r^2$ ; $\Delta V \approx 2\pi \cdot 50 \cdot 100 \cdot 0{,}2 + \pi \cdot 2500 \cdot 0{,}5 \approx 6283 + 3927 \approx 10\,200$ mm³, pour $V = \pi \cdot 2500 \cdot 100 \approx 785\,000$ mm³ (±1,3 %).*
 
 # F411 · Courbes *(S4 — fils 2 et 3)*
+
+> **Cours** : [Courbes paramétrées (F411) : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md)
 
 - **Prérequis** : F111, F211, F212.
 - **Extension** : CAO/FAO (le PPN cite CAO, FAO, Métrologie comme disciplines utilisateurs), cinématique des mécanismes.
@@ -161,10 +167,10 @@ $$\vec{r}(t) = \begin{pmatrix} x(t) \\ y(t) \\ z(t) \end{pmatrix} \qquad \ell = 
 - **Schéma à produire** (du point tournant à la courbe) :
 
 ```mermaid
-flowchart LR
-    P["Cercle trigo : le point<br/>tournant (P2.9)"] --> Q["Courbe polaire :<br/>rayon qui varie en tournant"]
-    Q --> R["Courbe paramétrée :<br/>x(t), y(t), z(t) dessinent l'outil en mouvement"]
-    R --> S["Courbure : à quel point la trajectoire<br/>tourne — plus κ est grand, plus c'est serré"]
+flowchart TB
+    P["Cercle trigo : le point<br/>tournant (P2.9)"] --> Q["Courbe polaire :<br/>rayon qui varie<br/>en tournant"]
+    Q --> R["Courbe paramétrée :<br/>x(t), y(t), z(t)<br/>dessinent l'outil<br/>en mouvement"]
+    R --> S["Courbure : à quel point<br/>la trajectoire<br/>tourne — plus κ est<br/>grand, plus c'est serré"]
 ```
 
 - **Exercice pivot** : un centre d'usinage suit la trajectoire $\vec{r}(t) = (10\cos t \,; 10\sin t \,; 2t)$ (mm). Nature de la trajectoire ? Longueur parcourue pour $t \in [0 \,; 2\pi]$ ? *Rép. : hélice circulaire ; $\lVert \vec{r}' \rVert = \sqrt{104}$, $\ell = 2\pi\sqrt{104} \approx 64{,}1$ mm.*
@@ -175,7 +181,7 @@ flowchart LR
 
 Le PPN place certains outils mathématiques dans les **modules utilisateurs** plutôt que dans le module maths. Ils restent des maillons des fils rouges :
 
-## Torseurs et statique *(via mécanique — fils 2)*
+## Torseurs et statique *(via mécanique — fil 2)*
 
 > **Cours** : [Torseurs et statique : les vecteurs qui poussent et qui tournent](../fil-2-geometrie-vecteurs/torseurs-statique.md)
 
@@ -201,21 +207,23 @@ Le PPN place certains outils mathématiques dans les **modules utilisateurs** pl
 
 ## Équations différentielles *(via électricité et mécanique — fil 1)*
 
+> **Cours** : [Équations différentielles : prévoir comment un système évolue](../fil-1-linearite/equations-differentielles.md)
+
 - **Prérequis** : F111, F211.
 - **Formule clé** : $m\ddot{x} + c\dot{x} + kx = 0$, solution $x(t) = e^{-\lambda t}(A\cos\omega t + B\sin\omega t)$.
 - **Schéma à produire** : système masse-ressort-amortisseur et réponse oscillante amortie.
 
 ## Transmissions, engrenages et vibrations *(via mécanique — fil 3)*
 
-> **Cours** : [Transmissions, engrenages et vibrations : l'angle partout](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
+> **Cours** : [Transmissions, engrenages et vibrations : l'angle dans la machine](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
 
-- **Prérequis** : radians et cercle trigonométrique (P2.9), repères (P1.6), torseurs (fils 2).
+- **Prérequis** : radians et cercle trigonométrique (P2.9), repères (P1.6), torseurs (fil 2).
 - **Formule clé** : $i = Z_s/Z_e$, $C_s = iC_e\eta$, $x(t) = A\sin(\omega t + \varphi)$, $f_{\text{eng}} = NZ/60$, Bézier cubique $B(t)$.
 - **Schéma à produire** : train d'engrenages comme chaîne de rapports multipliés ; vibration = projection du point tournant mis en temps.
 
 ## Moindres carrés et ajustement *(via métrologie — fil 5)*
 
-> **Cours** : [Moindres carrés : ajuster quand on ne peut pas résoudre](../fil-5-algorithmique/moindres-carres.md)
+> **Cours** : [Moindres carrés (F115) : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md)
 
 - **Prérequis** : dichotomie (P2.13), statistiques (P1.9), estimation (F115).
 - **Formule clé** : $a = \frac{\text{cov}(x,y)}{\text{var}(x)}$, $b = \bar{y} - a\bar{x}$, $r^2$.

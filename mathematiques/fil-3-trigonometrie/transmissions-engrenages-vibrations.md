@@ -59,7 +59,13 @@ $$i = \frac{N_e}{N_s} = \frac{Z_s}{Z_e}$$
 
 L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée). Si $i > 1$, la sortie tourne moins vite : c'est un **réducteur**. Le rapport de transmission $r = \frac{N_s}{N_e}$, vu avec les poulies, est l'inverse : $r = \frac{1}{i}$.
 
-**Ce que cela représente.** Sur le dessin de l'engrenage, le pignon de 20 dents et la roue de 60 dents ont pour diamètres primitifs $2 \times 20 = 40$ mm et $2 \times 60 = 120$ mm. Quand le pignon fait un tour, il fait défiler 20 dents au point de contact ; la roue, qui en a 60, ne fait donc qu'un tiers de tour. D'où $i = \frac{60}{20} = 3$ et une roue à $\frac{960}{3} = 320$ tr/min.
+**Ce que cela représente.** Sur le dessin de l'engrenage, le pignon de 20 dents et la roue de 60 dents ont pour diamètres primitifs $2 \times 20 = 40$ mm et $2 \times 60 = 120$ mm. Quand le pignon fait un tour, il fait défiler 20 dents au point de contact ; la roue, qui en a 60, ne fait donc qu'un tiers de tour. D'où
+
+$$i = \frac{60}{20} = 3$$
+
+et une roue à
+
+$$\frac{960}{3} = 320\text{ tr/min}$$
 
 ## Train d'engrenages, couple et puissance
 
@@ -89,7 +95,11 @@ Un engrenage produit une secousse à chaque dent qui entre en prise. La **fréqu
 
 $$f_{\text{eng}} = \frac{N \times Z}{60}$$
 
-**Ce que cela représente.** Sur le dessin de la vibration, le point fait un tour en $T = \frac{1}{100} = 10$ ms : la sinusoïde se répète toutes les 10 ms. Son point le plus haut est à la hauteur $A$, le rayon du cercle. Une vibration de fréquence 100 Hz « est » donc un défaut qui revient une fois par tour d'un arbre tournant à 6000 tr/min.
+**Ce que cela représente.** Sur le dessin de la vibration, le point fait un tour en
+
+$$T = \frac{1}{100} = 10\text{ m}$$
+
+s : la sinusoïde se répète toutes les 10 ms. Son point le plus haut est à la hauteur $A$, le rayon du cercle. Une vibration de fréquence 100 Hz « est » donc un défaut qui revient une fois par tour d'un arbre tournant à 6000 tr/min.
 
 ## Courbe de Bézier cubique
 
@@ -152,7 +162,13 @@ $$N_s = \frac{960}{9} \approx 106{,}7 \text{ tr/min}$$
 
 $$C_s = 9 \times 5 = 45 \text{ N·m}$$
 
-**Étape 5, vérifier par la puissance.** En entrée, $\omega_e = \frac{2\pi \times 960}{60} \approx 100{,}5$ rad/s ; en sortie, $\omega_s = \frac{100{,}5}{9} \approx 11{,}17$ rad/s :
+**Étape 5, vérifier par la puissance.** En entrée,
+
+$$\omega_e = \frac{2\pi \times 960}{60} \approx 100{,}5\text{ rad/s}$$
+
+en sortie,
+
+$$\omega_s = \frac{100{,}5}{9} \approx 11{,}17\text{ rad/s}$$
 
 $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \approx 503 \text{ W} \;✓$$
 
@@ -164,7 +180,11 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 
 # Pièges classiques
 
-> **Piège classique** : inverser le rapport. Pour un réducteur, $i = \frac{Z_s}{Z_e} = \frac{60}{20} = 3$. Écrire $\frac{20}{60}$ ferait croire que la sortie tourne 3 fois plus vite et que le couple est divisé par 3 : l'inverse de la réalité. Réflexe : la roue qui a **le plus de dents tourne le plus lentement**.
+> **Piège classique** : inverser le rapport. Pour un réducteur,
+>
+> $$i = \frac{Z_s}{Z_e} = \frac{60}{20} = 3$$
+>
+> Écrire $\frac{20}{60}$ ferait croire que la sortie tourne 3 fois plus vite et que le couple est divisé par 3 : l'inverse de la réalité. Réflexe : la roue qui a **le plus de dents tourne le plus lentement**.
 
 > **Piège n°2** : additionner les rapports d'un train. Deux étages de rapport 3 donnent $3 \times 3 = 9$, pas $3 + 3 = 6$. Avec 6, on annoncerait une sortie à 160 tr/min au lieu de 106,7 tr/min.
 
@@ -195,7 +215,13 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
    $$C_s = 0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
 
-   Vérification : $\omega_e = \frac{2\pi \times 1450}{60} \approx 151{,}8$ rad/s et $\omega_s = \frac{151{,}8}{4} \approx 37{,}96$ rad/s.
+   Vérification :
+
+   $$\omega_e = \frac{2\pi \times 1450}{60} \approx 151{,}8\text{ rad/s}$$
+
+   et
+
+   $$\omega_s = \frac{151{,}8}{4} \approx 37{,}96\text{ rad/s}$$
 
    $$P_e = 4 \times 151{,}8 \approx 607 \text{ W} \qquad P_s = 15{,}2 \times 37{,}96 \approx 577 \text{ W}$$
 
@@ -211,7 +237,11 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
    $$f_{\text{eng}} = \frac{1450 \times 17}{60} \approx 410{,}8 \text{ Hz}$$
 
-   Côté roue, $\frac{362{,}5 \times 68}{60} \approx 410{,}8$ Hz : **la même valeur**, car les deux roues échangent le même nombre de dents par seconde. C'est un bon moyen de vérifier son calcul.
+   Côté roue,
+
+   $$\frac{362{,}5 \times 68}{60} \approx 410{,}8\text{ Hz}$$
+
+   **la même valeur**, car les deux roues échangent le même nombre de dents par seconde. C'est un bon moyen de vérifier son calcul.
 
 ![Le spectre attendu du réducteur : trois raies, à 6,04 Hz (arbre de sortie), 24,2 Hz (arbre moteur) et 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
 
@@ -241,7 +271,9 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
    $$y = \frac{9 \times 30 + 1 \times 30}{64} = \frac{300}{64} \approx 4{,}69$$
 
-   Vérification : la somme des poids fait $\frac{27 + 27 + 9 + 1}{64} = 1$ ✓.
+   Vérification : la somme des poids fait
+
+   $$\frac{27 + 27 + 9 + 1}{64} = 1 \;✓$$
 
 3. **Directions de départ et d'arrivée.** La courbe part de $P_0$ en direction de $P_1$, donc **horizontalement** (vers la droite), et arrive en $P_3$ en venant de $P_2$, donc horizontalement aussi. Les points $P_1$ et $P_2$ fixent les tangentes aux extrémités : c'est ainsi qu'on raccorde deux morceaux de profil sans cassure en CAO.
 
@@ -269,7 +301,11 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
    $$f_{\text{eng}} = 100 \times 30 = 3000 \text{ Hz}$$
 
-   Côté roue : elle tourne à $\frac{100}{3} \approx 33{,}3$ Hz, et $33{,}3 \times 90 = 3000$ Hz. L'engrenage n'explique pas un pic à 500 Hz.
+   Côté roue : elle tourne à
+
+   $$\frac{100}{3} \approx 33{,}3\text{ Hz}$$
+
+   et $33{,}3 \times 90 = 3000$ Hz. L'engrenage n'explique pas un pic à 500 Hz.
 
 3. **Origine du pic.** On cherche un multiple de la fréquence de rotation :
 

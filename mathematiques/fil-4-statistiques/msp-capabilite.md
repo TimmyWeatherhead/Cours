@@ -226,6 +226,8 @@ for mu in (25.01, 25.00):
 2. Entre quelles valeurs le réglage $\mu$ doit-il rester ?
 3. Si l'on règle l'outil neuf au centre, 40,00 mm, au bout de combien de pièces faut-il le changer ? Et si on le règle à 39,99 mm ?
 
+![Tournage d'une cote de 40 ± 0,03 mm, soit de 39,97 à 40,03 mm. L'outil s'use et la cote grossit de 0,002 mm toutes les 100 pièces ; dispersion σ = 0,005 mm ; on exige Cpk ≥ 1,33 en permanence](img/msp-pivot.svg)
+
 **Solution**
 
 1. **Capabilité potentielle.**

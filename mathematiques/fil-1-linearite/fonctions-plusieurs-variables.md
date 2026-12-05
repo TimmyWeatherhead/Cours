@@ -192,7 +192,7 @@ $$I_{\text{chant}} = \frac{20 \times 40^3}{12} \approx 106\,667 \text{ mm}^4$$
 
 $$I_{\text{plat}} = \frac{40 \times 20^3}{12} \approx 26\,667 \text{ mm}^4$$
 
-**Le graphe de ce qu'on a intégré.** Après l'intégrale selon $x$, il restait à intégrer $b\,y^2$ selon $y$ : une parabole. Le moment quadratique est l'**aire sous cette parabole**. Sur chant, on intègre $20\,y^2$ de $-20$ à $20$ ; à plat, $40\,y^2$ de $-10$ à $10$. La parabole à plat monte deux fois plus vite, mais elle s'arrête deux fois plus tôt, là où $y^2$ est encore petit : son aire est quatre fois plus faible.
+**Sur le graphe.** Après l'intégrale selon $x$, il restait à intégrer $b\,y^2$ selon $y$ : une parabole. Le moment quadratique est l'**aire sous cette parabole**. Sur chant, on intègre $20\,y^2$ de $-20$ à $20$ ; à plat, $40\,y^2$ de $-10$ à $10$. La parabole à plat monte deux fois plus vite, mais elle s'arrête deux fois plus tôt, là où $y^2$ est encore petit : son aire est quatre fois plus faible.
 
 ![Graphes exacts de b·y² : en vert, 20·y² pour y de −20 à 20 mm, d'aire I ≈ 106 667 mm⁴ ; en violet, 40·y² pour y de −10 à 10 mm, d'aire I ≈ 26 667 mm⁴](img/plusieurs-variables-graphe-poutre.svg)
 

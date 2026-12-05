@@ -11,7 +11,7 @@ resume: Palier 1 : les notions qui fondent les cinq fils rouges, avec prérequis
 > Ordre conseillé : suivre les fiches dans l'ordre numéroté, en enchaînant les fils rouges plutôt que de finir un fil avant de commencer l'autre.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph F1["Fil 1 · Linéarité"]
         N1["P1.1<br/>Proportionnalité"]
         N2["P1.2<br/>Calcul littéral"]
@@ -57,8 +57,8 @@ $$y = k \cdot x \qquad \text{(tableau de proportionnalité, coefficient } k\text
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
-    X["grandeur x<br/>(ex. : longueur réelle)"] -- "× k (ex. : échelle 1/50)" --> Y["grandeur y<br/>(ex. : longueur sur plan)"]
+flowchart TB
+    X["grandeur x<br/>(ex. : longueur réelle)"] -- "× k (ex. : échelle 1/50)" --> Y["grandeur y<br/>(ex. : longueur<br/>sur plan)"]
     Y -- "÷ k" --> X
 ```
 
@@ -69,7 +69,7 @@ flowchart LR
 
 # P1.2 · Calcul littéral, équations *(fils 1 et 5)*
 
-> **Cours** : [Équations et calcul littéral : inverser les formules](../fil-5-algorithmique/equations-calcul-litteral.md)
+> **Cours** : [Équations et calcul littéral : remonter une formule](../fil-5-algorithmique/equations-calcul-litteral.md)
 
 - **Prérequis** : calcul numérique, priorités.
 - **Extension** : fonctions (P1.3), algorithmique (P1.11), résolution approchée (palier 2).
@@ -82,9 +82,9 @@ $$a(x + b) = ax + ab \qquad ax + b = c \iff x = \frac{c - b}{a}$$
 
 ```mermaid
 flowchart TB
-    E["ax + b = c"] --> O1["soustraire b des deux côtés"]
+    E["ax + b = c"] --> O1["soustraire b des<br/>deux côtés"]
     O1 --> E2["ax = c − b"]
-    E2 --> O2["diviser par a des deux côtés"]
+    E2 --> O2["diviser par a des<br/>deux côtés"]
     O2 --> E3["x = (c − b) / a"]
 ```
 
@@ -107,14 +107,14 @@ $$f : x \mapsto f(x) \qquad f(x) = ax + b \ \text{(affine)} \qquad f(x) = ax \ \
 - **Schéma à produire** (la fonction comme machine, puis la courbe comme graphique de la machine) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     X["x = 4"] --> M["machine f(x) = 2x + 1"] --> Y["f(4) = 9"]
 ```
 
 ```mermaid
 flowchart TB
-    A["Courbe de f"] --> B["Pour lire une image : part de x, monte jusqu'à la courbe, lis f(x)"]
-    A --> C["Pour lire un antécédent : part de y, descends jusqu'à la courbe, lis x"]
+    A["Courbe de f"] --> B["Pour lire une image :<br/>part de x, monte<br/>jusqu'à la courbe,<br/>lis f(x)"]
+    A --> C["Pour lire un<br/>antécédent : part de<br/>y, descends jusqu'à<br/>la courbe, lis x"]
 ```
 
 - **Exercice pivot** : le coût de production de $n$ pièces est $C(n) = 8n + 1500$ (en €). Que représente 8 ? et 1500 ? Coût pour 100 pièces ? Pour quel $n$ le coût vaut 7900 € ? *Rép. : coût unitaire matière, coût fixe d'installation ; 2300 € ; $n = 800$.*
@@ -124,7 +124,7 @@ flowchart TB
 
 # P1.4 · Théorème de Pythagore et sa réciproque *(fil 2)*
 
-> **Cours** : [Le théorème de Pythagore : vérifier un angle droit](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) (maillon o1 du fil 2)
+> **Cours** : [Le théorème de Pythagore : vérifier un angle droit](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) (premier maillon du fil 2)
 
 - **Prérequis** : carrés et racines carrées.
 - **Extension** : distance dans un repère (P1.6), produit scalaire (P2.6), norme de vecteur (fil 2 entier), contrôle d'équerrage (voir l'exemple complet [Le théorème de Pythagore : vérifier un angle droit](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md)).
@@ -141,7 +141,7 @@ $$\text{(direct)} \quad BC^2 = AB^2 + AC^2 \qquad \text{(réciproque)} \quad BC^
 
 # P1.5 · Théorème de Thalès, agrandissement et réduction *(fil 2)*
 
-> **Cours** : [Théorème de Thalès : proportions et mises à l'échelle](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
+> **Cours** : [Le théorème de Thalès : proportions et mises à l'échelle](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
 
 - **Prérequis** : proportionnalité (P1.1).
 - **Extension** : triangles semblables, projections, mise à l'échelle de mécanismes.
@@ -156,7 +156,7 @@ $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC} \qquad (\text{avec } (MN) \paral
 flowchart TB
     A["Sommet A"] --- B["B"] --- C["C (base)"]
     A --- M["M"] --- N["N"]
-    D1["(MN) ∥ (BC)"] --> F["Thalès : AM/AB = AN/AC = MN/BC"]
+    D1["(MN) ∥ (BC)"] --> F["Thalès : AM/AB =<br/>AN/AC = MN/BC"]
 ```
 
 - **Exercice pivot** : le mur pignon d'un atelier a une hauteur de 6 m. À midi, il projette une ombre de 4,5 m ; une règle de 1 m projette une ombre de 0,75 m. Vérifier la hauteur par Thalès. *Rép. : $h/1 = 4{,}5/0{,}75 = 6$ m.*
@@ -178,7 +178,7 @@ $$M(x_M \,; y_M) \qquad AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$$
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
+flowchart TB
     O["Origine O (0 ; 0)<br/>= point zéro machine"] --- X["axe X<br/>(longitudinal)"]
     O --- Y["axe Y<br/>(transversal)"]
     M["Point M (120 ; 45)<br/>= cote de la fraise"] -.-> O
@@ -203,7 +203,7 @@ $$\vec{AB} = \begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix} \qquad \vec{AB
 - **Schéma à produire** (relation de Chasles comme chaînage de flèches) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["A"] -- "AB→" --> B["B"] -- "BC→" --> C["C"]
     A -. "AC→ = AB→ + BC→" .-> C
 ```
@@ -228,9 +228,9 @@ $$\cos\hat{A} = \frac{\text{adjacent}}{\text{hypoténuse}} \qquad \sin\hat{A} = 
 
 ```mermaid
 flowchart TB
-    T["Triangle rectangle en B"] --> L["hypoténuse = côté opposé à l'angle droit (le plus long)"]
-    T --> M["adjacent à l'angle A = côté qui touche A sans être l'hypoténuse"]
-    T --> N["opposé à l'angle A = le côté qui ne touche pas A"]
+    T["Triangle rectangle en B"] --> L["hypoténuse = côté<br/>opposé à l'angle droit<br/>(le plus long)"]
+    T --> M["adjacent à l'angle A =<br/>côté qui touche A sans<br/>être l'hypoténuse"]
+    T --> N["opposé à l'angle A =<br/>le côté qui ne<br/>touche pas A"]
 ```
 
 - **Exercice pivot** : un effort de 500 N est exercé sur une poignée inclinée de 30° par rapport à l'horizontale. Composante horizontale ? verticale ? *Rép. : $500\cos 30° \approx 433$ N ; $500\sin 30° = 250$ N.*
@@ -252,16 +252,16 @@ $$\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i \qquad \sigma = \sqrt{\frac{1}{n}\sum_
 - **Schéma à produire** (même moyenne, dispersions différentes) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph LotA["Lot A : σ petit"]
         direction TB
-        A1["24,98 · 25,00 · 25,02<br/>moyenne 25,00 — pièces régulières"]
+        A1["24,98 · 25,00 · 25,02<br/>moyenne 25,00 —<br/>pièces régulières"]
     end
     subgraph LotB["Lot B : σ grand"]
         direction TB
-        B1["24,80 · 25,00 · 25,20<br/>moyenne 25,00 — pièces irrégulières"]
+        B1["24,80 · 25,00 · 25,20<br/>moyenne 25,00 —<br/>pièces irrégulières"]
     end
-    C["Même moyenne ≠ même qualité :<br/>l'écart-type mesure la dispersion"] --- LotA
+    C["Même moyenne ≠<br/>même qualité :<br/>l'écart-type mesure<br/>la dispersion"] --- LotA
     C --- LotB
 ```
 
@@ -284,9 +284,9 @@ $$P(A) = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
-    D["Lot de 200 pièces<br/>(196 conformes, 4 défectueuses)"] --> P1["P(conforme) = 196/200 = 0,98"]
-    D --> P2["P(défectueuse) = 4/200 = 0,02"]
+flowchart TB
+    D["Lot de 200 pièces<br/>(196 conformes,<br/>4 défectueuses)"] --> P1["P(conforme) =<br/>196/200 = 0,98"]
+    D --> P2["P(défectueuse) =<br/>4/200 = 0,02"]
 ```
 
 - **Exercice pivot** : sur 500 pièces, 12 sont hors tolérance. Quelle est la probabilité qu'une pièce prise au hasard soit hors tolérance ? Sur un échantillon de 20, combien hors tolérance en espérance ? *Rép. : 0,024 ; 0,48 pièce.*
@@ -307,9 +307,9 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    D["Début : n pièces à percer, i = 0"] --> T{"i < n ?"}
-    T -- oui --> P["percer le trou n°i, i = i + 1"] --> T
-    T -- non --> F["Fin : les n trous sont percés"]
+    D["Début : n pièces à<br/>percer, i = 0"] --> T{"i < n ?"}
+    T -- oui --> P["percer le trou<br/>n°i, i = i + 1"] --> T
+    T -- non --> F["Fin : les n trous<br/>sont percés"]
 ```
 
 - **Exercice pivot** : écrire l'algorithme qui calcule la moyenne d'une série de mesures entrées une à une, sans savoir à l'avance combien il y en a (sentinelle : entrer −1 pour arrêter).
