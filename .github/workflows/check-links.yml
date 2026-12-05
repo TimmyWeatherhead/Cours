@@ -1,6 +1,10 @@
-# Checks that every web link of the courses answers and that every YouTube
-# video can still be played (tools/check_links.py). Runs on each pull
-# request that changes a course, every Monday morning, and on demand.
+# Checks every web link of the courses (tools/check_links.py): pages that
+# answer, YouTube videos that can still be played.
+# - On each pull request that changes a course: report only, nothing blocked.
+# - Every Monday morning (and on demand): dead pages are replaced by their
+#   archive.org copy in a pull request « Liens morts remplacés par leur
+#   archive », and the issue « Liens morts » lists what was found (choice of
+#   Timmy, 2026-12-06: A + C). Nothing is merged without Timmy.
 name: Check the links
 
 on:
@@ -14,8 +18,9 @@ permissions:
   contents: read
 
 jobs:
-  links:
-    name: Check the links
+  report:
+    name: Check the links (report)
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -24,9 +29,45 @@ jobs:
           persist-credentials: false
       - name: Check every link
         run: python3 tools/check_links.py .
+
+  weekly:
+    name: Replace dead links and update the issue
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: liens-morts-archive
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check every link and repair what archive.org keeps
+        run: python3 tools/check_links.py . --reparer
+      - name: Open a pull request with the replaced links
+        run: |
+          if git diff --quiet -- '*.md'; then echo "Aucun lien remplacé."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add -- '*.md'
+          git commit -m "Liens morts remplacés par leur copie sur archive.org"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BRANCH"
+          gh pr view "$BRANCH" >/dev/null 2>&1 || gh pr create --head "$BRANCH" --title "Liens morts remplacés par leur archive" --body-file verif-liens.md
+      - name: Update the issue « Liens morts »
+        run: |
+          numero=$(gh issue list --state open --search 'in:title "Liens morts"' --json number --jq '.[0].number')
+          if [ -n "$numero" ]; then gh issue edit "$numero" --body-file verif-liens.md
+          else gh issue create --title "Liens morts" --body-file verif-liens.md; fi
       - name: Keep the report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: verif-liens
-          path: verif-liens.json
+          path: |
+            verif-liens.json
+            verif-liens.md
