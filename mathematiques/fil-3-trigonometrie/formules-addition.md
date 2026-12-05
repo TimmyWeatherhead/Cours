@@ -141,6 +141,14 @@ $$\cos 15° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2
 
 **Étape 4, vérifier** à la calculatrice (en degrés) : $\frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}9659$ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit angle, son cosinus doit être proche de 1.
 
+![1. Sur le cercle trigonométrique, les rayons à 45°, 30° et 15° ; l'angle de 15° est l'écart entre 45° et 30°, et son point a pour abscisse 0,966. 2. La courbe de cos de 0 à 90°, avec cos 15° ≈ 0,966, cos 30° ≈ 0,866 et cos 45° ≈ 0,707 ; la barre grise montre cos 45° − cos 30° ≈ −0,159](img/formules-addition-graphe-ex.svg)
+
+**Sur le graphe.** À gauche, le rayon vert à 15° est l'écart entre le rayon bleu (45°) et le rayon orange (30°). Son point est presque sur l'axe horizontal ; son abscisse, $\cos 15° \approx 0{,}966$, est proche de 1. À droite, la courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs : $0{,}966$, $\cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866$ et $\cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$. La « formule » fausse $\cos 45° - \cos 30°$ donnerait
+
+$$0{,}707 - 0{,}866 \approx -0{,}159$$
+
+un nombre **négatif** (la barre grise), alors que la courbe est au-dessus de l'axe sur tout l'intervalle. On ne soustrait pas les cosinus : il faut la formule complète.
+
 # Pièges classiques
 
 > **Piège classique** : écrire $\cos(a + b) = \cos a + \cos b$. Test immédiat avec $a = b = 0$ : $\cos 0 = 1$, mais $\cos 0 + \cos 0 = 2$. Une formule qui échoue sur un cas simple est fausse.
@@ -175,6 +183,10 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
 On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur somme fait 90°) échangent sinus et cosinus, car tourner de 90° échange les deux axes.
 
+![Sur le cercle trigonométrique, le point à 75° a pour coordonnées (0,259 ; 0,966) et le point à 15° a pour coordonnées (0,966 ; 0,259) : ils sont symétriques par rapport à la diagonale y = x](img/formules-addition-graphe-ex1.svg)
+
+**Sur le graphe.** Le point à 75° (orange) a pour abscisse $\cos 75° \approx 0{,}259$ et pour ordonnée $\sin 75° \approx 0{,}966$. Le point à 15° (bleu) a les mêmes nombres, échangés. Les deux points sont symétriques par rapport à la diagonale $y = x$, qui fait 45° : 75° est à $75 - 45 = 30°$ au-dessus d'elle, 15° est à $45 - 15 = 30°$ en dessous. Une symétrie par rapport à cette diagonale échange abscisse et ordonnée, donc cosinus et sinus.
+
 ## Exercice 2 — Duplication
 
 Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\cos 2a$.
@@ -200,6 +212,14 @@ Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\c
    $$0{,}28^2 + 0{,}96^2 = 0{,}0784 + 0{,}9216 = 1 \;✓$$
 
 On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le sinus ne double pas quand l'angle double.
+
+![Sur le cercle trigonométrique, l'angle a d'environ 36,9° a pour point (0,8 ; 0,6) ; l'angle 2a d'environ 73,7° a pour point (0,28 ; 0,96)](img/formules-addition-graphe-ex2.svg)
+
+**Sur le graphe.** L'angle $a$ se retrouve à partir de son cosinus :
+
+$$a = \arccos 0{,}8 \approx 36{,}9° \qquad 2a \approx 73{,}7°$$
+
+Le point bleu, à l'angle $a$, a pour coordonnées $(0{,}8 \,; 0{,}6)$ ; le point orange, à l'angle $2a$, a pour coordonnées $(0{,}28 \,; 0{,}96)$, les valeurs calculées. En doublant l'angle, le point monte le long du cercle, mais son ordonnée ne peut pas dépasser 1 : elle passe de 0,6 à 0,96, pas à 1,2. Le dessin montre pourquoi le sinus ne double pas.
 
 ## Exercice 3 — Deux vibrations sur une machine (exercice pivot : maintenance)
 
@@ -240,6 +260,10 @@ On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le 
    L'amplitude vaut **7 µm**. À l'inverse, en opposition de phase ($x_2 = -4\cos(\omega t)$), il ne resterait que 1 µm.
 
    **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie.** C'est pourquoi l'analyse vibratoire mesure les phases, pas seulement les amplitudes, et pourquoi on équilibre un rotor en ajoutant une masse placée **à l'opposé** du balourd.
+
+![Trois courbes dans le temps : en phase, 7 cos ωt (amplitude 7) ; en quadrature, 3 cos ωt + 4 sin ωt (amplitude 5, maximum en ωt ≈ 53,1°) ; en opposition, −cos ωt (amplitude 1)](img/formules-addition-graphe-ex3.svg)
+
+**Sur le graphe.** Les trois courbes sont tracées à partir de leurs formules, pour $\omega t$ de 0 à 400°. En phase (orange), $3\cos\omega t + 4\cos\omega t = 7\cos\omega t$ : le maximum vaut 7, en $\omega t = 0$. En quadrature (bleu), $3\cos\omega t + 4\sin\omega t = 5\cos(\omega t - 53{,}1°)$ : le maximum vaut 5 et arrive 53,1° plus tard. En opposition (vert), $3\cos\omega t - 4\cos\omega t = -\cos\omega t$ : il ne reste qu'une amplitude de 1, avec un maximum en 180°. Les deux sources sont les mêmes ; seul le déphasage change le résultat.
 
 # Ce qu'il faut retenir
 
