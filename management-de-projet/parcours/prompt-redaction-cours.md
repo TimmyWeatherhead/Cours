@@ -194,3 +194,4 @@ Si une courbe est trop écrasée pour être lue, ajoute un zoom (un second panne
 - [ ] Dessins : fond blanc, texte foncé, rien ne se chevauche, flèches de zoom courbes et étiquetées.
 - [ ] Antisèche, ressources, lien vers l'annuaire en dernière ligne.
 - [ ] Termine ta réponse en donnant : le chemin du fichier et des dessins, le maillon suivant conseillé du même fil, et les liens à ajouter dans les pages de progression.
+- [ ] `python3 tools/check_format.py .` ne signale aucune erreur. Si tu ajoutes une règle, ajoute aussi son contrôle dans `tools/check_format.py` et son test dans `tests/test_check_format.py`.
