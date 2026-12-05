@@ -2,11 +2,13 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 648 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test.
+**En tout : 661 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
 | Cours | vérificateur de mise en forme `tests/test_check_format.py` | 75 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
+| Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--reparer` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et dessins | `python3 tools/check_format.py .` | `check-format.yml` |
 | site-cours | tests unitaires et de composants (Vitest) | 573 dans 79 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
@@ -174,6 +176,37 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **Mermaid** : de haut en bas (TB/TD) ; pas de KaTeX dans un schéma ; lignes courtes (avertissement) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.
 
+
+# 1 bis. Dépôt Cours : le vérificateur de liens externes (13)
+
+`tools/check_links.py` essaie chaque lien web des cours : la page doit répondre, une vidéo YouTube doit encore se lancer (oEmbed de YouTube), une recherche YouTube est listée à part. Un site qui refuse les robots est « à vérifier à la main ».
+
+**Traitement des liens morts (choix de Timmy, A + C)** : rien n'est bloqué. Chaque lundi, le workflow `check-links.yml` remplace une page morte par sa copie sur archive.org quand elle existe, dans une PR « Liens morts remplacés par leur archive », et met à jour le ticket GitHub « Liens morts ». Une vidéo morte n'est jamais remplacée par une archive : elle reste dans le ticket.
+
+**Comment marchent ses tests.** Aucun accès au réseau : la fonction `status` (code HTTP d'une adresse) et la fonction `archived` (copie sur archive.org) sont remplacées par des **simulations** (`unittest.mock.patch`) ; `urlopen` est simulé pour lire une réponse d'archive.org fabriquée. Le cours testé est écrit dans un **faux dépôt** temporaire avec quatre liens : une page qui répond, une vidéo, une recherche YouTube et une page morte.
+
+
+### Classer chaque lien (3)
+
+- Classe les liens
+- Vidéo supprimée est morte
+- Site qui refuse les robots est à vérifier
+
+### Traiter les liens morts (choix A + C) (7)
+
+- Rien n'est bloqué par défaut
+- Strict bloque sur un lien mort
+- Sans réparer le cours ne change pas
+- Réparer remplace par la copie archivée
+- Réparer sans copie archivée laisse le lien mort
+- Une vidéo n'est jamais remplacée par une archive
+- Rapport pour le ticket
+
+### Lire la copie sur archive.org (3)
+
+- Lit la copie la plus proche
+- Aucune copie
+- Archive injoignable
 
 # 2. Dépôt site-cours : les tests du site (573)
 
@@ -1641,4 +1674,3 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - **Construction stricte** (`build-content --strict --check-diagrams`) : relit tous les cours comme pour la publication ; échoue sur un en-tête invalide, une image manquante, un titre mal hiérarchisé ou un schéma Mermaid qui ne se dessine pas ou n'est pas centré.
 - **Types** (`vue-tsc`) et **style** (`eslint`, `oxlint`) du code du site.
-- **Liens des cours** (`tools/check_links.py`, branche en attente) : vérifiera chaque lundi que les liens répondent et que les vidéos se lancent.
