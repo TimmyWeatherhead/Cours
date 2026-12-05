@@ -203,6 +203,8 @@ Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 
 2. Combien de pièces bonnes peut-on espérer en 7 heures ? La commande est-elle tenue ?
 3. Combien de pièces faut-il lancer, et pendant combien de temps faut-il produire ?
 
+![Une presse produit 400 pièces par heure avec 1,5 % de rebut ; l'équipe travaille 7 heures ; le client commande 2 800 pièces bonnes à livrer en fin de journée](img/prob-pivot.svg)
+
 **Solution**
 
 1. **Pièce bonne.** C'est le contraire de « rebut » :

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une cote de 18,000 ± 0,030 mm, soit de 17,970 à 18,030 mm. Deux centres d'usinage, X et Y, usinent chacun 50 pièces d'essai : X donne une moyenne de 18,002 mm avec s = 0,010 mm, Y une moyenne de 18,012 mm avec s = 0,006 mm</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La pièce</text>
+<path d="M64,115.0 L276,115.0 L280,119.0 L280,181.0 L276,185.0 L64,185.0 L60,181.0 L60,119.0 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="46.0" y1="150.0" x2="294.0" y2="150.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="12 3 2 3"/>
+<line x1="300.0" y1="115.0" x2="360.0" y2="115.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="300.0" y1="185.0" x2="360.0" y2="185.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="345.0" y1="115.0" x2="345.0" y2="185.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345.0" y="142.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352" y="155" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">⌀ 18,000 ± 0,030</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="300" font-size="14" fill="#374151" text-anchor="middle">tolérance : de 17,970 à 18,030 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="322" font-size="14" fill="#374151" text-anchor="middle">intervalle de tolérance 0,060 mm</text>
+<rect x="540" y="70" width="170" height="200" rx="10" fill="#f9fafb" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="554" y="84" width="142" height="84.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625.0" y="132.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Machine X</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625" y="190" font-size="14" fill="#374151" text-anchor="middle">50 pièces d'essai</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625" y="218" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">x̄ = 18,002 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625" y="242" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 0,010 mm</text>
+<rect x="730" y="70" width="170" height="200" rx="10" fill="#f9fafb" stroke="#ea580c" stroke-width="2.5"/>
+<rect x="744" y="84" width="142" height="84.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815.0" y="132.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">Machine Y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="190" font-size="14" fill="#374151" text-anchor="middle">50 pièces d'essai</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="218" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">x̄ = 18,012 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="242" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">s = 0,006 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="320" font-size="14" fill="#374151" text-anchor="middle">Laquelle est centrée ? Laquelle tient la tolérance ?</text>
+</svg>

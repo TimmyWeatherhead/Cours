@@ -243,6 +243,8 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
 2. Le réglage dérive à $\mu = 20{,}04$ mm, $\sigma$ restant 0,02 mm. Recalculer la proportion conforme et le nombre de rebuts.
 3. Quel décalage de réglage fait passer le rebut au-dessus de 1 % ?
 
+![Un arbre de diamètre 20 ± 0,06 mm, soit de 19,94 à 20,06 mm, contrôlé au calibre à mâchoires ENTRE 20,06 / N'ENTRE PAS 19,94. La machine est réglée à 20,00 mm avec σ = 0,02 mm, puis le réglage dérive à 20,04 mm ; 5 000 arbres par semaine](img/norm-pivot.svg)
+
 **Solution**
 
 1. **Machine centrée.** Les limites $20 \pm 0{,}06$ sont à $\pm 3\sigma$ :

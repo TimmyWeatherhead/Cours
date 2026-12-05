@@ -60,6 +60,14 @@ $$\sin(a + b) = \sin a \cos b + \cos a \sin b$$
 
 Le signe **moins** dans le cosinus vient de la flèche $(-\sin b \,; \cos b)$ : en tournant, la deuxième flèche part vers la gauche.
 
+![1. Sur le cercle de rayon 1, a = 30° puis b = 45° : le point de a + b = 75° a pour abscisse cos 75° = 0,612 − 0,354 = 0,259. 2. cos² a oscille entre 0 et 1 autour de ½ et coïncide avec (1 + cos 2a)/2. 3. 3 cos ωt + 4 sin ωt : flèches 3 et 4 bout à bout, résultante R = 5 à φ = 53,1°](img/formules-addition-formules.svg)
+
+**Ce que cela représente.** Panneau 1 du dessin : sur le cercle de rayon 1, la flèche bleue fait l'angle $a = 30°$, puis on tourne encore de $b = 45°$ (arc violet). La flèche orange arrive à $75°$, et son cosinus est l'abscisse de son pied, en pointillés. La formule le calcule sans rapporteur :
+
+$$\cos 75° = \cos 30° \cos 45° - \sin 30° \sin 45° = 0{,}612 - 0{,}354 = 0{,}259$$
+
+Le point a bien reculé vers l'axe vertical : $0{,}259$ est plus petit que $\cos 30° = 0{,}866$. C'est le « moins » de la formule qui fait reculer le point.
+
 ## Soustraction
 
 Tourner de $-b$, c'est tourner de $b$ dans l'autre sens. Comme $\cos(-b) = \cos b$ et $\sin(-b) = -\sin b$, il suffit de changer le signe des termes qui contiennent $\sin b$ :
@@ -84,6 +92,8 @@ En les retournant, on obtient la **linéarisation**, qui remplace un carré par 
 
 $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
 
+**Ce que cela représente.** Panneau 2 du dessin : la courbe bleue $\cos^2 a$ ne descend jamais sous 0, car un carré est positif. Elle oscille entre 0 et 1, deux fois par tour, autour de la ligne verte $\frac{1}{2}$. La courbe orange en pointillés, $\frac{1 + \cos 2a}{2}$, se pose exactement dessus : c'est la même fonction, écrite sans carré. Sa valeur moyenne, $\frac{1}{2}$, se lit directement, et c'est elle qui donne la puissance moyenne d'un signal.
+
 ## Somme de deux sinusoïdes de même pulsation
 
 On veut écrire $A\cos(\omega t) + B\sin(\omega t)$ comme une seule sinusoïde $R\cos(\omega t - \varphi)$. On développe la forme cherchée avec la formule de $\cos(a - b)$ :
@@ -101,6 +111,12 @@ $$R = \sqrt{A^2 + B^2}$$
 $$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = \frac{B}{R}$$
 
 Image à garder : chaque vibration est une **flèche** (longueur = amplitude, direction = phase), et la somme des vibrations est la somme des flèches. On appelle cela la représentation de **Fresnel**.
+
+**Ce que cela représente.** Panneau 3 du dessin : la vibration $3\cos(\omega t) + 4\sin(\omega t)$. La flèche bleue $A = 3$ est posée à l'horizontale, la flèche violette $B = 4$ part de son bout, vers le haut. La flèche orange qui va de l'origine au bout de la violette est la vibration totale :
+
+$$R = \sqrt{3^2 + 4^2} = \sqrt{25} = 5$$
+
+Sa direction donne la phase : $\cos\varphi = 0{,}6$ et $\sin\varphi = 0{,}8$, soit $\varphi \approx 53{,}1°$. Deux vibrations d'amplitude 3 et 4 ne font donc pas 7, mais 5 : elles ne culminent pas au même instant.
 
 | Formule | Ce qu'elle fait | Exemple GMP |
 |---|---|---|

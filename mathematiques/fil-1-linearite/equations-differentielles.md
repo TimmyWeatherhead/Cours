@@ -88,6 +88,14 @@ La grandeur part de $y_0$ et rejoint $y_\infty$. À $t = \tau$, l'écart est mul
 |---|---|---|---|
 | Chemin parcouru vers $y_\infty$ | 63 % | 95 % | 99 % |
 
+**Ce que cela représente.** Le dessin trace $y(t) = 20 + 80\,e^{-t/2}$ : on part de $y_0 = 100$, l'équilibre est $y_\infty = 20$ et $\tau = 2$. La **tangente au départ** (en orange) a pour pente $y'(0) = -\frac{80}{2}$, soit $-40$ par unité de temps : si la grandeur gardait cette vitesse, elle atteindrait l'équilibre exactement en $t = \tau$. C'est la lecture graphique de $\tau$. La vraie courbe ralentit, car sa vitesse est proportionnelle à l'écart qui diminue. En $t = \tau = 2$ :
+
+$$y(2) = 20 + 80\,e^{-1} \approx 49{,}4$$
+
+L'écart est passé de 80 à 29,4, il en reste 37 % : 63 % du chemin est fait. En $t = 3\tau = 6$, $y(6) = 20 + 80\,e^{-3} \approx 24{,}0$ : il reste 4 sur 80, soit 5 %.
+
+![Premier ordre : y(t) = 20 + 80 e^(−t/2) part de 100 et rejoint l'équilibre 20 ; la tangente au départ atteint 20 en t = τ = 2 ; y(2) ≈ 49,4 (63 % du chemin) et y(6) ≈ 24,0 (95 %)](img/equadiff-premier-ordre.svg)
+
 ## Second ordre : $a\,y'' + b\,y' + c\,y = 0$
 
 Au premier ordre, l'exponentielle marchait parce que sa dérivée lui est proportionnelle. On essaie donc une solution de la forme $y = e^{rt}$. Ses dérivées sont $y' = r\,e^{rt}$ et $y'' = r^2 e^{rt}$. En remplaçant :
@@ -107,6 +115,18 @@ Le signe de son discriminant $\Delta = b^2 - 4ac$ donne la forme des solutions, 
 | $\Delta < 0$ | $\alpha \pm i\beta$ | $e^{\alpha t}(A\cos\beta t + B\sin\beta t)$ | pseudo-périodique : oscille en s'amortissant |
 
 Pourquoi des oscillations quand $\Delta < 0$ ? Les racines sont complexes, $r = \alpha \pm i\beta$, et $e^{(\alpha + i\beta)t} = e^{\alpha t}\,e^{i\beta t}$. Le premier facteur fait **décroître** (car $\alpha < 0$), le second fait **tourner** une flèche, dont la projection est un cosinus ([nombres complexes](../fil-3-trigonometrie/nombres-complexes.md), fil 3). D'où une oscillation de pulsation $\beta$, enfermée dans l'enveloppe $e^{\alpha t}$ qui se resserre.
+
+**Ce que cela représente.** Le dessin lance trois systèmes du même point, $y(0) = 1$ avec une vitesse nulle, et ne change que l'amortissement :
+
+- $y'' + 5y' + 4y = 0$ : $\Delta = 25 - 16 = 9 > 0$, racines $-1$ et $-4$. Les conditions initiales donnent $C_1 + C_2 = 1$ et $-C_1 - 4C_2 = 0$, donc $C_1 = \frac{4}{3}$, $C_2 = -\frac{1}{3}$ : la courbe verte, qui revient lentement sans jamais passer sous l'axe.
+- $y'' + 4y' + 4y = 0$ : $\Delta = 16 - 16 = 0$, racine double $-2$, et $y = (1 + 2t)\,e^{-2t}$ : la courbe violette, le retour le plus rapide sans dépassement.
+- $y'' + 2y' + 10y = 0$ : $\Delta = 4 - 40 = -36 < 0$, racines $-1 \pm 3i$. On trouve $y = e^{-t}\left(\cos 3t + \frac{1}{3}\sin 3t\right)$ : la courbe orange passe sous l'axe et oscille. Elle reste entre les deux pointillés gris, l'enveloppe $\pm\sqrt{1 + \frac{1}{9}}\,e^{-t} \approx \pm 1{,}054\,e^{-t}$ : la partie réelle $-1$ des racines la resserre, la partie imaginaire $3$ fait osciller.
+
+La période des oscillations se lit entre deux passages dans le même sens :
+
+$$T = \frac{2\pi}{3} \approx 2{,}09$$
+
+![Second ordre, départ y(0) = 1 et vitesse nulle : Δ > 0, y = (4e^(−t) − e^(−4t))/3 (vert) ; Δ = 0, y = (1 + 2t) e^(−2t) (violet) ; Δ < 0, y = e^(−t)(cos 3t + ⅓ sin 3t) (orange) qui oscille dans l'enveloppe ± 1,054 e^(−t)](img/equadiff-regimes.svg)
 
 Les deux constantes ($C_1$ et $C_2$, ou $A$ et $B$) se fixent avec **deux** conditions initiales : la position de départ $y(0)$ et la vitesse de départ $y'(0)$.
 

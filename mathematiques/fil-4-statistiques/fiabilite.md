@@ -248,6 +248,8 @@ for nom, l in lams.items():
    Expliquer cette formule et comparer $C(2\,000)$ au coût sans préventif.
 4. Que donnerait le préventif si la courroie suivait une loi exponentielle ($\beta = 1$) ?
 
+![La courroie d'un robot de palettisation passe sur deux poulies. Sa durée de vie suit une loi de Weibull de forme 3 et d'échelle 5 000 h. Un remplacement préventif coûte 500 €, une casse en production 8 000 €. Le robot tourne 4 000 h par an ; on envisage de changer la courroie toutes les 2 000 h](img/fia-pivot.svg)
+
 **Solution**
 
 1. **Sans préventif.**

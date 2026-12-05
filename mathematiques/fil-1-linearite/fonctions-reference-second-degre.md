@@ -71,6 +71,10 @@ flowchart TB
 
 Le sens de variation sert à **comparer** sans calculer : si une fonction est croissante, elle range les résultats dans le même ordre que les $x$ ; si elle est décroissante, elle inverse l'ordre.
 
+**Ce que cela représente.** Le dessin place les quatre courbes sur les mêmes axes. Elles passent toutes par le point $(1 \,; 1)$, car le carré, l'inverse, la racine et le cube de 1 valent tous 1. À droite de ce point, $x^3$ monte plus vite que $x^2$, qui monte plus vite que $\sqrt{x}$, et $\frac{1}{x}$ redescend vers 0. Le sens de variation se lit directement : une courbe qui monte de gauche à droite garde l'ordre, une courbe qui descend l'inverse. La parabole $x^2$ descend jusqu'en 0 puis remonte ; l'hyperbole $\frac{1}{x}$ a deux branches séparées par l'axe vertical, car $x = 0$ est interdit.
+
+![Les quatre fonctions de référence sur les mêmes axes : x² (bleu) descend puis monte, 1/x (orange) en deux branches qui descendent, √x (violet) et x³ (vert) montent ; toutes passent par (1 ; 1)](img/second-degre-reference.svg)
+
 ## La forme canonique : où est le sommet ?
 
 On part de $f(x) = ax^2 + bx + c$ et on fait apparaître un carré. On met $a$ en facteur dans les deux premiers termes :
@@ -88,6 +92,14 @@ $$f(x) = a\,(x - \alpha)^2 + \beta$$
 $$\alpha = -\frac{b}{2a} \qquad \beta = f(\alpha)$$
 
 Pourquoi le sommet est-il en $\alpha$ ? Le carré $(x - \alpha)^2$ est toujours positif ou nul, et il vaut 0 seulement pour $x = \alpha$. Si $a > 0$, $f(x)$ vaut donc au moins $\beta$, et l'atteint en $\alpha$ : c'est le minimum. Si $a < 0$, c'est le maximum. Le sommet est le point $S(\alpha \,; \beta)$.
+
+**Ce que cela représente.** Panneau 1 du dessin : la parabole $f(x) = x^2 - 4x + 3$. Ici $a = 1$ et $b = -4$, donc
+
+$$\alpha = -\frac{b}{2a} = -\frac{-4}{2 \times 1} = 2$$
+
+et $\beta = f(2) = 4 - 8 + 3 = -1$ : la forme canonique est $f(x) = (x - 2)^2 - 1$ et le sommet est $S(2 \,; -1)$. La droite verticale $x = 2$ est un **axe de symétrie** : deux points à la même distance de 2 ont la même image, par exemple $f(0) = 3$ et $f(4) = 16 - 16 + 3 = 3$ (les deux points bleus reliés par les pointillés). La forme canonique décrit donc la courbe : la parabole $x^2$ décalée de 2 vers la droite et de 1 vers le bas.
+
+![1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe x = 2, racines 1 et 3 symétriques, f(0) = f(4) = 3. 2. x² − 4x + 3 (Δ = 4, deux racines), x² − 4x + 4 (Δ = 0, une racine 2), x² − 4x + 5 (Δ = −4, aucune racine)](img/second-degre-sommet-racines.svg)
 
 ## Le discriminant : combien de racines ?
 
@@ -112,6 +124,15 @@ Le membre de gauche est un carré, donc positif. Trois cas :
 - **$\Delta < 0$** : un carré ne peut pas être négatif, il n'y a **aucune racine réelle**. La parabole ne coupe pas l'axe.
 
 Quand il y a deux racines, la **forme factorisée** est $f(x) = a\,(x - x_1)(x - x_2)$, et le sommet est exactement **au milieu** des deux racines, par symétrie.
+
+**Ce que cela représente.** Le discriminant dit si la parabole **coupe** l'axe des abscisses. Panneau 2 du dessin : trois paraboles de même forme, montées de 1 à chaque fois.
+
+- En bleu, $x^2 - 4x + 3$ : $\Delta = 16 - 12 = 4 > 0$, deux points sur l'axe. Leur milieu est bien le sommet du panneau 1, en $x = 2$ :
+
+  $$x_1 = \frac{4 - 2}{2} = 1 \qquad x_2 = \frac{4 + 2}{2} = 3$$
+
+- En violet, $x^2 - 4x + 4 = (x - 2)^2$ : $\Delta = 16 - 16 = 0$, le sommet $(2 \,; 0)$ touche l'axe.
+- En orange, $x^2 - 4x + 5$ : $\Delta = 16 - 20 = -4 < 0$, le sommet $(2 \,; 1)$ est au-dessus de l'axe et la courbe ne descend jamais plus bas : aucune racine.
 
 | Symbole | Signification | Lecture graphique |
 |---|---|---|
