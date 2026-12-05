@@ -11,10 +11,10 @@ resume: Les sites de référence pour les cours, les exercices corrigés, les DS
 # Réflexe de recherche
 
 ```mermaid
-flowchart LR
+flowchart TB
     B["Besoin"] --> C1["Comprendre le cours<br/>→ Mathovore, XMaths,<br/>Maths-France, vidéos"]
     B --> C2["S'entraîner<br/>→ Ilemaths, XMaths"]
-    B --> C3["Se tester en conditions réelles<br/>→ DS/DM corrigés :<br/>Warnault, Bac à Maths"]
+    B --> C3["Se tester en<br/>conditions réelles<br/>→ DS/DM corrigés :<br/>Warnault, Bac à Maths"]
     B --> C4["Fiche de révision rapide<br/>→ Maths-France"]
 ```
 
