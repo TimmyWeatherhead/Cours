@@ -192,6 +192,10 @@ $$I_{\text{chant}} = \frac{20 \times 40^3}{12} \approx 106\,667 \text{ mm}^4$$
 
 $$I_{\text{plat}} = \frac{40 \times 20^3}{12} \approx 26\,667 \text{ mm}^4$$
 
+**Le graphe de ce qu'on a intégré.** Après l'intégrale selon $x$, il restait à intégrer $b\,y^2$ selon $y$ : une parabole. Le moment quadratique est l'**aire sous cette parabole**. Sur chant, on intègre $20\,y^2$ de $-20$ à $20$ ; à plat, $40\,y^2$ de $-10$ à $10$. La parabole à plat monte deux fois plus vite, mais elle s'arrête deux fois plus tôt, là où $y^2$ est encore petit : son aire est quatre fois plus faible.
+
+![Graphes exacts de b·y² : en vert, 20·y² pour y de −20 à 20 mm, d'aire I ≈ 106 667 mm⁴ ; en violet, 40·y² pour y de −10 à 10 mm, d'aire I ≈ 26 667 mm⁴](img/plusieurs-variables-graphe-poutre.svg)
+
 **Étape 6, interpréter.** Même poutre, même quantité d'acier, et pourtant un moment quadratique **quatre fois plus grand** sur chant. La flèche d'une poutre est inversement proportionnelle à $I$ : posée sur chant, elle fléchit quatre fois moins. La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la largeur seulement à la puissance 1. Éloigner la matière de l'axe neutre est le moyen le plus efficace de raidir une poutre ; c'est tout le principe des profilés en I.
 
 # Pièges classiques
@@ -224,6 +228,10 @@ Soit $f(x, y) = x^2 y + 3y^2$.
    $$\frac{\partial f}{\partial x}(1, 2) = 2 \times 1 \times 2 = 4 \qquad \frac{\partial f}{\partial y}(1, 2) = 1 + 12 = 13$$
 
    Le gradient est le vecteur $(4 \,; 13)$ : depuis ce point, $f$ monte beaucoup plus vite selon $y$ que selon $x$.
+
+   **Sur le graphe.** La surface $z = x^2 y + 3y^2$ est tracée ci-dessous avec ses deux coupes en M. À $y = 2$, la coupe est la parabole $z = 2x^2 + 12$, dont la tangente en $x = 1$ monte de 2 quand on avance de 0,5 : pente 4. À $x = 1$, la coupe est $z = y + 3y^2$, dont la tangente en $y = 2$ monte de 6,5 pour 0,5 : pente 13.
+
+   ![1. La surface exacte z = x²y + 3y² pour x de 0 à 2 et y de 1 à 3, avec le point M(1 ; 2 ; 14), la coupe y = 2 en orange et la coupe x = 1 en violet. 2. La coupe y = 2 : z = 2x² + 12 et sa tangente de pente 4 en M. 3. La coupe x = 1 : z = y + 3y² et sa tangente de pente 13 en M](img/plusieurs-variables-graphe-ex1.svg)
 
 2. **Différentielle.** Les variations sont $\mathrm{d}x = 0{,}1$ et $\mathrm{d}y = -0{,}05$. Chaque variable apporte sa contribution :
 
@@ -266,6 +274,10 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    $$y_G = \frac{81\,000}{2\,700} = 30 \text{ mm}$$
 
    C'est le tiers de la hauteur, le résultat connu pour tout triangle : le centre de gravité est plus près de la base, là où il y a le plus de matière.
+
+   **Sur les graphes.** L'aire de la plaque est l'aire sous la droite $\ell(y)$ ; le moment statique est l'aire sous la parabole $y\,\ell(y)$, qui vaut 0 en bas (car $y = 0$) et en haut (car la largeur est nulle), et culmine à mi-hauteur.
+
+   ![1. La plaque triangulaire de base 60 mm et de hauteur 90 mm, une bande de largeur ℓ(y) à la hauteur y, et G à y = 30. 2. La droite ℓ(y) = 60(1 − y/90), d'aire 2 700 dessous. 3. La parabole y·ℓ(y), maximale (1 350) en y = 45, d'aire 81 000 dessous](img/plusieurs-variables-graphe-ex2.svg)
 
 ## Exercice 3 — Budget d'incertitude d'une masse volumique (exercice pivot : métrologie)
 
@@ -315,6 +327,10 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    Résultat : $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). Les parts de chaque mesure dans $u_\rho^2$ sont de 62 % pour la longueur, 22 % pour le diamètre et 16 % pour la masse (dessin 2).
 
    La surprise est là : le diamètre compte **double** à cause du carré, mais c'est la **longueur** qui domine, parce qu'elle est mesurée au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
+
+   **Sur les graphes.** Chaque graphe trace $\rho$ en fonction d'une seule mesure, les deux autres gardant leur valeur. Les trois ont la **même échelle verticale**. La bande verticale est l'incertitude de l'instrument ; la courbe la transforme en une bande horizontale (orange) sur $\rho$, d'autant plus haute que la courbe est pentue et que la bande verticale est large. Celle de la longueur est la plus haute.
+
+   ![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ±0,0033, ±0,0039 et ±0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
 
 4. **Améliorer le bon instrument.** C'est la longueur qu'il faut mesurer mieux, par exemple au micromètre ou sur une colonne de mesure. Avec $u_L = 0{,}02$ mm, sa contribution tombe à $7{,}858 \times 0{,}02 / 120 \approx 0{,}0013$ g/cm³ :
 
