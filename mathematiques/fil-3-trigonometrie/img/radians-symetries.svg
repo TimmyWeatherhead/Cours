@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le point à π/6 (0,87 ; 0,5) et ses reflets : −π/6 (0,87 ; −0,5), 5π/6 (−0,87 ; 0,5), 7π/6 (−0,87 ; −0,5)</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le point à π/6 et ses trois reflets</text>
+<line x1="226.0" y1="240.0" x2="596.0" y2="240.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<line x1="410.0" y1="424.0" x2="410.0" y2="54.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<circle cx="410.0" cy="240.0" r="160" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="548.6" y1="160.0" x2="548.6" y2="320.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="548.6" y1="160.0" x2="271.4" y2="160.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="548.6" y1="160.0" x2="271.4" y2="320.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="2 4"/>
+<line x1="410.0" y1="240.0" x2="548.6" y2="160.0" stroke="#7c3aed" stroke-width="2.5"/>
+<circle cx="548.6" cy="160.0" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.5640646055102" y="154.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">π/6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.5640646055102" y="172.0" font-size="13" fill="#7c3aed" text-anchor="start">(0,87 ; 0,5)</text>
+<line x1="410.0" y1="240.0" x2="548.6" y2="320.0" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="548.6" cy="320.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.5640646055102" y="336.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">−π/6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.5640646055102" y="354.0" font-size="13" fill="#2563eb" text-anchor="start">(0,87 ; −0,5)</text>
+<line x1="410.0" y1="240.0" x2="271.4" y2="160.0" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="271.4" cy="160.0" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.4359353944898" y="154.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">5π/6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.4359353944898" y="172.0" font-size="13" fill="#ea580c" text-anchor="end">(−0,87 ; 0,5)</text>
+<line x1="410.0" y1="240.0" x2="271.4" y2="320.0" stroke="#059669" stroke-width="2.5"/>
+<circle cx="271.4" cy="320.0" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.43593539448983" y="336.0" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">7π/6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.43593539448983" y="354.0" font-size="13" fill="#059669" text-anchor="end">(−0,87 ; −0,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="425" font-size="13" fill="#374151" text-anchor="middle">Reflet horizontal : sin change de signe. Reflet vertical : cos change de signe. Point opposé : les deux.</text>
+</svg>

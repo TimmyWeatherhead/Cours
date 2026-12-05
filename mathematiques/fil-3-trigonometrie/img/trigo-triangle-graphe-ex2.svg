@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La courbe tan α de 0° à 30° : la pente 0,3 correspond à 16,7° ; l'angle limite 20° donne une pente de 0,36</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="110.0" y1="280.8" x2="710.0" y2="280.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="236.7" x2="710.0" y2="236.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="192.5" x2="710.0" y2="192.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="148.3" x2="710.0" y2="148.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="104.2" x2="710.0" y2="104.2" stroke="#e5e7eb" stroke-width="1"/>
+<polyline points="110.0,325.0 113.0,323.8 116.0,322.7 119.0,321.5 122.0,320.4 125.0,319.2 128.0,318.1 131.0,316.9 134.0,315.7 137.0,314.6 140.0,313.4 143.0,312.3 146.0,311.1 149.0,310.0 152.0,308.8 155.0,307.6 158.0,306.5 161.0,305.3 164.0,304.2 167.0,303.0 170.0,301.9 173.0,300.7 176.0,299.5 179.0,298.4 182.0,297.2 185.0,296.1 188.0,294.9 191.0,293.7 194.0,292.6 197.0,291.4 200.0,290.2 203.0,289.1 206.0,287.9 209.0,286.7 212.0,285.6 215.0,284.4 218.0,283.3 221.0,282.1 224.0,280.9 227.0,279.7 230.0,278.6 233.0,277.4 236.0,276.2 239.0,275.1 242.0,273.9 245.0,272.7 248.0,271.6 251.0,270.4 254.0,269.2 257.0,268.0 260.0,266.9 263.0,265.7 266.0,264.5 269.0,263.3 272.0,262.1 275.0,261.0 278.0,259.8 281.0,258.6 284.0,257.4 287.0,256.2 290.0,255.0 293.0,253.9 296.0,252.7 299.0,251.5 302.0,250.3 305.0,249.1 308.0,247.9 311.0,246.7 314.0,245.5 317.0,244.3 320.0,243.1 323.0,241.9 326.0,240.7 329.0,239.5 332.0,238.3 335.0,237.1 338.0,235.9 341.0,234.7 344.0,233.5 347.0,232.3 350.0,231.1 353.0,229.9 356.0,228.7 359.0,227.5 362.0,226.3 365.0,225.1 368.0,223.8 371.0,222.6 374.0,221.4 377.0,220.2 380.0,219.0 383.0,217.7 386.0,216.5 389.0,215.3 392.0,214.1 395.0,212.8 398.0,211.6 401.0,210.4 404.0,209.1 407.0,207.9 410.0,206.7 413.0,205.4 416.0,204.2 419.0,202.9 422.0,201.7 425.0,200.4 428.0,199.2 431.0,197.9 434.0,196.7 437.0,195.4 440.0,194.2 443.0,192.9 446.0,191.7 449.0,190.4 452.0,189.1 455.0,187.9 458.0,186.6 461.0,185.3 464.0,184.0 467.0,182.8 470.0,181.5 473.0,180.2 476.0,178.9 479.0,177.6 482.0,176.4 485.0,175.1 488.0,173.8 491.0,172.5 494.0,171.2 497.0,169.9 500.0,168.6 503.0,167.3 506.0,166.0 509.0,164.7 512.0,163.4 515.0,162.1 518.0,160.7 521.0,159.4 524.0,158.1 527.0,156.8 530.0,155.5 533.0,154.1 536.0,152.8 539.0,151.5 542.0,150.1 545.0,148.8 548.0,147.5 551.0,146.1 554.0,144.8 557.0,143.4 560.0,142.1 563.0,140.7 566.0,139.3 569.0,138.0 572.0,136.6 575.0,135.2 578.0,133.9 581.0,132.5 584.0,131.1 587.0,129.7 590.0,128.4 593.0,127.0 596.0,125.6 599.0,124.2 602.0,122.8 605.0,121.4 608.0,120.0 611.0,118.6 614.0,117.2 617.0,115.8 620.0,114.3 623.0,112.9 626.0,111.5 629.0,110.1 632.0,108.6 635.0,107.2 638.0,105.8 641.0,104.3 644.0,102.9 647.0,101.4 650.0,100.0 653.0,98.5 656.0,97.0 659.0,95.6 662.0,94.1 665.0,92.6 668.0,91.1 671.0,89.7 674.0,88.2 677.0,86.7 680.0,85.2 683.0,83.7 686.0,82.2 689.0,80.7 692.0,79.2 695.0,77.7 698.0,76.1 701.0,74.6 704.0,73.1 707.0,71.5 710.0,70.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="106.0" y1="325.0" x2="724.0" y2="325.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="329.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726" y="330.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">α (°)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">pente</text>
+<line x1="210.0" y1="322.0" x2="210.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle">5°</text>
+<line x1="310.0" y1="322.0" x2="310.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle">10°</text>
+<line x1="410.0" y1="322.0" x2="410.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle"></text>
+<line x1="510.0" y1="322.0" x2="510.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle">20°</text>
+<line x1="610.0" y1="322.0" x2="610.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle">25°</text>
+<line x1="710.0" y1="322.0" x2="710.0" y2="328.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="343.0" font-size="12" fill="#374151" text-anchor="middle">30°</text>
+<line x1="107.0" y1="280.8" x2="113.0" y2="280.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="284.8333333333333" font-size="12" fill="#374151" text-anchor="end">0,1</text>
+<line x1="107.0" y1="236.7" x2="113.0" y2="236.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="240.66666666666666" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="107.0" y1="192.5" x2="113.0" y2="192.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="196.5" font-size="12" fill="#374151" text-anchor="end">0,3</text>
+<line x1="107.0" y1="148.3" x2="113.0" y2="148.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="152.33333333333331" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<line x1="107.0" y1="104.2" x2="113.0" y2="104.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="108.16666666666666" font-size="12" fill="#374151" text-anchor="end">0,5</text>
+<line x1="110.0" y1="192.5" x2="444.0" y2="192.5" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="444.0" y1="192.5" x2="444.0" y2="323.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<circle cx="444.0" cy="192.5" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="443.98488467987244" y="359.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">16,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="433.98488467987244" y="182.5" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">rampe : pente 0,3</text>
+<line x1="510.0" y1="325.0" x2="510.0" y2="164.2" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="110.0" y1="164.2" x2="510.0" y2="164.2" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="510.0" cy="164.2" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="156.24647986576062" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">limite 20° : pente 0,36</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="125.95959313996062" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">tan α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="402" font-size="14" fill="#374151" text-anchor="middle">Lire la courbe à l'envers (pente → angle), c'est faire arctan.</text>
+</svg>

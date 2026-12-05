@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Un arc de longueur r découpe un angle de 1 radian, environ 57,3°. 2. Les angles courants en radians sur le cercle de rayon 1</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Un arc de longueur r : 1 radian</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les angles courants</text>
+<circle cx="200.0" cy="250.0" r="140" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="200.0" y1="250.0" x2="340.0" y2="250.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="200.0" y1="250.0" x2="275.6" y2="132.2" stroke="#2563eb" stroke-width="3"/>
+<path d="M 340.0 250.0 A 140 140 0 0 0 275.6 132.2" fill="none" stroke="#ea580c" stroke-width="5"/>
+<path d="M 236.0 250.0 A 36 36 0 0 0 219.5 219.7" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="244" y="230" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">1 rad</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="272" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.82116141076978" y="191.09703106344725" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold" font-style="italic">r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="338.6580447786789" y="174.25076490053593" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">arc = r</text>
+<circle cx="200.0" cy="250.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="412" font-size="14" fill="#374151" text-anchor="middle">1 rad = 180/π ≈ 57,3°</text>
+<line x1="521.0" y1="222.0" x2="841.0" y2="222.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<line x1="680.0" y1="381.0" x2="680.0" y2="61.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<circle cx="680.0" cy="222.0" r="135" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="796.9" cy="154.5" r="5" fill="#7c3aed"/>
+<line x1="680.0" y1="222.0" x2="796.9" y2="154.5" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815.9659883941569" y="148.5" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">π/6</text>
+<circle cx="775.5" cy="126.5" r="5" fill="#7c3aed"/>
+<line x1="680.0" y1="222.0" x2="775.5" y2="126.5" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="791.015764646288" y="108.98423535371205" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">π/4</text>
+<circle cx="747.5" cy="105.1" r="5" fill="#7c3aed"/>
+<line x1="680.0" y1="222.0" x2="747.5" y2="105.1" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="758.5" y="84.03401160584315" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">π/3</text>
+<circle cx="680.0" cy="87.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="65.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">π/2</text>
+<circle cx="545.0" cy="222.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="523.0" y="226.99999999999997" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">π</text>
+<circle cx="680.0" cy="357.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="369.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">3π/2</text>
+<circle cx="815.0" cy="222.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="837.0" y="227.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">0 = 2π</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="412" font-size="14" fill="#374151" text-anchor="middle">Un demi-tour = π rad = 180° ; un tour = 2π rad = 360°</text>
+</svg>
