@@ -164,6 +164,14 @@ $$|z_1 z_2| = |11 - 2i| = \sqrt{121 + 4} = \sqrt{125} = 5\sqrt{5} \;✓$$
 
 Les modules se sont bien multipliés, comme les longueurs des flèches.
 
+![1. Les flèches z₁ = 3 + 4i et z₂ = 1 − 2i, et leur somme 4 + 2i, diagonale du parallélogramme. 2. Le produit 11 − 2i, de longueur 5√5 et d'angle −10,3°, et le quotient −1 + 2i, de longueur √5 et d'angle 116,6°](img/nombres-complexes-graphe-ex.svg)
+
+**Sur le graphe.** À gauche, la somme : on met la flèche $z_2$ au bout de $z_1$ (pointillés), et la flèche verte $4 + 2i$ est la diagonale du parallélogramme. À droite, le produit et le quotient, à une échelle deux fois plus petite. Les angles se calculent avec la tangente :
+
+$$\arg z_1 = \arctan\frac{4}{3} \approx 53{,}1° \qquad \arg z_2 = \arctan\frac{-2}{1} \approx -63{,}4°$$
+
+Le produit a pour angle la **somme** des angles, $53{,}1° - 63{,}4° = -10{,}3°$ : sa flèche pointe un peu sous l'axe, et c'est bien le cas de $11 - 2i$. Sa longueur est le produit $5 \times \sqrt{5} \approx 11{,}2$. Le quotient a pour angle la **différence**, $53{,}1° + 63{,}4° = 116{,}6°$ (en haut à gauche, comme $-1 + 2i$), et pour longueur $\frac{5}{\sqrt{5}} = \sqrt{5} \approx 2{,}2$.
+
 # Pièges classiques
 
 > **Piège classique** : oublier que $i^2 = -1$. Dans $(3 + 4i)(1 - 2i)$, le terme $4i \times (-2i) = -8i^2 = +8$ change de signe. C'est l'erreur la plus fréquente des calculs de produits.
@@ -202,6 +210,10 @@ On lit $a = 1$, $b = 2$, $c = 5$.
 
    $$-3 - 4i + 2(-1 + 2i) + 5 = -3 - 2 + 5 + i(-4 + 4) = 0 \;✓$$
 
+![1. La parabole y = x² + 2x + 5, de sommet (−1 ; 4), reste au-dessus de l'axe. 2. Dans le plan complexe, les deux racines −1 + 2i et −1 − 2i, symétriques par rapport à l'axe réel](img/nombres-complexes-graphe-ex1.svg)
+
+**Sur le graphe.** À gauche, la courbe exacte de $x^2 + 2x + 5$. Sa forme canonique est $(x + 1)^2 + 4$ : le sommet est en $(-1 \,; 4)$, au-dessus de l'axe, et la parabole en U ne descend jamais plus bas. Elle ne coupe pas l'axe : pas de racine réelle, c'est ce que dit $\Delta < 0$. À droite, les deux racines complexes, $-1 + 2i$ et $-1 - 2i$. Leur partie réelle, $-1$, est l'abscisse du sommet ; leur partie imaginaire, $\pm 2$, vient de $\sqrt{4} = 2$, la hauteur du sommet. Elles sont conjuguées, donc symétriques par rapport à l'axe réel.
+
 ## Exercice 2 — Forme exponentielle et puissance
 
 Soit $z = -2 + 2i$.
@@ -236,6 +248,14 @@ Soit $z = -2 + 2i$.
    $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
 
    La forme exponentielle demande moins de calculs, et la différence grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
+
+![Dans le plan complexe, à la même échelle : z = −2 + 2i à 135°, z² = −8i à 270°, z³ = 16 + 16i à 45°](img/nombres-complexes-graphe-ex2.svg)
+
+**Sur le graphe.** Les trois flèches sont à la même échelle. La longueur est multipliée par $2\sqrt{2} \approx 2{,}83$ à chaque puissance :
+
+$$2\sqrt{2} \approx 2{,}83 \qquad (2\sqrt{2})^2 = 8 \qquad (2\sqrt{2})^3 = 16\sqrt{2} \approx 22{,}6$$
+
+L'angle augmente de 135° à chaque fois : 135°, puis 270° (la flèche $-8i$ pointe vers le bas), puis 405°. Or $405° = 360° + 45°$ : après un tour complet, la flèche de $z^3$ pointe à 45°, sur la diagonale, et ses deux coordonnées sont égales, $16 + 16i$.
 
 ## Exercice 3 — Deux vibrations en une flèche (exercice pivot : maintenance)
 
@@ -272,6 +292,10 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
    Amplitude **5 µm**, comme avec les formules d'addition.
 
 3. **Ce qu'on gagne.** Le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. Avec trois, quatre ou dix sources, la méthode reste la même : on additionne les flèches. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit directement comme un angle.
+
+![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x = 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt = 53,1°](img/nombres-complexes-graphe-ex3.svg)
+
+**Sur le graphe.** On revient du plan complexe au temps : la vibration est la partie réelle de la flèche qui tourne, $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$. En $\omega t = 0$, la flèche est figée sur $3 - 4i$, et la courbe verte part de sa partie réelle, 3. La flèche tourne ; quand elle a tourné de 53,1°, elle est couchée sur l'axe réel, et la courbe atteint son maximum, la longueur de la flèche, 5. Les deux courbes en pointillés, $x_1$ et $x_2$, sont tracées pour comparaison : leur somme, point par point, donne la courbe verte.
 
 # Ce qu'il faut retenir
 
