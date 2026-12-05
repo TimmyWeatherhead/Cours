@@ -1,139 +1,348 @@
 ---
 titre: La dérivation : de la vitesse moyenne à la vitesse instantanée
 niveau: intermediaire
-tags: [premiere, dérivation, tangente, vitesse, modélisation]
+tags: [premiere, dérivation, tangente, vitesse, accélération, profil de mouvement]
 ordre: 3
-resume: Le nombre dérivé comme pente de la tangente, la sécante qui devient tangente, vitesse et accélération, avec l'exemple de la vitesse d'avance d'une table d'usinage.
+resume: Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes. Il donne la vitesse instantanée, le sens de variation et les extremums ; appliqué deux fois, il vérifie qu'un axe de machine respecte ses limites de vitesse et d'accélération.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md) · **Sert à** : [suites et limites](suites-limites.md) · [exponentielle et logarithme](exponentielle-logarithme.md) → [intégrales](integrales.md) → [dérivées et différentielles (F111)](derivees-differentielles.md), EDO (BUT)
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md), [fonctions de référence et second degré](fonctions-reference-second-degre.md) · **Sert à** : [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md), [intégrales](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [équations différentielles](equations-differentielles.md)
 
-# Ce que la dérivation représente
+# Ce que la notion représente
 
-Un chariot se déplace. On connaît sa position à chaque instant. La question : **à quelle vitesse va-t-il *maintenant*, exactement à cet instant ?**
+## La vitesse moyenne est la pente d'une sécante
+
+Un chariot avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
+
+Sur le graphe de la position, ce calcul a un sens très simple : c'est la **pente de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$. Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**. C'est exactement la pente $a$ d'une fonction affine, vue au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
+
+## Raccourcir la durée : la sécante devient tangente
+
+Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne sur une seconde ne dit pas à quelle vitesse il roule **à l'instant** $t = 2$. Pour s'en approcher, on raccourcit la durée de mesure : entre 2 s et 2,5 s, puis entre 2 s et 2,1 s, puis entre 2 s et 2,01 s. Les vitesses moyennes valent 12,5 m/s, 11,3 m/s, 11,03 m/s : elles se rapprochent de **11 m/s**.
+
+Sur le graphe, la sécante **pivote** autour du point $(2 \,; 10)$ et se rapproche d'une droite qui touche la courbe en ce seul point, en la « frôlant » : la **tangente**. La pente de la tangente est la **vitesse instantanée** à $t = 2$. On l'appelle le **nombre dérivé** de $x$ en 2, noté $x'(2)$.
+
+## La dérivée dit si la fonction monte ou descend
+
+En chaque point, la tangente a une pente : on obtient ainsi une nouvelle fonction, la **fonction dérivée** $x'$. Son **signe** dit tout du sens de variation : là où la pente est positive, la courbe monte ; là où elle est négative, la courbe descend ; là où elle s'annule en changeant de signe, la courbe passe par un **sommet** ou un **creux**. Lire les variations sur un graphique devient un **calcul**.
 
 ```mermaid
-flowchart LR
-    P1["position à t<br/>f(t)"] -- "Δt = 1 s : vitesse moyenne<br/>(f(t+Δt) − f(t)) / Δt" --> P2["position à t + Δt"]
-    P2 -- "Δt → 0 : la moyenne devient instantanée" --> V["vitesse instantanée f′(t)"]
+flowchart TB
+    P["Position x(t)"] --> S["Deux instants :<br/>pente de la sécante"]
+    S --> M["Vitesse moyenne"]
+    M --> L["Durée h → 0"]
+    L --> T["Pente de la tangente :<br/>vitesse instantanée x′(t)"]
+    T --> V["Signe de x′ :<br/>variations, extremums"]
 ```
 
-Sur la courbe de la position, la vitesse moyenne entre deux instants est **la pente de la droite qui passe par les deux points** (sécante). Quand $\Delta t$ tend vers 0, cette droite pivote jusqu'à **la tangente** en un point unique : le nombre dérivé est la pente de cette tangente.
+> **À retenir** : le nombre dérivé $f'(a)$ est la **pente de la tangente** à la courbe au point d'abscisse $a$. C'est la limite des pentes des sécantes quand le second point se rapproche du premier, c'est-à-dire un **taux de variation instantané** : une vitesse si $f$ est une position.
 
-```mermaid
-flowchart LR
-    A["Δt grand :<br/>sécante, pente = vitesse moyenne"] --> B["Δt plus petit :<br/>la sécante pivote"] --> C["Δt → 0 :<br/>tangente, pente = f′(t)"]
-```
+# Les formules
 
-> **À retenir** : $f'(a)$ = pente de la tangente en $a$ = taux de variation **instantané**.
+## Le nombre dérivé
 
-# La formule
+Le taux de variation de $f$ entre $a$ et $a + h$ est la pente de la sécante :
+
+$$\frac{f(a+h) - f(a)}{h}$$
+
+Le nombre dérivé est sa limite quand $h$ tend vers 0 :
 
 $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$$
 
-| Symbole | Signification | Remarque |
+**Ce que cela représente.** Sur le dessin, la courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$. Pour $h = 1$, la sécante va jusqu'à $(3 \,; 24)$ et sa pente vaut 14. Pour $h = 0{,}5$, elle va jusqu'à $(2{,}5 \,; 16{,}25)$ et sa pente vaut $\frac{16{,}25 - 10}{0{,}5} = 12{,}5$. Pour $h = 0{,}1$, la pente vaut 11,3. On calcule ces pentes d'un coup :
+
+$$\frac{x(2+h) - x(2)}{h} = \frac{3(2+h)^2 - (2+h) - 10}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
+
+Quand $h$ tend vers 0, il reste **11** : c'est la pente de la tangente, en rouge orangé sur le dessin.
+
+![La courbe x(t) = 3t² − t et trois sécantes issues du point (2 ; 10) : h = 1 (pente 14), h = 0,5 (pente 12,5), h = 0,1 (pente 11,3) ; elles pivotent vers la tangente de pente 11](img/deriv-secantes.svg)
+
+## L'équation de la tangente
+
+La tangente au point d'abscisse $a$ passe par $(a \,; f(a))$ et a pour pente $f'(a)$ :
+
+$$y = f'(a)\,(x - a) + f(a)$$
+
+Pour le chariot en $t = 2$ : $y = 11(t - 2) + 10 = 11t - 12$. Près de $t = 2$, cette droite et la courbe sont presque confondues : **la tangente est la meilleure approximation affine** de la fonction autour du point. C'est l'idée qu'on retrouvera au BUT avec les [différentielles](derivees-differentielles.md).
+
+## Les dérivées à connaître
+
+| Fonction $f(x)$ | Dérivée $f'(x)$ | Remarque |
 |---|---|---|
-| $h = \Delta t$ | la petite durée de mesure | |
-| $\dfrac{f(a+h)-f(a)}{h}$ | vitesse (ou pente) **moyenne** sur la durée $h$ | |
-| $\lim\limits_{h \to 0}$ | on raccourcit la durée indéfiniment | moyenne → instantanée |
-| $f'(a)$ | pente de la tangente à la courbe au point d'abscisse $a$ | |
+| $k$ (constante) | $0$ | une droite horizontale a une pente nulle |
+| $a\,x + b$ | $a$ | la pente d'une droite est la même partout |
+| $x^2$ | $2x$ | |
+| $x^n$ | $n\,x^{n-1}$ | on abaisse l'exposant, puis on lui retire 1 |
+| $\dfrac{1}{x}$ | $-\dfrac{1}{x^2}$ | $x \neq 0$ |
+| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ | $x > 0$ |
 
-Formules de dérivation à connaître :
+Et les règles de calcul, pour deux fonctions $u$ et $v$ et un nombre $k$ :
 
-$$(x^n)' = n\,x^{n-1} \qquad (k)' = 0 \qquad (u + v)' = u' + v' \qquad (uv)' = u'v + uv'$$
+$$(k\,u)' = k\,u'$$
+
+$$(u + v)' = u' + v'$$
+
+$$(u\,v)' = u'\,v + u\,v'$$
+
+**Ce que cela représente.** Pourquoi $(x^2)' = 2x$ ? Un carré de côté $x$ a pour aire $x^2$. Si on allonge le côté d'une petite quantité $h$, l'aire gagne deux bandes de $x \times h$ et un petit coin de $h \times h$ (dessin) :
+
+$$(x + h)^2 - x^2 = 2xh + h^2$$
+
+On divise par $h$ : le taux de variation vaut $2x + h$. Quand $h$ devient minuscule, le petit coin $h^2$ devient négligeable devant les deux bandes, et il reste $2x$. Sur le dessin, $x = 4$ et $h = 0{,}5$ : les bandes valent $2 \times 4 \times 0{,}5 = 4$, le coin $0{,}25$.
+
+![Un carré de côté x = 4 agrandi de h = 0,5 : l'aire gagne deux bandes de 4 × 0,5 = 2 chacune et un petit coin de 0,5 × 0,5 = 0,25 ; quand h tend vers 0, le coin disparaît et le gain vaut 2x × h](img/deriv-carre.svg)
+
+## Signe de la dérivée et variations
+
+Sur un intervalle :
+
+$$f'(x) > 0 \;\Longrightarrow\; f \text{ croissante}$$
+
+$$f'(x) < 0 \;\Longrightarrow\; f \text{ décroissante}$$
+
+Si $f'$ s'annule en $c$ **en changeant de signe**, $f$ a un extremum en $c$ : un maximum si $f'$ passe de + à −, un minimum si elle passe de − à +.
+
+## Position, vitesse, accélération
+
+En mécanique, on dérive deux fois : la vitesse est la dérivée de la position, l'accélération la dérivée de la vitesse.
+
+$$v(t) = x'(t)$$
+
+$$a(t) = v'(t) = x''(t)$$
+
+**Ce que cela représente.** Les trois courbes de l'exercice 3 se lisent l'une sur l'autre : là où la vitesse est maximale, la courbe de position a sa pente la plus forte et l'accélération vaut zéro ; là où la vitesse s'annule, la position a une tangente horizontale.
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $h$ | petite durée (ou petit écart) de mesure | 0,01 s entre deux lectures de règle |
+| $\frac{f(a+h)-f(a)}{h}$ | pente de la sécante, taux moyen | vitesse moyenne sur un trajet |
+| $f'(a)$ | pente de la tangente, taux instantané | vitesse lue par le codeur à un instant |
+| $x''(t)$ | dérivée de la dérivée | accélération d'un axe, en mm/s² |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Variations et<br/>extremums (2nde)"] --> N["Dérivation (1ère)"] --> E1["Intégrales (Tle)<br/>l'opération inverse"]
-    N --> E2["EDO : m x″ + c x′ + k x = 0<br/>(BUT GMP)"]
-    N --> E3["Vitesse = x′(t)<br/>Accélération = x″(t)"]
+flowchart TB
+    A["Fonction affine :<br/>une seule pente"] --> D["Dérivation :<br/>pente en chaque point"]
+    S["Second degré :<br/>sommet de parabole"] --> D
+    D --> I["Intégrales :<br/>l'opération inverse"]
+    D --> E["Exponentielle :<br/>f′ = f"]
+    D --> F["Différentielles<br/>(BUT, F111)"]
+    D --> Q["Équations<br/>différentielles (BUT)"]
 ```
 
-En 2nde, on lisait les variations **sur le graphique**. La dérivation remplace la lecture visuelle par un **calcul automatique** : $f' > 0$ ⟺ $f$ croissante. En mécanique, cette même opération enchaîne position → vitesse → accélération, et c'est la brique de base de toutes les équations de mouvement.
+Pour une fonction affine, la pente est la même partout : c'est $a$. Pour une courbe, la pente change d'un point à l'autre ; la dérivée donne **la pente en chaque point**. Le sommet d'une parabole, qu'on trouvait au chapitre [second degré](fonctions-reference-second-degre.md) avec $-\frac{b}{2a}$, est simplement l'endroit où la dérivée s'annule.
+
+Ensuite, les [intégrales](integrales.md) font le chemin inverse (de la vitesse à la position), l'[exponentielle](exponentielle-logarithme.md) est la fonction égale à sa propre dérivée, et au BUT les [différentielles](derivees-differentielles.md) et les [équations différentielles](equations-differentielles.md) généralisent tout cela aux fonctions de plusieurs variables et aux lois du mouvement.
 
 # Exemple travaillé
 
-La position d'un chariot est $x(t) = 3t^2 - t$ (en m, $t$ en s).
+**La vitesse d'un chariot.** La position d'un chariot est $x(t) = 3t^2 - t$, en mètres, pour $t$ en secondes. On cherche sa vitesse à l'instant $t = 2$ s.
 
-**Vitesse moyenne entre $t = 2$ et $t = 3$ :**
+**Étape 1, la vitesse moyenne entre 2 s et 3 s.** On calcule les deux positions, puis la pente de la sécante :
 
-$$\frac{x(3) - x(2)}{3 - 2} = \frac{24 - 10}{1} = 14 \ \text{m/s}$$
+$$x(2) = 12 - 2 = 10 \qquad x(3) = 27 - 3 = 24$$
 
-**Vitesse instantanée à $t = 2$ :** on dérive $x'(t) = 6t - 1$, donc
+$$\frac{x(3) - x(2)}{3 - 2} = \frac{14}{1} = 14 \text{ m/s}$$
 
-$$x'(2) = 6 \times 2 - 1 = 11 \ \text{m/s}$$
+**Étape 2, raccourcir la durée.** On a vu que la pente de la sécante entre $2$ et $2 + h$ vaut $11 + 3h$. Un petit programme confirme la tendance :
 
-La vitesse moyenne (14 m/s) n'est pas la vitesse instantanée (11 m/s) : le chariot **accélère**, sa vitesse de 2 s à 3 s est supérieure à sa vitesse à 2 s. Plus $\Delta t$ est petit, plus la moyenne se rapproche de l'instantanée — c'est exactement la limite de la définition.
+```python run
+def x(t):
+    return 3 * t**2 - t
+
+for h in [1, 0.5, 0.1, 0.01, 0.001]:
+    pente = (x(2 + h) - x(2)) / h
+    print(f"h = {h:<6} vitesse moyenne = {pente:.4f} m/s")
+```
+
+Les vitesses moyennes descendent vers 11 m/s.
+
+**Étape 3, dériver.** Avec les règles : $(3t^2)' = 6t$ et $(t)' = 1$, donc
+
+$$x'(t) = 6t - 1$$
+
+**Étape 4, évaluer.** On remplace $t$ par 2 seulement maintenant :
+
+$$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
+
+**Étape 5, l'accélération.** On dérive encore : $x''(t) = 6$ m/s². L'accélération est constante, le chariot gagne 6 m/s chaque seconde.
+
+![1. La position x(t) = 3t² − t pour t de 0 à 3,5 avec la sécante entre t = 2 et t = 3 (pente 14) et la tangente en t = 2 (pente 11). 2. La vitesse v(t) = 6t − 1 : v(2) = 11 m/s, v(3) = 17 m/s, et la vitesse moyenne 14 m/s atteinte à t = 2,5 s](img/deriv-graphe-ex.svg)
+
+**Sur le graphe.** Panneau 1 : la sécante orange, de pente 14, est plus raide que la tangente violette, de pente 11 ; la courbe se redresse entre 2 et 3 s, car le chariot accélère. Panneau 2 : la vitesse est une droite (pente 6, l'accélération). Elle vaut 11 m/s à 2 s et 17 m/s à 3 s ; la vitesse moyenne de 14 m/s est celle qu'il a à mi-parcours du temps, $t = 2{,}5$ s ($6 \times 2{,}5 - 1 = 14$). L'aire sous la droite entre 2 et 3 vaut 14 m : c'est la distance parcourue, idée que reprendra le chapitre [intégrales](integrales.md).
+
+**Étape 6, interpréter.** La vitesse moyenne (14 m/s) dépasse la vitesse à 2 s (11 m/s) parce que le chariot accélère pendant la seconde de mesure. Les deux ne coïncident que pour un mouvement uniforme, dont la position est une droite.
 
 # Pièges classiques
 
-> **Piège classique** : confondre vitesse moyenne et vitesse instantanée. $\dfrac{x(b) - x(a)}{b - a}$ est une moyenne sur $[a \,; b]$ ; la vitesse à l'instant $t$ exige la dérivée $x'(t)$. Les deux ne coïncident que si le mouvement est uniforme.
+> **Piège classique** : confondre vitesse moyenne et vitesse instantanée. $\frac{x(b) - x(a)}{b - a}$ est une moyenne sur $[a \,; b]$ ; la vitesse à l'instant $t$ exige la dérivée $x'(t)$. Ici, 14 m/s de moyenne contre 11 m/s à $t = 2$.
 
-> **Piège n°2** : oublier de dériver avant d'évaluer. Écrire $x'(2)$ à partir de $x(2)$ n'a pas de sens : on calcule d'abord $x'(t)$ (la fonction dérivée), puis on remplace $t$ par 2.
+> **Piège n°2** : remplacer avant de dériver. $x(2) = 10$ est un nombre, et la dérivée d'un nombre est 0. On calcule d'abord la **fonction** $x'(t) = 6t - 1$, puis on remplace $t$ par 2.
 
-> **Piège n°3** : dériver $k \cdot x^n$ sans abaisser l'exposant. $(3t^2)' = 6t$, pas $3t$ ni $6t^2$. La règle : multiplier par l'exposant, puis diminuer l'exposant de 1.
+> **Piège n°3** : mal dériver $k\,x^n$. $(3t^2)' = 6t$, pas $3t$ ni $6t^2$ : on multiplie par l'exposant, puis on retire 1 à l'exposant. Et $(u\,v)' \neq u'\,v'$ : pour $t \times t$, on trouverait 1 au lieu de $2t$.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Dérivées de base
+## Exercice 1 — Dérivées de base et sommet
 
-Dériver : $f(x) = 5x^3$, $g(t) = 4t - 7t^2$, $h(x) = 3 - \dfrac{x^4}{2}$.
-
-**Solution**
-
-- $f'(x) = 15x^2$
-- $g'(t) = 4 - 14t$
-- $h'(x) = -2x^3$
-
-## Exercice 2 — Vitesse d'avance d'une table (exercice pivot)
-
-**Énoncé.** La table d'un centre d'usinage suit, pendant une phase d'approche, la loi $x(t) = 2t^2 - 0{,}2t^3$ (mm, s) pour $t \in [0 \,; 5]$.
-
-1. Donner la fonction vitesse $v(t)$.
-2. À quel instant la table est-elle la plus rapide ? Vitesse maximale ?
-3. La consigne d'avance maximale est de 40 mm/s. La phase respecte-t-elle la consigne ?
+1. Dériver $f(x) = 5x^3$, $g(t) = 4t - 7t^2$ et $h(x) = 3 - \dfrac{x^4}{2}$.
+2. Pour quelle valeur de $t$ la fonction $g$ est-elle maximale ? Quel est ce maximum ?
 
 **Solution**
 
-1. $v(t) = x'(t) = 4t - 0{,}6t^2$.
-2. $v'(t) = 4 - 1{,}2t = 0 \Rightarrow t = 10/3 \approx 3{,}33$ s. $v(10/3) = 40/3 - 60/9 \approx 6{,}67$ mm/s. La vitesse maximale est atteinte à $t \approx 3{,}33$ s et vaut ≈ 6,67 mm/s.
-3. Oui : 6,67 mm/s ≪ 40 mm/s. La phase d'approche est bien plus lente que la consigne — c'est volontaire (précision d'arrêt).
+1. **Abaisser l'exposant, retirer 1.**
 
-## Exercice 3 — Tangente et signe de la dérivée
+   $$f'(x) = 5 \times 3x^2 = 15x^2$$
 
-Pour $f(x) = x^2 - 4x + 3$ : donner $f'(x)$, l'équation de la tangente en $x = 1$, et les intervalles de croissance et décroissance.
+   $$g'(t) = 4 - 14t$$
+
+   $$h'(x) = -\frac{4x^3}{2} = -2x^3$$
+
+2. **Chercher où la dérivée s'annule.**
+
+   $$4 - 14t = 0$$
+
+   $$t = \frac{4}{14} = \frac{2}{7} \approx 0{,}286$$
+
+   Avant, $g'(t) > 0$ ($g$ monte) ; après, $g'(t) < 0$ ($g$ descend) : c'est un **maximum**.
+
+   $$g\!\left(\frac{2}{7}\right) = \frac{8}{7} - \frac{4}{7} = \frac{4}{7} \approx 0{,}571$$
+
+![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
+
+**Sur le graphe.** Panneau 1 : la parabole $g$ monte jusqu'au sommet, où la tangente est horizontale, puis redescend. Panneau 2 : la dérivée est une droite qui coupe l'axe exactement sous le sommet, en $t \approx 0{,}286$. Au-dessus de l'axe, $g$ monte ; en dessous, $g$ descend. On retrouve le sommet $-\frac{b}{2a} = -\frac{4}{2 \times (-7)} = \frac{2}{7}$ du chapitre [second degré](fonctions-reference-second-degre.md).
+
+## Exercice 2 — Tangente et variations
+
+Pour $f(x) = x^2 - 4x + 3$ :
+
+1. Calculer $f'(x)$ et l'équation de la tangente au point d'abscisse 1.
+2. Étudier le signe de $f'$ et en déduire les variations de $f$.
 
 **Solution**
 
-1. $f'(x) = 2x - 4$.
-2. $f'(1) = -2$ et $f(1) = 0$ : tangente d'équation $y = -2(x - 1) = -2x + 2$.
-3. $f'(x) > 0 \iff x > 2$ : $f$ est décroissante sur $]-\infty \,; 2[$, croissante sur $]2 \,; +\infty[$, minimum $f(2) = -1$. La dérivée a bien remplacé la lecture graphique des variations.
+1. **Dériver, puis appliquer la formule de la tangente.**
+
+   $$f'(x) = 2x - 4$$
+
+   $f(1) = 1 - 4 + 3 = 0$ et $f'(1) = -2$, donc
+
+   $$y = -2(x - 1) + 0 = -2x + 2$$
+
+2. **Signe de la dérivée.** $2x - 4 > 0 \iff x > 2$. Donc $f$ est décroissante sur $]-\infty \,; 2]$ et croissante sur $[2 \,; +\infty[$. Son minimum vaut
+
+   $$f(2) = 4 - 8 + 3 = -1$$
+
+| $x$ | $-\infty$ | | $2$ | | $+\infty$ |
+|---|---|---|---|---|---|
+| signe de $f'(x)$ | | − | 0 | + | |
+| variations de $f$ | | ↘ | $-1$ | ↗ | |
+
+![1. La parabole f(x) = x² − 4x + 3, la tangente y = −2x + 2 au point (1 ; 0) et le minimum (2 ; −1). 2. La droite f′(x) = 2x − 4, négative avant 2, positive après, qui vaut −2 en x = 1](img/deriv-graphe-ex2.svg)
+
+**Sur le graphe.** Panneau 1 : la tangente en $(1 \,; 0)$ descend de 2 quand on avance de 1, comme la courbe à cet endroit. Au minimum $(2 \,; -1)$, la tangente est horizontale. Panneau 2 : la valeur $f'(1) = -2$ se lit sur la droite dérivée ; elle est la pente de la tangente du panneau 1. La droite $f'$ passe de négative à positive en $x = 2$ : creux de la parabole.
+
+## Exercice 3 — Profil de mouvement d'un axe (exercice pivot : réglage machine)
+
+**Énoncé.** L'axe X d'une machine de transfert doit déplacer une pièce de 100 mm en $T = 2$ s, en partant et en arrivant à l'arrêt. Le programme suit la loi de position (mm, s) :
+
+$$x(t) = 75\,t^2 - 25\,t^3 \qquad t \in [0 \,; 2]$$
+
+Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0,2 m/s².
+
+![Axe X d'une machine de transfert : un chariot porte-pièce sur un rail, entraîné par un moteur et une vis à billes, déplacé de 0 à 100 mm ; plaque du moteur : vitesse maxi 5 m/min, accélération maxi 0,2 m/s²](img/deriv-axe.svg)
+
+1. Vérifier que l'axe arrive bien à 100 mm, et calculer la vitesse $v(t)$ et l'accélération $a(t)$.
+2. Vérifier que l'axe part et arrive à vitesse nulle.
+3. Calculer la vitesse maximale et l'accélération maximale. Le profil respecte-t-il les limites ?
+4. Le méthodiste veut gagner du temps. Pour une durée $T$ quelconque, la même forme de profil donne une vitesse maximale de $\frac{150}{T}$ mm/s et une accélération maximale de $\frac{600}{T^2}$ mm/s². Peut-on passer à $T = 1{,}5$ s ? Quelle est la durée la plus courte possible ?
+
+**Solution**
+
+1. **Position finale, puis dériver deux fois.**
+
+   $$x(2) = 75 \times 4 - 25 \times 8 = 300 - 200 = 100 \text{ mm}$$
+
+   $$v(t) = x'(t) = 150\,t - 75\,t^2$$
+
+   $$a(t) = v'(t) = 150 - 150\,t$$
+
+2. **Vitesses aux extrémités.**
+
+   $$v(0) = 0 \qquad v(2) = 300 - 300 = 0$$
+
+   L'axe démarre et s'arrête sans à-coup de vitesse.
+
+3. **Vitesse maximale : là où sa dérivée, l'accélération, s'annule.** $a(t) = 0$ pour $t = 1$ s, et $a$ passe de + à − : c'est un maximum.
+
+   $$v(1) = 150 - 75 = 75 \text{ mm/s}$$
+
+   On convertit la limite : 5 m/min = 5000 mm en 60 s.
+
+   $$\frac{5000}{60} \approx 83{,}3 \text{ mm/s}$$
+
+   **Accélération maximale.** $a(t)$ est une droite décroissante : sa plus grande valeur absolue est aux bouts, $a(0) = 150$ mm/s² et $a(2) = -150$ mm/s² (freinage). La limite vaut 0,2 m/s² = 200 mm/s².
+
+   75 ≤ 83,3 mm/s et 150 ≤ 200 mm/s² : **le profil est conforme**.
+
+4. **Pour $T = 1{,}5$ s.**
+
+   $$v_{\max} = \frac{150}{1{,}5} = 100 \text{ mm/s} > 83{,}3$$
+
+   La vitesse dépasse la limite : **refusé**. **Durée la plus courte** : il faut les deux conditions.
+
+   $$\frac{150}{T} \le 83{,}3 \;\Longrightarrow\; T \ge \frac{150}{83{,}3} = 1{,}8 \text{ s}$$
+
+   $$\frac{600}{T^2} \le 200 \;\Longrightarrow\; T \ge \sqrt{3} \approx 1{,}73 \text{ s}$$
+
+   La plus exigeante est la vitesse : $T_{\min} = 1{,}8$ s. À cette durée, $v_{\max} = 83{,}3$ mm/s (pile la limite) et $a_{\max} = \frac{600}{3{,}24} \approx 185$ mm/s².
+
+```python run
+for T in [2, 1.8, 1.5]:
+    vmax = 150 / T          # mm/s, atteinte à t = T/2
+    amax = 600 / T**2       # mm/s², au départ et à l'arrivée
+    ok = vmax <= 5000 / 60 + 1e-9 and amax <= 200
+    print(f"T = {T} s : vmax = {vmax:.1f} mm/s, amax = {amax:.1f} mm/s² -> {'conforme' if ok else 'refusé'}")
+```
+
+![Trois graphes pour T = 2 s (trait plein) et T = 1,8 s (pointillés) : 1. la position monte de 0 à 100 mm ; 2. la vitesse, maximale à 75 mm/s (T = 2) et 83,3 mm/s (T = 1,8), sous la limite de 83,3 mm/s ; 3. l'accélération, droite de 150 à −150 mm/s² (T = 2) et de 185 à −185 (T = 1,8), entre les limites ±200](img/deriv-graphe-ex3.svg)
+
+**Sur le graphe.** Panneau 1 : la position démarre à plat, monte le plus vite au milieu et finit à plat : les tangentes horizontales aux bouts sont les vitesses nulles de la question 2. Panneau 2 : la vitesse est une parabole dont le sommet est sous la limite de 83,3 mm/s ; avec $T = 1{,}8$ s, elle la touche exactement. Panneau 3 : l'accélération est une droite qui s'annule au milieu, là où la vitesse est maximale ; elle reste entre les limites ±200 mm/s² dans les deux cas.
+
+**Décision : on programme $T = 1{,}8$ s, soit 10 % de temps gagné sur chaque transfert ; descendre plus bas ferait dépasser la vitesse maximale de l'axe.**
 
 # Ce qu'il faut retenir
 
-- $f'(a)$ = pente de la tangente = **taux de variation instantané**.
-- Dérivation = automatisation de l'étude des variations.
-- En mécanique : $\text{position} \xrightarrow{\text{dérive}} \text{vitesse} \xrightarrow{\text{dérive}} \text{accélération}$, et l'intégrale refait le chemin inverse.
-- C'est la notion qui ouvre les équations différentielles du BUT.
+- Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes :
+  - $\boldsymbol{f'(a) = \lim\limits_{h \to 0} \dfrac{f(a+h) - f(a)}{h}}$
+- La tangente est la meilleure approximation affine près du point :
+  - $\boldsymbol{y = f'(a)(x - a) + f(a)}$
+- Dériver une puissance : abaisser l'exposant, puis lui retirer 1 :
+  - $\boldsymbol{(x^n)' = n\,x^{n-1}}$
+  - $\boldsymbol{(u\,v)' = u'\,v + u\,v'}$
+- Le signe de $f'$ donne les variations ; $f'$ nulle en changeant de signe donne un extremum.
+- En mécanique, on dérive deux fois :
+  - $\boldsymbol{v(t) = x'(t)}$
+  - $\boldsymbol{a(t) = x''(t)}$
+- Image mentale : la sécante qui pivote autour du point jusqu'à frôler la courbe.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une vitesse moyenne | $\frac{f(b) - f(a)}{b - a}$ | Ce que la dérivation représente |
-| Calculer une vitesse instantanée | $f'(t)$, pente de la tangente | La formule |
-| Dériver une puissance | $(x^n)' = n\,x^{n-1}$ | La formule |
-| Dériver un produit | $(uv)' = u'v + uv'$ | La formule |
-| Trouver un extremum | résoudre $f'(x) = 0$ | Exercice 2 |
-| Enchaîner position → vitesse → accélération | dériver deux fois : $x''(t)$ | Le lien dans le fil rouge |
+| Calculer une vitesse moyenne | $\frac{x(b) - x(a)}{b - a}$ | Exemple travaillé |
+| Calculer une vitesse instantanée | dériver, puis remplacer : $x'(t)$ | Exemple travaillé |
+| Dériver une puissance, un produit | $(x^n)' = n\,x^{n-1}$, $(uv)' = u'v + uv'$ | Les formules |
+| Écrire une tangente | $y = f'(a)(x - a) + f(a)$ | Exercice 2 |
+| Trouver un maximum, un minimum | résoudre $f'(x) = 0$, vérifier le changement de signe | Exercices 1 et 3 |
+| Vérifier un profil d'axe | $v = x'$, $a = x''$, comparer aux limites | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Nombre dérivé et tangente (1ère)](https://www.youtube.com/results?search_query=yvan+monka+nombre+d%C3%A9riv%C3%A9+tangente)
-- [Yvan Monka — Dérivées des fonctions usuelles](https://www.youtube.com/results?search_query=yvan+monka+d%C3%A9riv%C3%A9es+fonctions+usuelles)
-- [Khan Academy FR — Dérivation](https://fr.khanacademy.org/math/donnees-et-analyse)
+- [YouTube — nombre dérivé et tangente, 1ère](https://www.youtube.com/results?search_query=nombre+d%C3%A9riv%C3%A9+tangente+premi%C3%A8re)
+- [YouTube — dérivées des fonctions usuelles](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9es+fonctions+usuelles+premi%C3%A8re)
+- [YouTube — dérivée et variations d'une fonction](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9e+sens+de+variation+premi%C3%A8re)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
