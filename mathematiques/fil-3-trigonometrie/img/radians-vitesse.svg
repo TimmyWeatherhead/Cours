@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une fraise de rayon 10 mm à 3000 tr/min : en 1 ms elle tourne de 0,314 rad (18°) ; A en périphérie parcourt 3,14 mm, B à 5 mm parcourt 1,57 mm ; vitesses tangentes</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">En 1 ms, la fraise tourne de 0,314 rad (18°)</text>
+<circle cx="300.0" cy="250.0" r="170" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="300.0" cy="250.0" r="85" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="300.0" y1="250.0" x2="470.0" y2="250.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="300.0" y1="250.0" x2="461.7" y2="197.5" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M 470.0 250.0 A 170 170 0 0 0 461.7 197.5" fill="none" stroke="#ea580c" stroke-width="6"/>
+<path d="M 385.0 250.0 A 85 85 0 0 0 380.8 223.7" fill="none" stroke="#2563eb" stroke-width="6"/>
+<path d="M 340.0 250.0 A 40 40 0 0 0 338.0 237.6" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346" y="244" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">18°</text>
+<circle cx="300.0" cy="250.0" r="4" fill="#1f2937"/>
+<circle cx="470.0" cy="250.0" r="6" fill="#ea580c"/>
+<circle cx="385.0" cy="250.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="268.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.0" y="270.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">B</text>
+<line x1="470.0" y1="250.0" x2="470.0" y2="120.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="385.0" y1="250.0" x2="385.0" y2="185.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458.0" y="138.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">v = 3,14 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.0" y="180.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">1,57 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="484.0" y="228.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">arc 3,14 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215.0" y="274" font-size="13" fill="#374151" text-anchor="middle">r = 10 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="140" font-size="14" fill="#1f2937" text-anchor="start">θ = ω t = 314,2 × 0,001</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="160" font-size="14" fill="#1f2937" text-anchor="start">≈ 0,314 rad = 18°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="180" font-size="14" fill="#1f2937" text-anchor="start"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="200" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">A : ℓ = 10 × 0,314 = 3,14 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="220" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">B : ℓ = 5 × 0,314 = 1,57 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="240" font-size="14" fill="#1f2937" text-anchor="start"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="260" font-size="14" fill="#374151" text-anchor="start">Même angle,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="280" font-size="14" fill="#374151" text-anchor="start">arc deux fois plus court.</text>
+</svg>

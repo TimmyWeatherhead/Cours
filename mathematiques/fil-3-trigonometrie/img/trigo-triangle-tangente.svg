@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une rampe : on avance de 1 et on monte de tan A ; 0,36 pour 20°, 1 pour 45°, 1,73 pour 60°</title>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La tangente : la montée pour une avancée de 1</text>
+<polygon points="70,350 250,350 250,284.5" fill="#f3f4f6" stroke="none"/>
+<line x1="70.0" y1="350.0" x2="250.0" y2="284.5" stroke="#7c3aed" stroke-width="3"/>
+<line x1="70.0" y1="350.0" x2="250.0" y2="350.0" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="250.0" y1="350.0" x2="250.0" y2="284.5" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M 236.0 350.0 L 236.0 336.0 L 250.0 336.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M 116.0 350.0 A 46 46 0 0 0 113.2 334.3" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122" y="342" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">20°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="374" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">avancée 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258" y="317.24267891604177" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">tan 20°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258" y="334.24267891604177" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">= 0,36</text>
+<polygon points="350,350 530,350 530,170.0" fill="#f3f4f6" stroke="none"/>
+<line x1="350.0" y1="350.0" x2="530.0" y2="170.0" stroke="#7c3aed" stroke-width="3"/>
+<line x1="350.0" y1="350.0" x2="530.0" y2="350.0" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="530.0" y1="350.0" x2="530.0" y2="170.0" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M 516.0 350.0 L 516.0 336.0 L 530.0 336.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M 396.0 350.0 A 46 46 0 0 0 382.5 317.5" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="402" y="342" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">45°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="374" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">avancée 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538" y="260.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">tan 45°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538" y="277.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">= 1</text>
+<polygon points="630,350 810,350 810,38.2" fill="#f3f4f6" stroke="none"/>
+<line x1="630.0" y1="350.0" x2="810.0" y2="38.2" stroke="#7c3aed" stroke-width="3"/>
+<line x1="630.0" y1="350.0" x2="810.0" y2="350.0" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="810.0" y1="350.0" x2="810.0" y2="38.2" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M 796.0 350.0 L 796.0 336.0 L 810.0 336.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M 676.0 350.0 A 46 46 0 0 0 653.0 310.2" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="682" y="342" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">60°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="374" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">avancée 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="818" y="194.1154273188011" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">tan 60°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="818" y="211.1154273188011" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">= 1,73</text>
+</svg>
