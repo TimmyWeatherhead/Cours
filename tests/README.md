@@ -1,6 +1,6 @@
 # Inventaire des tests
 
-Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
+Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
 **En tout : 645 tests**, tous verts le 2026-12-06.
 
