@@ -1,79 +1,138 @@
 ---
 titre: Matrices et rotations : tourner les vecteurs
 niveau: intermediaire
-tags: [terminale, matrices, rotation, transformation, produit matriciel, 3D]
+tags: [terminale, matrices, rotation, transformation, produit matriciel, déterminant, 3D]
 ordre: 6
-resume: La matrice comme machine à transformer des flèches — produit matriciel, matrice de rotation, enchaînement de transformations — le sas vers les changements de repères 3D du BUT.
+resume: Une matrice est une machine qui transforme les vecteurs ; ses colonnes sont les images des vecteurs de base. La matrice de rotation R(θ) tourne sans déformer, enchaîner deux transformations revient à multiplier leurs matrices, et l'ordre compte : c'est le cœur des changements de repère en commande numérique et en robotique.
 ---
 
-> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [géométrie de l'espace](geometrie-espace.md) · [repères et vecteurs](reperes-vecteurs.md) · **Sert à** : [changement de base](changement-de-base-complexes.md) (Tle-BUT) → algèbre linéaire (F212), torseurs, FAO (BUT)
+> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [géométrie dans l'espace](geometrie-espace.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) (fil 3) · **Sert à** : [changement de base](changement-de-base-complexes.md), [algèbre linéaire](algebre-lineaire.md) (F212), [torseurs et statique](torseurs-statique.md)
 
 # Ce que la notion représente
 
-Une matrice est une **machine à transformer des flèches** : on lui donne un vecteur, elle rend un vecteur image — tourné, allongé ou projeté selon sa construction.
+## Une machine à transformer les flèches
+
+Une **matrice** est un tableau de nombres qui agit comme une machine : on lui donne un vecteur, elle rend un autre vecteur. Selon ses nombres, elle peut tourner le vecteur, l'allonger, l'écraser ou le renvoyer dans un miroir. En commande numérique, c'est ainsi qu'on passe des cotes du dessin de la pièce aux cotes de la machine quand la pièce est posée de travers.
+
+## Lire une matrice dans ses colonnes
+
+Pour savoir ce que fait une matrice $2 \times 2$, il suffit de regarder ses deux colonnes : la première est l'image du vecteur $\vec{e}_1 = (1 \,; 0)$, la seconde l'image de $\vec{e}_2 = (0 \,; 1)$. Tout le reste s'en déduit : le vecteur $(x \,; y)$, qui vaut $x\,\vec{e}_1 + y\,\vec{e}_2$, a pour image $x$ fois la première colonne plus $y$ fois la seconde. Le carré unité devient un parallélogramme construit sur les deux colonnes.
+
+## Tourner sans déformer
+
+Une **rotation** d'angle $\theta$ envoie $\vec{e}_1$ sur $(\cos\theta \,; \sin\theta)$ et $\vec{e}_2$ sur $(-\sin\theta \,; \cos\theta)$ : ce sont les points du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). Ces deux colonnes forment la matrice de rotation. Une rotation ne change ni les longueurs ni les aires ; son **déterminant**, qui mesure le facteur de changement des aires, vaut 1.
+
+## Enchaîner : multiplier, et l'ordre compte
+
+Appliquer une transformation $A$, puis une transformation $B$, revient à appliquer la seule matrice $B \times A$. Ce produit se lit **de droite à gauche** : c'est $A$ qui agit en premier. Et en général $B \times A \neq A \times B$ : tourner puis renverser n'est pas renverser puis tourner.
 
 ```mermaid
-flowchart LR
-    V["vecteur (x ; y)<br/>flèche de départ"] --> MM["matrice R(θ)<br/>machine à tourner"] --> W["vecteur image (x′ ; y′)<br/>flèche tournée de θ"]
-    E["Ex. : R(90°) envoie (1 ; 0) sur (0 ; 1)<br/>et (0 ; 1) sur (−1 ; 0)"]
+flowchart TB
+    V["Vecteur v"] --> A["Matrice A :<br/>1re transformation"]
+    A --> B["Matrice B :<br/>2e transformation"]
+    B --> W["Image : B × A × v"]
+    C["Colonnes de A :<br/>images de e₁ et e₂"] --> A
+    D["det A :<br/>facteur des aires"] --> A
 ```
 
-```mermaid
-flowchart LR
-    A["Rotation A<br/>matrice R_A"] --> C["Enchaînement :<br/>produit matriciel R_B × R_A"]
-    B["Rotation B<br/>matrice R_B"] --> C
-    C --> D["Une seule matrice fait<br/>le travail des deux"]
-```
+> **À retenir** : **appliquer une matrice, c'est multiplier**. Ses colonnes sont les images des vecteurs de base. Enchaîner deux transformations, c'est multiplier les matrices, **dans l'ordre inverse de leur application**.
 
-> **À retenir** : **appliquer une matrice = multiplier**. Et enchaîner deux transformations = **multiplier les matrices** — l'ordre compte, comme l'ordre des rotations d'un robot.
+# Les formules
 
-# La formule
+## Le produit matrice × vecteur
 
-**Produit matrice × vecteur** (2×2) :
+$$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} a\,x + b\,y \\ c\,x + d\,y \end{pmatrix}$$
 
-$$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} ax + by \\ cx + dy \end{pmatrix}$$
+Le déterminant mesure le facteur de changement des aires :
 
-**Matrice de rotation** (2D) et sa version 3D autour de l'axe Z :
+$$\det \begin{pmatrix} a & b \\ c & d \end{pmatrix} = a\,d - b\,c$$
 
-$$R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix} \qquad R_z(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+**Ce que cela représente.** Sur le dessin, $M = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$. Ses colonnes disent que $\vec{e}_1$ devient $(2 \,; 0)$ et $\vec{e}_2$ devient $(1 \,; 1)$. Le vecteur $(1 \,; 1)$ devient
 
-**Propriétés clés** : $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ (les rotations s'additionnent) ; $R(-\theta) = R(\theta)^{-1}$ (tourner en arrière) ; $\det R(\theta) = 1$ (les rotations ne déforment pas).
+$$M \begin{pmatrix} 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 2 + 1 \\ 0 + 1 \end{pmatrix} = \begin{pmatrix} 3 \\ 1 \end{pmatrix}$$
+
+c'est-à-dire la somme des deux colonnes. Le carré unité devient un parallélogramme d'aire $\det M = 2 \times 1 - 1 \times 0 = 2$.
+
+![À gauche, le carré unité construit sur e₁ et e₂ et le vecteur (1 ; 1). À droite, son image par M : le parallélogramme construit sur (2 ; 0) et (1 ; 1), d'aire 2, et le vecteur image (3 ; 1)](img/mat-colonnes.svg)
+
+## La matrice de rotation
+
+$$R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$$
+
+En 3D, la rotation autour de l'axe Z laisse la cote $z$ inchangée :
+
+$$R_z(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+
+Les rotations s'additionnent, et tourner de $-\theta$ défait la rotation :
+
+$$R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2) \qquad R(-\theta) = R(\theta)^{-1} \qquad \det R(\theta) = \cos^2\theta + \sin^2\theta = 1$$
+
+**Ce que cela représente.** Sur le dessin, $\theta = 30°$ : $\vec{e}_1$ arrive en $(0{,}866 \,; 0{,}5)$ et $\vec{e}_2$ en $(-0{,}5 \,; 0{,}866)$, deux points du cercle de rayon 1. Le vecteur $(2 \,; 1)$ tourne aussi de 30° :
+
+$$R(30°)\begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 2 \times 0{,}866 - 0{,}5 \\ 2 \times 0{,}5 + 0{,}866 \end{pmatrix} \approx \begin{pmatrix} 1{,}232 \\ 1{,}866 \end{pmatrix}$$
+
+Sa longueur reste $\sqrt{5} \approx 2{,}236$ : la rotation ne déforme pas.
+
+![Rotation de 30° : e₁ et e₂ et leurs images sur le cercle unité ; le vecteur (2 ; 1) et son image (1,232 ; 1,866), de même longueur √5](img/mat-rotation.svg)
+
+## Enchaîner deux transformations
+
+Appliquer $A$ puis $B$ :
+
+$$B\,(A\,\vec{v}) = (B \times A)\,\vec{v}$$
+
+**Ce que cela représente.** Sur le dessin, $R = R(90°)$ et $S = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ (miroir par rapport à l'axe des $x$), appliqués à $\vec{v} = (2 \,; 1)$. Tourner puis renverser donne $S\,R\,\vec{v} = S\,(-1 \,; 2) = (-1 \,; -2)$. Renverser puis tourner donne $R\,S\,\vec{v} = R\,(2 \,; -1) = (1 \,; 2)$. Les deux chemins n'arrivent pas au même point.
+
+![Le vecteur v = (2 ; 1). Chemin 1 : rotation de 90° vers (−1 ; 2), puis miroir vers (−1 ; −2). Chemin 2 : miroir vers (2 ; −1), puis rotation vers (1 ; 2). Les deux résultats diffèrent](img/mat-ordre.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $R(\theta)$ | machine à tourner de $\theta$ | orientation d'une broche, d'un axe robot |
-| $A \times \vec{v}$ | image du vecteur $\vec{v}$ par la machine $A$ | position outil après transformation |
-| $A \times B$ | la transformation B **puis** A | enchaînement de deux axes du robot |
-| $\det A$ | facteur de déformation des aires | $\det = 1$ : rigidité, pas de déformation |
+| $A\,\vec{v}$ | image du vecteur $\vec{v}$ par la machine $A$ | cote machine d'un point coté sur la pièce |
+| colonnes de $A$ | images de $\vec{e}_1$ et $\vec{e}_2$ | axes de la pièce vus depuis la machine |
+| $R(\theta)$ | rotation d'angle $\theta$ | pièce posée de travers, axe rotatif C |
+| $B \times A$ | $A$ d'abord, $B$ ensuite | enchaînement de deux axes d'un robot |
+| $\det A$ | facteur des aires ; signe : miroir ou non | $\det = 1$ : déplacement sans déformation |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Vecteurs : déplacements<br/>(2nde)"] --> Q["Espace : plans et<br/>normales (Tle)"] --> N["Matrices : tourner<br/>(Tle maths expertes)"] --> E1["Changement de base :<br/>eⁱᶿ, la rotation en 1 nombre (Tle)"]
-    N --> E2["Algèbre linéaire F212,<br/>torseurs, FAO (BUT)"]
+flowchart TB
+    V["Vecteurs :<br/>déplacements"] --> E["Espace : 3 cotes"]
+    E --> M["Matrices :<br/>tourner, enchaîner"]
+    T["Cercle trigo<br/>(fil 3)"] --> M
+    M --> C["Changement de base :<br/>eⁱᶿ = la rotation"]
+    M --> A["Algèbre linéaire,<br/>torseurs (BUT)"]
 ```
 
-Jusqu'ici les vecteurs étaient **décrits** ; les matrices les **transforment**. Le chapitre [changement de base](changement-de-base-complexes.md) montrera que la matrice de rotation 2D est exactement la multiplication par $e^{i\theta}$ — les complexes et les matrices sont deux écritures du même geste : tourner. En 3D, les complexes ne suffisent plus : on passe aux matrices $3 \times 3$, l'outil du BUT (fiche F212). En Terminale, les matrices sont au programme de l'option **maths expertes**.
+Jusqu'ici, les vecteurs étaient **décrits** ; les matrices les **transforment**. Les colonnes de $R(\theta)$ viennent du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). Le chapitre [changement de base](changement-de-base-complexes.md) montrera que la rotation 2D est exactement la multiplication par $e^{i\theta}$, et l'[algèbre linéaire](algebre-lineaire.md) du BUT généralise tout cela aux matrices $3 \times 3$ et aux systèmes d'équations. En Terminale, les matrices font partie de l'option **mathématiques expertes**.
 
 # Exemple travaillé
 
-Le repère pièce est tourné de 90° par rapport au repère machine : ses axes sont ceux de la machine tournés de 90°. Un trou est programmé à $(50 \,; 10)$ dans le repère pièce.
+**Une pièce est posée sur la table tournée de 90° : ses axes sont ceux de la machine tournés de 90°. Un trou est coté $(50 \,; 10)$ dans le repère de la pièce. Quelles sont ses cotes dans le repère de la machine ?**
 
-1. **Machine de transformation** : $R(90°) = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ($\cos 90° = 0$, $\sin 90° = 1$).
-2. **Application** :
+**Étape 1, écrire la matrice.** Avec $\cos 90° = 0$ et $\sin 90° = 1$ :
+
+$$R(90°) = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$$
+
+Ses colonnes sont les axes de la pièce vus depuis la machine : l'axe $x$ de la pièce pointe selon $+Y$ machine, son axe $y$ selon $-X$ machine.
+
+**Étape 2, appliquer la matrice.**
 
 $$R(90°)\begin{pmatrix} 50 \\ 10 \end{pmatrix} = \begin{pmatrix} 0 \times 50 - 1 \times 10 \\ 1 \times 50 + 0 \times 10 \end{pmatrix} = \begin{pmatrix} -10 \\ 50 \end{pmatrix}$$
 
-3. Le trou est aux coordonnées machine $(-10 \,; 50)$ : **le trou n'a pas bougé**, on l'a seulement relu dans un autre repère. Les colonnes de $R(90°)$ sont les axes de la pièce écrits dans le repère machine. Si c'était au contraire le repère machine qui était tourné de 90° par rapport à la pièce, il faudrait $R(-90°)$.
+**Étape 3, interpréter.** Le trou est aux cotes machine $(-10 \,; 50)$. Il n'a pas bougé : on l'a seulement relu dans un autre repère. On vérifie la distance à l'origine : $\sqrt{50^2 + 10^2} = \sqrt{(-10)^2 + 50^2} \approx 51{,}0$ mm dans les deux repères.
+
+![Le repère machine (X, Y) et le repère pièce tourné de 90° (x selon +Y, y selon −X) ; le même trou a pour cotes (50 ; 10) dans la pièce et (−10 ; 50) dans la machine](img/mat-graphe-ex.svg)
+
+**Sur le graphe.** Le trou (point violet) est au même endroit dans les deux lectures. En suivant les axes de la pièce (orange), on avance de 50 sur $x$ (vers le haut) puis de 10 sur $y$ (vers la gauche). En suivant les axes de la machine (gris), on lit $-10$ en X et $50$ en Y.
 
 # Pièges classiques
 
-> **Piège classique** : inverser l'ordre du produit matriciel. $A \times B \ne B \times A$ en général : $(R_B \times R_A)\,\vec{v}$ applique **d'abord** $R_A$, **ensuite** $R_B$. Tourner puis translater n'est pas translater puis tourner — c'est la source n°1 d'erreurs en robotique.
+> **Piège classique** : inverser l'ordre du produit. $(B \times A)\,\vec{v}$ applique **d'abord** $A$, **ensuite** $B$ : on lit de droite à gauche. En général $A \times B \neq B \times A$, et c'est la première source d'erreurs en robotique.
 
-> **Piège n°2** : croire que toute matrice est une rotation. Une matrice peut allonger, écraser, refléter. La signature d'une rotation : $\det = 1$ et les colonnes orthonormées. $\det = -1$ trahit une **symétrie** (miroir) — le sens de rotation s'inverse.
+> **Piège n°2** : croire que toute matrice de déterminant 1 est une rotation. $\begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix}$ a un déterminant égal à 1 mais étire et écrase. Une rotation a des colonnes **de longueur 1 et perpendiculaires**, et un déterminant égal à 1. Un déterminant égal à $-1$ trahit un **miroir**.
 
-> **Piège n°3** : mélanger les repères dans le produit. Une formule de type "coordonnées machine = R × coordonnées pièce + translation" exige que le vecteur soit **dans le repère pièce**. Mélanger les coordonnées de deux repères dans le même produit donne des résultats plausibles et faux.
+> **Piège n°3** : mélanger les repères dans un calcul. La formule « cotes machine $= R \times$ cotes pièce $+$ translation » exige un vecteur exprimé **dans le repère pièce**. Mélanger les cotes de deux repères donne des résultats plausibles et faux.
 
 # Exercices corrigés
 
@@ -81,46 +140,120 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Rotations successives
 
-Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, directement et par produit matriciel. Vérifier.
+Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, d'abord pas à pas, puis avec une seule matrice. Vérifier.
 
 **Solution**
 
-- Direct : $R(90°)(3 \,; 1) = (-1 \,; 3)$ puis $R(180°)(-1 \,; 3) = (1 \,; -3)$.
-- Produit : $R(180°) \times R(90°) = R(270°) = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$, et $R(270°)(3 \,; 1) = (1 \,; -3)$ ✓.
-- Les rotations s'additionnent : $90° + 180° = 270°$ — l'enchaînement est une seule rotation.
+1. **Pas à pas.**
 
-## Exercice 2 — Chaîne cinématique d'un axe robot (exercice pivot : robotique)
+   $$R(90°)\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} -1 \\ 3 \end{pmatrix} \qquad R(180°)\begin{pmatrix} -1 \\ 3 \end{pmatrix} = \begin{pmatrix} 1 \\ -3 \end{pmatrix}$$
 
-**Énoncé.** La pince d'un robot subit, dans l'ordre : une rotation de 30° autour de l'axe Z ($R_z(30°)$), puis une translation de $\vec{t}(100 \,; 0 \,; 0)$ mm. Un point outil est à $\vec{p} = (20 \,; 0 \,; 0)$ mm dans le repère de la pince.
+2. **Une seule matrice.** Les rotations s'additionnent : $R(180°) \times R(90°) = R(270°)$, avec $\cos 270° = 0$ et $\sin 270° = -1$ :
 
-1. Position finale de l'outil : $\vec{p}' = R_z(30°)\,\vec{p} + \vec{t}$ ?
-2. L'opérateur écrit $\vec{p}' = R_z(30°)(\vec{p} + \vec{t})$. Quel résultat obtient-il à tort ? Quelle différence ?
+   $$R(270°) = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \qquad R(270°)\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 1 \\ -3 \end{pmatrix}$$
+
+   Même résultat : l'enchaînement est une seule rotation de 270°.
+
+![Le vecteur (3 ; 1), son image (−1 ; 3) après 90°, puis (1 ; −3) après 180° de plus ; la flèche directe de 270° arrive au même point ; tous sur le cercle de rayon √10](img/mat-graphe-ex1.svg)
+
+**Sur le graphe.** Les trois vecteurs ont la même longueur $\sqrt{10} \approx 3{,}16$ : ils sont sur le même cercle. Les deux quarts de tour successifs (90° puis 180°) et le grand arc de 270° arrivent au même point $(1 \,; -3)$.
+
+## Exercice 2 — Rotation, miroir ou déformation ?
+
+Pour chaque matrice, calculer le déterminant, la longueur des colonnes, et dire s'il s'agit d'une rotation, d'un miroir ou d'une déformation :
+
+$$A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \qquad B = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \qquad C = \begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix}$$
 
 **Solution**
 
-1. $R_z(30°)(20 \,; 0 \,; 0) = (20\cos 30° \,; 20\sin 30° \,; 0) \approx (17{,}3 \,; 10 \,; 0)$, puis translation : $\vec{p}' \approx (117{,}3 \,; 10 \,; 0)$ mm.
-2. $\vec{p} + \vec{t} = (120 \,; 0 \,; 0)$, puis rotation : $(120\cos 30° \,; 120\sin 30° \,; 0) \approx (103{,}9 \,; 60 \,; 0)$. **Écart d'environ 52 mm** : la translation a été tournée avec le point. **L'ordre rotation-translation n'est pas négociable** — c'est le piège quotidien des transformations en FAO/robotique, et la raison pour laquelle les matrices homogènes (4×4, au BUT) codent rotation ET translation dans un seul produit ordonné.
+1. **$A$.** $\det A = 0 \times 0 - (-1) \times 1 = 1$ ; colonnes $(0 \,; 1)$ et $(-1 \,; 0)$, de longueur 1 et perpendiculaires : c'est la **rotation** de 90°.
+2. **$B$.** $\det B = 1 \times (-1) - 0 = -1$ ; colonnes de longueur 1 et perpendiculaires, mais déterminant négatif : c'est un **miroir** (symétrie par rapport à l'axe des $x$). Le sens de parcours est inversé.
+3. **$C$.** $\det C = 2 \times 0{,}5 = 1$ : l'aire est conservée, mais les colonnes mesurent 2 et 0,5. Ce n'est **pas** une rotation : la matrice étire en $x$ et écrase en $y$.
+
+![Le carré unité marqué d'un drapeau, et ses images par A (tourné d'un quart de tour), par B (retourné en miroir, le drapeau change de sens) et par C (étiré en rectangle 2 × 0,5, de même aire)](img/mat-graphe-ex2.svg)
+
+**Sur le graphe.** Le drapeau dans le coin permet de suivre l'orientation. Par $A$, le carré tourne sans changer de forme. Par $B$, le drapeau se retrouve à l'envers : c'est la marque d'un miroir ($\det = -1$). Par $C$, le carré devient un rectangle de 2 sur 0,5 : même aire (1), mais forme changée.
+
+## Exercice 3 — Ordre rotation et translation d'une pince de robot (exercice pivot : robotique)
+
+**Énoncé.** La pince d'un robot subit, dans l'ordre, une rotation de 30° autour de l'axe Z, puis une translation $\vec{t} = (100 \,; 0 \,; 0)$ mm. La pointe de l'outil est en $\vec{p} = (20 \,; 0 \,; 0)$ mm dans le repère de la pince.
+
+![Vue de dessus du robot : le bras pivote de 30° autour de l'axe Z, puis se translate de 100 mm selon X ; la pointe de l'outil est à 20 mm du centre de la pince](img/mat-robot.svg)
+
+1. Calculer la position finale de la pointe : $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$.
+2. Un programmeur écrit $\vec{p}\,' = R_z(30°)\,(\vec{p} + \vec{t})$. Quel résultat obtient-il ? Quel est l'écart avec le bon résultat ?
+3. Un capteur relève la pointe en $\vec{p}\,' = (117{,}32 \,; 10 \,; 0)$. Retrouver $\vec{p}$ en défaisant les transformations dans l'ordre inverse.
+
+**Solution**
+
+1. **Rotation, puis translation.** Avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
+
+   $$R_z(30°)\begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad \vec{p}\,' = \begin{pmatrix} 117{,}32 \\ 10 \\ 0 \end{pmatrix} \text{ mm}$$
+
+2. **Mauvais ordre.** $\vec{p} + \vec{t} = (120 \,; 0 \,; 0)$, puis rotation :
+
+   $$R_z(30°)\begin{pmatrix} 120 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 103{,}92 \\ 60 \\ 0 \end{pmatrix}$$
+
+   Écart entre les deux points :
+
+   $$\sqrt{(117{,}32 - 103{,}92)^2 + (10 - 60)^2} = \sqrt{13{,}40^2 + 50^2} \approx 51{,}8 \text{ mm}$$
+
+   La translation a été tournée avec le point : erreur de plus de 5 cm.
+
+3. **Défaire dans l'ordre inverse.** On retire d'abord la translation, puis on tourne de $-30°$ :
+
+   $$\vec{p}\,' - \vec{t} = \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad R_z(-30°)\begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} = \begin{pmatrix} 17{,}32 \times 0{,}866 + 10 \times 0{,}5 \\ -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \\ 0 \end{pmatrix} = \begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix}$$
+
+```python run
+from math import cos, sin, radians, hypot
+def Rz(deg, v):
+    c, s = cos(radians(deg)), sin(radians(deg))
+    return (c*v[0] - s*v[1], s*v[0] + c*v[1], v[2])
+p, t = (20, 0, 0), (100, 0, 0)
+bon = tuple(a + b for a, b in zip(Rz(30, p), t))
+faux = Rz(30, tuple(a + b for a, b in zip(p, t)))
+print("bon ordre  :", [round(c, 2) for c in bon])
+print("mauvais    :", [round(c, 2) for c in faux])
+print(f"écart : {hypot(bon[0] - faux[0], bon[1] - faux[1]):.1f} mm")
+retour = Rz(-30, tuple(a - b for a, b in zip(bon, t)))
+print("retour     :", [round(c, 2) for c in retour])
+```
+
+![Vue de dessus exacte : le point p = (20 ; 0), son image tournée (17,32 ; 10), puis translatée en (117,32 ; 10) ; le mauvais calcul donne (103,92 ; 60) ; écart de 51,8 mm](img/mat-graphe-ex3.svg)
+
+**Sur le graphe.** Bon ordre (vert) : la pointe tourne de 30° autour de l'origine (petit arc de rayon 20), puis glisse de 100 mm vers la droite. Mauvais ordre (rouge) : la pointe glisse d'abord jusqu'à 120 mm, puis tourne de 30° sur un grand arc de rayon 120 : elle monte jusqu'à $y = 60$. L'écart entre les deux points d'arrivée mesure 51,8 mm.
+
+**Décision : on code la transformation dans l'ordre rotation puis translation, $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$, et on la valide sur un point test avant de lancer le robot : une inversion de l'ordre décale la pince de 52 mm, assez pour une collision.**
 
 # Ce qu'il faut retenir
 
-- Matrice = machine à transformer ; appliquer = **multiplier**.
-- $R(\theta)$ tourne sans déformer ($\det = 1$) ; enchaîner = multiplier, **l'ordre compte**.
-- Colonnes de $R(\theta)$ = images des vecteurs de base : lire une rotation dans ses colonnes.
-- Image mentale : les flèches $e_1, e_2$ et leur image tournée.
-- En GMP : repère pièce ↔ repère machine, chaînes cinématiques, F212 au BUT.
+- Appliquer une matrice, c'est multiplier ; ses colonnes sont les images de $\vec{e}_1$ et $\vec{e}_2$ :
+  - $\boldsymbol{\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} a\,x + b\,y \\ c\,x + d\,y \end{pmatrix}}$
+  - $\boldsymbol{\det = a\,d - b\,c}$ (facteur des aires)
+- La rotation tourne sans déformer :
+  - $\boldsymbol{R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}}$
+  - $\boldsymbol{R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)}$
+- Enchaîner, c'est multiplier, de droite à gauche :
+  - $\boldsymbol{B\,(A\,\vec{v}) = (B \times A)\,\vec{v}}$, et $\boldsymbol{A \times B \neq B \times A}$
+- Rotation : colonnes de longueur 1, perpendiculaires, $\det = 1$ ; miroir : $\det = -1$.
+- Image mentale : les flèches $\vec{e}_1$, $\vec{e}_2$ et leurs images.
+- En GMP : repère pièce et repère machine, axes rotatifs, chaînes de robots.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Appliquer une transformation | produit matrice × vecteur | La formule |
-| Tourner en 2D | $R(\theta) = \begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}$ | La formule |
-| Enchaîner deux transformations | produit matriciel, ordre = sens d'application | Pièges classiques |
-| Reconnaître une rotation | $\det = 1$, colonnes orthonormées | Pièges classiques |
-| Transformer en 3D avec translation | $R_z(\theta)\,\vec{p} + \vec{t}$, ordre strict | Exercice 2 |
+| Appliquer une transformation | produit matrice × vecteur | Les formules |
+| Savoir ce que fait une matrice | lire ses colonnes, calculer $\det$ | Exercice 2 |
+| Tourner un vecteur | $R(\theta)$ | Les formules |
+| Passer du repère pièce au repère machine | cotes machine $= R \times$ cotes pièce | Exemple travaillé |
+| Enchaîner des rotations | $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ | Exercice 1 |
+| Enchaîner rotation et translation | $R\,\vec{p} + \vec{t}$, dans cet ordre | Exercice 3 |
+| Défaire une transformation | ordre inverse : $-\vec{t}$, puis $R(-\theta)$ | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Matrices (Tle spé)](https://www.youtube.com/results?search_query=yvan+monka+matrices+terminale+sp%C3%A9)
-- [YouTube — matrices de rotation 3D](https://www.youtube.com/results?search_query=matrice+de+rotation+3d+cours)
+- [YouTube — matrices, terminale maths expertes](https://www.youtube.com/results?search_query=matrices+terminale+maths+expertes+cours)
+- [YouTube — matrice de rotation](https://www.youtube.com/results?search_query=matrice+de+rotation+2D+cours)
+- [YouTube — matrices de rotation 3D en robotique](https://www.youtube.com/results?search_query=matrice+de+rotation+3d+robotique)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

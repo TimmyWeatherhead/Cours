@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Loi d’Al-Kashi sur le triangle 6-7-10</title>
+<rect x="1" y="1" width="858" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="137.4,290.1 99.9,83.8 382.0,290.1" fill="#2563eb" fill-opacity="0.08" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M167.4,290.1 A30,30 0 0,0 132.0,260.6" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="159.378640776699" y="256.09708737864077" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">100,3°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="133.378640776699" y="310.09708737864077" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.93065187239945" y="77.75900833464104" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0388349514563" y="310.09708737864077" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.65464632454923" y="186.9280478566409" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.70873786407765" y="312.09708737864077" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.98474341192787" y="182.9280478566409" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">10</text>
+<rect x="520" y="233.60000000000002" width="70" height="86.39999999999999" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb"/>
+<rect x="520" y="116.0" width="70" height="117.6" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<rect x="520" y="80.0" width="70" height="36.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-dasharray="5 3"/>
+<rect x="660" y="80.0" width="70" height="240.0" fill="#7c3aed" fill-opacity="0.3" stroke="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555" y="281.8" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">6² = 36</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555" y="181.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">7² = 49</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555" y="104.20000000000002" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">+15</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="695" y="205.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">10² = 100</text>
+<line x1="510.0" y1="320.0" x2="750.0" y2="320.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">36 + 49 = 85</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="695" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">BC² = 100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625" y="40" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">écart : −2 × 6 × 7 × cos A = 15</text>
+</svg>

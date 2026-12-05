@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Produit de deux complexes : modules multipliés, arguments additionnés</title>
+<rect x="1" y="1" width="558" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="240.0" y1="380.0" x2="240.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="340.0" y1="380.0" x2="340.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="440.0" y1="380.0" x2="440.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="100.0" y1="240.0" x2="460.0" y2="240.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="100.0" y1="140.0" x2="460.0" y2="140.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="100.0" y1="40.0" x2="460.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="96.0" y1="340.0" x2="474.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="140.0" y1="384.0" x2="140.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">réel</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="148.0" y="34.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">imaginaire</text>
+<line x1="240.0" y1="337.0" x2="240.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="239.99999999999997" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="340.0" y1="337.0" x2="340.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="440.0" y1="337.0" x2="440.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="137.0" y1="240.0" x2="143.0" y2="240.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.0" y="244.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="137.0" y1="140.0" x2="143.0" y2="140.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.0" y="143.99999999999997" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="140.0" y1="340.0" x2="327.9" y2="271.6" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="140.0" y1="340.0" x2="254.9" y2="243.6" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="140.0" y1="340.0" x2="290.0" y2="80.2" stroke="#7c3aed" stroke-width="4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.9385241571817" y="277.59597133486625" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">z₁ : module 2, angle 20°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.9066664678467" y="243.5818585470191" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">z₂ : 1,5 ; 40°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.00000000000006" y="80.19237886466846" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">z₁ z₂ : 3 ; 60°</text>
+<path d="M210.0,340.0 A70,70 0 0,0 205.8,316.1" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M240.0,340.0 A100,100 0 0,0 216.6,275.7" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M270.0,340.0 A130,130 0 0,0 205.0,227.4" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.55673653615975" y="327.5034231216416" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">20°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.3153532995459" y="278.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">40°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254.55946886608476" y="212.2403557835358" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">60° = 20° + 40°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="405" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">module : 2 × 1,5 = 3 ; point (1,5 ; 2,598)</text>
+</svg>

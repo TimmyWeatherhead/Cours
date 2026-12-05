@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Triangle 5-12-13 sur un quadrillage d’un centimètre</title>
+<rect x="1" y="1" width="718" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="60.0" y1="290.0" x2="60.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="94.0" y1="290.0" x2="94.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="128.0" y1="290.0" x2="128.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="162.0" y1="290.0" x2="162.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="196.0" y1="290.0" x2="196.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="230.0" y1="290.0" x2="230.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="264.0" y1="290.0" x2="264.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="298.0" y1="290.0" x2="298.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="332.0" y1="290.0" x2="332.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="366.0" y1="290.0" x2="366.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="400.0" y1="290.0" x2="400.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="434.0" y1="290.0" x2="434.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="468.0" y1="290.0" x2="468.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="502.0" y1="290.0" x2="502.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="290.0" x2="502.0" y2="290.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="256.0" x2="502.0" y2="256.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="222.0" x2="502.0" y2="222.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="188.0" x2="502.0" y2="188.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="154.0" x2="502.0" y2="154.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="120.0" x2="502.0" y2="120.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="86.0" x2="502.0" y2="86.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="60.0" y1="52.0" x2="502.0" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<polygon points="60.0,290.0 60.0,120.0 468.0,290.0" fill="#2563eb" fill-opacity="0.1" stroke="#1f2937" stroke-width="3"/>
+<path d="M77.0,290.0 L77.0,273.0 L60.0,273.0" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52" y="310" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50" y="114" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="308" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="51.5" y="205.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">5 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264" y="312.1" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">12 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.6" y="188.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">13 cm</text>
+<line x1="60.0" y1="120.0" x2="468.0" y2="290.0" stroke="#7c3aed" stroke-width="3"/>
+<rect x="520" y="40" width="180" height="128" rx="10" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="66" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Aires des carrés</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="92" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">5² = 25 cm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="116" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">12² = 144 cm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">25 + 144 = 169</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="160" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 13² cm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.8" y="312.1" font-size="12" fill="#374151" text-anchor="start">1 carreau = 1 cm</text>
+</svg>

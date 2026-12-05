@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plaque 600 × 250 : rectangle et parallélogramme à 87,5°</title>
+<rect x="1" y="1" width="898" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="70.0,250.0 430.0,250.0 430.0,100.0 70.0,100.0" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb" stroke-width="3"/>
+<line x1="70.0" y1="250.0" x2="430.0" y2="100.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="9 5"/>
+<line x1="430.0" y1="250.0" x2="70.0" y2="100.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="9 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="234.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">650</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="234.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">650</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="274" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="62" y="175.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">250</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="42" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">1. Rectangle : diagonales égales</text>
+<polygon points="510.0,250.0 870.0,250.0 870.0,100.0 510.0,100.0" fill="none" fill-opacity="0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polygon points="510.0,250.0 870.0,250.0 876.5,100.1 516.5,100.1" fill="#ea580c" fill-opacity="0.08" stroke="#ea580c" stroke-width="3"/>
+<line x1="510.0" y1="250.0" x2="876.5" y2="100.1" stroke="#ea580c" stroke-width="2" stroke-dasharray="9 5"/>
+<line x1="870.0" y1="250.0" x2="516.5" y2="100.1" stroke="#ea580c" stroke-width="2" stroke-dasharray="9 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="601.6357270262001" y="234.53569169068032" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">660</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="781.6357270262001" y="234.53569169068032" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">640</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="274" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="502" y="175.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">250</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="42" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">2. Parallélogramme (87,5°)</text>
+<path d="M540.0,250.0 A30,30 0 0,0 511.3,220.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530" y="214" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">87,5°</text>
+<path d="M871.3,220.0 A30,30 0 0,0 840.0,250.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="848.0" y="214" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">92,5°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="305" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Mêmes côtés, angle faussé de 2,5° : une diagonale perd 10 mm, l’autre en gagne 10 (pointillés gris : le rectangle)</text>
+</svg>

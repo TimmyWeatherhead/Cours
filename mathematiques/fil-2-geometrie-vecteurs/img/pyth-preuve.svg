@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Preuve de Pythagore par découpage du carré de côté a + b</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="168.0,340.0 312.0,232.0 204.0,88.0 60.0,196.0" fill="#7c3aed" fill-opacity="0.25" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="210.4" font-size="26" fill="#7c3aed" text-anchor="middle" font-weight="bold">c²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="235.60000000000002" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 25</text>
+<polygon points="60.0,340.0 168.0,340.0 60.0,196.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="312.0,340.0 312.0,232.0 168.0,340.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="312.0,88.0 204.0,88.0 312.0,232.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="60.0,88.0 60.0,196.0 204.0,88.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="52.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Place libre : c²</text>
+<polygon points="60.0,340.0 312.0,340.0 312.0,88.0 60.0,88.0" fill="none" fill-opacity="0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="358.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">a = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="358.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 4</text>
+<line x1="168.0" y1="345.4" x2="168.0" y2="334.6" stroke="#1f2937" stroke-width="2"/>
+<polygon points="440.0,340.0 548.0,340.0 548.0,232.0 440.0,232.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<polygon points="548.0,232.0 692.0,232.0 692.0,88.0 548.0,88.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.0" y="291.4" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">a² = 9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="165.4" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">b² = 16</text>
+<polygon points="548.0,340.0 692.0,340.0 692.0,232.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="548.0,340.0 548.0,232.0 692.0,232.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="440.0,232.0 440.0,88.0 548.0,88.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<polygon points="440.0,232.0 548.0,232.0 548.0,88.0" fill="#9ca3af" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.0" y="52.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Place libre : a² + b²</text>
+<polygon points="440.0,340.0 692.0,340.0 692.0,88.0 440.0,88.0" fill="none" fill-opacity="0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.0" y="358.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">a = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="358.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 4</text>
+<line x1="548.0" y1="345.4" x2="548.0" y2="334.6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="402" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Même carré de côté a + b = 7, mêmes 4 triangles : la place libre est la même, donc c² = a² + b² (25 = 9 + 16)</text>
+</svg>

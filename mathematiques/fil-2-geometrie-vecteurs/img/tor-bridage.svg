@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Bridage : vue de face de la pièce, de la bride et de l’effort de coupe</title>
+<rect x="1" y="1" width="758" height="478" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="70.0" y="350.0" width="580.0" height="22.0" fill="url(#hatch)" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80" y="394" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">table</text>
+<rect x="150.0" y="150.0" width="400.0" height="200.0" fill="#dbeafe" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<rect x="550.0" y="326.0" width="40.0" height="24.0" fill="#e5e7eb" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="316.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">butée basse</text>
+<line x1="336.2" y1="112.1" x2="450.0" y2="150.0" stroke="#ea580c" stroke-width="4.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.15800423393836" y="98.05266807797945" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F = (600 ; 0 ; −200) N</text>
+<line x1="190.0" y1="60.0" x2="190.0" y2="150.0" stroke="#2563eb" stroke-width="4.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="74.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">bride : S</text>
+<circle cx="450.0" cy="150.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="170.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="190.0" cy="150.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.0" y="170.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="550.0" cy="350.0" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="340" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="394" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">arête de basculement</text>
+<line x1="190.0" y1="420.0" x2="550.0" y2="420.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="412.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">0,18 m</text>
+<line x1="190.0" y1="154.0" x2="190.0" y2="426.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="450.0" y1="460.0" x2="550.0" y2="460.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="452.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,05 m</text>
+<line x1="450.0" y1="154.0" x2="450.0" y2="466.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="550.0" y1="358.0" x2="550.0" y2="466.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="670.0" y1="350.0" x2="670.0" y2="150.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="254.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,10 m</text>
+<line x1="450.0" y1="150.0" x2="676.0" y2="150.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M490.9,339.6 A60,60 0 0,1 529.5,293.6" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="488.0" y="276" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">basculement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="40" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">x : vers la droite ; z : vers le haut</text>
+</svg>

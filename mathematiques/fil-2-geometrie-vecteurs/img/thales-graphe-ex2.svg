@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Câble de portique : hauteur en fonction de la distance au pied</title>
+<rect x="1" y="1" width="718" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="168.3" y1="350.0" x2="168.3" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="233.5" y1="350.0" x2="233.5" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="298.7" y1="350.0" x2="298.7" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="363.9" y1="350.0" x2="363.9" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="429.1" y1="350.0" x2="429.1" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="494.3" y1="350.0" x2="494.3" y2="50.0" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="103.0" y1="284.8" x2="527.0" y2="284.8" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="103.0" y1="219.6" x2="527.0" y2="219.6" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="103.0" y1="154.3" x2="527.0" y2="154.3" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="103.0" y1="89.1" x2="527.0" y2="89.1" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="103.0" y1="350.0" x2="103.0" y2="89.1" stroke="#9ca3af" stroke-width="9"/>
+<line x1="99.0" y1="350.0" x2="541.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="103.0" y1="354.0" x2="103.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.9565217391305" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">distance au pied x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="111.04347826086956" y="44.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">hauteur h (m)</text>
+<line x1="168.3" y1="347.0" x2="168.3" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="168.26086956521738" y="368.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="233.5" y1="347.0" x2="233.5" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="233.47826086956522" y="368.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="298.7" y1="347.0" x2="298.7" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.69565217391306" y="368.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="363.9" y1="347.0" x2="363.9" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="363.9130434782609" y="368.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="429.1" y1="347.0" x2="429.1" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="429.1304347826087" y="368.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="494.3" y1="347.0" x2="494.3" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.34782608695656" y="368.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="100.0" y1="284.8" x2="106.0" y2="284.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="97.04347826086956" y="288.7826086956522" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="100.0" y1="219.6" x2="106.0" y2="219.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="97.04347826086956" y="223.56521739130434" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="100.0" y1="154.3" x2="106.0" y2="154.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="97.04347826086956" y="158.34782608695653" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="100.0" y1="89.1" x2="106.0" y2="89.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="97.04347826086956" y="93.13043478260869" font-size="12" fill="#374151" text-anchor="end">4</text>
+<polyline points="103.0,89.1 105.0,90.4 107.0,91.7 108.9,93.0 110.9,94.3 112.8,95.7 114.8,97.0 116.7,98.3 118.7,99.6 120.7,100.9 122.6,102.2 124.6,103.5 126.5,104.8 128.5,106.1 130.4,107.4 132.4,108.7 134.3,110.0 136.3,111.3 138.3,112.6 140.2,113.9 142.2,115.2 144.1,116.5 146.1,117.8 148.0,119.1 150.0,120.4 152.0,121.7 153.9,123.0 155.9,124.3 157.8,125.7 159.8,127.0 161.7,128.3 163.7,129.6 165.7,130.9 167.6,132.2 169.6,133.5 171.5,134.8 173.5,136.1 175.4,137.4 177.4,138.7 179.3,140.0 181.3,141.3 183.3,142.6 185.2,143.9 187.2,145.2 189.1,146.5 191.1,147.8 193.0,149.1 195.0,150.4 197.0,151.7 198.9,153.0 200.9,154.3 202.8,155.7 204.8,157.0 206.7,158.3 208.7,159.6 210.7,160.9 212.6,162.2 214.6,163.5 216.5,164.8 218.5,166.1 220.4,167.4 222.4,168.7 224.3,170.0 226.3,171.3 228.3,172.6 230.2,173.9 232.2,175.2 234.1,176.5 236.1,177.8 238.0,179.1 240.0,180.4 242.0,181.7 243.9,183.0 245.9,184.3 247.8,185.7 249.8,187.0 251.7,188.3 253.7,189.6 255.7,190.9 257.6,192.2 259.6,193.5 261.5,194.8 263.5,196.1 265.4,197.4 267.4,198.7 269.3,200.0 271.3,201.3 273.3,202.6 275.2,203.9 277.2,205.2 279.1,206.5 281.1,207.8 283.0,209.1 285.0,210.4 287.0,211.7 288.9,213.0 290.9,214.3 292.8,215.7 294.8,217.0 296.7,218.3 298.7,219.6 300.7,220.9 302.6,222.2 304.6,223.5 306.5,224.8 308.5,226.1 310.4,227.4 312.4,228.7 314.3,230.0 316.3,231.3 318.3,232.6 320.2,233.9 322.2,235.2 324.1,236.5 326.1,237.8 328.0,239.1 330.0,240.4 332.0,241.7 333.9,243.0 335.9,244.3 337.8,245.7 339.8,247.0 341.7,248.3 343.7,249.6 345.7,250.9 347.6,252.2 349.6,253.5 351.5,254.8 353.5,256.1 355.4,257.4 357.4,258.7 359.3,260.0 361.3,261.3 363.3,262.6 365.2,263.9 367.2,265.2 369.1,266.5 371.1,267.8 373.0,269.1 375.0,270.4 377.0,271.7 378.9,273.0 380.9,274.3 382.8,275.7 384.8,277.0 386.7,278.3 388.7,279.6 390.7,280.9 392.6,282.2 394.6,283.5 396.5,284.8 398.5,286.1 400.4,287.4 402.4,288.7 404.3,290.0 406.3,291.3 408.3,292.6 410.2,293.9 412.2,295.2 414.1,296.5 416.1,297.8 418.0,299.1 420.0,300.4 422.0,301.7 423.9,303.0 425.9,304.3 427.8,305.7 429.8,307.0 431.7,308.3 433.7,309.6 435.7,310.9 437.6,312.2 439.6,313.5 441.5,314.8 443.5,316.1 445.4,317.4 447.4,318.7 449.3,320.0 451.3,321.3 453.3,322.6 455.2,323.9 457.2,325.2 459.1,326.5 461.1,327.8 463.0,329.1 465.0,330.4 467.0,331.7 468.9,333.0 470.9,334.3 472.8,335.7 474.8,337.0 476.7,338.3 478.7,339.6 480.7,340.9 482.6,342.2 484.6,343.5 486.5,344.8 488.5,346.1 490.4,347.4 492.4,348.7 494.3,350.0" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polygon points="298.7,350.0 298.7,219.6 494.3,350.0" fill="#ea580c" fill-opacity="0.12" stroke="#ea580c" stroke-width="0"/>
+<line x1="298.7" y1="350.0" x2="298.7" y2="219.6" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="103.0" y1="219.6" x2="298.7" y2="219.6" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="298.7" cy="219.6" r="6" fill="#ea580c"/>
+<line x1="396.5" y1="350.0" x2="396.5" y2="284.8" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="103.0" y1="284.8" x2="396.5" y2="284.8" stroke="#059669" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="396.5" cy="284.8" r="6" fill="#059669"/>
+<circle cx="103.0" cy="89.1" r="5" fill="#1f2937"/>
+<circle cx="494.3" cy="350.0" r="7" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.69565217391306" y="209.56521739130434" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">(3 ; 2)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406.52173913043475" y="274.7826086956522" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">(4,5 ; 1)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="396.52173913043475" y="342.0" font-size="12" fill="#059669" text-anchor="end">barrière</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.34782608695656" y="336.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">chariot</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115.04347826086956" y="81.13043478260869" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">sommet du portique (4 m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="405" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Câble : h = 4 × (6 − x)/6 ; à 3 m du pied, h = 2 m</text>
+</svg>
