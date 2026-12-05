@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cercle trigonométrique : un point part de (1 ; 0), tourne de a puis de b, et arrive au point (cos(a+b) ; sin(a+b)) ; à droite, la rotation de b envoie les vecteurs de base sur (cos b ; sin b) et (−sin b ; cos b)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Deux rotations enchaînées</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Ce que fait la rotation de b</text>
+<circle cx="230" cy="210" r="130" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="80.0" y1="210.0" x2="384.0" y2="210.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="230.0" y1="360.0" x2="230.0" y2="56.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="230.0" y1="210.0" x2="360.0" y2="210.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="230.0" y1="210.0" x2="342.6" y2="145.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="230.0" y1="210.0" x2="263.6" y2="84.4" stroke="#7c3aed" stroke-width="3"/>
+<path d="M 292.0 208.1 A 62 62 0 0 0 284.6 180.6" fill="none" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M 282.7 177.4 A 62 62 0 0 0 247.8 150.6" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.06962106085984" y="193.74156212118322" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">a</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.35348289474996" y="147.77161273495378" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold" font-style="italic">b</text>
+<circle cx="360.0" cy="210.0" r="6" fill="#1f2937"/>
+<circle cx="342.6" cy="145.0" r="6" fill="#2563eb"/>
+<circle cx="263.6" cy="84.4" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="232.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(1 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352.58330249197707" y="145.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">(cos a ; sin a)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="271.64647586332774" y="72.42964258242114" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">(cos(a+b) ; sin(a+b))</text>
+<line x1="263.6" y1="84.4" x2="263.6" y2="210.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="263.6" y1="84.4" x2="230.0" y2="84.4" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="263.64647586332774" y="230" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">cos(a+b)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="222" y="89.42964258242114" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">sin(a+b)</text>
+<circle cx="690" cy="220" r="120" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="550.0" y1="220.0" x2="834.0" y2="220.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="690.0" y1="360.0" x2="690.0" y2="76.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="690.0" y1="220.0" x2="810.0" y2="220.0" stroke="#6b7280" stroke-width="3" marker-end="url(#ag2)"/>
+<line x1="690.0" y1="220.0" x2="690.0" y2="100.0" stroke="#6b7280" stroke-width="3" marker-end="url(#ag2)"/>
+<line x1="690.0" y1="220.0" x2="774.9" y2="135.1" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="690.0" y1="220.0" x2="605.1" y2="135.1" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.0" y="242.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">(1 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="116.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">(0 ; 1)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="782.8528137423857" y="131.1471862576143" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">(cos b ; sin b)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="597.1471862576143" y="127.1471862576143" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">(−sin b ; cos b)</text>
+<path d="M 759.9 216.5 A 70 70 0 0 0 741.9 173.0" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M 686.5 150.1 A 70 70 0 0 0 643.0 168.1" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.9969169910383" y="190.79312422241173" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold" font-style="italic">b</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="654.7931242224117" y="141.00308300896162" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold" font-style="italic">b</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="384" font-size="14" fill="#374151" text-anchor="middle">Tourner de a puis de b,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="402" font-size="14" fill="#374151" text-anchor="middle">c'est tourner de a + b.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="384" font-size="14" fill="#374151" text-anchor="middle">Les deux flèches de base tournent de b :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="402" font-size="14" fill="#374151" text-anchor="middle">c'est tout ce qu'il faut pour la formule.</text>
+</svg>

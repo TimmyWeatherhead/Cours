@@ -33,7 +33,7 @@ $$\cos\hat{A} = \frac{\text{adjacent}}{\text{hypoténuse}} \qquad \sin\hat{A} = 
 |---|---|---|
 | $\cos\hat{A}$ | composante **le long** de la direction visée | effort utile d'un vérin incliné |
 | $\sin\hat{A}$ | composante **perpendiculaire** | effort d'écartement à reprendre par le guidage |
-| $\tan\hat{A}$ | pente : rapport hauteur/avancée | pentes de chambrage, angles de filet |
+| $\tan\hat{A}$ | pente : rapport hauteur/avancée | pentes de chanfrein, angles de filet |
 
 Valeurs à connaître : $\cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}87$ ; $\cos 45° \approx 0{,}71$ ; $\cos 60° = 0{,}5$ ; et $\sin$ des mêmes angles en ordre inverse.
 
@@ -68,9 +68,9 @@ Un effort de 500 N est exercé sur une poignée inclinée de 30° par rapport à
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Pente et chambrage
+## Exercice 1 — Pente d'une fraisure
 
-Un chambrage a une demi-pente de 45° et une profondeur de 3 mm. De combien s'élargit-il en surface ? Et si la demi-pente était de 30° ?
+Une fraisure (logement conique d'une vis à tête fraisée) a un demi-angle de 45° et une profondeur de 3 mm. De combien s'élargit-il en surface ? Et si le demi-angle était de 30° ?
 
 **Solution**
 
@@ -97,7 +97,7 @@ Un chambrage a une demi-pente de 45° et une profondeur de 3 mm. De combien s'é
 - Décomposer un effort : le long du déplacement (cos) et perpendiculairement (sin).
 - Bornes de contrôle : à 0°, cos = 1 et sin = 0.
 - Image mentale : le triangle rectangle posé sur l'effort, côtés nommés pour l'angle choisi.
-- En GMP : efforts inclinés, pentes et chambrages, angles d'outils.
+- En GMP : efforts inclinés, pentes et chanfreins, angles d'outils.
 
 # Récapitulatif / antisèche
 
