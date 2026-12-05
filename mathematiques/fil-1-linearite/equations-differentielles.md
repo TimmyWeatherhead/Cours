@@ -1,0 +1,375 @@
+---
+titre: Équations différentielles : prévoir comment un système évolue
+niveau: avance
+tags: [but-gmp, équations différentielles, constante de temps, amortissement, vibrations, mécanique]
+ordre: 9
+resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier ordre (démarrage d'un moteur, refroidissement, constante de temps τ), puis second ordre (masse, ressort, amortisseur) et ses trois régimes.
+---
+
+> **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · second degré (fil 1) · nombres complexes (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
+
+# Ce que la notion représente
+
+## Connaître la façon de changer pour prévoir l'état
+
+Jusqu'ici, on connaissait une grandeur (une position, une température) et on calculait sa vitesse de variation : la dérivée. En mécanique, on est souvent dans la situation **inverse**. Les lois physiques ne donnent pas directement la grandeur, elles disent **comment elle change** : la loi de Newton donne l'accélération, la loi du refroidissement donne la vitesse à laquelle la température baisse.
+
+Une **équation différentielle** est une équation qui relie une grandeur inconnue à ses dérivées. La résoudre, c'est retrouver la grandeur elle-même, au cours du temps : c'est **prévoir** comment le système va évoluer.
+
+Exemple : « plus la pièce est chaude, plus elle refroidit vite ». L'écart à la température de l'atelier (20 °C) est $\theta - 20$ ; la vitesse de refroidissement lui est proportionnelle :
+
+$$\theta' = -k\,(\theta - 20)$$
+
+La solution n'est pas un nombre mais une **courbe** : la température à chaque instant.
+
+```mermaid
+flowchart TB
+    L["Une loi physique<br/>la vitesse dépend<br/>de l'état"] --> E["Équation<br/>y′ = f(y, t)"]
+    E --> S["Solutions<br/>une famille de courbes"]
+    S --> C["Condition initiale<br/>y(0) connu"]
+    C --> U["Une seule courbe<br/>la prévision"]
+```
+
+## Une loi, une infinité de courbes
+
+La loi du refroidissement est la même pour une pièce sortie à 200 °C et pour une pièce sortie à 80 °C, mais les deux courbes sont différentes. Une équation différentielle a donc **une infinité** de solutions, une par état de départ. Pour obtenir **la** prévision, il faut ajouter la **condition initiale** : la valeur de la grandeur à l'instant 0.
+
+## Le premier ordre : rejoindre un équilibre
+
+Beaucoup de systèmes **tendent vers un équilibre** : un moteur vers sa vitesse de régime, une pièce vers la température de l'atelier, un condensateur vers la tension de charge. Ils s'en approchent vite au début, puis de plus en plus lentement, parce que ce qui les pousse est l'**écart** à l'équilibre, et que cet écart diminue.
+
+Ces systèmes obéissent à une équation du **premier ordre** (seule la dérivée première apparaît). La solution est toujours la même forme : l'écart à l'équilibre décroît en **exponentielle**. Une seule durée résume tout le comportement : la **constante de temps** $\tau$. En une durée $\tau$, le système fait 63 % du chemin ; en $3\tau$, 95 %, et en pratique on considère qu'il est arrivé.
+
+![1. Un moteur entraîne une charge (un volant) : le couple l'accélère, les frottements la freinent. 2. La vitesse part de 0 et monte vers 150 rad/s ; elle atteint 63 % à τ = 0,5 s et 95 % à 3τ = 1,5 s, et la tangente au départ atteint 150 en τ](img/equadiff-moteur.svg)
+
+## Le second ordre : la masse, le ressort et l'amortisseur
+
+Une machine posée sur des plots élastiques reçoit un choc. Trois forces décident de son mouvement :
+
+- le **ressort** la rappelle vers sa position de repos, d'autant plus fort qu'elle s'en écarte : $-k\,x$ ;
+- l'**amortisseur** freine son mouvement, d'autant plus fort qu'elle va vite : $-c\,x'$ ;
+- son **inertie** (sa masse $m$) l'empêche de s'arrêter net : la loi de Newton relie la somme des forces à l'accélération, $m\,x''$.
+
+On obtient $m\,x'' = -k\,x - c\,x'$, soit $m\,x'' + c\,x' + k\,x = 0$. La dérivée seconde apparaît : c'est une équation du **second ordre**.
+
+## Trois façons de revenir au repos
+
+Selon le réglage de l'amortisseur, la machine revient au repos de trois façons :
+
+- **peu amortie**, elle **oscille** autour du repos, de moins en moins (régime pseudo-périodique) ;
+- **très amortie**, elle revient **lentement**, sans osciller, comme dans du miel (régime apériodique) ;
+- entre les deux, un réglage précis, le **critique**, la ramène **le plus vite possible sans osciller**.
+
+Le calcul dira lequel des trois on obtient avec un simple second degré, et son discriminant.
+
+> **À retenir** : une équation différentielle a une **infinité** de solutions. C'est la **condition initiale** (l'état au départ) qui choisit la bonne.
+
+# Les formules
+
+## Premier ordre : $y' + a\,y = b$
+
+On suppose $a > 0$ (le système se stabilise). On cherche d'abord l'**équilibre** : quand la grandeur ne bouge plus, $y' = 0$, donc $a\,y = b$ :
+
+$$y_\infty = \frac{b}{a}$$
+
+On regarde ensuite l'**écart** à l'équilibre, $u = y - y_\infty$. Comme $y_\infty$ est constant, $u' = y'$, et l'équation devient
+
+$$u' = -a\,u$$
+
+« La vitesse de variation est proportionnelle à la grandeur » : c'est la propriété de l'exponentielle, $\left(e^{-at}\right)' = -a\,e^{-at}$. Donc $u(t) = u_0\,e^{-at}$, l'écart de départ multiplié par une exponentielle qui décroît. On revient à $y$ :
+
+$$y(t) = y_\infty + (y_0 - y_\infty)\,e^{-t/\tau}$$
+
+$$\tau = \frac{1}{a}$$
+
+La grandeur part de $y_0$ et rejoint $y_\infty$. À $t = \tau$, l'écart est multiplié par $e^{-1} \approx 0{,}37$ : il en reste 37 %, donc 63 % du chemin est fait.
+
+| Temps écoulé | $\tau$ | $3\tau$ | $5\tau$ |
+|---|---|---|---|
+| Chemin parcouru vers $y_\infty$ | 63 % | 95 % | 99 % |
+
+## Second ordre : $a\,y'' + b\,y' + c\,y = 0$
+
+Au premier ordre, l'exponentielle marchait parce que sa dérivée lui est proportionnelle. On essaie donc une solution de la forme $y = e^{rt}$. Ses dérivées sont $y' = r\,e^{rt}$ et $y'' = r^2 e^{rt}$. En remplaçant :
+
+$$(a\,r^2 + b\,r + c)\,e^{rt} = 0$$
+
+Une exponentielle ne s'annule jamais, donc il faut que $r$ soit solution de l'**équation caractéristique**, un second degré :
+
+$$a\,r^2 + b\,r + c = 0$$
+
+Le signe de son discriminant $\Delta = b^2 - 4ac$ donne la forme des solutions, donc le régime :
+
+| $\Delta$ | Racines | Solutions | Régime |
+|---|---|---|---|
+| $\Delta > 0$ | $r_1, r_2$ réelles | $C_1 e^{r_1 t} + C_2 e^{r_2 t}$ | apériodique : retour lent, sans osciller |
+| $\Delta = 0$ | $r$ double | $(C_1 + C_2\,t)\,e^{r t}$ | critique : retour le plus rapide sans osciller |
+| $\Delta < 0$ | $\alpha \pm i\beta$ | $e^{\alpha t}(A\cos\beta t + B\sin\beta t)$ | pseudo-périodique : oscille en s'amortissant |
+
+Pourquoi des oscillations quand $\Delta < 0$ ? Les racines sont complexes, $r = \alpha \pm i\beta$, et $e^{(\alpha + i\beta)t} = e^{\alpha t}\,e^{i\beta t}$. Le premier facteur fait **décroître** (car $\alpha < 0$), le second fait **tourner** une flèche, dont la projection est un cosinus ([nombres complexes](../fil-3-trigonometrie/nombres-complexes.md), fil 3). D'où une oscillation de pulsation $\beta$, enfermée dans l'enveloppe $e^{\alpha t}$ qui se resserre.
+
+Les deux constantes ($C_1$ et $C_2$, ou $A$ et $B$) se fixent avec **deux** conditions initiales : la position de départ $y(0)$ et la vitesse de départ $y'(0)$.
+
+Avec un second membre constant ($= d$), on ajoute la solution constante $y = d/c$ (l'équilibre), puis on applique les conditions initiales **à la somme**.
+
+En classe : $y' = ay + b$ se voit en Terminale (spécialité). Le second ordre arrive au BUT, en mécanique (vibrations), en électricité (circuits RLC) et en automatismes.
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    D["Dérivée<br/>vitesse de variation"] --> E["Équations<br/>différentielles (BUT)"]
+    X["Exponentielle<br/>(eᵏᵗ)′ = k·eᵏᵗ"] --> E
+    S["Second degré<br/>signe de Δ"] --> E
+    C["Complexes<br/>racines α ± iβ"] --> E
+    E --> V["Vibrations<br/>suspensions"]
+    E --> R["Régulation<br/>automatismes"]
+```
+
+Tout le fil 1 sert ici. L'exponentielle est la fonction dont la dérivée est proportionnelle à elle-même : c'est **la** solution du premier ordre. Le [second degré](fonctions-reference-second-degre.md) revient comme équation caractéristique, et son discriminant décide si la machine vibre. Quand $\Delta < 0$, les racines complexes (fil 3) donnent les oscillations.
+
+Quand l'équation est trop compliquée pour une formule, on la résout pas à pas sur ordinateur (méthode d'Euler, fil 5) : c'est ce que font les logiciels de simulation.
+
+# Exemple travaillé
+
+**Démarrage d'un moteur.** Un moteur part de l'arrêt. Son couple accélère la charge, et les frottements la freinent d'autant plus qu'elle tourne vite. Sa vitesse $\omega$ (rad/s) vérifie
+
+$$0{,}5\,\omega' + \omega = 150$$
+
+**Étape 1, mettre sous la forme $y' + a\,y = b$.** On divise tout par 0,5 pour que $\omega'$ soit seul :
+
+$$\omega' + 2\,\omega = 300$$
+
+On lit $a = 2$ et $b = 300$.
+
+**Étape 2, trouver l'équilibre et la constante de temps.** À l'équilibre, la vitesse ne change plus ($\omega' = 0$) :
+
+$$\omega_\infty = \frac{300}{2} = 150 \text{ rad/s}$$
+
+$$\tau = \frac{1}{2} = 0{,}5 \text{ s}$$
+
+**Étape 3, écrire la solution** avec la condition initiale $\omega(0) = 0$ (le moteur part de l'arrêt) :
+
+$$\omega(t) = 150 + (0 - 150)\,e^{-t/0{,}5}$$
+
+$$\omega(t) = 150\,(1 - e^{-2t})$$
+
+**Étape 4, lire la courbe** (dessin 2 ci-dessus). À $t = \tau = 0{,}5$ s :
+
+$$\omega = 150\,(1 - e^{-1}) \approx 94{,}8 \text{ rad/s} \quad (63\ \%)$$
+
+À $3\tau = 1{,}5$ s :
+
+$$\omega = 150\,(1 - e^{-3}) \approx 142{,}5 \text{ rad/s} \quad (95\ \%)$$
+
+On considère le démarrage terminé au bout de 1,5 s.
+
+**Étape 5, vérifier** que la solution satisfait l'équation. On dérive, $\omega' = 300\,e^{-2t}$, puis on remplace :
+
+$$0{,}5\,\omega' + \omega = 150\,e^{-2t} + 150 - 150\,e^{-2t} = 150 \;✓$$
+
+Le même calcul pas à pas, par la méthode d'Euler (fil 5) : on avance de $h$ en suivant la pente que donne l'équation.
+
+```python run
+h = 0.05          # pas de temps (s)
+w = 0.0           # vitesse au départ (rad/s)
+for k in range(1, 31):
+    pente = (150 - w) / 0.5      # ω′ tiré de l'équation
+    w = w + h * pente
+    if k % 10 == 0:
+        print(f"t = {k*h:.1f} s : ω ≈ {w:.1f} rad/s")
+```
+
+Euler donne 97,7 rad/s à 0,5 s, au lieu de 94,8 : la méthode approche la courbe exacte, de mieux en mieux quand $h$ diminue.
+
+![Courbe exacte ω(t) = 150 (1 − e^(−2t)) en bleu et les 32 points de la méthode d'Euler (pas 0,05 s) en orange : à 0,5 s, 94,8 rad/s pour la courbe exacte et 97,7 pour Euler ; les deux tendent vers 150](img/equadiff-graphe-ex.svg)
+
+**Sur le graphe.** La courbe bleue est la solution exacte, $150\,(1 - e^{-2t})$. Les points orange sont ceux du programme : chacun part du précédent et avance de $h = 0{,}05$ s avec la pente donnée par l'équation. Au départ, la pente vaut $\frac{150 - 0}{0{,}5} = 300$ rad/s², donc le premier point est à $0 + 0{,}05 \times 300 = 15$ rad/s. Comme la vraie pente diminue pendant le pas, Euler, qui garde la pente du début, va un peu trop haut. Chaque pas multiplie l'écart à l'équilibre par $1 - 0{,}05 \times 2 = 0{,}9$, d'où, à 0,5 s (10 pas) :
+
+$$\omega \approx 150\,(1 - 0{,}9^{10}) \approx 150 \times 0{,}651 \approx 97{,}7 \text{ rad/s}$$
+
+contre $150\,(1 - e^{-1}) \approx 94{,}8$ pour la courbe exacte, car $0{,}9^{10} \approx 0{,}349$ est un peu plus petit que $e^{-1} \approx 0{,}368$. Les deux courbes tendent vers le même équilibre, 150 rad/s.
+
+# Pièges classiques
+
+> **Piège classique** : appliquer la condition initiale à $C\,e^{-at}$ seule, avant d'ajouter la valeur finale. Dans l'exemple, $\omega(0) = 0$ donnerait $C = 0$, donc un moteur qui reste à 150 rad/s depuis le départ. On écrit d'abord la solution complète, puis on fixe la constante.
+
+> **Piège n°2** : se tromper de signe. $y' = -k\,y$ décroît vers 0 (refroidissement, décharge) ; $y' = +k\,y$ explose (emballement). Avant de calculer, se demander si la grandeur doit se stabiliser.
+
+> **Piège n°3** : confondre $\beta$ et $\omega_0$ quand $\Delta < 0$. La pulsation des oscillations amorties est $\beta$, un peu plus petite que la pulsation propre $\omega_0 = \sqrt{c/a}$ du système sans frottement.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Refroidissement d'une pièce
+
+Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température vérifie $\theta' = -0{,}1\,(\theta - 20)$, $t$ en minutes.
+
+1. Donner $\theta(t)$.
+2. Au bout de combien de temps peut-on la manipuler (60 °C) ?
+
+**Solution**
+
+1. **Forme $y' + a\,y = b$.** On développe le second membre et on passe le terme en $\theta$ à gauche :
+
+   $$\theta' + 0{,}1\,\theta = 2$$
+
+   Équilibre et constante de temps :
+
+   $$\theta_\infty = \frac{2}{0{,}1} = 20 \text{ °C} \qquad \tau = \frac{1}{0{,}1} = 10 \text{ min}$$
+
+   L'équilibre est bien la température de l'atelier. Avec $\theta(0) = 200$, l'écart de départ vaut $200 - 20 = 180$ :
+
+   $$\theta(t) = 20 + 180\,e^{-0{,}1\,t}$$
+
+2. **Temps d'attente.** On isole l'exponentielle, puis on prend le logarithme :
+
+   $$20 + 180\,e^{-0{,}1\,t} = 60 \iff e^{-0{,}1\,t} = \frac{40}{180} = \frac{2}{9}$$
+
+   $$-0{,}1\,t = \ln\frac{2}{9} \iff t = 10\,\ln\frac{9}{2} \approx 15{,}0 \text{ min}$$
+
+   Vérification : $20 + 180\,e^{-1{,}504} \approx 20 + 180 \times 0{,}222 = 60$ °C ✓. Ordre de grandeur cohérent : un peu plus d'une constante de temps et demie, pour faire 78 % du chemin.
+
+![Courbe θ(t) = 20 + 180 e^(−0,1 t) de 0 à 50 min : part de 200 °C, passe à 60 °C en t ≈ 15 min et tend vers 20 °C ; la tangente au départ atteint 20 °C en t = 10 min](img/equadiff-graphe-ex1.svg)
+
+**Sur le graphe.** La courbe part de $\theta(0) = 20 + 180 = 200$ °C et descend vers l'équilibre de 20 °C (pointillés gris), sans jamais l'atteindre. Au départ, la pente vaut $\theta'(0) = -0{,}1 \times (200 - 20) = -18$ °C/min : si la pièce gardait cette vitesse, elle perdrait ses 180 °C d'écart en $\frac{180}{18} = 10$ min, c'est la tangente orange, qui touche 20 °C en $t = \tau$. La vraie courbe ralentit, car l'écart diminue. Elle croise la ligne violette de 60 °C en $t = 10\,\ln 4{,}5 \approx 15{,}0$ min, la réponse à la question 2.
+
+## Exercice 2 — Second ordre, Δ < 0
+
+Résoudre $y'' + 4y' + 13y = 0$ avec $y(0) = 1$ et $y'(0) = 0$.
+
+**Solution**
+
+1. **Équation caractéristique.** On remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par 1 :
+
+   $$r^2 + 4r + 13 = 0 \qquad \Delta = 16 - 52 = -36$$
+
+   $\Delta < 0$ : racines complexes, régime oscillant.
+
+   $$r = \frac{-4 \pm 6i}{2} = -2 \pm 3i$$
+
+   On lit $\alpha = -2$ (l'amortissement) et $\beta = 3$ (la pulsation des oscillations).
+
+2. **Forme des solutions.**
+
+   $$y(t) = e^{-2t}\,(A\cos 3t + B\sin 3t)$$
+
+3. **Conditions initiales.** En $t = 0$, $e^0 = 1$, $\cos 0 = 1$ et $\sin 0 = 0$, donc $y(0) = A = 1$.
+
+   Pour la vitesse, on dérive le produit :
+
+   $$y'(t) = e^{-2t}\big[(-2A + 3B)\cos 3t + (-2B - 3A)\sin 3t\big]$$
+
+   En $t = 0$ : $y'(0) = -2A + 3B = 0$, donc $B = \frac{2}{3}$.
+
+   $$y(t) = e^{-2t}\left(\cos 3t + \frac{2}{3}\sin 3t\right)$$
+
+   Une oscillation de pulsation 3 (période $2\pi/3 \approx 2{,}1$) qui s'éteint comme $e^{-2t}$.
+
+![1. Courbe de y(t) = e^(−2t) (cos 3t + 2/3 sin 3t) de t = 0 à 3, entre les enveloppes ±1,2 e^(−2t), partant de 1 avec une tangente horizontale. 2. Zoom vertical × 9 : minimum −0,123 en t ≈ 1,05, maximum 0,015 en t ≈ 2,09](img/equadiff-graphe-ex2.svg)
+
+**Sur le graphe.** À gauche, la courbe exacte part de $y(0) = 1$ avec une tangente horizontale, car $y'(0) = 0$. Elle reste entre deux **enveloppes** en pointillés : le terme entre parenthèses s'écrit $R\cos(3t - \varphi)$ avec
+
+$$R = \sqrt{1^2 + \left(\tfrac{2}{3}\right)^2} = \sqrt{\tfrac{13}{9}} \approx 1{,}2$$
+
+donc $|y(t)| \le 1{,}2\,e^{-2t}$. Comme $\alpha = -2$ est grand devant $\beta = 3$, l'oscillation est très vite écrasée : à droite, un zoom vertical (× 9) la montre. La dérivée se simplifie en $y'(t) = -\frac{13}{3}\,e^{-2t}\sin 3t$ : elle s'annule quand $\sin 3t = 0$, en $t = \frac{\pi}{3} \approx 1{,}05$ (minimum, $y = -e^{-2\pi/3} \approx -0{,}123$) puis en $t = \frac{2\pi}{3} \approx 2{,}09$ (maximum, $y = e^{-4\pi/3} \approx 0{,}015$). Entre le départ et ce maximum, il s'est écoulé une période ; l'amplitude a été divisée par $e^{4\pi/3} \approx 66$.
+
+## Exercice 3 — Régler l'amortisseur d'une machine (exercice pivot : conception)
+
+**Énoncé.** Une machine de 50 kg repose sur des plots élastiques de raideur $k = 20\,000$ N/m et sur un amortisseur réglable de coefficient $c$ (N·s/m). Après un choc, son déplacement vérifie
+
+$$50\,x'' + c\,x' + 20\,000\,x = 0$$
+
+![1. La machine de 50 kg repose sur un ressort de raideur k et un amortisseur c ; x est son déplacement vertical. 2. Après un choc : avec c = 800 elle oscille (pseudo-période 0,34 s), avec c = 2 000 elle revient au repos le plus vite sans osciller, avec c = 2 500 elle revient plus lentement](img/equadiff-amortisseur.svg)
+
+1. Pour quelle valeur $c_c$ le régime est-il critique ?
+2. Avec $c = 800$ : quel régime ? Donner la pseudo-période et dire de combien l'amplitude a diminué après une oscillation.
+3. Avec $c = 2\,500$ : quel régime ? Pourquoi est-ce moins bien que le réglage critique ?
+
+**Solution**
+
+L'équation caractéristique est $50\,r^2 + c\,r + 20\,000 = 0$, et son discriminant dépend du réglage :
+
+$$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
+
+1. **Réglage critique.** Le régime critique correspond à $\Delta = 0$ :
+
+   $$c_c^2 = 4\,000\,000 \qquad c_c = 2\,000 \text{ N·s/m}$$
+
+   La racine double vaut
+
+   $$r = -\frac{2\,000}{2 \times 50} = -20$$
+
+   La machine revient au repos comme $(1 + 20t)\,e^{-20t}$ : en 0,25 s, il ne reste que 4 % du choc (courbe verte).
+
+2. **$c = 800$.**
+
+   $$\Delta = 640\,000 - 4\,000\,000 = -3\,360\,000 < 0$$
+
+   Régime **pseudo-périodique** : la machine oscille (courbe orange). Les racines :
+
+   $$r = \frac{-800 \pm i\sqrt{3\,360\,000}}{100} \approx -8 \pm 18{,}33\,i$$
+
+   La pulsation des oscillations est $\beta = 18{,}33$ rad/s, d'où la pseudo-période :
+
+   $$T = \frac{2\pi}{18{,}33} \approx 0{,}343 \text{ s}$$
+
+   Pendant une oscillation, l'enveloppe $e^{-8t}$ multiplie l'amplitude par
+
+   $$e^{-8 \times 0{,}343} \approx 0{,}064$$
+
+   Il reste environ **6 %** du choc après une oscillation.
+
+3. **$c = 2\,500$.**
+
+   $$\Delta = 6\,250\,000 - 4\,000\,000 = 2\,250\,000 \qquad \sqrt{\Delta} = 1\,500$$
+
+   Régime **apériodique** : pas d'oscillation (courbe violette). Les racines :
+
+   $$r_1 = \frac{-2\,500 + 1\,500}{100} = -10 \qquad r_2 = \frac{-2\,500 - 1\,500}{100} = -40$$
+
+   Le terme en $e^{-40t}$ disparaît vite, mais il reste $e^{-10t}$, qui s'éteint **deux fois moins vite** que $e^{-20t}$ du réglage critique. Trop amortir **ralentit** le retour au repos : l'amortisseur freine si fort que la machine n'arrive plus à revenir.
+
+   Le bon réglage est proche de $c_c$, souvent un peu en dessous ($c \approx 0{,}7\,c_c$) pour revenir vite avec un très léger dépassement.
+
+**Sur le graphe** (dessin 2). Les trois courbes sont tracées à partir des solutions exactes, avec un déplacement de départ de 1 (en unités du choc) et une vitesse de départ nulle :
+
+- $c = 800$ (orange) : $x(t) = e^{-8t}\left(\cos 18{,}33\,t + \frac{8}{18{,}33}\sin 18{,}33\,t\right)$. Elle passe sous l'axe : la machine dépasse sa position de repos, et chaque oscillation dure 0,343 s ;
+- $c = 2\,000$ (vert) : $x(t) = (1 + 20\,t)\,e^{-20t}$. Elle descend sans passer sous l'axe et vaut $6\,e^{-5} \approx 0{,}04$ en 0,25 s ;
+- $c = 2\,500$ (violet) : $x(t) = \frac{4\,e^{-10t} - e^{-40t}}{3}$. Elle ne passe pas sous l'axe non plus, mais reste plus haute que la verte : en 0,25 s, $x \approx \frac{4 \times 0{,}082 - 0}{3} \approx 0{,}11$, presque trois fois plus.
+
+On voit sur le dessin ce que disent les racines : la verte est la plus rapide des courbes qui ne dépassent pas.
+
+# Ce qu'il faut retenir
+
+- Premier ordre, la grandeur rejoint sa valeur finale :
+  - $\boldsymbol{y' + a\,y = b}$
+  - $\boldsymbol{y(t) = y_\infty + (y_0 - y_\infty)\,e^{-t/\tau}}$
+  - $\boldsymbol{\tau = 1/a}$ : 63 % du chemin en $\tau$, 95 % en $3\tau$.
+- Second ordre, on passe par l'équation caractéristique :
+  - $\boldsymbol{a\,y'' + b\,y' + c\,y = 0}$
+  - $\boldsymbol{a\,r^2 + b\,r + c = 0}$
+- Trois régimes selon $\Delta$ :
+  - $\boldsymbol{\Delta > 0}$ : apériodique, retour lent.
+  - $\boldsymbol{\Delta = 0}$ : critique, retour le plus rapide sans osciller.
+  - $\boldsymbol{\Delta < 0}$ : oscillations amorties $\boldsymbol{e^{\alpha t}(A\cos\beta t + B\sin\beta t)}$.
+- La condition initiale choisit la bonne courbe, et s'applique à la solution complète.
+- Image mentale : la machine qui revient au repos après un choc, en oscillant ou non.
+- En GMP : démarrage des moteurs, thermique, suspensions et amortisseurs, circuits électriques, régulation.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Résoudre $y' + ay = b$ | $y_\infty = b/a$, $\tau = 1/a$, puis $y_0$ | Exemple travaillé |
+| Temps pour atteindre une valeur | isoler $e^{-t/\tau}$, puis $\ln$ | Exercice 1 |
+| Résoudre un second ordre | équation caractéristique, signe de $\Delta$ | Exercice 2 |
+| Régler un amortissement | $\Delta = 0$ donne $c_c$ | Exercice 3 |
+| Approcher une solution | méthode d'Euler, pas $h$ | Exemple travaillé |
+
+# Ressources et liens
+
+- [Yvan Monka — Équations différentielles (Terminale)](https://www.youtube.com/results?search_query=yvan+monka+%C3%A9quations+diff%C3%A9rentielles)
+- [YouTube — équations différentielles du second ordre, cours](https://www.youtube.com/results?search_query=%C3%A9quation+diff%C3%A9rentielle+second+ordre+coefficients+constants+cours)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
