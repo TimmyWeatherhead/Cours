@@ -3,121 +3,324 @@ titre: Fiabilité : R(t), MTBF et la courbe en baignoire
 niveau: avance
 tags: [but-gmp, fiabilité, MTBF, taux de défaillance, Weibull, maintenance]
 ordre: 7
-resume: La probabilité de survie d'un équipement dans le temps — R(t) = exp(−λt), MTBF, taux de défaillance, loi de Weibull — la même logique statistique appliquée au temps.
+resume: La probabilité de survie d'un équipement dans le temps : R(t) = exp(−λt) en vie utile, MTBF, taux de défaillance, loi de Weibull et maintenance préventive ; la logique statistique du fil 4 appliquée au temps.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md) · [calcul intégral — intégrales impropres (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
+> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [MSP et capabilité](msp-capabilite.md), [estimation et tests (F115)](estimation-tests-hypothese.md), [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
 
 # Ce que la notion représente
 
-La capabilité juge une machine sur **une cote** ; la fiabilité la juge sur **le temps** : combien d'heures avant la panne ? La réponse statistique est une **probabilité de survie** $R(t)$ qui décroît de 1 à 0.
+## De la cote au temps
+
+La capabilité juge une machine sur **une cote** : quelle proportion de pièces est dans la tolérance ? La fiabilité la juge sur **le temps** : quelle proportion d'équipements fonctionne encore après $t$ heures ? La réponse est une fonction $R(t)$, la **fiabilité** ou probabilité de survie, qui part de 1 (tout fonctionne à la mise en service) et descend vers 0.
+
+## Le taux de défaillance et la courbe en baignoire
+
+Le **taux de défaillance** $\lambda(t)$ dit à quel rythme tombent en panne les équipements encore en marche. Au cours de la vie d'un parc de machines, il dessine une **courbe en baignoire**. Au début, la **jeunesse** : les défauts de fabrication et de montage se révèlent vite, le taux baisse. Ensuite, la **vie utile** : les pannes arrivent au hasard, à rythme constant. Enfin, l'**usure** : roulements, courroies, joints se fatiguent, le taux monte.
+
+## Sans mémoire en vie utile
+
+Quand le taux est constant, la loi des durées de vie est la **loi exponentielle**. Elle est **sans mémoire** : un composant qui a déjà tourné 1 000 h n'est ni plus ni moins fragile qu'un neuf. Le remplacer par un neuf ne sert donc à rien. Ce n'est plus vrai en période d'usure : là, une pièce neuve est bien plus sûre qu'une pièce usée, et la maintenance préventive prend tout son sens.
 
 ```mermaid
-flowchart LR
-    J["Jeunesse :<br/>taux de défaillance décroissant<br/>(défauts de fabrication qui disparaissent)"] --> U["Vie utile :<br/>taux constant λ<br/>(pannes au hasard → loi exponentielle)"] --> V["Usure :<br/>taux croissant<br/>(fin de vie → maintenance)"]
+flowchart TB
+    J["Jeunesse :<br/>λ décroît"] --> U["Vie utile :<br/>λ constant"]
+    U --> V["Usure :<br/>λ croît"]
+    U --> E["Loi exponentielle<br/>R = e^(−λt)"]
+    V --> W["Loi de Weibull,<br/>β > 1"]
+    W --> P["Maintenance<br/>préventive"]
 ```
 
-> **À retenir** : en vie utile, les pannes arrivent **au hasard** et à rythme constant λ — la loi exponentielle est **sans mémoire** : un composant qui a déjà tourné 1 000 h n'est ni plus ni moins fragile qu'un neuf.
+> **À retenir** : en vie utile, les pannes arrivent **au hasard** à rythme constant $\lambda$ ; en usure, le risque grandit avec l'âge et le remplacement préventif devient rentable.
 
-# La formule
+![Courbe en baignoire du taux de défaillance : jeunesse (λ décroît), vie utile (λ constant, loi exponentielle), usure (λ croît)](img/fia-baignoire.svg)
 
-Pour un taux de défaillance constant $\lambda$ (loi exponentielle) :
+# Les formules
 
-$$R(t) = e^{-\lambda t} \qquad F(t) = 1 - R(t) \qquad \text{MTBF} = \frac{1}{\lambda} \qquad R(\text{MTBF}) = e^{-1} \approx 0{,}37$$
+## La fiabilité en vie utile
 
-**Généralisation — loi de Weibull** (taux de défaillance qui varie avec le temps) :
+Pour un taux de défaillance constant $\lambda$ (en pannes par heure) :
 
-$$R(t) = e^{-(t/\eta)^{\beta}} \qquad \begin{cases} \beta < 1 & \text{jeunesse} \\ \beta = 1 & \text{vie utile (exponentielle)} \\ \beta > 1 & \text{usure} \end{cases}$$
+$$R(t) = e^{-\lambda t}$$
+
+$$F(t) = 1 - R(t) = 1 - e^{-\lambda t}$$
+
+$R(t)$ est la probabilité de fonctionner **encore** à l'instant $t$ ; $F(t)$, la probabilité d'être **déjà** tombé en panne : ce sont deux événements contraires.
+
+**Ce que cela représente.** Sur le dessin, $\lambda = 0{,}0001$ par heure. À chaque instant, la verticale de hauteur 1 se partage entre la zone verte sous la courbe (les équipements en marche, $R$) et la zone rouge au-dessus (ceux déjà en panne, $F$). À $t = 10\,000$ h :
+
+$$R(10\,000) = e^{-0{,}0001 \times 10\,000} = e^{-1} \approx 0{,}37 \qquad F = 1 - 0{,}37 = 0{,}63$$
+
+![R(t) = e^(−0,0001 t) de 0 à 30 000 h : zone verte sous la courbe (en marche), zone rouge au-dessus (en panne) ; à 10 000 h, R = 0,37 et F = 0,63](img/fia-R.svg)
+
+## La MTBF, une aire
+
+La **MTBF** (*mean time between failures*) est la durée moyenne de bon fonctionnement. C'est l'aire sous la courbe de fiabilité, une intégrale impropre (fiche F211) :
+
+$$\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t$$
+
+En vie utile :
+
+$$\text{MTBF} = \int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-\lambda t}}{\lambda}\right]_0^{+\infty} = 0 - \left(-\frac{1}{\lambda}\right) = \frac{1}{\lambda}$$
+
+et à cet instant, $R(\text{MTBF}) = e^{-1} \approx 0{,}37$.
+
+**Ce que cela représente.** L'aire bleue sous $R(t) = e^{-0{,}0001\,t}$ vaut exactement celle du rectangle orange, de hauteur 1 et de largeur $1/\lambda = 10\,000$ h. Ce qui manque au rectangle au-dessus de la courbe, avant 10 000 h, est compensé par la queue bleue après 10 000 h : chacune de ces deux surfaces vaut
+
+$$\frac{e^{-1}}{\lambda} \approx 3\,679 \text{ h}$$
+
+La MTBF est donc une **moyenne** : beaucoup d'équipements tombent avant, d'autres durent bien plus longtemps.
+
+![Aire bleue sous R(t) = e^(−0,0001 t) de 0 à 40 000 h, et rectangle orange pointillé de hauteur 1 et de largeur 10 000 h, de même aire](img/fia-mtbf.svg)
+
+## La loi de Weibull
+
+Quand le taux varie avec le temps, on utilise la loi de Weibull, de paramètre d'échelle $\eta$ (en heures) et de forme $\beta$ :
+
+$$R(t) = e^{-(t/\eta)^{\beta}} \qquad \lambda(t) = \frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta - 1}$$
+
+Si $\beta < 1$, le taux décroît (jeunesse) ; si $\beta = 1$, il est constant et l'on retrouve la loi exponentielle avec $\lambda = 1/\eta$ ; si $\beta > 1$, il croît (usure).
+
+**Ce que cela représente.** Les trois courbes ont la même échelle $\eta = 5\,000$ h. À gauche, elles passent toutes par $R(\eta) = e^{-1} \approx 0{,}37$, mais pas de la même façon : avec $\beta = 3$ (rouge), presque rien ne casse avant 2 000 h, puis tout casse vite ; avec $\beta = 0{,}5$ (orange), beaucoup cassent tout de suite, les survivants durent longtemps. À droite, les taux correspondants : la droite verte constante à $1/\eta = 0{,}0002$, la courbe orange qui descend, la rouge qui monte.
+
+![1. R(t) pour β = 0,5, 1 et 3, η = 5 000 h, toutes égales à 0,37 en t = 5 000. 2. Taux λ(t) : décroissant pour β = 0,5, constant 0,0002 pour β = 1, croissant pour β = 3](img/fia-weibull.svg)
+
+## Un système en série
+
+Un système **en série** tombe en panne dès qu'un seul de ses composants tombe. Il fonctionne si tous fonctionnent, donc (composants indépendants) :
+
+$$R_{\text{sys}}(t) = R_1(t) \times R_2(t) \times \dots$$
+
+En vie utile, les exponentielles se multiplient et les taux **s'additionnent** :
+
+$$e^{-\lambda_1 t} \times e^{-\lambda_2 t} = e^{-(\lambda_1 + \lambda_2) t} \qquad \lambda_{\text{sys}} = \lambda_1 + \lambda_2 + \dots$$
+
+**Ce que cela représente.** Le composant 1 ($\lambda_1 = 0{,}0001$, bleu) et le composant 2 ($\lambda_2 = 0{,}0002$, orange) sont montés en série. À 5 000 h :
+
+$$0{,}607 \times 0{,}368 = 0{,}223 = e^{-0{,}0003 \times 5\,000}$$
+
+La courbe violette du système passe sous celles des deux composants : chaque composant ajouté rend la chaîne moins fiable.
+
+![Deux blocs en série, λ₁ = 0,0001 et λ₂ = 0,0002 ; courbes R₁ (bleu), R₂ (orange) et système (violet, λ = 0,0003) ; à 5 000 h, 0,607, 0,368 et 0,223](img/fia-serie.svg)
 
 | Symbole | Signification | Remarque |
 |---|---|---|
-| $R(t)$ | probabilité de fonctionner **au-delà** de $t$ | $R(0) = 1$, $R(+\infty) = 0$ |
-| $F(t) = 1 - R(t)$ | probabilité de défaillance avant $t$ | l'événement contraire |
-| $\lambda$ | taux de défaillance | en /h ; constant en vie utile |
-| MTBF | durée moyenne de bon fonctionnement | temps moyen entre deux pannes |
-| $\eta$, $\beta$ | échelle et forme de Weibull | $\beta$ décrit le régime d'usure |
-
-La MTBF vient d'une intégrale impropre (fiche F211) : $\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t = \int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \frac{1}{\lambda}$ — l'intégrale converge parce que $e^{-\lambda t}$ décroît assez vite.
+| $R(t)$ | probabilité de fonctionner encore à $t$ | $R(0) = 1$, $R(+\infty) = 0$ |
+| $F(t) = 1 - R(t)$ | probabilité d'être tombé en panne avant $t$ | événement contraire |
+| $\lambda$ | taux de défaillance, par heure | constant en vie utile |
+| MTBF | durée moyenne de bon fonctionnement | $\int_0^{+\infty} R(t)\,\mathrm{d}t$, soit $1/\lambda$ en vie utile |
+| $\eta$, $\beta$ | échelle et forme de Weibull | $\beta$ dit le régime : jeunesse, vie utile, usure |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Loi normale : décider<br/>sur une cote (Tle)"] --> Q["Estimation et tests<br/>(F115)"] --> R["MSP : surveiller<br/>la production"] --> N["Fiabilité : décider<br/>sur le temps"] --> E["Maintenance préventive,<br/>sûreté de fonctionnement"]
+flowchart TB
+    N["Loi normale :<br/>une cote"] --> E["Estimation<br/>(F115)"]
+    E --> M["MSP : surveiller<br/>la production"]
+    M --> F["Fiabilité :<br/>le temps"]
+    I["Intégrale impropre<br/>(F211)"] --> F
+    F --> P["Maintenance<br/>préventive"]
 ```
 
-La fiabilité change la **variable** du fil rouge 4 : au lieu de demander "quelle proportion de pièces est conforme ?", on demande "quelle proportion d'équipements survit à $t$ heures ?". Les outils sont les mêmes — probabilité, événement contraire, estimation sur échantillon (on mesure la durée de vie sur quelques composants, jamais sur tous) — mais appliqués au temps. L'intégrale impropre de F211 devient l'outil de calcul de la MTBF.
+La fiabilité change la **variable** du fil rouge 4 : au lieu de « quelle proportion de pièces est conforme ? », on demande « quelle proportion d'équipements survit à $t$ heures ? ». Les outils restent les mêmes : probabilité, événement contraire, [estimation](estimation-tests-hypothese.md) sur un échantillon (on relève les durées de vie de quelques composants, jamais de tous) pour obtenir $\lambda$, $\eta$ et $\beta$. L'[intégrale](../fil-1-linearite/calcul-integral.md) du fil 1 devient l'outil de calcul de la MTBF, comme elle était celui des aires sous la cloche de la loi normale.
 
 # Exemple travaillé
 
-Un composant a un taux de défaillance $\lambda = 2 \times 10^{-4}$ /h.
+**Un composant a un taux de défaillance $\lambda = 0{,}0002$ par heure. Quelle est sa MTBF ? Quelle est la probabilité qu'il fonctionne encore à 1 000 h ? à 5 000 h ?**
 
-1. **MTBF** : $\dfrac{1}{\lambda} = 5\,000$ h.
-2. **Fiabilité à 1000 h** : $R(1000) = e^{-0{,}2} \approx 0{,}82$ — 82 % de chances de dépasser 1 000 h.
-3. **Fiabilité à 5000 h** : $R(5000) = e^{-1} \approx 0{,}37$ — même à l'âge de sa MTBF, un composant ne survit que 37 fois sur 100 : la MTBF est une **moyenne**, pas une garantie.
+**Étape 1, la MTBF.**
+
+$$\text{MTBF} = \frac{1}{\lambda} = \frac{1}{0{,}0002} = 5\,000 \text{ h}$$
+
+**Étape 2, la fiabilité à 1 000 h.**
+
+$$R(1\,000) = e^{-0{,}0002 \times 1\,000} = e^{-0{,}2} \approx 0{,}82$$
+
+82 composants sur 100 dépassent 1 000 h.
+
+**Étape 3, la fiabilité à 5 000 h.**
+
+$$R(5\,000) = e^{-0{,}0002 \times 5\,000} = e^{-1} \approx 0{,}37$$
+
+**Étape 4, interpréter.** À l'âge de sa MTBF, un composant n'a que 37 chances sur 100 de fonctionner encore : la MTBF est une **moyenne**, pas une durée garantie.
+
+```python run
+from math import exp
+lam = 0.0002
+print(f"MTBF = {1 / lam:.0f} h")
+for t in (1000, 5000):
+    print(f"R({t}) = {exp(-lam * t):.3f}")
+```
+
+![Courbe R(t) = e^(−0,0002 t) de 0 à 15 000 h ; lecture R(1 000) ≈ 0,82 en vert et R(5 000) = e⁻¹ ≈ 0,37 en rouge](img/fia-graphe-ex.svg)
+
+**Sur le graphe.** La courbe part de 1 et descend sans jamais atteindre 0. La lecture verte, à 1 000 h, tombe à 0,82 ; la lecture rouge, à la MTBF de 5 000 h, tombe déjà à 0,37 : à cet âge, près des deux tiers des composants sont tombés en panne.
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'un composant "tiendra sa MTBF". $R(\text{MTBF}) = 0{,}37$ : à l'instant MTBF, la probabilité de survie n'est que de 37 %. La MTBF est une moyenne statistique, pas une durée garantie.
+> **Piège classique** : croire qu'un composant « tiendra sa MTBF ». $R(\text{MTBF}) = e^{-1} \approx 0{,}37$ : à l'âge de la MTBF, 63 % des composants sont déjà tombés en panne. La MTBF est une moyenne, pas une garantie.
 
-> **Piège n°2** : additionner les fiabilités d'une chaîne. Pour un système qui tombe si **un seul** composant tombe (série), c'est le produit : $R_{\text{système}} = R_1 \times R_2 \times \dots$ — et donc le **taux** de défaillance s'additionne : $\lambda_{\text{système}} = \lambda_1 + \lambda_2 + \dots$ Plus de composants = moins fiable, toujours.
+> **Piège n°2** : additionner les fiabilités d'une chaîne. En série, ce sont les **fiabilités qui se multiplient** et les **taux qui s'additionnent** : $R_{\text{sys}} = R_1 \times R_2$, $\lambda_{\text{sys}} = \lambda_1 + \lambda_2$. Un système en série est toujours moins fiable que son composant le plus faible.
 
-> **Piège n°3** : appliquer $R(t) = e^{-\lambda t}$ pendant la période d'usure. La constante λ n'est valable qu'en vie utile (partie plate de la baignoire). Pour l'usure, il faut la loi de Weibull avec $\beta > 1$ — d'où les essais d'estimation (F115) pour déterminer $\beta$ et $\eta$.
+> **Piège n°3** : appliquer $R(t) = e^{-\lambda t}$ en période d'usure. Le taux constant ne vaut qu'en vie utile, le fond plat de la baignoire. Pour l'usure, il faut la loi de Weibull avec $\beta > 1$, dont on estime $\beta$ et $\eta$ sur des durées de vie relevées. Et en vie utile, changer une pièce qui marche ne réduit pas le risque.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Probabilités de survie et intégrale
+## Exercice 1 — Fiabilité d'une mission et MTBF
 
-Un capteur a $\lambda = 5 \times 10^{-5}$ /h.
+Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
 1. Calculer sa fiabilité sur une mission de 2 000 h.
-2. Quelle est la probabilité qu'il tombe en panne pendant cette mission ?
+2. Quelle est la probabilité qu'il tombe en panne pendant la mission ?
 3. Retrouver sa MTBF par l'intégrale $\int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t$.
 
 **Solution**
 
-1. $R(2000) = e^{-5 \times 10^{-5} \times 2000} = e^{-0{,}1} \approx 0{,}905$.
-2. $F(2000) = 1 - 0{,}905 = 0{,}095$ : environ 9,5 % de risque de panne pendant la mission.
-3. $\int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-\lambda t}}{\lambda}\right]_0^{+\infty} = 0 - \left(-\frac{1}{\lambda}\right) = \frac{1}{\lambda} = 20\,000$ h.
+1. **Fiabilité.**
 
-## Exercice 2 — Politique de maintenance préventive (exercice pivot)
+   $$R(2\,000) = e^{-0{,}00005 \times 2\,000} = e^{-0{,}1} \approx 0{,}905$$
 
-**Énoncé.** La courroie d'un robot de palettisation s'use : sa durée de vie suit une loi de Weibull de forme $\beta = 3$ et d'échelle $\eta = 5\,000$ h. Une intervention préventive (courroie neuve) coûte 500 € ; une panne en production coûte 8 000 € (arrêt, rebut, urgence).
+2. **Défaillance.**
 
-1. Probabilité que la courroie casse avant 4 000 h (une année de production) si on ne fait rien ?
-2. On change la courroie tous les 2 000 h. Probabilité de casse pendant un intervalle de 2 000 h ? Coût attendu sur 4 000 h (2 interventions + pannes) ?
-3. Que donnerait la même politique si la panne suivait une loi exponentielle ($\beta = 1$) ?
+   $$F(2\,000) = 1 - 0{,}905 = 0{,}095$$
+
+   Environ 9,5 % de risque de panne pendant la mission.
+
+3. **MTBF.**
+
+   $$\int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-\lambda t}}{\lambda}\right]_0^{+\infty} = \frac{1}{\lambda} = \frac{1}{0{,}00005} = 20\,000 \text{ h}$$
+
+![1. Zoom de R(t) entre 0,8 et 1 sur 3 000 h : R(2 000) = 0,905, flèche rouge F = 0,095 jusqu'à 1. 2. R(t) sur 100 000 h : aire bleue égale au rectangle orange de 1 × 20 000 h](img/fia-graphe-ex1.svg)
+
+**Sur le graphe.** À gauche, un zoom sur l'axe vertical (de 0,8 à 1) : sur la durée de la mission, la courbe est presque une droite et descend de 1 à 0,905 ; la flèche rouge mesure ce qui manque pour atteindre 1, la probabilité de panne 0,095. À droite, la courbe entière : l'aire bleue sous elle, 20 000 h, est celle du rectangle orange.
+
+## Exercice 2 — Une cellule robotisée en série
+
+Une cellule s'arrête dès qu'un de ses trois éléments tombe en panne : la broche ($\lambda_1 = 0{,}00004$ par heure), le variateur ($\lambda_2 = 0{,}00001$) et le capteur de présence pièce ($\lambda_3 = 0{,}00005$).
+
+1. Calculer le taux de défaillance et la MTBF de la cellule.
+2. Quelle est sa fiabilité sur 1 000 h ?
+3. Quel élément faut-il fiabiliser en priorité ?
 
 **Solution**
 
-1. $F(4\,000) = 1 - e^{-(4\,000/5\,000)^3} = 1 - e^{-0{,}512} \approx 0{,}40$ : 40 % de risque de casse dans l'année, soit un coût attendu d'environ $0{,}40 \times 8\,000 = 3\,200$ €.
-2. Chaque intervalle repart d'une courroie neuve : $F(2\,000) = 1 - e^{-(0{,}4)^3} = 1 - e^{-0{,}064} \approx 0{,}062$. Sur deux intervalles, on attend environ $2 \times 0{,}062 = 0{,}124$ panne, soit $0{,}124 \times 8\,000 \approx 990$ € ; avec les 2 interventions ($1\,000$ €), le total est d'environ $1\,990$ € : le préventif gagne nettement.
-3. Avec $\beta = 1$, le taux de défaillance est constant et la loi est **sans mémoire** : une courroie neuve n'est pas plus sûre qu'une courroie qui a déjà tourné. Changer la pièce ne réduit pas le risque, on paie les interventions pour rien. **Le préventif systématique n'a de sens qu'en période d'usure ($\beta > 1$)** : d'où l'importance d'estimer $\beta$ sur les durées de vie relevées.
+1. **Taux et MTBF.** En série, les taux s'additionnent :
+
+   $$\lambda = 0{,}00004 + 0{,}00001 + 0{,}00005 = 0{,}0001 \text{ par heure}$$
+
+   $$\text{MTBF} = \frac{1}{0{,}0001} = 10\,000 \text{ h}$$
+
+2. **Fiabilité sur 1 000 h.**
+
+   $$R(1\,000) = e^{-0{,}0001 \times 1\,000} = e^{-0{,}1} \approx 0{,}905$$
+
+3. **Priorité.** Le capteur représente
+
+   $$\frac{0{,}00005}{0{,}0001} = 50 \text{ \%}$$
+
+   du taux de la cellule. En le doublant (deux capteurs en parallèle) ou en le remplaçant par un modèle plus fiable, on agit sur la moitié des pannes.
+
+```python run
+from math import exp
+lams = {"broche": 4e-5, "variateur": 1e-5, "capteur": 5e-5}
+lam = sum(lams.values())
+print(f"λ = {lam:.5f} /h, MTBF = {1 / lam:.0f} h, R(1000) = {exp(-lam * 1000):.3f}")
+for nom, l in lams.items():
+    print(f"{nom} : {l / lam:.0%} du taux")
+```
+
+![R(t) de 0 à 4 000 h pour le variateur (λ = 0,00001), la broche (0,00004), le capteur (0,00005) et le système (0,0001, violet) ; à 1 000 h, système 0,905](img/fia-graphe-ex2.svg)
+
+**Sur le graphe.** Les trois courbes fines sont les composants : la verte (variateur) descend à peine, l'orange (capteur) descend le plus. La courbe violette du système descend plus vite que chacune, car sa pente au départ est la somme des trois. À 1 000 h, elle vaut 0,905.
+
+## Exercice 3 — Quand changer une courroie (exercice pivot : maintenance préventive)
+
+**Énoncé.** La courroie d'un robot de palettisation s'use : sa durée de vie suit une loi de Weibull de forme $\beta = 3$ et d'échelle $\eta = 5\,000$ h. Un remplacement préventif coûte 500 € ; une casse en production coûte 8 000 € (arrêt, rebut, urgence, courroie comprise). Le robot tourne 4 000 h par an.
+
+1. Sans préventif, quelle est la probabilité de casse avant 4 000 h ?
+2. On change la courroie toutes les 2 000 h. Probabilité de casse sur un intervalle ?
+3. Si l'on change la courroie tous les $T$ heures (ou à la casse si elle survient avant), le coût moyen par heure est
+   $$C(T) = \frac{500\,R(T) + 8\,000\,F(T)}{\int_0^T R(t)\,\mathrm{d}t}$$
+   Expliquer cette formule et comparer $C(2\,000)$ au coût sans préventif.
+4. Que donnerait le préventif si la courroie suivait une loi exponentielle ($\beta = 1$) ?
+
+**Solution**
+
+1. **Sans préventif.**
+
+   $$F(4\,000) = 1 - e^{-(4\,000/5\,000)^3} = 1 - e^{-0{,}512} \approx 0{,}40$$
+
+   40 % de risque de casse dans l'année.
+
+2. **Changement toutes les 2 000 h.** Chaque intervalle repart d'une courroie neuve :
+
+   $$F(2\,000) = 1 - e^{-(0{,}4)^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
+
+   Le risque tombe à 6,2 % par intervalle.
+
+3. **Coût par heure.** Chaque cycle finit soit par un préventif (la courroie a survécu jusqu'à $T$, probabilité $R(T)$, 500 €), soit par une casse (probabilité $F(T)$, 8 000 €) : le numérateur est le coût moyen d'un cycle. Le dénominateur est la durée moyenne d'un cycle, l'aire sous $R$ entre 0 et $T$, comme pour la MTBF.
+
+   $$C(2\,000) = \frac{500 \times 0{,}938 + 8\,000 \times 0{,}062}{1\,969} = \frac{469 + 496}{1\,969} \approx 0{,}49 \text{ €/h}$$
+
+   Sans préventif, chaque cycle se termine par une casse, après une durée de vie moyenne de $\int_0^{+\infty} R(t)\,\mathrm{d}t \approx 4\,465$ h :
+
+   $$C = \frac{8\,000}{4\,465} \approx 1{,}79 \text{ €/h}$$
+
+   Le préventif à 2 000 h coûte 3,7 fois moins. Le calcul pour tous les $T$ (graphe) donne un minimum vers 1 600 h, à 0,47 €/h.
+
+4. **Loi exponentielle.** Avec $\beta = 1$, le taux est constant et la loi sans mémoire : une courroie neuve casse aussi souvent qu'une vieille. Le préventif ajoute 500 € par changement sans réduire les casses : il ne sert à rien. C'est pourquoi on estime $\beta$ sur les durées de vie relevées avant de choisir une politique de maintenance.
+
+```python run
+from math import exp
+eta, beta = 5000, 3
+R = lambda t: exp(-(t / eta) ** beta)
+def aire(T, n=4000):
+    return sum(R(T * (i + 0.5) / n) for i in range(n)) * T / n
+C = lambda T: (500 * R(T) + 8000 * (1 - R(T))) / aire(T)
+print(f"F(4000) = {1 - R(4000):.3f}, F(2000) = {1 - R(2000):.3f}")
+print(f"C(2000) = {C(2000):.3f} €/h ; sans préventif : {8000 / aire(50000):.3f} €/h")
+T = min(range(500, 6001, 10), key=C)
+print(f"optimum : T = {T} h, {C(T):.3f} €/h")
+```
+
+![1. F(t) de la courroie (Weibull β = 3, η = 5 000 h) : F(2 000) ≈ 0,062, F(4 000) ≈ 0,40. 2. Coût par heure C(T) : minimum 0,47 €/h vers 1 600 h, 0,49 €/h à 2 000 h, contre 1,79 €/h sans préventif (trait rouge)](img/fia-graphe-ex3.svg)
+
+**Sur le graphe.** À gauche, la probabilité de casse monte lentement au début (0,062 à 2 000 h), puis vite (0,40 à 4 000 h) : c'est la signature de l'usure. À droite, le coût par heure : trop tôt, on paie beaucoup de préventifs ; trop tard, les casses dominent. Le fond de la courbe est plat entre 1 400 et 2 000 h, bien sous le trait rouge du « sans préventif ».
+
+**Décision : on change la courroie toutes les 1 600 h de fonctionnement (environ deux fois et demie par an), parce que cela ramène le coût de 1,79 € à 0,47 € par heure ; un changement toutes les 2 000 h, plus facile à caler sur le planning, ne coûte que 5 % de plus.**
 
 # Ce qu'il faut retenir
 
-- $R(t) = e^{-\lambda t}$ en vie utile ; $F(t) = 1 - R(t)$ ; MTBF $= 1/\lambda$.
-- $R(\text{MTBF}) \approx 0{,}37$ : la MTBF n'est pas une garantie.
-- Système en série : les **taux** s'additionnent ($\lambda_{\text{sys}} = \sum \lambda_i$) — la fiabilité diminue.
-- Weibull ($\beta$, $\eta$) généralise aux régimes jeunesse et usure.
-- Image mentale : la courbe en baignoire — et le fil rouge 4 qui passe de la cote au temps.
+- Fiabilité et défaillance en vie utile :
+  - $\boldsymbol{R(t) = e^{-\lambda t}}$
+  - $\boldsymbol{F(t) = 1 - R(t)}$
+- MTBF, aire sous la fiabilité :
+  - $\boldsymbol{\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t = \frac{1}{\lambda}}$
+  - $\boldsymbol{R(\text{MTBF}) = e^{-1} \approx 0{,}37}$
+- Système en série :
+  - $\boldsymbol{\lambda_{\text{sys}} = \lambda_1 + \lambda_2 + \dots}$
+- Loi de Weibull :
+  - $\boldsymbol{R(t) = e^{-(t/\eta)^{\beta}}}$
+- Image mentale : la courbe en baignoire ; le préventif n'a de sens que sur son bord montant.
+- En GMP : MTBF d'un parc, fiabilité d'une cellule, période de remplacement préventif.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Probabilité de survivre à $t$ | $R(t) = e^{-\lambda t}$ | La formule |
-| Probabilité de panne avant $t$ | $F(t) = 1 - e^{-\lambda t}$ | La formule |
-| Durée moyenne de bon fonctionnement | MTBF $= 1/\lambda = \int_0^{+\infty} R(t)\,\mathrm{d}t$ | La formule |
-| Fiabilité d'un système en série | $\lambda_{\text{sys}} = \sum \lambda_i$ | Pièges classiques |
-| Modéliser l'usure | Weibull : $R(t) = e^{-(t/\eta)^{\beta}}$, $\beta > 1$ | La formule |
-| Planifier le préventif | seulement si usure ($\beta > 1$) : comparer coût préventif et espérance de curatif | Exercice 2 |
+| Probabilité de survivre à $t$ | $R(t) = e^{-\lambda t}$ | Les formules |
+| Probabilité de panne avant $t$ | $F(t) = 1 - R(t)$ | Exercice 1 |
+| Durée moyenne de bon fonctionnement | $\int_0^{+\infty} R(t)\,\mathrm{d}t = 1/\lambda$ | Les formules |
+| Fiabilité d'un système en série | $\lambda_{\text{sys}} = \sum \lambda_i$ | Exercice 2 |
+| Modéliser l'usure | Weibull, $\beta > 1$ | Les formules |
+| Choisir une période de préventif | minimiser $C(T)$ | Exercice 3 |
 
 # Ressources et liens
 
 - [YouTube — fiabilité MTBF loi exponentielle](https://www.youtube.com/results?search_query=fiabilit%C3%A9+MTBF+loi+exponentielle+cours)
 - [YouTube — loi de Weibull maintenance](https://www.youtube.com/results?search_query=loi+de+Weibull+maintenance+fiabilit%C3%A9)
+- [YouTube — courbe en baignoire taux de défaillance](https://www.youtube.com/results?search_query=courbe+en+baignoire+taux+de+d%C3%A9faillance)
 - [Revise ton BUT — GMP](https://revisetonbut.fr/gmp)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

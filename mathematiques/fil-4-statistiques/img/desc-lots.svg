@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Même moyenne, dispersions différentes</title>
+<rect x="1" y="1" width="758" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="70.0" y1="250.0" x2="676.0" y2="250.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="138.0" y1="246.0" x2="138.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.00000000000082" y="270" font-size="12" fill="#374151" text-anchor="middle">24,80</text>
+<line x1="254.0" y1="246.0" x2="254.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253.99999999999835" y="270" font-size="12" fill="#374151" text-anchor="middle">24,90</text>
+<line x1="370.0" y1="246.0" x2="370.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="270" font-size="12" fill="#374151" text-anchor="middle">25,00</text>
+<line x1="486.0" y1="246.0" x2="486.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.00000000000165" y="270" font-size="12" fill="#374151" text-anchor="middle">25,10</text>
+<line x1="602.0" y1="246.0" x2="602.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="601.9999999999992" y="270" font-size="12" fill="#374151" text-anchor="middle">25,20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="255" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">mm</text>
+<rect x="351.1" y="68.0" width="37.9" height="44.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="370.0" y1="60.0" x2="370.0" y2="120.0" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="346.8" cy="90.0" r="7" fill="#2563eb"/>
+<circle cx="370.0" cy="90.0" r="7" fill="#2563eb"/>
+<circle cx="393.2" cy="90.0" r="7" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="95" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Lot A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="60" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">σ ≈ 0,016 mm</text>
+<rect x="180.6" y="158.0" width="378.9" height="44.0" fill="#ea580c" fill-opacity="0.12" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="370.0" y1="150.0" x2="370.0" y2="210.0" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="138.0" cy="180.0" r="7" fill="#ea580c"/>
+<circle cx="370.0" cy="180.0" r="7" fill="#ea580c"/>
+<circle cx="602.0" cy="180.0" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="185" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">Lot B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="152" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">σ ≈ 0,163 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moyenne 25,00 pour les deux lots</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="290" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Cadre pointillé : de x̄ − σ à x̄ + σ. Le lot B est dix fois plus dispersé.</text>
+</svg>

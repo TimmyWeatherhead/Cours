@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Probabilité de trouver au moins une défectueuse selon la taille de l’échantillon</title>
+<rect x="1" y="1" width="758" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="80.0" y1="267.5" x2="640.0" y2="267.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="80.0" y1="195.0" x2="640.0" y2="195.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="80.0" y1="122.5" x2="640.0" y2="122.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="76.0" y1="340.0" x2="654.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="80.0" y1="344.0" x2="80.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">n (pièces)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">P(X ≥ 1)</text>
+<line x1="108.0" y1="337.0" x2="108.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="192.0" y1="337.0" x2="192.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="192.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="276.0" y1="337.0" x2="276.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">35</text>
+<line x1="360.0" y1="337.0" x2="360.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<line x1="500.0" y1="337.0" x2="500.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">75</text>
+<line x1="640.0" y1="337.0" x2="640.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<line x1="77.0" y1="267.5" x2="83.0" y2="267.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="271.5" font-size="12" fill="#374151" text-anchor="end">0,25</text>
+<line x1="77.0" y1="195.0" x2="83.0" y2="195.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="199.0" font-size="12" fill="#374151" text-anchor="end">0,50</text>
+<line x1="77.0" y1="122.5" x2="83.0" y2="122.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">0,75</text>
+<polyline points="80.0,340.0 85.6,334.2 91.2,328.5 96.8,322.9 102.4,317.5 108.0,312.1 113.6,306.9 119.2,301.8 124.8,296.7 130.4,291.8 136.0,287.0 141.6,282.2 147.2,277.6 152.8,273.0 158.4,268.6 164.0,264.2 169.6,259.9 175.2,255.7 180.8,251.6 186.4,247.6 192.0,243.6 197.6,239.7 203.2,235.9 208.8,232.2 214.4,228.6 220.0,225.0 225.6,221.5 231.2,218.1 236.8,214.7 242.4,211.4 248.0,208.2 253.6,205.0 259.2,201.9 264.8,198.9 270.4,195.9 276.0,193.0 281.6,190.1 287.2,187.3 292.8,184.6 298.4,181.9 304.0,179.3 309.6,176.7 315.2,174.1 320.8,171.7 326.4,169.2 332.0,166.8 337.6,164.5 343.2,162.2 348.8,160.0 354.4,157.8 360.0,155.6 365.6,153.5 371.2,151.4 376.8,149.4 382.4,147.4 388.0,145.5 393.6,143.6 399.2,141.7 404.8,139.8 410.4,138.1 416.0,136.3 421.6,134.6 427.2,132.9 432.8,131.2 438.4,129.6 444.0,128.0 449.6,126.4 455.2,124.9 460.8,123.4 466.4,121.9 472.0,120.5 477.6,119.1 483.2,117.7 488.8,116.4 494.4,115.0 500.0,113.7 505.6,112.5 511.2,111.2 516.8,110.0 522.4,108.8 528.0,107.6 533.6,106.5 539.2,105.3 544.8,104.2 550.4,103.1 556.0,102.1 561.6,101.0 567.2,100.0 572.8,99.0 578.4,98.0 584.0,97.1 589.6,96.1 595.2,95.2 600.8,94.3 606.4,93.4 612.0,92.5 617.6,91.7 623.2,90.9 628.8,90.0 634.4,89.2 640.0,88.5" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="80.0" cy="340.0" r="3" fill="#2563eb"/>
+<circle cx="108.0" cy="312.1" r="3" fill="#2563eb"/>
+<circle cx="136.0" cy="287.0" r="3" fill="#2563eb"/>
+<circle cx="164.0" cy="264.2" r="3" fill="#2563eb"/>
+<circle cx="192.0" cy="243.6" r="3" fill="#2563eb"/>
+<circle cx="220.0" cy="225.0" r="3" fill="#2563eb"/>
+<circle cx="248.0" cy="208.2" r="3" fill="#2563eb"/>
+<circle cx="276.0" cy="193.0" r="3" fill="#2563eb"/>
+<circle cx="304.0" cy="179.3" r="3" fill="#2563eb"/>
+<circle cx="332.0" cy="166.8" r="3" fill="#2563eb"/>
+<circle cx="360.0" cy="155.6" r="3" fill="#2563eb"/>
+<circle cx="388.0" cy="145.5" r="3" fill="#2563eb"/>
+<circle cx="416.0" cy="136.3" r="3" fill="#2563eb"/>
+<circle cx="444.0" cy="128.0" r="3" fill="#2563eb"/>
+<circle cx="472.0" cy="120.5" r="3" fill="#2563eb"/>
+<circle cx="500.0" cy="113.7" r="3" fill="#2563eb"/>
+<circle cx="528.0" cy="107.6" r="3" fill="#2563eb"/>
+<circle cx="556.0" cy="102.1" r="3" fill="#2563eb"/>
+<circle cx="584.0" cy="97.1" r="3" fill="#2563eb"/>
+<circle cx="612.0" cy="92.5" r="3" fill="#2563eb"/>
+<circle cx="640.0" cy="88.5" r="3" fill="#2563eb"/>
+<line x1="80.0" y1="195.0" x2="640.0" y2="195.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="7 4"/>
+<circle cx="108.0" cy="312.1" r="6" fill="#7c3aed"/>
+<line x1="108.0" y1="340.0" x2="108.0" y2="312.1" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.0" y="330.13703107199996" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">5 pièces : 0,096</text>
+<circle cx="276.0" cy="193.0" r="6" fill="#7c3aed"/>
+<line x1="276.0" y1="340.0" x2="276.0" y2="193.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="210.99163997924265" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">35 pièces : 0,507</text>
+<circle cx="270.4" cy="195.9" r="4" fill="#6b7280"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.4" y="185.90983671351287" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">34 : 0,497</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="76.45967120947836" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">P(X ≥ 1) = 1 − 0,98ⁿ</text>
+</svg>
