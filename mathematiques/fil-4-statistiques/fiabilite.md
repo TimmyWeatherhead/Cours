@@ -6,7 +6,7 @@ ordre: 7
 resume: La probabilité de survie d'un équipement dans le temps — R(t) = exp(−λt), MTBF, taux de défaillance, loi de Weibull — la même logique statistique appliquée au temps.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md) · [calcul intégral — intégrales impropres (F211)](estimation-tests-hypothese.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
+> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md) · [calcul intégral — intégrales impropres (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
 
 # Ce que la notion représente
 
@@ -17,7 +17,7 @@ flowchart LR
     J["Jeunesse :<br/>taux de défaillance décroissant<br/>(défauts de fabrication qui disparaissent)"] --> U["Vie utile :<br/>taux constant λ<br/>(pannes au hasard → loi exponentielle)"] --> V["Usure :<br/>taux croissant<br/>(fin de vie → maintenance)"]
 ```
 
-> **À retenir** : en vie utile, les pannes arrivent **au hasard** et à rythme constant λ — c'est la même indépendance que les tirages de la loi binomiale, appliquée au temps.
+> **À retenir** : en vie utile, les pannes arrivent **au hasard** et à rythme constant λ — la loi exponentielle est **sans mémoire** : un composant qui a déjà tourné 1 000 h n'est ni plus ni moins fragile qu'un neuf.
 
 # La formule
 
@@ -84,17 +84,17 @@ Un capteur a $\lambda = 5 \times 10^{-5}$ /h.
 
 ## Exercice 2 — Politique de maintenance préventive (exercice pivot)
 
-**Énoncé.** Un robot de palettisation a $\lambda = 10^{-4}$ /h en vie utile. Une intervention préventive coûte 500 € ; une panne en production coûte 8 000 € (arrêt, rebut, urgence).
+**Énoncé.** La courroie d'un robot de palettisation s'use : sa durée de vie suit une loi de Weibull de forme $\beta = 3$ et d'échelle $\eta = 5\,000$ h. Une intervention préventive (courroie neuve) coûte 500 € ; une panne en production coûte 8 000 € (arrêt, rebut, urgence).
 
-1. Probabilité de panne pendant une année de production (4 000 h) ?
-2. Le responsable envisage une intervention préventive tous les 2 000 h. Comparer, sur 4 000 h : le coût du préventif (2 interventions) contre le coût attendu du curatif (probabilité de panne × 8 000 €).
-3. Faut-il prévenir plus souvent ? Quel raisonnement tient compte du vrai compromis ?
+1. Probabilité que la courroie casse avant 4 000 h (une année de production) si on ne fait rien ?
+2. On change la courroie tous les 2 000 h. Probabilité de casse pendant un intervalle de 2 000 h ? Coût attendu sur 4 000 h (2 interventions + pannes) ?
+3. Que donnerait la même politique si la panne suivait une loi exponentielle ($\beta = 1$) ?
 
 **Solution**
 
-1. $F(4000) = 1 - e^{-0{,}4} \approx 0{,}33$ : environ 33 % de risque de panne dans l'année.
-2. Préventif : $2 \times 500 = 1\,000$ €. Curatif attendu : $0{,}33 \times 8\,000 = 2\,640$ €. Le préventif gagne sur cet horizon (1 000 € contre 2 640 € en espérance).
-3. Trop d'interventions gaspillent (coût fixe × fréquence), trop peu exposent au curatif. Le compromis s'optimise : avec des interventions tous les $T$, le coût attendu par heure est $\frac{500}{T} + \lambda \cdot 8\,000$ (pannes restantes au hasard), et si l'intervention **remet à neuf** le composant, le risque entre deux interventions devient $1 - e^{-\lambda T} \approx \lambda T$ — d'où un optimum à équilibrer sur les données réelles. **C'est exactement le raisonnement d'un plan de maintenance préventive, fondé sur la fiabilité estimée statistiquement.**
+1. $F(4\,000) = 1 - e^{-(4\,000/5\,000)^3} = 1 - e^{-0{,}512} \approx 0{,}40$ : 40 % de risque de casse dans l'année, soit un coût attendu d'environ $0{,}40 \times 8\,000 = 3\,200$ €.
+2. Chaque intervalle repart d'une courroie neuve : $F(2\,000) = 1 - e^{-(0{,}4)^3} = 1 - e^{-0{,}064} \approx 0{,}062$. Sur deux intervalles, on attend environ $2 \times 0{,}062 = 0{,}124$ panne, soit $0{,}124 \times 8\,000 \approx 990$ € ; avec les 2 interventions ($1\,000$ €), le total est d'environ $1\,990$ € : le préventif gagne nettement.
+3. Avec $\beta = 1$, le taux de défaillance est constant et la loi est **sans mémoire** : une courroie neuve n'est pas plus sûre qu'une courroie qui a déjà tourné. Changer la pièce ne réduit pas le risque, on paie les interventions pour rien. **Le préventif systématique n'a de sens qu'en période d'usure ($\beta > 1$)** : d'où l'importance d'estimer $\beta$ sur les durées de vie relevées.
 
 # Ce qu'il faut retenir
 
@@ -113,7 +113,7 @@ Un capteur a $\lambda = 5 \times 10^{-5}$ /h.
 | Durée moyenne de bon fonctionnement | MTBF $= 1/\lambda = \int_0^{+\infty} R(t)\,\mathrm{d}t$ | La formule |
 | Fiabilité d'un système en série | $\lambda_{\text{sys}} = \sum \lambda_i$ | Pièges classiques |
 | Modéliser l'usure | Weibull : $R(t) = e^{-(t/\eta)^{\beta}}$, $\beta > 1$ | La formule |
-| Planifier le préventif | comparer coût préventif et espérance de curatif | Exercice 2 |
+| Planifier le préventif | seulement si usure ($\beta > 1$) : comparer coût préventif et espérance de curatif | Exercice 2 |
 
 # Ressources et liens
 

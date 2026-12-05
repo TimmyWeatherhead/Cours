@@ -44,7 +44,7 @@ $$\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i \qquad \text{étendue} = x_{\max} - x_
 | $n$ | nombre de mesures | taille de l'échantillon |
 | $\bar{x}$ | moyenne | le "point d'équilibre" de la série |
 | médiane | valeur centrale des données **ordonnées** | insensible aux valeurs extrêmes |
-| $\sigma$ | écart-type | petit σ = process régulier |
+| $\sigma$ | écart-type | petit σ = process régulier ; vu en 2nde, il prolonge l'étendue |
 
 Pour la médiane : on **ordonne** les valeurs, puis on prend celle du milieu (ou la moyenne des deux du milieu si $n$ est pair).
 
@@ -52,7 +52,7 @@ Pour la médiane : on **ordonne** les valeurs, puis on prend celle du milieu (ou
 
 ```mermaid
 flowchart LR
-    P["Calcul numérique<br/>(3ème)"] --> N["Statistiques<br/>descriptives"] --> E1["Probabilités simples<br/>(P(à))"]
+    P["Calcul numérique<br/>(3ème)"] --> N["Statistiques<br/>descriptives"] --> E1["Probabilités simples<br/>(P(A))"]
     N --> E2["Écart-type → loi normale<br/>(Tle)"]
     E1 --> E3["Estimation, tests (F115)<br/>MSP, capabilité (BUT)"]
 ```
@@ -69,6 +69,8 @@ Contrôle d'un alésage nominal 25 mm sur 5 pièces : 25,02 · 24,97 · 25,01 ·
 4. **Écart-type** : écarts au carré : $(0{,}02)^2 + (-0{,}03)^2 + (0{,}01)^2 + (-0{,}01)^2 + (0{,}01)^2 = 0{,}0016$ ; $\sigma = \sqrt{0{,}0016/5} = \sqrt{0{,}00032} \approx 0{,}018$ mm.
 
 Le process vise juste (moyenne = 25,00) et est régulier (σ ≈ 0,02 mm).
+
+> **À retenir** : ici on divise par $n$ pour décrire la série mesurée. Au BUT, pour **estimer** l'écart-type de toute la production à partir d'un échantillon, on divisera par $n-1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
 
 # Pièges classiques
 
@@ -108,7 +110,7 @@ Une visseuse produit des couples de serrage mesurés (Nm) : 8,2 · 7,9 · 8,1 ·
 **Solution**
 
 1. A : $\bar{x} = 40{,}00$ mm, étendue 0,05 mm. B : $\bar{x} = 40{,}02$ mm, étendue 0,17 mm.
-2. La machine A est la plus régulière. La machine B produit 39,92 (< 39,90 ? non, 39,92 > 39,90 — conforme) et 40,09 (< 40,10 — conforme) : avec ces 5 pièces, aucune n'est hors tolérance, mais 40,09 et 39,92 frôlent les limites : la dispersion de B la fera débord*er* bientôt.
+2. La machine A est la plus régulière. Les limites de tolérance sont 39,90 et 40,10 mm : les 5 pièces de B sont conformes (39,92 et 40,09 restent dedans), mais elles frôlent les limites. Avec une telle dispersion, B produira bientôt des pièces hors tolérance ; A en est loin.
 3. Non : la moyenne de B (40,02) est proche de celle de A, c'est la **dispersion** (étendue 0,17 vs 0,05) qui révèle le risque. C'est exactement pourquoi on étudie les deux à la fois — et ce sera l'enjeu de la capabilité au BUT.
 
 # Ce qu'il faut retenir
