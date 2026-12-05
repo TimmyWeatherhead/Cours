@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre encastré en flexion et torsion, élément de matière au point M dans le repère du dessin, puis dans le repère principal tourné de 18,4 degrés</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. L'arbre chargé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Élément en M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="56" font-size="14" fill="#374151" text-anchor="middle">repère du dessin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Repère principal</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="56" font-size="14" fill="#374151" text-anchor="middle">tourné de 18,4°</text>
+<rect x="30" y="120" width="24" height="160" fill="url(#hatch)" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="54" y="175" width="236" height="50" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<ellipse cx="290" cy="200" rx="10" ry="25" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<line x1="290.0" y1="95.0" x2="290.0" y2="168.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="110" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="128" font-size="13" fill="#ea580c" text-anchor="start">flexion</text>
+<path d="M 268 252 A 34 34 0 1 0 312 252" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="318" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">C : torsion</text>
+<circle cx="100" cy="175" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="162" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">M</text>
+<path d="M 100 166 C 100 70, 330 30, 405 122" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="108" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">zoom sur M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="350" font-size="14" fill="#374151" text-anchor="middle">Encastré à gauche, chargé à droite.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="368" font-size="14" fill="#374151" text-anchor="middle">M est à la surface, près de l'encastrement :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165" y="386" font-size="14" fill="#374151" text-anchor="middle">c'est là que la matière travaille le plus.</text>
+<rect x="422" y="167" width="96" height="96" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+<line x1="522.0" y1="215.0" x2="576.0" y2="215.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<line x1="418.0" y1="215.0" x2="364.0" y2="215.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="205" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">σx = 80</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="205" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">80</text>
+<line x1="530.0" y1="257.0" x2="530.0" y2="173.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="410.0" y1="173.0" x2="410.0" y2="257.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="428.0" y1="155.0" x2="512.0" y2="155.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="512.0" y1="275.0" x2="428.0" y2="275.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="143" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">τ = 30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="221" font-size="1" fill="#1f2937" text-anchor="middle"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="350" font-size="14" fill="#374151" text-anchor="middle">Traction 80 MPa selon x (flexion)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="368" font-size="14" fill="#374151" text-anchor="middle">et glissement 30 MPa (torsion) :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="386" font-size="14" fill="#374151" text-anchor="middle">la matière est tirée ET cisaillée.</text>
+<polygon points="790.4,154.3 820.7,245.4 729.6,275.7 699.3,184.6" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+<line x1="809.3" y1="198.6" x2="864.4" y2="180.3" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<line x1="710.7" y1="231.4" x2="655.6" y2="249.7" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="852.4786092576056" y="156.90990400971293" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">σ₁ = 90</text>
+<line x1="731.0" y1="127.7" x2="743.0" y2="163.8" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<line x1="789.0" y1="302.3" x2="777.0" y2="266.2" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="723.066394379184" y="118.01015085883934" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">σ₂ = −10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="350" font-size="14" fill="#374151" text-anchor="middle">Plus de glissement : seulement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="368" font-size="14" fill="#374151" text-anchor="middle">une traction de 90 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="386" font-size="14" fill="#374151" text-anchor="middle">et une compression de 10 MPa.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="900" y="424" font-size="13" fill="#374151" text-anchor="end">contraintes en MPa</text>
+</svg>
