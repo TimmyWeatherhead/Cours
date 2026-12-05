@@ -1,120 +1,274 @@
 ---
 titre: Probabilités simples : quantifier le hasard d'un lot
 niveau: debutant
-tags: [3eme, probabilités, cas favorables, rebut, lot]
+tags: [3eme, probabilités, cas favorables, événement contraire, rebut, lot]
 ordre: 2
-resume: Calculer la probabilité d'un événement à partir d'un décompte — taux de rebut, tirage au hasard — et lire la relation entre probabilité et statistiques.
+resume: Calculer la probabilité d'un événement à partir d'un décompte (taux de rebut, tirage au hasard dans un lot), passer par l'événement contraire, combiner deux défauts, et relier probabilité et fréquence observée.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : probabilités conditionnelles et loi binomiale (1ère) → estimation et tests (F115, BUT) → fiabilité (BUT)
+> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [probabilités conditionnelles et loi binomiale](probabilites-conditionnelles-binomiale.md), [estimation et tests](estimation-tests-hypothese.md), [fiabilité](fiabilite.md)
 
 # Ce que la notion représente
 
-Une probabilité, c'est une **proportion annoncée à l'avance** : sur tous les cas possibles, combien réalisent l'événement.
+## Une proportion annoncée à l'avance
+
+Un lot de 200 pièces contient 4 pièces défectueuses. Si l'on prend une pièce au hasard, toutes les pièces ont la même chance d'être tirées. La **probabilité** de tirer une défectueuse est la part des pièces défectueuses dans le lot : 4 sur 200, soit 0,02 ou 2 %.
+
+Une probabilité est donc une proportion, mais annoncée **avant** le tirage. Elle est toujours comprise entre 0 (l'événement est impossible) et 1 (il est certain).
+
+## L'événement contraire
+
+Tirer une pièce conforme, c'est exactement « ne pas tirer une défectueuse ». Ces deux événements se partagent tout le lot : leurs probabilités s'additionnent pour faire 1. Quand un événement est compliqué à compter, on compte souvent son contraire.
+
+## Deux défauts qui peuvent se cumuler
+
+Une pièce peut avoir un défaut de diamètre, un défaut de rugosité, ou les deux. Pour la probabilité d'avoir **au moins un** défaut, on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
+
+## Fréquence observée et probabilité
+
+Les [statistiques](statistiques-descriptives.md) regardent en arrière : sur 500 pièces contrôlées, 12 étaient défectueuses, soit une **fréquence** de 0,024. Les probabilités regardent en avant : la prochaine pièce a une **probabilité** 0,024 d'être défectueuse. Le lien entre les deux est la **loi des grands nombres** : plus on contrôle de pièces, plus la fréquence observée se rapproche de la probabilité.
 
 ```mermaid
-flowchart LR
-    D["Lot de 200 pièces<br/>196 conformes · 4 défectueuses"] --> P1["P(conforme) = 196/200 = 0,98"]
-    D --> P2["P(défectueuse) = 4/200 = 0,02"]
-    S["Toutes les cases du lot"] --> F["On colorie les cases 'favorables'<br/>P = cases colorées / cases totales"]
+flowchart TB
+    L["Lot : toutes<br/>les issues possibles"] --> F["Compter les issues<br/>favorables"]
+    F --> P["P(A) = favorables<br/>÷ possibles"]
+    P --> C["Contraire :<br/>1 − P(A)"]
+    P --> U["A ou B :<br/>retirer le commun"]
+    P --> G["Beaucoup de tirages :<br/>fréquence ≈ P(A)"]
 ```
 
-> **À retenir** : une probabilité est toujours entre 0 et 1, et $P(\text{événement}) + P(\text{son contraire}) = 1$.
+> **À retenir** : une probabilité est une proportion de cas favorables, toujours entre 0 et 1. Un événement et son contraire totalisent 1.
 
-# La formule
+# Les formules
 
-$$P(A) = \frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}} \qquad P(\bar{A}) = 1 - P(A)$$
+## Probabilité d'un événement et de son contraire
 
-| Symbole | Signification | Remarque |
+Quand toutes les issues ont la même chance :
+
+$$P(A) = \frac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}}$$
+
+$$P(\bar{A}) = 1 - P(A)$$
+
+**Ce que cela représente.** Le dessin montre le lot de 200 pièces, une case par pièce. Les 4 cases rouges sont les issues favorables à « défectueuse » :
+
+$$P(\text{défectueuse}) = \frac{4}{200} = 0{,}02$$
+
+Les 196 cases blanches forment l'événement contraire :
+
+$$P(\text{conforme}) = \frac{196}{200} = 0{,}98 = 1 - 0{,}02$$
+
+![Une grille de 20 × 10 cases représentant 200 pièces, dont 4 rouges (défectueuses) et 196 blanches (conformes) ; P(défectueuse) = 4/200 = 0,02 et P(conforme) = 196/200 = 0,98](img/prob-grille.svg)
+
+## Probabilité de « A ou B »
+
+$$P(A \text{ ou } B) = P(A) + P(B) - P(A \text{ et } B)$$
+
+Si $A$ et $B$ ne peuvent pas arriver ensemble (événements **incompatibles**), le dernier terme est nul et on additionne simplement.
+
+**Ce que cela représente.** Dans un lot de 100 pièces, 5 ont un défaut de diamètre et 3 un défaut de rugosité ; une seule a les deux. Sur la grille, 4 cases orange (diamètre seul), 2 bleues (rugosité seule) et 1 violette (les deux). La case violette est comptée à la fois dans les 5 et dans les 3 : on la retire une fois.
+
+$$P(\text{au moins un défaut}) = \frac{5}{100} + \frac{3}{100} - \frac{1}{100} = \frac{7}{100}$$
+
+Il y a bien 7 cases colorées.
+
+![Une grille de 10 × 10 cases : 4 orange (défaut de diamètre seul), 2 bleues (rugosité seule), 1 violette (les deux) ; P(au moins un défaut) = 5/100 + 3/100 − 1/100 = 7/100](img/prob-reunion.svg)
+
+## Fréquence et probabilité
+
+Si l'on répète $n$ fois la même expérience et que $A$ se produit $k$ fois, la **fréquence** de $A$ est $\frac{k}{n}$. Quand $n$ devient grand, elle se rapproche de $P(A)$.
+
+**Ce que cela représente.** Le graphe est une simulation : chaque pièce est défectueuse avec la probabilité 0,024, et on trace la fréquence des défectueuses après 1, 2, … 5 000 pièces. Après 10 pièces, une seule défectueuse donne déjà une fréquence de 0,1, quatre fois trop. Après 50 pièces, on lit 0,020 ; après 500, 0,024 ; après 5 000, 0,0224. Les écarts à 0,024 se resserrent : sur un petit lot, la fréquence observée peut être très loin de la probabilité.
+
+![Fréquence des pièces défectueuses en fonction du nombre de pièces (échelle logarithmique de 1 à 5 000) : la courbe monte à 0,14 au début, passe par 0,1 à 10 pièces, 0,02 à 50, 0,024 à 500 et 0,0224 à 5 000, de plus en plus près de la droite 0,024](img/prob-frequence.svg)
+
+```python run
+import random
+random.seed(3)
+defect = 0
+for n in range(1, 5001):
+    defect += random.random() < 0.024
+    if n in (10, 50, 500, 5000):
+        print(f"après {n:5d} pièces : {defect:3d} défectueuses, fréquence {defect / n:.4f}")
+```
+
+| Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $P(A)$ | probabilité de l'événement $A$ | entre 0 et 1, souvent en % |
-| cas possibles | **tous** les résultats envisageables | équiprobables |
-| $\bar{A}$ | l'événement contraire ("non $A$") | $P(\bar{A}) = 1 - P(A)$ |
+| $P(A)$ | probabilité de l'événement $A$ | probabilité qu'une pièce soit hors tolérance |
+| issues possibles | tous les résultats, de même chance | les 200 pièces du lot |
+| $\bar{A}$ | événement contraire, « non $A$ » | la pièce est conforme |
+| $A \text{ et } B$ | les deux à la fois | défaut de diamètre et de rugosité |
+| $A \text{ ou } B$ | au moins l'un des deux | pièce à reprendre |
+| fréquence $\frac{k}{n}$ | proportion observée sur $n$ essais | taux de rebut mesuré |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Statistiques<br/>descriptives"] --> N["Probabilités<br/>simples"] --> E1["Probas conditionnelles<br/>et arbres (1ère)"]
-    N --> E2["Loi binomiale<br/>(1ère)"]
-    E2 --> E3["Fiabilité : R(t)<br/>(BUT)"]
+flowchart TB
+    S["Statistiques :<br/>fréquences observées"] --> N["Probabilités<br/>simples"]
+    N --> C["Probabilités<br/>conditionnelles"]
+    N --> B["Loi binomiale :<br/>n tirages"]
+    B --> E["Estimation, tests<br/>(BUT)"]
+    C --> F["Fiabilité : R(t)<br/>(BUT)"]
 ```
 
-Les statistiques descriptives **regardent en arrière** (décrire ce qui a été mesuré) ; les probabilités **regardent en avant** (prédire ce qui va arriver). C'est le même décompte : le taux de rebut observé hier devient la probabilité de rebut de demain.
+Les [statistiques descriptives](statistiques-descriptives.md) donnent des fréquences ; ce chapitre les transforme en probabilités pour prévoir. La suite, en [première](probabilites-conditionnelles-binomiale.md), répond à deux questions : que devient une probabilité quand on sait déjà quelque chose (le lot vient de la machine 2) ? Et combien de pièces défectueuses trouvera-t-on dans un échantillon de 20 ? Au BUT, [l'estimation](estimation-tests-hypothese.md) fait le chemin inverse (déduire la probabilité de la fréquence observée), et la [fiabilité](fiabilite.md) calcule la probabilité qu'une machine fonctionne encore après $t$ heures.
 
 # Exemple travaillé
 
-Sur 500 pièces contrôlées, 12 sont hors tolérance.
+**Sur 500 pièces contrôlées, 12 sont hors tolérance. On prend une pièce au hasard dans ce lot.**
 
-1. Probabilité qu'une pièce prise au hasard soit hors tolérance :
+**Étape 1, la probabilité qu'elle soit hors tolérance.** Les 500 pièces ont la même chance d'être tirées ; 12 sont favorables :
 
 $$P(\text{défectueuse}) = \frac{12}{500} = 0{,}024 = 2{,}4\ \%$$
 
-2. Probabilité qu'elle soit conforme (événement contraire) :
+**Étape 2, la probabilité qu'elle soit conforme.** C'est l'événement contraire :
 
 $$P(\text{conforme}) = 1 - 0{,}024 = 0{,}976 = 97{,}6\ \%$$
 
-3. Sur un échantillon de 20 pièces, nombre **attendu** de défectueuses :
+**Étape 3, le nombre attendu sur 20 pièces.** Si la production garde ce taux, un échantillon de 20 pièces contient en moyenne
 
-$$20 \times 0{,}024 = 0{,}48 \text{ pièce (en moyenne — pas forcément un nombre entier sur un lot précis)}$$
+$$20 \times 0{,}024 = 0{,}48 \text{ pièce défectueuse}$$
+
+**Étape 4, interpréter.** 0,48 n'est pas un nombre de pièces qu'on peut trouver dans un lot précis : un lot de 20 contiendra 0, 1, 2… défectueuses. C'est une **moyenne** sur beaucoup de lots de 20. Le chapitre suivant ([loi binomiale](probabilites-conditionnelles-binomiale.md)) donnera la probabilité de chaque cas.
+
+![Une grille de 25 × 20 cases représentant 500 pièces, dont 12 rouges ; une barre empilée 97,6 % conformes et 2,4 % défectueuses ; sur 20 pièces, 0,48 défectueuse en moyenne](img/prob-graphe-ex.svg)
+
+**Sur le graphe.** Les 12 cases rouges sont dispersées dans les 500 : on ne sait pas où tombera la prochaine. La barre de droite montre le partage du lot, 97,6 % de conformes et 2,4 % de défectueuses ; les deux parts font 100 %, c'est la règle de l'événement contraire.
 
 # Pièges classiques
 
-> **Piège classique** : donner une probabilité supérieure à 1 (ou en %, supérieure à 100 %). Si tu trouves 1,2, tu as divisé les cas possibles par les favorables : la formule est $\frac{\text{favorables}}{\text{possibles}}$, jamais l'inverse.
+> **Piège classique** : inverser la fraction. Une probabilité supérieure à 1 (ou à 100 %) est toujours fausse : on a divisé les issues possibles par les favorables. La formule est $\frac{\text{favorables}}{\text{possibles}}$.
 
-> **Piège n°2** : additionner les probabilités d'événements qui se recouvrent. "P(problème de diamètre) = 0,05, P(problème de rugosité) = 0,03, donc P(problème) = 0,08" est faux si une pièce peut avoir les deux défauts.
+> **Piège n°2** : additionner les probabilités de deux défauts qui peuvent se cumuler. « P(diamètre) = 0,05 et P(rugosité) = 0,03, donc P(défaut) = 0,08 » est faux si une pièce peut avoir les deux défauts : il faut retirer $P(\text{les deux})$.
 
-> **Piège n°3** : confondre "probabilité" et "certitude sur un petit lot". Avec $P = 0{,}024$, un lot de 10 pièces n'aura jamais "0,24 pièce défectueuse" : il en aura 0, 1 ou plus. Le nombre 0,24 est une **moyenne sur beaucoup de lots de 10**.
+> **Piège n°3** : prendre un nombre attendu pour une certitude. Avec $P = 0{,}024$, un lot de 20 pièces ne contient jamais « 0,48 pièce défectueuse » : il en contient 0, 1 ou plus. Le nombre attendu est une moyenne sur beaucoup de lots.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Décompte et contraire
+## Exercice 1 — Deux défauts qui ne se cumulent pas
 
-Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues (aucune vis n'a les deux défauts).
+Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucune vis n'a les deux défauts.
 
-1. Probabilité qu'une vis prise au hasard soit abîmée ? trop longue ? défectueuse (au moins un défaut) ?
-2. Probabilité qu'elle soit bonne ?
-
-**Solution**
-
-1. $P(\text{abîmée}) = 8/250 = 0{,}032$ ; $P(\text{trop longue}) = 15/250 = 0{,}06$ ; les défauts sont exclusifs, donc $P(\text{défectueuse}) = 0{,}032 + 0{,}06 = 0{,}092$.
-2. $P(\text{bonne}) = 1 - 0{,}092 = 0{,}908 = 90{,}8\ \%$.
-
-## Exercice 2 — Taux de rebut et cadence (exercice pivot : production)
-
-**Énoncé.** Une presse produit 400 pièces par heure avec un taux de rebut de 1,5 %.
-
-1. Quelle est la probabilité qu'une pièce prise au hasard soit bonne ?
-2. Combien de pièces bonnes espérer sur une journée de 7 heures ?
-3. Le client exige 2 800 pièces bonnes livrées. La journée suffit-elle ? Que proposez-vous ?
+1. Quelle est la probabilité qu'une vis prise au hasard ait la tête abîmée ? Qu'elle soit trop longue ?
+2. Quelle est la probabilité qu'elle soit défectueuse (au moins un défaut) ? Qu'elle soit bonne ?
 
 **Solution**
 
-1. $P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$.
-2. Production : $400 \times 7 = 2\,800$ pièces ; pièces bonnes attendues : $2\,800 \times 0{,}985 = 2\,758$.
-3. Non : il manque 42 pièces bonnes. Il faut augmenter la cadence (produire environ $2\,800/0{,}985 \approx 2\,843$ pièces, soit environ 1,5 % de plus) ou réduire le rebut. **C'est le réflexe productique : raisonner en probabilités pour dimensionner la production.**
+1. **Chaque défaut.**
+
+   $$P(\text{abîmée}) = \frac{8}{250} = 0{,}032 \qquad P(\text{trop longue}) = \frac{15}{250} = 0{,}06$$
+
+2. **Au moins un défaut.** Les défauts ne se cumulent pas (événements incompatibles) : on additionne.
+
+   $$P(\text{défectueuse}) = 0{,}032 + 0{,}06 = 0{,}092$$
+
+   $$P(\text{bonne}) = 1 - 0{,}092 = 0{,}908 = 90{,}8\ \%$$
+
+   Vérification par le décompte : $8 + 15 = 23$ vis défectueuses, $250 - 23 = 227$ bonnes, et $\frac{227}{250} = 0{,}908$.
+
+![Une grille de 25 × 10 cases représentant 250 vis : 8 orange (tête abîmée) et 15 bleues (trop longues), aucune case des deux couleurs ; défectueuse 23/250 = 0,092, bonne 227/250 = 0,908](img/prob-graphe-ex1.svg)
+
+**Sur le graphe.** Aucune case n'a deux couleurs : les deux défauts n'arrivent jamais ensemble, donc on peut additionner 8 et 15. Les 227 cases blanches sont les vis bonnes.
+
+## Exercice 2 — Deux défauts qui se cumulent
+
+Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 ont les deux.
+
+1. Combien de pièces ont un défaut de diamètre **seul** ? de rugosité seul ?
+2. Calculer la probabilité qu'une pièce prise au hasard ait au moins un défaut.
+
+**Solution**
+
+1. **Défauts seuls.** Les 3 pièces aux deux défauts font partie des 9 et des 6 : diamètre seul $9 - 3 = 6$, rugosité seule $6 - 3 = 3$.
+
+2. **Au moins un défaut.**
+
+   $$P(D \text{ ou } R) = \frac{9}{120} + \frac{6}{120} - \frac{3}{120} = \frac{12}{120} = 0{,}1$$
+
+   Vérification : $6 + 3 + 3 = 12$ pièces ont au moins un défaut. Additionner $9 + 6 = 15$ aurait compté les 3 pièces aux deux défauts deux fois.
+
+![Une grille de 12 × 10 cases représentant 120 pièces : 6 orange (diamètre seul), 3 bleues (rugosité seule), 3 violettes (les deux) ; P(D ou R) = 9/120 + 6/120 − 3/120 = 12/120 = 0,1](img/prob-graphe-ex2.svg)
+
+**Sur le graphe.** On compte 12 cases colorées : 6 orange, 3 bleues et 3 violettes. Les cases violettes sont celles que la formule retire une fois.
+
+## Exercice 3 — Combien de temps produire pour livrer la commande ? (exercice pivot : production)
+
+**Énoncé.** Une presse produit 400 pièces par heure, avec un taux de rebut de 1,5 %. Le client commande 2 800 pièces bonnes, à livrer en fin de journée. L'équipe travaille 7 heures.
+
+1. Quelle est la probabilité qu'une pièce soit bonne ?
+2. Combien de pièces bonnes peut-on espérer en 7 heures ? La commande est-elle tenue ?
+3. Combien de pièces faut-il lancer, et pendant combien de temps faut-il produire ?
+
+**Solution**
+
+1. **Pièce bonne.** C'est le contraire de « rebut » :
+
+   $$P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$$
+
+2. **En 7 heures.** On produit $400 \times 7 = 2\,800$ pièces, dont on peut espérer
+
+   $$2\,800 \times 0{,}985 = 2\,758 \text{ pièces bonnes}$$
+
+   Il en manque 42 : produire 2 800 pièces ne suffit pas pour livrer 2 800 pièces bonnes.
+
+3. **Pièces à lancer.** Il faut $N$ pièces telles que $N \times 0{,}985 = 2\,800$ :
+
+   $$N = \frac{2\,800}{0{,}985} \approx 2\,842{,}6 \text{, soit } 2\,843 \text{ pièces}$$
+
+   À 400 pièces par heure, cela demande
+
+   $$t = \frac{2\,843}{400} \approx 7{,}107 \text{ h}$$
+
+   soit 7 h 06 min 27 s, qu'on arrondit au-dessus : 7 h 07.
+
+   Le graphe montre les pièces bonnes attendues, $B(t) = 400 \times 0{,}985 \times t = 394\,t$.
+
+```python run
+import math
+cadence, rebut, commande = 400, 0.015, 2800
+p_bonne = 1 - rebut
+print(f"en 7 h : {cadence * 7 * p_bonne:.0f} pièces bonnes attendues")
+N = math.ceil(commande / p_bonne)
+t = N / cadence
+minutes = (t - int(t)) * 60
+print(f"pièces à lancer : {N}")
+print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) * 60)} s")
+```
+
+![Pièces bonnes attendues B(t) = 394 t de 0 à 8 h, avec la commande de 2 800 en pointillé rouge ; zoom de 6,8 à 7,3 h : à 7 h, 2 758 pièces bonnes, 42 sous la commande ; la droite coupe 2 800 à t = 7,107 h, environ 7 h 07](img/prob-graphe-ex3.svg)
+
+**Sur le graphe.** À l'échelle de la journée, la droite semble toucher la commande à 7 h : l'écart de 42 pièces est invisible. Le zoom de droite agrandit la zone de 6,8 à 7,3 h : à 7 h, la droite est à 2 758, sous la ligne rouge ; elle ne la coupe qu'à 7,107 h, soit 7 h 07.
+
+**Décision : on lance 2 843 pièces et on prolonge la production de 7 minutes (7 h 07 au lieu de 7 h) ; sinon, il manquera en moyenne 42 pièces bonnes à la livraison.**
 
 # Ce qu'il faut retenir
 
-- $P(A) = \frac{\text{favorables}}{\text{possibles}}$ : toujours entre 0 et 1.
-- $P(\bar{A}) = 1 - P(A)$ : passer par le contraire est souvent plus rapide.
-- Image mentale : colorier les cases favorables dans toutes les cases possibles.
-- En GMP : taux de rebut, probabilité de conformité, dimensionnement de production.
+- Probabilité d'un événement, toujours entre 0 et 1 :
+  - $\boldsymbol{P(A) = \frac{\text{favorables}}{\text{possibles}}}$
+  - $\boldsymbol{P(\bar{A}) = 1 - P(A)}$
+- Au moins un de deux événements :
+  - $\boldsymbol{P(A \text{ ou } B) = P(A) + P(B) - P(A \text{ et } B)}$
+  - simple addition seulement si $A$ et $B$ sont incompatibles
+- Sur beaucoup d'essais, la fréquence observée se rapproche de la probabilité.
+- Image mentale : colorier les cases favorables dans la grille de toutes les issues.
+- En GMP : taux de rebut, pièces à reprendre, dimensionnement d'une production.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une probabilité simple | favorables / possibles | La formule |
-| Passer par le contraire | $P(\bar{A}) = 1 - P(A)$ | La formule |
-| Additionner des probabilités | seulement si événements **exclusifs** | Pièges classiques |
-| Estimer un nombre attendu | nombre de tirages × probabilité | Exemple travaillé |
-| Dimensionner une production | production ÷ P(bonne) | Exercice 2 |
+| Calculer une probabilité simple | favorables ÷ possibles | Les formules |
+| Passer par le contraire | $P(\bar{A}) = 1 - P(A)$ | Exemple travaillé |
+| Combiner deux défauts incompatibles | additionner | Exercice 1 |
+| Combiner deux défauts qui se cumulent | additionner, retirer le commun | Exercice 2 |
+| Prévoir un nombre moyen | nombre de tirages × probabilité | Exemple travaillé |
+| Dimensionner une production | quantité voulue ÷ P(bonne) | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Probabilités (3ème)](https://www.youtube.com/results?search_query=yvan+monka+probabilit%C3%A9s+troisi%C3%A8me)
-- [Ilemaths — exercices sur les probabilités](https://www.ilemaths.net/)
+- [YouTube — probabilités, 3ème](https://www.youtube.com/results?search_query=probabilit%C3%A9s+3%C3%A8me+cours)
+- [YouTube — réunion et intersection d'événements, seconde](https://www.youtube.com/results?search_query=probabilit%C3%A9+r%C3%A9union+intersection+seconde)
+- [YouTube — loi des grands nombres, fréquence et probabilité](https://www.youtube.com/results?search_query=loi+des+grands+nombres+fr%C3%A9quence+probabilit%C3%A9+seconde)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
