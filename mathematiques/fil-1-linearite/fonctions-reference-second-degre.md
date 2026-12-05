@@ -171,6 +171,16 @@ $$v_2 = \frac{-0{,}2 - 0{,}4}{0{,}02} = -30$$
 
 **Étape 4, revenir au problème.** Une vitesse est positive : la racine $-30$ est une solution du calcul, pas du problème, on l'écarte. Pour $v \ge 0$, les deux termes de $d(v)$ augmentent avec $v$, donc $d$ est croissante : la distance reste sous 3 cm tant que $v \le 10$ m/min.
 
+![Parabole 0,01v² + 0,2v − 3 tracée de v = −40 à v = 20 : partie pointillée pour les vitesses négatives, racines −30 et 10, sommet (−10 ; −4), zone verte entre 0 et 10 où l'arrêt tient en 3 cm](img/second-degre-graphe-ex.svg)
+
+**Sur le graphe.** On trace la fonction de l'équation, $p(v) = 0{,}01\,v^2 + 0{,}2\,v - 3$, c'est-à-dire $d(v) - 3$, sur toutes les valeurs de $v$, même négatives. Elle coupe l'axe aux deux racines, $-30$ et $10$. Son sommet est au milieu, en
+
+$$v = -\frac{b}{2a} = -\frac{0{,}2}{2 \times 0{,}01} = -10$$
+
+$$p(-10) = 0{,}01 \times 100 - 2 - 3 = -4$$
+
+En $v = 0$, $p(0) = -3$ : à l'arrêt, la distance de freinage est nulle, 3 cm sous la limite. La courbe est sous l'axe, donc $d(v) < 3$, entre $-30$ et $10$ ; la partie grise (pointillés) n'a pas de sens physique. Il reste la zone verte, $0 \le v \le 10$ : la même conclusion que le calcul.
+
 **Étape 5, vérifier.**
 
 $$d(10) = 0{,}01 \times 100 + 0{,}2 \times 10 = 1 + 2 = 3 \text{ cm} \;✓$$
@@ -205,6 +215,10 @@ La méthode est la même à chaque fois : on repère la fonction, on vérifie qu
 2. Les deux nombres sont des inverses de nombres positifs : $0 < 0{,}8 < 0{,}9$. L'inverse est décroissante sur $]0 \,; +\infty[$, elle inverse l'ordre : $\frac{1}{0{,}8} > \frac{1}{0{,}9}$. Logique : diviser par un nombre plus petit donne un résultat plus grand.
 3. On écrit 7 comme une racine pour comparer ce qui est comparable : $7 = \sqrt{49}$. Comme $49 < 50$ et que la racine est croissante, $\sqrt{50} > 7$.
 
+![Trois zooms : sur la courbe de x², 2,3 donne 5,29 et 2,4 donne 5,76 ; sur la courbe de 1/x, 0,8 donne 1,25 et 0,9 donne 1,11 ; sur la courbe de √x, 49 donne 7 et 50 donne 7,07](img/second-degre-graphe-ex1.svg)
+
+**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse, $\frac{1}{0{,}8} = 1{,}25$ et $\frac{1}{0{,}9} \approx 1{,}11$ : la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
+
 ## Exercice 2 — Forme canonique et racines
 
 Soit $f(x) = 2x^2 - 12x + 10$.
@@ -238,6 +252,10 @@ On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
    Forme factorisée : $f(x) = 2(x - 1)(x - 5)$. Contrôle par la symétrie : le sommet ($x = 3$) est bien au milieu de 1 et 5.
 
 3. **Signe.** La parabole est en U ($a > 0$) : elle descend sous l'axe entre ses racines et remonte au-dessus à l'extérieur. Donc $f(x) \le 0$ sur $[1 \,; 5]$. Les bornes sont incluses, car $f$ y vaut 0.
+
+![Parabole f(x) = 2x² − 12x + 10 : sommet S(3 ; −8), racines 1 et 5, axe de symétrie x = 3, f(0) = f(6) = 10, zone orange sous l'axe entre 1 et 5](img/second-degre-graphe-ex2.svg)
+
+**Sur le graphe.** Les trois écritures de $f$ se lisent sur la même courbe. La forme canonique $2(x - 3)^2 - 8$ donne le sommet $S(3 \,; -8)$, le point le plus bas. La forme factorisée $2(x - 1)(x - 5)$ donne les points où la courbe coupe l'axe, 1 et 5. La forme développée donne $f(0) = 10$, le point où la courbe coupe l'axe des ordonnées. L'axe de symétrie $x = 3$ explique le reste : 0 et 6 sont à égale distance de 3, donc $f(6) = 2 \times 36 - 72 + 10 = 10$ aussi. La zone orange, sous l'axe, est exactement l'intervalle $[1 \,; 5]$ où $f(x) \le 0$.
 
 ## Exercice 3 — Plier une tôle en gouttière (exercice pivot : conception)
 
@@ -280,6 +298,8 @@ On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
    La parabole $x^2 - 15x + 50$ est en U, donc négative entre ses racines : **$5 \le x \le 10$ cm**. C'est la zone verte du dessin 3.
 
    C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges. En s'écartant de 2,5 cm du meilleur pli, on ne perd que 12,5 cm² sur 112,5, soit 11 % : la parabole est plate près de son sommet.
+
+**Sur le graphe** (dessin 3). La courbe tracée est exactement $S(x) = -2x^2 + 30x$ pour $x$ de 0 à 15 : elle part de 0, monte jusqu'au sommet $(7{,}5 \,; 112{,}5)$ et redescend à 0 en $x = 15$, quand il n'y a plus de fond. La ligne violette en pointillés, à 100 cm², coupe la courbe en $x = 5$ et $x = 10$, les racines de $x^2 - 15x + 50$ : on vérifie $S(5) = 5 \times 20 = 100$ et $S(10) = 10 \times 10 = 100$. Entre les deux, la courbe est au-dessus de la ligne : ce sont les plis acceptables, en vert sur l'axe. Près du sommet, la courbe est presque horizontale ; s'écarter un peu de 7,5 cm change à peine l'aire.
 
 # Ce qu'il faut retenir
 
