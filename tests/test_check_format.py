@@ -188,6 +188,18 @@ Du texte.
 IMAGES = ['integ-aire', 'integ-graphe-ex', 'integ-graphe-ex1', 'integ-graphe-ex2', 'integ-tole', 'integ-graphe-ex3']
 
 
+RESSOURCES = """---
+titre: Annuaire des ressources
+niveau: debutant
+tags: [parcours]
+ordre: 9
+resume: Les sites et les vidéos pour aller plus loin.
+---
+
+Les liens utiles.
+"""
+
+
 class FauxDepot:
     """Un dépôt de cours temporaire : le chapitre modèle, ses dessins, un cours d'info."""
 
@@ -200,6 +212,13 @@ class FauxDepot:
         (fil / 'integrales.md').write_text(chapitre, encoding='utf-8')
         for nom in IMAGES:
             (fil / 'img' / f'{nom}.svg').write_text(svg, encoding='utf-8')
+        # Les cours voisins cités par les liens du modèle : des copies du modèle,
+        # elles aussi conformes, et la page de ressources du parcours.
+        for voisin in ('derivation.md', 'equations.md'):
+            (fil / voisin).write_text(CHAPITRE_MODELE, encoding='utf-8')
+        parcours = self.racine / 'mathematiques' / 'parcours'
+        parcours.mkdir(parents=True)
+        (parcours / 'ressources.md').write_text(RESSOURCES, encoding='utf-8')
         info_dir = self.racine / 'informatique' / 'patterns'
         info_dir.mkdir(parents=True)
         (info_dir / 'design-patterns.md').write_text(info, encoding='utf-8')
@@ -239,7 +258,7 @@ class TestModele(BaseTest):
     def test_le_chapitre_modele_ne_declenche_rien(self):
         rapport = self.verifier()
         self.assertEqual(rapport.problemes, [], cf.afficher(rapport))
-        self.assertEqual(rapport.cours, 2)
+        self.assertEqual(rapport.cours, 5)  # le modèle, ses 2 voisins, les ressources, le cours d'info
         self.assertEqual(rapport.dessins, len(IMAGES))
 
     def test_code_de_sortie(self):
@@ -291,6 +310,16 @@ class TestCommun(BaseTest):
     def test_image_sans_texte_alternatif(self):
         info = COURS_INFO + '\n![](img/a.png)\n'
         self.assertSeulement(self.verifier(info=info), 'image-alt')
+
+    def test_lien_vers_un_cours_introuvable(self):
+        rapport = self.verifier(self.remplacer('(derivation.md)', '(derivee.md)'))
+        self.assertSeulement(rapport, 'lien-cours')
+
+    def test_lien_avec_ancre_vers_un_cours_present(self):
+        self.assertSeulement(self.verifier(self.remplacer('(derivation.md)', '(derivation.md#les-formules)')))
+
+    def test_lien_externe_non_verifie_ici(self):
+        self.assertSeulement(self.verifier(self.remplacer('(derivation.md)', '(https://exemple.fr/derivation)')))
 
     def test_un_bloc_de_code_n_est_pas_lu_comme_du_texte(self):
         info = COURS_INFO + '\n```python\n# Les design patterns\n### commentaire\n```\n'
@@ -515,7 +544,7 @@ class TestMermaid(BaseTest):
         depot = FauxDepot()
         self.addCleanup(depot.fermer)
         parcours = depot.racine / 'mathematiques' / 'parcours'
-        parcours.mkdir()
+        parcours.mkdir(exist_ok=True)
         (parcours / 'fils.md').write_text(COURS_INFO + '\n```mermaid\nflowchart LR\n    A --> B\n```\n', encoding='utf-8')
         self.assertSeulement(depot.verifier(), 'mermaid-sens')
 
