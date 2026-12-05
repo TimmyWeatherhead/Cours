@@ -159,7 +159,7 @@ flowchart TB
     D1["(MN) ∥ (BC)"] --> F["Thalès : AM/AB = AN/AC = MN/BC"]
 ```
 
-- **Exercice pivot** : un pignon de machine a une hauteur de 6 m. À midi, il projette une ombre de 4,5 m ; une règle de 1 m projette une ombre de 0,75 m. Vérifier la hauteur par Thalès. *Rép. : $h/1 = 4{,}5/0{,}75 = 6$ m.*
+- **Exercice pivot** : le mur pignon d'un atelier a une hauteur de 6 m. À midi, il projette une ombre de 4,5 m ; une règle de 1 m projette une ombre de 0,75 m. Vérifier la hauteur par Thalès. *Rép. : $h/1 = 4{,}5/0{,}75 = 6$ m.*
 - **Ressources vidéo** : [YouTube — Yvan Monka, Thalès 3ème](https://www.youtube.com/results?search_query=yvan+monka+thales+3%C3%A8me)
 
 ---

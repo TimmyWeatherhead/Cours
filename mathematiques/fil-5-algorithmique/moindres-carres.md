@@ -43,12 +43,12 @@ $$r^2 = 1 - \frac{\sum (y_i - (ax_i+b))^2}{\sum (y_i - \bar{y})^2} \qquad r^2 \t
 ```mermaid
 flowchart LR
     P["Dichotomie : résoudre<br/>une équation exacte (Tle)"] --> N["Moindres carrés : ajuster<br/>des données bruitées (BUT)"]
-    S["Statistiques : moyenne,<br/>variance (fil 4, 3ème)"] --> N
+    S["Statistiques : moyenne,<br/>variance (fil 4)"] --> N
     N --> E["Estimation et tests<br/>(fil 4, BUT)"]
     N --> M["MSP : la droite de contrôle<br/>des dérives"]
 ```
 
-Les trois maillons précédents du fil **résolvaient** : inverser (exact), boucler (essais), diviser (essais malins). Ici la question change : il n'y a **pas** de solution, il y a un **compromis optimal**. Et la formule de la pente est faite de moyenne, variance et covariance — les outils du fil 4, qui reprend le relais : l'estimation par intervalle de confiance dira à quelle vitesse la pente mesurée est fiable.
+Les trois maillons précédents du fil **résolvaient** : inverser (exact), boucler (essais), diviser (essais malins). Ici la question change : il n'y a **pas** de solution, il y a un **compromis optimal**. Et la formule de la pente est faite de moyenne, variance et covariance — les outils du fil 4, qui reprend le relais : l'estimation par intervalle de confiance dira à quel point la pente mesurée est fiable.
 
 # Exemple travaillé
 
@@ -58,23 +58,23 @@ Les trois maillons précédents du fil **résolvaient** : inverser (exact), bouc
 |---|---|---|---|---|
 | Tension U (V) | 0,00 | 1,52 | 3,05 | 4,56 |
 
-1. **Moyennes** : $\bar{F} = 125$ N ; $\bar{U} = 2{,}2825$ V.
+1. **Moyennes** : $\bar{F} = 150$ N ; $\bar{U} = 2{,}2825$ V.
 2. **Pente** : $a = \dfrac{\sum (F_i - \bar{F})(U_i - \bar{U})}{\sum (F_i - \bar{F})^2}$.
 
 Détail des produits :
 
-| $F_i - \bar{F}$ | $-125$ | $-25$ | $+75$ | $+125$ |
+| $F_i - \bar{F}$ | $-150$ | $-50$ | $+50$ | $+150$ |
 |---|---|---|---|---|
 | $U_i - \bar{U}$ | $-2{,}2825$ | $-0{,}7625$ | $+0{,}7675$ | $+2{,}2775$ |
-| produit | 285,3 | 19,1 | 57,6 | 284,7 |
+| produit | 342,4 | 38,1 | 38,4 | 341,6 |
 
-Somme des produits = 646,7 ; somme des $(F_i-\bar F)^2 = 15625 + 625 + 5625 + 15625 = 37\,500$.
+Somme des produits = 760,5 ; somme des $(F_i-\bar F)^2 = 22\,500 + 2\,500 + 2\,500 + 22\,500 = 50\,000$.
 
-$$a = \frac{646{,}7}{37\,500} \approx 0{,}01725 \ \text{V/N} \qquad b = 2{,}2825 - 0{,}01725 \times 125 \approx 0{,}126 \ \text{V}$$
+$$a = \frac{760{,}5}{50\,000} \approx 0{,}01521 \ \text{V/N} \qquad b = 2{,}2825 - 0{,}01521 \times 150 \approx 0{,}001 \ \text{V}$$
 
-3. **Droite étalonnée** : $U \approx 0{,}01725\,F + 0{,}126$.
-4. **Inversion** (le geste du fil 5 !) : une mesure donne U = 2,40 V → $F = \dfrac{2{,}40 - 0{,}126}{0{,}01725} \approx 132$ N.
-5. **r² ≈ 0,9999** : capteur quasi parfaitement linéaire — le petit offset b = 0,126 V est le décalage à zéro à corriger (tare).
+3. **Droite étalonnée** : $U \approx 0{,}01521\,F + 0{,}001$.
+4. **Inversion** (le geste du fil 5 !) : une mesure donne U = 2,40 V → $F = \dfrac{2{,}40 - 0{,}001}{0{,}01521} \approx 158$ N.
+5. **r² ≈ 0,99999** : capteur quasi parfaitement linéaire. L'offset $b \approx 0{,}001$ V (moins de 0,1 N) est négligeable ici ; l'exercice 2 montre un capteur où il ne l'est plus.
 
 # Pièges classiques
 
@@ -100,7 +100,7 @@ $$a = \frac{646{,}7}{37\,500} \approx 0{,}01725 \ \text{V/N} \qquad b = 2{,}2825
 
 ## Exercice 2 — Étalonnage d'une cellule de charge (exercice pivot)
 
-**Énoncé.** Un pont de donne les relevés : 0 N → 0,02 V ; 250 N → 2,03 V ; 500 N → 4,01 V ; 750 N → 6,04 V.
+**Énoncé.** Un pont de jauges donne les relevés : 0 N → 0,02 V ; 250 N → 2,03 V ; 500 N → 4,01 V ; 750 N → 6,04 V.
 
 1. Droite des moindres carrés (pente et offset).
 2. Force lue pour U = 3,10 V.
@@ -114,7 +114,7 @@ $$a = \frac{646{,}7}{37\,500} \approx 0{,}01725 \ \text{V/N} \qquad b = 2{,}2825
 
 ## Exercice 3 — Le lien avec le fil 4
 
-**Énoncé.** Sur le capteur de l'exemple travaillé, les résidus (U mesuré − U droite) sont : −0,126 ; −0,079 ; −0,024 ; −0,015 V. On refait l'étalonnage 10 fois : la pente varie entre 0,0171 et 0,0174 V/N.
+**Énoncé.** Sur le capteur de l'exemple travaillé, les résidus (U mesuré − U droite) sont : −0,001 ; −0,002 ; +0,007 ; −0,004 V. On refait l'étalonnage 10 fois : la pente varie entre 0,0151 et 0,0153 V/N.
 
 1. Que représente la variation de la pente entre étalonnages ?
 2. Quel outil du fil 4 permet de la quantifier ?
@@ -122,7 +122,7 @@ $$a = \frac{646{,}7}{37\,500} \approx 0{,}01725 \ \text{V/N} \qquad b = 2{,}2825
 **Solution**
 
 1. Elle représente la **répétabilité** de l'étalonnage : le bruit aléatoire de la mesure, indépendant du biais (offset) qui, lui, est reproductible.
-2. L'**intervalle de confiance** sur la pente (et l'écart-type des pentes mesurées) : avec 10 étalonnages, on estime l'écart-type de la pente, puis l'intervalle à 95 %. C'est exactement le chapitre [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md) : le moindres carrés produit la meilleure estimation, les statistiques disent **à quel point on peut lui faire confiance**.
+2. L'**intervalle de confiance** sur la pente (et l'écart-type des pentes mesurées) : avec 10 étalonnages, on estime l'écart-type de la pente, puis l'intervalle à 95 %. C'est exactement le chapitre [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md) : la méthode des moindres carrés produit la meilleure estimation, les statistiques disent **à quel point on peut lui faire confiance**.
 
 # Ce qu'il faut retenir
 

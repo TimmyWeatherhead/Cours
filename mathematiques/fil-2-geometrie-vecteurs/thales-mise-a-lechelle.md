@@ -46,7 +46,7 @@ Pythagore contrôlait un **angle droit** ; Thalès transpose des **proportions**
 
 # Exemple travaillé
 
-Un pignon de machine a une hauteur inconnue $h$. À midi, il projette une ombre de 4,5 m ; une règle de 1 m posée verticalement projette une ombre de 0,75 m.
+Le mur pignon d'un atelier a une hauteur inconnue $h$. À midi, il projette une ombre de 4,5 m ; une règle de 1 m posée verticalement projette une ombre de 0,75 m.
 
 1. Les rayons du soleil sont parallèles : les deux triangles (objet, ombre) sont semblables.
 2. Thalès : $\dfrac{h}{1} = \dfrac{4{,}5}{0{,}75} = 6$, donc $h = 6$ m.
@@ -55,7 +55,7 @@ La règle sert d'**étalon** : on ramène une longueur inaccessible à une mesur
 
 # Pièges classiques
 
-> **Piège classique** : écrire les rapports "en croix" entre côtés qui ne se correspondent pas. Les rapports se prennent **le long du même triangle** : $AM/AB$ et $AN/AC$, jamais $AM/AN$ contre $AB/BC$ sans vérifier l'homologation des sommets.
+> **Piège classique** : écrire les rapports "en croix" entre côtés qui ne se correspondent pas. Les rapports se prennent **le long du même triangle** : $AM/AB$ et $AN/AC$, jamais $AM/AN$ contre $AB/BC$ sans vérifier que les sommets se correspondent.
 
 > **Piège n°2** : croire que l'aire se réduit comme les longueurs. Facteur $k$ sur les longueurs, $k^2$ sur les aires, $k^3$ sur les volumes : une maquette au 1:10 de boîtier pèse (en volume matière) 1000 fois moins.
 
@@ -71,7 +71,7 @@ Un chariot se déplace sur un rail horizontal. Un câble part du sommet du porti
 
 **Solution**
 
-Les triangles (portique, câble) et (demi-chemin, câble) sont semblables : $\dfrac{h}{4} = \dfrac{3}{6} = 0{,}5$, donc $h = 2$ m. Le câble passe à 2 m de hauteur à mi-course — le rapport du triangle donne toute la géométrie du mouvement.
+Le câble descend du sommet du portique (4 m) jusqu'au chariot (0 m). Le petit triangle, entre le point du câble à 3 m du pied et le chariot, est une réduction du grand : il reste $6 - 3 = 3$ m jusqu'au chariot, donc $\dfrac{h}{4} = \dfrac{3}{6} = 0{,}5$ et $h = 2$ m. Le câble passe à 2 m de hauteur à mi-course — le rapport du triangle donne toute la géométrie du mouvement.
 
 ## Exercice 2 — Réduction de maquette et volume de matière (exercice pivot : prototypage)
 
@@ -85,7 +85,7 @@ Les triangles (portique, câble) et (demi-chemin, câble) sont semblables : $\df
 
 1. Réel = maquette × 4 : 72 mm.
 2. Facteur de volume : $4^3 = 64$. Masse ≈ $60 \times 64 = 3840$ g ≈ 3,84 kg.
-3. Ni les masses (facteur $k^3$), ni les rigidités et contraintes (qui dépendent des sections en $k^2$ et des inertes en $k^4$), ni les comportements thermiques. **La maquette valide la géométrie et l'assemblage, jamais le dimensionnement** — c'est pour cela que la RDM se calcule sur la vraie pièce (fiche F213 du PPN, qui exigera les intégrales du fil 1).
+3. Ni les masses (facteur $k^3$), ni les rigidités et contraintes (qui dépendent des sections en $k^2$ et des moments quadratiques en $k^4$), ni les comportements thermiques. **La maquette valide la géométrie et l'assemblage, jamais le dimensionnement** : la RDM se calcule sur les dimensions réelles de la pièce (avec les intégrales du fil 1).
 
 # Ce qu'il faut retenir
 

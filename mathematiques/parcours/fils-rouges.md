@@ -7,7 +7,7 @@ resume: Chaque fil rouge comme une chaîne : la formule clé et le schéma de ch
 ---
 
 Chaque fil rouge est une **chaîne** : chaque maillon est l'extension du précédent et le prérequis du suivant.
-Pour chaque maillon : la formule clé (KaTeX) et le **schéma signature** (la visualisation Mermaid à produire dans le cours).
+Pour chaque maillon : la formule clé et le **schéma signature**, celui qu'on retrouve dans le cours.
 
 ---
 
@@ -25,10 +25,10 @@ flowchart LR
 | Proportionnalité | $y = k \cdot x$ | Machine à multiplicateur : flèche $x$ → flèche $y$ avec $k$ en étiquette |
 | Fonctions | $f : x \mapsto f(x)$ | Flèche d'un ensemble $x$ vers un ensemble $f(x)$, puis courbe lue comme "hauteur au-dessus de $x$" |
 | Dérivation | $f'(a) = \lim\limits_{h \to 0} \dfrac{f(a+h) - f(a)}{h}$ | Tangente qui se redresse : sécante → tangente quand $h \to 0$ |
-| Suites | $u_{n+1} = u_n + r$ ou $u_{n+1} = q \cdot u_n$ | Escalier de points sur la droite $y = x$ (escalier montant pour $r > 0$, spirale pour $q > 1$) |
+| Suites | $u_{n+1} = u_n + r$ ou $u_{n+1} = q \cdot u_n$ | Escalier de points appuyé sur la droite $y = x$ : il monte sans fin si $r > 0$ ou $q > 1$, il descend vers 0 si $0 < q < 1$ |
 | Exponentielle | $e^x$, $\ln x$ | Courbe et sa fonction réciproque symétriques par la première bissectrice |
 | Intégrales | $\displaystyle\int_a^b f(x)\,\mathrm{d}x$ | Découpage d'une aire en rectangles de plus en plus fins |
-| EDO (BUT) | $m\ddot{x} + c\dot{x} + kx = 0$ | Systeme masse–ressort–amortisseur en Mermaid, réponse oscillante amortie |
+| EDO (BUT) | $m\ddot{x} + c\dot{x} + kx = 0$ | Système masse–ressort–amortisseur, réponse oscillante amortie |
 
 **Ancrage GMP** : vitesse d'avance d'un chariot (dérivée), coût de production d'une série (linéarité + affines), temps de cycle et consommation (intégrales), suspension et vibration d'un système (EDO).
 
@@ -40,7 +40,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    G1["Pythagore · Thalès<br/>3ème"] --> G2["Repères ·<br/>coordonnées · 3ème-2nde"] --> G3["Vecteurs : somme,<br/>colinéarité · 2nde"] --> G4["Produit scalaire<br/>1ère"] --> G5["Espace : vecteurs,<br/>plans · Tle"] --> G6["Matrices · rotations<br/>Tle spé"] --> G7["Changement de base<br/>(complexes) · Tle"] --> G8["Torseurs · statique ·<br/>changements de repères · BUT"]
+    G1["Pythagore · Thalès<br/>3ème"] --> G2["Repères ·<br/>coordonnées · 3ème-2nde"] --> G3["Vecteurs : somme,<br/>colinéarité · 2nde"] --> G4["Produit scalaire<br/>1ère"] --> G5["Espace : vecteurs,<br/>plans · Tle"] --> G6["Matrices · rotations<br/>Tle maths expertes"] --> G7["Changement de base<br/>(complexes) · Tle maths expertes"] --> G8["Torseurs · statique ·<br/>changements de repères · BUT"]
 ```
 
 | Maillon | Formule clé | Schéma signature |
@@ -74,9 +74,9 @@ flowchart LR
 | Radians | $\theta = \dfrac{\ell}{r}$ | Cercle de rayon 1 avec un arc longueur $\theta$ |
 | Cercle trigo | $\cos^2\theta + \sin^2\theta = 1$ | Point tournant sur le cercle : rayon, sin/cos = projections |
 | Forme exponentielle | $e^{i\theta} = \cos\theta + i\sin\theta$ | Le complexe comme flèche de longueur $r$ et d'angle $\theta$ |
-| Transmissions (BUT) | $i = \dfrac{Z_2}{Z_1}$ (rapport d'engrenage) | Chaîne d'engrenages : roues avec nombre de dents, flèches de rotation |
+| Transmissions (BUT) | $i = \dfrac{Z_s}{Z_e}$ (rapport de réduction) | Chaîne d'engrenages : roues avec nombre de dents, flèches de rotation |
 
-**Ancrage GMP** : angles d'attaque d'outil, orientation de broche, engrenages et rapports de réduction, analyse vibratoire, courbes de Bézier en CAO (les coordonnées de Bézier sont des polynômes en $\theta$ et des produits de binômes).
+**Ancrage GMP** : angles d'attaque d'outil, orientation de broche, engrenages et rapports de réduction, analyse vibratoire, courbes de Bézier en CAO (des polynômes en $t$, le paramètre qui va de 0 à 1).
 
 ---
 
@@ -96,7 +96,7 @@ flowchart LR
 | Probabilité | $P(A) = \dfrac{\text{cas favorables}}{\text{cas possibles}}$ | Arbre pondéré, branches étiquetées |
 | Loi binomiale | $P(X = k) = \binom{n}{k} p^k (1-p)^{n-k}$ | Diagramme en bâtons, $n$ tirages empilés |
 | Loi normale | $X \sim \mathcal{N}(\mu \,; \sigma^2)$ | Cloche centrée en $\mu$, zones $\pm 1\sigma, \pm 2\sigma, \pm 3\sigma$ |
-| MSP (BUT) | Intervalle de tolérance $[\text{IT}_{\min} \,; \text{IT}_{\max}]$, capabilité $C_p = \dfrac{\text{IT}}{6\sigma}$ | Carte de contrôle : courbe avec limites UCL/LCL et points de mesure |
+| MSP (BUT) | Limites de tolérance $\text{IT}_{\min}$ et $\text{IT}_{\max}$, intervalle $\text{IT} = \text{IT}_{\max} - \text{IT}_{\min}$, capabilité $C_p = \dfrac{\text{IT}}{6\sigma}$ | Carte de contrôle : courbe avec limites UCL/LCL et points de mesure |
 | Fiabilité (BUT) | $R(t) = e^{-\lambda t}$ | Courbe en baignoire : taux de défaillance vs temps |
 
 **Ancrage GMP** : c'est **le** fil rouge du métier productique — contrôle qualité de pièces usinées, tolérancement (intervalle de tolérance vs capabilité machine), cartes de contrôle, taux de rebut, maintenance préventive.

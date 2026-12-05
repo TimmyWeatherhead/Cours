@@ -61,7 +61,7 @@ La vitesse d'un plateau est $v(t) = 6t - 0{,}3t^2$ (m/min) pendant 10 min.
 
 $$\int_0^{10} v(t)\,\mathrm{d}t = X(10) - X(0) = 300 - 100 = 200 \text{ m}$$
 
-3. **Vérification par rectangles** (2 rectangles de 5 min, vitesse moyenne $\approx v(2{,}5)$ et $v(7{,}5)$) : donne un ordre de grandeur proche — les rectangles convergent bien vers 200 m.
+3. **Vérification par rectangles** : 2 rectangles de 5 min, de hauteurs $v(2{,}5) \approx 13{,}1$ et $v(7{,}5) \approx 28{,}1$ m/min, donnent $5 \times (13{,}1 + 28{,}1) \approx 206$ m. Avec plus de rectangles, la somme se rapproche de 200 m.
 
 # Pièges classiques
 
@@ -97,7 +97,7 @@ Trouver une primitive de : $f(x) = x^3$ ; $g(t) = e^{-0{,}5t}$ ; $h(t) = 4\cos t
 
 1. $\int_0^8 15\,e^{-t/2}\,\mathrm{d}t = 15 \times [-2\,e^{-t/2}]_0^8 = 30\,(1 - e^{-4}) \approx 29{,}45$ kJ.
 2. $29{,}45/3600 \approx 0{,}00818$ kWh par cycle → 81,8 kWh pour 10 000 cycles → **≈ 12,3 €**.
-3. C'est faux d'un facteur 4 : la puissance **décroît exponentiellement** (elle ne tient pas à 15 kW pendant les 8 s). Intégrer $P(t)$ au lieu de multiplier le pic par la durée, c'est précisément le rôle de l'intégrale — et ici, ~24 kJ d'écart par cycle, soit ~67 kWh économisés chaque 10 000 cycles de différence de facturation.
+3. C'est environ 4 fois trop : la puissance **décroît exponentiellement**, elle ne reste pas à 15 kW pendant les 8 s. Multiplier le pic par la durée surestime de $120 - 29{,}45 \approx 90{,}5$ kJ par cycle, soit environ 250 kWh sur 10 000 cycles. Intégrer $P(t)$ au lieu de multiplier le pic par la durée, c'est précisément le rôle de l'intégrale.
 
 # Ce qu'il faut retenir
 

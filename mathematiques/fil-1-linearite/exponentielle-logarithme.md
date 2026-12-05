@@ -31,7 +31,7 @@ flowchart LR
 
 $$e^0 = 1 \qquad e^{a+b} = e^a \cdot e^b \qquad (e^{kt})' = k\,e^{kt} \qquad \ln(ab) = \ln a + \ln b \qquad \ln(e^x) = x \quad ; \quad e^{\ln x} = x$$
 
-**Modèle continu** : décroître de $t$ % par unité de temps, en continu, c'est multiplier par $e^{kt}$ :
+**Modèle continu** : une grandeur qui évolue en continu au taux $k$ (par unité de temps) est multipliée par $e^{kt}$ au bout du temps $t$ :
 
 $$y(t) = y_0\,e^{kt} \qquad \begin{cases} k > 0 & \text{croissance} \\ k < 0 & \text{décroissance} \end{cases} \qquad \text{demi-vie / temps de demi-décroissance : } t_{1/2} = \frac{\ln 2}{|k|}$$
 
@@ -60,13 +60,13 @@ Une pièce sort du four à 800 °C ; l'atelier est à 20 °C ; l'écart suit $T(
 1. **Température après 1 h** : $T(60) = 20 + 780\,e^{-1{,}2} \approx 20 + 780 \times 0{,}301 \approx 255$ °C.
 2. **Quand atteint-elle 100 °C ?** On résout $20 + 780\,e^{-0{,}02t} = 100$ :
 
-$$e^{-0{,}02t} = \frac{80}{780} \;\Rightarrow\; -0{,}02t = \ln\frac{80}{780} \;\Rightarrow\; t = \frac{\ln(9{,}75)}{0{,}02} \approx 113 \text{ min}$$
+$$e^{-0{,}02t} = \frac{80}{780} \;\Rightarrow\; -0{,}02t = \ln\frac{80}{780} \;\Rightarrow\; t = \frac{\ln(9{,}75)}{0{,}02} \approx 114 \text{ min}$$
 
 Le logarithme a **retrouvé le temps** : c'est son rôle dans le fil rouge.
 
 # Pièges classiques
 
-> **Piège classique** : confondre $e^{-0{,}02t}$ et $(-0{,}02t)^e$ ou $e^{2t} - 0$… L'exposant est **tout ce qui suit $e$** : écrire proprement $e^{-0{,}02\,t}$ avec parenthèses mentales autour de $-0{,}02t$.
+> **Piège classique** : mal lire l'exposant. Dans $e^{-0{,}02t}$, l'exposant est **tout** le produit $-0{,}02t$ : à la calculatrice, on tape `e^(-0.02*t)` avec les parenthèses, sinon on calcule $e^{-0{,}02} \times t$.
 
 > **Piège n°2** : oublier la constante d'ambiance. Dans le refroidissement, ce n'est pas la température qui est exponentielle, c'est **l'écart** à la température ambiante : $T(t) = T_{\text{amb}} + (T_0 - T_{\text{amb}})\,e^{-kt}$.
 
@@ -86,7 +86,7 @@ $e^{0{,}08t} = 2 \Rightarrow t = \dfrac{\ln 2}{0{,}08} \approx 8{,}7$ h. (Compar
 
 ## Exercice 2 — Refroidissement et lancement en contrôle (exercice pivot : traitement thermique)
 
-**Énoncé.** Un traitement thermique impose de ne mesurer une pièce qu'à 50 °C près (tolérance du capteur). Four à 620 °C, atelier à 20 °C, refroidissement $T(t) = 20 + 600\,e^{-0{,}03t}$ (°C, min).
+**Énoncé.** Après un traitement thermique, la mesure d'une pièce n'est fiable que si elle est à 70 °C au plus (limite du capteur). Four à 620 °C, atelier à 20 °C, refroidissement $T(t) = 20 + 600\,e^{-0{,}03t}$ (°C, min).
 
 1. Température après 30 min ? après 2 h ?
 2. À quel instant peut-on mesurer (T ≤ 70 °C) ?
@@ -95,8 +95,8 @@ $e^{0{,}08t} = 2 \Rightarrow t = \dfrac{\ln 2}{0{,}08} \approx 8{,}7$ h. (Compar
 **Solution**
 
 1. $T(30) = 20 + 600\,e^{-0{,}9} \approx 20 + 244 = 264$ °C ; $T(120) = 20 + 600\,e^{-3{,}6} \approx 20 + 16 = 36$ °C.
-2. $20 + 600\,e^{-0{,}03t} \le 70 \iff e^{-0{,}03t} \le \frac{1}{12} \iff t \ge \frac{\ln 12}{0{,}03} \approx 83{,}0$ min.
-3. À 90 min : $T = 20 + 600\,e^{-2{,}7} \approx 57$ °C ≤ 70 °C : c'est sûr **cette fois**, mais il n'y a que 7 min de marge au-dessus des 83 min requises — une dérive du four ou un lot plus massif casse la règle. **Conseil : fixer la consigne à 2 h (T ≈ 36 °C), marge confortable, calculée par le logarithme plutôt que par l'habitude.**
+2. $20 + 600\,e^{-0{,}03t} \le 70 \iff e^{-0{,}03t} \le \frac{1}{12} \iff t \ge \frac{\ln 12}{0{,}03} \approx 83$ min.
+3. À 90 min : $T = 20 + 600\,e^{-2{,}7} \approx 60$ °C ≤ 70 °C : c'est sûr **cette fois**, mais il n'y a que 7 min de marge au-dessus des 83 min requises — une dérive du four ou un lot plus massif casse la règle. **Conseil : fixer la consigne à 2 h (T ≈ 36 °C), marge confortable, calculée par le logarithme plutôt que par l'habitude.**
 
 # Ce qu'il faut retenir
 
