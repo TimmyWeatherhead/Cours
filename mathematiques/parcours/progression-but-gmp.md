@@ -6,7 +6,7 @@ ordre: 5
 resume: Palier 3 : les fiches du programme national (F111 à F411) et les modules qui les utilisent.
 ---
 
-> Objectif du palier : **faire converger les 5 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** (PPN GMP, arrêté du 1er juillet 2010 — module "Mathématiques et Statistiques").
+> Objectif du palier : **faire converger les 5 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** (PPN du DUT GMP de 2010, module « Mathématiques et Statistiques »). Depuis 2021, le BUT GMP range les maths dans des « ressources » par semestre, avec des contenus proches : vérifie le programme de ton IUT.
 >
 > Chapitre d'exemple complet de ce palier (la charnière palier 2 → 3) : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md).
 
@@ -72,7 +72,7 @@ flowchart LR
     T --> U["Usage : quand h est petit,<br/>calculer sur la tangente au lieu de la courbe"]
 ```
 
-- **Exercice pivot** : un rayon usiné vaut $R = 25{,}0$ mm à $\pm 0{,}1$ mm près. Estimer l'incertitude sur l'aire $A = \pi R^2$ par la différentielle. *Rép. : $\mathrm{d}A = 2\pi R\,\mathrm{d}R \approx 15{,}7$ mm², soit $\pm 0{,}1 \times 2\pi \times 25 \approx \pm 15{,}7$ mm² (±0,4 %).*
+- **Exercice pivot** : un rayon usiné vaut $R = 25{,}0$ mm à $\pm 0{,}1$ mm près. Estimer l'incertitude sur l'aire $A = \pi R^2$ par la différentielle. *Rép. : $\mathrm{d}A = 2\pi R\,\mathrm{d}R \approx 15{,}7$ mm², soit $\pm 0{,}1 \times 2\pi \times 25 \approx \pm 15{,}7$ mm² (±0,8 % de l'aire, car l'erreur relative double : $\mathrm{d}A/A = 2\,\mathrm{d}R/R$).*
 
 # F115 · Probabilités et statistiques *(S1 — fil 4)* ⭐ cœur du métier
 
@@ -84,7 +84,7 @@ flowchart LR
 - **Programme officiel** : statistique descriptive et probabilités ; **loi binomiale, loi normale** ; **échantillonnage, estimation, tests d'hypothèse**.
 - **Formules clés** :
 
-$$\bar{x} = \frac{1}{n}\sum x_i \qquad s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2 \qquad \text{estimation de } \mu : \quad \bar{x} \pm z_{\alpha}\,\frac{\sigma}{\sqrt{n}}$$
+$$\bar{x} = \frac{1}{n}\sum x_i \qquad s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2 \qquad \text{estimation de } \mu : \quad \bar{x} \pm z\,\frac{s}{\sqrt{n}} \ (z = 1{,}96 \text{ à } 95\,\%)$$
 
 - **Schéma à produire** (de l'échantillon à la décision) :
 
@@ -111,7 +111,7 @@ flowchart LR
 
 $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \frac{1}{\lambda} \quad \text{(convergence — et } \text{MTBF} = 1/\lambda\text{ en fiabilité)}$$
 
-- **Schéma à produire** : reprendre le découpage en rectangles de [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md) et ajouter le cas $\int_0^{+\infty}$ : des rectangles jusqu'à l'infini dont la somme **reste finie**.
+- **Schéma à produire** : reprendre le découpage en rectangles du cours sur les [intégrales](../fil-1-linearite/integrales.md) et ajouter le cas $\int_0^{+\infty}$ : des rectangles jusqu'à l'infini dont la somme **reste finie**.
 - **Exercice pivot** : la puissance d'un moteur suit $P(t) = 400\,e^{-t/30}$ (W) lors d'un démarrage. Énergie consommée sur les 2 premières minutes ? *Rép. : $\int_0^{120} P = 12000\,(1 - e^{-4}) \approx 11{,}78$ kJ.*
 
 # F212 · Algèbre linéaire *(S2 — fil 2)*
@@ -125,7 +125,7 @@ $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\
 $$\vec{v}' = R\,\vec{v} \qquad A\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\vec{b} \ (\text{si } \det A \ne 0) \qquad A = P\,D\,P^{-1}$$
 
 - **Schéma à produire** : le chapitre pivot [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (bases = flèches) prolongé en 3D : trois flèches $(\vec{i}, \vec{j}, \vec{k})$ tournées par une matrice $3 \times 3$, et la diagonalisation comme "trouver la base dans laquelle la matrice ne fait qu'allonger".
-- **Exercice pivot** : trois appuis exercent les réactions $R_1, R_2, R_3$ sur une plaque ; le PFS donne $R_1 + R_2 + R_3 = 900$ N, $2R_1 + R_2 = 1200$ N, $R_2 + 3R_3 = 1500$ N. Résoudre par la matrice inverse. *Rép. : $R_1 = 375$, $R_2 = 450$, $R_3 = 75$ N.*
+- **Exercice pivot** : trois appuis exercent les réactions $R_1, R_2, R_3$ sur une plaque ; le PFS donne $R_1 + R_2 + R_3 = 900$ N, $2R_1 + R_2 = 1200$ N, $R_2 + 3R_3 = 675$ N. Résoudre par la matrice inverse. *Rép. : $R_1 = 375$, $R_2 = 450$, $R_3 = 75$ N.*
 
 # F311 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4)*
 
@@ -146,7 +146,7 @@ flowchart LR
     F --> G["df = ∂f/∂x·dx + ∂f/∂y·dy<br/>chaque cote contribue à sa part"]
 ```
 
-- **Exercice pivot** : un réservoir cylindrique a $r = 50 \pm 0{,}2$ mm et $h = 100 \pm 0{,}5$ mm. Incertitude sur le volume $V = \pi r^2 h$ ? *Rép. : $\partial V/\partial r = 2\pi r h$, $\partial V/\partial h = \pi r^2$ ; $\Delta V \approx 2\pi \cdot 50 \cdot 100 \cdot 0{,}2 + \pi \cdot 2500 \cdot 0{,}5 \approx 6283 + 3927 \approx 10\,200$ mm³ (±0,13 %).*
+- **Exercice pivot** : un réservoir cylindrique a $r = 50 \pm 0{,}2$ mm et $h = 100 \pm 0{,}5$ mm. Incertitude sur le volume $V = \pi r^2 h$ ? *Rép. : $\partial V/\partial r = 2\pi r h$, $\partial V/\partial h = \pi r^2$ ; $\Delta V \approx 2\pi \cdot 50 \cdot 100 \cdot 0{,}2 + \pi \cdot 2500 \cdot 0{,}5 \approx 6283 + 3927 \approx 10\,200$ mm³, pour $V = \pi \cdot 2500 \cdot 100 \approx 785\,000$ mm³ (±1,3 %).*
 
 # F411 · Courbes *(S4 — fils 2 et 3)*
 
