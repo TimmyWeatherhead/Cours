@@ -26,6 +26,6 @@
 <line x1="548.2" y1="357.0" x2="548.2" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="548.1818181818181" y="378.0" font-size="12" fill="#374151" text-anchor="middle">x + dx</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="217.27272727272725" y="76.92307692307696" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">courbe f</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="624.5454545454545" y="154.3076923076923" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">tangente</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="217.27272727272725" y="355.2307692307692" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">tangente</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="405" font-size="13" fill="#374151" text-anchor="middle">L'écart est de l'ordre de dx² : quand dx est divisé par 10, il est divisé par 100.</text>
 </svg>

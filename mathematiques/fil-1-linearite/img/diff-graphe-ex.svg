@@ -46,7 +46,7 @@
 <line x1="816.8" y1="288.7" x2="816.8" y2="102.7" stroke="#1f2937" stroke-width="2.2" marker-end="url(#ak)"/>
 <line x1="584.6" y1="288.7" x2="850.8" y2="288.7" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.7692307692328" y="194.14517234811848" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">dA = 15,71</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.7692307692328" y="146.87244507539123" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">ΔA = 15,74</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.7692307692328" y="241.41789962084576" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">ΔA = 15,74</text>
 <line x1="556.0" y1="330.0" x2="894.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="560.0" y1="334.0" x2="560.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="896" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">R</text>

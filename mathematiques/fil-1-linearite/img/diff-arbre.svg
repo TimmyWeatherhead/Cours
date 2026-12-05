@@ -2,16 +2,16 @@
 <title id="t">Arbre D = 40,0 ± 0,05, L = 120,0 ± 0,2 ; pied à coulisse ±0,05 et micromètre ±0,005</title>
 <rect x="1" y="1" width="898" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
-<rect x="80" y="110" width="380" height="110" fill="#e5e7eb" stroke="#1f2937" stroke-width="3"/>
-<ellipse cx="460" cy="165.0" rx="22" ry="55.0" fill="#d1d5db" stroke="#1f2937" stroke-width="3"/>
-<path d="M 80 110 A 22 55.0 0 0 0 80 220" fill="none" stroke="#1f2937" stroke-width="3"/>
-<line x1="60.0" y1="165.0" x2="500.0" y2="165.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="12 4 3 4"/>
-<line x1="80.0" y1="260.0" x2="460.0" y2="260.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="284.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L = 120,0 ± 0,2</text>
-<line x1="40.0" y1="110.0" x2="40.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="157.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="32" y="159.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">D = 40,0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="32" y="179.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">± 0,05</text>
+<rect x="140" y="110" width="330" height="110" fill="#e5e7eb" stroke="#1f2937" stroke-width="3"/>
+<ellipse cx="470" cy="165.0" rx="22" ry="55.0" fill="#d1d5db" stroke="#1f2937" stroke-width="3"/>
+<path d="M 140 110 A 22 55.0 0 0 0 140 220" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="120.0" y1="165.0" x2="510.0" y2="165.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<line x1="140.0" y1="260.0" x2="470.0" y2="260.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="284.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L = 120,0 ± 0,2</text>
+<line x1="100.0" y1="110.0" x2="100.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="157.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92" y="159.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">D = 40,0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92" y="179.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">± 0,05</text>
 <rect x="560" y="60" width="300" height="110" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
 <rect x="580" y="90" width="200" height="14" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.5"/><rect x="580" y="80" width="14" height="50" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.5"/><rect x="660" y="80" width="40" height="50" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="155" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pied à coulisse : ± 0,05 mm</text>
