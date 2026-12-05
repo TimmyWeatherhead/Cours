@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cuve de fluide de coupe 500 L ; perte 4 % par semaine ; apport 15 L par semaine ; minimum pompe 400 L</title>
+<rect x="1" y="1" width="858" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="260" y="90" width="260" height="250" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<rect x="262" y="112.7" width="256" height="225.3" fill="#2563eb" fill-opacity="0.22"/>
+<line x1="260.0" y1="112.7" x2="520.0" y2="112.7" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510" y="134.72727272727275" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">500 L</text>
+<line x1="230.0" y1="158.2" x2="550.0" y2="158.2" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="224" y="163.1818181818182" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">400 L mini</text>
+<rect x="580" y="270" width="80" height="50" rx="6" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pompe</text>
+<line x1="480.0" y1="295.0" x2="580.0" y2="295.0" stroke="#6b7280" stroke-width="5"/>
+<line x1="480.0" y1="295.0" x2="480.0" y2="167.3" stroke="#6b7280" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="340" font-size="12" fill="#374151" text-anchor="middle">aspire au fond</text>
+<path d="M 300 104.72727272727275 q -10 -15 0 -30 q 10 -15 0 -30" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M 350 104.72727272727275 q -10 -15 0 -30 q 10 -15 0 -30" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M 400 104.72727272727275 q -10 -15 0 -30 q 10 -15 0 -30" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="40" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">− 4 % par semaine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="60" font-size="12" fill="#374151" text-anchor="middle">(évaporation, copeaux)</text>
+<rect x="80" y="70" width="70" height="80" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="116" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">15 L</text>
+<path d="M 150 90 Q 230 60 255 110" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="58" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">+ 15 L par semaine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="385" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Chaque semaine : on multiplie par 0,96, puis on ajoute 15 L.</text>
+</svg>
