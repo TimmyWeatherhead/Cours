@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Machines A et B : mesures, bande ± 3σ et tolérance</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="80.0" y1="340.0" x2="746.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="166.2" y1="336.0" x2="166.2" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166.19047619048237" y="360" font-size="12" fill="#374151" text-anchor="middle">39,85</text>
+<line x1="242.4" y1="336.0" x2="242.4" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="242.38095238095394" y="360" font-size="12" fill="#374151" text-anchor="middle">39,90</text>
+<line x1="318.6" y1="336.0" x2="318.6" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318.5714285714363" y="360" font-size="12" fill="#374151" text-anchor="middle">39,95</text>
+<line x1="394.8" y1="336.0" x2="394.8" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394.7619047619079" y="360" font-size="12" fill="#374151" text-anchor="middle">40,00</text>
+<line x1="471.0" y1="336.0" x2="471.0" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.9523809523794" y="360" font-size="12" fill="#374151" text-anchor="middle">40,05</text>
+<line x1="547.1" y1="336.0" x2="547.1" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.1428571428618" y="360" font-size="12" fill="#374151" text-anchor="middle">40,10</text>
+<line x1="623.3" y1="336.0" x2="623.3" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="623.3333333333334" y="360" font-size="12" fill="#374151" text-anchor="middle">40,15</text>
+<line x1="699.5" y1="336.0" x2="699.5" y2="344.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="699.5238095238158" y="360" font-size="12" fill="#374151" text-anchor="middle">40,20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="345" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">mm</text>
+<line x1="242.4" y1="40.0" x2="242.4" y2="340.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="547.1" y1="40.0" x2="547.1" y2="340.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="242.38095238095394" y="32" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">mini 39,90</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.1428571428618" y="32" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">maxi 40,10</text>
+<rect x="313.0" y="86.0" width="163.6" height="68.0" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="394.8" y1="80.0" x2="394.8" y2="160.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="425.2" cy="120.0" r="7" fill="#2563eb"/>
+<circle cx="349.0" cy="120.0" r="7" fill="#2563eb"/>
+<circle cx="410.0" cy="120.0" r="7" fill="#2563eb"/>
+<circle cx="379.5" cy="120.0" r="7" fill="#2563eb"/>
+<circle cx="410.0" cy="136.0" r="7" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="125" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394.7619047619079" y="178" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">x̄ = 40,00 ; σ ≈ 0,018 ; x̄ ± 3σ : 39,946 à 40,054</text>
+<rect x="143.4" y="216.0" width="563.6" height="68.0" fill="#ea580c" fill-opacity="0.1" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="425.2" y1="210.0" x2="425.2" y2="290.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="531.9" cy="250.0" r="7" fill="#ea580c"/>
+<circle cx="272.9" cy="250.0" r="7" fill="#ea580c"/>
+<circle cx="471.0" cy="250.0" r="7" fill="#ea580c"/>
+<circle cx="364.3" cy="250.0" r="7" fill="#ea580c"/>
+<circle cx="486.2" cy="250.0" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="255" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425.2380952380921" y="308" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">x̄ = 40,02 ; σ ≈ 0,062 ; x̄ ± 3σ : 39,835 à 40,205</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Cadre pointillé : de x̄ − 3σ à x̄ + 3σ, la zone où tombent presque toutes les pièces.</text>
+</svg>
