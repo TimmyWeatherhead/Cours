@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La balance 2x + 5 = 13 : retirer 5 de chaque côté donne 2x = 8, partager en deux donne x = 4</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Départ</text>
+<polygon points="134,310 166,310 150,230" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="55.0" y1="230.0" x2="245.0" y2="230.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="78.0" y1="230.0" x2="78.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="26.0" y1="224.0" x2="130.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="28" y="192" width="28" height="30" rx="4" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="42" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<rect x="60" y="192" width="28" height="30" rx="4" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<rect x="28" y="178" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="42" y="178" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="56" y="178" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="70" y="178" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="84" y="178" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<line x1="222.0" y1="230.0" x2="222.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="170.0" y1="224.0" x2="274.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="172" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="186" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="200" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="214" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="228" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="242" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="256" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="172" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="186" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="200" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="214" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="228" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="242" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="342" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2x + 5 = 13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. On retire 5 de chaque côté</text>
+<polygon points="444,310 476,310 460,230" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="365.0" y1="230.0" x2="555.0" y2="230.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="388.0" y1="230.0" x2="388.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="336.0" y1="224.0" x2="440.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="338" y="192" width="28" height="30" rx="4" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<rect x="370" y="192" width="28" height="30" rx="4" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<line x1="532.0" y1="230.0" x2="532.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="480.0" y1="224.0" x2="584.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="482" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="496" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="510" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="524" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="538" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="552" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="566" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="482" y="196" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="342" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2x = 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. On partage en deux</text>
+<polygon points="754,310 786,310 770,230" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="675.0" y1="230.0" x2="865.0" y2="230.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="698.0" y1="230.0" x2="698.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="646.0" y1="224.0" x2="750.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="648" y="192" width="28" height="30" rx="4" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<line x1="842.0" y1="230.0" x2="842.0" y2="224.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="790.0" y1="224.0" x2="894.0" y2="224.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="792" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="806" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="820" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<rect x="834" y="210" width="12" height="12" fill="#ea580c" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="342" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">x = 4</text>
+<path d="M 260 120 Q 305 80 350 120" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305" y="78" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">− 5</text>
+<path d="M 570 120 Q 615 80 660 120" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615" y="78" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">÷ 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="362" font-size="13" fill="#374151" text-anchor="middle">Bleu : une boîte de masse x. Orange : une unité. Même opération des deux côtés, l'équilibre reste.</text>
+</svg>

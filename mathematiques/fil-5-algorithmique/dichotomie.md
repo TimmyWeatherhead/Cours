@@ -1,145 +1,306 @@
 ---
-titre: Dichotomie : la boucle qui divise par deux
+titre: Dichotomie : la boucle qui coupe en deux
 niveau: intermediaire
-tags: [terminale, dichotomie, théorème des valeurs intermédiaires, racine, algorithme]
+tags: [terminale, dichotomie, théorème des valeurs intermédiaires, résolution approchée, algorithme, Python]
 ordre: 3
-resume: Quand l'équation refuse de s'inverser, la dichotomie coupe l'intervalle en deux à chaque tour : précision garantie, effort divisé à chaque étape.
+resume: Quand une équation ne se résout pas à la main, la dichotomie encadre la solution en coupant l'intervalle en deux à chaque tour. La précision double à chaque tour, et on sait d'avance combien de tours il faut. À l'atelier : graduer la jauge d'une cuve, trouver un réglage.
 ---
 
-> **Fil rouge 5 (algorithmique & résolution)** · **Vient de** : [boucles et organigrammes](algorithmique-boucles.md) · **Sert à** : [moindres carrés](moindres-carres.md) (BUT) ; cousine de [la continuité et limites](../fil-1-linearite/suites-limites.md) (fil 1)
+> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [algorithmique et boucles](algorithmique-boucles.md) · [suites et limites](../fil-1-linearite/suites-limites.md) (fil 1, continuité) · **Sert à** : [moindres carrés](moindres-carres.md) (BUT), calculs itératifs des logiciels de conception et de fabrication
 
 # Ce que la notion représente
 
-L'exercice 3 du chapitre précédent cherchait $\sqrt{10}$ par petits pas : il fallait beaucoup de tours pour être précis. La dichotomie fait mieux : **couper l'intervalle en deux**, regarder de quel côté est la solution, jeter l'autre moitié. Précision doublée à chaque tour.
+## La boucle à petits pas coûte cher
+
+Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, c'est-à-dire la solution de $x^3 = 20$, en avançant de 0,01 en 0,01 à partir de 1. Il a fallu 172 tours. Pour une précision de 0,0001, il en faudrait 100 fois plus. La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
+
+## Couper en deux, garder la bonne moitié
+
+La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+
+Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié. À chaque tour, l'intervalle est **deux fois plus court**.
+
+![Cinq tours de dichotomie sur [2 ; 3] pour x³ − 20 = 0 : l'intervalle garde la solution 2,714 et sa largeur passe de 1 à 0,5 ; 0,25 ; 0,125 ; 0,0625 ; 0,03125](img/dicho-intervalles.svg)
+
+## Pourquoi la solution ne peut pas s'échapper
+
+Si $f(a)$ est négatif et $f(b)$ positif, et si la courbe de $f$ se trace **sans lever le crayon** (la fonction est continue), alors la courbe traverse forcément l'axe horizontal quelque part entre $a$ et $b$. C'est le **théorème des valeurs intermédiaires**. Il garantit qu'il y a une solution dans l'intervalle, et donc dans la moitié que l'on garde.
 
 ```mermaid
-flowchart TD
-    I["Intervalle [a, b] connu<br/>f(a) et f(b) de signes opposés"] --> M["Milieu m = (a+b)/2"]
-    M --> S{"f(a) et f(m)<br/>de signes opposés ?"}
-    S -->|"oui"| L["La racine est dans [a, m]<br/>→ b ← m"]
-    S -->|"non"| R["La racine est dans [m, b]<br/>→ a ← m"]
-    L --> W["Intervalle divisé par 2<br/>recommencer jusqu'à la précision voulue"]
+flowchart TB
+    I["[a ; b] avec<br/>f(a) et f(b)<br/>de signes opposés"] --> M["Milieu<br/>m = (a + b) / 2"]
+    M --> S{"f(a) et f(m)<br/>de signes<br/>opposés ?"}
+    S -->|"oui"| L["garder [a ; m]<br/>b = m"]
+    S -->|"non"| R["garder [m ; b]<br/>a = m"]
+    L --> W{"b − a<br/>assez petit ?"}
     R --> W
-    W --> M
+    W -->|"non"| M
+    W -->|"oui"| F["Fin :<br/>solution encadrée"]
 ```
 
-> **À retenir** : la dichotomie transforme la question "résoudre $f(x) = 0$" en une boucle de **tests de signe**. Elle garantit une précision de $\frac{b-a}{2^n}$ après n tours — c'est la récompense du théorème des valeurs intermédiaires rendue calculable.
+> **À retenir** : la dichotomie remplace « résoudre $f(x) = 0$ » par une boucle de **tests de signe**. Chaque tour divise l'incertitude par deux : 10 tours la divisent par environ 1000, 20 tours par environ un million.
 
-# La formule
+# Les formules
 
-**Théorème des valeurs intermédiaires (TVI)** : si $f$ est continue sur $[a, b]$ et $f(a) \cdot f(b) < 0$, alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a, b]$.
+## Le théorème des valeurs intermédiaires
 
-**Garantie de la dichotomie** après n tours :
+Si $f$ est **continue** sur $[a ; b]$ et si $f(a)$ et $f(b)$ sont de signes opposés, c'est-à-dire
 
-$$b_n - a_n = \frac{b-a}{2^n} \qquad \text{précision visée } \varepsilon : \quad n \geq \log_2\!\left(\frac{b-a}{\varepsilon}\right)$$
+$$f(a) \times f(b) < 0$$
 
-| Tour | Largeur de l'intervalle (départ : 1) |
+alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$.
+
+**Ce que cela représente.** Panneau 1 : une courbe continue part en dessous de l'axe en $a$ et finit au-dessus en $b$ ; pour passer d'un côté à l'autre, elle **coupe** l'axe. Panneau 2 : une fonction qui fait un **saut** peut passer du négatif au positif sans jamais valoir 0 ; le théorème ne s'applique pas, et la dichotomie encadrerait le saut au lieu d'une solution.
+
+![1. Une courbe continue avec f(a) < 0 et f(b) > 0 coupe l'axe entre a et b. 2. Une fonction avec un saut passe de −2 à +1 sans couper l'axe : pas de solution](img/dicho-tvi.svg)
+
+## La largeur de l'intervalle après n tours
+
+Au départ, l'intervalle a la largeur $b - a$. Chaque tour la divise par 2. Après $n$ tours :
+
+$$\text{largeur} = \frac{b - a}{2^n}$$
+
+Pour atteindre une précision $\varepsilon$, il faut donc $2^n \ge \frac{b - a}{\varepsilon}$, soit
+
+$$n \ge \log_2\left(\frac{b - a}{\varepsilon}\right)$$
+
+où $\log_2$ est le logarithme de base 2 ($\log_2 x = \frac{\ln x}{\ln 2}$).
+
+**Ce que cela représente.** Sur le dessin des intervalles, chaque barre est deux fois plus courte que celle du dessus. Après 5 tours, il reste $\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$. Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
+
+| Tours $n$ | Largeur restante (départ : 1) |
 |---|---|
 | 0 | 1 |
-| 3 | 1/8 = 0,125 |
-| 10 | 1/1024 ≈ 0,001 |
-| 20 | 1/1 048 576 ≈ 10⁻⁶ |
+| 3 | $\frac{1}{8} = 0{,}125$ |
+| 7 | $\frac{1}{128} \approx 0{,}0078$ |
+| 10 | $\frac{1}{1024} \approx 0{,}001$ |
+| 20 | $\frac{1}{1\,048\,576} \approx 10^{-6}$ |
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $[a ; b]$ | intervalle de recherche | hauteur entre 0,5 et 1 m |
+| $m = \frac{a + b}{2}$ | milieu, valeur essayée | hauteur testée |
+| $f(a) \times f(b) < 0$ | test de signes opposés | volume trop petit d'un côté, trop grand de l'autre |
+| $\varepsilon$ | précision visée | 1 mm sur une jauge |
+| $n$ | nombre de tours | 9 tours pour 1 mm sur 0,5 m |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Boucles : essais à<br/>pas fixe (2nde)"] --> N["Dichotomie : essais<br/>qui divisent par 2 (Tle)"] --> M["Moindres carrés : ajuster<br/>quand on ne peut pas résoudre (BUT)"]
-    S["Limites et continuité<br/>(fil 1, Tle)"] --> N
+flowchart TB
+    B["Boucles :<br/>pas fixe"] --> D["Dichotomie :<br/>couper en deux"]
+    C["Continuité<br/>(fil 1)"] --> D
+    D --> M["Moindres carrés :<br/>ajuster"]
+    D --> L["Logiciels :<br/>calculs itératifs"]
 ```
 
-La boucle à pas fixe (2nde) approchait en avançant toujours ; la dichotomie approche en **éliminant la moitié** de ce qui reste. Le fil 1 fournit le fondement théorique (continuité = pas de saut, donc la fonction ne peut pas passer de − à + sans couvrir 0). Au BUT, quand il n'y a **aucune** formule à inverser — juste des données bruitées — la méthode des moindres carrés prend le relais : on ne résout plus, on **ajuste**.
+La [boucle](algorithmique-boucles.md) à pas fixe essayait des valeurs une à une. La dichotomie garde la même boucle `while`, mais choisit chaque essai **au milieu** de ce qui reste possible. Le fil 1 fournit le fondement : la continuité, vue avec les [suites et limites](../fil-1-linearite/suites-limites.md), garantit qu'une courbe sans saut ne peut pas changer de signe sans s'annuler.
+
+Au BUT, les logiciels de calcul et de fabrication résolvent sans cesse des équations qu'aucune formule ne remonte, avec la dichotomie ou des méthodes plus rapides de la même famille. Et quand il n'y a même plus d'équation exacte, mais des mesures bruitées, les [moindres carrés](moindres-carres.md) prennent le relais : on ne résout plus, on ajuste.
 
 # Exemple travaillé
 
-**Résoudre $x^3 - 20 = 0$** (quelle arête donne un cube de 20 cm³ ? On sait calculer $\sqrt[3]{20}$, ce qui permet de vérifier la méthode), précision 0,01.
+**L'arête d'un cube de 20 dm³.** On cherche $x$ tel que $x^3 = 20$, à 0,01 près. On connaît la réponse ($\sqrt[3]{20} \approx 2{,}7144$), ce qui permet de contrôler la méthode.
 
-$f(x) = x^3 - 20$ est continue, $f(2) = -12 < 0$, $f(3) = 7 > 0$ : racine dans [2, 3].
+**Étape 1, poser la fonction et l'intervalle.** On pose $f(x) = x^3 - 20$, continue. On cherche deux valeurs de signes opposés :
 
-| Tour | a | b | m | f(m) | Action |
+$$f(2) = 8 - 20 = -12 \qquad f(3) = 27 - 20 = 7$$
+
+D'après le théorème des valeurs intermédiaires, il y a une solution dans $[2 ; 3]$.
+
+**Étape 2, prévoir le nombre de tours.**
+
+$$n \ge \log_2\left(\frac{3 - 2}{0{,}01}\right) = \log_2 100 \approx 6{,}64$$
+
+Il faut donc **7 tours**.
+
+**Étape 3, dérouler les tours.** À chaque tour, on calcule le milieu, le signe de $f(m)$, et on remplace la borne qui a le même signe que $f(m)$ :
+
+| Tour | $a$ | $b$ | $m$ | $f(m)$ | On garde |
 |---|---|---|---|---|---|
-| 1 | 2 | 3 | 2,5 | −4,375 | a ← 2,5 |
-| 2 | 2,5 | 3 | 2,75 | +0,797 | b ← 2,75 |
-| 3 | 2,5 | 2,75 | 2,625 | −1,912 | a ← 2,625 |
-| 4 | 2,625 | 2,75 | 2,6875 | −0,589 | a ← 2,6875 |
-| 5 | 2,6875 | 2,75 | 2,71875 | +0,096 | b ← 2,71875 |
+| 1 | 2 | 3 | 2,5 | −4,375 | $[2{,}5 ; 3]$ |
+| 2 | 2,5 | 3 | 2,75 | +0,797 | $[2{,}5 ; 2{,}75]$ |
+| 3 | 2,5 | 2,75 | 2,625 | −1,912 | $[2{,}625 ; 2{,}75]$ |
+| 4 | 2,625 | 2,75 | 2,6875 | −0,589 | $[2{,}6875 ; 2{,}75]$ |
+| 5 | 2,6875 | 2,75 | 2,71875 | +0,096 | $[2{,}6875 ; 2{,}71875]$ |
+| 6 | 2,6875 | 2,71875 | 2,703125 | −0,249 | $[2{,}703125 ; 2{,}71875]$ |
+| 7 | 2,703125 | 2,71875 | 2,7109375 | −0,077 | $[2{,}7109375 ; 2{,}71875]$ |
 
-Après 5 tours, l'intervalle [2,6875 ; 2,71875] a une largeur $\frac{1}{2^5} \approx 0{,}031$ ; après 7 tours, l'intervalle [2,7109 ; 2,7188] a une largeur de 0,0078 < 0,01 : **x ≈ 2,71** (la valeur exacte est $\sqrt[3]{20} \approx 2{,}7144$). En Python :
+Après 7 tours, la largeur vaut $\frac{1}{128} \approx 0{,}0078 < 0{,}01$ : la solution est entre 2,711 et 2,719, soit $x \approx 2{,}71$.
 
-```python
+**Étape 4, vérifier.** $\sqrt[3]{20} \approx 2{,}7144$ est bien dans l'intervalle final ✓. Et $2{,}71^3 \approx 19{,}90$, proche de 20.
+
+```python run
 def f(x):
     return x**3 - 20
 
 a, b = 2.0, 3.0
+tours = 0
 while b - a > 0.01:
     m = (a + b) / 2
-    if f(a) * f(m) <= 0:
+    if f(a) * f(m) <= 0:   # signes opposés : la solution est dans [a ; m]
         b = m
-    else:
+    else:                  # sinon elle est dans [m ; b]
         a = m
-print(a, b)    # 2.7109375 2.71875
+    tours = tours + 1
+print(tours, "tours :", a, "≤ x ≤", b)
 ```
+
+![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
+
+**Sur le graphe.** La courbe exacte de $x^3 - 20$ coupe l'axe en 2,714. Les points numérotés sont les milieux essayés, dans l'ordre : ils sautent d'un côté à l'autre de la solution, de plus en plus près. Les points sous l'axe ($f(m) < 0$) font remonter la borne $a$ ; ceux au-dessus font descendre la borne $b$. Dès le 5e tour, on ne distingue plus le point de la solution à l'œil.
+
+**Étape 5, comparer.** La boucle à pas fixe de 0,01, partie de 2, aurait fait 72 tours pour arriver à 2,72. La dichotomie en a fait 7.
 
 # Pièges classiques
 
-> **Piège classique** : appliquer le TVI sans vérifier la continuité. Une fonction qui saute peut passer de −12 à +7 sans jamais valoir 0. Sur une courbe discontinue (défaut de capteur, seuil de programmation), le test de signe peut tomber dans le vide.
+> **Piège classique** : oublier la continuité. Une fonction qui saute (un seuil dans un programme, un capteur qui décroche) peut passer de −2 à +1 sans jamais valoir 0. La dichotomie encadre alors le saut et annonce une « solution » qui n'en est pas une. Avant de lancer, vérifier que $f$ est continue, et après, vérifier que $f$ est proche de 0 à la fin.
 
-> **Piège n°2** : croire que $f(a) \cdot f(b) < 0$ garantit **une** solution unique. Le TVI garantit au moins une solution ; il peut y en avoir trois (comme pour certaines cubiques). La dichotomie en trouvera une — pour toutes les avoir, couper d'abord l'intervalle en zones de signe.
+> **Piège n°2** : croire que la solution est unique. Le théorème garantit **au moins** une solution. Pour $f(x) = x^3 - x$ sur $[-2 ; 2]$, il y en a trois (−1, 0 et 1) : la dichotomie en trouve une seule, sans dire laquelle. Pour toutes les avoir, on découpe d'abord l'intervalle en morceaux où $f$ change une seule fois de signe.
 
-> **Piège n°3** : comparer des nombres flottants avec `==`. Tester `f(m) == 0` échoue presque toujours en machine (arrondis). On teste le **signe** du produit `f(a)*f(m)` ou la **largeur** de l'intervalle — jamais l'égalité exacte.
+> **Piège n°3** : tester `f(m) == 0`. En machine, les calculs sont arrondis : $f(m)$ ne vaut presque jamais 0 exactement, et la boucle ne s'arrêterait pas. On teste le **signe** du produit `f(a) * f(m)`, et on s'arrête sur la **largeur** de l'intervalle : `while b - a > 0.01`.
 
 # Exercices corrigés
 
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
 ## Exercice 1 — Combien de tours ?
 
-**Énoncé.** Pour une précision de 0,001 sur un intervalle de longueur 1, combien de tours de dichotomie ? Et pour une précision de 0,000001 ?
+On part d'un intervalle de largeur 1.
+
+1. Combien de tours faut-il pour une précision de 0,001 ?
+2. Et pour une précision de 0,000 001 ?
 
 **Solution**
 
-$n \geq \log_2(1/0{,}001) = \log_2 1000 \approx 9{,}97$ → **10 tours**. Pour 10⁻⁶ : $\log_2 10^6 \approx 19{,}9$ → **20 tours**. Multiplier la précision par 1000 ne coûte que 10 tours : c'est la puissance du facteur 2.
+1. **Précision 0,001.**
 
-## Exercice 2 — Débit de copeaux (exercice pivot)
+   $$n \ge \log_2\left(\frac{1}{0{,}001}\right) = \log_2 1000 \approx 9{,}97$$
 
-**Énoncé.** Dans un modèle simplifié, le débit de copeaux en fraisage vaut $4x^3$ cm³/min, où $x$ est l'épaisseur de passe en mm. On cherche la passe qui donne un débit de 40 cm³/min, c'est-à-dire la solution de $V(x) = 4x^3 - 40 = 0$.
+   Il faut **10 tours**. Vérification : $2^{10} = 1024 \ge 1000$ ✓, alors que $2^9 = 512$ ne suffit pas.
 
-1. Montrer qu'une solution existe dans [2 ; 3].
-2. Faire deux tours de dichotomie.
-3. Interpréter pour le programmeur CN.
+2. **Précision 0,000 001.**
+
+   $$n \ge \log_2 10^6 \approx 19{,}93$$
+
+   Il faut **20 tours** ($2^{20} = 1\,048\,576$). Une précision 1000 fois plus fine ne coûte que 10 tours de plus.
+
+![La largeur de l'intervalle 1/2ⁿ en fonction du nombre de tours n, de 0 à 22, sur une échelle verticale logarithmique : elle descend en ligne droite ; elle passe sous 0,001 au 10e tour et sous 10⁻⁶ au 20e](img/dicho-graphe-ex1.svg)
+
+**Sur le graphe.** L'axe vertical est gradué en puissances de 10 (échelle logarithmique). La largeur $\frac{1}{2^n}$ y descend en **ligne droite** : chaque tour la divise par le même nombre, 2. Elle croise la ligne 0,001 juste avant le 10e tour, et la ligne $10^{-6}$ juste avant le 20e.
+
+## Exercice 2 — Dichotomie contre pas fixe
+
+On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
+
+1. Combien de tests fait, au pire, une boucle à pas fixe $\varepsilon$ ? Et la dichotomie ?
+2. Comparer pour $\varepsilon = 0{,}01$ et pour $\varepsilon = 0{,}0001$.
 
 **Solution**
 
-1. $V$ est continue (polynôme) ; $V(2) = -8 < 0$, $V(3) = 68 > 0$ → TVI : solution dans [2, 3].
-2. m = 2,5 : $V(2,5) = 22{,}5 > 0$ → b ← 2,5, intervalle [2 ; 2,5]. m = 2,25 : $V(2{,}25) \approx 5{,}56 > 0$ → b ← 2,25, intervalle [2 ; 2,25].
-3. La CN peut **itérer** pour trouver la passe qui donne le volume cible, sans formule inversée dans le programme : c'est le principe des calculs itératifs des logiciels de conditions de coupe.
+1. **Au pire.** Le pas fixe peut devoir parcourir tout l'intervalle : $\frac{b - a}{\varepsilon} = \frac{1}{\varepsilon}$ tests. La dichotomie en fait $\log_2 \frac{1}{\varepsilon}$, arrondi au-dessus.
 
-## Exercice 3 — Comparer avec la boucle à pas fixe
+2. **Pour 0,01.** Pas fixe : au pire $\frac{1}{0{,}01} = 100$ tests (ici 72, car la solution est vers 2,71). Dichotomie : 7 tours.
 
-**Énoncé.** Pour la même racine de $x^3 - 20$ sur [2 ; 3] avec précision 0,01, combien de tests faudrait-il à la boucle à pas fixe du chapitre précédent, avec un pas de 0,01 ? Combien à la dichotomie ?
+   **Pour 0,0001.** Pas fixe : au pire $10\,000$ tests. Dichotomie :
+
+   $$\log_2 10\,000 \approx 13{,}3$$
+
+   soit 14 tours. L'écart se creuse : de 100 contre 7 à 10 000 contre 14.
+
+![Le nombre de tests en fonction de la précision ε, sur deux échelles logarithmiques : pas fixe 1/ε (droite qui monte vite) contre dichotomie log₂(1/ε) (presque plate) ; 100 contre 7 pour ε = 0,01 ; 10 000 contre 14 pour ε = 0,0001](img/dicho-graphe-ex2.svg)
+
+**Sur le graphe.** Les deux axes sont logarithmiques. Le coût du pas fixe monte comme $\frac{1}{\varepsilon}$ : à chaque décimale de plus, il est multiplié par 10. Celui de la dichotomie monte à peine : environ 3,3 tours de plus par décimale. C'est pourquoi les logiciels ne cherchent jamais à pas fixe.
+
+## Exercice 3 — Graduer la jauge d'une cuve (exercice pivot : maintenance)
+
+**Énoncé.** La cuve d'huile de coupe d'une machine est un cylindre **couché** de rayon $R = 0{,}5$ m et de longueur $L = 2$ m. On veut placer sur la jauge le repère 1000 L, soit 1 m³, à 1 mm près. Le volume de liquide pour une hauteur $h$ (en m) vaut, d'après la géométrie du segment de disque :
+
+$$V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$$
+
+Cette formule ne se remonte pas pour trouver $h$.
+
+![1. La cuve cylindrique couchée, de rayon 0,5 m et de longueur 2 m, la jauge et le repère 1000 L à placer. 2. La section : le segment de disque rempli jusqu'à la hauteur h](img/dicho-cuve.svg)
+
+1. Calculer $V(0{,}5)$ et $V(1)$. En déduire un intervalle qui contient la hauteur cherchée.
+2. Combien de tours de dichotomie faut-il pour 1 mm ?
+3. Dérouler les tours, et dire où placer le repère.
 
 **Solution**
 
-Pas fixe : jusqu'à $(3-2)/0{,}01 = $ **100 tests** dans le pire cas (ici 72, puisque la racine est vers 2,71). Dichotomie : $n \geq \log_2(1/0{,}01) \approx 6{,}6$ → **7 tours**. Rapport 14 à 1 : chaque tour de dichotomie "vaut" environ 14 tests à pas fixe. La stratégie de recherche compte autant que la vitesse de la machine.
+1. **Encadrer.** À mi-hauteur, la cuve est à moitié pleine ; pleine, elle contient $\pi R^2 L$ :
+
+   $$V(0{,}5) = \frac{\pi \times 0{,}5^2 \times 2}{2} \approx 0{,}785 \text{ m}^3 \qquad V(1) = \pi \times 0{,}5^2 \times 2 \approx 1{,}571 \text{ m}^3$$
+
+   On pose $f(h) = V(h) - 1$, continue. $f(0{,}5) \approx -0{,}215 < 0$ et $f(1) \approx +0{,}571 > 0$ : la hauteur cherchée est dans $[0{,}5 ; 1]$.
+
+2. **Nombre de tours.** L'intervalle mesure 0,5 m, et on veut 0,001 m :
+
+   $$n \ge \log_2\left(\frac{0{,}5}{0{,}001}\right) = \log_2 500 \approx 8{,}97$$
+
+   Il faut **9 tours**.
+
+3. **Les tours.** Avec la formule de $V$ dans un programme (même boucle que dans l'exemple) :
+
+   | Tour | $m$ (m) | $f(m)$ (m³) | On garde |
+   |---|---|---|---|
+   | 1 | 0,75 | +0,264 | $[0{,}5 ; 0{,}75]$ |
+   | 2 | 0,625 | +0,033 | $[0{,}5 ; 0{,}625]$ |
+   | 3 | 0,5625 | −0,090 | $[0{,}5625 ; 0{,}625]$ |
+   | 4 | 0,59375 | −0,028 | $[0{,}59375 ; 0{,}625]$ |
+   | 5 | 0,609375 | +0,002 | $[0{,}59375 ; 0{,}609375]$ |
+   | 6 | 0,601563 | −0,013 | $[0{,}601563 ; 0{,}609375]$ |
+   | 7 | 0,605469 | −0,005 | $[0{,}605469 ; 0{,}609375]$ |
+   | 8 | 0,607422 | −0,001 | $[0{,}607422 ; 0{,}609375]$ |
+   | 9 | 0,608398 | +0,0005 | $[0{,}607422 ; 0{,}608398]$ |
+
+   La hauteur est entre 607,4 et 608,4 mm. **Décision** : le repère 1000 L se place à **608 mm** du fond.
+
+   ```python run
+   import math
+   R, L = 0.5, 2.0
+   def V(h):
+       return L * (R**2 * math.acos((R - h) / R) - (R - h) * math.sqrt(2*R*h - h*h))
+   a, b = 0.5, 1.0
+   while b - a > 0.001:
+       m = (a + b) / 2
+       if (V(a) - 1) * (V(m) - 1) <= 0:
+           b = m
+       else:
+           a = m
+   print(f"h entre {a*1000:.1f} et {b*1000:.1f} mm")
+   ```
+
+![La courbe exacte du volume V(h) pour h de 0 à 1 m, en S ; la ligne 1 m³ la coupe en h ≈ 0,608 m ; V(0,5) ≈ 0,785 et V(1) ≈ 1,571](img/dicho-graphe-ex3.svg)
+
+**Sur le graphe.** La courbe du volume est en **S** : elle monte lentement près du fond et du sommet, où la cuve est étroite, et vite au milieu, où elle est large. C'est pourquoi on ne peut pas graduer la jauge en parts égales : 1000 L, soit 64 % du volume total, ne tombent pas à 64 % de la hauteur, mais à 608 mm, soit 61 %. La ligne de 1 m³ coupe la courbe en $h \approx 0{,}608$ m, la valeur trouvée par la dichotomie.
+
+**Quand une formule ne se remonte pas, on ne la remonte pas : on encadre la réponse, et on sait d'avance combien de tours il faut pour la précision voulue.**
 
 # Ce qu'il faut retenir
 
-- TVI : signes opposés + continuité ⇒ solution existe.
-- Dichotomie : couper en deux, tester le signe, jeter la mauvaise moitié.
-- Précision garantie : $\frac{b-a}{2^n}$ ; n ≈ log₂((b−a)/ε).
-- Ne jamais tester `f(m) == 0` : tester les signes.
-- Image mentale : chercher un mot dans le dictionnaire — on ouvre au milieu, pas à la première page.
+- Théorème des valeurs intermédiaires : continuité et signes opposés garantissent une solution :
+  - $\boldsymbol{f(a) \times f(b) < 0}$
+- Dichotomie : couper en deux, tester le signe, garder la bonne moitié.
+- Précision garantie et nombre de tours connu d'avance :
+  - $\boldsymbol{\text{largeur} = \dfrac{b - a}{2^n}}$
+  - $\boldsymbol{n \ge \log_2\left(\dfrac{b - a}{\varepsilon}\right)}$
+- Ne jamais tester `f(m) == 0` : tester les signes et la largeur.
+- Image mentale : chercher un mot dans le dictionnaire, en ouvrant au milieu.
+- En GMP : jauges de cuves, réglages par essais, calculs itératifs des logiciels.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Prouver qu'une solution existe | TVI : $f(a)f(b) < 0$ + continuité | La formule |
-| Prévoir le nombre de tours | $n = \log_2\frac{b-a}{\varepsilon}$ | Exercice 1 |
-| Programmer la recherche | boucle `while b-a > ε` | Exemple travaillé |
-| Choisir une passe de coupe | itération dans la CN | Exercice 2 |
-| Comparer les stratégies | dichotomie ÷ pas fixe = log₂ | Exercice 3 |
+| Prouver qu'une solution existe | continuité + $f(a)f(b) < 0$ | Les formules, exemple travaillé |
+| Prévoir le nombre de tours | $n \ge \log_2\frac{b - a}{\varepsilon}$ | Exercice 1 |
+| Programmer la recherche | `while b - a > eps`, test `f(a) * f(m) <= 0` | Exemple travaillé |
+| Comparer deux stratégies de recherche | $\frac{1}{\varepsilon}$ contre $\log_2\frac{1}{\varepsilon}$ | Exercice 2 |
+| Résoudre une formule non inversible | encadrer, puis dichotomie | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Théorème des valeurs intermédiaires](https://www.youtube.com/results?search_query=yvan+monka+th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires)
-- [Yvan Monka — Algorithme de dichotomie](https://www.youtube.com/results?search_query=yvan+monka+algorithme+dichotomie)
+- [YouTube — théorème des valeurs intermédiaires, terminale](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires+terminale)
+- [YouTube — algorithme de dichotomie en Python](https://www.youtube.com/results?search_query=algorithme+dichotomie+python+terminale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les quatre points autour du point moyen (2,5 ; 5,05), tous dans les quarts où le produit des écarts est positif</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="400.0" y="50.0" width="300.0" height="140.5" fill="#059669" fill-opacity="0.08"/>
+<rect x="100.0" y="190.5" width="300.0" height="159.5" fill="#059669" fill-opacity="0.08"/>
+<line x1="400.0" y1="350.0" x2="400.0" y2="50.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="100.0" y1="190.5" x2="700.0" y2="190.5" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="136.0,332.3 138.7,330.8 141.4,329.4 144.1,327.9 146.8,326.5 149.5,325.0 152.2,323.6 154.9,322.1 157.6,320.7 160.3,319.2 163.0,317.8 165.7,316.3 168.4,314.9 171.1,313.4 173.8,312.0 176.5,310.5 179.2,309.1 181.9,307.6 184.6,306.2 187.3,304.7 190.0,303.3 192.7,301.8 195.4,300.4 198.1,298.9 200.8,297.5 203.5,296.0 206.2,294.6 208.9,293.1 211.6,291.7 214.3,290.2 217.0,288.8 219.7,287.3 222.4,285.9 225.1,284.4 227.8,283.0 230.5,281.5 233.2,280.1 235.9,278.6 238.6,277.2 241.3,275.7 244.0,274.3 246.7,272.8 249.4,271.4 252.1,269.9 254.8,268.5 257.5,267.0 260.2,265.6 262.9,264.1 265.6,262.7 268.3,261.2 271.0,259.8 273.7,258.3 276.4,256.9 279.1,255.4 281.8,254.0 284.5,252.5 287.2,251.1 289.9,249.6 292.6,248.2 295.3,246.7 298.0,245.3 300.7,243.8 303.4,242.4 306.1,240.9 308.8,239.5 311.5,238.0 314.2,236.6 316.9,235.1 319.6,233.7 322.3,232.2 325.0,230.8 327.7,229.3 330.4,227.9 333.1,226.4 335.8,225.0 338.5,223.5 341.2,222.1 343.9,220.6 346.6,219.2 349.3,217.7 352.0,216.3 354.7,214.8 357.4,213.4 360.1,211.9 362.8,210.5 365.5,209.0 368.2,207.6 370.9,206.1 373.6,204.7 376.3,203.2 379.0,201.8 381.7,200.4 384.4,198.9 387.1,197.5 389.8,196.0 392.5,194.6 395.2,193.1 397.9,191.7 400.6,190.2 403.3,188.8 406.0,187.3 408.7,185.9 411.4,184.4 414.1,183.0 416.8,181.5 419.5,180.1 422.2,178.6 424.9,177.2 427.6,175.7 430.3,174.3 433.0,172.8 435.7,171.4 438.4,169.9 441.1,168.5 443.8,167.0 446.5,165.6 449.2,164.1 451.9,162.7 454.6,161.2 457.3,159.8 460.0,158.3 462.7,156.9 465.4,155.4 468.1,154.0 470.8,152.5 473.5,151.1 476.2,149.6 478.9,148.2 481.6,146.7 484.3,145.3 487.0,143.8 489.7,142.4 492.4,140.9 495.1,139.5 497.8,138.0 500.5,136.6 503.2,135.1 505.9,133.7 508.6,132.2 511.3,130.8 514.0,129.3 516.7,127.9 519.4,126.4 522.1,125.0 524.8,123.5 527.5,122.1 530.2,120.6 532.9,119.2 535.6,117.7 538.3,116.3 541.0,114.8 543.7,113.4 546.4,111.9 549.1,110.5 551.8,109.0 554.5,107.6 557.2,106.1 559.9,104.7 562.6,103.2 565.3,101.8 568.0,100.3 570.7,98.9 573.4,97.4 576.1,96.0 578.8,94.5 581.5,93.1 584.2,91.6 586.9,90.2 589.6,88.7 592.3,87.3 595.0,85.8 597.7,84.4 600.4,82.9 603.1,81.5 605.8,80.0 608.5,78.6 611.2,77.1 613.9,75.7 616.6,74.2 619.3,72.8 622.0,71.3 624.7,69.9 627.4,68.4 630.1,67.0 632.8,65.5 635.5,64.1 638.2,62.7 640.9,61.2 643.6,59.8 646.3,58.3 649.0,56.9 651.7,55.4 654.4,54.0 657.1,52.5 659.8,51.1 662.5,49.6 665.2,48.2 667.9,46.7 670.6,45.3 673.3,43.8 676.0,42.4" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="96.0" y1="350.0" x2="714.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="354.0" x2="100.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+<line x1="220.0" y1="347.0" x2="220.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="340.0" y1="347.0" x2="340.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="400.0" y1="347.0" x2="400.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">x̄ = 2,5</text>
+<line x1="460.0" y1="347.0" x2="460.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="580.0" y1="347.0" x2="580.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="97.0" y1="286.8" x2="103.0" y2="286.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="290.8421052631579" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="223.7" x2="103.0" y2="223.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="227.68421052631578" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="190.5" x2="103.0" y2="190.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="194.5263157894737" font-size="12" fill="#374151" text-anchor="end">ȳ = 5,05</text>
+<line x1="97.0" y1="97.4" x2="103.0" y2="97.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="101.36842105263159" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="220.0" y1="286.8" x2="220.0" y2="190.5" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="220.0" y1="286.8" x2="400.0" y2="286.8" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="220.0" cy="286.8" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="306.8421052631579" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">produit 4,575</text>
+<line x1="340.0" y1="220.5" x2="340.0" y2="190.5" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="340.0" y1="220.5" x2="400.0" y2="220.5" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="340.0" cy="220.5" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="240.5263157894737" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">produit 0,475</text>
+<line x1="460.0" y1="163.7" x2="460.0" y2="190.5" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="460.0" y1="163.7" x2="400.0" y2="163.7" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="460.0" cy="163.7" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="153.68421052631578" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">produit 0,425</text>
+<line x1="580.0" y1="91.1" x2="580.0" y2="190.5" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="580.0" y1="91.1" x2="400.0" y2="91.1" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="580.0" cy="91.1" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="81.0526315789474" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">produit 4,725</text>
+<circle cx="400.0" cy="190.5" r="7" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="208.5263157894737" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">point moyen</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628.0000000000001" y="176.3157894736842" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">+ × + : positif</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="331.05263157894734" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">− × − : positif</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="184.0" y="65.78947368421052" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">− × + : négatif</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628.0000000000001" y="331.05263157894734" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">+ × − : négatif</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="402" font-size="13" fill="#374151" text-anchor="middle">Somme des produits : 10,2 ; somme des carrés des écarts en x : 5 ; pente 10,2 / 5 = 2,04.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Valeur de s après chacun des cinq tours : 0, 1, 3, 6, 10</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="100.0" y1="264.5" x2="660.0" y2="264.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="219.1" x2="660.0" y2="219.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="173.6" x2="660.0" y2="173.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="128.2" x2="660.0" y2="128.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="82.7" x2="660.0" y2="82.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="165.3" y1="310.0" x2="221.3" y2="310.0" stroke="#2563eb" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.33333333333331" y="302.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 0</text>
+<rect x="258.7" y="287.3" width="56.0" height="22.7" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.66666666666663" y="279.27272727272725" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318.66666666666663" y="302.6363636363636" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+1</text>
+<rect x="352.0" y="241.8" width="56.0" height="68.2" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="233.8181818181818" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="268.54545454545456" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+2</text>
+<rect x="445.3" y="173.6" width="56.0" height="136.4" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="473.3333333333333" y="165.63636363636365" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="505.3333333333333" y="211.72727272727272" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+3</text>
+<rect x="538.7" y="82.7" width="56.0" height="227.3" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.6666666666667" y="74.72727272727275" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">s = 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598.6666666666667" y="132.1818181818182" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+4</text>
+<line x1="96.0" y1="310.0" x2="674.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="314.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">s</text>
+<line x1="193.3" y1="307.0" x2="193.3" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.33333333333331" y="328.0" font-size="12" fill="#374151" text-anchor="middle">1 (i = 0)</text>
+<line x1="286.7" y1="307.0" x2="286.7" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.66666666666663" y="328.0" font-size="12" fill="#374151" text-anchor="middle">2 (i = 1)</text>
+<line x1="380.0" y1="307.0" x2="380.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">3 (i = 2)</text>
+<line x1="473.3" y1="307.0" x2="473.3" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="473.3333333333333" y="328.0" font-size="12" fill="#374151" text-anchor="middle">4 (i = 3)</text>
+<line x1="566.7" y1="307.0" x2="566.7" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.6666666666667" y="328.0" font-size="12" fill="#374151" text-anchor="middle">5 (i = 4)</text>
+<line x1="97.0" y1="264.5" x2="103.0" y2="264.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="268.54545454545456" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="219.1" x2="103.0" y2="219.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="223.0909090909091" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="173.6" x2="103.0" y2="173.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="177.63636363636365" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="97.0" y1="128.2" x2="103.0" y2="128.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="132.1818181818182" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="97.0" y1="82.7" x2="103.0" y2="82.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="86.72727272727275" font-size="12" fill="#374151" text-anchor="end">10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="362" font-size="13" fill="#374151" text-anchor="middle">Orange : ce que le tour ajoute, c'est la valeur de i.</text>
+</svg>

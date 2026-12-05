@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Résidus du capteur en mV en fonction de la force : −1, −2, +7, −4</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="100.0" y1="275.3" x2="720.0" y2="275.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="240.7" x2="720.0" y2="240.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="171.3" x2="720.0" y2="171.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="136.7" x2="720.0" y2="136.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="102.0" x2="720.0" y2="102.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="67.3" x2="720.0" y2="67.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="206.0" x2="720.0" y2="206.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="96.0" y1="310.0" x2="734.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="314.0" x2="100.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">F (N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">résidu (mV)</text>
+<line x1="151.7" y1="307.0" x2="151.7" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="151.66666666666666" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="323.9" y1="307.0" x2="323.9" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="323.8888888888889" y="328.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<line x1="496.1" y1="307.0" x2="496.1" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.1111111111111" y="328.0" font-size="12" fill="#374151" text-anchor="middle">200</text>
+<line x1="668.3" y1="307.0" x2="668.3" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="668.3333333333333" y="328.0" font-size="12" fill="#374151" text-anchor="middle">300</text>
+<line x1="97.0" y1="275.3" x2="103.0" y2="275.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="279.3333333333333" font-size="12" fill="#374151" text-anchor="end">−4</text>
+<line x1="97.0" y1="240.7" x2="103.0" y2="240.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="244.66666666666669" font-size="12" fill="#374151" text-anchor="end">−2</text>
+<line x1="97.0" y1="206.0" x2="103.0" y2="206.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="210.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="171.3" x2="103.0" y2="171.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="175.33333333333334" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="136.7" x2="103.0" y2="136.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="140.66666666666669" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="102.0" x2="103.0" y2="102.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="106.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="97.0" y1="67.3" x2="103.0" y2="67.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="71.33333333333334" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="151.7" y1="206.0" x2="151.7" y2="223.3" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="151.7" cy="223.3" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="161.66666666666666" y="228.33333333333334" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">−1 mV</text>
+<line x1="323.9" y1="206.0" x2="323.9" y2="240.7" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="323.9" cy="240.7" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="333.8888888888889" y="245.66666666666669" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">−2 mV</text>
+<line x1="496.1" y1="206.0" x2="496.1" y2="84.7" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="496.1" cy="84.7" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506.1111111111111" y="89.66666666666666" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">+7 mV</text>
+<line x1="668.3" y1="206.0" x2="668.3" y2="275.3" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="668.3" cy="275.3" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.3333333333333" y="280.3333333333333" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">−4 mV</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="702.7777777777777" y="198.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">droite d'étalonnage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="362" font-size="13" fill="#374151" text-anchor="middle">Petits, de signes mêlés, sans arc : pas de défaut de linéarité visible.</text>
+</svg>
