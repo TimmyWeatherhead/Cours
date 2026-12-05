@@ -11,11 +11,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="240" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">A = πR²</text>
 <path d="M 332 120 Q 420 60 500 140" fill="none" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ao)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="70" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">on déroule l'anneau</text>
-<rect x="460" y="160" width="360" height="22" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
-<line x1="460.0" y1="215.0" x2="820.0" y2="215.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="237.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2πR</text>
-<line x1="840.0" y1="160.0" x2="840.0" y2="182.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="846" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">dR</text>
+<rect x="440" y="160" width="360" height="22" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<line x1="440.0" y1="215.0" x2="800.0" y2="215.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="237.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2πR</text>
+<line x1="815.0" y1="160.0" x2="815.0" y2="182.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="822" y="176" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">dR</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="280" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">dA = 2πR × dR</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="305" font-size="13" fill="#374151" text-anchor="middle">= périmètre × épaisseur</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="345" font-size="13" fill="#374151" text-anchor="middle">La dérivée de πR² est 2πR : le périmètre.</text>

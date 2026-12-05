@@ -62,6 +62,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="719.0" y="148.28571428571428" font-size="12" fill="#374151" text-anchor="end">2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="593.0" y="76.78300263873453" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">cosh x</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.4000000000001" y="107.46462896138152" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">sinh x</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="883.4000000000001" y="93.94778069690977" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">eˣ/2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="385" font-size="13" fill="#374151" text-anchor="middle">arctan rend un angle à partir d'une pente ; cosh est la forme d'un câble suspendu.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="385" font-size="13" fill="#374151" text-anchor="middle">arctan rend un angle à partir d'une pente ; cosh (moyenne des pointillés eˣ/2 et e⁻ˣ/2) est la forme d'un câble suspendu.</text>
 </svg>

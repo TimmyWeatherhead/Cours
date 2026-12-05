@@ -24,7 +24,7 @@
 <rect x="521.7" y="188.4" width="110" height="161.6" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
 <rect x="521.7" y="177.7" width="110" height="10.8" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="274.2142857142857" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">D : 377</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="188.05" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">L : 25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="515.6666666666667" y="173.67142857142855" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">L : 25</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="167.67142857142855" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">402 mm³</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">banc sur L</text>
 <line x1="110.0" y1="188.4" x2="670.0" y2="188.4" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 4"/>
