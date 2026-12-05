@@ -14,7 +14,7 @@ Au chapitre précédent, on inversait les formules à la main. Mais certaines é
 
 ```mermaid
 flowchart TD
-    D["Départ : objectif, e.g. percer n trous"] --> T["Initialiser : compteur = 0"]
+    D["Départ : objectif, par ex. percer n trous"] --> T["Initialiser : compteur = 0"]
     T --> C{"compteur < n ?"}
     C -->|"oui"| A["Exécuter l'action<br/>(percer, mesurer, calculer)"]
     A --> I["compteur = compteur + 1"] --> C
@@ -30,8 +30,9 @@ En Python, une boucle conditionnelle et une boucle comptée :
 ```python
 # Boucle "tant que" : on ne sait pas d'avance combien de tours
 x = 1.0
-while abs(x**3 - 20) > 0.01:      # condition de continuation
+while x**3 < 20:                  # condition de continuation
     x = x + 0.01                  # on avance petit à petit
+# x vaut environ 2,72 : premier essai tel que x³ ≥ 20
 
 # Boucle "pour" : on connaît le nombre de tours
 for i in range(n):                # i = 0, 1, ..., n-1
@@ -54,7 +55,7 @@ flowchart LR
     S["Statistiques (fil 4)<br/>moyennes, comptages"] --> N
 ```
 
-Inverser une formule (précédent) est une résolution **exacte** ; la boucle est une résolution **approximative par essais**. Le chapitre dichotomie prendra la même boucle et la rendra maline : au lieu d'avancer à petits pas, diviser l'intervalle par 2 à chaque tour. Le fil 4 rejoint ici : compter, accumuler, moyenner — ce sont des boucles.
+Inverser une formule (précédent) est une résolution **exacte** ; la boucle est une résolution **approximative par essais**. Le chapitre dichotomie prendra la même boucle et la rendra maligne : au lieu d'avancer à petits pas, diviser l'intervalle par 2 à chaque tour. Le fil 4 rejoint ici : compter, accumuler, moyenner — ce sont des boucles.
 
 # Exemple travaillé
 
@@ -67,11 +68,11 @@ for i in range(40):
 print(temps)                   # 600 s = 10 min
 ```
 
-Le même résultat en formule fermée : $40 \times (12+3) = 600$ s. **L'algorithme et la formule donnent le même compte** — mais la boucle s'adapte tout de suite si le nombre de trous ou les temps varient trou par trou. C'est exactement le rôle de l'algorithme : generaliser ce que la formule fige.
+Le même résultat en formule fermée : $40 \times (12+3) = 600$ s. **L'algorithme et la formule donnent le même compte** — mais la boucle s'adapte tout de suite si le nombre de trous ou les temps varient trou par trou. C'est exactement le rôle de l'algorithme : généraliser ce que la formule fige.
 
 # Pièges classiques
 
-> **Piège classique** : la boucle infinie. Oublier d'incrémenter le compteur dans un `while` : la condition reste vraie pour toujours et le programme tourne sans fin. Toujours vérifier que **quelque chose change** à chaque tour pour faire sortir la condition.
+> **Piège classique** : la boucle infinie. Oublier d'incrémenter le compteur dans un `while` : la condition reste vraie pour toujours et le programme tourne sans fin. Toujours vérifier que **quelque chose change** à chaque tour pour faire sortir la condition. Autre cas : attendre une égalité presque exacte, comme `while abs(x**3 - 20) > 0.01` avec un pas de 0,01 : x³ saute de 19,90 à 20,12 et la condition ne devient jamais fausse.
 
 > **Piège n°2** : la condition d'arrêt décalée d'un tour. `for i in range(40)` fait 40 tours (i = 0 à 39), pas 39 ni 41. Le fameux décalage "de 1" — tester avec n = 2 ou 3 avant de lancer sur 40.
 

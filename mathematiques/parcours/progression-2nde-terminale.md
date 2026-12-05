@@ -40,7 +40,7 @@ flowchart LR
     M4 --> M10
     M6 --> M7 --> M8
     M9 --> M10
-    M12 --> M11
+    M11 --> M12
     M13 --> M5
 ```
 
@@ -60,7 +60,7 @@ flowchart LR
     I2["Courbe descendante<br/>f décroissante"] --> E
 ```
 
-- **Exercice pivot** : un moteur a un couple $C(r) = -2r^2 + 120r - 1400$ (Nm, $r$ en tr/s). Sur quel intervalle est-il croissant ? Couple maximal ? *Rép. : croissant sur $]0 \,; 30[$, max 400 Nm à 30 tr/s.*
+- **Exercice pivot** : un moteur a un couple $C(r) = -2r^2 + 120r - 1400$ (N·m, $r$ en tr/s). Sur quel intervalle est-il croissant ? Couple maximal ? *Rép. : croissant sur $]0 \,; 30[$, max 400 N·m à 30 tr/s.*
 - **Ressources vidéo** : [YouTube — Yvan Monka, variations de fonctions](https://www.youtube.com/results?search_query=yvan+monka+variations+fonctions+seconde)
 
 ---
@@ -123,7 +123,7 @@ flowchart LR
     P2["Point (e ; 1) sur ln"] --- L
 ```
 
-- **Exercice pivot** : une pièce sort du four à 800 °C, l'atelier est à 20 °C ; la température suit $T(t) = 20 + 780\,e^{-0{,}02t}$ (°C, min). Quand $T = 100$ °C ? *Rép. : $e^{-0{,}02t} = 80/780 \Rightarrow t \approx 113$ min.*
+- **Exercice pivot** : une pièce sort du four à 800 °C, l'atelier est à 20 °C ; la température suit $T(t) = 20 + 780\,e^{-0{,}02t}$ (°C, min). Quand $T = 100$ °C ? *Rép. : $e^{-0{,}02t} = 80/780 \Rightarrow t = \dfrac{\ln(9{,}75)}{0{,}02} \approx 114$ min.*
 - **Ressources vidéo** : [YouTube — Yvan Monka, exponentielle](https://www.youtube.com/results?search_query=yvan+monka+fonction+exponentielle)
 
 ---
@@ -146,7 +146,7 @@ flowchart LR
     A["Aire sous la courbe<br/>de a à b"] --> B["1 rectangle"] --> C["10 rectangles"] --> D["1000 rectangles"] --> E["= l'intégrale<br/>(erreur → 0)"]
 ```
 
-- **Exercice pivot** : la vitesse d'un plateau est $v(t) = 6t - 3t^2/10$ (m/min) pendant 10 min. Distance parcourue ? *Rép. : $\int_0^{10} v = 150$ m.*
+- **Exercice pivot** : la vitesse d'un plateau est $v(t) = 6t - 3t^2/10$ (m/min) pendant 10 min. Distance parcourue ? *Rép. : $\int_0^{10} v = \left[3t^2 - \dfrac{t^3}{10}\right]_0^{10} = 300 - 100 = 200$ m.*
 - **Ressources vidéo** : [YouTube — Yvan Monka, intégrales terminale](https://www.youtube.com/results?search_query=yvan+monka+int%C3%A9grales+terminale)
 
 ---
@@ -200,7 +200,7 @@ flowchart LR
 
 ---
 
-# P2.8 · Matrices : opérations, première approche des transformations *(fil 2, Tle spé)*
+# P2.8 · Matrices : opérations, première approche des transformations *(fil 2, Tle maths expertes)*
 
 > **Cours** : [Matrices et rotations : tourner les vecteurs](../fil-2-geometrie-vecteurs/matrices-rotations.md)
 
@@ -248,7 +248,7 @@ flowchart LR
 
 ---
 
-# P2.10 · Nombres complexes : de la forme algébrique à la forme exponentielle *(fils 2 et 3, Tle)* ⭐ pivot vers le BUT
+# P2.10 · Nombres complexes : de la forme algébrique à la forme exponentielle *(fils 2 et 3, Tle maths expertes)* ⭐ pivot vers le BUT
 
 > **Cours** (maillon partagé fils 2 et 3) : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)
 
@@ -296,7 +296,7 @@ flowchart LR
 
 # P2.12 · Loi binomiale, loi normale, échantillonnage *(fil 4, 1ère-Tle)*
 
-> **Chapitres écrits** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) (binomiale) et [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md) (normale/échantillonnage)
+> **Cours** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) (binomiale) et [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md) (normale/échantillonnage)
 
 - **Prérequis** : probas conditionnelles (P2.11), écart-type (P1.9).
 - **Extension** : **MSP, capabilité, tolérancement statistique** (F115 → métrologie-qualité, BUT) — le maillon vers le cœur du métier.
@@ -339,7 +339,7 @@ flowchart LR
     E --> B
 ```
 
-- **Exercice pivot** : résoudre par dichotomie $x^3 - 20 = 0$ à 0,01 près. *Rép. : $x \approx 2{,}71$ en 10 itérations.*
+- **Exercice pivot** : résoudre par dichotomie $x^3 - 20 = 0$ à 0,01 près. *Rép. : $x \approx 2{,}71$ en 7 itérations (sur [2 ; 3], car $1/2^7 < 0{,}01$).*
 - **Ressources vidéo et méthodes** : [YouTube — Yvan Monka, algorithmes](https://www.youtube.com/results?search_query=yvan+monka+algorithme+dichotomie) · [Maths-Cours — algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
 
 ---

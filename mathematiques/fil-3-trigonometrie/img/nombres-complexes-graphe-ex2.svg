@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Dans le plan complexe, à la même échelle : z = −2 + 2i (longueur 2√2 ≈ 2,8, angle 135°), z² = −8i (longueur 8, angle 270°) et z³ = 16 + 16i (longueur 16√2 ≈ 22,6, angle 405° = 45°)</title>
+<rect x="1" y="1" width="918" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">z, z², z³ : la longueur est élevée au cube, l'angle multiplié par 3</text>
+<line x1="364.0" y1="270.0" x2="650.0" y2="270.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<line x1="430.0" y1="380.0" x2="430.0" y2="61.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="288" font-size="13" fill="#374151" text-anchor="end" font-weight="bold" font-style="italic">Re</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438" y="65" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">Im</text>
+<line x1="518.0" y1="270.0" x2="518.0" y2="274.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="518" y="288" font-size="11" fill="#374151" text-anchor="middle">8</text>
+<line x1="430.0" y1="182.0" x2="426.0" y2="182.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="423" y="186" font-size="11" fill="#374151" text-anchor="end">8</text>
+<line x1="606.0" y1="270.0" x2="606.0" y2="274.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="606" y="288" font-size="11" fill="#374151" text-anchor="middle">16</text>
+<line x1="430.0" y1="94.0" x2="426.0" y2="94.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="423" y="98" font-size="11" fill="#374151" text-anchor="end">16</text>
+<line x1="430.0" y1="358.0" x2="434.0" y2="358.0" stroke="#1f2937" stroke-width="1"/>
+<line x1="606.0" y1="94.0" x2="606.0" y2="270.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="606.0" y1="94.0" x2="430.0" y2="94.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="430.0" y1="270.0" x2="408.0" y2="248.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="430.0" y1="270.0" x2="430.0" y2="358.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="430.0" y1="270.0" x2="606.0" y2="94.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M 470.0 270.0 A 40 40 0 0 0 401.7 241.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394" y="220" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">135°</text>
+<path d="M 494.0 270.0 A 64 64 0 0 0 475.3 224.7" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="248" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">45°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="253" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">z = −2 + 2i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="362" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">z² = −8i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616" y="98" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">z³ = 16 + 16i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="150" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">longueur : 2√2 → 8 → 16√2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="174" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">angle : 135° → 270° → 405°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="214" font-size="14" fill="#374151" text-anchor="start">405° = 360° + 45° : un tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="232" font-size="14" fill="#374151" text-anchor="start">complet plus 45°. La flèche</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="250" font-size="14" fill="#374151" text-anchor="start">de z³ pointe à 45°.</text>
+</svg>
