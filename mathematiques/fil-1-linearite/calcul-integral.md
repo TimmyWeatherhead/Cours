@@ -2,7 +2,7 @@
 titre: Calcul intégral (F211)
 niveau: avance
 tags: [but-gmp, F211, par parties, changement de variable, intégrale impropre, convergence]
-ordre: 7
+ordre: 8
 resume: Les techniques d'intégration du PPN — par parties, changement de variable, convergence des intégrales impropres — le moteur des calculs d'énergie et de la fiabilité.
 ---
 

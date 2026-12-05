@@ -2,7 +2,7 @@
 titre: Intégrales : de la vitesse à la distance, de la puissance à l'énergie
 niveau: intermediaire
 tags: [terminale, intégrale, primitive, aire, énergie, volume]
-ordre: 5
+ordre: 6
 resume: L'intégrale comme limite d'une somme — additionner ce qui varie — le chemin inverse de la dérivation, jusqu'aux intégrales doubles du BUT.
 ---
 
