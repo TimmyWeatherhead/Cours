@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Incertitude sur V : pied à coulisse 377 + 251 = 628 ; micromètre sur D 38 + 251 = 289 ; banc sur L 377 + 25 = 402 ; exigence 377</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="110.0" y1="307.1" x2="670.0" y2="307.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="264.3" x2="670.0" y2="264.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="221.4" x2="670.0" y2="221.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="178.6" x2="670.0" y2="178.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="135.7" x2="670.0" y2="135.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="92.9" x2="670.0" y2="92.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="50.0" x2="670.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="148.3" y="188.4" width="110" height="161.6" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<rect x="148.3" y="80.9" width="110" height="107.6" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.33333333333331" y="274.2142857142857" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">D : 377</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.33333333333331" y="139.64285714285714" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">L : 251</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.33333333333331" y="70.85714285714283" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">628 mm³</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.33333333333331" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pied à coulisse</text>
+<rect x="335.0" y="333.8" width="110" height="16.2" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<rect x="335.0" y="226.1" width="110" height="107.7" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="327.84285714285716" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">D : 38</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="284.99285714285713" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">L : 251</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="216.14285714285714" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">289 mm³</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">micromètre sur D</text>
+<rect x="521.7" y="188.4" width="110" height="161.6" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<rect x="521.7" y="177.7" width="110" height="10.8" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="274.2142857142857" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">D : 377</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="515.6666666666667" y="173.67142857142855" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">L : 25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="167.67142857142855" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">402 mm³</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.6666666666667" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">banc sur L</text>
+<line x1="110.0" y1="188.4" x2="670.0" y2="188.4" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="193.42857142857142" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">exigence</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="211.42857142857142" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">377 mm³</text>
+<line x1="106.0" y1="350.0" x2="684.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="354.0" x2="110.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="686" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">mm³</text>
+<line x1="107.0" y1="264.3" x2="113.0" y2="264.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="268.2857142857143" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="107.0" y1="178.6" x2="113.0" y2="178.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="182.57142857142858" font-size="12" fill="#374151" text-anchor="end">400</text>
+<line x1="107.0" y1="92.9" x2="113.0" y2="92.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="96.85714285714289" font-size="12" fill="#374151" text-anchor="end">600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="405" font-size="13" fill="#374151" text-anchor="middle">Améliorer la cote au carré (D) réduit la plus grosse part.</text>
+</svg>

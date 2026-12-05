@@ -1,124 +1,309 @@
 ---
 titre: Intégrales : de la vitesse à la distance, de la puissance à l'énergie
 niveau: intermediaire
-tags: [terminale, intégrale, primitive, aire, énergie, volume]
+tags: [terminale, intégrale, primitive, aire, valeur moyenne, énergie]
 ordre: 6
-resume: L'intégrale comme limite d'une somme — additionner ce qui varie — le chemin inverse de la dérivation, jusqu'aux intégrales doubles du BUT.
+resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la courbe, limite d'une somme de rectangles. Elle fait le chemin inverse de la dérivée, de la vitesse à la distance et de la puissance à l'énergie.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md) · [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : fonctions de plusieurs variables (F311), courbes (F411), calcul intégral (F211, BUT) — travail, énergie, volumes, centres de gravité
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [dérivées et différentielles (F111)](derivees-differentielles.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [équations différentielles](equations-differentielles.md)
 
 # Ce que la notion représente
 
-Dériver, c'est descendre : position → vitesse → accélération. Intégrer, c'est **remonter** : additionner la vitesse instantanée pour retrouver la distance.
+## Additionner ce qui varie
+
+Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur le graphe de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
+
+Mais à l'atelier, la vitesse et la puissance changent sans cesse. On ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale : **découper** la durée en tranches si fines que, dans chacune, la vitesse est presque constante ; dans chaque tranche, multiplier vitesse × durée (un petit rectangle) ; puis **additionner** toutes les tranches. Le total est l'**aire sous la courbe**.
+
+## Plus les tranches sont fines, plus c'est exact
+
+Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini : c'est l'aire exacte sous la courbe. On la note
+
+$$\int_a^b f(x)\,\mathrm{d}x$$
+
+Le signe $\int$ est un S allongé, pour « somme » ; $f(x)\,\mathrm{d}x$ rappelle un rectangle de hauteur $f(x)$ et de largeur minuscule $\mathrm{d}x$.
+
+## Intégrer, c'est dériver à l'envers
+
+Dériver faisait **descendre** : de la position à la vitesse. Intégrer fait **remonter** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue. Ce lien, le **théorème fondamental**, rend le calcul possible sans additionner une infinité de rectangles : il suffit de trouver une fonction $F$ dont la dérivée est $f$, une **primitive**.
 
 ```mermaid
-flowchart LR
-    A["Aire sous la courbe<br/>de a à b"] --> B["1 rectangle<br/>(approximation grossière)"] --> C["10 rectangles"] --> D["1000 rectangles"] --> E["= l'intégrale<br/>(l'erreur tend vers 0)"]
+flowchart TB
+    V["Grandeur qui varie :<br/>vitesse, puissance"] --> R["Découper en tranches :<br/>rectangles"]
+    R --> S["Additionner :<br/>somme des aires"]
+    S --> I["Tranches infiniment fines :<br/>l'intégrale"]
+    I --> F["Calcul exact :<br/>F(b) − F(a), avec F′ = f"]
 ```
 
-La vitesse varie à chaque instant : impossible de multiplier "vitesse × temps". L'intégrale découpe le temps en tranches minuscules, multiplie dans chaque tranche, et **additionne** — quand les tranches deviennent infiniment fines, le résultat devient exact.
+> **À retenir** : l'intégrale **additionne une grandeur qui varie**. C'est l'aire sous la courbe. Distance = intégrale de la vitesse, énergie = intégrale de la puissance. On la calcule avec une primitive, la fonction dont la dérivée est celle qu'on intègre.
 
-```mermaid
-flowchart LR
-    V["vitesse v(t)"] -- "intègre ↑" --> X["distance x(t)"]
-    X -- "dérive ↓" --> V
-    P["puissance P(t)"] -- "intègre ↑" --> W["énergie W = ∫ P dt"]
-```
+# Les formules
 
-> **À retenir** : l'intégrale **additionne un flux qui varie**. Distance = ∫ vitesse, énergie = ∫ puissance, volume = ∫ aires.
+## L'intégrale comme limite d'une somme
 
-# La formule
+On découpe $[a \,; b]$ en $n$ tranches de largeur $h = \frac{b - a}{n}$, et on prend la hauteur au milieu $m_i$ de chaque tranche :
 
-$$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a) \quad \text{où } F' = f \text{ (primitive de } f\text{)}$$
+$$S_n = h \times \big(f(m_1) + f(m_2) + \dots + f(m_n)\big)$$
 
-$$\int_a^b x^n\,\mathrm{d}x = \left[\frac{x^{n+1}}{n+1}\right]_a^b \qquad \int_a^b e^{kt}\,\mathrm{d}t = \left[\frac{e^{kt}}{k}\right]_a^b \qquad \int_a^b \cos t\,\mathrm{d}t = [\sin t]_a^b$$
+$$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
+
+**Ce que cela représente.** Le dessin découpe la vitesse $v(t) = 6t - 0{,}3t^2$ sur $[0 \,; 10]$. Avec 2 rectangles de 5 min, de hauteurs $v(2{,}5) = 13{,}125$ et $v(7{,}5) = 28{,}125$, la somme vaut $5 \times 41{,}25 = 206{,}25$. Avec 5 rectangles de 2 min, $S_5 = 201$. Avec 20 rectangles, $S_{20} \approx 200{,}06$. Les sommes se rapprochent de **200**, l'aire exacte.
+
+![La vitesse v(t) = 6t − 0,3t² sur [0 ; 10] découpée en 2, 5 et 20 rectangles : les sommes valent 206,25, puis 201, puis 200,06, et se rapprochent de l'aire exacte 200](img/integ-rectangles.svg)
+
+## Le théorème fondamental
+
+Si $F$ est une primitive de $f$, c'est-à-dire $F' = f$ :
+
+$$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
+
+On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
+
+**Ce que cela représente.** Appelons $A(x)$ l'aire sous la courbe de $a$ jusqu'à $x$. Si on avance $x$ d'une petite quantité $h$, l'aire gagne une bande presque rectangulaire de hauteur $f(x)$ et de largeur $h$ (dessin) :
+
+$$A(x + h) - A(x) \approx f(x) \times h$$
+
+Le taux de variation de l'aire est donc $f(x)$ : **la dérivée de l'aire est la courbe elle-même**. L'aire est une primitive de $f$, d'où la formule.
+
+![L'aire A(x) sous la courbe f de a à x ; quand x avance de h, l'aire gagne une bande de hauteur f(x) et de largeur h : A(x + h) − A(x) ≈ f(x) × h, donc A′(x) = f(x)](img/integ-fondamental.svg)
+
+## Les primitives à connaître
+
+On les retrouve en lisant le tableau des dérivées à l'envers, et on vérifie toujours en dérivant.
+
+| Fonction $f$ | Une primitive $F$ | Vérification |
+|---|---|---|
+| $k$ (constante) | $k\,x$ | $(kx)' = k$ |
+| $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ | on abaisse $n + 1$ et on divise : $x^n$ |
+| $\dfrac{1}{x}$ ($x > 0$) | $\ln x$ | |
+| $e^{k t}$ | $\dfrac{e^{k t}}{k}$ | $\left(\frac{e^{kt}}{k}\right)' = e^{kt}$ |
+| $\cos t$ | $\sin t$ | |
+| $\sin t$ | $-\cos t$ | |
+
+L'intégrale est **linéaire**, et elle se découpe (relation de Chasles) :
+
+$$\int_a^b \big(\alpha f + \beta g\big) = \alpha \int_a^b f + \beta \int_a^b g$$
+
+$$\int_a^b f = \int_a^c f + \int_c^b f$$
+
+## La valeur moyenne
+
+La valeur moyenne de $f$ sur $[a \,; b]$ est la hauteur du rectangle qui a la même aire :
+
+$$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
+
+**Ce que cela représente.** Pour le plateau, $\mu = \frac{200}{10} = 20$ m/min : le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
+
+## Aire au-dessus et en dessous de l'axe
+
+Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 2).
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $\int_a^b$ | "somme de $a$ à $b$" | de $t = 0$ à $t = 10$ min |
-| $f(x)\,\mathrm{d}x$ | le flux à additionner (valeur × tranche) | vitesse × durée |
-| $F$ | primitive : la fonction dont $f$ est la dérivée | la position quand $f$ est la vitesse |
+| $\int_a^b$ | somme de $a$ à $b$ | de $t = 0$ à $t = 10$ min |
+| $f(x)\,\mathrm{d}x$ | un rectangle : valeur × tranche | vitesse × petite durée |
+| $F$ | primitive : $F' = f$ | la position, quand $f$ est la vitesse |
 | $F(b) - F(a)$ | le résultat de la somme | distance parcourue, énergie consommée |
+| $\mu$ | valeur moyenne | vitesse moyenne, puissance moyenne |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Dérivation : descendre<br/>position → vitesse → accélération"] --> N["Intégration : remonter<br/>accélération → vitesse → position"] --> E1["Fonctions de plusieurs<br/>variables (F311, BUT)"]
-    N --> E2["Intégrales doubles et triples :<br/>volumes, centres de gravité"]
-    N --> E3["Courbes : longueur d'arc<br/>(F411, BUT)"]
+flowchart TB
+    D["Dérivation :<br/>descendre"] --> I["Intégration :<br/>remonter"]
+    E["Exponentielle"] --> I
+    I --> C["Calcul intégral (F211) :<br/>par parties, impropres"]
+    I --> P["Plusieurs variables (F311) :<br/>volumes"]
+    I --> A["Courbes (F411) :<br/>longueur d'arc"]
+    I --> Q["Équations<br/>différentielles"]
 ```
 
-La dérivation du chapitre [dérivation-vitesse](derivation-vitesse.md) donnait la vitesse instantanée. L'intégrale est **l'opération inverse** — et le théorème fondamental ci-dessus est ce qui rend le calcul praticable : pas besoin d'additionner une infinité de rectangles, il suffit de connaître une primitive. C'est le maillon qui prépare les intégrales doubles/triples de la fiche F311 (volumes, centres de gravité) et la longueur d'arc de la fiche F411.
+La [dérivation](derivation-vitesse.md) donnait la vitesse à partir de la position ; l'intégrale fait le chemin inverse. Elle s'applique aussi à l'[exponentielle](exponentielle-logarithme.md), indispensable pour les énergies de démarrage et les refroidissements.
+
+Au BUT, le [calcul intégral (F211)](calcul-integral.md) ajoute des techniques (intégration par parties, intégrales sur un intervalle infini pour la fiabilité) ; les [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md) passent de l'aire sous une courbe au **volume sous une surface** ; les [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) additionnent de petits morceaux d'arc pour mesurer la longueur d'une trajectoire d'outil.
 
 # Exemple travaillé
 
-La vitesse d'un plateau est $v(t) = 6t - 0{,}3t^2$ (m/min) pendant 10 min.
+**La distance parcourue par un plateau.** La vitesse d'un plateau de convoyeur, en m/min, est $v(t) = 6t - 0{,}3t^2$ pendant 10 minutes. Quelle distance parcourt-il ?
 
-1. **Primitive** : $X(t) = 3t^2 - 0{,}1t^3$ (on vérifie : $X'(t) = 6t - 0{,}3t^2$ ✓).
-2. **Distance parcourue** :
+**Étape 1, chercher une primitive.** Pour $6t$, on prend $3t^2$ ; pour $0{,}3\,t^2$, on prend $0{,}1\,t^3$ :
 
-$$\int_0^{10} v(t)\,\mathrm{d}t = X(10) - X(0) = 300 - 100 = 200 \text{ m}$$
+$$X(t) = 3t^2 - 0{,}1\,t^3$$
 
-3. **Vérification par rectangles** : 2 rectangles de 5 min, de hauteurs $v(2{,}5) \approx 13{,}1$ et $v(7{,}5) \approx 28{,}1$ m/min, donnent $5 \times (13{,}1 + 28{,}1) \approx 206$ m. Avec plus de rectangles, la somme se rapproche de 200 m.
+Vérification : $X'(t) = 6t - 0{,}3\,t^2 = v(t)$ ✓.
+
+**Étape 2, calculer l'intégrale.**
+
+$$\int_0^{10} v(t)\,\mathrm{d}t = X(10) - X(0) = (300 - 100) - 0 = 200 \text{ m}$$
+
+**Étape 3, la vitesse moyenne.**
+
+$$\mu = \frac{200}{10} = 20 \text{ m/min}$$
+
+**Étape 4, contrôler par des rectangles.** Un petit programme refait la somme avec de plus en plus de tranches :
+
+```python run
+def v(t):
+    return 6 * t - 0.3 * t**2
+
+for n in [2, 5, 20, 100]:
+    h = 10 / n
+    S = h * sum(v((i + 0.5) * h) for i in range(n))
+    print(f"{n:>4} rectangles : {S:.3f} m")
+```
+
+![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
+
+**Sur le graphe.** Panneau 1 : la zone bleue sous la courbe vaut 200 m. Le rectangle orange de hauteur 20 m/min a la même aire : la courbe dépasse le rectangle de 4,2 à 10 min, et passe en dessous au début, et les deux écarts se compensent. Panneau 2 : la position $X(t)$ monte de 0 à 200 m ; sa pente à chaque instant est la vitesse du panneau 1 (en $t = 5$ : $v(5) = 30 - 7{,}5 = 22{,}5$ m/min). Dériver la courbe de droite donne celle de gauche ; intégrer celle de gauche donne celle de droite.
 
 # Pièges classiques
 
-> **Piège classique** : oublier de diviser par le nouvel exposant. $\int t^2\,\mathrm{d}t = \frac{t^3}{3}$, pas $t^3$. Le réflexe : dériver le résultat pour vérifier qu'on retrouve l'intégrande.
+> **Piège classique** : oublier de diviser par le nouvel exposant. Une primitive de $t^2$ est $\frac{t^3}{3}$, pas $t^3$. Le réflexe : dériver le résultat pour vérifier qu'on retrouve la fonction de départ.
 
-> **Piège n°2** : oublier le facteur $\frac{1}{k}$ pour l'exponentielle. $\int e^{kt}\,\mathrm{d}t = \frac{e^{kt}}{k}$, pas $e^{kt}$ — et pour $k < 0$ (décroissance), ne pas perdre le signe.
+> **Piège n°2** : oublier le facteur $\frac{1}{k}$ pour l'exponentielle. Une primitive de $e^{-t/2}$ est $\frac{e^{-t/2}}{-1/2} = -2\,e^{-t/2}$ : le signe moins et le facteur 2 comptent tous les deux.
 
-> **Piège n°3** : intégrer une vitesse qui change de signe sans découper. Si $v(t)$ devient négative, $\int v\,\mathrm{d}t$ donne le **déplacement** (avec recul), pas la **distance** parcourue : il faut intégrer $|v(t)|$ en découpant aux changements de signe.
+> **Piège n°3** : intégrer une vitesse qui change de signe sans découper. Si $v$ devient négative, $\int v$ donne le **déplacement** final, pas la **distance** parcourue. Pour la distance (usure d'un guidage, temps de cycle), on découpe aux instants où $v = 0$ et on additionne les valeurs absolues.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Primitives de base
+## Exercice 1 — Primitives et aires
 
-Trouver une primitive de : $f(x) = x^3$ ; $g(t) = e^{-0{,}5t}$ ; $h(t) = 4\cos t$.
-
-**Solution**
-
-- $F(x) = \dfrac{x^4}{4}$ (vérif : $F' = x^3$ ✓)
-- $G(t) = -2\,e^{-0{,}5t}$ (vérif : $G' = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$ ✓)
-- $H(t) = 4\sin t$
-
-## Exercice 2 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
-
-**Énoncé.** La puissance absorbée d'une presse pendant un cycle de 8 s suit $P(t) = 15\,e^{-t/2}$ (kW).
-
-1. Énergie consommée sur le cycle complet (0 à 8 s), en kJ.
-2. La facturation se fait en kWh : convertir ($1$ kWh $= 3\,600$ kJ) et estimer le coût pour 10 000 cycles à 0,15 €/kWh.
-3. Le motoriste annonce "15 kW × 8 s = 120 kJ par cycle". Critiquer.
+1. Trouver une primitive de $f(x) = x^3$, de $g(t) = e^{-0{,}5\,t}$ et de $h(t) = 4\cos t$.
+2. Calculer $\displaystyle\int_0^2 x^3\,\mathrm{d}x$, $\displaystyle\int_0^2 e^{-0{,}5\,t}\,\mathrm{d}t$ et $\displaystyle\int_0^{\pi/2} 4\cos t\,\mathrm{d}t$.
 
 **Solution**
 
-1. $\int_0^8 15\,e^{-t/2}\,\mathrm{d}t = 15 \times [-2\,e^{-t/2}]_0^8 = 30\,(1 - e^{-4}) \approx 29{,}45$ kJ.
-2. $29{,}45/3600 \approx 0{,}00818$ kWh par cycle → 81,8 kWh pour 10 000 cycles → **≈ 12,3 €**.
-3. C'est environ 4 fois trop : la puissance **décroît exponentiellement**, elle ne reste pas à 15 kW pendant les 8 s. Multiplier le pic par la durée surestime de $120 - 29{,}45 \approx 90{,}5$ kJ par cycle, soit environ 250 kWh sur 10 000 cycles. Intégrer $P(t)$ au lieu de multiplier le pic par la durée, c'est précisément le rôle de l'intégrale.
+1. **Primitives, vérifiées en dérivant.**
+
+   $$F(x) = \frac{x^4}{4}$$
+
+   $$G(t) = \frac{e^{-0{,}5\,t}}{-0{,}5} = -2\,e^{-0{,}5\,t}$$
+
+   $$H(t) = 4\sin t$$
+
+   Vérification pour $G$ : $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5\,t} = e^{-0{,}5\,t}$ ✓.
+
+2. **$F(b) - F(a)$.**
+
+   $$\int_0^2 x^3\,\mathrm{d}x = \frac{2^4}{4} - 0 = 4$$
+
+   $$\int_0^2 e^{-0{,}5\,t}\,\mathrm{d}t = -2\,e^{-1} + 2 = 2\,(1 - e^{-1}) \approx 1{,}264$$
+
+   $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4\sin\frac{\pi}{2} - 4\sin 0 = 4$$
+
+![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
+
+**Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle $\frac{\pi}{2} \times 4 \approx 6{,}28$.
+
+## Exercice 2 — Navette qui dépasse puis recule
+
+La navette d'un magasin automatique va vers un emplacement, le dépasse, puis revient. Sa vitesse est $v(t) = 30 - 10\,t$ (m/min) pendant 5 min.
+
+1. À quel instant la navette s'arrête-t-elle pour repartir en arrière ?
+2. Calculer son déplacement final (position d'arrivée par rapport au départ).
+3. Calculer la distance totale parcourue (qui compte pour l'usure du rail).
+
+**Solution**
+
+1. **Vitesse nulle.** $30 - 10\,t = 0$ pour $t = 3$ min. Avant, $v > 0$ (aller) ; après, $v < 0$ (retour).
+
+2. **Déplacement : on intègre $v$ sans découper.** Une primitive est $X(t) = 30\,t - 5\,t^2$ :
+
+   $$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25 \text{ m}$$
+
+3. **Distance : on découpe en $t = 3$.**
+
+   $$\int_0^3 v(t)\,\mathrm{d}t = X(3) - X(0) = 90 - 45 = 45 \text{ m}$$
+
+   $$\int_3^5 v(t)\,\mathrm{d}t = X(5) - X(3) = 25 - 45 = -20 \text{ m}$$
+
+   La navette fait 45 m à l'aller et 20 m au retour : **distance 65 m**, pour un déplacement de 25 m.
+
+![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
+
+**Sur le graphe.** Panneau 1 : le triangle bleu au-dessus de l'axe (aire 45) est l'aller ; le triangle orange en dessous (aire 20) est le retour, compté négativement par l'intégrale : $45 - 20 = 25$. Panneau 2 : la position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m. La distance parcourue se lit en additionnant la montée (45) et la descente (20).
+
+## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
+
+**Énoncé.** La puissance absorbée par une presse pendant un cycle de 8 s suit $P(t) = 15\,e^{-t/2}$ (kW, $t$ en s) : un pic au démarrage, puis une décroissance.
+
+![Presse hydraulique : moteur, pompe et vérin au-dessus d'une matrice ; un wattmètre enregistre la puissance absorbée pendant le cycle de 8 s, avec un pic de 15 kW au démarrage](img/integ-presse.svg)
+
+1. Calculer l'énergie consommée par cycle, en kJ.
+2. Convertir en kWh (1 kWh = 3 600 kJ) et chiffrer le coût de 10 000 cycles à 0,15 €/kWh.
+3. Le fournisseur avait estimé « 15 kW × 8 s = 120 kJ par cycle ». Critiquer.
+4. Une servo-presse concurrente a un pic plus élevé, $P_2(t) = 20\,e^{-t}$ (kW). L'atelier fait un million de cycles par an. Laquelle choisir pour l'énergie ?
+
+**Solution**
+
+1. **Intégrer la puissance.** Une primitive de $15\,e^{-t/2}$ est $-30\,e^{-t/2}$ :
+
+   $$W = \int_0^8 15\,e^{-t/2}\,\mathrm{d}t = \Big[-30\,e^{-t/2}\Big]_0^8 = 30\,(1 - e^{-4}) \approx 29{,}45 \text{ kJ}$$
+
+2. **Conversion.**
+
+   $$\frac{29{,}45}{3\,600} \approx 0{,}00818 \text{ kWh par cycle}$$
+
+   Pour 10 000 cycles : 81,8 kWh, soit $81{,}8 \times 0{,}15 \approx 12{,}3$ €.
+
+3. **Le pic n'est pas la moyenne.** Multiplier le pic par la durée revient à prendre le rectangle de hauteur 15 kW : c'est **4 fois trop**. La puissance moyenne réelle est
+
+   $$\mu = \frac{29{,}45}{8} \approx 3{,}7 \text{ kW}$$
+
+4. **Servo-presse.** Une primitive de $20\,e^{-t}$ est $-20\,e^{-t}$ :
+
+   $$W_2 = \int_0^8 20\,e^{-t}\,\mathrm{d}t = 20\,(1 - e^{-8}) \approx 19{,}99 \text{ kJ}$$
+
+   Malgré un pic plus haut (20 kW contre 15), elle consomme 9,46 kJ de moins par cycle. Sur un million de cycles :
+
+   $$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+
+   soit environ **394 € par an**.
+
+```python run
+from math import exp
+W1 = 30 * (1 - exp(-4))      # kJ, presse actuelle
+W2 = 20 * (1 - exp(-8))      # kJ, servo-presse
+gain_kWh = (W1 - W2) * 1e6 / 3600
+print(f"W1 = {W1:.2f} kJ, W2 = {W2:.2f} kJ")
+print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
+```
+
+![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)
+
+**Sur le graphe.** Le rectangle pointillé (120 kJ) est l'estimation du fournisseur : il couvre bien plus que l'aire sous la courbe bleue (29,45 kJ). La courbe orange de la servo-presse part plus haut, mais retombe beaucoup plus vite : son aire (19,99 kJ) est plus petite. **C'est l'aire qui se paie, pas le pic.**
+
+**Décision : on choisit la servo-presse, qui économise environ 2 600 kWh et 394 € par an malgré son pic de puissance plus élevé (à vérifier : l'abonnement électrique doit accepter le pic de 20 kW).**
 
 # Ce qu'il faut retenir
 
-- $\int_a^b f = F(b) - F(a)$ avec $F' = f$ : intégrer = dériver à l'envers.
-- Image mentale : l'aire sous la courbe découpée en rectangles de plus en plus fins.
-- En mécanique : $\text{distance} = \int v$, $\text{énergie} = \int P$, $\text{volume} = \int A$.
-- Vitesse négative → intégrer la valeur absolue pour une distance.
-- Au BUT : intégrales doubles/triples (F311) pour volumes et centres de gravité, longueur d'arc (F411).
+- L'intégrale est l'aire sous la courbe, limite des sommes de rectangles ; on la calcule avec une primitive :
+  - $\boldsymbol{\displaystyle\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)}$, avec $\boldsymbol{F' = f}$
+- Les primitives à connaître :
+  - $\boldsymbol{x^n \;\to\; \dfrac{x^{n+1}}{n+1}}$
+  - $\boldsymbol{e^{kt} \;\to\; \dfrac{e^{kt}}{k}}$
+- La valeur moyenne est la hauteur du rectangle de même aire :
+  - $\boldsymbol{\mu = \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,\mathrm{d}x}$
+- Distance = intégrale de la vitesse ; énergie = intégrale de la puissance ; si la vitesse change de signe, on découpe.
+- Image mentale : l'aire sous la courbe, découpée en rectangles de plus en plus fins.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Intégrer une puissance | $\int x^n\,\mathrm{d}x = \frac{x^{n+1}}{n+1}$ | La formule |
-| Intégrer une exponentielle | $\int e^{kt}\,\mathrm{d}t = \frac{e^{kt}}{k}$ | La formule |
-| Distance à partir d'une vitesse | $x = \int v\,\mathrm{d}t$ | Exemple travaillé |
-| Énergie à partir d'une puissance | $W = \int P\,\mathrm{d}t$ | Exercice 2 |
-| Vérifier une primitive | dériver le résultat | Pièges classiques |
+| Calculer une intégrale | primitive, puis $F(b) - F(a)$ | Exemple travaillé |
+| Intégrer une puissance, une exponentielle | $\frac{x^{n+1}}{n+1}$, $\frac{e^{kt}}{k}$ | Exercice 1 |
+| Approcher une intégrale numériquement | somme de rectangles au milieu | Exemple travaillé |
+| Distance à partir d'une vitesse | $\int \lvert v \rvert$, découpé aux arrêts | Exercice 2 |
+| Énergie à partir d'une puissance | $W = \int P\,\mathrm{d}t$ | Exercice 3 |
+| Valeur moyenne | $\mu = \frac{1}{b-a}\int_a^b f$ | Les formules, exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Intégrales (Tle)](https://www.youtube.com/results?search_query=yvan+monka+int%C3%A9grales+terminale)
-- [Yvan Monka — Primitives](https://www.youtube.com/results?search_query=yvan+monka+primitives+terminale)
+- [YouTube — intégrale et aire sous la courbe, terminale](https://www.youtube.com/results?search_query=int%C3%A9grale+aire+sous+la+courbe+terminale)
+- [YouTube — primitives, terminale](https://www.youtube.com/results?search_query=primitives+terminale+cours)
+- [YouTube — valeur moyenne d'une fonction](https://www.youtube.com/results?search_query=valeur+moyenne+fonction+int%C3%A9grale+terminale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
