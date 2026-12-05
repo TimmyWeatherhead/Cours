@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Bras de levier : force perpendiculaire puis inclinée de 60°</title>
+<rect x="1" y="1" width="898" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="40" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Force à angle droit du manche</text>
+<line x1="70.0" y1="220.0" x2="295.0" y2="220.0" stroke="#6b7280" stroke-width="14"/>
+<polygon points="83.9,212.0 70.0,204.0 56.1,212.0 56.1,228.0 70.0,236.0 83.9,228.0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="70.0" cy="220.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="225" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<circle cx="295.0" cy="220.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="303.0" y="208" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<line x1="295.0" y1="220.0" x2="295.0" y2="337.0" stroke="#ea580c" stroke-width="4" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="341.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 80 N</text>
+<line x1="70.0" y1="180.0" x2="295.0" y2="180.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.5" y="172.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 0,25 m</text>
+<path d="M283.0,220.0 L283.0,232.0 L295.0,232.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="390" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">M = 0,25 × 80 = 20 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="40" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Force inclinée de 60°</text>
+<line x1="490.0" y1="220.0" x2="715.0" y2="220.0" stroke="#6b7280" stroke-width="14"/>
+<polygon points="503.9,212.0 490.0,204.0 476.1,212.0 476.1,228.0 490.0,236.0 503.9,228.0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="490.0" cy="220.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468" y="225" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<circle cx="715.0" cy="220.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="723.0" y="208" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<line x1="715.0" y1="220.0" x2="773.5" y2="321.3" stroke="#ea580c" stroke-width="4" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="783.5" y="325.3249722427793" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 80 N</text>
+<line x1="645.2" y1="99.2" x2="715.0" y2="220.0" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="490.0" y1="220.0" x2="658.8" y2="122.6" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M653.8,113.9 L645.1,118.9 L650.1,127.6" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="658.8" cy="122.6" r="4" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="664.75" y="114.57214207425064" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">H</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="564.375" y="161.2860710371253" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">d = 0,217 m</text>
+<line x1="715.0" y1="220.0" x2="785.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M759.0,220.0 A44,44 0 0,1 737.0,258.1" fill="none" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765.0" y="250" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">60°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="384" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 0,25 × sin 60° ≈ 0,217 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="410" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">M = 0,217 × 80 ≈ 17,3 N·m</text>
+</svg>

@@ -2,54 +2,50 @@
 <title id="t">Bon ordre et mauvais ordre : écart de 51,8 mm</title>
 <rect x="1" y="1" width="718" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
-<line x1="88.1" y1="340.0" x2="88.1" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="160.3" y1="340.0" x2="160.3" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="232.6" y1="340.0" x2="232.6" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="304.8" y1="340.0" x2="304.8" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="377.1" y1="340.0" x2="377.1" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="449.4" y1="340.0" x2="449.4" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="521.6" y1="340.0" x2="521.6" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="70.0" y1="319.5" x2="630.0" y2="319.5" stroke="#eef0f3" stroke-width="1"/>
-<line x1="70.0" y1="237.3" x2="630.0" y2="237.3" stroke="#eef0f3" stroke-width="1"/>
-<line x1="70.0" y1="155.1" x2="630.0" y2="155.1" stroke="#eef0f3" stroke-width="1"/>
-<line x1="70.0" y1="72.9" x2="630.0" y2="72.9" stroke="#eef0f3" stroke-width="1"/>
-<line x1="66.0" y1="319.5" x2="644.0" y2="319.5" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<line x1="88.1" y1="344.0" x2="88.1" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646" y="324.45205479452056" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">X (mm)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96.06451612903226" y="34" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Y (mm)</text>
-<line x1="160.3" y1="316.5" x2="160.3" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.32258064516128" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">20</text>
-<line x1="232.6" y1="316.5" x2="232.6" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.58064516129033" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">40</text>
-<line x1="304.8" y1="316.5" x2="304.8" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.8387096774194" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">60</text>
-<line x1="377.1" y1="316.5" x2="377.1" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.09677419354836" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">80</text>
-<line x1="449.4" y1="316.5" x2="449.4" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.3548387096774" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">100</text>
-<line x1="521.6" y1="316.5" x2="521.6" y2="322.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.6129032258063" y="337.45205479452056" font-size="12" fill="#374151" text-anchor="middle">120</text>
-<line x1="85.1" y1="237.3" x2="91.1" y2="237.3" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="241.26027397260276" font-size="12" fill="#374151" text-anchor="end">20</text>
-<line x1="85.1" y1="155.1" x2="91.1" y2="155.1" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="159.06849315068493" font-size="12" fill="#374151" text-anchor="end">40</text>
-<line x1="85.1" y1="72.9" x2="91.1" y2="72.9" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="76.8767123287671" font-size="12" fill="#374151" text-anchor="end">60</text>
-<path d="M160.3,319.5 A72.25806451612902,72.25806451612902 0 0,0 150.6,283.3" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
-<line x1="150.6" y1="278.4" x2="511.9" y2="278.4" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
-<line x1="160.3" y1="319.5" x2="521.6" y2="319.5" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ak)"/>
-<path d="M521.6,319.5 A433.5483870967741,433.5483870967741 0 0,0 463.5,102.7" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ak)"/>
-<line x1="511.9" y1="278.4" x2="463.5" y2="72.9" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)" marker-start="url(#av)"/>
-<circle cx="160.3" cy="319.5" r="5" fill="#1f2937"/>
-<circle cx="150.6" cy="278.4" r="5" fill="#059669"/>
-<circle cx="511.9" cy="278.4" r="5" fill="#059669"/>
-<circle cx="463.5" cy="72.9" r="5" fill="#dc2626"/>
-<circle cx="521.6" cy="319.5" r="5" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.32258064516128" y="341.45205479452056" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">p (20 ; 0)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.64183562829493" y="266.35616438356163" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">(17,32 ; 10)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.9321582089401" y="272.35616438356163" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">bon : (117,32 ; 10)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.5284331246082" y="66.8767123287671" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">faux : (103,92 ; 60)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="527.6129032258063" y="341.45205479452056" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">(120 ; 0)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="497.7302956667742" y="179.61643835616442" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">écart 51,8 mm</text>
+<line x1="88.1" y1="321.9" x2="88.1" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="160.3" y1="321.9" x2="160.3" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="232.6" y1="321.9" x2="232.6" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="304.8" y1="321.9" x2="304.8" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="377.1" y1="321.9" x2="377.1" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="449.4" y1="321.9" x2="449.4" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="521.6" y1="321.9" x2="521.6" y2="58.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="70.0" y1="303.8" x2="630.0" y2="303.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="70.0" y1="231.5" x2="630.0" y2="231.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="70.0" y1="159.3" x2="630.0" y2="159.3" stroke="#eef0f3" stroke-width="1"/>
+<line x1="70.0" y1="87.0" x2="630.0" y2="87.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="66.0" y1="303.8" x2="644.0" y2="303.8" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="88.1" y1="325.9" x2="88.1" y2="46.1" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="308.80645161290323" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">X (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96.06451612903226" y="52.12903225806451" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Y (mm)</text>
+<line x1="232.6" y1="300.8" x2="232.6" y2="306.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.58064516129033" y="321.80645161290323" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="304.8" y1="300.8" x2="304.8" y2="306.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.8387096774194" y="321.80645161290323" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<line x1="377.1" y1="300.8" x2="377.1" y2="306.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.09677419354836" y="321.80645161290323" font-size="12" fill="#374151" text-anchor="middle">80</text>
+<line x1="449.4" y1="300.8" x2="449.4" y2="306.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.3548387096774" y="321.80645161290323" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<line x1="85.1" y1="231.5" x2="91.1" y2="231.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="235.5483870967742" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="85.1" y1="159.3" x2="91.1" y2="159.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="163.29032258064515" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="85.1" y1="87.0" x2="91.1" y2="87.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.06451612903226" y="91.03225806451613" font-size="12" fill="#374151" text-anchor="end">60</text>
+<path d="M160.3,303.8 A72.25806451612902,72.25806451612902 0 0,0 150.6,267.7" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="150.6" y1="267.7" x2="511.9" y2="267.7" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="160.3" y1="303.8" x2="521.6" y2="303.8" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ak)"/>
+<path d="M521.6,303.8 A433.5483870967741,433.5483870967741 0 0,0 463.5,87.0" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ak)"/>
+<line x1="511.9" y1="267.7" x2="463.5" y2="87.0" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)" marker-start="url(#av)"/>
+<circle cx="160.3" cy="303.8" r="5" fill="#1f2937"/>
+<circle cx="150.6" cy="267.7" r="5" fill="#059669"/>
+<circle cx="511.9" cy="267.7" r="5" fill="#059669"/>
+<circle cx="463.5" cy="87.0" r="5" fill="#dc2626"/>
+<circle cx="521.6" cy="303.8" r="5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.32258064516128" y="325.80645161290323" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">p (20 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.64183562829493" y="255.67741935483872" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">(17,32 ; 10)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.9321582089401" y="261.6774193548387" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">bon : (117,32 ; 10)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.5284331246082" y="81.03225806451613" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">faux : (103,92 ; 60)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="527.6129032258063" y="325.80645161290323" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">(120 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="497.7302956667742" y="181.35483870967747" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">écart 51,8 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="385" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">vert : rotation (arc de rayon 20) puis translation ; rouge : translation puis rotation (arc de rayon 120)</text>
 </svg>
