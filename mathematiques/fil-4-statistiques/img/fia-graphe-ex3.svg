@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Courroie Weibull β = 3, η = 5 000 h : risque de casse et coût par heure</title>
+<rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="60.0" y1="247.5" x2="400.0" y2="247.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="60.0" y1="185.0" x2="400.0" y2="185.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="60.0" y1="122.5" x2="400.0" y2="122.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="60.0" y1="60.0" x2="400.0" y2="60.0" stroke="#eef0f3" stroke-width="1"/>
+<polyline points="60.0,310.0 61.7,310.0 63.4,310.0 65.1,310.0 66.8,310.0 68.5,310.0 70.2,310.0 71.9,310.0 73.6,310.0 75.3,310.0 77.0,309.9 78.7,309.9 80.4,309.9 82.1,309.9 83.8,309.9 85.5,309.8 87.2,309.8 88.9,309.7 90.6,309.7 92.3,309.6 94.0,309.6 95.7,309.5 97.4,309.4 99.1,309.3 100.8,309.3 102.5,309.2 104.2,309.1 105.9,308.9 107.6,308.8 109.3,308.7 111.0,308.5 112.7,308.4 114.4,308.2 116.1,308.1 117.8,307.9 119.5,307.7 121.2,307.5 122.9,307.3 124.6,307.1 126.3,306.8 128.0,306.6 129.7,306.3 131.4,306.0 133.1,305.7 134.8,305.4 136.5,305.1 138.2,304.8 139.9,304.5 141.6,304.1 143.3,303.7 145.0,303.3 146.7,302.9 148.4,302.5 150.1,302.1 151.8,301.6 153.5,301.2 155.2,300.7 156.9,300.2 158.6,299.7 160.3,299.2 162.0,298.6 163.7,298.0 165.4,297.5 167.1,296.9 168.8,296.2 170.5,295.6 172.2,294.9 173.9,294.3 175.6,293.6 177.3,292.9 179.0,292.1 180.7,291.4 182.4,290.6 184.1,289.9 185.8,289.0 187.5,288.2 189.2,287.4 190.9,286.5 192.6,285.6 194.3,284.7 196.0,283.8 197.7,282.9 199.4,281.9 201.1,281.0 202.8,280.0 204.5,278.9 206.2,277.9 207.9,276.9 209.6,275.8 211.3,274.7 213.0,273.6 214.7,272.4 216.4,271.3 218.1,270.1 219.8,268.9 221.5,267.7 223.2,266.5 224.9,265.3 226.6,264.0 228.3,262.7 230.0,261.4 231.7,260.1 233.4,258.8 235.1,257.4 236.8,256.1 238.5,254.7 240.2,253.3 241.9,251.9 243.6,250.4 245.3,249.0 247.0,247.5 248.7,246.1 250.4,244.6 252.1,243.1 253.8,241.5 255.5,240.0 257.2,238.4 258.9,236.9 260.6,235.3 262.3,233.7 264.0,232.1 265.7,230.5 267.4,228.9 269.1,227.3 270.8,225.6 272.5,224.0 274.2,222.3 275.9,220.6 277.6,218.9 279.3,217.2 281.0,215.5 282.7,213.8 284.4,212.1 286.1,210.4 287.8,208.7 289.5,206.9 291.2,205.2 292.9,203.5 294.6,201.7 296.3,200.0 298.0,198.2 299.7,196.5 301.4,194.7 303.1,192.9 304.8,191.2 306.5,189.4 308.2,187.6 309.9,185.9 311.6,184.1 313.3,182.4 315.0,180.6 316.7,178.8 318.4,177.1 320.1,175.3 321.8,173.6 323.5,171.8 325.2,170.1 326.9,168.4 328.6,166.6 330.3,164.9 332.0,163.2 333.7,161.5 335.4,159.8 337.1,158.1 338.8,156.4 340.5,154.7 342.2,153.1 343.9,151.4 345.6,149.8 347.3,148.1 349.0,146.5 350.7,144.9 352.4,143.3 354.1,141.7 355.8,140.1 357.5,138.6 359.2,137.0 360.9,135.5 362.6,133.9 364.3,132.4 366.0,130.9 367.7,129.5 369.4,128.0 371.1,126.5 372.8,125.1 374.5,123.7 376.2,122.3 377.9,120.9 379.6,119.5 381.3,118.2 383.0,116.8 384.7,115.5 386.4,114.2 388.1,112.9 389.8,111.6 391.5,110.4 393.2,109.2 394.9,107.9 396.6,106.7 398.3,105.6 400.0,104.4" fill="none" stroke="#dc2626" stroke-width="3"/>
+<line x1="173.3" y1="310.0" x2="173.3" y2="294.5" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="60.0" y1="294.5" x2="173.3" y2="294.5" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="173.3" cy="294.5" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.33333333333331" y="284.5012498826824" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">F(2 000) ≈ 0,062</text>
+<line x1="286.7" y1="310.0" x2="286.7" y2="209.8" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="60.0" y1="209.8" x2="286.7" y2="209.8" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="286.7" cy="209.8" r="5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="278.66666666666663" y="199.8239469613846" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">F(4 000) ≈ 0,40</text>
+<line x1="56.0" y1="310.0" x2="414.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60.0" y1="314.0" x2="60.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">t (h)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">F(t)</text>
+<line x1="60.0" y1="307.0" x2="60.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="173.3" y1="307.0" x2="173.3" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="173.33333333333331" y="328.0" font-size="12" fill="#374151" text-anchor="middle">2 000</text>
+<line x1="286.7" y1="307.0" x2="286.7" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.66666666666663" y="328.0" font-size="12" fill="#374151" text-anchor="middle">4 000</text>
+<line x1="400.0" y1="307.0" x2="400.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">6 000</text>
+<line x1="57.0" y1="247.5" x2="63.0" y2="247.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="251.5" font-size="12" fill="#374151" text-anchor="end">0,25</text>
+<line x1="57.0" y1="185.0" x2="63.0" y2="185.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="189.0" font-size="12" fill="#374151" text-anchor="end">0,50</text>
+<line x1="57.0" y1="122.5" x2="63.0" y2="122.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">0,75</text>
+<line x1="57.0" y1="60.0" x2="63.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">1,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Probabilité de casse avant t</text>
+<line x1="520.0" y1="247.5" x2="840.0" y2="247.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="520.0" y1="185.0" x2="840.0" y2="185.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="520.0" y1="122.5" x2="840.0" y2="122.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="520.0" y1="60.0" x2="840.0" y2="60.0" stroke="#eef0f3" stroke-width="1"/>
+<polyline points="546.7,183.1 549.1,193.2 551.6,201.7 554.0,208.9 556.4,215.0 558.9,220.2 561.3,224.8 563.8,228.7 566.2,232.2 568.7,235.2 571.1,237.8 573.6,240.1 576.0,242.1 578.4,243.8 580.9,245.3 583.3,246.7 585.8,247.8 588.2,248.7 590.7,249.5 593.1,250.2 595.6,250.7 598.0,251.1 600.4,251.3 602.9,251.5 605.3,251.6 607.8,251.6 610.2,251.4 612.7,251.2 615.1,251.0 617.6,250.6 620.0,250.2 622.4,249.7 624.9,249.2 627.3,248.6 629.8,247.9 632.2,247.2 634.7,246.4 637.1,245.5 639.6,244.6 642.0,243.7 644.4,242.7 646.9,241.7 649.3,240.6 651.8,239.5 654.2,238.4 656.7,237.2 659.1,235.9 661.6,234.7 664.0,233.4 666.4,232.0 668.9,230.7 671.3,229.3 673.8,227.9 676.2,226.4 678.7,224.9 681.1,223.4 683.6,221.9 686.0,220.3 688.4,218.7 690.9,217.1 693.3,215.5 695.8,213.8 698.2,212.2 700.7,210.5 703.1,208.8 705.6,207.1 708.0,205.3 710.4,203.6 712.9,201.8 715.3,200.1 717.8,198.3 720.2,196.5 722.7,194.7 725.1,192.9 727.6,191.1 730.0,189.2 732.4,187.4 734.9,185.6 737.3,183.7 739.8,181.9 742.2,180.1 744.7,178.2 747.1,176.4 749.6,174.6 752.0,172.7 754.4,170.9 756.9,169.1 759.3,167.3 761.8,165.5 764.2,163.7 766.7,161.9 769.1,160.1 771.6,158.4 774.0,156.6 776.4,154.9 778.9,153.1 781.3,151.4 783.8,149.7 786.2,148.0 788.7,146.4 791.1,144.7 793.6,143.1 796.0,141.5 798.4,139.9 800.9,138.3 803.3,136.8 805.8,135.3 808.2,133.7 810.7,132.3 813.1,130.8 815.6,129.4 818.0,127.9 820.4,126.6 822.9,125.2 825.3,123.9 827.8,122.5 830.2,121.3 832.7,120.0 835.1,118.8 837.6,117.6 840.0,116.4" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="520.0" y1="86.0" x2="840.0" y2="86.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="78.25" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">sans préventif : 1,79 €/h</text>
+<circle cx="605.9" cy="251.6" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="605.8666666666667" y="273.5773077410963" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">optimum 1 600 h : 0,47 €/h</text>
+<circle cx="626.7" cy="248.7" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="634.6666666666666" y="240.7271429336808" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">2 000 h : 0,49 €/h</text>
+<line x1="516.0" y1="310.0" x2="854.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="520.0" y1="314.0" x2="520.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="856" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">T (h)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">coût (€/h)</text>
+<line x1="520.0" y1="307.0" x2="520.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="626.7" y1="307.0" x2="626.7" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.6666666666666" y="328.0" font-size="12" fill="#374151" text-anchor="middle">2 000</text>
+<line x1="733.3" y1="307.0" x2="733.3" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="733.3333333333333" y="328.0" font-size="12" fill="#374151" text-anchor="middle">4 000</text>
+<line x1="840.0" y1="307.0" x2="840.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">6 000</text>
+<line x1="517.0" y1="247.5" x2="523.0" y2="247.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="251.5" font-size="12" fill="#374151" text-anchor="end">0,5</text>
+<line x1="517.0" y1="185.0" x2="523.0" y2="185.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="189.0" font-size="12" fill="#374151" text-anchor="end">1,0</text>
+<line x1="517.0" y1="122.5" x2="523.0" y2="122.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">1,5</text>
+<line x1="517.0" y1="60.0" x2="523.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">2,0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Coût par heure si on change tous les T</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="370" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">C(T) = [500 R(T) + 8 000 F(T)] / ∫₀ᵀ R(t) dt ; sans préventif : 8 000 / 4 465 h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="392" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Le fond de la courbe est plat entre 1 400 et 2 000 h : changer tous les 1 600 h divise le coût par 3,8</text>
+</svg>
