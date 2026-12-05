@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Un axe de cote 25 ± 0,2 mm, de 24,8 à 25,2. 2. Organigramme du tri des pièces</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. L'axe et sa tolérance</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. L'algorithme de tri</text>
+<rect x="60" y="150" width="320" height="80" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="40.0" y1="190.0" x2="400.0" y2="190.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="10 4 2 4"/>
+<line x1="382.0" y1="150.0" x2="420.0" y2="150.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="382.0" y1="230.0" x2="420.0" y2="230.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="410.0" y1="152.0" x2="410.0" y2="228.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="195" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Ø 25 ± 0,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="310" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">mini : 25 − 0,2 = 24,8 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="332" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">maxi : 25 + 0,2 = 25,2 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="360" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">bornes comprises : 24,8 ≤ c ≤ 25,2</text>
+<rect x="590" y="60" width="160" height="36" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="83.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">conformes = 0 ; rebuts = 0</text>
+<rect x="590" y="116" width="160" height="36" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="139.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce suivante : c</text>
+<polygon points="670,172 760,212 670,252 580,212" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="208" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">24,8 ≤ c</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="224" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">≤ 25,2 ?</text>
+<rect x="500" y="280" width="130" height="36" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="303.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">conformes + 1</text>
+<rect x="710" y="280" width="130" height="36" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="303.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">rebuts + 1</text>
+<line x1="670.0" y1="98.0" x2="670.0" y2="114.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<line x1="670.0" y1="154.0" x2="670.0" y2="170.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<line x1="580.0" y1="212.0" x2="565.0" y2="212.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="565.0" y1="212.0" x2="565.0" y2="278.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556" y="240" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">oui</text>
+<line x1="760.0" y1="212.0" x2="775.0" y2="212.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="775.0" y1="212.0" x2="775.0" y2="278.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="784" y="240" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">non</text>
+<path d="M 565 318 L 565 350 L 880 350 L 880 134 L 752 134" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<line x1="775.0" y1="318.0" x2="775.0" y2="350.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="370" font-size="12" fill="#374151" text-anchor="end">tant qu'il reste des pièces</text>
+<rect x="590" y="382" width="160" height="34" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="404.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">taux = conformes / 10</text>
+</svg>

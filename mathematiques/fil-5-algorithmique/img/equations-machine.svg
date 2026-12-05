@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. En avant : D = 47,7, × π, × 1200, ÷ 1000 donne Vc ≈ 180. 2. À l'envers : 180, × 1000, ÷ 1200, ÷ π redonne D ≈ 47,7</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. En avant : je calcule Vc</text>
+<rect x="30" y="60" width="140" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">D = 47,7</text>
+<line x1="172.0" y1="85.0" x2="196.0" y2="85.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="200" y="60" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">× π</text>
+<line x1="342.0" y1="85.0" x2="366.0" y2="85.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="370" y="60" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">× 1200</text>
+<line x1="512.0" y1="85.0" x2="536.0" y2="85.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="540" y="60" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">÷ 1000</text>
+<line x1="682.0" y1="85.0" x2="706.0" y2="85.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="710" y="60" width="140" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Vc ≈ 180</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="140" font-size="13" fill="#374151" text-anchor="middle">valeurs intermédiaires : 47,7 → 149,9 → 179 800 → 179,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="196" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. À l'envers : je cherche D</text>
+<rect x="30" y="220" width="140" height="50" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="250.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">D ≈ 47,7</text>
+<line x1="196.0" y1="245.0" x2="172.0" y2="245.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="200" y="220" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">÷ π</text>
+<line x1="366.0" y1="245.0" x2="342.0" y2="245.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="370" y="220" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">÷ 1200</text>
+<line x1="536.0" y1="245.0" x2="512.0" y2="245.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="540" y="220" width="140" height="50" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">× 1000</text>
+<line x1="706.0" y1="245.0" x2="682.0" y2="245.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="710" y="220" width="140" height="50" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="250.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">Vc = 180</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="300" font-size="13" fill="#374151" text-anchor="middle">valeurs intermédiaires : 180 → 180 000 → 150 → 47,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="330" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Chaque opération est défaite par son contraire, de la dernière à la première.</text>
+</svg>
