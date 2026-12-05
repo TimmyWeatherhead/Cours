@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" width="620" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Diagonale d’une boîte 3 × 4 × 12</title>
+<rect x="1" y="1" width="618" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="170.0" y1="330.0" x2="230.7" y2="348.5" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="230.7" y1="348.5" x2="285.3" y2="313.3" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="170.0" y1="330.0" x2="224.6" y2="294.8" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="224.6" y1="294.8" x2="285.3" y2="313.3" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="170.0" y1="79.2" x2="230.7" y2="97.7" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="230.7" y1="97.7" x2="285.3" y2="62.5" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="170.0" y1="79.2" x2="224.6" y2="44.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="224.6" y1="44.0" x2="285.3" y2="62.5" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="170.0" y1="330.0" x2="170.0" y2="79.2" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="230.7" y1="348.5" x2="230.7" y2="97.7" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="285.3" y1="313.3" x2="285.3" y2="62.5" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="224.6" y1="294.8" x2="224.6" y2="44.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polygon points="170.0,330.0 230.7,348.5 285.3,313.3 224.6,294.8" fill="#9ca3af" fill-opacity="0.15" stroke="#6b7280" stroke-width="0" stroke-linejoin="round"/>
+<line x1="170.0" y1="330.0" x2="285.3" y2="313.3" stroke="#ea580c" stroke-width="3.5"/>
+<line x1="285.3" y1="313.3" x2="285.3" y2="62.5" stroke="#059669" stroke-width="3.5"/>
+<line x1="170.0" y1="330.0" x2="285.3" y2="62.5" stroke="#7c3aed" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196.36" y="361.24" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="346.88" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.28" y="187.88" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">12</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="221.64" y="343.64" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215.64" y="196.24" font-size="17" fill="#7c3aed" text-anchor="end" font-weight="bold">13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="120" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">√(3² + 4²) = 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="150" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">√(5² + 12²) = 13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="190" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">√(3² + 4² + 12²) = 13</text>
+</svg>

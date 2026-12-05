@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan 2x − y + z − 5 = 0, point B et son projeté H</title>
+<rect x="1" y="1" width="698" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="200.0" y1="290.0" x2="380.4" y2="310.3" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="200.0" y1="290.0" x2="249.3" y2="248.2" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="200.0" y1="290.0" x2="200.0" y2="84.6" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.4209831908944" y="324.2924870475879" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.25090063889633" y="248.18513753913268" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="88.57179248024687" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">z</text>
+<polygon points="221.7,165.0 339.0,415.5 366.9,314.2 249.6,63.7" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="235.3" y1="193.9" x2="263.2" y2="92.6" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="257.8" y1="242.1" x2="285.7" y2="140.8" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="280.4" y1="290.2" x2="308.3" y2="188.9" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="302.9" y1="338.4" x2="330.8" y2="237.1" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="325.5" y1="386.6" x2="353.4" y2="285.3" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="223.4" y1="159.0" x2="340.6" y2="409.6" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="231.6" y1="129.2" x2="348.8" y2="379.8" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="239.8" y1="99.4" x2="357.1" y2="350.0" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="248.0" y1="69.6" x2="365.3" y2="320.2" stroke="#2563eb" stroke-width="0.8"/>
+<line x1="245.1" y1="158.1" x2="282.0" y2="147.3" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.00200815563113" y="143.33789252968603" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">n</text>
+<line x1="335.3" y1="213.9" x2="298.4" y2="224.7" stroke="#7c3aed" stroke-width="3.5"/>
+<circle cx="245.1" cy="158.1" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.1052457977236" y="162.12098341539487" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A(1 ; 0 ; 3)</text>
+<circle cx="335.3" cy="213.9" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345.3157373931708" y="227.91793972135616" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">B(3 ; 0 ; 2)</text>
+<circle cx="298.4" cy="224.7" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="288.41897503526326" y="228.701030607065" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">H(2 ; 0,5 ; 1,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.867356214217" y="243.30948516421057" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">BH ≈ 1,22</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="410" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">plan : z = 5 − 2x + y</text>
+</svg>
