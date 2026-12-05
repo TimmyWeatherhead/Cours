@@ -135,7 +135,11 @@ $$40 \times (12 + 3) = 40 \times 15 = 600 \text{ s} \;✓$$
 
 **Sur le graphe.** Chaque point est la valeur de `temps` après un tour de boucle. Les points sont alignés sur la droite $T = 15n$ : chaque tour ajoute la même quantité, 15 s. On lit 300 s au 20e trou et 600 s au 40e. Si les temps changeaient d'un trou à l'autre (trous de diamètres différents), les marches seraient inégales ; la formule ne marcherait plus, mais la boucle, si, en lisant le temps de chaque trou dans une liste.
 
-**Étape 4, interpréter.** Le déplacement compte pour $\frac{3}{15} = 20\,\%$ du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un vrai levier de productivité.
+**Étape 4, interpréter.** Le déplacement compte pour
+
+$$\frac{3}{15} = 20\,\%$$
+
+du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un vrai levier de productivité.
 
 # Pièges classiques
 
@@ -240,7 +244,11 @@ while x**2 < 10:
 
    $$\text{taux} = \frac{8}{10} = 80\,\%$$
 
-   Les pièces à 25,2 et 24,8 sont **sur** les bornes : elles sont conformes parce que les bornes sont comprises. Avec `<` au lieu de `<=`, elles seraient comptées comme rebuts, et le taux tomberait à $\frac{6}{10} = 60\,\%$. Le choix du symbole, c'est la traduction exacte du contrat qualité.
+   Les pièces à 25,2 et 24,8 sont **sur** les bornes : elles sont conformes parce que les bornes sont comprises. Avec `<` au lieu de `<=`, elles seraient comptées comme rebuts, et le taux tomberait à
+
+   $$\frac{6}{10} = 60\,\%$$
+
+   Le choix du symbole, c'est la traduction exacte du contrat qualité.
 
 3. **La décision.** $80\,\% < 90\,\%$ : **le lot est refusé** en l'état. On peut trier le lot à 100 % pour livrer les 8 bonnes pièces, puis chercher la cause. Les deux rebuts sont de part et d'autre de la cote (un trop grand, un trop petit) : le réglage moyen est bon (la moyenne vaut 25,015 mm), c'est la **dispersion** qui est trop forte. Il faut regarder l'usure de l'outil, les vibrations ou le bridage, plutôt que de décaler le réglage.
 

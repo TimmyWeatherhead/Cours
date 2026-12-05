@@ -146,7 +146,7 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 
 **Sur le graphe.** Chaque point est une pièce (25,01 apparaît deux fois, les points sont empilés). La moyenne, 25,00, est au centre de gravité des points ; la médiane, 25,01, est un peu à droite parce que trois pièces sur cinq sont au-dessus de 25,00. Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ (24,982 à 25,018) contient trois pièces sur cinq ; la flèche du bas mesure l'étendue, 0,05 mm.
 
-> **À retenir** : ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart-type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
+**Diviser par n ou par n − 1.** Ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart-type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
 
 # Pièges classiques
 

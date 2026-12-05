@@ -139,11 +139,23 @@ $$\cos 15° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \
 
 $$\cos 15° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
 
-**Étape 4, vérifier** à la calculatrice (en degrés) : $\frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}9659$ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit angle, son cosinus doit être proche de 1.
+**Étape 4, vérifier** à la calculatrice (en degrés) :
+
+$$\frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}9659$$
+
+et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit angle, son cosinus doit être proche de 1.
 
 ![1. Sur le cercle trigonométrique, les rayons à 45°, 30° et 15° ; l'angle de 15° est l'écart entre 45° et 30°, et son point a pour abscisse 0,966. 2. La courbe de cos de 0 à 90°, avec cos 15° ≈ 0,966, cos 30° ≈ 0,866 et cos 45° ≈ 0,707 ; la barre grise montre cos 45° − cos 30° ≈ −0,159](img/formules-addition-graphe-ex.svg)
 
-**Sur le graphe.** À gauche, le rayon vert à 15° est l'écart entre le rayon bleu (45°) et le rayon orange (30°). Son point est presque sur l'axe horizontal ; son abscisse, $\cos 15° \approx 0{,}966$, est proche de 1. À droite, la courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs : $0{,}966$, $\cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866$ et $\cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$. La « formule » fausse $\cos 45° - \cos 30°$ donnerait
+**Sur le graphe.** À gauche, le rayon vert à 15° est l'écart entre le rayon bleu (45°) et le rayon orange (30°). Son point est presque sur l'axe horizontal ; son abscisse, $\cos 15° \approx 0{,}966$, est proche de 1. À droite, la courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs : $0{,}966$,
+
+$$\cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866$$
+
+et
+
+$$\cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$$
+
+La « formule » fausse $\cos 45° - \cos 30°$ donnerait
 
 $$0{,}707 - 0{,}866 \approx -0{,}159$$
 

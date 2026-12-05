@@ -170,7 +170,9 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 
 $$\arg z_1 = \arctan\frac{4}{3} \approx 53{,}1° \qquad \arg z_2 = \arctan\frac{-2}{1} \approx -63{,}4°$$
 
-Le produit a pour angle la **somme** des angles, $53{,}1° - 63{,}4° = -10{,}3°$ : sa flèche pointe un peu sous l'axe, et c'est bien le cas de $11 - 2i$. Sa longueur est le produit $5 \times \sqrt{5} \approx 11{,}2$. Le quotient a pour angle la **différence**, $53{,}1° + 63{,}4° = 116{,}6°$ (en haut à gauche, comme $-1 + 2i$), et pour longueur $\frac{5}{\sqrt{5}} = \sqrt{5} \approx 2{,}2$.
+Le produit a pour angle la **somme** des angles, $53{,}1° - 63{,}4° = -10{,}3°$ : sa flèche pointe un peu sous l'axe, et c'est bien le cas de $11 - 2i$. Sa longueur est le produit $5 \times \sqrt{5} \approx 11{,}2$. Le quotient a pour angle la **différence**, $53{,}1° + 63{,}4° = 116{,}6°$ (en haut à gauche, comme $-1 + 2i$), et pour longueur
+
+$$\frac{5}{\sqrt{5}} = \sqrt{5} \approx 2{,}2$$
 
 # Pièges classiques
 
@@ -306,7 +308,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
   - $\boldsymbol{z = r\,e^{i\theta}}$
 - Multiplier : modules multipliés, arguments additionnés. Diviser : multiplier par le conjugué.
   - $\boldsymbol{r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}}$
-- $\Delta < 0$ : deux racines complexes conjuguées.
+- Si le discriminant est négatif, $\boldsymbol{\Delta < 0}$, deux racines complexes conjuguées :
   - $\boldsymbol{z_{1,2} = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}}$
 - Image mentale : la flèche qui s'allonge et tourne.
 - En GMP : vibrations et phases, électricité, rotations et changements de repère.
