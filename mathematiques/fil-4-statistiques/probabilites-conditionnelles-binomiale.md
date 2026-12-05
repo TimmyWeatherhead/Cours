@@ -218,6 +218,8 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 3. Règle 2 : « on accepte le lot si l'échantillon contient au plus 1 défectueuse ». Calculer la probabilité de refuser un lot normal, puis celle d'accepter un lot dégradé.
 4. Quelle règle choisir ?
 
+![Contrôle de réception : à chaque livraison, le client prélève 10 pièces dans le lot et compte les défectueuses X. Un lot normal contient 4 % de défectueuses, un lot dégradé 20 %. Règle 1 : refuser dès 1 défectueuse. Règle 2 : accepter si X ≤ 1](img/bin-pivot.svg)
+
 **Solution**
 
 1. **La loi.** 10 pièces, indépendantes, même probabilité 0,04 : $X \sim \mathcal{B}(10 \,; 0{,}04)$.

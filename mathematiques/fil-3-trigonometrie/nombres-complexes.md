@@ -71,6 +71,14 @@ Le **conjugué** de $z = a + ib$ est son symétrique par rapport à l'axe horizo
 
 $$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
 
+![1. z = 3 + 4i et son conjugué 3 − 4i, symétriques par rapport à l'axe réel ; z·z̄ = 9 + 16 = 25 = |z|². 2. Module 5 et argument 53,1° de z : cos θ = 3/5, sin θ = 4/5. 3. z² − 2z + 5 = 0 a Δ = −16 et deux racines conjuguées 1 + 2i et 1 − 2i, au-dessus et au-dessous de l'abscisse 1 du sommet de la parabole x² − 2x + 5](img/nombres-complexes-formules.svg)
+
+**Ce que cela représente.** Panneau 1 du dessin : $z = 3 + 4i$ en bleu et son conjugué $\bar{z} = 3 - 4i$ en orange, son reflet dans l'axe réel. Leur produit ne garde que des réels :
+
+$$z\,\bar{z} = 3^2 + 4^2 = 9 + 16 = 25$$
+
+C'est le carré de la longueur de la flèche, $5^2$. Voilà pourquoi multiplier par le conjugué « nettoie » le dénominateur d'une division.
+
 Pour diviser, on multiplie en haut et en bas par le conjugué du dénominateur. Le bas devient réel, et on sait diviser par un réel :
 
 $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
@@ -84,6 +92,12 @@ $$|z| = r = \sqrt{a^2 + b^2}$$
 L'argument se trouve avec le cosinus **et** le sinus, pour être sûr du quadrant :
 
 $$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
+
+**Ce que cela représente.** Panneau 2 du dessin : la flèche de $3 + 4i$ forme un triangle rectangle de côtés 3 et 4 avec les axes. Sa longueur est l'hypoténuse, $r = \sqrt{9 + 16} = 5$. Son angle $\theta$ (arc vert) vérifie :
+
+$$\cos\theta = \frac{3}{5} = 0{,}6 \qquad \sin\theta = \frac{4}{5} = 0{,}8$$
+
+donc $\theta \approx 53{,}1°$. Les deux valeurs sont positives : la flèche est bien dans le premier quart du plan.
 
 La forme exponentielle rassemble les deux, et la relation d'Euler fait le lien avec la forme algébrique :
 
@@ -106,6 +120,12 @@ $$\left(r e^{i\theta}\right)^n = r^n e^{in\theta}$$
 Dans les réels, $\Delta < 0$ voulait dire « pas de solution », parce qu'on ne savait pas prendre la racine d'un nombre négatif. Avec $i^2 = -1$, on le sait : $\Delta = i^2 \times (-\Delta)$, donc $\Delta$ est le carré de $i\sqrt{-\Delta}$. La formule habituelle donne deux racines **conjuguées** :
 
 $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
+
+**Ce que cela représente.** Panneau 3 du dessin : l'équation $z^2 - 2z + 5 = 0$. Ici $\Delta = 4 - 20 = -16$, donc $\sqrt{-\Delta} = 4$ et
+
+$$z_{1,2} = \frac{2 \pm 4i}{2} = 1 \pm 2i$$
+
+La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$ a son sommet en $(1 \,; 4)$, au-dessus de l'axe : elle ne le coupe jamais, pas de racine réelle. Les deux racines complexes (points violets) sont à la verticale du sommet, à l'abscisse 1, et symétriques par rapport à l'axe réel, à la hauteur $\pm 2 = \pm\sqrt{4}$.
 
 | Notion | Signification | Exemple GMP |
 |---|---|---|

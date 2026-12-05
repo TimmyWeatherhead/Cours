@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Contrôle de réception : à chaque livraison, le client prélève 10 pièces dans le lot et compte les défectueuses X. Un lot normal contient 4 % de défectueuses, un lot dégradé 20 %. Règle 1 : refuser dès 1 défectueuse. Règle 2 : accepter si X ≤ 1</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le lot livré</text>
+<rect x="70" y="70" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="135" y="70" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="200" y="70" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="265" y="70" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="70" y="125" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="135" y="125" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="200" y="125" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="265" y="125" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="70" y="180" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="135" y="180" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="200" y="180" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="265" y="180" width="58" height="48" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="60" y="238" width="280" height="14" fill="#d6d3d1" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="285" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">lot normal : 4 % défectueuses</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="308" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">lot dégradé : 20 % défectueuses</text>
+<line x1="360.0" y1="150.0" x2="470.0" y2="150.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415" y="138" font-size="13" fill="#374151" text-anchor="middle">on prélève</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415" y="172" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">10 pièces</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L'échantillon de 10 pièces</text>
+<circle cx="530" cy="105" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="530" cy="105" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="602" cy="105" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="602" cy="105" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="674" cy="105" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="674" cy="105" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="746" cy="105" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="746" cy="105" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="818" cy="105" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="818" cy="105" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="530" cy="177" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="530" cy="177" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="602" cy="177" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="602" cy="177" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="674" cy="177" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="674" cy="177" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="746" cy="177" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="746" cy="177" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="818" cy="177" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="818" cy="177" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="250" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">X = nombre de défectueuses parmi les 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="285" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">Règle 1 : refuser dès X ≥ 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="308" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Règle 2 : accepter si X ≤ 1</text>
+</svg>

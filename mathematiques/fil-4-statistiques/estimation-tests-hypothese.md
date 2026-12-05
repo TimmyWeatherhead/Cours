@@ -230,6 +230,8 @@ print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}")
 2. Laquelle est centrée sur la cible ?
 3. Comparer leurs dispersions $6s$ à l'intervalle de tolérance. Laquelle choisir ?
 
+![Une cote de 18,000 ± 0,030 mm, soit de 17,970 à 18,030 mm. Deux centres d'usinage, X et Y, usinent chacun 50 pièces d'essai : X donne une moyenne de 18,002 mm avec s = 0,010 mm, Y une moyenne de 18,012 mm avec s = 0,006 mm](img/est-pivot.svg)
+
 **Solution**
 
 1. **Intervalles de confiance.**

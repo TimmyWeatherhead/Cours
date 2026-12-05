@@ -74,6 +74,14 @@ $$\det(A - \lambda I) = 0 \qquad A = P\,D\,P^{-1} \qquad A^n = P\,D^n\,P^{-1}$$
 
 $D$ est diagonale (les $\lambda$), et les colonnes de $P$ sont les vecteurs propres. Pour une matrice $2 \times 2$, l'équation $\det(A - \lambda I) = 0$ est un **second degré**.
 
+**Ce que cela représente.** Le dessin suit une seule matrice, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, à travers les trois formules.
+
+- **Le produit** (panneau 1). Avec le vecteur $\vec{e}_1 = (1 \,; 0)$, la formule donne $(2 \times 1 + 1 \times 0 \,;\, 1 \times 1 + 2 \times 0) = (2 \,; 1)$ : la première colonne de $A$. De même, $A\,\vec{e}_2 = (1 \,; 2)$, la deuxième colonne. Les colonnes d'une matrice sont donc les **images des flèches de base** ; tout le reste s'en déduit, puisque $(x \,; y) = x\,\vec{e}_1 + y\,\vec{e}_2$.
+- **Le déterminant** (panneau 2). Le carré construit sur $\vec{e}_1$ et $\vec{e}_2$, d'aire 1, devient le parallélogramme construit sur $(2 \,; 1)$ et $(1 \,; 2)$. Son aire est le déterminant, $2 \times 2 - 1 \times 1 = 3$ : la matrice multiplie toutes les aires par 3. Un déterminant nul écraserait le parallélogramme sur une droite, et l'on ne pourrait plus revenir en arrière : c'est pour cela que l'inverse divise par $\det A$.
+- **Les valeurs propres** (panneau 3). L'équation $\det(A - \lambda I) = (2 - \lambda)^2 - 1 = 0$ donne $\lambda = 3$ ou $\lambda = 1$. Pour $\vec{v}_1 = (1 \,; 1)$, $A\,\vec{v}_1 = (3 \,; 3) = 3\,\vec{v}_1$ : même direction, trois fois plus long. Pour $\vec{v}_2 = (1 \,; -1)$, $A\,\vec{v}_2 = (2 - 1 \,;\, 1 - 2) = (1 \,; -1)$ : inchangé. Les autres flèches tournent, comme $\vec{e}_1$ qui part en $(2 \,; 1)$. Le produit des valeurs propres redonne l'aire, $3 \times 1 = 3 = \det A$.
+
+![Matrice A = (2 1 ; 1 2). 1. Les colonnes sont les images de e₁ et e₂ : (2 ; 1) et (1 ; 2). 2. Le carré unité devient un parallélogramme d'aire det A = 3. 3. Directions propres : (1 ; 1) allongé ×3, (1 ; −1) inchangé, e₁ tourne](img/algebre-lineaire-formules.svg)
+
 | Notion | Signification | Exemple GMP |
 |---|---|---|
 | $A\vec{x} = \vec{b}$ | inconnues liées par des équations | réactions d'appui (PFS) |
