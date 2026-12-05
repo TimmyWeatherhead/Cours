@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux hausses de 8 % : 100 puis 108 puis 116,64 ; addition fautive : 108 puis 116 ; écart 0,64</title>
+<rect x="1" y="1" width="858" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="60.0" y1="330.0" x2="820.0" y2="330.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="40" font-size="12" fill="#374151" text-anchor="start">(axe coupé à 90)</text>
+<rect x="100" y="270.0" width="90" height="60.0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="145" y="260.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="145" y="352" font-size="13" fill="#374151" text-anchor="middle">départ</text>
+<rect x="300" y="222.0" width="90" height="108.0" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="212.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">108</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="352" font-size="13" fill="#374151" text-anchor="middle">après 1 hausse</text>
+<rect x="520" y="170.2" width="90" height="159.8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565" y="160.16" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">116,64</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565" y="352" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">× 1,08 × 1,08</text>
+<rect x="680" y="174.0" width="90" height="156.0" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="164.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">116</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="352" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">+ 8 + 8 (faux)</text>
+<path d="M 195 250.0 Q 245 190.0 295 208.0" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245" y="192.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">× 1,08</text>
+<path d="M 395 202.0 Q 455 142.0 515 156.16" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455" y="144.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">× 1,08 (sur 108 !)</text>
+<line x1="610.0" y1="170.2" x2="680.0" y2="170.2" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="645" y="122.16" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">écart 0,64</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="380" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">La 2e hausse vaut 8 % de 108 = 8,64, pas 8. D'où 116,64 et non 116.</text>
+</svg>
