@@ -155,9 +155,9 @@ $$\Delta A = \pi\,(25{,}1^2 - 25{,}0^2) = \pi \times 5{,}01 \approx 15{,}74 \tex
 
 La différentielle (15,71) ne se trompe que de $\pi \times 0{,}1^2 \approx 0{,}03$ mm², le petit coin $(\mathrm{d}R)^2$ négligé.
 
-![1. L'aire A(R) = πR² autour de R = 25 mm et sa tangente de pente 2π × 25 ≈ 157 mm²/mm. 2. Zoom entre R = 25 et 25,1 : la tangente monte de dA = 15,71, la courbe de ΔA = 15,74 ; l'écart est de 0,03 mm²](img/diff-graphe-ex.svg)
+![1. L'aire A(R) = πR² autour de R = 25 mm et sa tangente de pente 2π × 25 ≈ 157 mm²/mm. 2. De R = 25 à 25,1 : une seule flèche, en R = 25,1, monte de 15,7 mm² ; à cette échelle, courbe et tangente se confondent. 3. Zoom en R = 25,1 : la tangente est à 1979,20 (dA = 15,71), la courbe à 1979,23 (ΔA = 15,74) ; l'écart est de 0,03 mm²](img/diff-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : autour de 25 mm, la parabole $\pi R^2$ et sa tangente (pente $2\pi \times 25 \approx 157$ mm² par mm) sont indiscernables. Panneau 2 : en zoomant entre 25 et 25,1 mm, on distingue à peine la courbe au-dessus de la tangente : 15,74 contre 15,71 mm². C'est pourquoi, pour une incertitude de mesure, la différentielle suffit toujours.
+**Sur le graphe.** Panneau 1 : autour de 25 mm, la parabole $\pi R^2$ et sa tangente (pente $2\pi \times 25 \approx 157$ mm² par mm) sont indiscernables. Panneau 2 : entre 25 et 25,1 mm, la flèche verticale, placée exactement en $R = 25{,}1$, monte de 15,7 mm² ; même à cette échelle, courbe et tangente restent confondues. Panneau 3 : en zoomant encore sur le haut de la flèche, on voit enfin l'écart : la tangente arrive à $1\,963{,}50 + 15{,}71 = 1\,979{,}20$ mm², la courbe à $\pi \times 25{,}1^2 \approx 1\,979{,}23$ mm², soit 0,03 mm² de différence. C'est pourquoi, pour une incertitude de mesure, la différentielle suffit toujours.
 
 # Pièges classiques
 
