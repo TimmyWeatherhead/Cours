@@ -1,0 +1,339 @@
+---
+titre: Fonctions de plusieurs variables (F311)
+niveau: avance
+tags: [but-gmp, F311, dérivées partielles, gradient, différentielle totale, incertitudes, intégrale double, moment quadratique]
+ordre: 8
+resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gradient, différentielle totale pour propager les incertitudes de mesure, et intégrales doubles pour les sections, les centres de gravité et les moments quadratiques.
+---
+
+> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F311 (S3)** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md) · [calcul intégral (F211)](calcul-integral.md) · [repères et vecteurs](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) (fil 2) · **Sert à** : métrologie (budget d'incertitude), RDM (moments quadratiques), thermique, [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
+
+# Ce que la notion représente
+
+## Une grandeur qui dépend de plusieurs autres
+
+Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait de la vitesse, la température de la pièce dépendait du temps. En mécanique, c'est rarement si simple. Le volume d'un arbre dépend de son diamètre **et** de sa longueur. La masse volumique mesurée dépend de la masse, du diamètre **et** de la longueur. La température d'une plaque chauffée dépend de la position du point, donc de **deux** coordonnées $x$ et $y$.
+
+On écrit $f(x, y)$, ou $f(x, y, z)$ : une fonction de **plusieurs variables**. Elle associe un nombre à chaque combinaison des entrées.
+
+## Une carte plutôt qu'une courbe
+
+Une fonction d'une variable se dessine par une courbe. Une fonction de deux variables se dessine comme une **carte** : à chaque point $(x \,; y)$ du plan, on associe une valeur, comme l'altitude sur une carte de randonnée.
+
+Pour la lire, on trace les **lignes de niveau** : les points où la fonction a la même valeur. Sur une carte, ce sont les courbes d'altitude ; sur une plaque chauffée, les **isothermes** (dessin 1 ci-dessous). Là où les lignes sont serrées, la valeur change vite ; là où elles sont espacées, elle change lentement.
+
+## Une pente par direction : les dérivées partielles
+
+Sur une courbe, la dérivée donnait **la** pente. Sur une carte, la pente dépend de la direction dans laquelle on marche : vers l'est, on peut monter fort ; vers le nord, rester à plat.
+
+L'idée la plus simple est de ne bouger **qu'une seule variable à la fois**, en gardant les autres fixes. On obtient une fonction d'une seule variable, qu'on sait dériver. Cette dérivée s'appelle une **dérivée partielle** :
+
+- $\dfrac{\partial f}{\partial x}$ : la pente quand on se déplace selon $x$, $y$ restant fixe ;
+- $\dfrac{\partial f}{\partial y}$ : la pente quand on se déplace selon $y$, $x$ restant fixe.
+
+Le symbole $\partial$ (un « d rond ») rappelle qu'on ne dérive que **partiellement**, par rapport à une seule variable. C'est exactement ce qu'on fait sur un banc d'essai : on change un seul réglage à la fois pour voir son effet.
+
+## Le gradient : la montée la plus raide
+
+On range les dérivées partielles dans un vecteur, le **gradient** :
+
+$$\overrightarrow{\mathrm{grad}}\,f = \begin{pmatrix} \partial f / \partial x \\ \partial f / \partial y \end{pmatrix}$$
+
+Ce vecteur a un sens physique fort : il pointe dans la direction où $f$ **augmente le plus vite**, et il est **perpendiculaire aux lignes de niveau** (dessin 2). Sur la plaque chauffée, il pointe vers la source de chaleur ; la chaleur, elle, s'écoule dans le sens opposé, du chaud vers le froid.
+
+![1. Une plaque chauffée dans un coin : les isothermes à 80, 60, 40 et 30 °C forment des arcs autour de la source, et le point M est sur l'isotherme 40 °C. 2. Au point M : la flèche ∂T/∂x, la flèche ∂T/∂y, et leur somme, le gradient, qui pointe vers le coin chaud, perpendiculaire à l'isotherme](img/plusieurs-variables-carte.svg)
+
+## Petites variations : la différentielle totale
+
+Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**. C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
+
+C'est l'outil de base de la **métrologie** : chaque mesure a son incertitude, et la différentielle totale dit combien chacune pèse dans le résultat final.
+
+## Additionner sur une surface : l'intégrale double
+
+L'intégrale simple additionnait des petits rectangles sous une courbe. L'**intégrale double** additionne des petits morceaux $\mathrm{d}A$ d'une **surface**. Additionner $\mathrm{d}A$ donne l'aire ; additionner $y\,\mathrm{d}A$ donne la position du **centre de gravité** ; additionner $y^2\,\mathrm{d}A$ donne le **moment quadratique**, qui mesure la raideur d'une poutre en flexion.
+
+```mermaid
+flowchart TB
+    F["f(x, y)<br/>plusieurs entrées"] --> P["Dérivées partielles<br/>une variable à la fois"]
+    P --> G["Gradient<br/>montée la plus raide"]
+    P --> D["Différentielle totale<br/>incertitudes"]
+    F --> I["Intégrale double<br/>sur une surface"]
+    I --> M["Aire, centre de gravité<br/>moment quadratique"]
+```
+
+> **À retenir** : une **dérivée partielle**, c'est dériver par rapport à une variable en **gelant** les autres. Les petites variations de toutes les entrées **s'additionnent**, chacune pesée par sa dérivée partielle.
+
+# Les formules
+
+## Dérivées partielles
+
+Pour calculer $\partial f / \partial x$, on traite $y$ comme une **constante** et on dérive par rapport à $x$ avec les règles habituelles. Par exemple, avec $f(x, y) = x^2 y + 3y^2$ :
+
+$$\frac{\partial f}{\partial x} = 2xy \qquad \frac{\partial f}{\partial y} = x^2 + 6y$$
+
+Dans la première, $3y^2$ ne dépend pas de $x$ : c'est une constante, sa dérivée est nulle. Dans la seconde, $x^2$ est une constante qui multiplie $y$.
+
+## Différentielle totale
+
+Quand $x$ varie de $\mathrm{d}x$ et $y$ de $\mathrm{d}y$, la variation de $f$ est, au premier ordre :
+
+$$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y$$
+
+Avec trois variables, on ajoute le terme $\dfrac{\partial f}{\partial z}\,\mathrm{d}z$, et ainsi de suite. Chaque terme est la contribution d'une seule entrée.
+
+## Propager des incertitudes
+
+Une mesure s'écrit $x \pm u_x$, où $u_x$ est son **incertitude**. Deux façons de combiner les contributions :
+
+- **au pire des cas** : toutes les erreurs vont dans le même sens, on additionne les valeurs absolues. C'est sûr, mais pessimiste.
+
+  $$\Delta f = \left|\frac{\partial f}{\partial x}\right| u_x + \left|\frac{\partial f}{\partial y}\right| u_y$$
+
+- **quadratique** : les erreurs sont indépendantes et se compensent en partie, on additionne les **carrés**, comme deux côtés d'un triangle rectangle. C'est la méthode des normes de métrologie (le GUM), et celle des certificats d'étalonnage.
+
+  $$u_f = \sqrt{\left(\frac{\partial f}{\partial x}\,u_x\right)^2 + \left(\frac{\partial f}{\partial y}\,u_y\right)^2}$$
+
+Pour un **produit de puissances**, $f = k\,x^a\,y^b$, le calcul se simplifie en incertitudes **relatives** : chaque variable compte avec son exposant.
+
+$$\frac{u_f}{f} = \sqrt{\left(a\,\frac{u_x}{x}\right)^2 + \left(b\,\frac{u_y}{y}\right)^2}$$
+
+C'est pour cela qu'une cote au carré, comme un diamètre dans une section $\pi D^2 / 4$, **compte double**.
+
+## Intégrale double sur un rectangle
+
+Sur un rectangle $a \le x \le b$, $c \le y \le d$, on intègre d'abord selon une variable (l'autre fixée), puis selon la seconde. On découpe la surface en bandes, on calcule chaque bande, puis on additionne les bandes :
+
+$$\iint_R f(x, y)\,\mathrm{d}A = \int_c^d \left( \int_a^b f(x, y)\,\mathrm{d}x \right) \mathrm{d}y$$
+
+Si la forme n'est pas un rectangle, les bornes de l'intégrale intérieure dépendent de l'autre variable : la largeur de la bande change avec sa hauteur.
+
+## Les trois intégrales du mécanicien
+
+Pour une section plane $S$ d'aire $A$, avec $y$ la distance à un axe horizontal :
+
+$$A = \iint_S \mathrm{d}A$$
+
+$$y_G = \frac{1}{A} \iint_S y\,\mathrm{d}A$$
+
+$$I = \iint_S y^2\,\mathrm{d}A$$
+
+$y_G$ est la hauteur du centre de gravité : la moyenne des hauteurs, chaque morceau comptant pour son aire. $I$ est le **moment quadratique** par rapport à l'axe : chaque morceau compte avec le **carré** de sa distance, donc la matière loin de l'axe pèse beaucoup plus.
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $\partial f / \partial x$ | effet de $x$ seul | sensibilité d'un résultat à une cote |
+| $\overrightarrow{\mathrm{grad}}\,f$ | montée la plus raide | flux de chaleur, optimisation d'un réglage |
+| $\mathrm{d}f$ | variation totale | dérive d'une cote calculée |
+| $u_f$ | incertitude composée | budget d'incertitude d'un contrôle |
+| $y_G$ | centre de gravité | équilibrage, position de l'axe neutre |
+| $I$ | moment quadratique | raideur d'une poutre en flexion |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    D["Différentielle<br/>(F111)"] --> N["Plusieurs variables<br/>(F311)"]
+    C["Calcul intégral<br/>(F211)"] --> N
+    N --> M["Métrologie<br/>budget d'incertitude"]
+    N --> R["RDM<br/>moments quadratiques"]
+    N --> Q["MSP (fil 4)<br/>tolérancement"]
+```
+
+Le cours [dérivées et différentielles](derivees-differentielles.md) propageait déjà une incertitude dans le volume d'un arbre, en dérivant par rapport à chaque cote, l'autre étant fixée : c'étaient des dérivées partielles sans le nom. Ici, on généralise à n'importe quel nombre de mesures, et on apprend à combiner les incertitudes de la bonne façon.
+
+Le [calcul intégral](calcul-integral.md) passe d'une dimension à deux : l'aire sous une courbe devient l'aire, le centre de gravité et le moment quadratique d'une section, qui sont au cœur de la RDM. Enfin, l'addition quadratique des incertitudes est la même que celle des écarts-types de variables indépendantes en statistiques ([fil 4](../fil-4-statistiques/msp-capabilite.md)) : c'est la base du tolérancement statistique.
+
+# Exemple travaillé
+
+**Pourquoi pose-t-on une poutre sur chant ?** Une poutre en acier de section rectangulaire 20 × 40 mm repose sur deux appuis et porte une charge. Calculer son moment quadratique quand elle est posée sur chant (hauteur 40 mm), puis à plat (hauteur 20 mm).
+
+![1. Une poutre sur deux appuis fléchit sous la charge F : le dessus est comprimé, le dessous tiré. 2. La section de largeur b = 20 mm et de hauteur h = 40 mm, découpée en bandes horizontales d'épaisseur dy à la hauteur y de l'axe neutre. 3. La même section sur chant (I ≈ 106 667 mm⁴) et à plat (I ≈ 26 667 mm⁴)](img/plusieurs-variables-section.svg)
+
+**Étape 1, choisir le découpage.** On place l'axe $y = 0$ au milieu de la section, sur l'axe neutre (les fibres qui ne sont ni tirées ni comprimées). La section va de $y = -h/2$ à $y = h/2$ et de $x = -b/2$ à $x = b/2$. On la découpe en bandes horizontales d'épaisseur $\mathrm{d}y$ : toute une bande est à la même distance $y$ de l'axe (dessin 2).
+
+**Étape 2, écrire l'intégrale double.** Le moment quadratique est la somme de $y^2\,\mathrm{d}A$ :
+
+$$I = \int_{-h/2}^{h/2} \left( \int_{-b/2}^{b/2} y^2\,\mathrm{d}x \right) \mathrm{d}y$$
+
+**Étape 3, intégrer selon $x$.** Dans l'intégrale intérieure, $y$ est fixé : $y^2$ est une constante. Intégrer une constante sur une largeur $b$ revient à la multiplier par $b$ :
+
+$$\int_{-b/2}^{b/2} y^2\,\mathrm{d}x = b\,y^2$$
+
+C'est l'aire de la bande ($b\,\mathrm{d}y$) multipliée par $y^2$.
+
+**Étape 4, intégrer selon $y$.** Une primitive de $y^2$ est $y^3/3$ :
+
+$$I = b \left[ \frac{y^3}{3} \right]_{-h/2}^{h/2} = \frac{b}{3} \left( \frac{h^3}{8} + \frac{h^3}{8} \right) = \frac{b\,h^3}{12}$$
+
+**Étape 5, comparer les deux positions.** Sur chant, $b = 20$ mm et $h = 40$ mm :
+
+$$I_{\text{chant}} = \frac{20 \times 40^3}{12} \approx 106\,667 \text{ mm}^4$$
+
+À plat, $b = 40$ mm et $h = 20$ mm :
+
+$$I_{\text{plat}} = \frac{40 \times 20^3}{12} \approx 26\,667 \text{ mm}^4$$
+
+**Étape 6, interpréter.** Même poutre, même quantité d'acier, et pourtant un moment quadratique **quatre fois plus grand** sur chant. La flèche d'une poutre est inversement proportionnelle à $I$ : posée sur chant, elle fléchit quatre fois moins. La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la largeur seulement à la puissance 1. Éloigner la matière de l'axe neutre est le moyen le plus efficace de raidir une poutre ; c'est tout le principe des profilés en I.
+
+# Pièges classiques
+
+> **Piège classique** : oublier de « geler » les autres variables. Pour $f(x, y) = x^2 y$, écrire $\partial f / \partial x = 2x$ en oubliant le $y$ : il multiplie $x^2$, il reste en facteur. La bonne réponse est $2xy$.
+
+> **Piège n°2** : additionner des incertitudes sans les peser. Une incertitude de 0,01 mm sur un diamètre et de 0,5 g sur une masse ne se comparent pas : il faut d'abord les multiplier par la dérivée partielle, ou passer en incertitudes **relatives**, pour qu'elles parlent du même résultat.
+
+> **Piège n°3** : utiliser la somme au pire des cas et la présenter comme l'incertitude type. Les deux méthodes ne donnent pas le même nombre : la somme des valeurs absolues est une **borne** pessimiste, la somme quadratique est l'**incertitude type** demandée sur un certificat. Dire laquelle on donne.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Dérivées partielles et différentielle
+
+Soit $f(x, y) = x^2 y + 3y^2$.
+
+1. Calculer les dérivées partielles au point $(1 \,; 2)$, puis le gradient.
+2. On passe de $(1 \,; 2)$ à $(1{,}1 \,; 1{,}95)$. Estimer la variation de $f$ par la différentielle, puis comparer au calcul exact.
+
+**Solution**
+
+1. **Dérivées partielles.** On dérive par rapport à $x$ en gelant $y$, puis l'inverse :
+
+   $$\frac{\partial f}{\partial x} = 2xy \qquad \frac{\partial f}{\partial y} = x^2 + 6y$$
+
+   Au point $(1 \,; 2)$ :
+
+   $$\frac{\partial f}{\partial x}(1, 2) = 2 \times 1 \times 2 = 4 \qquad \frac{\partial f}{\partial y}(1, 2) = 1 + 12 = 13$$
+
+   Le gradient est le vecteur $(4 \,; 13)$ : depuis ce point, $f$ monte beaucoup plus vite selon $y$ que selon $x$.
+
+2. **Différentielle.** Les variations sont $\mathrm{d}x = 0{,}1$ et $\mathrm{d}y = -0{,}05$. Chaque variable apporte sa contribution :
+
+   $$\mathrm{d}f = 4 \times 0{,}1 + 13 \times (-0{,}05) = 0{,}4 - 0{,}65 = -0{,}25$$
+
+   L'augmentation de $x$ fait monter $f$, la baisse de $y$ la fait descendre plus fort : au total, $f$ baisse.
+
+   **Calcul exact.** $f(1, 2) = 2 + 12 = 14$ et
+
+   $$f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 1{,}95^2 \approx 2{,}360 + 11{,}408 = 13{,}767$$
+
+   La variation exacte vaut $13{,}767 - 14 \approx -0{,}233$, très proche de l'estimation $-0{,}25$. L'écart vient des termes du second ordre, négligés par la différentielle : il diminue quand les variations sont plus petites.
+
+## Exercice 2 — Centre de gravité d'une plaque triangulaire
+
+Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) et une hauteur de 90 mm. Trouver la hauteur $y_G$ de son centre de gravité par une intégrale double.
+
+**Solution**
+
+1. **Découper en bandes.** À la hauteur $y$, une bande horizontale d'épaisseur $\mathrm{d}y$ a une largeur qui diminue de 60 mm (en bas) à 0 (au sommet), de façon linéaire (Thalès) :
+
+   $$\ell(y) = 60\left(1 - \frac{y}{90}\right)$$
+
+   Son aire est $\mathrm{d}A = \ell(y)\,\mathrm{d}y$. L'intégrale selon $x$ est déjà faite : c'est la largeur.
+
+2. **Aire.** On additionne les bandes de $y = 0$ à $y = 90$ :
+
+   $$A = \int_0^{90} 60\left(1 - \frac{y}{90}\right) \mathrm{d}y = 60 \left[ y - \frac{y^2}{180} \right]_0^{90} = 60 \times 45 = 2\,700 \text{ mm}^2$$
+
+   On retrouve $\frac{60 \times 90}{2}$ ✓.
+
+3. **Moment statique.** Chaque bande compte avec sa hauteur $y$ :
+
+   $$\iint y\,\mathrm{d}A = \int_0^{90} 60\left(y - \frac{y^2}{90}\right) \mathrm{d}y = 60 \left[ \frac{y^2}{2} - \frac{y^3}{270} \right]_0^{90}$$
+
+   $$\iint y\,\mathrm{d}A = 60\,(4\,050 - 2\,700) = 81\,000 \text{ mm}^3$$
+
+4. **Centre de gravité.**
+
+   $$y_G = \frac{81\,000}{2\,700} = 30 \text{ mm}$$
+
+   C'est le tiers de la hauteur, le résultat connu pour tout triangle : le centre de gravité est plus près de la base, là où il y a le plus de matière.
+
+## Exercice 3 — Budget d'incertitude d'une masse volumique (exercice pivot : métrologie)
+
+**Énoncé.** Pour vérifier la nuance d'un acier, on mesure la masse volumique d'une éprouvette cylindrique : $\rho = \dfrac{m}{V}$ avec $V = \dfrac{\pi D^2 L}{4}$. Les mesures et leurs incertitudes types sont :
+
+- masse à la balance : $m = 1\,185{,}0 \pm 0{,}5$ g ;
+- diamètre au micromètre : $D = 40{,}00 \pm 0{,}01$ mm ;
+- longueur au pied à coulisse : $L = 120{,}0 \pm 0{,}1$ mm.
+
+![1. L'éprouvette cylindrique avec son diamètre D = 40,00 ± 0,01 mm et sa longueur L = 120,0 ± 0,1 mm, et la balance qui affiche 1 185,0 g ± 0,5 g. 2. Les parts de chaque mesure dans l'incertitude sur la masse volumique : longueur 62 %, diamètre 22 %, masse 16 %](img/plusieurs-variables-masse-volumique.svg)
+
+1. Calculer $\rho$ en g/cm³.
+2. Écrire les dérivées partielles de $\rho$ et la contribution de chaque mesure à l'incertitude.
+3. Donner l'incertitude au pire des cas, puis l'incertitude type (quadratique). Quelle mesure pèse le plus ?
+4. Quel instrument faut-il améliorer en priorité ? Que devient l'incertitude si on mesure $L$ à $\pm 0{,}02$ mm ?
+
+**Solution**
+
+1. **Masse volumique.** En centimètres, $D = 4{,}000$ cm et $L = 12{,}00$ cm :
+
+   $$V = \frac{\pi \times 4^2 \times 12}{4} \approx 150{,}80 \text{ cm}^3$$
+
+   $$\rho = \frac{1\,185{,}0}{150{,}80} \approx 7{,}858 \text{ g/cm}^3$$
+
+   C'est bien la masse volumique d'un acier (environ 7,85).
+
+2. **Dérivées partielles.** On écrit $\rho = \dfrac{4\,m}{\pi D^2 L}$ et on dérive par rapport à chaque mesure en gelant les deux autres :
+
+   $$\frac{\partial \rho}{\partial m} = \frac{\rho}{m} \qquad \frac{\partial \rho}{\partial D} = -\frac{2\rho}{D} \qquad \frac{\partial \rho}{\partial L} = -\frac{\rho}{L}$$
+
+   Le signe moins dit qu'un diamètre ou une longueur surestimés font **baisser** $\rho$ calculée. Le 2 vient du carré de $D$. Les contributions, en g/cm³ :
+
+   $$\frac{\rho}{m}\,u_m = 7{,}858 \times \frac{0{,}5}{1\,185} \approx 0{,}0033$$
+
+   $$\frac{2\rho}{D}\,u_D = 7{,}858 \times \frac{2 \times 0{,}01}{40} \approx 0{,}0039$$
+
+   $$\frac{\rho}{L}\,u_L = 7{,}858 \times \frac{0{,}1}{120} \approx 0{,}0065$$
+
+3. **Combiner.** Au pire des cas, on additionne :
+
+   $$\Delta\rho = 0{,}0033 + 0{,}0039 + 0{,}0065 \approx 0{,}014 \text{ g/cm}^3$$
+
+   En quadratique, on additionne les carrés :
+
+   $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0065^2} \approx 0{,}008 \text{ g/cm}^3$$
+
+   Résultat : $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). Les parts de chaque mesure dans $u_\rho^2$ sont de 62 % pour la longueur, 22 % pour le diamètre et 16 % pour la masse (dessin 2).
+
+   La surprise est là : le diamètre compte **double** à cause du carré, mais c'est la **longueur** qui domine, parce qu'elle est mesurée au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
+
+4. **Améliorer le bon instrument.** C'est la longueur qu'il faut mesurer mieux, par exemple au micromètre ou sur une colonne de mesure. Avec $u_L = 0{,}02$ mm, sa contribution tombe à $7{,}858 \times 0{,}02 / 120 \approx 0{,}0013$ g/cm³ :
+
+   $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0013^2} \approx 0{,}005 \text{ g/cm}^3$$
+
+   L'incertitude baisse d'un tiers. À l'inverse, une balance dix fois plus précise n'aurait presque rien changé : sa part n'était que de 16 %. **Le budget d'incertitude dit où investir** : c'est la démarche de tout plan de contrôle en métrologie.
+
+# Ce qu'il faut retenir
+
+- Dérivée partielle : dériver selon une variable, les autres **gelées**.
+  - $\boldsymbol{\dfrac{\partial f}{\partial x}}$, $\boldsymbol{\dfrac{\partial f}{\partial y}}$
+- Le gradient pointe vers la montée la plus raide, perpendiculaire aux lignes de niveau.
+  - $\boldsymbol{\overrightarrow{\mathrm{grad}}\,f = \left(\dfrac{\partial f}{\partial x} \,; \dfrac{\partial f}{\partial y}\right)}$
+- Petites variations : les contributions s'additionnent.
+  - $\boldsymbol{\mathrm{d}f = \dfrac{\partial f}{\partial x}\,\mathrm{d}x + \dfrac{\partial f}{\partial y}\,\mathrm{d}y}$
+- Incertitude type : on additionne les **carrés** des contributions.
+  - $\boldsymbol{u_f = \sqrt{\left(\dfrac{\partial f}{\partial x}\,u_x\right)^2 + \left(\dfrac{\partial f}{\partial y}\,u_y\right)^2}}$
+- Intégrales doubles d'une section :
+  - $\boldsymbol{y_G = \dfrac{1}{A}\displaystyle\iint y\,\mathrm{d}A}$
+  - $\boldsymbol{I = \displaystyle\iint y^2\,\mathrm{d}A}$, et $\boldsymbol{I = \dfrac{b\,h^3}{12}}$ pour un rectangle.
+- Image mentale : la carte avec ses lignes de niveau, et le banc d'essai où l'on tourne un seul bouton à la fois.
+- En GMP : budget d'incertitude en métrologie, raideur des poutres, centres de gravité, thermique.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Effet d'une seule variable | dérivée partielle, les autres gelées | Exercice 1 |
+| Estimer une petite variation | différentielle totale | Exercice 1 |
+| Propager des incertitudes | somme quadratique des contributions | Exercice 3 |
+| Savoir quelle mesure améliorer | parts de chaque contribution au carré | Exercice 3 |
+| Centre de gravité d'une section | $\frac{1}{A}\iint y\,\mathrm{d}A$, par bandes | Exercice 2 |
+| Raideur d'une poutre | $I = \iint y^2\,\mathrm{d}A$ | Exemple travaillé |
+
+# Ressources et liens
+
+- [YouTube — dérivées partielles, cours et exemples](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9es+partielles+cours)
+- [YouTube — propagation des incertitudes, méthode quadratique](https://www.youtube.com/results?search_query=propagation+des+incertitudes+m%C3%A9thode+quadratique)
+- [YouTube — intégrales doubles, calcul de moment quadratique](https://www.youtube.com/results?search_query=moment+quadratique+int%C3%A9grale+double)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
