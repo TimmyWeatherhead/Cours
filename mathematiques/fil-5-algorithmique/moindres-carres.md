@@ -151,9 +151,9 @@ print(f"U = {a:.5f} F + {b:.4f}   r² = {r2:.6f}")
 print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N")
 ```
 
-![Les quatre points d'étalonnage et la droite U = 0,01521 F + 0,001 ; le point moyen (150 ; 2,2825) ; la lecture U = 2,40 V renvoyée sur la droite donne F ≈ 157,7 N](img/mc-graphe-ex.svg)
+![1. Les quatre points d'étalonnage et la droite U = 0,01521 F + 0,001. 2. Zoom de 140 à 165 N : le point moyen (150 ; 2,2825), marqué d'une croix, est sur la droite ; la lecture U = 2,40 V, un peu plus haut, renvoyée sur la droite donne F ≈ 157,7 N](img/mc-graphe-ex.svg)
 
-**Sur le graphe.** Les quatre points sont si proches de la droite qu'on ne voit pas les résidus (le plus grand vaut 7 mV). La droite passe par le point moyen, marqué d'une croix. Pour lire une force, on part de 2,40 V sur l'axe vertical, on rejoint la droite, et on descend : 157,7 N. C'est la droite lue **à l'envers**.
+**Sur le graphe.** Panneau 1 : les quatre points sont si proches de la droite qu'on ne voit pas les résidus (le plus grand vaut 7 mV). Panneau 2, zoom sur le rectangle violet : la droite passe par le point moyen (150 ; 2,2825), marqué d'une croix. Juste au-dessus, la lecture : on part de 2,40 V sur l'axe vertical, on rejoint la droite, et on descend : 157,7 N. C'est la droite lue **à l'envers**. Les deux points sont proches (7,7 N d'écart) mais distincts : le point moyen n'est pas la lecture.
 
 **Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que le capteur est presque parfaitement linéaire sur 0 à 300 N. Le décalage $b = 0{,}001$ V correspond à $\frac{0{,}001}{0{,}01521} \approx 0{,}07$ N : négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
 
