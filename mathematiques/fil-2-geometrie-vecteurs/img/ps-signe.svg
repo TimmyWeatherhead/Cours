@@ -2,35 +2,35 @@
 <title id="t">Signe du produit scalaire selon l’angle</title>
 <rect x="1" y="1" width="898" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
-<line x1="40.0" y1="231.3" x2="280.0" y2="231.3" stroke="#d1d5db" stroke-width="1"/>
-<line x1="208.0" y1="106.7" x2="208.0" y2="231.3" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4"/>
-<line x1="136.0" y1="231.3" x2="208.0" y2="231.3" stroke="#059669" stroke-width="9"/>
-<line x1="136.0" y1="231.3" x2="256.0" y2="231.3" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<line x1="136.0" y1="231.3" x2="208.0" y2="106.7" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
-<path d="M162.0,231.3 A26,26 0 0,0 151.6,210.5" fill="none" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="106.72131147540983" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">u</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.0" y="219.31147540983608" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166.0" y="205.31147540983608" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">53,1°</text>
+<line x1="40.0" y1="213.8" x2="280.0" y2="213.8" stroke="#d1d5db" stroke-width="1"/>
+<line x1="208.0" y1="117.8" x2="208.0" y2="213.8" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="136.0" y1="213.8" x2="208.0" y2="213.8" stroke="#059669" stroke-width="9"/>
+<line x1="136.0" y1="213.8" x2="256.0" y2="213.8" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="136.0" y1="213.8" x2="208.0" y2="117.8" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<path d="M162.0,213.8 A26,26 0 0,0 151.6,193.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="117.80000000000001" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">u</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.0" y="201.79999999999998" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166.0" y="187.79999999999998" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">53,1°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="290" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">ombre +3 ; u · v = +15</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="40" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">angle aigu</text>
-<line x1="335.0" y1="231.3" x2="575.0" y2="231.3" stroke="#d1d5db" stroke-width="1"/>
-<line x1="431.0" y1="231.3" x2="551.0" y2="231.3" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<line x1="431.0" y1="231.3" x2="431.0" y2="75.6" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
-<path d="M443.0,231.3 L443.0,219.3 L431.0,219.3" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="439.0" y="75.57377049180329" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">u</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.0" y="219.31147540983608" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="461.0" y="205.31147540983608" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">90°</text>
+<line x1="335.0" y1="213.8" x2="575.0" y2="213.8" stroke="#d1d5db" stroke-width="1"/>
+<line x1="431.0" y1="213.8" x2="551.0" y2="213.8" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="431.0" y1="213.8" x2="431.0" y2="93.8" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<path d="M443.0,213.8 L443.0,201.8 L431.0,201.8" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="439.0" y="93.80000000000001" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">u</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.0" y="201.79999999999998" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="461.0" y="187.79999999999998" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">90°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455" y="290" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">ombre nulle ; u · v = 0</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455" y="40" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">angle droit</text>
-<line x1="630.0" y1="231.3" x2="870.0" y2="231.3" stroke="#d1d5db" stroke-width="1"/>
-<line x1="654.0" y1="106.7" x2="654.0" y2="231.3" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4"/>
-<line x1="726.0" y1="231.3" x2="654.0" y2="231.3" stroke="#ea580c" stroke-width="9"/>
-<line x1="726.0" y1="231.3" x2="846.0" y2="231.3" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<line x1="726.0" y1="231.3" x2="654.0" y2="106.7" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
-<path d="M752.0,231.3 A26,26 0 0,0 710.4,210.5" fill="none" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="106.72131147540983" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">u</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="846.0" y="219.31147540983608" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="191.31147540983608" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">126,9°</text>
+<line x1="630.0" y1="213.8" x2="870.0" y2="213.8" stroke="#d1d5db" stroke-width="1"/>
+<line x1="654.0" y1="117.8" x2="654.0" y2="213.8" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="726.0" y1="213.8" x2="654.0" y2="213.8" stroke="#ea580c" stroke-width="9"/>
+<line x1="726.0" y1="213.8" x2="846.0" y2="213.8" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="726.0" y1="213.8" x2="654.0" y2="117.8" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<path d="M752.0,213.8 A26,26 0 0,0 710.4,193.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="117.80000000000001" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">u</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="846.0" y="201.79999999999998" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="173.79999999999998" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">126,9°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="290" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">ombre −3 ; u · v = −15</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="40" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">angle obtus</text>
 </svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Transport du moment le long d’une potence</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60.0" y="100.0" width="30.0" height="140.0" fill="url(#hatch)" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="90.0" y1="170.0" x2="650.0" y2="170.0" stroke="#1f2937" stroke-width="12"/>
+<circle cx="90" cy="170" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="156" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">O</text>
+<line x1="90.0" y1="144.0" x2="90.0" y2="40.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="230.0" cy="170" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="156" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">P</text>
+<line x1="230.0" y1="144.0" x2="230.0" y2="40.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="650.0" cy="170" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="156" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<line x1="650.0" y1="144.0" x2="650.0" y2="40.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="90.0" y1="60.0" x2="650.0" y2="60.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="52.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">bras de levier en O : 0,4 m</text>
+<line x1="230.0" y1="100.0" x2="650.0" y2="100.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="92.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">en P : 0,3 m</text>
+<line x1="650.0" y1="170.0" x2="650.0" y2="280.0" stroke="#ea580c" stroke-width="4.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.0" y="270" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">R = 500 N</text>
+<path d="M118.2,180.3 A30,30 0 0,1 87.4,199.9" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<path d="M256.0,185.0 A30,30 0 0,1 204.0,185.0" fill="none" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126" y="216" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">sens horaire : M_z &lt; 0</text>
+<line x1="600.0" y1="330.0" x2="650.0" y2="330.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656" y="335" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x</text>
+<line x1="600.0" y1="330.0" x2="600.0" y2="280.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="606" y="284" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="330" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">M_z(O) = −0,4 × 500 = −200 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="356" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">M_z(P) = −200 + 50 = −150 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="382" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">PO ∧ R = (−0,1 ; 0 ; 0) ∧ (0 ; −500 ; 0) = (0 ; 0 ; 50)</text>
+</svg>

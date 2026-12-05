@@ -2,38 +2,38 @@
 <title id="t">Travail d’une force : composante utile</title>
 <rect x="1" y="1" width="698" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
-<line x1="105.1" y1="320.0" x2="105.1" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="188.7" y1="320.0" x2="188.7" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="272.4" y1="320.0" x2="272.4" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="356.0" y1="320.0" x2="356.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="439.6" y1="320.0" x2="439.6" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="523.3" y1="320.0" x2="523.3" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="80.0" y1="280.0" x2="540.0" y2="280.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="80.0" y1="213.3" x2="540.0" y2="213.3" stroke="#eef0f3" stroke-width="1"/>
-<line x1="80.0" y1="146.7" x2="540.0" y2="146.7" stroke="#eef0f3" stroke-width="1"/>
-<line x1="80.0" y1="80.0" x2="540.0" y2="80.0" stroke="#eef0f3" stroke-width="1"/>
-<line x1="76.0" y1="280.0" x2="554.0" y2="280.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<line x1="105.1" y1="324.0" x2="105.1" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556" y="285.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x (N)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113.0909090909091" y="34" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (N)</text>
-<line x1="523.3" y1="277.0" x2="523.3" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="523.2727272727273" y="298.0" font-size="12" fill="#374151" text-anchor="middle">500</text>
-<line x1="102.1" y1="213.3" x2="108.1" y2="213.3" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.0909090909091" y="217.33333333333334" font-size="12" fill="#374151" text-anchor="end">100</text>
-<line x1="102.1" y1="146.7" x2="108.1" y2="146.7" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.0909090909091" y="150.66666666666666" font-size="12" fill="#374151" text-anchor="end">200</text>
-<line x1="102.1" y1="80.0" x2="108.1" y2="80.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.0909090909091" y="84.0" font-size="12" fill="#374151" text-anchor="end">300</text>
-<line x1="439.6" y1="80.0" x2="439.6" y2="280.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="0"/>
-<line x1="439.6" y1="280.0" x2="439.6" y2="80.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
-<line x1="105.1" y1="280.0" x2="439.6" y2="280.0" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
-<path d="M439.6,269.0 L428.6,269.0 L428.6,280.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
-<line x1="105.1" y1="280.0" x2="439.6" y2="80.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
-<path d="M165.1,280.0 A60,60 0 0,0 153.1,244.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="171.0909090909091" y="264.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">36,9°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.3636363636364" y="170.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">F = (400 ; 300) : 500 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="314.18181818181813" y="270.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">composante utile : 400 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.6363636363636" y="180.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">300 N : ne travaille pas</text>
-<line x1="105.1" y1="310.0" x2="439.6" y2="310.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="272.3636363636364" y="330.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">déplacement d = 1,5 m le long du rail ; W = 400 × 1,5 = 600 J</text>
+<line x1="146.7" y1="320.0" x2="146.7" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="213.3" y1="320.0" x2="213.3" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="280.0" y1="320.0" x2="280.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="346.7" y1="320.0" x2="346.7" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="413.3" y1="320.0" x2="413.3" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="480.0" y1="320.0" x2="480.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="126.7" y1="280.0" x2="493.3" y2="280.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="126.7" y1="213.3" x2="493.3" y2="213.3" stroke="#eef0f3" stroke-width="1"/>
+<line x1="126.7" y1="146.7" x2="493.3" y2="146.7" stroke="#eef0f3" stroke-width="1"/>
+<line x1="126.7" y1="80.0" x2="493.3" y2="80.0" stroke="#eef0f3" stroke-width="1"/>
+<line x1="122.7" y1="280.0" x2="507.3" y2="280.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="146.7" y1="324.0" x2="146.7" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="509.3333333333333" y="285.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x (N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.66666666666669" y="34.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (N)</text>
+<line x1="480.0" y1="277.0" x2="480.0" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="298.0" font-size="12" fill="#374151" text-anchor="middle">500</text>
+<line x1="143.7" y1="213.3" x2="149.7" y2="213.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.66666666666669" y="217.33333333333334" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="143.7" y1="146.7" x2="149.7" y2="146.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.66666666666669" y="150.66666666666666" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="143.7" y1="80.0" x2="149.7" y2="80.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.66666666666669" y="84.0" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="413.3" y1="80.0" x2="413.3" y2="280.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="0"/>
+<line x1="413.3" y1="280.0" x2="413.3" y2="80.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="146.7" y1="280.0" x2="413.3" y2="280.0" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<path d="M413.3,269.0 L402.3,269.0 L402.3,280.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="146.7" y1="280.0" x2="413.3" y2="80.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<path d="M206.7,280.0 A60,60 0 0,0 194.7,244.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.66666666666669" y="246.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">36,9°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="170.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">F = (400 ; 300) : 500 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.3333333333333" y="270.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">composante utile : 400 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="423.3333333333333" y="180.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">300 N : ne travaille pas</text>
+<line x1="146.7" y1="310.0" x2="413.3" y2="310.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="330.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">déplacement d = 1,5 m le long du rail ; W = 400 × 1,5 = 600 J</text>
 </svg>
