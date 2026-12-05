@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Segoe UI, Arial, sans-serif">
+  <title>Revue de mi-parcours au T2 : trois scores d'OKR et la décision de gel</title>
+  <rect x="10" y="10" width="900" height="450" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 7 · Revue de mi-parcours (fin du T2) : trois scores, une décision</text>
+  <text x="40" y="109" font-size="12.5" fill="#1f2937">O1 · Référence export (engagement)</text>
+  <rect x="290" y="90" width="480" height="28" fill="#f3f4f6" stroke="#d1d5db"/>
+  <rect x="290" y="90" width="239" height="28" fill="#2563eb"/>
+  <text x="778" y="109" font-size="13" font-weight="bold" fill="#2563eb">0,50</text>
+  <text x="40" y="169" font-size="12.5" fill="#1f2937">O2 · Rentable et fiable (engagement)</text>
+  <rect x="290" y="150" width="480" height="28" fill="#f3f4f6" stroke="#d1d5db"/>
+  <rect x="290" y="150" width="206" height="28" fill="#ea580c"/>
+  <text x="778" y="169" font-size="13" font-weight="bold" fill="#ea580c">0,43</text>
+  <text x="40" y="229" font-size="12.5" fill="#1f2937">O3 · Catalogue numérique (aspiration)</text>
+  <rect x="290" y="210" width="480" height="28" fill="#f3f4f6" stroke="#d1d5db"/>
+  <rect x="290" y="210" width="167" height="28" fill="#7c3aed"/>
+  <text x="778" y="229" font-size="13" font-weight="bold" fill="#7c3aed">0,35</text>
+  <line x1="530" y1="82" x2="530" y2="250" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="530" y="270" text-anchor="middle" font-size="12" fill="#6b7280">cible mi-parcours : 0,50</text>
+  <rect x="35" y="300" width="850" height="110" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="460" y="328" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1f2937">Décision de la revue : O3 à 0,35, sous la cible 0,50 — le PMO gèle le projet E</text>
+  <text x="460" y="354" text-anchor="middle" font-size="12.5" fill="#374151">E (480 j-h, 0 OKR) est gelé ; ses 480 j-h sont réaffectés aux porteurs de O3 : C et G</text>
+  <text x="460" y="378" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">E n'est pas tué : sa métrique de santé (coût de palettisation) reste suivie, hors des OKR.</text>
+  <text x="460" y="440" text-anchor="middle" font-size="12" fill="#374151">Scores calculés : O1 = 0,6 × 0,525 + 0,4 × 0,455 = 0,50 · O2 = 0,5 × 0,40 + 0,5 × 0,46 = 0,43 · O3 = 0,6 × 0,35 + 0,4 × 0,35 = 0,35.</text>
+</svg>

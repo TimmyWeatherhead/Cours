@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320">
+  <title>Exercice 1 : criticité triée — A 12, B 12, D 8, C 5 k€ — seuil de réponse planifiée à 10 k€</title>
+  <rect x="5" y="5" width="910" height="310" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 1 — le sous-registre « voirie et réseaux », trié et comparé au seuil</text>
+
+  <!-- Barres horizontales : 0 a 14 kE -> longueur v*50 ; x base 180 -->
+  <g font-family="Arial, sans-serif" font-size="13" fill="#374151">
+    <!-- A 12 -->
+    <rect x="180" y="70" width="600" height="40" fill="#ea580c" opacity="0.85"/>
+    <text x="792" y="95" font-weight="bold" fill="#ea580c">12 k€</text>
+    <text x="168" y="95" text-anchor="end" font-weight="bold">A déviation</text>
+    <text x="190" y="95" fill="#ffffff" font-weight="bold">0,30 × 40</text>
+    <!-- B 12 -->
+    <rect x="180" y="125" width="600" height="40" fill="#ea580c" opacity="0.85"/>
+    <text x="792" y="150" font-weight="bold" fill="#ea580c">12 k€</text>
+    <text x="168" y="150" text-anchor="end" font-weight="bold">B contre-ordre</text>
+    <text x="190" y="150" fill="#ffffff" font-weight="bold">0,20 × 60</text>
+    <!-- D 8 -->
+    <rect x="180" y="180" width="400" height="40" fill="#059669" opacity="0.85"/>
+    <text x="592" y="205" font-weight="bold" fill="#059669">8 k€</text>
+    <text x="168" y="205" text-anchor="end" font-weight="bold">D relevé</text>
+    <text x="190" y="205" fill="#ffffff" font-weight="bold">0,10 × 80</text>
+    <!-- C 5 -->
+    <rect x="180" y="235" width="250" height="40" fill="#059669" opacity="0.85"/>
+    <text x="442" y="260" font-weight="bold" fill="#059669">5 k€</text>
+    <text x="168" y="260" text-anchor="end" font-weight="bold">C pluies</text>
+    <text x="190" y="260" fill="#ffffff" font-weight="bold">0,50 × 10</text>
+  </g>
+
+  <!-- Seuil 10 kE : x = 180 + 500 = 680 -->
+  <line x1="680" y1="50" x2="680" y2="290" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="690" y="62" font-family="Arial, sans-serif" font-size="13" fill="#dc2626" font-weight="bold">seuil de réponse planifiée : 10 k€</text>
+
+  <text x="180" y="300" font-family="Arial, sans-serif" font-size="12" fill="#374151">EMV cumulé = 12 + 12 + 5 + 8 = 37 k€ → réserve proposée : 40 k€. A et B portent 24 k€ sur 37, soit 65 % de l'exposition.</text>
+</svg>

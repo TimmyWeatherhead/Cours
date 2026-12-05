@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
+  <title>Dessin — Exercice 3 : situation des réserves, risques résiduels et trois options de décision</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Décider à 3 mois de la fin : réserve presque vide, risques résiduels</text>
+  <rect x="60" y="52" width="108" height="30" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="176" y="72" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">réserve pour imprévus restante : 60 k€ (chef de projet)</text>
+  <rect x="60" y="92" width="108" height="30" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="176" y="112" text-anchor="start" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">réserve de gestion : disponible, décision de la direction</text>
+  <rect x="60" y="146" width="380" height="80" rx="8" fill="#fff" stroke="#ea580c"/>
+  <text x="250" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Risque 1 — retard du robot de soudage</text>
+  <text x="250" y="200" text-anchor="middle" font-size="13" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">35 % × 200 k€ = 70 k€</text>
+  <rect x="480" y="146" width="380" height="80" rx="8" fill="#fff" stroke="#ea580c"/>
+  <text x="670" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Risque 2 — requalification des essais</text>
+  <text x="670" y="200" text-anchor="middle" font-size="13" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">15 % × 100 k€ = 15 k€</text>
+  <text x="460" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">EMV des risques résiduels : 70 + 15 = 85 k€, pour une réserve de 60 k€</text>
+  <rect x="40" y="286" width="260" height="130" rx="8" fill="#f9fafb" stroke="#6b7280"/>
+  <text x="170" y="312" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">A — Ne rien faire</text>
+  <text x="170" y="338" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">dépense attendue : 85 k€</text>
+  <text x="170" y="360" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">dont 25 k€ à demander</text>
+  <text x="170" y="380" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">sur la réserve de gestion,</text>
+  <text x="170" y="400" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">en fin de projet, sous pression</text>
+  <rect x="330" y="286" width="260" height="130" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+  <rect x="330" y="276" width="120" height="24" rx="6" fill="#059669"/>
+  <text x="390" y="293" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#fff" stroke-width="3" paint-order="stroke">décision : B</text>
+  <text x="460" y="322" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">B — Pré-acheter le robot</text>
+  <text x="460" y="348" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">atténuation 45 k€ (sur la réserve),</text>
+  <text x="460" y="368" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">probabilité 35 % → 5 %,</text>
+  <text x="460" y="388" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">EMV résiduel 25 k€ :</text>
+  <text x="460" y="408" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">70 k€ attendus au total</text>
+  <rect x="620" y="286" width="260" height="130" rx="8" fill="#f9fafb" stroke="#6b7280"/>
+  <text x="750" y="312" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">C — Reporter la cellule 2</text>
+  <text x="750" y="338" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">dépense attendue : 15 k€</text>
+  <text x="750" y="360" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">mais −180 k€ de périmètre,</text>
+  <text x="750" y="380" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">capacité 46 600 unités/an</text>
+  <text x="750" y="400" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">au lieu de 48 300 (+11 %, pas +15 %)</text>
+</svg>

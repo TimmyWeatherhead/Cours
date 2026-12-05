@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Les écarts CV et SV en k€ au pointage, et les indices CPI et SPI sur l'échelle autour de 1,00</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">1. Les écarts au pointage du mois 4 (k€)</text>
+  <!-- barres horizontales -->
+  <text x="142" y="90" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">PV</text>
+  <rect x="150" y="70" width="288" height="30" fill="#2563eb"/>
+  <text x="430" y="90" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">240</text>
+  <text x="142" y="150" font-size="13" font-weight="bold" fill="#059669" text-anchor="end">EV</text>
+  <rect x="150" y="130" width="245" height="30" fill="#059669"/>
+  <text x="387" y="150" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">204</text>
+  <text x="142" y="210" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end">AC</text>
+  <rect x="150" y="190" width="266" height="30" fill="#ea580c"/>
+  <text x="408" y="210" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">222</text>
+  <!-- référence PV -->
+  <line x1="438" y1="60" x2="438" y2="230" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="438" y="52" font-size="12" fill="#2563eb" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">PV = 240</text>
+  <!-- flèche SV -->
+  <line x1="397" y1="120" x2="436" y2="120" stroke="#374151" stroke-width="1.5"/>
+  <text x="446" y="124" font-size="12.5" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">SV = −36</text>
+  <!-- flèche CV -->
+  <line x1="397" y1="175" x2="414" y2="175" stroke="#374151" stroke-width="1.5"/>
+  <text x="446" y="179" font-size="12.5" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CV = −18</text>
+  <text x="30" y="258" font-size="12" fill="#374151">SV = 240 − 204 = −36 k€ · CV = 204 − 222 = −18 k€</text>
+  <!-- panneau 2 -->
+  <text x="495" y="34" font-size="16" font-weight="bold" fill="#1f2937">2. Les indices autour du repère 1,00</text>
+  <text x="495" y="70" font-size="13" fill="#374151">CPI = 0,92 : chaque euro dépensé</text>
+  <text x="495" y="90" font-size="13" fill="#374151">ne produit que 0,92 € de valeur.</text>
+  <text x="495" y="120" font-size="13" fill="#374151">SPI = 0,85 : 15 % du travail prévu</text>
+  <text x="495" y="140" font-size="13" fill="#374151">n'est pas encore acquis.</text>
+  <rect x="520" y="240" width="270" height="40" fill="#fee2e2"/>
+  <rect x="790" y="240" width="90" height="40" fill="#d1fae5"/>
+  <text x="655" y="232" font-size="12" fill="#dc2626" text-anchor="middle">zone d'alerte (&lt; 1,00)</text>
+  <text x="835" y="232" font-size="12" fill="#059669" text-anchor="middle">zone saine</text>
+  <line x1="520" y1="260" x2="880" y2="260" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="520" y="302" font-size="12" fill="#374151" text-anchor="middle">0,70</text>
+  <text x="610" y="302" font-size="12" fill="#374151" text-anchor="middle">0,80</text>
+  <text x="700" y="302" font-size="12" fill="#374151" text-anchor="middle">0,90</text>
+  <text x="790" y="302" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">1,00</text>
+  <text x="880" y="302" font-size="12" fill="#374151" text-anchor="middle">1,10</text>
+  <!-- repères CPI et SPI -->
+  <line x1="655" y1="260" x2="655" y2="185" stroke="#7c3aed" stroke-width="2.5"/>
+  <circle cx="655" cy="260" r="5" fill="#7c3aed"/>
+  <text x="655" y="172" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">SPI = 0,85</text>
+  <line x1="718" y1="260" x2="718" y2="205" stroke="#ea580c" stroke-width="2.5"/>
+  <circle cx="718" cy="260" r="5" fill="#ea580c"/>
+  <text x="718" y="192" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">CPI = 0,92</text>
+  <text x="30" y="408" font-size="12" fill="#374151">Un indice sous 1,00 se lit comme un rendement : 0,92 signifie 8 % de perte sur chaque euro (ou chaque jour).</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+<title>Le train agile (ART) : Product Management, System Architect et RTE au-dessus, un backlog de programme unique au centre, six équipes Scrum et Kanban en dessous, toutes à la même cadence de deux semaines</title>
+  <style>text{font-family:Arial,Helvetica,sans-serif;stroke:#fff;stroke-width:5px;paint-order:stroke;stroke-linejoin:round;}</style>
+  <defs>
+    <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#374151"/>
+    </marker>
+    <marker id="fv" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="540" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="44" font-size="17" font-weight="bold" fill="#1f2937">4. Le train agile (ART) : les rôles qui encadrent les 6 équipes</text>
+
+  <rect x="60" y="70" width="250" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="185" y="96" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Product Management</text>
+  <text x="185" y="116" font-size="12" fill="#374151" text-anchor="middle">priorise les features du programme</text>
+
+  <rect x="335" y="70" width="250" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="460" y="96" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">System Architect</text>
+  <text x="460" y="116" font-size="12" fill="#374151" text-anchor="middle">vision technique, enablers</text>
+
+  <rect x="610" y="70" width="250" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="735" y="96" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">RTE — chef de train</text>
+  <text x="735" y="116" font-size="12" fill="#374151" text-anchor="middle">cadence, dépendances, risques</text>
+
+  <path d="M 185 138 L 185 190" fill="none" stroke="#374151" stroke-width="1.5" marker-end="url(#fa)"/>
+  <path d="M 460 138 L 460 190" fill="none" stroke="#374151" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#fa)"/>
+  <path d="M 760 136 C 850 160 885 240 878 318 C 874 366 862 396 852 404" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#fa)"/>
+  <text x="900" y="150" font-size="12" fill="#ea580c" text-anchor="end">synchronise</text>
+  <text x="900" y="166" font-size="12" fill="#ea580c" text-anchor="end">le train</text>
+
+  <rect x="60" y="192" width="800" height="56" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="460" y="216" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">Backlog de programme : features priorisées (WSJF) + enablers d'architecture</text>
+  <text x="460" y="236" font-size="12" fill="#374151" text-anchor="middle">un seul backlog pour les 6 équipes — c'est lui qui aligne tout le train</text>
+
+  <path d="M 185 250 L 185 302" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#fv)"/>
+  <path d="M 460 250 L 460 302" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#fv)"/>
+  <path d="M 735 250 L 735 302" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#fv)"/>
+
+  <rect x="60" y="304" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="328" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe A — Scrum</text>
+  <text x="180" y="348" font-size="12" fill="#374151" text-anchor="middle">Sprints de 2 semaines</text>
+
+  <rect x="335" y="304" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="455" y="328" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe B — Scrum</text>
+  <text x="455" y="348" font-size="12" fill="#374151" text-anchor="middle">Sprints de 2 semaines</text>
+
+  <rect x="610" y="304" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="730" y="328" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe C — Kanban</text>
+  <text x="730" y="348" font-size="12" fill="#374151" text-anchor="middle">flux continu, WIP limité</text>
+
+  <rect x="60" y="412" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="436" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe D — Scrum</text>
+  <text x="180" y="456" font-size="12" fill="#374151" text-anchor="middle">Sprints de 2 semaines</text>
+
+  <rect x="335" y="412" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="455" y="436" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe E — Scrum</text>
+  <text x="455" y="456" font-size="12" fill="#374151" text-anchor="middle">Sprints de 2 semaines</text>
+
+  <rect x="610" y="412" width="240" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="730" y="436" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Équipe F — Kanban</text>
+  <text x="730" y="456" font-size="12" fill="#374151" text-anchor="middle">flux continu, WIP limité</text>
+
+  <path d="M 180 362 L 180 410" fill="none" stroke="#9ca3af" stroke-width="1.2" marker-end="url(#fa)"/>
+  <path d="M 455 362 L 455 410" fill="none" stroke="#9ca3af" stroke-width="1.2" marker-end="url(#fa)"/>
+  <path d="M 730 362 L 730 410" fill="none" stroke="#9ca3af" stroke-width="1.2" marker-end="url(#fa)"/>
+
+  <text x="30" y="510" font-size="12" fill="#6b7280">Orange : rôles à l'échelle · Violet : backlog de programme · Bleu : les 6 équipes livrent toutes à la même cadence de 2 semaines</text>
+  <text x="30" y="530" font-size="12" fill="#6b7280">Flèche pointillée du RTE : synchronisation bi-hebdomadaire (Scrum of Scrums) et gestion des dépendances inter-équipes</text>
+</svg>

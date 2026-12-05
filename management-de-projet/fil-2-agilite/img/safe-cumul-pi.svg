@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+<title>Capacité cumulée des équipes par PI : engagement cumulé bleu (714, 1 428, 2 183, 2 938) contre réalisé cumulé vert (655, 1 337, 2 071), avec un point PI-4 en cours et l'accélération de PI-3 liée au renfort de l'équipe E</title>
+  <style>text{font-family:Arial,Helvetica,sans-serif;stroke:#fff;stroke-width:5px;paint-order:stroke;stroke-linejoin:round;}</style>
+  <rect x="10" y="10" width="900" height="460" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="40" font-size="17" font-weight="bold" fill="#1f2937">6. Capacité cumulée des équipes par PI — engagé contre réalisé</text>
+
+  <rect x="95" y="52" width="24" height="5" fill="#2563eb"/>
+  <text x="127" y="60" font-size="12.5" fill="#374151">Capacité cumulée engagée</text>
+  <rect x="330" y="52" width="24" height="5" fill="#059669"/>
+  <text x="362" y="60" font-size="12.5" fill="#374151">Réalisé cumulé</text>
+
+  <line x1="90" y1="80" x2="860" y2="80" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80" y="84" font-size="12" fill="#6b7280" text-anchor="end">3 200</text>
+  <line x1="90" y1="165" x2="860" y2="165" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80" y="169" font-size="12" fill="#6b7280" text-anchor="end">2 400</text>
+  <line x1="90" y1="250" x2="860" y2="250" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80" y="254" font-size="12" fill="#6b7280" text-anchor="end">1 600</text>
+  <line x1="90" y1="335" x2="860" y2="335" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80" y="339" font-size="12" fill="#6b7280" text-anchor="end">800</text>
+  <line x1="90" y1="420" x2="860" y2="420" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="80" y="424" font-size="12" fill="#6b7280" text-anchor="end">0</text>
+
+  <polyline points="180,344.1 380,268.3 580,188.1 780,107.8" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="180,350.4 380,277.9 580,200.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polyline points="580,200.0 780,173.5" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <circle cx="180" cy="344.1" r="4.5" fill="#2563eb"/>
+  <text x="180" y="330" font-size="12.5" font-weight="bold" fill="#2563eb" text-anchor="middle">714</text>
+  <circle cx="380" cy="268.3" r="4.5" fill="#2563eb"/>
+  <text x="380" y="254" font-size="12.5" font-weight="bold" fill="#2563eb" text-anchor="middle">1 428</text>
+  <circle cx="580" cy="188.1" r="4.5" fill="#2563eb"/>
+  <text x="580" y="174" font-size="12.5" font-weight="bold" fill="#2563eb" text-anchor="middle">2 183</text>
+  <circle cx="780" cy="107.8" r="4.5" fill="#2563eb"/>
+  <text x="780" y="94" font-size="12.5" font-weight="bold" fill="#2563eb" text-anchor="middle">2 938</text>
+
+  <circle cx="180" cy="350.4" r="4.5" fill="#059669"/>
+  <text x="180" y="374" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">655</text>
+  <circle cx="380" cy="277.9" r="4.5" fill="#059669"/>
+  <text x="380" y="301" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">1 337</text>
+  <circle cx="580" cy="200.0" r="4.5" fill="#059669"/>
+  <text x="580" y="224" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">2 071</text>
+  <circle cx="780" cy="173.5" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="780" y="197" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">≈ 2 320 (en cours)</text>
+
+  <text x="600" y="128" font-size="12" fill="#374151">PI-3 : +2 devs dans l'équipe E,</text>
+  <text x="600" y="144" font-size="12" fill="#374151">210 → 222 pts par itération</text>
+
+  <text x="180" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-1</text>
+  <text x="380" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-2</text>
+  <text x="580" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-3</text>
+  <text x="780" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-4</text>
+
+  <text x="30" y="468" font-size="12" fill="#6b7280">Points de story cumulés, fin de chaque PI · PI-4 en cours (point creux) · L'écart bleu–vert est le retard cumulé du train</text>
+</svg>

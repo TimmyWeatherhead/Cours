@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="436" viewBox="0 0 920 436" font-family="Arial, Helvetica, sans-serif">
+  <title>Loi de Little : l'aire du rectangle WIP = débit × temps de cycle, avec 6 tickets par jour et 2 jours</title>
+  <defs>
+    <marker id="la" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#6b7280"/></marker>
+    <marker id="lb" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#6b7280"/></marker>
+    <marker id="lc" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#374151"/></marker>
+  </defs>
+  <rect x="6" y="6" width="908" height="424" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Loi de Little : WIP = Débit × Temps de cycle</text>
+  <text x="40" y="74" font-size="13" font-weight="bold" fill="#1f2937">1. L'aire d'un rectangle</text>
+
+  <!-- axes -->
+  <line x1="130" y1="330" x2="850" y2="330" stroke="#374151" stroke-width="1.5"/>
+  <line x1="130" y1="330" x2="130" y2="110" stroke="#374151" stroke-width="1.5"/>
+  <text x="130" y="100" font-size="13" font-weight="bold" fill="#1f2937">Débit (tickets livrés par jour)</text>
+
+  <!-- rectangle : 2 jours x 6 tickets/jour -->
+  <rect x="130" y="162" width="440" height="168" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+  <text x="350" y="250" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP = 12 tickets en cours</text>
+  <text x="350" y="148" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Débit = 6 tickets/jour</text>
+
+  <!-- graduations -->
+  <text x="122" y="334" font-size="12" fill="#374151" text-anchor="end">0</text>
+  <text x="122" y="254" font-size="12" fill="#374151" text-anchor="end">3</text>
+  <text x="122" y="170" font-size="12" fill="#374151" text-anchor="end">6</text>
+  <text x="130" y="352" font-size="12" fill="#374151" text-anchor="middle">0</text>
+  <text x="350" y="352" font-size="12" fill="#374151" text-anchor="middle">1 jour</text>
+  <text x="570" y="352" font-size="12" fill="#374151" text-anchor="middle">2 jours</text>
+
+  <!-- lecture horizontale -->
+  <line x1="130" y1="372" x2="570" y2="372" stroke="#6b7280" stroke-width="1.5" marker-start="url(#lb)" marker-end="url(#la)"/>
+  <text x="350" y="392" font-size="13" fill="#374151" text-anchor="middle">temps de cycle = 2 jours</text>
+
+  <!-- annotation aire -->
+  <text x="600" y="228" font-size="13.5" font-weight="bold" fill="#1f2937">Aire du rectangle :</text>
+  <text x="600" y="250" font-size="13.5" fill="#1f2937">WIP = 6 × 2 = 12 tickets</text>
+  <path d="M 595 244 Q 578 250 574 248" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#lc)"/>
+
+  <text x="470" y="420" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">2. Lecture sur l'équipe support : WIP = 12, débit = 6/jour → temps de cycle = 12 ÷ 6 = 2 jours</text>
+</svg>

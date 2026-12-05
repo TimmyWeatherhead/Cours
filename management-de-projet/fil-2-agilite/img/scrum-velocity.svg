@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<title>Vélocité de l'équipe sur cinq sprints : 30, 33, 34, 36, 37 points, moyenne 34</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:17px;font-weight:bold;}
+.ax{font-size:12px;fill:#6b7280;}
+.v{font-size:14px;font-weight:bold;}
+.n{font-size:13px;fill:#374151;}
+</style>
+<rect x="4" y="4" width="912" height="432" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. La vélocité de l'équipe « Congés » — points Terminés par sprint</text>
+
+<line x1="90" y1="80" x2="90" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="380" x2="850" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="305" x2="850" y2="305" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="230" x2="850" y2="230" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="155" x2="850" y2="155" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="80" x2="850" y2="80" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="384" class="ax" text-anchor="end">0</text>
+<text x="80" y="309" class="ax" text-anchor="end">10</text>
+<text x="80" y="234" class="ax" text-anchor="end">20</text>
+<text x="80" y="159" class="ax" text-anchor="end">30</text>
+<text x="80" y="84" class="ax" text-anchor="end">40</text>
+<text x="40" y="60" class="ax" fill="#374151">points Terminés</text>
+
+<rect x="120" y="155" width="60" height="225" fill="#2563eb"/>
+<rect x="280" y="132.5" width="60" height="247.5" fill="#2563eb"/>
+<rect x="440" y="125" width="60" height="255" fill="#2563eb"/>
+<rect x="600" y="110" width="60" height="270" fill="#2563eb"/>
+<rect x="760" y="102.5" width="60" height="277.5" fill="#2563eb"/>
+<text x="150" y="147" class="v" text-anchor="middle">30</text>
+<text x="310" y="117" class="v" text-anchor="middle">33</text>
+<text x="470" y="117" class="v" text-anchor="middle">34</text>
+<text x="630" y="102" class="v" text-anchor="middle">36</text>
+<text x="790" y="94" class="v" text-anchor="middle">37</text>
+
+<line x1="90" y1="125" x2="850" y2="125" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="560" y="142" class="n" font-weight="bold">moyenne : 34 points</text>
+
+<text x="150" y="400" class="ax" text-anchor="middle">Sprint 1</text>
+<text x="310" y="400" class="ax" text-anchor="middle">Sprint 2</text>
+<text x="470" y="400" class="ax" text-anchor="middle">Sprint 3</text>
+<text x="630" y="400" class="ax" text-anchor="middle">Sprint 4</text>
+<text x="790" y="400" class="ax" text-anchor="middle">Sprint 5</text>
+<text x="30" y="424" class="n">Sprint 6 : l'équipe planifie 34 points — ni plus (pression), ni moins (sous-charge). Moyenne = 170 ÷ 5 = 34 ✓</text>
+</svg>

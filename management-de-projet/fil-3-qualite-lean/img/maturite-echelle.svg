@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540">
+  <title>Échelle de maturité CMMI : cinq niveaux et ce que le client obtient à chacun</title>
+  <defs>
+    <marker id="arrg" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="5" y="5" width="910" height="530" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">1. L'échelle de maturité CMMI : ce que le client obtient</text>
+
+  <!-- marches -->
+  <rect x="60" y="400" width="156" height="60" fill="#6b7280"/>
+  <rect x="220" y="350" width="156" height="110" fill="#2563eb"/>
+  <rect x="380" y="300" width="156" height="160" fill="#7c3aed"/>
+  <rect x="540" y="250" width="156" height="210" fill="#ea580c"/>
+  <rect x="700" y="200" width="156" height="260" fill="#059669"/>
+
+  <!-- étiquettes des marches -->
+  <text x="138" y="421" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Niveau 1</text>
+  <text x="138" y="439" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Initial</text>
+
+  <text x="298" y="371" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Niveau 2</text>
+  <text x="298" y="389" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Géré</text>
+
+  <text x="458" y="321" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Niveau 3</text>
+  <text x="458" y="339" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Défini</text>
+
+  <text x="618" y="271" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Niveau 4</text>
+  <text x="618" y="288" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Quantitativement</text>
+  <text x="618" y="303" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">géré</text>
+
+  <text x="778" y="221" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Niveau 5</text>
+  <text x="778" y="239" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Optimisé</text>
+
+  <!-- bénéfices client au-dessus des marches -->
+  <text x="20" y="368" font-family="Arial, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Rien n'est garanti :</text>
+  <text x="20" y="385" font-family="Arial, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">chaque projet est un pari</text>
+
+  <text x="298" y="304" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">Des projets pilotés :</text>
+  <text x="298" y="320" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">délais et coûts suivis</text>
+  <text x="298" y="336" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">projet par projet</text>
+
+  <text x="458" y="254" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">Mêmes pratiques</text>
+  <text x="458" y="270" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">partout : le client</text>
+  <text x="458" y="286" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">sait à quoi s'attendre</text>
+
+  <text x="618" y="204" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">Des chiffres fiables :</text>
+  <text x="618" y="220" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">le client peut prévoir</text>
+  <text x="618" y="236" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">délais et coûts</text>
+
+  <text x="778" y="154" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">Les défauts baissent</text>
+  <text x="778" y="170" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">chaque année :</text>
+  <text x="778" y="186" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">l'amélioration est mesurée</text>
+
+  <!-- flèche de maturité -->
+  <line x1="60" y1="495" x2="855" y2="495" stroke="#6b7280" stroke-width="2" marker-end="url(#arrg)"/>
+  <text x="458" y="522" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">maturité croissante : prévisibilité croissante</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
+  <title>Dessin 2 — La dérive de la régie mois par mois, avenants compris</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — La dérive de la régie : le coût mensuel, extensions comprises</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Mois par mois : 24, 28, 36, 44, 52, 56, 56, 52 puis 32 k€ — total 380 k€ au lieu des 260 estimés</text>
+  <line x1="90" y1="380" x2="860" y2="380" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="95" y="277" width="56" height="103" fill="#2563eb"/>
+  <rect x="180" y="260" width="56" height="120" fill="#2563eb"/>
+  <rect x="265" y="303" width="56" height="77" fill="#2563eb"/>
+  <rect x="265" y="226" width="56" height="77" fill="#ea580c"/>
+  <rect x="350" y="191" width="56" height="189" fill="#2563eb"/>
+  <rect x="435" y="260" width="56" height="120" fill="#2563eb"/>
+  <rect x="435" y="157" width="56" height="103" fill="#ea580c"/>
+  <rect x="520" y="229" width="56" height="151" fill="#2563eb"/>
+  <rect x="520" y="139" width="56" height="90" fill="#ea580c"/>
+  <rect x="605" y="268" width="56" height="112" fill="#2563eb"/>
+  <rect x="605" y="139" width="56" height="129" fill="#ea580c"/>
+  <rect x="690" y="272" width="56" height="108" fill="#2563eb"/>
+  <rect x="690" y="156" width="56" height="116" fill="#ea580c"/>
+  <rect x="775" y="242" width="56" height="138" fill="#2563eb"/>
+  <text x="293" y="216" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+18</text>
+  <text x="463" y="147" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+24</text>
+  <text x="548" y="129" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+21</text>
+  <text x="633" y="129" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+30</text>
+  <text x="718" y="146" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+27</text>
+  <text x="123" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M1</text>
+  <text x="208" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M2</text>
+  <text x="293" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M3</text>
+  <text x="378" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M4</text>
+  <text x="463" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M5</text>
+  <text x="548" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M6</text>
+  <text x="633" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M7</text>
+  <text x="718" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M8</text>
+  <text x="803" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M9</text>
+  <rect x="120" y="424" width="16" height="14" fill="#2563eb"/>
+  <text x="144" y="436" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">travail au périmètre initial : 24+28+18+44+28+35+26+25+32 = 260 k€</text>
+  <rect x="120" y="446" width="16" height="14" fill="#ea580c"/>
+  <text x="144" y="458" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">avenants signés en cours de route : 18+24+21+30+27 = 120 k€, soit 46,2 % du contrat initial</text>
+</svg>

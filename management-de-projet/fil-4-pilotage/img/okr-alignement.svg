@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="Segoe UI, Arial, sans-serif">
+  <title>Le projet sans OKR : trois issues, une règle</title>
+  <defs>
+    <marker id="fl4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="480" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 4 · Le projet sans OKR : trois issues, une règle</text>
+  <rect x="310" y="60" width="300" height="56" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="460" y="83" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Projet candidat à l'arrêt</text>
+  <text x="460" y="103" text-anchor="middle" font-size="12" fill="#374151">E — 480 j-h, contribution nulle aux KR</text>
+  <line x1="460" y1="116" x2="460" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl4)"/>
+  <rect x="340" y="150" width="240" height="52" rx="8" fill="#fafafa" stroke="#374151" stroke-width="1.5"/>
+  <text x="460" y="182" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Contribue à ≥ 1 KR ?</text>
+  <line x1="580" y1="176" x2="716" y2="176" stroke="#059669" stroke-width="1.5" marker-end="url(#fl4)"/>
+  <text x="648" y="168" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669">oui</text>
+  <rect x="720" y="150" width="170" height="52" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="805" y="181" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Le projet reste porté</text>
+  <line x1="460" y1="202" x2="460" y2="238" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="483" y="226" font-size="12" font-weight="bold" fill="#ea580c">non</text>
+  <line x1="160" y1="238" x2="760" y2="238" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="160" y1="238" x2="160" y2="268" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl4)"/>
+  <line x1="460" y1="238" x2="460" y2="268" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl4)"/>
+  <line x1="760" y1="238" x2="760" y2="268" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl4)"/>
+  <rect x="25" y="270" width="270" height="130" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="160" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">1 · Geler — choix du fil</text>
+  <text x="160" y="318" text-anchor="middle" font-size="12" fill="#374151">les 480 j-h partent vers</text>
+  <text x="160" y="336" text-anchor="middle" font-size="12" fill="#374151">les porteurs d'un KR (C, G)</text>
+  <text x="160" y="354" text-anchor="middle" font-size="12" fill="#374151">repréable au prochain cadrage</text>
+  <text x="160" y="378" text-anchor="middle" font-size="12" font-style="italic" fill="#059669">la capacité sert l'objectif, l'équipe reste</text>
+  <rect x="325" y="270" width="270" height="130" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="460" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">2 · Arrêter (kill)</text>
+  <text x="460" y="318" text-anchor="middle" font-size="12" fill="#374151">capacité rendue au vivier</text>
+  <text x="460" y="336" text-anchor="middle" font-size="12" fill="#374151">le coût passé ne décide pas</text>
+  <text x="460" y="354" text-anchor="middle" font-size="12" fill="#374151">même logique qu'au portefeuille</text>
+  <text x="460" y="378" text-anchor="middle" font-size="12" font-style="italic" fill="#7c3aed">si aucun KR n'a besoin de capacité</text>
+  <rect x="625" y="270" width="270" height="130" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="760" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">3 · Continuer</text>
+  <text x="760" y="318" text-anchor="middle" font-size="12" fill="#374151">seulement si la métrique de</text>
+  <text x="760" y="336" text-anchor="middle" font-size="12" fill="#374151">santé devient un KR</text>
+  <text x="760" y="354" text-anchor="middle" font-size="12" fill="#374151">au prochain cadrage annuel</text>
+  <text x="760" y="378" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">sinon, la capacité reste hors stratégie</text>
+  <rect x="25" y="424" width="870" height="46" rx="8" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="460" y="452" text-anchor="middle" font-size="12" fill="#374151">Dans les trois cas, la métrique de santé concernée reste surveillée : on ne perd pas l'information, on change l'engagement.</text>
+</svg>

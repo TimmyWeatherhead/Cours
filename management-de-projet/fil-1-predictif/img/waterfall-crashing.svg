@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Arbitrage crashing : coût par jour gagné des trois leviers, la commande expresse la moins chère</title>
+  <rect x="2" y="2" width="916" height="326" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">4. Crashing — payer chaque jour gagné au juste prix</text>
+
+  <text x="200" y="86" font-size="12" fill="#374151" text-anchor="end">B Commande expresse</text>
+  <rect x="210" y="70" width="400" height="30" fill="#2563eb"/>
+  <text x="618" y="90" font-size="13" fill="#2563eb" font-weight="bold">2 000 €/jour ; 6 j possibles → 12 000 €</text>
+
+  <text x="200" y="156" font-size="12" fill="#374151" text-anchor="end">G Automatisme prestataire</text>
+  <rect x="210" y="140" width="560" height="30" fill="#7c3aed"/>
+  <text x="778" y="160" font-size="13" fill="#7c3aed" font-weight="bold">2 800 €/jour ; 3 j → 8 400 €</text>
+
+  <text x="200" y="226" font-size="12" fill="#374151" text-anchor="end">E Montage doublé</text>
+  <rect x="210" y="210" width="700" height="30" fill="#ea580c"/>
+  <text x="700" y="231" font-size="13" fill="#ffffff" font-weight="bold">3 500 €/jour ; 3 j → 10 500 €</text>
+
+  <text x="460" y="282" font-size="13" fill="#374151" text-anchor="middle">Règle : activer d'abord le levier le moins cher par jour gagné, sur le chemin critique recalculé.</text>
+  <text x="460" y="304" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">B seul : 70 − 6 = 64 jours pour 12 000 € — les deux autres leviers ne servent que si B est refusé.</text>
+</svg>

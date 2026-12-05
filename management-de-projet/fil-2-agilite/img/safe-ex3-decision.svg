@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<title>Situation de l'exercice 3 : demande de 900 points contre engagement possible de 755 points, puis trois options — décaler 145 points (755, tient), ajouter une 7e équipe (857, déficit 43), allonger le PI à 6 itérations (944, marge 44) — comparées au besoin de 900 points</title>
+  <style>text{font-family:Arial,Helvetica,sans-serif;stroke:#fff;stroke-width:5px;paint-order:stroke;stroke-linejoin:round;}</style>
+  <defs>
+    <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="500" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="42" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3 — trois options pour combler un déficit de 145 points</text>
+
+  <text x="60" y="88" font-size="14" font-weight="bold" fill="#1f2937">Situation au PI Planning du PI-4</text>
+
+  <rect x="100" y="134" width="100" height="306" fill="#2563eb"/>
+  <text x="150" y="126" font-size="13.5" font-weight="bold" fill="#2563eb" text-anchor="middle">900</text>
+  <rect x="250" y="183.3" width="100" height="256.7" fill="#059669"/>
+  <text x="300" y="175" font-size="13.5" font-weight="bold" fill="#059669" text-anchor="middle">755</text>
+  <path d="M 205 145 C 232 148 232 175 245 180" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#fa)"/>
+  <text x="248" y="132" font-size="12.5" font-weight="bold" fill="#dc2626" text-anchor="start">déficit : 145 pts (16 %)</text>
+  <line x1="60" y1="440" x2="440" y2="440" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="150" y="462" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Demande Product Mgmt</text>
+  <text x="150" y="480" font-size="12" fill="#374151" text-anchor="middle">900 points</text>
+  <text x="300" y="462" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Engagement possible</text>
+  <text x="300" y="480" font-size="12" fill="#374151" text-anchor="middle">755 points</text>
+
+  <text x="490" y="88" font-size="14" font-weight="bold" fill="#1f2937">Trois options (engagement obtenu, en points)</text>
+
+  <line x1="859" y1="106" x2="859" y2="350" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="866" y="112" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="start">besoin : 900</text>
+
+  <text x="490" y="130" font-size="12.5" font-weight="bold" fill="#374151">a. Décaler 145 pts au PI-5</text>
+  <text x="490" y="146" font-size="12" fill="#6b7280">2 features décalées, le train tient</text>
+  <rect x="490" y="152" width="309.6" height="28" fill="#059669"/>
+  <text x="806" y="171" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="start">755 ✓</text>
+
+  <text x="490" y="205" font-size="12.5" font-weight="bold" fill="#374151">b. Ajouter une 7e équipe : +102 pts</text>
+  <text x="490" y="221" font-size="12" fill="#6b7280">857 points, reste un déficit de 43</text>
+  <rect x="490" y="227" width="351.4" height="28" fill="#f59e0b"/>
+  <text x="848" y="246" font-size="12.5" font-weight="bold" fill="#b45309" text-anchor="start">857</text>
+
+  <text x="490" y="280" font-size="12.5" font-weight="bold" fill="#374151">c. Allonger le PI à 6 itérations</text>
+  <text x="490" y="296" font-size="12" fill="#6b7280">944 points, marge 44, synchro décalée d'un mois</text>
+  <rect x="490" y="302" width="387" height="28" fill="#2563eb"/>
+  <text x="884" y="321" font-size="12.5" font-weight="bold" fill="#2563eb" text-anchor="start">944 ✓</text>
+
+  <text x="30" y="404" font-size="12" fill="#6b7280">Barres : engagement possible de chaque option · Pointillé rouge : besoin de 900 pts · Une barre qui s'arrête avant le pointillé laisse un déficit</text>
+  <text x="30" y="424" font-size="12" fill="#6b7280">Option b : +30 pts/itération × 4 = +120 bruts, × 0,85 = +102 engagés · Option c : 222 × 5 = 1 110 bruts, × 0,85 = 943,5 arrondi à 944</text>
+</svg>

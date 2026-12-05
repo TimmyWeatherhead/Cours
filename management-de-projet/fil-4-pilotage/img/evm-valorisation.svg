@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Valorisation de la valeur acquise lot par lot sur le WBS : quatre lots de 120 k€ donnent EV = 204 k€</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">1. Chaque lot du WBS vaut une part du BAC (ici 4 lots de 120 k€)</text>
+  <!-- Lot 1 -->
+  <text x="40" y="86" font-size="13" font-weight="bold" fill="#1f2937">Lot 1 — Génie civil</text>
+  <text x="40" y="102" font-size="12" fill="#6b7280">budget 120 k€</text>
+  <rect x="260" y="70" width="420" height="32" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="260" y="70" width="420" height="32" fill="#2563eb"/>
+  <text x="690" y="92" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">100 % → EV = 120 k€</text>
+  <!-- Lot 2 -->
+  <text x="40" y="156" font-size="13" font-weight="bold" fill="#1f2937">Lot 2 — Montage mécanique</text>
+  <text x="40" y="172" font-size="12" fill="#6b7280">budget 120 k€</text>
+  <rect x="260" y="140" width="420" height="32" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="260" y="140" width="210" height="32" fill="#2563eb"/>
+  <text x="690" y="162" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">50 % → EV = 60 k€</text>
+  <!-- Lot 3 -->
+  <text x="40" y="226" font-size="13" font-weight="bold" fill="#1f2937">Lot 3 — Électricité et automatisme</text>
+  <text x="40" y="242" font-size="12" fill="#6b7280">budget 120 k€</text>
+  <rect x="260" y="210" width="420" height="32" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="260" y="210" width="84" height="32" fill="#2563eb"/>
+  <text x="690" y="232" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">20 % → EV = 24 k€</text>
+  <!-- Lot 4 -->
+  <text x="40" y="296" font-size="13" font-weight="bold" fill="#1f2937">Lot 4 — Essais et qualification</text>
+  <text x="40" y="312" font-size="12" fill="#6b7280">budget 120 k€</text>
+  <rect x="260" y="280" width="420" height="32" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+  <text x="690" y="302" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">0 % → EV = 0</text>
+  <!-- total -->
+  <rect x="260" y="330" width="430" height="38" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="280" y="355" font-size="14" font-weight="bold" fill="#059669">EV = 120 + 60 + 24 + 0 = 204 k€</text>
+  <text x="30" y="390" font-size="12" fill="#374151">Le pourcentage achevé vient des jalons du lot (règle 0/100, 50/50 ou jalons pondérés), pas d'une impression.</text>
+</svg>

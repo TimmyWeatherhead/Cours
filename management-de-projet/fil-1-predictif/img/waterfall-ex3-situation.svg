@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 3 : les quatre leviers classés par coût par jour gagné, B, G et E cochés pour 10 jours et 23 900 euros</title>
+  <rect x="2" y="2" width="916" height="416" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">7. Exercice 3 — tenir 60 jours : les leviers par coût croissant</text>
+
+  <text x="250" y="90" font-size="12" fill="#374151" text-anchor="end">B Commande expresse ✓</text>
+  <rect x="260" y="74" width="400" height="28" fill="#2563eb"/>
+  <text x="668" y="93" font-size="12" fill="#2563eb" font-weight="bold">2 000 €/j · 6 j max</text>
+
+  <text x="250" y="150" font-size="12" fill="#374151" text-anchor="end">G Automatisme ✓</text>
+  <rect x="260" y="134" width="560" height="28" fill="#7c3aed"/>
+  <text x="828" y="153" font-size="12" fill="#7c3aed" font-weight="bold">2 800 €/j · 3 j max</text>
+
+  <text x="250" y="210" font-size="12" fill="#374151" text-anchor="end">E Montage doublé ✓</text>
+  <rect x="260" y="194" width="700" height="28" fill="#ea580c"/>
+  <text x="610" y="213" font-size="12" fill="#ffffff" font-weight="bold">3 500 €/j · 3 j max (1 j suffira)</text>
+
+  <text x="250" y="270" font-size="12" fill="#374151" text-anchor="end">J Essais renforcés ✗</text>
+  <rect x="260" y="254" width="800" height="28" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="660" y="273" font-size="12" fill="#6b7280" font-weight="bold">4 000 €/j · 2 j — en réserve, pas activé</text>
+
+  <text x="460" y="330" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Choix : B + G + E partiels → 10 jours gagnés pour 23 900 €</text>
+  <text x="460" y="356" font-size="13" fill="#374151" text-anchor="middle">Chemin critique recalculé : 24 + 5 + 7 + 9 + 4 + 3 + 5 + 1 = 58 jours — 2 jours de réserve avant l'engagement de 60.</text>
+  <text x="460" y="382" font-size="13" fill="#374151" text-anchor="middle">Vérification : 6×2 000 + 3×2 800 + 3×3 500 = 12 000 + 8 400 + 3 500 = 23 900 €</text>
+  <text x="460" y="404" font-size="12" fill="#6b7280" text-anchor="middle">Le levier le plus cher (J) reste disponible si un imprévu consomme la réserve.</text>
+</svg>

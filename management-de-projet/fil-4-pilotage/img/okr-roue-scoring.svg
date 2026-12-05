@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Segoe UI, Arial, sans-serif">
+  <title>La roue du trimestre : cadrage, revue hebdomadaire, scoring mensuel, rétro</title>
+  <rect x="10" y="10" width="900" height="540" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 6 · La roue du trimestre : cadencer la revue et le scoring</text>
+  <path d="M 350 160 A 150 150 0 0 1 500 310 L 412 310 A 62 62 0 0 0 350 248 Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <path d="M 500 310 A 150 150 0 0 1 350 460 L 350 372 A 62 62 0 0 0 412 310 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 350 460 A 150 150 0 0 1 200 310 L 288 310 A 62 62 0 0 0 350 372 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M 200 310 A 150 150 0 0 1 350 160 L 350 248 A 62 62 0 0 0 288 310 Z" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="425" y="240" text-anchor="middle" font-size="20" font-weight="bold" fill="#7c3aed">1</text>
+  <text x="425" y="390" text-anchor="middle" font-size="20" font-weight="bold" fill="#2563eb">2</text>
+  <text x="275" y="390" text-anchor="middle" font-size="20" font-weight="bold" fill="#ea580c">3</text>
+  <text x="275" y="240" text-anchor="middle" font-size="20" font-weight="bold" fill="#059669">4</text>
+  <circle cx="350" cy="310" r="56" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="350" y="306" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Le trimestre</text>
+  <text x="350" y="326" text-anchor="middle" font-size="12" fill="#6b7280">13 semaines</text>
+  <line x1="392" y1="188" x2="372" y2="140" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="350" y="128" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">1 · Cadrage du trimestre — les cibles des KR sont fixées</text>
+  <line x1="432" y1="402" x2="532" y2="424" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="540" y="428" font-size="12.5" font-weight="bold" fill="#1f2937">2 · Revue hebdomadaire</text>
+  <text x="540" y="448" font-size="12" fill="#374151">chaque lundi · 30 min · 4 questions</text>
+  <line x1="298" y1="428" x2="326" y2="490" stroke="#ea580c" stroke-width="1.2"/>
+  <text x="350" y="508" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">3 · Scoring mensuel — 0,0 → 1,0 par KR, moyenne pondérée</text>
+  <line x1="282" y1="228" x2="174" y2="176" stroke="#059669" stroke-width="1.2"/>
+  <text x="165" y="168" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1f2937">4 · Rétro du trimestre</text>
+  <text x="165" y="188" text-anchor="end" font-size="12" fill="#374151">a-t-il servi la stratégie ?</text>
+  <rect x="640" y="90" width="255" height="310" rx="8" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="767" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Les 4 questions de la revue</text>
+  <text x="655" y="155" font-size="12.5" fill="#374151">1. Où en est chaque KR ?</text>
+  <text x="655" y="185" font-size="12.5" fill="#374151">2. Qu'est-ce qui bloque ?</text>
+  <text x="655" y="215" font-size="12.5" fill="#374151">3. De quoi a-t-on besoin ?</text>
+  <text x="655" y="245" font-size="12.5" fill="#374151">4. Faut-il ajuster une cible ?</text>
+  <text x="767" y="300" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Le score se lit,</text>
+  <text x="767" y="320" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">il ne se discute pas :</text>
+  <text x="767" y="340" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">la discussion porte</text>
+  <text x="767" y="360" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">sur les blocages.</text>
+</svg>

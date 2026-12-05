@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, sans-serif">
+  <title>Dessin 2 — Gestion par étapes : initialisation, étapes 1 à 3, clôture, portes de décision du comité de pilotage</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — Gestion par étapes : les portes de décision</text>
+  <rect x="360" y="55" width="200" height="36" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="460" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Comité de pilotage</text>
+  <path d="M 440 91 Q 395 105 372 128" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="369,133 368,122 377,126" fill="#7c3aed"/>
+  <text x="470" y="112" text-anchor="start" font-size="12" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">décision : continuer /<br/>modifier / arrêter</text>
+  <rect x="80" y="150" width="110" height="46" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
+  <text x="135" y="169" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Initialisation</text>
+  <text x="135" y="187" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0,15 M€</text>
+  <rect x="210" y="150" width="150" height="46" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="285" y="169" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Étape 1</text>
+  <text x="285" y="187" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1,10 M€</text>
+  <rect x="380" y="150" width="150" height="46" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="455" y="169" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Étape 2</text>
+  <text x="455" y="187" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1,40 M€</text>
+  <rect x="550" y="150" width="150" height="46" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="625" y="169" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Étape 3</text>
+  <text x="625" y="187" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1,09 M€</text>
+  <rect x="720" y="150" width="120" height="46" rx="6" fill="#dcfce7" stroke="#059669"/>
+  <text x="780" y="178" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Clôture</text>
+  <rect x="195" y="132" width="10" height="82" rx="2" fill="#ea580c"/>
+  <rect x="365" y="132" width="10" height="82" rx="2" fill="#ea580c"/>
+  <rect x="535" y="132" width="10" height="82" rx="2" fill="#ea580c"/>
+  <rect x="705" y="132" width="10" height="82" rx="2" fill="#ea580c"/>
+  <text x="200" y="124" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">porte</text>
+  <text x="370" y="124" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">porte</text>
+  <text x="540" y="124" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">porte</text>
+  <text x="710" y="124" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">porte</text>
+  <path d="M 330 300 Q 375 285 370 218" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="370,213 365,222 375,222" fill="#ea580c"/>
+  <text x="150" y="300" text-anchor="start" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">À chaque porte :</text>
+  <text x="150" y="318" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">rapport de fin d'étape,</text>
+  <text x="150" y="336" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">business case à jour,</text>
+  <text x="150" y="354" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">plan d'étape suivant</text>
+  <text x="700" y="300" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Le projet est découpé en</text>
+  <text x="700" y="318" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">étapes de management :</text>
+  <text x="700" y="336" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">on n'engage jamais tout</text>
+  <text x="700" y="354" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">le budget d'un coup.</text>
+</svg>

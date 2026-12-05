@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 2 : planning des tickets T1 et T2 avec échéance J+12, marges de 6 jours et 1 jour</title>
+  <defs>
+    <marker id="ta" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#059669"/></marker>
+    <marker id="tb" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#059669"/></marker>
+    <marker id="tc2" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#b91c1c"/></marker>
+    <marker id="td" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#b91c1c"/></marker>
+  </defs>
+  <rect x="6" y="6" width="908" height="398" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Exercice 2 : ordre de démarrage des quatre tickets en attente</text>
+
+  <!-- echelle -->
+  <line x1="110" y1="330" x2="870" y2="330" stroke="#374151" stroke-width="1.5"/>
+  <g font-size="12" fill="#374151" text-anchor="middle">
+    <text x="120" y="350">0</text>
+    <text x="180" y="350">1</text>
+    <text x="240" y="350">2</text>
+    <text x="300" y="350">3</text>
+    <text x="360" y="350">4</text>
+    <text x="420" y="350">5</text>
+    <text x="480" y="350">6</text>
+    <text x="540" y="350">7</text>
+    <text x="600" y="350">8</text>
+    <text x="660" y="350">9</text>
+    <text x="720" y="350">10</text>
+    <text x="780" y="350">11</text>
+    <text x="840" y="350">12</text>
+  </g>
+  <text x="490" y="372" font-size="13" fill="#6b7280" text-anchor="middle">jours ouvrés</text>
+
+  <!-- echeance -->
+  <line x1="840" y1="70" x2="840" y2="330" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="840" y="60" font-size="12.5" font-weight="bold" fill="#dc2626" text-anchor="middle">échéance : J+12</text>
+
+  <!-- T1 -->
+  <text x="110" y="108" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T1 · incident prod.</text>
+  <rect x="120" y="92" width="60" height="26" rx="4" fill="#ea580c" fill-opacity="0.85"/>
+  <text x="192" y="109" font-size="12" fill="#6b7280">accéléré : fini en 1 jour</text>
+
+  <!-- T2 scenario A -->
+  <text x="110" y="168" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T2 · scénario A</text>
+  <rect x="120" y="152" width="360" height="26" rx="4" fill="#7c3aed" fill-opacity="0.85"/>
+  <text x="492" y="169" font-size="12" fill="#374151">démarrage immédiat : fini à J+6</text>
+  <line x1="480" y1="165" x2="840" y2="165" stroke="#059669" stroke-width="1.5" marker-start="url(#tb)" marker-end="url(#ta)"/>
+  <text x="660" y="158" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">marge : 6 jours</text>
+
+  <!-- T2 scenario B -->
+  <text x="110" y="228" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T2 · scénario B</text>
+  <rect x="420" y="212" width="360" height="26" rx="4" fill="#7c3aed" fill-opacity="0.4" stroke="#7c3aed"/>
+  <text x="412" y="232" font-size="12" fill="#374151" text-anchor="end">attente de 5 jours puis 6 jours de travail</text>
+  <line x1="780" y1="225" x2="840" y2="225" stroke="#b91c1c" stroke-width="1.5" marker-start="url(#td)" marker-end="url(#tc2)"/>
+  <text x="790" y="254" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="middle">marge : 1 jour</text>
+  <text x="620" y="276" font-size="12.5" font-weight="bold" fill="#dc2626" text-anchor="middle">le moindre imprévu fait manquer la date contractuelle</text>
+
+  <!-- T3 T4 -->
+  <text x="110" y="304" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T3, T4</text>
+  <text x="120" y="304" font-size="13" fill="#374151">anomalie mineure et dette technique : elles attendent une place standard libre.</text>
+
+  <text x="460" y="394" font-size="13" fill="#374151" text-anchor="middle">L'ordre de passage ne se discute pas ticket par ticket : il découle des classes de service.</text>
+</svg>

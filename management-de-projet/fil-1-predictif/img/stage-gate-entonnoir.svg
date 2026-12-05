@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="640" viewBox="0 0 920 640" role="img">
+  <title>Entonnoir Stage-Gate : de 60 idées à 3 lancements en 5 stages et 5 gates</title>
+  <defs>
+    <marker id="fleche" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="912" height="632" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="460" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">1. L'entonnoir du portefeuille : 5 stages, 5 gates</text>
+
+  <!-- Bande 0 -->
+  <rect x="80" y="70" width="760" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Stage 0 · Découverte</text>
+  <text x="460" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">60 idées de produits</text>
+
+  <!-- Porte G1 -->
+  <line x1="460" y1="128" x2="460" y2="164" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <rect x="105" y="132" width="34" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="122" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G1</text>
+  <text x="880" y="152" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">kill / recycle : 36 idées</text>
+
+  <!-- Bande 1 -->
+  <rect x="140" y="166" width="640" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Stage 1 · Sélection (business case)</text>
+  <text x="460" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">24 projets</text>
+
+  <!-- Porte G2 -->
+  <line x1="460" y1="224" x2="460" y2="260" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <rect x="105" y="228" width="34" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="122" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G2</text>
+  <text x="880" y="248" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">kill / recycle : 12 projets</text>
+
+  <!-- Bande 2 -->
+  <rect x="200" y="262" width="520" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="285" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Stage 2 · Développement</text>
+  <text x="460" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">12 projets</text>
+
+  <!-- Porte G3 -->
+  <line x1="460" y1="320" x2="460" y2="356" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <rect x="105" y="324" width="34" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="122" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G3</text>
+  <text x="880" y="344" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">kill / recycle : 6 projets</text>
+
+  <!-- Bande 3 -->
+  <rect x="250" y="358" width="420" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Stage 3 · Tests et validation</text>
+  <text x="460" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">6 projets</text>
+
+  <!-- Porte G4 -->
+  <line x1="460" y1="416" x2="460" y2="452" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <rect x="105" y="420" width="34" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="122" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G4</text>
+  <text x="880" y="440" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">kill / recycle : 3 projets</text>
+
+  <!-- Bande 4 -->
+  <rect x="300" y="454" width="320" height="58" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="460" y="477" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Stage 4 · Lancement</text>
+  <text x="460" y="498" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">3 projets</text>
+
+  <!-- Porte G5 -->
+  <line x1="460" y1="512" x2="460" y2="548" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <text x="122" y="536" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G5</text>
+  <text x="880" y="536" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">revue post-lancement</text>
+
+  <rect x="330" y="552" width="260" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="460" y="580" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">3 lancements</text>
+</svg>
