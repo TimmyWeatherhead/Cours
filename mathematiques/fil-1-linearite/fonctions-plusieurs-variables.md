@@ -74,6 +74,10 @@ $$\frac{\partial f}{\partial x} = 2xy \qquad \frac{\partial f}{\partial y} = x^2
 
 Dans la première, $3y^2$ ne dépend pas de $x$ : c'est une constante, sa dérivée est nulle. Dans la seconde, $x^2$ est une constante qui multiplie $y$.
 
+**Ce que cela représente.** La fonction $f(x, y)$ se dessine comme une **surface** au-dessus du plan : au-dessus de chaque point $(x \,; y)$, on monte à la hauteur $z = f(x, y)$. Geler $y = y_0$, c'est **couper** cette surface par un plan vertical : la coupe est une courbe ordinaire, celle de la fonction $x \mapsto f(x, y_0)$. La dérivée partielle $\partial f / \partial x$ au point M est la **pente de la tangente** à cette courbe, exactement comme au lycée. Couper dans l'autre sens ($x = x_0$) donne une autre courbe, et sa pente est $\partial f / \partial y$.
+
+![1. Une surface z = f(x, y) au-dessus du plan, coupée en M par le plan y = y₀ (courbe orange) et par le plan x = x₀ (courbe violette). 2. La coupe y = y₀ vue de face : une courbe ordinaire, sa tangente en M, et le triangle de pente qui donne ∂f/∂x](img/plusieurs-variables-partielles.svg)
+
 ## Différentielle totale
 
 Quand $x$ varie de $\mathrm{d}x$ et $y$ de $\mathrm{d}y$, la variation de $f$ est, au premier ordre :
@@ -100,7 +104,17 @@ $$\frac{u_f}{f} = \sqrt{\left(a\,\frac{u_x}{x}\right)^2 + \left(b\,\frac{u_y}{y}
 
 C'est pour cela qu'une cote au carré, comme un diamètre dans une section $\pi D^2 / 4$, **compte double**.
 
+**Ce que cela représente.** Chaque mesure apporte une contribution, un segment de longueur $\left|\frac{\partial f}{\partial x}\right| u_x$ ou $\left|\frac{\partial f}{\partial y}\right| u_y$. Au pire des cas, les deux erreurs poussent dans le même sens : on met les segments **bout à bout**. Si elles sont indépendantes, l'une ne sait rien de l'autre : elles se combinent comme deux côtés **perpendiculaires**, et l'incertitude type est l'**hypoténuse** du triangle rectangle. Elle est toujours plus courte que la somme, mais jamais plus courte que la plus grande contribution.
+
+![1. Au pire des cas, les contributions a et b sont mises bout à bout : Δf = a + b. 2. En quadratique, a et b sont les côtés d'un triangle rectangle et l'incertitude type u_f est l'hypoténuse, √(a² + b²), plus courte que a + b](img/plusieurs-variables-incertitudes.svg)
+
 ## Intégrale double sur un rectangle
+
+**Ce que cela représente.** Une intégrale simple $\int_a^b f(x)\,\mathrm{d}x$ est l'**aire** sous une courbe : la somme de rectangles de hauteur $f(x)$ et de largeur $\mathrm{d}x$. Une intégrale double $\iint_R f(x, y)\,\mathrm{d}A$ est le **volume** sous une surface : la somme de **colonnes** de hauteur $f(x, y)$ posées sur des petits carrés $\mathrm{d}A = \mathrm{d}x\,\mathrm{d}y$ de la zone $R$ (dessins 1 et 2).
+
+Pour calculer ce volume, on le coupe en **tranches**, comme un pain. À $y$ fixé, la tranche a pour face une coupe de la surface ; son aire est une intégrale simple en $x$. On empile ensuite les tranches d'épaisseur $\mathrm{d}y$ : c'est une deuxième intégrale simple, en $y$ (dessin 3).
+
+![1. L'intégrale simple est l'aire sous la courbe f(x), faite de rectangles f(x)·dx entre a et b. 2. L'intégrale double est le volume sous la surface f(x, y) au-dessus de la zone R, fait de colonnes f(x, y)·dA. 3. Le calcul par tranches : à y fixé, l'intégrale intérieure ∫ f(x, y) dx donne l'aire de la coupe ; on empile les tranches d'épaisseur dy](img/plusieurs-variables-integrales.svg)
 
 Sur un rectangle $a \le x \le b$, $c \le y \le d$, on intègre d'abord selon une variable (l'autre fixée), puis selon la seconde. On découpe la surface en bandes, on calcule chaque bande, puis on additionne les bandes :
 
@@ -119,6 +133,10 @@ $$y_G = \frac{1}{A} \iint_S y\,\mathrm{d}A$$
 $$I = \iint_S y^2\,\mathrm{d}A$$
 
 $y_G$ est la hauteur du centre de gravité : la moyenne des hauteurs, chaque morceau comptant pour son aire. $I$ est le **moment quadratique** par rapport à l'axe : chaque morceau compte avec le **carré** de sa distance, donc la matière loin de l'axe pèse beaucoup plus.
+
+**Ce que cela représente.** Les trois formules font la **même somme** sur la section découpée en petits morceaux $\mathrm{d}A$ ; seul le **poids** donné à chaque morceau change. Pour l'aire, chaque morceau compte pour 1. Pour le centre de gravité, il compte avec sa hauteur $y$, puis on divise par l'aire : c'est une moyenne, et le point G descend là où il y a le plus de matière. Pour le moment quadratique, il compte avec $y^2$ : un morceau deux fois plus loin de l'axe pèse **quatre** fois plus.
+
+![1. L'aire : on compte les petits morceaux dA d'un triangle. 2. Le centre de gravité : le triangle est découpé en bandes, chacune compte pour son aire et sa hauteur y ; G est au tiers de la hauteur. 3. Le moment quadratique : un rectangle découpé en bandes, plus foncées loin de l'axe, avec à côté le poids y² de chaque bande, nul au centre et maximal aux bords](img/plusieurs-variables-trois-integrales.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
