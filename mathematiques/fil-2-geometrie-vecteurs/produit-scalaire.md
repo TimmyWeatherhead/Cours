@@ -1,113 +1,270 @@
 ---
-titre: Produit scalaire : projeter, composer, tester l'orthogonalité
+titre: Produit scalaire : projeter, mesurer un angle, tester l'orthogonalité
 niveau: intermediaire
-tags: [premiere, produit scalaire, projection, orthogonalité, travail, effort]
+tags: [premiere, produit scalaire, projection, orthogonalité, Al-Kashi, travail, effort]
 ordre: 4
-resume: Un nombre qui mesure l'effet d'une flèche le long d'une autre — composante utile d'un effort, travail d'une force, test de perpendicularité.
+resume: Le produit scalaire mesure combien d'un vecteur agit dans la direction d'un autre. Il donne la composante utile d'un effort, le travail d'une force, l'angle entre deux directions, le test de perpendicularité, et la loi d'Al-Kashi qui généralise Pythagore.
 ---
 
-> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [trigonométrie du triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md) (fil 3) · **Sert à** : géométrie de l'espace (Tle) → torseurs et RDM (BUT)
+> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · [trigonométrie du triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md) (fil 3) · **Sert à** : [géométrie dans l'espace](geometrie-espace.md) (plans, vecteurs normaux), [matrices et rotations](matrices-rotations.md), [torseurs et statique](torseurs-statique.md)
 
 # Ce que la notion représente
 
-Le produit scalaire répond à la question : **combien de $\vec{u}$ agit dans la direction de $\vec{v}$ ?**
+## L'ombre d'un vecteur sur un autre
+
+Un vérin pousse un chariot, mais pas tout à fait dans la direction du rail. Quelle part de sa poussée fait réellement avancer le chariot ? On éclaire la flèche de la force perpendiculairement au rail : son **ombre** sur le rail est la partie utile. Cette ombre s'appelle la **projection orthogonale** de la force sur la direction du rail.
+
+Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\vec{u}$ sur $\vec{v}$, multipliée par la longueur de $\vec{v}$. C'est un **nombre**, pas une flèche. Il est grand quand les deux vecteurs vont dans le même sens, nul quand ils sont perpendiculaires (l'ombre se réduit à un point), et négatif quand ils vont plutôt en sens contraire (l'ombre tombe derrière).
+
+## Deux façons de le calculer
+
+Avec l'angle $\theta$ entre les deux vecteurs, la longueur de l'ombre vaut $\lVert\vec{u}\rVert\cos\theta$ (c'est le côté adjacent du triangle rectangle, vu au [fil 3](../fil-3-trigonometrie/trigonometrie-triangle.md)). Avec les coordonnées, le calcul est encore plus simple : on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne. Les deux calculs donnent le même nombre, et c'est cette égalité qui permet de **trouver un angle** à partir de coordonnées.
+
+## Perpendiculaires : produit nul
+
+Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est nulle : $\vec{u} \cdot \vec{v} = 0$. Réciproquement, un produit scalaire nul (entre vecteurs non nuls) prouve un angle droit. C'est le test d'orthogonalité le plus rapide qui soit : deux multiplications et une addition.
+
+## Al-Kashi : Pythagore pour tous les triangles
+
+Dans un triangle quelconque, la **loi d'Al-Kashi** dit de combien le carré du troisième côté s'écarte de la somme des deux autres carrés. L'écart est un produit scalaire. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
 
 ```mermaid
-flowchart LR
-    U["vecteur u"] --- V["vecteur v, angle θ"]
-    P["u · v = ‖u‖ × ‖v‖ × cos θ<br/>= la longueur de u projetée sur v, fois ‖v‖"] --> Z["u · v = 0 ⇔ θ = 90°<br/>flèches perpendiculaires"]
-    U2["u = 100 % utile si θ = 0<br/>u · v maximal"] --- P
-    U3["u = 0 % utile si θ = 90°<br/>u · v = 0"] --- P
+flowchart TB
+    U["Deux vecteurs u et v,<br/>angle θ"] --> O["Ombre de u sur v :<br/>‖u‖ cos θ"]
+    O --> P["u · v = ombre × ‖v‖"]
+    P --> S["θ aigu : positif"]
+    P --> Z["θ = 90° : nul"]
+    P --> N["θ obtus : négatif"]
+    P --> K["Al-Kashi :<br/>Pythagore corrigé"]
 ```
 
-> **À retenir** : le produit scalaire est un **nombre** (pas une flèche) : il mesure l'**effet utile** d'un vecteur dans la direction d'un autre. Perpendiculaire = effet nul.
+> **À retenir** : le produit scalaire est un **nombre** qui mesure l'effet de $\vec{u}$ dans la direction de $\vec{v}$. Perpendiculaire, effet nul : $\vec{u} \cdot \vec{v} = 0$.
 
-# La formule
+# Les formules
 
-$$\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta = x_u\,x_v + y_u\,y_v \qquad \vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0 \qquad \cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}$$
+## Avec l'angle, avec les coordonnées
+
+$$\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert \, \lVert\vec{v}\rVert \cos\theta$$
+
+$$\vec{u} \cdot \vec{v} = x\,x' + y\,y' \qquad \text{pour } \vec{u}(x \,; y),\ \vec{v}(x' \,; y')$$
+
+On en tire l'angle :
+
+$$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}\rVert}$$
+
+**Ce que cela représente.** Sur le dessin, $\vec{u} = (3 \,; 4)$ et $\vec{v} = (5 \,; 0)$. L'ombre de $\vec{u}$ sur $\vec{v}$ mesure 3 (on lit l'abscisse de la pointe de $\vec{u}$). Le produit scalaire vaut donc $3 \times 5 = 15$. En coordonnées :
+
+$$\vec{u} \cdot \vec{v} = 3 \times 5 + 4 \times 0 = 15$$
+
+Et l'angle :
+
+$$\cos\theta = \frac{15}{5 \times 5} = 0{,}6 \qquad \theta \approx 53{,}1°$$
+
+![Le vecteur u = (3 ; 4) et le vecteur v = (5 ; 0) ; l'ombre de u sur v mesure 3 ; l'angle entre eux vaut 53,1° ; u · v = 3 × 5 = 15](img/ps-projection.svg)
+
+## Le signe du produit scalaire
+
+$$\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$$
+
+**Ce que cela représente.** Le dessin garde $\vec{v} = (5 \,; 0)$ et fait tourner $\vec{u}$, de longueur 5. À 53,1°, l'ombre est devant (3) : produit $+15$. À 90°, $\vec{u} = (0 \,; 5)$, l'ombre est un point : produit $0$. À 126,9°, $\vec{u} = (-3 \,; 4)$, l'ombre tombe derrière ($-3$) : produit $-15$.
+
+![Trois positions de u (longueur 5) face à v = (5 ; 0) : angle 53,1°, ombre +3, produit +15 ; angle 90°, ombre nulle, produit 0 ; angle 126,9°, ombre −3, produit −15](img/ps-signe.svg)
+
+## La loi d'Al-Kashi
+
+Dans un triangle $ABC$, avec l'angle $\widehat{A}$ :
+
+$$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
+
+**Ce que cela représente.** C'est Pythagore plus un terme de correction. Sur le dessin, $AB = 6$, $AC = 7$ et $BC = 10$. Pythagore donnerait $6^2 + 7^2 = 85$, mais $BC^2 = 100$ : il manque 15. Ce sont les 15 du terme de correction, parce que l'angle est obtus ($\cos\widehat{A} < 0$) :
+
+$$-2 \times 6 \times 7 \cos\widehat{A} = 15 \qquad \cos\widehat{A} = -\frac{15}{84} \approx -0{,}179 \qquad \widehat{A} \approx 100{,}3°$$
+
+C'est l'angle annoncé dans le chapitre [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
+
+![Le triangle 6-7-10 : angle en A de 100,3° ; à côté, les aires 36 + 49 = 85 et le carré de 100 ; l'écart de 15 est le terme de correction d'Al-Kashi](img/ps-alkashi.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $\cos\theta$ | le facteur d'utilité (1 = plein, 0 = rien) | angle effort/déplacement |
-| $\vec{u} \cdot \vec{v}$ | l'effet de $u$ dans la direction de $v$ | travail d'une force |
-| $x_ux_v + y_uy_v$ | la formule en coordonnées | calcul direct au tableur |
-| $\vec{u} \cdot \vec{v} = 0$ | test d'orthogonalité | vérifier un plan d'appui |
-
-En mécanique, le **travail** d'une force est un produit scalaire : $W = \vec{F} \cdot \vec{d}$. Une force perpendiculaire au déplacement ne travaille pas — c'est le $\cos\theta = 0$.
+| $\vec{u} \cdot \vec{v}$ | effet de $\vec{u}$ dans la direction de $\vec{v}$ | travail d'une force : $W = \vec{F} \cdot \vec{d}$ |
+| $\cos\theta$ | facteur d'utilité (1 = tout, 0 = rien, négatif = contre) | inclinaison d'un vérin par rapport au rail |
+| $x\,x' + y\,y'$ | calcul en coordonnées | calcul direct au tableur |
+| $\vec{u} \cdot \vec{v} = 0$ | test d'orthogonalité | vérifier un plan d'appui, une perpendicularité |
+| $-2\,AB \times AC\cos\widehat{A}$ | correction d'Al-Kashi | angle d'un triangle connu par ses trois côtés |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Vecteurs : flèches et<br/>déplacements (2nde)"] --> N["Produit scalaire :<br/>projeter et composer (1ère)"] --> E1["Espace : plans et<br/>vecteurs normaux (Tle)"]
-    N --> E2["Travail W = F·d,<br/>composante utile (fil 1 : énergie)"]
-    E1 --> E3["Torseurs, RDM,<br/>pressions de contact (BUT)"]
+flowchart TB
+    V["Vecteurs :<br/>ajouter des flèches"] --> P["Produit scalaire :<br/>mesurer leur interaction"]
+    T["Trigonométrie<br/>(fil 3) : cos θ"] --> P
+    P --> E["Espace : plans,<br/>vecteurs normaux"]
+    P --> W["Travail W = F · d<br/>(énergie, fil 1)"]
+    E --> R["Torseurs, RDM<br/>(BUT)"]
 ```
 
-Le chapitre [repères et vecteurs](reperes-vecteurs.md) savait **ajouter** des flèches ; le produit scalaire sait **mesurer** leur interaction. C'est le premier produit qui transforme deux vecteurs en nombre — la brique qui donnera les équations de plans (Tle), puis les calculs de moments (BUT). Il relie aussi le fil 2 au fil 3 : le $\cos\theta$ vient du triangle rectangle.
+Le chapitre [repères et vecteurs](reperes-vecteurs.md) savait **additionner** des flèches ; le produit scalaire sait **mesurer** leur interaction. C'est le premier produit qui transforme deux vecteurs en un nombre. Il relie le fil 2 au fil 3 (le $\cos\theta$ vient du triangle rectangle) et au fil 1 (le travail d'une force est une énergie). Dans l'[espace](geometrie-espace.md), il donne les équations de plans par leur vecteur normal ; dans les [torseurs](torseurs-statique.md), il sert à projeter les efforts sur les axes.
 
 # Exemple travaillé
 
-Un vérin pousse avec $\vec{F}(400 \,; 300)$ N et le plateau se déplace de $\vec{d}(1{,}5 \,; 0)$ m.
+**Un vérin pousse un plateau avec la force $\vec{F} = (400 \,; 300)$ N. Le plateau glisse sur un rail horizontal et se déplace de $\vec{d} = (1{,}5 \,; 0)$ m. Quel est le travail de la force ?**
 
-1. **Produit scalaire** : $W = \vec{F} \cdot \vec{d} = 400 \times 1{,}5 + 300 \times 0 = 600$ J.
-2. **Lecture** : seule la composante horizontale de $\vec{F}$ (400 N) travaille ; la composante verticale (300 N, perpendiculaire au déplacement) ne rapporte rien.
-3. **Angle** : $\cos\theta = \dfrac{600}{500 \times 1{,}5} = 0{,}8$, soit $\theta \approx 36{,}9°$ — l'effort n'est efficace qu'à 80 %.
+**Étape 1, le produit scalaire en coordonnées.**
+
+$$W = \vec{F} \cdot \vec{d} = 400 \times 1{,}5 + 300 \times 0 = 600 \text{ J}$$
+
+**Étape 2, lire le résultat.** Seule la composante horizontale de $\vec{F}$ (400 N) travaille. La composante verticale (300 N) est perpendiculaire au déplacement : elle ne produit aucun travail, elle plaque seulement le plateau sur son rail.
+
+**Étape 3, l'angle et le rendement de la poussée.** La force mesure $\lVert\vec{F}\rVert = \sqrt{400^2 + 300^2} = 500$ N.
+
+$$\cos\theta = \frac{600}{500 \times 1{,}5} = 0{,}8 \qquad \theta \approx 36{,}9°$$
+
+Le vérin n'utilise que 80 % de sa poussée pour faire avancer le plateau.
+
+![La force F = (400 ; 300) N inclinée de 36,9° sur le rail ; sa projection de 400 N le long du déplacement d = 1,5 m ; la composante de 300 N perpendiculaire au rail](img/ps-graphe-ex.svg)
+
+**Sur le graphe.** La force (bleue) est décomposée en deux flèches : son ombre sur le rail (verte, 400 N), qui travaille, et la composante perpendiculaire (orange, 300 N), qui ne travaille pas. Le travail ne compte que la flèche verte : $400 \times 1{,}5 = 600$ J.
 
 # Pièges classiques
 
-> **Piège classique** : oublier le $\cos\theta$. $\lVert\vec{u}\rVert \times \lVert\vec{v}\rVert$ n'est pas le produit scalaire : c'est sa valeur **maximale** (atteinte si $\theta = 0$). Le facteur $\cos\theta$ est tout l'intérêt physique de l'outil.
+> **Piège classique** : oublier le $\cos\theta$. Le produit $\lVert\vec{u}\rVert \times \lVert\vec{v}\rVert$ n'est pas le produit scalaire, c'est sa valeur **maximale**, atteinte seulement si les vecteurs sont dans le même sens. Le facteur $\cos\theta$ est tout l'intérêt physique de l'outil.
 
-> **Piège n°2** : croire que le produit scalaire donne un vecteur. Il donne un **nombre** (positif, négatif ou nul). Négatif = les vecteurs sont plus opposés que perpendiculaires ($\theta > 90°$) — une force qui freine a un travail négatif.
+> **Piège n°2** : croire que le produit scalaire est un vecteur. C'est un **nombre**, positif, nul ou négatif. Négatif veut dire angle obtus : une force qui freine un mouvement a un travail négatif.
 
-> **Piège n°3** : additionner les normes. $\lVert\vec{u} + \vec{v}\rVert = \lVert\vec{u}\rVert + \lVert\vec{v}\rVert$ n'est vrai que si les vecteurs sont **colinéaires de même sens**. Pour deux vecteurs perpendiculaires, c'est Pythagore : $\lVert\vec{u} + \vec{v}\rVert^2 = \lVert\vec{u}\rVert^2 + \lVert\vec{v}\rVert^2$, ce qui équivaut à $\vec{u} \cdot \vec{v} = 0$.
+> **Piège n°3** : appliquer Pythagore à un triangle qui n'est pas rectangle. Dans un triangle quelconque, il faut le terme de correction d'Al-Kashi, $-2\,AB \times AC\cos\widehat{A}$. Il n'est nul que si l'angle est droit.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Angle entre deux vecteurs
+## Exercice 1 — Angle entre deux directions, test d'orthogonalité
 
-$\vec{u}(3 \,; 4)$ et $\vec{v}(5 \,; 0)$. Calculer $\vec{u} \cdot \vec{v}$, puis l'angle entre les deux vecteurs.
-
-**Solution**
-
-$\vec{u} \cdot \vec{v} = 15 + 0 = 15$ ; $\lVert\vec{u}\rVert = 5$, $\lVert\vec{v}\rVert = 5$ ; $\cos\theta = \frac{15}{25} = 0{,}6$, donc $\theta \approx 53{,}1°$. (Retrouvé aussi par la géométrie : $\vec{u}$ a un angle de 53,1° avec l'horizontale.)
-
-## Exercice 2 — Composante utile d'une force d'usinage (exercice pivot : RDM)
-
-**Énoncé.** Un outil exerce $\vec{F}(180 \,; -240)$ N sur la pièce ; l'avance se fait selon $\vec{e}(1 \,; 0)$.
-
-1. Calculer la composante de $\vec{F}$ **dans la direction de l'avance** (produit scalaire avec $\vec{e}$, puis division par $\lVert\vec{e}\rVert = 1$).
-2. La composante perpendiculaire à l'avance est-elle nulle ? Que représente-t-elle ?
-3. Le moteur d'avance doit vaincre la composante d'avance plus une résistance de 120 N. Puissance absorbée si l'avance vaut 0,2 m/s ?
+1. Calculer l'angle entre $\vec{u}(1 \,; 2)$ et $\vec{v}(3 \,; 1)$.
+2. Montrer que $\vec{a}(2 \,; 5)$ et $\vec{b}(5 \,; -2)$ sont perpendiculaires.
 
 **Solution**
 
-1. $\vec{F} \cdot \vec{e} = 180 \times 1 + (-240) \times 0 = 180$ N : la composante d'avance vaut 180 N.
-2. Non : $\lVert\vec{F}\rVert = \sqrt{180^2 + 240^2} = 300$ N ; composante perpendiculaire $= \sqrt{300^2 - 180^2} = 240$ N. C'est la **force d'écartement** reprise par le bridage — qui ne consomme pas de puissance moteur mais charge la pièce.
-3. Puissance = force utile × vitesse : $(180 + 120) \times 0{,}2 = 60$ W. **La décomposition par produit scalaire sépare ce qui coûte de l'énergie de ce qui charge la structure** — réflexe de base du calcul en RDM.
+1. **Produit scalaire, normes, puis angle.**
+
+   $$\vec{u} \cdot \vec{v} = 1 \times 3 + 2 \times 1 = 5$$
+
+   $$\lVert\vec{u}\rVert = \sqrt{1 + 4} = \sqrt{5} \qquad \lVert\vec{v}\rVert = \sqrt{9 + 1} = \sqrt{10}$$
+
+   $$\cos\theta = \frac{5}{\sqrt{5} \times \sqrt{10}} = \frac{5}{\sqrt{50}} \approx 0{,}707 \qquad \theta = 45°$$
+
+2. **Orthogonalité.**
+
+   $$\vec{a} \cdot \vec{b} = 2 \times 5 + 5 \times (-2) = 0$$
+
+   Le produit scalaire est nul : les vecteurs sont perpendiculaires.
+
+![1. Les vecteurs u = (1 ; 2) et v = (3 ; 1), séparés de 45°. 2. Les vecteurs a = (2 ; 5) et b = (5 ; −2), à angle droit](img/ps-graphe-ex1.svg)
+
+**Sur le graphe.** Panneau 1 : $\vec{u}$ fait environ 63,4° avec l'horizontale, $\vec{v}$ environ 18,4° ; l'écart vaut bien 45°. Panneau 2 : $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour (on échange les coordonnées et on change un signe), d'où l'angle droit.
+
+## Exercice 2 — Angle d'une articulation connue par trois longueurs
+
+Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs extrémités libres $B$ et $C$ mesure 10 dm.
+
+1. Calculer l'angle $\widehat{A}$ de l'articulation.
+2. Quel écartement $BC$ faudrait-il pour que l'angle soit droit ?
+
+**Solution**
+
+1. **Al-Kashi, résolu pour l'angle.**
+
+   $$\cos\widehat{A} = \frac{AB^2 + AC^2 - BC^2}{2\,AB \times AC} = \frac{36 + 49 - 100}{84} = -\frac{15}{84} \approx -0{,}179$$
+
+   $$\widehat{A} \approx 100{,}3°$$
+
+   Le cosinus est négatif : l'angle est obtus, comme l'annonçait la comparaison $100 > 85$ du chapitre Pythagore.
+
+2. **Angle droit.** Le terme de correction s'annule :
+
+   $$BC = \sqrt{36 + 49} = \sqrt{85} \approx 9{,}22 \text{ dm}$$
+
+![L'écartement BC en fonction de l'angle A de l'articulation, de 0° à 180° : BC = √(85 − 84 cos A) ; à 90°, BC = 9,22 dm ; BC = 10 dm correspond à 100,3°](img/ps-graphe-ex2.svg)
+
+**Sur le graphe.** La courbe part de $BC = 1$ dm (barres repliées l'une sur l'autre, $7 - 6$) et monte jusqu'à $BC = 13$ dm (barres alignées, $6 + 7$). Le point à 90° donne 9,22 dm ; la lecture 10 dm correspond à 100,3°.
+
+## Exercice 3 — Effort d'avance et effort d'écartement en contournage (exercice pivot : usinage)
+
+**Énoncé.** En contournage, la fraise avance selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1 (inclinaison de 36,9°). La pièce subit l'effort de coupe $\vec{F} = (300 \,; -100)$ N.
+
+![Une pièce bridée, la fraise qui avance selon la direction e inclinée de 36,9°, et l'effort de coupe F sur la pièce](img/ps-usinage.svg)
+
+1. Calculer la composante de $\vec{F}$ dans la direction de l'avance.
+2. Calculer la composante perpendiculaire à l'avance. Que représente-t-elle ?
+3. Le moteur d'avance doit vaincre la composante d'avance plus 120 N de frottements, à 0,2 m/s. Quelle puissance absorbe-t-il ? Il est donné pour 80 W : suffit-il ?
+4. Le bridage doit reprendre l'effort perpendiculaire avec un coefficient de sécurité de 2. Quelle force de bridage prévoir ?
+
+**Solution**
+
+1. **Projection sur l'avance.** Comme $\lVert\vec{e}\rVert = 1$, la composante est directement le produit scalaire :
+
+   $$F_a = \vec{F} \cdot \vec{e} = 300 \times 0{,}8 + (-100) \times 0{,}6 = 240 - 60 = 180 \text{ N}$$
+
+2. **Composante perpendiculaire (Pythagore).**
+
+   $$\lVert\vec{F}\rVert = \sqrt{300^2 + 100^2} = \sqrt{100\,000} \approx 316{,}2 \text{ N}$$
+
+   $$F_p = \sqrt{100\,000 - 180^2} = \sqrt{67\,600} = 260 \text{ N}$$
+
+   C'est l'**effort d'écartement** : il ne consomme pas de puissance (il est perpendiculaire au mouvement), mais il pousse la pièce hors de son bridage.
+
+3. **Puissance d'avance.** Puissance = force dans la direction du mouvement × vitesse :
+
+   $$P = (180 + 120) \times 0{,}2 = 60 \text{ W}$$
+
+   60 W < 80 W : le moteur suffit, avec 25 % de marge.
+
+4. **Bridage.**
+
+   $$2 \times 260 = 520 \text{ N}$$
+
+```python run
+from math import hypot
+F, e = (300, -100), (0.8, 0.6)
+Fa = F[0]*e[0] + F[1]*e[1]
+Fp = (hypot(*F)**2 - Fa**2) ** 0.5
+print(f"composante d'avance : {Fa:.0f} N ; écartement : {Fp:.0f} N")
+print(f"puissance d'avance : {(Fa + 120) * 0.2:.0f} W ; bridage : {2 * Fp:.0f} N")
+```
+
+![L'effort F = (300 ; −100) N décomposé selon la direction d'avance e : composante d'avance 180 N, composante d'écartement 260 N, à angle droit](img/ps-graphe-ex3.svg)
+
+**Sur le graphe.** L'effort (bleu) est la diagonale d'un rectangle dont les côtés sont la composante d'avance (verte, 180 N, le long de $\vec{e}$) et la composante d'écartement (orange, 260 N, perpendiculaire). On vérifie Pythagore : $180^2 + 260^2 = 100\,000 = \lVert\vec{F}\rVert^2$. La composante d'écartement est la plus grande : c'est elle qui dimensionne le bridage.
+
+**Décision : le moteur d'avance de 80 W convient (60 W absorbés) ; le bridage est dimensionné pour 520 N, car l'effort d'écartement (260 N), qui ne coûte aucune puissance, est plus grand que l'effort d'avance.**
 
 # Ce qu'il faut retenir
 
-- $\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\lVert\vec{v}\rVert\cos\theta = x_ux_v + y_uy_v$ : un **nombre**.
-- $\vec{u} \cdot \vec{v} = 0 \iff$ perpendiculaires.
-- Travail d'une force : $W = \vec{F} \cdot \vec{d}$ — perpendiculaire = travail nul.
-- Image mentale : l'ombre de $\vec{u}$ projetée sur $\vec{v}$, multipliée par $\lVert\vec{v}\rVert$.
-- En GMP : composantes utiles, travail, tests de perpendicularité, équations de plans.
+- Le produit scalaire est un nombre, l'effet de $\vec{u}$ dans la direction de $\vec{v}$ :
+  - $\boldsymbol{\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta}$
+  - $\boldsymbol{\vec{u} \cdot \vec{v} = x\,x' + y\,y'}$
+- Angle et orthogonalité :
+  - $\boldsymbol{\cos\theta = \dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}}$
+  - $\boldsymbol{\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0}$
+- Al-Kashi, Pythagore pour tous les triangles :
+  - $\boldsymbol{BC^2 = AB^2 + AC^2 - 2\,AB \times AC\cos\widehat{A}}$
+- Travail d'une force : $\boldsymbol{W = \vec{F} \cdot \vec{d}}$ ; perpendiculaire, travail nul.
+- Image mentale : l'ombre d'une flèche sur une autre.
+- En GMP : composantes utiles, travail et puissance, efforts d'écartement, tests d'angle droit.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un produit scalaire | $x_ux_v + y_uy_v$ | La formule |
-| Trouver l'angle entre deux vecteurs | $\cos\theta = \frac{\vec{u}\cdot\vec{v}}{\lVert\vec{u}\rVert\lVert\vec{v}\rVert}$ | La formule |
-| Tester la perpendicularité | $\vec{u} \cdot \vec{v} = 0$ | La formule |
+| Calculer un produit scalaire | $x\,x' + y\,y'$ | Les formules |
+| Trouver l'angle entre deux vecteurs | $\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\lVert\vec{v}\rVert}$ | Exercice 1 |
+| Tester une perpendicularité | $\vec{u} \cdot \vec{v} = 0$ | Exercice 1 |
+| Trouver un angle à partir de trois longueurs | Al-Kashi | Exercice 2 |
 | Calculer un travail | $W = \vec{F} \cdot \vec{d}$ | Exemple travaillé |
-| Séparer effort utile / écartement | projection sur $\vec{e}$, puis Pythagore | Exercice 2 |
+| Séparer effort utile et effort d'écartement | projection sur $\vec{e}$, puis Pythagore | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Produit scalaire (1ère)](https://www.youtube.com/results?search_query=yvan+monka+produit+scalaire+premi%C3%A8re)
-- [Ilemaths — exercices sur le produit scalaire](https://www.ilemaths.net/)
+- [YouTube — produit scalaire, première](https://www.youtube.com/results?search_query=produit+scalaire+premi%C3%A8re+cours)
+- [YouTube — loi d'Al-Kashi](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+al+kashi+cours)
+- [YouTube — travail d'une force et produit scalaire](https://www.youtube.com/results?search_query=travail+d%27une+force+produit+scalaire)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
