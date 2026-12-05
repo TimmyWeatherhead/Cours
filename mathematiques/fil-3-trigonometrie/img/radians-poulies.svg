@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Le moteur à 1450 tr/min, poulie de 80 mm, courroie à 6,07 m/s, poulie de broche de 200 mm à 580 tr/min. 2. La chaîne du calcul</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. La transmission par courroie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. La chaîne du calcul</text>
+<line x1="90.9" y1="175.7" x2="322.1" y2="94.2" stroke="#1f2937" stroke-width="4"/>
+<line x1="90.9" y1="284.3" x2="322.1" y2="365.8" stroke="#1f2937" stroke-width="4"/>
+<circle cx="110.0" cy="230.0" r="57.6" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+<circle cx="370.0" cy="230.0" r="144.0" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+<circle cx="110.0" cy="230.0" r="5" fill="#1f2937"/>
+<circle cx="370.0" cy="230.0" r="5" fill="#1f2937"/>
+<line x1="52.4" y1="402.0" x2="167.6" y2="402.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="394.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 80</text>
+<line x1="226.0" y1="402.0" x2="514.0" y2="402.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="394.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="309.6" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="327.6" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1450 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="260" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">broche</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="280" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">580 tr/min</text>
+<line x1="178.2" y1="128.9" x2="234.8" y2="109.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196.50338461538462" y="104.92835986596663" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">v = 6,07 m/s</text>
+<path d="M 44.6 253.8 A 69.6 69.6 0 0 1 75.2 169.7" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M 223.4 176.6 A 156.0 156.0 0 0 1 316.6 83.4" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="608" y="88" width="304" height="40" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="113" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">N moteur = 1450 tr/min</text>
+<line x1="760.0" y1="130.0" x2="760.0" y2="150.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<rect x="608" y="154" width="304" height="40" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="179" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ω = 2π × 1450 / 60 ≈ 151,8 rad/s</text>
+<line x1="760.0" y1="196.0" x2="760.0" y2="216.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<rect x="608" y="220" width="304" height="40" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="245" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">v = 0,040 × 151,8 ≈ 6,07 m/s</text>
+<line x1="760.0" y1="262.0" x2="760.0" y2="282.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<rect x="608" y="286" width="304" height="40" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="311" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ω broche = 6,07 / 0,100 ≈ 60,7 rad/s</text>
+<line x1="760.0" y1="328.0" x2="760.0" y2="348.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<rect x="608" y="352" width="304" height="40" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="377" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">N broche = 60,7 × 60 / 2π ≈ 580 tr/min</text>
+</svg>

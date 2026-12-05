@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le triangle ABC rectangle en B vu depuis l'angle A puis depuis l'angle C : adjacent et opposé s'échangent</title>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235" y="40" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Vu depuis l'angle A</text>
+<polygon points="70,300 370,300 370,110" fill="#f9fafb" stroke="none"/>
+<line x1="70.0" y1="300.0" x2="370.0" y2="110.0" stroke="#7c3aed" stroke-width="4"/>
+<line x1="70.0" y1="300.0" x2="370.0" y2="300.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="370.0" y1="300.0" x2="370.0" y2="110.0" stroke="#ea580c" stroke-width="4"/>
+<path d="M 354.0 300.0 L 354.0 284.0 L 370.0 284.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="58" y="306" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382" y="306" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382" y="114" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<path d="M 120.0 300.0 A 50 50 0 0 0 112.2 273.2" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="206.0" y="193.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">hypoténuse</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="328" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">adjacent à A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382" y="209.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">opposé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382" y="227.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">à A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="40" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vu depuis l'angle C</text>
+<polygon points="520,300 820,300 820,110" fill="#f9fafb" stroke="none"/>
+<line x1="520.0" y1="300.0" x2="820.0" y2="110.0" stroke="#7c3aed" stroke-width="4"/>
+<line x1="820.0" y1="110.0" x2="820.0" y2="300.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="820.0" y1="300.0" x2="520.0" y2="300.0" stroke="#ea580c" stroke-width="4"/>
+<path d="M 804.0 300.0 L 804.0 284.0 L 820.0 284.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="508" y="306" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832" y="306" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832" y="114" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<path d="M 820.0 160.0 A 50 50 0 0 1 777.8 136.8" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656.0" y="193.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">hypoténuse</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="328" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">opposé à C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832" y="209.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">adjacent</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832" y="227.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">à C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="362" font-size="14" fill="#374151" text-anchor="middle">L'hypoténuse ne change pas ; adjacent et opposé dépendent de l'angle regardé.</text>
+</svg>

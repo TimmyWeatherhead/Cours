@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le cercle trigonométrique : le point M à 2π/3 a pour abscisse cos = −0,5 et pour ordonnée sin ≈ 0,87 ; signes de cos et sin par quart de cercle</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le point M à 2π/3 (120°)</text>
+<line x1="136.0" y1="250.0" x2="526.0" y2="250.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<line x1="330.0" y1="444.0" x2="330.0" y2="54.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530" y="255" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="338" y="58" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">y</text>
+<circle cx="330.0" cy="250.0" r="170" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="330.0" y1="250.0" x2="245.0" y2="102.8" stroke="#7c3aed" stroke-width="3"/>
+<line x1="245.0" y1="102.8" x2="245.0" y2="250.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="245.0" y1="102.8" x2="330.0" y2="102.8" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="330.0" y1="250.0" x2="245.0" y2="250.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="330.0" y1="250.0" x2="330.0" y2="102.8" stroke="#ea580c" stroke-width="4"/>
+<circle cx="245.0" cy="102.8" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.00000000000006" y="92.7756813566454" font-size="16" fill="#7c3aed" text-anchor="end" font-weight="bold">M</text>
+<path d="M 370.0 250.0 A 40 40 0 0 0 310.0 215.4" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346" y="204" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">2π/3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="287.5" y="272" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">cos = −0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="338" y="181.3878406783227" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">sin ≈ 0,87</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506" y="270" font-size="13" fill="#374151" text-anchor="start">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154" y="270" font-size="13" fill="#374151" text-anchor="end">−1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="102" font-size="13" fill="#2563eb" text-anchor="middle">cos &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="119" font-size="13" fill="#ea580c" text-anchor="middle">sin &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="102" font-size="13" fill="#2563eb" text-anchor="middle">cos &lt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="119" font-size="13" fill="#ea580c" text-anchor="middle">sin &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="382" font-size="13" fill="#2563eb" text-anchor="middle">cos &lt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="399" font-size="13" fill="#ea580c" text-anchor="middle">sin &lt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="382" font-size="13" fill="#2563eb" text-anchor="middle">cos &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="399" font-size="13" fill="#ea580c" text-anchor="middle">sin &lt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="150" font-size="14" fill="#374151" text-anchor="start">Au-delà de 90°, le point</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="170" font-size="14" fill="#374151" text-anchor="start">passe à gauche :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="190" font-size="14" fill="#374151" text-anchor="start">son abscisse, le cosinus,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="210" font-size="14" fill="#374151" text-anchor="start">devient négative.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="230" font-size="14" fill="#374151" text-anchor="start"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="250" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">cos² + sin²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="270" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">= 0,25 + 0,75 = 1</text>
+</svg>
