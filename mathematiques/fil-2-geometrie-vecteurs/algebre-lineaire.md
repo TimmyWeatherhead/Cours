@@ -135,6 +135,18 @@ $$R_C = 288 \text{ N} \qquad R_B = \frac{1\,260 - 288}{3} = 324 \text{ N} \qquad
 
 **Étape 4, vérifier et interpréter.** $3 \times 324 + 288 = 1\,260$ ✓ et $324 + 2 \times 288 = 900$ ✓. Les trois réactions sont **positives** : chaque appui pousse vers le haut, la plaque est stable. Ce n'est pas un hasard, G est **à l'intérieur** du triangle ABC (en pointillés). Si on déplaçait la charge hors du triangle, une réaction deviendrait négative : l'appui devrait **tirer** la plaque vers le bas, ce qu'un simple appui ne sait pas faire, et la plaque basculerait.
 
+**Le graphe des réactions.** Pour voir exactement où se trouve la limite, on garde la charge sur la droite $y = 1$ et on la fait glisser : son abscisse $x$ devient une variable. Seul le second membre change, $(900 \,;\, 900\,x \,;\, 900)$. On refait le pivot avec $x$ à la place de 1,4 :
+
+$$5\,R_C = 3 \times 900 - 900\,x \qquad \text{donc} \qquad R_C = 540 - 180\,x$$
+
+$$R_B = 900 - 2\,R_C = -180 + 360\,x \qquad R_A = 900 - R_B - R_C = 540 - 180\,x$$
+
+Les trois réactions sont des **fonctions affines** de $x$ : on les trace.
+
+![Graphe des réactions en fonction de l'abscisse x de la charge : la droite orange RA = RC = 540 − 180x descend, la droite bleue RB = −180 + 360x monte ; elles valent 288 et 324 en x = 1,4 ; zone verte entre x = 0,5 et x = 3 où tout est positif](img/algebre-lineaire-graphe-ex.svg)
+
+**Sur le graphe.** La droite bleue $R_B$ coupe l'axe quand $-180 + 360\,x = 0$, soit $x = \frac{180}{360} = 0{,}5$. La droite orange coupe l'axe quand $540 - 180\,x = 0$, soit $x = \frac{540}{180} = 3$. Entre les deux (zone verte), toutes les réactions sont positives. Le trait pointillé en $x = 1{,}4$ retrouve nos valeurs : $540 - 180 \times 1{,}4 = 288$ et $-180 + 360 \times 1{,}4 = 324$. Les bornes 0,5 et 3 ne sont pas quelconques : à la hauteur $y = 1$, le côté AC du triangle passe par $x = 0{,}5$ (milieu de A (0 ; 0) et C (1 ; 2)) et le sommet B est en $x = 3$. Le graphe dit la même chose que le dessin : stable tant que G reste dans le triangle.
+
 # Pièges classiques
 
 > **Piège classique** : croire que $AB = BA$. Le produit de matrices ne commute pas : enchaîner deux transformations dépend de l'ordre. Tourner une pièce de 90° autour de $x$ puis de $y$ ne donne pas la même position que l'inverse, il suffit d'essayer avec une gomme. Garder l'ordre des facteurs, toujours.
@@ -167,6 +179,10 @@ Résoudre $\begin{cases} 3x + y = 10 \\ 2x + y = 7 \end{cases}$ avec la matrice 
 
    Vérification dans les équations de départ : $9 + 1 = 10$ ✓ et $6 + 1 = 7$ ✓.
 
+![Les deux droites 3x + y = 10 (bleue) et 2x + y = 7 (orange) se coupent au point (3 ; 1)](img/algebre-lineaire-graphe-ex1.svg)
+
+**Sur le graphe.** Chaque équation est une droite : $3x + y = 10$ s'écrit $y = 10 - 3x$ (pente $-3$, coupe l'axe $y$ en 10) et $2x + y = 7$ s'écrit $y = 7 - 2x$ (pente $-2$, coupe l'axe $y$ en 7). La solution du système est le point qui est sur les deux droites à la fois, $(3 \,; 1)$. Le déterminant non nul se voit : les pentes sont différentes, donc les droites ne sont pas parallèles et se coupent en un seul point.
+
 ## Exercice 2 — Diagonaliser pour calculer une puissance
 
 Soit $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. Diagonaliser $A$, puis calculer $A^5$.
@@ -188,6 +204,10 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
    $$A^5 = P\,D^5\,P^{-1} = \frac{1}{2}\begin{pmatrix} 243 + 1 & 243 - 1 \\ 243 - 1 & 243 + 1 \end{pmatrix} = \begin{pmatrix} 122 & 121 \\ 121 & 122 \end{pmatrix}$$
 
    Contrôle avec $n = 1$ : la même formule redonne $\frac{1}{2}\begin{pmatrix} 4 & 2 \\ 2 & 4 \end{pmatrix} = A$ ✓.
+
+![1. Le cercle unité et son image par A, une ellipse ; le vecteur (1 ; 0) devient (2 ; 1). 2. Sur la diagonale (1 ; 1), A multiplie par 3 ; sur la diagonale (1 ; −1), A ne change rien](img/algebre-lineaire-graphe-ex2.svg)
+
+**Sur le graphe.** On applique $A$ à tous les points du cercle de rayon 1 : le point $(\cos t \,;\, \sin t)$ va en $(2\cos t + \sin t \,;\, \cos t + 2\sin t)$, et le cercle devient l'ellipse orange. Par exemple, $(1 \,; 0)$ va en $(2 \times 1 + 0 \,;\, 1 + 0) = (2 \,; 1)$ : la flèche s'allonge **et** tourne. Sur les deux diagonales, en revanche, la flèche garde sa direction : le grand axe de l'ellipse est sur la diagonale $(1 \,; 1)$, à la distance 3 du centre ($\lambda = 3$), le petit axe sur $(1 \,; -1)$, à la distance 1 ($\lambda = 1$). Appliquer $A$ cinq fois multiplie le grand axe par $3^5 = 243$ et laisse le petit à 1 : c'est exactement $D^5$.
 
 ## Exercice 3 — Contraintes principales dans un arbre (exercice pivot : RDM)
 
@@ -251,6 +271,14 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
    Les deux méthodes donnent le même angle : la formule de RDM n'est que le calcul du vecteur propre, fait une fois pour toutes.
 
    C'est le dessin 3 : dans un repère tourné de 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
+
+![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ = 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
+
+**Sur le graphe.** À gauche, la parabole $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe exactement aux deux contraintes principales, $-10$ et $90$. Son sommet est au milieu des racines, en $\lambda = \frac{-10 + 90}{2} = 40$, la moitié de la trace $80$. À droite, le **cercle de Mohr**, l'outil graphique de la RDM, montre le même calcul. Son centre est en $\frac{\sigma_x + \sigma_y}{2} = \frac{80 + 0}{2} = 40$ ; il passe par le point $(\sigma_x \,;\, \tau) = (80 \,; 30)$, donc son rayon vaut
+
+$$R = \sqrt{(80 - 40)^2 + 30^2} = \sqrt{1\,600 + 900} = 50$$
+
+Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres. L'angle au centre entre l'axe et le point $(80 \,; 30)$ vérifie $\tan 2\theta = \frac{30}{80 - 40} = 0{,}75$ : c'est l'angle de 36,9°, le double de 18,4°. Sur le cercle, les angles sont doublés ; c'est pour cela que la formule de RDM donne $2\theta$.
 
 3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa admis. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
 
