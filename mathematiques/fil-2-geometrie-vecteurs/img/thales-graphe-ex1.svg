@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Thalès et réciproque dans le triangle 7,5 - 9 - 6</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="101.9,97.0 70.0,350.0 274.0,350.0" fill="#2563eb" fill-opacity="0.08" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="70.0" y1="350.0" x2="274.0" y2="350.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="89.1" y1="198.2" x2="170.7" y2="198.2" stroke="#ea580c" stroke-width="4"/>
+<circle cx="101.9" cy="97.0" r="5" fill="#1f2937"/>
+<circle cx="70.0" cy="350.0" r="5" fill="#2563eb"/>
+<circle cx="274.0" cy="350.0" r="5" fill="#2563eb"/>
+<circle cx="89.1" cy="198.2" r="5" fill="#ea580c"/>
+<circle cx="170.7" cy="198.2" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="101.875" y="85.0000308794485" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="368" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284" y="368" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="79.125" y="203.2000185276691" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.72500000000002" y="203.2000185276691" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="374" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">BC = 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="100" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">AM = 3 ; AB = 7,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="126" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">AN = 3,6 ; AC = 9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="152" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">MN = 2,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="40" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. MN parallèle à BC (k = 0,4)</text>
+<polygon points="531.9,97.0 500.0,350.0 704.0,350.0" fill="#2563eb" fill-opacity="0.08" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="500.0" y1="350.0" x2="704.0" y2="350.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="519.1" y1="198.2" x2="600.7" y2="198.2" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="519.1" y1="198.2" x2="598.8" y2="195.4" stroke="#7c3aed" stroke-width="4"/>
+<circle cx="531.9" cy="97.0" r="5" fill="#1f2937"/>
+<circle cx="500.0" cy="350.0" r="5" fill="#2563eb"/>
+<circle cx="704.0" cy="350.0" r="5" fill="#2563eb"/>
+<circle cx="519.1" cy="198.2" r="5" fill="#ea580c"/>
+<circle cx="598.8" cy="195.4" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="531.875" y="85.0000308794485" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490" y="368" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="714" y="368" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="509.125" y="203.2000185276691" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="374" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">BC = 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="100" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">AM = 3 ; AB = 7,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="126" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">AN′ = 3,5 ; AC = 9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="152" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">3,5/9 ≈ 0,389 ≠ 0,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="40" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. MN′ n’est pas parallèle à BC</text>
+<clipPath id="zc"><rect x="725" y="175" width="180" height="125"/></clipPath>
+<rect x="725" y="175" width="180" height="125" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<g clip-path="url(#zc)">
+<line x1="470.7" y1="-268.5" x2="1331.4" y2="996.5" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="407.0" y1="237.5" x2="815.0" y2="237.5" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<line x1="407.0" y1="237.5" x2="805.4" y2="223.4" stroke="#7c3aed" stroke-width="3.5"/>
+</g>
+<circle cx="815.0" cy="237.5" r="5" fill="#ea580c"/>
+<circle cx="805.4" cy="223.4" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825.0" y="255.5" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">N (3,6)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815.4374999999999" y="213.44444615996935" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">N′ (3,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815.0" y="318" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">zoom × 5 : 1 mm d’écart</text>
+<circle cx="600.7" cy="198.2" r="22" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M624.7,190.2 C660.7,158.2 685.0,195.0 719.0,227.5" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.725" y="162.2000185276691" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">zoom</text>
+</svg>
