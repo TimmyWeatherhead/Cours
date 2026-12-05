@@ -14,10 +14,9 @@ Une formule se lit dans les deux sens. Dans un sens, elle **calcule** ; dans l'a
 
 ```mermaid
 flowchart LR
-    D["Données (x, Vc, π)"] -->|"Vc = π·D·N / 1000<br/>calcule en avant"| R["Résultat"]
+    D["Données (D, N)"] -->|"Vc = π·D·N / 1000<br/>calcule en avant"| R["Résultat Vc"]
     R -->|"je connais Vc : je remonte<br/>en défaisant les opérations"| D
-    K["Méthode : inverser<br/>dans l'ordre inverse"]:::note
-    classDef note fill:#ffe9b3
+    K["Méthode : défaire les opérations<br/>dans l'ordre inverse"]
 ```
 
 > **À retenir** : la résolution n'est pas une recette magique, c'est le **parcours inverse** du calcul. Ce geste — "je connais le résultat, je cherche l'entrée" — est exactement ce qu'un algorithme fera à grande échelle avec la dichotomie au lycée.
@@ -45,7 +44,7 @@ flowchart LR
     D --> M["Moindres carrés : inverser<br/>par ajustement (BUT)"]
 ```
 
-Le fil 1 donnait la proportionnalité — la formule la plus simple. Ici on l'inverse. Puis quand l'inversion exacte devient impossible (équation non inversible à la main), l'algorithme prend le relais : au lieu de défier, **essayer** des valeurs et se rapprocher. C'est le même besoin, résolu par des moyens de plus en plus puissants.
+Le fil 1 donnait la proportionnalité — la formule la plus simple. Ici on l'inverse. Puis quand l'inversion exacte devient impossible (équation non inversible à la main), l'algorithme prend le relais : au lieu de défaire, **essayer** des valeurs et se rapprocher. C'est le même besoin, résolu par des moyens de plus en plus puissants.
 
 # Exemple travaillé
 
@@ -78,15 +77,15 @@ a) $3x = 21$, $x = 7$. b) $\dfrac{x}{4} = 7$, $x = 28$. c) $x + 3 = 8$, $x = 5$ 
 
 ## Exercice 2 — Fréquence de broche (exercice pivot)
 
-**Énoncé.** On fraise de l'aluminium avec un fraise de 12 mm ; le fabricant impose $V_c = 250$ m/min.
+**Énoncé.** On fraise de l'aluminium avec une fraise de 12 mm ; le fabricant impose $V_c = 250$ m/min.
 
 1. Calculer N pour D = 12 mm.
-2. Le fraise est érodé : D = 11 mm. Recalculer N. Que remarque-t-on ?
+2. La fraise, réaffûtée, ne mesure plus que D = 11 mm. Recalculer N. Que remarque-t-on ?
 
 **Solution**
 
 1. $N = \dfrac{250 \times 1000}{\pi \times 12} \approx 6631$ tr/min.
-2. $N = \dfrac{250\,000}{\pi \times 11} \approx 7234$ tr/min. Le diamètre a baissé de 8 %, mais la vitesse a dû monter de 9 % : la relation est **inverse** (N et D) pour une Vc imposée. C'est la raison pour laquelle les machines à commande numérique recalculent N à chaque passe.
+2. $N = \dfrac{250\,000}{\pi \times 11} \approx 7234$ tr/min. Le diamètre a baissé de 8 %, mais la vitesse a dû monter de 9 % : la relation est **inverse** (N et D) pour une Vc imposée. En tournage, où le diamètre change à chaque passe, la commande numérique peut recalculer N en continu pour garder la même Vc (mode « vitesse de coupe constante »).
 
 ## Exercice 3 — Remonter une chaîne de formules
 
@@ -101,7 +100,7 @@ a) $3x = 21$, $x = 7$. b) $\dfrac{x}{4} = 7$, $x = 28$. c) $x + 3 = 8$, $x = 5$ 
 
 # Ce qu'il faut retenir
 
-- Résoudre = défier le calcul, opération par opération, **ordre inverse**.
+- Résoudre = défaire le calcul, opération par opération, **ordre inverse**.
 - Règle d'or : toute opération des deux côtés (la balance).
 - Vérifier en recalculant en avant : c'est gratuit et il ne ment pas.
 - Image mentale : le film du calcul rembobiné.
