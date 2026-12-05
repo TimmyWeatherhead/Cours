@@ -11,7 +11,7 @@ resume: Palier 2 : dérivation, complexes, vecteurs de l'espace, lois de probabi
 > Chapitres d'exemple complet de ce palier : [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md) (fil 1) et [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2 + 3, la charnière vers le palier 3).
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph F1["Fil 1 · Linéarité"]
         M1["P2.1<br/>Variations"]
         M2["P2.2<br/>Dérivation"]
@@ -48,6 +48,8 @@ flowchart LR
 
 # P2.1 · Variations, extremums, fonctions de référence *(fil 1, 2nde)*
 
+> **Cours** : [Fonctions de référence et second degré : carré, inverse, racine, parabole](../fil-1-linearite/fonctions-reference-second-degre.md)
+
 - **Prérequis** : fonctions (P1.3).
 - **Extension** : dérivation (P2.2) — qui *automatise* la lecture des variations.
 - **Application GMP** : régime de couple maximal d'un moteur, température optimale de coupe, lecture d'un cahier des charges.
@@ -55,8 +57,8 @@ flowchart LR
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
-    I["Courbe montante<br/>f croissante"] --> E["Sommet f(a) = max<br/>extremum en a"]
+flowchart TB
+    I["Courbe montante<br/>f croissante"] --> E["Sommet : f(a) max<br/>extremum en a"]
     I2["Courbe descendante<br/>f décroissante"] --> E
 ```
 
@@ -94,8 +96,8 @@ $$u_{n+1} = u_n + r \;\Rightarrow\; u_n = u_0 + nr \qquad u_{n+1} = q \cdot u_n 
 - **Schéma à produire** (l'escalier de la suite) :
 
 ```mermaid
-flowchart LR
-    P["Points (n ; un)"] --> Q["Arithmétique : escalier régulier<br/>Géométrique (q>1) : escalier qui s'élargit<br/>Géométrique (0<q<1) : escalier qui s'écrase vers une limite"]
+flowchart TB
+    P["Points (n ; un)"] --> Q["Arithmétique :<br/>escalier régulier<br/>Géométrique (q>1) :<br/>escalier qui s'élargit<br/>Géométrique (0<q<1) :<br/>escalier qui s'écrase<br/>vers une limite"]
 ```
 
 - **Exercice pivot** : une machine produit 120 pièces/h la 1ère heure, puis sa cadence augmente de 8 % par heure (formation des opérateurs). Production totale sur 5 h ? *Rép. : $120 \cdot \frac{1 - 1{,}08^5}{1 - 1{,}08} \approx 704$ pièces.*
@@ -117,7 +119,7 @@ $$e^0 = 1 \qquad e^{a+b} = e^a \cdot e^b \qquad \ln(ab) = \ln a + \ln b \qquad \
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
+flowchart TB
     E["Courbe exp :<br/>croissance rapide"] <--"symétriques par y = x"--> L["Courbe ln :<br/>croissance lente"]
     P["Point (1 ; e) sur exp"] --- E
     P2["Point (e ; 1) sur ln"] --- L
@@ -142,7 +144,7 @@ $$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a) \quad \text{où } F' = f \qquad \int_
 - **Schéma à produire** (l'aire découpée en rectangles) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Aire sous la courbe<br/>de a à b"] --> B["1 rectangle"] --> C["10 rectangles"] --> D["1000 rectangles"] --> E["= l'intégrale<br/>(erreur → 0)"]
 ```
 
@@ -153,7 +155,7 @@ flowchart LR
 
 # P2.6 · Produit scalaire *(fil 2, 1ère)*
 
-> **Cours** : [Produit scalaire : projeter, composer, tester l'orthogonalité](../fil-2-geometrie-vecteurs/produit-scalaire.md)
+> **Cours** : [Produit scalaire : projeter, mesurer un angle, tester l'orthogonalité](../fil-2-geometrie-vecteurs/produit-scalaire.md)
 
 - **Prérequis** : vecteurs (P1.7), cosinus (P1.8).
 - **Extension** : orthogonalité dans l'espace (P2.7), projections et torseurs (BUT).
@@ -165,7 +167,7 @@ $$\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta = x
 - **Schéma à produire** (la projection) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     U["vecteur u"] --- V["vecteur v, angle θ"]
     P["u · v = la longueur de u<br/>projetée sur v, fois ‖v‖"] --> Z["u · v = 0 ⇔ θ = 90°<br/>flèches perpendiculaires"]
 ```
@@ -177,7 +179,7 @@ flowchart LR
 
 # P2.7 · Géométrie de l'espace *(fil 2, Tle)*
 
-> **Cours** : [Géométrie de l'espace : vecteurs normaux et équations de plans](../fil-2-geometrie-vecteurs/geometrie-espace.md)
+> **Cours** : [Géométrie dans l'espace : vecteurs normaux et équations de plans](../fil-2-geometrie-vecteurs/geometrie-espace.md)
 
 - **Prérequis** : produit scalaire (P2.6), repères (P1.6).
 - **Extension** : torseurs et statique 3D (BUT), changements de repères (BUT).
@@ -189,10 +191,10 @@ $$\text{Plan de point } A \text{ et de vecteur normal } \vec{n} : \quad \vec{n} 
 - **Schéma à produire** :
 
 ```mermaid
-flowchart LR
+flowchart TB
     P["Plan (P)"] --- N["↑ n (vecteur normal,<br/>perpendiculaire au plan)"]
     M["M ∈ (P)"] -.-> P
-    R["Caractéristique :<br/>n · AM = 0 pour tout M du plan"]
+    R["Caractéristique :<br/>n · AM = 0 pour<br/>tout M du plan"]
 ```
 
 - **Exercice pivot** : la surface d'appui d'une pièce a pour équation $2x - y + z - 5 = 0$. Donner son vecteur normal et vérifier que A(1 ; 0 ; 3) est sur le plan. *Rép. : $\vec{n}(2 \,; -1 \,; 1)$ ; $2 - 0 + 3 - 5 = 0$ ✓.*
@@ -214,9 +216,9 @@ $$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatr
 - **Schéma à produire** (la matrice comme machine à transformer des flèches) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     V["vecteur (x ; y)<br/>flèche de départ"] --> MM["matrice R(θ)<br/>machine à tourner"] --> W["vecteur image (x′ ; y′)<br/>flèche tournée de θ"]
-    E["Ex. : R(90°) envoie (1 ; 0) sur (0 ; 1)<br/>et (0 ; 1) sur (−1 ; 0)"]
+    E["Ex. : R(90°) envoie<br/>(1 ; 0) sur (0 ; 1)<br/>et (0 ; 1) sur (−1 ; 0)"]
 ```
 
 - **Exercice pivot** : appliquer $R(90°)$ au vecteur $(3 \,; 1)$. *Rép. : $(0 \cdot 3 - 1 \cdot 1 \,; 1 \cdot 3 + 0 \cdot 1) = (-1 \,; 3)$.*
@@ -226,7 +228,7 @@ flowchart LR
 
 # P2.9 · Radians, cercle trigonométrique, formules *(fil 3, 1ère)*
 
-> **Cours** : [Radians et cercle trigonométrique : le point tournant](../fil-3-trigonometrie/radians-cercle-trigo.md)
+> **Cours** : [Radians et cercle trigonométrique : faire tourner l'angle](../fil-3-trigonometrie/radians-cercle-trigo.md) et, pour les formules, [Formules d'addition : enchaîner deux rotations, additionner deux vibrations](../fil-3-trigonometrie/formules-addition.md)
 
 - **Prérequis** : cos/sin/tan du triangle rectangle (P1.8).
 - **Extension** : forme exponentielle des complexes (P2.10), engrenages et vibrations (BUT).
@@ -238,9 +240,9 @@ $$\theta = \frac{\ell}{r} \ (\text{rad}) \qquad \cos^2\theta + \sin^2\theta = 1 
 - **Schéma à produire** (le point tournant) :
 
 ```mermaid
-flowchart LR
-    C["Cercle de rayon 1"] --> P["Point M tournant,<br/>angle θ depuis l'axe horizontal"]
-    P --> Q["cos θ = projection horizontale<br/>sin θ = projection verticale<br/>toujours : cos² + sin² = 1"]
+flowchart TB
+    C["Cercle de rayon 1"] --> P["Point M tournant,<br/>angle θ depuis<br/>l'axe horizontal"]
+    P --> Q["cos θ = projection<br/>horizontale<br/>sin θ = projection<br/>verticale<br/>toujours :<br/>cos² + sin² = 1"]
 ```
 
 - **Exercice pivot** : une broche tourne à 3000 tr/min. Vitesse angulaire en rad/s ? Vitesse de coupe sur un outil de diamètre 20 mm ? *Rép. : $\omega = 3000 \cdot 2\pi/60 = 100\pi \approx 314$ rad/s ; $v = r\omega = 0{,}01 \times 314 \approx 3{,}14$ m/s.*
@@ -250,7 +252,7 @@ flowchart LR
 
 # P2.10 · Nombres complexes : de la forme algébrique à la forme exponentielle *(fils 2 et 3, Tle maths expertes)* ⭐ pivot vers le BUT
 
-> **Cours** (maillon partagé fils 2 et 3) : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)
+> **Cours** : [Nombres complexes : un point du plan qu'on peut multiplier](../fil-3-trigonometrie/nombres-complexes.md) (fil 3), puis le maillon partagé avec le fil 2 : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)
 
 - **Prérequis** : cercle trigonométrique (P2.9), repères (P1.6), exponentielle (P2.4).
 - **Extension** : **changement de base par rotation** — voir le chapitre complet [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) — puis alternatif sinusoïdal, torseurs (BUT).
@@ -279,7 +281,7 @@ $$P_B(A) = \frac{P(A \cap B)}{P(B)} \qquad P(A \cap B) = P(B) \cdot P_B(A) \qqua
 - **Schéma à produire** (l'arbre) :
 
 ```mermaid
-flowchart LR
+flowchart TB
     R["Pièce au hasard"] --> A{"Machine ?"}
     A -- "0,6 : machine A" --> C{"Conforme ?"}
     A -- "0,4 : machine B" --> D{"Conforme ?"}
@@ -308,10 +310,10 @@ $$P(X = k) = \binom{n}{k}p^k(1-p)^{n-k} \qquad X \sim \mathcal{N}(\mu \,; \sigma
 - **Schéma à produire** (la cloche et ses zones) :
 
 ```mermaid
-flowchart LR
-    B["Courbe en cloche centrée en μ"] --> Z1["±1σ : 68 % des pièces"]
+flowchart TB
+    B["Courbe en cloche<br/>centrée en μ"] --> Z1["±1σ : 68 % des pièces"]
     B --> Z2["±2σ : 95 %"]
-    B --> Z3["±3σ : 99,7 %<br/>= base de la carte de contrôle"]
+    B --> Z3["±3σ : 99,7 %<br/>= base de la carte<br/>de contrôle"]
 ```
 
 - **Exercice pivot** : une cote usinée suit $\mathcal{N}(25{,}00 \,; 0{,}01^2)$. Le tolérancement est $[24{,}97 \,; 25{,}03]$. Quelle proportion de pièces est théoriquement conforme ? *Rép. : 25,03 = μ + 3σ, donc ≈ 99,7 %.*
@@ -321,7 +323,7 @@ flowchart LR
 
 # P2.13 · Algorithmique : fonctions, listes, résolution approchée *(fil 5, 1ère-Tle)*
 
-> **Cours** (dichotomie) : [Dichotomie : la boucle qui divise par deux](../fil-5-algorithmique/dichotomie.md)
+> **Cours** (dichotomie) : [Dichotomie : la boucle qui coupe en deux](../fil-5-algorithmique/dichotomie.md)
 
 - **Prérequis** : boucles et tests (P1.11), fonctions (P2.1).
 - **Extension** : moindres carrés, simulation, méthodes numériques (BUT).
@@ -331,8 +333,8 @@ flowchart LR
 - **Schéma à produire** (l'intervalle qui se resserre) :
 
 ```mermaid
-flowchart LR
-    A["a = 0, b = 10<br/>f(a) et f(b) de signes opposés"] --> B["couper en m = 5"] --> C{"f(m) du signe de f(a) ?"}
+flowchart TB
+    A["a = 0, b = 10<br/>f(a) et f(b) de<br/>signes opposés"] --> B["couper en m = 5"] --> C{"f(m) du signe de f(a) ?"}
     C -- oui --> D["solution dans ]m ; b[<br/>nouveau a = m"]
     C -- non --> E["solution dans ]a ; m[<br/>nouveau b = m"]
     D --> B
