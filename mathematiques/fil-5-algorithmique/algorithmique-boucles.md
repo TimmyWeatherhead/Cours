@@ -1,84 +1,153 @@
 ---
 titre: Algorithmique et boucles : faire répéter la machine
 niveau: debutant
-tags: [seconde, algorithme, boucle, organigramme, condition, Python]
+tags: [seconde, algorithme, boucle, condition, organigramme, Python, contrôle qualité]
 ordre: 2
-resume: Quand on ne peut pas inverser une formule, on fait essayer la machine : la boucle transforme une résolution en une répétition de tests.
+resume: Quand une formule ne se remonte plus à la main, on fait essayer la machine. Séquence, condition et boucle suffisent pour compter des pièces conformes, cumuler un temps de cycle ou approcher une solution par essais.
 ---
 
-> **Fil rouge 5 (algorithmique & résolution)** · **Vient de** : [inverser les formules](equations-calcul-litteral.md) · **Sert à** : [dichotomie](dichotomie.md) (Tle), [moindres carrés](moindres-carres.md) (BUT)
+> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [équations et calcul littéral](equations-calcul-litteral.md) · **Sert à** : [dichotomie](dichotomie.md) (Tle) → [moindres carrés](moindres-carres.md) (BUT), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4), programmation des commandes numériques
 
 # Ce que la notion représente
 
-Au chapitre précédent, on inversait les formules à la main. Mais certaines équations **refusent de s'inverser proprement**. La parade : demander à la machine d'**essayer des valeurs**, vérifier, corriger, et recommencer. La boucle est ce moteur de répétition.
+## Quand la formule ne se remonte plus
+
+Au cours précédent, on remontait une formule en défaisant ses opérations. Ça ne marche pas toujours. Un réservoir cubique doit contenir 20 litres, soit 20 dm³ : quelle arête lui donner ? Il faut un nombre $x$ tel que $x^3 = 20$, et aucune opération apprise en 3ème ne défait « mettre au cube ».
+
+On peut pourtant s'en sortir en **essayant** : $2^3 = 8$, trop petit ; $3^3 = 27$, trop grand ; la réponse est entre 2 et 3. On essaie 2,5, puis 2,7… C'est long à la main, mais une machine fait ça très vite, à condition de lui dire exactement **quoi répéter** et **quand s'arrêter**. C'est ce qu'on appelle un **algorithme**.
+
+## Trois briques suffisent
+
+Tout algorithme, du plus simple au programme d'une commande numérique, est fait de trois briques :
+
+- la **séquence** : des instructions exécutées dans l'ordre, l'une après l'autre ;
+- la **condition** : « si… alors… sinon… », pour choisir entre deux chemins ;
+- la **boucle** : répéter un bloc d'instructions, un nombre de fois fixé ou tant qu'une condition est vraie.
+
+Les valeurs que l'algorithme manipule sont rangées dans des **variables** : une boîte qui porte un nom (`temps`, `x`, `conformes`) et dont le contenu peut changer à chaque tour.
+
+## Un organigramme pour voir le chemin
+
+Avant d'écrire le programme, on dessine souvent son **organigramme** : des cases pour les actions, des losanges pour les décisions, des flèches pour le chemin. La boucle se voit tout de suite : c'est une flèche qui **remonte**.
 
 ```mermaid
-flowchart TD
-    D["Départ : objectif, par ex. percer n trous"] --> T["Initialiser : compteur = 0"]
-    T --> C{"compteur < n ?"}
-    C -->|"oui"| A["Exécuter l'action<br/>(percer, mesurer, calculer)"]
-    A --> I["compteur = compteur + 1"] --> C
-    C -->|"non"| F["Fin : travail terminé"]
+flowchart TB
+    D["Départ"] --> I["compteur = 0"]
+    I --> C{"compteur<br/>< n ?"}
+    C -->|"oui"| A["Action :<br/>percer un trou"]
+    A --> K["compteur =<br/>compteur + 1"]
+    K --> C
+    C -->|"non"| F["Fin"]
 ```
 
-> **À retenir** : un algorithme = **séquence + condition + boucle**. Toute l'automatisation — du perçage au calcul numérique — tient dans ces trois briques. La boucle remplace l'intelligence par la répétition disciplinée.
+> **À retenir** : un algorithme, c'est **séquence + condition + boucle**. La boucle remplace l'astuce de calcul par la répétition disciplinée d'un geste simple, jusqu'à ce que le travail soit fait.
 
-# La structure
+# Les formules
 
-En Python, une boucle conditionnelle et une boucle comptée :
+## La boucle « pour » : un nombre de tours connu
+
+Quand on sait d'avance combien de fois répéter (40 trous à percer, 10 pièces à mesurer), on utilise une boucle `for` :
 
 ```python
-# Boucle "tant que" : on ne sait pas d'avance combien de tours
-x = 1.0
-while x**3 < 20:                  # condition de continuation
-    x = x + 0.01                  # on avance petit à petit
-# x vaut environ 2,72 : premier essai tel que x³ ≥ 20
-
-# Boucle "pour" : on connaît le nombre de tours
-for i in range(n):                # i = 0, 1, ..., n-1
-    percer(trou[i])
+for i in range(n):    # i prend les valeurs 0, 1, 2, ..., n-1
+    ...               # le bloc décalé est répété n fois
 ```
+
+`range(n)` fournit les **n** entiers de 0 à $n - 1$. La variable `i` sert de compteur : elle dit à quel tour on en est.
+
+**Ce que cela représente.** On suit le programme tour par tour dans un **tableau d'état** : une ligne par tour, une colonne par variable. Pour cumuler le temps de perçage d'une platine (12 s de perçage et 3 s de déplacement par trou), la variable `temps` gagne 15 s à chaque tour : 0, puis 15, puis 30, puis 45… (dessin). Après le tour numéro $i$, elle vaut $15 \times (i + 1)$.
+
+![1. Une platine de 40 trous en 5 rangées de 8, percés dans l'ordre en aller-retour. 2. Le tableau d'état des trois premiers tours : i = 0, 1, 2 et temps = 15, 30, 45 s](img/boucles-for.svg)
+
+## La boucle « tant que » : on s'arrête quand c'est fini
+
+Quand on ne sait pas d'avance combien de tours il faudra, on répète **tant qu'**une condition est vraie, avec une boucle `while` :
+
+```python
+x = 1.0
+while x**3 < 20:      # tant que le cube est trop petit...
+    x = x + 0.5       # ...on avance d'un pas
+print(x)              # premier x tel que x³ ≥ 20
+```
+
+**Ce que cela représente.** Sur la courbe de $x^3$, la boucle essaie les valeurs 1 ; 1,5 ; 2 ; 2,5 ; 3. Les quatre premiers essais donnent un cube inférieur à 20 (1 ; 3,375 ; 8 ; 15,625) : la condition est vraie, on continue. Au cinquième, $3^3 = 27 \ge 20$ : la condition devient fausse, la boucle s'arrête avec $x = 3$ (dessin). La vraie solution, $\sqrt[3]{20} \approx 2{,}714$, est entre les deux derniers essais. Avec un pas de 0,01, la boucle ferait 172 tours et s'arrêterait à 2,72.
+
+![La courbe y = x³ et la ligne y = 20 ; les essais de la boucle à x = 1 ; 1,5 ; 2 ; 2,5 (cube inférieur à 20, on continue) et x = 3 (cube 27, on s'arrête) ; la solution exacte 2,714 est entre 2,5 et 3](img/boucles-while.svg)
+
+## La condition : choisir un chemin
+
+Une condition compare des valeurs et renvoie vrai ou faux. Elle sert à décider (`if`) et à arrêter une boucle (`while`) :
+
+```python
+if 24.8 <= cote <= 25.2:     # la cote est dans la tolérance
+    conformes = conformes + 1
+else:
+    rebuts = rebuts + 1
+```
+
+Les symboles comptent : `<=` (inférieur **ou égal**) inclut la borne, `<` l'exclut.
 
 | Brique | Rôle | Exemple atelier |
 |---|---|---|
-| variable | mémoriser | compteur de pièces |
-| condition | décider | "si la cote est hors tolérance…" |
-| boucle `for` | répéter n fois | percer n trous |
-| boucle `while` | répéter jusqu'à… | approcher une cible |
+| variable | mémoriser une valeur qui change | compteur de pièces, temps cumulé |
+| séquence | enchaîner des actions | déplacer, percer, remonter |
+| condition `if` | choisir | « si la cote est hors tolérance, mettre au rebut » |
+| boucle `for` | répéter $n$ fois | percer 40 trous |
+| boucle `while` | répéter jusqu'à un but | approcher une valeur cible |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Inverser les formules<br/>(3ème)"] --> N["Boucles : essayer,<br/>tester, répéter (2nde)"] --> D["Dichotomie : la boucle<br/>qui divise par 2 (Tle)"]
-    D --> M["Moindres carrés : la boucle<br/>qui ajuste (BUT)"]
-    S["Statistiques (fil 4)<br/>moyennes, comptages"] --> N
+flowchart TB
+    E["Remonter<br/>une formule"] --> B["Boucles :<br/>essayer, répéter"]
+    S["Statistiques<br/>(fil 4)"] --> B
+    B --> D["Dichotomie :<br/>couper en deux"]
+    D --> M["Moindres carrés :<br/>ajuster"]
 ```
 
-Inverser une formule (précédent) est une résolution **exacte** ; la boucle est une résolution **approximative par essais**. Le chapitre dichotomie prendra la même boucle et la rendra maligne : au lieu d'avancer à petits pas, diviser l'intervalle par 2 à chaque tour. Le fil 4 rejoint ici : compter, accumuler, moyenner — ce sont des boucles.
+Le cours sur les [équations](equations-calcul-litteral.md) remontait une formule **exactement**. La boucle résout **par essais**, ce qui marche même quand la formule ne se remonte pas. Les [statistiques](../fil-4-statistiques/statistiques-descriptives.md) du fil 4 rejoignent ici : compter, additionner, faire une moyenne, ce sont des boucles.
+
+La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) garde la même boucle `while`, mais au lieu d'avancer à petits pas, elle coupe l'intervalle en deux à chaque tour : 20 tours suffisent là où il en faudrait des milliers. Les [moindres carrés](moindres-carres.md) utilisent des boucles pour ajuster un modèle à des mesures.
 
 # Exemple travaillé
 
-**Perçage d'une platine.** Une platine reçoit 40 trous ; le cycle de perçage d'un trou dure 12 s, plus 3 s de déplacement entre trous.
+**Temps de cycle d'une platine.** Une platine reçoit 40 trous. Le perçage d'un trou dure 12 s, et le déplacement vers le trou suivant 3 s. Combien de temps dure le cycle complet ?
 
-```python
-temps = 0
-for i in range(40):
-    temps = temps + 12 + 3     # perçage + déplacement
-print(temps)                   # 600 s = 10 min
+**Étape 1, choisir la boucle.** On connaît le nombre de répétitions, 40 : c'est une boucle `for`.
+
+**Étape 2, initialiser avant, cumuler dedans, lire après.**
+
+```python run
+temps = 0                  # avant la boucle : on part de zéro
+for i in range(40):        # 40 tours, i = 0 à 39
+    temps = temps + 12 + 3 # dans la boucle : perçage + déplacement
+print(temps, "s")          # après la boucle : on lit le résultat
+print(temps / 60, "min")
 ```
 
-Le même résultat en formule fermée : $40 \times (12+3) = 600$ s. **L'algorithme et la formule donnent le même compte** — mais la boucle s'adapte tout de suite si le nombre de trous ou les temps varient trou par trou. C'est exactement le rôle de l'algorithme : généraliser ce que la formule fige.
+Le programme affiche 600 s, soit 10 min.
+
+**Étape 3, vérifier par une formule.** Chaque tour ajoute 15 s, et il y a 40 tours :
+
+$$40 \times (12 + 3) = 40 \times 15 = 600 \text{ s} \;✓$$
+
+![Le temps cumulé après chaque trou, T = 15 × n pour n de 0 à 40 : une suite de points alignés qui atteint 600 s au 40e trou ; 300 s à mi-parcours, au 20e trou](img/boucles-graphe-ex.svg)
+
+**Sur le graphe.** Chaque point est la valeur de `temps` après un tour de boucle. Les points sont alignés sur la droite $T = 15n$ : chaque tour ajoute la même quantité, 15 s. On lit 300 s au 20e trou et 600 s au 40e. Si les temps changeaient d'un trou à l'autre (trous de diamètres différents), les marches seraient inégales ; la formule ne marcherait plus, mais la boucle, si, en lisant le temps de chaque trou dans une liste.
+
+**Étape 4, interpréter.** Le déplacement compte pour $\frac{3}{15} = 20\,\%$ du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un vrai levier de productivité.
 
 # Pièges classiques
 
-> **Piège classique** : la boucle infinie. Oublier d'incrémenter le compteur dans un `while` : la condition reste vraie pour toujours et le programme tourne sans fin. Toujours vérifier que **quelque chose change** à chaque tour pour faire sortir la condition. Autre cas : attendre une égalité presque exacte, comme `while abs(x**3 - 20) > 0.01` avec un pas de 0,01 : x³ saute de 19,90 à 20,12 et la condition ne devient jamais fausse.
+> **Piège classique** : la boucle infinie. Dans un `while`, si rien ne change la condition, la boucle ne s'arrête jamais. Autre cas : attendre une égalité exacte. Avec `while x**3 != 20:` et un pas de 0,01, $x^3$ passe de 19,90 à 20,12 sans jamais valoir 20 exactement : la boucle tourne sans fin. On écrit plutôt `while x**3 < 20:`.
 
-> **Piège n°2** : la condition d'arrêt décalée d'un tour. `for i in range(40)` fait 40 tours (i = 0 à 39), pas 39 ni 41. Le fameux décalage "de 1" — tester avec n = 2 ou 3 avant de lancer sur 40.
+> **Piège n°2** : le décalage d'un tour. `for i in range(40)` fait **40** tours, avec `i` de 0 à 39. Croire qu'il en fait 39 ou 41 fausse le compte. Pour vérifier, on fait tourner l'algorithme à la main avec `range(2)` ou `range(3)`.
 
-> **Piège n°3** : accumuler au mauvais endroit. Initialiser `temps = 0` **dans** la boucle remet le compteur à zéro à chaque tour et perd tout : l'initialisation se fait **avant**, l'accumulation **dans**, la lecture **après**.
+> **Piège n°3** : initialiser au mauvais endroit. Si `temps = 0` est écrit **dans** la boucle, le compteur est remis à zéro à chaque tour, et le programme affiche 15 au lieu de 600. Règle : initialiser **avant**, cumuler **dedans**, lire **après**.
 
 # Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Lire une boucle
 
@@ -92,23 +161,28 @@ for i in range(5):
 
 **Solution**
 
-Les valeurs prises : i = 0, 1, 2, 3, 4. Donc s = 0+1+2+3+4 = **10**. Attention : `range(5)` commence à 0 — cinq termes, mais le premier est nul. C'est la somme des entiers de 0 à 4, pas de 1 à 5.
+1. **Lister les valeurs de `i`.** `range(5)` donne 0, 1, 2, 3, 4 : cinq tours.
+2. **Suivre `s` tour par tour.**
 
-## Exercice 2 — Contrôle qualité (exercice pivot, lien fil 4)
+   | Tour | `i` | `s` après le tour |
+   |---|---|---|
+   | 1 | 0 | 0 |
+   | 2 | 1 | 1 |
+   | 3 | 2 | 3 |
+   | 4 | 3 | 6 |
+   | 5 | 4 | 10 |
 
-**Énoncé.** Une série de pièces a ces cotes (mm) : 25,1 ; 24,9 ; 25,2 ; 24,8 ; 25,0. Tolérance : 25 ± 0,2.
+   $$s = 0 + 1 + 2 + 3 + 4 = 10$$
 
-1. Écrire l'algorithme (organigramme ou pseudo-code) qui compte les pièces conformes.
-2. Donner le résultat et le taux de conformité.
+   Attention : il y a bien cinq termes, mais le premier est 0. C'est la somme des entiers de 0 à 4, pas de 1 à 5 (qui ferait 15).
 
-**Solution**
+![La valeur de s après chacun des cinq tours : 0, 1, 3, 6, 10 ; chaque marche a la hauteur de i](img/boucles-graphe-ex1.svg)
 
-1. Initialiser `conformes = 0` ; pour chaque cote c : si `24,8 ≤ c ≤ 25,2` alors `conformes = conformes + 1` ; à la fin, afficher `conformes` et le taux.
-2. 25,1 ✓ ; 24,9 ✓ ; 25,2 ✓ (borne incluse !) ; 24,8 ✓ ; 25,0 ✓ → 5/5, taux 100 %. Si la borne avait été stricte (`<`), 25,2 et 24,8 sortaient : taux 60 %. Le choix des symboles `<` ou `≤` n'est pas un détail — c'est la définition du contrat qualité.
+**Sur le graphe.** Chaque barre est la valeur de `s` après un tour. La marche entre deux barres vaut `i` : 0, puis 1, 2, 3, 4. Les marches grandissent, car on ajoute un nombre de plus en plus grand : ce n'est plus une droite comme dans l'exemple, où l'on ajoutait toujours 15.
 
-## Exercice 3 — La boucle qui cherche
+## Exercice 2 — La boucle qui cherche √10
 
-**Énoncé.** On cherche un x tel que $x^2 = 10$, avec la boucle :
+On cherche un nombre $x$ tel que $x^2 = 10$ avec la boucle :
 
 ```python
 x = 0
@@ -116,33 +190,90 @@ while x**2 < 10:
     x = x + 0.5
 ```
 
-1. Quelle valeur finale de x ?
-2. Pourquoi est-elle légèrement au-dessus de √10 ?
+1. Quelle est la valeur finale de `x`, et combien de tours fait la boucle ?
+2. Pourquoi cette valeur est-elle au-dessus de $\sqrt{10}$ ? Comment faire mieux ?
 
 **Solution**
 
-1. On avance de 0,5 en 0,5 tant que x² < 10 : la boucle sort au premier x avec x² ≥ 10, soit x = **3,5** (3,5² = 12,25 ≥ 10 ; 3,0² = 9 < 10).
-2. Parce que la boucle **dépasse** : elle s'arrête après la première valeur qui dépasse la cible. Le pas de 0,5 donne une précision de ±0,5 au mieux. Raffiner le pas (0,1, puis 0,01) améliore la précision — ou mieux : diviser l'intervalle en deux à chaque tour. C'est exactement la dichotomie du prochain maillon.
+1. **Suivre les essais.** On essaie 0 ; 0,5 ; 1 ; 1,5 ; 2 ; 2,5 ; 3 : leurs carrés (0 ; 0,25 ; 1 ; 2,25 ; 4 ; 6,25 ; 9) sont tous inférieurs à 10, donc on continue. Puis $x = 3{,}5$ :
+
+   $$3{,}5^2 = 12{,}25 \ge 10$$
+
+   La condition devient fausse : la boucle s'arrête avec $x = 3{,}5$, après 7 tours (7 ajouts de 0,5).
+
+2. **La boucle dépasse.** Elle s'arrête sur le **premier** essai qui dépasse la cible. La vraie solution, $\sqrt{10} \approx 3{,}162$, est entre 3 et 3,5 : l'erreur peut aller jusqu'à un pas, 0,5. Un pas de 0,01 donnerait 3,17, mais en 317 tours. Mieux : couper l'intervalle $[3 ; 3{,}5]$ en deux à chaque tour. C'est la [dichotomie](dichotomie.md), le cours suivant.
+
+![La courbe y = x² et la ligne y = 10 ; les essais de 0 à 3 par pas de 0,5 (carré inférieur à 10) et l'arrêt à 3,5 (carré 12,25) ; la solution √10 ≈ 3,162 entre 3 et 3,5](img/boucles-graphe-ex2.svg)
+
+**Sur le graphe.** Les points verts sont les essais où $x^2 < 10$ : la boucle continue. Le point orange, à 3,5, est le premier au-dessus de la ligne : la boucle s'arrête. La solution exacte, là où la courbe croise la ligne, est à 3,162 : la boucle l'a encadrée entre 3 et 3,5, sans la trouver.
+
+## Exercice 3 — Trier un lot de pièces (exercice pivot : contrôle qualité)
+
+**Énoncé.** Un lot de 10 axes est contrôlé au micromètre. La cote demandée est 25 ± 0,2 mm, bornes comprises. Les mesures, en mm, sont :
+
+25,1 ; 24,9 ; 25,2 ; 24,8 ; 25,0 ; 25,3 ; 24,95 ; 25,05 ; 24,7 ; 25,15
+
+![1. Un axe et sa cote 25 ± 0,2 mm, soit de 24,8 à 25,2 mm. 2. L'organigramme du tri : pour chaque cote, si elle est entre 24,8 et 25,2, ajouter 1 aux conformes, sinon ajouter 1 aux rebuts](img/boucles-controle.svg)
+
+1. Écrire l'algorithme qui compte les pièces conformes et calcule le taux de conformité.
+2. Donner le résultat. Que deviendrait-il si on écrivait la condition avec `<` au lieu de `<=` ?
+3. Le client accepte un lot si au moins 90 % des pièces sont conformes. Le lot est-il accepté ? Que faire ?
+
+**Solution**
+
+1. **L'algorithme.** Une boucle `for` sur les mesures, une condition dans la boucle, deux compteurs initialisés avant :
+
+   ```python run
+   cotes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
+   conformes = 0
+   rebuts = 0
+   for c in cotes:
+       if 24.8 <= c <= 25.2:
+           conformes = conformes + 1
+       else:
+           rebuts = rebuts + 1
+   print("conformes :", conformes, "rebuts :", rebuts)
+   print("taux :", 100 * conformes / len(cotes), "%")
+   ```
+
+2. **Le résultat.** Deux pièces sortent de la tolérance : 25,3 (trop grande) et 24,7 (trop petite). Les 8 autres sont conformes :
+
+   $$\text{taux} = \frac{8}{10} = 80\,\%$$
+
+   Les pièces à 25,2 et 24,8 sont **sur** les bornes : elles sont conformes parce que les bornes sont comprises. Avec `<` au lieu de `<=`, elles seraient comptées comme rebuts, et le taux tomberait à $\frac{6}{10} = 60\,\%$. Le choix du symbole, c'est la traduction exacte du contrat qualité.
+
+3. **La décision.** $80\,\% < 90\,\%$ : **le lot est refusé** en l'état. On peut trier le lot à 100 % pour livrer les 8 bonnes pièces, puis chercher la cause. Les deux rebuts sont de part et d'autre de la cote (un trop grand, un trop petit) : le réglage moyen est bon (la moyenne vaut 25,015 mm), c'est la **dispersion** qui est trop forte. Il faut regarder l'usure de l'outil, les vibrations ou le bridage, plutôt que de décaler le réglage.
+
+![Les 10 cotes du lot en fonction du numéro de pièce, avec la bande de tolérance de 24,8 à 25,2 mm : 8 points dans la bande (dont deux sur les bornes), 25,3 au-dessus et 24,7 en dessous](img/boucles-graphe-ex3.svg)
+
+**Sur le graphe.** Chaque point est une pièce, dans l'ordre où la boucle les lit. La bande verte est la tolérance. Huit points sont dedans, dont deux exactement sur les bornes (pièces 3 et 4). Les pièces 6 et 9 sortent, l'une par le haut, l'autre par le bas : la dispersion déborde des deux côtés, alors que le centre du nuage reste proche de 25.
+
+**Une boucle et une condition suffisent à trier un lot ; mais c'est l'écriture exacte de la condition, `<` ou `<=`, qui fait le contrat qualité.**
 
 # Ce qu'il faut retenir
 
-- Algorithme = séquence + condition + boucle.
-- `for` : nombre de tours connu ; `while` : condition d'arrêt.
-- Initialiser avant, accumuler dedans, lire après.
-- La boucle résout par essais ce que la formule inverse exactement.
-- Image mentale : un ouvrier qui répète le même geste jusqu'à ce que la cible soit atteinte.
+- Un algorithme, c'est séquence + condition + boucle.
+- `for` quand le nombre de tours est connu, `while` quand on s'arrête sur une condition :
+  - $\boldsymbol{\texttt{for i in range(n)}}$ : $\boldsymbol{n}$ tours, $\boldsymbol{i}$ de $\boldsymbol{0}$ à $\boldsymbol{n-1}$
+  - $\boldsymbol{\texttt{while condition}}$ : on répète tant qu'elle est vraie
+- Initialiser avant, cumuler dedans, lire après.
+- La boucle résout par essais ce que la formule ne sait pas remonter ; elle s'arrête sur le premier essai qui dépasse.
+- Image mentale : l'opérateur qui répète le même geste et coche une case à chaque pièce.
+- En GMP : temps de cycle, tri de pièces, programmes de commande numérique, calculs numériques.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Répéter n fois une action | `for i in range(n)` | La structure |
-| Répéter jusqu'à une cible | `while condition` | La structure |
-| Compter des conformes | condition + compteur | Exercice 2 |
-| Approcher une racine | `while` + pas fixe | Exercice 3 |
-| Éviter la boucle infinie | faire varier la condition | Piège n°1 |
+| Répéter $n$ fois une action | `for i in range(n)` | Les formules, exemple travaillé |
+| Répéter jusqu'à une cible | `while condition` | Les formules, exercice 2 |
+| Cumuler une somme | initialiser avant, cumuler dedans, lire après | Exemple travaillé |
+| Suivre un programme à la main | tableau d'état, une ligne par tour | Exercice 1 |
+| Compter des pièces conformes | boucle + condition + compteur | Exercice 3 |
+| Éviter la boucle infinie | une condition qui finit par devenir fausse, `<` plutôt que `!=` | Piège classique |
 
 # Ressources et liens
 
-- [Yvan Monka — Algorithmique et programmation](https://www.youtube.com/results?search_query=yvan+monka+algorithmique+seconde)
+- [YouTube — boucles for et while en Python, seconde](https://www.youtube.com/results?search_query=boucle+for+while+python+seconde)
+- [YouTube — algorithmique et organigrammes, cours et exemples](https://www.youtube.com/results?search_query=algorithmique+organigramme+seconde)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
