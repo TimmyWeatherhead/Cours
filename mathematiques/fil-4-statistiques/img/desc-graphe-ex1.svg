@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une valeur aberrante déplace la moyenne mais presque pas la médiane</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="40" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">1. Avec 12,5 : moyenne 8,94 ; médiane 8,1 ; étendue 4,6</text>
+<line x1="70.0" y1="150.0" x2="716.0" y2="150.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="136.4" y1="146.0" x2="136.4" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.36363636363637" y="170" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="249.1" y1="146.0" x2="249.1" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="249.09090909090907" y="170" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<line x1="361.8" y1="146.0" x2="361.8" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="361.8181818181818" y="170" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="474.5" y1="146.0" x2="474.5" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="474.54545454545456" y="170" font-size="12" fill="#374151" text-anchor="middle">11</text>
+<line x1="587.3" y1="146.0" x2="587.3" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="587.2727272727273" y="170" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="700.0" y1="146.0" x2="700.0" y2="154.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="170" font-size="12" fill="#374151" text-anchor="middle">13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="155" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">N·m</text>
+<circle cx="158.9" cy="138.0" r="4.5" fill="#2563eb"/>
+<circle cx="125.1" cy="138.0" r="4.5" fill="#2563eb"/>
+<circle cx="147.6" cy="138.0" r="4.5" fill="#2563eb"/>
+<circle cx="643.6" cy="138.0" r="4.5" fill="#dc2626"/>
+<circle cx="136.4" cy="138.0" r="4.5" fill="#2563eb"/>
+<line x1="147.6" y1="80.0" x2="147.6" y2="150.0" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="242.3" y1="80.0" x2="242.3" y2="150.0" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="141.6363636363636" y="74" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">médiane 8,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.32727272727266" y="74" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">moyenne 8,94</text>
+<line x1="125.1" y1="186.0" x2="643.6" y2="186.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.3636363636364" y="204.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">étendue 4,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="226" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">2. Sans 12,5 (échelle agrandie 10 fois) : moyenne 8,05 ; médiane 8,05 ; étendue 0,3</text>
+<line x1="70.0" y1="330.0" x2="716.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="157.5" y1="326.0" x2="157.5" y2="334.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="157.50000000000102" y="350" font-size="12" fill="#374151" text-anchor="middle">7,9</text>
+<line x1="312.5" y1="326.0" x2="312.5" y2="334.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.50000000000034" y="350" font-size="12" fill="#374151" text-anchor="middle">8,0</text>
+<line x1="467.5" y1="326.0" x2="467.5" y2="334.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.49999999999966" y="350" font-size="12" fill="#374151" text-anchor="middle">8,1</text>
+<line x1="622.5" y1="326.0" x2="622.5" y2="334.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.499999999999" y="350" font-size="12" fill="#374151" text-anchor="middle">8,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="335" font-size="13" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">N·m</text>
+<circle cx="622.5" cy="316.0" r="7" fill="#2563eb"/>
+<circle cx="157.5" cy="316.0" r="7" fill="#2563eb"/>
+<circle cx="467.5" cy="316.0" r="7" fill="#2563eb"/>
+<circle cx="312.5" cy="316.0" r="7" fill="#2563eb"/>
+<line x1="390.0" y1="260.0" x2="390.0" y2="330.0" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.00000000000136" y="258" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">moyenne = médiane = 8,05</text>
+<line x1="157.5" y1="362.0" x2="622.5" y2="362.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="354.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.499999999999" y="366" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">étendue 0,3</text>
+</svg>
