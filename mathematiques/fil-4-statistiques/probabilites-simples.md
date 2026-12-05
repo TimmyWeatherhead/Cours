@@ -1,7 +1,7 @@
 ---
 titre: Probabilités simples : quantifier le hasard d'un lot
 niveau: debutant
-tags: [3eme, probabilités, cas favorables, rébut, lot]
+tags: [3eme, probabilités, cas favorables, rebut, lot]
 ordre: 2
 resume: Calculer la probabilité d'un événement à partir d'un décompte — taux de rebut, tirage au hasard — et lire la relation entre probabilité et statistiques.
 ---
@@ -64,7 +64,7 @@ $$20 \times 0{,}024 = 0{,}48 \text{ pièce (en moyenne — pas forcément un nom
 
 > **Piège n°2** : additionner les probabilités d'événements qui se recouvrent. "P(problème de diamètre) = 0,05, P(problème de rugosité) = 0,03, donc P(problème) = 0,08" est faux si une pièce peut avoir les deux défauts.
 
-> **Piège n°3** : confondre "probabilité" et "certitude sur un petit lot". $P = 0{,}024$ sur un lot de 10 pièces ne veut pas dire "0,24 pièce défectueuse" : cela veut dire que **sur beaucoup de lots de 10**, environ 2,4 % des pièces seront défectueuses.
+> **Piège n°3** : confondre "probabilité" et "certitude sur un petit lot". Avec $P = 0{,}024$, un lot de 10 pièces n'aura jamais "0,24 pièce défectueuse" : il en aura 0, 1 ou plus. Le nombre 0,24 est une **moyenne sur beaucoup de lots de 10**.
 
 # Exercices corrigés
 
@@ -72,7 +72,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Décompte et contraire
 
-Un dépotage de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues (aucune vis n'a les deux défauts).
+Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues (aucune vis n'a les deux défauts).
 
 1. Probabilité qu'une vis prise au hasard soit abîmée ? trop longue ? défectueuse (au moins un défaut) ?
 2. Probabilité qu'elle soit bonne ?
@@ -94,7 +94,7 @@ Un dépotage de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues 
 
 1. $P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$.
 2. Production : $400 \times 7 = 2\,800$ pièces ; pièces bonnes attendues : $2\,800 \times 0{,}985 = 2\,758$.
-3. Non : il manque 42 pièces bonnes. Il faut augmenter la cadence (produire environ $2\,800/0{,}985 \approx 2\,843$ pièces, soit +2 %) ou réduire le rebut. **C'est le réflexe productique : raisonner en probabilités pour dimensionner la production.**
+3. Non : il manque 42 pièces bonnes. Il faut augmenter la cadence (produire environ $2\,800/0{,}985 \approx 2\,843$ pièces, soit environ 1,5 % de plus) ou réduire le rebut. **C'est le réflexe productique : raisonner en probabilités pour dimensionner la production.**
 
 # Ce qu'il faut retenir
 

@@ -91,7 +91,7 @@ Sur une carte de moyennes ($n = 5$, $\mu = 30{,}00$, $\sigma = 0{,}04$), les moy
 **Solution**
 
 1. $\sigma_{\bar{X}} = 0{,}04/\sqrt{5} \approx 0{,}018$ ; $UCL = 30{,}00 + 3 \times 0{,}018 = 30{,}054$ ; $LCL = 29{,}946$.
-2. Les points 30,05 (proche) et surtout 30,08 (hors UCL) révèlent une **dérive vers le haut** — probable usure d'outil. On arrête et on corrige **avant** de produire des hors-tolérance : la carte a joué son rôle d'alerte précoce.
+2. Le dernier point, 30,08, sort de l'UCL ; mais la carte alertait déjà avant : six moyennes qui montent d'affilée forment une **tendance**, signal reconnu même sans point hors limites. C'est une **dérive vers le haut**, probablement l'usure de l'outil. On arrête et on corrige **avant** de produire des hors-tolérance : la carte a joué son rôle d'alerte précoce.
 
 ## Exercice 2 — Choix d'une machine pour un tolérancement serré (exercice pivot)
 
@@ -107,7 +107,7 @@ Sur une carte de moyennes ($n = 5$, $\mu = 30{,}00$, $\sigma = 0{,}04$), les moy
 **Solution**
 
 1. A : $C_p = 0{,}06/0{,}048 = 1{,}25$ ; $C_{pk} = 1{,}25$ (centrée). B : $C_p = 0{,}06/0{,}024 = 2{,}5$ ; $C_{pk} = \min\left(\frac{40{,}03-40{,}015}{0{,}012} \,; \frac{40{,}015-39{,}97}{0{,}012}\right) = \min(1{,}25 \,; 3{,}75) = 1{,}25$.
-2. Les deux affichent $C_{pk} = 1{,}25 < 1{,}33$, mais pour des raisons opposées : A est **trop dispersée** (défault structurel), B est **trop dispersée ? non : B est dispersée deux fois moins** et seulement décentrée. On choisit **B** : son défaut est réglable, celui de A ne l'est pas.
+2. Les deux affichent $C_{pk} = 1{,}25 < 1{,}33$, mais pour des raisons opposées : A est **trop dispersée** (défaut structurel), B est deux fois **moins** dispersée et seulement **décentrée**. On choisit **B** : son défaut se règle, celui de A non.
 3. Après recentrage ($\mu = 40{,}000$) : $C_{pk}(B) = C_p = 2{,}5 \gg 1{,}33$ — machine très capable. **Le réflexe GMP : $C_p$ juge la machine, $C_{pk}$ juge le réglage.**
 
 # Ce qu'il faut retenir
