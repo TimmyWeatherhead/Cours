@@ -64,7 +64,7 @@ Un programme de perçage contient les points A(20 ; 15), B(90 ; 75) et C(150 ; 7
 
 # Pièges classiques
 
-> **Piège classique** : confondre point et vecteur. A(90 ; 75) est une **adresse** ; $\vec{AB}(70 \,; 60)$ est un **déplacement**. Écrire $\vec{AB} = (90 \,; 75)$ est faux : il faut la **différence** des coordonnées.
+> **Piège classique** : confondre point et vecteur. B(90 ; 75) est une **adresse** ; $\vec{AB}(70 \,; 60)$ est un **déplacement**. Écrire $\vec{AB} = (90 \,; 75)$ est faux : il faut la **différence** des coordonnées.
 
 > **Piège n°2** : inverser l'ordre dans Chasles. $\vec{AB} + \vec{BC} = \vec{AC}$ : la **fin** du premier est le **début** du second. $\vec{AB} + \vec{AC}$ ne se simplifie pas.
 
@@ -92,13 +92,13 @@ Trois trous : P(10 ; 20), Q(50 ; 80), R(70 ; 110).
 
 1. Décomposer le programme en vecteurs et vérifier que le chemin est **fermé** (somme des vecteurs = $\vec{0}$).
 2. Longueur totale du parcours ?
-3. L'opérateur veut raccourcir en allant directement de O à B. Quel vecteur ? Quel gain de longueur sur O→A→B ?
+3. Pour un déplacement rapide hors matière, l'opérateur veut aller directement de O à B. Quel vecteur ? Quel gain de longueur sur O→A→B ?
 
 **Solution**
 
 1. $\vec{OA} = (40 \,; 0)$, $\vec{AB} = (0 \,; 30)$, $\vec{BC} = (-30 \,; 0)$, $\vec{CO} = (-10 \,; -30)$. Somme : $(40 - 30 - 10 \,; 0 + 30 - 30) = (0 \,; 0)$ ✓ — fermé, cohérent.
 2. $40 + 30 + 30 + \sqrt{10^2 + 30^2} \approx 100 + 31{,}6 = 131{,}6$ mm.
-3. $\vec{OB} = (40 \,; 30)$, longueur $\sqrt{1600 + 900} = 50$ mm au lieu de $40 + 30 = 70$ mm : **gain de 20 mm** (Pythagore dans le triangle rectangle OAB). C'est le calcul du raccourci d'usinage — et la preuve que la décomposition vectorielle vérifie les programmes avant l'usinage.
+3. $\vec{OB} = (40 \,; 30)$, longueur $\sqrt{1600 + 900} = 50$ mm au lieu de $40 + 30 = 70$ mm : **gain de 20 mm** (Pythagore dans le triangle rectangle OAB). C'est le calcul d'un déplacement rapide — et la preuve que la décomposition vectorielle vérifie les programmes avant l'usinage.
 
 # Ce qu'il faut retenir
 

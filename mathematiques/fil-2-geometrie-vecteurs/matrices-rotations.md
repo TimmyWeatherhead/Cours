@@ -37,7 +37,7 @@ $$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatr
 
 $$R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix} \qquad R_z(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
 
-**Propriétés clés** : $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ (les rotations s'additionnent) ; $R(-\theta) = R^{-1}(\theta)$ (tourner en arrière) ; $\det R(\theta) = 1$ (les rotations ne déforment pas).
+**Propriétés clés** : $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ (les rotations s'additionnent) ; $R(-\theta) = R(\theta)^{-1}$ (tourner en arrière) ; $\det R(\theta) = 1$ (les rotations ne déforment pas).
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -50,26 +50,26 @@ $$R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\thet
 
 ```mermaid
 flowchart LR
-    P["Vecteurs : déplacements<br/>(2nde)"] --> Q["Espace : plans et<br/>normales (Tle)"] --> N["Matrices : tourner<br/>(Tle)"] --> E1["Changement de base :<br/>eⁱᶿ, la rotation en 1 nombre (Tle)"]
+    P["Vecteurs : déplacements<br/>(2nde)"] --> Q["Espace : plans et<br/>normales (Tle)"] --> N["Matrices : tourner<br/>(Tle maths expertes)"] --> E1["Changement de base :<br/>eⁱᶿ, la rotation en 1 nombre (Tle)"]
     N --> E2["Algèbre linéaire F212,<br/>torseurs, FAO (BUT)"]
 ```
 
-Jusqu'ici les vecteurs étaient **décrits** ; les matrices les **transforment**. Le chapitre [changement de base](changement-de-base-complexes.md) montrera que la matrice de rotation 2D est exactement la multiplication par $e^{i\theta}$ — les complexes et les matrices sont deux écritures du même geste : tourner. En 3D, seules les matrices survivent, d'où leur statut d'outil officiel du BUT (fiche F212).
+Jusqu'ici les vecteurs étaient **décrits** ; les matrices les **transforment**. Le chapitre [changement de base](changement-de-base-complexes.md) montrera que la matrice de rotation 2D est exactement la multiplication par $e^{i\theta}$ — les complexes et les matrices sont deux écritures du même geste : tourner. En 3D, les complexes ne suffisent plus : on passe aux matrices $3 \times 3$, l'outil du BUT (fiche F212). En Terminale, les matrices sont au programme de l'option **maths expertes**.
 
 # Exemple travaillé
 
-Le repère machine est tourné de 90° par rapport au repère pièce. Un trou est programmé à $(50 \,; 10)$ dans le repère pièce.
+Le repère pièce est tourné de 90° par rapport au repère machine : ses axes sont ceux de la machine tournés de 90°. Un trou est programmé à $(50 \,; 10)$ dans le repère pièce.
 
 1. **Machine de transformation** : $R(90°) = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ($\cos 90° = 0$, $\sin 90° = 1$).
 2. **Application** :
 
 $$R(90°)\begin{pmatrix} 50 \\ 10 \end{pmatrix} = \begin{pmatrix} 0 \times 50 - 1 \times 10 \\ 1 \times 50 + 0 \times 10 \end{pmatrix} = \begin{pmatrix} -10 \\ 50 \end{pmatrix}$$
 
-3. Le trou est aux coordonnées machine $(-10 \,; 50)$ — **le trou n'a pas bougé**, seule la lecture (le repère) a tourné de 90°.
+3. Le trou est aux coordonnées machine $(-10 \,; 50)$ : **le trou n'a pas bougé**, on l'a seulement relu dans un autre repère. Les colonnes de $R(90°)$ sont les axes de la pièce écrits dans le repère machine. Si c'était au contraire le repère machine qui était tourné de 90° par rapport à la pièce, il faudrait $R(-90°)$.
 
 # Pièges classiques
 
-> **Piège classique** : inverser l'ordre du produit matriciel. $A \times B \ne B \times A$ en général : $(R_B \times R_A)\,\vec{v}$ applique **d'abord** $R_A$, **ensuite** $R_B$. Tourner puis translater n'est pas transler puis tourner — c'est la source n°1 d'erreurs en robotique.
+> **Piège classique** : inverser l'ordre du produit matriciel. $A \times B \ne B \times A$ en général : $(R_B \times R_A)\,\vec{v}$ applique **d'abord** $R_A$, **ensuite** $R_B$. Tourner puis translater n'est pas translater puis tourner — c'est la source n°1 d'erreurs en robotique.
 
 > **Piège n°2** : croire que toute matrice est une rotation. Une matrice peut allonger, écraser, refléter. La signature d'une rotation : $\det = 1$ et les colonnes orthonormées. $\det = -1$ trahit une **symétrie** (miroir) — le sens de rotation s'inverse.
 
@@ -99,7 +99,7 @@ Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, directement et par p
 **Solution**
 
 1. $R_z(30°)(20 \,; 0 \,; 0) = (20\cos 30° \,; 20\sin 30° \,; 0) \approx (17{,}3 \,; 10 \,; 0)$, puis translation : $\vec{p}' \approx (117{,}3 \,; 10 \,; 0)$ mm.
-2. $\vec{p} + \vec{t} = (120 \,; 0 \,; 0)$, puis rotation : $(120\cos 30° \,; 120\sin 30° \,; 0) \approx (103{,}9 \,; 60 \,; 0)$. **Écart de ~50 mm** : la translation a été tournée avec le point. **L'ordre rotation-translation n'est pas négociable** — c'est le piège quotidien des transformations en FAO/robotique, et la raison pour laquelle les matrices homogènes (4×4, au BUT) codent rotation ET translation dans un seul produit ordonné.
+2. $\vec{p} + \vec{t} = (120 \,; 0 \,; 0)$, puis rotation : $(120\cos 30° \,; 120\sin 30° \,; 0) \approx (103{,}9 \,; 60 \,; 0)$. **Écart d'environ 52 mm** : la translation a été tournée avec le point. **L'ordre rotation-translation n'est pas négociable** — c'est le piège quotidien des transformations en FAO/robotique, et la raison pour laquelle les matrices homogènes (4×4, au BUT) codent rotation ET translation dans un seul produit ordonné.
 
 # Ce qu'il faut retenir
 

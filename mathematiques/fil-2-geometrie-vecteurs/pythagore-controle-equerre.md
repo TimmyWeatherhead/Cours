@@ -20,6 +20,7 @@ flowchart LR
     E["Égalité des aires :<br/>BC² = AB² + AC²"]
     C1 --- E
     C2 --- E
+    C3 --- E
 ```
 
 > **À retenir** : le carré du grand côté compte autant que les deux autres carrés ensemble — mais ce n'est vrai **que si l'angle est droit**.
@@ -93,7 +94,7 @@ Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Et pour 6 cm
 **Solution**
 
 1. Triangle rectangle en A avec $AB = 30$, $AC = 40$ : $BC = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = \sqrt{2500} = 50$ cm.
-2. À 51 cm : $51^2 = 2601 \ne 2500$, l'angle n'est **pas** droit (il est légèrement aigu côté BC). À 50 cm : l'égalité est vérifiée, l'angle est droit.
+2. À 51 cm : $51^2 = 2601 \ne 2500$, l'angle n'est **pas** droit : $BC^2 > AB^2 + AC^2$, l'angle en A est un peu plus ouvert qu'un angle droit (obtus). À 50 cm : l'égalité est vérifiée, l'angle est droit.
 3. Parce qu'un mètre ruban mesure des longueurs avec beaucoup plus de précision qu'un angle : on remplace le contrôle d'un angle par le contrôle d'une distance. C'est la base du contrôle géométrique en atelier.
 
 ## Exercice 3 — Diagonale de contrôle
@@ -103,7 +104,7 @@ Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée. Quelle diag
 **Solution**
 
 1. $d = \sqrt{600^2 + 250^2} = \sqrt{360000 + 62500} = \sqrt{422500} = 650$ mm.
-2. 640 mm ≠ 650 mm : la plaque n'est pas rectangulaire (les deux diagonales d'un rectangle sont égales, et la longueur attendue est donnée par Pythagore).
+2. 640 mm ≠ 650 mm : les angles ne sont pas droits, la plaque n'est pas rectangulaire. En atelier, on mesure aussi la seconde diagonale : dans un rectangle, les deux diagonales sont égales.
 
 # Ce qu'il faut retenir
 
