@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux contributions à l'incertitude, a = |∂f/∂x|·uₓ et b = |∂f/∂y|·u_y : au pire des cas elles s'alignent et s'additionnent (a + b) ; indépendantes, elles se combinent comme les côtés d'un triangle rectangle, et l'incertitude type est l'hypoténuse √(a² + b²), plus courte</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Au pire des cas</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="56" font-size="14" fill="#374151" text-anchor="middle">les erreurs vont dans le même sens</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Incertitude type (quadratique)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="56" font-size="14" fill="#374151" text-anchor="middle">les erreurs sont indépendantes</text>
+<line x1="80.0" y1="190.0" x2="230.0" y2="190.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="230.0" y1="190.0" x2="340.0" y2="190.0" stroke="#7c3aed" stroke-width="6"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="174" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">a = |∂f/∂x|·uₓ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285.0" y="174" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">b = |∂f/∂y|·u<tspan baseline-shift="sub" font-size="11">y</tspan></text>
+<line x1="80.0" y1="230.0" x2="340.0" y2="230.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="254.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Δf = a + b</text>
+<line x1="560.0" y1="280.0" x2="710.0" y2="280.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="710.0" y1="280.0" x2="710.0" y2="170.0" stroke="#7c3aed" stroke-width="6"/>
+<rect x="696" y="266" width="14" height="14" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="560.0" y1="280.0" x2="710.0" y2="170.0" stroke="#ea580c" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="304" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">a = |∂f/∂x|·uₓ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722" y="230.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">b = |∂f/∂y|·u<tspan baseline-shift="sub" font-size="11">y</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="621.0" y="213.0" font-size="18" fill="#ea580c" text-anchor="end" font-weight="bold" font-style="italic">u<tspan baseline-shift="sub" font-size="12">f</tspan></text>
+<line x1="560.0" y1="140.0" x2="746.0" y2="140.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="653.0053761886913" y="132.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="653.0053761886913" y="130" font-size="13" fill="#374151" text-anchor="middle">hypoténuse : plus courte que la somme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="350" font-size="14" fill="#374151" text-anchor="middle">Les deux erreurs s'ajoutent bout à bout :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="368" font-size="14" fill="#374151" text-anchor="middle">c'est une borne, sûre mais pessimiste.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="350" font-size="14" fill="#374151" text-anchor="middle">Comme Pythagore : u<tspan baseline-shift="sub" font-size="10">f</tspan> = √(a² + b²).</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="368" font-size="14" fill="#374151" text-anchor="middle">Les erreurs se compensent en partie.</text>
+</svg>

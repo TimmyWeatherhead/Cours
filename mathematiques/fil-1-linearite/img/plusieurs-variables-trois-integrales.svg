@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois sommes sur la même section découpée en petits morceaux dA : l'aire additionne les morceaux ; le centre de gravité est la hauteur moyenne, chaque morceau comptant pour son aire ; le moment quadratique pèse chaque morceau par le carré de sa distance à l'axe, si bien que les bords comptent beaucoup plus que le centre</title>
+<rect x="1" y="1" width="918" height="448" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Aire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="56" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">A = ∬ dA</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Centre de gravité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="56" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">y<tspan baseline-shift="sub" font-size="11">G</tspan> = (1/A) ∬ y dA</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Moment quadratique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="56" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">I = ∬ y² dA</text>
+<polygon points="60.0,330 240.0,330 150,90" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<rect x="71" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="91" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="91" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="91" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="91" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="231" width="18" height="18" fill="#93c5fd"/>
+<rect x="111" y="211" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="231" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="211" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="191" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="171" width="18" height="18" fill="#93c5fd"/>
+<rect x="131" y="151" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="231" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="211" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="191" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="171" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="151" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="231" width="18" height="18" fill="#93c5fd"/>
+<rect x="171" y="211" width="18" height="18" fill="#93c5fd"/>
+<rect x="191" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="191" y="291" width="18" height="18" fill="#93c5fd"/>
+<rect x="191" y="271" width="18" height="18" fill="#93c5fd"/>
+<rect x="191" y="251" width="18" height="18" fill="#93c5fd"/>
+<rect x="211" y="311" width="18" height="18" fill="#93c5fd"/>
+<rect x="151" y="271" width="18" height="18" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.0" y="210" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">dA</text>
+<line x1="244.0" y1="208.0" x2="168.0" y2="276.0" stroke="#ea580c" stroke-width="1.5"/>
+<polygon points="370.0,330.0 550.0,330.0 542.5,310.0 377.5,310.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="377.5,310.0 542.5,310.0 535.0,290.0 385.0,290.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="385.0,290.0 535.0,290.0 527.5,270.0 392.5,270.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="392.5,270.0 527.5,270.0 520.0,250.0 400.0,250.0" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<polygon points="400.0,250.0 520.0,250.0 512.5,230.0 407.5,230.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="407.5,230.0 512.5,230.0 505.0,210.0 415.0,210.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="415.0,210.0 505.0,210.0 497.5,190.0 422.5,190.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="422.5,190.0 497.5,190.0 490.0,170.0 430.0,170.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="430.0,170.0 490.0,170.0 482.5,150.0 437.5,150.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="437.5,150.0 482.5,150.0 475.0,130.0 445.0,130.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="445.0,130.0 475.0,130.0 467.5,110.0 452.5,110.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="452.5,110.0 467.5,110.0 460.0,90.0 460.0,90.0" fill="#bbf7d0" stroke="#ffffff" stroke-width="1"/>
+<polygon points="370.0,330 550.0,330 460,90" fill="none" stroke="#1f2937" stroke-width="2"/>
+<line x1="330.0" y1="330.0" x2="570.0" y2="330.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="350.0" y1="250.0" x2="570.0" y2="250.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="460" cy="250.0" r="7" fill="#059669" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="472" y="242.0" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">G</text>
+<line x1="560.0" y1="330.0" x2="560.0" y2="250.0" stroke="#059669" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="295.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">h/3</text>
+<line x1="346.0" y1="330.0" x2="346.0" y2="260.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="300.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold" font-style="italic">y</text>
+<rect x="725.0" y="90.0" width="90" height="15.5" fill="rgb(137,79,239)"/>
+<rect x="725.0" y="105.0" width="90" height="15.5" fill="rgb(162,117,242)"/>
+<rect x="725.0" y="120.0" width="90" height="15.5" fill="rgb(183,150,245)"/>
+<rect x="725.0" y="135.0" width="90" height="15.5" fill="rgb(201,177,248)"/>
+<rect x="725.0" y="150.0" width="90" height="15.5" fill="rgb(215,199,250)"/>
+<rect x="725.0" y="165.0" width="90" height="15.5" fill="rgb(225,215,252)"/>
+<rect x="725.0" y="180.0" width="90" height="15.5" fill="rgb(233,226,253)"/>
+<rect x="725.0" y="195.0" width="90" height="15.5" fill="rgb(236,232,253)"/>
+<rect x="725.0" y="210.0" width="90" height="15.5" fill="rgb(236,232,253)"/>
+<rect x="725.0" y="225.0" width="90" height="15.5" fill="rgb(233,226,253)"/>
+<rect x="725.0" y="240.0" width="90" height="15.5" fill="rgb(225,215,252)"/>
+<rect x="725.0" y="255.0" width="90" height="15.5" fill="rgb(215,199,250)"/>
+<rect x="725.0" y="270.0" width="90" height="15.5" fill="rgb(201,177,248)"/>
+<rect x="725.0" y="285.0" width="90" height="15.5" fill="rgb(183,150,245)"/>
+<rect x="725.0" y="300.0" width="90" height="15.5" fill="rgb(162,117,242)"/>
+<rect x="725.0" y="315.0" width="90" height="15.5" fill="rgb(137,79,239)"/>
+<rect x="725.0" y="90" width="90" height="240" fill="none" stroke="#1f2937" stroke-width="2"/>
+<line x1="695.0" y1="210.0" x2="845.0" y2="210.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="691.0" y="215.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">axe</text>
+<rect x="829.0" y="92.0" width="52.7" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="107.0" width="39.6" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="122.0" width="28.4" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="137.0" width="19.0" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="152.0" width="11.5" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="167.0" width="5.9" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="182.0" width="2.1" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="197.0" width="0.2" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="212.0" width="0.2" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="227.0" width="2.1" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="242.0" width="5.9" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="257.0" width="11.5" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="272.0" width="19.0" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="287.0" width="28.4" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="302.0" width="39.6" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<rect x="829.0" y="317.0" width="52.7" height="11.0" fill="#7c3aed" opacity="0.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="829.0" y="80" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">poids y²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="380" font-size="14" fill="#374151" text-anchor="middle">On compte les petits</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="398" font-size="14" fill="#374151" text-anchor="middle">morceaux dA, un par un.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="380" font-size="14" fill="#374151" text-anchor="middle">Chaque bande compte pour son aire :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="398" font-size="14" fill="#374151" text-anchor="middle">plus de matière en bas, G descend.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="380" font-size="14" fill="#374151" text-anchor="middle">Chaque bande compte avec y² :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="398" font-size="14" fill="#374151" text-anchor="middle">les bords pèsent bien plus que le centre.</text>
+</svg>

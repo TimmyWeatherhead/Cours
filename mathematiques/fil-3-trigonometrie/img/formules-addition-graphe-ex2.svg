@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Sur le cercle trigonométrique, l'angle a ≈ 36,9° a pour point (0,8 ; 0,6) ; l'angle double 2a ≈ 73,7° a pour point (0,28 ; 0,96) : le sinus passe de 0,6 à 0,96, il ne double pas</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L'angle a et l'angle double 2a</text>
+<line x1="320.0" y1="350.0" x2="630.0" y2="350.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<line x1="330.0" y1="360.0" x2="330.0" y2="56.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
+<path d="M 600.0 350.0 A 270 270 0 0 0 330.0 80.0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="330.0" y1="350.0" x2="546.0" y2="188.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="546.0" y1="188.0" x2="546.0" y2="350.0" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="546.0" y1="188.0" x2="330.0" y2="188.0" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="546.0" cy="188.0" r="5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="182.00000000000003" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">a ≈ 36,9°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="546.0" y="370" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322" y="192.00000000000003" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">0,6</text>
+<line x1="330.0" y1="350.0" x2="405.6" y2="90.8" stroke="#ea580c" stroke-width="3"/>
+<line x1="405.6" y1="90.8" x2="405.6" y2="350.0" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="405.6" y1="90.8" x2="330.0" y2="90.8" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="405.6" cy="90.8" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.6000000000001" y="84.80000000000001" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">2a ≈ 73,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.6000000000001" y="370" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,28</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322" y="94.80000000000001" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">0,96</text>
+<path d="M 390.0 350.0 A 60 60 0 0 0 378.0 314.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M 420.0 350.0 A 90 90 0 0 0 355.2 263.6" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="150" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">cos a = 0,8 ; sin a = 0,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="176" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">cos 2a = 0,28 ; sin 2a = 0,96</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="220" font-size="14" fill="#374151" text-anchor="start">L'angle double, le point monte :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="238" font-size="14" fill="#374151" text-anchor="start">le sinus passe de 0,6 à 0,96,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="256" font-size="14" fill="#374151" text-anchor="start">pas à 1,2 (impossible sur un</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="274" font-size="14" fill="#374151" text-anchor="start">cercle de rayon 1).</text>
+</svg>
