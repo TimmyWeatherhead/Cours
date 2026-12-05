@@ -1,131 +1,235 @@
 ---
 titre: Le théorème de Pythagore : vérifier un angle droit
 niveau: debutant
-tags: [3eme, pythagore, géométrie, contrôle, équerrage]
+tags: [3eme, pythagore, réciproque, contrôle, équerrage, méthode 3-4-5]
 ordre: 1
-resume: Le théorème direct et sa réciproque, visualisés par les trois carrés, appliqués au contrôle d'équerrage par la méthode 3-4-5.
+resume: Dans un triangle rectangle, le carré de l'hypoténuse vaut la somme des carrés des deux autres côtés. La réciproque détecte un angle droit avec un simple mètre ruban : c'est la méthode 3-4-5 du contrôle d'équerrage.
 ---
 
-> **Fil rouge** : 2 (géométrie & vecteurs) · **Vient de** : carrés et racines carrées · **Sert à** : repères et coordonnées → produit scalaire → torseurs (BUT GMP)
+> **Fil rouge 2 (géométrie & vecteurs)** · **Point de départ du fil** · **Sert à** : [Thalès et mise à l'échelle](thales-mise-a-lechelle.md), [repères et vecteurs](reperes-vecteurs.md) (distance entre deux points), [produit scalaire](produit-scalaire.md), [géométrie dans l'espace](geometrie-espace.md), [torseurs et statique](torseurs-statique.md)
 
-# Ce que le théorème représente
+# Ce que la notion représente
 
-Un triangle rectangle, et les trois **carrés construits sur ses côtés** : le grand carré a exactement la même aire que les deux petits réunis.
+## Trois carrés autour d'un triangle rectangle
+
+Prenez un triangle rectangle dont les côtés de l'angle droit mesurent 3 et 4, et construisez un carré sur chacun de ses trois côtés. Le carré sur le côté 3 contient 9 petits carreaux, celui sur le côté 4 en contient 16. Le carré construit sur le grand côté, l'**hypoténuse** (le côté opposé à l'angle droit), en contient exactement $9 + 16 = 25$ : l'hypoténuse mesure 5.
+
+Ce n'est pas un hasard de ces nombres : dans **tout** triangle rectangle, l'aire du carré construit sur l'hypoténuse est égale à la somme des aires des deux autres carrés. C'est le **théorème de Pythagore**.
+
+## Pourquoi c'est vrai
+
+Dans un grand carré de côté $a + b$, on place quatre copies du triangle rectangle (côtés $a$, $b$, hypoténuse $c$). Rangées d'une première façon, elles laissent au centre un carré incliné de côté $c$ : la place libre vaut $c^2$. Rangées autrement, deux par deux dans les coins, elles laissent deux carrés, de côtés $a$ et $b$ : la place libre vaut $a^2 + b^2$. Le grand carré et les quatre triangles sont les mêmes, donc la place libre aussi :
+
+$$c^2 = a^2 + b^2$$
+
+## La réciproque : détecter un angle droit avec un mètre
+
+Le théorème part d'un angle droit pour calculer une longueur. La **réciproque** fait le chemin inverse : si les trois longueurs vérifient l'égalité, alors l'angle est droit. C'est un outil de contrôle très puissant, parce qu'un mètre ruban mesure une longueur bien plus facilement et bien plus finement qu'un rapporteur ne mesure un angle.
+
+Et si l'égalité n'est pas vérifiée, on sait de quel côté l'angle s'écarte : quand le grand côté est **trop long**, l'angle est trop ouvert (obtus) ; quand il est **trop court**, l'angle est trop fermé (aigu).
 
 ```mermaid
-flowchart LR
-    T["Triangle ABC<br/>rectangle en A"] --- C1["carré sur AB<br/>aire = AB²"]
-    T --- C2["carré sur AC<br/>aire = AC²"]
-    T --- C3["carré sur BC (hypoténuse)<br/>aire = BC²"]
-    E["Égalité des aires :<br/>BC² = AB² + AC²"]
-    C1 --- E
-    C2 --- E
-    C3 --- E
+flowchart TB
+    T["Triangle ABC,<br/>BC le plus grand côté"] --> M["Mesurer AB, AC, BC"]
+    M --> C["Comparer BC²<br/>et AB² + AC²"]
+    C --> E["Égalité :<br/>angle droit en A"]
+    C --> G["BC² plus grand :<br/>angle obtus"]
+    C --> P["BC² plus petit :<br/>angle aigu"]
 ```
 
-> **À retenir** : le carré du grand côté compte autant que les deux autres carrés ensemble — mais ce n'est vrai **que si l'angle est droit**.
+> **À retenir** : dans un triangle rectangle, **hypoténuse² = côté² + côté²**. La réciproque transforme un contrôle d'angle en un contrôle de longueur : on mesure une diagonale au lieu de mesurer un angle.
 
-# La formule
+# Les formules
 
-**Théorème direct** (le triangle est rectangle en $A$) :
+## Le théorème
+
+Si le triangle $ABC$ est rectangle en $A$, alors
 
 $$BC^2 = AB^2 + AC^2$$
 
-**Réciproque** (si l'égalité est vérifiée, alors le triangle est rectangle en $A$) :
+On en tire l'hypoténuse, ou un côté de l'angle droit :
 
-$$\text{Si } BC^2 = AB^2 + AC^2, \text{ alors } \hat{A} = 90°$$
+$$BC = \sqrt{AB^2 + AC^2} \qquad AB = \sqrt{BC^2 - AC^2}$$
 
-| Symbole | Signification | Remarque |
+**Ce que cela représente.** Le premier dessin pose les trois carrés sur un triangle 3-4-5, quadrillés : 9 carreaux et 16 carreaux d'un côté, 25 de l'autre. Le deuxième montre la preuve : le même grand carré de côté $a + b = 7$, rempli des quatre mêmes triangles, laisse libre soit un carré incliné de 25, soit deux carrés de 9 et de 16.
+
+![Triangle rectangle de côtés 3 et 4 et d'hypoténuse 5, avec un carré quadrillé sur chaque côté : 9 carreaux, 16 carreaux et 25 carreaux ; 9 + 16 = 25](img/pyth-carres.svg)
+
+![1. Un carré de côté a + b contenant quatre triangles rectangles autour d'un carré incliné de côté c : place libre c². 2. Le même carré, les triangles rangés par paires dans deux coins, laissant un carré a² et un carré b² : place libre a² + b²](img/pyth-preuve.svg)
+
+## La réciproque, et ce qui se passe sinon
+
+Dans un triangle $ABC$ où $BC$ est le plus grand côté :
+
+$$BC^2 = AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} = 90°$$
+
+$$BC^2 > AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} > 90° \qquad BC^2 < AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} < 90°$$
+
+**Ce que cela représente.** Avec $AB = 30$ et $AC = 40$ fixés, on ouvre ou on ferme l'angle en $A$ comme un compas (dessin). À 90°, $BC = 50$. Si on l'ouvre, $B$ et $C$ s'éloignent : $BC = 51$ correspond à 92,4°. Si on le ferme, ils se rapprochent : $BC = 49$ correspond à 87,6°. Un centimètre sur la diagonale, c'est environ 2,4° sur l'angle.
+
+![Trois triangles de côtés AB = 30 et AC = 40 : angle en A de 87,6° (BC = 49), de 90° (BC = 50) et de 92,4° (BC = 51) ; la diagonale BC grandit quand l'angle s'ouvre](img/pyth-reciproque.svg)
+
+| Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $BC$ | l'hypoténuse | côté opposé à l'angle droit, le plus long |
-| $AB$, $AC$ | les deux côtés de l'angle droit | |
-| $BC^2$ | l'aire du grand carré | à comparer à $AB^2 + AC^2$ |
-
-Le théorème et sa réciproque font la même chose dans un sens et dans l'autre : le théorème *utilise* un angle droit pour calculer une longueur ; la réciproque *détecte* un angle droit à partir des seules longueurs.
+| $BC$ | hypoténuse : côté opposé à l'angle droit, le plus long | diagonale de contrôle |
+| $AB$, $AC$ | côtés de l'angle droit | longueurs reportées sur montant et plateau |
+| $BC^2$ | aire du carré sur l'hypoténuse | à comparer à $AB^2 + AC^2$ |
+| 3-4-5 | triplet de longueurs entières formant un angle droit | 30-40-50 cm, 60-80-100 cm |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Carrés et<br/>racines carrées"] --> N["Pythagore"] --> E1["Repères :<br/>distance AB = √((xB−xA)² + (yB−yA)²)"]
-    N --> E2["Produit scalaire<br/>(1ère)"]
-    E1 --> E3["Torseurs et statique<br/>(BUT GMP)"]
+flowchart TB
+    P["Pythagore"] --> T["Thalès :<br/>agrandir une figure"]
+    P --> R["Repères : distance<br/>AB = √(Δx² + Δy²)"]
+    R --> N["Norme d'un vecteur"]
+    N --> S["Produit scalaire :<br/>Pythagore généralisé"]
+    S --> E["Espace, torseurs<br/>(BUT)"]
 ```
 
-En 3ème, Pythagore sert à **contrôler des dimensions et des angles** — c'est déjà un outil de métrologie. Au lycée, il devient la formule de la distance dans un repère. En BUT GMP, il est caché partout : norme d'un vecteur effort, contrôle d'équerrage, diagonales de contrôle.
+C'est le **premier maillon du fil 2**. Dans un [repère](reperes-vecteurs.md), la distance entre deux points est l'hypoténuse d'un triangle rectangle dont les côtés sont les écarts de coordonnées : $AB = \sqrt{\Delta x^2 + \Delta y^2}$. La longueur d'un vecteur effort se calcule de la même façon. Le [produit scalaire](produit-scalaire.md) généralise le théorème à n'importe quel angle (c'est la loi d'Al-Kashi, qui dit précisément de combien $BC^2$ s'écarte de $AB^2 + AC^2$), et la [géométrie dans l'espace](geometrie-espace.md) l'étend à trois dimensions : $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$.
 
 # Exemple travaillé
 
-Un triangle a pour côtés $AB = 5$ cm, $AC = 12$ cm, $BC = 13$ cm. Est-il rectangle ?
+**Un triangle de côtés 5, 12 et 13 cm est-il rectangle ?**
 
-$$AB^2 + AC^2 = 5^2 + 12^2 = 25 + 144 = 169 \qquad BC^2 = 13^2 = 169$$
+**Étape 1, repérer le plus grand côté.** C'est 13 cm : s'il y a un angle droit, il est en face, et 13 est l'hypoténuse.
 
-Les deux membres sont égaux : d'après la **réciproque**, le triangle est rectangle en $A$.
+**Étape 2, calculer séparément les deux membres.**
+
+$$5^2 + 12^2 = 25 + 144 = 169$$
+
+$$13^2 = 169$$
+
+**Étape 3, conclure avec la réciproque.** Les deux membres sont égaux : d'après la réciproque du théorème de Pythagore, le triangle est rectangle, et l'angle droit est en face du côté de 13 cm.
+
+**Étape 4, utiliser le théorème.** Si on garde l'angle droit et le côté de 5 cm, mais qu'on veut une hypoténuse de 15 cm, l'autre côté doit mesurer
+
+$$\sqrt{15^2 - 5^2} = \sqrt{225 - 25} = \sqrt{200} \approx 14{,}14 \text{ cm}$$
+
+![Le triangle 5-12-13 sur un quadrillage, avec son angle droit marqué et les aires des trois carrés : 25 + 144 = 169](img/pyth-graphe-ex.svg)
+
+**Sur le graphe.** Le triangle est tracé à l'échelle sur un quadrillage d'un centimètre : les côtés de 5 et 12 cm suivent les lignes du quadrillage et forment l'angle droit. Les aires des carrés, 25 et 144 cm², s'additionnent pour donner 169 cm², l'aire du carré sur l'hypoténuse de 13 cm.
 
 # Pièges classiques
 
-> **Piège classique** : écrire le théorème avec le mauvais côté au carré. Le théorème ne s'écrit que **côté² + côté² = hypoténuse²** : l'hypoténuse est le côté **opposé à l'angle droit** (le plus long). Si $BC$ est l'hypoténuse, écrire $AB^2 + BC^2 = AC^2$ est faux.
+> **Piège classique** : se tromper d'hypoténuse. L'égalité s'écrit toujours **petit côté² + petit côté² = plus grand côté²**. Si $BC$ est l'hypoténuse, écrire $AB^2 + BC^2 = AC^2$ est faux. On commence toujours par repérer le plus grand côté.
 
-> **Piège n°2** : confondre théorème et réciproque. Calculer $BC^2$ avec le théorème suppose que le triangle **est** rectangle ; prouver qu'il l'est exige la **réciproque**. Dans un exercice, écrire la phrase : « D'après la réciproque du théorème de Pythagore… ».
+> **Piège n°2** : confondre théorème et réciproque. Pour **calculer** une longueur, on utilise le théorème, qui suppose l'angle droit connu. Pour **prouver** un angle droit, on utilise la réciproque. La rédaction le dit : « D'après la réciproque du théorème de Pythagore… ».
 
-> **Piège n°3** : comparer $BC^2$ à $AB + AC$ au lieu de $AB^2 + AC^2$. Tout se passe **au carré** : on compare des aires, jamais des longueurs.
+> **Piège n°3** : additionner des longueurs au lieu de leurs carrés. $3 + 4 = 7$, pas 5. Tout se passe **au carré**, c'est-à-dire avec des aires ; on ne prend la racine carrée qu'à la fin.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Triangle rectangle ? (théorème et réciproque)
+## Exercice 1 — Rectangle ou pas ?
 
-Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Et pour 6 cm, 7 cm, 10 cm ?
-
-**Solution**
-
-- $8^2 + 15^2 = 64 + 225 = 289 = 17^2$ ✓ : d'après la réciproque, le triangle est rectangle (en le sommet opposé au côté de 17 cm).
-- $6^2 + 7^2 = 36 + 49 = 85 \ne 10^2 = 100$ : le triangle n'est pas rectangle.
-
-## Exercice 2 — La méthode 3-4-5 (exercice pivot : contrôle d'équerrage)
-
-**Énoncé.** Un monteur doit vérifier qu'un plateau est d'équerre par rapport à un montant. Il marque un point A sur le coin, un point B à 30 cm sur le montant, un point C à 40 cm sur le plateau, et mesure BC.
-
-1. Quelle valeur de BC doit-il lire si l'angle est droit ?
-2. Il mesure $BC = 51$ cm. L'angle est-il droit ? S'il mesure $BC = 50$ cm ?
-3. Pourquoi cette méthode est-elle utilisée sur les chantiers et en atelier ?
+Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Même question pour 6 cm, 7 cm et 10 cm ; s'il ne l'est pas, l'angle opposé au grand côté est-il aigu ou obtus ?
 
 **Solution**
 
-1. Triangle rectangle en A avec $AB = 30$, $AC = 40$ : $BC = \sqrt{30^2 + 40^2} = \sqrt{900 + 1600} = \sqrt{2500} = 50$ cm.
-2. À 51 cm : $51^2 = 2601 \ne 2500$, l'angle n'est **pas** droit : $BC^2 > AB^2 + AC^2$, l'angle en A est un peu plus ouvert qu'un angle droit (obtus). À 50 cm : l'égalité est vérifiée, l'angle est droit.
-3. Parce qu'un mètre ruban mesure des longueurs avec beaucoup plus de précision qu'un angle : on remplace le contrôle d'un angle par le contrôle d'une distance. C'est la base du contrôle géométrique en atelier.
+1. **8, 15, 17.** Le plus grand côté est 17.
 
-## Exercice 3 — Diagonale de contrôle
+   $$8^2 + 15^2 = 64 + 225 = 289 \qquad 17^2 = 289$$
 
-Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée. Quelle diagonale doit-on mesurer pour valider la rectangularité ? La plaque mesure 640 mm en diagonale : qu'en conclure ?
+   Égalité : d'après la réciproque, le triangle est **rectangle**, l'angle droit étant en face du côté de 17 cm.
+
+2. **6, 7, 10.** Le plus grand côté est 10.
+
+   $$6^2 + 7^2 = 36 + 49 = 85 \qquad 10^2 = 100$$
+
+   $100 > 85$ : le triangle n'est **pas** rectangle, et l'angle opposé au côté de 10 cm est **obtus** (le grand côté est trop long). Il mesure environ 100,3° (on le calculera avec la loi d'Al-Kashi au chapitre [produit scalaire](produit-scalaire.md)).
+
+![1. Le triangle 8-15-17 à l'échelle, avec un angle droit marqué. 2. Le triangle 6-7-10 à l'échelle : l'angle entre les côtés 6 et 7 mesure environ 100,3°, plus ouvert qu'un angle droit dessiné en pointillés](img/pyth-graphe-ex1.svg)
+
+**Sur le graphe.** Panneau 1 : les côtés de 8 et 15 cm se croisent exactement à angle droit. Panneau 2 : les côtés de 6 et 7 cm forment un angle plus ouvert que l'équerre en pointillés ; c'est pour cela que le côté opposé (10 cm) est plus long que l'hypoténuse d'un triangle rectangle de mêmes côtés, $\sqrt{85} \approx 9{,}22$ cm.
+
+## Exercice 2 — Diagonale de contrôle d'une plaque
+
+Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée.
+
+1. Quelle diagonale doit-on lire si les angles sont droits ?
+2. Le contrôleur mesure 640 mm. Qu'en conclure ?
 
 **Solution**
 
-1. $d = \sqrt{600^2 + 250^2} = \sqrt{360000 + 62500} = \sqrt{422500} = 650$ mm.
-2. 640 mm ≠ 650 mm : les angles ne sont pas droits, la plaque n'est pas rectangulaire. En atelier, on mesure aussi la seconde diagonale : dans un rectangle, les deux diagonales sont égales.
+1. **Théorème de Pythagore.**
+
+   $$d = \sqrt{600^2 + 250^2} = \sqrt{360\,000 + 62\,500} = \sqrt{422\,500} = 650 \text{ mm}$$
+
+2. **640 mm est trop court** : $640^2 = 409\,600 < 422\,500$. L'angle du coin concerné est **aigu** : la plaque est un parallélogramme et non un rectangle. L'angle vaut environ 87,5°. On mesure aussi la seconde diagonale : dans un rectangle, les deux sont égales ; ici, l'autre sera trop longue.
+
+![Le rectangle 600 × 250 de diagonale 650 mm, et en superposition le parallélogramme de mêmes côtés dont un angle mesure 87,5° : une diagonale raccourcit à 640 mm, l'autre s'allonge](img/pyth-graphe-ex2.svg)
+
+**Sur le graphe.** Le rectangle (en bleu) a deux diagonales égales de 650 mm. Le parallélogramme (en orange), déformé de 2,5°, a les mêmes côtés, mais sa diagonale « courte » mesure 640 mm et l'autre s'allonge. C'est pourquoi on contrôle **les deux** diagonales : leur différence révèle immédiatement la déformation.
+
+## Exercice 3 — Équerrage d'un plateau par la méthode 3-4-5 (exercice pivot : montage)
+
+**Énoncé.** Un monteur fixe un plateau sur un montant vertical. Il marque le coin $A$, un point $B$ à 30 cm sur le montant, un point $C$ à 40 cm sur le plateau, et mesure la diagonale $BC$ au mètre ruban. Le plan impose un équerrage à ±0,5° près.
+
+![Un montant vertical et un plateau horizontal fixés au coin A ; le point B est marqué à 30 cm sur le montant, le point C à 40 cm sur le plateau ; un mètre ruban mesure la diagonale BC](img/pyth-equerrage.svg)
+
+1. Quelle valeur de $BC$ doit-il lire si l'angle est droit ?
+2. Il lit $BC = 51$ cm. L'angle est-il droit ? Est-il trop ouvert ou trop fermé ?
+3. L'angle vaut alors 92,4°. De combien le bout du plateau, à 1 m du coin, est-il décalé ?
+4. Pour un angle de 89,5° et de 90,5°, la diagonale vaut 49,79 cm et 50,21 cm. Quelle tolérance de lecture cela fait-il sur le ruban ? Faut-il garder le triangle 30-40-50 ?
+
+**Solution**
+
+1. **Théorème de Pythagore.**
+
+   $$BC = \sqrt{30^2 + 40^2} = \sqrt{900 + 1\,600} = \sqrt{2\,500} = 50 \text{ cm}$$
+
+2. **Réciproque.** $51^2 = 2\,601 > 2\,500$ : l'angle n'est **pas** droit, il est **trop ouvert** (obtus).
+
+3. **Décalage.** L'angle dépasse 90° de 2,4° ; sur 1 m :
+
+   $$1\,000 \times \tan 2{,}4° \approx 42 \text{ mm}$$
+
+   Le bout du plateau est relevé (ou abaissé) d'environ 4 cm : bien visible sur un poste de travail.
+
+4. **Tolérance sur la diagonale.** Pour rester entre 89,5° et 90,5°, il faut lire $BC$ entre 49,79 et 50,21 cm, soit **50 cm ± 2 mm**. C'est lisible au ruban, mais serré. En doublant le triangle (60-80-100 cm), la tolérance double : $BC$ entre 99,58 et 100,42 cm, soit **100 cm ± 4 mm**, beaucoup plus confortable.
+
+```python run
+from math import sqrt, cos, radians
+for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
+    mini = sqrt(a**2 + b**2 - 2*a*b*cos(radians(89.5)))
+    maxi = sqrt(a**2 + b**2 - 2*a*b*cos(radians(90.5)))
+    print(f"triangle {a}-{b}-{int(sqrt(a*a+b*b))} : BC entre {mini:.2f} et {maxi:.2f} cm")
+```
+
+![La diagonale BC en fonction de l'angle en A, de 85° à 95°, pour le triangle 30-40 (de 47,9 à 52,0 cm) ; bande de tolérance 89,5°–90,5° (49,79 à 50,21 cm) ; la lecture 51 cm correspond à 92,4°, hors tolérance](img/pyth-graphe-ex3.svg)
+
+**Sur le graphe.** La diagonale grandit presque en ligne droite avec l'angle : environ 0,42 cm par degré. La bande verte est la zone acceptée (de 89,5° à 90,5°) ; elle ne fait que 4 mm de haut. La lecture de 51 cm tombe à 92,4°, nettement au-dessus de la bande.
+
+**Décision : on refuse le montage (92,4°, hors tolérance), on règle le plateau, puis on recontrôle avec un triangle 60-80-100 cm, qui donne une tolérance de lecture de ±4 mm au lieu de ±2 mm.**
 
 # Ce qu'il faut retenir
 
-- $BC^2 = AB^2 + AC^2$ uniquement dans un triangle **rectangle**, avec $BC$ l'hypoténuse.
-- La **réciproque** permet de *prouver* un angle droit à partir des seules longueurs.
-- Schéma mental : trois carrés, le grand = la somme des deux petits.
-- En GMP : contrôle d'équerrage (méthode 3-4-5), distances dans les repères machines.
+- Dans un triangle rectangle, l'hypoténuse est le plus grand côté, en face de l'angle droit :
+  - $\boldsymbol{BC^2 = AB^2 + AC^2}$
+  - $\boldsymbol{BC = \sqrt{AB^2 + AC^2}}$
+- La réciproque prouve un angle droit à partir des longueurs ; sinon :
+  - $\boldsymbol{BC^2 > AB^2 + AC^2}$ : angle obtus
+  - $\boldsymbol{BC^2 < AB^2 + AC^2}$ : angle aigu
+- Image mentale : trois carrés, le grand vaut la somme des deux petits.
+- En GMP : méthode 3-4-5, diagonales de contrôle, distances entre points d'un repère machine.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer l'hypoténuse | $BC = \sqrt{AB^2 + AC^2}$ | La formule |
-| Calculer un côté de l'angle droit | $AB = \sqrt{BC^2 - AC^2}$ | La formule |
-| Prouver un angle droit | réciproque : vérifier $BC^2 = AB^2 + AC^2$ | La formule |
-| Contrôler un équerrage en atelier | méthode 3-4-5 : mesurer la diagonale | Exercice 2 |
-| Contrôler la rectangularité d'une plaque | mesurer les deux diagonales | Exercice 3 |
+| Calculer l'hypoténuse | $BC = \sqrt{AB^2 + AC^2}$ | Les formules |
+| Calculer un côté de l'angle droit | $AB = \sqrt{BC^2 - AC^2}$ | Exemple travaillé |
+| Prouver un angle droit | réciproque : comparer $BC^2$ et $AB^2 + AC^2$ | Exercice 1 |
+| Savoir si l'angle est trop ouvert | $BC^2 > AB^2 + AC^2$ : obtus | Exercices 1 et 3 |
+| Contrôler une plaque rectangulaire | mesurer les deux diagonales | Exercice 2 |
+| Contrôler un équerrage en atelier | triangle 3-4-5, au plus grand possible | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Théorème de Pythagore (3ème)](https://www.youtube.com/results?search_query=yvan+monka+th%C3%A9or%C3%A8me+de+pythagore+3%C3%A8me)
-- [Yvan Monka — Réciproque du théorème de Pythagore](https://www.youtube.com/results?search_query=yvan+monka+r%C3%A9ciproque+pythagore)
-- [Khan Academy FR — Le théorème de Pythagore](https://fr.khanacademy.org/math/4eme#theoreme-de-pythagore)
+- [YouTube — théorème de Pythagore, 3ème](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+de+pythagore+3%C3%A8me+cours)
+- [YouTube — réciproque du théorème de Pythagore](https://www.youtube.com/results?search_query=r%C3%A9ciproque+th%C3%A9or%C3%A8me+de+pythagore)
+- [YouTube — démonstration de Pythagore par découpage](https://www.youtube.com/results?search_query=d%C3%A9monstration+pythagore+puzzle+carr%C3%A9s)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

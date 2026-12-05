@@ -1,115 +1,283 @@
 ---
-titre: Géométrie de l'espace : vecteurs normaux et équations de plans
+titre: Géométrie dans l'espace : vecteurs normaux et équations de plans
 niveau: intermediaire
-tags: [terminale, espace, plan, vecteur normal, équation de plan, 3D]
+tags: [terminale, espace, plan, vecteur normal, équation de plan, distance, 3D]
 ordre: 5
-resume: Passer du plan à l'espace — les coordonnées prennent une troisième cote, et un plan entier se décrit par une seule flèche perpendiculaire.
+resume: Dans l'espace, chaque point a trois cotes (x ; y ; z), comme sur une machine-outil. Un plan entier se décrit par un point et une seule flèche perpendiculaire, le vecteur normal n, et son équation ax + by + cz + d = 0 sert à tester un point, mesurer une distance ou décomposer un effort sur un appui.
 ---
 
-> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [produit scalaire](produit-scalaire.md) · [repères et vecteurs](reperes-vecteurs.md) · **Sert à** : [matrices et rotations](matrices-rotations.md) → [changement de base](changement-de-base-complexes.md) → torseurs, statique 3D, FAO (BUT)
+> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [produit scalaire](produit-scalaire.md) · [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · **Sert à** : [matrices et rotations](matrices-rotations.md), [changement de base](changement-de-base-complexes.md), [torseurs et statique](torseurs-statique.md), [algèbre linéaire](algebre-lineaire.md)
 
 # Ce que la notion représente
 
-En 3D, les coordonnées gagnent une cote $(x \,; y \,; z)$ — les trois axes des machines-outils. Et un **plan** entier se résume à un point + une seule flèche : le **vecteur normal** $\vec{n}$, perpendiculaire au plan.
+## Une troisième cote
+
+Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est donc repérée par **trois** nombres $(x \,; y \,; z)$. Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
+
+## La distance : Pythagore deux fois
+
+Pour aller d'un coin d'une boîte au coin opposé, on fait d'abord Pythagore sur le fond (longueur et largeur), puis encore Pythagore avec la hauteur. Les deux étapes se résument en une formule à trois carrés.
+
+## Un plan : un point et une flèche perpendiculaire
+
+Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**. Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire perpendiculaire à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
+
+## La distance d'un point à un plan
+
+Si $M$ n'est pas dans le plan, $\vec{n} \cdot \vec{AM}$ n'est plus nul : il mesure de combien $M$ dépasse du plan, dans la direction de $\vec{n}$. Divisé par la longueur de $\vec{n}$, c'est la **distance** de $M$ au plan, celle qu'un comparateur mesurerait perpendiculairement à la surface.
 
 ```mermaid
-flowchart LR
-    P["Plan (P)"] --- N["↑ n (vecteur normal,<br/>perpendiculaire au plan)"]
-    M["M ∈ (P)"] -.-> P
-    R["Caractéristique :<br/>n · AM = 0 pour tout M du plan"]
+flowchart TB
+    E["Espace : 3 cotes<br/>(x ; y ; z)"] --> D["Distance :<br/>Pythagore à 3 carrés"]
+    E --> P["Plan : point A<br/>+ vecteur normal n"]
+    P --> Q["Équation :<br/>ax + by + cz + d = 0"]
+    Q --> T["Tester un point"]
+    Q --> H["Distance<br/>point-plan"]
+    Q --> F["Décomposer<br/>un effort"]
 ```
 
-> **À retenir** : un point et une flèche perpendiculaire **définissent tout le plan**. Le produit scalaire est passé en mode "détecteur" : $\vec{n} \cdot \vec{AM} = 0$ dit "M est dans le plan" en une seule équation.
+> **À retenir** : un point et une flèche perpendiculaire **définissent tout le plan**. Les coefficients $a$, $b$, $c$ de l'équation **sont** les coordonnées du vecteur normal.
 
-# La formule
+# Les formules
 
-**Plan de point $A$ et de vecteur normal $\vec{n}(a \,; b \,; c)$** : le point $M(x \,; y \,; z)$ appartient au plan si et seulement si
+## Distance entre deux points de l'espace
 
-$$\vec{n} \cdot \vec{AM} = 0 \iff a\,x + b\,y + c\,z + d = 0 \qquad (d = -\vec{n} \cdot \vec{OA})$$
+$$AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$$
+
+**Ce que cela représente.** Sur le dessin, une boîte de 3 × 4 × 12. La diagonale du fond se calcule avec Pythagore, puis la grande diagonale avec la hauteur :
+
+$$\sqrt{3^2 + 4^2} = 5 \qquad \sqrt{5^2 + 12^2} = 13$$
+
+C'est la même chose que $\sqrt{3^2 + 4^2 + 12^2} = \sqrt{169} = 13$.
+
+![Une boîte de 3 × 4 × 12 : la diagonale du fond mesure 5, la grande diagonale de la boîte mesure 13](img/esp-distance.svg)
+
+## Équation d'un plan
+
+Le plan passant par $A$ et de vecteur normal $\vec{n}(a \,; b \,; c)$ est l'ensemble des points $M(x \,; y \,; z)$ tels que
+
+$$\vec{n} \cdot \vec{AM} = 0$$
+
+En développant, on obtient une équation de la forme
+
+$$a\,x + b\,y + c\,z + d = 0$$
+
+où $d$ se calcule en écrivant que $A$ vérifie l'équation.
+
+**Ce que cela représente.** Sur le dessin, le plan est une plaque, $\vec{n}$ est planté dedans à angle droit, et le vecteur $\vec{AM}$ reste couché dans la plaque : il fait un angle droit avec $\vec{n}$, donc leur produit scalaire est nul. Un point $B$ au-dessus de la plaque donne $\vec{n} \cdot \vec{AB} > 0$.
+
+![Un plan, son vecteur normal n en A, un vecteur AM couché dans le plan (angle droit avec n) et un point B hors du plan](img/esp-plan.svg)
+
+## Distance d'un point à un plan
+
+$$d(M, P) = \frac{\lvert \vec{n} \cdot \vec{AM} \rvert}{\lVert \vec{n} \rVert} = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
+
+**Ce que cela représente.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, où $H$ est le pied de la perpendiculaire. Sur le dessin, c'est le cas de l'exemple travaillé : $d = \frac{3}{\sqrt{6}} \approx 1{,}22$.
+
+![Le point M au-dessus du plan, le pied H de la perpendiculaire, et la distance MH, ombre de AM sur la direction de n](img/esp-distance-plan.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $\vec{n}(a\,; b\,; c)$ | vecteur normal au plan | direction de broche perpendiculaire à la surface |
-| $(x \,; y \,; z)$ | coordonnées 3D | cotes X/Y/Z de la CN |
-| $d$ | constante de position | où se trouve le plan dans l'espace |
-| $\vec{n} \cdot \vec{AM} = 0$ | test d'appartenance | vérifier une surface d'appui |
-
-Distance d'un point $M$ au plan : $d(M, P) = \dfrac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ — encore le produit scalaire, en mode "projection".
+| $(x \,; y \,; z)$ | coordonnées dans l'espace | cotes X, Y, Z de la commande numérique |
+| $\vec{n}(a \,; b \,; c)$ | vecteur normal au plan | direction de broche perpendiculaire à une face |
+| $a\,x + b\,y + c\,z + d$ | nul dans le plan, signé hors du plan | test d'un point palpé |
+| $\frac{\lvert \cdots \rvert}{\lVert \vec{n} \rVert}$ | distance au plan | écart de planéité, surépaisseur |
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Produit scalaire :<br/>projeter (1ère)"] --> N["Espace : plans et<br/>normales (Tle)"] --> E1["Matrices : tourner<br/>(Tle maths expertes)"]
-    N --> E2["Changement de base :<br/>eⁱᶿ puis 3×3 (Tle-BUT)"]
-    N --> E3["Torseurs : mise en position,<br/>statique 3D (BUT)"]
+flowchart TB
+    S["Produit scalaire :<br/>projeter"] --> N["Espace : plans,<br/>normales, distances"]
+    N --> M["Matrices :<br/>tourner les objets"]
+    N --> C["Changement de base"]
+    M --> T["Torseurs, statique 3D,<br/>FAO 5 axes (BUT)"]
 ```
 
-Le produit scalaire savait dire "perpendiculaire" dans le plan ; l'espace en fait **l'outil de description des surfaces**. Toute surface plane d'une pièce est un plan de la géométrie : surface d'appui, plan d'usinage, direction d'outil en 5 axes. Le maillon suivant (matrices) apprendra à **tourner** ces objets.
+Le [produit scalaire](produit-scalaire.md) savait dire « perpendiculaire » dans le plan ; l'espace en fait **l'outil qui décrit les surfaces**. Toute face plane d'une pièce est un plan de la géométrie : surface d'appui, plan d'usinage, plan de joint. La distance à un plan est la cote que mesure un comparateur, et la décomposition d'un effort sur un appui est le premier calcul de mise en position. Les [matrices](matrices-rotations.md) apprendront ensuite à **tourner** ces plans, et les [torseurs](torseurs-statique.md) à écrire l'équilibre d'une pièce en 3D.
 
 # Exemple travaillé
 
-La surface d'appui d'une pièce a pour équation $2x - y + z - 5 = 0$.
+**La surface d'appui d'une pièce a pour équation $2x - y + z - 5 = 0$ (cotes en cm). Le point $A(1 \,; 0 \,; 3)$ est-il sur l'appui ? À quelle distance de l'appui se trouve le point $B(3 \,; 0 \,; 2)$ ?**
 
-1. **Vecteur normal** : les coefficients de $x, y, z$ donnent $\vec{n}(2 \,; -1 \,; 1)$.
-2. **A(1 ; 0 ; 3) est-il dans le plan ?** $2 \times 1 - 0 + 3 - 5 = 0$ ✓ — oui.
-3. **Distance de B(3 ; 0 ; 2) au plan** : $\vec{n} \cdot \vec{AB} = 2(2) - 1(0) + 1(-1) = 3$ ; $\lVert\vec{n}\rVert = \sqrt{6}$ ; $d = \frac{3}{\sqrt{6}} \approx 1{,}22$.
-4. **Lecture physique** : $\vec{n}$ est la direction dans laquelle la surface "résiste" — c'est elle qui porte l'effort normal d'un appui.
+**Étape 1, lire le vecteur normal.** Les coefficients de $x$, $y$, $z$ donnent $\vec{n}(2 \,; -1 \,; 1)$, de longueur
+
+$$\lVert \vec{n} \rVert = \sqrt{4 + 1 + 1} = \sqrt{6}$$
+
+**Étape 2, tester $A$.**
+
+$$2 \times 1 - 0 + 3 - 5 = 0$$
+
+$A$ vérifie l'équation : il est sur l'appui.
+
+**Étape 3, distance de $B$.** On remplace les coordonnées de $B$ dans l'équation :
+
+$$2 \times 3 - 0 + 2 - 5 = 3$$
+
+$$d(B, P) = \frac{\lvert 3 \rvert}{\sqrt{6}} \approx 1{,}22 \text{ cm}$$
+
+**Étape 4, le pied de la perpendiculaire.** On recule de $B$ dans la direction de $\vec{n}$ de $\frac{3}{6} = 0{,}5$ fois $\vec{n}$ :
+
+$$H = B - 0{,}5\,\vec{n} = (3 - 1 \,; 0 + 0{,}5 \,; 2 - 0{,}5) = (2 \,; 0{,}5 \,; 1{,}5)$$
+
+Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
+
+![Le plan 2x − y + z − 5 = 0 dessiné en perspective, le point A(1 ; 0 ; 3) sur le plan, le point B(3 ; 0 ; 2) au-dessus, son projeté H(2 ; 0,5 ; 1,5) et la distance BH ≈ 1,22](img/esp-graphe-ex.svg)
+
+**Sur le graphe.** Le plan est tracé à partir de son équation ($z = 5 - 2x + y$). Le vecteur normal en $A$ et le segment $[BH]$ sont parallèles : la distance se mesure dans la direction de $\vec{n}$. Le point $H$ est sur la plaque, à 1,22 cm de $B$.
 
 # Pièges classiques
 
-> **Piège classique** : chercher "le" vecteur normal d'un plan. Tous les multiples $k\,\vec{n}$ sont des normales valables : le plan $2x - y + z - 5 = 0$ a pour normales $(2 \,; -1 \,; 1)$, $(4 \,; -2 \,; 2)$… On en choisit un et on reste cohérent.
+> **Piège classique** : chercher « le » vecteur normal. Tous les multiples $k\,\vec{n}$ (avec $k \neq 0$) sont des normales valables : le plan $2x - y + z - 5 = 0$ a pour normales $(2 \,; -1 \,; 1)$, $(4 \,; -2 \,; 2)$, $(-2 \,; 1 \,; -1)$… On en choisit un et on reste cohérent.
 
-> **Piège n°2** : confondre un vecteur **du** plan et le vecteur **normal**. Deux vecteurs directeurs du plan vérifient $\vec{u} \cdot \vec{n} = 0$ — ils sont perpendiculaires à $\vec{n}$, pas égaux à lui.
+> **Piège n°2** : confondre un vecteur **du** plan et le vecteur **normal**. Un vecteur couché dans le plan vérifie $\vec{u} \cdot \vec{n} = 0$ : il est perpendiculaire à $\vec{n}$, il ne lui est pas égal.
 
-> **Piège n°3** : oublier la valeur absolue dans la distance. $d = \frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ contient une **valeur absolue** : sans elle, un point "sous" le plan donnerait une distance négative.
+> **Piège n°3** : oublier la valeur absolue ou la division par $\lVert \vec{n} \rVert$ dans la distance. Le nombre $a\,x + b\,y + c\,z + d$ est signé (il dit de quel côté du plan on est) et dépend de la longueur de $\vec{n}$ ; la distance, elle, est positive et ne dépend pas du choix de $\vec{n}$.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Trouver l'équation d'un plan
+## Exercice 1 — Équation d'un plan et distance d'un point
 
-Un plan d'usinage passe par A(1 ; 2 ; 0) et a pour vecteur normal $\vec{n}(1 \,; 0 \,; 3)$. Donner son équation. Le point B(4 ; 5 ; 1) y appartient-il ?
+Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}(1 \,; 0 \,; 3)$.
 
-**Solution**
-
-$\vec{n} \cdot \vec{AM} = 0 \iff x - 1 + 3z = 0 \iff x + 3z - 1 = 0$. Pour B : $4 + 3 - 1 = 6 \ne 0$ — B n'est pas dans le plan (il est à $\frac{6}{\sqrt{10}} \approx 1{,}9$ unité du plan, du côté vers lequel pointe $\vec{n}$).
-
-## Exercice 2 — Surface d'appui et mise en position (exercice pivot : statique)
-
-**Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$. Une force d'usinage $\vec{F}(300 \,; 600 \,; 0)$ N s'applique sur la pièce.
-
-1. Donner $\vec{n}$ et $\lVert\vec{n}\rVert$.
-2. Calculer la composante de $\vec{F}$ **perpendiculaire** au plan (projection sur $\vec{n}$) et celle qui **glisse** dans le plan.
-3. La composante perpendiculaire est-elle reprise par l'appui ? Que représente la composante tangentielle ?
+1. Donner son équation.
+2. Le point $B(4 \,; 5 \,; 1)$ est-il dans le plan ? Sinon, à quelle distance ?
 
 **Solution**
 
-1. $\vec{n}(1 \,; 2 \,; 2)$, $\lVert\vec{n}\rVert = 3$.
-2. $\vec{F} \cdot \vec{n} = 300 + 1200 + 0 = 1500$. Composante normale : $\vec{F}_\perp = \frac{1500}{\lVert\vec{n}\rVert^2}\,\vec{n} = \frac{1500}{9}(1 \,; 2 \,; 2) \approx (166{,}7 \,; 333{,}3 \,; 333{,}3)$, d'intensité $\frac{1500}{3} = 500$ N. Composante tangentielle : $\vec{F} - \vec{F}_\perp \approx (133{,}3 \,; 266{,}7 \,; -333{,}3)$, d'intensité $\sqrt{670{,}8^2 - 500^2} \approx 447$ N (avec $\lVert\vec{F}\rVert = \sqrt{450\,000} \approx 670{,}8$ N).
-3. La composante normale (500 N) est reprise par l'appui plan, si elle presse la pièce contre lui. La composante tangentielle (≈ 447 N) tend à faire **glisser** la pièce sur l'appui : elle doit être reprise par des butées latérales, du bridage ou le frottement. **C'est le calcul de base de la mise en position** : séparer ce que l'appui reprend de ce qu'il faut retenir autrement.
+1. **Équation.** Avec $\vec{AM} = (x - 1 \,; y - 2 \,; z)$ :
+
+   $$\vec{n} \cdot \vec{AM} = (x - 1) + 0 \times (y - 2) + 3z = 0$$
+
+   $$x + 3z - 1 = 0$$
+
+2. **Test, puis distance.**
+
+   $$4 + 3 \times 1 - 1 = 6 \neq 0$$
+
+   $B$ n'est pas dans le plan. Sa distance :
+
+   $$d = \frac{6}{\sqrt{1 + 0 + 9}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
+
+   Le nombre 6 est positif : $B$ est du côté vers lequel pointe $\vec{n}$. Son projeté est $H = B - \frac{6}{10}\,\vec{n} = (3{,}4 \,; 5 \,; -0{,}8)$.
+
+![Le plan x + 3z − 1 = 0 en perspective (parallèle à l'axe des y), le point A, le point B(4 ; 5 ; 1) et son projeté H(3,4 ; 5 ; −0,8) ; BH ≈ 1,90](img/esp-graphe-ex1.svg)
+
+**Sur le graphe.** L'équation ne contient pas $y$ : le plan est « debout » le long de l'axe des $y$, comme une tôle inclinée. Le segment $[BH]$ est parallèle au vecteur normal et mesure 1,90.
+
+## Exercice 2 — Quatre points palpés sont-ils dans un même plan ?
+
+Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$ et $D(100 \,; 80 \,; 10{,}09)$.
+
+1. Trouver un vecteur normal $\vec{n}(a \,; b \,; c)$ au plan $(ABC)$ en écrivant $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$.
+2. Écrire l'équation du plan $(ABC)$. Le point $D$ est-il dans ce plan ?
+3. La plaque est-elle parallèle à la table ($z = 10$) ? Quel est l'écart maximal ?
+
+**Solution**
+
+1. **Deux conditions d'orthogonalité.** $\vec{AB} = (100 \,; 0 \,; 0{,}05)$ et $\vec{AC} = (0 \,; 80 \,; 0{,}04)$.
+
+   $$100\,a + 0{,}05\,c = 0 \qquad 80\,b + 0{,}04\,c = 0$$
+
+   On choisit $c = 2\,000$ : alors $a = -1$ et $b = -1$, soit $\vec{n}(-1 \,; -1 \,; 2\,000)$.
+
+2. **Équation.** $-x - y + 2\,000\,z + d = 0$ ; avec $A$ : $20\,000 + d = 0$, donc $d = -20\,000$.
+
+   $$-x - y + 2\,000\,z - 20\,000 = 0$$
+
+   Pour $D$ :
+
+   $$-100 - 80 + 2\,000 \times 10{,}09 - 20\,000 = -180 + 20\,180 - 20\,000 = 0$$
+
+   $D$ est dans le plan : les quatre points sont **coplanaires**, la face est plane (aux erreurs de mesure près).
+
+3. **Parallélisme.** Le plan n'est pas horizontal (sa normale n'est pas verticale : $a$ et $b$ ne sont pas nuls). Il monte de 0,05 mm sur 100 mm en X et de 0,04 mm sur 80 mm en Y. L'écart maximal avec $z = 10$ est au coin $D$ : **0,09 mm**.
+
+![Les quatre points palpés et le plan qui les contient, avec les hauteurs exagérées 1 000 fois : le plan monte de 0,05 mm en X et de 0,04 mm en Y ; écart de 0,09 mm au coin D](img/esp-graphe-ex2.svg)
+
+**Sur le graphe.** Les hauteurs sont exagérées 1 000 fois pour rendre l'inclinaison visible. Les quatre points tombent exactement sur la même plaque inclinée : la face est plane mais pas parallèle à la table, et le plus grand écart (0,09 mm) est au coin $D$.
+
+## Exercice 3 — Effort d'usinage sur un appui plan incliné (exercice pivot : mise en position)
+
+**Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$ (cotes en dm). Le vecteur normal $\vec{n}(1 \,; 2 \,; 2)$ est orienté vers l'appui : une composante selon $+\vec{n}$ plaque la pièce contre lui. L'effort d'usinage vaut $\vec{F}(300 \,; 600 \,; 0)$ N.
+
+![Une pièce posée sur un appui plan incliné, le vecteur normal n orienté vers l'appui, et l'effort d'usinage F appliqué sur la pièce](img/esp-appui.svg)
+
+1. Calculer $\lVert \vec{n} \rVert$ et $\lVert \vec{F} \rVert$.
+2. Calculer la composante de $\vec{F}$ perpendiculaire à l'appui, puis la composante qui glisse dans le plan de l'appui.
+3. Le frottement pièce/appui a un coefficient $f = 0{,}15$ : l'effort tangentiel retenu par frottement vaut au plus $f$ fois l'effort normal total. Quel effort de bridage normal faut-il ajouter pour que la pièce ne glisse pas ?
+
+**Solution**
+
+1. **Normes.**
+
+   $$\lVert \vec{n} \rVert = \sqrt{1 + 4 + 4} = 3 \qquad \lVert \vec{F} \rVert = \sqrt{300^2 + 600^2} = \sqrt{450\,000} \approx 670{,}8 \text{ N}$$
+
+2. **Composante normale (projection sur $\vec{n}$).**
+
+   $$\vec{F} \cdot \vec{n} = 300 + 1\,200 + 0 = 1\,500 \qquad F_\perp = \frac{1\,500}{3} = 500 \text{ N}$$
+
+   Comme vecteur :
+
+   $$\vec{F}_\perp = \frac{1\,500}{9}\,\vec{n} \approx (166{,}7 \,; 333{,}3 \,; 333{,}3)$$
+
+   **Composante tangentielle.**
+
+   $$\vec{F}_\parallel = \vec{F} - \vec{F}_\perp \approx (133{,}3 \,; 266{,}7 \,; -333{,}3)$$
+
+   $$F_\parallel = \sqrt{450\,000 - 500^2} = \sqrt{200\,000} \approx 447 \text{ N}$$
+
+3. **Non-glissement.** Avec un bridage normal $F_b$, il faut
+
+   $$447 \leq 0{,}15 \times (500 + F_b) \quad \text{donc} \quad F_b \geq \frac{447}{0{,}15} - 500 \approx 2\,481 \text{ N}$$
+
+```python run
+from math import sqrt
+n, F = (1, 2, 2), (300, 600, 0)
+nn = sqrt(sum(c*c for c in n))
+Fn = sum(a*b for a, b in zip(F, n)) / nn
+Ft = sqrt(sum(c*c for c in F) - Fn**2)
+print(f"normale : {Fn:.0f} N ; tangentielle : {Ft:.0f} N")
+print(f"bridage mini (f = 0,15) : {Ft / 0.15 - Fn:.0f} N")
+```
+
+![L'effort F = (300 ; 600 ; 0) décomposé en perspective au point (2 ; 1 ; 1) de l'appui : composante normale de 500 N le long de n, composante tangentielle de 447 N couchée dans le plan](img/esp-graphe-ex3.svg)
+
+**Sur le graphe.** L'effort (bleu) est la diagonale d'un rectangle : un côté le long de $\vec{n}$ (vert, 500 N, repris par l'appui), l'autre couché dans le plan de l'appui (orange, 447 N, qui fait glisser). On vérifie Pythagore : $500^2 + 447^2 \approx 450\,000 = \lVert \vec{F} \rVert^2$.
+
+**Décision : l'appui seul ne tient pas la pièce (447 N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
 
 # Ce qu'il faut retenir
 
-- Un plan = un point + un vecteur normal : $\vec{n} \cdot \vec{AM} = 0$, soit $ax + by + cz + d = 0$.
-- Les coefficients de l'équation **sont** le vecteur normal.
-- Distance d'un point au plan : $\frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$.
-- Image mentale : la flèche qui traverse le plan à angle droit.
-- En GMP : surfaces d'appui, mise en position, direction d'outil, statique 3D.
+- Dans l'espace, on ajoute une troisième cote :
+  - $\boldsymbol{AB = \sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}}$
+  - $\boldsymbol{\vec{u} \cdot \vec{v} = x\,x' + y\,y' + z\,z'}$
+- Un plan = un point $A$ + un vecteur normal $\vec{n}(a \,; b \,; c)$ :
+  - $\boldsymbol{\vec{n} \cdot \vec{AM} = 0}$
+  - $\boldsymbol{a\,x + b\,y + c\,z + d = 0}$
+- Distance d'un point au plan :
+  - $\boldsymbol{d = \dfrac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}}$
+- Décomposer un effort sur un appui :
+  - $\boldsymbol{F_\perp = \dfrac{\vec{F} \cdot \vec{n}}{\lVert \vec{n} \rVert}}$
+  - $\boldsymbol{F_\parallel = \sqrt{\lVert \vec{F} \rVert^2 - F_\perp^2}}$
+- Image mentale : une plaque traversée à angle droit par une flèche.
+- En GMP : surfaces d'appui, palpage et planéité, mise en position, direction d'outil.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Lire une équation de plan | coefficients = vecteur normal $\vec{n}$ | La formule |
+| Distance entre deux points | $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$ | Les formules |
+| Lire le vecteur normal d'un plan | coefficients de $x$, $y$, $z$ | Exemple travaillé |
 | Écrire l'équation d'un plan | $\vec{n} \cdot \vec{AM} = 0$ | Exercice 1 |
-| Tester l'appartenance | $ax + by + cz + d \stackrel{?}{=} 0$ | Exemple travaillé |
-| Distance point-plan | $\frac{|\vec{n} \cdot \vec{AM}|}{\lVert\vec{n}\rVert}$ | La formule |
-| Décomposer un effort sur un appui | $\vec{F}_\perp = \frac{\vec{F}\cdot\vec{n}}{\lVert\vec{n}\rVert^2}\,\vec{n}$, puis $\vec{F} - \vec{F}_\perp$ | Exercice 2 |
+| Distance d'un point à un plan | $\frac{\lvert a\,x + b\,y + c\,z + d \rvert}{\lVert \vec{n} \rVert}$ | Exemple travaillé |
+| Plan passant par trois points | $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$ | Exercice 2 |
+| Décomposer un effort sur un appui | projection sur $\vec{n}$, puis Pythagore | Exercice 3 |
 
 # Ressources et liens
 
-- [Yvan Monka — Équations de plans (Tle)](https://www.youtube.com/results?search_query=yvan+monka+%C3%A9quation+de+plan+vecteur+normal)
-- [Ilemaths — géométrie dans l'espace](https://www.ilemaths.net/)
+- [YouTube — équation cartésienne d'un plan, terminale](https://www.youtube.com/results?search_query=%C3%A9quation+cart%C3%A9sienne+plan+vecteur+normal+terminale)
+- [YouTube — distance d'un point à un plan](https://www.youtube.com/results?search_query=distance+d%27un+point+%C3%A0+un+plan+terminale)
+- [YouTube — vecteurs de l'espace, coordonnées](https://www.youtube.com/results?search_query=vecteurs+de+l%27espace+coordonn%C3%A9es+terminale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

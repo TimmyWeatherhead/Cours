@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Équerrage d’un plateau sur un montant par la méthode 3-4-5</title>
+<rect x="1" y="1" width="638" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="90" y="50" width="30" height="340" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="120" y="360" width="450" height="30" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80" y="80" font-size="15" fill="#374151" text-anchor="end" font-weight="bold">montant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495" y="412" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">plateau</text>
+<line x1="112.0" y1="360.0" x2="120.0" y2="360.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="310.0" x2="120.0" y2="310.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="260.0" x2="120.0" y2="260.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="210.0" x2="120.0" y2="210.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="160.0" x2="120.0" y2="160.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="110.0" x2="120.0" y2="110.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="112.0" y1="60.0" x2="120.0" y2="60.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="120.0" y1="360.0" x2="120.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="170.0" y1="360.0" x2="170.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="220.0" y1="360.0" x2="220.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="270.0" y1="360.0" x2="270.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="320.0" y1="360.0" x2="320.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="370.0" y1="360.0" x2="370.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="420.0" y1="360.0" x2="420.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="470.0" y1="360.0" x2="470.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="520.0" y1="360.0" x2="520.0" y2="368.0" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="120.0" cy="360.0" r="5" fill="#1f2937"/>
+<circle cx="120.0" cy="210.0" r="6" fill="#ea580c"/>
+<circle cx="320.0" cy="360.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="350" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132" y="204" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320" y="346" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">C</text>
+<line x1="74.0" y1="358.0" x2="74.0" y2="212.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="277.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66" y="290" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">30 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="412" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">40 cm</text>
+<line x1="122.0" y1="398.0" x2="318.0" y2="398.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<line x1="120.0" y1="210.0" x2="320.0" y2="360.0" stroke="#7c3aed" stroke-width="4" stroke-dasharray="12 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236.0" y="275.0" font-size="17" fill="#7c3aed" text-anchor="start" font-weight="bold">ruban : BC = ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="70" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Si l’angle en A est droit :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="96" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">BC = 50 cm</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vecteurs colinéaires et non colinéaires</title>
+<rect x="1" y="1" width="758" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="88.8" y1="296.2" x2="88.8" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="127.6" y1="296.2" x2="127.6" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="166.5" y1="296.2" x2="166.5" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="205.3" y1="296.2" x2="205.3" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="244.1" y1="296.2" x2="244.1" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="282.9" y1="296.2" x2="282.9" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="321.8" y1="296.2" x2="321.8" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="360.6" y1="296.2" x2="360.6" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="399.4" y1="296.2" x2="399.4" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="438.2" y1="296.2" x2="438.2" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="477.1" y1="296.2" x2="477.1" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="515.9" y1="296.2" x2="515.9" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="554.7" y1="296.2" x2="554.7" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="593.5" y1="296.2" x2="593.5" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="632.4" y1="296.2" x2="632.4" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="671.2" y1="296.2" x2="671.2" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="710.0" y1="296.2" x2="710.0" y2="43.8" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="257.4" x2="710.0" y2="257.4" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="218.5" x2="710.0" y2="218.5" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="179.7" x2="710.0" y2="179.7" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="140.9" x2="710.0" y2="140.9" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="102.1" x2="710.0" y2="102.1" stroke="#eef0f3" stroke-width="1"/>
+<line x1="50.0" y1="63.2" x2="710.0" y2="63.2" stroke="#eef0f3" stroke-width="1"/>
+<line x1="88.8" y1="257.4" x2="166.5" y2="140.9" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="88.8" cy="257.4" r="4" fill="#2563eb"/>
+<line x1="244.1" y1="257.4" x2="360.6" y2="82.6" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<circle cx="244.1" cy="257.4" r="4" fill="#059669"/>
+<line x1="477.1" y1="121.5" x2="399.4" y2="237.9" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="477.1" cy="121.5" r="4" fill="#ea580c"/>
+<line x1="554.7" y1="257.4" x2="671.2" y2="102.1" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="554.7" cy="257.4" r="4" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="127.6470588235294" y="126.88235294117646" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">u = (2 ; 3)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.3529411764706" y="68.64705882352942" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">1,5 u = (3 ; 4,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.2352941176471" y="107.47058823529414" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">−u = (−2 ; −3)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.9411764705882" y="88.05882352941177" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">w = (3 ; 4)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="330" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">u, 1,5 u et −u : même direction (colinéaires)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="330" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">w : 2 × 4 − 3 × 3 = −1 ≠ 0</text>
+</svg>

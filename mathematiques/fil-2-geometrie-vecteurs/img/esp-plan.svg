@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan, vecteur normal et vecteur du plan</title>
+<rect x="1" y="1" width="638" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="130.0,260.0 383.9,337.3 526.5,245.3 272.6,168.0" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="236.3" y1="251.7" x2="391.7" y2="272.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="236.3" y1="251.7" x2="236.3" y2="138.1" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<path d="M253.5,254.0 L253.5,238.7 L236.3,236.4" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="236.3" cy="251.7" r="5" fill="#1f2937"/>
+<circle cx="391.7" cy="272.0" r="5" fill="#ea580c"/>
+<circle cx="410.4" cy="125.5" r="5" fill="#7c3aed"/>
+<line x1="236.3" y1="251.7" x2="410.4" y2="125.5" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="226.26" y="269.72" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="399.74" y="289.96000000000004" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.416" y="119.49600000000002" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="138.38" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="246.26" y="144.1" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="314.0" y="291.84" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">AM dans le plan : n · AM = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.416" y="141.49600000000004" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">n · AB > 0 : B au-dessus</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.92" y="347.28" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">plan (P)</text>
+</svg>
