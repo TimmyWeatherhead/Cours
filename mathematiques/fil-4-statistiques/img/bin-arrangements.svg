@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les 10 façons de placer 2 défectueuses parmi 5 pièces</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="86" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">1</text>
+<rect x="60" y="60" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="80" y="86" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="108" y="60" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="128" y="86" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="156" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="176" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="204" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="224" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="252" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="272" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="148" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">2</text>
+<rect x="60" y="122" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="80" y="148" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="108" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="128" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="156" y="122" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="176" y="148" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="204" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="224" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="252" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="272" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="210" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">3</text>
+<rect x="60" y="184" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="80" y="210" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="108" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="128" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="156" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="176" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="204" y="184" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="224" y="210" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="252" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="272" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="272" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">4</text>
+<rect x="60" y="246" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="80" y="272" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="108" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="128" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="156" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="176" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="204" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="224" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="252" y="246" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="272" y="272" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48" y="334" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">5</text>
+<rect x="60" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="80" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="108" y="308" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="128" y="334" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="156" y="308" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="176" y="334" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="204" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="224" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="252" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="272" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="86" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">6</text>
+<rect x="410" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="430" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="458" y="60" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="478" y="86" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="506" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="526" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="554" y="60" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="574" y="86" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="602" y="60" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="622" y="86" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="148" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">7</text>
+<rect x="410" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="430" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="458" y="122" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="478" y="148" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="506" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="526" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="554" y="122" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="574" y="148" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="602" y="122" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="622" y="148" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="210" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">8</text>
+<rect x="410" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="430" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="458" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="478" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="506" y="184" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="526" y="210" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="554" y="184" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="574" y="210" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="602" y="184" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="622" y="210" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="272" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">9</text>
+<rect x="410" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="430" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="458" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="478" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="506" y="246" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="526" y="272" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="554" y="246" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="574" y="272" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="602" y="246" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="622" y="272" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398" y="334" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">10</text>
+<rect x="410" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="430" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="458" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="478" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="506" y="308" width="40" height="40" rx="6" fill="#ffffff" fill-opacity="1" stroke="#94a3b8" stroke-width="1.8"/>
+<text	x="526" y="334" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<rect x="554" y="308" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="574" y="334" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<rect x="602" y="308" width="40" height="40" rx="6" fill="#dc2626" fill-opacity="0.8" stroke="#dc2626" stroke-width="1.8"/>
+<text	x="622" y="334" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D = défectueuse (probabilité p), C = conforme (1 − p)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="392" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Chaque ligne a la probabilité p² (1 − p)³ ; il y a 10 lignes : P(X = 2) = 10 p² (1 − p)³</text>
+</svg>

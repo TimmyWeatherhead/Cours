@@ -3,129 +3,302 @@ titre: Estimation et tests d'hypothèse (F115)
 niveau: avance
 tags: [but-gmp, F115, estimation, intervalle de confiance, tests, échantillonnage, qualité]
 ordre: 5
-resume: Passer d'un échantillon à une décision sur la machine — intervalle de confiance sur moyenne, variance et fréquence, tests d'hypothèse — la fiche F115 du PPN.
+resume: Passer d'un échantillon à une décision sur la machine : intervalle de confiance sur une moyenne, une variance ou une fréquence, puis test d'hypothèse ; la fiche F115 du PPN.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Fiche PPN : F115 (S1)** · **Vient de** : [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : MSP et capabilité, fiabilité, plans d'échantillonnage (BUT)
+> **Fil rouge 4 (incertitude & statistiques)** · **Fiche PPN : F115 (S1)** · **Vient de** : [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [MSP et capabilité](msp-capabilite.md), [fiabilité](fiabilite.md), plans d'échantillonnage (BUT)
 
 # Ce que la notion représente
 
-On ne mesure jamais toute la production : on mesure un **échantillon**, et on doit décider pour **toute la machine**. L'estimation donne un **intervalle** plausible pour le vrai réglage ; le test confronte cet intervalle à une **hypothèse** et tranche.
+## Décider pour toute la machine avec quelques pièces
+
+On ne mesure jamais toute la production. On prélève un **échantillon** de quelques dizaines de pièces, et on doit pourtant dire quelque chose de **la machine** : où est son vrai réglage $\mu$, quelle est sa vraie dispersion $\sigma$, quel est son vrai taux de rebut $p$. Ces vraies valeurs restent inconnues ; l'échantillon n'en donne que des **estimations** $\bar{x}$, $s$, $f$, qui changeraient avec un autre échantillon.
+
+## Un intervalle plutôt qu'un nombre
+
+Dire « le réglage est 25,03 mm » est trop précis pour être honnête : un autre lot de 36 pièces aurait donné 25,028 ou 25,032. L'**intervalle de confiance** donne une fourchette de valeurs plausibles pour $\mu$, construite pour contenir le vrai réglage dans 95 % des échantillons. Sa largeur vient de la loi normale de la moyenne, vue au [chapitre précédent](loi-normale-echantillonnage.md) : la moyenne de $n$ pièces varie avec l'écart-type $\sigma/\sqrt{n}$.
+
+## Un test pour trancher
+
+Un **test d'hypothèse** part d'une hypothèse par défaut, notée $H_0$ : « la machine est réglée sur la cible ». On regarde si l'échantillon est compatible avec elle. S'il est trop improbable quand $H_0$ est vraie, on la **rejette** et on règle la machine. Sinon, on la garde : on n'a pas de preuve qu'elle est déréglée.
 
 ```mermaid
-flowchart LR
-    E["Échantillon de n pièces<br/>mesurées"] --> P["Estimations : x̄, s"]
-    P --> I["Intervalle de confiance<br/>sur μ : x̄ ± z·s/√n"]
-    I --> T{"Test : μ = cible ?<br/>comparer 2 machines ?"}
-    T -- "cible dans l'intervalle" --> OK["Décision : process conforme"]
-    T -- "cible hors intervalle" --> KO["Décision : régler / recentrer"]
+flowchart TB
+    E["Échantillon<br/>de n pièces"] --> P["Estimations :<br/>x̄, s, f"]
+    P --> I["Intervalle de confiance<br/>x̄ ± 1,96·σ/√n"]
+    I --> T{"La cible est-elle<br/>dans l'intervalle ?"}
+    T -- "oui" --> OK["On garde H₀ :<br/>machine centrée"]
+    T -- "non" --> KO["On rejette H₀ :<br/>régler"]
 ```
 
-> **À retenir** : l'intervalle de confiance, c'est la loi normale appliquée à $\bar{X}$ (dispersion $\sigma/\sqrt{n}$) — on y ajoute une **décision**.
+> **À retenir** : l'intervalle de confiance, c'est la loi normale appliquée à la moyenne $\bar{X}$ (écart-type $\sigma/\sqrt{n}$) ; le test y ajoute une **décision**.
 
-# La formule
+# Les formules
 
-**Intervalle de confiance à 95 % sur la moyenne** ($\sigma$ connu, ou $n$ grand) :
+## L'intervalle de confiance d'une moyenne
 
-$$IC = \left[\bar{x} - z\frac{\sigma}{\sqrt{n}} \ ; \ \bar{x} + z\frac{\sigma}{\sqrt{n}}\right] \qquad z = 1{,}96 \text{ à } 95\ \% \ ; \ z = 2{,}58 \text{ à } 99\ \%$$
+À 95 %, quand $\sigma$ est connu ou que $n$ est grand (en pratique $n \geq 30$, et on remplace $\sigma$ par $s$) :
 
-**Estimation de la variance** (échantillon) : $s^2 = \dfrac{1}{n-1}\sum(x_i - \bar{x})^2$.
+$$IC_{95} = \left[\bar{x} - 1{,}96\,\frac{\sigma}{\sqrt{n}} \ ;\ \bar{x} + 1{,}96\,\frac{\sigma}{\sqrt{n}}\right]$$
 
-**Test sur une moyenne** (hypothèse nulle $H_0 : \mu = \mu_0$) : on calcule la statistique
+Le nombre 1,96 vient de la loi $\mathcal{N}(0 \,; 1)$ : $P(-1{,}96 \leq Z \leq 1{,}96) = 0{,}95$. À 99 %, on prend 2,58.
 
-$$Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}} \qquad \begin{cases} |Z| \le 1{,}96 & \Rightarrow \text{on garde } H_0 \\ |Z| > 1{,}96 & \Rightarrow \text{on rejette } H_0 \text{ (au seuil 5 \%)} \end{cases}$$
+**Ce que cela représente.** Le dessin montre vingt échantillons de 36 pièces tirés d'une machine réglée exactement sur $\mu = 25{,}000$ mm, avec $\sigma = 0{,}012$ mm. Pour chacun, on calcule $\bar{x}$ (le point) et l'intervalle de demi-largeur
 
-| Symbole | Signification | Remarque |
+$$1{,}96 \times \frac{0{,}012}{\sqrt{36}} = 1{,}96 \times 0{,}002 \approx 0{,}0039 \text{ mm}$$
+
+Les intervalles bougent d'un échantillon à l'autre ; le vrai réglage, lui, reste fixe (trait vert). Dix-neuf intervalles sur vingt le contiennent. Le n° 9, de moyenne 25,0049 mm, le rate : c'est le risque de 5 % qu'on accepte.
+
+![Vingt intervalles de confiance horizontaux, un par échantillon de 36 pièces, autour du vrai réglage μ = 25,000 en trait vert ; dix-neuf le traversent, le n° 9 (x̄ = 25,0049, en rouge) est entièrement à droite](img/est-ic.svg)
+
+## Estimer la variance : diviser par n − 1
+
+$$s^2 = \frac{1}{n-1}\sum_{i=1}^{n}\left(x_i - \bar{x}\right)^2$$
+
+Les écarts sont mesurés par rapport à $\bar{x}$, qui est calculée sur les mêmes pièces et colle donc à elles : ces écarts sont un peu trop petits. En moyenne, diviser par $n$ donne $\frac{n-1}{n}\sigma^2$ au lieu de $\sigma^2$ ; diviser par $n - 1$ corrige exactement ce défaut.
+
+**Ce que cela représente.** On a tiré 20 000 échantillons de 5 valeurs d'une loi de variance $\sigma^2 = 1$, et fait la moyenne des estimations. En divisant par $n = 5$, on trouve 0,795 en moyenne, proche de la théorie
+
+$$\frac{n-1}{n} = \frac{4}{5} = 0{,}8$$
+
+En divisant par $n - 1 = 4$, on trouve 0,994, qui tombe sur la vraie variance (trait vert).
+
+![Deux barres : diviser par n donne en moyenne 0,795, sous la vraie variance 1 ; diviser par n − 1 donne 0,994, au niveau de la vraie variance](img/est-variance.svg)
+
+## L'intervalle de confiance d'une fréquence
+
+Sur $n$ pièces dont une proportion $f$ est défectueuse, le vrai taux de rebut $p$ est encadré à 95 % par
+
+$$IC_{95} = \left[f - 1{,}96\sqrt{\frac{f(1-f)}{n}} \ ;\ f + 1{,}96\sqrt{\frac{f(1-f)}{n}}\right]$$
+
+C'est la même formule que pour une moyenne : l'écart-type d'un nombre de défectueuses $\sqrt{np(1-p)}$ (loi binomiale), divisé par $n$, donne celui d'une fréquence. L'exercice 1 en trace la demi-largeur en fonction de $n$.
+
+## Le test sur une moyenne
+
+On teste $H_0 : \mu = \mu_0$ (la cible). On calcule l'écart en nombre d'écarts-types de la moyenne :
+
+$$Z = \frac{\bar{x} - \mu_0}{\sigma / \sqrt{n}}$$
+
+Si $|Z| \leq 1{,}96$, on garde $H_0$. Si $|Z| > 1{,}96$, on rejette $H_0$ au seuil de 5 %.
+
+**Ce que cela représente.** Si $H_0$ est vraie, $Z$ suit la loi $\mathcal{N}(0 \,; 1)$ du dessin. La zone verte, entre −1,96 et 1,96, contient 95 % de l'aire : c'est là que tombe $Z$ pour une machine bien réglée. Les deux queues rouges, 2,5 % chacune, sont les zones de rejet. Rejeter à tort une machine correcte n'arrive donc que dans 5 % des cas : c'est le **seuil** du test.
+
+![Courbe N(0 ; 1) : zone d'acceptation verte de 95 % entre −1,96 et 1,96, deux zones de rejet rouges de 2,5 % chacune au-delà](img/est-test.svg)
+
+| Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $\bar{x}$, $s$ | moyenne et écart-type **de l'échantillon** | estimation de $\mu$, $\sigma$ |
-| $z$ | quantile de la loi normale | dépend du niveau de confiance |
-| $n - 1$ | au dénominateur de $s^2$ | on "perd" un degré de liberté |
-| $H_0$ | l'hypothèse par défaut | "la machine est bien réglée" |
-| seuil 5 % | risque de fausse alerte accepté | rejeter à tort une machine correcte |
+| $\mu$, $\sigma$, $p$ | vraies valeurs de la machine, inconnues | réglage, dispersion, taux de rebut |
+| $\bar{x}$, $s$, $f$ | leurs estimations sur l'échantillon | mesures d'un lot de 36 pièces |
+| $\sigma/\sqrt{n}$ | écart-type de la moyenne | 0,002 mm pour $\sigma = 0{,}012$ et $n = 36$ |
+| $1{,}96$ | quantile de $\mathcal{N}(0 \,; 1)$ à 95 % | 2,58 à 99 % |
+| $n - 1$ | dénominateur de $s^2$ | corrige la sous-estimation |
+| $H_0$ | hypothèse par défaut | « la machine est sur la cible » |
+| seuil 5 % | risque de rejeter à tort $H_0$ | fausse alerte de réglage |
 
-Le PPN demande d'appliquer ces outils **avec un tableur** : moyenne (`MOYENNE`), écart-type (`ECARTYPE.STANDARD`), demi-largeur de l'intervalle de confiance (`INTERVALLE.CONFIANCE.NORMAL`, ou `INTERVALLE.CONFIANCE.STUDENT` pour un petit échantillon).
+Le PPN demande d'appliquer ces outils **avec un tableur** : `MOYENNE`, `ECARTYPE.STANDARD` (qui divise par $n - 1$), et `INTERVALLE.CONFIANCE.NORMAL` pour la demi-largeur (`INTERVALLE.CONFIANCE.STUDENT` pour un petit échantillon).
 
 # Le lien dans le fil rouge
 
 ```mermaid
-flowchart LR
-    P["Loi normale et<br/>échantillonnage (Tle)"] --> N["Estimation et<br/>tests (F115)"] --> E1["MSP et capabilité :<br/>décider en continu"]
-    N --> E2["Plans d'échantillonnage<br/>de contrôle"]
-    E1 --> E3["Fiabilité : durée de vie<br/>estimée sur échantillon"]
+flowchart TB
+    N["Loi normale,<br/>σ/√n (Tle)"] --> E["Estimation<br/>et tests (F115)"]
+    E --> M["MSP et capabilité :<br/>décider en continu"]
+    E --> P["Plans<br/>d'échantillonnage"]
+    E --> F["Fiabilité : MTBF<br/>estimé sur échantillon"]
 ```
 
-Au lycée, on **calculait** des probabilités sur une loi normale donnée. Ici, $\mu$ et $\sigma$ du processus sont **inconnus** : on les estime depuis l'échantillon, avec leur incertitude, puis on **décide**. C'est le maillon qui transforme les maths en outil de décision qualité — exactement l'objectif de la fiche F115 : *"utiliser les outils de probabilités/statistiques pour les applications, en particulier en contrôle-qualité"*.
+Au lycée, on **calculait** des probabilités avec une loi dont on connaissait $\mu$ et $\sigma$. Ici, ces paramètres sont **inconnus** : on les estime sur l'échantillon, on chiffre l'incertitude de l'estimation, puis on **décide**. C'est le maillon qui transforme les maths en outil de décision qualité, l'objectif même de la fiche F115 : *« utiliser les outils de probabilités et statistiques pour les applications, en particulier en contrôle qualité »*. La [MSP](msp-capabilite.md) refait ce test à chaque prélèvement, sous forme de carte de contrôle.
 
 # Exemple travaillé
 
-Sur 36 pièces, diamètre moyen $\bar{x} = 25{,}03$ mm, écart-type $s = 0{,}012$ mm. Cible : 25,00 mm.
+**Sur 36 pièces, le diamètre moyen est $\bar{x} = 25{,}03$ mm et l'écart-type $s = 0{,}012$ mm. La cible est 25,00 mm. La machine est-elle centrée ?**
 
-1. Écart-type de la moyenne : $\dfrac{s}{\sqrt{n}} = \dfrac{0{,}012}{6} = 0{,}002$ mm.
-2. Intervalle de confiance à 95 % :
+**Étape 1, l'écart-type de la moyenne.** Avec $n = 36 \geq 30$, on remplace $\sigma$ par $s$ :
 
-$$IC = 25{,}03 \pm 1{,}96 \times 0{,}002 = [25{,}026 \ ; \ 25{,}034] \text{ mm}$$
+$$\frac{s}{\sqrt{n}} = \frac{0{,}012}{\sqrt{36}} = \frac{0{,}012}{6} = 0{,}002 \text{ mm}$$
 
-3. La cible 25,00 mm est **hors intervalle** : on rejette l'hypothèse "la machine est centrée". La machine est décentrée d'environ +0,03 mm — il faut la régler.
+**Étape 2, l'intervalle de confiance à 95 %.**
+
+$$1{,}96 \times 0{,}002 = 0{,}00392 \approx 0{,}004 \text{ mm}$$
+
+$$IC_{95} = [25{,}03 - 0{,}004 \ ;\ 25{,}03 + 0{,}004] = [25{,}026 \ ;\ 25{,}034] \text{ mm}$$
+
+**Étape 3, le test.** La cible 25,00 est hors de l'intervalle. En écarts-types de la moyenne :
+
+$$Z = \frac{25{,}03 - 25{,}00}{0{,}002} = 15$$
+
+$|Z| = 15$ est très au-delà de 1,96 : on rejette $H_0$.
+
+**Étape 4, interpréter.** La machine est décentrée d'environ +0,03 mm. Ce n'est pas un hasard d'échantillonnage : on la règle de −0,03 mm.
+
+```python run
+from math import sqrt
+n, xbar, s, cible = 36, 25.03, 0.012, 25.00
+e = s / sqrt(n)
+print(f"écart-type de la moyenne : {e:.4f} mm")
+print(f"IC 95 % : [{xbar - 1.96*e:.3f} ; {xbar + 1.96*e:.3f}]")
+print(f"Z = {(xbar - cible) / e:.1f}")
+```
+
+![Densités en mm : en gris la cloche des pièces (s = 0,012, centrée en 25,03), en bleu la cloche étroite de la moyenne de 36 pièces (σ/√n = 0,002), avec l'intervalle [25,026 ; 25,034] ; la cible 25,00 en rouge est loin à gauche](img/est-graphe-ex.svg)
+
+**Sur le graphe.** La cloche grise représente les pièces : elle est large (écart-type 0,012) et déborde jusqu'à la cible. La cloche bleue représente la moyenne de 36 pièces : six fois plus étroite, elle ne s'étend que de 25,024 à 25,036 environ, et l'intervalle de confiance en est le segment central. La cible, à 25,00, est à 15 écarts-types de la moyenne : aucune moyenne plausible ne s'en approche.
 
 # Pièges classiques
 
-> **Piège classique** : diviser par $\sqrt{n}$ là où il faut $n$, ou l'inverse. L'intervalle de confiance sur **la moyenne** rétrécit en $\sigma/\sqrt{n}$ ; l'intervalle de tolérance sur **les pièces individuelles** reste $\pm z\sigma$. Confondre les deux rend la décision fausse.
+> **Piège classique** : confondre la dispersion des pièces et celle de la moyenne. L'intervalle de confiance sur **la moyenne** rétrécit en $\sigma/\sqrt{n}$ ; la dispersion des **pièces individuelles** reste $\pm 1{,}96\sigma$, quel que soit $n$. Sur l'exemple, la moyenne est connue à ±0,004 mm, mais les pièces varient de ±0,024 mm.
 
-> **Piège n°2** : croire qu'un IC à 95 % signifie "μ a 95 % de chances d'être dedans". Signification exacte : si l'on répétait l'échantillonnage très souvent, 95 % des intervalles calculés contiendraient μ. L'intervalle est aléatoire, pas le paramètre.
+> **Piège n°2** : croire qu'un IC à 95 % signifie « $\mu$ a 95 % de chances d'être dedans ». Le vrai réglage est fixe ; c'est l'intervalle qui change d'un échantillon à l'autre. Sens exact : 95 % des intervalles ainsi calculés contiennent $\mu$, comme sur le dessin des vingt intervalles.
 
-> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'IC normal suppose $n$ assez grand (règle usuelle $n \ge 30$) ou σ connu. Pour un petit échantillon, c'est la loi de Student (et $t$ à la place de $z$) qu'il faut utiliser.
+> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'IC normal suppose $\sigma$ connu ou $n$ assez grand ($n \geq 30$). Pour un petit échantillon avec $\sigma$ estimé, il faut la loi de Student : le coefficient est plus grand (2,78 pour $n = 5$). Et « garder $H_0$ » ne prouve pas que la machine est centrée : cela dit seulement que l'échantillon ne permet pas d'affirmer le contraire.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Intervalle de confiance sur une fréquence
+## Exercice 1 — Intervalle de confiance d'un taux de rebut
 
-Sur 400 pièces, 28 sont défectueuses. Donner la fréquence observée et son intervalle de confiance à 95 % (approximation $f \pm 1{,}96\sqrt{f(1-f)/n}$).
+Sur 400 pièces contrôlées, 28 sont défectueuses.
 
-**Solution**
-
-1. $f = 28/400 = 0{,}07$.
-2. $\sqrt{f(1-f)/n} = \sqrt{0{,}07 \times 0{,}93/400} = \sqrt{0{,}000163} \approx 0{,}0128$.
-3. $IC = [0{,}07 - 1{,}96 \times 0{,}0128 \ ; \ 0{,}07 + 1{,}96 \times 0{,}0128] = [0{,}045 \ ; \ 0{,}095]$. Le taux de rebut réel de la machine est compris entre 4,5 % et 9,5 % (confiance 95 %).
-
-## Exercice 2 — Comparer deux machines (exercice pivot : réception d'un investissement)
-
-**Énoncé.** Le cahier des charges impose un diamètre cible de 18,000 mm. Deux fournisseurs proposent un centre d'usinage. Chaque machine produit 50 pièces d'essai :
-
-- Machine X : $\bar{x} = 18{,}002$ mm, $s = 0{,}010$ mm
-- Machine Y : $\bar{y} = 18{,}012$ mm, $s = 0{,}010$ mm
-
-1. Donner l'IC à 95 % de la moyenne de chaque machine.
-2. Lequel des deux est **centré** sur la cible ?
-3. Une machine "capable mais décentrée" peut-elle être recadrée ? Et une machine "centrée mais trop dispersée" ?
+1. Donner la fréquence observée et son intervalle de confiance à 95 %.
+2. Combien de pièces faudrait-il contrôler pour obtenir une demi-largeur de ±1,25 point ?
 
 **Solution**
 
-1. $\sigma_{\bar{X}} = 0{,}010/\sqrt{50} \approx 0{,}0014$ mm. IC(X) $= 18{,}002 \pm 1{,}96 \times 0{,}0014 = [17{,}999 \ ; \ 18{,}005]$ ; IC(Y) $= 18{,}012 \pm 0{,}003 = [18{,}009 \ ; \ 18{,}015]$.
-2. La cible 18,000 est dans l'IC de X et **hors** de celui de Y : X est centrée, Y est décentrée de ~+0,012 mm (test : $Z = \frac{0{,}012}{0{,}0014} \approx 8{,}5 \gg 1{,}96$, décentrage très significatif).
-3. Un **décentrage se corrige** en déplaçant le zéro programme (réglage) ; une **dispersion excessive** ne se corrige pas par réglage — elle exige une maintenance ou un changement de machine. C'est pour cela qu'on juge d'abord la dispersion (capabilité), puis le centrage : ce sera l'objet du chapitre suivant.
+1. **Fréquence et intervalle.**
+
+   $$f = \frac{28}{400} = 0{,}07$$
+
+   $$\sqrt{\frac{f(1-f)}{n}} = \sqrt{\frac{0{,}07 \times 0{,}93}{400}} = \sqrt{0{,}000163} \approx 0{,}0128$$
+
+   $$1{,}96 \times 0{,}0128 \approx 0{,}025$$
+
+   $$IC_{95} = [0{,}07 - 0{,}025 \ ;\ 0{,}07 + 0{,}025] = [0{,}045 \ ;\ 0{,}095]$$
+
+   Le vrai taux de rebut de la machine est entre 4,5 % et 9,5 %, avec une confiance de 95 %.
+
+2. **Taille d'échantillon.** On veut $1{,}96\sqrt{f(1-f)/n} = 0{,}0125$, donc
+
+   $$n = \frac{1{,}96^2 \times 0{,}07 \times 0{,}93}{0{,}0125^2} = \frac{0{,}2501}{0{,}000156} \approx 1600 \text{ pièces}$$
+
+   Il faut quatre fois plus de pièces pour diviser la demi-largeur par deux.
+
+![Demi-largeur de l'intervalle d'une fréquence f = 0,07 en fonction de n : ±0,0500 pour n = 100, ±0,0250 pour n = 400, ±0,0125 pour n = 1600](img/est-graphe-ex1.svg)
+
+**Sur le graphe.** La courbe est $1{,}96\sqrt{0{,}07 \times 0{,}93/n}$, une fonction en $1/\sqrt{n}$. Le point de l'énoncé, $n = 400$, donne ±0,025. Pour passer à ±0,0125, il faut aller jusqu'à $n = 1600$ : la courbe s'aplatit, chaque gain de précision coûte de plus en plus de pièces.
+
+## Exercice 2 — Le réglage a-t-il bougé ?
+
+Après un changement d'outil, on mesure 16 axes dont la cote doit rester sur 12,000 mm. On connaît la dispersion de la machine : $\sigma = 0{,}008$ mm. La moyenne mesurée est $\bar{x} = 12{,}005$ mm. Faut-il régler la machine (seuil 5 %) ?
+
+**Solution**
+
+1. **Écart-type de la moyenne.**
+
+   $$\frac{\sigma}{\sqrt{n}} = \frac{0{,}008}{\sqrt{16}} = 0{,}002 \text{ mm}$$
+
+2. **Statistique du test.**
+
+   $$Z = \frac{12{,}005 - 12{,}000}{0{,}002} = 2{,}5$$
+
+3. **Décision.** $|Z| = 2{,}5 > 1{,}96$ : on rejette « le réglage n'a pas bougé ». La probabilité d'observer un écart au moins aussi grand, d'un côté ou de l'autre, avec une machine bien réglée est
+
+   $$2 \times P(Z > 2{,}5) \approx 2 \times 0{,}0062 = 0{,}0124$$
+
+   soit 1,2 %, sous le seuil de 5 %. On corrige le réglage de −0,005 mm.
+
+```python run
+from statistics import NormalDist
+from math import sqrt
+Z = (12.005 - 12.000) / (0.008 / sqrt(16))
+p = 2 * (1 - NormalDist().cdf(abs(Z)))
+print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}")
+```
+
+![Courbe N(0 ; 1) avec les zones de rejet rouges au-delà de ±1,96 et un trait violet en Z = 2,5, dans la zone de rejet ; la queue au-delà de 2,5 vaut 0,0062](img/est-graphe-ex2.svg)
+
+**Sur le graphe.** Le trait violet, à $Z = 2{,}5$, tombe dans la zone de rejet de droite, au-delà de 1,96. L'aire violette à sa droite, 0,62 %, est la probabilité d'un écart aussi grand vers le haut si le réglage était resté sur 12,000 : trop faible pour croire au hasard.
+
+## Exercice 3 — Choisir entre deux machines (exercice pivot : réception d'un investissement)
+
+**Énoncé.** Une cote doit être usinée à $18{,}000 \pm 0{,}030$ mm. Deux fournisseurs proposent un centre d'usinage ; chacun usine 50 pièces d'essai :
+
+- machine X : $\bar{x} = 18{,}002$ mm, $s = 0{,}010$ mm ;
+- machine Y : $\bar{y} = 18{,}012$ mm, $s = 0{,}006$ mm.
+
+1. Donner l'intervalle de confiance à 95 % de la moyenne de chaque machine.
+2. Laquelle est centrée sur la cible ?
+3. Comparer leurs dispersions $6s$ à l'intervalle de tolérance. Laquelle choisir ?
+
+**Solution**
+
+1. **Intervalles de confiance.**
+
+   $$\text{X} : \frac{0{,}010}{\sqrt{50}} \approx 0{,}00141 \qquad 1{,}96 \times 0{,}00141 \approx 0{,}0028$$
+
+   $$IC_X = [17{,}9992 \ ;\ 18{,}0048] \text{ mm}$$
+
+   $$\text{Y} : \frac{0{,}006}{\sqrt{50}} \approx 0{,}00085 \qquad 1{,}96 \times 0{,}00085 \approx 0{,}0017$$
+
+   $$IC_Y = [18{,}0103 \ ;\ 18{,}0137] \text{ mm}$$
+
+2. **Centrage.** La cible 18,000 est dans $IC_X$ :
+
+   $$Z_X = \frac{18{,}002 - 18{,}000}{0{,}00141} \approx 1{,}41 < 1{,}96$$
+
+   X est centrée. La cible est hors de $IC_Y$ :
+
+   $$Z_Y = \frac{18{,}012 - 18{,}000}{0{,}00085} \approx 14{,}1$$
+
+   Y est décentrée de +0,012 mm, sans aucun doute.
+
+3. **Dispersion.** L'intervalle de tolérance mesure $2 \times 0{,}030 = 0{,}060$ mm.
+
+   $$6s_X = 6 \times 0{,}010 = 0{,}060 \text{ mm} \qquad 6s_Y = 6 \times 0{,}006 = 0{,}036 \text{ mm}$$
+
+   X remplit exactement la tolérance : au moindre décalage, elle fera du rebut. Y n'en occupe que 60 %. Or un **décentrage se corrige** en décalant l'origine programme ; une **dispersion trop grande ne se corrige pas** par un réglage, elle demande une maintenance ou une autre machine.
+
+```python run
+from math import sqrt
+for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
+    e = s / sqrt(50)
+    print(f"{nom} : IC [{m - 1.96*e:.4f} ; {m + 1.96*e:.4f}], Z = {(m - 18) / e:.1f}, 6s = {6*s:.3f}")
+```
+
+![1. Intervalles de confiance des moyennes : X [17,9992 ; 18,0048] contient la cible 18,000, Y [18,0103 ; 18,0137] est loin à droite. 2. Cloches des pièces avec la tolérance 17,97 à 18,03 : X (6s = 0,060) remplit toute la tolérance, Y recentrée de −0,012 mm (6s = 0,036) tient largement dedans](img/est-graphe-ex3.svg)
+
+**Sur le graphe.** À gauche, l'intervalle bleu de X traverse le trait de la cible ; l'intervalle orange de Y est entièrement à droite, à 0,012 mm. À droite, on a recentré Y de −0,012 mm : sa cloche orange, étroite, s'éteint bien avant les limites de tolérance, alors que la cloche bleue de X touche les deux limites rouges.
+
+**Décision : on choisit la machine Y et on décale son origine programme de −0,012 mm à la réception, parce que son décentrage se corrige par un simple réglage alors que la dispersion de X (6s = 0,060 mm) remplit déjà toute la tolérance et ne se corrige pas.**
 
 # Ce qu'il faut retenir
 
-- $IC = \bar{x} \pm z\,\sigma/\sqrt{n}$ : la formule décisionnelle du fil rouge 4.
-- Estimer une moyenne, une variance ($s^2$ à $n-1$), une fréquence — c'est le programme de la fiche F115.
-- Un test d'hypothèse compare la cible à l'intervalle : $|Z| > 1{,}96$ → on rejette $H_0$.
-- En GMP : réception de machine, réglage, tableur qualité — et fondation de la MSP.
+- Intervalle de confiance à 95 % d'une moyenne :
+  - $\boldsymbol{IC_{95} = \bar{x} \pm 1{,}96\,\frac{\sigma}{\sqrt{n}}}$
+- Variance estimée sur l'échantillon :
+  - $\boldsymbol{s^2 = \frac{1}{n-1}\sum (x_i - \bar{x})^2}$
+- Intervalle de confiance d'une fréquence :
+  - $\boldsymbol{IC_{95} = f \pm 1{,}96\sqrt{\frac{f(1-f)}{n}}}$
+- Test sur une moyenne, rejet de $H_0$ si $|Z| > 1{,}96$ :
+  - $\boldsymbol{Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}}$
+- Image mentale : vingt intervalles qui bougent autour d'un réglage fixe ; dix-neuf le contiennent.
+- En GMP : vérifier un réglage, estimer un taux de rebut, recevoir une machine ; le décentrage se règle, la dispersion non.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Encadrer la moyenne vraie | $\bar{x} \pm 1{,}96\,\sigma/\sqrt{n}$ | La formule |
-| Estimer la variance | $s^2 = \frac{1}{n-1}\sum(x_i - \bar{x})^2$ | La formule |
+| Encadrer le vrai réglage | $\bar{x} \pm 1{,}96\,\sigma/\sqrt{n}$ | Les formules |
+| Estimer la variance | $s^2$, division par $n - 1$ | Les formules |
 | Estimer un taux de rebut | $f \pm 1{,}96\sqrt{f(1-f)/n}$ | Exercice 1 |
-| Tester le centrage | $Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}$, seuil ±1,96 | La formule |
-| Trancher un choix de machine | comparer IC des moyennes à la cible | Exercice 2 |
+| Choisir la taille d'échantillon | $n = 1{,}96^2 f(1-f)/e^2$ | Exercice 1 |
+| Tester un réglage | $Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}$, seuil 1,96 | Exercice 2 |
+| Recevoir une machine | centrage par IC, dispersion par $6s$ | Exercice 3 |
 
 # Ressources et liens
 
 - [YouTube — intervalle de confiance et estimation](https://www.youtube.com/results?search_query=intervalle+de+confiance+estimation+cours)
 - [YouTube — test d'hypothèse sur une moyenne](https://www.youtube.com/results?search_query=test+d%27hypoth%C3%A8se+moyenne+loi+normale)
+- [YouTube — pourquoi diviser par n − 1](https://www.youtube.com/results?search_query=variance+%C3%A9chantillon+n-1+pourquoi)
 - [L'Université Numérique — module maths](https://moodle.luniversitenumerique.fr/course/section.php?id=3291)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

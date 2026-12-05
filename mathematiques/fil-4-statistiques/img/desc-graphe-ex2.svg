@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Histogramme des 20 diamètres : moyenne et bande ± σ</title>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="268.6" y="50.0" width="202.9" height="300.0" fill="#ea580c" fill-opacity="0.08" stroke="#ea580c" stroke-dasharray="5 4"/>
+<line x1="370.0" y1="50.0" x2="370.0" y2="350.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="132.0" y="307.1" width="56.0" height="42.9" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="159.99999999998755" y="301.14285714285717" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<rect x="202.0" y="264.3" width="56.0" height="85.7" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="258.2857142857143" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="272.0" y="178.6" width="56.0" height="171.4" fill="#059669" fill-opacity="0.45" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="299.99999999998755" y="172.57142857142858" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="342.0" y="92.9" width="56.0" height="257.1" fill="#059669" fill-opacity="0.45" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.0" y="86.85714285714289" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<rect x="412.0" y="178.6" width="56.0" height="171.4" fill="#059669" fill-opacity="0.45" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.00000000001245" y="172.57142857142858" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="482.0" y="264.3" width="56.0" height="85.7" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="258.2857142857143" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="552.0" y="307.1" width="56.0" height="42.9" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0000000000125" y="301.14285714285717" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="86.0" y1="350.0" x2="664.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="90.0" y1="354.0" x2="90.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">diamètre (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">effectif</text>
+<line x1="160.0" y1="347.0" x2="160.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="159.99999999998755" y="368.0" font-size="12" fill="#374151" text-anchor="middle">24,97</text>
+<line x1="230.0" y1="347.0" x2="230.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">24,98</text>
+<line x1="300.0" y1="347.0" x2="300.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="299.99999999998755" y="368.0" font-size="12" fill="#374151" text-anchor="middle">24,99</text>
+<line x1="370.0" y1="347.0" x2="370.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">25,00</text>
+<line x1="440.0" y1="347.0" x2="440.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.00000000001245" y="368.0" font-size="12" fill="#374151" text-anchor="middle">25,01</text>
+<line x1="510.0" y1="347.0" x2="510.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">25,02</text>
+<line x1="580.0" y1="347.0" x2="580.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0000000000125" y="368.0" font-size="12" fill="#374151" text-anchor="middle">25,03</text>
+<line x1="87.0" y1="264.3" x2="93.0" y2="264.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="268.2857142857143" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="87.0" y1="178.6" x2="93.0" y2="178.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="182.57142857142858" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="87.0" y1="92.9" x2="93.0" y2="92.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="96.85714285714289" font-size="12" fill="#374151" text-anchor="end">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="42.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moyenne = médiane = 25,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.4396372233279" y="110.00000000000003" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">x̄ + σ = 25,0145</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.5603627766721" y="110.00000000000003" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">x̄ − σ = 24,9855</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="404" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">σ = √(42 / 20) centièmes ≈ 0,0145 mm ; en vert, 14 pièces sur 20 (70 %) entre x̄ − σ et x̄ + σ</text>
+</svg>
