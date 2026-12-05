@@ -683,11 +683,12 @@ def verifier(racine: Path) -> Rapport:
                     verifier_mermaid(bloc, cours.nom, rapport)
         if est_chapitre_maths(chemin, racine):
             verifier_maths(cours, rapport, racine)
-            for _n, ligne in cours.texte:
-                for cible in IMAGE_SVG.findall(ligne):
-                    dessin = (chemin.parent / cible).resolve()
-                    if dessin.is_file():
-                        dessins.add(dessin)
+        # Les dessins de tous les cours suivent les mêmes règles.
+        for _n, ligne in cours.texte:
+            for cible in IMAGE_SVG.findall(ligne):
+                dessin = (chemin.parent / cible).resolve()
+                if dessin.is_file():
+                    dessins.add(dessin)
     for dessin in sorted(dessins):
         verifier_svg(dessin, str(dessin.relative_to(racine.resolve())), rapport)
     return rapport
