@@ -30,7 +30,7 @@ flowchart TB
     P["Procédé<br/>μ, σ"] --> C["Capabilité :<br/>6σ face à l'IT"]
     C --> CP["Cp : dispersion<br/>seule"]
     C --> CK["Cpk : dispersion<br/>et centrage"]
-    P --> K["Carte de contrôle :<br/>x̄ toutes les heures"]
+    P --> K["Carte de contrôle<br/>x̄ chaque heure"]
     K --> S["Points dans les limites :<br/>procédé stable"]
     K --> A["Point hors limites,<br/>tendance : agir"]
 ```
