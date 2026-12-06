@@ -52,7 +52,12 @@ $m$ est la masse en kg et $\Delta\vec{v}$ la variation du vecteur vitesse pendan
 
 ![1. Deuxième loi : la force qui reste, 500 N, donne au chariot de 200 kg une accélération de 2,5 m/s² dans le même sens. 2. Troisième loi en vue éclatée : la bride appuie sur la pièce avec 400 N, la pièce repousse la bride avec 400 N](img/nwt-lois.svg)
 
-**Ce que cela représente.** Dans le dessin 1, la seule force non compensée est la poussée de 500 N sur un chariot de 200 kg. La vitesse varie donc de $500 / 200 = 2{,}5$ m/s chaque seconde. La flèche verte de la variation de vitesse a la même direction et le même sens que la flèche bleue de la force.
+**Ce que cela représente.**
+
+- **Données.** Dans le dessin 1, la seule force non compensée est la poussée de 500 N sur un chariot de 200 kg.
+- **Méthode.** On divise la force par la masse : $500 / 200 = 2{,}5$.
+- **Résultat.** La vitesse varie de 2,5 m/s chaque seconde.
+- **Interprétation.** La flèche verte de la variation de vitesse a la même direction et le même sens que la flèche bleue de la force.
 
 ## L'équilibre projeté sur deux axes
 
@@ -64,7 +69,12 @@ Chaque force inclinée d'un angle $\theta$ par rapport à l'axe $x$ se projette 
 
 $$F_x = F \cos \theta \qquad F_y = F \sin \theta$$
 
-**Ce que cela représente.** La projection d'une force sur un axe est son « ombre » sur cet axe : c'est le [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) de la force par le vecteur unitaire de l'axe. Sur un plan incliné, on choisit $x$ le long de la pente et $y$ perpendiculaire : le poids est alors la seule force inclinée, et sa projection donne $P \sin \alpha$ le long de la pente et $P \cos \alpha$ contre la pente. Le dessin de l'exemple travaillé le montre.
+**Ce que cela représente.**
+
+- **Données.** Une force et un axe, défini par son vecteur unitaire.
+- **Méthode.** La projection est l'« ombre » de la force sur l'axe : c'est le [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) de la force par le vecteur unitaire.
+- **Résultat.** Sur un plan incliné, avec $x$ le long de la pente, le poids donne $P \sin \alpha$ le long de la pente et $P \cos \alpha$ contre la pente.
+- **Interprétation.** Avec ce choix d'axes, le poids est la seule force inclinée : le dessin de l'exemple travaillé le montre.
 
 ## Le principe des actions réciproques
 
@@ -72,7 +82,11 @@ $$\vec{F}_{A/B} = -\,\vec{F}_{B/A}$$
 
 $\vec{F}_{A/B}$ se lit « force exercée par A sur B ». Le signe moins traduit des sens opposés ; les deux forces ont la même droite d'action.
 
-**Ce que cela représente.** Dans le dessin 2 de la figure des lois, la flèche violette agit sur la pièce, la flèche rouge agit sur la bride. Elles ont la même longueur, des sens opposés, et ne figurent jamais sur le même schéma de forces.
+**Ce que cela représente.**
+
+- **Données.** Dans le dessin 2 de la figure des lois, une bride appuie sur une pièce.
+- **Résultat.** La flèche violette agit sur la pièce, la flèche rouge agit sur la bride : même longueur, sens opposés.
+- **Interprétation.** Ces deux forces s'exercent sur deux objets différents : elles ne figurent jamais sur le même schéma de forces.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -124,7 +138,12 @@ $$R - 460{,}9 = 0 \quad \Rightarrow \quad R = 460{,}9 \text{ N}$$
 
 ![Plan incliné à 20°, échelle 1 cm pour 60 N : le poids P = 490,5 N et ses composantes Px = 167,8 N le long du plan et Py = 460,9 N perpendiculaire ; le vérin pousse avec F = 167,8 N, la réaction vaut R = 460,9 N](img/nwt-graphe-ex.svg)
 
-**Sur le schéma.** Les composantes du poids sont en pointillé violet. La flèche bleue du vérin a la même longueur que $P_x$ et le sens opposé ; la flèche orange de la réaction a la même longueur que $P_y$ et le sens opposé. La réaction, 460,9 N, est plus petite que le poids : sur une pente, le plan ne porte qu'une partie du poids, le vérin retient le reste.
+**Sur le schéma.**
+
+- **Pointillés violets.** Ce sont les composantes du poids.
+- **Flèche bleue.** Le vérin a la même longueur que $P_x$ et le sens opposé.
+- **Flèche orange.** La réaction a la même longueur que $P_y$ et le sens opposé : 460,9 N, moins que le poids.
+- **Interprétation.** Sur une pente, le plan ne porte qu'une partie du poids ; le vérin retient le reste.
 
 # Pièges classiques
 
@@ -196,7 +215,12 @@ for theta in (0, 30, 45, 60, 75):
 
 ![1. Pièce de 12 kg suspendue par deux élingues à 30° de la verticale : T = 68,0 N chacune, P = 117,7 N. 2. Courbe T = 58,9 / cos θ : 68,0 N à 30°, 83,2 N à 45°, 117,7 N à 60°](img/nwt-graphe-ex1.svg)
 
-**Sur le graphe.** La courbe bleue représente $T = 58{,}9 / \cos\theta$. À 0°, les élingues sont verticales et chacune porte la moitié du poids, 58,9 N (pointillé). La tension monte lentement jusqu'à 30°, puis de plus en plus vite : 83,2 N à 45°, 117,7 N à 60°. Vers 90°, elle deviendrait infinie : deux élingues presque horizontales ne peuvent pas porter une charge.
+**Sur le graphe.**
+
+- **Courbe bleue.** Elle représente $T = 58{,}9 / \cos\theta$.
+- **À 0°.** Les élingues sont verticales et chacune porte la moitié du poids, 58,9 N (pointillé).
+- **Au-delà.** La tension monte lentement jusqu'à 30°, puis de plus en plus vite : 83,2 N à 45°, 117,7 N à 60°.
+- **Interprétation.** Vers 90°, elle deviendrait infinie : deux élingues presque horizontales ne peuvent pas porter une charge.
 
 ## Exercice 2 — Un vérin qui lance un chariot
 
@@ -251,15 +275,17 @@ print(f"Δv/Δt = {dv_dt} m/s² ; v(2 s) = {v:.2f} m/s ; d = {d:.2f} m")
 
 ![Vitesse v = 2,5 t du chariot : droite par l'origine, 5 m/s à t = 2 s ; l'aire du triangle sous la droite vaut 5 m](img/nwt-graphe-ex2.svg)
 
-**Sur le graphe.** La droite bleue est $v = 2{,}5\,t$ : sa pente est la variation de vitesse par seconde. L'aire bleue sous la droite est un triangle de base 2 s et de hauteur 5 m/s :
+**Sur le graphe.**
 
-$$\mathcal{A} = \frac{1}{2} \times 2 \times 5 = 5 \text{ m}$$
-
-C'est la distance parcourue. Cette lecture de l'aire sera généralisée par les [intégrales](../../mathematiques/fil-1-linearite/integrales.md) en Terminale.
+- **Droite bleue.** Elle a pour équation $v = 2{,}5\,t$ : sa pente est la variation de vitesse par seconde.
+- **Aire bleue.** C'est un triangle de base 2 s et de hauteur 5 m/s ; son aire vaut la moitié du produit, soit 5 m.
+- **Interprétation.** Cette aire est la distance parcourue ; cette lecture sera généralisée par les [intégrales](../../mathematiques/fil-1-linearite/integrales.md) en Terminale.
 
 ## Exercice 3 — L'effort de coupe et la butée (exercice pivot : usinage)
 
-Une pièce de 8 kg est fraisée sur la table d'une fraiseuse. Une bride l'appuie sur la table avec 400 N. La fraise exerce sur la pièce un effort de coupe de 600 N horizontal (vers la droite) et de 200 N vertical (vers le bas). Une butée fixée à la table retient la pièce à droite. On néglige les frottements.
+Une pièce de 8 kg est fraisée sur la table d'une fraiseuse. Une bride l'appuie sur la table avec 400 N.
+
+La fraise exerce sur la pièce un effort de coupe de 600 N horizontal (vers la droite) et de 200 N vertical (vers le bas). Une butée fixée à la table retient la pièce à droite. On néglige les frottements.
 
 ![Pièce de 8 kg bridée sur la table de la fraiseuse ; la bride appuie avec 400 N, la butée est à droite, la fraise avance de gauche à droite](img/nwt-montage.svg)
 
@@ -282,7 +308,9 @@ Une pièce de 8 kg est fraisée sur la table d'une fraiseuse. Une bride l'appuie
 
    $$R = 78{,}5 + 400 + 200 = 678{,}5 \text{ N}$$
 
-4. Sans butée, rien ne compenserait les 600 N horizontaux (les frottements étant négligés) : d'après la deuxième loi, la vitesse de la pièce augmenterait vers la droite. En pratique, c'est le frottement sous la bride et sur la table qui la retiendrait, ou pas : le cours de Terminale permettra de le chiffrer. La règle de montage reste : **une butée en face de chaque direction d'effort de coupe**.
+4. Sans butée, rien ne compenserait les 600 N horizontaux (les frottements étant négligés) : d'après la deuxième loi, la vitesse de la pièce augmenterait vers la droite.
+   - En pratique, c'est le frottement sous la bride et sur la table qui la retiendrait, ou pas : le cours de [Terminale](frottement-adherence.md) permet de le chiffrer.
+   - La règle de montage reste : **une butée en face de chaque direction d'effort de coupe**.
 
 ::: demonstration
 
@@ -316,7 +344,11 @@ print(f"butée : B = {B:.1f} N vers la gauche ; table : R = {R:.1f} N vers le ha
 
 ![La pièce isolée et ses six forces à l'échelle 1 cm pour 100 N : effort de coupe 600 N et 200 N, bride 400 N, poids 78,5 N, butée 600 N, réaction de la table 678,5 N](img/nwt-graphe-ex3.svg)
 
-**Sur le schéma.** Sur l'horizontale, la flèche violette de l'effort de coupe et la flèche rouge de la butée ont la même longueur, 600 N. Sur la verticale, la flèche verte de la table (678,5 N) est aussi longue que les trois flèches vers le bas mises bout à bout : 400 + 200 + 78,5. Le poids est la plus petite des forces : dans un montage d'usinage, ce sont les efforts de coupe et de bridage qui dimensionnent les appuis, pas le poids de la pièce.
+**Sur le schéma.**
+
+- **Horizontale.** La flèche violette de l'effort de coupe et la flèche rouge de la butée ont la même longueur, 600 N.
+- **Verticale.** La flèche verte de la table, 678,5 N, est aussi longue que les trois flèches vers le bas mises bout à bout : 400 + 200 + 78,5.
+- **Interprétation.** Le poids est la plus petite des forces : ce sont les efforts de coupe et de bridage qui dimensionnent les appuis.
 
 # Ce qu'il faut retenir
 
