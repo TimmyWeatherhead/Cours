@@ -9,13 +9,17 @@ resume: cos(a + b) et sin(a + b) vus comme deux rotations enchaînées, les form
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) · **Sert à** : [nombres complexes](nombres-complexes.md) (Tle), où ces formules deviennent $e^{ia} \cdot e^{ib} = e^{i(a+b)}$ → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes, point de vue géométrique : formules d'addition et de duplication (aussi en terminale STI2D ; fiche F111 du BUT)
+
 # Ce que la notion représente
 
 ## Un point qui tourne deux fois
 
 Sur le cercle trigonométrique (rayon 1), un point qui a tourné d'un angle $a$ depuis $(1 \,; 0)$ se trouve en $(\cos a \,; \sin a)$ : le cosinus est sa projection sur l'axe horizontal, le sinus sa projection sur l'axe vertical.
 
-Faisons-le tourner une deuxième fois, d'un angle $b$. Il arrive au même endroit qu'après une seule rotation de $a + b$, donc en $(\cos(a + b) \,; \sin(a + b))$. La question des formules d'addition est simple : **peut-on calculer ces nouvelles projections à partir de $\cos a$, $\sin a$, $\cos b$ et $\sin b$ ?** La réponse est oui, et c'est très utile : on connaît les valeurs exactes pour 30°, 45° et 60°, et les formules en donnent beaucoup d'autres.
+Faisons-le tourner une deuxième fois, d'un angle $b$. Il arrive au même endroit qu'après une seule rotation de $a + b$, donc en $(\cos(a + b) \,; \sin(a + b))$.
+
+La question des formules d'addition est simple : **peut-on calculer ces nouvelles projections à partir de $\cos a$, $\sin a$, $\cos b$ et $\sin b$ ?** La réponse est oui. On connaît les valeurs exactes pour 30°, 45° et 60°, et les formules en donnent beaucoup d'autres.
 
 ```mermaid
 flowchart TB
@@ -26,22 +30,26 @@ flowchart TB
 
 ## Les angles s'additionnent, les cosinus non
 
-Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux, et on le voit tout de suite : un cosinus ne dépasse jamais 1, alors que $\cos 0 + \cos 0 = 2$. Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux : un cosinus ne dépasse jamais 1, alors que $\cos 0 + \cos 0 = 2$.
 
-## Une rotation est une machine linéaire
+Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
 
-Pour trouver la formule, il suffit de savoir ce que la rotation de $b$ fait aux deux flèches de base (dessin 2 ci-dessous) :
+## Une rotation conserve les combinaisons de vecteurs
 
-- la flèche $(1 \,; 0)$ tourne de $b$ et devient $(\cos b \,; \sin b)$ ;
-- la flèche $(0 \,; 1)$, qui est un quart de tour plus loin, devient $(-\sin b \,; \cos b)$.
+Pour trouver la formule, il suffit de savoir ce que la rotation d'angle $b$ fait aux deux vecteurs de la base orthonormée $(\vec{\imath}, \vec{\jmath})$ (dessin 2 ci-dessous) :
 
-Or le point de départ s'écrit avec ces deux flèches : $(\cos a \,; \sin a)$, c'est « $\cos a$ fois la première, plus $\sin a$ fois la deuxième ». Une rotation **respecte** ce genre de combinaison : tourner une somme de flèches, c'est faire la somme des flèches tournées. On l'a vu en [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) : c'est ce qu'on appelle une transformation **linéaire**.
+- le vecteur $\vec{\imath}(1 \,; 0)$ tourne de $b$ et devient le vecteur de coordonnées $(\cos b \,; \sin b)$ ;
+- le vecteur $\vec{\jmath}(0 \,; 1)$, qui est un quart de tour plus loin, devient le vecteur de coordonnées $(-\sin b \,; \cos b)$.
+
+Or le vecteur $\overrightarrow{OM}(\cos a \,; \sin a)$ s'écrit $\cos a\,\vec{\imath} + \sin a\,\vec{\jmath}$. Une rotation **conserve** ce genre de combinaison : l'image d'une somme de vecteurs est la somme des images. On l'a vu en [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) : c'est ce qu'on appelle une transformation **linéaire**.
 
 ![1. Sur le cercle trigonométrique, le point part de (1 ; 0), tourne de a jusqu'à (cos a ; sin a), puis de b jusqu'à (cos(a+b) ; sin(a+b)), dont on lit les projections. 2. La rotation de b envoie la flèche (1 ; 0) sur (cos b ; sin b) et la flèche (0 ; 1) sur (−sin b ; cos b)](img/formules-addition-rotations.svg)
 
 ## Deux vibrations font une seule vibration
 
-La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière s'écrit $A\cos(\omega t)$ ou $B\sin(\omega t)$ : une sinusoïde d'amplitude $A$ ou $B$ et de pulsation $\omega$. Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Elles disent surtout que la nouvelle amplitude n'est pas la somme des deux.
+La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière s'écrit $A\cos(\omega t)$ ou $B\sin(\omega t)$ : une sinusoïde d'amplitude $A$ ou $B$ et de pulsation $\omega$.
+
+Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Et la nouvelle amplitude n'est pas la somme des deux.
 
 > **À retenir** : $\cos(a + b)$ n'est **pas** $\cos a + \cos b$. Les angles s'additionnent, les cosinus non : il faut la formule, qui mélange les cos et les sin des deux angles.
 
@@ -49,7 +57,7 @@ La deuxième utilité des formules est moins visible et plus importante en méca
 
 ## Addition : la démonstration en une ligne
 
-On applique la rotation de $b$ au point $(\cos a \,; \sin a)$, écrit avec les deux flèches de base :
+On applique la rotation d'angle $b$ au vecteur $\cos a\,\vec{\imath} + \sin a\,\vec{\jmath}$, en remplaçant chaque vecteur de base par son image :
 
 $$\cos a \begin{pmatrix} \cos b \\ \sin b \end{pmatrix} + \sin a \begin{pmatrix} -\sin b \\ \cos b \end{pmatrix} = \begin{pmatrix} \cos a \cos b - \sin a \sin b \\ \cos a \sin b + \sin a \cos b \end{pmatrix}$$
 
@@ -59,15 +67,19 @@ $$\cos(a + b) = \cos a \cos b - \sin a \sin b$$
 
 $$\sin(a + b) = \sin a \cos b + \cos a \sin b$$
 
-Le signe **moins** dans le cosinus vient de la flèche $(-\sin b \,; \cos b)$ : en tournant, la deuxième flèche part vers la gauche.
+Le signe **moins** dans le cosinus vient du vecteur $(-\sin b \,; \cos b)$ : en tournant, le vecteur $\vec{\jmath}$ part vers la gauche.
 
 ![1. Sur le cercle de rayon 1, a = 30° puis b = 45° : le point de a + b = 75° a pour abscisse cos 75° = 0,612 − 0,354 = 0,259. 2. cos² a oscille entre 0 et 1 autour de ½ et coïncide avec (1 + cos 2a)/2. 3. 3 cos ωt + 4 sin ωt : flèches 3 et 4 bout à bout, résultante R = 5 à φ = 53,1°](img/formules-addition-formules.svg)
 
-**Ce que cela représente.** Panneau 1 du dessin : sur le cercle de rayon 1, la flèche bleue fait l'angle $a = 30°$, puis on tourne encore de $b = 45°$ (arc violet). La flèche orange arrive à $75°$, et son cosinus est l'abscisse de son pied, en pointillés. La formule le calcule sans rapporteur :
+**Ce que cela représente.**
 
-$$\cos 75° = \cos 30° \cos 45° - \sin 30° \sin 45° = 0{,}612 - 0{,}354 = 0{,}259$$
+- **Données.** Panneau 1 du dessin : sur le cercle de rayon 1, la flèche bleue fait l'angle $a = 30°$, puis on tourne encore de $b = 45°$ (arc violet) ; la flèche orange arrive à $75°$.
+- **Méthode.** $75° = 30° + 45°$ : le cosinus de $75°$, abscisse du pied de la flèche orange, se calcule par la formule d'addition, sans rapporteur.
+- **Résultat.** On obtient :
 
-Le point a bien reculé vers l'axe vertical : $0{,}259$ est plus petit que $\cos 30° = 0{,}866$. C'est le « moins » de la formule qui fait reculer le point.
+  $$\cos 75° = \cos 30° \cos 45° - \sin 30° \sin 45° = 0{,}612 - 0{,}354 = 0{,}259$$
+
+- **Interprétation.** $0{,}259 < \cos 30° = 0{,}866$ : le point a reculé vers l'axe vertical. C'est le « moins » de la formule qui le fait reculer.
 
 ## Soustraction
 
@@ -85,7 +97,7 @@ $$\sin 2a = 2 \sin a \cos a$$
 
 $$\cos 2a = \cos^2 a - \sin^2 a$$
 
-Comme $\cos^2 a + \sin^2 a = 1$ (Pythagore sur le cercle de rayon 1), on peut remplacer l'un des deux carrés par l'autre, ce qui donne deux autres écritures utiles :
+Comme $\cos^2 a + \sin^2 a = 1$ (relation vue en Première sur le cercle trigonométrique), on peut remplacer l'un des deux carrés par l'autre, ce qui donne deux autres écritures utiles :
 
 $$\cos 2a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$$
 
@@ -93,7 +105,12 @@ En les retournant, on obtient la **linéarisation**, qui remplace un carré par 
 
 $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
 
-**Ce que cela représente.** Panneau 2 du dessin : la courbe bleue $\cos^2 a$ ne descend jamais sous 0, car un carré est positif. Elle oscille entre 0 et 1, deux fois par tour, autour de la ligne verte $\frac{1}{2}$. La courbe orange en pointillés, $\frac{1 + \cos 2a}{2}$, se pose exactement dessus : c'est la même fonction, écrite sans carré. Sa valeur moyenne, $\frac{1}{2}$, se lit directement, et c'est elle qui donne la puissance moyenne d'un signal.
+**Ce que cela représente.**
+
+- **Données.** Panneau 2 du dessin : la courbe bleue $\cos^2 a$, la courbe orange en pointillés $\dfrac{1 + \cos 2a}{2}$ et la ligne verte $y = \dfrac{1}{2}$.
+- **Méthode.** Un carré est positif : $0 \leq \cos^2 a \leq 1$ ; la courbe oscille deux fois par tour autour de $\dfrac{1}{2}$.
+- **Résultat.** La courbe orange se pose exactement sur la bleue : $\cos^2 a = \dfrac{1 + \cos 2a}{2}$, la même fonction écrite sans carré.
+- **Interprétation.** La valeur moyenne, $\dfrac{1}{2}$, se lit directement : c'est elle qui donne la puissance moyenne d'un signal.
 
 ## Somme de deux sinusoïdes de même pulsation
 
@@ -105,7 +122,7 @@ Pour que ce soit égal à $A\cos(\omega t) + B\sin(\omega t)$ à chaque instant,
 
 $$R\cos\varphi = A \qquad R\sin\varphi = B$$
 
-Ce sont les coordonnées d'un point à la distance $R$ de l'origine, dans la direction $\varphi$. Par Pythagore :
+Ce sont les coordonnées d'un point à la distance $R$ de l'origine, dans la direction $\varphi$. D'après le théorème de Pythagore :
 
 $$R = \sqrt{A^2 + B^2}$$
 
@@ -113,11 +130,15 @@ $$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = \frac{B}{R}$$
 
 Image à garder : chaque vibration est une **flèche** (longueur = amplitude, direction = phase), et la somme des vibrations est la somme des flèches. On appelle cela la représentation de **Fresnel**.
 
-**Ce que cela représente.** Panneau 3 du dessin : la vibration $3\cos(\omega t) + 4\sin(\omega t)$. La flèche bleue $A = 3$ est posée à l'horizontale, la flèche violette $B = 4$ part de son bout, vers le haut. La flèche orange qui va de l'origine au bout de la violette est la vibration totale :
+**Ce que cela représente.**
 
-$$R = \sqrt{3^2 + 4^2} = \sqrt{25} = 5$$
+- **Données.** Panneau 3 du dessin : la vibration $3\cos(\omega t) + 4\sin(\omega t)$ ; la flèche bleue $A = 3$ est horizontale, la flèche violette $B = 4$ part de son bout, vers le haut.
+- **Méthode.** La flèche orange, de l'origine au bout de la violette, est la vibration totale : l'hypoténuse d'un triangle rectangle, donc $R^2 = A^2 + B^2$.
+- **Résultat.** On obtient :
 
-Sa direction donne la phase : $\cos\varphi = 0{,}6$ et $\sin\varphi = 0{,}8$, soit $\varphi \approx 53{,}1°$. Deux vibrations d'amplitude 3 et 4 ne font donc pas 7, mais 5 : elles ne culminent pas au même instant.
+  $$R = \sqrt{3^2 + 4^2} = \sqrt{25} = 5 \qquad \cos\varphi = \frac{3}{5} = 0{,}6 \qquad \sin\varphi = \frac{4}{5} = 0{,}8 \qquad \varphi \approx 53{,}1°$$
+
+- **Interprétation.** Deux vibrations d'amplitude 3 et 4 ne font pas 7, mais 5 : elles ne culminent pas au même instant.
 
 | Formule | Ce qu'elle fait | Exemple GMP |
 |---|---|---|
@@ -126,7 +147,7 @@ Sa direction donne la phase : $\cos\varphi = 0{,}6$ et $\sin\varphi = 0{,}8$, so
 | linéarisation | supprimer un carré | puissance moyenne d'un signal |
 | somme de sinusoïdes | deux vibrations → une seule | amplitude réelle d'une machine |
 
-Ces formules se voient en Terminale selon les options suivies, et reviennent au BUT avec les fonctions trigonométriques (F111) et les vibrations.
+En Terminale, ces formules sont au programme de l'option **mathématiques expertes** et de la voie **STI2D** ; elles ne font pas partie de la spécialité seule. Elles reviennent au BUT avec les fonctions trigonométriques (fiche F111) et les vibrations.
 
 # Le lien dans le fil rouge
 
@@ -164,19 +185,18 @@ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit a
 
 ![1. Sur le cercle trigonométrique, les rayons à 45°, 30° et 15° ; l'angle de 15° est l'écart entre 45° et 30°, et son point a pour abscisse 0,966. 2. La courbe de cos de 0 à 90°, avec cos 15° ≈ 0,966, cos 30° ≈ 0,866 et cos 45° ≈ 0,707 ; la barre grise montre cos 45° − cos 30° ≈ −0,159](img/formules-addition-graphe-ex.svg)
 
-**Sur le graphe.** À gauche, le rayon vert à 15° est l'écart entre le rayon bleu (45°) et le rayon orange (30°). Son point est presque sur l'axe horizontal ; son abscisse, $\cos 15° \approx 0{,}966$, est proche de 1. À droite, la courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs : $0{,}966$,
+**Sur le graphe.**
 
-$$\cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866$$
+- **Panneau 1.** Le rayon vert à $15° = 45° - 30°$ est l'écart entre le rayon bleu (45°) et le rayon orange (30°) ; son point est presque sur l'axe horizontal, $\cos 15° \approx 0{,}966$.
+- **Panneau 2.** La courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs :
 
-et
+  $$\cos 15° \approx 0{,}966 \qquad \cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866 \qquad \cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$$
 
-$$\cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$$
+- **Barre grise.** La « formule » fausse donnerait :
 
-La « formule » fausse $\cos 45° - \cos 30°$ donnerait
+  $$\cos 45° - \cos 30° \approx 0{,}707 - 0{,}866 \approx -0{,}159$$
 
-$$0{,}707 - 0{,}866 \approx -0{,}159$$
-
-un nombre **négatif** (la barre grise), alors que la courbe est au-dessus de l'axe sur tout l'intervalle. On ne soustrait pas les cosinus : il faut la formule complète.
+- **Interprétation.** Ce nombre est **négatif**, alors que la courbe est au-dessus de l'axe sur tout l'intervalle : on ne soustrait pas les cosinus, il faut la formule complète.
 
 # Pièges classiques
 
@@ -208,13 +228,65 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
    $$\cos 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
+   On multiplie les fractions, puis on met au même dénominateur :
+
    $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
+
+::: demonstration
+
+**Données.** $\cos 45° = \sin 45° = \frac{\sqrt{2}}{2}$ ; $\cos 30° = \frac{\sqrt{3}}{2}$ ; $\sin 30° = \frac{1}{2}$.
+
+**On cherche.** Les valeurs exactes de $\sin 75°$ et $\cos 75°$.
+
+**Étape 1, décomposer l'angle.** $75° = 45° + 30°$, somme de deux angles dont on connaît les valeurs exactes.
+
+**Étape 2, le sinus.** D'après la formule d'addition $\sin(a + b) = \sin a \cos b + \cos a \sin b$ :
+
+$$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30°$$
+
+On remplace par les valeurs remarquables $\sin 45° = \cos 45° = \dfrac{\sqrt{2}}{2}$, $\cos 30° = \dfrac{\sqrt{3}}{2}$ et $\sin 30° = \dfrac{1}{2}$ :
+
+$$\sin 75° = \frac{\sqrt{2}}{2} \times \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \times \frac{1}{2}$$
+
+On multiplie les fractions : $\sqrt{2} \times \sqrt{3} = \sqrt{6}$ et $2 \times 2 = 4$ ; puis on met au même dénominateur.
+
+$$\sin 75° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+
+**Étape 3, le cosinus.** D'après la formule $\cos(a + b) = \cos a \cos b - \sin a \sin b$ :
+
+$$\cos 75° = \cos 45° \cos 30° - \sin 45° \sin 30°$$
+
+On remplace par les mêmes valeurs remarquables, puis on multiplie les fractions :
+
+$$\cos 75° = \frac{\sqrt{6}}{4} - \frac{\sqrt{2}}{4} = \frac{\sqrt{6} - \sqrt{2}}{4}$$
+
+**Conclusion.** Les valeurs exactes sont :
+
+$$\sin 75° = \frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}966$$
+
+et
+
+$$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
+
+:::
+
+```python run
+from math import sin, cos, sqrt, radians
+
+print(f"sin 75° = {sin(radians(75)):.4f} ; (√6 + √2)/4 = {(sqrt(6) + sqrt(2)) / 4:.4f}")
+print(f"cos 75° = {cos(radians(75)):.4f} ; (√6 − √2)/4 = {(sqrt(6) - sqrt(2)) / 4:.4f}")
+```
 
 On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur somme fait 90°) échangent sinus et cosinus, car tourner de 90° échange les deux axes.
 
 ![Sur le cercle trigonométrique, le point à 75° a pour coordonnées (0,259 ; 0,966) et le point à 15° a pour coordonnées (0,966 ; 0,259) : ils sont symétriques par rapport à la diagonale y = x](img/formules-addition-graphe-ex1.svg)
 
-**Sur le graphe.** Le point à 75° (orange) a pour abscisse $\cos 75° \approx 0{,}259$ et pour ordonnée $\sin 75° \approx 0{,}966$. Le point à 15° (bleu) a les mêmes nombres, échangés. Les deux points sont symétriques par rapport à la diagonale $y = x$, qui fait 45° : 75° est à $75 - 45 = 30°$ au-dessus d'elle, 15° est à $45 - 15 = 30°$ en dessous. Une symétrie par rapport à cette diagonale échange abscisse et ordonnée, donc cosinus et sinus.
+**Sur le graphe.**
+
+- **Point orange.** À 75° : $(\cos 75° \,;\, \sin 75°) \approx (0{,}259 \,;\, 0{,}966)$.
+- **Point bleu.** À 15° : $(\cos 15° \,;\, \sin 15°) \approx (0{,}966 \,;\, 0{,}259)$, les mêmes nombres échangés.
+- **Diagonale.** La droite $y = x$ fait 45° : $75 - 45 = 30°$ au-dessus, $45 - 15 = 30°$ en dessous.
+- **Interprétation.** Les deux points sont symétriques par rapport à la diagonale, qui échange abscisse et ordonnée, donc cosinus et sinus.
 
 ## Exercice 2 — Duplication
 
@@ -242,13 +314,59 @@ Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\c
 
 On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le sinus ne double pas quand l'angle double.
 
+::: demonstration
+
+**Données.** $a$ est un angle aigu et $\cos a = 0{,}8$.
+
+**On cherche.** $\sin a$, $\sin 2a$ et $\cos 2a$.
+
+**Étape 1, le sinus.** Pour tout réel $a$, $\cos^2 a + \sin^2 a = 1$, donc :
+
+$$\sin^2 a = 1 - \cos^2 a$$
+
+On remplace $\cos^2 a$ par $0{,}8^2 = 0{,}64$ :
+
+$$\sin^2 a = 1 - 0{,}64 = 0{,}36$$
+
+L'angle $a$ est aigu, donc $\sin a > 0$ et :
+
+$$\sin a = \sqrt{0{,}36} = 0{,}6$$
+
+**Étape 2, le sinus double.** D'après la formule de duplication :
+
+$$\sin 2a = 2 \sin a \cos a$$
+
+On remplace $\sin a$ et $\cos a$ par leurs valeurs :
+
+$$\sin 2a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$$
+
+**Étape 3, le cosinus double.** D'après la formule de duplication :
+
+$$\cos 2a = \cos^2 a - \sin^2 a$$
+
+On remplace $\cos^2 a$ et $\sin^2 a$ par leurs valeurs :
+
+$$\cos 2a = 0{,}64 - 0{,}36 = 0{,}28$$
+
+**Conclusion.** $\sin a = 0{,}6$, $\sin 2a = 0{,}96$ et $\cos 2a = 0{,}28$.
+
+:::
+
+```python run
+from math import acos, sin, cos
+
+a = acos(0.8)  # l'angle aigu dont le cosinus vaut 0,8 (en radians)
+print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):.2f}")
+```
+
 ![Sur le cercle trigonométrique, l'angle a d'environ 36,9° a pour point (0,8 ; 0,6) ; l'angle 2a d'environ 73,7° a pour point (0,28 ; 0,96)](img/formules-addition-graphe-ex2.svg)
 
-**Sur le graphe.** L'angle $a$ se retrouve à partir de son cosinus :
+**Sur le graphe.**
 
-$$a = \arccos 0{,}8 \approx 36{,}9° \qquad 2a \approx 73{,}7°$$
-
-Le point bleu, à l'angle $a$, a pour coordonnées $(0{,}8 \,; 0{,}6)$ ; le point orange, à l'angle $2a$, a pour coordonnées $(0{,}28 \,; 0{,}96)$, les valeurs calculées. En doublant l'angle, le point monte le long du cercle, mais son ordonnée ne peut pas dépasser 1 : elle passe de 0,6 à 0,96, pas à 1,2. Le dessin montre pourquoi le sinus ne double pas.
+- **Angle $a$.** La calculatrice donne, à partir de $\cos a = 0{,}8$ : $a \approx 36{,}9°$, donc $2a \approx 73{,}7°$.
+- **Point bleu.** À l'angle $a$ : $(0{,}8 \,;\, 0{,}6)$.
+- **Point orange.** À l'angle $2a$ : $(0{,}28 \,;\, 0{,}96)$, les valeurs calculées.
+- **Interprétation.** En doublant l'angle, le point monte le long du cercle, mais son ordonnée reste $\leq 1$ : elle passe de 0,6 à 0,96, pas à $2 \times 0{,}6 = 1{,}2$. Le sinus ne double pas.
 
 ## Exercice 3 — Deux vibrations sur une machine (exercice pivot : maintenance)
 
@@ -270,7 +388,7 @@ Le point bleu, à l'angle $a$, a pour coordonnées $(0{,}8 \,; 0{,}6)$ ; le poin
 
    $$\cos\varphi = \frac{3}{5} = 0{,}6 \qquad \sin\varphi = \frac{4}{5} = 0{,}8$$
 
-   Le sinus est positif, l'angle est donc entre 0° et 180°, et $\varphi = \arccos 0{,}6 \approx 53{,}1°$. D'où :
+   Le sinus est positif, l'angle est donc entre 0° et 180°, et la calculatrice donne $\varphi \approx 53{,}1°$. D'où :
 
    $$x(t) = 5\cos(\omega t - 53{,}1°)$$
 
@@ -280,7 +398,10 @@ Le point bleu, à l'angle $a$, a pour coordonnées $(0{,}8 \,; 0{,}6)$ ; le poin
 
    $$5\cos(\omega t - \varphi) = 3\cos(\omega t) + 4\sin(\omega t) \;✓$$
 
-2. **Amplitude : 5 µm.** Le cosinus et le sinus sont **déphasés** d'un quart de période : quand l'un est à son maximum, l'autre passe par zéro (dessin 2). Les deux maximums n'arrivent jamais en même temps, donc la somme ne monte jamais à 7. Dans le dessin 3, les deux vibrations sont deux flèches perpendiculaires : elles s'ajoutent comme les côtés d'un triangle rectangle (Pythagore), pas comme des nombres.
+2. **Amplitude : 5 µm.**
+
+   - **Déphasage.** Le cosinus et le sinus sont **déphasés** d'un quart de période : quand l'un est à son maximum, l'autre passe par zéro (dessin 2). La somme ne monte donc jamais à 7.
+   - **Flèches.** Dans le dessin 3, les deux vibrations sont deux flèches perpendiculaires : elles s'ajoutent comme les côtés d'un triangle rectangle, $\sqrt{3^2 + 4^2} = 5$, pas comme des nombres.
 
 3. **En phase.** Si $x_2 = 4\cos(\omega t)$, les deux maximums tombent en même temps, les flèches sont dans la même direction et
 
@@ -290,9 +411,60 @@ Le point bleu, à l'angle $a$, a pour coordonnées $(0{,}8 \,; 0{,}6)$ ; le poin
 
    **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie.** C'est pourquoi l'analyse vibratoire mesure les phases, pas seulement les amplitudes, et pourquoi on équilibre un rotor en ajoutant une masse placée **à l'opposé** du balourd.
 
+::: demonstration
+
+**Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t)$, en µm.
+
+**On cherche.** $R > 0$ et $\varphi$ tels que $x_1(t) + x_2(t) = R\cos(\omega t - \varphi)$ pour tout $t$.
+
+**Étape 1, développer la forme cherchée.** D'après la formule $\cos(a - b) = \cos a \cos b + \sin a \sin b$ :
+
+$$R\cos(\omega t - \varphi) = R\cos\varphi\,\cos(\omega t) + R\sin\varphi\,\sin(\omega t)$$
+
+**Étape 2, identifier les coefficients.** L'égalité doit être vraie pour tout $t$, donc :
+
+$$R\cos\varphi = 3 \qquad R\sin\varphi = 4$$
+
+**Étape 3, l'amplitude.** On élève au carré et on additionne, puis on utilise $\cos^2\varphi + \sin^2\varphi = 1$ :
+
+$$R^2 = 3^2 + 4^2 = 25$$
+
+$R$ est une amplitude, donc positive : on prend la racine carrée, $\sqrt{25} = 5$.
+
+$$R = 5$$
+
+**Étape 4, la phase.**
+
+$$\cos\varphi = \frac{3}{5} = 0{,}6 \qquad \sin\varphi = \frac{4}{5} = 0{,}8$$
+
+Le sinus est positif, donc $\varphi$ est entre 0° et 180° ; la calculatrice donne $\varphi \approx 53{,}1°$.
+
+**Conclusion.** $x(t) = 5\cos(\omega t - 53{,}1°)$ : le capteur mesure une amplitude de 5 µm, et non 7 µm.
+
+:::
+
+```python run
+from math import cos, sin, atan2, sqrt, degrees, radians
+
+R = sqrt(3**2 + 4**2)
+phi = degrees(atan2(4, 3))
+print(f"R = {R:.1f} µm ; φ = {phi:.1f}°")
+# contrôle en quelques instants (ωt en degrés)
+for wt in (0, 53.1, 90, 200):
+    somme = 3 * cos(radians(wt)) + 4 * sin(radians(wt))
+    forme = R * cos(radians(wt - phi))
+    print(f"ωt = {wt:5.1f}° : somme = {somme:6.3f} ; 5 cos(ωt − φ) = {forme:6.3f}")
+```
+
 ![Trois courbes dans le temps : en phase, 7 cos ωt (amplitude 7) ; en quadrature, 3 cos ωt + 4 sin ωt (amplitude 5, maximum en ωt ≈ 53,1°) ; en opposition, −cos ωt (amplitude 1)](img/formules-addition-graphe-ex3.svg)
 
-**Sur le graphe.** Les trois courbes sont tracées à partir de leurs formules, pour $\omega t$ de 0 à 400°. En phase (orange), $3\cos\omega t + 4\cos\omega t = 7\cos\omega t$ : le maximum vaut 7, en $\omega t = 0$. En quadrature (bleu), $3\cos\omega t + 4\sin\omega t = 5\cos(\omega t - 53{,}1°)$ : le maximum vaut 5 et arrive 53,1° plus tard. En opposition (vert), $3\cos\omega t - 4\cos\omega t = -\cos\omega t$ : il ne reste qu'une amplitude de 1, avec un maximum en 180°. Les deux sources sont les mêmes ; seul le déphasage change le résultat.
+**Sur le graphe.**
+
+- **Tracé.** Les trois courbes viennent de leurs formules, pour $\omega t$ de 0 à 400°.
+- **En phase (orange).** $3\cos\omega t + 4\cos\omega t = 7\cos\omega t$ : maximum 7, en $\omega t = 0$.
+- **En quadrature (bleu).** $3\cos\omega t + 4\sin\omega t = 5\cos(\omega t - 53{,}1°)$ : maximum 5, 53,1° plus tard.
+- **En opposition (vert).** $3\cos\omega t - 4\cos\omega t = -\cos\omega t$ : amplitude 1, maximum en 180°.
+- **Interprétation.** Les deux sources sont les mêmes ; seul le déphasage change le résultat.
 
 # Ce qu'il faut retenir
 

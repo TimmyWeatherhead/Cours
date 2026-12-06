@@ -9,21 +9,30 @@ resume: Quand le temps devient continu, la suite géométrique qⁿ devient eᵏ
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [suites et limites](suites-limites.md), [dérivation](derivation-vitesse.md) · **Sert à** : [intégrales](integrales.md), [formules d'addition et complexes](../fil-3-trigonometrie/formules-addition.md) (fil 3), [équations différentielles](equations-differentielles.md), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · fonction logarithme népérien : définition comme réciproque de l'exponentielle, relation fonctionnelle, dérivée, variations, limites ; équations et inéquations · la fonction exponentielle (définition, relation fonctionnelle, dérivée de t ↦ e^(at)) est au programme de spécialité de première (BO n° 14 du 2 avril 2026)
+
 # Ce que la notion représente
 
 ## Du « par bonds » au « en continu »
 
-Une suite géométrique avance **par bonds** : la cadence est multipliée par 1,08 à chaque heure pile, la valeur d'une machine par 0,88 à chaque anniversaire. Mais beaucoup de phénomènes d'atelier évoluent **à chaque instant** : une pièce qui refroidit, un réservoir qui fuit, une population de bactéries dans un fluide de coupe. Il n'y a plus d'escalier, mais une courbe lisse.
+Une suite géométrique avance **par bonds** : la cadence est multipliée par 1,08 à chaque heure pile, la valeur d'une machine par 0,88 à chaque anniversaire.
+
+Mais beaucoup de phénomènes d'atelier évoluent **à chaque instant** : une pièce qui refroidit, un réservoir qui fuit, une population de bactéries dans un fluide de coupe. Il n'y a plus d'escalier, mais une courbe lisse.
 
 La fonction **exponentielle** est cette courbe lisse. Le facteur $1{,}08^n$ par heure devient $e^{0{,}077\,t}$, où $t$ peut prendre n'importe quelle valeur, 2 h comme 2 h 17 min. Aux heures entières, les deux donnent exactement la même chose ; entre elles, l'exponentielle remplit les marches.
 
 ## La fonction égale à sa propre dérivée
 
-Le nombre $e \approx 2{,}718$ n'est pas choisi au hasard. La fonction $x \mapsto e^x$ est la **seule** (avec la valeur 1 en 0) dont la pente en chaque point est égale à sa valeur : en $x = 0$, elle vaut 1 et sa tangente a une pente de 1 ; en $x = 1$, elle vaut $e$ et sa pente vaut $e$. Plus elle est haute, plus elle monte vite. C'est la traduction exacte de « la croissance est proportionnelle à ce qu'on a déjà », la règle des pourcentages, mais à chaque instant.
+Le nombre $e \approx 2{,}718$ n'est pas choisi au hasard. La **fonction exponentielle**, notée $\exp$, est définie en première comme l'**unique fonction dérivable sur $\mathbb{R}$ telle que $f' = f$ et $f(0) = 1$** ; on note $e = \exp(1)$ et $\exp(x) = e^x$.
+
+- **Pente = valeur.** Le coefficient directeur de la tangente en chaque point est égal à la valeur : en $x = 0$, $\exp(0) = \exp'(0) = 1$ ; en $x = 1$, $\exp(1) = \exp'(1) = e$.
+- **Sens.** Plus elle est haute, plus elle monte vite : c'est la traduction exacte de « la croissance est proportionnelle à ce qu'on a déjà ».
 
 ## Le logarithme, machine à retrouver le temps
 
-L'exponentielle répond à « combien au bout du temps $t$ ? ». La question inverse est aussi fréquente à l'atelier : « **au bout de combien de temps** la pièce sera-t-elle à 100 °C ? ». Le **logarithme népérien** $\ln$ est la machine inverse : si $y = e^x$, alors $x = \ln y$. Les courbes de $\exp$ et de $\ln$ sont symétriques par rapport à la droite $y = x$.
+L'exponentielle répond à « combien au bout du temps $t$ ? ». La question inverse est aussi fréquente à l'atelier : « **au bout de combien de temps** la pièce sera-t-elle à 100 °C ? ».
+
+Le **logarithme népérien** $\ln$ est la machine inverse (sa **fonction réciproque**, au programme de terminale) : pour tout réel $y > 0$, l'équation $e^x = y$ a une unique solution, notée $x = \ln y$. Les courbes de $\exp$ et de $\ln$ sont symétriques par rapport à la droite $y = x$.
 
 ```mermaid
 flowchart TB
@@ -49,7 +58,12 @@ $$\left(e^{kt}\right)' = k\,e^{kt}$$
 
 L'exponentielle est toujours strictement positive et croissante. Avec un $k$ négatif, $e^{kt}$ décroît vers 0 sans jamais l'atteindre.
 
-**Ce que cela représente.** Panneau 1 du premier dessin : les points de la suite $1{,}08^n$ et la courbe $e^{0{,}077\,t}$ qui passe exactement par eux, car $\ln 1{,}08 \approx 0{,}077$. Panneau 2 : la courbe $e^x$ et ses tangentes en $x = 0$ (pente 1, passe par $(0 \,; 1)$) et en $x = 1$ (pente $e \approx 2{,}72$, passe par $(1 \,; 2{,}72)$) : la pente est égale à la hauteur.
+**Ce que cela représente.**
+
+- **Données.** Panneau 1 : les points de la suite $1{,}08^n$ et la courbe $e^{0{,}077\,t}$. Panneau 2 : la courbe $e^x$ et ses tangentes en $x = 0$ et $x = 1$.
+- **Méthode.** On écrit $1{,}08 = e^{\ln 1{,}08}$, donc $1{,}08^n = e^{n \ln 1{,}08}$ avec $\ln 1{,}08 \approx 0{,}077$.
+- **Résultat.** La courbe passe exactement par les points de la suite ; les tangentes ont pour pentes $\exp'(0) = 1$ et $\exp'(1) = e \approx 2{,}72$.
+- **Interprétation.** La courbe lisse « remplit » l'escalier, et en chaque point la pente est égale à la hauteur.
 
 ![1. La suite 1,08ⁿ en escalier (n de 0 à 9) et la courbe lisse e^(0,077 t) qui passe par tous ses points. 2. La courbe eˣ avec sa tangente en 0 (pente 1) et en 1 (pente e ≈ 2,72) : en chaque point, la pente est égale à la valeur](img/expo-continu.svg)
 
@@ -67,7 +81,12 @@ $$\ln\left(a^n\right) = n \ln a$$
 
 $\ln x$ est négatif pour $0 < x < 1$, positif pour $x > 1$.
 
-**Ce que cela représente.** Les courbes de $e^x$ et de $\ln x$ sont le **reflet** l'une de l'autre dans le miroir $y = x$ : le point $(0 \,; 1)$ de l'exponentielle devient $(1 \,; 0)$ sur le logarithme, $(1 \,; e)$ devient $(e \,; 1)$. Lire $\ln 10 \approx 2{,}30$, c'est lire à l'envers sur l'exponentielle le temps qu'il faut pour monter à 10.
+**Ce que cela représente.**
+
+- **Données.** Les courbes de $e^x$ et de $\ln x$, et la droite $y = x$.
+- **Méthode.** Si $e^a = b$, alors $\ln b = a$ : le point $(a \,; b)$ devient $(b \,; a)$, son reflet dans la droite $y = x$.
+- **Résultat.** $(0 \,; 1)$ devient $(1 \,; 0)$, car $\ln 1 = 0$ ; $(1 \,; e)$ devient $(e \,; 1)$, car $\ln e = 1$.
+- **Interprétation.** Lire $\ln 10 \approx 2{,}30$, c'est lire à l'envers sur l'exponentielle le temps qu'il faut pour monter à 10.
 
 ![Les courbes eˣ et ln x, symétriques par rapport à la droite y = x ; les points (0 ; 1) et (1 ; 0), (1 ; e) et (e ; 1) se correspondent ; ln x est négatif entre 0 et 1](img/expo-ln.svg)
 
@@ -85,11 +104,15 @@ Pour une décroissance, la **demi-vie** est le temps au bout duquel la grandeur 
 
 $$t_{1/2} = \frac{\ln 2}{|k|}$$
 
-**Ce que cela représente.** Avec $k = -0{,}02$ par minute,
+**Ce que cela représente.**
 
-$$t_{1/2} = \frac{0{,}693}{0{,}02} \approx 34{,}7\text{ min}$$
+- **Données.** Une décroissance $100\,e^{-0{,}02\,t}$, avec $k = -0{,}02$ par minute.
+- **Méthode.** On applique la formule de la demi-vie :
 
-Sur le dessin, partant de 100, on lit 50 à 34,7 min, 25 à 69,3 min, 12,5 à 104 min : chaque demi-vie divise par deux, **quel que soit le point de départ**. C'est la marque d'une exponentielle.
+  $$t_{1/2} = \frac{\ln 2}{|k|} = \frac{0{,}693}{0{,}02} \approx 34{,}7 \text{ min}$$
+
+- **Résultat.** On lit 50 à 34,7 min, 25 à $2 \times 34{,}7 = 69{,}3$ min, 12,5 à $3 \times 34{,}7 = 104$ min (dessin).
+- **Interprétation.** Chaque demi-vie divise par deux, **quel que soit le point de départ** : c'est la marque d'une exponentielle.
 
 ![Décroissance 100 × e^(−0,02 t) : 50 à 34,7 min, 25 à 69,3 min, 12,5 à 104 min ; chaque demi-vie de 34,7 min divise la valeur par deux](img/expo-demivie.svg)
 
@@ -151,7 +174,12 @@ $$t = \frac{\ln 9{,}75}{0{,}02} \approx \frac{2{,}277}{0{,}02} \approx 114 \text
 
 ![1. La courbe T(t) = 20 + 780 e^(−0,02 t) pour t de 0 à 240 min, qui tend vers 20 °C ; points (60 ; 255) et (114 ; 100). 2. Le logarithme de l'écart, ln(T − 20) = 6,66 − 0,02 t, est une droite de pente −0,02 : 6,66 au départ, 4,38 quand T = 100 °C](img/expo-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la température chute vite au début (l'écart est grand, donc la pente aussi), puis de plus en plus lentement, et se couche sur l'asymptote de 20 °C. On lit 255 °C à 60 min et 100 °C à 114 min. Panneau 2 : si l'on trace le **logarithme de l'écart**, la courbe devient une **droite** de pente $-0{,}02$, de $\ln 780 \approx 6{,}66$ à $\ln 80 \approx 4{,}38$. C'est ainsi qu'on vérifie, sur des mesures réelles, qu'un refroidissement est exponentiel, et qu'on en trouve $k$ par une [droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md).
+**Sur le graphe.**
+
+- **Panneau 1.** La température chute vite au début (l'écart est grand, donc la pente aussi), puis de plus en plus lentement, vers l'asymptote de 20 °C.
+- **Lectures.** $T(60) = 20 + 780\,e^{-1{,}2} \approx 255$ °C ; $T = 100$ °C à 114 min.
+- **Panneau 2.** Le **logarithme de l'écart**, $\ln(T - 20) = \ln 780 - 0{,}02\,t$, est une **droite** de pente $-0{,}02$, de $\ln 780 \approx 6{,}66$ à $\ln 80 \approx 4{,}38$.
+- **Interprétation.** C'est ainsi qu'on vérifie, sur des mesures réelles, qu'un refroidissement est exponentiel, et qu'on trouve $k$ par une [droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md).
 
 # Pièges classiques
 
@@ -186,9 +214,55 @@ Une cadence croît au taux continu de 8 % par heure : $P(t) = P_0\,e^{0{,}08\,t}
 
    Le doublement continu est un peu plus rapide : 8 % appliqués à chaque instant rapportent un peu plus que 8 % appliqués une fois par heure ($e^{0{,}08} \approx 1{,}0833$, soit +8,33 % par heure).
 
+::: demonstration
+
+**Données.** $P(t) = P_0\,e^{0{,}08\,t}$ en continu ; $P_0 \times 1{,}08^n$ par bonds.
+
+**On cherche.** Les temps de doublement des deux modèles.
+
+**Étape 1.** On cherche $t$ tel que $P(t) = 2P_0$ :
+
+$$P_0\,e^{0{,}08\,t} = 2P_0$$
+
+On divise les deux membres par $P_0$, non nul :
+
+$$e^{0{,}08\,t} = 2$$
+
+On applique $\ln$, réciproque de $\exp$ : $\ln(e^{x}) = x$.
+
+$$0{,}08\,t = \ln 2$$
+
+On divise par 0,08 :
+
+$$t = \frac{\ln 2}{0{,}08} \approx 8{,}66$$
+
+**Étape 2.** Par bonds, on cherche $n$ tel que $1{,}08^n = 2$. On applique $\ln$ aux deux membres, avec $\ln(a^n) = n \ln a$ :
+
+$$n \ln 1{,}08 = \ln 2$$
+
+On divise par $\ln 1{,}08$, positif car $1{,}08 > 1$ :
+
+$$n = \frac{\ln 2}{\ln 1{,}08} \approx 9{,}01$$
+
+**Étape 3.** En une heure, le modèle continu multiplie par $e^{0{,}08} \approx 1{,}0833 > 1{,}08$ : il croît un peu plus vite.
+
+**Conclusion.** La cadence double en 8,66 h environ en continu, contre 9 h environ par bonds de 8 % par heure.
+
+:::
+
+```python run
+from math import exp, log
+print("continu :", round(log(2) / 0.08, 2), "h ; par bonds :", round(log(2) / log(1.08), 2), "h")
+print("coefficient horaire continu :", round(exp(0.08), 4))
+```
+
 ![Les courbes e^(0,08 t) (continu) et les points 1,08ⁿ (par bonds) pour t de 0 à 12 h ; la ligne y = 2 est atteinte à 8,66 h en continu et à 9,0 h par bonds](img/expo-graphe-ex1.svg)
 
-**Sur le graphe.** La courbe continue est toujours un peu au-dessus des points de la suite, et l'écart grandit. Elle coupe la ligne du doublement à 8,66 h ; les points de la suite la franchissent à 9 h. Les deux modèles sont proches pour un petit taux : on choisit celui qui colle au phénomène (bonds ou continu).
+**Sur le graphe.**
+
+- **Courbe et points.** La courbe continue est toujours un peu au-dessus des points de la suite, car $e^{0{,}08} \approx 1{,}0833 > 1{,}08$, et l'écart grandit.
+- **Doublement.** La courbe coupe la ligne $y = 2$ à 8,66 h ; les points la franchissent à 9 h.
+- **Interprétation.** Les deux modèles sont proches pour un petit taux : on choisit celui qui colle au phénomène (bonds ou continu).
 
 ## Exercice 2 — Fuite d'un réservoir d'air
 
@@ -213,9 +287,66 @@ Le réservoir d'air comprimé d'un poste de bridage fuit : la pression suit $p(t
 
    Vérification : $p(38{,}5) = 6\,e^{-0{,}0105 \times 38{,}5} \approx 6 \times 0{,}667 = 4{,}0$ bar ✓.
 
+::: demonstration
+
+**Données.** $p(t) = 6\,e^{-kt}$ ; $p(10) = 5{,}4$ bar ; besoin d'au moins 4 bar.
+
+**On cherche.** $k$, puis la durée pendant laquelle $p(t) \ge 4$.
+
+**Étape 1.** La mesure à 10 min donne :
+
+$$6\,e^{-10k} = 5{,}4$$
+
+On divise les deux membres par 6 :
+
+$$e^{-10k} = 0{,}9$$
+
+On applique $\ln$, réciproque de $\exp$ :
+
+$$-10k = \ln 0{,}9$$
+
+On divise par $-10$ :
+
+$$k = -\frac{\ln 0{,}9}{10} \approx 0{,}01054$$
+
+**Étape 2.** On cherche les $t$ tels que :
+
+$$6\,e^{-kt} \ge 4$$
+
+On divise les deux membres par 6, positif :
+
+$$e^{-kt} \ge \frac{2}{3}$$
+
+La fonction $\ln$ est strictement croissante : elle conserve l'ordre.
+
+$$-kt \ge \ln\frac{2}{3}$$
+
+On divise par $-k$, **négatif** : le sens change ; et $-\ln\frac{2}{3} = \ln\frac{3}{2} = \ln 1{,}5$.
+
+$$t \le \frac{\ln 1{,}5}{k}$$
+
+**Étape 3.** Application numérique :
+
+$$t \le \frac{\ln 1{,}5}{0{,}01054} \approx 38{,}5$$
+
+**Conclusion.** Le taux de fuite vaut environ 0,0105 par minute et l'on peut travailler environ 38,5 min compresseur arrêté.
+
+:::
+
+```python run
+from math import exp, log
+k = -log(0.9) / 10
+t = log(1.5) / k
+print(f"k = {k:.5f} /min ; t = {t:.1f} min ; p(t) = {6 * exp(-k * t):.3f} bar ; p(10) = {6 * exp(-k * 10):.2f} bar")
+```
+
 ![La pression p(t) = 6 e^(−0,0105 t) pour t de 0 à 70 min : 5,4 bar à 10 min (mesure), 4 bar à 38,5 min (minimum des vérins), 3,2 bar à 60 min](img/expo-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux points mesurés (0 ; 6) et (10 ; 5,4) suffisent à fixer toute la courbe. La ligne des 4 bar est coupée à 38,5 min : au-delà, le bridage n'est plus garanti. Une fuite « de 10 % en 10 minutes » ne vide donc pas le réservoir en 100 minutes : la perte ralentit avec la pression.
+**Sur le graphe.**
+
+- **Points mesurés.** $(0 \,; 6)$ et $(10 \,; 5{,}4)$ suffisent à fixer $k$, donc toute la courbe.
+- **Ligne des 4 bar.** Coupée à $t = \ln 1{,}5 / k \approx 38{,}5$ min : au-delà, le bridage n'est plus garanti.
+- **Interprétation.** Une fuite « de 10 % en 10 minutes » ne vide pas le réservoir en 100 minutes : la perte ralentit avec la pression.
 
 ## Exercice 3 — Quand mesurer après traitement thermique ? (exercice pivot : contrôle qualité)
 
@@ -263,9 +394,54 @@ for k in (0.03, 0.025):
     print(f"k = {k} : mesurable après {t_min:.0f} min ; T(90) = {T90:.0f} °C ; T(120) = {T120:.0f} °C")
 ```
 
+::: demonstration
+
+**Données.** $T(t) = 20 + 600\,e^{-kt}$ avec $k = 0{,}03$ puis $k = 0{,}025$ ; mesure possible si $T \le 70$.
+
+**On cherche.** $T(30)$, $T(120)$, l'instant à partir duquel $T \le 70$, et la validité de la règle « 1 h 30 ».
+
+**Étape 1.** Pour $k = 0{,}03$, on remplace $t$ par 30 puis par 120 : $0{,}03 \times 30 = 0{,}9$, donc $T(30) = 20 + 600\,e^{-0{,}9} \approx 20 + 244 = 264$ ; $0{,}03 \times 120 = 3{,}6$, donc $T(120) = 20 + 600\,e^{-3{,}6} \approx 20 + 16 = 36$.
+
+**Étape 2.** Pour tout $k > 0$, on cherche les $t$ tels que :
+
+$$20 + 600\,e^{-kt} \le 70$$
+
+On soustrait 20 aux deux membres, puis on divise par 600 :
+
+$$e^{-kt} \le \frac{50}{600} = \frac{1}{12}$$
+
+La fonction $\ln$ est strictement croissante, et $\ln\frac{1}{12} = -\ln 12$ :
+
+$$-kt \le -\ln 12$$
+
+On divise par $-k$, **négatif** : le sens change.
+
+$$t \ge \frac{\ln 12}{k}$$
+
+**Étape 3.** Pour $k = 0{,}03$, la condition donne $t \ge \ln 12 / 0{,}03 \approx 82{,}8$ min ; 90 min conviennent ($T(90) \approx 60$).
+
+**Étape 4.** Pour $k = 0{,}025$, elle donne $t \ge \ln 12 / 0{,}025 \approx 99{,}4$ min ; 90 min ne conviennent pas ($T(90) \approx 83$), 120 min conviennent ($T(120) \approx 50$).
+
+**Conclusion.** On peut mesurer après 83 min pour les arbres habituels et après 100 min pour les arbres massifs ; la règle « 1 h 30 » ne tient plus pour les seconds, et la consigne de 2 h convient aux deux.
+
+:::
+
+```python run
+from math import exp, log
+T = lambda t, k: 20 + 600 * exp(-k * t)
+print("k = 0,03 : T(30) =", round(T(30, 0.03)), "°C ; T(120) =", round(T(120, 0.03)), "°C")
+for k in (0.03, 0.025):
+    print(f"k = {k} : seuil {log(12) / k:.1f} min ; T(90) = {T(90, k):.0f} °C ; T(120) = {T(120, k):.0f} °C")
+```
+
 ![1. Refroidissement T(t) = 20 + 600 e^(−k t) pour k = 0,03 (arbres habituels) et k = 0,025 (arbres massifs), t de 0 à 180 min. 2. Zoom de 60 à 150 min : ligne des 70 °C coupée à 83 min et à 99 min ; à 90 min : 60 °C et 83 °C ; à 120 min : 36 °C et 50 °C](img/expo-graphe-ex3.svg)
 
-**Sur le graphe.** Panneau 1 : les deux courbes partent de 620 °C et descendent vers 20 °C ; tout se joue dans le rectangle violet, agrandi au panneau 2. La ligne des 70 °C est coupée à 83 min pour les arbres habituels, à 99 min pour les massifs. La verticale « 1 h 30 » passe sous la ligne pour les premiers, mais **au-dessus** pour les seconds (83 °C) : la règle d'habitude échoue dès que la pièce change. La verticale « 2 h » est sous la ligne pour les deux.
+**Sur le graphe.**
+
+- **Panneau 1.** Les deux courbes partent de 620 °C et descendent vers 20 °C ; tout se joue dans le rectangle violet, agrandi au panneau 2.
+- **Ligne des 70 °C.** Coupée à $\ln 12 / 0{,}03 \approx 83$ min pour les arbres habituels, à $\ln 12 / 0{,}025 \approx 99$ min pour les massifs.
+- **Verticale « 1 h 30 ».** Sous la ligne pour les premiers, **au-dessus** pour les seconds ($T(90) \approx 83$ °C).
+- **Interprétation.** La règle d'habitude échoue dès que la pièce change ; la verticale « 2 h » est sous la ligne pour les deux.
 
 **Décision : fixer la consigne à 2 h d'attente (36 °C et 50 °C), et pour toute nouvelle pièce, calculer $t = \frac{\ln 12}{k}$ à partir d'une courbe de refroidissement mesurée, plutôt que d'appliquer la règle des 1 h 30.**
 
