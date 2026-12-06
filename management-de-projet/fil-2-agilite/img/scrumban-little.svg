@@ -18,7 +18,7 @@
   <line x1="100" y1="420" x2="860" y2="60" stroke="#1f2937" stroke-width="2.5"/>
 
   <circle cx="733" cy="120" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
-  <text x="745" y="112" font-size="13" fill="#ea580c" font-weight="bold">Sprint 13 : WIP 15 ; T = 15 / 3 = 5 j</text>
+  <text x="720" y="104" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="end">Sprint 13 : WIP 15 ; T = 15 / 3 = 5 j</text>
   <circle cx="480" cy="240" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
   <text x="492" y="232" font-size="13" fill="#2563eb" font-weight="bold">Sprint 14 : WIP 9 ; T = 9 / 3 = 3 j</text>
 

@@ -72,7 +72,7 @@
 
   <!-- ecart vertical = WIP -->
   <line x1="862" y1="91" x2="862" y2="160" stroke="#6b7280" stroke-width="1.5" marker-start="url(#fb)" marker-end="url(#fa)"/>
-  <text x="848" y="132" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP = 68 − 56 = 12</text>
+  <text x="852" y="154" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP = 68 − 56 = 12</text>
 
   <!-- ecart horizontal = temps de cycle -->
   <line x1="516" y1="251" x2="673" y2="251" stroke="#374151" stroke-width="1.5" marker-start="url(#fb)" marker-end="url(#fa)"/>

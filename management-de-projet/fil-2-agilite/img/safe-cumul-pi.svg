@@ -42,8 +42,8 @@
   <circle cx="780" cy="173.5" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="2"/>
   <text x="780" y="197" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">≈ 2 320 (en cours)</text>
 
-  <text x="600" y="128" font-size="12" fill="#374151">PI-3 : +2 devs dans l'équipe E,</text>
-  <text x="600" y="144" font-size="12" fill="#374151">210 → 222 pts par itération</text>
+  <text x="400" y="122" font-size="12" fill="#374151">PI-3 : +2 devs dans l'équipe E,</text>
+  <text x="400" y="138" font-size="12" fill="#374151">210 → 222 pts par itération</text>
 
   <text x="180" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-1</text>
   <text x="380" y="444" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">PI-2</text>

@@ -18,9 +18,9 @@
   <text x="856" y="180" font-size="12" fill="#6b7280" text-anchor="end">cible : 2,5 jours</text>
 
   <circle cx="534" cy="230" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
-  <text x="546" y="222" font-size="13" fill="#2563eb" font-weight="bold">actuel : WIP 8 ; T = 8 / 4 = 2,0 j</text>
+  <text x="552" y="254" font-size="13" fill="#2563eb" font-weight="bold">actuel : WIP 8 ; T = 8 / 4 = 2,0 j</text>
   <circle cx="643" cy="188" r="7" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-  <text x="655" y="212" font-size="13" fill="#7c3aed" font-weight="bold">marge : WIP = 4 × 2,5 = 10 cartes</text>
+  <text x="626" y="168" font-size="13" fill="#7c3aed" font-weight="bold" text-anchor="end">marge : WIP = 4 × 2,5 = 10 cartes</text>
 
   <line x1="100" y1="400" x2="860" y2="400" stroke="#1f2937" stroke-width="2"/>
   <line x1="100" y1="400" x2="100" y2="102" stroke="#1f2937" stroke-width="2"/>
