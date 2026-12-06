@@ -85,7 +85,7 @@ $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 **Ce que cela représente.**
 
 - **Données.** Toute la production est un carré d'aire 1 (second dessin) : deux colonnes de largeurs 0,6 (A) et 0,4 (B).
-- **Méthode.** Dans chaque colonne, la hauteur rouge est le taux de rebut : chaque rectangle rouge a pour aire la probabilité du chemin. Le panneau 2 agrandit ces bandes dix fois en hauteur.
+- **Méthode.** Chaque rectangle rouge a pour aire largeur × hauteur, soit $P(A \cap \text{rebut}) = P(A) \times P_A(\text{rebut})$. Le panneau 2 agrandit ces bandes dix fois en hauteur.
 - **Résultat.** La part de l'aire rouge qui est dans la colonne B vaut :
 
   $$P_{\text{rebut}}(B) = \frac{0{,}020}{0{,}032} = 0{,}625$$

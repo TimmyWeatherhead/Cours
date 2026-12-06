@@ -66,8 +66,11 @@ On additionne toutes les valeurs, puis on divise par l'**effectif total** $n$. Q
 **Ce que cela représente.**
 
 - **Données.** Les cinq diamètres de l'exemple, posés sur une règle graduée.
-- **Méthode.** On mesure l'écart de chacun à 25,00 : −0,03 et −0,01 à gauche ; +0,02, +0,01 et +0,01 à droite.
-- **Résultat.** Les écarts totalisent −0,04 à gauche et +0,04 à droite : leur somme est nulle.
+- **Méthode.** On calcule l'écart $x_i - \bar{x}$ de chacun à $\bar{x} = 25{,}00$ : $-0{,}03$ et $-0{,}01$ à gauche ; $+0{,}02$, $+0{,}01$ et $+0{,}01$ à droite.
+- **Résultat.** La somme des écarts est nulle :
+
+  $$\sum_{i=1}^{5} (x_i - \bar{x}) = (-0{,}03 - 0{,}01) + (0{,}02 + 0{,}01 + 0{,}01) = -0{,}04 + 0{,}04 = 0$$
+
 - **Interprétation.** La règle tient en équilibre sur 25,00 : la moyenne est le point d'équilibre des mesures.
 
 ![Cinq diamètres posés sur une règle en équilibre sur un triangle placé en 25,00 ; les écarts −0,03 et −0,01 à gauche compensent +0,02, +0,01 et +0,01 à droite](img/desc-equilibre.svg)
@@ -82,8 +85,11 @@ On **range** les $n$ valeurs dans l'ordre croissant :
 **Ce que cela représente.**
 
 - **Données.** Cinq couples de serrage : 8,2 · 7,9 · 8,1 · 12,5 · 8,0 N·m.
-- **Méthode.** On les range : 7,9 · 8,0 · 8,1 · 8,2 · 12,5. La 3e valeur laisse deux valeurs de chaque côté.
-- **Résultat.** La médiane vaut 8,1 N·m ; la moyenne vaut 8,94 N·m.
+- **Méthode.** On les range : $x_1 = 7{,}9$, $x_2 = 8{,}0$, $x_3 = 8{,}1$, $x_4 = 8{,}2$, $x_5 = 12{,}5$. Comme $n = 5$ est impair, la médiane est la valeur de rang $(n + 1)/2 = 3$.
+- **Résultat.** On obtient :
+
+  $$\text{Me} = x_3 = 8{,}1 \text{ N·m} \qquad \bar{x} = \frac{7{,}9 + 8{,}0 + 8{,}1 + 8{,}2 + 12{,}5}{5} = \frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
+
 - **Interprétation.** La valeur 12,5, très éloignée, tire la moyenne vers le haut ; la médiane, elle, reste au milieu du paquet.
 
 ![Les cinq couples rangés dans des cases, de 7,9 à 12,5, la case du rang 3 (8,1) en évidence ; sur une droite graduée, la médiane 8,1 reste au milieu du paquet, la moyenne 8,94 est tirée vers la valeur aberrante 12,5](img/desc-mediane.svg)
@@ -102,8 +108,14 @@ L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié central
 **Ce que cela représente.**
 
 - **Données.** Une opératrice chronomètre 12 cycles d'un poste d'assemblage. Rangés, en secondes : 41 · 42 · 42 · 43 · 44 · 44 · 45 · 45 · 46 · 47 · 49 · 52.
-- **Méthode.** Le quart de 12 est 3 et les trois quarts de 12 font 9. La médiane est la moyenne des 6e et 7e valeurs.
-- **Résultat.** $Q_1$ est la 3e valeur, 42 s ; $Q_3$ est la 9e valeur, 46 s ; la médiane vaut 44,5 s.
+- **Méthode.** Avec $n = 12$ valeurs rangées $x_1 \leq x_2 \leq \ldots \leq x_{12}$, on calcule les rangs :
+
+  $$\frac{n}{4} = \frac{12}{4} = 3 \qquad \frac{3n}{4} = \frac{3 \times 12}{4} = 9$$
+
+- **Résultat.** On lit les valeurs de ces rangs ; $n$ est pair, la médiane est la moyenne de $x_6$ et $x_7$ :
+
+  $$Q_1 = x_3 = 42 \text{ s} \qquad Q_3 = x_9 = 46 \text{ s} \qquad \text{Me} = \frac{x_6 + x_7}{2} = \frac{44 + 45}{2} = 44{,}5 \text{ s}$$
+
 - **Interprétation.** La boîte à moustaches résume ces nombres (dessin). La boîte est étroite (4 s) : la moitié des cycles sont réguliers. La moustache de droite est longue : deux cycles lents, 49 et 52 s, sont à expliquer.
 
 ![Les 12 temps de cycle en points au-dessus d'une droite graduée de 40 à 54 s, et leur boîte à moustaches : minimum 41, Q1 = 42, médiane 44,5, Q3 = 46, maximum 52 ; écart interquartile 4 s et étendue 11 s](img/desc-boite.svg)
