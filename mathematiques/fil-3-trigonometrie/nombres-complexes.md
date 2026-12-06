@@ -9,11 +9,18 @@ resume: La forme algébrique a + ib, le module et l'argument, la forme exponenti
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [formules d'addition](formules-addition.md) · [radians et cercle trigonométrique](radians-cercle-trigo.md) · second degré (fil 1) · **Sert à** : [changement de base : multiplier par eⁱᶿ](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué, équation du second degré à coefficients réels) et point de vue géométrique (module, argument, forme exponentielle) ; aussi en terminale STI2D
+
 # Ce que la notion représente
 
 ## Un nombre qui est aussi un point
 
-Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe se place dans un **plan** : $z = a + ib$ est le point de coordonnées $(a \,; b)$, ou la flèche qui va de l'origine à ce point. Le nombre $a$ se lit sur l'axe horizontal (la **partie réelle**), $b$ sur l'axe vertical (la **partie imaginaire**).
+Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se place dans un **plan**. Le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$, dessiné comme une flèche.
+
+- **Affixe.** $z$ est l'affixe du point $M$ et du vecteur $\overrightarrow{OM}$ ; $M$ est le **point image** de $z$.
+- **Partie réelle.** $\mathrm{Re}(z) = a$, lue sur l'axe horizontal.
+- **Partie imaginaire.** $\mathrm{Im}(z) = b$, lue sur l'axe vertical.
+- **Forme algébrique.** C'est l'écriture $z = a + ib$.
 
 Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et cette multiplication a un sens géométrique très simple. C'est ce qui les rend si pratiques pour tout ce qui tourne.
 
@@ -25,11 +32,15 @@ Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1
 
 $$i^2 = -1$$
 
-Ce n'est pas une bizarrerie : c'est exactement ce que fait un demi-tour. Aucun nombre réel n'a un carré négatif, mais un nombre qui **tourne** le peut.
+Un demi-tour fait exactement cela. Aucun nombre réel n'a un carré négatif. Un nombre qui **tourne**, si.
 
-## La flèche : une longueur et un angle
+## Le vecteur : une longueur et un angle
 
-Une flèche peut aussi se décrire par sa **longueur** et sa **direction**. La longueur s'appelle le **module**, $r = |z|$ ; c'est l'hypoténuse d'un triangle rectangle de côtés $a$ et $b$. L'angle avec l'axe horizontal s'appelle l'**argument**, $\theta$. On passe d'une description à l'autre par la trigonométrie : $a = r\cos\theta$ et $b = r\sin\theta$.
+Le vecteur $\overrightarrow{OM}$ peut aussi se décrire par sa **longueur** et sa **direction** :
+
+- **Module.** La longueur $OM$, notée $|z|$ ou $r$ : l'hypoténuse d'un triangle rectangle de côtés $|a|$ et $|b|$.
+- **Argument.** Une mesure de l'angle orienté entre l'axe des réels et $\overrightarrow{OM}$, notée $\arg z$ ou $\theta$, définie à un multiple de $2\pi$ près.
+- **Passage.** Par la trigonométrie : $a = r\cos\theta$ et $b = r\sin\theta$.
 
 ![1. Le point z = a + ib dans le plan, avec ses coordonnées a et b, sa longueur r et son angle θ. 2. Multiplier par i fait tourner d'un quart de tour : 1, i, −1, −i, puis retour à 1. 3. Le produit de z₁ (longueur 2, angle 15°) et z₂ (longueur 1,5, angle 40°) est une flèche de longueur 3 et d'angle 55°](img/nombres-complexes-plan.svg)
 
@@ -58,7 +69,9 @@ Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de
 
 ## Calculer en forme algébrique
 
-On calcule comme avec des expressions littérales, en remplaçant $i^2$ par $-1$ dès qu'il apparaît. Pour l'addition, on ajoute les parties réelles entre elles et les parties imaginaires entre elles, comme on additionne deux vecteurs :
+On calcule comme avec des expressions littérales. Une seule différence : dès que $i^2$ apparaît, on le remplace par $-1$.
+
+Pour l'addition, on ajoute les parties réelles entre elles, puis les parties imaginaires entre elles. C'est l'addition de deux vecteurs :
 
 $$(a + ib) + (c + id) = (a + c) + i(b + d)$$
 
@@ -74,11 +87,15 @@ $$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
 
 ![1. z = 3 + 4i et son conjugué 3 − 4i, symétriques par rapport à l'axe réel ; z·z̄ = 9 + 16 = 25 = |z|². 2. Module 5 et argument 53,1° de z : cos θ = 3/5, sin θ = 4/5. 3. z² − 2z + 5 = 0 a Δ = −16 et deux racines conjuguées 1 + 2i et 1 − 2i, au-dessus et au-dessous de l'abscisse 1 du sommet de la parabole x² − 2x + 5](img/nombres-complexes-formules.svg)
 
-**Ce que cela représente.** Panneau 1 du dessin : $z = 3 + 4i$ en bleu et son conjugué $\bar{z} = 3 - 4i$ en orange, son reflet dans l'axe réel. Leur produit ne garde que des réels :
+**Ce que cela représente.**
 
-$$z\,\bar{z} = 3^2 + 4^2 = 9 + 16 = 25$$
+- **Données.** Panneau 1 du dessin : $z = 3 + 4i$ en bleu et son conjugué $\bar{z} = 3 - 4i$ en orange, son reflet dans l'axe réel.
+- **Méthode.** On applique $z\,\bar{z} = a^2 + b^2$ avec $a = 3$ et $b = 4$.
+- **Résultat.** On obtient un réel :
 
-C'est le carré de la longueur de la flèche, $5^2$. Voilà pourquoi multiplier par le conjugué « nettoie » le dénominateur d'une division.
+  $$z\,\bar{z} = 3^2 + 4^2 = 9 + 16 = 25 = 5^2$$
+
+- **Interprétation.** C'est le carré de la longueur de la flèche : multiplier par le conjugué « nettoie » le dénominateur d'une division.
 
 Pour diviser, on multiplie en haut et en bas par le conjugué du dénominateur. Le bas devient réel, et on sait diviser par un réel :
 
@@ -86,7 +103,7 @@ $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}} = \frac{z_1\,\bar{z_2}
 
 ## Module, argument, forme exponentielle
 
-Le module est la longueur de la flèche, par Pythagore :
+Le module est la longueur du vecteur ; d'après le théorème de Pythagore :
 
 $$|z| = r = \sqrt{a^2 + b^2}$$
 
@@ -94,11 +111,15 @@ L'argument se trouve avec le cosinus **et** le sinus, pour être sûr du quadran
 
 $$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
 
-**Ce que cela représente.** Panneau 2 du dessin : la flèche de $3 + 4i$ forme un triangle rectangle de côtés 3 et 4 avec les axes. Sa longueur est l'hypoténuse, $r = \sqrt{9 + 16} = 5$. Son angle $\theta$ (arc vert) vérifie :
+**Ce que cela représente.**
 
-$$\cos\theta = \frac{3}{5} = 0{,}6 \qquad \sin\theta = \frac{4}{5} = 0{,}8$$
+- **Données.** Panneau 2 du dessin : la flèche de $3 + 4i$ forme avec les axes un triangle rectangle de côtés 3 et 4.
+- **Méthode.** Sa longueur est l'hypoténuse : $r = \sqrt{3^2 + 4^2} = \sqrt{25} = 5$.
+- **Résultat.** Son angle $\theta$ (arc vert) vérifie :
 
-donc $\theta \approx 53{,}1°$. Les deux valeurs sont positives : la flèche est bien dans le premier quart du plan.
+  $$\cos\theta = \frac{3}{5} = 0{,}6 \qquad \sin\theta = \frac{4}{5} = 0{,}8 \qquad \theta \approx 53{,}1°$$
+
+- **Interprétation.** $\cos\theta > 0$ et $\sin\theta > 0$ : la flèche est bien dans le premier quart du plan.
 
 La forme exponentielle rassemble les deux, et la relation d'Euler fait le lien avec la forme algébrique :
 
@@ -122,11 +143,15 @@ Dans les réels, $\Delta < 0$ voulait dire « pas de solution », parce qu'on ne
 
 $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 
-**Ce que cela représente.** Panneau 3 du dessin : l'équation $z^2 - 2z + 5 = 0$. Ici $\Delta = 4 - 20 = -16$, donc $\sqrt{-\Delta} = 4$ et
+**Ce que cela représente.**
 
-$$z_{1,2} = \frac{2 \pm 4i}{2} = 1 \pm 2i$$
+- **Données.** Panneau 3 du dessin : l'équation $z^2 - 2z + 5 = 0$.
+- **Méthode.** $\Delta = (-2)^2 - 4 \times 1 \times 5 = 4 - 20 = -16 < 0$, donc $\sqrt{-\Delta} = 4$.
+- **Résultat.** Les deux racines sont conjuguées :
 
-La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$ a son sommet en $(1 \,; 4)$, au-dessus de l'axe : elle ne le coupe jamais, pas de racine réelle. Les deux racines complexes (points violets) sont à la verticale du sommet, à l'abscisse 1, et symétriques par rapport à l'axe réel, à la hauteur $\pm 2 = \pm\sqrt{4}$.
+  $$z_{1,2} = \frac{2 \pm 4i}{2} = 1 \pm 2i$$
+
+- **Interprétation.** La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$, de sommet $(1 \,; 4)$, ne coupe jamais l'axe. Les racines (points violets) sont à la verticale du sommet, à la hauteur $\pm 2 = \pm\sqrt{4}$.
 
 | Notion | Signification | Exemple GMP |
 |---|---|---|
@@ -149,7 +174,7 @@ flowchart TB
 
 Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$.
 
-Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Ce n'est pas un jeu : en BUT, l'équation d'un système masse-ressort-amortisseur est un second degré, et des racines complexes y signifient que la pièce **vibre** (la partie imaginaire donne la fréquence des oscillations).
+Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Cela sert dès le BUT. L'équation d'un système masse-ressort-amortisseur est un second degré. Des racines complexes y signifient que la pièce **vibre**, et leur partie imaginaire donne la fréquence des oscillations.
 
 Dans le fil 2, multiplier par $e^{i\theta}$ servira à [changer de repère](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) : tourner les axes revient à tourner les points dans l'autre sens.
 
@@ -187,21 +212,28 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 
 ![1. Les flèches z₁ = 3 + 4i et z₂ = 1 − 2i, et leur somme 4 + 2i, diagonale du parallélogramme. 2. Le produit 11 − 2i, de longueur 5√5 et d'angle −10,3°, et le quotient −1 + 2i, de longueur √5 et d'angle 116,6°](img/nombres-complexes-graphe-ex.svg)
 
-**Sur le graphe.** À gauche, la somme : on met la flèche $z_2$ au bout de $z_1$ (pointillés), et la flèche verte $4 + 2i$ est la diagonale du parallélogramme. À droite, le produit et le quotient, à une échelle deux fois plus petite. Les angles se calculent avec la tangente :
+**Sur le graphe.**
 
-$$\arg z_1 = \arctan\frac{4}{3} \approx 53{,}1° \qquad \arg z_2 = \arctan\frac{-2}{1} \approx -63{,}4°$$
+- **Panneau 1.** On met la flèche $z_2$ au bout de $z_1$ (pointillés) : la flèche verte $z_1 + z_2 = 4 + 2i$ est la diagonale du parallélogramme.
+- **Arguments.** La calculatrice donne, à partir du cosinus et du sinus :
 
-Le produit a pour angle la **somme** des angles, $53{,}1° - 63{,}4° = -10{,}3°$ : sa flèche pointe un peu sous l'axe, et c'est bien le cas de $11 - 2i$. Sa longueur est le produit $5 \times \sqrt{5} \approx 11{,}2$. Le quotient a pour angle la **différence**, $53{,}1° + 63{,}4° = 116{,}6°$ (en haut à gauche, comme $-1 + 2i$), et pour longueur
+  $$\cos(\arg z_1) = \frac{3}{5} \text{ et } \sin(\arg z_1) = \frac{4}{5} \quad \text{donc} \quad \arg z_1 \approx 53{,}1°$$
 
-$$\frac{5}{\sqrt{5}} = \sqrt{5} \approx 2{,}2$$
+  De même pour $z_2$ :
+
+  $$\cos(\arg z_2) = \frac{1}{\sqrt{5}} \text{ et } \sin(\arg z_2) = \frac{-2}{\sqrt{5}} \quad \text{donc} \quad \arg z_2 \approx -63{,}4°$$
+
+- **Produit.** Angle $53{,}1° + (-63{,}4°) = -10{,}3°$, longueur $5 \times \sqrt{5} \approx 11{,}2$ : la flèche de $11 - 2i$ pointe un peu sous l'axe.
+- **Quotient.** Angle $53{,}1° - (-63{,}4°) = 116{,}6°$, longueur $5/\sqrt{5} = \sqrt{5} \approx 2{,}2$ : la flèche de $-1 + 2i$ est en haut à gauche.
+- **Interprétation.** Le panneau 2, à une échelle deux fois plus petite, montre que multiplier ajoute les angles et diviser les soustrait.
 
 # Pièges classiques
 
 > **Piège classique** : oublier que $i^2 = -1$. Dans $(3 + 4i)(1 - 2i)$, le terme $4i \times (-2i) = -8i^2 = +8$ change de signe. C'est l'erreur la plus fréquente des calculs de produits.
 
-> **Piège n°2** : calculer l'argument par $\arctan(b/a)$ quand $a < 0$. Pour $z = -2 + 2i$, $\arctan(2/(-2)) = -45°$, alors que la flèche pointe en haut à gauche : l'argument est $135°$. On lit l'angle avec $\cos\theta = a/r$ **et** $\sin\theta = b/r$, et on vérifie le quadrant sur un dessin.
+> **Piège n°2** : calculer l'argument avec la seule tangente $\frac{b}{a}$ quand $a < 0$. Pour $z = -2 + 2i$, le quotient $b / a$ vaut $-1$ et la touche Arctan donne $-45°$, alors que le vecteur pointe en haut à gauche : un argument est $135°$. On lit l'angle avec $\cos\theta = a/r$ **et** $\sin\theta = b/r$, et on vérifie le quadrant sur un dessin.
 
-> **Piège n°3** : écrire $|a + ib| = a + b$. Le module est une longueur (Pythagore) : $|3 + 4i| = 5$, pas 7.
+> **Piège n°3** : écrire $|a + ib| = a + b$. Le module est une longueur (théorème de Pythagore) : $|3 + 4i| = 5$, pas 7.
 
 # Exercices corrigés
 
@@ -233,9 +265,60 @@ On lit $a = 1$, $b = 2$, $c = 5$.
 
    $$-3 - 4i + 2(-1 + 2i) + 5 = -3 - 2 + 5 + i(-4 + 4) = 0 \;✓$$
 
+::: demonstration
+
+**Données.** L'équation $z^2 + 2z + 5 = 0$, du second degré à coefficients réels : $a = 1$, $b = 2$, $c = 5$.
+
+**On cherche.** Ses solutions dans $\mathbb{C}$.
+
+**Étape 1, le discriminant.**
+
+$$\Delta = b^2 - 4ac$$
+
+On remplace $a$, $b$ et $c$ par leurs valeurs :
+
+$$\Delta = 2^2 - 4 \times 1 \times 5 = 4 - 20 = -16$$
+
+**Étape 2, les solutions.** $\Delta < 0$, donc l'équation a deux solutions complexes conjuguées :
+
+$$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
+
+Comme $-\Delta = 16$, on a $\sqrt{-\Delta} = 4$ ; on remplace et on simplifie par 2 :
+
+$$z_1 = \frac{-2 + 4i}{2} = -1 + 2i \qquad z_2 = \frac{-2 - 4i}{2} = -1 - 2i$$
+
+**Étape 3, la vérification pour $z_1$.**
+
+On développe le carré avec $(u + v)^2 = u^2 + 2uv + v^2$, puis on remplace $i^2$ par $-1$ :
+
+$$z_1^2 = (-1 + 2i)^2 = 1 - 4i + 4i^2 = 1 - 4i - 4 = -3 - 4i$$
+
+On remplace dans le membre de gauche, puis on regroupe parties réelles et parties imaginaires :
+
+$$z_1^2 + 2z_1 + 5 = (-3 - 4i) + (-2 + 4i) + 5 = (-3 - 2 + 5) + i(-4 + 4) = 0$$
+
+**Conclusion.** L'ensemble des solutions dans $\mathbb{C}$ est $\{-1 + 2i \,;\, -1 - 2i\}$.
+
+:::
+
+```python run
+import cmath
+
+a, b, c = 1, 2, 5
+delta = b**2 - 4 * a * c
+z1 = (-b + cmath.sqrt(delta)) / (2 * a)
+z2 = (-b - cmath.sqrt(delta)) / (2 * a)
+print(f"Δ = {delta} ; z1 = {z1} ; z2 = {z2}")
+print(f"contrôle : z1² + 2 z1 + 5 = {z1**2 + 2 * z1 + 5}")
+```
+
 ![1. La parabole y = x² + 2x + 5, de sommet (−1 ; 4), reste au-dessus de l'axe. 2. Dans le plan complexe, les deux racines −1 + 2i et −1 − 2i, symétriques par rapport à l'axe réel](img/nombres-complexes-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, la courbe exacte de $x^2 + 2x + 5$. Sa forme canonique est $(x + 1)^2 + 4$ : le sommet est en $(-1 \,; 4)$, au-dessus de l'axe, et la parabole en U ne descend jamais plus bas. Elle ne coupe pas l'axe : pas de racine réelle, c'est ce que dit $\Delta < 0$. À droite, les deux racines complexes, $-1 + 2i$ et $-1 - 2i$. Leur partie réelle, $-1$, est l'abscisse du sommet ; leur partie imaginaire, $\pm 2$, vient de $\sqrt{4} = 2$, la hauteur du sommet. Elles sont conjuguées, donc symétriques par rapport à l'axe réel.
+**Sur le graphe.**
+
+- **Panneau 1.** La courbe de $x^2 + 2x + 5 = (x + 1)^2 + 4$ a son sommet en $(-1 \,; 4)$, au-dessus de l'axe : pas de racine réelle, c'est ce que dit $\Delta < 0$.
+- **Panneau 2.** Les deux racines $-1 \pm 2i$ : partie réelle $-1$, l'abscisse du sommet ; partie imaginaire $\pm 2 = \pm\sqrt{4}$, liée à la hauteur du sommet.
+- **Interprétation.** Les racines sont conjuguées, donc symétriques par rapport à l'axe réel.
 
 ## Exercice 2 — Forme exponentielle et puissance
 
@@ -270,15 +353,62 @@ Soit $z = -2 + 2i$.
 
    $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
 
-   La forme exponentielle demande moins de calculs, et la différence grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
+   La forme exponentielle demande moins de calculs. L'écart grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
+
+::: demonstration
+
+**Données.** $z = -2 + 2i$.
+
+**On cherche.** Le module, un argument et la forme exponentielle de $z$, puis $z^3$.
+
+**Étape 1, le module.**
+
+$$|z| = \sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
+
+**Étape 2, un argument.** Un argument $\theta$ vérifie :
+
+$$\cos\theta = \frac{-2}{2\sqrt{2}} = -\frac{\sqrt{2}}{2} \qquad \sin\theta = \frac{2}{2\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+
+Ce sont le cosinus et le sinus de $\frac{3\pi}{4}$, donc $\theta = \frac{3\pi}{4}$ convient et :
+
+$$z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$$
+
+**Étape 3, la puissance.** D'après la formule de Moivre, $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
+
+$$z^3 = \left(2\sqrt{2}\right)^3 e^{i\frac{9\pi}{4}} = 16\sqrt{2}\,e^{i\frac{9\pi}{4}}$$
+
+Comme $\frac{9\pi}{4} = 2\pi + \frac{\pi}{4}$ et qu'un argument est défini à $2\pi$ près :
+
+$$z^3 = 16\sqrt{2}\,e^{i\frac{\pi}{4}}$$
+
+**Étape 4, la forme algébrique.**
+
+$$z^3 = 16\sqrt{2}\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right) = 16\sqrt{2} \times \frac{\sqrt{2}}{2}(1 + i) = 16 + 16i$$
+
+**Conclusion.** $z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$ et $z^3 = 16\sqrt{2}\,e^{i\frac{\pi}{4}} = 16 + 16i$.
+
+:::
+
+```python run
+import cmath
+from math import pi, degrees
+
+z = complex(-2, 2)
+r, theta = cmath.polar(z)
+print(f"|z| = {r:.4f} (2√2 = {2 * 2 ** 0.5:.4f}) ; arg z = {degrees(theta):.0f}°")
+print(f"z³ = {z**3}")
+```
 
 ![Dans le plan complexe, à la même échelle : z = −2 + 2i à 135°, z² = −8i à 270°, z³ = 16 + 16i à 45°](img/nombres-complexes-graphe-ex2.svg)
 
-**Sur le graphe.** Les trois flèches sont à la même échelle. La longueur est multipliée par $2\sqrt{2} \approx 2{,}83$ à chaque puissance :
+**Sur le graphe.**
 
-$$2\sqrt{2} \approx 2{,}83 \qquad (2\sqrt{2})^2 = 8 \qquad (2\sqrt{2})^3 = 16\sqrt{2} \approx 22{,}6$$
+- **Longueurs.** Elles sont multipliées par $|z| = 2\sqrt{2}$ à chaque puissance :
 
-L'angle augmente de 135° à chaque fois : 135°, puis 270° (la flèche $-8i$ pointe vers le bas), puis 405°. Or $405° = 360° + 45°$ : après un tour complet, la flèche de $z^3$ pointe à 45°, sur la diagonale, et ses deux coordonnées sont égales, $16 + 16i$.
+  $$|z| = 2\sqrt{2} \approx 2{,}83 \qquad |z^2| = (2\sqrt{2})^2 = 8 \qquad |z^3| = (2\sqrt{2})^3 = 16\sqrt{2} \approx 22{,}6$$
+
+- **Angles.** Ils augmentent de 135° à chaque fois : 135°, puis 270° (la flèche $-8i$ pointe vers le bas), puis $405° = 360° + 45°$.
+- **Interprétation.** Après un tour complet, la flèche de $z^3$ pointe à 45°, sur la diagonale : ses deux coordonnées sont égales, $16 + 16i$.
 
 ## Exercice 3 — Deux vibrations en une flèche (exercice pivot : maintenance)
 
@@ -314,16 +444,67 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
    Amplitude **5 µm**, comme avec les formules d'addition.
 
-3. **Ce qu'on gagne.** Le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. Avec trois, quatre ou dix sources, la méthode reste la même : on additionne les flèches. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit directement comme un angle.
+3. **Ce qu'on gagne.**
+
+   - **Méthode.** Le même résultat, avec une simple addition de deux flèches au lieu d'une formule à développer ; avec trois, quatre ou dix sources, on additionne encore les flèches.
+   - **Usage.** **C'est pour cela qu'en électricité et en vibrations on travaille en complexes.** Une somme de sinusoïdes de même fréquence devient une somme de points du plan. La phase se lit directement : c'est un angle.
+
+::: demonstration
+
+**Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t) = 4\cos\left(\omega t - \frac{\pi}{2}\right)$, en µm.
+
+**On cherche.** L'amplitude $R$ et la phase $\varphi$ de $x = x_1 + x_2 = R\cos(\omega t + \varphi)$.
+
+**Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$ :
+
+$$\underline{X_1} = 3\,e^{i0} = 3$$
+
+Pour $x_2$, la phase vaut $-\dfrac{\pi}{2}$ ; on développe avec $e^{-i\theta} = \cos\theta - i\sin\theta$ :
+
+$$\underline{X_2} = 4\,e^{-i\frac{\pi}{2}} = 4\left(\cos\frac{\pi}{2} - i\sin\frac{\pi}{2}\right) = -4i$$
+
+**Étape 2, la somme.** Les vibrations ont la même pulsation, donc l'amplitude complexe de la somme est la somme des amplitudes complexes :
+
+$$\underline{X} = 3 - 4i$$
+
+**Étape 3, module et argument.**
+
+$$R = |3 - 4i| = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$$
+
+L'argument se lit avec le cosinus et le sinus, $\cos\varphi = \dfrac{a}{R}$ et $\sin\varphi = \dfrac{b}{R}$ :
+
+$$\cos\varphi = \frac{3}{5} \qquad \sin\varphi = -\frac{4}{5}$$
+
+La calculatrice donne $\varphi \approx -53{,}1°$.
+
+**Conclusion.** $x(t) = 5\cos(\omega t - 53{,}1°)$ : amplitude 5 µm, comme avec les formules d'addition.
+
+:::
+
+```python run
+import cmath
+from math import degrees
+
+X = 3 + 4 * cmath.exp(-1j * cmath.pi / 2)  # somme des amplitudes complexes
+R, phi = cmath.polar(X)
+print(f"X = {X.real:.3f} {X.imag:+.3f} i ; R = {R:.2f} µm ; φ = {degrees(phi):.1f}°")
+```
 
 ![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x = 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt = 53,1°](img/nombres-complexes-graphe-ex3.svg)
 
-**Sur le graphe.** On revient du plan complexe au temps : la vibration est la partie réelle de la flèche qui tourne, $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$. En $\omega t = 0$, la flèche est figée sur $3 - 4i$, et la courbe verte part de sa partie réelle, 3. La flèche tourne ; quand elle a tourné de 53,1°, elle est couchée sur l'axe réel, et la courbe atteint son maximum, la longueur de la flèche, 5. Les deux courbes en pointillés, $x_1$ et $x_2$, sont tracées pour comparaison : leur somme, point par point, donne la courbe verte.
+**Sur le graphe.**
+
+- **Lien.** La vibration est la partie réelle de la flèche qui tourne : $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$.
+- **En $\omega t = 0$.** La flèche est figée sur $3 - 4i$ : la courbe verte part de $\mathrm{Re}(3 - 4i) = 3$.
+- **En $\omega t = 53{,}1°$.** La flèche est couchée sur l'axe réel : la courbe atteint son maximum, $|3 - 4i| = 5$.
+- **Pointillés.** Les courbes $x_1$ et $x_2$, dont la somme point par point donne la courbe verte.
+- **Interprétation.** Le plan complexe et le graphe dans le temps disent la même chose : amplitude 5, retard 53,1°.
 
 # Ce qu'il faut retenir
 
 - Un point du plan qu'on sait multiplier :
-  - $\boldsymbol{z = a + ib}$, avec $\boldsymbol{i^2 = -1}$
+  - $\boldsymbol{z = a + ib}$
+  - $\boldsymbol{i^2 = -1}$
 - Module (longueur), argument (angle), forme exponentielle :
   - $\boldsymbol{|z| = \sqrt{a^2 + b^2}}$
   - $\boldsymbol{z = r\,e^{i\theta}}$
