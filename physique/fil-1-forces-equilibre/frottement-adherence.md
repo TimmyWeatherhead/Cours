@@ -429,7 +429,7 @@ $$k = \frac{T_{\max}}{F_c}$$
 
 Application numérique pour les deux efforts :
 
-$$k_{120} = \frac{259{,}81}{120} = 2{,}17 \qquad k_{200} = \frac{259{,}81}{200} = 1{,}30$$
+$$k_{120} = \frac{259{,}81}{120} \approx 2{,}17 \qquad k_{200} = \frac{259{,}81}{200} \approx 1{,}30$$
 
 **Serrage nécessaire pour $k = 2$ sous 200 N.**
 
