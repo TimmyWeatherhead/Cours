@@ -67,8 +67,8 @@ $$\Gamma_t = R \, \frac{\mathrm{d}\omega}{\mathrm{d}t} \qquad \Gamma_n = R \, \o
 **Ce que cela représente.**
 
 - **Données.** Le rayon $R$ du point et la vitesse angulaire $\omega$ du solide.
-- **Résultat.** La vitesse d'un point est d'autant plus grande qu'il est loin de l'axe.
-- **Résultat.** La composante **tangentielle** $\Gamma_t$ n'existe que si $\omega$ varie ; la composante **normale** $\Gamma_n$, dirigée vers l'axe, existe dès que le point tourne.
+- **Résultat.** $V = R \, \omega$ : la vitesse d'un point est d'autant plus grande qu'il est loin de l'axe.
+- **Résultat.** $\Gamma_t = R \, \mathrm{d}\omega / \mathrm{d}t$ n'existe que si $\omega$ varie ; $\Gamma_n = R \, \omega^2$, dirigée vers l'axe, existe dès que le point tourne.
 - **Interprétation.** La vitesse de coupe $V_c = \pi D N / 1000$, en m/min avec $D$ en mm, n'est rien d'autre que $V = R \, \omega$ exprimée dans les unités de l'atelier.
 
 ## Équiprojectivité
@@ -78,8 +78,8 @@ $$\vec{V}(A \in S / R) \cdot \overrightarrow{AB} = \vec{V}(B \in S / R) \cdot \o
 **Ce que cela représente.**
 
 - **Données.** Deux points $A$ et $B$ d'un même solide indéformable.
-- **Méthode.** La distance $AB$ ne varie pas : les deux points ne peuvent ni se rapprocher ni s'éloigner.
-- **Résultat.** Leurs vitesses ont la **même projection** sur la droite $(AB)$.
+- **Méthode.** $AB = \text{constante}$ : les deux points ne peuvent ni se rapprocher ni s'éloigner.
+- **Résultat.** $\vec{V}(A) \cdot \overrightarrow{AB} = \vec{V}(B) \cdot \overrightarrow{AB}$ : même projection sur la droite $(AB)$.
 - **Interprétation.** Sur un mécanisme plan, cette propriété donne la vitesse d'un point dont on connaît la direction du mouvement.
 
 ## Roulement sans glissement et centre instantané de rotation
@@ -89,8 +89,8 @@ $$\vec{V}(I \in 1 / 0) = \vec{0}$$
 **Ce que cela représente.**
 
 - **Données.** Un solide 1 qui roule sans glisser sur un solide 0, avec un point de contact $I$.
-- **Méthode.** Le point $I$ du solide 1 a une vitesse nulle par rapport à 0 : à cet instant, le solide 1 tourne autour de $I$.
-- **Résultat.** Le point $I$ est le **centre instantané de rotation** (CIR).
+- **Méthode.** Roulement sans glissement : $\vec{V}(I \in 1 / 0) = \vec{0}$ ; à cet instant, le solide 1 tourne autour de $I$.
+- **Résultat.** $I$ est le **centre instantané de rotation** (CIR) : $V(M) = IM \times \omega$ pour tout point $M$ du solide 1.
 - **Interprétation.** Chaque vitesse est perpendiculaire à la droite qui joint le point au CIR, et proportionnelle à sa distance au CIR.
 
 ![Roue qui roule sans glisser : le point de contact I est le centre instantané de rotation ; le centre avance à v, le point haut à 2 v, le point avant à √2 v, chaque vitesse étant perpendiculaire à la droite qui le joint à I](img/cin-cir.svg)

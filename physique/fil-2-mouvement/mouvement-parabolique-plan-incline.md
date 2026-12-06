@@ -77,8 +77,8 @@ $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 **Ce que cela représente.**
 
 - **Données.** La vitesse initiale $v_0$, la hauteur de départ et l'intensité de la pesanteur $g$.
-- **Méthode.** Les équations horaires donnent la position à chaque instant, axe par axe ; on élimine le temps entre elles.
-- **Résultat.** L'équation de la trajectoire ne contient plus le temps : c'est une parabole tournée vers le bas.
+- **Méthode.** On isole $t = x / v_0$ dans $x(t)$, puis on le remplace dans $y(t)$.
+- **Résultat.** $y = h - k \, x^2$ avec $k = g / (2 \, v_0^2)$ : une parabole tournée vers le bas.
 - **Interprétation.** C'est la courbe que l'on tracerait en reliant les positions d'une chronophotographie.
 
 ## Glissement sur un plan incliné
@@ -90,7 +90,7 @@ $$R_N = m \, g \cos \alpha \qquad a = g \sin \alpha - f \, g \cos \alpha$$
 **Ce que cela représente.**
 
 - **Données.** Le poids $P$, l'angle $\alpha$ du plan et le coefficient de frottement $f$.
-- **Méthode.** Selon $(Oy)$, le solide ne décolle pas et ne s'enfonce pas : l'accélération est nulle, donc $R_N$ compense $P \cos \alpha$.
+- **Méthode.** Selon $(Oy)$, le solide ne décolle pas et ne s'enfonce pas : $R_N - P \cos \alpha = 0$.
 - **Résultat.** Selon $(Ox)$, la composante $P \sin \alpha$ entraîne le solide, et le frottement $R_T = f \, R_N$ le retient.
 - **Interprétation.** Sans frottement, il reste $a = g \sin \alpha$ : le plan ne transmet qu'une fraction de $g$.
 

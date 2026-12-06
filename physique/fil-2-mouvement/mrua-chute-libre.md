@@ -71,8 +71,8 @@ $$v^2 - v_0^2 = 2 \, a \, (x - x_0)$$
 **Ce que cela représente.**
 
 - **Données.** Une vitesse initiale $v_0$ et une accélération $a$ constante pendant une durée $t$.
-- **Méthode.** La vitesse gagne $a$ à chaque seconde, donc $a \, t$ en $t$ secondes. La distance est l'**aire sous la droite** $v(t)$ : un rectangle d'aire $v_0 \, t$ plus un triangle de base $t$ et de hauteur $a \, t$.
-- **Résultat.** On obtient $v(t)$ et $x(t)$ ; en éliminant $t$ entre les deux, on obtient la troisième relation.
+- **Méthode.** La vitesse gagne $a$ chaque seconde : $v = v_0 + a \, t$. La distance est l'**aire sous la droite** $v(t)$ : rectangle $v_0 \, t$ plus triangle $a \, t^2 / 2$.
+- **Résultat.** $x - x_0 = v_0 \, t + a \, t^2 / 2$ ; en éliminant $t$ entre $v(t)$ et $x(t)$ : $v^2 - v_0^2 = 2 \, a \, (x - x_0)$.
 - **Interprétation.** La troisième relation sert quand l'énoncé donne une distance sans durée. On la retrouvera avec le théorème de l'énergie cinétique.
 
 ![Vitesse v(t) = 0,4 + 2 t pendant 1 s : l'aire sous la droite vaut 1,4 m, somme d'un rectangle de 0,4 m (terme v0 t) et d'un triangle de 1,0 m (terme a t² / 2)](img/mru-aire.svg)

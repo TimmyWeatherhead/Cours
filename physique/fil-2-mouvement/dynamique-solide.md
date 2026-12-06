@@ -60,8 +60,8 @@ $$\sum M_\Delta(\vec{F}_{\text{ext}}) = J_\Delta \, \ddot{\theta}$$
 **Ce que cela représente.**
 
 - **Données.** Les actions mécaniques extérieures, la masse $m$ et, pour une rotation autour d'un axe fixe, le moment d'inertie $J_\Delta$.
-- **Méthode.** On projette la relation vectorielle sur les axes, comme en statique, avec en plus le terme $m \, \vec{\Gamma}$.
-- **Résultat.** La seconde relation relie directement le couple moteur, les couples résistants et l'accélération angulaire.
+- **Méthode.** On projette $\sum \vec{F}_{\text{ext}} = m \, \vec{\Gamma}(G / R)$ sur les axes, comme en statique.
+- **Résultat.** En rotation autour d'un axe fixe : $J_\Delta \, \ddot{\theta} = \sum M_\Delta$, couple moteur et couples résistants compris.
 - **Interprétation.** Elle n'est valable que pour une **rotation autour d'un axe fixe**.
 
 ## Moments d'inertie usuels et théorème de Huygens
@@ -73,8 +73,8 @@ $$J_\Delta = J_G + m \, d^2$$
 **Ce que cela représente.**
 
 - **Données.** La masse du solide, sa répartition autour de l'axe et, pour Huygens, la distance $d$ entre les deux axes parallèles.
-- **Méthode.** L'intégrale additionne chaque élément de masse, pondéré par le carré de sa distance $r$ à l'axe.
-- **Résultat.** Le théorème de Huygens donne le moment d'inertie par rapport à un axe parallèle à l'axe passant par $G$.
+- **Méthode.** On additionne chaque élément de masse pondéré par le carré de sa distance à l'axe : $J_\Delta = \int r^2 \, \mathrm{d}m$.
+- **Résultat.** Huygens : $J_\Delta = J_G + m \, d^2$, pour un axe $\Delta$ parallèle à l'axe passant par $G$, à la distance $d$.
 - **Interprétation.** Ce moment d'inertie est toujours plus grand que celui calculé par rapport à l'axe passant par $G$.
 
 ![Même masse de 10 kg et même rayon 0,2 m : disque plein J = ½ m R² = 0,2 kg·m², couronne mince J = m R² = 0,4 kg·m²](img/dyn-inertie.svg)
