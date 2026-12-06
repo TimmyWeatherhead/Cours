@@ -200,7 +200,9 @@ Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle part à
 
    $$L = \sqrt{4^2 + 1{,}2^2} = \sqrt{16 + 1{,}44} = \sqrt{17{,}44} \approx 4{,}18 \text{ m}$$
 
-   Contrôle par le cosinus : $L = \frac{4}{\cos 16{,}7°} \approx \frac{4}{0{,}958} \approx 4{,}18$ m ✓.
+   Contrôle par le cosinus :
+
+   $$L = \frac{4}{\cos 16{,}7°} \approx \frac{4}{0{,}958} \approx 4{,}18\text{ m} \;✓$$
 
 3. **Contrôle.** $16{,}7° < 20°$ : la rampe convient. La limite de 20° correspond à une pente $\tan 20° \approx 0{,}36$, soit une hauteur de $4 \times 0{,}36 \approx 1{,}46$ m pour la même avancée.
 

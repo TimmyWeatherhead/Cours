@@ -186,4 +186,5 @@ Un dessin est un fichier SVG autonome (pas de lien externe), sur **fond blanc** 
 - [ ] Fractions en bloc, une formule par bloc, formules espacées ; formules en gras dans « Ce qu'il faut retenir ».
 - [ ] Dessins : fond blanc, texte foncé, rien ne se chevauche, flèches de zoom courbes et étiquetées.
 - [ ] Antisèche, ressources, lien vers l'annuaire en dernière ligne.
+- [ ] `python3 tools/check_format.py .` ne signale aucune erreur. Si tu ajoutes une règle, ajoute aussi son contrôle dans `tools/check_format.py` et son test dans `tests/test_check_format.py`.
 - [ ] Termine ta réponse en donnant : le chemin du fichier et des dessins, le maillon suivant conseillé du même fil, et les liens à ajouter dans les pages de progression.

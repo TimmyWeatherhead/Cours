@@ -91,7 +91,11 @@ $$\ell = q\,\ell + b$$
 
 $$\ell = \frac{b}{1 - q}$$
 
-**Ce que cela représente.** Le dessin montre les trois comportements. $120 \times 1{,}08^n$ s'envole ; $100 \times 0{,}88^n$ s'écrase vers 0 ; le niveau d'une cuve qui perd 4 % par semaine et reçoit 15 L ($u_{n+1} = 0{,}96\,u_n + 15$) se stabilise à $\frac{15}{0{,}04} = 375$ L, qu'on parte de 500 L (il descend) ou de 200 L (il monte). C'est la suite de l'exercice 3.
+**Ce que cela représente.** Le dessin montre les trois comportements. $120 \times 1{,}08^n$ s'envole ; $100 \times 0{,}88^n$ s'écrase vers 0 ; le niveau d'une cuve qui perd 4 % par semaine et reçoit 15 L ($u_{n+1} = 0{,}96\,u_n + 15$) se stabilise à
+
+$$\frac{15}{0{,}04} = 375\text{ L}$$
+
+qu'on parte de 500 L (il descend) ou de 200 L (il monte). C'est la suite de l'exercice 3.
 
 ![Trois comportements : 1. 120 × 1,08ⁿ diverge vers +∞ ; 2. 100 × 0,88ⁿ converge vers 0 ; 3. u(n+1) = 0,96 u(n) + 15 converge vers 375, en partant de 500 comme de 200](img/suites-limites.svg)
 
@@ -181,7 +185,11 @@ Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure, pendant 
 
 ![1. Les cadences 300, 315, 330, 345, 360, 375 pièces/h des heures 1 à 6, alignées, marches de 15. 2. La production cumulée : 300, 615, 945, 1290, 1650, 2025 pièces](img/suites-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : les six barres montent régulièrement de 15 ; leur hauteur moyenne est $\frac{300 + 375}{2} = 337{,}5$, et $6 \times 337{,}5 = 2\,025$. Panneau 2 : la production cumulée monte de plus en plus vite, puisque chaque heure produit 15 pièces de plus que la précédente.
+**Sur le graphe.** Panneau 1 : les six barres montent régulièrement de 15 ; leur hauteur moyenne est
+
+$$\frac{300 + 375}{2} = 337{,}5$$
+
+et $6 \times 337{,}5 = 2\,025$. Panneau 2 : la production cumulée monte de plus en plus vite, puisque chaque heure produit 15 pièces de plus que la précédente.
 
 ## Exercice 2 — Dépréciation d'un équipement
 
@@ -264,7 +272,9 @@ print(f"semaine {n} : u = {u:.1f} L")
 
    $$b \ge 0{,}04 \times 400 = 16 \text{ L par semaine}$$
 
-   Avec 16 L, le volume descend vers 400 L sans jamais passer en dessous, mais sans aucune marge. Avec 18 L, il se stabilise à $\frac{18}{0{,}04} = 450$ L.
+   Avec 16 L, le volume descend vers 400 L sans jamais passer en dessous, mais sans aucune marge. Avec 18 L, il se stabilise à
+
+   $$\frac{18}{0{,}04} = 450\text{ L}$$
 
 ![Volume de la cuve semaine par semaine, de 0 à 80, en partant de 500 L : apport 15 L, il tend vers 375 L et passe sous 400 L à la semaine 40 ; apport 16 L, il tend vers 400 L ; apport 18 L, il tend vers 450 L ; ligne rouge à 400 L, minimum de la pompe](img/suites-graphe-ex3.svg)
 
@@ -280,7 +290,9 @@ print(f"semaine {n} : u = {u:.1f} L")
 - Suite géométrique : on multiplie par $q$ à chaque étape :
   - $\boldsymbol{u_n = u_0 \times q^n}$
   - $\boldsymbol{S = u_0 \times \dfrac{1 - q^n}{1 - q}}$
-- Limites : $q^n \to 0$ si $-1 < q < 1$ ; $q^n \to +\infty$ si $q > 1$.
+- Limites d'une suite géométrique :
+  - $\boldsymbol{q^n \to 0 \text{ si } -1 < q < 1}$
+  - $\boldsymbol{q^n \to +\infty \text{ si } q > 1}$
 - Perte en pourcentage plus apport fixe : niveau d'équilibre
   - $\boldsymbol{\ell = \dfrac{b}{1 - q}}$
 - Image mentale : l'escalier aux marches égales, et l'escalier aux marches proportionnelles à la hauteur.

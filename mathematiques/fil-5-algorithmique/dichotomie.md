@@ -66,7 +66,11 @@ $$n \ge \log_2\left(\frac{b - a}{\varepsilon}\right)$$
 
 où $\log_2$ est le logarithme de base 2 ($\log_2 x = \frac{\ln x}{\ln 2}$).
 
-**Ce que cela représente.** Sur le dessin des intervalles, chaque barre est deux fois plus courte que celle du dessus. Après 5 tours, il reste $\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$. Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
+**Ce que cela représente.** Sur le dessin des intervalles, chaque barre est deux fois plus courte que celle du dessus. Après 5 tours, il reste
+
+$$\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$$
+
+Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
 
 | Tours $n$ | Largeur restante (départ : 1) |
 |---|---|
@@ -200,7 +204,11 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
 1. **Au pire.** Le pas fixe peut devoir parcourir tout l'intervalle : $\frac{b - a}{\varepsilon} = \frac{1}{\varepsilon}$ tests. La dichotomie en fait $\log_2 \frac{1}{\varepsilon}$, arrondi au-dessus.
 
-2. **Pour 0,01.** Pas fixe : au pire $\frac{1}{0{,}01} = 100$ tests (ici 72, car la solution est vers 2,71). Dichotomie : 7 tours.
+2. **Pour 0,01.** Pas fixe : au pire
+
+   $$\frac{1}{0{,}01} = 100$$
+
+   tests (ici 72, car la solution est vers 2,71). Dichotomie : 7 tours.
 
    **Pour 0,0001.** Pas fixe : au pire $10\,000$ tests. Dichotomie :
 

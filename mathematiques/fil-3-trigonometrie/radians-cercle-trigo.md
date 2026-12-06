@@ -66,7 +66,13 @@ $$\pi \text{ rad} = 180°$$
 
 $$\theta_{\text{rad}} = \theta_{\text{deg}} \times \frac{\pi}{180}$$
 
-Pour 90°, on trouve $90 \times \frac{\pi}{180} = \frac{\pi}{2} \approx 1{,}571$ rad. Pour 1 rad, $\frac{180}{\pi} \approx 57{,}3°$.
+Pour 90°, on trouve
+
+$$90 \times \frac{\pi}{180} = \frac{\pi}{2} \approx 1{,}571\text{ rad}$$
+
+Pour 1 rad,
+
+$$\frac{180}{\pi} \approx 57{,}3°$$
 
 **Ce que cela représente.** Un angle en radians compte **combien de rayons** on peut poser le long de l'arc. Sur le dessin du début (panneau 1), l'arc de 1 rad a exactement la longueur du rayon. Le demi-tour en contient $\pi \approx 3{,}14$, le tour complet $2\pi \approx 6{,}28$.
 
@@ -212,7 +218,11 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ![1. Les trois angles sur le cercle : 90° = π/2, 150° = 5π/6, 270° = 3π/2. 2. La droite de conversion θ en rad = θ en degrés × π/180, de 0 à 360° : 1,571 rad à 90°, 2,618 rad à 150°, 4,712 rad à 270°](img/radians-graphe-ex1.svg)
 
-**Sur le graphe.** La conversion est une **droite** passant par l'origine, de pente $\frac{\pi}{180} \approx 0{,}0175$ : c'est une proportionnalité. On y lit 1,571 rad pour 90°, 2,618 rad pour 150° et 4,712 rad pour 270°, et $2\pi \approx 6{,}28$ rad au bout, pour 360°.
+**Sur le graphe.** La conversion est une **droite** passant par l'origine, de pente
+
+$$\frac{\pi}{180} \approx 0{,}0175$$
+
+c'est une proportionnalité. On y lit 1,571 rad pour 90°, 2,618 rad pour 150° et 4,712 rad pour 270°, et $2\pi \approx 6{,}28$ rad au bout, pour 360°.
 
 ## Exercice 2 — Percer six trous sur un cercle
 
@@ -231,7 +241,15 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
 
    $$X_k = 40\cos\left(k\frac{\pi}{3}\right) \qquad Y_k = 40\sin\left(k\frac{\pi}{3}\right)$$
 
-   Avec $\cos\frac{\pi}{3} = 0{,}5$ et $\sin\frac{\pi}{3} \approx 0{,}866$, donc $40 \times 0{,}866 \approx 34{,}64$ :
+   Avec
+
+   $$\cos\frac{\pi}{3} = 0{,}5$$
+
+   et
+
+   $$\sin\frac{\pi}{3} \approx 0{,}866$$
+
+   donc $40 \times 0{,}866 \approx 34{,}64$ :
 
    | Trou | Angle | $X$ (mm) | $Y$ (mm) |
    |---|---|---|---|
@@ -279,7 +297,11 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
 
    $$\frac{580}{1450} = 0{,}4 = \frac{80}{200}$$
 
-   C'est le **rapport de transmission** $r$, égal au rapport des diamètres (motrice sur réceptrice). Son inverse, $\frac{1}{r} = 2{,}5$, est le **rapport de réduction** : la grosse poulie divise la vitesse par 2,5 et multiplie le couple d'autant.
+   C'est le **rapport de transmission** $r$, égal au rapport des diamètres (motrice sur réceptrice). Son inverse,
+
+   $$\frac{1}{r} = 2{,}5$$
+
+   est le **rapport de réduction** : la grosse poulie divise la vitesse par 2,5 et multiplie le couple d'autant.
 
 4. **Vitesse de coupe.** Avec la formule d'atelier :
 

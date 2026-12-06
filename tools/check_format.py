@@ -1,0 +1,807 @@
+#!/usr/bin/env python3
+"""Check the layout of the Markdown courses against Timmy's writing rules.
+
+Usage:
+    python3 tools/check_format.py [courses folder] [--json report.json]
+
+The rules come from the writing prompt and the chapter template
+(mathematiques/parcours/prompt-redaction-cours.md and modele-chapitre.md)
+and from the requests made while the courses were reviewed. Every value
+tied to the content (sections, classes, palette, markers...) lives in
+tools/format-rules.json; this file only holds the logic.
+
+Two families of rules:
+- common rules: every course (any .md except index.md and README.md);
+- maths chapter rules: the courses in mathematiques/fil-*.
+
+Each problem has a code ("maths-sections", "svg-titre"...), a file, a line
+and a message. Messages are in French: they are the tool's interface.
+The script exits with 1 when it finds at least one error, 0 otherwise.
+Warnings are printed without failing.
+
+Only the Python standard library is used.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import unicodedata
+import xml.etree.ElementTree as ET
+from dataclasses import asdict, dataclass, field
+from pathlib import Path
+from urllib.parse import unquote
+
+# --- Rules ---------------------------------------------------------------------
+
+RULES = json.loads(Path(__file__).with_name('format-rules.json').read_text(encoding='utf-8'))
+FIELDS = RULES['fields']
+REQUIRED_FIELDS = RULES['required_fields']
+SKIPPED_FILES = set(RULES['skipped_files'])
+SKIPPED_FOLDERS = set(RULES['skipped_folders'])
+LEVEL_WORDS = re.compile(r'\b(' + '|'.join(map(re.escape, RULES['level_words'])) + r')\b')
+
+MATHS = RULES['maths']
+MATHS_FOLDER = MATHS['subject_folder']
+CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
+MATHS_SECTIONS = MATHS['sections']
+SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
+LEVEL_BY_CLASS = MATHS['level_by_class']
+EXERCISES_SENTENCE = MATHS['exercises_sentence']
+TRAP_TITLES = MATHS['trap_titles']
+CHEAT_SHEET_HEADER = MATHS['cheat_sheet_header']
+DIRECTORY_LINK = MATHS['directory_link']
+MARK = MATHS['markers']
+ON_THE_GRAPH = re.compile(MARK['on_the_graph'])
+EXERCISE_TITLE = re.compile(MARK['exercise_title'])
+SHEET_IN_TITLE = re.compile(MARK['sheet_in_title'])
+TRAP_NAME = re.compile(r'> \*\*(' + re.escape(MARK['trap'][len('> **'):]) + r'[^*]*)\*\*')
+
+MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
+
+DRAWINGS = RULES['drawings']
+LIGHTEST_TEXT = DRAWINGS['lightest_text']
+DRAWING_PALETTE = set(DRAWINGS['palette'])
+MIN_TEXT_SIZE = float(DRAWINGS['min_text_size'])
+MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
+
+ERROR = 'error'
+WARNING = 'warning'
+
+#: A Markdown link that is not an image: [text](target).
+TEXT_LINK = re.compile(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
+#: An SVG image; the alt text may hold brackets ("sur [0 ; 10]").
+SVG_IMAGE = re.compile(r'!\[.*\]\(([^)\s]+\.svg)\)')
+#: A formula ending with a numeric result ("= 12{,}5", "≈ 34{,}7 mm").
+FINAL_RESULT = re.compile(r'(=|\\approx)\s*[-−]?\s*[\d{},.\\ ]+(\\[,;! ]*\\?(text|mathrm)\{[^}]*\}|\s*\\%|\s*°)?\s*$')
+INLINE_CODE = re.compile(r'`[^`]*`')
+EXTERNAL_TARGET = re.compile(r'^(?:[a-z][a-z0-9+.-]*:|#|/)', re.I)
+
+
+@dataclass
+class Problem:
+    code: str
+    file: str
+    line: int
+    message: str
+    severity: str = ERROR
+
+
+@dataclass
+class Report:
+    problems: list[Problem] = field(default_factory=list)
+    courses: int = 0
+    drawings: int = 0
+
+    def error(self, code: str, file: str, line: int, message: str) -> None:
+        self.problems.append(Problem(code, file, line, message, ERROR))
+
+    def warning(self, code: str, file: str, line: int, message: str) -> None:
+        self.problems.append(Problem(code, file, line, message, WARNING))
+
+    @property
+    def errors(self) -> list[Problem]:
+        return [p for p in self.problems if p.severity == ERROR]
+
+
+# --- Reading a course ---------------------------------------------------------
+
+
+def strip_accents(text: str) -> str:
+    decomposed = unicodedata.normalize('NFD', text)
+    return ''.join(c for c in decomposed if unicodedata.category(c) != 'Mn').lower()
+
+
+@dataclass
+class Block:
+    """A fenced code block (```), with its language and lines."""
+
+    language: str
+    start: int  # number of the opening line (1 = first line of the file)
+    lines: list[str]
+
+
+@dataclass
+class Course:
+    path: Path
+    name: str  # relative path shown in the report
+    header: dict[str, str]
+    header_end: int  # number of the "---" line closing the header
+    lines: list[str]  # every line of the file
+    text: list[tuple[int, str]]  # body lines outside code blocks, with their number
+    blocks: list[Block]
+
+
+def read_course(path: Path, root: Path) -> Course | None:
+    lines = path.read_text(encoding='utf-8').split('\n')
+    if not lines or lines[0].strip() != '---':
+        return None
+    header: dict[str, str] = {}
+    header_end = None
+    for i in range(1, len(lines)):
+        if lines[i].strip() == '---':
+            header_end = i + 1
+            break
+        m = re.match(r'^([A-Za-z_]+)\s*:\s*(.*)$', lines[i])
+        if m:
+            header[m.group(1)] = m.group(2).strip()
+    if header_end is None:
+        return None
+    text: list[tuple[int, str]] = []
+    blocks: list[Block] = []
+    current: Block | None = None
+    fence = ''
+    for number in range(header_end + 1, len(lines) + 1):
+        line = lines[number - 1]
+        bare = line.strip()
+        if current is None:
+            m = re.match(r'^(`{3,}|~{3,})\s*([\w+-]*)', bare)
+            if m:
+                fence = m.group(1)
+                current = Block(m.group(2), number, [])
+                continue
+            text.append((number, line))
+        else:
+            if bare.startswith(fence) and bare.strip('`~') == '':
+                blocks.append(current)
+                current = None
+                continue
+            current.lines.append(line)
+    if current is not None:
+        blocks.append(current)
+    return Course(path, str(path.relative_to(root)), header, header_end, lines, text, blocks)
+
+
+def yaml_list(value: str) -> list[str]:
+    value = value.strip()
+    if value.startswith('[') and value.endswith(']'):
+        value = value[1:-1]
+    return [v.strip().strip('"\'') for v in value.split(',') if v.strip()]
+
+
+def maths_pieces(line: str) -> list[str]:
+    """The $…$ formulas of a line (or its $$…$$ ones), without inline `code`."""
+    line = INLINE_CODE.sub('', line).replace('\\$', '')
+    if '$$' in line:
+        return re.findall(r'\$\$(.+?)\$\$', line)
+    return re.findall(r'\$([^$]+)\$', line)
+
+
+# --- Common rules -------------------------------------------------------------
+
+
+def check_common(course: Course, report: Report) -> None:
+    name = course.name
+    for field_name in REQUIRED_FIELDS:
+        if not course.header.get(field_name):
+            report.error('en-tete-champ', name, 1, f'champ « {field_name} » absent ou vide dans l\'en-tête')
+
+    title = course.header.get(FIELDS['title'], '')
+    if LEVEL_WORDS.search(strip_accents(title)):
+        report.error('titre-niveau', name, 2, f'le titre contient un niveau (« {title} ») : le site l\'affiche déjà')
+
+    first = next(((n, l) for n, l in course.text if l.strip()), None)
+    if first and first[1].startswith('# ') and strip_accents(first[1][2:].strip()) == strip_accents(title):
+        report.error('titre-repete', name, first[0], 'le texte recommence par « # titre » : le site affiche déjà le titre')
+
+    check_heading_levels(course, report)
+    check_katex(course, report)
+    check_images_and_links(course, report)
+
+
+def check_heading_levels(course: Course, report: Report) -> None:
+    """No jump in heading levels (# then ###)."""
+    previous = 0
+    for n, line in course.text:
+        m = re.match(r'^(#{1,6})\s', line)
+        if m:
+            level = len(m.group(1))
+            if previous and level > previous + 1:
+                report.error('titre-saut', course.name, n, f'titre de niveau {level} après un titre de niveau {previous}')
+            previous = level
+
+
+def check_katex(course: Course, report: Report) -> None:
+    """Paired $$ and no % inside \\text{}."""
+    opened = None
+    for n, line in course.text:
+        bare = INLINE_CODE.sub('', line).replace('\\$', '')
+        if bare.count('$$') % 2 == 1:
+            opened = n if opened is None else None
+        for formula in maths_pieces(line) + ([bare.strip()] if opened and '$$' not in bare else []):
+            if re.search(r'\\text\{[^}]*(?<!\\)%[^}]*\}', formula):
+                report.error('katex-pourcent', course.name, n, 'un « % » dans \\text{} casse KaTeX : écrire \\ \\% hors du \\text{}')
+    if opened is not None:
+        report.error('katex-bloc-ouvert', course.name, opened, 'bloc $$ jamais refermé')
+
+
+def check_images_and_links(course: Course, report: Report) -> None:
+    """Images have an alt text; links to other courses lead to a file.
+
+    The link rule runs at every site update: a renamed or deleted course
+    breaks the links that point to it.
+    """
+    for n, line in course.text:
+        for alt, target in re.findall(r'!\[([^\]]*)\]\(([^)\s]+)\)', line):
+            if not alt.strip():
+                report.error('image-alt', course.name, n, f'image sans texte alternatif : {target}')
+        for link_text, target in TEXT_LINK.findall(INLINE_CODE.sub('', line)):
+            if EXTERNAL_TARGET.match(target):
+                continue
+            target_path = unquote(target.split('#', 1)[0])
+            if target_path and not (course.path.parent / target_path).exists():
+                report.error('lien-cours', course.name, n, f'lien « {link_text} » vers {target} : fichier introuvable')
+
+
+# --- Maths chapter rules ------------------------------------------------------
+
+Lines = list[tuple[int, str]]
+
+
+def split_sections(course: Course) -> list[tuple[str, int, Lines]]:
+    """Split the body into "# " sections: (title, line, lines of the section)."""
+    result: list[tuple[str, int, Lines]] = []
+    for n, line in course.text:
+        if line.startswith('# '):
+            result.append((line[2:].strip(), n, []))
+        elif result:
+            result[-1][2].append((n, line))
+    return result
+
+
+def blocks_between(course: Course, start: int, end: int, language: str) -> list[Block]:
+    return [b for b in course.blocks if b.language == language and start < b.start < end]
+
+
+def quotes(lines: Lines) -> Lines:
+    """The quotes ("> ") of a run of lines: (line number, first line)."""
+    result = []
+    inside = False
+    for n, line in lines:
+        if line.startswith('>'):
+            if not inside:
+                result.append((n, line))
+            inside = True
+        else:
+            inside = False
+    return result
+
+
+def is_fraction_calculation(formula: str) -> bool:
+    """True for a numeric calculation with a fraction, which goes in a block.
+
+    A fraction naming a function ($\\frac{1}{x}$) or a literal relation
+    ($\\rho = \\frac{m}{V}$) may stay in the sentence; a calculation ending
+    with a number ($\\frac{600}{3{,}24} \\approx 185$) goes on its own line.
+    """
+    return has_numeric_fraction(formula) and bool(FINAL_RESULT.search(formula))
+
+
+def fraction_arguments(formula: str) -> list[str]:
+    """Numerator and denominator of each \\frac, nested braces included."""
+    result = []
+    for m in re.finditer(r'\\[dt]?frac\s*', formula):
+        i = m.end()
+        for _ in range(2):
+            if i >= len(formula) or formula[i] != '{':
+                break
+            depth, start = 0, i
+            while i < len(formula):
+                if formula[i] == '{':
+                    depth += 1
+                elif formula[i] == '}':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                i += 1
+            result.append(formula[start + 1:i])
+            i += 1
+            while i < len(formula) and formula[i] == ' ':
+                i += 1
+    return result
+
+
+def has_numeric_fraction(formula: str) -> bool:
+    """True when a fraction has a number in its numerator or denominator."""
+    return any(re.search(r'\d', argument) for argument in fraction_arguments(formula))
+
+
+class MathsChapter:
+    """The checks of one maths chapter course, section by section."""
+
+    def __init__(self, course: Course, report: Report) -> None:
+        self.course = course
+        self.report = report
+        self.name = course.name
+        self.split = split_sections(course)
+        self.by_title = {t: (n, lines) for t, n, lines in self.split}
+        self.bounds = {
+            t: (n, self.split[i + 1][1] if i + 1 < len(self.split) else len(course.lines) + 1)
+            for i, (t, n, _) in enumerate(self.split)
+        }
+        first = next(((n, l) for n, l in course.text if l.strip()), (course.header_end + 1, ''))
+        self.first_line_number, self.first_line = first
+
+    def error(self, code: str, line: int, message: str) -> None:
+        self.report.error(code, self.name, line, message)
+
+    def section(self, key: str) -> tuple[int, Lines] | None:
+        return self.by_title.get(SECTION[key])
+
+    def section_bounds(self, key: str) -> tuple[int, int] | None:
+        return self.bounds.get(SECTION[key])
+
+    def check(self) -> None:
+        self.check_header()
+        self.check_chapter_line()
+        self.check_section_order()
+        self.check_quotes()
+        self.check_representation()
+        self.check_formulas()
+        self.check_chapter_link()
+        self.check_worked_example()
+        self.check_traps()
+        self.check_exercises()
+        self.check_key_points()
+        self.check_cheat_sheet()
+        self.check_resources()
+        self.check_videos()
+        self.check_formula_layout()
+        for block in (b for b in self.course.blocks if b.language == 'mermaid'):
+            check_mermaid(block, self.name, self.report)
+        self.check_drawings_exist()
+
+    def check_header(self) -> None:
+        """Class as first tag, level matching the class, PPN sheet as second tag."""
+        header = self.course.header
+        tags = yaml_list(header.get(FIELDS['tags'], ''))
+        school_class = tags[0] if tags else ''
+        level = header.get(FIELDS['level'], '')
+        if school_class not in LEVEL_BY_CLASS:
+            self.error('maths-classe', 4, f'la première étiquette doit être la classe ({", ".join(LEVEL_BY_CLASS)}), pas « {school_class} »')
+        elif level.split('-')[0] != LEVEL_BY_CLASS[school_class]:
+            # A course spanning two classes may declare a range
+            # ("debutant-intermediaire"): it starts at the first class's level.
+            self.error('maths-niveau', 3, f'classe « {school_class} » : le niveau doit être « {LEVEL_BY_CLASS[school_class]} », pas « {level} »')
+        sheet = SHEET_IN_TITLE.search(header.get(FIELDS['title'], ''))
+        if sheet and (len(tags) < 2 or tags[1] != sheet.group(1)):
+            self.error('maths-fiche', 4, f'titre avec la fiche {sheet.group(1)} : la deuxième étiquette doit être {sheet.group(1)}')
+        for key in ('title', 'summary'):
+            value = header.get(FIELDS[key], '')
+            if '$' in value or re.search(r'\^|\\[a-zA-Z]+', value):
+                self.error('maths-entete-katex', 2, f'« {FIELDS[key]} » contient du KaTeX : écrire les exposants en Unicode (x², eⁱᶿ)')
+
+    def check_chapter_line(self) -> None:
+        """The "fil rouge" line right after the header."""
+        n, line = self.first_line_number, self.first_line
+        if not line.startswith(MARK['chapter_line']):
+            self.error('maths-fil-rouge', n, 'le cours doit commencer par la ligne « > **Fil rouge N (…)** · … »')
+            return
+        # The first link of a chapter has no prerequisite: it says
+        # "chapter_start" instead of "comes_from".
+        expected = [MARK['leads_to']]
+        if MARK['chapter_start'] not in line:
+            expected.insert(0, MARK['comes_from'])
+        for piece in expected:
+            if piece not in line:
+                self.error('maths-fil-rouge', n, f'la ligne « fil rouge » doit contenir {piece}')
+
+    def check_section_order(self) -> None:
+        titles = [t for t, _, _ in self.split]
+        if titles == MATHS_SECTIONS:
+            return
+        missing = [t for t in MATHS_SECTIONS if t not in titles]
+        extra = [t for t in titles if t not in MATHS_SECTIONS]
+        detail = []
+        if missing:
+            detail.append('manquantes : ' + ', '.join(missing))
+        if extra:
+            detail.append('en trop : ' + ', '.join(extra))
+        if not detail:
+            detail.append('ordre attendu : ' + ' → '.join(MATHS_SECTIONS))
+        line = self.split[0][1] if self.split else self.first_line_number
+        self.error('maths-sections', line, 'sections « # » ' + ' ; '.join(detail))
+
+    def check_quotes(self) -> None:
+        """Quotes: the chapter line, one key point, three traps, nothing else."""
+        every = quotes(self.course.text)
+        key_points = [q for q in every if q[1].startswith(MARK['key_point'])]
+        traps = [q for q in every if q[1].startswith(MARK['trap'])]
+        others = [q for q in every if q not in key_points and q not in traps and not q[1].startswith(MARK['chapter_line'])]
+        bounds = self.section_bounds('representation')
+        if len(key_points) != 1:
+            line = key_points[1][0] if len(key_points) > 1 else self.first_line_number
+            self.error('maths-a-retenir', line, f'il faut une seule citation « > **À retenir** : … », trouvé {len(key_points)}')
+        elif bounds and not bounds[0] < key_points[0][0] < bounds[1]:
+            self.error('maths-a-retenir', key_points[0][0], '« À retenir » doit être dans « Ce que la notion représente »')
+        for n, _ in others:
+            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, « À retenir » et les trois pièges sont des citations')
+
+    def check_representation(self) -> None:
+        """Section 1: sub-parts and a Mermaid diagram."""
+        if not (s := self.section('representation')):
+            return
+        n, lines = s
+        if len([l for _, l in lines if l.startswith('## ')]) < 2:
+            self.error('maths-representation', n, '« Ce que la notion représente » doit avoir au moins deux sous-parties « ## »')
+        if not blocks_between(self.course, *self.section_bounds('representation'), 'mermaid'):
+            self.error('maths-representation', n, '« Ce que la notion représente » doit avoir un schéma Mermaid')
+
+    def check_formulas(self) -> None:
+        """Section 2: meaning of each formula, a drawing, the symbols table."""
+        if not (s := self.section('formulas')):
+            return
+        n, lines = s
+        if not contains(lines, MARK['formula_meaning']):
+            self.error('maths-formules', n, '« Les formules » doit expliquer chaque formule par « **Ce que cela représente.** »')
+        if not svg_lines(lines):
+            self.error('maths-formules', n, '« Les formules » doit avoir au moins un dessin SVG')
+        if not any(l.startswith(MARK['symbols_table']) for _, l in lines):
+            self.report.warning('maths-symboles', self.name, n, '« Les formules » devrait finir par un tableau « | Symbole | Signification | Exemple GMP | »')
+
+    def check_chapter_link(self) -> None:
+        """Section 3: a Mermaid diagram prerequisites → notion → extensions."""
+        bounds = self.section_bounds('chapter_link')
+        if bounds and not blocks_between(self.course, *bounds, 'mermaid'):
+            self.error('maths-lien-fil', bounds[0], '« Le lien dans le fil rouge » doit avoir un schéma Mermaid prérequis → notion → extensions')
+
+    def check_worked_example(self) -> None:
+        """Section 4: named steps, an exact graph, an "on the graph" paragraph."""
+        if not (s := self.section('worked_example')):
+            return
+        n, lines = s
+        if not contains(lines, MARK['first_step']):
+            self.error('maths-exemple', n, 'l\'exemple travaillé doit avancer par étapes nommées en gras (« **Étape 1, …** »)')
+        if not svg_lines(lines):
+            self.error('maths-exemple', n, 'l\'exemple travaillé doit avoir un dessin et un graphe exact')
+        if not any(ON_THE_GRAPH.search(l) for _, l in lines):
+            self.error('maths-exemple', n, 'l\'exemple travaillé doit avoir un paragraphe « **Sur le graphe.** »')
+
+    def check_traps(self) -> None:
+        """Section 5: three named trap quotes."""
+        if not (s := self.section('traps')):
+            return
+        n, lines = s
+        found = [l for _, l in quotes(lines) if l.startswith(MARK['trap'])]
+        names = [m.group(1).strip() if (m := TRAP_NAME.match(l)) else l for l in found]
+        if names != TRAP_TITLES:
+            self.error('maths-pieges', n, f'il faut trois pièges « {" », « ".join(TRAP_TITLES)} », trouvé : {names}')
+
+    def check_exercises(self) -> None:
+        """Section 6: the sentence, three exercises, the pivot, graphs."""
+        if not (s := self.section('exercises')):
+            return
+        n, lines = s
+        if not contains(lines, EXERCISES_SENTENCE):
+            self.error('maths-exercices', n, f'la section doit commencer par « {EXERCISES_SENTENCE} »')
+        exercises = [(k, l) for k, l in lines if l.startswith('## ')]
+        numbers = []
+        for k, l in exercises:
+            m = EXERCISE_TITLE.match(l)
+            if m:
+                numbers.append(int(m.group(1)))
+            else:
+                self.error('maths-exercices', k, f'titre d\'exercice attendu « ## Exercice N — Titre », trouvé « {l.strip()} »')
+        if numbers and numbers != list(range(1, len(numbers) + 1)):
+            self.error('maths-exercices', n, f'exercices mal numérotés : {numbers}')
+        if len(exercises) < 3:
+            self.error('maths-exercices', n, f'il faut trois exercices corrigés, trouvé {len(exercises)}')
+        if exercises and MARK['pivot'] not in exercises[-1][1]:
+            self.error('maths-pivot', exercises[-1][0], 'le dernier exercice doit être l\'exercice pivot : « ## Exercice 3 — Titre (exercice pivot : discipline) »')
+        section_end = self.section_bounds('exercises')[1]
+        for i, (k, l) in enumerate(exercises):
+            end = exercises[i + 1][0] if i + 1 < len(exercises) else section_end
+            self.check_exercise(k, l, [(m, t) for m, t in lines if k < m < end])
+
+    def check_exercise(self, line_number: int, title_line: str, body: Lines) -> None:
+        title = title_line.strip()
+        solution = next((m for m, t in body if t.strip() == MARK['solution']), None)
+        if solution is None:
+            self.error('maths-solution', line_number, f'« {title} » : pas de ligne « **Solution** »')
+            return
+        after = [(m, t) for m, t in body if m > solution]
+        reads_graph = any(ON_THE_GRAPH.search(t) for _, t in after)
+        # The graph may be a panel of the statement's drawing, which
+        # "on the graph (drawing 3)" reads again after the solution.
+        if not svg_lines(after) and not (svg_lines(body) and reads_graph):
+            self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit finir par un graphe exact (dessin SVG)')
+        if not reads_graph:
+            self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit avoir un paragraphe « **Sur le graphe.** »')
+        if MARK['pivot'] in title_line and not svg_lines([(m, t) for m, t in body if m < solution]):
+            self.error('maths-pivot', line_number, 'l\'exercice pivot doit avoir un vrai dessin de la pièce ou du montage avant la solution')
+
+    def check_key_points(self) -> None:
+        """Section 7: formulas in bold, one per line."""
+        if not (s := self.section('key_points')):
+            return
+        for k, l in s[1]:
+            formulas = maths_pieces(l)
+            if not formulas:
+                continue
+            if re.match(r'^\s{2,}[-*]\s', l):
+                # Sub-bullet: one bold formula, alone.
+                if any(not f.strip().startswith('\\boldsymbol') for f in formulas):
+                    self.error('maths-retenir-gras', k, 'dans « Ce qu\'il faut retenir », chaque formule est en gras : $\\boldsymbol{…}$')
+                rest = re.sub(r'\$[^$]+\$', '', l).strip()
+                if len(formulas) > 1 or rest not in ('-', '*'):
+                    self.report.warning('maths-retenir-ligne', self.name, k, 'une formule en gras seule sur sa sous-puce : « - $\\boldsymbol{…}$ »')
+                continue
+            # Idea bullet: a sentence; a real formula (with "=") goes down
+            # to its own bold sub-bullet.
+            for f in formulas:
+                if re.search(r'=|\\approx|\\le|\\ge|<|>', f) and not f.strip().startswith('\\boldsymbol'):
+                    self.error('maths-retenir-ligne', k, f'formule « ${f[:50]}$ » dans la phrase : la mettre en gras sur sa propre sous-puce')
+                    break
+
+    def check_cheat_sheet(self) -> None:
+        """Section 8: the cheat sheet table."""
+        if (s := self.section('cheat_sheet')) and not any(l.strip() == CHEAT_SHEET_HEADER for _, l in s[1]):
+            self.error('maths-antiseche', s[0], f'tableau attendu : « {CHEAT_SHEET_HEADER} »')
+
+    def check_resources(self) -> None:
+        """Section 9: links only, the directory on the last line."""
+        if not (s := self.section('resources')):
+            return
+        n, lines = s
+        filled = [(k, l) for k, l in lines if l.strip()]
+        if not filled or filled[-1][1].strip() != '- ' + DIRECTORY_LINK:
+            self.error('maths-ressources', filled[-1][0] if filled else n, 'la dernière ligne doit être le lien vers l\'annuaire des sites de maths')
+
+    def check_videos(self) -> None:
+        """Videos only as links, at the end of the course."""
+        body_end = (self.section_bounds('resources') or (len(self.course.lines) + 1,))[0]
+        for k, l in self.course.text:
+            if k < body_end and re.search(r'youtube\.com|youtu\.be', l):
+                self.error('maths-video', k, 'les vidéos vont seulement dans « Ressources et liens »')
+            if re.search(r'<iframe|<video', l):
+                self.error('maths-video', k, 'pas de vidéo intégrée : seulement un lien dans « Ressources et liens »')
+
+    def check_formula_layout(self) -> None:
+        """Fractions on their own line, spaced blocks, decimal comma."""
+        text = self.course.text
+        for i, (k, l) in enumerate(text):
+            bare = l.strip()
+            if bare.startswith('|') or bare.startswith('#'):
+                continue
+            # A statement question ("2. $\\frac{x}{4} + 2 = 9$") is an
+            # equation to solve, not a calculation: it stays in the list.
+            if re.fullmatch(r'(\d+\.|[-*])\s*\$[^$]+\$\s*', bare):
+                continue
+            for formula in maths_pieces(l) if '$$' not in l else []:
+                if is_fraction_calculation(formula):
+                    self.error('maths-fraction', k, f'calcul avec une fraction au milieu d\'une phrase (« ${formula[:60]}$ ») : le mettre dans un bloc $$…$$ sur sa propre ligne')
+                    break
+            if bare.startswith('$$'):
+                self.check_block_spacing(i, k, bare)
+        for k, l in text:
+            for formula in maths_pieces(l):
+                without_text = re.sub(r'\\(text|mathrm|operatorname)\{[^}]*\}', '', formula)
+                if re.search(r'(?<![\w.{])\d+\.\d', without_text):
+                    self.error('maths-virgule', k, 'virgule décimale en KaTeX : écrire 0{,}75, pas 0.75')
+                    break
+
+    def check_block_spacing(self, i: int, line_number: int, bare: str) -> None:
+        """A $$ block starts here: the line before and the line after its end are empty."""
+        text = self.course.text
+        before = text[i - 1][1].strip() if i > 0 else ''
+        if before and not re.match(r'^(\d+\.|[-*])$', before):
+            self.error('maths-espace', line_number, 'un bloc $$ doit être précédé d\'une ligne vide')
+        j = i
+        if not (bare.endswith('$$') and len(bare) > 2):
+            j = i + 1
+            while j < len(text) and not text[j][1].strip().endswith('$$'):
+                j += 1
+        if j + 1 < len(text) and text[j + 1][1].strip():
+            self.error('maths-espace', text[j + 1][0], 'un bloc $$ doit être suivi d\'une ligne vide')
+
+    def check_drawings_exist(self) -> None:
+        for k, l in self.course.text:
+            for target in SVG_IMAGE.findall(l):
+                if not (self.course.path.parent / target).resolve().is_file():
+                    self.error('svg-absent', k, f'dessin introuvable : {target}')
+
+
+def contains(lines: Lines, marker: str) -> bool:
+    return any(marker in l for _, l in lines)
+
+
+def svg_lines(lines: Lines) -> list[int]:
+    return [n for n, l in lines if SVG_IMAGE.search(l)]
+
+
+def check_maths(course: Course, report: Report) -> None:
+    MathsChapter(course, report).check()
+
+
+def check_mermaid(block: Block, name: str, report: Report) -> None:
+    """Top-down diagrams, short label lines, no KaTeX."""
+    first = next((l.strip() for l in block.lines if l.strip()), '')
+    m = re.match(r'^(flowchart|graph)\s+(\w+)', first)
+    if m and m.group(2) not in ('TB', 'TD'):
+        report.error('mermaid-sens', name, block.start + 1, f'schéma « {m.group(1)} {m.group(2)} » : il se lit de haut en bas, « flowchart TB »')
+    for i, line in enumerate(block.lines, start=block.start + 1):
+        if '$' in line:
+            report.error('mermaid-katex', name, i, 'pas de KaTeX dans un schéma Mermaid : caractères Unicode (θ, ², √)')
+        for label in re.findall(r'\["([^"]*)"\]|\("([^"]*)"\)|\{"([^"]*)"\}', line):
+            text = next((part for part in label if part), '')
+            for piece in re.split(r'<br\s*/?>', text):
+                words = [w for w in re.split(r'\s+', piece.strip()) if re.search(r'[^\W\d_]{2,}', w)]
+                if len(words) > MERMAID_MAX_WORDS_PER_LINE:
+                    report.warning('mermaid-ligne-longue', name, i, f'ligne d\'étiquette de {len(words)} mots (« {piece.strip()} ») : 2 à 4 mots, puis <br/>')
+
+
+# --- SVG drawings ---------------------------------------------------------------
+
+
+def hex_colour(value: str) -> str | None:
+    value = value.strip().lower()
+    if value in ('#fff', 'white'):
+        return '#ffffff'
+    if value == 'black':
+        return '#000000'
+    if re.fullmatch(r'#[0-9a-f]{3}', value):
+        return '#' + ''.join(c * 2 for c in value[1:])
+    if re.fullmatch(r'#[0-9a-f]{6}', value):
+        return value
+    return None
+
+
+def luminance(hex_value: str) -> float:
+    def channel(c: float) -> float:
+        c /= 255
+        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+
+    r, g, b = (int(hex_value[i:i + 2], 16) for i in (1, 3, 5))
+    return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b)
+
+
+def style_of(element: ET.Element, name: str) -> str | None:
+    if element.get(name) is not None:
+        return element.get(name)
+    m = re.search(rf'(?:^|;)\s*{name}\s*:\s*([^;]+)', element.get('style', ''))
+    return m.group(1).strip() if m else None
+
+
+def check_svg(path: Path, name: str, report: Report) -> None:
+    report.drawings += 1
+    source = path.read_text(encoding='utf-8')
+    try:
+        root = ET.fromstring(source)
+    except ET.ParseError as e:
+        report.error('svg-invalide', name, getattr(e, 'position', (1, 0))[0], f'fichier SVG mal formé ({e}) : un « < » dans un texte s\'écrit &lt;')
+        return
+    namespace = '{http://www.w3.org/2000/svg}'
+
+    def tag_name(e: ET.Element) -> str:
+        return e.tag.replace(namespace, '')
+
+    if not any(tag_name(e) == 'title' for e in root):
+        report.error('svg-titre', name, 1, 'le dessin doit avoir un <title> qui le décrit')
+    if re.search(r'(xlink:)?href="https?://', source) or '@import' in source:
+        report.error('svg-externe', name, 1, 'le dessin doit être autonome (aucun lien externe)')
+    first_rect = next((e for e in root.iter() if tag_name(e) == 'rect'), None)
+    background = hex_colour(style_of(first_rect, 'fill') or '') if first_rect is not None else None
+    if background != '#ffffff':
+        report.error('svg-fond', name, 1, 'le dessin doit commencer par un fond blanc (rectangle fill="#fff")')
+
+    # Text size and colour, inherited from enclosing groups.
+    lightest = luminance(LIGHTEST_TEXT)
+    reported: set[str] = set()
+
+    def walk(e: ET.Element, size: str | None, colour: str | None) -> None:
+        size = style_of(e, 'font-size') or size
+        colour = style_of(e, 'fill') or colour
+        if tag_name(e) in ('text', 'tspan') and (e.text or '').strip():
+            # A shifted tspan (index or exponent) may be smaller.
+            minimum = MIN_INDEX_SIZE if e.get('baseline-shift') else MIN_TEXT_SIZE
+            value = re.match(r'[\d.]+', size) if size else None
+            if value and float(value.group()) < minimum and 'size' not in reported:
+                reported.add('size')
+                report.error('svg-texte-petit', name, 1, f'texte de {size} : {minimum:g} px minimum (« {e.text.strip()[:30]} »)')
+            hex_value = hex_colour(colour or '#000')
+            # White is allowed: text laid on a coloured shape.
+            too_light = hex_value and hex_value != '#ffffff' and hex_value not in DRAWING_PALETTE and luminance(hex_value) > lightest + 1e-9
+            if too_light and hex_value not in reported:
+                reported.add(hex_value)
+                report.error('svg-texte-clair', name, 1, f'texte en {hex_value}, trop clair : {LIGHTEST_TEXT} au plus clair, ou une couleur de la palette (« {e.text.strip()[:30]} »)')
+        for child in e:
+            walk(child, size, colour)
+
+    walk(root, None, None)
+
+
+# --- Program --------------------------------------------------------------------
+
+
+def is_maths_chapter(path: Path, root: Path) -> bool:
+    parts = path.relative_to(root).parts
+    return len(parts) == 3 and parts[0] == MATHS_FOLDER and parts[1].startswith(CHAPTER_PREFIX)
+
+
+def is_course_file(relative: Path) -> bool:
+    top = relative.parts[0]
+    return not top.startswith('.') and top not in SKIPPED_FOLDERS and relative.name not in SKIPPED_FILES
+
+
+def check(root: Path) -> Report:
+    report = Report()
+    drawings: set[Path] = set()
+    for path in sorted(root.rglob('*.md')):
+        relative = path.relative_to(root)
+        if not is_course_file(relative):
+            continue
+        course = read_course(path, root)
+        if course is None:
+            report.error('en-tete-absent', str(relative), 1, 'le cours doit commencer par un en-tête « --- … --- »')
+            continue
+        report.courses += 1
+        check_common(course, report)
+        if is_maths_chapter(path, root):
+            check_maths(course, report)
+        elif relative.parts[0] == MATHS_FOLDER:
+            for block in (b for b in course.blocks if b.language == 'mermaid'):
+                check_mermaid(block, course.name, report)
+        # The drawings of every course follow the same rules.
+        for _n, line in course.text:
+            for target in SVG_IMAGE.findall(line):
+                drawing = (path.parent / target).resolve()
+                if drawing.is_file():
+                    drawings.add(drawing)
+    for drawing in sorted(drawings):
+        check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
+    return report
+
+
+def render(report: Report) -> str:
+    lines = []
+    for p in sorted(report.problems, key=lambda p: (p.file, p.line, p.code)):
+        marker = 'ERREUR' if p.severity == ERROR else 'avert.'
+        lines.append(f'{p.file}:{p.line}: {marker} [{p.code}] {p.message}')
+    error_count = len(report.errors)
+    warning_count = len(report.problems) - error_count
+    lines.append(f'{report.courses} cours et {report.drawings} dessins vérifiés : {error_count} erreur(s), {warning_count} avertissement(s).')
+    return '\n'.join(lines)
+
+
+def main(arguments: list[str]) -> int:
+    json_output = None
+    if '--json' in arguments:
+        i = arguments.index('--json')
+        json_output = arguments[i + 1]
+        arguments = arguments[:i] + arguments[i + 2:]
+    root = Path(arguments[0] if arguments else '.').resolve()
+    report = check(root)
+    print(render(report))
+    if json_output:
+        Path(json_output).write_text(json.dumps([asdict(p) for p in report.problems], ensure_ascii=False, indent=2), encoding='utf-8')
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as f:
+            f.write('## Mise en forme des cours\n\n```\n' + render(report) + '\n```\n')
+    return 1 if report.errors else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

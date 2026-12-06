@@ -71,6 +71,10 @@ flowchart TB
 
 Le sens de variation sert à **comparer** sans calculer : si une fonction est croissante, elle range les résultats dans le même ordre que les $x$ ; si elle est décroissante, elle inverse l'ordre.
 
+**Ce que cela représente.** Le dessin place les quatre courbes sur les mêmes axes. Elles passent toutes par le point $(1 \,; 1)$, car le carré, l'inverse, la racine et le cube de 1 valent tous 1. À droite de ce point, $x^3$ monte plus vite que $x^2$, qui monte plus vite que $\sqrt{x}$, et $\frac{1}{x}$ redescend vers 0. Le sens de variation se lit directement : une courbe qui monte de gauche à droite garde l'ordre, une courbe qui descend l'inverse. La parabole $x^2$ descend jusqu'en 0 puis remonte ; l'hyperbole $\frac{1}{x}$ a deux branches séparées par l'axe vertical, car $x = 0$ est interdit.
+
+![Les quatre fonctions de référence sur les mêmes axes : x² (bleu) descend puis monte, 1/x (orange) en deux branches qui descendent, √x (violet) et x³ (vert) montent ; toutes passent par (1 ; 1)](img/second-degre-reference.svg)
+
 ## La forme canonique : où est le sommet ?
 
 On part de $f(x) = ax^2 + bx + c$ et on fait apparaître un carré. On met $a$ en facteur dans les deux premiers termes :
@@ -88,6 +92,14 @@ $$f(x) = a\,(x - \alpha)^2 + \beta$$
 $$\alpha = -\frac{b}{2a} \qquad \beta = f(\alpha)$$
 
 Pourquoi le sommet est-il en $\alpha$ ? Le carré $(x - \alpha)^2$ est toujours positif ou nul, et il vaut 0 seulement pour $x = \alpha$. Si $a > 0$, $f(x)$ vaut donc au moins $\beta$, et l'atteint en $\alpha$ : c'est le minimum. Si $a < 0$, c'est le maximum. Le sommet est le point $S(\alpha \,; \beta)$.
+
+**Ce que cela représente.** Panneau 1 du dessin : la parabole $f(x) = x^2 - 4x + 3$. Ici $a = 1$ et $b = -4$, donc
+
+$$\alpha = -\frac{b}{2a} = -\frac{-4}{2 \times 1} = 2$$
+
+et $\beta = f(2) = 4 - 8 + 3 = -1$ : la forme canonique est $f(x) = (x - 2)^2 - 1$ et le sommet est $S(2 \,; -1)$. La droite verticale $x = 2$ est un **axe de symétrie** : deux points à la même distance de 2 ont la même image, par exemple $f(0) = 3$ et $f(4) = 16 - 16 + 3 = 3$ (les deux points bleus reliés par les pointillés). La forme canonique décrit donc la courbe : la parabole $x^2$ décalée de 2 vers la droite et de 1 vers le bas.
+
+![1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe x = 2, racines 1 et 3 symétriques, f(0) = f(4) = 3. 2. x² − 4x + 3 (Δ = 4, deux racines), x² − 4x + 4 (Δ = 0, une racine 2), x² − 4x + 5 (Δ = −4, aucune racine)](img/second-degre-sommet-racines.svg)
 
 ## Le discriminant : combien de racines ?
 
@@ -112,6 +124,15 @@ Le membre de gauche est un carré, donc positif. Trois cas :
 - **$\Delta < 0$** : un carré ne peut pas être négatif, il n'y a **aucune racine réelle**. La parabole ne coupe pas l'axe.
 
 Quand il y a deux racines, la **forme factorisée** est $f(x) = a\,(x - x_1)(x - x_2)$, et le sommet est exactement **au milieu** des deux racines, par symétrie.
+
+**Ce que cela représente.** Le discriminant dit si la parabole **coupe** l'axe des abscisses. Panneau 2 du dessin : trois paraboles de même forme, montées de 1 à chaque fois.
+
+- En bleu, $x^2 - 4x + 3$ : $\Delta = 16 - 12 = 4 > 0$, deux points sur l'axe. Leur milieu est bien le sommet du panneau 1, en $x = 2$ :
+
+  $$x_1 = \frac{4 - 2}{2} = 1 \qquad x_2 = \frac{4 + 2}{2} = 3$$
+
+- En violet, $x^2 - 4x + 4 = (x - 2)^2$ : $\Delta = 16 - 16 = 0$, le sommet $(2 \,; 0)$ touche l'axe.
+- En orange, $x^2 - 4x + 5$ : $\Delta = 16 - 20 = -4 < 0$, le sommet $(2 \,; 1)$ est au-dessus de l'axe et la courbe ne descend jamais plus bas : aucune racine.
 
 | Symbole | Signification | Lecture graphique |
 |---|---|---|
@@ -191,7 +212,11 @@ Le terme en $v^2$ domine aux grandes vitesses : doubler la vitesse fait bien plu
 
 > **Piège classique** : développer $(a + b)^2$ en $a^2 + b^2$. Il manque le double produit : $(a + b)^2 = a^2 + 2ab + b^2$. De même, $\sqrt{a + b} \ne \sqrt{a} + \sqrt{b}$ : $\sqrt{9 + 16} = 5$, pas $3 + 4 = 7$.
 
-> **Piège n°2** : dire que $1/x$ est décroissante sur $\mathbb{R}^*$. Elle l'est sur chaque morceau, mais pas d'un morceau à l'autre : $-1 < 1$ et pourtant $\frac{1}{-1} = -1 < \frac{1}{1} = 1$. On compare deux inverses seulement quand les nombres ont le **même signe**.
+> **Piège n°2** : dire que $1/x$ est décroissante sur $\mathbb{R}^*$. Elle l'est sur chaque morceau, mais pas d'un morceau à l'autre : $-1 < 1$ et pourtant
+>
+> $$\frac{1}{-1} = -1 < \frac{1}{1} = 1$$
+>
+> On compare deux inverses seulement quand les nombres ont le **même signe**.
 
 > **Piège n°3** : garder une racine qui n'a pas de sens physique. L'équation donne deux solutions, le problème parfois une seule (vitesse, longueur, durée positives). Toujours relire la question avant de conclure, comme pour $v_2 = -30$ dans l'exemple.
 
@@ -217,7 +242,15 @@ La méthode est la même à chaque fois : on repère la fonction, on vérifie qu
 
 ![Trois zooms : sur la courbe de x², 2,3 donne 5,29 et 2,4 donne 5,76 ; sur la courbe de 1/x, 0,8 donne 1,25 et 0,9 donne 1,11 ; sur la courbe de √x, 49 donne 7 et 50 donne 7,07](img/second-degre-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse, $\frac{1}{0{,}8} = 1{,}25$ et $\frac{1}{0{,}9} \approx 1{,}11$ : la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
+**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse,
+
+$$\frac{1}{0{,}8} = 1{,}25$$
+
+et
+
+$$\frac{1}{0{,}9} \approx 1{,}11$$
+
+la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
 
 ## Exercice 2 — Forme canonique et racines
 
@@ -311,7 +344,7 @@ On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
 - Second degré $\boldsymbol{f(x) = ax^2 + bx + c}$ :
   - sommet en $\boldsymbol{\alpha = -\dfrac{b}{2a}}$
   - racines par $\boldsymbol{\Delta = b^2 - 4ac}$
-  - signe de $a$ = sens du U.
+  - le signe de $\boldsymbol{a}$ donne le sens du U
 - Une parabole est plate près de son sommet : un optimum tolère de petits écarts.
 - Image mentale : la gouttière qu'on plie, trop basse ou trop haute, et le bon pli au milieu.
 - En GMP : énergies et sections (carré), vitesses de rotation (inverse), pliage et optimisation (second degré).

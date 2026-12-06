@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La courroie d'un robot de palettisation passe sur deux poulies. Sa durée de vie suit une loi de Weibull de forme 3 et d'échelle 5 000 h. Un remplacement préventif coûte 500 €, une casse en production 8 000 €. Le robot tourne 4 000 h par an ; on envisage de changer la courroie toutes les 2 000 h</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le robot et sa courroie</text>
+<rect x="200" y="60" width="60" height="230" rx="6" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<circle cx="230" cy="95" r="26" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><circle cx="230" cy="95" r="5" fill="#1f2937"/>
+<circle cx="230" cy="255" r="26" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><circle cx="230" cy="255" r="5" fill="#1f2937"/>
+<path d="M204,95 L204,255 M256,95 L256,255" fill="none" stroke="#ea580c" stroke-width="5"/>
+<path d="M204,95 A26 26 0 0 1 256,95 M204,255 A26 26 0 0 0 256,255" fill="none" stroke="#ea580c" stroke-width="5"/>
+<rect x="266" y="160" width="90" height="30" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="311" y="215" font-size="13" fill="#374151" text-anchor="middle">chariot</text>
+<line x1="130.0" y1="170.0" x2="198.0" y2="170.0" stroke="#6b7280" stroke-width="1.2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122" y="166" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">courroie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122" y="186" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">qui s'use</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="320" font-size="14" fill="#374151" text-anchor="middle">durée de vie : Weibull, β = 3, η = 5 000 h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une année : 4 000 h de marche</text>
+<line x1="480.0" y1="150.0" x2="872.0" y2="150.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="480.0" y1="144.0" x2="480.0" y2="156.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="176" font-size="12" fill="#374151" text-anchor="middle">0 h</text>
+<line x1="578.0" y1="144.0" x2="578.0" y2="156.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="578.0" y="176" font-size="12" fill="#374151" text-anchor="middle">1 000 h</text>
+<line x1="676.0" y1="144.0" x2="676.0" y2="156.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="176" font-size="12" fill="#374151" text-anchor="middle">2 000 h</text>
+<line x1="774.0" y1="144.0" x2="774.0" y2="156.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.0" y="176" font-size="12" fill="#374151" text-anchor="middle">3 000 h</text>
+<line x1="872.0" y1="144.0" x2="872.0" y2="156.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="872.0" y="176" font-size="12" fill="#374151" text-anchor="middle">4 000 h</text>
+<rect x="484.0" y="110" width="188.0" height="26" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="578.0" y="128" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">courroie neuve</text>
+<rect x="680.0" y="110" width="188.0" height="26" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.0" y="128" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">courroie neuve</text>
+<line x1="676.0" y1="96.0" x2="676.0" y2="146.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="88" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">préventif ?</text>
+<rect x="490" y="220" width="180" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="248" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">remplacement prévu</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="272" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">500 €</text>
+<rect x="700" y="220" width="180" height="70" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="248" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">casse en production</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="272" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">8 000 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="325" font-size="14" fill="#374151" text-anchor="middle">Changer toutes les 2 000 h coûte-t-il moins cher ?</text>
+</svg>
