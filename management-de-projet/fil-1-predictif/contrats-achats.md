@@ -527,29 +527,53 @@ Clauses à ajouter : critères de réception chiffrés pour chaque écran du pup
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule le coût du plafonné dans chacun des quatre scénarios, puis l'espérance.
 
-En régie, le coût est proportionnel au facteur, donc :
+:::: calcul Les coûts espérés et les pires cas
 
-$$E_R = 210 \times 1{,}13 = 237{,}3$$
+- [3] En régie, le coût est proportionnel au facteur, donc son espérance vaut la base fois le facteur espéré :
 
-En plafonné, la base majorée vaut :
+  $$E_R = W_0 \times E(f) = 210 \times 1{,}13 = 237{,}3$$
 
-$$210 \times 1{,}03 = 216{,}3$$
+- [3] En plafonné, la base est d'abord majorée du taux :
 
-Le client paie $\min(216{,}3 \times f\,;\,240)$ dans chaque scénario :
+  $$210 \times 1{,}03 = 216{,}3$$
 
-$$216{,}3 \qquad 237{,}93 \qquad \min(259{,}56\,;\,240) = 240 \qquad \min(281{,}19\,;\,240) = 240$$
+- [4] Le client paie $\min(216{,}3 \times f\,;\,240)$ ; pour $f = 1{,}00$, le plafond n'est pas atteint :
 
-On pondère par les probabilités :
+  $$216{,}3 \times 1{,}00 = 216{,}3$$
 
-$$E_P = 0{,}20 \times 216{,}3 + 0{,}40 \times 237{,}93 + 0{,}30 \times 240 + 0{,}10 \times 240 \approx 234{,}4$$
+- [4] Pour $f = 1{,}10$, il n'est toujours pas atteint :
 
-Le pire cas de la régie est :
+  $$216{,}3 \times 1{,}10 = 237{,}93$$
 
-$$210 \times 1{,}30 = 273$$
+- [4] Pour $f = 1{,}20$, le plafond s'applique :
 
-Dans ce même scénario, le prestataire du plafonné prend à sa charge :
+  $$\min(216{,}3 \times 1{,}20\,;\,240) = \min(259{,}56\,;\,240) = 240$$
 
-$$281{,}19 - 240 \approx 41{,}2$$
+- [4] Pour $f = 1{,}30$, le plafond s'applique encore :
+
+  $$\min(216{,}3 \times 1{,}30\,;\,240) = \min(281{,}19\,;\,240) = 240$$
+
+- [4] On pondère chaque coût par sa probabilité :
+
+  $$0{,}20 \times 216{,}3 = 43{,}26 \qquad 0{,}40 \times 237{,}93 = 95{,}17 \qquad 0{,}30 \times 240 = 72 \qquad 0{,}10 \times 240 = 24$$
+
+- [3] On additionne les quatre termes :
+
+  $$E_P = 43{,}26 + 95{,}17 + 72 + 24 \approx 234{,}4$$
+
+- [3] Le pire cas de la régie est le facteur $1{,}30$ :
+
+  $$210 \times 1{,}30 = 273$$
+
+- [4] Dans ce même scénario, le prestataire du plafonné prend à sa charge la part au-delà du plafond :
+
+  $$281{,}19 - 240 = 41{,}19 \approx 41{,}2$$
+
+- [1] Résultat :
+
+  $$E_R = 237{,}3 \qquad E_P \approx 234{,}4 \qquad \text{pire cas} : 273 \text{ contre } 240$$
+
+::::
 
 **Conclusion.** Le forfait plafonné coûte en moyenne 234,4 k€ contre 237,3 k€ en régie, et son pire cas est borné à 240 k€ contre 273 k€ : c'est le mode à retenir.
 

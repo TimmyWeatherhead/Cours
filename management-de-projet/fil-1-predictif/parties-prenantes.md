@@ -338,25 +338,41 @@ Un projet de nouvelle ligne d'embouteillage a identifié 9 parties prenantes. De
 
 **Raisonnement.** Démonstration directe : on applique la formule des canaux aux deux effectifs, puis on compare.
 
-À 9 acteurs :
+:::: calcul Les canaux de communication
 
-$$c(9) = \frac{9 \times 8}{2} = 36$$
+- [3] On applique la formule des canaux à 9 acteurs :
 
-À 11 acteurs :
+  $$c(9) = \frac{9 \times (9-1)}{2}$$
 
-$$c(11) = \frac{11 \times 10}{2} = 55$$
+- [4] On calcule le produit puis la division :
 
-L'augmentation vaut :
+  $$\frac{9 \times 8}{2} = \frac{72}{2} = 36$$
 
-$$55 - 36 = 19$$
+- [3] On applique la même formule à 11 acteurs :
 
-Son coût mensuel vaut :
+  $$c(11) = \frac{11 \times (11-1)}{2}$$
 
-$$19 \times 120 = 2\,280$$
+- [4] On calcule le produit puis la division :
 
-En proportion du nombre de départ :
+  $$\frac{11 \times 10}{2} = \frac{110}{2} = 55$$
 
-$$\frac{19}{36} \approx 0{,}53$$
+- [3] L'augmentation est la différence des deux :
+
+  $$55 - 36 = 19$$
+
+- [4] Son coût mensuel vaut un canal de 120 € fois 19 :
+
+  $$19 \times 120 = 2\,280$$
+
+- [4] En proportion du nombre de départ :
+
+  $$\frac{19}{36} \approx 0{,}53$$
+
+- [1] Résultat :
+
+  $$c(11) - c(9) = 19 \text{ canaux, soit } 2\,280 \text{ € par mois et } +53\ \%$$
+
+::::
 
 **Conclusion.** Deux acteurs de plus font passer de 36 à 55 canaux (+19, soit +53 %), pour 2 280 € de plus par mois.
 
