@@ -9,11 +9,16 @@ resume: Quand une équation ne se résout pas à la main, la dichotomie encadre 
 
 > **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [algorithmique et boucles](algorithmique-boucles.md) · [suites et limites](../fil-1-linearite/suites-limites.md) (fil 1, continuité) · **Sert à** : [moindres carrés](moindres-carres.md) (BUT), calculs itératifs des logiciels de conception et de fabrication
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · continuité, théorème des valeurs intermédiaires, algorithme de dichotomie, fonction logarithme népérien
+
 # Ce que la notion représente
 
 ## La boucle à petits pas coûte cher
 
-Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, c'est-à-dire la solution de $x^3 = 20$, en avançant de 0,01 en 0,01 à partir de 1. Il a fallu 172 tours. Pour une précision de 0,0001, il en faudrait 100 fois plus. La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
+Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, la solution de $x^3 = 20$, en avançant de 0,01 en 0,01 à partir de 1 :
+
+- **Coût.** Il a fallu 172 tours ; pour une précision de 0,0001, il en faudrait 100 fois plus.
+- **Défaut.** La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
 
 ## Couper en deux, garder la bonne moitié
 
@@ -49,9 +54,14 @@ Si $f$ est **continue** sur $[a ; b]$ et si $f(a)$ et $f(b)$ sont de signes oppo
 
 $$f(a) \times f(b) < 0$$
 
-alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$.
+alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$. Si de plus $f$ est **strictement monotone** sur $[a ; b]$, cette solution est **unique** (cas des fonctions continues et strictement monotones).
 
-**Ce que cela représente.** Panneau 1 : une courbe continue part en dessous de l'axe en $a$ et finit au-dessus en $b$ ; pour passer d'un côté à l'autre, elle **coupe** l'axe. Panneau 2 : une fonction qui fait un **saut** peut passer du négatif au positif sans jamais valoir 0 ; le théorème ne s'applique pas, et la dichotomie encadrerait le saut au lieu d'une solution.
+**Ce que cela représente.**
+
+- **Données.** Panneau 1 : une courbe continue avec $f(a) < 0$ et $f(b) > 0$. Panneau 2 : une fonction qui fait un **saut** de $-2$ à $+1$.
+- **Méthode.** On vérifie les deux hypothèses : signes opposés, $f(a) \times f(b) < 0$, et continuité.
+- **Résultat.** Panneau 1 : il existe $c \in [a \,;\, b]$ tel que $f(c) = 0$. Panneau 2 : $f(x) \neq 0$ pour tout $x$, malgré le changement de signe.
+- **Interprétation.** Sans continuité, le théorème ne s'applique pas : la dichotomie encadrerait le saut au lieu d'une solution.
 
 ![1. Une courbe continue avec f(a) < 0 et f(b) > 0 coupe l'axe entre a et b. 2. Une fonction avec un saut passe de −2 à +1 sans couper l'axe : pas de solution](img/dicho-tvi.svg)
 
@@ -67,11 +77,15 @@ $$n \ge \log_2\left(\frac{b - a}{\varepsilon}\right)$$
 
 où $\log_2$ est le logarithme de base 2 ($\log_2 x = \frac{\ln x}{\ln 2}$).
 
-**Ce que cela représente.** Sur le dessin des intervalles, chaque barre est deux fois plus courte que celle du dessus. Après 5 tours, il reste
+**Ce que cela représente.**
 
-$$\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$$
+- **Données.** Le dessin des intervalles, de largeur 1 au départ.
+- **Méthode.** Chaque barre est deux fois plus courte que celle du dessus : après $n$ tours, la largeur vaut $\ell_n = 1/2^n$.
+- **Résultat.** Après 5 tours :
 
-Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
+  $$\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$$
+
+- **Interprétation.** Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
 
 | Tours $n$ | Largeur restante (départ : 1) |
 |---|---|
@@ -153,13 +167,20 @@ print(tours, "tours :", a, "≤ x ≤", b)
 
 ![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
 
-**Sur le graphe.** La courbe exacte de $x^3 - 20$ coupe l'axe en 2,714. Les points numérotés sont les milieux essayés, dans l'ordre : ils sautent d'un côté à l'autre de la solution, de plus en plus près. Les points sous l'axe ($f(m) < 0$) font remonter la borne $a$ ; ceux au-dessus font descendre la borne $b$. Dès le 5e tour, on ne distingue plus le point de la solution à l'œil.
+**Sur le graphe.**
+
+- **Courbe.** Celle de $f(x) = x^3 - 20$, qui coupe l'axe en $x \approx 2{,}714$.
+- **Points numérotés.** Les milieux essayés, dans l'ordre : ils sautent d'un côté à l'autre de la solution, de plus en plus près.
+- **Bornes.** Si $f(m) < 0$, la borne $a$ remonte ; si $f(m) > 0$, la borne $b$ descend.
+- **Interprétation.** Dès le 5e tour, on ne distingue plus le point de la solution à l'œil.
 
 **Étape 5, comparer.** La boucle à pas fixe de 0,01, partie de 2, aurait fait 72 tours pour arriver à 2,72. La dichotomie en a fait 7.
 
 # Pièges classiques
 
-> **Piège classique** : oublier la continuité. Une fonction qui saute (un seuil dans un programme, un capteur qui décroche) peut passer de −2 à +1 sans jamais valoir 0. La dichotomie encadre alors le saut et annonce une « solution » qui n'en est pas une. Avant de lancer, vérifier que $f$ est continue, et après, vérifier que $f$ est proche de 0 à la fin.
+> **Piège classique** : oublier la continuité. Une fonction qui saute (un seuil dans un programme, un capteur qui décroche) peut passer de −2 à +1 sans jamais valoir 0. La dichotomie encadre alors le saut et annonce une « solution » qui n'en est pas une.
+>
+> Avant de lancer, vérifier que $f$ est continue ; après, vérifier que $f$ est proche de 0 à la fin.
 
 > **Piège n°2** : croire que la solution est unique. Le théorème garantit **au moins** une solution. Pour $f(x) = x^3 - x$ sur $[-2 ; 2]$, il y en a trois (−1, 0 et 1) : la dichotomie en trouve une seule, sans dire laquelle. Pour toutes les avoir, on découpe d'abord l'intervalle en morceaux où $f$ change une seule fois de signe.
 
@@ -190,9 +211,53 @@ On part d'un intervalle de largeur 1.
 
    Il faut **20 tours** ($2^{20} = 1\,048\,576$). Une précision 1000 fois plus fine ne coûte que 10 tours de plus.
 
+::: demonstration
+
+**Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $\frac{1}{2^n}$.
+
+**On cherche.** Le plus petit entier $n$ tel que $\frac{1}{2^n} \leq 0{,}001$, puis tel que $\frac{1}{2^n} \leq 10^{-6}$.
+
+**Étape 1.** $\frac{1}{2^n} \leq 0{,}001$ équivaut à $2^n \geq 1000$. La fonction $\ln$ est strictement croissante sur $]0 ; +\infty[$, donc cette inégalité équivaut à $n \ln 2 \geq \ln 1000$, c'est-à-dire, puisque $\ln 2 > 0$ :
+
+$$n \geq \frac{\ln 1000}{\ln 2}$$
+
+La calculatrice donne la valeur approchée du quotient :
+
+$$n \geq 9{,}97 \text{ (valeur arrondie)}$$
+
+Le plus petit entier qui convient est $n = 10$.
+
+**Étape 2.** De même, $2^n \geq 10^6$ équivaut à :
+
+$$n \geq \frac{\ln 10^6}{\ln 2}$$
+
+La calculatrice donne la valeur approchée du quotient :
+
+$$n \geq 19{,}93 \text{ (valeur arrondie)}$$
+
+Le plus petit entier qui convient est $n = 20$.
+
+**Conclusion.** Il faut 10 tours pour une précision de 0,001 et 20 tours pour une précision de $10^{-6}$.
+
+:::
+
+```python run
+import math
+for eps in (0.001, 1e-6):
+    n = 0
+    while 1 / 2**n > eps:
+        n = n + 1
+    print("précision", eps, ":", n, "tours  (ln/ln 2 =", round(math.log(1 / eps) / math.log(2), 2), ")")
+```
+
 ![La largeur de l'intervalle 1/2ⁿ en fonction du nombre de tours n, de 0 à 22, sur une échelle verticale logarithmique : elle descend en ligne droite ; elle passe sous 0,001 au 10e tour et sous 10⁻⁶ au 20e](img/dicho-graphe-ex1.svg)
 
-**Sur le graphe.** L'axe vertical est gradué en puissances de 10 (échelle logarithmique). La largeur $\frac{1}{2^n}$ y descend en **ligne droite** : chaque tour la divise par le même nombre, 2. Elle croise la ligne 0,001 juste avant le 10e tour, et la ligne $10^{-6}$ juste avant le 20e.
+**Sur le graphe.**
+
+- **Axe vertical.** Il est gradué en puissances de 10 (échelle logarithmique).
+- **Droite.** La largeur $1/2^n$ y descend en **ligne droite** : chaque tour la divise par le même nombre, 2.
+- **Lectures.** $1/2^{10} \approx 0{,}00098 < 0{,}001$ et $1/2^{20} \approx 9{,}5 \times 10^{-7} < 10^{-6}$.
+- **Interprétation.** Dix tours de plus gagnent trois décimales.
 
 ## Exercice 2 — Dichotomie contre pas fixe
 
@@ -217,9 +282,49 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
    soit 14 tours. L'écart se creuse : de 100 contre 7 à 10 000 contre 14.
 
+::: demonstration
+
+**Données.** On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$, intervalle de largeur 1.
+
+**On cherche.** Le nombre de tests, au pire, du pas fixe et de la dichotomie pour $\varepsilon = 0{,}01$ et $\varepsilon = 0{,}0001$.
+
+**Étape 1, pas fixe.** On teste $2$, $2 + \varepsilon$, $2 + 2\varepsilon$… : au pire, on parcourt tout l'intervalle, soit $\frac{1}{\varepsilon}$ tests, donc 100 tests pour $\varepsilon = 0{,}01$ et $10\,000$ tests pour $\varepsilon = 0{,}0001$.
+
+**Étape 2, dichotomie.** Il faut le plus petit entier $n$ tel que $2^n \geq \frac{1}{\varepsilon}$, soit $n \geq \frac{\ln(1/\varepsilon)}{\ln 2}$. Pour $\varepsilon = 0{,}01$ :
+
+$$\frac{\ln 100}{\ln 2} \approx 6{,}64$$
+
+donc $n = 7$. Pour $\varepsilon = 0{,}0001$ :
+
+$$\frac{\ln 10\,000}{\ln 2} \approx 13{,}29$$
+
+donc $n = 14$.
+
+**Conclusion.** Au pire, 100 tests contre 7 tours pour $\varepsilon = 0{,}01$, et 10 000 tests contre 14 tours pour $\varepsilon = 0{,}0001$.
+
+:::
+
+```python run
+import math
+for eps in (0.01, 0.0001):
+    pas_fixe = round(1 / eps)
+    dicho = math.ceil(math.log(1 / eps) / math.log(2))
+    print("ε =", eps, ": pas fixe", pas_fixe, "tests, dichotomie", dicho, "tours")
+# Nombre réel de tests du pas fixe pour ε = 0,01 (premier x tel que x³ ≥ 20)
+k = 1
+while (2 + k / 100) ** 3 < 20:
+    k = k + 1
+print("pas fixe, tests réels pour 0,01 :", k)
+```
+
 ![Le nombre de tests en fonction de la précision ε, sur deux échelles logarithmiques : pas fixe 1/ε (droite qui monte vite) contre dichotomie log₂(1/ε) (presque plate) ; 100 contre 7 pour ε = 0,01 ; 10 000 contre 14 pour ε = 0,0001](img/dicho-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux axes sont logarithmiques. Le coût du pas fixe monte comme $\frac{1}{\varepsilon}$ : à chaque décimale de plus, il est multiplié par 10. Celui de la dichotomie monte à peine : environ 3,3 tours de plus par décimale. C'est pourquoi les logiciels ne cherchent jamais à pas fixe.
+**Sur le graphe.**
+
+- **Axes.** Les deux sont logarithmiques.
+- **Pas fixe.** Le coût monte comme $1/\varepsilon$ : multiplié par 10 à chaque décimale de plus.
+- **Dichotomie.** Le coût monte à peine : $\log_2 10 \approx 3{,}3$ tours de plus par décimale.
+- **Interprétation.** C'est pourquoi les logiciels ne cherchent jamais à pas fixe.
 
 ## Exercice 3 — Graduer la jauge d'une cuve (exercice pivot : maintenance)
 
@@ -227,7 +332,7 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
 $$V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$$
 
-Cette formule ne se remonte pas pour trouver $h$.
+Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le cosinus vaut $u$ : la calculatrice le donne (touche Arccos). Cette formule ne se remonte pas pour trouver $h$. On admet que $V$ est continue et strictement croissante sur $[0 ; 1]$ : plus on remplit, plus le volume augmente.
 
 ![1. La cuve cylindrique couchée, de rayon 0,5 m et de longueur 2 m, la jauge et le repère 1000 L à placer. 2. La section : le segment de disque rempli jusqu'à la hauteur h](img/dicho-cuve.svg)
 
@@ -280,9 +385,61 @@ Cette formule ne se remonte pas pour trouver $h$.
    print(f"h entre {a*1000:.1f} et {b*1000:.1f} mm")
    ```
 
+::: demonstration
+
+**Données.** $V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$ avec $R = 0{,}5$ m et $L = 2$ m ; $V$ est continue et strictement croissante sur $[0 ; 1]$.
+
+**On cherche.** La hauteur $h$ telle que $V(h) = 1$ m³, à 0,001 m près.
+
+**Étape 1.** On pose $f(h) = V(h) - 1$. Pour $h = 0{,}5$, $\arccos 0 = \frac{\pi}{2}$ et le second terme est nul :
+
+$$V(0{,}5) = 2 \times 0{,}25 \times \frac{\pi}{2} \approx 0{,}785$$
+
+Pour $h = 1$, $\arccos(-1) = \pi$ et le second terme est nul :
+
+$$V(1) = 2 \times 0{,}25 \times \pi \approx 1{,}571$$
+
+donc $f(0{,}5) < 0$ et $f(1) > 0$.
+
+**Étape 2.** $f$ est continue et strictement croissante sur $[0{,}5 ; 1]$ : d'après le théorème des valeurs intermédiaires, l'équation $f(h) = 0$ a une unique solution dans cet intervalle.
+
+**Étape 3.** Il faut $\frac{0{,}5}{2^n} \leq 0{,}001$, soit $2^n \geq 500$, donc :
+
+$$n \geq \frac{\ln 500}{\ln 2} \approx 8{,}97$$
+
+soit $n = 9$ tours.
+
+**Étape 4.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607422 ; 0{,}608398]$, de largeur inférieure à 0,001.
+
+**Conclusion.** La hauteur cherchée vaut environ 0,608 m : le repère 1000 L se place à 608 mm du fond.
+
+:::
+
+```python run
+import math
+R, L = 0.5, 2.0
+def V(h):
+    return L * (R**2 * math.acos((R - h) / R) - (R - h) * math.sqrt(2*R*h - h*h))
+print("V(0,5) =", round(V(0.5), 3), "  V(1) =", round(V(1), 3))
+a, b = 0.5, 1.0
+for tour in range(1, 10):
+    m = (a + b) / 2
+    print(tour, round(m, 6), round(V(m) - 1, 4))
+    if (V(a) - 1) * (V(m) - 1) <= 0:
+        b = m
+    else:
+        a = m
+print("h entre", round(a, 6), "et", round(b, 6), "m")
+```
+
 ![La courbe exacte du volume V(h) pour h de 0 à 1 m, en S ; la ligne 1 m³ la coupe en h ≈ 0,608 m ; V(0,5) ≈ 0,785 et V(1) ≈ 1,571](img/dicho-graphe-ex3.svg)
 
-**Sur le graphe.** La courbe du volume est en **S** : elle monte lentement près du fond et du sommet, où la cuve est étroite, et vite au milieu, où elle est large. C'est pourquoi on ne peut pas graduer la jauge en parts égales : 1000 L, soit 64 % du volume total, ne tombent pas à 64 % de la hauteur, mais à 608 mm, soit 61 %. La ligne de 1 m³ coupe la courbe en $h \approx 0{,}608$ m, la valeur trouvée par la dichotomie.
+**Sur le graphe.**
+
+- **Courbe en S.** Le volume monte lentement près du fond et du sommet, où la cuve est étroite, et vite au milieu, où elle est large.
+- **Ligne de 1 m³.** Elle coupe la courbe en $h \approx 0{,}608$ m, la valeur trouvée par la dichotomie.
+- **Parts.** $1/1{,}571 \approx 0{,}64$ du volume, mais $0{,}608/1 \approx 0{,}61$ de la hauteur.
+- **Interprétation.** On ne peut pas graduer la jauge en parts égales.
 
 **Quand une formule ne se remonte pas, on ne la remonte pas : on encadre la réponse, et on sait d'avance combien de tours il faut pour la précision voulue.**
 

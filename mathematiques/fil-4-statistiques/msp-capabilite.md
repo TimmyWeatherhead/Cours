@@ -9,6 +9,8 @@ resume: Capabilité (Cp, Cpk) et cartes de contrôle, la mise en production de t
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md), [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [fiabilité](fiabilite.md), [tolérancement statistique](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md), [capabilité du moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) (fil 7), plans de surveillance (BUT) · (MSP = Maîtrise Statistique des Procédés, SPC en anglais)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Exploiter », niveau 3 : « Mettre en oeuvre une amélioration suivant une démarche structurée » ; repère : fiches F115 (probabilités et statistiques) et F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## Deux questions de production
@@ -48,11 +50,17 @@ $$C_p = \frac{\text{IT}}{6\sigma}$$
 
 L'exigence usuelle de l'industrie mécanique est $C_p \geq 1{,}33$, c'est-à-dire une tolérance au moins égale à $8\sigma$.
 
-**Ce que cela représente.** Les trois cloches du dessin ont la même tolérance, 25 ± 0,05 mm, et le même centre ; seule la dispersion change. À gauche, $\sigma = 0{,}025$ :
+**Ce que cela représente.**
 
-$$C_p = \frac{0{,}10}{6 \times 0{,}025} = \frac{0{,}10}{0{,}150} \approx 0{,}67$$
+- **Données.** Trois cloches de même centre $\mu = 25$ mm dans la même tolérance $25 \pm 0{,}05$ mm, donc $\text{IT} = 0{,}10$ mm ; seul $\sigma$ change.
+- **Méthode.** On applique $C_p = \text{IT}/(6\sigma)$ à chaque cloche :
 
-La cloche déborde des deux côtés (queues rouges) : 4,55 % de rebut. Au milieu, $6\sigma = 0{,}100$ remplit juste l'IT : $C_p = 1$ et 0,27 % de rebut. À droite, $6\sigma = 0{,}075$ : $C_p = 1{,}33$, il reste de la marge de chaque côté et seulement 63 pièces hors tolérance par million.
+  $$\sigma = 0{,}025 : \ C_p = \frac{0{,}10}{6 \times 0{,}025} \approx 0{,}67$$
+
+  $$6\sigma = 0{,}100 : \ C_p = \frac{0{,}10}{0{,}100} = 1 \qquad 6\sigma = 0{,}075 : \ C_p = \frac{0{,}10}{0{,}075} \approx 1{,}33$$
+
+- **Résultat.** Si $C_p \approx 0{,}67$, rebut de 4,55 % ; si $C_p = 1$, 0,27 % ; si $C_p \approx 1{,}33$, 63 pièces par million.
+- **Interprétation.** À gauche la cloche déborde des deux côtés (queues rouges) ; à droite il reste de la marge de chaque côté.
 
 ![Trois cloches centrées sur 25 dans la même tolérance 24,95 à 25,05 : Cp = 0,67 (6σ = 0,150, 4,55 % de rebut), Cp = 1 (6σ = 0,100, 0,27 %), Cp = 1,33 (6σ = 0,075, 63 pièces par million)](img/msp-cp.svg)
 
@@ -62,15 +70,15 @@ $$C_{pk} = \min\left(\frac{\text{IT}_{\max} - \mu}{3\sigma} \ ;\ \frac{\mu - \te
 
 $C_{pk}$ mesure la distance du réglage $\mu$ à la limite **la plus proche**, en unités de $3\sigma$. On a toujours $C_{pk} \leq C_p$, avec égalité quand la machine est centrée. L'exigence est la même : $C_{pk} \geq 1{,}33$.
 
-**Ce que cela représente.** Sur le dessin, l'IT mesure $8\sigma$ (de $-4\sigma$ à $4\sigma$), donc
+**Ce que cela représente.**
 
-$$C_p = \frac{8\sigma}{6\sigma} \approx 1{,}33$$
+- **Données.** L'IT va de $-4\sigma$ à $4\sigma$ ; le réglage est décalé de $1\sigma$ vers le haut.
+- **Méthode.** Le réglage est à $4\sigma - 1\sigma = 3\sigma$ de l'IT max (flèche violette) et à $4\sigma + 1\sigma = 5\sigma$ de l'IT min (flèche grise).
+- **Résultat.** On obtient :
 
-Mais le réglage est décalé de $1\sigma$ vers le haut. Il n'est plus qu'à $3\sigma$ de l'IT max (flèche violette) et à $5\sigma$ de l'IT min (flèche grise) :
+  $$C_p = \frac{8\sigma}{6\sigma} \approx 1{,}33 \qquad C_{pk} = \min\left(\frac{3\sigma}{3\sigma} \ ;\ \frac{5\sigma}{3\sigma}\right) = \min(1 \ ;\ 1{,}67) = 1$$
 
-$$C_{pk} = \min\left(\frac{3\sigma}{3\sigma} \ ;\ \frac{5\sigma}{3\sigma}\right) = \min(1 \ ;\ 1{,}67) = 1$$
-
-La machine est assez précise ($C_p = 1{,}33$), mais mal réglée : la queue au-dessus de l'IT max vaut 0,135 %.
+- **Interprétation.** La machine est assez précise, mais mal réglée : la queue au-dessus de l'IT max vaut 0,135 %.
 
 ![Cloche de réglage μ = 1σ dans une tolérance de −4σ à 4σ ; flèche violette de 3σ jusqu'à l'IT max (Cpk = 1), flèche grise de 5σ jusqu'à l'IT min (1,67)](img/msp-cpk.svg)
 
@@ -82,11 +90,15 @@ $$CL = \mu \qquad UCL = \mu + 3\,\frac{\sigma}{\sqrt{n}} \qquad LCL = \mu - 3\,\
 
 $CL$ est la ligne centrale, $UCL$ et $LCL$ les limites haute et basse de contrôle (*upper* et *lower control limit*).
 
-**Ce que cela représente.** La carte du dessin suit un procédé stable : $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm, prélèvements de 5 pièces. L'écart-type de la moyenne vaut
+**Ce que cela représente.**
 
-$$\frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
+- **Données.** Un procédé stable : $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm, prélèvements de $n = 5$ pièces.
+- **Méthode.** L'écart type de la moyenne vaut :
 
-d'où les limites $30{,}00 \pm 3 \times 0{,}0179 = 30{,}00 \pm 0{,}054$ mm. À droite, la cloche couchée est la loi de $\bar{X}$ : 99,73 % de son aire est entre les limites. Les vingt points oscillent autour de 30,00 sans en sortir et sans tendance : rien à faire, le procédé est **sous contrôle**.
+  $$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
+
+- **Résultat.** $UCL = 30{,}00 + 3 \times 0{,}0179 \approx 30{,}054$ mm et $LCL \approx 29{,}946$ mm.
+- **Interprétation.** La cloche couchée est la loi de $\bar{X}$ : 99,73 % de son aire est entre les limites. Les vingt points ne sortent pas et n'ont pas de tendance : le procédé est **sous contrôle**.
 
 ![Carte de contrôle de vingt moyennes autour de CL = 30,00, toutes entre LCL = 29,946 et UCL = 30,054 ; à droite, la cloche des moyennes couchée, 99,73 % entre les limites](img/msp-carte.svg)
 
@@ -103,14 +115,19 @@ d'où les limites $30{,}00 \pm 3 \times 0{,}0179 = 30{,}00 \pm 0{,}054$ mm. À d
 
 ```mermaid
 flowchart TB
-    D["Moyenne, écart-type<br/>(3ème)"] --> N["Loi normale,<br/>σ/√n (Tle)"]
+    D["Moyenne, écart type<br/>(3ème)"] --> N["Loi normale,<br/>σ/√n (Tle)"]
     N --> E["Estimation,<br/>tests (F115)"]
     E --> M["MSP et<br/>capabilité"]
     M --> T["Tolérancement<br/>statistique"]
     M --> F["Fiabilité :<br/>la même logique<br/>dans le temps"]
 ```
 
-C'est **l'aboutissement du fil rouge 4**. La moyenne et l'écart-type des [statistiques descriptives](statistiques-descriptives.md), la cloche et le $\sigma/\sqrt{n}$ de la [loi normale](loi-normale-echantillonnage.md), le test de l'[estimation](estimation-tests-hypothese.md) se combinent en un outil qui tourne tous les jours sur la ligne. Chaque point de carte est un test d'hypothèse « le réglage n'a pas bougé » au seuil de 0,27 %. La [fiabilité](fiabilite.md) applique ensuite la même démarche à la durée de vie plutôt qu'à la cote.
+C'est **l'aboutissement du fil rouge 4**. Trois cours se combinent en un outil qui tourne tous les jours sur la ligne :
+
+- **Moyenne et écart type.** Ils viennent des [statistiques descriptives](statistiques-descriptives.md).
+- **Cloche et $\sigma/\sqrt{n}$.** Ils viennent de la [loi normale](loi-normale-echantillonnage.md).
+- **Test.** Il vient de l'[estimation](estimation-tests-hypothese.md) : chaque point de carte teste « le réglage n'a pas bougé » au seuil de 0,27 %.
+- **Suite.** La [fiabilité](fiabilite.md) applique la même démarche à la durée de vie plutôt qu'à la cote.
 
 # Exemple travaillé
 
@@ -147,7 +164,12 @@ print(f"recentrée : Cpk = {min(itmax - mu, mu - itmin) / (3 * s):.2f}")
 
 ![Cloche bleue réglée sur 25,01 et cloche grise pointillée recentrée sur 25,00, dans la tolérance 24,95 à 25,05 ; flèches de 0,04 = 3,33σ vers l'IT max et de 0,06 = 5σ vers l'IT min](img/msp-graphe-ex.svg)
 
-**Sur le graphe.** La cloche bleue est la machine réglée sur 25,01 : elle n'est qu'à 0,04 mm de l'IT max (flèche violette, 3,33σ) mais à 0,06 mm de l'IT min (flèche grise, 5σ). La plus courte des deux flèches, divisée par $3\sigma$, donne $C_{pk} = 1{,}11$. La cloche grise est la même machine recentrée : même forme, à égale distance des deux limites.
+**Sur le graphe.**
+
+- **Cloche bleue.** La machine réglée sur $\mu = 25{,}01$ : $25{,}05 - 25{,}01 = 0{,}04$ mm $= 3{,}33\sigma$ jusqu'à l'IT max (flèche violette), $25{,}01 - 24{,}95 = 0{,}06$ mm $= 5\sigma$ jusqu'à l'IT min (flèche grise).
+- **Plus courte flèche.** $C_{pk} = 0{,}04/(3 \times 0{,}012) \approx 1{,}11$.
+- **Cloche grise.** La même machine recentrée : même forme, à égale distance des deux limites.
+- **Interprétation.** Le décentrage seul fait passer de $C_p \approx 1{,}39$ à $C_{pk} \approx 1{,}11$.
 
 # Pièges classiques
 
@@ -178,9 +200,46 @@ Sur une carte des moyennes ($n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm), 
 
 2. **Lecture.** Le point 6, 30,08, dépasse $UCL$ : c'est le **signal d'action**, on arrête et on corrige. Mais le point 5, 30,05, était déjà au-delà de $\mu + 2\sigma/\sqrt{n} = 30{,}036$, après trois hausses de suite : une montée régulière, typique de l'usure d'un outil. Un opérateur attentif aurait vérifié l'outil dès le point 5.
 
+::: demonstration
+
+**Données.** Carte des moyennes : $n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm ; moyennes 30,01 ; 30,00 ; 30,02 ; 30,03 ; 30,05 ; 30,08 mm.
+
+**On cherche.** Les limites de contrôle et le point qui déclenche l'action.
+
+**Étape 1.** La moyenne d'un prélèvement de 5 pièces a pour écart type :
+
+$$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
+
+**Étape 2.** Les limites de contrôle sont à $\pm 3\frac{\sigma}{\sqrt{n}}$ de $\mu$ :
+
+$$UCL = 30{,}00 + 3 \times 0{,}0179 \approx 30{,}054 \text{ mm}$$
+
+La limite basse est symétrique :
+
+$$LCL = 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
+
+**Étape 3.** On compare chaque point : seul 30,08 dépasse $UCL$. Le point 5, 30,05, dépasse déjà la limite de surveillance $\mu + 2\frac{\sigma}{\sqrt{n}} \approx 30{,}036$ mm, après trois hausses de suite.
+
+**Conclusion.** $UCL \approx 30{,}054$ mm et $LCL \approx 29{,}946$ mm ; le point 6 impose l'action, et la montée régulière des points 3 à 5 annonçait déjà une dérive.
+
+:::
+
+```python run
+mu, s, n = 30.00, 0.04, 5
+e = s / n ** 0.5
+points = [30.01, 30.00, 30.02, 30.03, 30.05, 30.08]
+print(f"UCL = {mu + 3 * e:.3f}  LCL = {mu - 3 * e:.3f}  surveillance = {mu + 2 * e:.3f}")
+print("hors limites :", [i + 1 for i, x in enumerate(points) if x > mu + 3 * e or x < mu - 3 * e])
+```
+
 ![Carte de six moyennes : CL = 30,00, UCL = 30,054, LCL = 29,946, zone jaune entre 30,036 et 30,054 ; le point 5 (30,05) est orange dans la zone jaune, le point 6 (30,08) rouge au-dessus de UCL](img/msp-graphe-ex1.svg)
 
-**Sur le graphe.** Les quatre premiers points restent près de la ligne centrale. Puis la ligne bleue monte : le point 5 entre dans la zone jaune de surveillance, le point 6 sort au-dessus du trait rouge. La pente régulière de la ligne, plus que le seul dernier point, raconte la dérive.
+**Sur le graphe.**
+
+- **Points 1 à 4.** Ils restent près de la ligne centrale.
+- **Point 5.** Il entre dans la zone jaune de surveillance.
+- **Point 6.** Il sort au-dessus du trait rouge : $30{,}08 > UCL = 30{,}054$.
+- **Interprétation.** La pente régulière de la ligne bleue, plus que le seul dernier point, montre la dérive.
 
 ## Exercice 2 — Chiffrer un décentrage en pièces par million
 
@@ -215,9 +274,43 @@ for mu in (25.01, 25.00):
     print(f"μ = {mu:.2f} : au-dessus {haut*1e6:.0f} ppm, en dessous {bas*1e6:.1f} ppm")
 ```
 
+::: demonstration
+
+**Données.** Tolérance $25 \pm 0{,}05$ mm ; $X \sim \mathcal{N}(\mu \,; 0{,}012^2)$ ; réglage $\mu = 25{,}01$ puis $\mu = 25{,}00$ mm.
+
+**On cherche.** Les proportions de pièces hors tolérance, en pièces par million (ppm).
+
+**Étape 1.** Pour $\mu = 25{,}01$ : la limite haute est à
+
+$$z = \frac{25{,}05 - 25{,}01}{0{,}012} \approx 3{,}33$$
+
+donc $1 - \Phi(3{,}33) \approx 0{,}000429$, soit 429 ppm. La limite basse est à $z = -5$ : $\Phi(-5) \approx 3 \times 10^{-7}$, soit 0,3 ppm.
+
+**Étape 2.** Pour $\mu = 25{,}00$ : les deux limites sont à $z = \pm 4{,}17$ et, par symétrie :
+
+$$2\,(1 - \Phi(4{,}17)) \approx 0{,}000031$$
+
+soit 31 ppm.
+
+**Conclusion.** Réglée sur 25,01 mm, la machine donne environ 429 ppm au-dessus et 0,3 ppm en dessous ; recentrée, 31 ppm en tout, environ 14 fois moins.
+
+:::
+
+```python run
+from statistics import NormalDist
+haut = 1 - NormalDist(25.01, 0.012).cdf(25.05)
+centre = 2 * (1 - NormalDist(25.00, 0.012).cdf(25.05))
+print(f"décentrée : {haut * 1e6:.0f} ppm au-dessus ; recentrée : {centre * 1e6:.0f} ppm ; rapport {haut / centre:.1f}")
+```
+
 ![Zoom sur la queue haute de 25,045 à 25,07 mm, densité de 0 à 0,6 : réglée sur 25,01, hauteur 0,129 en 25,05 et aire rouge de 429 ppm ; recentrée, hauteur 0,006 et 31 ppm](img/msp-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux panneaux zooment sur la même petite fenêtre, juste autour de l'IT max ; la cloche entière monterait à 33, hors du cadre. À gauche, la courbe arrive encore haut sur la limite (0,129) et l'aire rouge au-delà est visible. À droite, après recentrage, la courbe est presque à zéro en 25,05 (0,006) : l'aire au-delà est quatorze fois plus petite.
+**Sur le graphe.**
+
+- **Fenêtre.** Les deux panneaux zooment sur la queue haute, autour de l'IT max ; la cloche entière monterait à 33, hors du cadre.
+- **À gauche.** Réglée sur 25,01, la courbe arrive encore haut sur la limite : $f(25{,}05) \approx 0{,}129$, aire rouge de 429 ppm.
+- **À droite.** Recentrée, la courbe est presque à zéro : $f(25{,}05) \approx 0{,}006$, aire de 31 ppm.
+- **Interprétation.** $429/31 \approx 14$ : recentrer divise par quatorze les pièces trop grandes.
 
 ## Exercice 3 — Régler en tenant compte de l'usure (exercice pivot : changement d'outil)
 
@@ -259,9 +352,45 @@ for depart in (40.00, lo):
     print(f"départ {depart:.2f} : changer l'outil après {(hi - depart) / deriv:.0f} pièces")
 ```
 
+::: demonstration
+
+**Données.** Tolérance $40 \pm 0{,}03$ mm ; $\sigma = 0{,}005$ mm ; dérive de 0,002 mm pour 100 pièces ; exigence $C_{pk} \geq \frac{4}{3}$.
+
+**On cherche.** $C_p$, la zone de réglage, et le nombre de pièces avant changement d'outil.
+
+**Étape 1.** Capabilité potentielle :
+
+$$C_p = \frac{IT}{6\sigma} = \frac{0{,}06}{0{,}03} = 2$$
+
+**Étape 2.** $C_{pk} = \min\left(\frac{T_s - \mu}{3\sigma}, \frac{\mu - T_i}{3\sigma}\right) \geq \frac{4}{3}$ équivaut à une distance d'au moins $4\sigma = 0{,}020$ mm à chaque limite, donc $39{,}99 \leq \mu \leq 40{,}01$.
+
+**Étape 3.** La dérive vaut 0,00002 mm par pièce. Depuis 40,00 :
+
+$$\frac{40{,}01 - 40{,}00}{0{,}00002} = 500 \text{ pièces}$$
+
+Depuis 39,99 :
+
+$$\frac{40{,}01 - 39{,}99}{0{,}00002} = 1000 \text{ pièces}$$
+
+**Conclusion.** $C_p = 2$ ; le réglage doit rester entre 39,99 et 40,01 mm ; réglé à 39,99 mm, l'outil tient 1000 pièces au lieu de 500.
+
+:::
+
+```python run
+s, derive = 0.005, 0.002 / 100
+bas, haut = 39.97 + 4 * s, 40.03 - 4 * s
+print(f"Cp = {0.06 / (6 * s):.2f} ; zone [{bas:.2f} ; {haut:.2f}]")
+print("pièces depuis 40,00 :", round((haut - 40.00) / derive), " depuis 39,99 :", round((haut - bas) / derive))
+```
+
 ![1. Réglage μ en fonction du nombre de pièces : départ à 39,99 (bleu) jusqu'à 40,01 en 1000 pièces, bande μ ± 3σ des pièces bleue, zone verte de 39,99 à 40,01, tolérance 39,97 à 40,03 ; départ à 40,00 en gris pointillé, 40,01 dès 500 pièces. 2. Cpk : de 1,33 à 2 (500 pièces) puis 1,33 à 1000 pièces ; départ 40,00 : de 2 à 1,33 en 500 pièces](img/msp-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, la droite bleue est le réglage, qui monte avec l'usure, et la bande bleue contient 99,73 % des pièces ($\mu \pm 3\sigma$) : elle reste toujours entre les traits rouges de la tolérance. La droite traverse toute la zone verte en 1000 pièces ; partie du centre (gris), elle en sortirait dès 500. À droite, le $C_{pk}$ correspondant : la courbe bleue part de 1,33, monte à 2 quand la cote passe au centre, et redescend à 1,33 au bout de 1000 pièces ; la grise tombe à 1,33 en 500.
+**Sur le graphe.**
+
+- **Droite bleue.** Le réglage $\mu$, qui monte avec l'usure ; la bande bleue $\mu \pm 3\sigma$ contient 99,73 % des pièces et reste entre les traits rouges de la tolérance.
+- **Zone verte.** Partie de 39,99, la droite la traverse en 1000 pièces ; partie du centre (gris), elle en sort dès 500.
+- **Courbe $C_{pk}$.** La bleue part de 1,33, monte à 2 quand la cote passe au centre, redescend à 1,33 à 1000 pièces ; la grise tombe à 1,33 en 500.
+- **Interprétation.** Régler au bas de la zone double la durée de vie utile de l'outil.
 
 **Décision : on règle chaque outil neuf à 39,990 mm et on le change toutes les 1000 pièces, avec une carte de contrôle pour vérifier que la dérive suit bien 0,002 mm par 100 pièces, parce que ce réglage garde Cpk ≥ 1,33 deux fois plus longtemps qu'un réglage au centre et divise par deux la consommation d'outils.**
 
