@@ -207,12 +207,14 @@ Une entrée par mot.
 - 3ème : L'aire sous une courbe.
 - Première : La limite d'une somme de rectangles.
 - source : ISO 80000-2:2019
+- lien : https://www.iso.org/fr/standard/64973.html
 
 ## Dérivée
 
 - apprise en : Première
 - 3ème : La pente d'une courbe.
 - source : ISO 80000-2:2019, article 2-11.11
+- lien : https://www.iso.org/fr/standard/64973.html
 """
 
 
@@ -762,6 +764,16 @@ class TestReading(BaseTest):
         """Mot du glossaire sans la norme qui le définit (ligne « source »)."""
         glossary = GLOSSARY.replace('- source : ISO 80000-2:2019, article 2-11.11\n', '')
         self.assertOnly(self.check(glossary=glossary), 'glossaire-source')
+
+    def test_glossary_entry_without_link(self):
+        """Mot du glossaire sans le lien vers la norme qui le définit (ligne « lien »)."""
+        glossary = GLOSSARY.replace('- source : ISO 80000-2:2019\n- lien : https://www.iso.org/fr/standard/64973.html\n', '- source : ISO 80000-2:2019\n')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-lien')
+
+    def test_glossary_link_not_https(self):
+        """Lien vers la norme qui n'est pas une adresse https."""
+        glossary = GLOSSARY.replace('2-11.11\n- lien : https://', '2-11.11\n- lien : http://')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-lien')
 
     def test_deep_section_with_title(self):
         """Section « Approfondissement : titre » acceptée."""

@@ -74,6 +74,8 @@ GRADE_FIELD = READING['grade_field']
 GRADES_BY_CLASS_TAG = READING['grade_by_class_tag']
 GLOSSARY_FILE = READING['glossary_file']
 GLOSSARY_KEYS = READING['glossary_keys']
+#: The link to the standard that defines a glossary word: a web address.
+GLOSSARY_LINK = re.compile(READING['glossary_link_pattern'])
 DEEP_SECTION_PREFIX = READING['deep_section_prefix']
 DEEP_SECTION_TITLE = re.compile(READING['deep_section_title'])
 #: A glossary entry: "## Mot".
@@ -812,6 +814,8 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
             report.error('glossaire-definition', name, line, f'« {term} » : aucune définition « - <classe> : <texte> »')
         if not entry['source']:
             report.error('glossaire-source', name, line, f'« {term} » : ligne « {GLOSSARY_KEYS["source"]} : <norme> » absente')
+        if not entry['link']:
+            report.error('glossaire-lien', name, line, f'« {term} » : ligne « {GLOSSARY_KEYS["link"]} : <adresse https de la norme> » absente')
         for form in entry['forms'] or [term]:
             key = strip_accents(form)
             if key in owner_of_form:
@@ -823,7 +827,7 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
         title = GLOSSARY_TITLE.match(raw)
         if title:
             close()
-            entry = {'term': title.group(1), 'line': number, 'forms': [], 'learned': False, 'learned_unknown': False, 'definitions': 0, 'source': False}
+            entry = {'term': title.group(1), 'line': number, 'forms': [], 'learned': False, 'learned_unknown': False, 'definitions': 0, 'source': False, 'link': False}
             continue
         if entry is None or not raw.strip():
             continue
@@ -837,6 +841,10 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
             entry['forms'] = [f.strip() for f in value.split(',') if f.strip()]
         elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['source']):
             entry['source'] = True
+        elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['link']):
+            entry['link'] = True
+            if not GLOSSARY_LINK.match(value.strip()):
+                report.error('glossaire-lien', name, number, f'« {value} » : le lien doit être une adresse https')
         elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['learned_at']):
             if grade_key(value) in grades:
                 entry['learned'] = True
