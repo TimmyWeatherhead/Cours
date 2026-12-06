@@ -1,0 +1,495 @@
+---
+titre: Le besoin et sa validation : la bête à cornes
+niveau: intermediaire
+classe: BAC+1
+tags: [but-gmp, analyse-fonctionnelle, besoin, bete-a-cornes]
+ordre: 1
+resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfaire. La bête à cornes pose trois questions au produit (à qui rend-il service, sur quoi agit-il, dans quel but), puis la validation vérifie que ce besoin a une cause, un but et assez de stabilité pour justifier l'investissement.
+---
+
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises reprenant des normes européennes (NF EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 16271 (expression fonctionnelle du besoin)** · **Point de départ du fil** · **Sert à** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md)
+
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+
+# Ce que la méthode représente
+
+## Le problème : acheter une solution avant d'avoir un besoin
+
+Une biscuiterie conditionne ses biscuits en cartons de 12 kg. En bout de ligne 3, deux opérateurs posent les cartons à la main sur des palettes. Le responsable de production écrit au service des achats : « Il nous faut un robot de palettisation. »
+
+Cette phrase contient déjà une solution, le robot. Or d'autres réponses existent : un palettiseur à couches, un manipulateur assisté, un changement de format de carton. Si l'on part du robot, on ne les compare jamais. On risque aussi d'oublier ce qui compte vraiment pour l'atelier : la cadence, la stabilité des palettes, la sécurité.
+
+L'**analyse fonctionnelle du besoin** répond à ce piège. Elle décrit ce que le produit doit faire pour son utilisateur, sans dire comment il le fera. Le comment viendra plus tard, avec l'[analyse technique](#le-lien-dans-le-fil-rouge), une fois la solution choisie.
+
+::: facile
+Une usine veut une machine pour poser des cartons sur des palettes.
+Le chef écrit : il faut un robot.
+Le robot est une solution.
+Il existe d'autres solutions.
+On commence donc par dire le **besoin**, sans choisir la machine.
+:::
+
+## Produit, besoin, fonction : les mots de la norme
+
+La norme NF EN 1325 fixe le vocabulaire du management par la valeur. Le cours en garde trois mots, avec leur sens usuel en bureau d'études.
+
+- **Produit.** Ce qui est fourni à un utilisateur pour satisfaire un besoin : une machine, un service, un logiciel ou un ensemble des trois. Ici, le produit est « le moyen de palettisation », un nom qui ne désigne aucune technologie.
+- **Besoin.** Une nécessité ou un désir éprouvé par un utilisateur. Le besoin peut être exprimé (« palettiser plus vite ») ou implicite (« ne pas se blesser »).
+- **Fonction.** L'action d'un produit, exprimée seulement en termes de finalité, par un verbe à l'infinitif suivi d'un complément : « constituer des palettes de cartons ».
+
+L'analyse fonctionnelle relie ces trois mots. Le produit existe pour satisfaire un besoin, et il le satisfait par ses fonctions.
+
+::: facile
+Le **produit** est ce que l'on fournit à quelqu'un.
+Le **besoin** est ce que cette personne veut obtenir.
+Une **fonction** dit ce que le produit doit faire.
+On l'écrit avec un verbe, par exemple : constituer des palettes.
+:::
+
+## La valeur : satisfaire le besoin au juste coût
+
+La norme NF EN 12973 définit le management par la valeur. La **valeur** d'un produit grandit quand il satisfait mieux le besoin, et elle baisse quand il consomme plus de ressources pour le faire. On l'écrit souvent comme un rapport :
+
+$$V = \frac{S}{C}$$
+
+Ici $S$ mesure la satisfaction du besoin et $C$ le coût des ressources utilisées. Le rapport n'a pas d'unité universelle : il sert à comparer deux réponses au même besoin, notées sur la même échelle.
+
+Voilà pourquoi on énonce d'abord le besoin. Sans lui, on ne sait pas mesurer $S$, et l'on ne peut comparer les offres que par leur prix.
+
+::: facile
+Un bon produit répond bien au besoin.
+Il coûte un prix juste.
+C'est sa **valeur**.
+Pour mesurer la valeur, il faut d'abord connaître le besoin.
+:::
+
+# Les règles et les outils
+
+## Règle 1 — La bête à cornes : trois questions posées au produit
+
+La bête à cornes est l'outil de la méthode APTE (application aux techniques d'entreprise) qui énonce le besoin. On place le produit au centre et on lui pose trois questions.
+
+- **À qui le produit rend-il service ?** C'est l'utilisateur : une personne, un service, une entreprise.
+- **Sur quoi le produit agit-il ?** C'est la **matière d'œuvre**, ce que le produit modifie : des cartons, une pièce, une information.
+- **Dans quel but ?** C'est la réponse aux deux premières : un verbe à l'infinitif suivi de la matière d'œuvre, qui dit ce que le produit change.
+
+![Bête à cornes : trois questions posées au produit, l'utilisateur en haut à gauche, la matière d'œuvre en haut à droite, le produit au centre et le but en bas](img/af-bete-a-cornes.svg)
+
+**Sur le schéma.**
+
+- **Corne bleue.** Elle part de l'utilisateur, le bénéficiaire du service rendu.
+- **Corne orange.** Elle part de la matière d'œuvre, ce que le produit transforme ou déplace.
+- **Flèche violette.** Elle mène au but, encadré en vert, qui se lit comme une seule phrase.
+- **Interprétation.** Les trois cases ne citent aucune technologie : un robot, un convoyeur ou une personne pourraient remplir le même but.
+
+## Règle 2 — Énoncer le besoin en une phrase, sans solution
+
+On relit la bête à cornes comme une phrase : « Le produit rend service à l'utilisateur en agissant sur la matière d'œuvre pour atteindre le but. » Cette phrase est l'**énoncé du besoin**.
+
+Trois contrôles évitent qu'une solution s'y glisse.
+
+- **Le nom du produit est générique.** On écrit « moyen de palettisation », pas « robot six axes ».
+- **Le verbe dit un résultat.** « Constituer des palettes » est un résultat ; « saisir les cartons par ventouses » décrit déjà une solution.
+- **Les quantités sont celles du besoin.** La cadence et la masse des cartons viennent de la ligne de production, pas d'un catalogue de machines.
+
+Appliquée à la biscuiterie, la bête à cornes donne l'énoncé suivant.
+
+![Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, dans le but de constituer des palettes de 40 cartons conformes à l'expédition](img/af-bete-palettisation.svg)
+
+**Sur le schéma.**
+
+- **Utilisateur.** Le service conditionnement de la ligne 3, qui travaille en deux équipes.
+- **Matière d'œuvre.** Des cartons de 12 kg, qui arrivent à 20 cartons par minute.
+- **But.** Constituer des palettes de 40 cartons prêtes à expédier, sans port de charge pour les opérateurs.
+- **Interprétation.** L'énoncé dit ce qui doit changer pour les cartons et pour les personnes ; il laisse ouvertes toutes les technologies.
+
+## Règle 3 — Chiffrer le besoin à partir de la production
+
+Le besoin devient utile quand il porte des nombres. Ces nombres se déduisent de la ligne, avant toute idée de machine. Le premier est la **cadence de palettes** $c_p$, en palettes par heure :
+
+$$c_p = \frac{c_c \times 60}{n_c}$$
+
+Ici $c_c$ est la cadence des cartons, en cartons par minute, et $n_c$ le nombre de cartons par palette.
+
+**Ce que cela représente.**
+
+- **Données.** $c_c = 20$ cartons/min et $n_c = 5 \times 8 = 40$ cartons par palette (5 couches de 8 cartons).
+- **Méthode.** On convertit la cadence en cartons par heure, puis on divise par le nombre de cartons d'une palette : $c_p = \dfrac{20 \times 60}{40}$.
+- **Résultat.** $c_p = 30$ palettes par heure, soit une palette toutes les 2 minutes.
+- **Interprétation.** Le futur produit devra fermer une palette toutes les 2 minutes ; cette valeur ira dans le cahier des charges.
+
+Le second nombre mesure la charge que portent aujourd'hui les opérateurs. C'est la **masse manutentionnée** par heure, $m_h$ :
+
+$$m_h = c_c \times 60 \times m_c$$
+
+**Ce que cela représente.**
+
+- **Données.** $c_c = 20$ cartons/min et $m_c = 12$ kg par carton.
+- **Méthode.** On multiplie le nombre de cartons par heure par la masse d'un carton : $m_h = 20 \times 60 \times 12$.
+- **Résultat.** $m_h = 14\,400$ kg/h, soit 14,4 t par heure au poste, ou 7,2 t par opérateur.
+- **Interprétation.** C'est la cause du besoin : chaque opérateur soulève plus de 7 tonnes par heure, et les douleurs de dos se multiplient.
+
+## Règle 4 — Valider le besoin : quatre questions avant d'investir
+
+Un besoin énoncé n'est pas encore un besoin validé. La validation vérifie qu'il est réel et qu'il durera assez longtemps pour amortir l'investissement. La méthode APTE pose quatre questions.
+
+- **Pourquoi le besoin existe-t-il ?** On cherche sa cause.
+- **Dans quel but ?** On vérifie que le but de la bête à cornes est bien celui de l'utilisateur.
+- **Qu'est-ce qui peut le faire évoluer ?** On liste les changements prévisibles : cadence, format, réglementation.
+- **Qu'est-ce qui peut le faire disparaître ?** On liste ce qui rendrait le produit inutile, et l'on estime sa probabilité.
+
+![Validation du besoin du moyen de palettisation : cause (ports de charge et cadence), but (palettes prêtes à expédier), évolution (cadence portée à 24 cartons par minute) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
+
+**Sur le schéma.**
+
+- **Cause, en bleu.** Les 14,4 t soulevées par heure au poste, calculées à la règle 3.
+- **But, en vert.** Le même que celui de la bête à cornes : des palettes stables, sans port de charge.
+- **Évolution, en orange.** La cadence pourrait passer à 24 cartons par minute, avec un carton de 8 kg : le produit devra l'accepter.
+- **Disparition, en rouge.** Le client principal pourrait exiger des bacs roulants à la place des palettes ; on estime ce risque à 4 % par an.
+- **Interprétation.** Les deux cases du bas ne remettent pas le besoin en cause : elles ajoutent des exigences et un risque à chiffrer.
+
+## Règle 5 — Chiffrer la stabilité du besoin sur la durée d'amortissement
+
+On note $p$ la probabilité que le besoin disparaisse pendant une année. On suppose que cette probabilité reste la même chaque année et que les années sont indépendantes. La probabilité que le besoin existe encore après $n$ années vaut alors :
+
+$$P_n = (1 - p)^n$$
+
+C'est un produit de $n$ probabilités égales à $1 - p$, comme dans une répétition d'épreuves indépendantes. On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise.
+
+![Probabilité que le besoin existe encore après n années, (1 − p) puissance n, pour p = 4 % par an (courbe bleue, 0,75 à 7 ans) et p = 15 % par an (courbe orange, 0,32 à 7 ans) ; le seuil de 0,70 et l'horizon d'amortissement de 7 ans sont tracés](img/af-stabilite.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Pour $p = 0{,}04$, on lit $P_7 = 0{,}96^7 \approx 0{,}75$ : la courbe reste au-dessus du seuil jusqu'à environ 8,7 ans.
+- **Courbe orange.** Pour $p = 0{,}15$, on lit $P_7 = 0{,}85^7 \approx 0{,}32$ : la courbe passe sous le seuil avant 3 ans.
+- **Droite verte.** Le seuil de décision de la biscuiterie, 0,70.
+- **Interprétation.** Avec 4 % par an, le besoin est validé sur les 7 ans d'amortissement ; avec 15 % par an, il faudrait une solution plus légère, ou louer le matériel.
+
+## Tableau des symboles et termes
+
+| Terme ou symbole | Signification | Exemple (biscuiterie) |
+|---|---|---|
+| Produit | ce qui est fourni pour satisfaire un besoin, désigné sans technologie | moyen de palettisation |
+| Utilisateur | celui à qui le produit rend service | service conditionnement de la ligne 3 |
+| Matière d'œuvre | ce sur quoi le produit agit | cartons de 12 kg |
+| But | verbe à l'infinitif + matière d'œuvre | constituer des palettes de 40 cartons |
+| Énoncé du besoin | la bête à cornes lue comme une phrase | « Le moyen de palettisation rend service au service conditionnement… » |
+| $V = S / C$ | valeur : satisfaction du besoin rapportée au coût | sert à comparer les offres |
+| $c_p$ | cadence de palettes, en palettes par heure | 30 palettes/h |
+| $m_h$ | masse manutentionnée par heure | 14 400 kg/h |
+| $p$ | probabilité annuelle de disparition du besoin | 4 % par an |
+| $P_n = (1 - p)^n$ | probabilité que le besoin existe encore après $n$ années | $P_7 \approx 0{,}75$ |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    A["Besoin et validation<br/>bête à cornes"] --> B["Milieu extérieur<br/>diagramme pieuvre"]
+    B --> C["Fonctions de service<br/>et contraintes"]
+    C --> D["Critères, niveaux<br/>et flexibilité"]
+    D --> E["Cahier des charges<br/>fonctionnel"]
+    E --> F["Fil 2 : analyse technique<br/>de la solution choisie"]
+```
+
+Ce cours ouvre le fil rouge. La suite du fil décrit l'environnement du produit tout au long de son cycle de vie, puis en déduit les fonctions de service. On caractérise ensuite chaque fonction par des critères chiffrés, et l'on rassemble le tout dans le cahier des charges fonctionnel de la norme NF EN 16271.
+
+Côté projet, le besoin validé est la première pièce du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md) : la réception finale prouvera qu'il est satisfait. Il prépare aussi la consultation des fournisseurs, traitée dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). Pour un logiciel, la même démarche prend la forme des [cas d'utilisation](../../informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md).
+
+# Exemple travaillé
+
+La biscuiterie prépare l'achat de son moyen de palettisation. Le responsable des méthodes conduit l'analyse du besoin avec la production, la maintenance et la sécurité.
+
+**Étape 1 — Reformuler la demande.** La demande « il nous faut un robot » devient « il faut constituer des palettes sans port de charge ». Le produit s'appelle désormais « moyen de palettisation ».
+
+**Étape 2 — Tracer la bête à cornes.** L'utilisateur est le service conditionnement ; la matière d'œuvre, les cartons de 12 kg ; le but, constituer des palettes de 40 cartons prêtes à expédier (règle 2).
+
+**Étape 3 — Chiffrer.** La règle 3 donne $c_p = 30$ palettes par heure et $m_h = 14\,400$ kg/h. Sur un poste de 7 heures, la masse soulevée vaut :
+
+$$m_{\text{poste}} = 14\,400 \times 7 = 100\,800\ \text{kg}$$
+
+Soit environ 101 t par poste, ou 50,4 t par opérateur.
+
+**Étape 4 — Valider.** La cause est réelle (ports de charge), le but est celui de l'atelier, l'évolution vers 24 cartons/min est notée. Le risque de disparition est estimé à 4 % par an ; sur 7 ans d'amortissement :
+
+$$P_7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
+
+**Ce que cela représente.**
+
+- **Données.** $p = 0{,}04$ par an, $n = 7$ ans, seuil de décision $0{,}70$.
+- **Méthode.** On élève $1 - p$ à la puissance $n$ : $P_7 = 0{,}96^7$.
+- **Résultat.** $P_7 \approx 0{,}75$, supérieur au seuil $0{,}70$.
+- **Interprétation.** Le besoin est validé : on peut passer à l'étude du milieu extérieur.
+
+Le calcul se vérifie en quelques lignes :
+
+```python run
+CARTONS_PER_MINUTE = 20
+CARTONS_PER_PALLET = 5 * 8
+CARTON_MASS_KG = 12
+SHIFT_HOURS = 7
+YEARLY_LOSS = 0.04
+YEARS = 7
+THRESHOLD = 0.70
+
+pallets_per_hour = CARTONS_PER_MINUTE * 60 / CARTONS_PER_PALLET
+mass_per_hour = CARTONS_PER_MINUTE * 60 * CARTON_MASS_KG
+survival = (1 - YEARLY_LOSS) ** YEARS
+
+print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
+print(f"Masse par heure : {mass_per_hour} kg, par poste : {mass_per_hour * SHIFT_HOURS} kg")
+print(f"Probabilité que le besoin existe dans {YEARS} ans : {survival:.2f}")
+print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
+```
+
+# Pièges classiques
+
+> **Piège classique** : écrire une solution dans la bête à cornes. « Saisir les cartons avec une pince » décrit un robot, pas un but.
+>
+> Le palettiseur à couches, qui pousse des rangées entières, est alors écarté sans avoir été étudié, alors qu'il atteint souvent la même cadence pour moins cher.
+>
+> Moyen de détection : remplacer le produit par « une personne » ; si la phrase n'a plus de sens, elle contient une solution.
+
+> **Piège n°2** : confondre l'utilisateur et l'acheteur. Le service des achats signe la commande, mais c'est le service conditionnement qui vivra avec la machine.
+>
+> Une bête à cornes écrite pour l'acheteur parle de prix ; celle de l'utilisateur parle de cadence, de réglages et de sécurité.
+>
+> Moyen de détection : demander « qui travaillera chaque jour avec le produit ? » et mettre cette réponse dans la corne de gauche.
+
+> **Piège n°3** : valider le besoin sans regarder sa durée. Une analyse qui s'arrête à « pourquoi » et « dans quel but » oublie que le besoin peut disparaître avant la fin de l'amortissement.
+>
+> Avec $p = 15\,\%$ par an, $P_7 = 0{,}85^7 \approx 0{,}32$ : il y a plus de deux chances sur trois que la machine devienne inutile avant d'être payée.
+>
+> Moyen de détection : toujours répondre aux deux questions d'évolution et de disparition, et calculer $P_n$ sur la durée d'amortissement.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Énoncer le besoin d'un poste de vissage
+
+Un équipementier automobile visse à la main 4 vis par carter de boîte de vitesses. La ligne sort 90 carters par heure. Les opérateurs se plaignent du poignet ; des vis mal serrées ont été trouvées en contrôle final. Le chef d'atelier demande « une visseuse automatique ».
+
+1. Tracez la bête à cornes du produit, en le nommant sans solution.
+2. Écrivez l'énoncé du besoin.
+3. Calculez le nombre de vissages par heure que le produit devra réaliser.
+
+**Solution.**
+
+Le produit s'appelle « moyen de vissage des carters ». Il rend service à l'atelier d'assemblage ; il agit sur les vis et les carters ; son but est d'assembler les carters avec 4 vis serrées au couple, sans effort pour l'opérateur.
+
+Énoncé du besoin : « Le moyen de vissage rend service à l'atelier d'assemblage en agissant sur les vis et les carters pour assembler chaque carter avec 4 vis serrées au couple, sans effort pour l'opérateur. »
+
+Le nombre de vissages par heure vaut $90 \times 4 = 360$ vissages par heure, soit 6 par minute.
+
+::: demonstration
+
+**Données.** 90 carters par heure ; 4 vis par carter.
+
+**On cherche.** Le nombre $N$ de vissages par heure.
+
+**Raisonnement.** Démonstration directe : chaque carter demande le même nombre de vis, donc le nombre de vissages est proportionnel au nombre de carters.
+
+**Étape 1, la relation.** Le nombre de vissages est le produit du nombre de carters par le nombre de vis par carter :
+
+$$N = n_{\text{carters}} \times n_{\text{vis}}$$
+
+**Étape 2, application numérique.** On remplace par les valeurs de l'énoncé :
+
+$$N = 90 \times 4 = 360$$
+
+**Étape 3, par minute.** Une heure compte 60 minutes, donc on divise par 60 :
+
+$$\frac{360}{60} = 6$$
+
+**Conclusion.** Le moyen de vissage devra réaliser 360 vissages par heure, soit 6 vissages par minute.
+
+:::
+
+```python run
+CARTERS_PER_HOUR = 90
+SCREWS_PER_CARTER = 4
+
+screwings_per_hour = CARTERS_PER_HOUR * SCREWS_PER_CARTER
+print(f"Vissages par heure : {screwings_per_hour}")
+print(f"Vissages par minute : {screwings_per_hour / 60:.0f}")
+```
+
+## Exercice 2 — Valider un besoin qui peut disparaître
+
+Une fonderie veut acheter un moyen d'ébavurage de carters en aluminium, amorti sur 6 ans. Son client prévoit peut-être de passer à des carters injectés sans bavure. Le bureau des méthodes estime la probabilité de ce changement à 10 % par an. Le seuil de décision de l'entreprise est 0,60.
+
+1. Calculez la probabilité que le besoin existe encore à la fin de l'amortissement.
+2. Le besoin est-il validé ?
+3. Quelle probabilité annuelle maximale permettrait d'atteindre le seuil ?
+
+**Solution.**
+
+$P_6 = (1 - 0{,}10)^6 = 0{,}9^6 \approx 0{,}53$. C'est moins que 0,60 : le besoin n'est pas validé sur 6 ans.
+
+Pour atteindre le seuil, il faut $(1 - p)^6 \geq 0{,}60$, donc $1 - p \geq 0{,}60^{1/6} \approx 0{,}918$, soit $p \leq 8{,}2\,\%$ par an environ.
+
+::: demonstration
+
+**Données.** $p = 0{,}10$ par an, $n = 6$ ans, seuil $s = 0{,}60$.
+
+**On cherche.** $P_6$, puis la plus grande valeur de $p$ telle que $P_6 \geq s$.
+
+**Raisonnement.** Démonstration directe : on applique la formule de la règle 5, puis on résout une inéquation en utilisant que la fonction racine sixième est croissante sur $[0\,;\,+\infty[$.
+
+**Étape 1, la formule.** Les années sont supposées indépendantes, avec la même probabilité de disparition :
+
+$$P_n = (1 - p)^n$$
+
+**Étape 2, application numérique.** On remplace $p$ par $0{,}10$ et $n$ par $6$ :
+
+$$P_6 = 0{,}9^6 \approx 0{,}531$$
+
+**Étape 3, comparaison.** Or $0{,}531 < 0{,}60$, donc le besoin n'atteint pas le seuil sur 6 ans.
+
+**Étape 4, l'inéquation.** On résout $(1 - p)^6 \geq 0{,}60$ en isolant $p$ :
+
+:::: calcul Plus grande probabilité annuelle admise
+- [2] On part de la condition de validation :
+
+  $$(1 - p)^6 \geq 0{,}60$$
+
+- [4] Les deux membres sont positifs, car $0 \leq p \leq 1$.
+- [3] La fonction racine sixième $x \mapsto x^{1/6}$ est croissante sur $[0\,;\,+\infty[$ : on l'applique aux deux membres sans changer le sens de l'inégalité.
+
+  $$1 - p \geq 0{,}60^{1/6}$$
+
+- [3] La calculatrice donne $0{,}60^{1/6} \approx 0{,}918$.
+- [4] On retranche 1 aux deux membres :
+
+  $$-p \geq 0{,}918 - 1 = -0{,}082$$
+
+- [4] On multiplie les deux membres par $-1$, qui est négatif : le sens de l'inégalité change.
+- [1] Résultat :
+
+  $$p \leq 0{,}082$$
+
+::::
+
+**Conclusion.** $P_6 \approx 0{,}53$ : le besoin n'est pas validé ; il le serait si la probabilité annuelle de disparition restait sous 8,2 % environ.
+
+:::
+
+```python run
+YEARLY_LOSS = 0.10
+YEARS = 6
+THRESHOLD = 0.60
+
+survival = (1 - YEARLY_LOSS) ** YEARS
+max_loss = 1 - THRESHOLD ** (1 / YEARS)
+print(f"P6 = {survival:.3f}")
+print("Besoin validé" if survival >= THRESHOLD else "Besoin non validé")
+print(f"Probabilité annuelle maximale : {max_loss * 100:.1f} %")
+```
+
+## Exercice 3 — Du « robot » au besoin validé (exercice pivot : décision)
+
+Reprenez la biscuiterie. La direction annonce que la cadence passera à 24 cartons par minute dans deux ans, avec un carton de 8 kg et des palettes de 6 couches de 10 cartons. Le risque de passage aux bacs roulants reste de 4 % par an ; l'amortissement, de 7 ans ; le seuil, 0,70.
+
+1. Calculez la cadence de palettes et la masse manutentionnée par heure après le changement.
+2. Le changement fait-il disparaître le besoin ? Justifiez avec la masse manutentionnée.
+3. Le besoin reste-t-il validé ?
+
+**Solution.**
+
+Après le changement, $n_c = 6 \times 10 = 60$ cartons par palette, donc $c_p = \dfrac{24 \times 60}{60} = 24$ palettes par heure. La masse manutentionnée vaut $m_h = 24 \times 60 \times 8 = 11\,520$ kg/h.
+
+La charge baisse de 20 %, mais chaque opérateur soulèverait encore 5,76 t par heure : la cause demeure, le besoin aussi. Le risque de disparition ne change pas, donc $P_7 \approx 0{,}75 \geq 0{,}70$ : le besoin reste validé. Le cahier des charges devra accepter les deux formats de carton.
+
+::: demonstration
+
+**Données.** $c_c = 24$ cartons/min, $m_c = 8$ kg, $n_c = 6 \times 10$ cartons, deux opérateurs ; $p = 0{,}04$, $n = 7$, seuil $0{,}70$.
+
+**On cherche.** $c_p$, $m_h$, puis la décision de validation.
+
+**Raisonnement.** Démonstration directe : on applique les formules des règles 3 et 5, puis on compare au seuil.
+
+**Étape 1, cartons par palette.** Une palette compte 6 couches de 10 cartons :
+
+$$n_c = 6 \times 10 = 60$$
+
+**Étape 2, cadence de palettes.** On convertit la cadence en cartons par heure, puis on divise par $n_c$ :
+
+$$c_p = \frac{24 \times 60}{60} = 24$$
+
+**Étape 3, masse manutentionnée.** On multiplie les cartons par heure par la masse d'un carton :
+
+$$m_h = 24 \times 60 \times 8 = 11\,520$$
+
+Le poste compte deux opérateurs, donc chacun porterait la moitié :
+
+$$\frac{11\,520}{2} = 5\,760$$
+
+**Étape 4, la cause.** Or 5 760 kg par heure et par opérateur reste une charge très lourde, donc la cause du besoin demeure.
+
+**Étape 5, la stabilité.** $p$ et $n$ ne changent pas, donc :
+
+$$P_7 = 0{,}96^7 \approx 0{,}751$$
+
+Ainsi $P_7 \geq 0{,}70$.
+
+**Conclusion.** Après le changement, il faut 24 palettes par heure et le poste manutentionnerait 11 520 kg/h ; le besoin reste validé, avec deux formats de carton à accepter.
+
+:::
+
+```python run
+CARTONS_PER_MINUTE = 24
+CARTON_MASS_KG = 8
+CARTONS_PER_PALLET = 6 * 10
+OPERATORS = 2
+YEARLY_LOSS = 0.04
+YEARS = 7
+THRESHOLD = 0.70
+
+pallets_per_hour = CARTONS_PER_MINUTE * 60 / CARTONS_PER_PALLET
+mass_per_hour = CARTONS_PER_MINUTE * 60 * CARTON_MASS_KG
+survival = (1 - YEARLY_LOSS) ** YEARS
+
+print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
+print(f"Masse : {mass_per_hour} kg/h, soit {mass_per_hour / OPERATORS:.0f} kg/h par opérateur")
+print(f"P7 = {survival:.3f}", "-> besoin validé" if survival >= THRESHOLD else "-> besoin à revoir")
+```
+
+# Ce qu'il faut retenir
+
+- L'analyse fonctionnelle du besoin dit ce que le produit doit faire pour son utilisateur, jamais comment.
+
+- La bête à cornes pose trois questions : à qui le produit rend-il service, sur quoi agit-il, dans quel but.
+
+- Le besoin se chiffre à partir de la production, avant toute idée de machine.
+
+  - $\boldsymbol{c_p = \dfrac{c_c \times 60}{n_c}}$
+
+  - $\boldsymbol{m_h = c_c \times 60 \times m_c}$
+
+- La validation vérifie la cause, le but, l'évolution et la disparition du besoin.
+
+  - $\boldsymbol{P_n = (1 - p)^n}$
+
+- La valeur compare la satisfaction du besoin à son coût : on ne peut la mesurer qu'une fois le besoin énoncé.
+
+  - $\boldsymbol{V = \dfrac{S}{C}}$
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / règle / formule | Section |
+|---|---|---|
+| Nommer le produit sans solution | nom générique : « moyen de… » | Règle 2 |
+| Énoncer le besoin | bête à cornes : utilisateur, matière d'œuvre, but | Règles 1 et 2 |
+| Repérer une solution cachée | remplacer le produit par « une personne » | Pièges classiques |
+| Chiffrer la cadence | $c_p = c_c \times 60 / n_c$ | Règle 3 |
+| Chiffrer la charge des opérateurs | $m_h = c_c \times 60 \times m_c$ | Règle 3 |
+| Valider le besoin | cause, but, évolution, disparition | Règle 4 |
+| Vérifier qu'il durera | $P_n = (1 - p)^n$ comparé au seuil | Règle 5 |
+
+# Ressources et liens
+
+- [Bête à cornes : exprimer le besoin (analyse fonctionnelle)](https://www.youtube.com/results?search_query=b%C3%AAte+%C3%A0+cornes+analyse+fonctionnelle+besoin)
+- [Validation du besoin, méthode APTE](https://www.youtube.com/results?search_query=validation+du+besoin+m%C3%A9thode+APTE)
+- [Management par la valeur et analyse de la valeur](https://www.youtube.com/results?search_query=management+par+la+valeur+analyse+de+la+valeur)
+- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

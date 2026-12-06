@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484">
+  <title>Tri croisé de quatre fonctions du moyen de palettisation : six comparaisons ; FP1 et FC6 totalisent 3 points chacune, FC8 2 points et FC5 0 point, sur une somme de 8, soit des poids de 37,5 %, 37,5 %, 25 % et 0 %</title>
+  <rect x="5" y="5" width="750" height="474" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="380.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Tri croisé de quatre fonctions : 6 comparaisons</text>
+  <text x="380.0" y="64.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Chaque fonction de la ligne est comparée à chaque fonction de colonne placée après elle</text>
+  <text x="230.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="middle">FC5</text>
+  <text x="340.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6</text>
+  <text x="450.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">FC8</text>
+  <text x="560.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Total</text>
+  <text x="670.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Poids</text>
+  <text x="161.0" y="143.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="end">FP1</text>
+  <rect x="175.0" y="110" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="230.0" y="143.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">FP1  2</text>
+  <rect x="285.0" y="110" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="340.0" y="143.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6b7280" text-anchor="middle">égal  0</text>
+  <rect x="395.0" y="110" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="450.0" y="143.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">FP1  1</text>
+  <rect x="515.0" y="116" width="90" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="560.0" y="143.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">3</text>
+  <text x="670.0" y="143.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">37,5 %</text>
+  <text x="161.0" y="199.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="end">FC5</text>
+  <rect x="285.0" y="166" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="340.0" y="199.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6  2</text>
+  <rect x="395.0" y="166" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="450.0" y="199.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">FC8  2</text>
+  <rect x="515.0" y="172" width="90" height="44" rx="6" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="560.0" y="199.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0891b2" text-anchor="middle">0</text>
+  <text x="670.0" y="199.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">0 %</text>
+  <text x="161.0" y="255.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="end">FC6</text>
+  <rect x="395.0" y="222" width="110" height="56" rx="0" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="450.0" y="255.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6  1</text>
+  <rect x="515.0" y="228" width="90" height="44" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="560.0" y="255.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">3</text>
+  <text x="670.0" y="255.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">37,5 %</text>
+  <text x="161.0" y="311.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="end">FC8</text>
+  <rect x="515.0" y="284" width="90" height="44" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="560.0" y="311.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">2</text>
+  <text x="670.0" y="311.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">25 %</text>
+  <text x="560.0" y="364.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">somme : 8</text>
+  <text x="670.0" y="364.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">100 %</text>
+  <text x="380.0" y="404.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Notes : 0 égale importance · 1 légèrement supérieure · 2 moyennement · 3 nettement supérieure</text>
+  <text x="380.0" y="428.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Chaque case donne la fonction gagnante de la paire (ligne, colonne) et sa note.</text>
+</svg>
