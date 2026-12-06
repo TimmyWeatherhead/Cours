@@ -21,9 +21,24 @@ Une réduction multiplie toutes les longueurs par le **même nombre** $k$. Si $A
 
 La droite parallèle peut aussi couper les deux côtés **au-delà** du sommet $A$ : on obtient deux triangles opposés par le sommet, en forme de nœud papillon (ou de sablier). Le petit triangle est alors une réduction retournée du grand, avec le même rapport.
 
+::: facile
+On coupe un triangle avec une droite **parallèle** à un côté.
+On obtient un petit triangle.
+Le petit triangle a la même forme que le grand.
+On multiplie toutes ses longueurs par le même nombre $k$.
+C'est le **théorème de Thalès**.
+:::
+
 ## Changer d'échelle : longueurs, aires, volumes
 
 Agrandir une pièce d'un facteur $k$, c'est multiplier toutes ses longueurs par $k$. Mais une aire est une longueur fois une longueur : elle est multipliée par $k \times k = k^2$. Un volume est multiplié par $k^3$. Doubler les cotes d'une pièce multiplie sa surface à peindre par 4 et sa masse par 8.
+
+::: facile
+On agrandit une pièce 2 fois.
+Les longueurs sont 2 fois plus grandes.
+Les aires sont 4 fois plus grandes.
+Les volumes sont 8 fois plus grands.
+:::
 
 ## La réciproque : prouver un parallélisme
 
@@ -39,6 +54,13 @@ flowchart TB
 ```
 
 > **À retenir** : quand deux droites sont parallèles, **un seul rapport suffit** : c'est le facteur $k$ entre les deux triangles. Longueurs $\times k$, aires $\times k^2$, volumes $\times k^3$.
+
+::: facile
+On mesure les longueurs.
+Les rapports sont égaux.
+Alors les 2 droites sont **parallèles**.
+C'est la **réciproque** du théorème de Thalès.
+:::
 
 # Les formules
 
