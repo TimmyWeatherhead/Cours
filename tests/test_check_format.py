@@ -295,7 +295,7 @@ class BaseTest(unittest.TestCase):
     def setUp(self):
         # The fake repository keeps its model chapter in mathematiques/fil-1-linearite :
         # it follows the writing guide only in the tests that enrol it themselves.
-        for name in ('WRITING_FOLDERS', 'DEMONSTRATION_FOLDERS'):
+        for name in ('WRITING_FOLDERS', 'DEMONSTRATION_FOLDERS', 'EXPLANATION_FOLDERS'):
             kept = [folder for folder in getattr(cf, name) if not cf.in_folders('mathematiques/fil-1-linearite/integrales.md', [folder])]
             patcher = mock.patch.object(cf, name, kept)
             patcher.start()
@@ -978,7 +978,7 @@ class TestWritingGuide(BaseTest):
     """Rules of the writing guide, for the folders already rewritten."""
 
     def setUp(self):
-        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER])):
+        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER]), ('EXPLANATION_FOLDERS', [])):
             patcher = mock.patch.object(cf, name, value)
             patcher.start()
             self.addCleanup(patcher.stop)
@@ -1252,3 +1252,111 @@ class TestReport(BaseTest):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+# --- Result explanations: formal and airy, never a block of text --------------
+
+EXPLAINED_MEANING = (
+    '**Ce que cela représente.**\n\n'
+    '- **Données.** La parabole $y = x^2$ sur $[0 \\,; 2]$.\n'
+    '- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.\n'
+    '- **Résultat.** L\'aire vaut environ 2,67.\n'
+    '- **Interprétation.** L\'intégrale est l\'aire sous la courbe.'
+)
+
+
+def explained_graph(reading: str) -> str:
+    """An « on the graph » reading written as a short labelled list."""
+    return (
+        '**Sur le graphe.**\n\n'
+        f'- **Aire grise.** {reading}\n'
+        '- **Interprétation.** Le calcul et le dessin donnent le même nombre.'
+    )
+
+
+def explained_model() -> str:
+    """The rewritten model chapter whose explanations are labelled lists."""
+    chapter = WRITTEN_CHAPTER.replace("**Ce que cela représente.** L'aire sous la parabole.", EXPLAINED_MEANING, 1)
+    for reading in ("L'aire grise vaut 2,67.", 'Le triangle a pour aire 1/2.', "L'aire vaut 9.", "L'aire vaut 9."):
+        chapter = chapter.replace(f'**Sur le graphe.** {reading}', explained_graph(reading), 1)
+    return chapter
+
+
+EXPLAINED_CHAPTER = explained_model()
+
+
+class TestExplanations(BaseTest):
+    """Explications de résultat : marqueur seul, liste d'étiquettes en gras, puces et paragraphes courts."""
+
+    setUp = TestWritingGuide.setUp
+
+    def check(self, chapter: str = EXPLAINED_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
+        with mock.patch.object(cf, 'EXPLANATION_FOLDERS', [WRITTEN_FOLDER]):
+            repo = FakeRepo(chapter, svg, it, glossary, careers)
+            self.addCleanup(repo.close)
+            for name in ('derivation.md', 'equations.md'):
+                (repo.root / WRITTEN_FOLDER / name).write_text(EXPLAINED_CHAPTER, encoding='utf-8')
+            write_journal(repo.root)
+            return repo.check()
+
+    def replace(self, old: str, new: str) -> str:
+        self.assertIn(old, EXPLAINED_CHAPTER, 'le modèle doit contenir le texte à remplacer')
+        return EXPLAINED_CHAPTER.replace(old, new, 1)
+
+    def test_explained_model_reports_nothing(self):
+        """Explications : le modèle aux explications en listes étiquetées ne déclenche rien."""
+        self.assertOnly(self.check())
+
+    def test_folder_not_enrolled_keeps_paragraphs(self):
+        """Explications : un dossier non inscrit garde ses paragraphes « Ce que cela représente. »."""
+        with mock.patch.object(cf, 'EXPLANATION_FOLDERS', []):
+            repo = FakeRepo(WRITTEN_CHAPTER)
+            self.addCleanup(repo.close)
+            for name in ('derivation.md', 'equations.md'):
+                (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+            write_journal(repo.root)
+            self.assertOnly(repo.check())
+
+    def test_text_after_marker(self):
+        """Explications : du texte sur la ligne du marqueur (paragraphe en bloc)."""
+        self.assertOnly(self.check(WRITTEN_CHAPTER), 'explication')
+
+    def test_variant_marker(self):
+        """Explications : marqueur écrit autrement (« **Sur le graphe** (dessin 3). »)."""
+        self.assertOnly(self.check(self.replace('**Sur le graphe.**\n\n- **Aire grise.** Le triangle', '**Sur le graphe** (dessin 3).\n\n- **Aire grise.** Le triangle')), 'explication')
+
+    def test_item_without_label(self):
+        """Explications : puce sans étiquette en gras finie par un point."""
+        self.assertOnly(self.check(self.replace('- **Méthode.** On additionne', '- On additionne')), 'explication')
+
+    def test_missing_required_label(self):
+        """Explications : « Ce que cela représente » sans puce « Interprétation »."""
+        self.assertOnly(self.check(self.replace("\n- **Interprétation.** L'intégrale est l'aire sous la courbe.", '')), 'explication')
+
+    def test_labels_out_of_order(self):
+        """Explications : « Résultat » avant « Méthode »."""
+        swapped = self.replace(
+            "- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.\n- **Résultat.** L'aire vaut environ 2,67.",
+            "- **Résultat.** L'aire vaut environ 2,67.\n- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.",
+        )
+        self.assertOnly(self.check(swapped), 'explication')
+
+    def test_graph_reading_without_interpretation(self):
+        """Explications : lecture du graphe dont la dernière puce n'est pas « Interprétation »."""
+        self.assertOnly(self.check(self.replace('- **Aire grise.** Le triangle a pour aire 1/2.\n- **Interprétation.** Le calcul et le dessin donnent le même nombre.', '- **Aire grise.** Le triangle a pour aire 1/2.')), 'explication')
+
+    def test_long_item(self):
+        """Explications : puce de plus de mots que la limite de format-rules.json."""
+        long = ' '.join(['mot'] * (cf.EXPLANATION['item_max_words'] + 1))
+        self.assertOnly(self.check(self.replace("- **Résultat.** L'aire vaut environ 2,67.", f'- **Résultat.** {long}')), 'explication')
+
+    def test_long_paragraph(self):
+        """Explications : paragraphe de prose plus long que la limite de format-rules.json."""
+        long = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] + 1))
+        self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{long}. Mettez en pratique.')), 'paragraphe-long')
+
+    def test_formula_counts_as_one_word(self):
+        """Explications : une formule $…$ compte pour un seul mot."""
+        formula = '$' + ' + '.join(['x'] * 40) + '$'
+        words = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] - 15))
+        self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{words} {formula}. Mettez en pratique.')))
