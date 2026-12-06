@@ -197,18 +197,22 @@
     "folders": [
       "physique",
       "mathematiques/fil-3-trigonometrie",
-      "mathematiques/fil-5-algorithmique"
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques",
+      "mathematiques/fil-1-linearite"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
     "python": "```python run"
   },
   "writing": {
-    "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders.",
+    "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders. Chaque démonstration nomme son raisonnement sur une ligne « **Raisonnement.** <type> … », type pris dans reasoning_kinds (page Acadomia sur la rédaction des démonstrations). La règle du raisonnement ne vaut que pour reasoning_folders : un fil y entre quand il est réécrit ou vérifié avec elle.",
     "guide": "guide-redaction/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie",
-      "mathematiques/fil-5-algorithmique"
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques",
+      "mathematiques/fil-1-linearite"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -229,12 +233,10 @@
         "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)"
       ],
       "BAC+1": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
-        "PPN du DUT Génie mécanique et productique (2010)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)"
       ],
       "BAC+2": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
-        "PPN du DUT Génie mécanique et productique (2010)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)"
       ],
       "BAC+3": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
@@ -306,7 +308,7 @@
         "why": "unité SI de force"
       },
       {
-        "avoid": "\\b(?:en|de|des)\\s+(?:Newtons?|Joules?|Watts?|Pascals?)\\b",
+        "avoid": "(?:\\d\\s*|\\ben\\s+)(?:Newtons?|Joules?|Watts?|Pascals?)\\b",
         "use": "newton, joule, watt, pascal (en minuscules)",
         "why": "les noms d'unités SI s'écrivent en minuscules"
       },
@@ -331,7 +333,69 @@
         "use": "PFS (principe fondamental de la statique)",
         "why": "terme du programme BUT GMP (ressource Mécanique)"
       }
-    ]
+    ],
+    "reasoning_marker": "**Raisonnement.**",
+    "reasoning_kinds": [
+      "Démonstration directe",
+      "Démonstration par contraposée",
+      "Démonstration par récurrence",
+      "Démonstration par l'absurde",
+      "Raisonnement par disjonction de cas"
+    ],
+    "reasoning_folders": [],
+    "explanation": {
+      "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
+      "folders": [
+        "mathematiques/fil-1-linearite",
+        "mathematiques/fil-3-trigonometrie",
+        "mathematiques/fil-4-statistiques",
+        "mathematiques/fil-5-algorithmique"
+      ],
+      "paragraph_max_words": 60,
+      "item_max_words": 40,
+      "literal": {
+        "$comment": "Calcul littéral (demande de Timmy) : les puces « Méthode » et « Résultat » écrivent le calcul avec les symboles, dans une formule $…$ ou $$…$$ qui contient une relation (=, ≈, <…), pas en phrases.",
+        "labels": ["Méthode", "Résultat"],
+        "relations": ["=", "\\approx", "\\simeq", "<", ">", "\\leq", "\\geq", "\\leqslant", "\\geqslant", "\\le ", "\\ge ", "\\neq", "\\in", "\\Leftrightarrow", "\\iff", "\\to"]
+      },
+      "steps": {
+        "$comment": "Étapes justifiées (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : dans une démonstration, une transformation par formule, chacune annoncée par une courte phrase ; pas de flèche d'implication qui saute des étapes.",
+        "implications": ["\\Longrightarrow", "\\Rightarrow", "\\implies", "\\iff", "\\Leftrightarrow", "\\Longleftrightarrow", "⟹", "⇒", "⇔"]
+      },
+      "header_quotes": [
+        "> **Fil rouge",
+        "> **Programme officiel**"
+      ],
+      "markers": {
+        "**Ce que cela représente.**": {
+          "labels": [
+            "Données",
+            "Méthode",
+            "Résultat",
+            "Interprétation"
+          ],
+          "required": [
+            "Données",
+            "Résultat",
+            "Interprétation"
+          ]
+        },
+        "**Sur le graphe.**": {
+          "last": "Interprétation"
+        },
+        "**Sur les graphes.**": {
+          "last": "Interprétation"
+        },
+        "**Sur le schéma.**": {
+          "last": "Interprétation"
+        }
+      }
+    }
+  },
+  "official_sources": {
+    "$comment": "Agent des sources officielles (demande de Timmy, 2026-12-06) : registre des textes officiels cités par les cours (État français, Union européenne et zone euro, ONU). Le programme de la ligne « Programme officiel » doit être un texte du registre qui s'applique aujourd'hui ; un lien dont le texte nomme un texte officiel doit pointer vers un domaine officiel du registre ; le registre est revérifié au plus tard tous les « max_age_days » jours (voir official-sources.json). Relevé hebdomadaire : tools/check_sources.py.",
+    "registry": "official-sources.json",
+    "official_markers": ["BO", "Bulletin officiel", "Journal officiel", "JORF", "Légifrance", "arrêté", "décret", "Loi n°", "ordonnance", "circulaire", "règlement (UE)", "directive (UE)", "RNCP", "PPN", "programme officiel"]
   },
   "agents": {
     "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
@@ -363,5 +427,284 @@
       "server",
       "role"
     ]
+  },
+  "python_check": {
+    "$comment": "Contrôle des blocs ```python run (tools/check_python.py, agent verificateur-python) : chaque bloc tourne dans le navigateur du visiteur (Pyodide). Le vérificateur l'exécute deux fois, isolé (python -I, avertissements = erreurs, dossier vide, mémoire et durée limitées), avec deux graines de hachage différentes.",
+    "marker": "```python run",
+    "allowed_modules": [
+      "math",
+      "cmath",
+      "statistics",
+      "fractions",
+      "decimal",
+      "random",
+      "itertools",
+      "functools",
+      "collections",
+      "heapq",
+      "bisect",
+      "string",
+      "datetime",
+      "operator",
+      "dataclasses",
+      "typing",
+      "textwrap"
+    ],
+    "forbidden_calls": [
+      "input",
+      "open",
+      "eval",
+      "exec",
+      "compile",
+      "__import__",
+      "breakpoint",
+      "exit",
+      "quit"
+    ],
+    "random_module": "random",
+    "hash_seeds": [
+      0,
+      1
+    ],
+    "timeout_seconds": 10,
+    "memory_megabytes": 512,
+    "max_output_lines": 40,
+    "max_decimals": 6,
+    "ignored_numbers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scale_factors": [
+      1,
+      100
+    ],
+    "conclusion": "**Conclusion.**",
+    "seed_calls": [
+      "seed",
+      "Random"
+    ]
+  },
+  "humanizer": {
+    "$comment": "Agent humaniseur (guide-redaction/humaniseur/) : rend naturels les cours écrits par IA sans changer leur sens. « folders » : dossiers (matière ou fil) déjà humanisés ; leurs cours doivent avoir toutes les passes du humaniseur et ne contenir aucun tic de « tics » (erreur), ni plus de « max_per_course » fois un mot de « watch » (avertissement), ni phrase de plus de « sentence_max_words » mots (erreur). « not_sentences » : lignes de repère (fil rouge, programme officiel) qui ne sont pas mesurées comme des phrases. « uniform_rhythm » : avertissement quand un paragraphe d'au moins min_sentences phrases a des longueurs presque égales (écart type / moyenne < max_variation). Une langue par clé de « languages », avec son guide ; la langue d'un cours est le champ « langue » de son en-tête, « fr » sinon. Les motifs sont des expressions régulières lues sans tenir compte des majuscules, sur la prose seule (formules, code, adresses et citations « … » retirés). Sources : guide-redaction/humaniseur/README.md.",
+    "guide": "guide-redaction/humaniseur/README.md",
+    "folders": [
+      "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
+    ],
+    "language_field": "langue",
+    "default_language": "fr",
+    "fingerprint_length": 12,
+    "languages": {
+      "fr": {
+        "guide": "guide-redaction/humaniseur/fr.md",
+        "sentence_max_words": 30,
+        "not_sentences": [
+          "^\\s*>\\s*\\*\\*Fil rouge",
+          "^\\s*>\\s*\\*\\*Programme officiel\\*\\*"
+        ],
+        "uniform_rhythm": {
+          "min_sentences": 4,
+          "max_variation": 0.2
+        },
+        "reading_ease": {
+          "$comment": "Kandel et Moles (1958), adaptation française de l'indice de Flesch : 90-100 très facile, 60-70 standard, 30-50 difficile.",
+          "constant": 207,
+          "per_word_in_sentence": 1.015,
+          "per_syllable_in_word": 73.6
+        },
+        "syllables": {
+          "vowels": "aeiouyàâäéèêëîïôöùûüÿœæ",
+          "silent_ending": "[^aeiouyàâäéèêëîïôöùûüÿœæ]es?$"
+        },
+        "tics": [
+          {
+            "pattern": "\\bil est (?:important|essentiel|crucial|primordial|fondamental|intéressant|bon) de (?:noter|souligner|rappeler|comprendre|remarquer|garder à l['’]esprit)",
+            "kind": "formule creuse",
+            "advice": "supprimer la formule et commencer la phrase par ce qu'il faut noter"
+          },
+          {
+            "pattern": "\\bil convient de (?:noter|souligner|rappeler|remarquer|préciser|mentionner)",
+            "kind": "formule creuse",
+            "advice": "supprimer la formule et dire directement le fait"
+          },
+          {
+            "pattern": "\\bforce est de constater",
+            "kind": "formule creuse",
+            "advice": "supprimer : dire le constat"
+          },
+          {
+            "pattern": "\\bil y a lieu de",
+            "kind": "formule administrative",
+            "advice": "dire « il faut » ou donner l'action"
+          },
+          {
+            "pattern": "\\bil s['’]agit (?:ici )?de (?:comprendre|noter|voir) que",
+            "kind": "formule creuse",
+            "advice": "supprimer et dire ce qu'il faut comprendre"
+          },
+          {
+            "pattern": "\\b(?:dans|à) (?:un monde|notre monde|l['’]ère)\\b(?: (?:où|du numérique|actuel|moderne|en constante évolution))",
+            "kind": "ouverture grandiloquente",
+            "advice": "ouvrir sur un fait concret de la pièce, de la machine ou de l'exercice"
+          },
+          {
+            "pattern": "\\ben constante évolution\\b",
+            "kind": "cliché",
+            "advice": "supprimer, ou dater le changement"
+          },
+          {
+            "pattern": "\\bjou(?:e|ent|er|ait|era) un rôle (?:clé|crucial|essentiel|central|majeur|fondamental|déterminant|primordial)",
+            "kind": "cliché",
+            "advice": "dire ce que la notion fait, avec un verbe d'action"
+          },
+          {
+            "pattern": "\\bouvr(?:e|ent|ir|ira) la voie\\b",
+            "kind": "métaphore creuse",
+            "advice": "dire ce que cela permet de calculer ou de faire ensuite"
+          },
+          {
+            "pattern": "\\b(?:plongeons|plongez|plonger au cœur|explorons ensemble|décortiquons|découvrons ensemble|embarquons|partons à la découverte)\\b",
+            "kind": "échauffement",
+            "advice": "commencer directement par la notion ou la question"
+          },
+          {
+            "pattern": "\\bsoyons (?:clairs?|honnêtes?|francs?|précis)\\b",
+            "kind": "échauffement",
+            "advice": "supprimer : écrire la phrase qui suit"
+          },
+          {
+            "pattern": "(?:^|[.!?]\\s+|^\\W*)(?:en (?:conclusion|résumé|somme|définitive)|pour (?:conclure|résumer)|au final)\\s*,",
+            "kind": "récapitulatif",
+            "advice": "finir sur le dernier fait utile ; le résumé est la section « Ce qu'il faut retenir »"
+          },
+          {
+            "pattern": "\\bce n['’]est pas (?:seulement |simplement |juste |uniquement |qu['’])?[^.;:!?]{1,60}[:,;—–-]\\s*c['’]est\\b",
+            "kind": "antithèse dramatique",
+            "advice": "dire seulement ce que c'est"
+          },
+          {
+            "pattern": "\\bil ne s['’]agit pas (?:seulement |simplement |uniquement |juste )?d",
+            "kind": "antithèse dramatique",
+            "advice": "dire seulement de quoi il s'agit"
+          },
+          {
+            "pattern": "\\b(?:les|des|de nombreuses|de nombreux) (?:études|experts|recherches|spécialistes) (?:montrent|s['’]accordent|révèlent|affirment|prouvent)",
+            "kind": "fausse autorité",
+            "advice": "citer la source précise (programme, norme, ouvrage) ou supprimer"
+          },
+          {
+            "pattern": "\\ben tant qu['’](?:ia|intelligence artificielle|assistant|modèle de langage)|\\ben tant que modèle de langage",
+            "kind": "trace de robot",
+            "advice": "supprimer"
+          },
+          {
+            "pattern": "\\bj['’]espère que (?:cela|ceci|ce cours|cette explication)|\\bn['’]hésitez pas à|\\b(?:bonne|excellente) question\\b|\\bvoici (?:un|le) (?:récapitulatif|résumé)\\b",
+            "kind": "trace de robot conversationnel",
+            "advice": "supprimer : un cours n'est pas une conversation"
+          },
+          {
+            "pattern": "\\bc['’]est (?:là )?(?:toute )?la (?:magie|beauté) (?:de|des|du)\\b|\\bla magie opère\\b|\\bet (?:ça|cela) compte\\b|\\bet c['’]est (?:tout|énorme)\\s*[.!]",
+            "kind": "auto-applaudissement",
+            "advice": "supprimer : le fait suffit"
+          },
+          {
+            "pattern": "\\b(?:révolutionn(?:er|aire)|game[- ]changer|incroyablement|extraordinairement|véritable (?:révolution|jeu d['’]enfant)|un jeu d['’]enfant)\\b",
+            "kind": "hyperbole",
+            "advice": "remplacer par un fait mesurable ou supprimer"
+          },
+          {
+            "pattern": "\\b(?:une|la) (?:tapisserie|symphonie|mosaïque|danse) (?:de|des|d['’])",
+            "kind": "métaphore creuse",
+            "advice": "dire la chose elle-même"
+          },
+          {
+            "pattern": "\\b(?:au cœur de|le cœur de) (?:la|ce|cette|notre) (?:matière|chapitre|notion|sujet)",
+            "kind": "cliché",
+            "advice": "nommer ce qui est central et pourquoi"
+          }
+        ],
+        "watch": [
+          {
+            "pattern": "\\ben effet\\b",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 2,
+            "advice": "supprimer, la phrase tient seule"
+          },
+          {
+            "pattern": "\\bpar ailleurs\\b",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 1,
+            "advice": "supprimer ou commencer un nouveau paragraphe"
+          },
+          {
+            "pattern": "\\ben outre\\b",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 1,
+            "advice": "supprimer"
+          },
+          {
+            "pattern": "(?:^|[.!?]\\s+|^\\W*)de plus\\s*,",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 2,
+            "advice": "supprimer ou dire le lien logique (« donc », « car »)"
+          },
+          {
+            "pattern": "(?:^|[.!?]\\s+|^\\W*)ainsi\\s*,",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 3,
+            "advice": "supprimer ou écrire « donc »"
+          },
+          {
+            "pattern": "\\bnotamment\\b",
+            "kind": "connecteur de remplissage",
+            "max_per_course": 2,
+            "advice": "donner l'exemple directement"
+          },
+          {
+            "pattern": "\\b(?:essentiel|essentielle|essentiels|essentielles|crucial|cruciale|cruciaux|cruciales|primordial|primordiale|incontournable|incontournables|fondamental|fondamentale|fondamentaux)\\b",
+            "kind": "adjectif d'emphase",
+            "max_per_course": 2,
+            "advice": "remplacer par la raison : ce que l'élève rate s'il l'oublie"
+          },
+          {
+            "pattern": "\\b(?:véritable|véritablement|vraiment|tout simplement|absolument|parfaitement)\\b",
+            "kind": "adverbe ou adjectif d'emphase",
+            "max_per_course": 2,
+            "advice": "supprimer"
+          },
+          {
+            "pattern": "\\b(?:méticuleusement|minutieusement|inlassablement|profondément|considérablement|grandement)\\b",
+            "kind": "adverbe d'emphase",
+            "max_per_course": 1,
+            "advice": "supprimer ou chiffrer"
+          },
+          {
+            "pattern": "\\bpermet(?:tent|tant)? de\\b",
+            "kind": "verbe passe-partout",
+            "max_per_course": 3,
+            "advice": "dire l'action : « sert à calculer », « donne », « mesure »"
+          },
+          {
+            "pattern": "\\bnon seulement\\b[^.]{1,80}\\bmais (?:aussi|également|encore)\\b",
+            "kind": "structure en balancier",
+            "max_per_course": 1,
+            "advice": "faire deux phrases simples"
+          },
+          {
+            "pattern": "\\s[—–]\\s[^—–]{1,80}\\s[—–]\\s",
+            "kind": "incise entre tirets",
+            "max_per_course": 1,
+            "advice": "préférer une virgule, des parenthèses ou deux phrases"
+          },
+          {
+            "pattern": "[!]",
+            "kind": "point d'exclamation",
+            "max_per_course": 2,
+            "advice": "le fait suffit, sans exclamation"
+          }
+        ]
+      }
+    }
   }
 }

@@ -9,19 +9,32 @@ resume: La probabilité de survie d'un équipement dans le temps : R(t) = exp(�
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [MSP et capabilité](msp-capabilite.md), [estimation et tests (F115)](estimation-tests-hypothese.md), [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Exploiter » (évaluer les performances, améliorer) ; repère : fiches F115 (probabilités : loi exponentielle, lois continues) et F334 (qualité, maintenance : fiabilité, MTBF, loi de Weibull, maintenance préventive) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## De la cote au temps
 
-La capabilité juge une machine sur **une cote** : quelle proportion de pièces est dans la tolérance ? La fiabilité la juge sur **le temps** : quelle proportion d'équipements fonctionne encore après $t$ heures ? La réponse est une fonction $R(t)$, la **fiabilité** ou probabilité de survie, qui part de 1 (tout fonctionne à la mise en service) et descend vers 0.
+Deux façons de juger une machine :
+
+- **Capabilité.** Elle juge **une cote** : quelle proportion de pièces est dans la tolérance ?
+- **Fiabilité.** Elle juge **le temps** : quelle proportion d'équipements fonctionne encore après $t$ heures ?
+
+La réponse est une fonction $R(t)$, la **fiabilité** ou probabilité de survie. Elle part de $R(0) = 1$ (tout fonctionne à la mise en service) et descend vers 0.
 
 ## Le taux de défaillance et la courbe en baignoire
 
-Le **taux de défaillance** $\lambda(t)$ dit à quel rythme tombent en panne les équipements encore en marche. Au cours de la vie d'un parc de machines, il dessine une **courbe en baignoire**. Au début, la **jeunesse** : les défauts de fabrication et de montage se révèlent vite, le taux baisse. Ensuite, la **vie utile** : les pannes arrivent au hasard, à rythme constant. Enfin, l'**usure** : roulements, courroies, joints se fatiguent, le taux monte.
+Le **taux de défaillance** $\lambda(t)$ dit à quel rythme tombent en panne les équipements encore en marche. Au cours de la vie d'un parc de machines, il dessine une **courbe en baignoire** :
+
+- **Jeunesse.** Les défauts de fabrication et de montage se révèlent vite : le taux baisse.
+- **Vie utile.** Les pannes arrivent au hasard, à rythme constant.
+- **Usure.** Roulements, courroies, joints se fatiguent : le taux monte.
 
 ## Sans mémoire en vie utile
 
-Quand le taux est constant, la loi des durées de vie est la **loi exponentielle**. Elle est **sans mémoire** : un composant qui a déjà tourné 1 000 h n'est ni plus ni moins fragile qu'un neuf. Le remplacer par un neuf ne sert donc à rien. Ce n'est plus vrai en période d'usure : là, une pièce neuve est bien plus sûre qu'une pièce usée, et la maintenance préventive prend tout son sens.
+Quand le taux est constant, la loi des durées de vie est la **loi exponentielle**. Elle est **sans mémoire** : un composant qui a déjà tourné 1 000 h n'est ni plus ni moins fragile qu'un neuf, et le remplacer ne sert à rien.
+
+Ce n'est plus vrai en période d'usure : une pièce neuve est alors bien plus sûre qu'une pièce usée, et la maintenance préventive prend tout son sens.
 
 ```mermaid
 flowchart TB
@@ -48,9 +61,15 @@ $$F(t) = 1 - R(t) = 1 - e^{-\lambda t}$$
 
 $R(t)$ est la probabilité de fonctionner **encore** à l'instant $t$ ; $F(t)$, la probabilité d'être **déjà** tombé en panne : ce sont deux événements contraires.
 
-**Ce que cela représente.** Sur le dessin, $\lambda = 0{,}0001$ par heure. À chaque instant, la verticale de hauteur 1 se partage entre la zone verte sous la courbe (les équipements en marche, $R$) et la zone rouge au-dessus (ceux déjà en panne, $F$). À $t = 10\,000$ h :
+**Ce que cela représente.**
 
-$$R(10\,000) = e^{-0{,}0001 \times 10\,000} = e^{-1} \approx 0{,}37 \qquad F = 1 - 0{,}37 = 0{,}63$$
+- **Données.** $\lambda = 0{,}0001$ par heure ; on lit le dessin à $t = 10\,000$ h.
+- **Méthode.** La verticale de hauteur 1 se partage entre la zone verte sous la courbe (en marche, $R$) et la zone rouge au-dessus (en panne, $F$) : $R + F = 1$.
+- **Résultat.** On obtient :
+
+  $$R(10\,000) = e^{-0{,}0001 \times 10\,000} = e^{-1} \approx 0{,}37 \qquad F = 1 - 0{,}37 = 0{,}63$$
+
+- **Interprétation.** Après 10 000 h, près des deux tiers des équipements sont déjà tombés en panne.
 
 ![R(t) = e^(−0,0001 t) de 0 à 30 000 h : zone verte sous la courbe (en marche), zone rouge au-dessus (en panne) ; à 10 000 h, R = 0,37 et F = 0,63](img/fia-R.svg)
 
@@ -66,11 +85,18 @@ $$\text{MTBF} = \int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-
 
 et à cet instant, $R(\text{MTBF}) = e^{-1} \approx 0{,}37$.
 
-**Ce que cela représente.** L'aire bleue sous $R(t) = e^{-0{,}0001\,t}$ vaut exactement celle du rectangle orange, de hauteur 1 et de largeur $1/\lambda = 10\,000$ h. Ce qui manque au rectangle au-dessus de la courbe, avant 10 000 h, est compensé par la queue bleue après 10 000 h : chacune de ces deux surfaces vaut
+**Ce que cela représente.**
 
-$$\frac{e^{-1}}{\lambda} \approx 3\,679 \text{ h}$$
+- **Données.** L'aire bleue sous $R(t) = e^{-0{,}0001\,t}$ et le rectangle orange de hauteur 1 et de largeur $1/\lambda = 10\,000$ h.
+- **Méthode.** Le creux au-dessus de la courbe avant 10 000 h et la queue bleue après 10 000 h ont la même aire :
 
-La MTBF est donc une **moyenne** : beaucoup d'équipements tombent avant, d'autres durent bien plus longtemps.
+  $$\frac{e^{-1}}{\lambda} \approx 3\,679 \text{ h}$$
+
+- **Résultat.** Ils se compensent, donc l'aire bleue est celle du rectangle :
+
+  $$\int_0^{+\infty} e^{-0{,}0001\,t}\,\mathrm{d}t = 1 \times 10\,000 = 10\,000 \text{ h}$$
+
+- **Interprétation.** La MTBF est une **moyenne** : beaucoup d'équipements tombent avant, d'autres durent bien plus longtemps.
 
 ![Aire bleue sous R(t) = e^(−0,0001 t) de 0 à 40 000 h, et rectangle orange pointillé de hauteur 1 et de largeur 10 000 h, de même aire](img/fia-mtbf.svg)
 
@@ -82,7 +108,12 @@ $$R(t) = e^{-(t/\eta)^{\beta}} \qquad \lambda(t) = \frac{\beta}{\eta}\left(\frac
 
 Si $\beta < 1$, le taux décroît (jeunesse) ; si $\beta = 1$, il est constant et l'on retrouve la loi exponentielle avec $\lambda = 1/\eta$ ; si $\beta > 1$, il croît (usure).
 
-**Ce que cela représente.** Les trois courbes ont la même échelle $\eta = 5\,000$ h. À gauche, elles passent toutes par $R(\eta) = e^{-1} \approx 0{,}37$, mais pas de la même façon : avec $\beta = 3$ (rouge), presque rien ne casse avant 2 000 h, puis tout casse vite ; avec $\beta = 0{,}5$ (orange), beaucoup cassent tout de suite, les survivants durent longtemps. À droite, les taux correspondants : la droite verte constante à $1/\eta = 0{,}0002$, la courbe orange qui descend, la rouge qui monte.
+**Ce que cela représente.**
+
+- **Données.** Trois lois de Weibull de même échelle $\eta = 5\,000$ h et de formes $\beta = 0{,}5$ (orange), $1$ (vert), $3$ (rouge).
+- **Méthode.** On remplace $t$ par $\eta$ : $R(\eta) = e^{-(\eta/\eta)^{\beta}} = e^{-1} \approx 0{,}37$ quel que soit $\beta$.
+- **Résultat.** Les trois courbes passent par $(5\,000 \,;\, 0{,}37)$ ; à droite, le taux vert est constant, $\lambda = 1/\eta = 0{,}0002$.
+- **Interprétation.** Avec $\beta = 3$, presque rien ne casse avant 2 000 h, puis tout casse vite : le taux monte. Avec $\beta = 0{,}5$, beaucoup cassent tout de suite et les survivants durent : le taux descend.
 
 ![1. R(t) pour β = 0,5, 1 et 3, η = 5 000 h, toutes égales à 0,37 en t = 5 000. 2. Taux λ(t) : décroissant pour β = 0,5, constant 0,0002 pour β = 1, croissant pour β = 3](img/fia-weibull.svg)
 
@@ -96,11 +127,15 @@ En vie utile, les exponentielles se multiplient et les taux **s'additionnent** :
 
 $$e^{-\lambda_1 t} \times e^{-\lambda_2 t} = e^{-(\lambda_1 + \lambda_2) t} \qquad \lambda_{\text{sys}} = \lambda_1 + \lambda_2 + \dots$$
 
-**Ce que cela représente.** Le composant 1 ($\lambda_1 = 0{,}0001$, bleu) et le composant 2 ($\lambda_2 = 0{,}0002$, orange) sont montés en série. À 5 000 h :
+**Ce que cela représente.**
 
-$$0{,}607 \times 0{,}368 = 0{,}223 = e^{-0{,}0003 \times 5\,000}$$
+- **Données.** Composant 1, $\lambda_1 = 0{,}0001$ (bleu), et composant 2, $\lambda_2 = 0{,}0002$ (orange), en série ; on lit à 5 000 h.
+- **Méthode.** On multiplie les fiabilités, ce qui additionne les taux : $\lambda_{\text{sys}} = 0{,}0001 + 0{,}0002 = 0{,}0003$.
+- **Résultat.** On obtient :
 
-La courbe violette du système passe sous celles des deux composants : chaque composant ajouté rend la chaîne moins fiable.
+  $$R_1 \times R_2 = 0{,}607 \times 0{,}368 = 0{,}223 = e^{-0{,}0003 \times 5\,000}$$
+
+- **Interprétation.** La courbe violette passe sous les deux autres : chaque composant ajouté rend la chaîne moins fiable.
 
 ![Deux blocs en série, λ₁ = 0,0001 et λ₂ = 0,0002 ; courbes R₁ (bleu), R₂ (orange) et système (violet, λ = 0,0003) ; à 5 000 h, 0,607, 0,368 et 0,223](img/fia-serie.svg)
 
@@ -123,7 +158,11 @@ flowchart TB
     F --> P["Maintenance<br/>préventive"]
 ```
 
-La fiabilité change la **variable** du fil rouge 4 : au lieu de « quelle proportion de pièces est conforme ? », on demande « quelle proportion d'équipements survit à $t$ heures ? ». Les outils restent les mêmes : probabilité, événement contraire, [estimation](estimation-tests-hypothese.md) sur un échantillon (on relève les durées de vie de quelques composants, jamais de tous) pour obtenir $\lambda$, $\eta$ et $\beta$. L'[intégrale](../fil-1-linearite/calcul-integral.md) du fil 1 devient l'outil de calcul de la MTBF, comme elle était celui des aires sous la cloche de la loi normale.
+La fiabilité change la **variable** du fil rouge 4 : au lieu de « quelle proportion de pièces est conforme ? », on demande « quelle proportion d'équipements survit à $t$ heures ? ». Les outils restent les mêmes :
+
+- **Probabilités.** Événement contraire : $F = 1 - R$.
+- **Estimation.** L'[estimation](estimation-tests-hypothese.md) sur un échantillon donne $\lambda$, $\eta$ et $\beta$ (on relève les durées de vie de quelques composants, jamais de tous).
+- **Intégrale.** L'[intégrale](../fil-1-linearite/calcul-integral.md) du fil 1 calcule la MTBF, comme elle calculait les aires sous la cloche de la loi normale.
 
 # Exemple travaillé
 
@@ -155,7 +194,12 @@ for t in (1000, 5000):
 
 ![Courbe R(t) = e^(−0,0002 t) de 0 à 15 000 h ; lecture R(1 000) ≈ 0,82 en vert et R(5 000) = e⁻¹ ≈ 0,37 en rouge](img/fia-graphe-ex.svg)
 
-**Sur le graphe.** La courbe part de 1 et descend sans jamais atteindre 0. La lecture verte, à 1 000 h, tombe à 0,82 ; la lecture rouge, à la MTBF de 5 000 h, tombe déjà à 0,37 : à cet âge, près des deux tiers des composants sont tombés en panne.
+**Sur le graphe.**
+
+- **Courbe.** Elle part de $R(0) = 1$ et descend sans jamais atteindre 0.
+- **Lecture verte.** $R(1\,000) = e^{-0{,}2} \approx 0{,}82$.
+- **Lecture rouge.** À la MTBF, $R(5\,000) = e^{-1} \approx 0{,}37$.
+- **Interprétation.** À l'âge de la MTBF, près des deux tiers des composants sont déjà tombés en panne.
 
 # Pièges classiques
 
@@ -193,9 +237,44 @@ Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
    $$\int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-\lambda t}}{\lambda}\right]_0^{+\infty} = \frac{1}{\lambda} = \frac{1}{0{,}00005} = 20\,000 \text{ h}$$
 
+::: demonstration
+
+**Données.** Loi exponentielle de paramètre $\lambda = 5 \times 10^{-5}$ par heure ; mission de 2 000 h.
+
+**On cherche.** $R(2\,000)$, $F(2\,000)$ et la MTBF.
+
+**Étape 1.** Pour une loi exponentielle, $R(t) = e^{-\lambda t}$ :
+
+$$R(2\,000) = e^{-0{,}1} \approx 0{,}905$$
+
+**Étape 2.** La probabilité de défaillance est le complément : $F(2\,000) = 1 - R(2\,000) \approx 0{,}095$.
+
+**Étape 3.** La MTBF est l'aire sous la courbe de fiabilité. Pour $A > 0$ :
+
+$$\int_0^A e^{-\lambda t}\,\mathrm{d}t = \frac{1 - e^{-\lambda A}}{\lambda}$$
+
+et $e^{-\lambda A}$ tend vers 0 quand $A$ tend vers $+\infty$, donc la MTBF vaut :
+
+$$\text{MTBF} = \frac{1}{\lambda} = 20\,000 \text{ h}$$
+
+**Conclusion.** $R(2\,000) \approx 0{,}905$, $F(2\,000) \approx 0{,}095$ et MTBF $= 20\,000$ h.
+
+:::
+
+```python run
+from math import exp
+lam = 5e-5
+print("R(2000) =", round(exp(-lam * 2000), 3), " F(2000) =", round(1 - exp(-lam * 2000), 3), " MTBF =", round(1 / lam), "h")
+```
+
 ![1. Zoom de R(t) entre 0,8 et 1 sur 3 000 h : R(2 000) = 0,905, flèche rouge F = 0,095 jusqu'à 1. 2. R(t) sur 100 000 h : aire bleue égale au rectangle orange de 1 × 20 000 h](img/fia-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, un zoom sur l'axe vertical (de 0,8 à 1) : sur la durée de la mission, la courbe est presque une droite et descend de 1 à 0,905 ; la flèche rouge mesure ce qui manque pour atteindre 1, la probabilité de panne 0,095. À droite, la courbe entière : l'aire bleue sous elle, 20 000 h, est celle du rectangle orange.
+**Sur le graphe.**
+
+- **Panneau 1.** Zoom sur l'axe vertical, de 0,8 à 1 : sur la mission, la courbe est presque une droite et descend jusqu'à $R(2\,000) \approx 0{,}905$.
+- **Flèche rouge.** Ce qui manque pour atteindre 1 : $F(2\,000) = 1 - 0{,}905 = 0{,}095$.
+- **Panneau 2.** La courbe entière : l'aire bleue sous elle, 20 000 h, est celle du rectangle orange $1 \times 20\,000$.
+- **Interprétation.** Une MTBF de 20 000 h n'empêche pas près d'une panne sur dix pendant une mission de 2 000 h.
 
 ## Exercice 2 — Une cellule robotisée en série
 
@@ -232,9 +311,44 @@ for nom, l in lams.items():
     print(f"{nom} : {l / lam:.0%} du taux")
 ```
 
+::: demonstration
+
+**Données.** Trois éléments en série, de taux constants $\lambda_1 = 4 \times 10^{-5}$, $\lambda_2 = 10^{-5}$, $\lambda_3 = 5 \times 10^{-5}$ par heure, défaillances indépendantes.
+
+**On cherche.** Le taux et la MTBF de la cellule, $R(1\,000)$ et l'élément prioritaire.
+
+**Étape 1.** En série, la cellule fonctionne si les trois fonctionnent ; par indépendance, $R(t) = e^{-\lambda_1 t}\,e^{-\lambda_2 t}\,e^{-\lambda_3 t} = e^{-(\lambda_1 + \lambda_2 + \lambda_3)t}$, d'où :
+
+$$\lambda = 10^{-4} \text{ par heure}$$
+
+et :
+
+$$\text{MTBF} = \frac{1}{\lambda} = 10\,000 \text{ h}$$
+
+**Étape 2.** $R(1\,000) = e^{-0{,}1} \approx 0{,}905$.
+
+**Étape 3.** Part du capteur dans le taux de la cellule :
+
+$$\frac{5 \times 10^{-5}}{10^{-4}} = 0{,}5$$
+
+**Conclusion.** $\lambda = 10^{-4}$ par heure, MTBF $= 10\,000$ h, $R(1\,000) \approx 0{,}905$ ; le capteur, qui pèse la moitié du taux, est à fiabiliser en premier.
+
+:::
+
+```python run
+from math import exp
+lams = [4e-5, 1e-5, 5e-5]
+lam = sum(lams)
+print("λ =", lam, " MTBF =", round(1 / lam), "h  R(1000) =", round(exp(-lam * 1000), 3), " part du capteur :", lams[2] / lam)
+```
+
 ![R(t) de 0 à 4 000 h pour le variateur (λ = 0,00001), la broche (0,00004), le capteur (0,00005) et le système (0,0001, violet) ; à 1 000 h, système 0,905](img/fia-graphe-ex2.svg)
 
-**Sur le graphe.** Les trois courbes fines sont les composants : la verte (variateur) descend à peine, l'orange (capteur) descend le plus. La courbe violette du système descend plus vite que chacune, car sa pente au départ est la somme des trois. À 1 000 h, elle vaut 0,905.
+**Sur le graphe.**
+
+- **Courbes fines.** Les composants : la verte (variateur) descend à peine, l'orange (capteur) descend le plus.
+- **Courbe violette.** Le système, dont la pente au départ est la somme des trois : $\lambda = 10^{-4}$ ; $R(1\,000) \approx 0{,}905$.
+- **Interprétation.** Le système descend plus vite que chacun de ses composants.
 
 ## Exercice 3 — Quand changer une courroie (exercice pivot : maintenance préventive)
 
@@ -290,9 +404,49 @@ T = min(range(500, 6001, 10), key=C)
 print(f"optimum : T = {T} h, {C(T):.3f} €/h")
 ```
 
+::: demonstration
+
+**Données.** Loi de Weibull $R(t) = e^{-(t/\eta)^\beta}$ avec $\beta = 3$, $\eta = 5\,000$ h ; préventif 500 €, casse 8 000 €.
+
+**On cherche.** $F(4\,000)$, $F(2\,000)$, $C(2\,000)$ et le coût sans préventif.
+
+**Étape 1.** $F(t) = 1 - R(t)$ :
+
+$$F(4\,000) = 1 - e^{-0{,}8^3} = 1 - e^{-0{,}512} \approx 0{,}40$$
+
+De même à 2 000 h, avec $2\,000 / 5\,000 = 0{,}4$ :
+
+$$F(2\,000) = 1 - e^{-0{,}4^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
+
+**Étape 2.** Un cycle coûte 500 € avec la probabilité $R(T)$ et 8 000 € avec la probabilité $F(T)$ ; sa durée moyenne est $\int_0^T R(t)\,\mathrm{d}t$, calculée numériquement : 1 969 h pour $T = 2\,000$ h. D'où :
+
+$$C(2\,000) = \frac{500 \times 0{,}938 + 8\,000 \times 0{,}062}{1\,969} \approx 0{,}49 \text{ €/h}$$
+
+**Étape 3.** Sans préventif, chaque cycle finit par une casse, après une durée moyenne de 4 465 h :
+
+$$C = \frac{8\,000}{4\,465} \approx 1{,}79 \text{ €/h}$$
+
+**Conclusion.** $F(4\,000) \approx 0{,}40$, $F(2\,000) \approx 0{,}062$ ; le préventif à 2 000 h coûte environ 0,49 €/h contre 1,79 €/h sans préventif, et l'optimum est vers 1 600 h (0,47 €/h).
+
+:::
+
+```python run
+from math import exp
+R = lambda t: exp(-(t / 5000) ** 3)
+aire = lambda T, n=4000: sum(R(T * (i + 0.5) / n) for i in range(n)) * T / n
+print("F(4000) =", round(1 - R(4000), 3), " F(2000) =", round(1 - R(2000), 3))
+print("durée moyenne d'un cycle à 2000 h :", round(aire(2000)), "h ; sans préventif :", round(aire(50000)), "h")
+print("C(2000) =", round((500 * R(2000) + 8000 * (1 - R(2000))) / aire(2000), 3), "€/h ; sans préventif :", round(8000 / aire(50000), 3), "€/h")
+```
+
 ![1. F(t) de la courroie (Weibull β = 3, η = 5 000 h) : F(2 000) ≈ 0,062, F(4 000) ≈ 0,40. 2. Coût par heure C(T) : minimum 0,47 €/h vers 1 600 h, 0,49 €/h à 2 000 h, contre 1,79 €/h sans préventif (trait rouge)](img/fia-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, la probabilité de casse monte lentement au début (0,062 à 2 000 h), puis vite (0,40 à 4 000 h) : c'est la signature de l'usure. À droite, le coût par heure : trop tôt, on paie beaucoup de préventifs ; trop tard, les casses dominent. Le fond de la courbe est plat entre 1 400 et 2 000 h, bien sous le trait rouge du « sans préventif ».
+**Sur le graphe.**
+
+- **Panneau 1.** La probabilité de casse monte lentement, $F(2\,000) \approx 0{,}062$, puis vite, $F(4\,000) \approx 0{,}40$ : c'est la signature de l'usure.
+- **Panneau 2.** Le coût par heure $C(T)$ : trop tôt, on paie beaucoup de préventifs ; trop tard, les casses dominent.
+- **Fond de la courbe.** Il est plat entre 1 400 et 2 000 h, vers 0,47 €/h, bien sous le trait rouge du « sans préventif » (1,79 €/h).
+- **Interprétation.** Changer la courroie vers 1 600 à 2 000 h coûte presque quatre fois moins cher que d'attendre la casse.
 
 **Décision : on change la courroie toutes les 1 600 h de fonctionnement (environ deux fois et demie par an), parce que cela ramène le coût de 1,79 € à 0,47 € par heure ; un changement toutes les 2 000 h, plus facile à caler sur le planning, ne coûte que 5 % de plus.**
 
