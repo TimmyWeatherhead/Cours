@@ -17,6 +17,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import check_format as cf  # noqa: E402
 import check_python as cp  # noqa: E402
@@ -59,8 +60,8 @@ class TestBlock(unittest.TestCase):
         self.assertEqual(codes(cp.check_code('print(1 / 0)\n')), ['python-execution'])
 
     def test_warning_at_run_time(self):
-        """Python : bloc qui écrit un avertissement sur la sortie d'erreur."""
-        code = 'import warnings\nwarnings.warn("attention")\nprint(1)\n'
+        """Python : bloc qui déclenche un avertissement de Python (fonction dépréciée), traité comme une erreur."""
+        code = 'import datetime\nprint(datetime.datetime.utcnow().year > 2000)\n'
         self.assertEqual(codes(cp.check_code(code)), ['python-execution'])
 
     def test_endless_loop(self):
@@ -86,6 +87,16 @@ class TestBlock(unittest.TestCase):
         """Python : hasard avec graine fixée : accepté."""
         code = 'import random\nrandom.seed(3)\nprint(round(random.random(), 3))\n'
         self.assertEqual(cp.check_code(code), [])
+
+    def test_random_with_seeded_generator(self):
+        """Python : hasard tiré d'un générateur à graine fixe (random.Random(1)) : accepté."""
+        code = 'import random\nrng = random.Random(1)\nprint(round(rng.random(), 3))\n'
+        self.assertEqual(cp.check_code(code), [])
+
+    def test_random_generator_without_seed(self):
+        """Python : générateur random.Random() créé sans graine : refusé."""
+        code = 'import random\nrng = random.Random()\nprint(round(rng.random(), 3))\n'
+        self.assertIn('python-hasard', codes(cp.check_code(code)))
 
     def test_output_that_depends_on_hashing(self):
         """Python : sortie qui change d'une exécution à l'autre (ordre d'un ensemble de chaînes)."""

@@ -927,7 +927,7 @@ def demonstration(result: str) -> str:
         f'**Conclusion.** $I = {result}$.\n\n'
         ':::\n\n'
         '```python run\n'
-        'print(1 / 3)\n'
+        f'print("I =", {result.replace(chr(92) + "frac{1}{2}", "1 / 2")})\n'
         '```\n\n'
     )
 
@@ -1067,7 +1067,7 @@ class TestWritingGuide(BaseTest):
 
     def test_exercise_without_python_check(self):
         """Guide de rédaction : solution d'exercice sans vérification « ```python run »."""
-        chapter = WRITTEN_CHAPTER.replace('```python run\nprint(1 / 3)\n```\n\n', '', 1)
+        chapter = WRITTEN_CHAPTER.replace('```python run\nprint("I =", 1 / 2)\n```\n\n', '', 1)
         self.assertOnly(self.check(chapter), 'demonstration')
 
     def test_demonstration_without_conclusion(self):
