@@ -42,6 +42,18 @@ flowchart TB
     M9 --> M10
     M11 --> M12
     M13 --> M5
+    click M1 href "../fil-1-linearite/fonctions-reference-second-degre.md"
+    click M3 href "../fil-1-linearite/suites-limites.md"
+    click M4 href "../fil-1-linearite/exponentielle-logarithme.md"
+    click M5 href "../fil-1-linearite/integrales.md"
+    click M6 href "../fil-2-geometrie-vecteurs/produit-scalaire.md"
+    click M7 href "../fil-2-geometrie-vecteurs/geometrie-espace.md"
+    click M8 href "../fil-2-geometrie-vecteurs/matrices-rotations.md"
+    click M9 href "../fil-3-trigonometrie/radians-cercle-trigo.md"
+    click M10 href "../fil-3-trigonometrie/nombres-complexes.md"
+    click M11 href "../fil-4-statistiques/probabilites-conditionnelles-binomiale.md"
+    click M12 href "../fil-4-statistiques/probabilites-conditionnelles-binomiale.md"
+    click M13 href "../fil-5-algorithmique/dichotomie.md"
 ```
 
 ---

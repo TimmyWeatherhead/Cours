@@ -219,6 +219,8 @@ Résoudre :
 
 **On cherche.** La solution de chaque équation.
 
+**Raisonnement.** Démonstration directe : on applique la même opération aux deux membres jusqu'à isoler $x$.
+
 **Étape 1, première équation.** On part de l'équation de l'énoncé :
 
 $$3x - 7 = 14$$
@@ -302,6 +304,8 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
 
 **On cherche.** L'allongement $x$, puis le débattement $d$.
 
+**Raisonnement.** Démonstration directe : on isole $x$ dans la loi du ressort, puis $d$ dans la relation du levier.
+
 **Étape 1, l'allongement.** On divise les deux membres de $F = k \times x$ par $k$, qui n'est pas nul :
 
 $$x = \frac{F}{k}$$
@@ -376,6 +380,8 @@ print(f"x = {x} mm ; d = {d:.1f} mm ; contrôle : F = {k * d / 4} N")
 **Données.** $V_c = 250$ m/min ; $D = 12$ mm, puis $D = 11$ mm ; $N_{\max} = 8000$ tr/min.
 
 **On cherche.** La fréquence $N$ pour chaque diamètre, puis le diamètre minimal.
+
+**Raisonnement.** Démonstration directe : on isole $N$ dans la formule de la vitesse de coupe, puis $D$.
 
 **Étape 1, isoler $N$.** On multiplie les deux membres de $V_c = \frac{\pi D N}{1000}$ par 1000, puis on les divise par $\pi D$ :
 

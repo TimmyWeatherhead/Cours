@@ -24,6 +24,16 @@ Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se
 
 Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et cette multiplication a un sens géométrique très simple. C'est ce qui les rend si pratiques pour tout ce qui tourne.
 
+::: facile
+Un nombre complexe est un **point** du plan.
+On écrit ce nombre $z = a + ib$.
+Les lettres $a$ et $b$ sont 2 nombres réels.
+On lit $a$ sur l'axe horizontal : c'est la **partie réelle**.
+On lit $b$ sur l'axe vertical : c'est la **partie imaginaire**.
+On peut multiplier 2 nombres complexes.
+Le produit allonge la flèche et la fait tourner.
+:::
+
 ## Le nombre i : un quart de tour
 
 Le nombre $i$ est le point $(0 \,; 1)$, un cran au-dessus de l'origine. On décide que **multiplier par $i$ fait tourner d'un quart de tour** dans le sens direct. En partant de 1 et en multipliant plusieurs fois par $i$, on fait le tour : $1 \to i \to -1 \to -i \to 1$.
@@ -33,6 +43,14 @@ Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1
 $$i^2 = -1$$
 
 Un demi-tour fait exactement cela. Aucun nombre réel n'a un carré négatif. Un nombre qui **tourne**, si.
+
+::: facile
+Le nombre $i$ est le point $(0 \,; 1)$.
+Multiplier par $i$ fait tourner d'**1 quart de tour**.
+2 quarts de tour font 1 demi-tour.
+1 demi-tour envoie le point 1 sur le point $-1$.
+Donc $i \times i = -1$.
+:::
 
 ## Le vecteur : une longueur et un angle
 
@@ -58,6 +76,13 @@ flowchart TB
     A --> E
     E --> P["Produit z₁·z₂<br/>longueurs ×<br/>angles +"]
 ```
+
+::: facile
+Pour multiplier 2 nombres complexes, on fait 2 choses.
+- On **multiplie** les longueurs des flèches.
+- On **additionne** leurs angles.
+Multiplier par $i$ ajoute 90° : c'est 1 quart de tour.
+:::
 
 ## Pourquoi un mécanicien s'en sert
 
@@ -160,7 +185,7 @@ $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 | $\arg z = \theta$ | angle de la flèche | phase d'une vibration, angle d'un bras |
 | $e^{i\theta}$ | rotation de $\theta$ | changement de repère, rotation d'une pièce |
 
-En classe : les complexes sont au programme de l'option **maths expertes** de Terminale, puis du BUT (électricité, vibrations, repères).
+En classe : les complexes sont au programme de l'enseignement optionnel **mathématiques expertes** de terminale, puis du BUT (électricité, vibrations, repères).
 
 # Le lien dans le fil rouge
 
@@ -271,6 +296,8 @@ On lit $a = 1$, $b = 2$, $c = 5$.
 
 **On cherche.** Ses solutions dans $\mathbb{C}$.
 
+**Raisonnement.** Démonstration directe : le signe du discriminant donne la forme des solutions, puis on vérifie en remplaçant.
+
 **Étape 1, le discriminant.**
 
 $$\Delta = b^2 - 4ac$$
@@ -361,6 +388,8 @@ Soit $z = -2 + 2i$.
 
 **On cherche.** Le module, un argument et la forme exponentielle de $z$, puis $z^3$.
 
+**Raisonnement.** Démonstration directe : le module et un argument donnent la forme exponentielle, puis la formule de Moivre donne $z^3$.
+
 **Étape 1, le module.**
 
 $$|z| = \sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
@@ -373,7 +402,7 @@ Ce sont le cosinus et le sinus de $\frac{3\pi}{4}$, donc $\theta = \frac{3\pi}{4
 
 $$z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$$
 
-**Étape 3, la puissance.** D'après la formule de Moivre, $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
+**Étape 3, la puissance.** D'après la formule de Moivre ([sa démonstration](https://www.demonstrations-mathematiques.com/formule-de-moivre/)), $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
 
 $$z^3 = \left(2\sqrt{2}\right)^3 e^{i\frac{9\pi}{4}} = 16\sqrt{2}\,e^{i\frac{9\pi}{4}}$$
 
@@ -454,6 +483,8 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 **Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t) = 4\cos\left(\omega t - \frac{\pi}{2}\right)$, en µm.
 
 **On cherche.** L'amplitude $R$ et la phase $\varphi$ de $x = x_1 + x_2 = R\cos(\omega t + \varphi)$.
+
+**Raisonnement.** Démonstration directe : on associe à chaque vibration son amplitude complexe, on les additionne, puis le module et l'argument donnent $R$ et $\varphi$.
 
 **Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$ :
 

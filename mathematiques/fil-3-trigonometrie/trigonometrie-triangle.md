@@ -120,7 +120,7 @@ Quelques valeurs approchées à reconnaître :
 
 ## Approfondissement : cos² + sin² = 1 et les valeurs exactes
 
-Dans le triangle d'hypoténuse 1, les côtés de l'angle droit mesurent $\cos \widehat{A}$ et $\sin \widehat{A}$. Le théorème de Pythagore donne donc une égalité vraie pour tout angle aigu :
+Dans le triangle d'hypoténuse 1, les côtés de l'angle droit mesurent $\cos \widehat{A}$ et $\sin \widehat{A}$. Le théorème de Pythagore ([sa démonstration](https://www.demonstrations-mathematiques.com/theoreme-de-pythagore/)) donne donc une égalité vraie pour tout angle aigu :
 
 $$\cos^2 \widehat{A} + \sin^2 \widehat{A} = 1$$
 
@@ -217,6 +217,8 @@ Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle
 
 **On cherche.** L'élargissement $e$ de chaque côté.
 
+**Raisonnement.** Démonstration directe : de la définition de la tangente à la valeur de $e$.
+
 **Étape 1, la ligne trigonométrique.** Dans le triangle rectangle de la coupe, $p$ est le côté adjacent à $\alpha$ et $e$ le côté opposé. On utilise donc la tangente :
 
 $$\tan\alpha = \frac{e}{p}$$
@@ -296,6 +298,8 @@ Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle commenc
 
 **On cherche.** L'angle $\alpha$, puis la longueur $L$ de la rampe.
 
+**Raisonnement.** Démonstration directe : la tangente donne l'angle, le théorème de Pythagore la longueur.
+
 **Étape 1, l'angle.** On connaît le côté opposé et le côté adjacent, donc on utilise la tangente :
 
 $$\tan\alpha = \frac{h}{d}$$
@@ -360,7 +364,7 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 
 2. **Perpendiculaire au plan.** C'est le côté **adjacent** :
 
-   $$F_{\text{roulements}} = 200 \times \cos 20° \approx 200 \times 0{,}940 \approx 187{,}9 \text{ N}$$
+   $$F_{\text{roulements}} = 200 \times \cos 20° \approx 200 \times 0{,}9397 \approx 187{,}9 \text{ N}$$
 
    Contrôle par le théorème de Pythagore : $68{,}4^2 + 187{,}9^2 \approx 4\,679 + 35\,306 = 39\,985$, très proche de $200^2 = 40\,000$.
 
@@ -375,6 +379,8 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 **Données.** Poids $P = 200$ N, vertical ; plan incliné de 20° sur l'horizontale ; vérin de 100 N parallèle au plan.
 
 **On cherche.** Les parts du poids le long du plan et perpendiculairement au plan, puis l'angle limite.
+
+**Raisonnement.** Démonstration directe : la somme des angles d'un triangle donne l'angle de 20°, puis le sinus et le cosinus donnent les deux parts.
 
 **Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On nomme $O$ le pied du plan incliné. La verticale qui passe par le chariot coupe le sol en $H$ et le plan en $K$ (points à ajouter au dessin).
 
@@ -398,9 +404,9 @@ $$F_{\text{vérin}} \approx 200 \times 0{,}342 \approx 68{,}4 \text{ N}$$
 
 $$F_{\text{roulements}} = P \times \cos 20°$$
 
-Application numérique, avec $\cos 20° \approx 0{,}940$ :
+Application numérique, avec $\cos 20° \approx 0{,}9397$ :
 
-$$F_{\text{roulements}} \approx 200 \times 0{,}940 \approx 187{,}9 \text{ N}$$
+$$F_{\text{roulements}} \approx 200 \times 0{,}9397 \approx 187{,}9 \text{ N}$$
 
 **Étape 4, l'angle limite.** Le vérin tient tant que $200 \times \sin\alpha \leq 100$. À la limite :
 

@@ -294,6 +294,8 @@ Soit $f(x, y) = x^2 y + 3y^2$.
 
 **On cherche.** Les dérivées partielles, le gradient, la variation estimée et la variation exacte.
 
+**Raisonnement.** Démonstration directe : les dérivées partielles donnent le gradient et la différentielle, puis on compare au calcul exact.
+
 **Étape 1.** En dérivant par rapport à une variable, l'autre étant fixée :
 
 $$\frac{\partial f}{\partial x}(x, y) = 2xy \qquad \frac{\partial f}{\partial y}(x, y) = x^2 + 6y$$
@@ -361,6 +363,8 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
 **Données.** Triangle isocèle de base 60 mm sur l'axe $y = 0$ et de hauteur 90 mm.
 
 **On cherche.** L'ordonnée $y_G = \dfrac{1}{A}\displaystyle\iint_D y\,\mathrm{d}A$ du centre de gravité.
+
+**Raisonnement.** Démonstration directe : le théorème de Thalès donne la largeur, puis le théorème de Fubini ramène l'intégrale double à deux intégrales simples.
 
 **Étape 1.** Par le théorème de Thalès, la largeur à la hauteur $y$ est $\ell(y) = 60\left(1 - \dfrac{y}{90}\right)$ ; par le théorème de Fubini, on intègre d'abord en $x$ (ce qui donne $\ell(y)$), puis en $y$.
 
@@ -456,6 +460,8 @@ print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
 **Données.** $\rho = \dfrac{4m}{\pi D^2 L}$ ; $m = 1\,185{,}0 \pm 0{,}5$ g, $D = 4{,}000 \pm 0{,}001$ cm, $L = 12{,}00 \pm 0{,}01$ cm.
 
 **On cherche.** $\rho$, les contributions des trois mesures, les incertitudes au pire des cas et quadratique, l'effet d'une meilleure mesure de $L$.
+
+**Raisonnement.** Démonstration directe : la dérivée logarithmique donne les contributions, puis on les combine au pire des cas et de façon quadratique.
 
 **Étape 1.** Le volume et la masse volumique valent :
 

@@ -18,6 +18,12 @@ What to do with a dead link (Timmy's choice, 2026-12-06: A and C):
 - with --repair, a dead web page is replaced in the courses by its latest
   copy on archive.org (Wayback Machine), when one exists; the report lists
   what was replaced and what is still dead.
+Sources of the agents (asked by Timmy on 2026-12-06: the agents must be kept
+up to date): the web sources of each agent in tools/agents.json and the
+address of each text of tools/official-sources.json are checked too. A dead
+one is listed apart (« agent_sources_broken » in verif-liens.json) and never
+replaced by an archive: the agents' Monday workflow (check-sources.yml) asks
+the official sources agent to treat it. --sources-only checks only them.
 Only the standard library is used.
 """
 import json
@@ -33,6 +39,10 @@ from pathlib import Path
 LINK = re.compile(r"\]\((https?://[^)\s]+)\)")
 AGENT = "Mozilla/5.0 (compatible; verif-liens-cours/1.0; +https://github.com/TimmyWeatherhead/Cours)"
 ROBOTS_REFUSED = {401, 403, 405, 406, 429, 451, 999}
+RULES = json.loads(Path(__file__).with_name("format-rules.json").read_text(encoding="utf-8"))
+TOOLS_FOLDER = Path(__file__).parent.name
+AGENTS_REGISTRY = f"{TOOLS_FOLDER}/{RULES['agents']['registry']}"
+OFFICIAL_REGISTRY = f"{TOOLS_FOLDER}/{RULES['official_sources']['registry']}"
 
 
 def links(root: Path) -> dict[str, list[str]]:
@@ -42,6 +52,23 @@ def links(root: Path) -> dict[str, list[str]]:
             continue
         for url in LINK.findall(path.read_text(encoding="utf-8")):
             found.setdefault(url, []).append(str(path.relative_to(root)))
+    return found
+
+
+def read_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+
+
+def agent_sources(root: Path) -> dict[str, list[str]]:
+    """Web sources of the agents and addresses of the official texts, with where each one is written."""
+    found: dict[str, list[str]] = {}
+    for entry in read_json(root / AGENTS_REGISTRY).get("agents", []):
+        for source in entry.get("sources", []):
+            if source.startswith(("http://", "https://")):
+                found.setdefault(source, []).append(f"{AGENTS_REGISTRY} · {entry['id']}")
+    for text in read_json(root / OFFICIAL_REGISTRY).get("texts", []):
+        if text.get("url"):
+            found.setdefault(text["url"], []).append(f"{OFFICIAL_REGISTRY} · {text['id']}")
     return found
 
 
@@ -134,9 +161,12 @@ def repair(root: Path, found: dict[str, list[str]], broken: list[tuple[str, str]
 def main() -> int:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     root = Path(args[0] if args else ".")
-    found = links(root)
+    found = {} if "--sources-only" in sys.argv else links(root)
+    sources = agent_sources(root)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(check, sorted(found)))
+        verdicts = {url: (kind, verdict) for url, kind, verdict in pool.map(check, sorted(set(found) | set(sources)))}
+    results = [(url, *verdicts[url]) for url in sorted(found)]
+    sources_broken = [(url, verdicts[url][0]) for url in sorted(sources) if verdicts[url][1] == "broken"]
     groups = {"broken": [], "robots": [], "search": [], "ok": []}
     for url, kind, verdict in results:
         groups[verdict].append((url, kind))
@@ -163,6 +193,9 @@ def main() -> int:
                 continue
         for url, kind in groups[key]:
             lines.append(f"- {kind} : {url} — {', '.join(sorted(set(found[url])))}")
+    lines.append(f"\n## Sources des agents à traiter ({len(sources_broken)} sur {len(sources)})\n")
+    for url, kind in sources_broken:
+        lines.append(f"- {kind} : {url} — {', '.join(sources[url])}")
     report = "\n".join(lines) + "\n"
     print(report)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -171,6 +204,7 @@ def main() -> int:
     Path("verif-liens.md").write_text(report, encoding="utf-8")
     result = {k: [u for u, _ in v] for k, v in groups.items()}
     result["archive"] = [{"before": old, "after": new} for old, new in repaired]
+    result["agent_sources_broken"] = [url for url, _ in sources_broken]
     Path("verif-liens.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     return 1 if groups["broken"] and "--strict" in sys.argv else 0
 
