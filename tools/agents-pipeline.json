@@ -1,0 +1,26 @@
+{
+  "$comment": "Réglages des agents dans Claude Code et dans GitHub (demande de Timmy, 2026-12-06). « agents_dir » : dossier des fichiers d'agents générés par tools/agent_definitions.py depuis tools/agents.json. « inbox » : dossier où Timmy dépose un cours nouveau ou mis à jour ; le workflow agents-new-course.yml passe alors les agents en service, dans l'ordre « after » du registre, range le cours et pousse le résultat sur la branche de la PR (tools/agent_pipeline.py). « kept_in_inbox » : fichiers du dossier qui ne sont pas des cours à traiter. « commit » : seul auteur des commits (règle de Timmy). « max_turns » : tours de Claude au plus pour un dépôt. « allowed_bash » : commandes que Claude peut lancer dans GitHub ; « subagent_tools » : outils de chaque agent.",
+  "agents_dir": ".claude/agents",
+  "inbox": "a-valider",
+  "kept_in_inbox": ["README.md"],
+  "base_branch": "main",
+  "commit": {
+    "name": "Marklhor",
+    "email": "362705199+TimmyWeatherhead@users.noreply.github.com"
+  },
+  "commit_type": "feat",
+  "commit_subject_max": 72,
+  "max_turns": 400,
+  "subagent_tools": ["Read", "Edit", "Write", "Glob", "Grep", "Bash", "WebFetch", "WebSearch"],
+  "main_tools": ["Read", "Edit", "Write", "Glob", "Grep", "WebFetch", "WebSearch", "Agent"],
+  "allowed_bash": [
+    "python3 tools/*",
+    "git mv *",
+    "git status*",
+    "git diff*",
+    "git log*",
+    "git show*",
+    "mkdir *",
+    "ls *"
+  ]
+}
