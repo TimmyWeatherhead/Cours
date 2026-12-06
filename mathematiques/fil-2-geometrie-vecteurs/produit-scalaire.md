@@ -23,15 +23,37 @@ Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\
 - il est nul quand ils sont perpendiculaires (l'ombre se réduit à un point) ;
 - il est négatif quand ils vont plutôt en sens contraire (l'ombre tombe derrière).
 
+::: facile
+Un vérin pousse un chariot de biais.
+Une partie de la force fait avancer le chariot.
+C'est l'**ombre** de la force sur le rail.
+Le **produit scalaire** utilise cette ombre.
+Le résultat est un **nombre**.
+:::
+
 ## Deux façons de le calculer
 
 Avec l'angle $\theta$ entre les deux vecteurs, la longueur de l'ombre vaut $\lVert\vec{u}\rVert\cos\theta$ : c'est le côté adjacent du triangle rectangle, vu au [fil 3](../fil-3-trigonometrie/trigonometrie-triangle.md).
 
 Avec les coordonnées dans une base orthonormée, le calcul est encore plus simple : on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne. Les deux calculs donnent le même nombre. C'est cette égalité qui permet de **trouver un angle** à partir de coordonnées.
 
+::: facile
+On calcule le produit scalaire de 2 façons.
+1re façon : avec les longueurs et le cosinus de l'angle.
+2e façon : avec les coordonnées des vecteurs.
+Les 2 façons donnent le même nombre.
+:::
+
 ## Perpendiculaires : produit nul
 
 Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est nulle : $\vec{u} \cdot \vec{v} = 0$. Réciproquement, un produit scalaire nul (entre vecteurs non nuls) prouve un angle droit. C'est le test d'orthogonalité le plus rapide qui soit : deux multiplications et une addition.
+
+::: facile
+2 vecteurs forment un angle droit.
+L'ombre a une longueur égale à 0.
+Le produit scalaire est égal à 0.
+Ce calcul prouve un **angle droit**.
+:::
 
 ## Al-Kashi : Pythagore pour tous les triangles
 
@@ -48,6 +70,13 @@ flowchart TB
 ```
 
 > **À retenir** : le produit scalaire est un **nombre** qui mesure l'effet de $\vec{u}$ dans la direction de $\vec{v}$. Perpendiculaire, effet nul : $\vec{u} \cdot \vec{v} = 0$.
+
+::: facile
+Pythagore marche avec un angle droit.
+La **loi d'Al-Kashi** marche avec tous les triangles.
+Elle ajoute un terme à Pythagore.
+Avec un angle droit, ce terme vaut 0.
+:::
 
 # Les formules
 
