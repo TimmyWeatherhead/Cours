@@ -2,13 +2,13 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1167 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1176 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 204 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
-| Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
-| Cours | outils de l'agent texte français `tests/test_french_text.py` | 27 | même commande | `check-format.yml` |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 207 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
+| Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
 | Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 40 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
@@ -391,6 +391,14 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 | Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe ». | `orthographe` |
 | Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
 
+### Texte facile à lire : blocs « ::: facile » dans tous les cours (3)
+
+| Test | Code vérifié |
+|---|---|
+| Texte facile : un bloc « ::: facile » écrit au niveau A2 dans un cours ne déclenche rien, et n'est pas pris pour une démonstration. | — |
+| Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours. | `facile-phrase` |
+| Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ». | `facile-bloc` |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -569,7 +577,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | — |
 
 
-# 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (21)
+# 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (22)
 
 `tools/humanizer.py` sert à l'agent humaniseur (guide : `guide-redaction/humaniseur/`). Il liste les tics d'IA de la langue du cours (`format-rules.json`, section `humanizer.languages`), les phrases de plus de 30 mots, les paragraphes au rythme plat, donne l'indice de lisibilité de Kandel et Moles, et l'empreinte des invariants (en-tête, titres, formules, nombres, code, liens, étiquettes) que l'agent ne doit jamais changer. Tests unitaires : du texte écrit dans le test, sans simulation (sauf deux fichiers temporaires pour `--compare`).
 
@@ -596,9 +604,9 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Humaniseur : un texte de professeur, rythmé et concret, ne déclenche rien. | — |
 | Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté. | — |
 | Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés. | `tic-ia` |
+| Humaniseur : un bloc « ::: facile » (texte facile à lire, MDPH) ajouté ou repris ne change pas l'empreinte des invariants du cours. | — |
 
-
-# 1 sexies. Dépôt Cours : les outils de l'agent texte français (27)
+# 1 sexies. Dépôt Cours : les outils de l'agent texte français (32)
 
 `tests/test_french_text.py` : profils standard et accessible (MDPH), typographie, usage, sigles, texte facile à lire, outil `tools/check_french.py`. Tests unitaires, sans simulation (un dossier temporaire pour l'outil en ligne de commande).
 
@@ -631,6 +639,11 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Texte français : l'outil liste les remarques d'un cours avec leur ligne et rend 1 s'il y a une erreur. |
 | Texte français : un cours sans faute rend 0 et le dit. |
 | Texte français : sans argument, l'outil affiche son mode d'emploi et rend 2. |
+| Texte facile : chaque bloc « ::: facile … ::: » est trouvé, avec ses lignes et leurs numéros. |
+| Texte facile : un bloc écrit au niveau A2 ne déclenche rien. |
+| Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué). |
+| Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
+| Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
 
 # 2. Dépôt site-cours : les tests du site (799)
 
