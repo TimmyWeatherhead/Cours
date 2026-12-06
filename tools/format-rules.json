@@ -207,6 +207,21 @@
     "closing": ":::",
     "python": "```python run"
   },
+  "calculation_steps": {
+    "$comment": "Détail des calculs (choix B de Timmy, 2026-12-06) : un bloc « :::: calcul [titre] » … « :::: » (quatre deux-points, pour pouvoir le mettre dans une démonstration), une puce « - [niveau] … » par étape. Le lecteur choisit le niveau sur le site ; une étape s'affiche quand son niveau est inférieur ou égal au niveau choisi. La dernière étape est le résultat.",
+    "opening": ":::: calcul",
+    "closing": "::::",
+    "step": "^- \\[(\\d+)\\](?:\\s+(.*))?$",
+    "continuation_indent": 2,
+    "levels": [
+      { "rank": 1, "name": "Résultat seul" },
+      { "rank": 2, "name": "Étapes clés" },
+      { "rank": 3, "name": "Détaillé" },
+      { "rank": 4, "name": "Toutes les étapes" }
+    ],
+    "result_level": 1,
+    "required_levels": [1, 4]
+  },
   "writing": {
     "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders. Chaque démonstration nomme son raisonnement sur une ligne « **Raisonnement.** <type> … », type pris dans reasoning_kinds (page Acadomia sur la rédaction des démonstrations). La règle du raisonnement ne vaut que pour reasoning_folders : un fil y entre quand il est réécrit ou vérifié avec elle.",
     "guide": "guide-redaction/README.md",
