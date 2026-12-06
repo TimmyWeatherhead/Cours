@@ -9198,6 +9198,673 @@
         "invariants": "6ef8356d53cb",
         "drawings": "8c68f7bf197f"
       }
+    ],
+    "management-de-projet/fil-1-predictif/contrats-achats.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "112ce6af450e",
+        "invariants": "08bc2962d6b4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "112ce6af450e",
+        "invariants": "08bc2962d6b4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "112ce6af450e",
+        "invariants": "08bc2962d6b4"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/cycle-de-vie.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "72e8cd8a59d3",
+        "invariants": "67bac284a1f1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "72e8cd8a59d3",
+        "invariants": "67bac284a1f1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "72e8cd8a59d3",
+        "invariants": "67bac284a1f1"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/cycle-en-v.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "df226a169099",
+        "invariants": "89954cd5bd4f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "df226a169099",
+        "invariants": "89954cd5bd4f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "df226a169099",
+        "invariants": "89954cd5bd4f"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/parties-prenantes.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "2ea622e9bad8",
+        "invariants": "c1857bb2df3d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "2ea622e9bad8",
+        "invariants": "c1857bb2df3d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "2ea622e9bad8",
+        "invariants": "c1857bb2df3d"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/pmbok.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "997add9024e7",
+        "invariants": "e3d3d8b73038"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "997add9024e7",
+        "invariants": "e3d3d8b73038"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "997add9024e7",
+        "invariants": "e3d3d8b73038"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/prince2.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "8b98afdd99fd",
+        "invariants": "19f0c95b60e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "8b98afdd99fd",
+        "invariants": "19f0c95b60e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "8b98afdd99fd",
+        "invariants": "19f0c95b60e1"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/stage-gate.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "a0b767e39c12",
+        "invariants": "53aeaea28561"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "a0b767e39c12",
+        "invariants": "53aeaea28561"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "a0b767e39c12",
+        "invariants": "53aeaea28561"
+      }
+    ],
+    "management-de-projet/fil-1-predictif/waterfall-chemin-critique.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "601abd634cc2",
+        "invariants": "c28260231824"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "601abd634cc2",
+        "invariants": "c28260231824"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "601abd634cc2",
+        "invariants": "c28260231824"
+      }
+    ],
+    "management-de-projet/fil-2-agilite/kanban.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "2050fe5aa48a",
+        "invariants": "b1465192b6a9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "2050fe5aa48a",
+        "invariants": "b1465192b6a9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "2050fe5aa48a",
+        "invariants": "b1465192b6a9"
+      }
+    ],
+    "management-de-projet/fil-2-agilite/mvp-poc.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "fa6021bdf0eb",
+        "invariants": "5678fbc46049"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "fa6021bdf0eb",
+        "invariants": "5678fbc46049"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "fa6021bdf0eb",
+        "invariants": "5678fbc46049"
+      }
+    ],
+    "management-de-projet/fil-2-agilite/safe.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "4b4236e12bf2",
+        "invariants": "9f332a545b9f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "4b4236e12bf2",
+        "invariants": "9f332a545b9f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "4b4236e12bf2",
+        "invariants": "9f332a545b9f"
+      }
+    ],
+    "management-de-projet/fil-2-agilite/scrum.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "83f9aac360d0",
+        "invariants": "95169f4ed909"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "83f9aac360d0",
+        "invariants": "95169f4ed909"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "83f9aac360d0",
+        "invariants": "95169f4ed909"
+      }
+    ],
+    "management-de-projet/fil-2-agilite/scrumban.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "75d4f2027ccd",
+        "invariants": "b46306dadc4e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "75d4f2027ccd",
+        "invariants": "b46306dadc4e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "75d4f2027ccd",
+        "invariants": "b46306dadc4e"
+      }
+    ],
+    "management-de-projet/fil-3-qualite-lean/cmmi.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "4594b8f7d23a",
+        "invariants": "cf444e6d0cba"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "4594b8f7d23a",
+        "invariants": "cf444e6d0cba"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "4594b8f7d23a",
+        "invariants": "cf444e6d0cba"
+      }
+    ],
+    "management-de-projet/fil-3-qualite-lean/kaizen.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "8a52818cc295",
+        "invariants": "4ffb064c7a4d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "8a52818cc295",
+        "invariants": "4ffb064c7a4d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "8a52818cc295",
+        "invariants": "4ffb064c7a4d"
+      }
+    ],
+    "management-de-projet/fil-3-qualite-lean/lean-six-sigma.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "6a5c6ac9020d",
+        "invariants": "21497d36e016"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "6a5c6ac9020d",
+        "invariants": "21497d36e016"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "6a5c6ac9020d",
+        "invariants": "21497d36e016"
+      }
+    ],
+    "management-de-projet/fil-3-qualite-lean/lean.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "e0eccb6840ad",
+        "invariants": "b98b7d5b92fe"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "e0eccb6840ad",
+        "invariants": "b98b7d5b92fe"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "e0eccb6840ad",
+        "invariants": "b98b7d5b92fe"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/estimation.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "81f78ec2aa6c",
+        "invariants": "4ffb7fb13169"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "81f78ec2aa6c",
+        "invariants": "4ffb7fb13169"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "81f78ec2aa6c",
+        "invariants": "4ffb7fb13169"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/evm.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "9d64eb4b27b7",
+        "invariants": "f958c79b61e3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "9d64eb4b27b7",
+        "invariants": "f958c79b61e3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "9d64eb4b27b7",
+        "invariants": "f958c79b61e3"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/hybrides.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "e2fd97ef2380",
+        "invariants": "53403faad81e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "e2fd97ef2380",
+        "invariants": "53403faad81e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "e2fd97ef2380",
+        "invariants": "53403faad81e"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/okr.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "0ef1b4010329",
+        "invariants": "5b345aef6d63"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "0ef1b4010329",
+        "invariants": "5b345aef6d63"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "0ef1b4010329",
+        "invariants": "5b345aef6d63"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/portefeuille.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "e5431899c19e",
+        "invariants": "fe40c728fd08"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "e5431899c19e",
+        "invariants": "fe40c728fd08"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "e5431899c19e",
+        "invariants": "fe40c728fd08"
+      }
+    ],
+    "management-de-projet/fil-4-pilotage/risques.md": [
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "74bf85c6d0cf",
+        "invariants": "f0b7c9287185"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "74bf85c6d0cf",
+        "invariants": "f0b7c9287185"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "74bf85c6d0cf",
+        "invariants": "f0b7c9287185"
+      }
     ]
   }
 }

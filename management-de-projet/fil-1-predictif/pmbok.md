@@ -25,6 +25,13 @@ La distinction change tout sur le terrain :
 
 Un référentiel se consulte comme un dictionnaire : personne ne « fait du PMBOK », on s'appuie sur lui pour structurer sa gouvernance, nommer les choses de la même façon que ses fournisseurs et son PMO, et préparer la certification PMP qui teste ces connaissances.
 
+::: facile
+Le PMBOK (guide de gestion de projet) est un livre de référence.
+C'est comme un **dictionnaire**.
+Il donne des mots et des bonnes pratiques communes.
+Il laisse le choix de la méthode.
+:::
+
 ## Les 5 groupes de processus, déroulés à chaque phase
 
 Le PMBOK organise le travail du chef de projet en **5 groupes de processus** : démarrage, planification, exécution, contrôle (surveillance et maîtrise) et clôture. L'erreur la plus répandue est de les confondre avec des **phases** du cycle de vie. Ils n'en sont pas : les 5 groupes se déroulent **à chaque phase**. La phase « études » du projet d'usine démarre (autorisation d'étape), planifie (planning et budget d'études), exécute (études, choix des fournisseurs), contrôle (jalons, CPI/SPI) et clôture (études acceptées) — exactement comme la phase « travaux » qui la suit. Sur le projet de modernisation d'usine des maillons précédents (phases de 0,15, 1,10, 1,40 et 1,09 M€), la matrice ci-dessous montre cette répétition.
@@ -42,6 +49,12 @@ flowchart TB
 ![Dessin 1 — Matrice des 5 groupes de processus (démarrage, planification, exécution, contrôle, clôture) croisés avec les 4 phases du projet d'usine : chaque colonne contient les cinq, de la charte du projet à la levée des réserves](img/pmbok-matrice.svg)
 
 La ligne « démarrage » illustre le point clé : elle n'existe pas qu'au début du projet. Chaque phase reçoit sa **charte** — le document qui nomme le chef de projet, lui donne son autorité et fixe les objectifs de la phase. Sans elle, la phase « mise en service » démarre par un courriel de plus, sans budget ni décideur identifié.
+
+::: facile
+Le guide décrit 5 groupes d'actions.
+Démarrer, planifier, exécuter, contrôler, clôturer.
+On refait ces 5 groupes à chaque phase du projet.
+:::
 
 ## Les 8 domaines de performance
 
@@ -62,11 +75,23 @@ La 7ᵉ édition du PMBOK remplace l'ancienne liste de domaines de connaissances
 
 Les domaines ne sont pas des étapes ni des tâches : ce sont des **points de vigilance permanents**. Un projet peut être vert sur la mesure (coût et délai) et rouge sur les parties prenantes — c'est précisément pour cela qu'il y en a huit.
 
+::: facile
+Le guide regarde le projet sous 8 angles.
+Par exemple : l'équipe, la planification, les risques.
+Ces angles sont des points à surveiller tout le temps.
+:::
+
 ## Ce que le PMBOK apporte — et ce qui ne suffit pas
 
 Le PMBOK sert d'abord à trois choses : **parler la même langue** (un « jalon », une « réserve », une « charte » signifient la même chose chez le client, le fournisseur et le PMO), **structurer la gouvernance** (les 8 domaines forment la check-list d'audit d'un PMO), et **préparer la certification PMP** qui valide ces connaissances. Il ne suffit pas, lui seul, à mener un projet : il ne dit pas dans quel ordre décider (PRINCE2 le fait), ni quand tuer un produit (Stage-Gate), ni comment organiser l'équipe au quotidien (Scrum, Kanban). Et il ne remplace pas le jugement : les domaines disent *quoi regarder*, pas *quoi décider*. C'est le sens du dernier maillon : le référentiel assemble les outils, la gouvernance les met au service de décisions.
 
 > **À retenir** : le PMBOK est la boîte à outils du métier — 5 groupes de processus déroulés à chaque phase, 8 domaines de performance surveillés en continu — et non une méthode à appliquer de bout en bout.
+
+::: facile
+Le guide aide à parler la même langue.
+Il aide aussi à oublier peu de choses.
+Il dit peu comment faire concrètement.
+:::
 
 # Les règles et les indicateurs
 

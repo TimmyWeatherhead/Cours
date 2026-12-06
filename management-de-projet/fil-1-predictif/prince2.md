@@ -16,6 +16,13 @@ Le cycle en V du maillon précédent décrit **comment construire** : on descend
 
 PRINCE2 (PRojects IN Controlled Environments) est une méthode de **gouvernance**, pas d'ingénierie. Elle ne remplace pas votre cycle en V : elle l'enveloppe d'un cadre de décision. Son idée centrale tient en une phrase : **un projet n'existe que tant que son business case tient**, et tant qu'il tient, on le gouverne par étapes avec des tolérances déléguées.
 
+::: facile
+Le cycle en V dit comment construire.
+Il dit peu qui décide et quand.
+La méthode PRINCE2 organise les **décisions** du projet.
+Elle complète le cycle en V.
+:::
+
 ## Les 7 principes
 
 Les principes sont les sept règles qu'un projet doit respecter pour s'appeler PRINCE2. Chacun répond à un échec de terrain bien connu :
@@ -27,6 +34,13 @@ Les principes sont les sept règles qu'un projet doit respecter pour s'appeler P
 5. **Gestion par exception** — chaque niveau délègue avec une tolérance chiffrée ; on n'escalade que si elle est dépassée.
 6. **Orientation produits** — on décrit ce qui doit être livré (et ses critères d'acceptation) avant de décrire comment.
 7. **Adaptation au projet** — le cadre s'allège pour un petit projet interne et se renforce pour un CAPEX industriel.
+
+::: facile
+La méthode a 7 règles.
+Par exemple : on vérifie souvent que le projet vaut encore le coup.
+On apprend des projets passés.
+Chaque personne sait ce qu'elle doit faire.
+:::
 
 ## Les 7 thèmes et les 7 processus
 
@@ -52,6 +66,11 @@ Les thèmes sont les questions que la gouvernance pose en continu ; les processu
 | Gérer une fin d'étape | On rend des comptes, on met à jour le business case, on replanifie |
 | Clôturer le projet | Acceptation formelle, bilan, transfert des bénéfices |
 
+::: facile
+Les **thèmes** sont les questions à se poser tout le temps.
+Les **processus** sont les moments où on y répond.
+:::
+
 ## La gouvernance dessinée
 
 La méthode se comprend d'abord comme une **cascade de décisions et de comptes rendus**. La direction d'entreprise finance et fixe les tolérances du projet. Le comité de pilotage les décline en tolérances d'étape et les délègue au chef de projet. Celui-ci mande des responsables de lots. Chaque niveau rend compte à celui du dessus — mais **seulement** au rythme convenu ou sur exception.
@@ -61,6 +80,13 @@ La méthode se comprend d'abord comme une **cascade de décisions et de comptes 
 Trois rôles du comité méritent d'être distingués, car leurs intérêts diffèrent : l'**Executive** possède le business case et arbitre l'argent ; l'**utilisateur principal** représente ceux qui exploiteront l'usine modernisée ; le **fournisseur principal** représente ceux qui construisent. L'**assurance projet**, seule, regarde la méthode elle-même : elle vérifie que les comptes rendus disent la vérité, indépendamment du chef de projet.
 
 > **À retenir** : PRINCE2 ne dessine pas le produit, il dessine la chaîne de décision autour du produit — et chaque maillon de cette chaîne reçoit une tolérance chiffrée.
+
+::: facile
+La direction donne l'argent et fixe les limites.
+Un **comité** pilote le projet.
+Le chef de projet gère le travail de chaque jour.
+Il prévient le comité si une limite est dépassée.
+:::
 
 # Les règles et les indicateurs
 

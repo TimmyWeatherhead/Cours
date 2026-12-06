@@ -18,11 +18,25 @@ La transposition industrielle est directe. Un équipementier aéronautique qui v
 
 Le CMMI répond à ce problème par une promesse chiffrable : « voici comment nos processus produisent, et voici les preuves que c'est vrai partout, depuis assez longtemps ». C'est exactement ce qu'un appel d'offres aéronautique ou ferroviaire achète quand il écrit « niveau 3 exigé ».
 
+::: facile
+Un client achète un travail difficile à vérifier.
+Il veut savoir si l'entreprise travaille bien.
+Le CMMI (modèle de maturité) donne des preuves.
+Il montre comment l'entreprise organise son travail.
+:::
+
 ## Une échelle de maturité, pas une certification
 
 Le CMMI est un modèle de pratiques, pas une certification : une évaluation note une organisation à une date donnée, elle ne délivre pas un diplôme permanent. Le modèle décrit des comportements observables, pas des documents à produire.
 
 Le même modèle se lit de deux façons. La représentation par **niveaux de maturité** (1 à 5) note l'organisation entière ; c'est celle que les appels d'offres utilisent. La représentation par **niveaux de capabilité** (0 à 3) note une aire de pratique isolée ; c'est celle dont un PMO se sert pour bâtir une feuille de route. Un niveau de maturité ne se « passe » pas comme un examen : il se démontre par des preuves datées et des entretiens, sur l'ensemble des projets du périmètre évalué.
+
+::: facile
+Le modèle donne une note de 1 à 5.
+Cette note s'appelle le **niveau de maturité**.
+La note vaut pour une date donnée.
+Il faut la vérifier de nouveau plus tard.
+:::
 
 ## De l'artisanat au processus mesuré
 
@@ -41,6 +55,13 @@ flowchart TB
 Sur le dessin 1, chaque marche porte ce que le client peut mettre dans son contrat. Au niveau 1, il ne peut rien exiger : chaque projet est un pari sur des personnes. Au niveau 2, il peut demander des points d'avancement sérieux. Au niveau 3, il peut exiger que le fournisseur prouve des pratiques communes. Au niveau 4, il obtient des prévisions assorties d'intervalles calculés. Au niveau 5, il obtient une tendance : les défauts baissent d'une année sur l'autre de façon mesurée.
 
 > **À retenir** : le CMMI ne note pas des documents, il note la manière stable dont une organisation produit ; à chaque niveau, ce qui change est la prévisibilité que le client peut contractuellement attendre.
+
+::: facile
+Au niveau 1, chaque projet dépend des personnes.
+Plus le niveau monte, plus le travail est prévisible.
+Au niveau 5, l'entreprise mesure et améliore sans arrêt.
+Le client peut alors exiger plus dans son contrat.
+:::
 
 # Les règles et les indicateurs
 

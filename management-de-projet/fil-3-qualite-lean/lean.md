@@ -16,11 +16,25 @@ Un atelier d'usinage produit des carters pour un client du secteur automobile. L
 
 Le Lean est né du Toyota Production System (TPS), construit après-guerre par Taiichi Ohno et Eiji Toyoda dans une usine japonaise sans capital, sans place et sans stocks de sécurité. Là où l'industrie américaine produisait par gros lots pour « rentabiliser les machines », Ohno a posé la question inverse : que paie le client, et pourquoi tout le reste existe-t-il encore ? Deux mots résument le système : **muda** (le gaspillage, à éliminer) et **flux** (la pièce doit traverser l'usine sans s'arrêter).
 
+::: facile
+Les machines tournent bien.
+Pourtant, le client attend longtemps ses pièces.
+Les pièces attendent beaucoup entre les machines.
+Le **Lean** cherche à réduire ces attentes.
+:::
+
 ## La valeur : ce pour quoi le client paie
 
 Le Lean définit la valeur du point de vue du client, pas de l'usine. Une activité crée de la valeur si trois conditions sont réunies : le client est prêt à la payer, elle transforme physiquement la pièce, et elle est faite du premier coup. Usiner le carter : oui. Déplacer le carter entre deux bâtiments, le stocker trois jours, le contrôler deux fois parce que le premier contrôle n'est pas fiable : non. C'est de la valeur aux yeux de l'usine, pas aux yeux du client.
 
 Ce qui ne crée pas de valeur mais est inévitable aujourd'hui (le contrôle réglementaire, par exemple) doit être réduit au minimum. Tout le reste est du gaspillage à éliminer. La première question du Lean n'est donc pas « comment produire plus vite ? » mais « que faut-il encore produire du tout ? ».
+
+::: facile
+La **valeur** est ce pour quoi le client paie.
+Une action qui change la pièce crée de la valeur.
+Attendre ou déplacer la pièce crée peu de valeur.
+Ce sont des **gaspillages**.
+:::
 
 ## La carte de flux de valeur : voir pour croire
 
@@ -35,6 +49,13 @@ $$\text{Ratio VA} = \frac{40\ \text{min}}{12 \times 24 \times 60\ \text{min}} = 
 Douze jours, c'est 17 280 minutes de temps-calendrier. La pièce n'est transformée que 0,23 % du temps qu'elle passe dans l'usine. ✓ (Ordre de grandeur : 0,1 % à 1 % est courant dans l'industrie du détail ; un ratio proche de 100 % n'existe qu'en flux continu.) Ce nombre est le point de départ de tout chantier Lean : il dit combien il reste à récupérer.
 
 ![Barre des 17 280 minutes de traversée, presque entièrement grise, avec un segment bleu de 40 minutes à valeur ajoutée ; un zoom décompose les 40 min : découpe 4, tournage 12, fraisage 15, contrôle 9](img/lean-va-barre.svg)
+
+::: facile
+On dessine tout le chemin de la pièce.
+On note le temps de travail.
+On note aussi le temps d'attente.
+La pièce attend presque tout le temps.
+:::
 
 ## La logique du Lean en une image
 
@@ -52,6 +73,13 @@ flowchart TB
 ```
 
 > **À retenir** : le Lean ne rend pas les machines plus rapides ; il rend la pièce plus rapide en supprimant tout ce qui n'est pas la valeur que le client paie.
+
+::: facile
+Le client dit ce qui a de la valeur.
+La carte montre où la pièce attend.
+On supprime les gaspillages.
+Puis on recommence.
+:::
 
 # Les règles et les indicateurs
 

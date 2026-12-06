@@ -33,11 +33,24 @@ flowchart TB
 
 Le dessin 1 montre les trois filtres successifs : la notation transforme une idée en dossier chiffré, le seuil d'entrée écarte les dossiers trop faibles, la capacité tranche entre les derniers candidats. Tout dossier éliminé reste au vivier : il ressortira au prochain arbitrage, chiffré à nouveau.
 
+::: facile
+8 projets demandent du temps.
+L'entreprise a trop peu de personnes pour tout faire.
+Il faut choisir les projets.
+C'est le rôle du **portefeuille**.
+:::
+
 ## Projet, programme, portefeuille : trois échelons de décision
 
 Trois mots souvent confondus désignent trois niveaux. Le **projet** est l'unité de base : un périmètre, un chef, un budget, un plan. Le **programme** est un groupe de projets liés par un même objectif : ici les trois projets « conditionnement », « palettisation » et « traçabilité » concourent au même chantier « Atelier du futur » et partagent des interfaces ; les piloter séparément créerait des incohérences. Le **portefeuille** est l'ensemble des projets et programmes que l'organisation finance : c'est lui qu'on arbitre. Un projet peut être un succès et rester une erreur de portefeuille : livré dans les temps et au budget, il a peut-être consommé la capacité qu'il fallait à un projet bien plus rentable.
 
 ![Dessin 2 : le portefeuille (5 projets, 2 360 j-h, 3 500 k€) contient le programme « Atelier du futur » (A, E, C : 1 400 j-h) et deux projets isolés B et D ; G attend dans le vivier](img/portefeuille-hierarchie.svg)
+
+::: facile
+Un **projet** a un chef, un budget et un plan.
+Un **programme** regroupe des projets liés.
+Un **portefeuille** regroupe tous les projets de l'entreprise.
+:::
 
 ## L'arbitrage en trois temps : noter, filtrer, capaciter
 
@@ -45,9 +58,22 @@ Le processus du comité tient en trois temps. **Noter** : chaque dossier candida
 
 > **À retenir** : le portefeuille se pilote comme un projet se pilote, avec des chiffres — mais la contrainte qui tranche est la capacité (jours-homme disponibles), pas seulement le budget.
 
+::: facile
+On choisit en 3 temps.
+1. On donne une note à chaque projet.
+2. On retire les projets sous une note minimale.
+3. On garde les projets qui tiennent dans le temps disponible.
+:::
+
 ## Ce que l'arbitrage chiffré ne sait pas faire
 
 Un score pondéré n'est pas une vérité : les poids sont un choix de gouvernance, et toute organisation finit par trouver les notes qui font passer ses dossiers préférés. Le remplissage par score décroissant est une heuristique, pas un optimum : il peut passer à côté d'une combinaison meilleure, comme on le verra avec le projet G. Enfin, la capacité en jours-homme masque les compétences : 400 jours d'un spécialiste automatisme ne remplacent pas 400 jours d'un généraliste. L'arbitrage chiffré prépare la décision, il ne remplace pas le débat qui l'accompagne.
+
+::: facile
+Une note est un choix humain.
+Elle reste discutable.
+La direction garde la décision finale.
+:::
 
 # Les règles et les indicateurs
 

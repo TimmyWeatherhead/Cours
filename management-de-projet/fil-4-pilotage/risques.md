@@ -14,6 +14,12 @@ resume: Le registre des risques chiffre chaque menace identifiée (probabilité 
 
 L'[estimation](estimation.md) chiffre ce qu'on voit : les lots, les quantités, les prix du marché. Mais un chantier de dix mois traverse aussi ce qu'on ne voit pas encore : un fournisseur qui lâche, un sol plus mou que prévu, une autorisation qui traîne. Un budget « au plus juste » sans réserve casse au premier aléa ; à l'inverse, une réserve « au doigt » (5 % partout, quel que soit le projet) immobilise de la trésorerie sans prouver qu'elle couvre les menaces réelles. La gestion des risques remplace ces deux extrêmes par un chiffrage : chaque menace identifiée reçoit une probabilité et un impact, et la somme de ces chiffrages dimensionne la réserve — exactement dans l'esprit du fil rouge 4 : décider avec des chiffres, pas avec des impressions.
 
+::: facile
+Le budget compte ce qu'on voit.
+Pendant le projet, des imprévus arrivent.
+Il faut donc prévoir les **risques**.
+:::
+
 ## Risque, problème, incertitude : trois mots, trois décisions
 
 Un **risque** est un événement incertain, identifié et chiffré, qui n'est pas encore arrivé : tant qu'il n'est pas là, on a le choix — l'éviter, le réduire, le transférer, l'accepter. Un **problème** (le PMBOK dit « issue ») est un risque déclenché : l'événement a eu lieu, le choix sur sa survenue est perdu, il reste à payer et à réagir — c'est le rôle de la réserve pour imprévus. Une **incertitude** est ce qu'on n'a pas identifié ou pas su quantifier : aucune réponse planifiée ne peut la viser, parce qu'on ne sait pas d'elle ni la probabilité ni l'impact ; seule une réserve détenue plus haut, la réserve de gestion, peut l'amortir. Cette distinction n'est pas de la sémantique : elle décide *qui* décide et *quelle* poche d'argent paye.
@@ -31,6 +37,13 @@ flowchart TB
 ```
 
 > **À retenir** : un risque est un événement incertain identifié et chiffré *avant* qu'il n'arrive ; un problème est un risque arrivé qu'on paye ; une incertitude est ce qu'on n'a pas vu — et que seule une réserve de gestion, placée au-dessus de la ligne de base, peut amortir.
+
+::: facile
+Un **risque** peut arriver plus tard.
+On peut encore agir avant.
+Un **problème** est déjà arrivé.
+Une **incertitude** est une valeur mal connue.
+:::
 
 # Les règles et les indicateurs
 
