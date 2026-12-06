@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le jeu de fond : le logement du carter mesure A = 80 ± 0,1 mm, l'arbre entre épaulements B = 76 ± 0,15 mm ; le jeu L entre le bout de l'arbre et le fond du logement vaut L = A − B = 4 mm ; en bas, la chaîne : A vers la droite, B en retour, L ferme la boucle</title>
+<rect x="1" y="1" width="918" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La chaîne de cotes du jeu de fond</text>
+<rect x="90" y="70" width="60" height="200" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="790.0" y="70" width="60" height="200" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="150" y="70" width="640.0" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="150" y="230" width="640.0" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="150" y="118" width="608.0" height="104" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="60" y="150" width="90" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="50.0" y1="170.0" x2="860.0" y2="170.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.0" y="175" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">jeu</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="454.0" y="175" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="66" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">carter</text>
+<line x1="150.0" y1="270.0" x2="150.0" y2="400.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="790.0" y1="270.0" x2="790.0" y2="344.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="758.0" y1="226.0" x2="758.0" y2="400.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="150.0" y1="330.0" x2="790.0" y2="330.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="320" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">A = 80 ± 0,1</text>
+<line x1="790.0" y1="360.0" x2="758.0" y2="360.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="798.0" y="365" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">L</text>
+<line x1="758.0" y1="390.0" x2="150.0" y2="390.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="454.0" y="415" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 76 ± 0,15 (en retour)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="450" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">en partant du fond gauche : A − L − B = 0, donc L = A − B</text>
+</svg>
