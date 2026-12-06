@@ -292,6 +292,15 @@ def codes(report: cf.Report, severity: str | None = None) -> list[str]:
 
 
 class BaseTest(unittest.TestCase):
+    def setUp(self):
+        # The fake repository keeps its model chapter in mathematiques/fil-1-linearite :
+        # it follows the writing guide only in the tests that enrol it themselves.
+        for name in ('WRITING_FOLDERS', 'DEMONSTRATION_FOLDERS'):
+            kept = [folder for folder in getattr(cf, name) if not cf.in_folders('mathematiques/fil-1-linearite/integrales.md', [folder])]
+            patcher = mock.patch.object(cf, name, kept)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
     def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
         repo = FakeRepo(chapter, svg, it, glossary, careers)
         self.addCleanup(repo.close)
