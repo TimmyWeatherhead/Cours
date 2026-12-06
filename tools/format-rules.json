@@ -110,7 +110,8 @@
   "skipped_folders": [
     "tools",
     "tests",
-    "guide-redaction"
+    "guide-redaction",
+    "a-valider"
   ],
   "reading": {
     "$comment": "Niveaux de lecture : classe de chaque cours, glossaire commun, sections d'approfondissement repliées.",
