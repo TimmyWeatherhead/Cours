@@ -210,6 +210,8 @@ Résoudre $\begin{cases} 3x + y = 10 \\ 2x + y = 7 \end{cases}$ avec la matrice 
 
 **Données.** Le système $3x + y = 10$ et $2x + y = 7$.
 
+**Raisonnement.** Démonstration directe : le déterminant non nul prouve que la matrice est inversible, puis la matrice inverse donne l'unique solution.
+
 On range les coefficients dans la matrice $A$ et on calcule son déterminant :
 
 $$\det A = 3 \times 1 - 1 \times 2 = 1$$
@@ -274,6 +276,8 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
 ::: demonstration
 
 **Données.** $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
+
+**Raisonnement.** Démonstration directe : les valeurs propres donnent la diagonalisation, puis $A^5 = P\,D^5\,P^{-1}$.
 
 On écrit l'équation des valeurs propres :
 
@@ -384,6 +388,8 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 ::: demonstration
 
 **Données.** $\sigma = \begin{pmatrix} 80 & 30 \\ 30 & 0 \end{pmatrix}$ (MPa) ; résistance admise 120 MPa.
+
+**Raisonnement.** Démonstration directe : l'équation caractéristique donne les contraintes principales, puis un vecteur propre donne leur direction.
 
 On écrit l'équation caractéristique :
 

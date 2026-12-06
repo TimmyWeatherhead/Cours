@@ -175,6 +175,8 @@ Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Même questi
 
 **On cherche.** Si chaque triangle est rectangle, et sinon si l'angle opposé au grand côté est aigu ou obtus.
 
+**Raisonnement.** Raisonnement par disjonction de cas : pour chaque triangle, l'égalité de Pythagore vérifiée donne un angle droit par la réciproque, l'égalité fausse prouve qu'il n'y en a pas.
+
 **Étape 1.** Dans le premier triangle, le plus grand côté mesure 17 cm. On calcule séparément les deux membres :
 
 $$8^2 + 15^2 = 64 + 225 = 289$$
@@ -232,6 +234,8 @@ Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée.
 **Données.** Plaque rectangulaire de 600 mm sur 250 mm ; diagonale mesurée : 640 mm.
 
 **On cherche.** La diagonale attendue, puis ce que révèle la mesure.
+
+**Raisonnement.** Démonstration par contraposée : si l'angle était droit, la diagonale vérifierait l'égalité de Pythagore ; elle ne la vérifie pas, donc l'angle n'est pas droit.
 
 **Étape 1.** Si l'angle du coin est droit, le théorème de Pythagore s'applique au triangle formé par deux côtés et la diagonale $d$ :
 
@@ -301,6 +305,8 @@ print(f"angle du coin pour une diagonale de {mesure} mm : {angle:.1f}°")
 **Données.** $AB = 30$ cm sur le montant, $AC = 40$ cm sur le plateau ; diagonale lue : $BC = 51$ cm ; tolérance d'équerrage : ±0,5°.
 
 **On cherche.** La diagonale d'un angle droit, le verdict sur la lecture, le décalage au bout du plateau et la tolérance de lecture.
+
+**Raisonnement.** Démonstration directe : le théorème de Pythagore donne la diagonale d'un angle droit, puis la tangente de l'écart donne le décalage.
 
 **Étape 1.** Si l'angle en $A$ est droit, le théorème de Pythagore donne :
 
