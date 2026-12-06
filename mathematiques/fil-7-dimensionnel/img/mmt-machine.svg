@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une machine à mesurer tridimensionnelle : un portique déplace un palpeur à bille qui touche l'arbre en quelques points ; la machine calcule le cercle qui passe au plus près de ces points, et en déduit le diamètre</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La MMT palpe des points, puis calcule une forme</text>
+<rect x="60" y="330" width="440" height="30" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="352" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">marbre en granit</text>
+<rect x="90" y="90" width="26" height="240" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+<rect x="444" y="90" width="26" height="240" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+<rect x="80" y="70" width="400" height="26" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+<rect x="250" y="96" width="30" height="120" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<line x1="265.0" y1="216.0" x2="265.0" y2="250.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="265" cy="255" r="6" fill="#dc2626"/>
+<rect x="200" y="262" width="150" height="68" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="302" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="248" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">palpeur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="90" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">section de l’arbre, vue de bout</text>
+<circle cx="720" cy="230" r="110" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="797.8" cy="307.8" r="7" fill="#dc2626"/>
+<circle cx="642.2" cy="307.8" r="7" fill="#dc2626"/>
+<circle cx="642.2" cy="152.2" r="7" fill="#dc2626"/>
+<circle cx="797.8" cy="152.2" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="235" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">cercle calculé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="380" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">4 points palpés (rouge)</text>
+</svg>
