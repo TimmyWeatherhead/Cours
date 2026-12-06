@@ -26,6 +26,8 @@ jobs:
         env:
           BASE: ${{ github.base_ref }}
         run: python3 tools/check_commits.py "origin/$BASE"
+      - name: Vérifier que les fichiers des agents (.claude/agents) sont à jour
+        run: python3 tools/agent_definitions.py --check
       - name: Tester le vérificateur
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les cours
