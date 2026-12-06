@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Affectation gloutonne : O1-F, O2-T, O3 bloqué ; la chaîne alternée O3, F, O1, M en bleu. 2. Après l'inversion : O1-M, O2-T, O3-F, trois opérateurs affectés</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. O1 → F, O2 → T : O3 bloqué</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. O1 → M, O2 → T, O3 → F</text>
+<circle cx="110" cy="110" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="114.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O1</text>
+<circle cx="110" cy="200" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="204.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O2</text>
+<circle cx="110" cy="290" r="24" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="294.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O3</text>
+<circle cx="350" cy="110" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="350" cy="200" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T</text>
+<circle cx="350" cy="290" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<line x1="134.0" y1="110.0" x2="326.0" y2="110.0" stroke="#ea580c" stroke-width="4"/>
+<line x1="129.2" y1="124.4" x2="330.8" y2="275.6" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="134.0" y1="200.0" x2="326.0" y2="200.0" stroke="#ea580c" stroke-width="4"/>
+<line x1="132.5" y1="208.4" x2="327.5" y2="281.6" stroke="#d1d5db" stroke-width="2"/>
+<line x1="129.2" y1="275.6" x2="330.8" y2="124.4" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="132.5" y1="281.6" x2="327.5" y2="208.4" stroke="#d1d5db" stroke-width="2"/>
+<circle cx="570" cy="110" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="114.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O1</text>
+<circle cx="570" cy="200" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="204.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O2</text>
+<circle cx="570" cy="290" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="294.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">O3</text>
+<circle cx="810" cy="110" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="810" cy="200" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T</text>
+<circle cx="810" cy="290" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<line x1="594.0" y1="110.0" x2="786.0" y2="110.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="589.2" y1="124.4" x2="790.8" y2="275.6" stroke="#ea580c" stroke-width="4"/>
+<line x1="594.0" y1="200.0" x2="786.0" y2="200.0" stroke="#ea580c" stroke-width="4"/>
+<line x1="592.5" y1="208.4" x2="787.5" y2="281.6" stroke="#d1d5db" stroke-width="2"/>
+<line x1="589.2" y1="275.6" x2="790.8" y2="124.4" stroke="#ea580c" stroke-width="4"/>
+<line x1="592.5" y1="281.6" x2="787.5" y2="208.4" stroke="#d1d5db" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="350" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">2 affectations sur 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="350" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">3 affectations : couplage maximum</text>
+</svg>

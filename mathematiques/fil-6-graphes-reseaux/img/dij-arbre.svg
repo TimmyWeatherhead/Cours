@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre des plus courts chemins depuis M : M-A, A-B, B-C, B-D, C-K en orange ; coûts définitifs M 0, A 3, B 5, C 6, D 9, K 8 ; les arêtes M-B, A-C, D-K ne servent pas</title>
+<rect x="1" y="1" width="918" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les prédécesseurs dessinent un arbre</text>
+<circle cx="190.0" cy="200.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="340.0" cy="100.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="105.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="340.0" cy="300.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="540.0" cy="170.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="175.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="540.0" cy="330.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="335.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="730.0" cy="250.0" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="255.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">K</text>
+<line x1="208.3" y1="187.8" x2="321.7" y2="112.2" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="257.2341972528468" y="143.0312958792702" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">3</text>
+<line x1="208.3" y1="212.2" x2="321.7" y2="287.8" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="257.2341972528468" y="266.3287041207298" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">6</text>
+<line x1="340.0" y1="122.0" x2="340.0" y2="278.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354.0" y="204.68" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="360.8" y1="107.3" x2="519.2" y2="162.7" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="444.6249059461935" y="126.46598301087576" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">5</text>
+<line x1="358.4" y1="288.0" x2="521.6" y2="182.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.3701630916642" y="227.9417893717911" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">1</text>
+<line x1="361.8" y1="303.3" x2="518.2" y2="326.7" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="437.9232336589766" y="333.52510894015614" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">4</text>
+<line x1="560.3" y1="178.5" x2="709.7" y2="241.5" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.4327980008138" y="201.7771047480671" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="560.3" y1="321.5" x2="709.7" y2="258.5" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.4327980008138" y="307.58289525193294" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="169.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="69.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="341.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="139.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="335.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="291.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="392" font-size="13" fill="#374151" text-anchor="middle">chaque sommet garde la seule arête qui mène à son prédécesseur</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre couvrant minimal des 5 postes : B-C 2, A-C 3, D-E 3, C-E 4 en vert, total 12 k€ ; A-B refusée (cycle), B-D et C-D inutiles</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le réseau retenu</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le tri des liaisons</text>
+<circle cx="130.0" cy="215.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="220.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="290.0" cy="110.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="290.0" cy="320.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="325.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="490.0" cy="130.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="135.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="490.0" cy="320.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="325.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<line x1="148.4" y1="202.9" x2="271.6" y2="122.1" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="202.31880981918448" y="155.47532924828113" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">4</text>
+<line x1="148.4" y1="227.1" x2="271.6" y2="307.9" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="202.31880981918448" y="283.8846707517189" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<line x1="290.0" y1="132.0" x2="290.0" y2="298.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="219.68" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="311.9" y1="112.2" x2="468.1" y2="127.8" stroke="#d1d5db" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="391.393052066294" y="110.74947933706017" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">5</text>
+<line x1="305.9" y1="304.8" x2="474.1" y2="145.2" stroke="#d1d5db" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.3575075331943" y="219.53000792967822" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">6</text>
+<line x1="312.0" y1="320.0" x2="468.0" y2="320.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="338.68" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">4</text>
+<line x1="490.0" y1="152.0" x2="490.0" y2="298.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="229.68" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<rect x="640" y="64" width="260" height="290" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="96" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B–C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="96" font-size="14" fill="#1f2937" text-anchor="start">2 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="96" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="126" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A–C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="126" font-size="14" fill="#1f2937" text-anchor="start">3 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="126" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="156" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">D–E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="156" font-size="14" fill="#1f2937" text-anchor="start">3 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="156" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="186" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A–B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="186" font-size="14" fill="#1f2937" text-anchor="start">4 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="186" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">cycle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="216" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">C–E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="216" font-size="14" fill="#1f2937" text-anchor="start">4 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="216" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="246" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B–D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="246" font-size="14" fill="#1f2937" text-anchor="start">5 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="246" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">inutile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="276" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">C–D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="276" font-size="14" fill="#1f2937" text-anchor="start">6 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="276" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">inutile</text>
+<line x1="655.0" y1="312.0" x2="885.0" y2="312.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="338" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">2 + 3 + 3 + 4 = 12 k€</text>
+</svg>

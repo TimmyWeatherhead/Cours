@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un tirage au hasard de 4 heures avec 8 arrivées et 10 contrôles par heure en moyenne : le nombre de pièces au poste monte et descend sans cesse ; la bande du bas montre le contrôleur occupé (violet) ou libre</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quatre heures au poste : la file naît du hasard</text>
+<line x1="76.0" y1="290.0" x2="854.0" y2="290.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="80.0" y1="294.0" x2="80.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="856" y="295.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">heures</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">pièces au poste</text>
+<line x1="80.0" y1="287.0" x2="80.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="270.0" y1="287.0" x2="270.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="460.0" y1="287.0" x2="460.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="650.0" y1="287.0" x2="650.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="840.0" y1="287.0" x2="840.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="77.0" y1="290.0" x2="83.0" y2="290.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="294.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="77.0" y1="235.0" x2="83.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="239.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="77.0" y1="180.0" x2="83.0" y2="180.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="184.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="77.0" y1="125.0" x2="83.0" y2="125.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="129.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="77.0" y1="70.0" x2="83.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">8</text>
+<polyline points="80.0,290.0 117.4,290.0 117.4,262.5 121.7,262.5 121.7,290.0 158.4,290.0 158.4,262.5 174.2,262.5 174.2,235.0 178.7,235.0 178.7,262.5 181.4,262.5 181.4,235.0 181.4,235.0 181.4,207.5 187.2,207.5 187.2,235.0 207.2,235.0 207.2,207.5 222.3,207.5 222.3,180.0 238.4,180.0 238.4,207.5 256.2,207.5 256.2,180.0 267.3,180.0 267.3,152.5 284.1,152.5 284.1,180.0 297.8,180.0 297.8,207.5 302.2,207.5 302.2,180.0 309.8,180.0 309.8,152.5 317.5,152.5 317.5,180.0 340.2,180.0 340.2,207.5 348.2,207.5 348.2,180.0 371.3,180.0 371.3,207.5 379.3,207.5 379.3,180.0 392.0,180.0 392.0,152.5 410.3,152.5 410.3,125.0 437.6,125.0 437.6,97.5 442.5,97.5 442.5,125.0 442.6,125.0 442.6,97.5 443.1,97.5 443.1,125.0 451.6,125.0 451.6,152.5 461.8,152.5 461.8,125.0 469.1,125.0 469.1,152.5 476.0,152.5 476.0,180.0 492.9,180.0 492.9,207.5 494.6,207.5 494.6,235.0 500.6,235.0 500.6,207.5 508.0,207.5 508.0,180.0 534.9,180.0 534.9,207.5 546.6,207.5 546.6,180.0 549.1,180.0 549.1,207.5 551.5,207.5 551.5,235.0 572.1,235.0 572.1,262.5 574.1,262.5 574.1,235.0 579.2,235.0 579.2,262.5 583.4,262.5 583.4,290.0 618.3,290.0 618.3,262.5 628.0,262.5 628.0,235.0 630.3,235.0 630.3,207.5 630.8,207.5 630.8,235.0 633.6,235.0 633.6,262.5 638.1,262.5 638.1,290.0 668.5,290.0 668.5,262.5 706.7,262.5 706.7,290.0 707.3,290.0 707.3,262.5 721.3,262.5 721.3,235.0 723.7,235.0 723.7,207.5 728.9,207.5 728.9,180.0 730.1,180.0 730.1,207.5 730.3,207.5 730.3,235.0 752.8,235.0 752.8,207.5 758.9,207.5 758.9,235.0 759.3,235.0 759.3,262.5 761.0,262.5 761.0,235.0 767.0,235.0 767.0,262.5 811.6,262.5 811.6,290.0 832.8,290.0 832.8,262.5 840.0,262.5" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="356" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">contrôleur</text>
+<rect x="80.0" y="340" width="760.0" height="22" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+<rect x="117.4" y="340" width="4.3" height="22" fill="#7c3aed"/>
+<rect x="158.4" y="340" width="20.2" height="22" fill="#7c3aed"/>
+<rect x="178.7" y="340" width="8.5" height="22" fill="#7c3aed"/>
+<rect x="187.2" y="340" width="51.3" height="22" fill="#7c3aed"/>
+<rect x="238.4" y="340" width="45.6" height="22" fill="#7c3aed"/>
+<rect x="284.1" y="340" width="13.7" height="22" fill="#7c3aed"/>
+<rect x="297.8" y="340" width="19.7" height="22" fill="#7c3aed"/>
+<rect x="317.5" y="340" width="22.7" height="22" fill="#7c3aed"/>
+<rect x="340.2" y="340" width="31.1" height="22" fill="#7c3aed"/>
+<rect x="371.3" y="340" width="71.2" height="22" fill="#7c3aed"/>
+<rect x="442.5" y="340" width="0.6" height="22" fill="#7c3aed"/>
+<rect x="443.1" y="340" width="8.5" height="22" fill="#7c3aed"/>
+<rect x="451.6" y="340" width="17.5" height="22" fill="#7c3aed"/>
+<rect x="469.1" y="340" width="6.9" height="22" fill="#7c3aed"/>
+<rect x="476.0" y="340" width="16.9" height="22" fill="#7c3aed"/>
+<rect x="492.9" y="340" width="1.8" height="22" fill="#7c3aed"/>
+<rect x="494.6" y="340" width="40.3" height="22" fill="#7c3aed"/>
+<rect x="534.9" y="340" width="14.2" height="22" fill="#7c3aed"/>
+<rect x="549.1" y="340" width="2.4" height="22" fill="#7c3aed"/>
+<rect x="551.5" y="340" width="20.7" height="22" fill="#7c3aed"/>
+<rect x="572.1" y="340" width="7.1" height="22" fill="#7c3aed"/>
+<rect x="579.2" y="340" width="4.2" height="22" fill="#7c3aed"/>
+<rect x="618.3" y="340" width="12.6" height="22" fill="#7c3aed"/>
+<rect x="630.8" y="340" width="2.8" height="22" fill="#7c3aed"/>
+<rect x="633.6" y="340" width="4.5" height="22" fill="#7c3aed"/>
+<rect x="668.5" y="340" width="38.1" height="22" fill="#7c3aed"/>
+<rect x="707.3" y="340" width="22.8" height="22" fill="#7c3aed"/>
+<rect x="730.1" y="340" width="0.6" height="22" fill="#7c3aed"/>
+<rect x="730.3" y="340" width="28.6" height="22" fill="#7c3aed"/>
+<rect x="758.9" y="340" width="0.6" height="22" fill="#7c3aed"/>
+<rect x="759.3" y="340" width="7.7" height="22" fill="#7c3aed"/>
+<rect x="767.0" y="340" width="44.6" height="22" fill="#7c3aed"/>
+<rect x="832.8" y="340" width="7.2" height="22" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="386" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">occupé 79 % du temps sur ce tirage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="386" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">33 pièces arrivées en 4 h</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Stock de roulements sur une année avec des commandes de 300 pièces : il monte à 300 à chaque livraison puis descend régulièrement à 0 en 6,5 semaines ; 8 livraisons par an ; le stock moyen vaut 150, la moitié du lot</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le stock en dents de scie : en moyenne, un demi-lot</text>
+<line x1="76.0" y1="310.0" x2="794.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="80.0" y1="314.0" x2="80.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">semaines</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">pièces en stock</text>
+<line x1="80.0" y1="307.0" x2="80.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="248.5" y1="307.0" x2="248.5" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.5185185185185" y="328.0" font-size="12" fill="#374151" text-anchor="middle">13</text>
+<line x1="417.0" y1="307.0" x2="417.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="417.037037037037" y="328.0" font-size="12" fill="#374151" text-anchor="middle">26</text>
+<line x1="585.6" y1="307.0" x2="585.6" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="585.5555555555555" y="328.0" font-size="12" fill="#374151" text-anchor="middle">39</text>
+<line x1="754.1" y1="307.0" x2="754.1" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="754.074074074074" y="328.0" font-size="12" fill="#374151" text-anchor="middle">52</text>
+<line x1="77.0" y1="310.0" x2="83.0" y2="310.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="314.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="77.0" y1="204.1" x2="83.0" y2="204.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="208.11764705882354" font-size="12" fill="#374151" text-anchor="end">150</text>
+<line x1="77.0" y1="98.2" x2="83.0" y2="98.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="102.23529411764707" font-size="12" fill="#374151" text-anchor="end">300</text>
+<polyline points="80.0,310.0 80.0,98.2 164.3,310.0 164.3,310.0 164.3,98.2 248.5,310.0 248.5,310.0 248.5,98.2 332.8,310.0 332.8,310.0 332.8,98.2 417.0,310.0 417.0,310.0 417.0,98.2 501.3,310.0 501.3,310.0 501.3,98.2 585.6,310.0 585.6,310.0 585.6,98.2 669.8,310.0 669.8,310.0 669.8,98.2 754.1,310.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="80.0" y1="204.1" x2="754.1" y2="204.1" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="164.25925925925924" y1="310.0" x2="164.25925925925924" y2="98.23529411764707" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.3" y="102.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">livraison de Q = 300</text>
+<line x1="248.5" y1="344.0" x2="332.8" y2="344.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.64814814814815" y="336.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.6" y="362.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">6,5 semaines</text>
+<rect x="800" y="110" width="100" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="150" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">8 cycles</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="178" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">par an</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="216" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">2 400 / 300</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="240" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">= 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="290" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">moyen Q/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="312" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">= 150</text>
+</svg>
