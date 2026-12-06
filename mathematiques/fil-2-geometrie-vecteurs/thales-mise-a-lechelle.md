@@ -9,6 +9,8 @@ resume: Deux droites parallèles découpent des triangles emboîtés dont tous l
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [Pythagore](pythagore-controle-equerre.md) · [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [repères et vecteurs](reperes-vecteurs.md) (colinéarité), [produit scalaire](produit-scalaire.md) (projection), [géométrie dans l'espace](geometrie-espace.md), [torseurs et statique](torseurs-statique.md)
 
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · espace et géométrie : théorème de Thalès et sa réciproque, triangles semblables, agrandissement et réduction (effet sur les longueurs, les aires et les volumes)
+
 # Ce que la notion représente
 
 ## Deux triangles emboîtés
@@ -46,15 +48,15 @@ Si $M \in (AB)$, $N \in (AC)$ et $(MN) \parallel (BC)$, alors
 
 $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC} = k$$
 
-**Ce que cela représente.** Sur le dessin, $AB = 10$, $AC = 8$, $BC = 7$ et $AM = 4$. Le rapport vaut
+**Ce que cela représente.**
 
-$$k = \frac{4}{10} = 0{,}4$$
+- **Données.** Sur le dessin, $AB = 10$, $AC = 8$, $BC = 7$ et $AM = 4$, avec $(MN) \parallel (BC)$.
+- **Méthode.** On calcule le rapport sur le côté connu :
 
-Les deux autres côtés du petit triangle s'en déduisent :
+  $$k = \frac{AM}{AB} = \frac{4}{10} = 0{,}4$$
 
-$$AN = 0{,}4 \times 8 = 3{,}2 \qquad MN = 0{,}4 \times 7 = 2{,}8$$
-
-Dans la configuration papillon (panneau 2), $M$ et $N$ sont de l'autre côté de $A$, avec les mêmes longueurs : les rapports sont les mêmes.
+- **Résultat.** $AN = 0{,}4 \times 8 = 3{,}2$ et $MN = 0{,}4 \times 7 = 2{,}8$.
+- **Interprétation.** Dans la configuration papillon (panneau 2), $M$ et $N$ sont de l'autre côté de $A$, avec les mêmes longueurs : les rapports sont les mêmes.
 
 ![1. Triangle ABC avec AB = 10, AC = 8, BC = 7 ; M sur [AB] avec AM = 4, N sur [AC] avec AN = 3,2 ; MN = 2,8 est parallèle à BC ; k = 0,4. 2. Configuration papillon : M et N de l'autre côté de A, mêmes longueurs, MN parallèle à BC](img/thales-config.svg)
 
@@ -64,7 +66,12 @@ Pour une figure agrandie d'un facteur $k$ :
 
 $$\text{longueur} \times k \qquad \text{aire} \times k^2 \qquad \text{volume} \times k^3$$
 
-**Ce que cela représente.** Avec $k = 2$ : un segment de 1 devient un segment de 2 ; un carré de côté 1 devient un carré de côté 2, qui contient **4** carrés unité ; un cube de côté 1 devient un cube de côté 2, qui contient **8** cubes unité.
+**Ce que cela représente.**
+
+- **Données.** Un segment, un carré et un cube de côté 1, agrandis avec $k = 2$.
+- **Méthode.** On compte les unités contenues dans la figure agrandie : $\ell' = k\,\ell$, $\mathcal{A}' = k^2 \mathcal{A}$, $V' = k^3 V$.
+- **Résultat.** $1 \times 2 = 2$ pour le segment, $2^2 = 4$ carrés unité, $2^3 = 8$ cubes unité.
+- **Interprétation.** Une aire est une longueur fois une longueur, d'où $k^2$ ; un volume a trois longueurs, d'où $k^3$.
 
 ![Avec k = 2 : le segment passe de 1 à 2, le carré de côté 2 contient 4 carrés unité, le cube de côté 2 contient 8 cubes unité](img/thales-echelle.svg)
 
@@ -76,15 +83,15 @@ $$\frac{AM}{AB} = \frac{AN}{AC}$$
 
 alors $(MN) \parallel (BC)$.
 
-**Ce que cela représente.** Panneau 1 :
+**Ce que cela représente.**
 
-$$\frac{AM}{AB} = \frac{4}{10} = 0{,}4$$
+- **Données.** Panneau 1 : $AM = 4$, $AB = 10$, $AN = 3{,}2$, $AC = 8$. Panneau 2 : on déplace $N$ à $AN = 4$.
+- **Méthode.** On compare les deux rapports :
 
-et
+  $$\frac{AM}{AB} = \frac{4}{10} = 0{,}4 \qquad \frac{AN}{AC} = \frac{3{,}2}{8} = 0{,}4$$
 
-$$\frac{AN}{AC} = \frac{3{,}2}{8} = 0{,}4$$
-
-les rapports sont égaux, $(MN)$ est parallèle à $(BC)$. Panneau 2 : on déplace $N$ à $AN = 4$, donc $\frac{AN}{AC} = 0{,}5$ : les rapports diffèrent, $(MN)$ n'est plus parallèle à $(BC)$ (la parallèle est en pointillés).
+- **Résultat.** Panneau 1 : rapports égaux, $(MN) \parallel (BC)$. Panneau 2 : $AN/AC = 4/8 = 0{,}5 \neq 0{,}4$.
+- **Interprétation.** Au panneau 2, $(MN)$ n'est plus parallèle à $(BC)$ : la parallèle est dessinée en pointillés.
 
 ![1. AM/AB = AN/AC = 0,4 : MN est parallèle à BC. 2. AM/AB = 0,4 mais AN/AC = 0,5 : MN penche par rapport à la parallèle dessinée en pointillés](img/thales-reciproque.svg)
 
@@ -105,13 +112,17 @@ flowchart TB
     V --> E["Torseurs, échelles<br/>de plans (BUT)"]
 ```
 
-[Pythagore](pythagore-controle-equerre.md) contrôlait un **angle droit** ; Thalès transporte des **proportions** d'un triangle à l'autre. Dans un [repère](reperes-vecteurs.md), Thalès devient la **colinéarité** : deux vecteurs sont colinéaires quand l'un est $k$ fois l'autre, $\vec{AM} = k\,\vec{AB}$. La projection orthogonale du [produit scalaire](produit-scalaire.md) repose sur des triangles semblables, et tout plan d'atelier à l'échelle 1:2 ou 2:1 est une application directe du facteur $k$.
+[Pythagore](pythagore-controle-equerre.md) contrôlait un **angle droit** ; Thalès transporte des **proportions** d'un triangle à l'autre.
+
+Dans un [repère](reperes-vecteurs.md), Thalès devient la **colinéarité** : deux vecteurs sont colinéaires quand l'un est $k$ fois l'autre, $\vec{AM} = k\,\vec{AB}$. La projection orthogonale du [produit scalaire](produit-scalaire.md) repose sur des triangles semblables. Tout plan d'atelier à l'échelle 1:2 ou 2:1 applique directement le facteur $k$.
 
 # Exemple travaillé
 
 **Le mur pignon d'un atelier a une hauteur inconnue $h$. À midi, il projette une ombre de 4,5 m ; une règle de 1 m tenue verticalement projette une ombre de 0,75 m. Quelle est la hauteur du mur ?**
 
-**Étape 1, reconnaître la configuration.** Les rayons du soleil sont parallèles. On place la règle à 0,75 m du bout de l'ombre du mur : le rayon qui frôle le haut de la règle est le même que celui qui frôle le haut du mur. Le petit triangle (règle, ombre de la règle) est emboîté dans le grand (mur, ombre du mur), et la règle est parallèle au mur.
+**Étape 1, reconnaître la configuration.** Les rayons du soleil sont parallèles. On place la règle à 0,75 m du bout de l'ombre du mur : le rayon qui frôle le haut de la règle frôle aussi le haut du mur.
+
+Le petit triangle (règle, ombre de la règle) est emboîté dans le grand (mur, ombre du mur), et la règle est parallèle au mur.
 
 **Étape 2, écrire les rapports, en partant du bout de l'ombre.**
 
@@ -125,9 +136,14 @@ La règle sert d'**étalon** : elle donne le rapport hauteur/ombre (ici $\frac{1
 
 ![Le mur de 6 m et son ombre de 4,5 m ; la règle de 1 m placée à 0,75 m du bout de l'ombre ; le même rayon de soleil frôle le haut de la règle et le haut du mur](img/thales-graphe-ex.svg)
 
-**Sur le graphe.** Tout est à l'échelle : le rayon part du bout de l'ombre, passe par le haut de la règle (1 m de haut, 0,75 m plus loin) et atteint le haut du mur (6 m de haut, 4,5 m plus loin). La pente du rayon est la même partout :
+**Sur le graphe.**
 
-$$\frac{1}{0{,}75} = \frac{6}{4{,}5} \approx 1{,}33$$
+- **Rayon.** Il part du bout de l'ombre, passe par le haut de la règle (1 m de haut, 0,75 m plus loin) et atteint le haut du mur (6 m de haut, 4,5 m plus loin).
+- **Pente.** Elle est la même partout :
+
+  $$\frac{1}{0{,}75} = \frac{6}{4{,}5} \approx 1{,}33$$
+
+- **Interprétation.** Les deux triangles sont semblables : la règle et le mur reçoivent le même rayon.
 
 # Pièges classiques
 
@@ -164,9 +180,50 @@ Dans le triangle $ABC$, $AB = 7{,}5$ cm, $AC = 9$ cm et $BC = 6$ cm. Le point $M
 
    Ils sont différents : $(MN')$ n'est **pas** parallèle à $(BC)$. Pour éviter les arrondis, on compare les produits en croix : $3 \times 9 = 27$ et $7{,}5 \times 3{,}5 = 26{,}25$, différents.
 
+::: demonstration
+
+**Données.** $M \in [AB]$, $N \in [AC]$, $(MN) \parallel (BC)$ ; $AB = 7{,}5$, $AC = 9$, $BC = 6$, $AM = 3$ (en cm).
+
+On applique le théorème de Thalès dans le triangle $ABC$ :
+
+$$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$$
+
+On remplace par les longueurs connues :
+
+$$\frac{3}{7{,}5} = \frac{AN}{9} = \frac{MN}{6}$$
+
+Le premier rapport se calcule :
+
+$$\frac{3}{7{,}5} = 0{,}4$$
+
+On multiplie chaque longueur du grand triangle par 0,4 :
+
+$$AN = 0{,}4 \times 9 = 3{,}6 \qquad MN = 0{,}4 \times 6 = 2{,}4$$
+
+Pour $N'$, on compare les produits en croix de $\dfrac{AM}{AB}$ et $\dfrac{AN'}{AC}$ :
+
+$$AM \times AC = 3 \times 9 = 27 \qquad AB \times AN' = 7{,}5 \times 3{,}5 = 26{,}25$$
+
+Les produits sont différents, donc les rapports aussi : la réciproque ne s'applique pas.
+
+**Conclusion.** $AN = 3{,}6$ cm et $MN = 2{,}4$ cm ; $(MN')$ n'est pas parallèle à $(BC)$.
+
+:::
+
+```python run
+AB, AC, BC, AM, AN2 = 7.5, 9, 6, 3, 3.5
+k = AM / AB
+print(f"k = {k:.1f} ; AN = {k * AC:.1f} cm ; MN = {k * BC:.1f} cm")
+print(f"produits en croix : {AM * AC} et {AB * AN2} ; égaux : {AM * AC == AB * AN2}")
+```
+
 ![1. Triangle ABC (7,5 ; 9 ; 6) avec M à 3 cm de A et N à 3,6 cm de A : MN = 2,4 est parallèle à BC. 2. Le même triangle avec N′ à 3,5 cm de A : MN′ penche par rapport à la parallèle MN, avec un zoom × 5 autour de N](img/thales-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : le segment $[MN]$ (orange) est parallèle à la base $[BC]$, et ses longueurs valent 0,4 fois celles du grand triangle. Panneau 2 : $N'$ est à 1 mm près au même endroit que $N$ (3,5 cm au lieu de 3,6 cm), et pourtant $(MN')$ n'est plus parallèle (le zoom, cinq fois plus grand, montre l'écart) : la réciproque détecte des écarts que l'œil ne voit presque pas.
+**Sur le graphe.**
+
+- **Panneau 1.** Le segment $[MN]$ (orange) est parallèle à la base $[BC]$ ; ses longueurs valent 0,4 fois celles du grand triangle.
+- **Panneau 2.** $N'$ est à 1 mm de $N$ (3,5 cm au lieu de 3,6 cm), et pourtant $(MN')$ n'est plus parallèle : le zoom × 5 montre l'écart.
+- **Interprétation.** La réciproque détecte des écarts que l'œil ne voit presque pas.
 
 ## Exercice 2 — Hauteur d'un câble de portique
 
@@ -177,7 +234,7 @@ Un câble tendu part du sommet d'un portique, à 4 m de haut, et descend en lign
 
 **Solution**
 
-Le grand triangle a pour sommets le pied du portique, son sommet et le chariot. En un point situé à $x$ m du pied, la hauteur $h$ du câble et la distance au chariot $6 - x$ forment un petit triangle emboîté, de sommet commun le chariot. Thalès donne
+Le grand triangle a pour sommets le pied du portique, son sommet et le chariot. En un point situé à $x$ m du pied, la hauteur $h$ du câble et la distance au chariot $6 - x$ forment un petit triangle emboîté, de sommet commun le chariot. Thalès donne :
 
 $$\frac{h}{4} = \frac{6 - x}{6}$$
 
@@ -191,9 +248,48 @@ $$\frac{h}{4} = \frac{6 - x}{6}$$
 
    La barrière se place à $x = 4{,}5$ m du pied (1,5 m du chariot).
 
+::: demonstration
+
+**Données.** Portique de hauteur 4 m ; chariot à 6 m du pied ; point à $x$ m du pied, câble à $h$ m de haut.
+
+Le montant du portique et la hauteur $h$ sont verticaux, donc parallèles. On applique Thalès dans le triangle de sommet le chariot :
+
+$$\frac{h}{4} = \frac{6 - x}{6}$$
+
+Pour $x = 3$, on multiplie les deux membres par 4 :
+
+$$h = 4 \times \frac{6 - 3}{6} = 2$$
+
+Pour $h = 1$, on remplace dans l'égalité des rapports :
+
+$$\frac{1}{4} = \frac{6 - x}{6}$$
+
+On multiplie les deux membres par 6 :
+
+$$6 - x = 1{,}5$$
+
+On isole $x$ :
+
+$$x = 6 - 1{,}5 = 4{,}5$$
+
+**Conclusion.** Le câble passe à 2 m de haut à 3 m du pied ; la barrière se place à 4,5 m du pied.
+
+:::
+
+```python run
+H, L = 4, 6
+h = H * (L - 3) / L
+x = L - L * 1 / H
+print(f"h(3 m) = {h:.1f} m ; barrière à x = {x:.1f} m du pied")
+```
+
 ![Le portique de 4 m, le câble jusqu'au chariot à 6 m ; à 3 m du pied le câble est à 2 m de haut ; il passe à 1 m de haut à 4,5 m du pied](img/thales-graphe-ex2.svg)
 
-**Sur le graphe.** Le câble est une droite qui perd 4 m de hauteur sur 6 m, soit $\frac{2}{3}$ de mètre par mètre. Les deux points lus (3 m ; 2 m) et (4,5 m ; 1 m) sont sur cette droite, et chacun forme avec le chariot un petit triangle semblable au grand.
+**Sur le graphe.**
+
+- **Câble.** C'est une droite qui perd 4 m de hauteur sur 6 m, soit $\frac{2}{3}$ de mètre par mètre.
+- **Points lus.** (3 m ; 2 m) et (4,5 m ; 1 m) sont sur cette droite.
+- **Interprétation.** Chacun forme avec le chariot un petit triangle semblable au grand.
 
 ## Exercice 3 — Maquette d'un carter au 1:4 (exercice pivot : prototypage)
 
@@ -226,7 +322,37 @@ Pour passer de la maquette au réel, le facteur est $k = 4$.
 
    $$3\,200 \times 2{,}7 = 8\,640 \text{ g} \approx 8{,}6 \text{ kg}$$
 
-4. **Ce que la maquette valide** : les formes, les proportions, l'encombrement et le montage (tout ce qui est une longueur ou un angle). **Ce qu'elle ne valide pas** : la masse (facteur $k^3$ et autre matière), les contraintes et la rigidité, qui dépendent des sections ($k^2$) et des moments quadratiques ($k^4$) : quand on agrandit, ces grandeurs ne grandissent pas au même rythme que les charges.
+4. **Ce que la maquette valide** : les formes, les proportions, l'encombrement et le montage (tout ce qui est une longueur ou un angle).
+
+   **Ce qu'elle ne valide pas** : la masse (facteur $k^3$ et autre matière), les contraintes et la rigidité. Elles dépendent des sections ($k^2$) et des moments quadratiques ($k^4$), qui ne grandissent pas au même rythme que les charges.
+
+::: demonstration
+
+**Données.** Échelle 1:4, donc $k = 4$ de la maquette au réel ; nervure 18 mm ; surface 150 cm² ; maquette de 60 g en résine (1,2 g/cm³) ; aluminium 2,7 g/cm³.
+
+Une longueur est multipliée par $k$ :
+
+$$\ell = 18 \times 4 = 72$$
+
+Une aire est multipliée par $k^2$ :
+
+$$S = 150 \times 4^2 = 2\,400$$
+
+Le volume de la maquette est sa masse divisée par sa masse volumique :
+
+$$V = \frac{60}{1{,}2} = 50$$
+
+Un volume est multiplié par $k^3$ :
+
+$$V_{\text{réel}} = 50 \times 4^3 = 3\,200$$
+
+La masse réelle est ce volume fois la masse volumique de l'aluminium :
+
+$$m = 3\,200 \times 2{,}7 = 8\,640$$
+
+**Conclusion.** Nervure de 72 mm, 2 400 cm² à peindre, carter de 3 200 cm³ et 8 640 g, soit environ 8,6 kg.
+
+:::
 
 ```python run
 k = 4
@@ -239,7 +365,11 @@ print(f"volume réel : {volume * k**3:.0f} cm³, masse alu : {volume * k**3 * 2.
 
 ![Les facteurs k, k² et k³ en fonction de l'échelle k, de 1 à 4 : à k = 4, ils valent 4, 16 et 64](img/thales-graphe-ex3.svg)
 
-**Sur le graphe.** Les trois courbes partent du même point (1 ; 1) : à l'échelle 1, rien ne change. Puis elles s'écartent très vite : à $k = 4$, les longueurs sont multipliées par 4, les aires par 16 et les volumes par 64. C'est pour cela qu'une maquette « légère » donne une idée très fausse de la masse réelle.
+**Sur le graphe.**
+
+- **Départ.** Les trois courbes partent du même point (1 ; 1) : à l'échelle 1, rien ne change.
+- **À $k = 4$.** Les longueurs sont multipliées par 4, les aires par 16 et les volumes par 64.
+- **Interprétation.** Une maquette « légère » donne une idée très fausse de la masse réelle.
 
 **Décision : la maquette sert à valider l'encombrement et le montage ; on prévoit un carter réel d'environ 8,6 kg (3 200 cm³ d'aluminium, plus les surépaisseurs d'usinage) et le calcul de résistance se fait sur les cotes réelles, jamais sur la maquette.**
 
