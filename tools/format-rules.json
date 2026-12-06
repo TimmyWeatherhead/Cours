@@ -342,10 +342,26 @@
       "id",
       "name",
       "function",
+      "distribution",
+      "origin",
+      "nationality",
+      "mcp_stack",
       "guide",
       "passes",
       "focus",
       "sources"
+    ],
+    "distribution_fields": [
+      "model",
+      "publisher"
+    ],
+    "origin_fields": [
+      "platform",
+      "publisher"
+    ],
+    "mcp_fields": [
+      "server",
+      "role"
     ]
   }
 }

@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 944 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 948 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 136 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 140 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -231,11 +231,15 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** ». | `demonstration` |
 | Démonstration jamais refermée par « ::: » (règle commune à tous les cours). | `demonstration` |
 
-### Agents IA : registre et passes de l'agent prof (13)
+### Agents IA : registre et passes de l'agent prof (17)
 
 | Test | Code vérifié |
 |---|---|
 | Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours. | — |
+| Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité. | — |
+| Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé. | `agents` |
+| Agents IA : un agent du registre sans pile MCP est refusé. | `agents` |
+| Agents IA : un agent du registre sans nationalité ni origine est refusé. | `agents` |
 | Agents IA : un agent du registre sans sources pour sa fonction est refusé. | `agents` |
 | Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler. | — |
 | Agents IA : cours qui n'a eu que 2 passes de l'agent prof sur les 3 du réglage. | `agents` |

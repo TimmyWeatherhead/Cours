@@ -88,6 +88,9 @@ REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(enc
 JOURNAL_FILE = AGENTS['journal']
 FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
 AGENT_FIELDS = AGENTS['required_fields']
+DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
+ORIGIN_FIELDS = AGENTS['origin_fields']
+MCP_FIELDS = AGENTS['mcp_fields']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -1085,7 +1088,7 @@ def fingerprint(path: Path) -> str:
 
 
 def check_registry(registry: dict) -> list[str]:
-    """The problems of the agents' registry: missing fields, no sources, passes below 1."""
+    """The problems of the agents' registry: missing fields, no sources, no distribution, origin, nationality or MCP stack, passes below 1."""
     problems = []
     for entry in registry.get('agents', []):
         label = entry.get('id', '?')
@@ -1095,6 +1098,13 @@ def check_registry(registry: dict) -> list[str]:
             continue
         if not entry['sources']:
             problems.append(f'agent « {label} » : aucune source pour sa fonction')
+        problems += [f'agent « {label} » : distribution sans « {key} » (modèle et éditeur)' for key in DISTRIBUTION_FIELDS if not str(entry['distribution'].get(key, '')).strip()]
+        problems += [f'agent « {label} » : origine sans « {key} »' for key in ORIGIN_FIELDS if not str(entry['origin'].get(key, '')).strip()]
+        if not str(entry['nationality']).strip():
+            problems.append(f'agent « {label} » : nationalité absente')
+        if not entry['mcp_stack']:
+            problems.append(f'agent « {label} » : pile MCP vide')
+        problems += [f'agent « {label} » : serveur MCP sans « {key} »' for server in entry['mcp_stack'] for key in MCP_FIELDS if not str(server.get(key, '')).strip()]
         if not isinstance(entry['passes'], int) or entry['passes'] < 1:
             problems.append(f'agent « {label} » : nombre de passes invalide ({entry["passes"]})')
         if len(entry['focus']) < entry['passes']:

@@ -164,14 +164,14 @@ Pour les dossiers de `writing.folders` :
 | `virgule-decimale` | pas de point décimal dans le texte ni dans les formules (`maths-virgule` pour les chapitres de maths) |
 | `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
 | `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
-| `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, guide, sources, passes) |
+| `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, distribution, origine, nationalité, pile MCP, guide, sources, passes) |
 
 Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
 
 
 ## 6. Les agents IA et leurs passes
 
-Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) : pour chaque agent, son **nom**, sa **fonction**, son **guide** et les **sources** de sa fonction (ici les programmes officiels). L'**agent prof**, c'est ce guide appliqué à un cours.
+Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) : pour chaque agent, son **nom**, sa **fonction**, sa **distribution** (modèle et éditeur : Claude Opus 5.5, d'Anthropic), son **origine** (plateforme, éditeur, environnement), sa **nationalité** (pays de l'éditeur), sa **pile MCP** complète (chaque serveur et son rôle) et ses outils intégrés, son **guide** et les **sources** de sa fonction (ici les programmes officiels). Ces faits sont relevés sur la fiche de session de chaque agent ; on les remet à jour quand un agent change de modèle ou d'outils. L'**agent prof**, c'est ce guide appliqué à un cours.
 
 - **Nombre de passes** : réglage global `passes` de l'agent dans `tools/agents.json` (**3** pour l'agent prof). Le vérificateur l'applique à tous les cours des dossiers de l'agent (`folders_from` : pour l'agent prof, `writing.folders`).
 - **Objet de chaque passe** (`focus`) : 1, réécriture (programme, ton, vocabulaire, démonstrations, Python) ; 2, exactitude (chaque calcul refait, chaque dessin confronté au texte) ; 3, lecture de l'élève (notions hors programme, étapes et phrases au niveau de la classe, liens).
