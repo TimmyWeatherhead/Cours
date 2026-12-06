@@ -199,7 +199,7 @@
       "mathematiques/fil-3-trigonometrie",
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
-      "mathematiques/fil-1-linearite"
+      "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -212,7 +212,7 @@
       "mathematiques/fil-3-trigonometrie",
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
-      "mathematiques/fil-1-linearite"
+      "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -346,7 +346,7 @@
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
-        "mathematiques/fil-1-linearite",
+        "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs",
         "mathematiques/fil-3-trigonometrie",
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique"
