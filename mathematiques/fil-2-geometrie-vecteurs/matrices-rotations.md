@@ -19,15 +19,36 @@ Une **matrice** est un tableau de nombres qui agit comme une machine : on lui do
 
 En commande numérique, c'est ainsi qu'on passe des cotes du dessin de la pièce aux cotes de la machine quand la pièce est posée de travers.
 
+::: facile
+Une **matrice** est un tableau de nombres.
+On lui donne un vecteur.
+Elle rend un autre vecteur.
+Elle peut tourner, allonger ou retourner le vecteur.
+:::
+
 ## Lire une matrice dans ses colonnes
 
 Pour savoir ce que fait une matrice $2 \times 2$, il suffit de regarder ses deux colonnes : la première est l'image du vecteur $\vec{e}_1 = (1 \,; 0)$, la seconde l'image de $\vec{e}_2 = (0 \,; 1)$.
 
 Tout le reste s'en déduit : le vecteur $(x \,; y)$, qui vaut $x\,\vec{e}_1 + y\,\vec{e}_2$, a pour image $x$ fois la première colonne plus $y$ fois la seconde. Le carré unité devient un parallélogramme construit sur les deux colonnes.
 
+::: facile
+Une matrice a des **colonnes**.
+La 1re colonne montre où va la flèche $(1 \,; 0)$.
+La 2e colonne montre où va la flèche $(0 \,; 1)$.
+Avec ces 2 colonnes, on connaît toute la matrice.
+:::
+
 ## Tourner sans déformer
 
 Une **rotation** d'angle $\theta$ envoie $\vec{e}_1$ sur $(\cos\theta \,; \sin\theta)$ et $\vec{e}_2$ sur $(-\sin\theta \,; \cos\theta)$ : ce sont les points du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). Ces deux colonnes forment la matrice de rotation. Une rotation ne change ni les longueurs ni les aires ; son **déterminant**, qui mesure le facteur de changement des aires, vaut 1.
+
+::: facile
+Une **rotation** fait tourner les flèches d'un angle $\theta$.
+Ses colonnes utilisent $\cos\theta$ et $\sin\theta$.
+Elle garde les longueurs.
+Elle garde aussi les angles.
+:::
 
 ## Enchaîner : multiplier, et l'ordre compte
 
@@ -43,6 +64,13 @@ flowchart TB
 ```
 
 > **À retenir** : **appliquer une matrice, c'est multiplier**. Ses colonnes sont les images des vecteurs de base. Enchaîner deux transformations, c'est multiplier les matrices, **dans l'ordre inverse de leur application**.
+
+::: facile
+On fait une transformation $A$, puis une transformation $B$.
+On calcule le produit $B \times A$.
+On lit ce produit de droite à gauche.
+Attention : l'**ordre** change souvent le résultat.
+:::
 
 # Les formules
 

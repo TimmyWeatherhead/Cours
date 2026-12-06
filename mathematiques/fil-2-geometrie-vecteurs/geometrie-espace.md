@@ -19,15 +19,36 @@ Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z
 
 Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
 
+::: facile
+Une machine déplace son outil sur 3 axes : X, Y et Z.
+Chaque point a 3 coordonnées.
+Les règles du plan marchent encore.
+On ajoute seulement la 3e coordonnée.
+:::
+
 ## La distance : Pythagore deux fois
 
 Pour aller d'un coin d'une boîte au coin opposé, on fait d'abord Pythagore sur le fond (longueur et largeur), puis encore Pythagore avec la hauteur. Les deux étapes se résument en une formule à trois carrés.
+
+::: facile
+On cherche la distance entre 2 coins opposés d'une boîte.
+On utilise Pythagore sur le fond.
+On utilise encore Pythagore avec la hauteur.
+On obtient une formule avec 3 carrés.
+:::
 
 ## Un plan : un point et une flèche perpendiculaire
 
 Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**.
 
 Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire orthogonal à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
+
+::: facile
+Une face plate d'une pièce est un **plan**.
+Pour décrire ce plan, on prend 1 point du plan.
+On prend aussi 1 flèche perpendiculaire au plan.
+Cette flèche s'appelle le **vecteur normal**.
+:::
 
 ## La distance d'un point à un plan
 
@@ -44,6 +65,13 @@ flowchart TB
 ```
 
 > **À retenir** : un point et une flèche perpendiculaire **définissent tout le plan**. Les coefficients $a$, $b$, $c$ de l'équation **sont** les coordonnées du vecteur normal.
+
+::: facile
+Un point est en dehors du plan.
+On calcule sa distance au plan.
+On utilise le vecteur normal et le produit scalaire.
+Un comparateur mesure cette distance.
+:::
 
 # Les formules
 
