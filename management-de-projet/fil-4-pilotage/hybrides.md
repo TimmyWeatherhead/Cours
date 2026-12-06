@@ -18,7 +18,7 @@ Les enquêtes le confirment : PMI (Pulse of the Profession 2024) mesure la progr
 
 ```mermaid
 flowchart TB
-    C["Cadrage prédictif<br/>2 mois : exigences, budget,<br/>jalons, contrats"] --> E["Exécution agile<br/>12 sprints de 2 semaines<br/>backlog re-priorisé"]
+    C["Cadrage prédictif<br/>2 mois : exigences, budget,<br/>jalons, contrats"] --> E["Exécution agile<br/>12 sprints de 4 semaines<br/>backlog re-priorisé"]
     E --> I["Industrialisation prédictive<br/>2 mois : recette formelle,<br/>certification, déploiement"]
     C --> M["Comité de pilotage<br/>budget EVM et jalons"]
     E --> R["Sprint reviews<br/>contenu du prochain lot"]
@@ -32,11 +32,11 @@ Le schéma ci-dessus porte un nom dans la littérature : **Water-Scrum-Fall** �
 
 > **À retenir** : l'hybride sépare ce qui coûte cher à changer (cadre : jalons, budget, contrats — prédictif) de ce qui coûte peu (contenu : backlog, priorités — agile), et la jonction entre les deux est chiffrée, pas déclarative.
 
-![Le pattern Water-Scrum-Fall du projet Valram : cadrage prédictif de 2 mois, 12 sprints agiles sur 10 mois, mise en service prédictive de 2 mois, avec la garde-fou de la re-négociation d'au moins 20 % du backlog à chaque release](img/hybrides-wsf.svg)
+![Le pattern Water-Scrum-Fall du projet Valram : cadrage prédictif de 2 mois, 12 sprints agiles de 4 semaines, mise en service prédictive de 2 mois, avec la garde-fou de la re-négociation d'au moins 20 % du backlog à chaque release](img/hybrides-wsf.svg)
 
 ## La gouvernance double : deux tables, deux décisions
 
-Deux instances cohabitent, avec des périmètres étanches. Le **comité de pilotage** (mensuel) décide du cadre : budget, jalons, risques, dérogations — c'est la gouvernance [PRINCE2](../fil-1-predictif/prince2.md) avec ses tolérances. Les **sprint reviews** (bi-hebdomadaires) décident du contenu : que met-on dans le prochain lot de sprints. Un acteur peut siéger aux deux (le sponsor), mais une décision ne se prend qu'à une seule table : le comité ne re-trie pas le backlog, les revues ne re-négocient pas le budget (dessin 3).
+Deux instances cohabitent, avec des périmètres étanches. Le **comité de pilotage** (mensuel) décide du cadre : budget, jalons, risques, dérogations — c'est la gouvernance [PRINCE2](../fil-1-predictif/prince2.md) avec ses tolérances. Les **sprint reviews** (toutes les 4 semaines, à la fin de chaque sprint) décident du contenu : que met-on dans le prochain lot de sprints. Un acteur peut siéger aux deux (le sponsor), mais une décision ne se prend qu'à une seule table : le comité ne re-trie pas le backlog, les revues ne re-négocient pas le budget (dessin 3).
 
 ![La gouvernance double de Valram : comité de pilotage mensuel pour budget, jalons et dérogations ; sprint review toutes les 4 semaines pour le backlog et les priorités ; rien ne traverse la frontière sans être traduit, seul le sponsor siège aux deux étages](img/hybrides-gouvernance.svg)
 
@@ -100,23 +100,23 @@ C'est aussi le dernier maillon du fil 4 : au-delà, l'organisation ne pilote plu
 
 Le projet Valram : 14 mois, budget 2 400 k€, 12 sprints logiciels. L'équipe embarqué + cloud fait 8 personnes ; le hardware suit les gates. Au sprint 7, le pointage mensuel tombe.
 
-**Étape 1 — Consolider la valeur acquise.** Les 6 sprints écoulés ont livré 230 points au DoD, valorisés à 16 j-h pour 40 points de référence : $EV_{\text{soft}} = 230 / 40 \times 16 \times 8 = 736$ j-h. Le hardware, prédictif, pointe 610 j-h acquises sur 680 prévues, pour 700 j-h dépensées. Consolidation :
+**Étape 1 — Consolider la valeur acquise.** Les 7 sprints écoulés ont livré 280 points au DoD (40 par sprint), valorisés à 16 j-h par personne pour 40 points de référence : $EV_{\text{soft}} = 280 / 40 \times 16 \times 8 = 896$ j-h. Le hardware, prédictif, pointe 610 j-h acquises sur 680 prévues, pour 700 j-h dépensées. Consolidation :
 
-$$EV = 736 + 610 = 1\,346 \text{ j-h} \qquad AC = 736 + 700 = 1\,436 \text{ j-h}$$
+$$EV = 896 + 610 = 1\,506 \text{ j-h} \qquad AC = 896 + 700 = 1\,596 \text{ j-h}$$
 
-$$CPI = \frac{1\,346}{1\,436} = 0{,}94$$
+$$CPI = \frac{1\,506}{1\,596} = 0{,}94$$
 
 ✓ Le surcoût vient du hardware (700/610 = 1,15 de taux de dépense) ; le lot logiciel, lui, consomme sa capacité exacte (40 points par sprint, ni plus ni moins) — c'est la marque d'une mesure DoD, pas d'une estimation.
 
-**Étape 2 — Prévoir la fin par la vélocité.** Backlog restant : 210 points ; vélocité moyenne sur 6 sprints : 40 points, écart-type 5. Sprints nécessaires :
+**Étape 2 — Prévoir la fin par la vélocité.** Backlog restant : 210 points ; vélocité moyenne sur 7 sprints : 40 points, écart-type 5. Sprints nécessaires :
 
 $$N = \frac{210}{40} = 5{,}25 \to 6 \text{ sprints}$$
 
 Mais 6 sprints après le sprint 7 = sprint 13 : **un sprint de trop**. La release map impose R3 au sprint 12. L'écart : $210 - 5 \times 40 = 10$ points, soit un quart de sprint (dessin 4).
 
-**Étape 3 — Trancher à la bonne table.** À la sprint review du sprint 7, le product owner re-priorise le backlog : 34 points de « nice to have » passent au périmètre du post-lancement, 24 points réévalués à la baisse après refactorisation. Le backlog restant tombe à 152 points — soit 3,8 sprints au rythme de 40 : la R3 du sprint 12 tient avec 2 sprints de marge. La règle des 20 % est respectée : 58 points re-triés sur 210, soit 28 %. ✓
+**Étape 3 — Trancher à la bonne table.** À la sprint review du sprint 7, le product owner re-priorise le backlog : 34 points de « nice to have » passent au périmètre du post-lancement, 24 points réévalués à la baisse après refactorisation. Le backlog restant tombe à 152 points — soit 3,8 sprints au rythme de 40 : la R3 du sprint 12 tient avec 1,2 sprint de marge sur les 5 disponibles. La règle des 20 % est respectée : 58 points re-triés sur 210, soit 28 %. ✓
 
-**Étape 4 — Mettre à jour l'EVM avec la décision.** La sortie des 34 points du périmètre retire 136 j-h du BAC. Le comité de pilotage, lui, ne touche ni aux jalons ni au budget : le CPI de 0,94 reste dans la tolérance ±10 % fixée au cadrage. Deux tables, deux décisions, zéro conflit (dessin 3).
+**Étape 4 — Mettre à jour l'EVM avec la décision.** La sortie des 34 points du périmètre retire $34 / 40 \times 16 \times 8 \approx 109$ j-h du BAC. Le comité de pilotage, lui, ne touche ni aux jalons ni au budget : le CPI de 0,94 reste dans la tolérance ±10 % fixée au cadrage. Deux tables, deux décisions, zéro conflit (dessin 3).
 
 Prévision de fin par simulation de vélocité :
 
@@ -142,9 +142,9 @@ print(f"P(tenir la release du sprint 12) = {100 * ok / essais:.0f} %")
 print(f"Sans re-négociation, sprints nécessaires : {restant / V:.2f} → sprint {7 + restant / V:.1f}")
 ```
 
-Le programme affiche une probabilité d'environ 45 % de tenir la release avant re-négociation — un pile ou face, pas un plan — et 5,25 sprints nécessaires au lieu des 5 disponibles. Après la re-négociation (restant 152), la même simulation donne environ 99 % : la décision de contenu vaut plus que tous les plans de charge. C'est l'argument chiffré à porter au comité si l'on veut éviter le décret « l'équipe fera des heures ».
+Le programme affiche une probabilité d'environ 19 % de tenir la release avant re-négociation — moins d'une chance sur cinq, pas un plan — et 5,25 sprints nécessaires au lieu des 5 disponibles. Après la re-négociation (restant 152), la même simulation donne pratiquement 100 % : la décision de contenu vaut plus que tous les plans de charge. C'est l'argument chiffré à porter au comité si l'on veut éviter le décret « l'équipe fera des heures ».
 
-**Sur le graphe.** La droite grise de capacité cumulée (40 points par sprint) croise la ligne bleue du backlog restant (210 points au sprint 7, décroissant) au sprint 12,25 — hors fenêtre. La ligne verte du backlog re-négocié (152 points) croise la même droite au sprint 10,8 : la R3 tient avec deux sprints d'avance. Le calcul vérifie la lecture : $210/40 = 5{,}25$ et $152/40 = 3{,}8$. ✓
+**Sur le graphe.** La droite grise de capacité cumulée (40 points par sprint à partir du sprint 7) atteint la ligne bleue du backlog restant (210 points) au sprint 12,25 — hors fenêtre. La ligne verte du backlog re-négocié (152 points) est atteinte dès le sprint 10,8 : la R3 tient avec plus d'un sprint d'avance (1,2 sprint). Le calcul vérifie la lecture : $210/40 = 5{,}25$ et $152/40 = 3{,}8$. ✓
 
 ![Graphe exact : points de backlog restants contre capacité cumulée des sprints 8 à 12 ; la droite de capacité croise le backlog initial de 210 points au sprint 12,3, hors release imposée, et le backlog re-négocié de 152 points dès le sprint 10,8, avec la zone de confiance à plus ou moins un écart-type de vélocité](img/hybrides-prevision.svg)
 
@@ -152,9 +152,9 @@ Le programme affiche une probabilité d'environ 45 % de tenir la release avant r
 
 > **Piège classique** : le Water-Scrum-Fall de nom. Le cadrage fige le backlog à 100 %, douze sprints l'exécutent sans re-négociation, et la revue finale découvre ce que le marché a changé depuis janvier — exactement l'échec que Scrum devait prévenir, avec une cérémonie agile en plus. Contre-exemple chiffré : re-priorisation de 3 % des points à R2 chez un concurrent, 210 points dont 180 devenus sans objet à la fin. Détection : mesurer la part des points re-triés à chaque release map — sous 5 %, l'agile est décoratif.
 
-> **Piège n°2** : le double reporting. L'équipe agile tient son board **et** remplit un Gantt prédictif de détail pour le comité : deux sources de vérité, qui divergent dès le premier sprint difficile — et le pourcentage « déclaré » finit par remplacer les points. Chiffre : 230 points livrés (72 % du lot) contre « 85 % avancement » déclaré au même jour. Détection : recalculer l'avancement déclaré depuis les points au DoD ; un écart > 5 points de pourcentage signe le double livre.
+> **Piège n°2** : le double reporting. L'équipe agile tient son board **et** remplit un Gantt prédictif de détail pour le comité : deux sources de vérité, qui divergent dès le premier sprint difficile — et le pourcentage « déclaré » finit par remplacer les points. Chiffre : 280 points livrés (57 % du lot) contre « 85 % avancement » déclaré au même jour. Détection : recalculer l'avancement déclaré depuis les points au DoD ; un écart > 5 points de pourcentage signe le double livre.
 
-> **Piège n°3** : l'agile en vase clos. L'équipe Scrum ignore le budget consolidé : personne ne lui dit que le CPI global est à 0,94 parce que le hardware surconsomme, et à la fin l'organisation découvre un dépassement que chaque acteur jugeait « pas de son ressort ». Chiffre : 1 436 j-h dépensés pour 1 346 acquises — 90 j-h, soit 9 j-h de dérive par mois, invisibles si l'on ne lit que les sprints. Détection : le CPI consolidé est-il présenté à la sprint review, même en une diapositive ? Sinon, les mondes ne communiquent pas.
+> **Piège n°3** : l'agile en vase clos. L'équipe Scrum ignore le budget consolidé : personne ne lui dit que le CPI global est à 0,94 parce que le hardware surconsomme, et à la fin l'organisation découvre un dépassement que chaque acteur jugeait « pas de son ressort ». Chiffre : 1 596 j-h dépensés pour 1 506 acquises — 90 j-h, soit 9 j-h de dérive par mois, invisibles si l'on ne lit que les sprints. Détection : le CPI consolidé est-il présenté à la sprint review, même en une diapositive ? Sinon, les mondes ne communiquent pas.
 
 # Exercices corrigés
 
@@ -172,11 +172,11 @@ L'équipe Aster a un backlog restant de 168 points, une vélocité moyenne de 42
 
 1. Capacité : $42 \times 4 = 168$ points — égale au restant : probabilité d'exactement 50 % (dispersion symétrique autour de la moyenne). ✗
 2. $N = 168 / 42 = 4{,}0$ sprints au rythme moyen — mais la variabilité ($\sigma = 6$) fait qu'un sprint lent à 36 points suffit à casser la release.
-3. Pour viser 95 %, il faut une marge d'un écart-type de capacité sur 4 sprints : $4 \times 6 = 24$ points. Cible : $168 - 24 = 144$ points — sortir 24 points du périmètre (dessin 5).
+3. Sur 4 sprints, les écarts des sprints se compensent en partie, comme les variances du PERT : l'écart-type de la capacité cumulée vaut $6 \times \sqrt{4} = 12$ points. Pour 95 %, la capacité doit dépasser le restant avec une marge de $1{,}645 \times 12 \approx 20$ points. Cible : $168 - 20 = 148$ points — sortir au moins 20 points du périmètre. La règle prudente « un écart-type par sprint » ($4 \times 6 = 24$ points, cible 144) donne environ 98 % (dessin 5).
 
-![Exercice 1 : capacité cumulée de 4 sprints à 42 points égale au backlog de 168 points, probabilité 50 pour cent, et la cible à 144 points qui donne la marge d'un écart-type pour viser 95 pour cent](img/hybrides-ex1-prevision.svg)
+![Exercice 1 : capacité cumulée de 4 sprints à 42 points égale au backlog de 168 points, probabilité 50 pour cent, la cible à 148 points pour 95 pour cent et la cible prudente à 144 points pour 98 pour cent](img/hybrides-ex1-prevision.svg)
 
-**Sur le graphe.** La ligne du backlog (168) coïncide avec la capacité moyenne (168) : la croisée se joue sur la dispersion, visible par la bande orange (±σ par sprint). La ligne verte de la cible (144) laisse la bande orange passer entièrement au-dessus : c'est la lecture graphique des 95 %. Vérification : $4 \times (42 - 6) = 144$. ✓
+**Sur le graphe.** La courbe en cloche est la loi de la capacité cumulée sur 4 sprints, centrée sur 168 avec un écart-type de 12. Le backlog de 168 la coupe en son milieu : une chance sur deux. Sous la cible de 148 il ne reste que 5 % de la courbe, sous la cible prudente de 144 environ 2 %. Vérification : $(168 - 148) / 12 = 1{,}67$ et $(168 - 144) / 12 = 2{,}0$ écarts-types. ✓
 
 ## Exercice 2 — Choisir le mode de pilotage par lot
 
@@ -198,7 +198,7 @@ Le programme Valram+ comprend six lots. Pour chacun, dire prédictif ou agile, a
 
 ## Exercice 3 — Re-négocier la release map à mi-parcours (exercice pivot : décision)
 
-Au sprint 8, le fournisseur du matériel annonce 6 semaines de retard sur l'électronique de production. La R3 est prévue au sprint 12, l'application dépend du matériel pour les tests d'intégration finaux ; l'équipe logicielle a 3 sprints de travail non bloqué dans le backlog. Le commercial demande de « tenir la date quand même ». Que décidez-vous ? (dessin 7)
+Au sprint 8, le fournisseur du matériel annonce 12 semaines de retard sur l'électronique de production. La R3 est prévue au sprint 12, l'application dépend du matériel pour les tests d'intégration finaux ; l'équipe logicielle a 3 sprints de travail non bloqué dans le backlog. Le commercial demande de « tenir la date quand même ». Que décidez-vous ? (dessin 7)
 
 1. Chiffrer l'impact du retard sur la chaîne des dépendances.
 2. Évaluer les trois options : glisser la R3, remplir les sprints de travail non bloqué, décomposer la R3.
@@ -206,13 +206,13 @@ Au sprint 8, le fournisseur du matériel annonce 6 semaines de retard sur l'éle
 
 **Solution complète.**
 
-1. Le retard hardware de 6 semaines = 3 sprints. Les tests d'intégration finaux attendent le matériel : la R3 glisse mécaniquement de 3 sprints **si rien ne change** — à sprint 12 + 3 = sprint 15. ✓
+1. Le retard hardware de 12 semaines = 3 sprints de 4 semaines. Les tests d'intégration finaux attendent le matériel : la R3 glisse mécaniquement de 3 sprints **si rien ne change** — à sprint 12 + 3 = sprint 15. ✓
 2. Option glisser : honnête mais coûte le lancement (concurrence). Option « remplir » : 3 sprints non bloqués = 120 points de capacité — le backlog post-lancement en contient 145 : on peut avancer beaucoup, mais la dépendance d'intégration finale reste. Option décomposer : la R3 devient R3a (application complète, tests sur matériel de développement, sprint 12) et R3b (qualification de production, sprint 15) — la date commerciale porte sur R3a. ✓
 3. Décision conforme : **décomposer**. Le contenu de R3a est déterminé en sprint review (table de contenu) : les 120 points non bloqués y passent, la story « tests sur matériel de production » est explicitement hors périmètre R3a. Le comité de pilotage (table de cadre) valide la nouvelle release map, l'annonce au client et le report de la qualification. Le commercial tient la date d'application ; le client découvre la qualification reportée en transparence, avec le plan de rattrapage. ✓
 
 ![Exercice 3 : la release R3 décomposée en R3a au sprint 12 avec le contenu non bloqué et R3b au sprint 15 avec la qualification sur matériel de production, la flèche du retard hardware de 3 sprints et les 120 points de capacité récupérés](img/hybrides-ex3-decision.svg)
 
-**Sur le graphe.** Le retard (flèche orange, 3 sprints) frappe la ligne de qualification, pas celle de l'application : la décomposition sépare les deux flèches. La vérification chiffrée : $12 + 3 = 15$ sprints pour la qualification, mais R3a tient au sprint 12 car les 120 points non bloqués couvrent $3 \times 40$ points de travail — le backlog re-trié à 152 points au sprint 7 moins les points livrés sprints 8 à 10. ✓ Ce que l'exercice montre : dans l'hybride, une menace sur le cadre se traite à la table du cadre, une opportunité de contenu se traite à la table du contenu — confondre les deux tables est la seule vraie faute.
+**Sur le graphe.** Le retard (flèche orange, 3 sprints) frappe la ligne de qualification, pas celle de l'application : la décomposition sépare les deux lignes. La vérification chiffrée : $12 + 3 = 15$ sprints pour la qualification, mais R3a tient au sprint 12 car les 120 points non bloqués couvrent $3 \times 40$ points de travail — le backlog re-trié à 152 points au sprint 7 moins les points livrés sprints 8 à 10. ✓ Ce que l'exercice montre : dans l'hybride, une menace sur le cadre se traite à la table du cadre, une opportunité de contenu se traite à la table du contenu — confondre les deux tables est la seule vraie faute.
 
 # Ce qu'il faut retenir
 

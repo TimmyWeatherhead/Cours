@@ -1,15 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">
-  <title>Frise des dix mois : R3 évité (m2), R1 transféré (m3), R4 déclenché (m5, 12 k€), R2 clos (m6), R6 monte (m7), surcoût acier (m9), réception (m10)</title>
-  <rect x="5" y="5" width="910" height="320" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370">
+  <title>Frise des dix mois : R3 évité (m2), R1 transféré (m3), nouveau risque (m4), R4 déclenché (m5, 12 k€), R2 clos (m6), R6 monte (m7), surcoût acier 18 k€ (m9), réception (m10)</title>
+  <rect x="5" y="5" width="910" height="360" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Suivi — les dix mois du chantier, événement par événement</text>
 
   <!-- Axe temporel : mois 1..10 -> x = 100 + (m-1)*80 -->
   <line x1="80" y1="190" x2="840" y2="190" stroke="#374151" stroke-width="2"/>
-  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
-    <text x="100" y="214">m1</text><text x="180" y="214">m2</text><text x="260" y="214">m3</text><text x="340" y="214">m4</text>
-    <text x="420" y="214">m5</text><text x="500" y="214">m6</text><text x="580" y="214">m7</text><text x="660" y="214">m8</text>
-    <text x="740" y="214">m9</text><text x="820" y="214">m10</text>
-  </g>
   <g stroke="#9ca3af" stroke-width="1">
     <line x1="180" y1="187" x2="180" y2="193"/><line x1="260" y1="187" x2="260" y2="193"/><line x1="340" y1="187" x2="340" y2="193"/>
     <line x1="420" y1="187" x2="420" y2="193"/><line x1="500" y1="187" x2="500" y2="193"/><line x1="580" y1="187" x2="580" y2="193"/>
@@ -26,8 +21,13 @@
     <!-- m3 bas : R1 transfere -->
     <line x1="260" y1="190" x2="260" y2="250" stroke="#059669" stroke-width="2"/>
     <circle cx="260" cy="250" r="6" fill="#059669"/>
-    <text x="260" y="274" fill="#059669" text-anchor="middle" font-weight="bold">R1 transféré (garantie)</text>
-    <text x="260" y="292" fill="#6b7280" text-anchor="middle">prime 12 k€, franchise 8 k€</text>
+    <text x="268" y="274" fill="#059669" text-anchor="end" font-weight="bold">R1 transféré (garantie)</text>
+    <text x="268" y="292" fill="#6b7280" text-anchor="end">prime 12 k€, franchise 8 k€</text>
+    <!-- m4 bas, niveau 2 : nouveau risque -->
+    <line x1="340" y1="190" x2="340" y2="300" stroke="#7c3aed" stroke-width="2"/>
+    <circle cx="340" cy="300" r="6" fill="#7c3aed"/>
+    <text x="340" y="324" fill="#7c3aed" text-anchor="middle" font-weight="bold">nouveau risque : transporteurs</text>
+    <text x="340" y="342" fill="#6b7280" text-anchor="middle">EMV 9 k€ ajouté au registre</text>
     <!-- m5 haut : R4 declenche -->
     <line x1="420" y1="190" x2="420" y2="120" stroke="#ea580c" stroke-width="2"/>
     <circle cx="420" cy="120" r="6" fill="#ea580c"/>
@@ -45,13 +45,19 @@
     <!-- m9 bas : surcout acier -->
     <line x1="740" y1="190" x2="740" y2="250" stroke="#dc2626" stroke-width="2"/>
     <circle cx="740" cy="250" r="6" fill="#dc2626"/>
-    <text x="740" y="274" fill="#dc2626" text-anchor="middle" font-weight="bold">surcoût acier commandé ferme</text>
-    <text x="740" y="292" fill="#6b7280" text-anchor="middle">partiellement couvert par le blocage</text>
+    <text x="740" y="274" fill="#dc2626" text-anchor="middle" font-weight="bold">surcoût acier (R6)</text>
+    <text x="740" y="292" fill="#6b7280" text-anchor="middle">18 k€ payés sur la réserve</text>
     <!-- m10 haut : reception -->
     <line x1="820" y1="190" x2="820" y2="120" stroke="#2563eb" stroke-width="2"/>
     <circle cx="820" cy="120" r="6" fill="#2563eb"/>
     <text x="820" y="86" fill="#2563eb" text-anchor="middle" font-weight="bold">réception</text>
     <text x="820" y="104" fill="#6b7280" text-anchor="middle">9 risques clos sur 9</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">
+    <text x="100" y="214">m1</text><text x="180" y="214">m2</text><text x="260" y="214">m3</text><text x="340" y="214">m4</text>
+    <text x="420" y="214">m5</text><text x="500" y="214">m6</text><text x="580" y="214">m7</text><text x="660" y="214">m8</text>
+    <text x="740" y="214">m9</text><text x="820" y="214">m10</text>
   </g>
 
   <!-- Frise mois 1 -->

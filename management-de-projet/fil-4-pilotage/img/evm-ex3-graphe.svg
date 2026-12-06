@@ -17,7 +17,7 @@
   <line x1="130" y1="140" x2="640" y2="140" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5"/>
   <!-- cadre et axes -->
   <rect x="130" y="90" width="510" height="300" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
-  <text x="98" y="242" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">SPI</text>
+  <text x="62" y="242" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle" transform="rotate(-90 62 242)">SPI</text>
   <text x="385" y="438" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">CPI</text>
   <!-- étiquettes de zones -->
   <text x="340" y="120" font-size="12.5" fill="#b45309" text-anchor="middle">coût seul</text>

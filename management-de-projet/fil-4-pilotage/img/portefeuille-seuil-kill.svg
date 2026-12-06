@@ -31,7 +31,7 @@
 
   <!-- EAC -->
   <line x1="549" y1="172" x2="549" y2="182" stroke="#ea580c" stroke-width="2"/>
-  <text class="t h b" x="549" y="200" text-anchor="middle" fill="#b45309">EAC = 1 240 k€</text>
+  <text class="t h b" x="549" y="200" text-anchor="end" fill="#b45309">EAC = 1 240 k€</text>
 
   <!-- soldes futurs -->
   <path d="M560,140 Q600,120 594,128" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
@@ -56,5 +56,5 @@
   <text class="s h" x="615" y="414">(arrêter) : même écart de 410 k€, car les</text>
   <text class="s h" x="615" y="432">380 k€ passés s'annulent dans la comparaison.</text>
 
-  <text class="t h b" x="290" y="452" text-anchor="middle" fill="#1f2937">Décision : arrêter S. Les 380 k€ sont perdus dans les deux scénarios : seuls les flux futurs comptent.</text>
+  <text class="t h b" x="40" y="452" fill="#1f2937">Décision : arrêter S. Les 380 k€ sont perdus dans les deux scénarios : seuls les flux futurs comptent.</text>
 </svg>

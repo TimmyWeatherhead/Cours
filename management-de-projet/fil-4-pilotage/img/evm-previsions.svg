@@ -1,57 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
-  <title>Projection du coût réel jusqu'à l'EAC : EAC = 522 k€ contre BAC = 480 k€, ETC = 300 k€</title>
-  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">1. Prolonger la dépense jusqu'à l'arrivée : EAC et ETC</text>
-  <!-- grille -->
-  <line x1="90" y1="390" x2="860" y2="390" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="90" y1="329" x2="860" y2="329" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="90" y1="269" x2="860" y2="269" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="90" y1="208" x2="860" y2="208" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="90" y1="147" x2="860" y2="147" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="90" y1="86" x2="860" y2="86" stroke="#e5e7eb" stroke-width="1"/>
-  <text x="84" y="394" font-size="12" fill="#6b7280" text-anchor="end">0</text>
-  <text x="84" y="333" font-size="12" fill="#6b7280" text-anchor="end">100</text>
-  <text x="84" y="273" font-size="12" fill="#6b7280" text-anchor="end">200</text>
-  <text x="84" y="212" font-size="12" fill="#6b7280" text-anchor="end">300</text>
-  <text x="84" y="151" font-size="12" fill="#6b7280" text-anchor="end">400</text>
-  <text x="84" y="90" font-size="12" fill="#6b7280" text-anchor="end">500</text>
-  <line x1="90" y1="60" x2="90" y2="390" stroke="#9ca3af" stroke-width="1.5"/>
-  <line x1="90" y1="390" x2="860" y2="390" stroke="#9ca3af" stroke-width="1.5"/>
-  <text x="90" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M0</text>
-  <text x="186" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M1</text>
-  <text x="283" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M2</text>
-  <text x="379" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M3</text>
-  <text x="475" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M4</text>
-  <text x="571" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M5</text>
-  <text x="668" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M6</text>
-  <text x="764" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M7</text>
-  <text x="860" y="412" font-size="12" fill="#6b7280" text-anchor="middle">M8</text>
-  <!-- BAC -->
-  <line x1="90" y1="99" x2="860" y2="99" stroke="#059669" stroke-width="2"/>
-  <text x="855" y="92" font-size="13" font-weight="bold" fill="#059669" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">BAC = 480 k€</text>
-  <!-- PV prévu -->
-  <polyline points="90,390 186,366 283,332 379,290 475,244 571,199 668,156 764,123 860,99" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="7 5"/>
-  <text x="600" y="150" font-size="12" fill="#2563eb" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">PV prévu</text>
-  <!-- AC réalisé -->
-  <polyline points="90,390 186,368 283,335 379,298 475,255" fill="none" stroke="#ea580c" stroke-width="3"/>
-  <circle cx="186" cy="368" r="4" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <circle cx="283" cy="335" r="4" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <circle cx="379" cy="298" r="4" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <circle cx="475" cy="255" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <!-- projection -->
-  <line x1="475" y1="255" x2="860" y2="73" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 5"/>
-  <circle cx="860" cy="73" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="856" y="64" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EAC ≈ 522 k€</text>
-  <!-- date de pointage -->
-  <line x1="475" y1="60" x2="475" y2="390" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="481" y="70" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">pointage M4</text>
-  <!-- ETC -->
-  <text x="600" y="225" font-size="12.5" font-weight="bold" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">ETC = 300 k€</text>
-  <path d="M 602 212 Q 612 204 620 192" fill="none" stroke="#6b7280" stroke-width="1.5"/>
-  <!-- dépassement -->
-  <line x1="866" y1="73" x2="866" y2="99" stroke="#b91c1c" stroke-width="2"/>
-  <line x1="862" y1="73" x2="870" y2="73" stroke="#b91c1c" stroke-width="2"/>
-  <line x1="862" y1="99" x2="870" y2="99" stroke="#b91c1c" stroke-width="2"/>
-  <text x="872" y="90" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">+42</text>
-  <text x="30" y="425" font-size="12" fill="#374151">Hypothèse : le rendement constaté (CPI = 0,92) ne s'améliore pas — l'EAC prolonge la dépense réelle jusqu'à la fin.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+  <title>Projection du coût réel : AC 222 k€ au mois 4 prolongé à rendement constant jusqu'à l'EAC de 522 k€, BAC 480 k€, ETC 300 k€</title>
+  <rect x="5" y="5" width="910" height="470" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30.0" y="32.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="start">1. Prolonger la dépense jusqu'à l'arrivée : EAC et ETC</text>
+  <line x1="90.0" y1="390.0" x2="870.0" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="394.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">0</text>
+  <line x1="90.0" y1="330.0" x2="870.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="334.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">100</text>
+  <line x1="90.0" y1="270.0" x2="870.0" y2="270.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="274.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">200</text>
+  <line x1="90.0" y1="210.0" x2="870.0" y2="210.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="214.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">300</text>
+  <line x1="90.0" y1="150.0" x2="870.0" y2="150.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="154.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">400</text>
+  <line x1="90.0" y1="90.0" x2="870.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="84.0" y="94.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">500</text>
+  <text x="90.0" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M0</text>
+  <text x="187.5" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M1</text>
+  <text x="285.0" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M2</text>
+  <text x="382.5" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M3</text>
+  <text x="480.0" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M4</text>
+  <text x="577.5" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M5</text>
+  <text x="675.0" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M6</text>
+  <text x="772.5" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M7</text>
+  <text x="870.0" y="410.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">M8</text>
+  <line x1="90.0" y1="390.0" x2="870.0" y2="390.0" stroke="#374151" stroke-width="2"/>
+  <line x1="90.0" y1="54.0" x2="90.0" y2="390.0" stroke="#374151" stroke-width="1.5"/>
+  <line x1="480.0" y1="54.0" x2="480.0" y2="390.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="486.0" y="66.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="start">pointage M4</text>
+  <line x1="90.0" y1="102.0" x2="870.0" y2="102.0" stroke="#059669" stroke-width="2"/>
+  <text x="98.0" y="96.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">BAC = 480 k€ (budget)</text>
+  <polyline points="90.0,390.0 187.5,366.0 285.0,333.0 382.5,291.0 480.0,246.0 577.5,201.0 675.0,159.0 772.5,126.0 870.0,102.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="685.0" y="183.0" font-family="Arial, sans-serif" font-size="12" fill="#2563eb" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">PV prévu</text>
+  <polyline points="90.0,390.0 187.5,368.4 285.0,336.0 382.5,298.8 480.0,256.8" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="90.0" cy="390.0" r="4" fill="#ea580c"/>
+  <circle cx="187.5" cy="368.4" r="4" fill="#ea580c"/>
+  <circle cx="285.0" cy="336.0" r="4" fill="#ea580c"/>
+  <circle cx="382.5" cy="298.8" r="4" fill="#ea580c"/>
+  <circle cx="480.0" cy="256.8" r="4" fill="#ea580c"/>
+  <polyline points="480.0,256.8 577.5,200.6 675.0,148.1 772.5,106.8 870.0,76.8" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="870.0" cy="76.8" r="6" fill="#ea580c"/>
+  <text x="860.0" y="70.8" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">EAC = 480 / 0,92 ≈ 522 k€</text>
+  <line x1="882.0" y1="76.8" x2="882.0" y2="102.0" stroke="#dc2626" stroke-width="2"/>
+  <text x="886.0" y="93.4" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="start">+42</text>
+  <line x1="430.0" y1="256.8" x2="430.0" y2="76.8" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="424.0" y1="76.8" x2="436.0" y2="76.8" stroke="#7c3aed" stroke-width="1.5"/>
+  <line x1="424.0" y1="256.8" x2="436.0" y2="256.8" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="422.0" y="150.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">ETC = 522 − 222</text>
+  <text x="422.0" y="166.0" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">= 300 k€ restant à dépenser</text>
+  <text x="488.0" y="274.8" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">AC = 222</text>
+  <text x="30.0" y="452.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="start">Hypothèse : le rendement constaté (CPI = 0,92) ne s'améliore pas ; les 276 k€ de travail restant coûteront 276 / 0,92 = 300 k€.</text>
 </svg>
