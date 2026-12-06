@@ -60,7 +60,7 @@ $$d = v \times t \qquad t = \frac{d}{v}$$
 **Ce que cela représente.**
 
 - **Données.** Un mouvement uniforme : la vitesse garde la même valeur.
-- **Résultat.** La distance parcourue est **proportionnelle** à la durée ; la vitesse est le coefficient de proportionnalité. À 0,3 m/s, l'objet parcourt 3 m en 10 s.
+- **Résultat.** $d = v \times t$ : la distance est **proportionnelle** à la durée. À 0,3 m/s, $d = 0{,}3 \times 10 = 3$ m en 10 s.
 - **Interprétation.** Le graphique de la distance en fonction du temps est une droite qui passe par l'origine ; un objet deux fois plus rapide donne une droite deux fois plus pentue.
 
 ![Distance en fonction du temps pour un mouvement uniforme : d = 0,3 t, droite passant par l'origine ; en 10 s, 3 m ; à 0,6 m/s la droite est deux fois plus pentue](img/mvt-dt.svg)
@@ -74,8 +74,8 @@ $$1 \text{ m/s} = 3{,}6 \text{ km/h}$$
 **Ce que cela représente.**
 
 - **Données.** Une vitesse exprimée en m/s ou en km/h, avec 1 h = 3600 s et 1 km = 1000 m.
-- **Méthode.** En 1 h, un objet à 1 m/s parcourt 3600 m, soit 3,6 km : 1 m/s = 3,6 km/h.
-- **Résultat.** Pour passer des m/s aux km/h, on multiplie par 3,6 ; pour passer des km/h aux m/s, on divise par 3,6.
+- **Méthode.** En 1 h, soit 3600 s, un objet à 1 m/s parcourt 3600 m, soit 3,6 km : $1 \text{ m/s} = 3{,}6 \text{ km/h}$.
+- **Résultat.** $v_{\text{km/h}} = 3{,}6 \times v_{\text{m/s}}$ et $v_{\text{m/s}} = v_{\text{km/h}} / 3{,}6$.
 - **Interprétation.** Une vitesse en km/h est toujours un nombre plus grand que la même vitesse en m/s.
 
 | Symbole | Signification | Exemple à l'atelier |

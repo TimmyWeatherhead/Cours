@@ -72,8 +72,8 @@ L'approximation est d'autant meilleure que $\Delta t$ est petit. En Première, l
 **Ce que cela représente.**
 
 - **Données.** Un chariot dont la position vaut $x(t) = 0{,}2\,t^2$, en mètres.
-- **Méthode.** On calcule la pente de la corde sur des intervalles de plus en plus courts autour de 2 s.
-- **Résultat.** Entre 1 s et 2 s, la corde a une pente de 0,6 m/s ; sur 0,2 s autour de 2 s, on trouve 0,80 m/s.
+- **Méthode.** Pente de la corde : $v_{\text{moy}} = \Delta x / \Delta t$, sur des intervalles de plus en plus courts autour de 2 s.
+- **Résultat.** Entre 1 s et 2 s, $v_{\text{moy}} = 0{,}6$ m/s ; sur 0,2 s autour de 2 s, $v_{\text{moy}} = 0{,}80$ m/s.
 - **Interprétation.** La corde est alors presque confondue avec la tangente : 0,80 m/s est la vitesse instantanée à 2 s.
 
 ![Courbe x(t) = 0,2 t² : corde entre 1 s et 2 s de pente 0,6 m/s ; tangente en 2 s de pente 0,8 m/s ; avec Δt = 0,2 s, la vitesse moyenne vaut déjà 0,80 m/s](img/vit-corde.svg)
@@ -85,8 +85,8 @@ $$\vec{v}_i \approx \frac{\overrightarrow{M_i M_{i+1}}}{\Delta t} \qquad \Delta\
 **Ce que cela représente.**
 
 - **Données.** Deux positions successives $M_i$ et $M_{i+1}$, séparées par la durée $\Delta t$.
-- **Méthode.** On divise le déplacement $\overrightarrow{M_i M_{i+1}}$ par $\Delta t$ ; pour $\Delta\vec{v}$, on place les deux vecteurs vitesse à partir d'un même point.
-- **Résultat.** Le vecteur vitesse a la direction et le sens du déplacement ; $\Delta\vec{v}$ va de l'extrémité de $\vec{v}_i$ à celle de $\vec{v}_{i+1}$.
+- **Méthode.** $\vec{v}_i = \overrightarrow{M_i M_{i+1}} / \Delta t$ et $\Delta\vec{v} = \vec{v}_{i+1} - \vec{v}_i$, construit à partir d'un même point.
+- **Résultat.** $\vec{v}_i$ a la direction et le sens du déplacement, et pour valeur $v_i = M_i M_{i+1} / \Delta t$.
 - **Interprétation.** Si $\Delta\vec{v}$ n'est pas nul, le mouvement n'est pas rectiligne uniforme.
 
 | Symbole | Signification | Exemple à l'atelier |
