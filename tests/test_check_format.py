@@ -212,6 +212,7 @@ Une entrée par mot.
 
 - apprise en : Première
 - 3ème : La pente d'une courbe.
+- source : ISO 80000-2:2019, article 2-11.11
 """
 
 
@@ -754,8 +755,13 @@ class TestReading(BaseTest):
 
     def test_glossary_line_without_key(self):
         """Ligne de liste du glossaire sans « clé : valeur »."""
-        glossary = GLOSSARY.replace('- source : ISO 80000-2:2019', '- source ISO 80000-2')
+        glossary = GLOSSARY.replace("- 3ème : L'aire sous une courbe.", "- 3ème L'aire sous une courbe.")
         self.assertOnly(self.check(glossary=glossary), 'glossaire-ligne')
+
+    def test_glossary_entry_without_source(self):
+        """Mot du glossaire sans la norme qui le définit (ligne « source »)."""
+        glossary = GLOSSARY.replace('- source : ISO 80000-2:2019, article 2-11.11\n', '')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-source')
 
     def test_deep_section_with_title(self):
         """Section « Approfondissement : titre » acceptée."""
