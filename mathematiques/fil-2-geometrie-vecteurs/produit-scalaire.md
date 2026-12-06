@@ -190,6 +190,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Données.** $\vec{u}(1 \,; 2)$, $\vec{v}(3 \,; 1)$, $\vec{a}(2 \,; 5)$, $\vec{b}(5 \,; -2)$ dans une base orthonormée.
 
+**Raisonnement.** Démonstration directe : le produit scalaire en coordonnées et les normes donnent le cosinus de l'angle ; un produit scalaire nul prouve l'orthogonalité.
+
 On calcule le produit scalaire avec les coordonnées :
 
 $$\vec{u} \cdot \vec{v} = 1 \times 3 + 2 \times 1 = 5$$
@@ -254,6 +256,8 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 ::: demonstration
 
 **Données.** $AB = 6$ dm, $AC = 7$ dm, $BC = 10$ dm.
+
+**Raisonnement.** Démonstration directe : la formule d'Al-Kashi, résolue pour $\cos\widehat{A}$, puis son cas particulier, le théorème de Pythagore.
 
 On écrit la formule d'Al-Kashi dans le triangle $ABC$ :
 
@@ -332,6 +336,8 @@ print(f"cos A = {cos_A:.3f} ; A = {degrees(acos(cos_A)):.1f}° ; BC pour 90° : 
 ::: demonstration
 
 **Données.** $\vec{F} = (300 \,; -100)$ N ; $\vec{e} = (0{,}8 \,; 0{,}6)$, de norme 1 ; frottements 120 N ; vitesse 0,2 m/s ; moteur de 80 W ; sécurité 2.
+
+**Raisonnement.** Démonstration directe : le produit scalaire avec un vecteur unitaire donne la composante d'avance, puis Pythagore la composante perpendiculaire.
 
 Comme $\lVert\vec{e}\rVert = 1$, la composante d'avance est le produit scalaire :
 

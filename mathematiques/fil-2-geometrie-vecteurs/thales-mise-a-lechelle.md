@@ -184,6 +184,8 @@ Dans le triangle $ABC$, $AB = 7{,}5$ cm, $AC = 9$ cm et $BC = 6$ cm. Le point $M
 
 **Données.** $M \in [AB]$, $N \in [AC]$, $(MN) \parallel (BC)$ ; $AB = 7{,}5$, $AC = 9$, $BC = 6$, $AM = 3$ (en cm).
 
+**Raisonnement.** Démonstration directe : le théorème de Thalès donne le coefficient de réduction, puis l'égalité des produits en croix teste la réciproque.
+
 On applique le théorème de Thalès dans le triangle $ABC$ :
 
 $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$$
@@ -251,6 +253,8 @@ $$\frac{h}{4} = \frac{6 - x}{6}$$
 ::: demonstration
 
 **Données.** Portique de hauteur 4 m ; chariot à 6 m du pied ; point à $x$ m du pied, câble à $h$ m de haut.
+
+**Raisonnement.** Démonstration directe : le théorème de Thalès écrit l'égalité des rapports, puis on isole l'inconnue.
 
 Le montant du portique et la hauteur $h$ sont verticaux, donc parallèles. On applique Thalès dans le triangle de sommet le chariot :
 
@@ -329,6 +333,8 @@ Pour passer de la maquette au réel, le facteur est $k = 4$.
 ::: demonstration
 
 **Données.** Échelle 1:4, donc $k = 4$ de la maquette au réel ; nervure 18 mm ; surface 150 cm² ; maquette de 60 g en résine (1,2 g/cm³) ; aluminium 2,7 g/cm³.
+
+**Raisonnement.** Démonstration directe : un agrandissement de rapport $k$ multiplie les longueurs par $k$, les aires par $k^2$ et les volumes par $k^3$.
 
 Une longueur est multipliée par $k$ :
 

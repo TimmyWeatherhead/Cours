@@ -214,6 +214,8 @@ Une clé de 0,25 m, de centre $O$ (l'axe de la vis est $z$), reçoit une force �
 
 **Données.** $\vec{r} = (0{,}25 \,; 0 \,; 0)$ m ; $\vec{F}_1 = (0 \,; -80 \,; 0)$, $\vec{F}_2 = (0 \,; 0 \,; -80)$, $\vec{F}_3 = (-40 \,; -69{,}28 \,; 0)$ N.
 
+**Raisonnement.** Démonstration directe : le produit vectoriel du bras de levier par chaque force donne son moment, contrôlé par bras × force × sinus.
+
 On écrit le produit vectoriel avec $r_y = r_z = 0$ ; il ne reste que deux composantes :
 
 $$\vec{r} \wedge \vec{F} = (0 \,;\, -r_x F_z \,;\, r_x F_y)$$
@@ -281,6 +283,8 @@ Une potence horizontale est encastrée en $O$ et porte au bout, en $A(0{,}4 \,; 
 ::: demonstration
 
 **Données.** $A(0{,}4 \,; 0 \,; 0)$ m ; $\vec{R} = (0 \,; -500 \,; 0)$ N ; $P(x \,; 0 \,; 0)$.
+
+**Raisonnement.** Démonstration directe : la formule de transport des moments, $\vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{R}$.
 
 On calcule le moment en $O$ ; seule la composante selon $z$ est non nulle :
 
@@ -368,6 +372,8 @@ L'outil exerce $\vec{F}_u = (600 \,; 0 \,; -200)$ N au point $C(0{,}15 \,; 0 \,;
 
 **Données.** $\vec{F}_u = (600 \,; 0 \,; -200)$ N en $C(0{,}15 \,; 0 \,; 0{,}10)$ ; bride $(0 \,; 0 \,; -S)$ en $A(0{,}02 \,; 0 \,; 0{,}10)$ ; arête $E(0{,}2 \,; 0 \,; 0)$ ; sécurité 2.
 
+**Raisonnement.** Démonstration directe : les moments en l'arête de basculement, puis l'inéquation de non-basculement donne le bridage.
+
 On calcule le vecteur de $E$ au point d'application de la coupe :
 
 $$\vec{EC} = (0{,}15 - 0{,}2 \,; 0 \,; 0{,}10) = (-0{,}05 \,; 0 \,; 0{,}10)$$
@@ -392,7 +398,7 @@ Avec la bride en $x = 0{,}19$, le bras de levier devient $0{,}2 - 0{,}19 = 0{,}0
 
 $$S \geq \frac{50}{0{,}01} = 5\,000$$
 
-**Conclusion.** Moment de basculement 50 N·m ; bride en $x = 0{,}02$ : au moins 278 N, réglée à environ 560 N ; en $x = 0{,}19$ : 5 000 N.
+**Conclusion.** Moment de basculement 50 N·m ; bride en $x = 0{,}02$ : au moins 278 N, réglée à environ 560 N ; en $x = 0{,}19$ : au moins 5 000 N, soit 10 000 N avec la sécurité.
 
 :::
 
