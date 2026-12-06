@@ -17,7 +17,13 @@ resume: Les quatre courbes à reconnaître (x², 1/x, √x, x³), puis la parabo
 
 La fonction affine a pour courbe représentative une droite : quand $x$ augmente de 1, $y$ augmente toujours de la même quantité, le coefficient directeur. C'est vrai pour le prix d'une barre au mètre ou pour l'allongement d'un ressort. Mais beaucoup de grandeurs de la mécanique ne se comportent pas ainsi.
 
-Quand une voiture roule deux fois plus vite, son énergie n'est pas multipliée par 2 mais par 4. Quand on double le diamètre d'une fraise, sa vitesse de rotation doit être **divisée** par 2. Quand on double la taille d'une pièce, sa masse est multipliée par 8. Ces dépendances dessinent des **courbes**, et reconnaître la forme de la courbe dit déjà comment la grandeur réagit.
+Toutes les dépendances ne sont pas des droites :
+
+- **Énergie.** Quand une voiture roule deux fois plus vite, son énergie est multipliée par 4, pas par 2.
+- **Fraise.** Quand on double le diamètre d'une fraise, sa vitesse de rotation doit être **divisée** par 2.
+- **Masse.** Quand on double la taille d'une pièce, sa masse est multipliée par 8.
+
+Ces dépendances dessinent des **courbes**, et reconnaître la forme de la courbe dit déjà comment la grandeur réagit.
 
 ## Quatre courbes à reconnaître
 
@@ -45,7 +51,9 @@ Le nombre $a$ décide de l'allure : si $a > 0$, le U s'ouvre vers le haut et la 
 
 ## Le sommet, le meilleur point
 
-Le point le plus bas (ou le plus haut) s'appelle le **sommet**. En conception, c'est souvent la réponse cherchée : la section la plus grande, le coût le plus faible, la hauteur maximale d'un jet. La parabole est **symétrique** par rapport à la droite verticale qui passe par son sommet : deux valeurs de $x$ à égale distance du sommet donnent le même résultat.
+Le point le plus bas (ou le plus haut) s'appelle le **sommet**. En conception, c'est souvent la réponse cherchée : la section la plus grande, le coût le plus faible, la hauteur maximale d'un jet.
+
+La parabole est **symétrique** par rapport à la droite verticale qui passe par son sommet : deux valeurs de $x$ à égale distance du sommet donnent le même résultat.
 
 Près du sommet, la courbe est presque **plate**. Conséquence pratique : s'écarter un peu du meilleur réglage ne coûte presque rien. C'est ce qui rend les tolérances de fabrication possibles.
 
@@ -76,7 +84,12 @@ flowchart TB
 
 Le sens de variation sert à **comparer** sans calculer : si une fonction est croissante sur un intervalle, elle range les images dans le même ordre que les nombres de cet intervalle ; si elle est décroissante, elle inverse l'ordre.
 
-**Ce que cela représente.** Le dessin place les quatre courbes sur les mêmes axes. Elles passent toutes par le point $(1 \,; 1)$, car le carré, l'inverse, la racine et le cube de 1 valent tous 1. À droite de ce point, $x^3$ monte plus vite que $x^2$, qui monte plus vite que $\sqrt{x}$, et $\frac{1}{x}$ redescend vers 0. Le sens de variation se lit directement : une courbe qui monte de gauche à droite garde l'ordre, une courbe qui descend l'inverse. La parabole $x^2$ descend jusqu'en 0 puis remonte ; l'hyperbole $\frac{1}{x}$ a deux branches séparées par l'axe vertical, car $x = 0$ est interdit.
+**Ce que cela représente.**
+
+- **Données.** Les quatre courbes $x^2$, $\dfrac{1}{x}$, $\sqrt{x}$ et $x^3$ sur les mêmes axes.
+- **Méthode.** On remplace $x$ par 1 : $1^2 = 1$, $1/1 = 1$, $\sqrt{1} = 1$ et $1^3 = 1$.
+- **Résultat.** Les quatre courbes passent par $(1 \,; 1)$ ; pour $x > 1$, $\dfrac{1}{x} < \sqrt{x} < x^2 < x^3$.
+- **Interprétation.** Une courbe qui monte garde l'ordre, une courbe qui descend l'inverse. La parabole descend jusqu'en 0 puis remonte ; l'hyperbole a deux branches, car $x = 0$ est interdit.
 
 ![Les quatre fonctions de référence sur les mêmes axes : x² (bleu) descend puis monte, 1/x (orange) en deux branches qui descendent, √x (violet) et x³ (vert) montent ; toutes passent par (1 ; 1)](img/second-degre-reference.svg)
 
@@ -98,11 +111,19 @@ $$\alpha = -\frac{b}{2a} \qquad \beta = f(\alpha)$$
 
 Pourquoi le sommet est-il en $\alpha$ ? Le carré $(x - \alpha)^2$ est toujours positif ou nul, et il vaut 0 seulement pour $x = \alpha$. Si $a > 0$, $f(x)$ vaut donc au moins $\beta$, et l'atteint en $\alpha$ : c'est le minimum. Si $a < 0$, c'est le maximum. Le sommet est le point $S(\alpha \,; \beta)$.
 
-**Ce que cela représente.** Panneau 1 du dessin : la parabole $f(x) = x^2 - 4x + 3$. Ici $a = 1$ et $b = -4$, donc
+**Ce que cela représente.**
 
-$$\alpha = -\frac{b}{2a} = -\frac{-4}{2 \times 1} = 2$$
+- **Données.** Panneau 1 du dessin : la parabole $f(x) = x^2 - 4x + 3$, avec $a = 1$, $b = -4$, $c = 3$.
+- **Méthode.** On calcule l'abscisse du sommet :
 
-et $\beta = f(2) = 4 - 8 + 3 = -1$ : la forme canonique est $f(x) = (x - 2)^2 - 1$ et le sommet est $S(2 \,; -1)$. La droite verticale $x = 2$ est un **axe de symétrie** : deux points à la même distance de 2 ont la même image, par exemple $f(0) = 3$ et $f(4) = 16 - 16 + 3 = 3$ (les deux points bleus reliés par les pointillés). La forme canonique décrit donc la courbe : la parabole $x^2$ décalée de 2 vers la droite et de 1 vers le bas.
+  $$\alpha = -\frac{b}{2a} = -\frac{-4}{2 \times 1} = 2$$
+
+  puis son ordonnée, en remplaçant $x$ par 2 :
+
+  $$\beta = f(2) = 2^2 - 4 \times 2 + 3 = 4 - 8 + 3 = -1$$
+
+- **Résultat.** $f(x) = (x - 2)^2 - 1$ et le sommet est $S(2 \,; -1)$ ; par symétrie, $f(0) = 3$ et $f(4) = 16 - 16 + 3 = 3$ (points bleus).
+- **Interprétation.** La courbe est la parabole $x^2$ décalée de 2 vers la droite et de 1 vers le bas ; la droite $x = 2$ est son **axe de symétrie**.
 
 ![1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe x = 2, racines 1 et 3 symétriques, f(0) = f(4) = 3. 2. x² − 4x + 3 (Δ = 4, deux racines), x² − 4x + 4 (Δ = 0, une racine 2), x² − 4x + 5 (Δ = −4, aucune racine)](img/second-degre-sommet-racines.svg)
 
@@ -130,14 +151,16 @@ Le membre de gauche est un carré, donc positif. Trois cas :
 
 Quand il y a deux racines, la **forme factorisée** est $f(x) = a\,(x - x_1)(x - x_2)$, et le sommet est exactement **au milieu** des deux racines, par symétrie.
 
-**Ce que cela représente.** Le discriminant dit si la parabole **coupe** l'axe des abscisses. Panneau 2 du dessin : trois paraboles de même forme, montées de 1 à chaque fois.
+**Ce que cela représente.**
 
-- En bleu, $x^2 - 4x + 3$ : $\Delta = 16 - 12 = 4 > 0$, deux points sur l'axe. Leur milieu est bien le sommet du panneau 1, en $x = 2$ :
+- **Données.** Panneau 2 du dessin : trois paraboles de même forme, montées de 1 à chaque fois.
+- **Méthode.** On calcule $\Delta = b^2 - 4ac$ pour chacune.
+- **Résultat.** Bleu, $x^2 - 4x + 3$ : $\Delta = 16 - 12 = 4 > 0$, deux racines, de milieu $x = 2$ :
 
   $$x_1 = \frac{4 - 2}{2} = 1 \qquad x_2 = \frac{4 + 2}{2} = 3$$
 
-- En violet, $x^2 - 4x + 4 = (x - 2)^2$ : $\Delta = 16 - 16 = 0$, le sommet $(2 \,; 0)$ touche l'axe.
-- En orange, $x^2 - 4x + 5$ : $\Delta = 16 - 20 = -4 < 0$, le sommet $(2 \,; 1)$ est au-dessus de l'axe et la courbe ne descend jamais plus bas : aucune racine.
+  Violet, $x^2 - 4x + 4 = (x - 2)^2$ : $\Delta = 16 - 16 = 0$, le sommet $(2 \,; 0)$ touche l'axe. Orange, $x^2 - 4x + 5$ : $\Delta = 16 - 20 = -4 < 0$, le sommet $(2 \,; 1)$ reste au-dessus.
+- **Interprétation.** Le signe de $\Delta$ dit si la parabole **coupe** l'axe des abscisses : 2, 1 ou 0 points.
 
 | Symbole | Signification | Lecture graphique |
 |---|---|---|
@@ -171,7 +194,10 @@ On retrouvera le second degré là où on ne l'attend pas : en BUT, les valeurs 
 
 # Exemple travaillé
 
-**Distance d'arrêt d'un pont roulant.** Un pont roulant déplace des charges dans un atelier. Quand l'opérateur freine à la vitesse $v$ (en m/min), le chariot roule encore sur une distance $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ (en cm) avant de s'arrêter. Le terme $0{,}2\,v$ vient du temps de réaction du frein (on roule à vitesse constante pendant ce temps) ; le terme $0{,}01\,v^2$ vient du freinage lui-même (l'énergie à dissiper grandit comme $v^2$).
+**Distance d'arrêt d'un pont roulant.** Un pont roulant déplace des charges dans un atelier. Quand l'opérateur freine à la vitesse $v$ (en m/min), le chariot roule encore sur une distance $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ (en cm) avant de s'arrêter.
+
+- **Terme $0{,}2\,v$.** Il vient du temps de réaction du frein : on roule à vitesse constante pendant ce temps.
+- **Terme $0{,}01\,v^2$.** Il vient du freinage lui-même : l'énergie à dissiper grandit comme $v^2$.
 
 À quelle vitesse maximale peut-on rouler pour s'arrêter en moins de 3 cm ? (Cet exemple utilise le discriminant, vu en première.)
 
@@ -199,13 +225,19 @@ $$v_2 = \frac{-0{,}2 - 0{,}4}{0{,}02} = -30$$
 
 ![Parabole 0,01v² + 0,2v − 3 tracée de v = −40 à v = 20 : partie pointillée pour les vitesses négatives, racines −30 et 10, sommet (−10 ; −4), zone verte entre 0 et 10 où l'arrêt tient en 3 cm](img/second-degre-graphe-ex.svg)
 
-**Sur le graphe.** On trace la fonction de l'équation, $p(v) = 0{,}01\,v^2 + 0{,}2\,v - 3$, c'est-à-dire $d(v) - 3$, sur toutes les valeurs de $v$, même négatives. Elle coupe l'axe aux deux racines, $-30$ et $10$. Son sommet est au milieu, en
+**Sur le graphe.**
 
-$$v = -\frac{b}{2a} = -\frac{0{,}2}{2 \times 0{,}01} = -10$$
+- **Courbe.** La fonction de l'équation, $p(v) = d(v) - 3 = 0{,}01\,v^2 + 0{,}2\,v - 3$, tracée même pour $v < 0$ ; elle coupe l'axe en $-30$ et $10$.
+- **Sommet.** Au milieu des racines :
 
-$$p(-10) = 0{,}01 \times 100 - 2 - 3 = -4$$
+  $$v = -\frac{b}{2a} = -\frac{0{,}2}{2 \times 0{,}01} = -10$$
 
-En $v = 0$, $p(0) = -3$ : à l'arrêt, la distance de freinage est nulle, 3 cm sous la limite. La courbe est sous l'axe, donc $d(v) < 3$, entre $-30$ et $10$ ; la partie grise (pointillés) n'a pas de sens physique. Il reste la zone verte, $0 \le v \le 10$ : la même conclusion que le calcul.
+  On remplace $v$ par $-10$ :
+
+  $$p(-10) = 0{,}01 \times 100 - 2 - 3 = -4$$
+
+- **En $v = 0$.** $p(0) = -3$ : à l'arrêt, la distance est nulle, 3 cm sous la limite.
+- **Interprétation.** $p(v) < 0$, donc $d(v) < 3$, entre $-30$ et $10$ ; la partie grise n'a pas de sens physique. Il reste la zone verte, $0 \le v \le 10$, comme par le calcul.
 
 **Étape 5, vérifier.**
 
@@ -276,15 +308,13 @@ print("√50 =", round(sqrt(50), 3), "> 7 :", sqrt(50) > 7)
 
 ![Trois zooms : sur la courbe de x², 2,3 donne 5,29 et 2,4 donne 5,76 ; sur la courbe de 1/x, 0,8 donne 1,25 et 0,9 donne 1,11 ; sur la courbe de √x, 49 donne 7 et 50 donne 7,07](img/second-degre-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0. Pour le carré, $2{,}3^2 = 5{,}29$ et $2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut. Pour l'inverse,
+**Sur le graphe.**
 
-$$\frac{1}{0{,}8} = 1{,}25$$
-
-et
-
-$$\frac{1}{0{,}9} \approx 1{,}11$$
-
-la courbe descend, le point de droite est plus bas. Pour la racine, $\sqrt{49} = 7$ et $\sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement. On n'a pas besoin de ces valeurs pour conclure ; le sens de la pente suffit, c'est tout l'intérêt des fonctions de référence.
+- **Zooms.** Chaque panneau zoome sur la courbe exacte, autour des deux nombres à comparer ; les axes ne partent pas de 0.
+- **Carré.** $2{,}3^2 = 5{,}29 < 2{,}4^2 = 5{,}76$ : la courbe monte, le point de droite est plus haut.
+- **Inverse.** $1/0{,}8 = 1{,}25$ et $1/0{,}9 \approx 1{,}11$ : la courbe descend, le point de droite est plus bas.
+- **Racine.** $\sqrt{49} = 7 < \sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement.
+- **Interprétation.** Le sens de la pente suffit pour conclure, sans ces valeurs : c'est tout l'intérêt des fonctions de référence.
 
 ## Exercice 2 — Forme canonique et racines
 
@@ -357,7 +387,12 @@ print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
 
 ![Parabole f(x) = 2x² − 12x + 10 : sommet S(3 ; −8), racines 1 et 5, axe de symétrie x = 3, f(0) = f(6) = 10, zone orange sous l'axe entre 1 et 5](img/second-degre-graphe-ex2.svg)
 
-**Sur le graphe.** Les trois écritures de $f$ se lisent sur la même courbe. La forme canonique $2(x - 3)^2 - 8$ donne le sommet $S(3 \,; -8)$, le point le plus bas. La forme factorisée $2(x - 1)(x - 5)$ donne les points où la courbe coupe l'axe, 1 et 5. La forme développée donne $f(0) = 10$, le point où la courbe coupe l'axe des ordonnées. L'axe de symétrie $x = 3$ explique le reste : 0 et 6 sont à égale distance de 3, donc $f(6) = 2 \times 36 - 72 + 10 = 10$ aussi. La zone orange, sous l'axe, est exactement l'intervalle $[1 \,; 5]$ où $f(x) \le 0$.
+**Sur le graphe.**
+
+- **Forme canonique.** $f(x) = 2(x - 3)^2 - 8$ donne le sommet $S(3 \,; -8)$, le point le plus bas.
+- **Forme factorisée.** $f(x) = 2(x - 1)(x - 5)$ donne les points sur l'axe des abscisses, 1 et 5.
+- **Forme développée.** $f(0) = 10$ donne le point sur l'axe des ordonnées ; par symétrie d'axe $x = 3$, $f(6) = 2 \times 36 - 72 + 10 = 10$.
+- **Interprétation.** La zone orange, sous l'axe, est exactement l'intervalle $[1 \,; 5]$ où $f(x) \le 0$.
 
 ## Exercice 3 — Plier une tôle en gouttière (exercice pivot : conception)
 
@@ -399,9 +434,16 @@ print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
 
    La parabole $x^2 - 15x + 50$ est en U, donc négative entre ses racines : **$5 \le x \le 10$ cm**. C'est la zone verte du dessin 3.
 
-   C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges. En s'écartant de 2,5 cm du meilleur pli, on ne perd que 12,5 cm² sur 112,5, soit 11 % : la parabole est plate près de son sommet.
+   C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges.
 
-**Sur le graphe** (dessin 3). La courbe tracée est exactement $S(x) = -2x^2 + 30x$ pour $x$ de 0 à 15 : elle part de 0, monte jusqu'au sommet $(7{,}5 \,; 112{,}5)$ et redescend à 0 en $x = 15$, quand il n'y a plus de fond. La ligne violette en pointillés, à 100 cm², coupe la courbe en $x = 5$ et $x = 10$, les racines de $x^2 - 15x + 50$ : on vérifie $S(5) = 5 \times 20 = 100$ et $S(10) = 10 \times 10 = 100$. Entre les deux, la courbe est au-dessus de la ligne : ce sont les plis acceptables, en vert sur l'axe. Près du sommet, la courbe est presque horizontale ; s'écarter un peu de 7,5 cm change à peine l'aire.
+   En s'écartant de 2,5 cm du meilleur pli, on ne perd que $112{,}5 - 100 = 12{,}5$ cm² sur 112,5, soit 11 % : la parabole est plate près de son sommet.
+
+**Sur le graphe.**
+
+- **Courbe.** Dessin 3 : $S(x) = -2x^2 + 30x$ pour $0 \le x \le 15$ ; elle monte jusqu'au sommet $(7{,}5 \,; 112{,}5)$ et redescend à 0 en $x = 15$, quand il n'y a plus de fond.
+- **Ligne violette.** À 100 cm², elle coupe la courbe en $x = 5$ et $x = 10$ : $S(5) = 5 \times 20 = 100$ et $S(10) = 10 \times 10 = 100$.
+- **Zone verte.** Entre les deux, la courbe est au-dessus de la ligne : ce sont les plis acceptables.
+- **Interprétation.** Près du sommet, la courbe est presque horizontale : s'écarter un peu de 7,5 cm change à peine l'aire.
 
 ::: demonstration
 
