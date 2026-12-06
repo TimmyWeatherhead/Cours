@@ -351,6 +351,10 @@
         "labels": ["Méthode", "Résultat"],
         "relations": ["=", "\\approx", "\\simeq", "<", ">", "\\leq", "\\geq", "\\leqslant", "\\geqslant", "\\le ", "\\ge ", "\\neq", "\\in", "\\Leftrightarrow", "\\iff", "\\to"]
       },
+      "steps": {
+        "$comment": "Étapes justifiées (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : dans une démonstration, une transformation par formule, chacune annoncée par une courte phrase ; pas de flèche d'implication qui saute des étapes.",
+        "implications": ["\\Longrightarrow", "\\Rightarrow", "\\implies", "\\iff", "\\Leftrightarrow", "\\Longleftrightarrow", "⟹", "⇒", "⇔"]
+      },
       "header_quotes": [
         "> **Fil rouge",
         "> **Programme officiel**"

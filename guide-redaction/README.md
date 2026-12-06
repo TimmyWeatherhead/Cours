@@ -137,7 +137,13 @@ Chaque exercice corrigé a, après sa solution, une **démonstration rédigée c
 
 $$AC^2 = AB^2 + BC^2$$
 
+On remplace par les longueurs de l'énoncé :
+
 $$AC^2 = 3^2 + 4^2 = 25$$
+
+**Étape 2, la racine.** $AC$ est une longueur, donc positive : on prend la racine carrée.
+
+$$AC = \sqrt{25} = 5$$
 
 **Conclusion.** $AC = 5$ cm.
 
@@ -149,6 +155,7 @@ print((3**2 + 4**2) ** 0.5)
 ~~~
 
 - Une égalité par ligne, chaque formule `$$…$$` entourée de lignes vides, même dans la démonstration.
+- **Étapes justifiées** (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : chaque transformation algébrique est **montrée** sur sa propre ligne et **annoncée par une courte phrase** (« on ajoute $P$ aux deux membres », « on divise par $2f$, qui est positif : le sens de l'inégalité ne change pas », « application numérique »). Aucune étape sautée, aucune flèche ⟹ qui condense plusieurs transformations en une.
 - Chaque étape nomme la propriété ou le théorème utilisé, avec les mots de la classe.
 - La démonstration finit par une ligne `**Conclusion.**` qui répond à la question avec son unité.
 - La vérification Python n'utilise que la bibliothèque standard (pas de numpy dans le navigateur) et retrouve le résultat de la conclusion.
@@ -202,6 +209,8 @@ Pour les dossiers de `writing.explanation.folders` :
 | `explication` | marqueur seul sur sa ligne, liste de puces « - **Étiquette.** … » ; étiquettes dans l'ordre et puce finale **Interprétation.** (`writing.explanation.markers`) ; puce d'au plus `item_max_words` mots |
 | `paragraphe-long` | aucun paragraphe de prose de plus de `paragraph_max_words` mots |
 | `calcul-litteral` | les puces de `writing.explanation.literal.labels` (Méthode, Résultat) contiennent un calcul écrit avec les symboles : une formule `$…$` ou `$$…$$` qui contient l'une des relations de `writing.explanation.literal.relations` |
+
+| `etape-justifiee` | dans une démonstration, pas de flèche d'implication (`writing.explanation.steps.implications`) dans une formule, et jamais deux formules `$$…$$` qui se suivent sans une phrase entre elles |
 
 Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
 

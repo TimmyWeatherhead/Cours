@@ -79,6 +79,7 @@ EXPLANATION_MARKERS = EXPLANATION['markers']
 # « **Sur le graphe** (dessin 3). » : a marker written another way.
 MARKER_START = re.compile('^(?:' + '|'.join(re.escape(m.rstrip('.*')) for m in EXPLANATION_MARKERS) + ')')
 LITERAL = EXPLANATION['literal']
+STEPS = EXPLANATION['steps']
 FORMULA = re.compile(r'\$\$(.+?)\$\$|\$(.+?)\$', re.S)
 LABEL = re.compile(r'^- \*\*([^*]+?)\.\*\*(?:\s|$)')
 LIST_ITEM = re.compile(r'^(?:[-*]|\d+\.)\s+')
@@ -1108,6 +1109,28 @@ def check_explanations(course: Course, report: Report) -> None:
             report.error('paragraphe-long', course.name, number, f'paragraphe de {words} mots (au plus {limit}) : le découper en étapes courtes ou en liste étiquetée')
 
 
+def check_justified_steps(course: Course, report: Report) -> None:
+    """In a demonstration, one transformation per display formula, each announced by a short sentence; no implication arrow."""
+    inside, previous_display, sentence_since = False, False, True
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            inside, previous_display, sentence_since = True, False, True
+            continue
+        if not inside:
+            continue
+        if stripped == DEMONSTRATION_CLOSING:
+            inside = False
+        elif stripped.startswith('$$'):
+            if any(arrow in stripped for arrow in STEPS['implications']):
+                report.error('etape-justifiee', course.name, number, 'flèche d\'implication dans un calcul : écrire chaque transformation sur sa ligne, annoncée par une courte phrase (« on ajoute … aux deux membres »)')
+            if previous_display and not sentence_since:
+                report.error('etape-justifiee', course.name, number, 'deux formules se suivent sans phrase : dire en une courte phrase ce que fait cette étape')
+            previous_display, sentence_since = True, False
+        elif stripped:
+            sentence_since = True
+
+
 def has_literal_calculation(text: str) -> bool:
     """True when the text holds a formula that states a relation (a calculation written with symbols)."""
     return any(relation in (m.group(1) or m.group(2)) for m in FORMULA.finditer(text) for relation in LITERAL['relations'])
@@ -1304,6 +1327,7 @@ def check(root: Path) -> Report:
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)
+            check_justified_steps(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
