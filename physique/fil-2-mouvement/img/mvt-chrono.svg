@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Positions d'un chariot relevées toutes les secondes sur une trajectoire rectiligne : 1. écarts égaux, mouvement uniforme ; 2. écarts de plus en plus grands, mouvement accéléré ; 3. écarts de plus en plus petits, mouvement ralenti</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une position toutes les secondes</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="105" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">1. Uniforme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="127" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">écarts égaux</text>
+<line x1="240.0" y1="122.0" x2="860.0" y2="122.0" stroke="#6b7280" stroke-width="1.2"/>
+<circle cx="250.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="250.0" y1="118.0" x2="250.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="144" font-size="12" fill="#374151" text-anchor="middle">0 s</text>
+<circle cx="350.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="350.0" y1="118.0" x2="350.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="144" font-size="12" fill="#374151" text-anchor="middle">1 s</text>
+<circle cx="450.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="450.0" y1="118.0" x2="450.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="144" font-size="12" fill="#374151" text-anchor="middle">2 s</text>
+<circle cx="550.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="550.0" y1="118.0" x2="550.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="144" font-size="12" fill="#374151" text-anchor="middle">3 s</text>
+<circle cx="650.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="650.0" y1="118.0" x2="650.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="144" font-size="12" fill="#374151" text-anchor="middle">4 s</text>
+<circle cx="750.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="750.0" y1="118.0" x2="750.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="144" font-size="12" fill="#374151" text-anchor="middle">5 s</text>
+<circle cx="850.0" cy="100" r="8" fill="#2563eb"/>
+<line x1="850.0" y1="118.0" x2="850.0" y2="126.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.0" y="144" font-size="12" fill="#374151" text-anchor="middle">6 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="210" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">2. Accéléré</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="232" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">écarts qui grandissent</text>
+<line x1="240.0" y1="227.0" x2="860.0" y2="227.0" stroke="#6b7280" stroke-width="1.2"/>
+<circle cx="250.0" cy="205" r="8" fill="#ea580c"/>
+<line x1="250.0" y1="223.0" x2="250.0" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="249" font-size="12" fill="#374151" text-anchor="middle">0 s</text>
+<circle cx="287.5" cy="205" r="8" fill="#ea580c"/>
+<line x1="287.5" y1="223.0" x2="287.5" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="287.5" y="249" font-size="12" fill="#374151" text-anchor="middle">1 s</text>
+<circle cx="350.0" cy="205" r="8" fill="#ea580c"/>
+<line x1="350.0" y1="223.0" x2="350.0" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="249" font-size="12" fill="#374151" text-anchor="middle">2 s</text>
+<circle cx="437.5" cy="205" r="8" fill="#ea580c"/>
+<line x1="437.5" y1="223.0" x2="437.5" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="437.5" y="249" font-size="12" fill="#374151" text-anchor="middle">3 s</text>
+<circle cx="550.0" cy="205" r="8" fill="#ea580c"/>
+<line x1="550.0" y1="223.0" x2="550.0" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="249" font-size="12" fill="#374151" text-anchor="middle">4 s</text>
+<circle cx="687.5" cy="205" r="8" fill="#ea580c"/>
+<line x1="687.5" y1="223.0" x2="687.5" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="687.5" y="249" font-size="12" fill="#374151" text-anchor="middle">5 s</text>
+<circle cx="850.0" cy="205" r="8" fill="#ea580c"/>
+<line x1="850.0" y1="223.0" x2="850.0" y2="231.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.0" y="249" font-size="12" fill="#374151" text-anchor="middle">6 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="315" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">3. Ralenti</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="337" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">écarts qui diminuent</text>
+<line x1="240.0" y1="332.0" x2="860.0" y2="332.0" stroke="#6b7280" stroke-width="1.2"/>
+<circle cx="250.0" cy="310" r="8" fill="#7c3aed"/>
+<line x1="250.0" y1="328.0" x2="250.0" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="354" font-size="12" fill="#374151" text-anchor="middle">0 s</text>
+<circle cx="412.5" cy="310" r="8" fill="#7c3aed"/>
+<line x1="412.5" y1="328.0" x2="412.5" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.5" y="354" font-size="12" fill="#374151" text-anchor="middle">1 s</text>
+<circle cx="550.0" cy="310" r="8" fill="#7c3aed"/>
+<line x1="550.0" y1="328.0" x2="550.0" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="354" font-size="12" fill="#374151" text-anchor="middle">2 s</text>
+<circle cx="662.5" cy="310" r="8" fill="#7c3aed"/>
+<line x1="662.5" y1="328.0" x2="662.5" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.5" y="354" font-size="12" fill="#374151" text-anchor="middle">3 s</text>
+<circle cx="750.0" cy="310" r="8" fill="#7c3aed"/>
+<line x1="750.0" y1="328.0" x2="750.0" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="354" font-size="12" fill="#374151" text-anchor="middle">4 s</text>
+<circle cx="812.5" cy="310" r="8" fill="#7c3aed"/>
+<line x1="812.5" y1="328.0" x2="812.5" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="812.5" y="354" font-size="12" fill="#374151" text-anchor="middle">5 s</text>
+<circle cx="850.0" cy="310" r="8" fill="#7c3aed"/>
+<line x1="850.0" y1="328.0" x2="850.0" y2="336.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.0" y="354" font-size="12" fill="#374151" text-anchor="middle">6 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">le chemin suivi est la trajectoire ; l'écart entre deux points renseigne sur la vitesse</text>
+</svg>

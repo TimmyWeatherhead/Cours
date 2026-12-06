@@ -7,7 +7,7 @@ ordre: 2
 resume: Dans le référentiel terrestre, un système soumis à des forces qui se compensent est immobile ou en mouvement rectiligne uniforme, et réciproquement. On l'exploite avec le schéma des forces, en projetant chaque force inclinée sur deux axes.
 ---
 
-> **Fil rouge 1 (forces & équilibre)** · **Vient de** : [forces, poids et équilibre](forces-poids-equilibre.md) (3ème) · outil maths : [repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md), [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [lois de Newton et équilibre d'un solide](lois-newton-equilibre.md) (1ère)
+> **Fil rouge 1 (forces & équilibre)** · **Vient de** : [forces, poids et équilibre](forces-poids-equilibre.md) (3ème) · outil maths : [repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md), [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [lois de Newton et équilibre d'un solide](lois-newton-equilibre.md) (1ère), [vitesse instantanée et vecteur vitesse](../fil-2-mouvement/mouvement-vitesse-instantanee.md) (même classe)
 
 # Ce que la notion représente
 

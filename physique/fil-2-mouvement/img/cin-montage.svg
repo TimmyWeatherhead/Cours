@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Système bielle-manivelle d'une presse : la manivelle OA de 50 mm tourne autour de O à 600 tr/min ; la bielle AB de 200 mm transmet le mouvement au coulisseau B, guidé en translation sur l'axe Ox ; θ repère la position de la manivelle</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Bielle-manivelle de presse</text>
+<line x1="130.0" y1="220.0" x2="840.0" y2="220.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="846" y="225" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">x</text>
+<circle cx="170.0" cy="220.0" r="110.0" fill="none" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="170.0" y1="220.0" x2="225.0" y2="124.7" stroke="#7c3aed" stroke-width="12"/>
+<line x1="225.0" y1="124.7" x2="654.6" y2="220.0" stroke="#ea580c" stroke-width="10"/>
+<rect x="614.6" y="194" width="80" height="52" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="584.6" y1="190.0" x2="744.6" y2="190.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="584.6" y1="250.0" x2="744.6" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="584.6" y="176" width="160" height="14" fill="url(#hatch)" opacity="0.7"/>
+<rect x="584.6" y="250" width="160" height="14" fill="url(#hatch)" opacity="0.7"/>
+<circle cx="170.0" cy="220.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="170.0" cy="220.0" r="3" fill="#1f2937"/>
+<circle cx="225.0" cy="124.7" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="225.0" cy="124.7" r="3" fill="#1f2937"/>
+<circle cx="654.6" cy="220.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="654.6" cy="220.0" r="3" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154" y="210" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="217.00000000000003" y="108.73720558371174" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="658.5637321748661" y="166" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B : coulisseau</text>
+<path d="M210.0,220.0 A40,40 0 0 0 190.0,185.4" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.49742261192858" y="196.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">θ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="176.36860279185586" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">manivelle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="194.36860279185586" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">50 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445.78186608743306" y="158.36860279185586" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">bielle 200 mm</text>
+<path d="M147.4,228.2 A24,24 0 0 0 188.4,235.4" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166" y="272" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
+</svg>

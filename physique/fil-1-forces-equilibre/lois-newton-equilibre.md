@@ -7,7 +7,7 @@ ordre: 3
 resume: Les lois de Newton relient les forces subies par un système à la variation de son vecteur vitesse. À l'équilibre, on projette chaque force sur deux axes et l'on obtient un système d'équations qui donne les forces inconnues : réaction, tension, effort d'une butée.
 ---
 
-> **Fil rouge 1 (forces & équilibre)** · **Vient de** : [principe d'inertie et schéma des forces](principe-inertie-forces.md) (2nde) · outil maths : [produit scalaire et projection](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md), [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [frottement et adhérence](frottement-adherence.md) (Tle), [statique du solide](statique-solide-liaisons.md) (BUT)
+> **Fil rouge 1 (forces & équilibre)** · **Vient de** : [principe d'inertie et schéma des forces](principe-inertie-forces.md) (2nde) · outil maths : [produit scalaire et projection](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md), [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [frottement et adhérence](frottement-adherence.md) (Tle), [statique du solide](statique-solide-liaisons.md) (BUT), [mouvement uniformément accéléré et chute libre](../fil-2-mouvement/mrua-chute-libre.md) (même classe)
 
 # Ce que la notion représente
 
