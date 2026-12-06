@@ -23,10 +23,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="270" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
 <line x1="720.0" y1="230.0" x2="720.0" y2="290.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="720.0" cy="230.0" r="4.5" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="280" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">F bride/pièce = 400 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="318" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">F bride/pièce = 400 N</text>
 <line x1="720.0" y1="140.0" x2="720.0" y2="80.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
 <circle cx="720.0" cy="140.0" r="4.5" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="100" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F pièce/bride = 400 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="78" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F pièce/bride = 400 N</text>
 <line x1="560.0" y1="185.0" x2="840.0" y2="185.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="180" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">vue éclatée : on sépare les deux objets</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">même intensité, sens opposés,</text>

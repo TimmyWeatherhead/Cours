@@ -303,14 +303,14 @@ centre = 2 * (1 - NormalDist(25.00, 0.012).cdf(25.05))
 print(f"décentrée : {haut * 1e6:.0f} ppm au-dessus ; recentrée : {centre * 1e6:.0f} ppm ; rapport {haut / centre:.1f}")
 ```
 
-![Zoom sur la queue haute de 25,045 à 25,07 mm, densité de 0 à 0,6 : réglée sur 25,01, hauteur 0,129 en 25,05 et aire rouge de 429 ppm ; recentrée, hauteur 0,006 et 31 ppm](img/msp-graphe-ex2.svg)
+![Zoom sur la queue haute de 25,045 à 25,07 mm, densité de 0 à 0,6 : réglée sur 25,01, hauteur 0,129 en 25,05 et aire rouge de 429 ppm ; recentrée, hauteur 0,006 et 15 ppm au-dessus (31 ppm avec les deux côtés)](img/msp-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Fenêtre.** Les deux panneaux zooment sur la queue haute, autour de l'IT max ; la cloche entière monterait à 33, hors du cadre.
 - **À gauche.** Réglée sur 25,01, la courbe arrive encore haut sur la limite : $f(25{,}05) \approx 0{,}129$, aire rouge de 429 ppm.
-- **À droite.** Recentrée, la courbe est presque à zéro : $f(25{,}05) \approx 0{,}006$, aire de 31 ppm.
-- **Interprétation.** $429/31 \approx 14$ : recentrer divise par quatorze les pièces trop grandes.
+- **À droite.** Recentrée, la courbe est presque à zéro : $f(25{,}05) \approx 0{,}006$, aire de 15 ppm au-dessus de 25,05 ; la queue basse en ajoute autant, soit 31 ppm en tout.
+- **Interprétation.** $429/15 \approx 28$ : recentrer divise par vingt-huit les pièces trop grandes, et $429/31 \approx 14$ : par quatorze l'ensemble des rebuts.
 
 ## Exercice 3 — Régler en tenant compte de l'usure (exercice pivot : changement d'outil)
 
