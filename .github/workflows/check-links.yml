@@ -47,7 +47,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check every link and repair what archive.org keeps
-        run: python3 tools/check_links.py . --reparer
+        run: python3 tools/check_links.py . --repair
       - name: Open a pull request with the replaced links
         run: |
           if git diff --quiet -- '*.md'; then echo "Aucun lien remplacé."; exit 0; fi
