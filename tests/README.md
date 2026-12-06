@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 882 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 886 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 101 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 105 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -198,6 +198,15 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Secteur sans aucun cours ni cours à venir | — |
 | Même entrée écrite deux fois | — |
 | Poste sans cours propre : accepté (il garde ceux de la fonction) | — |
+
+### Chapitres de physique, au même modèle que les maths (4)
+
+| Test | Code vérifié |
+|---|---|
+| Un chapitre de physique au format modèle ne déclenche rien | — |
+| Chapitre de physique sans « Pièges classiques » | `maths-sections` |
+| « Sur le schéma. » vaut « Sur le graphe. » (schémas de forces) | — |
+| Chapitre de physique qui renvoie à l'annuaire de maths | `maths-ressources` |
 
 ### Le rapport affiché et le fichier JSON (1)
 
