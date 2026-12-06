@@ -11,6 +11,8 @@ gets the fingerprint of the course's invariants (formulas, numbers, code,
 links, titles: tools/humanizer.py); an older pass without it gets it back
 when its text is the current one or the one git last recorded, so that the
 checker can tell whether an agent that must keep the meaning changed it.
+An agent that reads the drawings (« watches »: « drawings », the drawings
+agent) also records the fingerprint of the course and of its drawings.
 """
 
 from __future__ import annotations
@@ -45,6 +47,8 @@ def record(root: Path, agent_id: str, course: str, findings: str, date: str | No
         'fingerprint': cf.fingerprint(root / course),
         'invariants': humanizer.invariants_fingerprint((root / course).read_text(encoding='utf-8')),
     }
+    if entry.get('watches') == cf.WATCHES_DRAWINGS:
+        new['drawings'] = cf.drawings_fingerprint(root, course)
     passes.append(new)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(journal, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
