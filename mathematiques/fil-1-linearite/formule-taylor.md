@@ -9,6 +9,8 @@ resume: Un polynôme qui a la même valeur, la même pente, la même courbure…
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1), approfondissement** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md), [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication)
+
 # Ce que la notion représente
 
 ## Une calculatrice ne connaît que les quatre opérations
@@ -206,6 +208,33 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
    L'erreur est d'au plus 0,000 005 : $\sqrt{102} \approx 10{,}0995$ à $5 \times 10^{-6}$ près. Les **5 décimales** sont garanties à une unité près sur la dernière. (Valeur exacte : 10,099 505, erreur réelle 0,000 004 9, juste sous la borne.)
 
+::: demonstration
+
+**Données.** $f(x) = \sqrt{x}$, $a = 100$, $x = 102$.
+
+**On cherche.** $P_1(102)$, $P_2(102)$ et une borne de l'erreur $|f(102) - P_2(102)|$.
+
+**Étape 1.** $f(100) = 10$, $f'(100) = \dfrac{1}{20}$, $f''(100) = -\dfrac{1}{4000}$ et $f'''(x) = \dfrac{3}{8\,x^{5/2}}$.
+
+**Étape 2.** La formule de Taylor à l'ordre 2 en $a = 100$ avec $h = 2$ donne :
+
+$$P_2(102) = 10 + \frac{1}{20} \times 2 - \frac{1}{4000} \times \frac{2^2}{2} = 10{,}1 - 0{,}0005 = 10{,}0995$$
+
+**Étape 3.** Par la formule de Taylor-Lagrange, il existe $c \in \, ]100 \,; 102[$ tel que $f(102) - P_2(102) = f'''(c)\,\dfrac{2^3}{3!}$. La fonction $f'''$ est positive et décroissante sur $[100 \,; 102]$, donc $0 < f'''(c) \le f'''(100) = 3{,}75 \times 10^{-6}$ et :
+
+$$0 < f(102) - P_2(102) \le 3{,}75 \times 10^{-6} \times \frac{8}{6} = 5 \times 10^{-6}$$
+
+**Conclusion.** $P_1(102) = 10{,}1$ et $P_2(102) = 10{,}0995$, qui approche $\sqrt{102}$ par défaut à moins de $5 \times 10^{-6}$ près.
+
+:::
+
+```python run
+from math import sqrt
+P2 = 10 + 2 / 20 - (1 / 4000) * 4 / 2
+print("P1 =", 10 + 2 / 20, " P2 =", P2, " √102 =", round(sqrt(102), 7))
+print("erreur réelle =", f"{sqrt(102) - P2:.2e}", " borne =", f"{3 / (8 * 100**2.5) * 8 / 6:.2e}")
+```
+
 ![1. √x entre 60 et 140 avec sa tangente P₁ et sa parabole P₂ en 100, confondues sur tout le tracé. 2. Zoom en x = 102 : P₁ = 10,1 est 0,0005 au-dessus ; P₂ = 10,0995 et √102 = 10,099505 sont séparés de 0,000005, invisible à cette échelle](img/tay-graphe-ex1.svg)
 
 **Sur le graphe.** Panneau 1 : entre 60 et 140, la tangente et la parabole en 100 restent si près de $\sqrt{x}$ qu'on les distingue à peine. Panneau 2 : en zoomant sur $x = 102$, la tangente ($P_1 = 10{,}1$) est 0,0005 au-dessus de la vraie valeur ; la parabole ($P_2 = 10{,}0995$) est cent fois plus proche, au point que les deux marques se superposent.
@@ -246,6 +275,32 @@ for m in range(1, 6):
     P = sum((-1)**k * x**(2*k) / factorial(2*k) for k in range(m + 1))
     borne = x**(2*m + 2) / factorial(2*m + 2)
     print(f"jusqu'à x^{2*m:<2} : erreur réelle {abs(cos(x) - P):.1e}, borne {borne:.1e}")
+```
+
+::: demonstration
+
+**Données.** $\cos$ sur $[0 \,; \frac{\pi}{4}]$, polynôme $P_{2m}$ ; erreur exigée inférieure à $10^{-9}$.
+
+**On cherche.** Une borne de l'erreur et le plus petit degré qui convient.
+
+**Étape 1.** Toutes les dérivées de $\cos$ valent $\pm\cos$ ou $\pm\sin$, donc $|\cos^{(k)}(x)| \le 1$ pour tout $k$ et tout $x$.
+
+**Étape 2.** La dérivée d'ordre $2m + 1$ de $\cos$ en 0 vaut $\pm\sin 0 = 0$ : le polynôme de Taylor d'ordre $2m + 1$ en 0 est égal à $P_{2m}$. L'inégalité de Taylor-Lagrange à l'ordre $2m + 1$ donne, pour $0 \le x \le \frac{\pi}{4}$ :
+
+$$|\cos x - P_{2m}(x)| \le \frac{x^{2m+2}}{(2m+2)!} \le \frac{(\pi/4)^{2m+2}}{(2m+2)!}$$
+
+**Étape 3.** La borne vaut environ $2{,}5 \times 10^{-8}$ pour $2m = 8$ et $1{,}2 \times 10^{-10}$ pour $2m = 10$.
+
+**Conclusion.** L'erreur est au plus $\dfrac{(\pi/4)^{2m+2}}{(2m+2)!}$ ; il faut aller jusqu'au terme en $x^{10}$, soit 6 termes, pour garantir une erreur inférieure à $10^{-9}$.
+
+:::
+
+```python run
+from math import pi, factorial
+x = pi / 4
+for m in range(1, 6):
+    b = x**(2 * m + 2) / factorial(2 * m + 2)
+    print(f"2m = {2 * m:2d} : borne {b:.2e} {'< 1e-9' if b < 1e-9 else ''}")
 ```
 
 ![1. cos x, P₂ = 1 − x²/2 et P₄ entre 0 et π ; dans la zone utile [0 ; π/4], les trois courbes sont confondues. 2. Borne de l'erreur sur [0 ; π/4] en échelle log : 0,016 ; 3,3·10⁻⁴ ; 3,6·10⁻⁶ ; 2,5·10⁻⁸ ; 1,2·10⁻¹⁰ ; seule la dernière passe sous 10⁻⁹](img/tay-graphe-ex2.svg)
@@ -304,6 +359,41 @@ for e in (0.01, 0.001):
     exacte = R - sqrt(R**2 - L**2 / 4)
     arc = 2 * R * asin(L / (2 * R))
     print(f"e = {e} mm : L = {L:.3f} mm, flèche exacte {exacte:.6f} mm, {ceil(pi * R / 2 / arc)} segments")
+```
+
+::: demonstration
+
+**Données.** Arc de rayon $R = 50$ mm, corde de longueur $L$, flèche $e$ ; tolérance $e \le 0{,}01$ mm puis $0{,}001$ mm.
+
+**On cherche.** L'expression exacte de $e$, son approximation, la longueur de corde maximale et le nombre de segments.
+
+**Étape 1.** Dans le triangle $OHA$ rectangle en $H$ ($H$ milieu de $[AB]$), $OA = R$, $AH = \frac{L}{2}$ et $OH = R - e$. Par le théorème de Pythagore :
+
+$$(R - e)^2 + \frac{L^2}{4} = R^2 \iff e = R - \sqrt{R^2 - \frac{L^2}{4}}$$
+
+**Étape 2.** Avec $u = \dfrac{L^2}{4R^2}$, $e = R\,(1 - \sqrt{1 - u})$. Le développement limité $\sqrt{1 - u} = 1 - \frac{u}{2} - \frac{u^2}{8} + o(u^2)$ donne :
+
+$$e = \frac{L^2}{8R} + \frac{L^4}{128\,R^3} + o(L^4)$$
+
+**Étape 3.** Au premier ordre, $e \le 0{,}01 \iff L \le \sqrt{8Re} = \sqrt{4} = 2$ mm ; le second terme vaut alors $10^{-6}$ mm, négligeable. Le quart de cercle mesure
+
+$$\frac{\pi R}{2} \approx 78{,}54 \text{ mm}$$
+
+et chaque corde de 2 mm sous-tend un arc de $2R\arcsin\frac{L}{2R} \approx 2{,}0001$ mm, d'où $78{,}54 \div 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
+
+**Étape 4.** Pour $e = 0{,}001$ : $L \le \sqrt{0{,}4} \approx 0{,}632$ mm et $78{,}54 \div 0{,}632 \approx 124{,}2$, soit 125 segments.
+
+**Conclusion.** $e = R - \sqrt{R^2 - L^2/4} \approx \dfrac{L^2}{8R}$ ; avec une tolérance de 0,01 mm, les cordes font au plus 2 mm et le quart de cercle demande 40 segments ; avec 0,001 mm, 125 segments.
+
+:::
+
+```python run
+from math import sqrt, pi, asin, ceil
+R = 50.0
+for e in (0.01, 0.001):
+    L = sqrt(8 * R * e)
+    arc = 2 * R * asin(L / (2 * R))
+    print(f"e = {e} : L = {L:.4f} mm, flèche exacte {R - sqrt(R**2 - L**2 / 4):.7f}, terme 2 = {L**4 / (128 * R**3):.1e}, n = {pi * R / 2 / arc:.1f} → {ceil(pi * R / 2 / arc)}")
 ```
 
 ![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)
