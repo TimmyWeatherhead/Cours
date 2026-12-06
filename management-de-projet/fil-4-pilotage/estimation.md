@@ -18,6 +18,13 @@ Sur les derniers projets de refonte logicielle de l'entreprise, l'écart entre l
 
 Trois causes se combinent. **L'ancrage** : le premier chiffre prononcé (celui du commercial, du manager, de la réunion) fixe la fourchette de discussion. **L'optimisme** : on estime le travail qu'on connaît, pas les aléas qui l'entourent. **Les tâches invisibles** : intégration, tests, corrections, documentation — on les sait nécessaires et on les oublie systématiquement, parce qu'elles n'appartiennent à personne.
 
+::: facile
+On estime le travail d'un projet.
+Souvent, le vrai travail est plus long.
+On se trompe presque toujours dans le même sens.
+Le 1er chiffre entendu influence beaucoup l'estimation.
+:::
+
 ## Estimer n'est pas s'engager
 
 Une estimation honnête n'est pas un nombre, c'est une **plage avec un niveau de confiance**. « 136 jours-homme, avec 90 chances sur 100 de tenir 144 » est une estimation exploitable ; « 130 jours-homme » est un vœu. La différence entre les deux chiffres n'est pas de la prudence : elle se calcule, et elle devient la **réserve pour imprévus** du projet (voir [Risques et incertitudes](risques.md)).
@@ -31,6 +38,13 @@ flowchart TB
 ```
 
 > **À retenir** : une estimation sans plage ni niveau de confiance n'est pas une estimation, c'est un pari.
+
+::: facile
+Une bonne estimation donne une **fourchette**.
+Elle donne aussi une chance de réussite.
+Par exemple : 9 chances sur 10 de finir avant une date.
+Estimer et promettre sont 2 choses différentes.
+:::
 
 # Les règles et les indicateurs
 

@@ -20,6 +20,13 @@ Tant que le risque reste interne, la chaîne a une conséquence simple : l'EMV e
 
 Le cas filé de ce chapitre : l'externalisation du développement d'un module de vision industrielle, enveloppe de 300 k€ sur 9 mois, trois offres en concurrence — une régie estimée à 260 k€, un forfait à 320 k€, un forfait plafonné à 330 k€. Le prestataire est ici la partie prenante dont dépend la livraison entière : il se traite comme tel, en « gérer de près », comme l'a appris le maillon [Parties prenantes](parties-prenantes.md).
 
+::: facile
+Un projet a des risques.
+Un risque peut coûter de l'argent.
+On confie une partie du travail à une autre entreprise.
+Le **contrat** dit qui paie si un problème arrive.
+:::
+
 ## Trois façons de partager le risque
 
 Tous les contrats de prestation se ramènent à trois réponses à la même question : entre le jour où le périmètre est signé et le jour où le module est reçu, **qui paie les imprévus** ?
@@ -41,9 +48,22 @@ La zone dessinée est l'incertitude entre le périmètre initial (260 k€) et l
 
 > **À retenir** : un contrat ne supprime pas un risque, il le déplace — et chaque déplacement ressort dans le prix sous forme de prime de risque.
 
+::: facile
+Il existe 3 types de contrats.
+Le **forfait** : un prix fixe. L'entreprise prend le risque.
+La **régie** : le client paie chaque jour de travail. Le client prend le risque.
+Le **forfait plafonné** : on paie les jours, avec un maximum.
+:::
+
 ## Ce que le contrat ne transfère jamais
 
 Même en forfait, certains risques restent chez le client, et il faut le savoir avant de signer. Le transfert est d'abord borné par les **pénalités** : plafonnées à 10 % du contrat, elles valent au plus 0,10 × 320 = 32 k€, alors qu'une semaine d'arrêt de la ligne de contrôle que le module doit équiper coûte 18 k€ par jour de marge perdue, soit 126 k€ par semaine. Le transfert est ensuite borné par le **délai** : aucun prestataire ne peut rendre au client les trois mois de retard de mise en service. Enfin il est borné par la **relation** : un prestataire en perte sèche livre mal, quel que soit le contrat. La conclusion de gouvernance : le contrat choisit qui porte le risque financier, il ne remplace ni la gestion du risque ni le pilotage — il les encadre.
+
+::: facile
+Certains risques restent toujours chez le client.
+Les pénalités ont un maximum.
+Il faut le savoir avant de signer.
+:::
 
 # Les règles et les indicateurs
 

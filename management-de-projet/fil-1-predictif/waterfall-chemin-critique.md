@@ -16,6 +16,13 @@ Le [cycle en V](cycle-en-v.md) définit **quoi** valider à chaque étape ; il n
 
 La cascade n'est pas une caricature à abattre : quand les phases sont physiquement cumulatives — on ne monte pas une machine avant le génie civil, on ne câble pas avant le montage, on ne qualifie pas avant le câblage —, le séquencement strict est la réalité du chantier, pas une contrainte administrative. L'erreur est de l'imposer là où les tâches sont indépendantes.
 
+::: facile
+Certaines tâches doivent attendre la fin d'autres tâches.
+On les fait donc en **cascade**, l'une après l'autre.
+On veut savoir quand chaque tâche peut commencer.
+On veut aussi savoir quel retard chaque tâche peut prendre.
+:::
+
 ## Le réseau de tâches : dessiner les dépendances
 
 Chaque tâche est un nœud avec sa durée ; chaque flèche dit « ne peut commencer que si ». Le modèle de base est la dépendance fin-début : B démarre quand A finit. Les autres (début-début, avec avance) existent, mais un réseau propre en fin-début suffit à calculer tout le reste (dessin 1).
@@ -40,6 +47,13 @@ flowchart TB
 Ce réseau est celui de l'exemple travaillé : 12 tâches, un démarrage à deux branches (le local et la commande des équipements), une jonction au montage mécanique, et deux qualifications en fin de chantier.
 
 > **À retenir** : le chemin critique est la chaîne de dépendances la plus longue du réseau — c'est elle qui fixe la durée du projet, et toute tâche qui la compose ne tolère aucun jour de retard.
+
+::: facile
+Chaque tâche a une durée.
+Une flèche dit : B commence quand A est finie.
+On obtient un **réseau de tâches**.
+Les tâches sans marge forment le **chemin critique**.
+:::
 
 # Les règles et les indicateurs
 

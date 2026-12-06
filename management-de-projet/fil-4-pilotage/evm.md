@@ -16,6 +16,13 @@ Un chef de projet présente son point mensuel : « Nous sommes à 50 % d'avancem
 
 L'earned value management (EVM), ou gestion de la valeur acquise, répond à ce problème avec trois mesures indépendantes, toutes exprimées en euros : ce qui était **prévu** d'être fait à la date du point (PV), ce qui est **réellement fait** et validé (EV), ce que cela a **coûté** (AC). La comparaison de ces trois nombres donne des écarts, des indices de rendement et des prévisions d'arrivée. C'est le premier outil du fil rouge 4 : décider avec des chiffres, pas avec des impressions.
 
+::: facile
+Un chef de projet dit : tout va bien.
+Ses chiffres peuvent cacher un retard.
+La **valeur acquise** utilise 3 mesures.
+Les 3 mesures sont en euros.
+:::
+
 ## Trois courbes, une seule photo du projet
 
 Le plan du projet (les lots du WBS chiffrés, hérités du cycle prédictif) donne la courbe du travail prévu, cumulée mois après mois : c'est la courbe en S du plan. À chaque pointage, on y ajoute deux courbes mesurées : la valeur acquise et le coût réel. Les trois courbes partagent la même échelle, en euros de travail.
@@ -39,9 +46,22 @@ Sur le dessin, à la date de pointage, la courbe EV est en dessous de PV : il ma
 
 > **À retenir** : l'EVM remplace « où en est-on ? » par trois questions chiffrées — qu'avais-je prévu (PV), qu'ai-je fait (EV), combien ai-je payé (AC) — et les compare à la même date.
 
+::: facile
+1re courbe : le travail **prévu**.
+2e courbe : le travail **fait**.
+3e courbe : l'argent **dépensé**.
+On compare les 3 courbes à une date.
+On voit le retard et le dépassement de budget.
+:::
+
 ## Ce que l'EVM ne sait pas faire
 
 L'EVM suppose un périmètre stable et découpé en lots mesurables : c'est un outil du monde prédictif, né des grands programmes industriels et militaires américains. Sur un périmètre exploratoire où le contenu change chaque semaine, l'EV est instable et les indices perdent leur sens — on le remplace alors par des indicateurs de flux (débit, temps de cycle). L'EVM mesure aussi le passé composé : il dit *que* le projet dérape, pas *pourquoi* — l'analyse des causes (approvisionnements, productivité, sous-estimation) reste du travail du chef de projet. Enfin, il ne dit rien de la qualité ni de la valeur d'usage des livrables : un lot « 100 % achevé » peut très bien être mal fait. La lecture des indices n'est donc jamais une décision automatique, comme on le verra dans l'exercice pivot.
+
+::: facile
+Cette méthode demande un projet bien découpé.
+Elle marche mal si le projet change souvent.
+:::
 
 # Les règles et les indicateurs
 

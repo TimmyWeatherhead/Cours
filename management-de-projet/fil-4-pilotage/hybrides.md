@@ -26,6 +26,13 @@ flowchart TB
     R --> F
 ```
 
+::: facile
+Un produit a une partie matérielle et une partie logicielle.
+La partie matérielle demande un plan fixe.
+La partie logicielle change souvent.
+On mélange 2 méthodes : c'est une méthode **hybride**.
+:::
+
 ## Le pattern Water-Scrum-Fall : dominant, et dangereux sans garde-fou
 
 Le schéma ci-dessus porte un nom dans la littérature : **Water-Scrum-Fall** — deux bassins prédictifs (cadrage, industrialisation) autour d'un fleuve agile. Il est dominant et souvent caricaturé : un cadrage qui fige 100 % du backlog en janvier, puis douze sprints qui livrent un plan dépassé en juin. La différence entre l'hybride structuré et la caricature tient en une mesure : la **re-négociation du contenu**. Dans l'hybride tenu, chaque release map re-priorise une part du backlog ; dans la caricature, moins de 5 % des points changent après le cadrage (dessin 2).
@@ -34,11 +41,24 @@ Le schéma ci-dessus porte un nom dans la littérature : **Water-Scrum-Fall** �
 
 ![Le pattern Water-Scrum-Fall du projet Valram : cadrage prédictif de 2 mois, 12 sprints agiles de 4 semaines, mise en service prédictive de 2 mois, avec la garde-fou de la re-négociation d'au moins 20 % du backlog à chaque release](img/hybrides-wsf.svg)
 
+::: facile
+Au début, on prépare avec un plan fixe.
+Au milieu, l'équipe travaille en sprints.
+À la fin, on industrialise avec un plan fixe.
+Sans règles claires, ce mélange crée des problèmes.
+:::
+
 ## La gouvernance double : deux tables, deux décisions
 
 Deux instances cohabitent, avec des périmètres étanches. Le **comité de pilotage** (mensuel) décide du cadre : budget, jalons, risques, dérogations — c'est la gouvernance [PRINCE2](../fil-1-predictif/prince2.md) avec ses tolérances. Les **sprint reviews** (toutes les 4 semaines, à la fin de chaque sprint) décident du contenu : que met-on dans le prochain lot de sprints. Un acteur peut siéger aux deux (le sponsor), mais une décision ne se prend qu'à une seule table : le comité ne re-trie pas le backlog, les revues ne re-négocient pas le budget (dessin 3).
 
 ![La gouvernance double de Valram : comité de pilotage mensuel pour budget, jalons et dérogations ; sprint review toutes les 4 semaines pour le backlog et les priorités ; rien ne traverse la frontière sans être traduit, seul le sponsor siège aux deux étages](img/hybrides-gouvernance.svg)
+
+::: facile
+Le **comité de pilotage** décide du budget et des dates.
+L'équipe produit décide du contenu.
+Chaque groupe garde ses propres décisions.
+:::
 
 ## La jonction chiffrée : la release map
 
@@ -47,6 +67,13 @@ C'est le cœur technique de l'hybride. Le cadre prédictif impose des **dates** 
 $$\text{Points livrables} = V \times N_{\text{sprints}}$$
 
 où $V$ est la vélocité moyenne et $N$ le nombre de sprints jusqu'à la date imposée. Si le backlog restant dépasse les points livrables, la conversation n'est pas « l'agile a encore pris du retard » mais une décision de cadre : ajouter une équipe, décaler un jalon, ou sortir des points du périmètre — exactement les trois leviers du [crashing](../fil-1-predictif/waterfall-chemin-critique.md), appliqués au flux.
+
+::: facile
+Le plan fixe donne des dates de livraison.
+L'équipe connaît sa vitesse de travail.
+On calcule ce qu'on peut livrer à chaque date.
+Si c'est trop, on retire du contenu.
+:::
 
 # Les règles et les indicateurs
 

@@ -16,6 +16,14 @@ Une équipe support applicative reçoit des demandes en continu : un incident de
 
 Kanban répond à ce problème par trois mouvements, hérités des systèmes de tirage de Toyota et formalisés par David Anderson : **visualiser** le travail sur un board, **limiter** le nombre de tickets démarrés en même temps, **mesurer** le flux qui en résulte. Il n'y a pas d'itération, pas d'estimation obligatoire, pas de rôles imposés : le board est le contrat, et les chiffres du flux — débit, temps de cycle — remplacent l'engagement de sprint.
 
+::: facile
+Une équipe reçoit des demandes tout le temps.
+La méthode **Kanban** aide à gérer ce flux.
+On **montre** toutes les tâches sur un tableau.
+On **limite** le nombre de tâches en cours.
+On **mesure** le temps de chaque tâche.
+:::
+
 ## Le tirage : on ne pousse pas, on tire
 
 La règle centrale se joue entre deux colonnes. Quand un développeur termine un ticket, il regarde la colonne d'aval : s'il y reste une place libre, il **tire** le ticket le plus ancien de la colonne amont. Sinon, il n'y a rien à faire d'autre qu'aider à finir ce qui est déjà démarré. C'est l'inverse du « poussage » classique, où un manager affecte chaque nouvelle demande dès son arrivée : avec le tirage, la capacité disponible commande le démarrage, pas la pression de la demande. Le schéma suivant résume le circuit quotidien.
@@ -32,6 +40,14 @@ flowchart TB
 ```
 
 > **À retenir** : Kanban ne change pas ce que l'équipe fait, il change quand elle démarre : on tire le travail aval par aval, et les limites de WIP font respecter cette règle à la place du chef.
+
+::: facile
+Une personne finit une tâche.
+Elle regarde la colonne suivante.
+Il y a une place libre : elle y met la tâche.
+Sinon, elle aide à libérer une place.
+On **tire** le travail, on le pousse rarement.
+:::
 
 # Les règles et les indicateurs
 

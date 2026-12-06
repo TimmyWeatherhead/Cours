@@ -18,6 +18,13 @@ Stage-Gate (Robert G. Cooper, industrie) répond exactement à ce trou. Le déve
 
 Un jalon classique du cycle en V vérifie que le travail prévu est fait. Une gate vérifie autre chose : **que ça vaut encore le coup de continuer**. La différence change tout — un projet peut être parfaitement dans les temps et mériter d'être tué, parce que le marché a bougé ou qu'un concurrent est passé devant.
 
+::: facile
+La méthode Stage-Gate sépare 2 choses.
+Le **stage** : une étape où l'équipe travaille.
+La **gate** : une porte où la direction décide.
+À chaque porte, on demande : le produit vaut-il encore le coup ?
+:::
+
 ## Un filtre en entonnoir, pas un couloir
 
 Vue du haut, l'organisation devient un entonnoir : beaucoup d'idées entrent, peu de produits sortent, et chaque gate élimine une partie des dossiers. Ce filtre est la valeur de la méthode : un euro dépensé en études d'idée coûte vingt fois moins qu'un euro dépensé en industrialisation, donc tuer une mauvaise idée tôt économise vingt fois plus.
@@ -48,6 +55,13 @@ flowchart TB
 ```
 
 > **À retenir** : une gate ne mesure pas l'avancement, elle tranche la valeur : go, kill ou recycle, sur des critères chiffrés, avant que la note à payer ne grimpe.
+
+::: facile
+Beaucoup d'idées entrent au début.
+Chaque porte arrête une partie des idées.
+Peu de produits arrivent au bout.
+Le dessin a la forme d'un **entonnoir**.
+:::
 
 # Les règles et les indicateurs
 
