@@ -21,12 +21,28 @@ Mais beaucoup de phénomènes d'atelier évoluent **à chaque instant** : une pi
 
 La fonction **exponentielle** est cette courbe lisse. Le facteur $1{,}08^n$ par heure devient $e^{0{,}077\,t}$, où $t$ peut prendre n'importe quelle valeur, 2 h comme 2 h 17 min. Aux heures entières, les deux donnent exactement la même chose ; entre elles, l'exponentielle remplit les marches.
 
+::: facile
+Une suite géométrique change par bonds, comme un escalier.
+Une pièce chaude refroidit à chaque instant.
+Sa température suit une courbe lisse.
+Cette courbe lisse est la fonction **exponentielle**.
+Elle remplit les marches de l'escalier.
+:::
+
 ## La fonction égale à sa propre dérivée
 
 Le nombre $e \approx 2{,}718$ n'est pas choisi au hasard. La **fonction exponentielle**, notée $\exp$, est définie en première comme l'**unique fonction dérivable sur $\mathbb{R}$ telle que $f' = f$ et $f(0) = 1$** ; on note $e = \exp(1)$ et $\exp(x) = e^x$.
 
 - **Pente = valeur.** Le coefficient directeur de la tangente en chaque point est égal à la valeur : en $x = 0$, $\exp(0) = \exp'(0) = 1$ ; en $x = 1$, $\exp(1) = \exp'(1) = e$.
 - **Sens.** Plus elle est haute, plus elle monte vite : c'est la traduction exacte de « la croissance est proportionnelle à ce qu'on a déjà ».
+
+::: facile
+La fonction exponentielle s'écrit $\exp$ ou $e^x$.
+Sa dérivée est égale à elle-même.
+En chaque point, la pente est égale à la valeur.
+Plus la courbe est haute, plus elle monte vite.
+Le nombre $e$ vaut environ 2,718.
+:::
 
 ## Le logarithme, machine à retrouver le temps
 
@@ -43,6 +59,13 @@ flowchart TB
 ```
 
 > **À retenir** : $e^{a+b} = e^a \times e^b$ : l'exponentielle **transforme les additions en multiplications** (ajouter du temps, c'est multiplier la grandeur). Le logarithme fait l'inverse : il transforme les multiplications en additions, et il **retrouve le temps**.
+
+::: facile
+L'exponentielle donne la valeur au bout d'un temps.
+Parfois, on cherche le **temps** pour atteindre une valeur.
+On utilise alors le **logarithme** $\ln$.
+Le logarithme fait l'inverse de l'exponentielle.
+:::
 
 # Les formules
 

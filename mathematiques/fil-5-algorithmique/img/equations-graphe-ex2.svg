@@ -61,6 +61,6 @@
 <line x1="540.0" y1="147.2" x2="756.0" y2="147.2" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
 <line x1="756.0" y1="147.2" x2="756.0" y2="318.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
 <circle cx="756.0" cy="147.2" r="6" fill="#ea580c"/>
-<path d="M 327.6 350.0 Q 470 380 510.0 167.2" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M 327.6 350.0 Q 560 380 512.0 172.0" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="372" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">7,2 mm devient le point de départ</text>
 </svg>

@@ -19,6 +19,13 @@ Sur une fraiseuse à commande numérique, la table se déplace selon deux axes p
 
 Le point $M(120 \,; 45)$ est à 120 mm de l'origine selon X et à 45 mm selon Y. Un **repère**, c'est cela : une origine, deux axes gradués, et chaque point reçoit une adresse.
 
+::: facile
+Une machine déplace son outil sur 2 axes : X et Y.
+On choisit un point de départ : l'**origine** $O$.
+Chaque point a 2 nombres : ses **coordonnées**.
+Ces 2 nombres sont comme l'adresse du point.
+:::
+
 ## Un vecteur est un déplacement
 
 Aller de $A$ à $B$, c'est avancer d'une certaine quantité en X et d'une certaine quantité en Y. Ce déplacement est le **vecteur** $\vec{AB}$ ; on le dessine comme une flèche. Ses coordonnées sont les **différences** de coordonnées : arrivée moins départ.
@@ -27,9 +34,24 @@ Un vecteur ne dépend pas du point de départ : « avancer de 70 en X et monter 
 
 La **longueur** de ce déplacement (sa **norme**) se calcule avec Pythagore : les deux écarts $\Delta x$ et $\Delta y$ sont les côtés d'un triangle rectangle dont le déplacement est l'hypoténuse.
 
+::: facile
+On va du point $A$ au point $B$.
+Ce déplacement s'appelle un **vecteur**.
+On le dessine avec une flèche.
+Ses coordonnées : arrivée moins départ.
+Sa longueur s'appelle la **norme**.
+:::
+
 ## Enchaîner des déplacements : la relation de Chasles
 
 Aller de $A$ à $B$, puis de $B$ à $C$, revient à aller de $A$ à $C$. On met les flèches **bout à bout**, la fin de l'une au début de la suivante, et on additionne leurs coordonnées. C'est exactement ce que fait une machine qui exécute un programme ligne par ligne.
+
+::: facile
+On va de $A$ à $B$, puis de $B$ à $C$.
+C'est comme aller de $A$ à $C$.
+On met les flèches bout à bout.
+C'est la **relation de Chasles**.
+:::
 
 ## Deux vecteurs de même direction : la colinéarité
 
@@ -45,6 +67,13 @@ flowchart TB
 ```
 
 > **À retenir** : un point est une **adresse**, un vecteur est un **déplacement**. Les coordonnées d'un vecteur sont **arrivée moins départ**, et on enchaîne des déplacements en additionnant leurs coordonnées.
+
+::: facile
+2 vecteurs vont dans la même direction.
+L'un est un multiple de l'autre.
+On dit qu'ils sont **colinéaires**.
+Leurs flèches sont parallèles.
+:::
 
 # Les formules
 

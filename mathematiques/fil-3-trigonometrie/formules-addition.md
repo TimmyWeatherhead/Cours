@@ -28,11 +28,27 @@ flowchart TB
     A -. "une rotation de a + b" .-> C
 ```
 
+::: facile
+Un point tourne sur le cercle d'un angle $a$.
+Puis il tourne encore d'un angle $b$.
+Il arrive au point de l'angle $a + b$.
+On cherche le **cosinus** et le **sinus** de $a + b$.
+On veut les calculer avec les cosinus et les sinus de $a$ et de $b$.
+:::
+
 ## Les angles s'additionnent, les cosinus non
 
 Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux : un cosinus ne dépasse jamais 1, alors que $\cos 0 + \cos 0 = 2$.
 
 Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+
+::: facile
+Attention : $\cos(a + b)$ est **différent** de $\cos a + \cos b$.
+Un cosinus est toujours plus petit que 1, ou égal à 1.
+Or $\cos 0 + \cos 0 = 2$.
+Quand le point monte sur le cercle, son cosinus **baisse**.
+Le résultat dépend donc aussi des **sinus**.
+:::
 
 ## Une rotation conserve les combinaisons de vecteurs
 
@@ -45,6 +61,14 @@ Or le vecteur $\overrightarrow{OM}(\cos a \,; \sin a)$ s'écrit $\cos a\,\vec{\i
 
 ![1. Sur le cercle trigonométrique, le point part de (1 ; 0), tourne de a jusqu'à (cos a ; sin a), puis de b jusqu'à (cos(a+b) ; sin(a+b)), dont on lit les projections. 2. La rotation de b envoie la flèche (1 ; 0) sur (cos b ; sin b) et la flèche (0 ; 1) sur (−sin b ; cos b)](img/formules-addition-rotations.svg)
 
+::: facile
+Une rotation fait tourner les vecteurs.
+Elle garde les sommes de vecteurs.
+On fait tourner les 2 vecteurs de base.
+On en déduit l'image de tous les autres vecteurs.
+C'est comme ça qu'on trouve la formule.
+:::
+
 ## Deux vibrations font une seule vibration
 
 La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière s'écrit $A\cos(\omega t)$ ou $B\sin(\omega t)$ : une sinusoïde d'amplitude $A$ ou $B$ et de pulsation $\omega$.
@@ -52,6 +76,15 @@ La deuxième utilité des formules est moins visible et plus importante en méca
 Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Et la nouvelle amplitude n'est pas la somme des deux.
 
 > **À retenir** : $\cos(a + b)$ n'est **pas** $\cos a + \cos b$. Les angles s'additionnent, les cosinus non : il faut la formule, qui mélange les cos et les sin des deux angles.
+
+::: facile
+Une **vibration** régulière a la forme d'une vague.
+Sur une machine, 2 pièces vibrent à la même vitesse.
+Le capteur mesure la somme des 2 vibrations.
+Cette somme est encore **1 seule** vague.
+Cette vague a une nouvelle hauteur.
+Elle a aussi un petit **décalage** dans le temps.
+:::
 
 # Les formules
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphe de connaissance de l'atelier : triplets roulement fait partie de broche, broche fait partie de Tour, Tour est une Machine, Machine sous-classe de Équipement ; règle de transitivité : le roulement fait partie du Tour (arc déduit en pointillé vert) ; et le Tour est un Équipement (déduit)</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Des triplets, une ontologie, des déductions</text>
+<circle cx="120.0" cy="130.0" r="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">roulement</text>
+<circle cx="370.0" cy="130.0" r="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">broche</text>
+<circle cx="620.0" cy="130.0" r="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Tour</text>
+<circle cx="620.0" cy="300.0" r="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="305.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Machine</text>
+<circle cx="840.0" cy="300.0" r="48" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="305.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Équipement</text>
+<line x1="164.0" y1="130.0" x2="324.0" y2="130.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="119.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">faitPartieDe</text>
+<line x1="414.0" y1="130.0" x2="574.0" y2="130.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="119.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">faitPartieDe</text>
+<line x1="620.0" y1="174.0" x2="620.0" y2="254.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="220.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">type</text>
+<line x1="666.0" y1="300.0" x2="792.0" y2="300.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="285.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">sous-classe</text>
+<path d="M 150,170 C 260,280 480,280 586,165" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#aG)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="268.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">déduit : faitPartieDe (transitivité)</text>
+<path d="M 664,128 C 800,110 860,180 845,250" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#aG)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="110.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">déduit : type</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="start">bleu : données (individus)   violet : ontologie (classes)</text>
+</svg>

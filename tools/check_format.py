@@ -44,6 +44,8 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
+import figure_reading
+from french_text import usage as french_usage
 
 # --- Rules ---------------------------------------------------------------------
 
@@ -135,6 +137,11 @@ FRENCH_TEXT = RULES['french_text']
 FRENCH_TEXT_FOLDERS = FRENCH_TEXT['folders']
 FRENCH_TEXT_PROFILE = 'standard'
 
+FIGURE_RULES = figure_reading.load_rules()
+FIGURE_FOLDERS = list(FIGURE_RULES.folders)
+#: An agent whose passes must also cover the course's drawings (« watches » in tools/agents.json).
+WATCHES_DRAWINGS = 'drawings'
+
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
 DRAWINGS = RULES['drawings']
@@ -177,6 +184,8 @@ WARNING = 'warning'
 TEXT_LINK = re.compile(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
 #: An SVG image; the alt text may hold brackets ("sur [0 ; 10]").
 SVG_IMAGE = re.compile(r'!\[.*\]\(([^)\s]+\.svg)\)')
+# The alternative text may hold brackets, as in « sur [0 ; 5] ».
+SVG_FIGURE = re.compile(r'!\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(([^)\s]+\.svg)\)')
 #: A formula ending with a numeric result ("= 12{,}5", "≈ 34{,}7 mm").
 FINAL_RESULT = re.compile(r'(=|\\approx)\s*[-−]?\s*[\d{},.\\ ]+(\\[,;! ]*\\?(text|mathrm)\{[^}]*\}|\s*\\%|\s*°)?\s*$')
 INLINE_CODE = re.compile(r'`[^`]*`')
@@ -1402,13 +1411,62 @@ def agent_folders(entry: dict) -> list[str]:
     """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
     if not entry.get('active', True):
         return []
-    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS, 'french_text': FRENCH_TEXT_FOLDERS}
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS, 'french_text': FRENCH_TEXT_FOLDERS, 'figures': FIGURE_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
 
 def fingerprint(path: Path) -> str:
     """A short fingerprint of a course's text: it changes as soon as the course changes."""
     return hashlib.sha256(path.read_bytes()).hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
+    """The drawings of a course, each with the text the course gives it (its alternative text), in reading order."""
+    path = root / name
+    found: list[tuple[str, Path]] = []
+    for alt, target in SVG_FIGURE.findall(path.read_text(encoding='utf-8')):
+        drawing = (path.parent / target).resolve()
+        if drawing.is_file():
+            found.append((alt, drawing))
+    return found
+
+
+def drawings_fingerprint(root: Path, name: str) -> str:
+    """A short fingerprint of a course and of its drawings: it changes as soon as the text or one drawing changes."""
+    digest = hashlib.sha256((root / name).read_bytes())
+    for drawing in sorted({path for _, path in course_drawings(root, name)}):
+        digest.update(drawing.read_bytes())
+    return digest.hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def drawing_typos(text: str) -> list[str]:
+    """The typos of a drawing's text: vocabulary of the writing guide, decimal point, French usage."""
+    found = []
+    for pattern, official, grades in VOCABULARY:
+        if not grades and (m := pattern.search(text)):
+            found.append(f'« {m.group(0)} » : écrire « {official} »')
+    if m := DECIMAL_POINT.search(text):
+        found.append(f'« {m.group(0)} » : écrire {m.group(0).replace(".", ",")}')
+    found += [f.message for f in french_usage.review([(1, text)])]
+    return found
+
+
+def check_figures(root: Path, name: str, report: Report, read: set[Path]) -> None:
+    """The drawings agent's automatic reading of each drawing of the course (tools/figure_reading/)."""
+    for alt, drawing in course_drawings(root, name):
+        if drawing in read:
+            continue
+        read.add(drawing)
+        try:
+            figure = figure_reading.read_drawing(drawing)
+        except ValueError:
+            continue  # reported by check_svg (svg-invalide)
+        label = str(drawing.relative_to(root.resolve()))
+        for finding in figure_reading.review(figure, alt, FIGURE_RULES, drawing_typos):
+            if finding.severity == figure_reading.ERROR:
+                report.error(finding.code, label, 1, finding.message)
+            else:
+                report.warning(finding.code, label, 1, finding.message)
 
 
 def check_registry(registry: dict) -> list[str]:
@@ -1458,7 +1516,10 @@ def check_agents(root: Path, courses: set[str], report: Report) -> None:
             if entry.get('agent') not in known:
                 report.error('agents', JOURNAL_FILE, 1, f'{name} : agent absent du registre « {entry.get("agent")} »')
     for agent_id, entry in known.items():
-        for name in sorted(c for c in courses if in_folders(c, agent_folders(entry))):
+        treated = sorted(c for c in courses if in_folders(c, agent_folders(entry)))
+        if entry.get('watches') == WATCHES_DRAWINGS:
+            treated = [c for c in treated if course_drawings(root, c)]
+        for name in treated:
             check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report, entries_by_course.get(name, []))
 
 
@@ -1474,7 +1535,10 @@ def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], r
     for p in passes:
         if not str(p.get('findings', '')).strip():
             report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
-    if not vouched(root, name, entry['id'], journal_entries):
+    if entry.get('watches') == WATCHES_DRAWINGS:
+        if passes[-1].get('drawings') != drawings_fingerprint(root, name):
+            report.error('agents', name, 1, f'cours ou dessins modifiés depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+    elif not vouched(root, name, entry['id'], journal_entries):
         report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
     check_agent_order(name, entry, journal_entries, report)
     if entry.get('keeps_invariants'):
@@ -1563,6 +1627,7 @@ def check(root: Path) -> Report:
     drawings: set[Path] = set()
     grades = declared_grades(root)
     courses: set[str] = set()
+    figures_read: set[Path] = set()
     check_glossary(root, grades, report)
     check_careers(root, grades, report)
     for path in sorted(root.rglob('*.md')):
@@ -1589,6 +1654,8 @@ def check(root: Path) -> Report:
             check_justified_steps(course, report)
         if in_folders(course.name, FRENCH_TEXT_FOLDERS):
             check_french_text(course, report)
+        if in_folders(course.name, FIGURE_FOLDERS):
+            check_figures(root, course.name, report, figures_read)
         check_easy_read(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)

@@ -21,6 +21,14 @@ C'est l'idée centrale de la fiche F111 : **près d'un point, toute fonction dé
 
 C'est ce que fait sans le dire tout métrologue : un comparateur, une jauge de contrainte, un capteur inductif donnent une sortie proportionnelle à un petit déplacement, parce que, sur une petite plage, leur loi physique est presque droite.
 
+::: facile
+On regarde une courbe avec une loupe.
+On zoome de plus en plus sur 1 point.
+La courbe ressemble de plus en plus à une droite.
+Cette droite est la **tangente**.
+Près du point, on remplace la courbe par la tangente.
+:::
+
 ## La différentielle : petite cause, petit effet
 
 Si une grandeur $x$ est connue à $\mathrm{d}x$ près (l'incertitude du micromètre), de combien est faussée une grandeur calculée $y = f(x)$ ? Sur la tangente, une avance de $\mathrm{d}x$ fait monter de
@@ -29,9 +37,25 @@ $$\mathrm{d}y = f'(x)\,\mathrm{d}x$$
 
 C'est la **différentielle**. Elle n'est pas exactement la variation réelle $\Delta y$ de la courbe, mais l'écart est minuscule quand $\mathrm{d}x$ est petit, ce qui est toujours le cas d'une incertitude de mesure. **Plus la pente est forte, plus l'incertitude est amplifiée.**
 
+::: facile
+On mesure une longueur $x$ avec une petite erreur $\mathrm{d}x$.
+On calcule une autre grandeur $y$ avec cette mesure.
+L'erreur sur $y$ vaut environ $f'(x)\,\mathrm{d}x$.
+Cette petite erreur s'appelle la **différentielle**.
+Si la pente est forte, l'erreur grandit beaucoup.
+:::
+
 ## Aller plus loin que la tangente : le développement limité
 
 Quand la tangente ne suffit plus (un angle qui n'est pas si petit, une précision exigeante), on ajoute un terme qui épouse la **courbure** : on remplace la courbe par une parabole qui la colle encore mieux. C'est le **développement limité** : une fonction compliquée remplacée, près d'un point, par un polynôme simple.
+
+::: facile
+Parfois, la tangente est trop simple.
+On utilise alors une parabole.
+La parabole suit aussi la **courbure** de la courbe.
+On remplace une fonction difficile par une fonction simple.
+C'est le **développement limité**.
+:::
 
 ## De nouvelles fonctions à dériver
 
@@ -47,6 +71,13 @@ flowchart TB
 ```
 
 > **À retenir** : près d'un point, une courbe se confond avec sa tangente. La différentielle $\mathrm{d}y = f'(x)\,\mathrm{d}x$ dit combien une petite erreur sur $x$ se répercute sur $y$ : **la dérivée est le coefficient d'amplification de l'incertitude**.
+
+::: facile
+Ce cours dérive aussi de nouvelles fonctions.
+Une **fonction composée** est une fonction dans une autre fonction.
+Les fonctions $\arcsin$ et $\arctan$ retrouvent un angle.
+Les fonctions $\cosh$ et $\sinh$ décrivent un câble qui pend.
+:::
 
 # Les formules
 

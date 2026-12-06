@@ -58,7 +58,7 @@
 <line x1="77.0" y1="147.1" x2="83.0" y2="147.1" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="151.14285714285714" font-size="12" fill="#374151" text-anchor="end">200</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="137.70454545454544" y="296.7857142857143" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+9,6</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.1136363636364" y="127.07142857142856" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+16,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.1136363636364" y="127.07142857142856" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+16,5</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vₙ = 100 000 × 0,88ⁿ (0 &lt; q &lt; 1)</text>
 <line x1="560.0" y1="275.7" x2="900.0" y2="275.7" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="560.0" y1="211.4" x2="900.0" y2="211.4" stroke="#e5e7eb" stroke-width="1"/>

@@ -156,7 +156,7 @@
 <circle cx="933.8" cy="152.8" r="3.5" fill="#2563eb"/>
 <line x1="686.0" y1="320.0" x2="954.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="693.1" y1="324.0" x2="693.1" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="956" y="325.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="945.4" y="325.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">n</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="701.0864197530864" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
 <line x1="816.5" y1="317.0" x2="816.5" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="816.5432098765432" y="338.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
