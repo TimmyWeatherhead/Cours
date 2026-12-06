@@ -45,7 +45,7 @@ flowchart TB
 | $E$ (ISO 10360) | erreur maximale tolérée de la machine, donnée par le constructeur | $1{,}8 + L/300$ µm |
 | pièce étalon | pièce semblable, au diamètre certifié par un laboratoire | 49,9830 mm ± 0,8 µm |
 | biais $b$ | écart moyen entre la MMT et la valeur certifiée | 0,6 µm |
-| ISO 15530-3 | méthode d'incertitude par comparaison à une pièce étalon | $U = 1{,}25$ µm |
+| ISO 15530-3 | méthode d'incertitude par comparaison à une pièce étalon | $U = 3{,}2$ µm |
 
 > **À retenir** : une MMT ne mesure pas une cote, elle l'estime à partir de quelques points. On obtient son incertitude en mesurant plusieurs fois une pièce étalon dans les mêmes conditions que la pièce réelle ; l'erreur annoncée par le constructeur ne parle que de la machine seule.
 
@@ -68,35 +68,35 @@ Le diamètre annoncé est $2R$. Les écarts des points à ce cercle mesurent le 
 La norme ISO 15530-3 fait mesurer $n$ fois une pièce étalon, de valeur certifiée connue, avec le même programme que les pièces de série. On en tire trois incertitudes-types :
 
 - $u_{\text{cal}}$, celle du certificat de l'étalon, divisée par son facteur $k$ ;
-- $u_p$, la répétabilité du programme, $s / \sqrt{n}$ ;
-- $u_b$, celle de la correction du biais $b$, que l'on retranche ensuite des mesures.
+- $u_p$, la répétabilité du programme : l'écart-type $s$ des $n$ mesures, car une pièce de série ne sera mesurée qu'une fois ;
+- $u_b$, celle de la correction du biais $b$ : le biais est estimé par une moyenne de $n$ mesures, donc à $s / \sqrt{n}$ près ; on le retranche ensuite des mesures.
 
 S'y ajoute $u_w$ pour ce qui distingue la pièce de série de l'étalon (température, matière, forme). Elles se combinent comme dans le [GUM](incertitude-gum-budget.md) :
 
 $$U = k \sqrt{u_{\text{cal}}^2 + u_p^2 + u_b^2 + u_w^2} \qquad k = 2$$
 
-**Ce que cela représente.** Les trois barres de l'exemple ont la même taille, autour de 0,35 à 0,4 µm : aucune ne domine. Leur combinaison donne $u_c = 0{,}63$ µm, et $U = 1{,}25$ µm. Ici $u_w$ est négligeable, car la pièce et l'étalon sont du même acier et à la même température.
+**Ce que cela représente.** Dans l'exemple, la barre violette de la répétabilité, 1,5 µm, écrase l'étalon (0,4 µm) et la correction du biais (0,34 µm). Leur combinaison donne $u_c = 1{,}59$ µm, et $U = 3{,}2$ µm. Ici $u_w$ est négligeable, car la pièce et l'étalon sont du même acier et à la même température.
 
-![Incertitude par comparaison à une pièce étalon (ISO 15530-3) : u_cal = 0,4 µm (certificat de l'étalon), u_p = 0,34 µm (répétabilité du programme), u_b = 0,35 µm (correction du biais) ; u_c = 0,63 µm ; U = 1,25 µm](img/mmt-budget.svg)
+![Incertitude par comparaison à une pièce étalon (ISO 15530-3) : u_cal = 0,4 µm (certificat de l'étalon), u_p = 1,5 µm (répétabilité d'une mesure), u_b = 0,34 µm (correction du biais) ; u_c = 1,59 µm ; U = 3,2 µm](img/mmt-budget.svg)
 
-## Répéter pour réduire $u_p$
+## Moyenner pour réduire $u_p$
 
-La répétabilité d'une seule mesure est l'écart-type $s$ ; celle de la moyenne de $n$ mesures est :
+Une pièce de série mesurée une seule fois porte toute la répétabilité $s$. Si on la mesure $n$ fois et qu'on garde la moyenne, la part de la répétabilité devient :
 
 $$u_p = \frac{s}{\sqrt{n}}$$
 
-**Ce que cela représente.** Avec $s = 1{,}5$ µm, $u_p$ vaut 1,5 µm pour une mesure, 0,67 µm pour 5 et 0,34 µm pour 20. La courbe s'aplatit vite : passer de 20 à 40 répétitions ne ferait gagner que 0,1 µm. Au-delà d'un certain point, il vaut mieux agir sur une autre source.
+**Ce que cela représente.** Avec $s = 1{,}5$ µm, $u_p$ vaut 1,5 µm pour une mesure, 0,75 µm pour 4 et 0,34 µm pour 20. La courbe s'aplatit vite : passer de 20 à 40 mesures ne ferait gagner que 0,1 µm. Au-delà de quelques mesures, il vaut mieux agir sur une autre source.
 
-![La part de la répétabilité u_p = s / √n baisse avec le nombre n de répétitions : 1,5 µm pour une mesure, 0,67 µm pour 5, 0,34 µm pour 20 ; au-delà, le gain devient faible](img/mmt-points.svg)
+![Si l'on mesure chaque pièce n fois et qu'on garde la moyenne, la part de la répétabilité u_p = s / √n baisse : 1,5 µm pour une mesure, 0,75 µm pour 4, 0,34 µm pour 20 ; au-delà, le gain devient faible](img/mmt-points.svg)
 
 | Symbole | Signification | Exemple sur l'arbre Ø 50 |
 |---|---|---|
 | $E$ | erreur maximale tolérée de la machine (ISO 10360) | $1{,}8 + L/300$ µm |
 | $u_{\text{cal}}$ | incertitude-type du certificat de l'étalon | 0,8 / 2 = 0,4 µm |
-| $u_p$ | répétabilité du programme, $s / \sqrt{n}$ | 1,5 / √20 ≈ 0,34 µm |
-| $b$, $u_b$ | biais mesuré sur l'étalon, incertitude de sa correction | 0,6 µm ; 0,35 µm |
+| $u_p$ | répétabilité d'une mesure, $s$ | 1,5 µm |
+| $b$, $u_b$ | biais mesuré sur l'étalon, incertitude de sa correction $s / \sqrt{n}$ | 0,6 µm ; 0,34 µm |
 | $u_w$ | écarts entre pièce et étalon (température, matière) | négligeable ici |
-| $U$ | incertitude élargie, $k = 2$ | 1,25 µm |
+| $U$ | incertitude élargie, $k = 2$ | 3,2 µm |
 
 # Le lien dans le fil rouge
 
@@ -127,19 +127,19 @@ La machine lit 0,6 µm trop haut : on retranchera 0,6 µm à chaque mesure de s�
 
 $$u_{\text{cal}} = \frac{0{,}8}{2} = 0{,}4 \text{ µm}$$
 
-**Étape 3, la répétabilité.**
+**Étape 3, la répétabilité.** Une pièce de série ne sera mesurée qu'une fois : elle porte tout l'écart-type.
 
-$$u_p = \frac{1{,}5}{\sqrt{20}} \approx 0{,}34 \text{ µm}$$
+$$u_p = s = 1{,}5 \text{ µm}$$
 
-**Étape 4, la correction du biais.** On ne connaît le biais qu'à quelques dixièmes près ; on prend prudemment une loi rectangulaire de demi-largeur $b$ :
+**Étape 4, la correction du biais.** Le biais est la moyenne de 20 mesures moins la valeur certifiée ; cette moyenne n'est connue qu'à $s / \sqrt{20}$ près :
 
-$$u_b = \frac{0{,}6}{\sqrt{3}} \approx 0{,}35 \text{ µm}$$
+$$u_b = \frac{1{,}5}{\sqrt{20}} \approx 0{,}34 \text{ µm}$$
 
 **Étape 5, combiner et élargir.** La pièce et l'étalon sont identiques et à 20 °C, donc $u_w \approx 0$ :
 
-$$U = 2\sqrt{0{,}4^2 + 0{,}34^2 + 0{,}35^2} = 2\sqrt{0{,}39} \approx 1{,}25 \text{ µm}$$
+$$U = 2\sqrt{0{,}4^2 + 1{,}5^2 + 0{,}34^2} = 2\sqrt{2{,}52} \approx 3{,}2 \text{ µm}$$
 
-**Étape 6, conclure.** Toute mesure de série s'énonce « valeur lue − 0,6 µm, ± 1,25 µm ($k = 2$) ». La tolérance de l'arbre est de 16 µm, soit environ 13 fois $U$ : la MMT est bien adaptée à ce contrôle.
+**Étape 6, conclure.** Toute mesure de série s'énonce « valeur lue − 0,6 µm, ± 3,2 µm ($k = 2$) ». La tolérance de l'arbre est de 16 µm, soit 5 fois $U$ : la MMT convient. En mesurant chaque pièce 4 fois, $u_p$ tomberait à 0,75 µm et $U$ à 1,8 µm.
 
 ![Exemple : 20 mesures de la pièce étalon, de 49,9811 à 49,9867 mm, moyenne 49,9836 mm ; le diamètre certifié est 49,9830 mm ; le biais vaut 0,6 µm, on le retranche des mesures futures](img/mmt-graphe-ex.svg)
 
@@ -151,7 +151,7 @@ $$U = 2\sqrt{0{,}4^2 + 0{,}34^2 + 0{,}35^2} = 2\sqrt{0{,}39} \approx 1{,}25 \tex
 
 > **Piège n°2** : palper trop peu de points sur une forme imparfaite. Trois points à 120° sur une section à trois lobes donnent un cercle parfait : le défaut de forme passe inaperçu. On répartit plus de points, ou l'on décale la répartition d'une section à l'autre.
 
-> **Piège n°3** : oublier la température. Un arbre en acier de 50 mm mesuré à 25 °C au lieu de 20 °C est plus gros d'environ $50\,000 \times 11{,}5 \times 10^{-6} \times 5 \approx 2{,}9$ µm, plus que tout le budget de l'exemple. On mesure en salle à 20 °C, on laisse la pièce s'y stabiliser, ou l'on corrige la dilatation.
+> **Piège n°3** : oublier la température. Un arbre en acier de 50 mm mesuré à 25 °C au lieu de 20 °C est plus gros d'environ $50\,000 \times 11{,}5 \times 10^{-6} \times 5 \approx 2{,}9$ µm, presque autant que $U$ dans l'exemple. On mesure en salle à 20 °C, on laisse la pièce s'y stabiliser, ou l'on corrige la dilatation.
 
 # Exercices corrigés
 
@@ -173,19 +173,29 @@ Un écart de 1,2 µm est sous 2,8 µm : la machine est conforme. Un écart de 3,
 
 ## Exercice 2 — Plus de points
 
-On mesure l'alésage Ø 50 H7 avec deux programmes, chacun répété 10 fois. Le programme A palpe 4 points et donne $s = 2{,}0$ µm ; le programme B palpe 16 points répartis et donne $s = 1{,}0$ µm. Comparer leurs $u_p$. Le programme B vaut-il le temps supplémentaire ?
+On mesure l'alésage Ø 50 H7 avec deux programmes, chacun répété 10 fois sur la pièce étalon pour estimer leur dispersion. Le programme A palpe 4 points et donne $s = 2{,}0$ µm ; le programme B palpe 16 points répartis et donne $s = 1{,}0$ µm. L'étalon a toujours $u_{\text{cal}} = 0{,}4$ µm. En production, chaque pièce est mesurée une seule fois. Comparer l'incertitude élargie $U$ des deux programmes. Le programme B vaut-il le temps supplémentaire ?
 
 **Solution**
 
-$$u_p^A = \frac{2{,}0}{\sqrt{10}} \approx 0{,}63 \text{ µm}$$
+Pour une mesure unique, la répétabilité compte en entier : $u_p = s$. La correction du biais, estimée sur 10 répétitions, a pour incertitude $u_b = s / \sqrt{10}$.
 
-$$u_p^B = \frac{1{,}0}{\sqrt{10}} \approx 0{,}32 \text{ µm}$$
+$$u_b^A = \frac{2{,}0}{\sqrt{10}} \approx 0{,}63 \text{ µm}$$
 
-Le programme B divise $u_p$ par deux, mais il palpe quatre fois plus de points. Le choix se fait sur le budget complet : si $u_p$ pèse peu à côté de $u_{\text{cal}}$ ou de la température, le gain sur $U$ sera faible. Le programme B se justifie surtout s'il faut voir les défauts de forme.
+$$u_c^A = \sqrt{0{,}4^2 + 2{,}0^2 + 0{,}63^2} = \sqrt{4{,}56} \approx 2{,}14 \text{ µm}$$
 
-![Exercice 2 : alésage palpé en 4 points (programme A, s = 2,0 µm) ou en 16 points répartis (programme B, s = 1,0 µm) ; sur 10 répétitions, u_p vaut 0,63 µm pour A et 0,32 µm pour B](img/mmt-graphe-ex2.svg)
+$$U^A = 2 \times 2{,}14 \approx 4{,}3 \text{ µm}$$
 
-**Sur le graphe.** Les quatre points rouges du programme A laissent de grands arcs non palpés ; les seize du programme B suivent tout le tour. Sous chaque alésage, la barre de $u_p$ du programme B est deux fois plus courte.
+$$u_b^B = \frac{1{,}0}{\sqrt{10}} \approx 0{,}32 \text{ µm}$$
+
+$$u_c^B = \sqrt{0{,}4^2 + 1{,}0^2 + 0{,}32^2} = \sqrt{1{,}26} \approx 1{,}12 \text{ µm}$$
+
+$$U^B = 2 \times 1{,}12 \approx 2{,}2 \text{ µm}$$
+
+Le programme B divise $U$ presque par deux. Sur une tolérance H7 de 25 µm, le rapport $T/U$ passe de 5,8 à 11 : la zone d'incertitude, où l'on ne peut pas décider, rétrécit d'autant. Ici la répétabilité domine le budget, donc palper plus de points paie. Le programme B montre aussi les défauts de forme que 4 points laissent passer.
+
+![Exercice 2 : alésage palpé en 4 points (programme A, s = 2,0 µm) ou en 16 points répartis (programme B, s = 1,0 µm) ; pour une mesure, u_p = s et l'incertitude élargie vaut U = 4,3 µm pour A et 2,2 µm pour B](img/mmt-graphe-ex2.svg)
+
+**Sur le graphe.** Les quatre points rouges du programme A laissent de grands arcs non palpés ; les seize du programme B suivent tout le tour. Sous chaque alésage, la barre de $U$ du programme B est presque deux fois plus courte.
 
 ## Exercice 3 — La pièce sortie de l'usinage (exercice pivot : contrôle en production)
 
@@ -194,7 +204,7 @@ Dans l'exemple, une pièce sort de la machine-outil et arrive à 24 °C, alors q
 1. Quelle erreur la température peut-elle causer sur le diamètre ?
 2. Ajoutée au budget comme une erreur bornée, que devient $U$ ?
 
-![Exercice 3 : la pièce arrive à 24 °C au lieu de 20 °C ; l'erreur de dilatation possible, 2,3 µm, ajoutée au budget comme une erreur bornée donne u_w = 1,33 µm, qui domine les autres sources ; U passe de 1,25 à 2,9 µm](img/mmt-graphe-ex3.svg)
+![Exercice 3 : la pièce arrive à 24 °C au lieu de 20 °C ; l'erreur de dilatation possible, 2,3 µm, ajoutée au budget comme une erreur bornée donne u_w = 1,33 µm, presque autant que la répétabilité ; U passe de 3,2 à 4,1 µm](img/mmt-graphe-ex3.svg)
 
 **Solution**
 
@@ -202,24 +212,24 @@ Dans l'exemple, une pièce sort de la machine-outil et arrive à 24 °C, alors q
 
 $$50\,000 \times 11{,}5 \times 10^{-6} \times 4 \approx 2{,}3 \text{ µm}$$
 
-C'est presque le double de $U$.
+C'est les trois quarts de $U$, pour une seule source oubliée.
 
 2. Traitée comme une erreur bornée à ± 2,3 µm :
 
 $$u_w = \frac{2{,}3}{\sqrt{3}} \approx 1{,}33 \text{ µm}$$
 
-$$U = 2\sqrt{0{,}39 + 1{,}33^2} = 2\sqrt{2{,}15} \approx 2{,}9 \text{ µm}$$
+$$U = 2\sqrt{2{,}52 + 1{,}33^2} = 2\sqrt{4{,}29} \approx 4{,}1 \text{ µm}$$
 
-L'incertitude est multipliée par 2,4. La bonne réponse n'est pas d'élargir $U$ mais de supprimer la cause : laisser la pièce se stabiliser à 20 °C, ou corriger la dilatation par le calcul.
+L'incertitude passe de 3,2 à 4,1 µm, soit 30 % de plus. La bonne réponse n'est pas d'élargir $U$ mais de supprimer la cause : laisser la pièce se stabiliser à 20 °C, ou corriger la dilatation par le calcul.
 
-**Sur le graphe.** La barre rouge de la température est plus de trois fois plus longue que chacune des trois autres. Dans la somme des carrés, elle pèse à elle seule 82 % de $u_c^2$ : c'est elle qu'il faut traiter en premier.
+**Sur le graphe.** La barre rouge de la température est presque aussi longue que la barre violette de la répétabilité. Dans la somme des carrés, elle pèse à elle seule 41 % de $u_c^2$, alors qu'on peut la supprimer en laissant la pièce refroidir.
 
 # Ce qu'il faut retenir
 
 - Une MMT palpe des points et calcule la forme des moindres carrés ; le nombre et la place des points décident des défauts qu'elle voit.
 - L'erreur du constructeur (ISO 10360) décrit la machine ; l'incertitude d'un contrôle (ISO 15530-3) se mesure sur une pièce étalon.
   - $\boldsymbol{U = k \sqrt{u_{\text{cal}}^2 + u_p^2 + u_b^2 + u_w^2}}$
-- La répétabilité baisse en $1/\sqrt{n}$ avec le nombre de répétitions.
+- Mesurer une pièce $n$ fois et garder la moyenne divise la répétabilité par $\sqrt{n}$.
   - $\boldsymbol{u_p = \dfrac{s}{\sqrt{n}}}$
 - On corrige le biais mesuré sur l'étalon, et l'on surveille la température : elle peut dominer tout le budget.
 
