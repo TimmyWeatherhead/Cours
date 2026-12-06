@@ -14,3 +14,13 @@ contrôle et son test existent.
 - Tester le vérificateur : `python3 -m unittest discover -s tests -v`.
 - La CI (`.github/workflows/check-format.yml`) lance les deux à chaque PR et push sur main.
 - L'inventaire de tous les tests est dans [`tests/README.md`](tests/README.md).
+
+## Règles de code des outils
+
+Les outils du dépôt (`tools/`) suivent les mêmes règles que le site :
+
+- code, noms et commentaires en anglais ; messages affichés en français ;
+- aucune valeur liée au contenu dans le code : sections, classes, palette, repères du gabarit… sont dans `tools/format-rules.json` ;
+- le test est écrit avant le code ; chaque test a une phrase en français qui dit ce qu'il vérifie (elle sert à l'inventaire) ;
+- commits au format conventionnel (`feat:`, `fix:`, `docs:`, `test:`, `ci:`…), auteur Marklhor seul ;
+- la CI passe avant toute fusion.

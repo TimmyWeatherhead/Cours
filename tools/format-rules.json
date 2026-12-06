@@ -1,0 +1,106 @@
+{
+  "$comment": "Règles de mise en forme des cours, lues par tools/check_format.py. Changer une règle ici, puis ajouter ou adapter son test dans tests/test_check_format.py.",
+  "required_fields": [
+    "titre",
+    "niveau",
+    "tags",
+    "ordre",
+    "resume"
+  ],
+  "level_words": [
+    "debutant",
+    "intermediaire",
+    "avance",
+    "expert"
+  ],
+  "maths": {
+    "subject_folder": "mathematiques",
+    "chapter_folder_prefix": "fil-",
+    "sections": [
+      "Ce que la notion représente",
+      "Les formules",
+      "Le lien dans le fil rouge",
+      "Exemple travaillé",
+      "Pièges classiques",
+      "Exercices corrigés",
+      "Ce qu'il faut retenir",
+      "Récapitulatif / antisèche",
+      "Ressources et liens"
+    ],
+    "level_by_class": {
+      "3eme": "debutant",
+      "seconde": "debutant",
+      "premiere": "intermediaire",
+      "terminale": "intermediaire",
+      "but-gmp": "avance"
+    },
+    "exercises_sentence": "Mettez en pratique. Essayez chaque exercice avant de regarder la solution.",
+    "trap_titles": [
+      "Piège classique",
+      "Piège n°2",
+      "Piège n°3"
+    ],
+    "cheat_sheet_header": "| Ce que je veux faire | Outil / formule | Section |",
+    "directory_link": "[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)",
+    "section_keys": [
+      "representation",
+      "formulas",
+      "chapter_link",
+      "worked_example",
+      "traps",
+      "exercises",
+      "key_points",
+      "cheat_sheet",
+      "resources"
+    ],
+    "markers": {
+      "chapter_line": "> **Fil rouge",
+      "comes_from": "**Vient de**",
+      "leads_to": "**Sert à**",
+      "chapter_start": "**Point de départ du fil**",
+      "key_point": "> **À retenir**",
+      "trap": "> **Piège",
+      "formula_meaning": "**Ce que cela représente.**",
+      "symbols_table": "| Symbole",
+      "first_step": "**Étape 1",
+      "pivot": "(exercice pivot",
+      "solution": "**Solution**",
+      "on_the_graph": "\\*\\*Sur (le graphe|les graphes)",
+      "exercise_title": "^## Exercice (\\d+) — \\S",
+      "sheet_in_title": "\\((F\\d{3})\\)"
+    }
+  },
+  "mermaid": {
+    "max_words_per_line": 5
+  },
+  "drawings": {
+    "lightest_text": "#374151",
+    "palette": [
+      "#2563eb",
+      "#ea580c",
+      "#7c3aed",
+      "#059669",
+      "#6b7280",
+      "#dc2626",
+      "#b45309",
+      "#0891b2",
+      "#db2777"
+    ],
+    "min_text_size": 12,
+    "min_index_size": 9
+  },
+  "fields": {
+    "title": "titre",
+    "level": "niveau",
+    "tags": "tags",
+    "summary": "resume"
+  },
+  "skipped_files": [
+    "index.md",
+    "README.md"
+  ],
+  "skipped_folders": [
+    "tools",
+    "tests"
+  ]
+}
