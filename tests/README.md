@@ -2,16 +2,16 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 852 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 882 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 99 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 101 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 732 dans 109 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 760 dans 115 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
@@ -163,7 +163,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Couleur héritée d'un groupe | `svg-texte-clair` |
 | Texte blanc sur forme colorée permis | — |
 
-### Niveaux de lecture : classe des cours, glossaire, approfondissements (12)
+### Niveaux de lecture : classe des cours, glossaire, approfondissements (14)
 
 | Test | Code vérifié |
 |---|---|
@@ -177,6 +177,8 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Même forme de mot dans deux entrées du glossaire | `glossaire-doublon` |
 | Ligne de liste du glossaire sans « clé : valeur » | `glossaire-ligne` |
 | Mot du glossaire sans la norme qui le définit (ligne « source ») | `glossaire-source` |
+| Mot du glossaire sans le lien vers la norme qui le définit (ligne « lien ») | `glossaire-lien` |
+| Lien vers la norme qui n'est pas une adresse https | `glossaire-lien` |
 | Section « Approfondissement : titre » acceptée | — |
 | Section d'approfondissement sans « : titre » | `approfondissement-titre` |
 
@@ -258,7 +260,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Un seul commit avec un coauteur fait échouer
 - Les commits déjà dans la base ne sont pas relus
 
-# 2. Dépôt site-cours : les tests du site (732)
+# 2. Dépôt site-cours : les tests du site (760)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -940,7 +942,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/application/__tests__/buildContent.spec.ts` (13)
+### `src/catalog/application/__tests__/buildContent.spec.ts` (14)
 
 **Vérifie** : La construction du contenu publié (catalog.json et un fichier par cours) à partir du dépôt Cours.
 
@@ -959,6 +961,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - uses the id given by the catalog when two courses share a name
 - checks a draft but neither writes it nor copies its images nor links to it
 - leaves a course at the root out of the site and does not render it
+- writes the publication: the commit of the site and each course with its date
 - writes the reading guide: years, prerequisites of each course and glossary
 - writes the career guide from metiers.md, and reports a link to no course
 
@@ -1654,7 +1657,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/reading/domain/__tests__/glossary.spec.ts` (7)
+### `src/reading/domain/__tests__/glossary.spec.ts` (8)
 
 **Vérifie** : La lecture du glossaire commun (glossaire.md) : formes, classe où le mot est appris, définition par classe, erreurs signalées.
 
@@ -1663,6 +1666,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 <details><summary>Les tests</summary>
 
 - reads each entry: its words, its year and its definitions by year
+- keeps only a secure web address as the link to the standard
 - keeps definitions in the order of the years, whatever the order written
 - skips an entry without year or without definition, with a warning on its line
 - warns about an unknown year, an unknown line and a term written twice
@@ -1778,7 +1782,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/reading/ui/__tests__/explainTerms.spec.ts` (10)
+### `src/reading/ui/__tests__/explainTerms.spec.ts` (12)
 
 **Vérifie** : Les mots du glossaire colorés dans le texte, une fois par section, avec leur définition au survol ou au toucher.
 
@@ -1787,7 +1791,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 <details><summary>Les tests</summary>
 
 - marks every notion of the glossary once per section and counts each use
-- shows the definition written for the reader, with its year and its source
+- shows the definition written for the reader, with its level and its source
+- links the source to the page of the standard, opened in a new tab
 - flags a notion the reader has not learned yet
 - read at the level of the course, gives the definition of its year and flags nothing
 - without a year at all, gives the most advanced definition
@@ -1795,6 +1800,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - never marks part of a word
 - starts again from the plain text when the year changes
 - opens the explanation of the term touched and closes the others
+- leaves the explanation open when the reader touches inside it, to follow the source link
 - gives each counted notion with the definition shown in the text
 
 </details>
@@ -2107,7 +2113,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - lists files with / separators and skips hidden folders
 - tells whether a file exists
 - dates a file by its last commit, and gives no date outside a git repository
-- runs with Node alone and writes the catalog, the courses and the images
+- runs with Node alone and writes the catalog, the courses, the images and the publication
 - prints the report in French and writes build-report.json in the current directory
 - exits with 0 despite warnings, and with 1 when --strict is given
 - empties the output directory first, so a removed course disappears
