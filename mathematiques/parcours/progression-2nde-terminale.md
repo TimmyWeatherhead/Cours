@@ -30,10 +30,16 @@ flowchart TB
     end
     subgraph F4["Fil 4 · Stats"]
         M11["P2.11<br/>Probas cond."]
-        M12["P2.12<br/>Binomiale · normale"]
+        M12["P2.12<br/>Binomiale"]
     end
     subgraph F5["Fil 5 · Algo"]
         M13["P2.13<br/>Algo avancé"]
+    end
+    subgraph F6["Fil 6 · Graphes"]
+        M14["P2.14<br/>Graphes · matrices"]
+    end
+    subgraph F7["Fil 7 · Cotes"]
+        M15["P2.15<br/>Tolérances · chaînes"]
     end
     M1 --> M2 --> M5
     M1 --> M3
@@ -42,6 +48,9 @@ flowchart TB
     M9 --> M10
     M11 --> M12
     M13 --> M5
+    M8 --> M14
+    M1 --> M15
+    M12 --> M15
     click M1 href "../fil-1-linearite/fonctions-reference-second-degre.md"
     click M3 href "../fil-1-linearite/suites-limites.md"
     click M4 href "../fil-1-linearite/exponentielle-logarithme.md"
@@ -54,6 +63,8 @@ flowchart TB
     click M11 href "../fil-4-statistiques/probabilites-conditionnelles-binomiale.md"
     click M12 href "../fil-4-statistiques/probabilites-conditionnelles-binomiale.md"
     click M13 href "../fil-5-algorithmique/dichotomie.md"
+    click M14 href "../fil-6-graphes-reseaux/graphes-modeles-relations.md"
+    click M15 href "../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md"
 ```
 
 ---
@@ -308,28 +319,31 @@ flowchart TB
 
 ---
 
-# P2.12 · Loi binomiale, loi normale, échantillonnage *(fil 4, 1ère-Tle)*
+# P2.12 · Loi binomiale *(fil 4, Tle)*
 
-> **Cours** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) (binomiale) et [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md) (normale/échantillonnage)
+> **Cours** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md)
 
-- **Prérequis** : probas conditionnelles (P2.11), écart-type (P1.9).
-- **Extension** : **MSP, capabilité, tolérancement statistique** (F115 → métrologie-qualité, BUT) — le maillon vers le cœur du métier.
-- **Application GMP** : nombre de pièces défectueuses dans un lot (binomiale), dispersion naturelle d'une cote usinée (normale), "les machines produisent selon la cloche de Gauss".
+- **Prérequis** : probas conditionnelles (P2.11), écart type (P1.9).
+- **Programme officiel** : la loi binomiale (schéma de Bernoulli, épreuves indépendantes) est au programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La **loi normale n'y figure pas** : elle s'étudie en BAC+1, dans la ressource R1.04 du BUT GMP (voir la [progression BUT GMP](progression-but-gmp.md)).
+- **Extension** : loi normale et échantillonnage, puis **MSP, capabilité, tolérancement statistique** (BUT) : le maillon vers le cœur du métier.
+- **Application GMP** : nombre de pièces défectueuses dans un lot contrôlé, règle d'acceptation d'un lot.
 - **Formules clés** :
 
-$$P(X = k) = \binom{n}{k}p^k(1-p)^{n-k} \qquad X \sim \mathcal{N}(\mu \,; \sigma^2) : \quad P(\mu - 2\sigma \le X \le \mu + 2\sigma) \approx 0{,}95$$
+$$P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$$
 
-- **Schéma à produire** (la cloche et ses zones) :
+$$E(X) = np \qquad V(X) = np(1-p)$$
+
+- **Schéma à produire** (le schéma de Bernoulli) :
 
 ```mermaid
 flowchart TB
-    B["Courbe en cloche<br/>centrée en μ"] --> Z1["±1σ : 68 % des pièces"]
-    B --> Z2["±2σ : 95 %"]
-    B --> Z3["±3σ : 99,7 %<br/>= base de la carte<br/>de contrôle"]
+    L["Lot : n pièces<br/>tirées au hasard"] --> E["Chaque pièce :<br/>défectueuse (p)<br/>ou conforme (1 − p)"]
+    E --> X["X = nombre<br/>de défectueuses"]
+    X --> B["X suit la loi<br/>binomiale B(n ; p)"]
 ```
 
-- **Exercice pivot** : une cote usinée suit $\mathcal{N}(25{,}00 \,; 0{,}01^2)$. Le tolérancement est $[24{,}97 \,; 25{,}03]$. Quelle proportion de pièces est théoriquement conforme ? *Rép. : 25,03 = μ + 3σ, donc ≈ 99,7 %.*
-- **Ressources vidéo** : [YouTube — Yvan Monka, loi binomiale](https://www.youtube.com/results?search_query=yvan+monka+loi+binomiale) · [YouTube — loi normale](https://www.youtube.com/results?search_query=yvan+monka+loi+normale)
+- **Exercice pivot** : on prélève 10 pièces dans une production à 5 % de défectueuses ; le lot est accepté si l'on trouve au plus une pièce défectueuse. Probabilité d'accepter le lot ? *Rép. : $P(X \le 1) = 0{,}95^{10} + 10 \times 0{,}05 \times 0{,}95^{9} \approx 0{,}599 + 0{,}315 \approx 0{,}914$.*
+- **Ressources vidéo** : [YouTube — Yvan Monka, loi binomiale](https://www.youtube.com/results?search_query=yvan+monka+loi+binomiale)
 
 ---
 
@@ -355,6 +369,60 @@ flowchart TB
 
 - **Exercice pivot** : résoudre par dichotomie $x^3 - 20 = 0$ à 0,01 près. *Rép. : $x \approx 2{,}71$ en 7 itérations (sur [2 ; 3], car $1/2^7 < 0{,}01$).*
 - **Ressources vidéo et méthodes** : [YouTube — Yvan Monka, algorithmes](https://www.youtube.com/results?search_query=yvan+monka+algorithme+dichotomie) · [Maths-Cours — algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
+
+---
+
+# P2.14 · Graphes et matrices *(fil 6, Tle maths expertes et NSI)*
+
+> **Cours** : [Modéliser des relations avec des graphes](../fil-6-graphes-reseaux/graphes-modeles-relations.md), [Parcourir un graphe en largeur et en profondeur](../fil-6-graphes-reseaux/graphes-parcours-largeur-profondeur.md) (NSI), [Chaînes, cycles et ponts de Königsberg](../fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md), [Graphes pondérés et algorithme de Dijkstra](../fil-6-graphes-reseaux/graphes-pondere-dijkstra.md), [Centralités et PageRank](../fil-6-graphes-reseaux/graphes-centralite-pagerank.md)
+
+- **Prérequis** : matrices (P2.8), boucles et listes (P1.11, P2.13).
+- **Programme officiel** : graphes, matrice d'adjacence et chaînes de Markov en **mathématiques expertes** ; parcours de graphes en **NSI** de terminale (BO spécial n° 8 du 25 juillet 2019). Le théorème d'Euler et l'algorithme de Dijkstra sont des approfondissements hors programme.
+- **Extension** : ordonnancement PERT, programmation linéaire, flux d'atelier (BUT, ressource R2.09).
+- **Application GMP** : réseau de convoyeurs, gamme de fabrication, plus court trajet d'un chariot dans l'atelier.
+- **Formule clé** : le coefficient $(i, j)$ de $A^n$ compte les chemins de longueur $n$ qui vont du sommet $i$ au sommet $j$.
+
+$$(A^2)_{ij} = \sum_k a_{ik}\,a_{kj}$$
+
+- **Schéma à produire** (du graphe à la matrice) :
+
+```mermaid
+flowchart TB
+    G["Graphe : postes<br/>reliés par<br/>des convoyeurs"] --> A["Matrice d'adjacence A :<br/>1 si une liaison,<br/>0 sinon"]
+    A --> P["Puissances de A :<br/>nombre de chemins<br/>de longueur n"]
+```
+
+- **Exercice pivot** : trois postes sont reliés deux à deux, de matrice $A = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$. Combien de chemins de longueur 2 partent du poste 1 et y reviennent ? *Rép. : $(A^2)_{11} = 0 \times 0 + 1 \times 1 + 1 \times 1 = 2$ (par le poste 2 ou par le poste 3).*
+- **Ressources vidéo** : [YouTube — Yvan Monka, graphes et matrices](https://www.youtube.com/results?search_query=yvan+monka+graphes+matrices)
+
+---
+
+# P2.15 · Tolérances et chaînes de cotes *(fil 7, 2nde puis Tle)*
+
+> **Cours** : [Cotes limites et tolérances](../fil-7-dimensionnel/tolerances-cotes-limites.md) (2nde), [Chaînes de cotes : pire cas et méthode RSS](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md) (Tle), [Tolérancement géométrique ISO 1101](../fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md) (Tle)
+
+- **Prérequis** : fonctions de référence (P2.1), écart type (P1.9), loi binomiale (P2.12).
+- **Programme officiel** : intervalles, $|x - a| \le r$ et inégalités en seconde (BO n° 14 du 2 avril 2026) ; variance d'une somme de variables aléatoires indépendantes et géométrie dans l'espace en spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La loi normale et la règle $T = 6\sigma$ sont des approfondissements de BAC+1.
+- **Extension** : incertitude de mesure, contrôle sur machine à mesurer, décision de conformité (BUT, ressources R1.08 et R2.08).
+- **Application GMP** : cotation fonctionnelle d'un montage, jeu entre deux pièces, choix entre pire cas et méthode statistique.
+- **Formules clés** :
+
+$$|x - 60| \le 0{,}1 \iff x \in [59{,}9\,;\,60{,}1]$$
+
+$$T_L = T_A + T_B \ \text{(pire cas)} \qquad V(A - B) = V(A) + V(B) \ \text{(indépendance)}$$
+
+- **Schéma à produire** (deux réponses à la même question) :
+
+```mermaid
+flowchart TB
+    C["Jeu L = A − B"] --> W["Pire cas :<br/>les tolérances<br/>s'additionnent"]
+    C --> R["Statistique :<br/>les variances<br/>s'additionnent"]
+    W --> D["Plus sûr,<br/>plus cher"]
+    R --> E["Plus large,<br/>un risque chiffré"]
+```
+
+- **Exercice pivot** : deux cotes ont les tolérances $T_A = 0{,}2$ mm et $T_B = 0{,}3$ mm. Tolérance du jeu au pire cas, puis par la méthode statistique ? *Rép. : pire cas $0{,}2 + 0{,}3 = 0{,}5$ mm ; statistique $\sqrt{0{,}2^2 + 0{,}3^2} = \sqrt{0{,}13} \approx 0{,}36$ mm.*
+- **Ressources vidéo** : [YouTube — tolérances et chaînes de cotes](https://www.youtube.com/results?search_query=cha%C3%AEne+de+cotes+tol%C3%A9rances)
 
 ---
 

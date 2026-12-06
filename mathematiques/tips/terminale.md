@@ -1,10 +1,10 @@
 ---
-titre: Tips Terminale : suites, intégrales, loi normale, graphes, cotes
+titre: Tips Terminale : suites, intégrales, loi binomiale, graphes, cotes
 niveau: intermediaire
 classe: Terminale
-tags: [terminale, tips, astuces, suites, exponentielle, intégrales, loi normale, graphes, chaînes de cotes]
+tags: [terminale, tips, astuces, suites, exponentielle, intégrales, loi binomiale, graphes, chaînes de cotes]
 ordre: 4
-resume: Les réflexes de Terminale : suites géométriques, exp/ln, aires et intégrales, loi normale, graphes (eulérien, Dijkstra) et chaînes de cotes.
+resume: Les réflexes de Terminale : suites géométriques, exp/ln, aires et intégrales, loi binomiale, graphes (eulérien, Dijkstra) et chaînes de cotes.
 ---
 
 
@@ -45,21 +45,22 @@ flowchart TB
 - **Réflexe** : dichotomie = le **milieu**, puis on garde la moitié qui change de signe : $f(a) \cdot f(m) < 0$ ? La boucle s'arrête quand $b - a <$ précision. → [Dichotomie : la boucle qui coupe en deux](../fil-5-algorithmique/dichotomie.md)
 - **Contrôle** : le nombre d'itérations pour la précision $\varepsilon$ est $\approx \log_2((b-a)/\varepsilon)$ : diviser par 1000 la précision coûte ~10 itérations, pas 1000.
 
-# Loi normale et échantillonnage
+# Loi binomiale
 
-- **Réflexe** : dessiner **la cloche et ses zones** : ±1σ ≈ 68 %, ±2σ ≈ 95 %, ±3σ ≈ 99,7 % : la plupart des questions de contrôle qualité se tranchent sur ce dessin. → [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md)
-- **Astuce GMP** : standardiser **d'abord** : $Z = (x - \mu)/\sigma$, puis lire la table. Jamais de lecture directe sur $X$.
-- **Piège désamorcé** : l'intervalle de fluctuation d'**échantillon** rétrécit en $1/\sqrt{n}$ : un lot 4 fois plus grand n'est que **2 fois** plus précis.
+- **Réflexe** : avant d'écrire $\binom{n}{k}p^k(1-p)^{n-k}$, vérifier les **trois conditions** : $n$ épreuves **identiques**, **indépendantes**, à **deux issues** (défectueuse ou conforme). Un tirage sans remise dans un petit lot ne les remplit pas. → [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md)
+- **Astuce GMP** : « au plus une pièce défectueuse » s'écrit $P(X \le 1) = P(X = 0) + P(X = 1)$ ; « au moins une » se calcule par le contraire, $1 - P(X = 0)$.
+- **Contrôle** : l'espérance $E(X) = np$ donne l'ordre de grandeur : 10 pièces à 5 % de défauts, c'est en moyenne 0,5 pièce défectueuse par lot.
+- **Hors programme de terminale** : la **loi normale** (la cloche) s'étudie en BAC+1. Ses réflexes sont dans les [tips BUT GMP](but-gmp.md).
 
 # Graphes : eulérien et Dijkstra
 
-- **Réflexe eulérien** : le graphe étant **connexe**, compter les sommets de degré **impair** : 0 → cycle eulérien (retour au départ) ; 2 → chaîne eulérienne d'un sommet impair à l'autre ; 4 ou plus → impossible sans repasser par des arêtes. → [Chaînes, cycles et ponts de Königsberg : quand un parcours complet existe-t-il ?](../fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md)
-- **Réflexe Dijkstra** : **jamais de poids négatif**, et à chaque tour on fixe définitivement **un seul** sommet : celui dont la distance provisoire est la plus petite. Fixer un sommet trop tôt fausse toute la suite. → [Graphes pondérés et plus court chemin : l'algorithme de Dijkstra](../fil-6-graphes-reseaux/graphes-pondere-dijkstra.md)
+- **Réflexe eulérien** (approfondissement, hors programme) : le graphe étant **connexe**, compter les sommets de degré **impair** : 0 → cycle eulérien (retour au départ) ; 2 → chaîne eulérienne d'un sommet impair à l'autre ; 4 ou plus → impossible sans repasser par des arêtes. → [Chaînes, cycles et ponts de Königsberg : quand un parcours complet existe-t-il ?](../fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md)
+- **Réflexe Dijkstra** (approfondissement, hors programme) : **jamais de poids négatif**, et à chaque tour on fixe définitivement **un seul** sommet : celui dont la distance provisoire est la plus petite. Fixer un sommet trop tôt fausse toute la suite. → [Graphes pondérés et plus court chemin : l'algorithme de Dijkstra](../fil-6-graphes-reseaux/graphes-pondere-dijkstra.md)
 
 # Chaînes de cotes
 
 - **Réflexe** : dessiner **le chemin de surfaces** (de la surface de départ à la surface d'arrivée) avant d'écrire quoi que ce soit : chaque cote du chemin entre dans la somme. → [Chaînes de cotes : le pire cas et la méthode statistique RSS](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md)
-- **Astuce pire cas / RSS** : pire cas $\sum T_i$ pour la sécurité contractuelle, RSS $\sqrt{\sum T_i^2}$ quand les procédés sont indépendants et capables : le RSS donne toujours **moins**, jamais plus.
+- **Astuce pire cas / RSS** : pire cas $\sum T_i$ pour la sécurité contractuelle, RSS $\sqrt{\sum T_i^2}$ (approfondissement de BAC+1) quand les procédés sont indépendants et capables : le RSS donne toujours **moins**, jamais plus.
 - **Contrôle** : orienter la cote condition (celle qu'on veut obtenir) ; sur le chemin, chaque cote parcourue **dans le même sens** que la condition compte avec $+$, chaque cote parcourue **en sens inverse** compte avec $-$.
 
 # Contrôles express avant de rendre
@@ -69,7 +70,7 @@ flowchart TB
 | Suite géométrique | raison $q$ identifiée et encadrée ? |
 | ln / exp | quantités strictement positives ? |
 | Intégrale | unité du résultat cohérente ? |
-| Loi normale | $Z$ standardisé avant la table ? |
+| Loi binomiale | épreuves identiques, indépendantes, à deux issues ? |
 | Dijkstra | un seul sommet certifié par tour ? |
 | Chaîne de cotes | chemin de surfaces dessiné ? |
 
