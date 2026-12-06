@@ -175,19 +175,23 @@ La position du bras d'un manipulateur, le long de son axe, vaut $x(t) = 0{,}1\,(
 
 ::: demonstration
 
-**Positions.**
+**Données.** $x(t) = 0{,}1 \, (t^2 + t)$, en mètres ; $t_1 = 0$ ; $t_2 = 3$ s ; $\Delta t = 0{,}01$ s.
 
-$$x(0) = 0{,}1 \times (0 + 0) = 0 \qquad x(3) = 0{,}1 \times (3^2 + 3) = 1{,}2 \text{ m}$$
+**Étape 1, positions.**
 
-**Vitesse moyenne sur $[0 \,;\, 3]$.**
+$$x(0) = 0{,}1 \times (0^2 + 0) = 0 \qquad x(3) = 0{,}1 \times (3^2 + 3) = 1{,}2 \text{ m}$$
 
-$$v_{\text{moy}} = \frac{x(3) - x(0)}{3 - 0} = \frac{1{,}2}{3} = 0{,}4 \text{ m/s}$$
+**Étape 2, vitesse moyenne** sur $[t_1 \,;\, t_2]$ :
 
-**Vitesse instantanée approchée à 3 s**, avec $\Delta t = 0{,}01$ s :
+$$v_{\text{moy}} = \frac{x(t_2) - x(t_1)}{t_2 - t_1} = \frac{1{,}2 - 0}{3 - 0} = 0{,}4 \text{ m/s}$$
 
-$$x(2{,}99) = 0{,}1 \times (2{,}99^2 + 2{,}99) = 0{,}1 \times 11{,}9301 = 1{,}19301 \text{ m}$$
+**Étape 3, vitesse instantanée approchée** en $t_2$ :
 
-$$v(3) \approx \frac{1{,}2 - 1{,}19301}{0{,}01} = \frac{0{,}00699}{0{,}01} = 0{,}699 \text{ m/s}$$
+$$v(t_2) \approx \frac{x(t_2) - x(t_2 - \Delta t)}{\Delta t}$$
+
+$$x(2{,}99) = 0{,}1 \times (2{,}99^2 + 2{,}99) = 1{,}19301 \text{ m} \qquad v(3) \approx \frac{1{,}2 - 1{,}19301}{0{,}01} = 0{,}699 \text{ m/s}$$
+
+**Conclusion.** $v_{\text{moy}} = 0{,}4$ m/s et $v(3) \approx 0{,}7$ m/s : à 3 s, le chariot va presque deux fois plus vite que sa vitesse moyenne.
 
 :::
 
@@ -231,17 +235,23 @@ Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tour
 
 ::: demonstration
 
-**Corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle de 30° en deux angles de 15° :
+**Données.** $R = 0{,}2$ m ; angle entre deux positions $\theta = 30°$ ; $\Delta t = 0{,}1$ s.
 
-$$\frac{M_1M_2}{2} = R \sin 15° \quad \Longrightarrow \quad M_1M_2 = 2 \times 0{,}2 \times 0{,}2588 = 0{,}1035 \text{ m}$$
+**Étape 1, corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle $\theta$ en deux :
 
-**Vitesse approchée.**
+$$\frac{M_1M_2}{2} = R \sin \frac{\theta}{2} \quad \Longrightarrow \quad M_1M_2 = 2 \, R \sin \frac{\theta}{2}$$
 
-$$v \approx \frac{M_1M_2}{\Delta t} = \frac{0{,}1035}{0{,}1} = 1{,}035 \text{ m/s}$$
+$$M_1M_2 = 2 \times 0{,}2 \times \sin 15° \approx 0{,}1035 \text{ m}$$
 
-**Variation du vecteur vitesse.** $\vec{v}_1$ et $\vec{v}_2$ ont la même valeur $v$ et font entre eux un angle de 30° ; le triangle formé par $\vec{v}_1$, $\vec{v}_2$ et $\Delta\vec{v}$ est isocèle :
+**Étape 2, vitesse approchée.**
 
-$$\|\Delta\vec{v}\| = 2\,v \sin 15° = 2 \times 1{,}035 \times 0{,}2588 \approx 0{,}54 \text{ m/s} \neq 0$$
+$$v \approx \frac{M_1M_2}{\Delta t} = \frac{0{,}1035}{0{,}1} \approx 1{,}035 \text{ m/s}$$
+
+**Étape 3, variation du vecteur vitesse.** $\vec{v}_1$ et $\vec{v}_2$ ont la même valeur $v$ et font entre eux l'angle $\theta$ ; le triangle formé par $\vec{v}_1$, $\vec{v}_2$ et $\Delta\vec{v}$ est isocèle :
+
+$$\|\Delta\vec{v}\| = 2 \, v \sin \frac{\theta}{2} = 2 \times 1{,}035 \times \sin 15° \approx 0{,}54 \text{ m/s}$$
+
+**Conclusion.** $\|\Delta\vec{v}\| \neq 0$ : la valeur de la vitesse est constante, mais le vecteur vitesse change.
 
 :::
 
@@ -292,21 +302,23 @@ En fin de course, la table d'une fraiseuse à commande numérique ralentit avant
 
 ::: demonstration
 
-**Positions.** $x(t) = 5t - t^2$ :
+**Données.** $x(t) = 5 \, t - t^2$, en mm ; $\Delta t = 0{,}5$ s.
 
-$$x(0{,}5) = 2{,}5 - 0{,}25 = 2{,}25 \qquad x(1) = 5 - 1 = 4 \qquad x(1{,}5) = 7{,}5 - 2{,}25 = 5{,}25$$
+**Étape 1, positions.**
 
-$$x(2) = 10 - 4 = 6 \qquad x(2{,}5) = 12{,}5 - 6{,}25 = 6{,}25$$
+$$x(0{,}5) = 2{,}25 \qquad x(1) = 4 \qquad x(1{,}5) = 5{,}25 \qquad x(2) = 6 \qquad x(2{,}5) = 6{,}25$$
 
-**Vitesses moyennes**, avec $\Delta t = 0{,}5$ s :
+**Étape 2, vitesses moyennes** sur chaque intervalle :
+
+$$v_{\text{moy}} = \frac{x(t + \Delta t) - x(t)}{\Delta t}$$
 
 $$\frac{2{,}25 - 0}{0{,}5} = 4{,}5 \quad \frac{4 - 2{,}25}{0{,}5} = 3{,}5 \quad \frac{5{,}25 - 4}{0{,}5} = 2{,}5 \quad \frac{6 - 5{,}25}{0{,}5} = 1{,}5 \quad \frac{6{,}25 - 6}{0{,}5} = 0{,}5$$
 
-**Symétrie.** $x(0) = x(5) = 0$ ; pour tout $h$ :
+**Étape 3, symétrie.** Pour tout $h$ :
 
-$$x(2{,}5 + h) = 5(2{,}5 + h) - (2{,}5 + h)^2 = 6{,}25 - h^2 = x(2{,}5 - h)$$
+$$x(2{,}5 + h) = 5 \, (2{,}5 + h) - (2{,}5 + h)^2 = 6{,}25 - h^2 = x(2{,}5 - h)$$
 
-donc $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : c'est la position d'arrêt.
+**Conclusion.** $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : c'est la position d'arrêt.
 
 :::
 

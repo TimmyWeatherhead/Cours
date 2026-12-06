@@ -174,21 +174,27 @@ Une pièce compacte de 200 g glisse du bord d'un établi haut de 0,80 m et tombe
 
 ::: demonstration
 
-**Accélération.** Seul le poids agit, donc :
+**Données.** $v_0 = 0$ ; $\Delta x = 0{,}80$ m ; $g = 9{,}81$ m/s².
 
-$$m \, g = m \, a \quad \Longrightarrow \quad a = g = 9{,}81 \text{ m/s}^2$$
+**Étape 1, accélération.** Seul le poids agit ; la deuxième loi de Newton donne :
 
-**Vitesse au sol**, avec $v_0 = 0$ et $\Delta x = 0{,}80$ m :
+$$m \, \vec{a} = m \, \vec{g} \quad \Longrightarrow \quad a = g$$
 
-$$v^2 - 0 = 2 \times 9{,}81 \times 0{,}80 = 15{,}70 \quad \Longrightarrow \quad v = \sqrt{15{,}70} \approx 3{,}96 \text{ m/s}$$
+**Étape 2, vitesse au sol.** Relation sans le temps, avec $v_0 = 0$ :
 
-**Durée**, avec $v = 0 + g \, t$ :
+$$v^2 - v_0^2 = 2 \, g \, \Delta x \quad \Longrightarrow \quad v = \sqrt{2 \, g \, \Delta x}$$
 
-$$t = \frac{3{,}96}{9{,}81} \approx 0{,}404 \text{ s}$$
+$$v = \sqrt{2 \times 9{,}81 \times 0{,}80} \approx 3{,}96 \text{ m/s}$$
 
-**Contrôle par la position** :
+**Étape 3, durée.** Avec $v = v_0 + g \, t$ et $v_0 = 0$ :
 
-$$x = \frac{1}{2} \times 9{,}81 \times 0{,}404^2 \approx 0{,}80 \text{ m}$$
+$$t = \frac{v}{g} = \frac{3{,}96}{9{,}81} \approx 0{,}404 \text{ s}$$
+
+**Contrôle par la position.**
+
+$$\Delta x = \frac{1}{2} \, g \, t^2 = \frac{1}{2} \times 9{,}81 \times 0{,}404^2 \approx 0{,}80 \text{ m}$$
+
+**Conclusion.** $v \approx 3{,}96$ m/s et $t \approx 0{,}40$ s, quelle que soit la masse $m$, qui se simplifie.
 
 :::
 
@@ -236,23 +242,31 @@ Un axe doit parcourir 90 mm. Son accélération et sa décélération sont limit
 
 ::: demonstration
 
-**Distance pour atteindre 0,6 m/s**, avec $v_0 = 0$ :
+**Données.** $v_0 = 0$ ; $v = 0{,}6$ m/s ; $a = 3$ m/s² ; course $L = 0{,}090$ m.
 
-$$0{,}6^2 - 0 = 2 \times 3 \times \Delta x \quad \Longrightarrow \quad \Delta x = \frac{0{,}36}{6} = 0{,}06 \text{ m}$$
+**Étape 1, distance d'accélération.** Relation sans le temps :
 
-**Comparaison** : $2 \times 60 = 120 \text{ mm} > 90 \text{ mm}$, pas de palier.
+$$v^2 - v_0^2 = 2 \, a \, \Delta x \quad \Longrightarrow \quad \Delta x = \frac{v^2}{2 \, a}$$
 
-**Vitesse maximale atteinte**, sur la moitié de la course, soit 0,045 m :
+$$\Delta x = \frac{0{,}6^2}{2 \times 3} = 0{,}06 \text{ m}$$
 
-$$v_{\max}^2 = 2 \times 3 \times 0{,}045 = 0{,}27 \quad \Longrightarrow \quad v_{\max} \approx 0{,}520 \text{ m/s}$$
+**Étape 2, comparaison.** Accélérer puis freiner demande $2 \, \Delta x = 0{,}12$ m, plus que $L = 0{,}090$ m : pas de palier.
 
-**Durée** :
+**Étape 3, vitesse maximale.** L'axe accélère sur $L / 2$ :
 
-$$t_{1/2} = \frac{0{,}520}{3} \approx 0{,}173 \text{ s} \qquad t = 2 \times 0{,}173 \approx 0{,}35 \text{ s}$$
+$$v_{\max}^2 = 2 \, a \, \frac{L}{2} = a \, L \quad \Longrightarrow \quad v_{\max} = \sqrt{a \, L}$$
 
-**Contrôle par l'aire du triangle** :
+$$v_{\max} = \sqrt{3 \times 0{,}090} \approx 0{,}520 \text{ m/s}$$
 
-$$\frac{1}{2} \times 0{,}346 \times 0{,}520 \approx 0{,}090 \text{ m}$$
+**Étape 4, durée.** Deux phases identiques :
+
+$$t = 2 \, \frac{v_{\max}}{a} = 2 \times \frac{0{,}520}{3} \approx 0{,}35 \text{ s}$$
+
+**Contrôle par l'aire du triangle.**
+
+$$L = \frac{1}{2} \, t \, v_{\max} = \frac{1}{2} \times 0{,}346 \times 0{,}520 \approx 0{,}090 \text{ m}$$
+
+**Conclusion.** Profil triangulaire : $v_{\max} \approx 0{,}52$ m/s et $t \approx 0{,}35$ s.
 
 :::
 
@@ -301,21 +315,29 @@ L'axe X d'une machine à commande numérique déplace un chariot qui, avec sa pi
 
 ::: demonstration
 
-**Phase d'accélération**, de 0 à 1 m/s avec $a = 5$ m/s² :
+**Données.** $m = 40$ kg ; $L = 0{,}3$ m ; $a = 5$ m/s² ; $v = 1$ m/s ; frottements négligés.
 
-$$t_1 = \frac{v - v_0}{a} = \frac{1 - 0}{5} = 0{,}2 \text{ s} \qquad d_1 = \frac{1}{2} \times 5 \times 0{,}2^2 = 0{,}1 \text{ m}$$
+**Étape 1, phase d'accélération.** Avec $v_0 = 0$ :
 
-**Palier** :
+$$t_1 = \frac{v}{a} \qquad d_1 = \frac{1}{2} \, a \, t_1^2 = \frac{v^2}{2 \, a}$$
 
-$$d_2 = 0{,}3 - 2 \times 0{,}1 = 0{,}1 \text{ m} \qquad t_2 = \frac{d_2}{v} = \frac{0{,}1}{1} = 0{,}1 \text{ s}$$
+$$t_1 = \frac{1}{5} = 0{,}2 \text{ s} \qquad d_1 = \frac{1^2}{2 \times 5} = 0{,}1 \text{ m}$$
 
-**Durée totale** :
+**Étape 2, palier.** La décélération est symétrique de l'accélération :
 
-$$t = 2 \times 0{,}2 + 0{,}1 = 0{,}5 \text{ s}$$
+$$d_2 = L - 2 \, d_1 \qquad t_2 = \frac{d_2}{v}$$
 
-**Force motrice**, deuxième loi de Newton sur l'axe du mouvement :
+$$d_2 = 0{,}3 - 2 \times 0{,}1 = 0{,}1 \text{ m} \qquad t_2 = \frac{0{,}1}{1} = 0{,}1 \text{ s}$$
 
-$$F \approx m \, \frac{\Delta v}{\Delta t} = 40 \times \frac{1 - 0}{0{,}2} = 200 \text{ N}$$
+**Étape 3, durée totale.**
+
+$$t = 2 \, t_1 + t_2 = 2 \times 0{,}2 + 0{,}1 = 0{,}5 \text{ s}$$
+
+**Étape 4, force motrice.** Deuxième loi de Newton sur l'axe du mouvement :
+
+$$F = m \, a = 40 \times 5 = 200 \text{ N}$$
+
+**Conclusion.** $t = 0{,}5$ s ; $F = 200$ N pendant l'accélération, $F = 0$ pendant le palier.
 
 :::
 
