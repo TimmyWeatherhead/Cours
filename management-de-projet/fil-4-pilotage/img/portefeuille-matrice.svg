@@ -44,8 +44,8 @@
   <!-- étiquettes des quadrants -->
   <text class="q h" x="177" y="120" text-anchor="middle">Priorités</text>
   <text class="s h" x="177" y="138" text-anchor="middle">valeur ≥ 700 k€, risque &lt; 2,5</text>
-  <text class="q h" x="442" y="100" text-anchor="middle">Paris stratégiques</text>
-  <text class="s h" x="442" y="118" text-anchor="middle">valeur ≥ 700 k€, risque ≥ 2,5</text>
+  <text class="q h" x="442" y="136" text-anchor="middle">Paris stratégiques</text>
+  <text class="s h" x="442" y="154" text-anchor="middle">valeur ≥ 700 k€, risque ≥ 2,5</text>
   <text class="q h" x="177" y="428" text-anchor="middle">Remplissage</text>
   <text class="s h" x="177" y="466" text-anchor="middle">valeur &lt; 700 k€, risque &lt; 2,5</text>
   <text class="q h" x="442" y="400" text-anchor="middle">À tuer avant lancement</text>
@@ -81,6 +81,6 @@
   <text class="s h" x="640" y="250">Seuils du comité :</text>
   <text class="s h" x="640" y="270">valeur 700 k€ · risque 2,5</text>
   <text class="s h" x="640" y="310">C est la seule priorité : forte valeur</text>
-  <text class="s h" x="640" y="328">et risque faible. Les paris A, B, E, G</text>
-  <text class="s h" x="640" y="346">portent 2 350 k€ des 3 500 k€ suivis.</text>
+  <text class="s h" x="640" y="328">et risque faible. Les paris admis A, B, E</text>
+  <text class="s h" x="640" y="346">portent 2 950 k€ des 3 500 k€ de BAC suivis.</text>
 </svg>

@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">
   <title>Le modèle Water-Scrum-Fall : cadrage prédictif, sprints agiles, industrialisation prédictive</title>
-  <rect x="5" y="5" width="910" height="290" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="5" y="5" width="910" height="320" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="460" y="38" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Le pattern Water-Scrum-Fall — projet Valram, 14 mois</text>
 
   <!-- Échelle en mois -->
-  <text x="60" y="262" font-family="Arial, sans-serif" font-size="12" fill="#374151">mois 0</text>
-  <text x="174" y="262" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2</text>
-  <text x="744" y="262" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">12</text>
-  <text x="880" y="262" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">mois 14</text>
-  <line x1="60" y1="248" x2="854" y2="248" stroke="#9ca3af" stroke-width="1"/>
-  <line x1="60" y1="245" x2="60" y2="251" stroke="#9ca3af" stroke-width="1"/>
-  <line x1="174" y1="245" x2="174" y2="251" stroke="#9ca3af" stroke-width="1"/>
-  <line x1="744" y1="245" x2="744" y2="251" stroke="#9ca3af" stroke-width="1"/>
-  <line x1="854" y1="245" x2="854" y2="251" stroke="#9ca3af" stroke-width="1"/>
+  <text x="60" y="312" font-family="Arial, sans-serif" font-size="12" fill="#374151">mois 0</text>
+  <text x="174" y="312" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2</text>
+  <text x="744" y="312" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">12</text>
+  <text x="880" y="312" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">mois 14</text>
+  <line x1="60" y1="298" x2="854" y2="298" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="60" y1="295" x2="60" y2="301" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="174" y1="295" x2="174" y2="301" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="744" y1="295" x2="744" y2="301" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="854" y1="295" x2="854" y2="301" stroke="#9ca3af" stroke-width="1"/>
 
   <!-- Zone 1 : cadrage prédictif -->
   <rect x="60" y="70" width="114" height="140" rx="8" fill="#2563eb" opacity="0.12"/>
@@ -20,16 +20,27 @@
   <text x="117" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Cadrage</text>
   <text x="117" y="120" font-family="Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">prédictif</text>
   <text x="117" y="145" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2 mois</text>
-  <text x="117" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">cahier des</text>
+  <text x="117" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">cahier</text>
   <text x="117" y="181" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">des charges</text>
 
   <!-- Zone 2 : sprints agiles -->
   <rect x="174" y="70" width="570" height="140" rx="8" fill="#059669" opacity="0.12"/>
   <rect x="174" y="70" width="570" height="140" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
   <text x="459" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">12 sprints agiles — 3 releases</text>
-  <text x="459" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">10 mois · revue toutes les 4 semaines · re-négociation du backlog à chaque release</text>
+  <text x="459" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">sprints de 4 semaines · revue à chaque fin de sprint · re-négociation du backlog à chaque release</text>
   <rect x="196" y="145" width="526" height="30" rx="15" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
-  <text x="459" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">sprint 1 ; sprint 2 ; … ; sprint 12</text>
+  <text x="217.9" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s1</text>
+  <text x="261.7" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s2</text>
+  <text x="305.6" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s3</text>
+  <text x="349.4" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s4</text>
+  <text x="393.2" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s5</text>
+  <text x="437.0" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s6</text>
+  <text x="480.9" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s7</text>
+  <text x="524.7" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s8</text>
+  <text x="568.5" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s9</text>
+  <text x="612.4" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s10</text>
+  <text x="656.2" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s11</text>
+  <text x="700.0" y="165" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s12</text>
   <!-- pointillés entre sprints -->
   <line x1="240" y1="150" x2="240" y2="170" stroke="#6b7280" stroke-width="1"/>
   <line x1="284" y1="150" x2="284" y2="170" stroke="#6b7280" stroke-width="1"/>
@@ -44,6 +55,9 @@
   <line x1="680" y1="150" x2="680" y2="170" stroke="#6b7280" stroke-width="1"/>
 
   <!-- Zone 3 : industrialisation -->
+  <text x="367.3" y="194" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">R1</text>
+  <text x="542.6" y="194" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">R2</text>
+  <text x="718.0" y="194" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">R3</text>
   <rect x="744" y="70" width="110" height="140" rx="8" fill="#2563eb" opacity="0.12"/>
   <rect x="744" y="70" width="110" height="140" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
   <text x="799" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Mise en</text>
@@ -53,7 +67,6 @@
   <text x="799" y="181" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">recette, formation</text>
 
   <!-- Piège annoté -->
-  <path d="M 459 215 Q 380 235 300 224" fill="none" stroke="#ea580c" stroke-width="2"/>
-  <text x="465" y="228" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" font-weight="bold">piège : un backlog figé ici neutralise tout l'agile du milieu</text>
-  <text x="465" y="244" font-family="Arial, sans-serif" font-size="12" fill="#374151">re-négociation ≥ 20 % du backlog à chaque release (15 % à la release 2, 28 % à la release 3)</text>
+  <text x="174" y="236" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" font-weight="bold">piège : un backlog figé au cadrage neutralise tout l'agile du milieu</text>
+  <text x="174" y="254" font-family="Arial, sans-serif" font-size="12" fill="#374151">garde-fou : re-négocier au moins 20 % du backlog à chaque release (Valram : 58 points sur 210, soit 28 %, avant la R2)</text>
 </svg>

@@ -19,9 +19,9 @@
   <rect x="460" y="126" width="90" height="304" fill="#2563eb"/>
   <rect x="630" y="179" width="90" height="251" fill="#dc2626"/>
 
-  <text class="t h b" x="165" y="134" text-anchor="middle">0,90</text>
+  <text class="t b" x="165" y="162" text-anchor="middle" style="fill:#ffffff">0,90</text>
   <text class="t h b" x="335" y="70" text-anchor="middle">1,10</text>
-  <text class="t h b" x="505" y="118" text-anchor="middle">0,95</text>
+  <text class="t b" x="505" y="146" text-anchor="middle" style="fill:#ffffff">0,95</text>
   <text class="t h b" x="675" y="171" text-anchor="middle">0,79</text>
 
   <text class="t h" x="165" y="454" text-anchor="middle">P1 (BAC 900 k€)</text>

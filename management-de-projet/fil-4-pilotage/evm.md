@@ -196,7 +196,7 @@ Le programme affiche : CPI = 0,919 (≈ 0,92), SPI = 0,85, EAC ≈ 522,3 k€, E
 
 ![Courbe en S exacte du chantier : PV prévu jusqu'à 480 k€, EV acquis et AC dépensé jusqu'au pointage du mois 4 (240, 204 et 222 k€), projection du coût vers l'EAC de 522 k€](img/evm-courbe-s-exemple.svg)
 
-**Sur le graphe.** À la date de pointage (mois 4), l'écart vertical entre PV (240) et EV (204) vaut 36 k€ de travail fait en retard : SV = 240 − 204 = −36 k€. L'écart entre EV (204) et AC (222) vaut 18 k€ de surcoût : CV = 204 − 222 = −18 k€. La projection pointillée orange prolonge AC à rendement constant et atteint 522 k€ au mois 8, au-dessus de la fin de la courbe PV (BAC = 480) : le dépassement de 42 k€ se lit comme la distance entre les deux points d'arrivée, et il est visible quatre mois avant la fin.
+**Sur le graphe.** À la date de pointage (mois 4), l'écart vertical entre PV (240) et EV (204) vaut 36 k€ de travail fait en retard : SV = 204 − 240 = −36 k€. L'écart entre EV (204) et AC (222) vaut 18 k€ de surcoût : CV = 204 − 222 = −18 k€. La projection pointillée orange prolonge AC à rendement constant et atteint 522 k€ au mois 8, au-dessus de la fin de la courbe PV (BAC = 480) : le dépassement de 42 k€ se lit comme la distance entre les deux points d'arrivée, et il est visible quatre mois avant la fin.
 
 # Pièges classiques
 

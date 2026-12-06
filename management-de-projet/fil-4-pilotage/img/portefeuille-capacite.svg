@@ -14,38 +14,34 @@
   <text class="tt h" x="40" y="36">Dessin 3 · La capacité d'abord : 3 120 j-h demandés pour 2 400 disponibles</text>
 
   <!-- barre empilée des charges (échelle 0,11 px par j-h) -->
-  <rect x="150" y="100" width="120" height="68" fill="#2563eb"/>
-  <rect x="150" y="168" width="120" height="59" fill="#3b82f6"/>
-  <rect x="150" y="227" width="120" height="53" fill="#60a5fa"/>
-  <rect x="150" y="280" width="120" height="46" fill="#93c5fd"/>
-  <rect x="150" y="326" width="120" height="33" fill="#bfdbfe"/>
-  <rect x="150" y="359" width="120" height="84" fill="#fca5a5"/>
-
+  <rect x="150" y="375.0" width="120" height="68.0" fill="#2563eb"/>
+  <rect x="150" y="315.8" width="120" height="59.2" fill="#3b82f6"/>
+  <rect x="150" y="263.2" width="120" height="52.6" fill="#60a5fa"/>
+  <rect x="150" y="217.2" width="120" height="46.0" fill="#93c5fd"/>
+  <rect x="150" y="184.3" width="120" height="32.9" fill="#bfdbfe"/>
+  <rect x="150" y="101.0" width="120" height="83.3" fill="#fca5a5"/>
+  <text class="t h" x="285" y="414.0">A — conditionnement : 620 j-h</text>
+  <text class="t h" x="285" y="350.4">B — soudure : 540 j-h</text>
+  <text class="t h" x="285" y="294.5">E — palettisation : 480 j-h</text>
+  <text class="t h" x="285" y="245.2">D — stockage : 420 j-h</text>
+  <text class="t h" x="285" y="205.8">C — traçabilité : 300 j-h</text>
+  <text class="t h" x="285" y="138.7" style="fill:#dc2626">G — export : 760 j-h</text>
+  <text class="s h" x="285" y="156.7">(au-delà de la capacité)</text>
   <text class="t h b" x="210" y="90" text-anchor="middle">3 120 j-h demandés</text>
-  <text class="s h" x="210" y="465" text-anchor="middle">somme des 6 dossiers au-dessus du seuil</text>
-
-  <!-- étiquettes des tranches -->
-  <text class="t h" x="285" y="138">A — conditionnement : 620 j-h</text>
-  <text class="t h" x="285" y="201">B — soudure : 540 j-h</text>
-  <text class="t h" x="285" y="257">E — palettisation : 480 j-h</text>
-  <text class="t h" x="285" y="307">D — stockage : 420 j-h</text>
-  <text class="t h" x="285" y="346">C — traçabilité : 300 j-h</text>
-  <text class="t h" x="285" y="405" fill="#dc2626">G — export : 760 j-h</text>
-  <text class="s h" x="285" y="423">(au-delà de la capacité)</text>
-
-  <!-- ligne de capacité -->
-  <line x1="130" y1="364" x2="600" y2="364" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
-  <text class="t h b" x="610" y="360" fill="#dc2626">Capacité : 2 400 j-h</text>
-  <text class="s h" x="610" y="378">6 chefs × 400 j</text>
+  <text class="s h" x="210" y="465" text-anchor="middle">empilés depuis la base, dans l'ordre des scores</text>
+  <line x1="130" y1="179.9" x2="600" y2="179.9" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text class="t h b" x="610" y="177.9" style="fill:#dc2626">Capacité : 2 400 j-h</text>
+  <text class="s h" x="610" y="195.9">6 chefs × 400 j</text>
+  <text class="s h" x="610" y="211.9">A à C : 2 360 j-h, marge 40 j-h</text>
 
   <!-- encadré de calcul -->
-  <rect x="640" y="120" width="250" height="170" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.2"/>
-  <text class="t h b" x="655" y="148">Somme des charges</text>
-  <text class="t h" x="655" y="170">3 120 j-h</text>
-  <text class="t h b" x="655" y="200">Capacité disponible</text>
-  <text class="t h" x="655" y="222">2 400 j-h</text>
-  <text class="t h b" x="655" y="252" fill="#dc2626">Dépassement</text>
-  <text class="t h" x="655" y="274" fill="#dc2626">3 120 − 2 400 = 720 j-h</text>
+  <rect x="640" y="280" width="250" height="170" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="655" y="308">Somme des charges</text>
+  <text class="t h" x="655" y="330">3 120 j-h</text>
+  <text class="t h b" x="655" y="360">Capacité disponible</text>
+  <text class="t h" x="655" y="382">2 400 j-h</text>
+  <text class="t h b" x="655" y="412" style="fill:#dc2626">Dépassement</text>
+  <text class="t h" x="655" y="434" style="fill:#dc2626">3 120 − 2 400 = 720 j-h</text>
 
   <text class="t h" x="460" y="505" text-anchor="middle">Le budget n'est pas la contrainte : avec 720 j-h de trop, un dossier ne peut pas entrer —</text>
   <text class="t h" x="460" y="525" text-anchor="middle">c'est le rôle du comité de choisir lequel, avec des chiffres.</text>

@@ -26,16 +26,17 @@
   <text x="480" y="322" font-family="Arial, sans-serif" font-size="12" fill="#374151">(deux étages ne se mélangent pas)</text>
 
   <!-- Séparation -->
-  <line x1="100" y1="190" x2="820" y2="190" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <line x1="100" y1="190" x2="815" y2="190" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="8 6"/>
   <text x="110" y="205" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">rien ne traverse cette ligne sans être traduit</text>
 
   <!-- Sponsor pont -->
-  <circle cx="870" cy="145" r="16" fill="#7c3aed"/>
-  <text x="870" y="150" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
-  <path d="M 810 115 Q 850 130 858 140" fill="none" stroke="#7c3aed" stroke-width="2"/>
-  <path d="M 810 255 Q 850 240 858 150" fill="none" stroke="#7c3aed" stroke-width="2"/>
-  <text x="860" y="185" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="end">sponsor,</text>
-  <text x="860" y="201" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="end">présent aux 2</text>
+  <line x1="800" y1="120" x2="826" y2="176" stroke="#7c3aed" stroke-width="2"/>
+  <line x1="800" y1="260" x2="826" y2="204" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="835" cy="190" r="16" fill="#7c3aed"/>
+  <text x="835" y="195" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
+  <text x="856" y="180" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">sponsor,</text>
+  <text x="856" y="196" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">présent</text>
+  <text x="856" y="212" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">aux deux</text>
 
   <!-- Flèche vers le projet -->
   <rect x="30" y="140" width="60" height="50" rx="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>

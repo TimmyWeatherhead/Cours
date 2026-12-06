@@ -3,14 +3,17 @@
   <rect x="5" y="5" width="910" height="320" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">2. La facture moyenne de chaque menace — EMV = P × I</text>
 
-  <!-- Axe : 0 a 50 kE -> y = 280 - v*4,6 ; base 280 -->
+  <!-- Axe : 0 a 46 kE -> y = 280 - v*4,6 ; base 280 -->
   <line x1="100" y1="280" x2="860" y2="280" stroke="#374151" stroke-width="2"/>
   <line x1="100" y1="280" x2="100" y2="60" stroke="#374151" stroke-width="2"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="100" y1="234" x2="860" y2="234"/><line x1="100" y1="188" x2="860" y2="188"/><line x1="100" y1="142" x2="860" y2="142"/><line x1="100" y1="96" x2="860" y2="96"/>
+  </g>
   <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
-    <text x="92" y="284">0</text><text x="92" y="170">24</text><text x="92" y="106">38</text><text x="92" y="66">46</text>
+    <text x="92" y="284">0</text><text x="92" y="238">10</text><text x="92" y="192">20</text><text x="92" y="146">30</text><text x="92" y="100">40</text>
   </g>
   <g stroke="#9ca3af" stroke-width="1">
-    <line x1="97" y1="166" x2="103" y2="166"/><line x1="97" y1="102" x2="103" y2="102"/><line x1="97" y1="62" x2="103" y2="62"/>
+    <line x1="97" y1="234" x2="103" y2="234"/><line x1="97" y1="188" x2="103" y2="188"/><line x1="97" y1="142" x2="103" y2="142"/><line x1="97" y1="96" x2="103" y2="96"/>
   </g>
   <text x="45" y="180" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 45 180)">EMV (k€)</text>
 
@@ -49,7 +52,7 @@
     <text x="790" y="300" fill="#374151">R8</text>
   </g>
 
-  <text x="560" y="82" font-family="Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="bold">Σ = 119 k€</text>
-  <text x="560" y="100" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">R1 pèse à lui seul plus du tiers</text>
-  <text x="560" y="116" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">de l'exposition brute du chantier</text>
+  <text x="560" y="82" stroke="#ffffff" stroke-width="4" paint-order="stroke" font-family="Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="bold">Σ = 119 k€</text>
+  <text x="560" y="100" stroke="#ffffff" stroke-width="4" paint-order="stroke" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">R1 pèse à lui seul plus du tiers</text>
+  <text x="560" y="116" stroke="#ffffff" stroke-width="4" paint-order="stroke" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">de l'exposition brute du chantier</text>
 </svg>

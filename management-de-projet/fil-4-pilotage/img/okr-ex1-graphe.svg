@@ -29,7 +29,7 @@
   <path d="M 590 139 L 596 145 L 590 151 L 584 145 Z" fill="#6b7280"/>
   <path d="M 790 64 L 796 70 L 790 76 L 784 70 Z" fill="#6b7280"/>
   <text x="190" y="320" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,14</text>
-  <text x="390" y="232" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,43</text>
+  <text x="390" y="260" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,43</text>
   <text x="590" y="188" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">0,70</text>
   <text x="790" y="94" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,89</text>
   <path d="M 585 148 Q 500 88 452 96" fill="none" stroke="#ea580c" stroke-width="1.5" marker-end="url(#fl9)"/>
