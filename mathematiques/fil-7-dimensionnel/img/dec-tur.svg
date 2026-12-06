@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Règle du 4:1 : plus le rapport T/U est grand, plus la part de la tolérance où l'on peut prouver la conformité est large ; T/U = 10 laisse 80 % de T, T/U = 5 (l'arbre g6 sur MMT) laisse 60 %, T/U = 4 laisse 50 %, T/U = 2 ne laisse plus rien</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">T/U : la part utile de la tolérance</text>
+<rect x="210" y="80" width="60.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="750.0" y="80" width="60.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="270.0" y="80" width="480.0" height="34" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="103" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">80 % de T utile</text>
+<line x1="210.0" y1="76.0" x2="210.0" y2="118.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="810.0" y1="76.0" x2="810.0" y2="118.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="103" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">T/U = 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="103" font-size="18" fill="#059669" text-anchor="start" font-weight="bold">✓</text>
+<rect x="210" y="146" width="120.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="690.0" y="146" width="120.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="330.0" y="146" width="360.0" height="34" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="169" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">60 % de T utile</text>
+<line x1="210.0" y1="142.0" x2="210.0" y2="184.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="810.0" y1="142.0" x2="810.0" y2="184.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="169" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">T/U = 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="169" font-size="18" fill="#059669" text-anchor="start" font-weight="bold">✓</text>
+<rect x="210" y="212" width="150.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="660.0" y="212" width="150.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="360.0" y="212" width="300.0" height="34" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="235" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">50 % de T utile</text>
+<line x1="210.0" y1="208.0" x2="210.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="810.0" y1="208.0" x2="810.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="235" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">T/U = 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="235" font-size="18" fill="#059669" text-anchor="start" font-weight="bold">✓</text>
+<rect x="210" y="278" width="300.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="510.0" y="278" width="300.0" height="34" fill="#fef3c7" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="301" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">rien de prouvable</text>
+<line x1="210.0" y1="274.0" x2="210.0" y2="316.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="810.0" y1="274.0" x2="810.0" y2="316.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="301" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">T/U = 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="301" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">✗</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="346" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">chaque bande orange a la largeur U, à l’intérieur de la tolérance T</text>
+</svg>

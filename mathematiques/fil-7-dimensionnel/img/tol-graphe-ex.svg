@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple : les deux pires cas de l'ajustement Ø 50 H7/g6, jeu agrandi ; 1. alésage le plus petit (50,000) et arbre le plus gros (49,991) : jeu 9 µm ; 2. alésage le plus grand (50,025) et arbre le plus petit (49,975) : jeu 50 µm</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les deux pires cas (jeu agrandi)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="100" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. alésage 50,000 / arbre 49,991</text>
+<circle cx="240" cy="220" r="100" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<circle cx="240" cy="220" r="76" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+<circle cx="240" cy="220" r="70" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<line x1="310.0" y1="220.0" x2="316.0" y2="220.0" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="355" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">jeu min = 9 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="100" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. alésage 50,025 / arbre 49,975</text>
+<circle cx="680" cy="220" r="100" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<circle cx="680" cy="220" r="76" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+<circle cx="680" cy="220" r="43" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<line x1="723.0" y1="220.0" x2="756.0" y2="220.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="355" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">jeu max = 50 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="410" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Tous les autres montages ont un jeu entre 9 et 50 µm.</text>
+</svg>

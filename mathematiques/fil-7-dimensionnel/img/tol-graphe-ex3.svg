@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3 : 1. le palier, un alésage usiné à 50,012 mm reçoit un arbre g6. 2. Diagramme des écarts : l'alésage réel est à +12 µm ; pour un jeu d'au moins 5 µm, l'arbre doit rester sous +7 µm ; la zone g6 (−25 à −9 µm) est bien dessous ; jeu réel de 21 à 37 µm</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le palier</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les écarts autour de 50,000</text>
+<rect x="60" y="90" width="260" height="70" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="60" y="250" width="260" height="70" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="60.0" y1="160.0" x2="320.0" y2="160.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="60.0" y1="250.0" x2="320.0" y2="250.0" stroke="#ea580c" stroke-width="3"/>
+<rect x="30" y="166" width="320" height="78" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="20.0" y1="205.0" x2="360.0" y2="205.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="80" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">carter : alésage mesuré 50,012</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="210" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre Ø 50 g6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="350" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">jeu = 50,012 − diamètre de l’arbre</text>
+<line x1="470.0" y1="388.0" x2="470.0" y2="152.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="150.0" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">écart (µm)</text>
+<line x1="467.0" y1="382.0" x2="473.0" y2="382.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="386.0" font-size="12" fill="#374151" text-anchor="end">−30</text>
+<line x1="467.0" y1="338.0" x2="473.0" y2="338.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="342.0" font-size="12" fill="#374151" text-anchor="end">−20</text>
+<line x1="467.0" y1="294.0" x2="473.0" y2="294.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="298.0" font-size="12" fill="#374151" text-anchor="end">−10</text>
+<line x1="467.0" y1="250.0" x2="473.0" y2="250.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="254.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="467.0" y1="206.0" x2="473.0" y2="206.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="210.0" font-size="12" fill="#374151" text-anchor="end">+10</text>
+<line x1="467.0" y1="162.0" x2="473.0" y2="162.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463" y="166.0" font-size="12" fill="#374151" text-anchor="end">+20</text>
+<line x1="460.0" y1="250.0" x2="760.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="766" y="255.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">50,000</text>
+<line x1="520.0" y1="197.2" x2="760.0" y2="197.2" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="766" y="202.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">alésage +12</text>
+<line x1="520.0" y1="219.2" x2="760.0" y2="219.2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="766" y="231.2" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">arbre max +7</text>
+<rect x="560" y="289.6" width="80" height="70.4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="329.8" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">g6</text>
+<line x1="700.0" y1="197.2" x2="700.0" y2="289.6" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)" marker-start="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="268.2" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">21 µm</text>
+<line x1="735.0" y1="197.2" x2="735.0" y2="360.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="743" y="334.2" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">37 µm</text>
+<line x1="550.0" y1="197.2" x2="550.0" y2="219.2" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="544" y="212.2" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">5</text>
+</svg>

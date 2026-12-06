@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3 : l'arbre du carter et ses trois zones ; la portée de roulement exige Ra 0,8 µm, la portée du joint à lèvre Ra 0,4 µm, le corps de l'arbre n'a pas d'exigence particulière (Ra 3,2 µm par défaut)</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 3 : trois zones, trois exigences</text>
+<rect x="60" y="170" width="200" height="60" fill="#eef2ff" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="260" y="160" width="160" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="420" y="164" width="140" height="72" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="560" y="170" width="300" height="60" fill="#eef2ff" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="40.0" y1="200.0" x2="880.0" y2="200.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<path d="M322.0,126 L331.0,154 L356.0,98 L410.0,98" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382.0" y="92" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Ra 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="270" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">portée de roulement</text>
+<path d="M472.0,130 L481.0,158 L506.0,102 L560.0,102" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="532.0" y="96" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Ra 0,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="266" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">portée de joint</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="264" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">corps</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="264" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">corps</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">le symbole √ porte la valeur maximale de Ra en µm</text>
+</svg>

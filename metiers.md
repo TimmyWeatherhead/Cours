@@ -81,6 +81,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
 - cours : [Estimation et tests d'hypothèse](mathematiques/fil-4-statistiques/estimation-tests-hypothese.md)
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
+- cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 - cours : [Kaizen](management-de-projet/fil-3-qualite-lean/kaizen.md)
 - à venir : Plans d'échantillonnage pour le contrôle de réception
 
@@ -100,6 +101,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Ordonnancement PERT](mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md)
 - cours : [Programmation linéaire](mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md)
 - cours : [Files d'attente](mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md)
+- cours : [Chaînes de cotes](mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md)
+- cours : [Tolérancement ISO 1101](mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md)
+- cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
 
 ## Fonction : Maintenance
 
@@ -131,6 +135,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Repères et vecteurs](mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md)
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
 - cours : [Thalès et mise à l'échelle](mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
+- cours : [Tolérances et cotes limites](mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md)
+- cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
 
 ## Fonction : Programmation machine-outil
 
@@ -171,6 +177,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
 - cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
 - cours : [Binomiale](mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md)
+- cours : [Budget d'incertitude GUM](mathematiques/fil-7-dimensionnel/incertitude-gum-budget.md)
+- cours : [Incertitude sur MMT](mathematiques/fil-7-dimensionnel/mmt-incertitude-mesure.md)
+- cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
+- cours : [Tolérancement ISO 1101](mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md)
+- cours : [Contrôle géométrique sur MMT](mathematiques/fil-7-dimensionnel/controle-geometrique-mmt.md)
 
 ## Fonction : Applications métier
 

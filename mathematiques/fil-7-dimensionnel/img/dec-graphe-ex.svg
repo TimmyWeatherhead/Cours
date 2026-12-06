@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple : trois arbres Ø 50 g6 mesurés sur la MMT, U = 3,2 µm ; 49,9840 ± 3,2 µm tient dans la tolérance : conformité prouvée ; 49,9890 ± 3,2 µm déborde 49,991 : zone d'incertitude ; moyenne de 4 mesures, 49,9890 ± 1,8 µm, tient dedans : conformité prouvée ; 49,9700 ± 3,2 µm reste sous 49,975 : non-conformité prouvée</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exemple : chaque mesure avec son ± U</text>
+<line x1="60.0" y1="390.0" x2="866.0" y2="390.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="92.9" y1="386.0" x2="92.9" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92.94117647069851" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,965</text>
+<line x1="207.6" y1="386.0" x2="207.6" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="207.647058823539" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,970</text>
+<line x1="322.4" y1="386.0" x2="322.4" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.3529411765425" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,975</text>
+<line x1="437.1" y1="386.0" x2="437.1" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="437.058823529383" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,980</text>
+<line x1="551.8" y1="386.0" x2="551.8" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.7647058823865" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,985</text>
+<line x1="666.5" y1="386.0" x2="666.5" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.47058823539" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,990</text>
+<line x1="781.2" y1="386.0" x2="781.2" y2="394.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="781.1764705882305" y="412" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,995</text>
+<rect x="70.0" y="70" width="178.9" height="300" fill="#fee2e2" stroke="none"/>
+<rect x="248.9" y="70" width="146.8" height="300" fill="#fef3c7" stroke="none"/>
+<rect x="395.8" y="70" width="220.2" height="300" fill="#d1fae5" stroke="none"/>
+<rect x="616.0" y="70" width="146.8" height="300" fill="#fef3c7" stroke="none"/>
+<rect x="762.8" y="70" width="87.2" height="300" fill="#fee2e2" stroke="none"/>
+<line x1="322.4" y1="64.0" x2="322.4" y2="376.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="689.4" y1="64.0" x2="689.4" y2="376.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.3529411765425" y="64" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">49,975</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="689.4117647059255" y="64" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">49,991</text>
+<line x1="455.4" y1="120.0" x2="602.2" y2="120.0" stroke="#059669" stroke-width="3"/>
+<line x1="455.4" y1="112.0" x2="455.4" y2="128.0" stroke="#059669" stroke-width="3"/>
+<line x1="602.2" y1="112.0" x2="602.2" y2="128.0" stroke="#059669" stroke-width="3"/>
+<circle cx="528.8" cy="120" r="7" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="614.2352941177276" y="125" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">49,9840 : conforme</text>
+<line x1="570.1" y1="190.0" x2="716.9" y2="190.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="570.1" y1="182.0" x2="570.1" y2="198.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="716.9" y1="182.0" x2="716.9" y2="198.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="643.5" cy="190" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="728.941176470568" y="195" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">49,9890 : ?</text>
+<line x1="602.2" y1="260.0" x2="684.8" y2="260.0" stroke="#059669" stroke-width="3"/>
+<line x1="602.2" y1="252.0" x2="602.2" y2="268.0" stroke="#059669" stroke-width="3"/>
+<line x1="684.8" y1="252.0" x2="684.8" y2="268.0" stroke="#059669" stroke-width="3"/>
+<circle cx="643.5" cy="260" r="7" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.2352941175646" y="265" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">moyenne de 4 : conforme</text>
+<line x1="134.2" y1="330.0" x2="281.1" y2="330.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="134.2" y1="322.0" x2="134.2" y2="338.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="281.1" y1="322.0" x2="281.1" y2="338.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="207.6" cy="330" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="293.0588235294156" y="335" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">49,9700 : NC</text>
+</svg>
