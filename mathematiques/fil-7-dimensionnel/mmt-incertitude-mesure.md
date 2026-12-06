@@ -17,6 +17,13 @@ Une **MMT** (machine à mesurer tridimensionnelle) ne lit pas un diamètre comme
 
 ![Une machine à mesurer tridimensionnelle : un portique déplace un palpeur à bille qui touche l'arbre en quelques points ; la machine calcule le cercle qui passe au plus près de ces points, et en déduit le diamètre](img/mmt-machine.svg)
 
+::: facile
+Une machine à mesurer touche la pièce avec une petite bille.
+Elle enregistre la position de chaque point touché.
+Avec ces points, l'ordinateur calcule une forme parfaite.
+Par exemple, un cercle ou un cylindre.
+:::
+
 ## Quatre familles de sources
 
 L'incertitude d'une mesure sur MMT vient de quatre familles :
@@ -34,6 +41,14 @@ flowchart TB
     E["Pièce étalon<br/>certifiée"] --> U
     U --> D["Résultat : cote ± U,<br/>puis décision"]
 ```
+
+::: facile
+Le flou de la mesure vient de 4 familles.
+La **machine** et ses petits défauts.
+La **méthode** : le nombre et la place des points.
+La **pièce** : sa forme et sa température.
+La **pièce de référence**, qui sert à vérifier la machine.
+:::
 
 ## Le vocabulaire
 
