@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Équiprojectivité sur la bielle à θ = 60° : la vitesse de A, 3,14 m/s perpendiculaire à OA, a une projection de 3,00 m/s sur la direction AB ; la vitesse de B, horizontale, doit avoir la même projection, d'où 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, maximale vers 77°</title>
+<rect x="1" y="1" width="918" height="558" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="180.0" y1="200.0" x2="580.0" y2="200.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="210.0" y1="200.0" x2="250.0" y2="130.7" stroke="#7c3aed" stroke-width="10"/>
+<line x1="250.0" y1="130.7" x2="562.4" y2="200.0" stroke="#ea580c" stroke-width="8"/>
+<circle cx="210.0" cy="200.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="210.0" cy="200.0" r="3" fill="#1f2937"/>
+<circle cx="250.0" cy="130.7" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="250.0" cy="130.7" r="3" fill="#1f2937"/>
+<circle cx="562.4" cy="200.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="562.4" cy="200.0" r="3" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="198" y="222" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="154.71796769724492" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="572.4099870362662" y="226" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<line x1="250.0" y1="130.7" x2="168.4" y2="83.6" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.3788377441242" y="77.5939676972449" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">V(A) = 3,14 m/s</text>
+<line x1="250.0" y1="130.7" x2="162.3" y2="111.3" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.25184489118874" y="133.25837687420858" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">3,00 m/s</text>
+<line x1="562.4" y1="200.0" x2="470.3" y2="200.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.3749870362662" y="226" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">V(B) = 3,07 m/s</text>
+<line x1="565.0" y1="188.3" x2="477.3" y2="168.8" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<rect x="600" y="60" width="300" height="230" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="92" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Équiprojectivité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="126" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(A) · AB = V(B) · AB</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="160" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">projection de V(A) :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="184" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">3,00 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="222" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(B) × 0,976 = 3,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="250" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">V(B) ≈ 3,07 m/s</text>
+<line x1="106.0" y1="510.0" x2="724.0" y2="510.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="514.0" x2="110.0" y2="318.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726" y="515.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">θ (°)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="324" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">|V(B)| (m/s)</text>
+<line x1="110.0" y1="507.0" x2="110.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="210.0" y1="507.0" x2="210.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="310.0" y1="507.0" x2="310.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<line x1="410.0" y1="507.0" x2="410.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">90</text>
+<line x1="510.0" y1="507.0" x2="510.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">120</text>
+<line x1="610.0" y1="507.0" x2="610.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">150</text>
+<line x1="710.0" y1="507.0" x2="710.0" y2="513.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="528.0" font-size="12" fill="#374151" text-anchor="middle">180</text>
+<line x1="107.0" y1="510.0" x2="113.0" y2="510.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="514.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="460.0" x2="113.0" y2="460.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="464.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="107.0" y1="410.0" x2="113.0" y2="410.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="414.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="107.0" y1="360.0" x2="113.0" y2="360.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="364.0" font-size="12" fill="#374151" text-anchor="end">3</text>
+<polyline points="110.0,510.0 113.0,506.9 116.0,503.8 119.0,500.8 122.0,497.7 125.0,494.6 128.0,491.5 131.0,488.5 134.0,485.4 137.0,482.4 140.0,479.4 143.0,476.3 146.0,473.3 149.0,470.3 152.0,467.4 155.0,464.4 158.0,461.5 161.0,458.5 164.0,455.6 167.0,452.7 170.0,449.9 173.0,447.0 176.0,444.2 179.0,441.4 182.0,438.7 185.0,435.9 188.0,433.2 191.0,430.6 194.0,427.9 197.0,425.3 200.0,422.7 203.0,420.1 206.0,417.6 209.0,415.1 212.0,412.7 215.0,410.3 218.0,407.9 221.0,405.6 224.0,403.3 227.0,401.0 230.0,398.8 233.0,396.6 236.0,394.5 239.0,392.4 242.0,390.3 245.0,388.3 248.0,386.4 251.0,384.5 254.0,382.6 257.0,380.8 260.0,379.0 263.0,377.2 266.0,375.6 269.0,373.9 272.0,372.3 275.0,370.8 278.0,369.3 281.0,367.9 284.0,366.5 287.0,365.1 290.0,363.9 293.0,362.6 296.0,361.4 299.0,360.3 302.0,359.2 305.0,358.2 308.0,357.2 311.0,356.2 314.0,355.4 317.0,354.5 320.0,353.7 323.0,353.0 326.0,352.3 329.0,351.7 332.0,351.1 335.0,350.6 338.0,350.1 341.0,349.7 344.0,349.3 347.0,349.0 350.0,348.7 353.0,348.5 356.0,348.3 359.0,348.2 362.0,348.1 365.0,348.1 368.0,348.1 371.0,348.1 374.0,348.2 377.0,348.4 380.0,348.6 383.0,348.8 386.0,349.1 389.0,349.4 392.0,349.8 395.0,350.2 398.0,350.7 401.0,351.2 404.0,351.7 407.0,352.3 410.0,352.9 413.0,353.6 416.0,354.3 419.0,355.0 422.0,355.8 425.0,356.6 428.0,357.4 431.0,358.3 434.0,359.2 437.0,360.1 440.0,361.1 443.0,362.1 446.0,363.2 449.0,364.2 452.0,365.3 455.0,366.5 458.0,367.6 461.0,368.8 464.0,370.0 467.0,371.2 470.0,372.5 473.0,373.8 476.0,375.1 479.0,376.4 482.0,377.8 485.0,379.1 488.0,380.5 491.0,382.0 494.0,383.4 497.0,384.9 500.0,386.3 503.0,387.8 506.0,389.3 509.0,390.9 512.0,392.4 515.0,394.0 518.0,395.5 521.0,397.1 524.0,398.7 527.0,400.4 530.0,402.0 533.0,403.6 536.0,405.3 539.0,406.9 542.0,408.6 545.0,410.3 548.0,412.0 551.0,413.7 554.0,415.4 557.0,417.1 560.0,418.9 563.0,420.6 566.0,422.4 569.0,424.1 572.0,425.9 575.0,427.6 578.0,429.4 581.0,431.2 584.0,433.0 587.0,434.8 590.0,436.5 593.0,438.3 596.0,440.1 599.0,442.0 602.0,443.8 605.0,445.6 608.0,447.4 611.0,449.2 614.0,451.0 617.0,452.8 620.0,454.7 623.0,456.5 626.0,458.3 629.0,460.2 632.0,462.0 635.0,463.8 638.0,465.7 641.0,467.5 644.0,469.4 647.0,471.2 650.0,473.0 653.0,474.9 656.0,476.7 659.0,478.6 662.0,480.4 665.0,482.3 668.0,484.1 671.0,486.0 674.0,487.8 677.0,489.7 680.0,491.5 683.0,493.3 686.0,495.2 689.0,497.0 692.0,498.9 695.0,500.7 698.0,502.6 701.0,504.4 704.0,506.3 707.0,508.1 710.0,510.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="110.0" y1="352.9" x2="710.0" y2="352.9" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="356.92" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">R ω</text>
+<circle cx="310.0" cy="356.5" r="6" fill="#dc2626"/>
+<circle cx="410.0" cy="352.9" r="6" fill="#059669"/>
+<circle cx="366.7" cy="348.1" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.0" y="376.5475568258722" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">60° : 3,07</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="374.9203673205103" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">90° : 3,14</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366.66666666666663" y="338.0715833623234" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">max 3,24 vers 77°</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Point d'un plateau tournant, chronophotographie toutes les 0,1 s : les positions sont régulièrement espacées sur un cercle de rayon 0,2 m, à 30° l'une de l'autre ; les vecteurs vitesse ont tous la même longueur, 1,04 m/s, mais changent de direction ; le vecteur variation de vitesse est dirigé vers le centre</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Plateau tournant, Δt = 0,1 s</text>
+<circle cx="250" cy="220" r="150" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="250" cy="220" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="238" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">O</text>
+<circle cx="250.0" cy="70.0" r="5" fill="#1f2937"/>
+<circle cx="325.0" cy="90.1" r="5" fill="#1f2937"/>
+<circle cx="379.9" cy="145.0" r="5" fill="#1f2937"/>
+<circle cx="400.0" cy="220.0" r="5" fill="#1f2937"/>
+<circle cx="379.9" cy="295.0" r="5" fill="#1f2937"/>
+<circle cx="325.0" cy="349.9" r="5" fill="#1f2937"/>
+<circle cx="250.0" cy="370.0" r="5" fill="#1f2937"/>
+<circle cx="175.0" cy="349.9" r="5" fill="#1f2937"/>
+<circle cx="120.1" cy="295.0" r="5" fill="#1f2937"/>
+<circle cx="100.0" cy="220.0" r="5" fill="#1f2937"/>
+<circle cx="120.1" cy="145.0" r="5" fill="#1f2937"/>
+<circle cx="175.0" cy="90.1" r="5" fill="#1f2937"/>
+<line x1="250.0" y1="70.0" x2="320.0" y2="70.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="325.0" y1="90.1" x2="385.6" y2="125.1" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.0" y="60.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.0" y="102.0961894323342" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">v2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="60.0" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">M1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="329.0" y="78.0961894323342" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">M2</text>
+<line x1="250.0" y1="220.0" x2="400.0" y2="220.0" stroke="#7c3aed" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="212" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">R = 0,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="100" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Les deux vecteurs depuis un même point</text>
+<line x1="640.0" y1="180.0" x2="710.0" y2="180.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="640.0" y1="180.0" x2="700.6" y2="215.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="710.0" y1="180.0" x2="700.6" y2="215.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="718.0" y="184" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">v1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.6217782649107" y="225.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">v2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="250" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Δv vers le centre</text>
+<rect x="560" y="285" width="340" height="140" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="315" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">M1M2 = 2 × 0,2 × sin 15° = 0,104 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="341" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">v ≈ 0,104 / 0,1 = 1,04 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="375" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">valeur constante, direction variable :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="397" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Δv ≠ 0, les forces ne se compensent pas</text>
+</svg>
