@@ -2,13 +2,15 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 969 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 999 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 152 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 167 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
+| Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
+| Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
 | site-cours | tests unitaires et de composants (Vitest) | 787 dans 120 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
@@ -288,6 +290,50 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul. | `etape-justifiee` |
 | Étapes justifiées : deux formules empilées sans phrase entre elles. | `etape-justifiee` |
 | Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre. | — |
+
+### Sources officielles : programme cité, liens, registre à jour (6)
+
+La date du jour est figée sur la dernière vérification du registre (`mock.patch` de `today`), pour que les tests ne changent pas avec le calendrier.
+
+| Test | Code vérifié |
+|---|---|
+| Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé. | `source-officielle` |
+| Sources officielles : un programme absent du registre des sources officielles est refusé. | `source-officielle` |
+| Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé. | `source-lien` |
+| Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle. | `source-registre` |
+| Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification. | — |
+| Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours. | — |
+
+### Agent des sources officielles : domaine, contrôle d'un cours, relevé hebdomadaire (`tests/test_official_sources.py`) (24)
+
+Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) : registres fabriqués dans le test, date du jour donnée au test ; le relevé écrit dans un dossier temporaire.
+
+| Test |
+|---|
+| Sources officielles : une adresse du domaine d'une autorité, ou d'un de ses sous-domaines, est officielle. |
+| Sources officielles : un domaine qui imite un domaine officiel (education.gouv.fr.exemple.com) est refusé. |
+| Sources officielles : un texte s'applique entre sa date de début et sa date de fin, incluses. |
+| Sources officielles : un texte vérifié il y a plus de « max_age_days » jours est à revérifier. |
+| Sources officielles : un registre cohérent n'a aucun problème. |
+| Sources officielles : un texte dont l'adresse n'est pas sur un domaine de son autorité est refusé. |
+| Sources officielles : un texte d'une autorité absente du registre est refusé. |
+| Sources officielles : un texte « remplacé » nomme un texte du registre qui le remplace, et sa date de fin. |
+| Sources officielles : un texte « en vigueur » ne nomme pas de remplaçant ; un état inconnu est refusé. |
+| Sources officielles : un texte vérifié il y a trop longtemps rend le registre « à revérifier ». |
+| Sources officielles : deux textes ne peuvent pas avoir la même citation. |
+| Sources officielles : un cours qui cite un programme du registre, applicable aujourd'hui, passe. |
+| Sources officielles : un programme absent du registre des sources officielles est refusé. |
+| Sources officielles : un programme remplacé est refusé, et le message nomme le texte qui le remplace. |
+| Sources officielles : un programme publié mais pas encore applicable est refusé jusqu'à sa date. |
+| Sources officielles : un lien vers un texte officiel (BO, arrêté…) doit pointer vers un domaine officiel. |
+| Sources officielles : les autres liens (vidéos, sites de cours) ne sont pas contrôlés. |
+| Sources officielles : le relevé annonce les textes à revérifier bientôt et ceux qui cessent de s'appliquer dans l'année. |
+| Sources officielles : sans texte à revérifier ni fin proche, le relevé le dit en une ligne. |
+| Sources officielles : le registre couvre l'État français, l'Union européenne (euro) et l'ONU. |
+| Sources officielles : le vrai registre respecte ses invariants à la date de sa dernière vérification. |
+| Sources officielles : le programme de spécialité de terminale de 2019 s'applique jusqu'au 31 août 2027, puis celui de 2026. |
+| Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut. |
+| Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier. |
 
 ### Le rapport affiché et le fichier JSON (1)
 
