@@ -11277,6 +11277,33 @@
         "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 1325 et NF EN 16271 en vigueur, citées en paraphrase seulement ; ligne identique aux cours 1 et 2 ; aucune correction.",
         "fingerprint": "4a795636ace2",
         "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, rapport humanizer.py à 0 remarque et aucun mot surveillé au-delà du seuil. Retirés : la métaphore « colonne vertébrale du futur cahier des charges » (remplacée par « le futur cahier des charges se construit à partir d'elles »), le passe-partout « Le code permet de citer » (devenu « sert à citer ») et l'antithèse « moins discutée, pas inutile » de l'exemple travaillé, réécrite en deux phrases alignées sur le piège n°2 (un poids nul veut dire que les autres fonctions passent avant elle).",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : deux phrases à trois propositions coupées (le tri croisé qui compare puis donne un poids ; l'arrondi des poids puis la vérification de la somme), voix passive de l'étape 7 de l'exercice pivot passée à l'actif (« la moitié des fonctions porte 85 % du poids »), « se détaille ainsi » remplacé par « Voici le calcul des quatre poids ». Aucun paragraphe au rythme plat signalé.",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : deux tournures alourdies corrigées (« on y lit », « situations de vie du cours précédent »). humanizer.py --compare entre la version d'origine et la version finale : invariants identiques (formules, nombres 13 fonctions, 6, 15 et 78 comparaisons, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, code, liens et titres inchangés).",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -11323,6 +11350,33 @@
         "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
         "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 16271, NF EN 1325 et NF EN 17952 (juin 2024) en vigueur, présentées comme référentiels du métier, sans citation mot pour mot ; ligne identique aux cours 1 et 3 ; aucune correction.",
         "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, humanizer.py sans remarque ; « l'essentiel du temps » remplacé par « presque tout le temps », antithèse du piège classique (« morceaux de machine, pas des éléments de l'atelier ») réécrite en deux phrases, cliché « au cœur de la production » retiré, « aucun élément n'est vide » précisé en « sans fonction ».",
+        "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : liste symétrique de trois défauts de l'introduction cassée, cinq phrases longues coupées au connecteur (repérage M1 à M3, fonction contrainte M4, moyens de détection du piège classique et du piège n°2, conclusion de l'exercice 1), « sert de contrôle de calcul » remplacé par « contrôle le décompte ».",
+        "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : répétition « raison d'être du produit » retirée, « cette grille évite les oublis » dit à l'actif ; humanizer.py --compare contre la version initiale : invariants identiques (empreinte ed7d9c5497d6), check_format sans erreur hors [agents].",
+        "fingerprint": "a050f9ec4c44",
         "invariants": "ed7d9c5497d6"
       }
     ],
@@ -11380,6 +11434,33 @@
         "findings": "Relecture de la ligne de programme corrigée par l'agent des sources : composante essentielle officielle « En déterminant les paramètres caractéristiques correspondant au besoin », même forme que le cours 5 ; reste du cours inchangé.",
         "fingerprint": "f47009098f3b",
         "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, rapport humanizer.py à 0 remarque. Retirés : la chute récapitulative « Ce sont deux questions différentes » (règle 3, poids et flexibilité fusionnés en une phrase), l'antithèse de l'interprétation du graphe des notes (remplacée par « Un critère F0 manqué élimine l'offre, quelle que soit sa note globale »), et la formule creuse « Le calcul se vérifie en quelques lignes ».",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : la phrase de 26 mots sur la mesure à la réception est coupée en deux, et l'énumération en trois « ni » du problème est réduite à deux. Exemples concrets ajoutés sans nouveau chiffre : changement de format (maximum) et disponibilité (minimum) pour la limite d'acceptation, disponibilité pour le signe du dénominateur de r. La répétition « en bureau d'études » est retirée de la règle 3.",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : « en deçà » devient « en dessous », l'anglicisme « plus est mieux / moins est mieux » est réécrit (piège n°3), et l'introduction de la caractérisation passe au vouvoiement en trois phrases courtes. humanizer.py --compare : invariants identiques passe par passe et depuis la version d'origine (empreinte 2b63c693a61d). check_format : 0 erreur hors [agents].",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
@@ -11418,6 +11499,33 @@
         "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. Normes NF EN 1325 (avril 2014), NF EN 16271 (février 2013) et NF EN 12973 (janvier 2020) présentées comme référentiels du métier, en vigueur sur boutique.afnor.org ; définitions paraphrasées, aucune citation longue ; aucune correction.",
         "fingerprint": "b26d186806e2",
         "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne signalait aucun tic (0 remarque, indice 81). J'ai retiré l'adverbe d'emphase « vraiment » (ce qui compte pour l'atelier), et j'ai remplacé deux antithèses : « Un besoin énoncé n'est pas encore un besoin validé » (règle 4) et « ne remettent pas le besoin en cause : elles ajoutent… » (interprétation du schéma de validation), sans ajouter de formule creuse.",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : 5 phrases à deux propositions coupées au connecteur. Il s'agit de la valeur qui grandit et baisse, du produit qui satisfait le besoin par ses fonctions, du palettiseur à couches où le double « alors » devient « pourtant », et du paragraphe « Le lien dans le fil rouge ». J'ai aussi cassé la liste symétrique à trois termes de l'étape 4 de l'exemple travaillé (cause, but, évolution).",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : relu en entier. Le fragment « Soit environ 101 t par poste… » de l'étape 3 devient une phrase complète, et l'annonce du bloc Python est rendue concrète. humanizer.py --compare entre la version d'avant et celle d'après donne des invariants identiques (empreinte acadb15df917 inchangée) ; check_format : 0 erreur hors [agents].",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
@@ -11455,6 +11563,33 @@
         "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
         "findings": "Ligne « Programme officiel » confrontée aux annexes 10 des BO spéciaux n° 4 de 2021 et 2022 : niveaux 2 et 3 de « Spécifier » et composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » exacts. Bloc BC01 du diplôme d'ingénieur du Cnam, spécialité mécanique, vérifié mot pour mot sur la fiche RNCP 42534 (active, France compétences) ; NF EN 16271 (remplace NF X50-151, annulée), NF EN 12973 et NF EN 1325 en vigueur ; aucune correction.",
         "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, humanizer.py ne signale aucun tic. Quatre tournures creuses ou dramatiques retirées : « l'aboutissement des quatre cours » (devient « rassemble le travail »), « Le cœur de la partie 2 », l'antithèse « ne sert pas qu'à choisir : il dit aussi », et « Le nombre seul ne dit rien » (devient « ne dit pas si l'offre est bonne »).",
+        "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : la phrase abstraite « La différence change la répartition des responsabilités » devient « Cette différence décide qui doit corriger une machine trop lente ». La suite « Les satisfactions valent… Les coûts globaux valent… Les valeurs valent » des exercices 2 et 3 est variée en « On en tire ». La phrase du piège n°2 est coupée en deux, et la phrase finale de la règle 5 est reformulée (« Le lieu d'essai… se fixe dès la rédaction »).",
+        "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : appel à variantes (« découvre parfois une réponse ») et exercice 2 (« L'acheteur peut en faire un objectif de négociation ») relus et ajustés. humanizer.py --compare entre la version de départ et la version finale : invariants identiques (formules, nombres, code, liens et titres inchangés). check_format : 0 erreur hors [agents].",
+        "fingerprint": "8a345d5aeabb",
         "invariants": "d277c6625d8c"
       }
     ]

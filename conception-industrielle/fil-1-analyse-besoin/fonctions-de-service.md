@@ -15,7 +15,7 @@ resume: Chaque relation du diagramme pieuvre devient une fonction de service, é
 
 ## Le problème : une pieuvre ne suffit pas à acheter
 
-Le cours précédent a tracé le diagramme pieuvre du moyen de palettisation de la biscuiterie. Autour du produit, on y lit les cartons de la ligne 3, les palettes européennes (EUR), l'opérateur, le cariste et son transpalette, la filmeuse, les énergies, la poussière de farine. Le technicien de maintenance apparaît sur une autre pieuvre, celle de la situation maintenance.
+Le cours précédent a tracé le diagramme pieuvre du moyen de palettisation de la biscuiterie. Autour du produit, on lit les cartons de la ligne 3, les palettes européennes (EUR), l'opérateur, le cariste et son transpalette, la filmeuse, les énergies, la poussière de farine. Le technicien de maintenance apparaît sur une autre pieuvre, celle de la situation maintenance.
 
 Un trait sur un dessin ne dit pas encore ce que le fournisseur doit garantir. Le trait entre le produit et le sol, par exemple, peut vouloir dire « supporter la machine » ou « s'implanter sans travaux ». Deux fournisseurs liraient deux choses différentes.
 
@@ -36,7 +36,7 @@ Une **fonction de service** est une action attendue du produit pour répondre à
 - **Elle relie le produit à son milieu extérieur.** Chaque complément de la phrase est un élément du diagramme pieuvre.
 - **Elle ne dit pas comment.** Une pince, un plateau à rouleaux ou une personne pourraient la remplir.
 
-La norme NF EN 16271 range ces fonctions dans l'expression fonctionnelle du besoin. Elles forment la colonne vertébrale du futur cahier des charges.
+La norme NF EN 16271 range ces fonctions dans l'expression fonctionnelle du besoin. Le futur cahier des charges se construit à partir d'elles.
 
 ::: facile
 Une **fonction de service** dit le travail attendu de la machine.
@@ -50,7 +50,7 @@ Le moyen de palettisation compte treize fonctions de service. Le budget, le temp
 
 Une erreur sur la constitution des palettes arrête la ligne 3. Une erreur sur le nettoyage gêne l'équipe une fois par jour. On veut donc savoir où concentrer les critères chiffrés, les essais de réception et les questions posées aux fournisseurs.
 
-Le **tri croisé** répond à cette question. Il compare les fonctions deux par deux, ce qui est plus simple que de les classer toutes d'un coup, et donne à chacune un **poids** en pourcentage.
+Le **tri croisé** répond à cette question. Il compare les fonctions deux par deux, ce qui est plus simple que de les classer toutes d'un coup. Chacune reçoit ensuite un **poids** en pourcentage.
 
 ::: facile
 Certaines fonctions comptent plus que d'autres.
@@ -81,9 +81,9 @@ On distingue deux sortes de fonctions de service.
 - **Fonction principale (FP).** Elle relie, à travers le produit, deux éléments du milieu extérieur. C'est la raison d'être du produit : le produit agit sur l'un au profit de l'autre.
 - **Fonction contrainte (FC).** Elle relie le produit à un seul élément du milieu extérieur. Elle dit comment le produit doit s'adapter à cet élément.
 
-On repère chaque fonction par un **code** formé de son type et de son numéro : première fonction principale (FP1), première fonction contrainte (FC1), deuxième fonction contrainte (FC2), etc. Le code permet de citer la fonction dans le tri croisé, le cahier des charges et les essais de réception.
+On repère chaque fonction par un **code** formé de son type et de son numéro : première fonction principale (FP1), première fonction contrainte (FC1), deuxième fonction contrainte (FC2), etc. Le code sert à citer la fonction dans le tri croisé, le cahier des charges et les essais de réception.
 
-La liste du moyen de palettisation réunit les pieuvres de toutes les situations de vie du cours précédent. La production normale donne trois fonctions principales et huit fonctions contraintes. La maintenance et le nettoyage en ajoutent chacun une. Le groupe de travail retient donc 3 fonctions principales et 10 fonctions contraintes, soit 13 fonctions.
+La liste du moyen de palettisation réunit les pieuvres de toutes les situations de vie vues au cours précédent. La production normale donne trois fonctions principales et huit fonctions contraintes. La maintenance et le nettoyage en ajoutent chacun une. Le groupe de travail retient donc 3 fonctions principales et 10 fonctions contraintes, soit 13 fonctions.
 
 | Code | Fonction de service | Élément du milieu extérieur |
 |---|---|---|
@@ -165,7 +165,7 @@ On note $N_i$ le total de points de la fonction $i$, et $S$ la somme des totaux 
 
 $$w_i = \frac{N_i}{S} \times 100$$
 
-La somme des poids vaut toujours 100 %, car la somme des $N_i$ vaut $S$. Quand on arrondit les poids, on annonce la précision, et l'on vérifie que la somme des valeurs affichées reste égale ou très proche de 100 %.
+La somme des poids vaut toujours 100 %, car la somme des $N_i$ vaut $S$. Quand on arrondit les poids, on annonce la précision. Puis on vérifie que la somme des valeurs affichées reste égale ou très proche de 100 %.
 
 On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus lourde à la plus légère. La hauteur de chaque barre est proportionnelle au poids.
 
@@ -233,7 +233,7 @@ La biscuiterie réunit son groupe de travail : le responsable des méthodes, un 
 
 $$S = 3 + 0 + 3 + 2 = 8$$
 
-Le calcul des quatre poids se détaille ainsi :
+Voici le calcul des quatre poids :
 
 :::: calcul Poids des quatre fonctions de l'exemple
 - [3] La règle 5 donne le poids de la fonction $i$ :
@@ -255,7 +255,7 @@ Le calcul des quatre poids se détaille ainsi :
 - **Données.** $N_{FP1} = 3$, $N_{FC5} = 0$, $N_{FC6} = 3$, $N_{FC8} = 2$ et $S = 8$.
 - **Méthode.** On applique la règle 5 : $w_{FP1} = \dfrac{3}{8} \times 100$, et de même pour les trois autres.
 - **Résultat.** $w_{FP1} = w_{FC6} = 37{,}5$ %, $w_{FC8} = 25$ % et $w_{FC5} = 0$ %. Ces valeurs sont exactes : $37{,}5 + 37{,}5 + 25 + 0 = 100$.
-- **Interprétation.** FP1 et FC6 recevront les critères les plus détaillés. FC5 reste dans la liste : son poids nul veut dire « moins discutée », pas « inutile ».
+- **Interprétation.** FP1 et FC6 recevront les critères les plus détaillés. FC5 reste dans la liste : son poids nul veut dire que les autres fonctions passent avant elle. Elle n'est pas inutile pour autant.
 
 Le calcul se vérifie en quelques lignes :
 
@@ -585,7 +585,7 @@ $$35 + 10 + 5 + 0 + 35 + 15 = 100$$
 
 $$35 + 35 + 15 = 85$$
 
-Or 85 % du poids est porté par la moitié des fonctions, donc l'effort de spécification va d'abord vers FP1, FC6 et FC8.
+Or la moitié des fonctions porte 85 % du poids, donc l'effort de spécification va d'abord vers FP1, FC6 et FC8.
 
 **Conclusion.** Les poids valent 35 % pour FP1 et FC6, 15 % pour FC8, 10 % pour FC1, 5 % pour FC2 et 0 % pour FC5. FP1, FC6 et FC8 portent 85 % du poids : elles méritent le plus d'attention au cahier des charges.
 

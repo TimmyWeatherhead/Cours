@@ -17,7 +17,7 @@ resume: Un produit vit dans un atelier, au contact de personnes, de matières, d
 
 Le besoin de la biscuiterie est validé : il faut constituer des palettes de cartons sans port de charge. Le futur moyen de palettisation reste pourtant une case vide. On ne sait pas encore avec quoi il sera en contact.
 
-Or une machine pensée seulement pour produire se révèle vite pénible à vivre. Le carter se démonte mal pour le nettoyage. L'armoire électrique bloque l'allée du cariste. Le changement de format prend une heure. Chacun de ces défauts vient d'un oubli : on a ignoré une partie de l'environnement du produit.
+Or une machine pensée seulement pour produire devient vite pénible au quotidien. Le carter se démonte mal pour le nettoyage. L'armoire électrique bloque l'allée du cariste, et le changement de format prend une heure. Chacun de ces défauts vient d'un oubli : on a ignoré une partie de l'environnement du produit.
 
 Ce cours répond à cet oubli en deux temps. On fait d'abord l'inventaire de tout ce qui entoure le produit, à chaque moment de sa vie. On relie ensuite cet entourage au produit par des fonctions, sur un dessin appelé diagramme pieuvre.
 
@@ -31,7 +31,7 @@ On fait donc la **liste complète** de ce qui entoure la machine.
 
 Le **cycle de vie** d'un produit va de sa livraison à son démantèlement. On le découpe en **situations de vie** : des moments où le produit est utilisé d'une seule façon, avec le même entourage.
 
-Pour un moyen de production, on retrouve presque toujours les mêmes situations : livraison et installation, production normale, changement de format, nettoyage, maintenance, arrêt et démantèlement. La production normale occupe l'essentiel du temps. Les autres situations durent peu, mais elles décident souvent du confort de l'atelier.
+Pour un moyen de production, on retrouve presque toujours les mêmes situations : livraison et installation, production normale, changement de format, nettoyage, maintenance, arrêt et démantèlement. La production normale occupe presque tout le temps. Les autres situations durent peu, mais elles décident souvent du confort de l'atelier.
 
 ::: facile
 La vie d'une machine a plusieurs **moments**.
@@ -73,7 +73,7 @@ Au minimum, on trace la pieuvre de la production normale et celle de la maintena
 
 ## Règle 2 — Lister les éléments du milieu extérieur sans solution
 
-Pour chaque situation, on passe en revue sept familles d'éléments. Cette grille évite les oublis.
+Pour chaque situation, on passe en revue sept familles d'éléments. Avec cette grille, on n'oublie rien.
 
 | Famille | Question à se poser | Exemples à la biscuiterie |
 |---|---|---|
@@ -97,7 +97,7 @@ La masse et la cadence des cartons viennent du cours précédent : 12 kg et 20 c
 
 Le diagramme pieuvre relie le produit à ses éléments par deux sortes de traits.
 
-- **Fonction principale (FP).** Elle relie **deux** éléments du milieu extérieur **par l'intermédiaire du produit**. Le produit sert de pont entre eux : c'est la raison d'être du produit.
+- **Fonction principale (FP).** Elle relie **deux** éléments du milieu extérieur **par l'intermédiaire du produit**. Le produit sert de pont entre eux : c'est sa raison d'être.
 - **Fonction contrainte (FC).** Elle relie le produit à **un seul** élément. Le produit doit s'adapter à cet élément, le respecter ou lui résister.
 
 Les deux sortes sont des **fonctions de service**. La norme NF EN 16271 réserve le mot « contrainte », employé seul, à une limite imposée au concepteur. Une fonction contrainte, elle, reste un service rendu à un élément.
@@ -173,7 +173,7 @@ On obtient cette égalité en comptant deux fois les extrémités des traits.
 
 ::::
 
-Cette égalité sert de contrôle de calcul. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
+Cette égalité contrôle le décompte. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
 
 Une interaction se qualifie aussi par sa fréquence. À 30 palettes par heure, le temps disponible par palette vaut :
 
@@ -230,13 +230,13 @@ La biscuiterie prépare la pieuvre de la situation maintenance. Le technicien de
 
 $$N_p = \frac{5 \times 4}{2} = 10$$
 
-**Étape 4 — Examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance : les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
+**Étape 4 — Examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance. Les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
 
 - **M1 (technicien, pièces de rechange).** Permettre au technicien de remplacer les pièces d'usure.
 - **M2 (technicien, énergie électrique).** Permettre au technicien de consigner l'énergie électrique. Consigner, c'est couper l'énergie et verrouiller la coupure avant d'intervenir.
 - **M3 (technicien, air comprimé).** Permettre au technicien de purger l'air comprimé.
 
-Les 7 autres paires n'en appellent pas. Les exigences de sécurité ne sont pas une matière sur laquelle le produit agit : elles donnent une fonction contrainte, M4 « respecter les exigences de sécurité des machines ».
+Les 7 autres paires n'en appellent pas. Les exigences de sécurité ne sont pas une matière sur laquelle le produit agit. Elles donnent une fonction contrainte, M4 « respecter les exigences de sécurité des machines ».
 
 Le cours suivant résume M1 à M3 en une seule fonction de la liste commune : la fonction contrainte FC2 (permettre au technicien d'entretenir le poste).
 
@@ -289,15 +289,15 @@ print(f"Fonctions de la situation : {len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
 
 # Pièges classiques
 
-> **Piège classique** : mettre une solution dans le milieu extérieur. « Pince à ventouses » ou « barrière immatérielle » sont des morceaux de machine, pas des éléments de l'atelier.
+> **Piège classique** : mettre une solution dans le milieu extérieur. « Pince à ventouses » ou « barrière immatérielle » sont des morceaux de machine. Aucun des deux n'existe dans l'atelier avant elle.
 >
 > La pieuvre décrit alors un robot précis, et les autres solutions disparaissent avant d'avoir été comparées.
 >
-> Moyen de détection : pour chaque élément, demander « existe-t-il déjà dans l'atelier, même sans le produit ? » ; si la réponse est non, l'élément est une solution.
+> Moyen de détection : pour chaque élément, demander « existe-t-il déjà dans l'atelier, même sans le produit ? ». Si la réponse est non, l'élément est une solution.
 
 > **Piège n°2** : tracer une seule pieuvre pour toute la vie du produit. Le technicien, les pièces de rechange et les cartons se retrouvent sur le même dessin.
 >
-> On ne voit plus que la consignation et la production ne se font jamais en même temps, et la pieuvre devient illisible.
+> On ne voit plus que la consignation et la production ne se font jamais en même temps. La pieuvre devient illisible.
 >
 > Moyen de détection : si deux éléments ne sont jamais présents ensemble, ils appartiennent à deux situations de vie différentes.
 
@@ -366,7 +366,7 @@ $$N_p(9) = \frac{9 \times 8}{2} = 36$$
 
 **Étape 4, vérification.** Pour $n = 8$, la formule donne 8, et $36 - 28 = 8$.
 
-**Conclusion.** Il faut examiner 28 paires, puis 36 avec le poste de contrôle : un 9e élément ajoute 8 paires, et en général le $(n + 1)$-ième élément en ajoute $n$.
+**Conclusion.** Il faut examiner 28 paires, puis 36 avec le poste de contrôle. Un 9e élément ajoute donc 8 paires ; en général, le $(n + 1)$-ième élément en ajoute $n$.
 
 :::
 
@@ -505,9 +505,9 @@ Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2,
 - **Traits bleus.** FP1, FP2 et FP3 entrent dans le produit depuis les cartons, le cariste et la filmeuse, puis ressortent toutes vers les palettes EUR.
 - **Traits orange.** Huit fonctions contraintes, une par élément ; les cartons portent aussi FC8, les deux formats de carton.
 - **Texte rouge.** Les deux candidats écartés et la raison de leur retrait.
-- **Interprétation.** Les palettes sont au cœur de la production : elles portent les trois fonctions principales.
+- **Interprétation.** En production, tout passe par les palettes : elles portent les trois fonctions principales.
 
-Les palettes portent 3 fonctions, les cartons 2 et les 9 autres éléments une chacun. La somme vaut $3 + 2 + 9 = 14$, égale à $2 \times 3 + 8$. Aucun élément n'est vide : la pieuvre est exhaustive, avec 11 fonctions. Elle est prête pour le cours suivant.
+Les palettes portent 3 fonctions, les cartons 2 et les 9 autres éléments une chacun. La somme vaut $3 + 2 + 9 = 14$, égale à $2 \times 3 + 8$. Aucun élément n'est sans fonction : la pieuvre est exhaustive, avec 11 fonctions. Elle est prête pour le cours suivant.
 
 ::: demonstration
 

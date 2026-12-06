@@ -37,7 +37,7 @@ La norme NF EN 16271 décrit l'expression fonctionnelle du besoin et le cahier d
 - **Des fonctions caractérisées.** Chaque fonction porte un ou plusieurs critères d'appréciation, avec un niveau et une flexibilité.
 - **Un appel à proposer.** Le fournisseur reste libre du « comment », pourvu qu'il atteigne les niveaux demandés.
 
-Le CdCF est donc l'aboutissement des quatre cours précédents. La bête à cornes, la pieuvre, les fonctions et leurs critères deviennent un seul document, signé et diffusé.
+Le CdCF rassemble le travail des quatre cours précédents. La bête à cornes, la pieuvre, les fonctions et leurs critères deviennent un seul document, signé et diffusé.
 
 ::: facile
 La norme dit comment écrire ce document.
@@ -50,7 +50,7 @@ Le **fournisseur** choisit la machine qui atteint ces nombres.
 
 Un **cahier des charges technique**, ou spécification technique, décrit une solution : « palettiseur à couches, pince à rouleaux, convoyeur d'accumulation de 6 m ». Il dit comment faire. Le CdCF dit seulement ce qu'il faut obtenir.
 
-La différence change la répartition des responsabilités.
+Cette différence décide qui doit corriger une machine trop lente.
 
 - **Avec un CdCF.** Le fournisseur choisit la solution et s'engage sur les niveaux. Si la cadence n'est pas atteinte, c'est à lui de corriger.
 - **Avec une spécification imposée.** Le demandeur a choisi la solution. Si la machine livrée est conforme mais trop lente, le fournisseur n'a commis aucune faute.
@@ -99,11 +99,11 @@ La norme organise le CdCF en grandes parties. Le cours en retient trois, qui ré
 - **Flèches violette et brune.** Le demandeur écrit, les fournisseurs répondent : le document circule dans un seul sens avant la signature.
 - **Interprétation.** Aucun cadre ne nomme une technologie : le palettiseur à couches et le manipulateur assisté peuvent répondre au même document.
 
-La partie 3 contient souvent un **appel à variantes**. Le demandeur y invite chaque fournisseur à proposer, en plus de son offre de base, une autre solution qui atteint les mêmes niveaux. Il découvre ainsi des réponses qu'il n'aurait pas imaginées.
+La partie 3 contient souvent un **appel à variantes**. Le demandeur y invite chaque fournisseur à proposer, en plus de son offre de base, une autre solution qui atteint les mêmes niveaux. Il découvre parfois ainsi une réponse qu'il n'aurait pas imaginée.
 
 ## Règle 2 — Le tableau des fonctions caractérisées
 
-Le cœur de la partie 2 est un tableau. Une ligne par critère, et pour chaque critère son niveau, sa limite d'acceptation et sa flexibilité. Il reprend le tableau du [cours précédent](criteres-niveaux-flexibilite.md), avec les codes des fonctions ; en voici un extrait.
+La partie 2 tient dans un tableau. Une ligne par critère, et pour chaque critère son niveau, sa limite d'acceptation et sa flexibilité. Il reprend le tableau du [cours précédent](criteres-niveaux-flexibilite.md), avec les codes des fonctions ; en voici un extrait.
 
 | Fonction | Critère | Niveau | Limite | Flexibilité |
 |---|---|---|---|---|
@@ -171,16 +171,16 @@ $$V = \frac{S}{C}$$
 - **Données.** Une offre de note globale $N = 3{,}60$ sur 4, achetée et installée $C_a = 260$ k€, exploitée $C_e = 14$ k€ par an pendant $N_{an} = 7$ ans.
 - **Méthode.** On calcule $S = \dfrac{3{,}60}{4}$, puis $C = 260 + 7 \times 14$ en k€, puis $V = \dfrac{S}{C}$ avec $C$ en M€.
 - **Résultat.** $S = 0{,}90$, $C = 358$ k€ $= 0{,}358$ M€ et $V = \dfrac{0{,}90}{0{,}358} \approx 2{,}51$ par M€.
-- **Interprétation.** Le nombre seul ne dit rien. Il sert à comparer des offres notées sur la même grille, avec le même coût global.
+- **Interprétation.** Ce nombre, pris seul, ne dit pas si l'offre est bonne. Il sert à comparer des offres notées sur la même grille, avec le même coût global.
 
 ## Règle 5 — Préparer la réception dès le CdCF
 
-Le CdCF ne sert pas qu'à choisir : il dit aussi comment la machine sera reçue. La réception se fait en deux temps, qui reprennent la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
+Le CdCF dit aussi comment la machine sera reçue. La réception se fait en deux temps, qui reprennent la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
 
 - **Essais de réception en usine (FAT).** Le sigle vient de l'anglais *factory acceptance test*. La machine est essayée chez le fournisseur, avant expédition, avec des cartons fournis par la biscuiterie.
 - **Essais de réception sur site (SAT).** Le sigle vient de l'anglais *site acceptance test*. La machine est essayée dans l'atelier, raccordée à la ligne 3, en production réelle.
 
-Les essais en usine prouvent les critères qui se mesurent hors de l'atelier : cadence, changement de format, hauteur de palette. Les essais sur site prouvent ceux qui dépendent de l'atelier : ambiance, raccordement, disponibilité. Chaque critère du tableau de la partie 2 reçoit donc son lieu d'essai dès la rédaction.
+Les essais en usine prouvent les critères qui se mesurent hors de l'atelier : cadence, changement de format, hauteur de palette. Les essais sur site prouvent ceux qui dépendent de l'atelier : ambiance, raccordement, disponibilité. Le lieu d'essai de chaque critère du tableau de la partie 2 se fixe donc dès la rédaction.
 
 ## Tableau des symboles et termes
 
@@ -296,7 +296,7 @@ print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
 
 > **Piège n°2** : écrire des critères invérifiables. « Machine robuste et facile à nettoyer » ne peut être ni prouvé ni contesté.
 >
-> À la réception, chaque partie lit le mot à sa façon, et le litige commence au moment où le projet devrait se clore.
+> À la réception, chaque partie lit le mot à sa façon. Le litige commence au moment où le projet devrait se clore.
 >
 > Moyen de détection : pour chaque critère, nommer l'essai, l'instrument et le seuil ; calculer $\tau = n_e / n$ et viser 100 %.
 
@@ -403,9 +403,9 @@ L'équipementier automobile du premier cours consulte deux fournisseurs pour son
 
 Les satisfactions valent $S_X = 2{,}88 / 4 = 0{,}72$ et $S_Y = 3{,}20 / 4 = 0{,}80$. Les coûts globaux valent $C_X = 120 + 5 \times 12 = 180$ k€ $= 0{,}180$ M€ et $C_Y = 165 + 5 \times 15 = 240$ k€ $= 0{,}240$ M€.
 
-Les valeurs valent $V_X = 0{,}72 / 0{,}180 = 4{,}00$ et $V_Y = 0{,}80 / 0{,}240 \approx 3{,}33$ par million d'euros. L'offre X a la meilleure valeur, bien que Y satisfasse mieux le besoin.
+On en tire $V_X = 0{,}72 / 0{,}180 = 4{,}00$ et $V_Y = 0{,}80 / 0{,}240 \approx 3{,}33$ par million d'euros. L'offre X a la meilleure valeur, bien que Y satisfasse mieux le besoin.
 
-Pour égaler X, il faudrait $C_Y^{*} = 0{,}80 / 4{,}00 = 0{,}200$ M€, soit 40 k€ de moins sur le coût global. C'est un objectif de négociation.
+Pour égaler X, il faudrait $C_Y^{*} = 0{,}80 / 4{,}00 = 0{,}200$ M€, soit 40 k€ de moins sur le coût global. L'acheteur peut en faire un objectif de négociation.
 
 ::: demonstration
 
@@ -499,7 +499,7 @@ L'offre C plafonne à 18 palettes/h, sous le niveau F0 de 24 : elle est élimin�
 
 Les notes valent 4, 4, 2, 4, 2 pour A et 4, 3, 4, 2, 4 pour B. On trouve $N_A = 3{,}60$ et $N_B = 3{,}45$, donc $S_A = 0{,}90$ et $S_B \approx 0{,}86$. Les coûts globaux valent $C_A = 0{,}358$ M€ et $C_B = 0{,}322$ M€.
 
-Les valeurs valent $V_A \approx 2{,}51$ et $V_B \approx 2{,}68$ par million d'euros. On retient l'offre B. Elle satisfait un peu moins le besoin, à cause du bruit, mais coûte 36 k€ de moins sur 7 ans. Elle obtient aussi la note 4 sur le changement de format, que le futur carton rendra fréquent.
+On en tire $V_A \approx 2{,}51$ et $V_B \approx 2{,}68$ par million d'euros. On retient l'offre B. Elle satisfait un peu moins le besoin, à cause du bruit, mais coûte 36 k€ de moins sur 7 ans. Elle obtient aussi la note 4 sur le changement de format, que le futur carton rendra fréquent.
 
 L'offre A égalerait B avec un coût global de 0,336 M€, soit 22 k€ de moins : c'est l'argument de négociation à lui opposer.
 

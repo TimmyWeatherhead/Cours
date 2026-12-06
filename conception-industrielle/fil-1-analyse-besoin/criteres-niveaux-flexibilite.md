@@ -17,9 +17,9 @@ resume: Une fonction de service ne se vérifie que si elle porte des chiffres. O
 
 Le cours précédent a listé les treize fonctions du moyen de palettisation de la biscuiterie. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
 
-Cette phrase ne dit pas encore combien de palettes, ni à quelle vitesse, ni de quelle hauteur. Deux fournisseurs peuvent la lire de deux façons. À la réception, personne ne pourra dire si la machine livrée la remplit.
+Cette phrase ne dit pas combien de palettes sortent en une heure, ni quelle hauteur elles atteignent. Deux fournisseurs peuvent la lire de deux façons. À la réception, personne ne pourra dire si la machine livrée la remplit.
 
-Il faut donc **caractériser** chaque fonction : dire ce que l'on mesure, la valeur attendue et la marge que l'on accepte. Ces chiffres feront du besoin une exigence que l'on vérifie, puis une base pour comparer les offres.
+Vous allez donc **caractériser** chaque fonction : dire ce que l'on mesure, la valeur attendue et la marge acceptée. Avec ces chiffres, le besoin devient une exigence vérifiable. Ils servent aussi à comparer les offres.
 
 ::: facile
 Une fonction dit ce que la machine doit faire.
@@ -47,9 +47,9 @@ La **flexibilité** dit si l'on peut discuter ce chiffre.
 
 ## Un critère se vérifie à la réception
 
-Un critère n'a de sens que si l'on sait le mesurer le jour de la réception, avec un instrument et une méthode connus des deux parties. « Machine fiable » ne se mesure pas. « Disponibilité d'au moins 95 % sur 10 jours de production » se mesure.
+Un critère doit se mesurer le jour de la réception. L'instrument et la méthode sont connus des deux parties. « Machine fiable » ne se mesure pas. « Disponibilité d'au moins 95 % sur 10 jours de production » se mesure.
 
-Ce lien prépare la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md) : chaque critère deviendra un essai de réception. Un critère flou deviendra un litige avec le fournisseur.
+Cette mesure prépare la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md) : chaque critère deviendra un essai de réception. Un critère flou deviendra un litige avec le fournisseur.
 
 ::: facile
 On mesure chaque critère le **jour de la réception**.
@@ -95,11 +95,11 @@ Ici $h_p$ est la hauteur de la palette EUR, $n$ le nombre de couches et $h_c$ la
 - **Résultat.** $H = 1\,144$ mm et $H' = 1\,104$ mm.
 - **Interprétation.** Les clients et les camions acceptent déjà 1 144 mm : on fixe ce maximum, que le nouveau format respecte avec 40 mm de marge.
 
-La **limite d'acceptation** borne l'écart toléré. Pour un critère maximum, elle est au-dessus du niveau ; pour un critère minimum, au-dessous. Quand aucun écart n'est permis, limite et niveau sont égaux. L'intervalle qui va du niveau à la limite s'appelle la **tolérance**.
+La **limite d'acceptation** borne l'écart toléré. Pour un critère maximum, comme le temps de changement de format, elle est au-dessus du niveau. Pour un critère minimum, comme la disponibilité, elle est au-dessous. Quand aucun écart n'est permis, limite et niveau sont égaux. L'intervalle qui va du niveau à la limite s'appelle la **tolérance**.
 
 ## Règle 3 — Classer la flexibilité de F0 à F3
 
-La flexibilité dit au fournisseur s'il peut proposer moins bien que le niveau. Le cours retient quatre classes, d'usage courant en bureau d'études.
+La flexibilité dit au fournisseur s'il peut proposer moins bien que le niveau. On utilise ici quatre classes, les plus courantes dans les cahiers des charges.
 
 | Classe | Flexibilité | Ce qu'elle dit au fournisseur | Exemple (moyen de palettisation) |
 |---|---|---|---|
@@ -135,7 +135,7 @@ Appliquée au moyen de palettisation, la caractérisation donne le tableau suiva
 
 Deux critères du tableau sont nouveaux. La **disponibilité** est la part du temps d'ouverture pendant laquelle la machine est en état de produire. Le **niveau sonore** se mesure en décibels pondérés A, notés dB(A), au sonomètre.
 
-FC5 a reçu un poids nul au tri croisé, et pourtant sa température de fonctionnement est F0. Le poids dit l'attention à donner ; la flexibilité dit ce qui se négocie. Ce sont deux questions différentes.
+FC5 a reçu un poids nul au tri croisé, et pourtant sa température de fonctionnement est F0. Le poids dit l'attention à donner au critère, la flexibilité dit ce qui se négocie.
 
 ## Règle 4 — Mesurer l'écart d'une offre au niveau
 
@@ -169,7 +169,7 @@ La seconde écriture se déduit de la première :
 
 ::::
 
-Le rapport $r$ convient pour un minimum comme pour un maximum, car le dénominateur change de signe avec le sens de l'exigence. Si $r \leq 0$, l'offre atteint le niveau. Entre 0 et 1, elle reste dans la tolérance. Au-delà de 1, elle sort de la limite d'acceptation.
+Le rapport $r$ convient pour un minimum comme pour un maximum. Pour la disponibilité, la limite est sous le niveau : le dénominateur devient négatif et compense le signe de l'écart. Si $r \leq 0$, l'offre atteint le niveau. Entre 0 et 1, elle reste dans la tolérance. Au-delà de 1, elle sort de la limite d'acceptation.
 
 **Ce que cela représente.**
 
@@ -182,7 +182,7 @@ Le rapport $r$ convient pour un minimum comme pour un maximum, car le dénominat
 
 **Sur le graphe.**
 
-- **Trait vert pointillé.** Le niveau, 15 min : en deçà, l'offre reçoit la note 4.
+- **Trait vert pointillé.** Le niveau, 15 min : en dessous, l'offre reçoit la note 4.
 - **Trait rouge pointillé.** La limite d'acceptation, 20 min : au-delà, la note tombe à 0.
 - **Bandes bleue, cyan et orange.** Les trois tiers de la tolérance, d'environ 1,67 min chacun, notés 3, 2 et 1 ; leurs bornes, 16,7 et 18,3 min, sont graduées en gras.
 - **Points violets.** L'offre P, à 17 min, tombe dans la bande cyan (note 2) ; une offre à 16 min tomberait dans la bande bleue (note 3).
@@ -295,7 +295,7 @@ $$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}
 - **Résultat.** $N = 2{,}80$ et $S = 2{,}80 / 4 = 0{,}70$.
 - **Interprétation.** L'offre P est recevable ; son point faible est le bruit, sur un critère qui pèse 35 % : c'est le premier sujet à négocier.
 
-Le calcul se vérifie en quelques lignes :
+On vérifie le calcul en Python :
 
 ```python run
 WEIGHTS = [0.35, 0.35, 0.15, 0.10, 0.05]
@@ -340,9 +340,9 @@ print(f"Satisfaction S = {global_note / NOTE_MAX:.2f}".replace(".", ","))
 >
 > Moyen de détection : contrôler les critères F0 avant tout calcul de note, et rayer les offres qui en manquent un.
 
-> **Piège n°3** : se tromper de sens d'exigence. Pour une disponibilité, plus est mieux ; pour un temps de nettoyage, moins est mieux.
+> **Piège n°3** : se tromper de sens d'exigence. Une disponibilité doit être la plus haute possible, un temps de nettoyage le plus court possible.
 >
-> Avec l'écart relatif $e$ seul, une offre à 94 % de disponibilité donne $e < 0$, que l'on prend vite pour un bon signe. C'est pourtant un manque.
+> Avec l'écart relatif $e$ seul, une offre à 94 % de disponibilité donne $e < 0$, que l'on prend vite pour un bon signe. Or l'offre manque le niveau.
 >
 > Moyen de détection : utiliser $r = (x - x_N)/(x_L - x_N)$, qui tient compte du sens, et vérifier qu'une offre meilleure que le niveau donne bien $r \leq 0$.
 
@@ -551,7 +551,7 @@ On retient B et l'on négocie la formation. À 3 jours, $r = 0{,}5$ et la note p
 - **Barre pâle encadrée de rouge.** La note de l'offre A, 2,60, calculée pour comparaison seulement : l'offre est éliminée.
 - **Barre de l'offre B.** Ses contributions 1,40 ; 0,70 ; 0,15 et 0,20 donnent $N_B = 2{,}45$ ; la formation n'apporte rien.
 - **Segment violet.** La cadence apporte 1,40 à B et rien à A : c'est la part que A ne peut pas offrir.
-- **Interprétation.** La note la plus haute n'est pas la bonne réponse quand un critère F0 est manqué.
+- **Interprétation.** Un critère F0 manqué élimine l'offre, quelle que soit sa note globale.
 
 ::: demonstration
 
