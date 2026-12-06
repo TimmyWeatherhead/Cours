@@ -9,6 +9,8 @@ resume: Sur la machine à mesurer, un cadre ISO 1101 devient un programme en qua
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [incertitude sur MMT](mmt-incertitude-mesure.md) · [décision de conformité](decision-conformite-capabilite-mesure.md) · [état de surface](etat-surface-rugosite.md) (BUT) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · **Sert à** : la réception complète d'une pièce ; ce cours ferme le fil 7
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (contrôle des spécifications géométriques sur machine à mesurer tridimensionnelle) et R2.04 « Mathématiques appliquées et outils scientifiques » (ajustement par moindres carrés)
+
 # Ce que la notion représente
 
 ## Un cadre devient un programme
@@ -58,7 +60,11 @@ $$\min_{a,\, b,\, R} \ \sum_{i=1}^{n} \left( \sqrt{(x_i - a)^2 + (y_i - b)^2} - 
 
 L'axe extrait passe par les centres des sections. Pour une référence, on ajuste en plus une droite sur ces centres, encore par moindres carrés : c'est l'axe B.
 
-**Ce que cela représente.** Le nombre et la place des points décident de ce que la machine voit. On palpe plusieurs sections, réparties sur toute la longueur, et l'on décale l'angle de départ d'une section à l'autre : ainsi, une forme à lobes ne tombe pas toujours sous les mêmes points.
+**Sur le schéma.**
+
+- **Sections.** On en palpe plusieurs, réparties sur toute la longueur de l'alésage, 8 points chacune.
+- **Angle de départ.** Il tourne de 15° d'une section à l'autre.
+- **Interprétation.** Le nombre et la place des points décident de ce que la machine voit : ainsi, une forme à lobes ne tombe pas toujours sous les mêmes points.
 
 ![Stratégie de palpage : 1. trois sections le long de l'alésage, 8 points chacune ; 2. vues de bout superposées : l'angle de départ tourne de 15° d'une section à l'autre, pour ne pas toucher toujours les mêmes lobes](img/cgm-sections.svg)
 
@@ -72,7 +78,38 @@ La zone est un cylindre de diamètre $t$ centré sur B. L'axe est dedans si son 
 
 $$2 \, e_{\max} \leq t$$
 
-**Ce que cela représente.** L'axe B, ajusté sur l'alésage 1, est prolongé jusqu'à l'alésage 2. Les centres rouges des 5 sections de l'alésage 2 s'en écartent un peu. La zone verte a pour demi-hauteur $t/2$ ; le centre le plus éloigné décide. La machine affiche $2 e_{\max}$, pour comparer directement au diamètre de la zone.
+**Ce que cela représente.**
+
+- **Données.** L'axe B prolongé jusqu'à l'alésage 2, et les centres des 5 sections de l'alésage 2.
+- **Méthode.** On calcule chaque écart $e_k$, puis on garde le plus grand : $e_{\max} = \max_k e_k$.
+- **Résultat.** L'axe est dans la zone si $e_{\max} \leq t / 2$, soit $2\,e_{\max} \leq t$.
+- **Interprétation.** Le centre le plus éloigné décide. La machine affiche $2\,e_{\max}$, pour comparer directement au diamètre de la zone.
+
+::: demonstration Pourquoi on compare 2 e max au diamètre
+
+**Données.** Une zone cylindrique de diamètre $t$ d'axe B ; des centres à des distances $e_1, \ldots, e_5$ de B.
+
+**Raisonnement.** Démonstration directe : un point est dans un cylindre quand sa distance à l'axe ne dépasse pas le rayon.
+
+Le rayon de la zone est la moitié de son diamètre :
+
+$$r = \frac{t}{2}$$
+
+L'axe extrait est dans la zone quand chacun de ses points y est :
+
+$$e_k \leq \frac{t}{2} \quad \text{pour tout } k$$
+
+Il suffit que le plus grand écart vérifie la condition :
+
+$$e_{\max} \leq \frac{t}{2}$$
+
+On multiplie les deux membres par 2, un nombre positif :
+
+$$2\,e_{\max} \leq t$$
+
+**Conclusion.** L'axe est dans la zone si et seulement si $2\,e_{\max} \leq t$ : la valeur affichée se compare directement au diamètre de la zone.
+
+:::
 
 ![Coaxialité vue de côté, écarts très agrandis : l'axe de référence B est ajusté sur les sections de l'alésage 1, puis prolongé jusqu'à l'alésage 2 ; dans chaque section de l'alésage 2, on mesure la distance e du centre réel à l'axe B ; la zone est un cylindre de rayon t / 2 autour de B ; conforme si 2 e max ≤ t](img/cgm-coax.svg)
 
@@ -120,7 +157,21 @@ La rugosité, vue au cours sur l'[état de surface](etat-surface-rugosite.md), i
 
 **Étape 3, les écarts.** Les distances des 5 centres à l'axe B valent 0,021 ; 0,034 ; 0,041 ; 0,037 et 0,029 mm. Le plus grand donne la valeur de coaxialité :
 
-$$2 e_{\max} = 2 \times 0{,}041 = 0{,}082 \text{ mm}$$
+:::: calcul Valeur de coaxialité de l'alésage 2
+- [4] On range les écarts : 0,021 ; 0,029 ; 0,034 ; 0,037 ; 0,041 mm.
+- [3] Le plus grand est celui de la section 3 :
+
+  $$e_{\max} = 0{,}041 \text{ mm}$$
+
+- [2] On double cet écart :
+
+  $$2\,e_{\max} = 2 \times 0{,}041$$
+
+- [1] Résultat :
+
+  $$2\,e_{\max} = 0{,}082 \text{ mm}$$
+
+::::
 
 **Étape 4, la décision.** Sans incertitude, $0{,}082 > 0{,}08$ ferait rebuter le carter. Avec $U = 0{,}003$ mm :
 
@@ -140,7 +191,12 @@ La conformité est prouvée, de justesse. Près d'une limite, le verdict se joue
 
 ![Exemple : coaxialité de l'alésage 2 ; 1. écarts e des 5 sections à l'axe B : 0,021 ; 0,034 ; 0,041 ; 0,037 ; 0,029 mm ; e max = 0,041 ; 2. valeur 2e = 0,082 mm ± 0,003 : à cheval sur la limite 0,08, zone d'incertitude ; moyenne de 4 mesures : 0,077 ± 0,002, conformité prouvée](img/cgm-graphe-ex.svg)
 
-**Sur le graphe.** À gauche, seule la section 3 dépasse la ligne $t/2 = 0{,}04$. À droite, la barre orange de la première mesure chevauche la limite 0,080 ; la barre verte de la moyenne de 4 mesures reste tout entière à gauche de la limite.
+**Sur le graphe.**
+
+- **À gauche.** Seule la section 3 dépasse la ligne $t/2 = 0{,}04$.
+- **Barre orange.** La première mesure, 0,082 ± 0,003, chevauche la limite 0,080.
+- **Barre verte.** La moyenne de 4 mesures, 0,077 ± 0,002, reste tout entière à gauche de la limite.
+- **Interprétation.** Une meilleure stratégie de mesure suffit à sortir de la zone d'incertitude.
 
 # Pièges classiques
 
@@ -160,31 +216,101 @@ Un rapport de MMT affiche : « ⊥ │ 0,05 │ A ; résultat 0,041 mm ; incerti
 
 **Solution**
 
+Avec 0,041 mm, la conformité est prouvée : même majoré de son incertitude, le résultat reste dans la zone. Avec 0,049 mm, ni la conformité ni la non-conformité ne sont prouvées : zone d'incertitude.
+
+::: demonstration
+
+**Données.** Zone $t = 0{,}05$ mm ; $U = 0{,}002$ mm ; résultats 0,041 et 0,049 mm.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on applique la règle de décision à une seule limite haute.
+
+Cas de 0,041 mm : le résultat majoré reste sous la limite.
+
 $$0{,}041 + 0{,}002 = 0{,}043 \leq 0{,}05$$
 
-Même majoré de son incertitude, le résultat reste dans la zone : la conformité est prouvée.
+Cas de 0,049 mm : le résultat majoré dépasse la limite.
 
 $$0{,}049 + 0{,}002 = 0{,}051 > 0{,}05$$
 
+Le résultat minoré, lui, reste sous la limite.
+
 $$0{,}049 - 0{,}002 = 0{,}047 \leq 0{,}05$$
 
-Avec 0,049 mm, ni la conformité ni la non-conformité ne sont prouvées : zone d'incertitude.
+**Conclusion.** 0,041 mm : conformité prouvée ; 0,049 mm : zone d'incertitude, rien n'est prouvé.
+
+:::
+
+```python run
+t, U = 0.05, 0.002
+for x in (0.041, 0.049):
+    if x + U <= t:
+        verdict = "conformité prouvée"
+    elif x - U > t:
+        verdict = "non-conformité prouvée"
+    else:
+        verdict = "zone d'incertitude"
+    print(f"{x:.3f} ± {U:.3f} : {verdict}")
+```
 
 ![Exercice 1 : perpendicularité, zone 0,05 mm, incertitude 2 µm ; 0,041 ± 0,002 reste sous 0,05 : conformité prouvée ; 0,049 ± 0,002 déborde 0,05 : zone d'incertitude](img/cgm-graphe-ex1.svg)
 
-**Sur le graphe.** La barre verte de 0,041 ± 0,002 est loin de la limite. La barre orange de 0,049 ± 0,002 la traverse.
+**Sur le graphe.**
+
+- **Barre verte.** 0,041 ± 0,002 est loin de la limite.
+- **Barre orange.** 0,049 ± 0,002 la traverse.
+- **Interprétation.** Plus le résultat est proche de la limite, plus l'incertitude décide du verdict.
 
 ## Exercice 2 — Le piège des lobes
 
 Un alésage de rayon moyen 25 mm présente trois lobes de ± 5 µm. On le palpe avec 3 points à 120°, puis avec 12 points répartis. Que voit la machine selon l'angle de départ ?
+
+**Solution**
+
+Avec 3 points à 120°, la machine voit toujours un cercle parfait, et son diamètre peut être faux de 10 µm dans un sens ou dans l'autre : +10 µm en partant de 0°, −10 µm en partant de 60°, juste en partant de 30°.
+
+Avec 12 points, le diamètre est juste et le défaut de forme apparaît : 10 µm en partant de 0°, 8,7 µm en partant de 10°.
+
+Remède : plus de points, une répartition qui n'est pas un multiple du nombre de lobes, et des angles de départ décalés entre sections.
+
+::: demonstration
+
+**Données.** Rayon $r(\theta) = R + a\cos(3\theta)$ avec $R = 25$ mm et $a = 5$ µm ; 3 points aux angles $\theta_0$, $\theta_0 + 120°$, $\theta_0 + 240°$.
+
+**Raisonnement.** Démonstration directe : on utilise la périodicité du cosinus.
+
+En un point $\theta_0 + 120° \times k$, le triple de l'angle vaut :
+
+$$3(\theta_0 + 120° \times k) = 3\theta_0 + 360° \times k$$
+
+Le cosinus est périodique de période 360°, donc les trois points sont à la même hauteur de lobe :
+
+$$r = R + a\cos(3\theta_0)$$
+
+Les trois points sont à la même distance du centre : ils sont sur un cercle de ce rayon, et la machine voit un cercle parfait. L'erreur sur le diamètre vaut le double de l'écart de rayon :
+
+$$\Delta D = 2a\cos(3\theta_0)$$
+
+Pour $\theta_0 = 0°$, $\cos 0 = 1$ :
+
+$$\Delta D = 2 \times 5 = +10 \text{ µm}$$
+
+Pour $\theta_0 = 60°$, $\cos 180° = -1$ :
+
+$$\Delta D = -10 \text{ µm}$$
+
+**Conclusion.** Avec 3 points à 120° sur 3 lobes, la machine voit un cercle parfait dont le diamètre est faux de $2a\cos(3\theta_0)$, jusqu'à ± 10 µm.
+
+:::
 
 ```python run
 import math
 
 R, a = 25000.0, 5.0            # rayon moyen et amplitude des lobes, en µm
 
+
 def rayon(t):
     return R + a * math.cos(3 * t)
+
 
 def mesure(n, depart):
     pts = []
@@ -197,26 +323,21 @@ def mesure(n, depart):
     d = [math.hypot(x - cx, y - cy) for x, y in pts]
     return 2 * sum(d) / n - 2 * R, max(d) - min(d)
 
+
 for n, depart in ((3, 0), (3, 60), (3, 30), (12, 0), (12, 10)):
     ecart, forme = mesure(n, depart)
-    print(f"{n:2d} points, départ {depart:2d}° : écart sur le Ø {ecart:+.1f} µm, défaut de forme vu {forme:.1f} µm")
+    print(f"{n:2d} points, départ {depart:2d}° : écart sur le Ø {ecart:+.1f} µm,"
+          f" défaut de forme vu {forme:.1f} µm")
 ```
-
-**Solution**
-
-Le programme affiche :
-
-- 3 points, départ 0° : écart sur le Ø de +10 µm, défaut de forme vu 0 ;
-- 3 points, départ 60° : −10 µm, forme 0 ;
-- 3 points, départ 30° : 0, forme 0 ;
-- 12 points, départ 0° : 0, forme 10 µm ;
-- 12 points, départ 10° : 0, forme 8,7 µm.
-
-Le rayon $R + a\cos(3t)$ se répète tous les 120°. Trois points à 120° tombent donc toujours à la même hauteur des lobes : la machine voit un cercle parfait, et son diamètre peut être faux de 10 µm dans un sens ou dans l'autre. Avec 12 points, le diamètre est juste et le défaut de forme apparaît ; il est un peu sous-estimé si les points ne tombent pas exactement sur les sommets. Remède : plus de points, une répartition qui n'est pas un multiple du nombre de lobes, et des angles de départ décalés entre sections.
 
 ![Exercice 2 : alésage à trois lobes de ± 5 µm, très exagérés ; 1. 3 points sur les bosses : cercle parfait, Ø trop grand de 10 µm ; 2. 3 points dans les creux : cercle parfait, Ø trop petit de 10 µm ; 3. 12 points répartis : Ø juste, défaut de forme de 10 µm visible ; cercle calculé en orange](img/cgm-graphe-ex2.svg)
 
-**Sur le graphe.** À gauche, les trois points rouges sont sur les bosses : le cercle orange passe par eux et sort de l'alésage. Au milieu, ils sont dans les creux : le cercle est trop petit. À droite, les douze points suivent les lobes, et le cercle orange passe entre eux.
+**Sur le graphe.**
+
+- **À gauche.** Les trois points rouges sont sur les bosses : le cercle orange passe par eux et sort de l'alésage.
+- **Au milieu.** Ils sont dans les creux : le cercle est trop petit.
+- **À droite.** Les douze points suivent les lobes, et le cercle orange passe entre eux.
+- **Interprétation.** Le nombre de points doit « voir » le nombre de lobes, sinon le défaut se cache.
 
 ## Exercice 3 — Le programme du carter (exercice pivot : réception du carter)
 
@@ -230,23 +351,63 @@ Le programme de contrôle du carter palpe la face A en 16 points, l'alésage 1 (
 
 **Solution**
 
-1. Au pire, un centre extrême est trop haut de 1 µm et l'autre trop bas de 1 µm. L'axe B penche alors de 2 µm sur 40 mm. Par [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md), à 440 mm du milieu de l'alésage 1, le décalage vaut :
+1. Au pire, l'axe B se décale de 22 µm au niveau de l'alésage 2 : plus de la moitié du rayon de la zone de coaxialité, 40 µm. Une erreur de 1 µm sur la référence pèse 22 µm sur le verdict.
+2. La perpendicularité est prouvée conforme. La coaxialité est dans la zone d'incertitude, comme dans l'exemple : on mesure plusieurs fois avant de trancher.
+3. On répartit les sections de l'alésage 1 sur toute sa longueur et l'on palpe plus de points par section, ce qui resserre les centres. Mieux encore, le bureau d'études peut prendre pour référence l'axe commun des deux alésages (noté A-B sur le plan) : l'arbre s'appuie sur les deux, et l'effet de levier disparaît.
 
-$$440 \times \frac{2}{40} = 22 \text{ µm}$$
+::: demonstration
 
-C'est plus de la moitié du rayon de la zone de coaxialité, 40 µm : une erreur de 1 µm sur la référence pèse 22 µm sur le verdict.
+**Données.** Centres extrêmes de l'alésage 1 distants de 40 mm, connus à ± 1 µm ; alésage 2 à 440 mm du milieu de l'alésage 1 ; résultats 0,031 mm (zone 0,05) et 0,082 mm (zone 0,08), $U = 0{,}003$ mm.
 
-2. Perpendicularité :
+**Raisonnement.** Démonstration directe : un agrandissement de Thalès pour l'effet de levier, puis la règle de décision.
+
+Au pire, un centre est trop haut de 1 µm et l'autre trop bas de 1 µm. L'axe B penche de :
+
+$$1 + 1 = 2 \text{ µm sur } 40 \text{ mm}$$
+
+Par [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md), les décalages sont proportionnels aux distances au milieu de l'alésage 1, où l'axe mesuré croise l'axe vrai :
+
+$$\frac{d}{440} = \frac{2}{40}$$
+
+On isole $d$ en multipliant par 440 :
+
+$$d = 440 \times \frac{2}{40} = 22 \text{ µm}$$
+
+Pour la perpendicularité, le résultat majoré reste sous la limite :
 
 $$0{,}031 + 0{,}003 = 0{,}034 \leq 0{,}05$$
 
-Conformité prouvée. Coaxialité : $0{,}082 - 0{,}003 = 0{,}079 \leq 0{,}08$ et $0{,}082 + 0{,}003 = 0{,}085 > 0{,}08$ : zone d'incertitude, comme dans l'exemple. On mesure plusieurs fois avant de trancher.
+Pour la coaxialité, le résultat minoré est sous la limite, le résultat majoré au-dessus :
 
-3. On répartit les sections de l'alésage 1 sur toute sa longueur et l'on palpe plus de points par section, ce qui resserre les centres. Mieux encore, le bureau d'études peut prendre pour référence l'axe commun des deux alésages (noté A-B sur le plan) : l'arbre s'appuie sur les deux, et l'effet de levier disparaît.
+$$0{,}082 - 0{,}003 = 0{,}079 \leq 0{,}08 < 0{,}085 = 0{,}082 + 0{,}003$$
+
+**Conclusion.** L'axe B peut se décaler de 22 µm au niveau de l'alésage 2 ; la perpendicularité est prouvée conforme, la coaxialité est dans la zone d'incertitude.
+
+:::
+
+```python run
+pente = (1 + 1) / 40                 # µm par mm
+decalage = 440 * pente
+print(f"décalage de l'axe B à 440 mm : {decalage:.0f} µm")
+U = 0.003
+for nom, x, t in (("perpendicularité", 0.031, 0.05), ("coaxialité", 0.082, 0.08)):
+    if x + U <= t:
+        verdict = "conformité prouvée"
+    elif x - U > t:
+        verdict = "non-conformité prouvée"
+    else:
+        verdict = "zone d'incertitude"
+    print(f"{nom} : {x:.3f} ± {U} pour {t} -> {verdict}")
+```
 
 ![Exercice 3 : effet de levier, écarts très agrandis ; les centres des sections extrêmes de l'alésage 1, distantes de 40 mm, sont connus à ± 1 µm ; au pire, l'axe B penche de 2 µm sur 40 mm ; prolongé à 440 mm, il se décale de 22 µm, plus de la moitié du rayon de zone 40 µm](img/cgm-graphe-ex3.svg)
 
-**Sur le graphe.** Les deux points violets de l'alésage 1, décalés de ± 1 µm, donnent l'axe B mesuré, en violet. Prolongé sur 440 mm, il s'écarte de 22 µm de l'axe vrai : c'est le segment rouge.
+**Sur le graphe.**
+
+- **Points violets.** Les deux centres de l'alésage 1, décalés de ± 1 µm.
+- **Axe violet.** L'axe B mesuré, qui passe par eux.
+- **Segment rouge.** Prolongé sur 440 mm, l'axe mesuré s'écarte de 22 µm de l'axe vrai.
+- **Interprétation.** Une petite erreur près de la référence devient grande loin d'elle : c'est l'effet de levier.
 
 # Ce qu'il faut retenir
 

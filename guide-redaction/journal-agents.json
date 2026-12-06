@@ -7654,6 +7654,52 @@
         "fingerprint": "d469f14264da",
         "invariants": "b9ef02b37465",
         "drawings": "a50419b030f7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "7674cdf67968",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "7674cdf67968",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "7674cdf67968",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "7674cdf67968",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "7674cdf67968",
+        "invariants": "2e2e8ed5a934",
+        "drawings": "673ba40d93d0"
       }
     ],
     "mathematiques/fil-7-dimensionnel/controle-geometrique-mmt.md": [
@@ -7666,6 +7712,52 @@
         "fingerprint": "3918773ab01d",
         "invariants": "dd0088d953a5",
         "drawings": "b07eecacdff7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "07bc4fbff6f2",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "07bc4fbff6f2",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "07bc4fbff6f2",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "07bc4fbff6f2",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "07bc4fbff6f2",
+        "invariants": "b860efd00d3a",
+        "drawings": "481355b733e5"
       }
     ],
     "mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md": [
@@ -7678,6 +7770,52 @@
         "fingerprint": "af2922327a09",
         "invariants": "32969b5d9b04",
         "drawings": "437c246511b6"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "9c99ba26bb76",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "9c99ba26bb76",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "9c99ba26bb76",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "9c99ba26bb76",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "9c99ba26bb76",
+        "invariants": "47de32136250",
+        "drawings": "fe37b947e5dc"
       }
     ],
     "mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md": [
@@ -7690,6 +7828,52 @@
         "fingerprint": "258b57229f38",
         "invariants": "6babe181f913",
         "drawings": "22a84cf5e2a2"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "08183314b86c",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "08183314b86c",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "08183314b86c",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "08183314b86c",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "08183314b86c",
+        "invariants": "5b1094280f93",
+        "drawings": "7214cdbc4a58"
       }
     ],
     "mathematiques/fil-7-dimensionnel/incertitude-gum-budget.md": [
@@ -7702,6 +7886,52 @@
         "fingerprint": "af24c976e546",
         "invariants": "7408018a7b4b",
         "drawings": "3de3e5d6a012"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "d91351a7e925",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "d91351a7e925",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "d91351a7e925",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "d91351a7e925",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "d91351a7e925",
+        "invariants": "ca185a381c80",
+        "drawings": "67cd13b9a095"
       }
     ],
     "mathematiques/fil-7-dimensionnel/mmt-incertitude-mesure.md": [
@@ -7714,6 +7944,52 @@
         "fingerprint": "bc38bbde826c",
         "invariants": "47165cb4923f",
         "drawings": "348241ca7cd4"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "c053b9075d14",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "c053b9075d14",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "c053b9075d14",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "c053b9075d14",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "c053b9075d14",
+        "invariants": "fcaa33f3ebcf",
+        "drawings": "2528a6fa4f45"
       }
     ],
     "mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md": [
@@ -7726,6 +8002,52 @@
         "fingerprint": "a53fea387025",
         "invariants": "5ef3808e5c3a",
         "drawings": "25a6f6096418"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "9b57b3dd01ea",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "9b57b3dd01ea",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "9b57b3dd01ea",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "9b57b3dd01ea",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "9b57b3dd01ea",
+        "invariants": "e13dac13ce2b",
+        "drawings": "6a4df3a090ee"
       }
     ],
     "mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md": [
@@ -7738,6 +8060,52 @@
         "fingerprint": "b62304a20ffa",
         "invariants": "64abea92a0e1",
         "drawings": "2aaecb0998f1"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe (seconde : intervalles, |x − a| ≤ r, inégalités ; terminale : variance d'une somme, géométrie dans l'espace ; BUT : R1.08/R2.08 Métrologie et R1.04/R2.04), explications en puces Données/Méthode/Résultat/Interprétation, « Sur le graphe » en puces, démonstrations pas à pas avec Raisonnement et Conclusion, vérification Python dans chaque exercice, bloc :::: calcul dans les formules ou l'exemple.",
+        "fingerprint": "3f8f0c581887",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque valeur du texte, des démonstrations et des sorties Python recalculée (jeux 9/50 µm, RSS 0,36 mm, σ uniforme 0,104 mm, θ 0,072°, r 0,036/0,064 mm, u_c 0,90 µm, U 3,2/4,1 µm, T/U, Cg 1,33/Cgk 1,08, Rz/Ra 5,6, 2e max 0,082 mm, levier 22 µm) ; rapport Rz/Ra recalculé avec Rz avant arrondi (4,12).",
+        "fingerprint": "3f8f0c581887",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : paragraphes de 60 mots au plus, une transformation par ligne annoncée par une phrase, loi normale et loi uniforme signalées en approfondissement au lycée, normes ISO présentées comme repères techniques hors programme.",
+        "fingerprint": "3f8f0c581887",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité présent au registre et en vigueur : seconde BO n° 14 du 2 avril 2026, spécialité terminale BO spécial n° 8 du 25 juillet 2019 (jusqu'en juin 2027), BUT GMP BO spécial n° 4 du 17 juin 2021 ; contenus de seconde relus sur le texte du programme 2026 (intervalles, |x − a| ≤ r, somme d'inégalités).",
+        "fingerprint": "3f8f0c581887",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus avec le texte réécrit : chaque valeur des dessins retrouvée dans le texte ou dérivée d'une valeur du texte (graduations, bornes ± U, 76 ± 0,11 → 75,89 et 76,11, u_w² = 1,76) ; avertissements schema-valeur restants = valeurs du texte absentes des dessins, sans contradiction.",
+        "fingerprint": "3f8f0c581887",
+        "invariants": "f1f1d2807b26",
+        "drawings": "9160e2678968"
       }
     ],
     "physique/fil-1-forces-equilibre/forces-poids-equilibre.md": [
