@@ -55,7 +55,7 @@ Le changement de série se décompose en **opérations internes** (machine arrê
 1. **Séparer** : déplacer en externe tout ce qui ne demande pas l'arrêt. Sur l'atelier de montage, l'outillage et les premières pièces étaient cherchés **pendant** l'arrêt : 13 minutes déplacées hors arrêt sans un euro investi.
 2. **Convertir** : rendre internes les opérations restantes plus rapides — attaches rapides au lieu de boulons, préréglage hors machine sur un gabarit.
 
-![Décomposition SMED du changement de série : avant, 32 minutes internes en rouge et 13 minutes externes mal placées dans la zone machine arrêtée ; après, 12 minutes internes et la préparation déplacée en zone machine en marche, de 45,7 à 12 minutes](img/kaizen-smed.svg)
+![Décomposition SMED du changement de série : avant, 32 minutes internes en rouge et 13 minutes externes mal placées dans la zone machine arrêtée ; après, 12 minutes internes et la préparation déplacée en zone machine en marche, de 45 à 12 minutes](img/kaizen-smed.svg)
 
 Ce que cela représente : le temps de changement n'est pas une fatalité technique, c'est une somme d'habitudes. La mesure avant/après le prouve — et la carte de contrôle montre que le gain **tient** dans le temps, ce qui est la vraie difficulté (dessin 4).
 
@@ -123,7 +123,7 @@ $$\bar{x} = \frac{43+48+46+44+47+45+49+44+46+45}{10} = \frac{457}{10} = 45{,}7 \
 
 Écart-type : $\sigma = 1{,}8$ min. Limites naturelles : 40,3 à 51,1 min. ✓ Le processus est stable : le gain devra venir d'un changement de processus, pas d'un « effort ».
 
-**Étape 2 — Décomposer interne / externe (jour 3).** Chronométrage poste par poste : 32 minutes d'opérations internes (débrasage 9, montage outillage 14, réglages 6, essais 3) et 13 minutes d'opérations externes réalisées machine arrêtée (recherche outillage 8, préparation des pièces 5). ✓ $32 + 13 = 45{,}7$ cohérent avec la moyenne mesurée.
+**Étape 2 — Décomposer interne / externe (jour 3).** Chronométrage poste par poste : 32 minutes d'opérations internes (débrasage 9, montage outillage 14, réglages 6, essais 3) et 13 minutes d'opérations externes réalisées machine arrêtée (recherche outillage 8, préparation des pièces 5). ✓ $32 + 13 = 45$ min, cohérent avec la moyenne mesurée de 45,7 min.
 
 **Étape 3 — Séparer puis convertir (jour 4).** Outillage et premières pièces préparés machine en marche par le régleur de l'équipe précédente : $-13$ min d'arrêt. Attaches rapides sur les 4 points de brasage : débrasage 9 → 4 min. Préréglage hors machine sur gabarit : montage 14 → 8 min ; réglages 6 → 0 (préréglés). Essais 3 → 0 (gabarit de contrôle externe). Total prévu : $4 + 8 = 12$ min. ✓
 
@@ -161,7 +161,7 @@ Le programme affiche : avant, moyenne 45,7 min, limites 40,3–51,1, aucun point
 
 > **Piège n°2** : standardiser sans mesurer la tenue. Le standard est affiché au jour 5, les applaudissements tombent, et trois mois plus tard le changement repasse à 30 minutes par fuite lente — personne ne l'a vu car personne ne chronomètre plus. Contre-exemple : le temps après chantier monte de 12,0 à 12,4 puis 13,1 min sur les dernières mesures : encore dans les limites (14,0), mais la pente est visible sur la carte. Détection : un point de la carte de contrôle mesuré à chaque changement, affiché au poste.
 
-> **Piège n°3** : chasser plusieurs gaspillages à la fois dans un chantier. L'équipe attaque le temps de changement, la recherche d'outils et la qualité des essais en même temps : 15 contre-mesures déployées, aucune vérifiable, et le jour 5 ne peut pas dire **ce qui a produit le gain**. Règle : un chantier, un objectif chiffré unique. Détection : la présentation du jour 5 peut-elle nommer la contre-mesure qui a enlevé chaque minute ? Ici : −13 min externes, −5 attachées rapides, −6 préréglage, −3 gabarit d'essais = −33,7 min. ✓
+> **Piège n°3** : chasser plusieurs gaspillages à la fois dans un chantier. L'équipe attaque le temps de changement, la recherche d'outils et la qualité des essais en même temps : 15 contre-mesures déployées, aucune vérifiable, et le jour 5 ne peut pas dire **ce qui a produit le gain**. Règle : un chantier, un objectif chiffré unique. Détection : la présentation du jour 5 peut-elle nommer la contre-mesure qui a enlevé chaque minute ? Ici : −13 min externes, −5 attaches rapides, −6 montage sur gabarit, −6 réglages préréglés, −3 essais sur gabarit de contrôle, soit −33 min sur les 45 chronométrés. ✓
 
 # Exercices corrigés
 

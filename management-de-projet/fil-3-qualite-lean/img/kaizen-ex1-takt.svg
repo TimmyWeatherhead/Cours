@@ -4,17 +4,24 @@
   <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 1 — le takt time fixe la limite, la station 3 la dépasse</text>
 
   <line x1="160" y1="260" x2="780" y2="260" stroke="#1f2937" stroke-width="2"/>
-  <line x1="90" y1="260" x2="90" y2="80" stroke="#1f2937" stroke-width="2"/>
+  <line x1="90" y1="260" x2="90" y2="70" stroke="#1f2937" stroke-width="2"/>
+  <!-- axe tronque : 25 s a y = 260, 18 px par seconde -->
+  <text x="84" y="264" font-size="12" fill="#6b7280" text-anchor="end">25 s</text>
+  <text x="84" y="174" font-size="12" fill="#6b7280" text-anchor="end">30 s</text>
+  <text x="84" y="84" font-size="12" fill="#6b7280" text-anchor="end">35 s</text>
+  <line x1="86" y1="170" x2="90" y2="170" stroke="#1f2937" stroke-width="2"/>
+  <line x1="86" y1="80" x2="90" y2="80" stroke="#1f2937" stroke-width="2"/>
+  <text x="96" y="304" font-size="12" fill="#6b7280">axe à partir de 25 s</text>
 
   <rect x="160" y="152" width="140" height="108" fill="#2563eb"/>
   <rect x="400" y="134" width="140" height="126" fill="#2563eb"/>
-  <rect x="640" y="98" width="140" height="162" fill="#ea580c"/>
+  <rect x="640" y="80" width="140" height="180" fill="#ea580c"/>
   <text x="230" y="140" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">31 s</text>
-  <text x="470" y="122" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">32 s</text>
-  <text x="710" y="86" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="middle">35 s</text>
+  <text x="470" y="154" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">32 s</text>
+  <text x="710" y="72" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="middle">35 s</text>
 
-  <line x1="120" y1="144" x2="820" y2="144" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>
-  <text x="824" y="140" font-size="13" fill="#dc2626" font-weight="bold">takt : 33 s</text>
+  <line x1="120" y1="116" x2="820" y2="116" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="824" y="120" font-size="13" fill="#dc2626" font-weight="bold">takt : 33 s</text>
 
   <text x="230" y="284" font-size="12" fill="#374151" text-anchor="middle">Station 1</text>
   <text x="470" y="284" font-size="12" fill="#374151" text-anchor="middle">Station 2</text>
