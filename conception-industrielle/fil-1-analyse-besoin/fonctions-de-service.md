@@ -326,7 +326,7 @@ Un stagiaire propose cinq fonctions pour le moyen de palettisation.
 - **a.** Elle contient une solution, la pince à ventouses. Écriture correcte : FP1, « Constituer des palettes EUR à partir des cartons de la ligne 3 ».
 - **b.** Elle contient une négation et décrit une performance, pas une action. On ne la réécrit pas en fonction : la disponibilité deviendra un critère de FP1 au cours suivant.
 - **c.** Elle contient trois fonctions. On écrit FC4, « Utiliser l'énergie électrique 400 V triphasé », FC10, « Utiliser l'air comprimé à 6 bar », et FC5, « Résister à l'ambiance de l'atelier ».
-- **d.** Le sujet est écrit et nomme une solution, le robot. Écriture correcte : FC6, « Protéger les personnes présentes autour du poste ».
+- **d.** Le sujet est écrit alors qu'il doit rester sous-entendu, et il nomme une solution, le robot. Écriture correcte : FC6, « Protéger les personnes présentes autour du poste ».
 - **e.** Elle n'a pas de verbe. Écriture correcte : FP1.
 
 Pour $n = 13$ fonctions, il faut $C = \dfrac{13 \times 12}{2} = 78$ comparaisons, soit $78 \times 2 = 156$ minutes de réunion, c'est-à-dire 2 h 36 min.
@@ -528,7 +528,7 @@ Les totaux valent $N_{FP1} = 7$, $N_{FC1} = 2$, $N_{FC2} = 1$, $N_{FC5} = 0$, $N
 - **Accolade verte.** FP1, FC6 et FC8 réunissent $35 + 35 + 15 = 85$ % du poids.
 - **Interprétation.** Trois fonctions sur six portent 85 % du poids : l'effort de spécification va d'abord vers elles.
 
-Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de flexibilité et des essais de réception dédiés. FC8 rappelle l'évolution du besoin vue au [premier cours](besoin-bete-a-cornes.md) : le futur carton de 8 kg doit être exigé dès l'achat. FC1, FC2 et FC5 restent au cahier des charges, avec des niveaux courants.
+Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de flexibilité et des essais de réception propres à chacune. FC8 rappelle l'évolution du besoin vue au [premier cours](besoin-bete-a-cornes.md) : le futur carton de 8 kg doit être exigé dès l'achat. FC1, FC2 et FC5 restent au cahier des charges, avec des niveaux courants.
 
 ::: demonstration
 

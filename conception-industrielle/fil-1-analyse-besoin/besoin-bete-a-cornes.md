@@ -82,7 +82,7 @@ La bête à cornes est l'outil de la méthode APTE (application aux techniques d
 - **Corne bleue.** Elle part de l'utilisateur, le bénéficiaire du service rendu.
 - **Corne orange.** Elle part de la matière d'œuvre, ce que le produit transforme ou déplace.
 - **Flèche violette.** Elle mène au but, encadré en vert, qui se lit comme une seule phrase.
-- **Interprétation.** Les trois cases ne citent aucune technologie : un robot, un convoyeur ou une personne pourraient remplir le même but.
+- **Interprétation.** Les trois cases ne citent aucune technologie : un robot, un convoyeur ou une personne pourraient atteindre le même but.
 
 ## Règle 2 — Énoncer le besoin en une phrase, sans solution
 
@@ -140,7 +140,7 @@ La méthode APTE pose quatre questions.
 - **Pourquoi le besoin existe-t-il ?** On cherche sa cause.
 - **Dans quel but ?** On vérifie que le but de la bête à cornes est bien celui de l'utilisateur.
 - **Qu'est-ce qui peut le faire évoluer ?** On liste les changements prévisibles : cadence, format, réglementation.
-- **Qu'est-ce qui peut le faire disparaître ?** On liste ce qui rendrait le produit inutile, et l'on estime sa probabilité.
+- **Qu'est-ce qui peut le faire disparaître ?** On liste ce qui rendrait le produit inutile, et l'on estime la probabilité de cette disparition.
 
 ![Validation du besoin du moyen de palettisation : cause (ports de charge et cadence), but (palettes prêtes à expédier), évolution (cadence portée à 24 cartons par minute) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
 
@@ -212,7 +212,7 @@ La biscuiterie prépare l'achat de son moyen de palettisation. Le responsable de
 
 $$m_{\text{poste}} = 14\,400 \times 7 = 100\,800\ \text{kg}$$
 
-Cela fait environ 101 t par poste, soit 50,4 t par opérateur.
+Cela représente environ 101 t par poste, soit 50,4 t par opérateur.
 
 **Étape 4 — Valider.** La cause est réelle : les ports de charge. Le but est bien celui de l'atelier, et l'on note l'évolution vers 24 cartons/min. Le risque de disparition est estimé à 4 % par an ; sur 7 ans d'amortissement :
 
@@ -250,11 +250,11 @@ print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 
 > **Piège classique** : écrire une solution dans la bête à cornes. « Saisir les cartons avec une pince » décrit un robot, pas un but.
 >
-> Le palettiseur à couches, qui pousse des rangées entières, est alors écarté sans avoir été étudié. Il atteint pourtant souvent la même cadence, pour moins cher.
+> Le palettiseur à couches, qui pousse des rangées entières, est alors écarté sans avoir été étudié. Il atteint pourtant souvent la même cadence, pour un coût moindre.
 >
 > Moyen de détection : remplacer le produit par « une personne » ; si la phrase n'a plus de sens, elle contient une solution.
 
-> **Piège n°2** : confondre l'utilisateur et l'acheteur. Le service des achats signe la commande, mais c'est le service conditionnement qui vivra avec la machine.
+> **Piège n°2** : confondre l'utilisateur et l'acheteur. Le service des achats signe la commande, mais c'est le service conditionnement qui travaillera avec la machine.
 >
 > Une bête à cornes écrite pour l'acheteur parle de prix ; celle de l'utilisateur parle de cadence, de réglages et de sécurité.
 >
@@ -262,7 +262,7 @@ print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 
 > **Piège n°3** : valider le besoin sans regarder sa durée. Une analyse qui s'arrête à « pourquoi » et « dans quel but » oublie que le besoin peut disparaître avant la fin de l'amortissement.
 >
-> Avec $p = 15\,\%$ par an, $P_7 = 0{,}85^7 \approx 0{,}32$ : il y a plus de deux chances sur trois que la machine devienne inutile avant d'être payée.
+> Avec $p = 15\,\%$ par an, $P_7 = 0{,}85^7 \approx 0{,}32$ : il y a plus de deux chances sur trois que la machine devienne inutile avant d'être amortie.
 >
 > Moyen de détection : toujours répondre aux deux questions d'évolution et de disparition, et calculer $P_n$ sur la durée d'amortissement.
 
@@ -272,7 +272,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Énoncer le besoin d'un poste de vissage
 
-Un équipementier automobile visse à la main 4 vis par carter de boîte de vitesses. La ligne sort 90 carters par heure. Les opérateurs se plaignent du poignet ; des vis mal serrées ont été trouvées en contrôle final. Le chef d'atelier demande « une visseuse automatique ».
+Un équipementier automobile visse à la main 4 vis par carter de boîte de vitesses. La ligne sort 90 carters par heure. Les opérateurs se plaignent de douleurs au poignet ; des vis mal serrées ont été trouvées en contrôle final. Le chef d'atelier demande « une visseuse automatique ».
 
 1. Tracez la bête à cornes du produit, en le nommant sans solution.
 2. Écrivez l'énoncé du besoin.
@@ -339,7 +339,7 @@ Pour atteindre le seuil, il faut $(1 - p)^6 \geq 0{,}60$, donc $1 - p \geq 0{,}6
 
 **On cherche.** $P_6$, puis la plus grande valeur de $p$ telle que $P_6 \geq s$.
 
-**Raisonnement.** Démonstration directe : on applique la formule de la règle 5, puis on résout une inéquation en utilisant que la fonction racine sixième est croissante sur $[0\,;\,+\infty[$.
+**Raisonnement.** Démonstration directe : on applique la formule de la règle 5, puis on résout une inéquation en utilisant le fait que la fonction racine sixième est croissante sur $[0\,;\,+\infty[$.
 
 **Étape 1, la formule.** Les années sont supposées indépendantes, avec la même probabilité de disparition :
 
@@ -359,12 +359,12 @@ $$P_6 = 0{,}9^6 \approx 0{,}531$$
   $$(1 - p)^6 \geq 0{,}60$$
 
 - [4] Les deux membres sont positifs, car $0 \leq p \leq 1$.
-- [4] La racine sixième $0{,}60^{1/6}$ est le nombre positif dont la puissance sixième vaut $0{,}60$ ; on le tape « 0,6 ^ (1 / 6) ».
+- [4] La racine sixième $0{,}60^{1/6}$ est le nombre positif dont la puissance sixième vaut $0{,}60$ ; on le saisit « 0,6 ^ (1 / 6) » sur la calculatrice.
 - [3] La fonction racine sixième $x \mapsto x^{1/6}$ est croissante sur $[0\,;\,+\infty[$ : on l'applique aux deux membres sans changer le sens de l'inégalité.
 
   $$1 - p \geq 0{,}60^{1/6}$$
 
-- [4] On retranche 1 aux deux membres :
+- [4] On retranche 1 des deux membres :
 
   $$-p \geq 0{,}60^{1/6} - 1$$
 

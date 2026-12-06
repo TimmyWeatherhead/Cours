@@ -58,14 +58,14 @@ Cette différence décide qui doit corriger une machine trop lente.
 
 ::: facile
 Un autre document décrit une machine : c'est une **spécification**.
-Le **cahier des charges** dit le but à tenir.
+Le **cahier des charges** dit le **but** à atteindre.
 Le fournisseur choisit la machine.
-Il tient les nombres du but.
+Il s'engage à atteindre les nombres du but.
 :::
 
 ## Approfondissement : structurer un cahier des charges contractuel
 
-Au niveau ingénieur, le CdCF devient une pièce du contrat. Le diplôme d'ingénieur du Cnam, spécialité mécanique, en fait un bloc de compétences (BC01) : « Formuler et rédiger les éléments d'étude ou de prescription de produits ou systèmes mécaniques industriels complexes ».
+Au niveau ingénieur, le CdCF devient une pièce du contrat. Le diplôme d'ingénieur du Conservatoire national des arts et métiers (Cnam), spécialité mécanique, en fait un bloc de compétences (BC01) : « Formuler et rédiger les éléments d'étude ou de prescription de produits ou systèmes mécaniques industriels complexes ».
 
 Un CdCF contractuel ajoute quatre exigences de forme au document de consultation.
 
@@ -103,7 +103,7 @@ La partie 3 contient souvent un **appel à variantes**. Le demandeur y invite ch
 
 ## Règle 2 — Le tableau des fonctions caractérisées
 
-La partie 2 tient dans un tableau. Une ligne par critère, et pour chaque critère son niveau, sa limite d'acceptation et sa flexibilité. Il reprend le tableau du [cours précédent](criteres-niveaux-flexibilite.md), avec les codes des fonctions ; en voici un extrait.
+La partie 2 tient dans un tableau. Une ligne par critère, et pour chaque critère son niveau, sa limite d'acceptation et sa flexibilité. Ce tableau reprend celui du [cours précédent](criteres-niveaux-flexibilite.md), avec les codes des fonctions ; en voici un extrait.
 
 | Fonction | Critère | Niveau | Limite | Flexibilité |
 |---|---|---|---|---|
@@ -168,7 +168,7 @@ $$V = \frac{S}{C}$$
 
 **Ce que cela représente.**
 
-- **Données.** Une offre de note globale $N = 3{,}60$ sur 4, achetée et installée $C_a = 260$ k€, exploitée $C_e = 14$ k€ par an pendant $N_{an} = 7$ ans.
+- **Données.** Une offre de note globale $N = 3{,}60$ sur 4, achetée et installée pour $C_a = 260$ k€, exploitée pour $C_e = 14$ k€ par an pendant $N_{an} = 7$ ans.
 - **Méthode.** On calcule $S = \dfrac{3{,}60}{4}$, puis $C = 260 + 7 \times 14$ en k€, puis $V = \dfrac{S}{C}$ avec $C$ en M€.
 - **Résultat.** $S = 0{,}90$, $C = 358$ k€ $= 0{,}358$ M€ et $V = \dfrac{0{,}90}{0{,}358} \approx 2{,}51$ par M€.
 - **Interprétation.** Ce nombre, pris seul, ne dit pas si l'offre est bonne. Il sert à comparer des offres notées sur la même grille, avec le même coût global.
@@ -302,7 +302,7 @@ print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
 
 > **Piège n°3** : classer les offres par la valeur avant d'appliquer les critères F0. Le manipulateur assisté de l'exercice 3, noté 0 sur la cadence au lieu d'être éliminé, obtiendrait $S = 0{,}65$ pour 0,102 M€, soit $V \approx 6{,}37$ par M€.
 >
-> C'est plus du double des autres offres. Mais il plafonne à 18 palettes/h au nouveau format, sous le niveau F0 de 24 : il ne satisfait pas le besoin, quel que soit son prix.
+> C'est plus du double de la valeur des autres offres. Mais il plafonne à 18 palettes/h au nouveau format, sous le niveau F0 de 24 : il ne satisfait pas le besoin, quel que soit son prix.
 >
 > Moyen de détection : faire de la ligne F0 la première ligne de la grille, et ne noter que les offres qui la passent.
 
