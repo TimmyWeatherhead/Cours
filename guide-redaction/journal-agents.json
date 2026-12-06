@@ -24,6 +24,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "f018b3de2a51"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "f018b3de2a51"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "f018b3de2a51"
       }
     ],
     "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
@@ -50,6 +74,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "4787a83fc103"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "4787a83fc103"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "4787a83fc103"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
@@ -76,6 +124,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "426ea53eebea"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "dfe15ab2eb46"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "dfe15ab2eb46"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "dfe15ab2eb46"
       }
     ],
     "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
@@ -102,6 +174,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "203b9a19eaee"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
@@ -128,6 +224,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "15ee43a1cc88"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "15ee43a1cc88"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "15ee43a1cc88"
       }
     ],
     "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
@@ -154,6 +274,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève (seconde) : la notation ∛20, absente du programme, est maintenant définie (« le nombre positif dont le cube vaut 20, sa racine cubique ») ; étapes et liens relus.",
         "fingerprint": "225c32bafd73"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "1f20746b80a1"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "1f20746b80a1"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "1f20746b80a1"
       }
     ],
     "mathematiques/fil-5-algorithmique/dichotomie.md": [
@@ -180,6 +324,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "40b7306281c6"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "40b7306281c6"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "40b7306281c6"
       }
     ],
     "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
@@ -206,6 +374,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "452bc31c057a"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "452bc31c057a"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "452bc31c057a"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -232,6 +424,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "c57a86cb115d"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -258,6 +474,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "13ff63d8a5b1"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -284,6 +524,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "ae77c15d7c5b"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -310,6 +574,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève (BUT) : cours passé de terminale à BAC+1 (la loi normale n'est pas au programme de terminale), lien vidéo « terminale » remplacé ; Φ défini dans la première démonstration.",
         "fingerprint": "2b00b28d0e62"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "4a6e16c36b50"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -336,6 +624,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "780a4faf8d95"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -362,6 +674,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève (première) : le schéma du début ne donne plus E(X) = np, formule de la loi binomiale de terminale, mais l'espérance comme nombre moyen ; le reste relu au niveau.",
         "fingerprint": "4e1f9198523f"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "1cf1ad18d621"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "1cf1ad18d621"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "1cf1ad18d621"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-simples.md": [
@@ -388,6 +724,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "9631c92dd6f1"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "9631c92dd6f1"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "9631c92dd6f1"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -414,6 +774,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "c768e829cb39"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "9bc5777fbfea"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "9bc5777fbfea"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "9bc5777fbfea"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
@@ -440,6 +824,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "e91a14758b18"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "e91a14758b18"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "e91a14758b18"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
@@ -466,6 +874,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "152ba8672f41"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "152ba8672f41"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "152ba8672f41"
       }
     ],
     "mathematiques/fil-1-linearite/derivation-vitesse.md": [
@@ -492,6 +924,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "06a5484f8d19"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "06a5484f8d19"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "06a5484f8d19"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [
@@ -518,6 +974,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "d08f3586a7d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "d08f3586a7d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "d08f3586a7d3"
       }
     ],
     "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
@@ -544,6 +1024,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "02a7701d537d"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "02a7701d537d"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "02a7701d537d"
       }
     ],
     "mathematiques/fil-1-linearite/integrales.md": [
@@ -570,6 +1074,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "7533c2ca7bbd"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "7533c2ca7bbd"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "7533c2ca7bbd"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
@@ -596,6 +1124,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "d43e2fea7885"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -622,6 +1174,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "316f07091236"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
@@ -648,6 +1224,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "7176078b2235"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -674,6 +1274,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "c42d53f0663e"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -700,6 +1324,30 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
         "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "5f549cc9b118"
       }
     ]
   }
