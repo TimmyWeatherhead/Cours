@@ -233,6 +233,188 @@
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
         "fingerprint": "db7daf1f6c6f"
       }
+    ],
+    "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "92cc21ce64a9"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/fiabilite.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "f7526f474b17"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "8a469c3069bc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "8a469c3069bc"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (BUT) : cours passé de terminale à BAC+1 (la loi normale n'est pas au programme de terminale), lien vidéo « terminale » remplacé ; Φ défini dans la première démonstration.",
+        "fingerprint": "2b00b28d0e62"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/msp-capabilite.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "94241b8b3a74"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "7d05f17a6dda"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "7d05f17a6dda"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (première) : le schéma du début ne donne plus E(X) = np, formule de la loi binomiale de terminale, mais l'espérance comme nombre moyen ; le reste relu au niveau.",
+        "fingerprint": "4e1f9198523f"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/probabilites-simples.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "ee21c8db0904"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "b080b6fa9e9f"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart. Nouveaux dessins (boîte à moustaches des temps de cycle, boîtes des machines A et B) générés à partir des valeurs et relus en capture ; dessin des boîtes remis dans la question 1 de l'exercice 3 (liste numérotée).",
+        "fingerprint": "c768e829cb39"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "c768e829cb39"
+      }
     ]
   }
 }

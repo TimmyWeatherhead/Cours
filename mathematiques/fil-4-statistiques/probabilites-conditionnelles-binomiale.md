@@ -9,6 +9,8 @@ resume: Les arbres pondérés (probabilités conditionnelles, probabilités tota
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [probabilités simples](probabilites-simples.md), [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [loi normale et échantillonnage](loi-normale-echantillonnage.md), [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · probabilités : probabilité conditionnelle P_A(B), arbre pondéré, probabilités totales, indépendance, variable aléatoire, espérance, répétition d'épreuves de Bernoulli (n ≤ 4) ; la loi binomiale pour n quelconque est au programme de terminale
+
 # Ce que la notion représente
 
 ## Quand on sait déjà quelque chose
@@ -23,9 +25,9 @@ On représente les étapes successives par un arbre : d'abord la machine, puis l
 
 L'arbre se lit aussi à l'envers. On trouve un rebut : de quelle machine vient-il le plus probablement ? Parmi tous les rebuts, on cherche la part qui vient de B. Cette question de diagnostic est très fréquente en atelier.
 
-## Répéter un tirage : la loi binomiale
+## Répéter un tirage : vers la loi binomiale
 
-Un contrôle prélève 10 pièces. Chaque pièce est défectueuse avec la même probabilité $p$, indépendamment des autres. Le nombre $X$ de pièces défectueuses dans l'échantillon peut valoir 0, 1, 2… jusqu'à 10. La **loi binomiale** donne la probabilité de chacune de ces valeurs. C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échantillon contient au plus une défectueuse ».
+Un contrôle prélève 10 pièces. Chaque prélèvement est une **épreuve de Bernoulli** : deux issues, « succès » (la pièce est défectueuse) avec la probabilité $p$, ou « échec ». Les prélèvements sont **indépendants** : le résultat d'une pièce ne change pas la probabilité des autres. Le nombre $X$ de pièces défectueuses dans l'échantillon est une **variable aléatoire** qui peut valoir 0, 1, 2… jusqu'à 10. En première, on calcule sa loi avec un arbre pour 4 épreuves au plus ; en terminale, la **loi binomiale** donne la probabilité de chacune de ces valeurs pour $n$ quelconque. C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échantillon contient au plus une défectueuse ».
 
 ```mermaid
 flowchart TB
@@ -33,11 +35,11 @@ flowchart TB
     Q --> R["On répète<br/>n tirages"]
     C --> A["Arbre : multiplier<br/>sur une branche"]
     A --> T["Additionner<br/>les chemins"]
-    R --> B["Loi binomiale :<br/>compter les succès"]
-    B --> E["E(X) = np"]
+    R --> B["Compter les succès :<br/>arbre, puis loi binomiale"]
+    B --> E["Espérance E(X) :<br/>nombre moyen"]
 ```
 
-> **À retenir** : sur un arbre, on **multiplie** le long d'une branche et on **additionne** entre les branches qui mènent au même résultat. La loi binomiale compte les succès de $n$ tirages indépendants de même probabilité $p$.
+> **À retenir** : sur un arbre, on **multiplie** le long d'une branche et on **additionne** entre les branches qui mènent au même résultat. Pour des épreuves indépendantes, la probabilité d'un chemin est le produit des probabilités de ses branches.
 
 # Les formules
 
@@ -67,13 +69,25 @@ $$P_{\text{rebut}}(B) = \frac{0{,}020}{0{,}032} = 0{,}625$$
 
 ![1. Un carré d'aire 1 partagé en deux colonnes de largeurs 0,6 (A) et 0,4 (B), avec une fine bande rouge en bas de chacune : aires 0,012 et 0,020. 2. Les bandes rouges agrandies dix fois en hauteur ; la part de B dans l'aire rouge vaut 0,020 / 0,032 = 0,625](img/bin-aires.svg)
 
-## La loi binomiale
+## Répétition d'épreuves indépendantes
+
+Quand on répète $n$ fois, de façon indépendante, une épreuve de Bernoulli de paramètre $p$, chaque chemin de l'arbre a pour probabilité le produit de ses branches. En particulier, le chemin « aucun succès » a pour probabilité :
+
+$$P(X = 0) = (1 - p)^n$$
+
+et, par l'événement contraire :
+
+$$P(X \geq 1) = 1 - (1 - p)^n$$
+
+L'**espérance** de $X$ est la moyenne de ses valeurs pondérées par leurs probabilités, $E(X) = 0 \times P(X = 0) + 1 \times P(X = 1) + \cdots$ : c'est le nombre moyen de succès.
+
+## Approfondissement : la loi binomiale (classe de terminale)
 
 On répète $n$ fois, de façon indépendante, une épreuve qui réussit avec la probabilité $p$. Le nombre de succès $X$ suit la loi binomiale $\mathcal{B}(n \,; p)$ :
 
 $$P(X = k) = \binom{n}{k}\, p^k\, (1-p)^{n-k}$$
 
-Son espérance (nombre moyen de succès) et son écart-type :
+Son espérance (nombre moyen de succès) et son écart type :
 
 $$E(X) = np \qquad \sigma(X) = \sqrt{np(1-p)}$$
 
@@ -87,7 +101,7 @@ $$P(X = 2) = 10\, p^2 (1-p)^3$$
 
 $$E(X) = 10 \times 0{,}2 = 2$$
 
-L'écart-type vaut
+L'écart type vaut
 
 $$\sigma = \sqrt{10 \times 0{,}2 \times 0{,}8} = \sqrt{1{,}6} \approx 1{,}26$$
 
@@ -102,8 +116,8 @@ La bande de $E - \sigma$ à $E + \sigma$, de 0,74 à 3,26, contient les bâtons 
 | $n$ | nombre de tirages | taille de l'échantillon contrôlé |
 | $p$ | probabilité de succès à chaque tirage | taux de défectueux du lot |
 | $k$ | nombre de succès comptés | défectueuses trouvées |
-| $\binom{n}{k}$ | nombre de façons de placer $k$ succès parmi $n$ | $\binom{5}{2} = 10$ |
-| $E(X) = np$ | nombre moyen de succès | défectueuses attendues par échantillon |
+| $\binom{n}{k}$ | nombre de façons de placer $k$ succès parmi $n$ (terminale) | $\binom{5}{2} = 10$ |
+| $E(X)$ | espérance : nombre moyen de succès ($np$ pour la loi binomiale) | défectueuses attendues par échantillon |
 
 # Le lien dans le fil rouge
 
@@ -116,15 +130,15 @@ flowchart TB
     L --> M["MSP, plans<br/>d'échantillonnage (BUT)"]
 ```
 
-Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage. Ici on enchaîne : la pièce vient d'une machine **puis** passe au contrôle, ou l'on prélève $n$ pièces **une par une**. Quand $n$ devient grand, les bâtons de la binomiale dessinent une cloche : c'est la [loi normale](loi-normale-echantillonnage.md), qui prend le relais en terminale. Au BUT, [l'estimation](estimation-tests-hypothese.md) utilise la binomiale pour juger un taux de défectueux, et la [MSP](msp-capabilite.md) s'en sert pour les cartes de contrôle par attributs.
+Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage. Ici on enchaîne : la pièce vient d'une machine **puis** passe au contrôle, ou l'on prélève $n$ pièces **une par une**. Quand $n$ devient grand, les bâtons de la binomiale dessinent une cloche : c'est la [loi normale](loi-normale-echantillonnage.md), qui prend le relais au BUT. Au BUT, [l'estimation](estimation-tests-hypothese.md) utilise la binomiale pour juger un taux de défectueux, et la [MSP](msp-capabilite.md) s'en sert pour les cartes de contrôle par attributs.
 
 # Exemple travaillé
 
 **Un contrôle prélève 5 pièces dans une production où chaque pièce est défectueuse avec la probabilité $p = 0{,}02$, indépendamment des autres. Quelle est la probabilité de trouver exactement une pièce défectueuse ?**
 
-**Étape 1, reconnaître la loi.** On répète 5 fois la même épreuve (la pièce est-elle défectueuse ?), de façon indépendante, avec la même probabilité 0,02. Le nombre $X$ de défectueuses suit la loi $\mathcal{B}(5 \,; 0{,}02)$.
+**Étape 1, reconnaître la situation.** On répète 5 fois la même épreuve de Bernoulli (la pièce est-elle défectueuse ?), de façon indépendante, avec la même probabilité 0,02. $X$ compte les défectueuses (en terminale, on dira que $X$ suit la loi binomiale $\mathcal{B}(5 \,; 0{,}02)$).
 
-**Étape 2, compter les façons.** La pièce défectueuse peut être la 1re, la 2e… ou la 5e : $\binom{5}{1} = 5$ façons.
+**Étape 2, compter les chemins.** La pièce défectueuse peut être la 1re, la 2e… ou la 5e : il y a 5 chemins de l'arbre avec exactement un succès.
 
 **Étape 3, calculer.** Chaque façon a la probabilité $0{,}02 \times 0{,}98^4$, avec $0{,}98^4 \approx 0{,}9224$ :
 
@@ -132,7 +146,7 @@ $$P(X = 1) = 5 \times 0{,}02 \times 0{,}98^4$$
 
 $$P(X = 1) \approx 5 \times 0{,}02 \times 0{,}9224 \approx 0{,}092$$
 
-**Étape 4, l'espérance.**
+**Étape 4, l'espérance.** Chaque pièce apporte en moyenne 0,02 défectueuse, donc pour 5 pièces :
 
 $$E(X) = 5 \times 0{,}02 = 0{,}1$$
 
@@ -156,7 +170,7 @@ print(f"E(X) = {n * p}")
 
 > **Piège n°2** : confondre $P_B(A)$ et $P_A(B)$. Le taux de rebut de B, $P_B(\text{rebut}) = 0{,}05$, n'est pas la part de B dans les rebuts, $P_{\text{rebut}}(B) = 0{,}625$. La lettre en indice est ce que l'on **sait**.
 
-> **Piège n°3** : confondre « exactement un » et « au moins un ». Au moins une défectueuse se calcule par le contraire : $P(X \geq 1) = 1 - P(X = 0) = 1 - 0{,}98^5 \approx 0{,}096$, un peu plus que $P(X = 1) \approx 0{,}092$. La différence vient des cas à 2, 3, 4 ou 5 défectueuses. Et la binomiale suppose des tirages **indépendants** de même $p$ : un prélèvement sans remise dans un petit lot ne la vérifie pas exactement.
+> **Piège n°3** : confondre « exactement un » et « au moins un ». Au moins une défectueuse se calcule par le contraire : $P(X \geq 1) = 1 - P(X = 0) = 1 - 0{,}98^5 \approx 0{,}096$, un peu plus que $P(X = 1) \approx 0{,}092$. La différence vient des cas à 2, 3, 4 ou 5 défectueuses. Et ces calculs supposent des tirages **indépendants** de même $p$ : un prélèvement sans remise dans un petit lot ne la vérifie pas exactement.
 
 # Exercices corrigés
 
@@ -180,6 +194,34 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
    $$P_{\text{rebut}}(\text{T2}) = \frac{P(\text{T2} \cap \text{rebut})}{P(\text{rebut})} = \frac{0{,}020}{0{,}038} \approx 0{,}53$$
 
    T2 ne fait que 40 % des pièces, mais elle produit **plus de la moitié des rebuts** : c'est elle qu'il faut régler en premier.
+
+::: demonstration
+
+**Données.** $P(T_1) = 0{,}6$, $P_{T_1}(R) = 0{,}03$, $P(T_2) = 0{,}4$, $P_{T_2}(R) = 0{,}05$, où $R$ est l'événement « la pièce est un rebut ».
+
+**On cherche.** $P(R)$ puis $P_R(T_2)$.
+
+**Étape 1.** $T_1$ et $T_2$ forment une partition de la production. D'après la formule des probabilités totales :
+
+$$P(R) = P(T_1) \times P_{T_1}(R) + P(T_2) \times P_{T_2}(R)$$
+
+$$P(R) = 0{,}018 + 0{,}020 = 0{,}038$$
+
+**Étape 2.** Par définition de la probabilité conditionnelle, avec $P(R) \neq 0$ :
+
+$$P_R(T_2) = \frac{P(T_2 \cap R)}{P(R)} = \frac{0{,}020}{0{,}038}$$
+
+$$P_R(T_2) \approx 0{,}53$$
+
+**Conclusion.** $P(R) = 0{,}038$ et $P_R(T_2) \approx 0{,}53$ : plus de la moitié des rebuts viennent de T2.
+
+:::
+
+```python run
+pT1, pT2, r1, r2 = 0.6, 0.4, 0.03, 0.05
+pR = pT1 * r1 + pT2 * r2
+print("P(R) =", round(pR, 3), "  P_R(T2) =", round(pT2 * r2 / pR, 3))
+```
 
 ![1. Carré d'aire 1 : colonnes T1 (0,6) et T2 (0,4), fines bandes rouges d'aires 0,018 et 0,020. 2. Bandes agrandies dix fois en hauteur ; la part de T2 dans les rebuts vaut 0,020 / 0,038 ≈ 0,53](img/bin-graphe-ex1.svg)
 
@@ -206,6 +248,33 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
    Il faut prélever **35 pièces**. Avec 5 pièces, on ne détecte une production à 2 % qu'une fois sur dix.
 
+::: demonstration
+
+**Données.** Chaque pièce est défectueuse avec la probabilité 0,02, indépendamment des autres ; on prélève $n$ pièces.
+
+**On cherche.** $P(X \geq 1)$ en fonction de $n$, puis le plus petit $n$ tel que $P(X \geq 1) \geq 0{,}5$.
+
+**Étape 1.** Le chemin « aucune défectueuse » a pour probabilité $0{,}98^n$ (épreuves indépendantes). Par l'événement contraire :
+
+$$P(X \geq 1) = 1 - 0{,}98^n$$
+
+Pour $n = 5$ :
+
+$$1 - 0{,}98^5 \approx 0{,}096$$
+
+**Étape 2.** La suite $(0{,}98^n)$ est géométrique de raison $0{,}98 < 1$, donc décroissante : $1 - 0{,}98^n$ croît avec $n$. On calcule $1 - 0{,}98^{34} \approx 0{,}497 < 0{,}5$ et $1 - 0{,}98^{35} \approx 0{,}507 \geq 0{,}5$.
+
+**Conclusion.** $P(X \geq 1) = 1 - 0{,}98^n$, environ 0,096 pour 5 pièces ; il faut prélever au moins 35 pièces.
+
+:::
+
+```python run
+n = 1
+while 1 - 0.98 ** n < 0.5:
+    n = n + 1
+print("n = 5 :", round(1 - 0.98 ** 5, 3), "  premier n :", n, " (", round(1 - 0.98 ** (n - 1), 3), "puis", round(1 - 0.98 ** n, 3), ")")
+```
+
 ![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : 0,096 pour 5 pièces, 0,497 pour 34, 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
 
 **Sur le graphe.** Chaque point est un nombre entier de pièces, de 5 en 5, et la courbe monte de plus en plus lentement : les premières pièces prélevées apportent le plus. La droite rouge à 0,5 est franchie entre 34 pièces (0,497) et 35 pièces (0,507).
@@ -214,7 +283,7 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
 **Énoncé.** Un client reçoit des lots de pièces. Un lot normal contient 4 % de défectueuses ; un lot dégradé, 20 %. À chaque livraison, il contrôle un échantillon de 10 pièces, et $X$ est le nombre de défectueuses.
 
-1. Quelle loi suit $X$ pour un lot normal ? Calculer $P(X = 0)$ et $P(X = 2)$.
+1. Pour un lot normal, calculer $P(X = 0)$. Approfondissement (terminale) : quelle loi suit $X$ ? Calculer $P(X = 2)$.
 2. Règle 1 : « on refuse le lot dès qu'une pièce est défectueuse ». Avec quelle probabilité refuse-t-on un lot normal ?
 3. Règle 2 : « on accepte le lot si l'échantillon contient au plus 1 défectueuse ». Calculer la probabilité de refuser un lot normal, puis celle d'accepter un lot dégradé.
 4. Quelle règle choisir ?
@@ -223,9 +292,11 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
 **Solution**
 
-1. **La loi.** 10 pièces, indépendantes, même probabilité 0,04 : $X \sim \mathcal{B}(10 \,; 0{,}04)$.
+1. **Aucune défectueuse.** 10 pièces indépendantes, chacune conforme avec la probabilité 0,96 : le chemin « 10 conformes » a pour probabilité
 
    $$P(X = 0) = 0{,}96^{10} \approx 0{,}665$$
+
+   **Approfondissement (terminale).** $X$ suit la loi binomiale $\mathcal{B}(10 \,; 0{,}04)$ et
 
    $$P(X = 2) = \binom{10}{2} \times 0{,}04^2 \times 0{,}96^8 = 45 \times 0{,}0016 \times 0{,}7214 \approx 0{,}052$$
 
@@ -235,13 +306,13 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
    **Un lot normal sur trois serait refusé** : des retours coûteux pour des lots acceptables.
 
-3. **Règle 2.** On accepte si $X \leq 1$. Pour un lot normal :
+3. **Règle 2.** On accepte si $X \leq 1$. Il y a 10 chemins avec exactement une défectueuse (elle peut être la 1re, la 2e… ou la 10e), chacun de probabilité $0{,}04 \times 0{,}96^9$. Pour un lot normal :
 
    $$P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
 
    $$P(X \leq 1) = 0{,}665 + 0{,}277 = 0{,}942$$
 
-   On ne refuse un lot normal qu'avec la probabilité $1 - 0{,}942 = 0{,}058$. Pour un lot dégradé, $X \sim \mathcal{B}(10 \,; 0{,}2)$ :
+   On ne refuse un lot normal qu'avec la probabilité $1 - 0{,}942 = 0{,}058$. Pour un lot dégradé, de la même façon avec 0,2 et 0,8 :
 
    $$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}107 + 0{,}268 = 0{,}376$$
 
@@ -258,6 +329,39 @@ for p in (0.04, 0.20):
     print(f"p = {p:.2f} : règle 1 accepte {acc0:.3f}, règle 2 accepte {acc1:.3f}")
 ```
 
+::: demonstration
+
+**Données.** Échantillon de 10 pièces indépendantes ; probabilité d'une défectueuse 0,04 (lot normal) ou 0,2 (lot dégradé).
+
+**On cherche.** Les probabilités de refus des deux règles, et la règle à choisir.
+
+**Étape 1.** Lot normal : $P(X = 0) = 0{,}96^{10} \approx 0{,}665$. La règle 1 refuse dès que $X \geq 1$ :
+
+$$P(X \geq 1) = 1 - 0{,}665 = 0{,}335$$
+
+**Étape 2.** Il y a 10 chemins avec exactement une défectueuse, donc :
+
+$$P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
+
+La règle 2 accepte avec la probabilité $0{,}665 + 0{,}277 = 0{,}942$ et refuse un lot normal avec la probabilité 0,058.
+
+**Étape 3.** Lot dégradé :
+
+$$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}376$$
+
+donc la règle 2 le refuse avec la probabilité 0,624.
+
+**Conclusion.** La règle 1 refuse 33,5 % des lots normaux ; la règle 2 n'en refuse que 5,8 % et refuse encore 62,4 % des lots dégradés : on choisit la règle 2.
+
+:::
+
+```python run
+for p in (0.04, 0.2):
+    p0 = (1 - p) ** 10
+    p1 = 10 * p * (1 - p) ** 9
+    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}, règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}")
+```
+
 ![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (0,665) et k = 1 (0,277), acceptés à 0,942 ; rouges k ≥ 2, refusés à 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts 0,107 et 0,268, acceptés à 0,376 ; refusés à 0,624](img/bin-graphe-ex3.svg)
 
 **Sur le graphe.** En vert, les bâtons $k = 0$ et $k = 1$, ceux que la règle 2 accepte ; en rouge, ceux qu'elle refuse. Pour le lot normal (à gauche), presque toute la probabilité est en vert (0,942). Pour le lot dégradé (à droite), la cloche s'est décalée vers $k = 2$, et la plus grande part passe en rouge (0,624).
@@ -266,12 +370,14 @@ for p in (0.04, 0.20):
 
 # Ce qu'il faut retenir
 
-- Arbre pondéré :
-  - multiplier le long d'une branche : $\boldsymbol{P(A \cap B) = P(B) \times P_B(A)}$
-  - additionner les chemins : $\boldsymbol{P(A) = P(B)\,P_B(A) + P(\bar{B})\,P_{\bar{B}}(A)}$
+- Arbre pondéré : on multiplie le long d'une branche, on additionne les chemins.
+  - $\boldsymbol{P(A \cap B) = P(B) \times P_B(A)}$
+  - $\boldsymbol{P(A) = P(B)\,P_B(A) + P(\bar{B})\,P_{\bar{B}}(A)}$
 - Remonter à la cause :
   - $\boldsymbol{P_B(A) = \frac{P(A \cap B)}{P(B)}}$
-- Loi binomiale, $n$ tirages indépendants de probabilité $p$ :
+- $n$ épreuves indépendantes de probabilité de succès $p$ :
+  - $\boldsymbol{P(X = 0) = (1-p)^n}$
+- En terminale, loi binomiale :
   - $\boldsymbol{P(X = k) = \binom{n}{k}\, p^k (1-p)^{n-k}}$
   - $\boldsymbol{E(X) = np}$
   - $\boldsymbol{\sigma(X) = \sqrt{np(1-p)}}$

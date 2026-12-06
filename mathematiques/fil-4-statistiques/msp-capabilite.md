@@ -9,6 +9,8 @@ resume: Capabilité (Cp, Cpk) et cartes de contrôle, la mise en production de t
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md), [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [fiabilité](fiabilite.md), [tolérancement statistique](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md), [capabilité du moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) (fil 7), plans de surveillance (BUT) · (MSP = Maîtrise Statistique des Procédés, SPC en anglais)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F115 (probabilités et statistiques) et F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) ; au BUT GMP, compétence « Exploiter », niveau 3 : « Mettre en oeuvre une amélioration suivant une démarche structurée »
+
 # Ce que la notion représente
 
 ## Deux questions de production
@@ -82,7 +84,7 @@ $$CL = \mu \qquad UCL = \mu + 3\,\frac{\sigma}{\sqrt{n}} \qquad LCL = \mu - 3\,\
 
 $CL$ est la ligne centrale, $UCL$ et $LCL$ les limites haute et basse de contrôle (*upper* et *lower control limit*).
 
-**Ce que cela représente.** La carte du dessin suit un procédé stable : $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm, prélèvements de 5 pièces. L'écart-type de la moyenne vaut
+**Ce que cela représente.** La carte du dessin suit un procédé stable : $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm, prélèvements de 5 pièces. L'écart type de la moyenne vaut
 
 $$\frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
 
@@ -103,14 +105,14 @@ d'où les limites $30{,}00 \pm 3 \times 0{,}0179 = 30{,}00 \pm 0{,}054$ mm. À d
 
 ```mermaid
 flowchart TB
-    D["Moyenne, écart-type<br/>(3ème)"] --> N["Loi normale,<br/>σ/√n (Tle)"]
+    D["Moyenne, écart type<br/>(3ème)"] --> N["Loi normale,<br/>σ/√n (Tle)"]
     N --> E["Estimation,<br/>tests (F115)"]
     E --> M["MSP et<br/>capabilité"]
     M --> T["Tolérancement<br/>statistique"]
     M --> F["Fiabilité :<br/>la même logique<br/>dans le temps"]
 ```
 
-C'est **l'aboutissement du fil rouge 4**. La moyenne et l'écart-type des [statistiques descriptives](statistiques-descriptives.md), la cloche et le $\sigma/\sqrt{n}$ de la [loi normale](loi-normale-echantillonnage.md), le test de l'[estimation](estimation-tests-hypothese.md) se combinent en un outil qui tourne tous les jours sur la ligne. Chaque point de carte est un test d'hypothèse « le réglage n'a pas bougé » au seuil de 0,27 %. La [fiabilité](fiabilite.md) applique ensuite la même démarche à la durée de vie plutôt qu'à la cote.
+C'est **l'aboutissement du fil rouge 4**. La moyenne et l'écart type des [statistiques descriptives](statistiques-descriptives.md), la cloche et le $\sigma/\sqrt{n}$ de la [loi normale](loi-normale-echantillonnage.md), le test de l'[estimation](estimation-tests-hypothese.md) se combinent en un outil qui tourne tous les jours sur la ligne. Chaque point de carte est un test d'hypothèse « le réglage n'a pas bougé » au seuil de 0,27 %. La [fiabilité](fiabilite.md) applique ensuite la même démarche à la durée de vie plutôt qu'à la cote.
 
 # Exemple travaillé
 
@@ -178,6 +180,36 @@ Sur une carte des moyennes ($n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm), 
 
 2. **Lecture.** Le point 6, 30,08, dépasse $UCL$ : c'est le **signal d'action**, on arrête et on corrige. Mais le point 5, 30,05, était déjà au-delà de $\mu + 2\sigma/\sqrt{n} = 30{,}036$, après trois hausses de suite : une montée régulière, typique de l'usure d'un outil. Un opérateur attentif aurait vérifié l'outil dès le point 5.
 
+::: demonstration
+
+**Données.** Carte des moyennes : $n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm ; moyennes 30,01 ; 30,00 ; 30,02 ; 30,03 ; 30,05 ; 30,08 mm.
+
+**On cherche.** Les limites de contrôle et le point qui déclenche l'action.
+
+**Étape 1.** La moyenne d'un prélèvement de 5 pièces a pour écart type :
+
+$$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
+
+**Étape 2.** Les limites de contrôle sont à $\pm 3\frac{\sigma}{\sqrt{n}}$ de $\mu$ :
+
+$$UCL = 30{,}00 + 3 \times 0{,}0179 \approx 30{,}054 \text{ mm}$$
+
+$$LCL = 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
+
+**Étape 3.** On compare chaque point : seul 30,08 dépasse $UCL$. Le point 5, 30,05, dépasse déjà la limite de surveillance $\mu + 2\frac{\sigma}{\sqrt{n}} \approx 30{,}036$ mm, après trois hausses de suite.
+
+**Conclusion.** $UCL \approx 30{,}054$ mm et $LCL \approx 29{,}946$ mm ; le point 6 impose l'action, et la montée régulière des points 3 à 5 annonçait déjà une dérive.
+
+:::
+
+```python run
+mu, s, n = 30.00, 0.04, 5
+e = s / n ** 0.5
+points = [30.01, 30.00, 30.02, 30.03, 30.05, 30.08]
+print(f"UCL = {mu + 3 * e:.3f}  LCL = {mu - 3 * e:.3f}  surveillance = {mu + 2 * e:.3f}")
+print("hors limites :", [i + 1 for i, x in enumerate(points) if x > mu + 3 * e or x < mu - 3 * e])
+```
+
 ![Carte de six moyennes : CL = 30,00, UCL = 30,054, LCL = 29,946, zone jaune entre 30,036 et 30,054 ; le point 5 (30,05) est orange dans la zone jaune, le point 6 (30,08) rouge au-dessus de UCL](img/msp-graphe-ex1.svg)
 
 **Sur le graphe.** Les quatre premiers points restent près de la ligne centrale. Puis la ligne bleue monte : le point 5 entre dans la zone jaune de surveillance, le point 6 sort au-dessus du trait rouge. La pente régulière de la ligne, plus que le seul dernier point, raconte la dérive.
@@ -213,6 +245,35 @@ for mu in (25.01, 25.00):
     X = NormalDist(mu, 0.012)
     haut, bas = 1 - X.cdf(25.05), X.cdf(24.95)
     print(f"μ = {mu:.2f} : au-dessus {haut*1e6:.0f} ppm, en dessous {bas*1e6:.1f} ppm")
+```
+
+::: demonstration
+
+**Données.** Tolérance $25 \pm 0{,}05$ mm ; $X \sim \mathcal{N}(\mu \,; 0{,}012^2)$ ; réglage $\mu = 25{,}01$ puis $\mu = 25{,}00$ mm.
+
+**On cherche.** Les proportions de pièces hors tolérance, en pièces par million (ppm).
+
+**Étape 1.** Pour $\mu = 25{,}01$ : la limite haute est à
+
+$$z = \frac{25{,}05 - 25{,}01}{0{,}012} \approx 3{,}33$$
+
+donc $1 - \Phi(3{,}33) \approx 0{,}000429$, soit 429 ppm. La limite basse est à $z = -5$ : $\Phi(-5) \approx 3 \times 10^{-7}$, soit 0,3 ppm.
+
+**Étape 2.** Pour $\mu = 25{,}00$ : les deux limites sont à $z = \pm 4{,}17$ et, par symétrie :
+
+$$2\,(1 - \Phi(4{,}17)) \approx 0{,}000031$$
+
+soit 31 ppm.
+
+**Conclusion.** Réglée sur 25,01 mm, la machine donne environ 429 ppm au-dessus et 0,3 ppm en dessous ; recentrée, 31 ppm en tout, environ 14 fois moins.
+
+:::
+
+```python run
+from statistics import NormalDist
+haut = 1 - NormalDist(25.01, 0.012).cdf(25.05)
+centre = 2 * (1 - NormalDist(25.00, 0.012).cdf(25.05))
+print(f"décentrée : {haut * 1e6:.0f} ppm au-dessus ; recentrée : {centre * 1e6:.0f} ppm ; rapport {haut / centre:.1f}")
 ```
 
 ![Zoom sur la queue haute de 25,045 à 25,07 mm, densité de 0 à 0,6 : réglée sur 25,01, hauteur 0,129 en 25,05 et aire rouge de 429 ppm ; recentrée, hauteur 0,006 et 31 ppm](img/msp-graphe-ex2.svg)
@@ -257,6 +318,37 @@ lo, hi = 39.97 + 4 * s, 40.03 - 4 * s
 print(f"Cp = {0.06 / (6 * s):.2f}, zone de réglage [{lo:.2f} ; {hi:.2f}]")
 for depart in (40.00, lo):
     print(f"départ {depart:.2f} : changer l'outil après {(hi - depart) / deriv:.0f} pièces")
+```
+
+::: demonstration
+
+**Données.** Tolérance $40 \pm 0{,}03$ mm ; $\sigma = 0{,}005$ mm ; dérive de 0,002 mm pour 100 pièces ; exigence $C_{pk} \geq \frac{4}{3}$.
+
+**On cherche.** $C_p$, la zone de réglage, et le nombre de pièces avant changement d'outil.
+
+**Étape 1.** Capabilité potentielle :
+
+$$C_p = \frac{IT}{6\sigma} = \frac{0{,}06}{0{,}03} = 2$$
+
+**Étape 2.** $C_{pk} = \min\left(\frac{T_s - \mu}{3\sigma}, \frac{\mu - T_i}{3\sigma}\right) \geq \frac{4}{3}$ équivaut à une distance d'au moins $4\sigma = 0{,}020$ mm à chaque limite, donc $39{,}99 \leq \mu \leq 40{,}01$.
+
+**Étape 3.** La dérive vaut 0,00002 mm par pièce. Depuis 40,00 :
+
+$$\frac{40{,}01 - 40{,}00}{0{,}00002} = 500 \text{ pièces}$$
+
+Depuis 39,99 :
+
+$$\frac{40{,}01 - 39{,}99}{0{,}00002} = 1000 \text{ pièces}$$
+
+**Conclusion.** $C_p = 2$ ; le réglage doit rester entre 39,99 et 40,01 mm ; réglé à 39,99 mm, l'outil tient 1000 pièces au lieu de 500.
+
+:::
+
+```python run
+s, derive = 0.005, 0.002 / 100
+bas, haut = 39.97 + 4 * s, 40.03 - 4 * s
+print(f"Cp = {0.06 / (6 * s):.2f} ; zone [{bas:.2f} ; {haut:.2f}]")
+print("pièces depuis 40,00 :", round((haut - 40.00) / derive), " depuis 39,99 :", round((haut - bas) / derive))
 ```
 
 ![1. Réglage μ en fonction du nombre de pièces : départ à 39,99 (bleu) jusqu'à 40,01 en 1000 pièces, bande μ ± 3σ des pièces bleue, zone verte de 39,99 à 40,01, tolérance 39,97 à 40,03 ; départ à 40,00 en gris pointillé, 40,01 dès 500 pièces. 2. Cpk : de 1,33 à 2 (500 pièces) puis 1,33 à 1000 pièces ; départ 40,00 : de 2 à 1,33 en 500 pièces](img/msp-graphe-ex3.svg)
