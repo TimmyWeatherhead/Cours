@@ -105,7 +105,7 @@
   <line x1="586.7" y1="423.0" x2="586.7" y2="449.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
   <circle cx="353.3" cy="435.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
   <circle cx="703.3" cy="435.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>
-  <text x="353.3" y="421.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">2</text>
+  <text x="343.3" y="421.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="end">2</text>
   <text x="703.3" y="421.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">5</text>
   <text x="120.0" y="503.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">C5 maintenance préventive (h par semaine), F2</text>
   <rect x="470.0" y="519" width="175.0" height="20" fill="#059669" opacity="0.12"/>

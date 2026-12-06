@@ -9,7 +9,7 @@ resume: Le cahier des charges fonctionnel rassemble le besoin, les fonctions de 
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) et européenne (EN) NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel** · **Vient de** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) · **Sert à** : [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), fil 2 (analyse technique de la solution choisie)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » et niveau 3 « Déterminer le besoin d'un client dans un cas industriel » ; apprentissage critique « Structurer un cahier des charges contractuel d'un système complexe en autonomie » ; référentiel du métier : NF EN 16271 et NF EN 12973
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » et niveau 3 « Déterminer le besoin d'un client dans un cas industriel » ; composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » ; référentiel du métier : NF EN 16271 et NF EN 12973
 
 # Ce que la méthode représente
 
@@ -107,7 +107,8 @@ Le cœur de la partie 2 est un tableau. Une ligne par critère, et pour chaque c
 
 | Fonction | Critère | Niveau | Limite | Flexibilité |
 |---|---|---|---|---|
-| FP1 (fonction principale) : constituer des palettes européennes (EUR) | cadence au nouveau format | au moins 24 palettes/h | 24 palettes/h | F0 |
+| FP1 (fonction principale) : constituer des palettes européennes (EUR) | cadence au format actuel | au moins 30 palettes/h | 30 palettes/h | F0 |
+| FP1 | cadence au nouveau format | au moins 24 palettes/h | 24 palettes/h | F0 |
 | FP1 | hauteur de palette chargée | au plus 1 144 mm | 1 144 mm | F0 |
 | FP1 | disponibilité sur 10 jours | au moins 95 % | 93 % | F1 |
 | FC5 (fonction contrainte) : résister à l'ambiance | température de fonctionnement | de 5 à 30 °C | mêmes valeurs | F0 |
@@ -222,13 +223,26 @@ Le responsable des méthodes rédige la partie 2 du CdCF du moyen de palettisati
 
 **Étape 1 — Rappeler les deux formats.** Aujourd'hui : carton de 12 kg, 400 × 300 × 200 mm, 20 cartons/min, palettes de 5 couches de 8 cartons. Dans deux ans : carton de 8 kg, 400 × 240 × 160 mm, 24 cartons/min, 6 couches de 10 cartons.
 
-**Étape 2 — Chiffrer la cadence.** Le niveau de cadence de cartons est le plus grand des deux, 24 cartons/min. La cadence de palettes vaut $c_p = c_c \times 60 / n_c$ pour chaque format :
+**Étape 2 — Chiffrer la cadence.** On note $c_c$ la cadence des cartons, en cartons par minute, et $n_c$ le nombre de cartons par palette. L'indice 1 désigne le format actuel, l'indice 2 le nouveau. Une heure compte 60 minutes, donc la cadence de palettes $c_p$, en palettes par heure, vaut :
 
-$$c_{p,1} = \frac{20 \times 60}{40} = 30 \qquad c_{p,2} = \frac{24 \times 60}{60} = 24$$
+$$c_p = \frac{60 \times c_c}{n_c}$$
 
-Le niveau retenu est 30 palettes par heure, celui du format actuel.
+:::: calcul Cadence de palettes des deux formats
+- [3] Format actuel : $n_c = 5 \times 8 = 40$ cartons par palette, pour $c_c = 20$ cartons/min.
+- [4] En une heure, la ligne sort $60 \times 20 = 1\,200$ cartons, et $1\,200 / 40 = 30$.
+- [2] Format actuel :
 
-**Étape 3 — Chiffrer la masse et la hauteur des palettes.** La palette vide pèse environ 25 kg et mesure 144 mm de haut. La masse chargée vaut $m = n_c \times m_c + 25$ :
+  $$c_{p,1} = \frac{60 \times 20}{40} = 30$$
+
+- [3] Nouveau format : $n_c = 6 \times 10 = 60$ cartons par palette, pour $c_c = 24$ cartons/min.
+- [4] En une heure, la ligne sort $60 \times 24 = 1\,440$ cartons, et $1\,440 / 60 = 24$.
+- [1] Résultat : $c_{p,1} = 30$ palettes/h et $c_{p,2} = 24$ palettes/h.
+
+::::
+
+Le CdCF garde donc deux niveaux F0, un par format : au moins 30 palettes/h aujourd'hui, au moins 24 palettes/h dans deux ans. Un seul chiffre ne suffit pas, car le format le plus rapide en cartons n'est pas le plus rapide en palettes.
+
+**Étape 3 — Chiffrer la masse et la hauteur des palettes.** La palette vide pèse environ 25 kg et mesure 144 mm de haut. Avec $m_c$ la masse d'un carton, en kg, la masse chargée vaut $m = n_c \times m_c + 25$ :
 
 $$m_1 = 40 \times 12 + 25 = 505 \qquad m_2 = 60 \times 8 + 25 = 505$$
 
@@ -241,9 +255,9 @@ $$h_1 = 5 \times 200 + 144 = 1\,144 \qquad h_2 = 6 \times 160 + 144 = 1\,104$$
 - **Données.** Format 1 : 40 cartons de 12 kg, 5 couches de 200 mm. Format 2 : 60 cartons de 8 kg, 6 couches de 160 mm. Palette de 25 kg et 144 mm.
 - **Méthode.** On calcule chaque grandeur pour les deux formats, puis on garde le cas le plus exigeant : $m = \max(m_1\,;\,m_2)$ et $h = \max(h_1\,;\,h_2)$.
 - **Résultat.** $m = 505$ kg pour les deux formats et $h = h_1 = 1\,144$ mm.
-- **Interprétation.** Le CdCF demande des palettes de 505 kg au plus et de 1 144 mm de haut au plus : toute offre doit tenir ces deux niveaux.
+- **Interprétation.** Toute offre doit porter des palettes chargées de 505 kg et empiler jusqu'à 1 144 mm, sans dépasser cette hauteur.
 
-**Étape 4 — Remplir le tableau.** La hauteur figure déjà au tableau de la règle 2 : au plus 1 144 mm, F0. Le responsable ajoute la ligne « masse de la palette chargée, au plus 505 kg, F0 ».
+**Étape 4 — Remplir le tableau.** Les deux cadences et la hauteur figurent déjà au tableau de la règle 2. Le responsable ajoute la ligne « masse de palette chargée acceptée au poste, au moins 505 kg, F0 ».
 
 **Étape 5 — Placer les essais.** La cadence, la masse, la hauteur et le changement de format seront mesurés en usine (FAT). L'ambiance, le raccordement aux énergies et la disponibilité le seront sur site (SAT).
 
@@ -266,8 +280,9 @@ for name, f in FORMATS.items():
     results[name] = (pallets_per_hour, mass, height)
     print(f"Format {name} : {pallets_per_hour:.0f} palettes/h, {mass} kg, {height} mm")
 
-print(f"Niveau de cadence : {max(r[0] for r in results.values()):.0f} palettes/h")
-print(f"Masse maximale : {max(r[1] for r in results.values())} kg")
+for name, r in results.items():
+    print(f"Niveau F0 de cadence, format {name} : au moins {r[0]:.0f} palettes/h")
+print(f"Charge à porter : {max(r[1] for r in results.values())} kg")
 print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
 ```
 
@@ -275,7 +290,7 @@ print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
 
 > **Piège classique** : glisser une solution dans le CdCF. « Pince à ventouses, six axes » transforme le document en spécification technique.
 >
-> Le palettiseur à couches ne peut plus répondre, et le demandeur porte seul le risque d'une solution mal choisie.
+> Le palettiseur à couches ne peut plus répondre, et le demandeur porte seul le [risque](../../management-de-projet/fil-4-pilotage/risques.md) d'une solution mal choisie.
 >
 > Moyen de détection : relire chaque ligne en remplaçant le produit par « une personne » ; si la phrase n'a plus de sens, elle décrit une solution.
 
@@ -285,7 +300,7 @@ print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
 >
 > Moyen de détection : pour chaque critère, nommer l'essai, l'instrument et le seuil ; calculer $\tau = n_e / n$ et viser 100 %.
 
-> **Piège n°3** : classer les offres par la valeur avant d'appliquer les critères F0. Le manipulateur assisté de l'exercice 3, noté sans tenir compte du F0, obtiendrait $S = 0{,}65$ pour 0,102 M€, soit $V \approx 6{,}37$ par M€.
+> **Piège n°3** : classer les offres par la valeur avant d'appliquer les critères F0. Le manipulateur assisté de l'exercice 3, noté 0 sur la cadence au lieu d'être éliminé, obtiendrait $S = 0{,}65$ pour 0,102 M€, soit $V \approx 6{,}37$ par M€.
 >
 > C'est plus du double des autres offres. Mais il plafonne à 18 palettes/h au nouveau format, sous le niveau F0 de 24 : il ne satisfait pas le besoin, quel que soit son prix.
 >
@@ -342,7 +357,17 @@ $$n_e = 10 - 3 = 7$$
 
 $$\tau = \frac{7}{10} = 0{,}70$$
 
-**Étape 4, après correction.** Les critères 5 et 7 deviennent mesurables et reçoivent un essai, comme le critère 9. Ainsi $n_e = 10$ et $\tau = 1$. Les essais en usine sont 1, 2, 3, 4 et 7, ceux sur site 5, 6, 8, 9 et 10.
+**Étape 4, après correction.** Les critères 5 et 7 deviennent mesurables et reçoivent un essai, comme le critère 9.
+
+:::: calcul Taux de couverture et répartition après correction
+- [3] Les trois critères sans essai en reçoivent un : $n_e = 7 + 3 = 10$.
+- [4] On applique la définition : $\tau = \dfrac{n_e}{n} = \dfrac{10}{10}$.
+- [3] Essais en usine : critères 1, 2, 3, 4 et 7, soit $n_{\text{usine}} = 5$.
+- [3] Essais sur site : critères 5, 6, 8, 9 et 10, soit $n_{\text{site}} = 5$.
+- [4] Contrôle : chaque critère a un seul lieu d'essai, donc $n_{\text{usine}} + n_{\text{site}} = 5 + 5 = 10 = n$.
+- [1] Résultat : $\tau = 1$, soit 100 %, avec 5 essais en usine et 5 essais sur site.
+
+::::
 
 **Conclusion.** Le projet a un taux de couverture de 70 % ; corrigé, il atteint 100 %, avec 5 essais en usine et 5 essais sur site.
 
@@ -406,9 +431,22 @@ $$V_X = \frac{0{,}72}{0{,}180} = 4{,}00 \qquad V_Y = \frac{0{,}80}{0{,}240} \app
 
 Or $4{,}00 > 3{,}33$, donc l'offre X a la meilleure valeur.
 
-**Étape 4, le coût d'égalité.** On cherche $C_Y^{*}$ tel que $S_Y / C_Y^{*} = V_X$. Comme $C_Y^{*} > 0$, on multiplie les deux membres par $C_Y^{*}$, puis on divise par $V_X$ :
+**Étape 4, le coût d'égalité.** On cherche le coût global $C_Y^{*}$ qui donnerait à Y la valeur de X.
 
-$$C_Y^{*} = \frac{S_Y}{V_X} = \frac{0{,}80}{4{,}00} = 0{,}200$$
+:::: calcul Coût global qui donnerait à Y la valeur de X
+- [2] On écrit l'égalité des valeurs :
+
+  $$\frac{S_Y}{C_Y^{*}} = V_X$$
+
+- [4] Un coût global est strictement positif : $C_Y^{*} > 0$, et $V_X > 0$.
+- [3] On multiplie les deux membres par $C_Y^{*}$ : $S_Y = V_X \times C_Y^{*}$.
+- [3] On divise les deux membres par $V_X$, qui n'est pas nul : $C_Y^{*} = \dfrac{S_Y}{V_X}$.
+- [4] Application numérique : $\dfrac{0{,}80}{4{,}00} = 0{,}200$.
+- [1] Résultat :
+
+  $$C_Y^{*} = 0{,}200$$
+
+::::
 
 La baisse nécessaire vaut donc $0{,}240 - 0{,}200 = 0{,}040$ M€, soit 40 k€.
 

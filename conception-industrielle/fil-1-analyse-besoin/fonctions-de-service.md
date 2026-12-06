@@ -7,7 +7,7 @@ ordre: 3
 resume: Chaque relation du diagramme pieuvre devient une fonction de service, écrite avec un verbe à l'infinitif et sans aucune solution. On distingue les fonctions principales des fonctions contraintes, on les repère par des codes, puis le tri croisé les compare deux à deux pour leur donner un poids et repérer celles qui méritent le plus d'attention.
 ---
 
-> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md) · **Sert à** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md)
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN) : NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md) · **Sert à** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
 
@@ -30,7 +30,7 @@ Puis on range ces phrases de la plus importante à la moins importante.
 
 ## La fonction de service : une action attendue, exprimée en finalité
 
-Une **fonction de service** est une action attendue du produit pour répondre au besoin d'un utilisateur. Elle s'exprime seulement en termes de finalité : elle dit le résultat à obtenir, jamais le moyen technique.
+Une **fonction de service** est une action attendue du produit pour répondre à un élément du besoin d'un utilisateur. C'est le sens que lui donne le vocabulaire normalisé du management par la valeur (NF EN 1325). Elle s'exprime seulement en termes de finalité : elle dit le résultat à obtenir, jamais le moyen technique.
 
 - **Elle est vue de l'extérieur.** On la constate sans ouvrir la machine : les palettes sortent, l'opérateur conduit le poste, le sol supporte la charge.
 - **Elle relie le produit à son milieu extérieur.** Chaque complément de la phrase est un élément du diagramme pieuvre.
@@ -148,7 +148,7 @@ Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparais
 - **Données.** $n = 4$ fonctions dans l'exemple travaillé, $n = 13$ pour la liste complète du moyen de palettisation.
 - **Méthode.** On applique la formule : $C = \dfrac{4 \times 3}{2}$ puis $C = \dfrac{13 \times 12}{2}$.
 - **Résultat.** $C = 6$ comparaisons pour 4 fonctions, et $C = 78$ comparaisons pour 13 fonctions.
-- **Interprétation.** Le nombre de comparaisons croît comme le carré de $n$ : au-delà d'une dizaine de fonctions, on trie d'abord les plus discutées.
+- **Interprétation.** Le nombre de comparaisons croît à peu près comme $n^2 / 2$ : au-delà d'une dizaine de fonctions, on trie d'abord les plus discutées.
 
 ![Tri croisé de quatre fonctions du moyen de palettisation : six comparaisons ; FP1 et FC6 totalisent 3 points chacune, FC8 2 points et FC5 0 point, sur une somme de 8, soit des poids de 37,5 %, 37,5 %, 25 % et 0 %](img/fs-tri-croise-principe.svg)
 
@@ -223,7 +223,7 @@ La biscuiterie réunit son groupe de travail : le responsable des méthodes, un 
 | Paire | Gagnante | Note | Argument du groupe |
 |---|---|---|---|
 | FP1 et FC5 | FP1 | 2 | sans palettes, la ligne s'arrête |
-| FP1 et FC6 | égalité | 0 | la sécurité ne se négocie pas face au service rendu |
+| FP1 et FC6 | égalité | 0 | le groupe refuse de placer la production avant la sécurité, ou l'inverse |
 | FP1 et FC8 | FP1 | 1 | le futur carton n'arrive que dans deux ans |
 | FC5 et FC6 | FC6 | 2 | un accident pèse plus qu'une usure prématurée |
 | FC5 et FC8 | FC8 | 2 | changer de machine dans deux ans ruinerait l'investissement |
@@ -232,6 +232,23 @@ La biscuiterie réunit son groupe de travail : le responsable des méthodes, un 
 **Étape 4 — Additionner et calculer les poids.** On obtient $N_{FP1} = 2 + 1 = 3$, $N_{FC5} = 0$, $N_{FC6} = 2 + 1 = 3$ et $N_{FC8} = 2$. La somme des totaux vaut :
 
 $$S = 3 + 0 + 3 + 2 = 8$$
+
+Le calcul des quatre poids se détaille ainsi :
+
+:::: calcul Poids des quatre fonctions de l'exemple
+- [3] La règle 5 donne le poids de la fonction $i$ :
+
+  $$w_i = \frac{N_i}{S} \times 100 = N_i \times \frac{100}{8}$$
+
+- [4] Or $\dfrac{100}{8} = 12{,}5$ exactement : chaque poids vaut 12,5 fois le total, sans arrondi.
+- [3] Pour FP1 et FC6, avec un total de 3 : $w = 3 \times 12{,}5 = 37{,}5$.
+- [3] Pour FC8, avec un total de 2 : $w_{FC8} = 2 \times 12{,}5 = 25$.
+- [4] Pour FC5, le total est nul, donc $w_{FC5} = 0 \times 12{,}5 = 0$.
+- [1] Résultat, en pourcentage :
+
+  $$w_{FP1} = w_{FC6} = 37{,}5 \quad w_{FC8} = 25 \quad w_{FC5} = 0$$
+
+::::
 
 **Ce que cela représente.**
 
@@ -260,10 +277,10 @@ for winner, mark in COMPARISONS.values():
     if winner is not None:
         totals[winner] += mark
 total_sum = sum(totals.values())
+weights = {name: totals[name] / total_sum * 100 for name in FUNCTIONS}
 for name in FUNCTIONS:
-    weight = totals[name] / total_sum * 100
-    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {weight:.1f} %".replace(".", ","))
-print(f"Somme des totaux : {total_sum}, somme des poids : {sum(totals.values()) / total_sum * 100:g} %")
+    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {weights[name]:g} %".replace(".", ","))
+print(f"Somme des totaux : {total_sum}, somme des poids : {sum(weights.values()):g} %")
 ```
 
 # Pièges classiques
@@ -307,7 +324,7 @@ Un stagiaire propose cinq fonctions pour le moyen de palettisation.
 **Solution.**
 
 - **a.** Elle contient une solution, la pince à ventouses. Écriture correcte : FP1, « Constituer des palettes EUR à partir des cartons de la ligne 3 ».
-- **b.** Elle contient une négation et décrit une performance. La disponibilité deviendra un critère de FP1 au cours suivant.
+- **b.** Elle contient une négation et décrit une performance, pas une action. On ne la réécrit pas en fonction : la disponibilité deviendra un critère de FP1 au cours suivant.
 - **c.** Elle contient trois fonctions. On écrit FC4, « Utiliser l'énergie électrique 400 V triphasé », FC10, « Utiliser l'air comprimé à 6 bar », et FC5, « Résister à l'ambiance de l'atelier ».
 - **d.** Le sujet est écrit et nomme une solution, le robot. Écriture correcte : FC6, « Protéger les personnes présentes autour du poste ».
 - **e.** Elle n'a pas de verbe. Écriture correcte : FP1.
@@ -342,9 +359,9 @@ Pour $n = 13$ fonctions, il faut $C = \dfrac{13 \times 12}{2} = 78$ comparaisons
 
 **Étape 2, la durée.** Chaque comparaison dure 2 minutes, donc :
 
-$$D = 78 \times 2 = 156$$
+$$D = 78 \times 2 = 156 \text{ min}$$
 
-**Étape 3, la conversion.** Or $156 = 2 \times 60 + 36$, donc la réunion dure 2 h 36 min.
+**Étape 3, la conversion.** Une heure compte 60 minutes, et $156 = 2 \times 60 + 36$, donc la réunion dure 2 h 36 min.
 
 **Conclusion.** Le tri croisé des treize fonctions demande 78 comparaisons, soit 156 minutes de réunion, ou 2 h 36 min.
 
@@ -362,7 +379,7 @@ print(f"Durée de la réunion : {duration} min, soit {duration // 60} h {duratio
 
 ## Exercice 2 — Tri croisé d'un moyen de vissage
 
-On reprend le moyen de vissage des carters du premier cours du fil. Le groupe retient quatre fonctions.
+On reprend le moyen de vissage des carters du [premier cours du fil](besoin-bete-a-cornes.md). Le groupe retient quatre fonctions.
 
 - **FP1.** Assembler les carters avec leurs vis serrées au couple.
 - **FC1.** Soulager le poignet de l'opérateur.
@@ -462,7 +479,7 @@ for winner, mark in COMPARISONS.values():
 total_sum = sum(totals.values())
 rounded = {name: round(totals[name] / total_sum * 100, 1) for name in FUNCTIONS}
 for name in FUNCTIONS:
-    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {rounded[name]:.1f} %".replace(".", ","))
+    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {rounded[name]:g} %".replace(".", ","))
 print(f"S = {total_sum}, somme des poids arrondis : {sum(rounded.values()):.1f} %".replace(".", ","))
 ```
 
@@ -511,7 +528,7 @@ Les totaux valent $N_{FP1} = 7$, $N_{FC1} = 2$, $N_{FC2} = 1$, $N_{FC5} = 0$, $N
 - **Accolade verte.** FP1, FC6 et FC8 réunissent $35 + 35 + 15 = 85$ % du poids.
 - **Interprétation.** Trois fonctions sur six portent 85 % du poids : l'effort de spécification va d'abord vers elles.
 
-Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de flexibilité et des essais de réception dédiés. FC8 rappelle l'évolution du besoin vue au premier cours : le futur carton de 8 kg doit être exigé dès l'achat. FC1, FC2 et FC5 restent au cahier des charges, avec des niveaux courants.
+Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de flexibilité et des essais de réception dédiés. FC8 rappelle l'évolution du besoin vue au [premier cours](besoin-bete-a-cornes.md) : le futur carton de 8 kg doit être exigé dès l'achat. FC1, FC2 et FC5 restent au cahier des charges, avec des niveaux courants.
 
 ::: demonstration
 

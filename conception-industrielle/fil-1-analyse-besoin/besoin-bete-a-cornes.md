@@ -7,7 +7,7 @@ ordre: 1
 resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfaire. La bête à cornes pose trois questions au produit (à qui rend-il service, sur quoi agit-il, dans quel but), puis la validation vérifie que ce besoin a une cause, un but et assez de stabilité pour justifier l'investissement.
 ---
 
-> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises reprenant des normes européennes (NF EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 16271 (expression fonctionnelle du besoin)** · **Point de départ du fil** · **Sert à** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md)
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 16271 (expression fonctionnelle du besoin)** · **Point de départ du fil** · **Sert à** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
 
@@ -20,6 +20,8 @@ Une biscuiterie conditionne ses biscuits en cartons de 12 kg. En bout de ligne 3
 Cette phrase contient déjà une solution, le robot. Or d'autres réponses existent : un palettiseur à couches, un manipulateur assisté, un changement de format de carton. Si l'on part du robot, on ne les compare jamais. On risque aussi d'oublier ce qui compte vraiment pour l'atelier : la cadence, la stabilité des palettes, la sécurité.
 
 L'**analyse fonctionnelle du besoin** répond à ce piège. Elle décrit ce que le produit doit faire pour son utilisateur, sans dire comment il le fera. Le comment viendra plus tard, avec l'[analyse technique](#le-lien-dans-le-fil-rouge), une fois la solution choisie.
+
+C'est le premier attendu de la compétence « Spécifier » du BUT. Au niveau 1, le programme vous demande de « formuler l'ensemble des attentes du client ». Ce cours vous en donne le premier outil.
 
 ::: facile
 Une usine veut une machine pour poser des cartons sur des palettes.
@@ -131,7 +133,9 @@ $$m_h = c_c \times 60 \times m_c$$
 
 ## Règle 4 — Valider le besoin : quatre questions avant d'investir
 
-Un besoin énoncé n'est pas encore un besoin validé. La validation vérifie qu'il est réel et qu'il durera assez longtemps pour amortir l'investissement. La méthode APTE pose quatre questions.
+Un besoin énoncé n'est pas encore un besoin validé. La validation vérifie qu'il est réel et qu'il durera assez longtemps pour amortir l'investissement. La **durée d'amortissement** est le nombre d'années sur lesquelles l'entreprise répartit le prix de la machine.
+
+La méthode APTE pose quatre questions.
 
 - **Pourquoi le besoin existe-t-il ?** On cherche sa cause.
 - **Dans quel but ?** On vérifie que le but de la bête à cornes est bien celui de l'utilisateur.
@@ -154,15 +158,16 @@ On note $p$ la probabilité que le besoin disparaisse pendant une année. On sup
 
 $$P_n = (1 - p)^n$$
 
-C'est un produit de $n$ probabilités égales à $1 - p$, comme dans une répétition d'épreuves indépendantes. On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise.
+C'est un produit de $n$ probabilités égales à $1 - p$, comme dans une répétition d'épreuves indépendantes. On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise. La disparition du besoin est un risque du projet, au sens du cours [Risques](../../management-de-projet/fil-4-pilotage/risques.md).
 
 ![Probabilité que le besoin existe encore après n années, (1 − p) puissance n, pour p = 4 % par an (courbe bleue, 0,75 à 7 ans) et p = 15 % par an (courbe orange, 0,32 à 7 ans) ; le seuil de 0,70 et l'horizon d'amortissement de 7 ans sont tracés](img/af-stabilite.svg)
 
 **Sur le graphe.**
 
 - **Courbe bleue.** Pour $p = 0{,}04$, on lit $P_7 = 0{,}96^7 \approx 0{,}75$ : la courbe reste au-dessus du seuil jusqu'à environ 8,7 ans.
-- **Courbe orange.** Pour $p = 0{,}15$, on lit $P_7 = 0{,}85^7 \approx 0{,}32$ : la courbe passe sous le seuil avant 3 ans.
+- **Courbe orange.** Pour $p = 0{,}15$, on lit $P_7 = 0{,}85^7 \approx 0{,}32$ : la courbe passe sous le seuil vers 2,2 ans.
 - **Droite verte.** Le seuil de décision de la biscuiterie, 0,70.
+- **Droite violette.** L'horizon d'amortissement, $n = 7$ ans, où l'on lit les deux valeurs de $P_7$.
 - **Interprétation.** Avec 4 % par an, le besoin est validé sur les 7 ans d'amortissement ; avec 15 % par an, il faudrait une solution plus légère, ou louer le matériel.
 
 ## Tableau des symboles et termes
@@ -217,7 +222,7 @@ $$P_7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
 
 - **Données.** $p = 0{,}04$ par an, $n = 7$ ans, seuil de décision $0{,}70$.
 - **Méthode.** On élève $1 - p$ à la puissance $n$ : $P_7 = 0{,}96^7$.
-- **Résultat.** $P_7 \approx 0{,}75$, supérieur au seuil $0{,}70$.
+- **Résultat.** $P_7 \approx 0{,}75 > 0{,}70$ : le seuil est dépassé.
 - **Interprétation.** Le besoin est validé : on peut passer à l'étude du milieu extérieur.
 
 Le calcul se vérifie en quelques lignes :
@@ -253,7 +258,7 @@ print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 >
 > Une bête à cornes écrite pour l'acheteur parle de prix ; celle de l'utilisateur parle de cadence, de réglages et de sécurité.
 >
-> Moyen de détection : demander « qui travaillera chaque jour avec le produit ? » et mettre cette réponse dans la corne de gauche.
+> Moyen de détection : demander « qui travaillera chaque jour avec le produit ? » et mettre cette réponse dans la corne de gauche. Le cours [Parties prenantes](../../management-de-projet/fil-1-predictif/parties-prenantes.md) aide à distinguer ces acteurs.
 
 > **Piège n°3** : valider le besoin sans regarder sa durée. Une analyse qui s'arrête à « pourquoi » et « dans quel but » oublie que le besoin peut disparaître avant la fin de l'amortissement.
 >
@@ -297,9 +302,9 @@ $$N = n_{\text{carters}} \times n_{\text{vis}}$$
 
 $$N = 90 \times 4 = 360$$
 
-**Étape 3, par minute.** Une heure compte 60 minutes, donc on divise par 60 :
+**Étape 3, par minute.** Une heure compte 60 minutes, donc on divise $N$ par 60 :
 
-$$\frac{360}{60} = 6$$
+$$N_{\text{min}} = \frac{N}{60} = \frac{360}{60} = 6$$
 
 **Conclusion.** Le moyen de vissage devra réaliser 360 vissages par heure, soit 6 vissages par minute.
 
@@ -316,7 +321,7 @@ print(f"Vissages par minute : {screwings_per_hour / 60:.0f}")
 
 ## Exercice 2 — Valider un besoin qui peut disparaître
 
-Une fonderie veut acheter un moyen d'ébavurage de carters en aluminium, amorti sur 6 ans. Son client prévoit peut-être de passer à des carters injectés sans bavure. Le bureau des méthodes estime la probabilité de ce changement à 10 % par an. Le seuil de décision de l'entreprise est 0,60.
+Une fonderie veut acheter un moyen d'ébavurage de carters en aluminium, amorti sur 6 ans. Son client envisage de passer à des carters injectés, livrés sans bavure. Le bureau des méthodes estime ce risque à 10 % par an. Seuil de décision : 0,60.
 
 1. Calculez la probabilité que le besoin existe encore à la fin de l'amortissement.
 2. Le besoin est-il validé ?
@@ -354,19 +359,23 @@ $$P_6 = 0{,}9^6 \approx 0{,}531$$
   $$(1 - p)^6 \geq 0{,}60$$
 
 - [4] Les deux membres sont positifs, car $0 \leq p \leq 1$.
+- [4] La racine sixième $0{,}60^{1/6}$ est le nombre positif dont la puissance sixième vaut $0{,}60$ ; on le tape « 0,6 ^ (1 / 6) ».
 - [3] La fonction racine sixième $x \mapsto x^{1/6}$ est croissante sur $[0\,;\,+\infty[$ : on l'applique aux deux membres sans changer le sens de l'inégalité.
 
   $$1 - p \geq 0{,}60^{1/6}$$
 
-- [3] La calculatrice donne $0{,}60^{1/6} \approx 0{,}918$.
 - [4] On retranche 1 aux deux membres :
 
-  $$-p \geq 0{,}918 - 1 = -0{,}082$$
+  $$-p \geq 0{,}60^{1/6} - 1$$
 
 - [4] On multiplie les deux membres par $-1$, qui est négatif : le sens de l'inégalité change.
+
+  $$p \leq 1 - 0{,}60^{1/6}$$
+
+- [3] La calculatrice donne $0{,}60^{1/6} \approx 0{,}9184$, donc $1 - 0{,}60^{1/6} \approx 0{,}0816$.
 - [1] Résultat :
 
-  $$p \leq 0{,}082$$
+  $$p \leq 1 - 0{,}60^{1/6} \approx 0{,}082$$
 
 ::::
 
@@ -426,11 +435,25 @@ $$\frac{11\,520}{2} = 5\,760$$
 
 **Étape 4, la cause.** Or 5 760 kg par heure et par opérateur reste une charge très lourde, donc la cause du besoin demeure.
 
-**Étape 5, la stabilité.** $p$ et $n$ ne changent pas, donc :
+**Étape 5, la stabilité.** $p$ et $n$ ne changent pas : on reprend la formule de la règle 5 avec $p = 0{,}04$ et $n = 7$.
 
-$$P_7 = 0{,}96^7 \approx 0{,}751$$
+:::: calcul Probabilité que le besoin existe encore après 7 ans
+- [2] On part de la formule de la règle 5 :
 
-Ainsi $P_7 \geq 0{,}70$.
+  $$P_7 = (1 - p)^7$$
+
+- [3] On calcule d'abord la base : $1 - p = 1 - 0{,}04 = 0{,}96$.
+- [4] On élève au carré : $0{,}96^2 = 0{,}9216$.
+- [4] On élève encore au carré : $0{,}96^4 = 0{,}9216^2 \approx 0{,}8493$.
+- [4] Comme $7 = 4 + 2 + 1$, on écrit $0{,}96^7 = 0{,}96^4 \times 0{,}96^2 \times 0{,}96$.
+- [3] Application numérique : $0{,}8493 \times 0{,}9216 \times 0{,}96 \approx 0{,}7514$.
+- [1] Résultat :
+
+  $$P_7 \approx 0{,}751$$
+
+::::
+
+Or $0{,}751 \geq 0{,}70$ : le seuil est atteint.
 
 **Conclusion.** Après le changement, il faut 24 palettes par heure et le poste manutentionnerait 11 520 kg/h ; le besoin reste validé, avec deux formats de carton à accepter.
 
