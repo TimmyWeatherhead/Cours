@@ -19,6 +19,14 @@ Une calculatrice, un automate ou une commande numérique ne savent faire que des
 
 Toute la question est de choisir les bons nombres. La formule de Taylor les donne, et elle dit en plus **de combien on se trompe**.
 
+::: facile
+Une calculatrice sait faire 4 opérations : $+$, $-$, $\times$ et $\div$.
+Elle calcule pourtant $\sin 35°$.
+Elle remplace la fonction par un **polynôme**.
+Un polynôme utilise seulement ces 4 opérations.
+La **formule de Taylor** donne ce polynôme.
+:::
+
 ## Copier une fonction en un point, dérivée par dérivée
 
 Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : une droite qui a, au point $a$, la même valeur et la même pente que la courbe. C'est un polynôme de degré 1.
@@ -34,6 +42,13 @@ Le dessin montre $e^x$ et ses copies successives en 0 : $P_0 = 1$ ne recopie que
 
 ![eˣ et ses polynômes de Taylor en 0 : P₀ = 1 (même valeur), P₁ = 1 + x (même pente), P₂ = 1 + x + x²/2 (même courbure), P₃ = P₂ + x³/6 ; chaque ordre colle plus loin à la courbe](img/tay-copie.svg)
 
+::: facile
+La tangente a la même valeur et la même pente que la courbe.
+Une parabole peut aussi avoir la même **courbure**.
+On peut copier encore plus de dérivées.
+Plus on copie de dérivées, plus le polynôme suit la courbe loin.
+:::
+
 ## Pourquoi des factorielles ?
 
 Prenons le terme $\dfrac{x^3}{6}$ de $P_3$. Si on le dérive trois fois, on obtient
@@ -41,6 +56,14 @@ Prenons le terme $\dfrac{x^3}{6}$ de $P_3$. Si on le dérive trois fois, on obti
 $$\frac{x^3}{6} \;\to\; \frac{3x^2}{6} \;\to\; \frac{6x}{6} \;\to\; \frac{6}{6} = 1$$
 
 Dériver $x^n$ $n$ fois fait sortir $n \times (n-1) \times \dots \times 1 = n!$ (« factorielle $n$ »). Diviser par $n!$ annule exactement ce facteur : le terme $\dfrac{f^{(n)}(a)}{n!}\,(x-a)^n$ a pour dérivée $n$-ième en $a$ la valeur $f^{(n)}(a)$, celle de la fonction. **La factorielle est là pour que chaque terme recopie une dérivée, et une seule.**
+
+::: facile
+La **factorielle** de 3 s'écrit $3!$.
+Elle vaut $3 \times 2 \times 1 = 6$.
+On dérive 3 fois $x^3$ : on obtient 6.
+On divise donc par 6 pour retrouver 1.
+Les factorielles servent à copier chaque dérivée juste.
+:::
 
 ## Le reste : l'erreur qu'on commet
 
@@ -60,6 +83,13 @@ flowchart TB
 ```
 
 > **À retenir** : le polynôme de Taylor d'ordre $n$ en $a$ a les mêmes $n$ premières dérivées que $f$ en $a$. Il copie la fonction autour de $a$, et l'erreur se borne avec le premier terme oublié.
+
+::: facile
+Le polynôme est un peu différent de la fonction.
+Cet écart s'appelle le **reste**.
+La formule de Taylor donne la taille maximale du reste.
+On connaît alors la précision du calcul.
+:::
 
 # Les formules
 
