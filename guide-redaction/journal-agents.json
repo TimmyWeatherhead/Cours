@@ -48,6 +48,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "f018b3de2a51"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) », en vigueur, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "f018b3de2a51"
       }
     ],
     "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
@@ -97,6 +105,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "4787a83fc103"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) », en vigueur, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "4787a83fc103"
       }
     ],
@@ -148,6 +164,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "dfe15ab2eb46"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "dfe15ab2eb46"
       }
     ],
     "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
@@ -198,6 +222,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "18c2b8cf3fb9"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "18c2b8cf3fb9"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "18c2b8cf3fb9"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "18c2b8cf3fb9"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
@@ -247,6 +303,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "15ee43a1cc88"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "15ee43a1cc88"
       }
     ],
@@ -298,6 +362,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "1f20746b80a1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "1f20746b80a1"
       }
     ],
     "mathematiques/fil-5-algorithmique/dichotomie.md": [
@@ -347,6 +419,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "40b7306281c6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "40b7306281c6"
       }
     ],
@@ -398,6 +478,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "452bc31c057a"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "452bc31c057a"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -448,6 +536,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "c8a0a2524716"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "c8a0a2524716"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "c8a0a2524716"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "c8a0a2524716"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -498,6 +618,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "366963f039d5"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "366963f039d5"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "366963f039d5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "366963f039d5"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -548,6 +700,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "56e1234803d4"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "56e1234803d4"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "56e1234803d4"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "56e1234803d4"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -598,6 +782,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "8edaba90670e"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "8edaba90670e"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "8edaba90670e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "8edaba90670e"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -648,6 +864,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "3d8a26c971e1"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "3d8a26c971e1"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "3d8a26c971e1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "3d8a26c971e1"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -697,6 +945,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "1cf1ad18d621"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "1cf1ad18d621"
       }
     ],
@@ -748,6 +1004,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "9631c92dd6f1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "9631c92dd6f1"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -797,6 +1061,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "9bc5777fbfea"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "9bc5777fbfea"
       }
     ],
@@ -848,6 +1120,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "e91a14758b18"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "e91a14758b18"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
@@ -897,6 +1177,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "152ba8672f41"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "152ba8672f41"
       }
     ],
@@ -948,6 +1236,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "06a5484f8d19"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "06a5484f8d19"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [
@@ -997,6 +1293,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "d08f3586a7d3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "d08f3586a7d3"
       }
     ],
@@ -1048,6 +1352,14 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "02a7701d537d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "02a7701d537d"
       }
     ],
     "mathematiques/fil-1-linearite/integrales.md": [
@@ -1097,6 +1409,14 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "7533c2ca7bbd"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "7533c2ca7bbd"
       }
     ],
@@ -1148,6 +1468,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "dcc9529a4527"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "dcc9529a4527"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "dcc9529a4527"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "dcc9529a4527"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -1198,6 +1550,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "6c02cd44360f"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "6c02cd44360f"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "6c02cd44360f"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "6c02cd44360f"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
@@ -1248,6 +1632,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "cdcad69f8241"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "cdcad69f8241"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "cdcad69f8241"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "cdcad69f8241"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -1298,6 +1714,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "4d5a6b5d4a11"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "4d5a6b5d4a11"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "4d5a6b5d4a11"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "4d5a6b5d4a11"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -1348,6 +1796,38 @@
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
         "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "04aaa5e0d4da"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "04aaa5e0d4da"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "04aaa5e0d4da"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "04aaa5e0d4da"
       }
     ]
   }

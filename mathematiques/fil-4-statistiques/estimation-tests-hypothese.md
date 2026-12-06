@@ -9,7 +9,7 @@ resume: Passer d'un échantillon à une décision sur la machine : intervalle de
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Fiche PPN : F115 (S1)** · **Vient de** : [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [MSP et capabilité](msp-capabilite.md), [fiabilité](fiabilite.md), plans d'échantillonnage (BUT)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F115 (statistique inférentielle : estimation ponctuelle et par intervalle de confiance d'une moyenne et d'une proportion, test de conformité d'une moyenne) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques) ; repère : fiche F115 (statistique inférentielle : estimation ponctuelle et par intervalle de confiance d'une moyenne et d'une proportion, test de conformité d'une moyenne) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
