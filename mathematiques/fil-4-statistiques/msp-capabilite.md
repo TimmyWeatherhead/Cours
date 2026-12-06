@@ -7,7 +7,7 @@ ordre: 6
 resume: Capabilité (Cp, Cpk) et cartes de contrôle, la mise en production de tout le fil rouge 4 : décider en continu si le procédé est capable, centré et stable.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md), [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [fiabilité](fiabilite.md), tolérancement statistique, plans de surveillance (BUT) · (MSP = Maîtrise Statistique des Procédés, SPC en anglais)
+> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md), [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [fiabilité](fiabilite.md), [tolérancement statistique](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md), [capabilité du moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) (fil 7), plans de surveillance (BUT) · (MSP = Maîtrise Statistique des Procédés, SPC en anglais)
 
 # Ce que la notion représente
 
