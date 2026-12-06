@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mesurer le diamètre d'un arbre au palmer : quatre sources d'incertitude ; la résolution de l'affichage (1 µm), l'étalonnage du palmer (± 1 µm), la température de la pièce (± 1 °C), la répétabilité (5 mesures qui diffèrent un peu)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une mesure, quatre sources de flou</text>
+<path d="M330,150 L330,260 Q330,300 370,300 L500,300 Q540,300 540,260 L540,174" fill="none" stroke="#6b7280" stroke-width="16"/>
+<rect x="320" y="136" width="20" height="28" fill="#6b7280"/>
+<circle cx="388" cy="150" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="424" y="141" width="60" height="18" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+<rect x="484" y="126" width="110" height="48" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<rect x="496" y="136" width="86" height="28" rx="3" fill="#ecfeff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="539" y="156" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">49,984</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="350" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">palmer</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388" y="155" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre</text>
+<rect x="670" y="56" width="220" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="80" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">résolution : 1 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="102" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">le dernier chiffre affiché</text>
+<line x1="670.0" y1="86.0" x2="595.0" y2="140.0" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="30" y="56" width="220" height="60" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="80" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">étalonnage : ± 1 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="102" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">écart du palmer à l’étalon</text>
+<line x1="250.0" y1="86.0" x2="330.0" y2="140.0" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="30" y="286" width="220" height="60" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="310" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">température : ± 1 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="332" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">l’acier se dilate</text>
+<line x1="250.0" y1="316.0" x2="360.0" y2="185.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="670" y="286" width="220" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="310" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">répétabilité : s = 1,2 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="332" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">5 mesures, 5 valeurs</text>
+<line x1="670.0" y1="316.0" x2="470.0" y2="300.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>
