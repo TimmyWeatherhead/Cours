@@ -16,6 +16,13 @@ Une équipe développe une application web de gestion des congés pour un client
 
 Le fil 2 a déjà montré, avec le MVP et la PoC, qu'on peut prouver la valeur sur un petit périmètre avant d'investir. Scrum transforme cette intuition en rythme permanent : au lieu d'un grand test de valeur une fois par projet, on livre un incrément utilisable **toutes les deux semaines**, et on laisse le client re-prioriser à chaque cycle. Le plan n'est plus un contrat, c'est une hypothèse que chaque sprint vient tester.
 
+::: facile
+Dans un projet classique, le client voit le résultat à la fin.
+Parfois, le résultat lui plaît peu.
+La méthode **Scrum** montre un résultat régulièrement.
+Le client peut changer d'avis à temps.
+:::
+
 ## Le sprint : une boîte de temps de deux semaines
 
 Le sprint est une période **fixe** — ici 2 semaines, soit 10 jours ouvrés — au bout de laquelle l'équipe doit présenter un **incrément** : un bout d'application terminé, testé, démontrable, conforme à la Definition of Done. La cadence ne bouge pas : c'est elle qui rend les mesures comparables d'un sprint à l'autre (dessin 1).
@@ -37,11 +44,25 @@ flowchart TB
 
 Chaque événement a une question et une durée maximale : le Planning décide **quoi et pourquoi** (une demi-journée), le Daily Scrum synchronise **aujourd'hui** (15 minutes), la Review montre **le résultat au client** (deux heures), la rétrospective améliore **la façon de travailler** (une heure et demie). Supprimer un événement, c'est supprimer une boucle d'apprentissage.
 
+::: facile
+Un **sprint** dure 2 semaines.
+À la fin, l'équipe montre un morceau qui marche : l'**incrément**.
+Au début, l'équipe choisit le travail.
+Chaque jour, elle fait un point de 15 minutes.
+À la fin, elle montre le résultat et cherche à s'améliorer.
+:::
+
 ## L'incrément est la seule mesure qui compte
 
 Un point de situation prédictif peut dire « 70 % fait ». En Scrum, il n'y a pas de pourcentage : une story est **Terminée** (au sens du DoD) ou elle ne compte pas. Cette règle brutale est ce qui rend la vélocité, le burndown et les prévisions honnêtes. C'est aussi ce qui distingue un incrément d'une démonstration : le code non testé, non relu, non déployé n'est pas un progrès, c'est une dette.
 
 > **À retenir** : Scrum ne transforme pas le travail en plus rapide, il transforme le retour d'expérience en plus fréquent — un incrément Terminé toutes les deux semaines, discuté avec le client, et un plan qui en tient compte.
+
+::: facile
+Une tâche est finie, ou elle reste à faire.
+Les tâches finies à moitié comptent pour 0.
+Seul le morceau qui marche compte.
+:::
 
 # Les règles et les indicateurs
 
