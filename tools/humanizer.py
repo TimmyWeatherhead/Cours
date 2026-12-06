@@ -47,6 +47,7 @@ NUMBER = re.compile(r'\d+(?:[  .,]\d+)*')
 LABEL = re.compile(r'^\s*(?:>\s*)?(?:[-*+]\s+)?(\*\*[^*]+?[.:]\*\*)')
 HEADING = re.compile(r'^\s{0,3}#{1,6}\s')
 FORMULA_WORD = 'X'
+BLOCK_CLOSING = ':::'
 SENTENCE_END = re.compile(r'(?<=[.!?…])\s+(?=[^\s])')
 WORD = re.compile(r"[\w'’-]+")
 
@@ -205,7 +206,14 @@ def invariants(text: str) -> list[str]:
     if lines and lines[0].strip() == '---':
         end = next((i for i in range(1, len(lines)) if lines[i].strip() == '---'), 0)
         items += [f'en-tête : {line}' for line in lines[: end + 1]]
+    skipped = set(RULES['invariants_skip_blocks'])
+    inside = False
     for _number, line, kind in body_lines(text):
+        bare = line.strip()
+        if kind == 'text' and (inside or bare in skipped):
+            # Easy-to-read blocks (« ::: facile ») are a second text for other readers, not the course's meaning.
+            inside = bare != BLOCK_CLOSING if inside else True
+            continue
         if kind == 'code':
             items.append(f'code : {line}')
             continue

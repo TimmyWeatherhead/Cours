@@ -31,6 +31,22 @@ Il corrige après le prof, l'agent des sources et le humaniseur sans qu'ils repa
 - **Passe 2, typographie et sigles.** Espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligature œ, points de suspension. Chaque sigle développé à sa première apparition.
 - **Passe 3, lecteur.** Le texte relu pour son lecteur. Le texte facile contrôlé au profil `accessible`. Invariants comparés avec `python3 tools/humanizer.py --compare`.
 
+## Le texte facile à lire dans les cours
+
+Choix de Timmy (2026-12-06) : le texte facile à lire d'une section est écrit dans le même fichier que le cours, dans un bloc :
+
+```markdown
+::: facile
+Un nombre complexe est un **point** du plan.
+Les lettres $a$ et $b$ sont 2 nombres réels.
+:::
+```
+
+- Le bloc se place à la fin de la section qu'il explique. Il garde le vocabulaire du cours (« partie réelle ») et ses formules simples.
+- Le site l'affiche replié sous « Facile à lire » ; le lecteur l'ouvre s'il en a besoin.
+- `check_format.py` relit chaque bloc de **tous** les cours au profil `accessible` (`facile-phrase`, `facile-sigle`…) ; un bloc vide ou jamais refermé est une erreur `facile-bloc`.
+- Le bloc n'est pas un invariant du cours (`humanizer.invariants_skip_blocks`) : l'ajouter ou le reprendre ne change pas le sens du cours.
+
 ## Les outils
 
 ```bash
@@ -70,6 +86,7 @@ Au profil `accessible` (texte facile) :
 | `facile-nombre` | avertissement | nombres en chiffres |
 | `facile-ponctuation` | avertissement | pas de point-virgule ni de longue parenthèse |
 | `facile-lisibilite` | avertissement | lisibilité de Kandel et Moles au moins 70 sur un passage d'au moins 20 mots |
+| `facile-bloc` | erreur | bloc « ::: facile » refermé par « ::: » et non vide |
 
 Les textes imposés par d'autres règles (`french_text.imposed_from` : lien de l'annuaire, titres des pièges) ne sont pas relus : une correction se fait dans la règle elle-même.
 
