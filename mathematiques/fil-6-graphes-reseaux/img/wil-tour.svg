@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Atelier : le tour produit 50 pistons par jour pendant une campagne ; le montage en consomme 20 par jour, tous les jours ; entre les deux, le stock monte de 30 par jour pendant la fabrication puis baisse de 20 par jour</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le tour remplit le stock pendant que le montage le vide</text>
+<rect x="40" y="70" width="260" height="200" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="98" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Tour (campagne)</text>
+<rect x="70" y="150" width="50" height="60" fill="#cbd5e1" stroke="#1f2937" stroke-width="2"/>
+<rect x="120" y="166" width="110" height="28" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="230" y="160" width="40" height="40" fill="#cbd5e1" stroke="#1f2937" stroke-width="2"/>
+<line x1="110.0" y1="180.0" x2="245.0" y2="180.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="246" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">50 pistons par jour</text>
+<line x1="304.0" y1="170.0" x2="352.0" y2="170.0" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag2)"/>
+<rect x="360" y="90" width="200" height="180" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="118" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Stock de pistons</text>
+<path d="M400,150 L400,240 L520,240 L520,150" fill="none" stroke="#1f2937" stroke-width="3"/>
+<rect x="410" y="218" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="431" y="218" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="452" y="218" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="473" y="218" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="494" y="218" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="420" y="204" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="441" y="204" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="462" y="204" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="483" y="204" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="430" y="190" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="451" y="190" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="472" y="190" width="16" height="12" rx="3" fill="#d1d5db" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="262" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">+30 par jour en fabrication</text>
+<line x1="564.0" y1="170.0" x2="612.0" y2="170.0" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag2)"/>
+<rect x="620" y="70" width="260" height="200" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="98" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">Montage</text>
+<rect x="700" y="140" width="100" height="70" rx="8" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="735" y="118" width="30" height="40" rx="4" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="246" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">20 pistons par jour</text>
+<rect x="40" y="292" width="840" height="52" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="324" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D = 4 800 pistons par an · lancement 120 € · valeur 30 € · taux de possession 18 %</text>
+</svg>
