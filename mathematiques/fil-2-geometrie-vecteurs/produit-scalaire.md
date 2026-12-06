@@ -9,17 +9,25 @@ resume: Le produit scalaire mesure combien d'un vecteur agit dans la direction d
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · [trigonométrie du triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md) (fil 3) · **Sert à** : [géométrie dans l'espace](geometrie-espace.md) (plans, vecteurs normaux), [matrices et rotations](matrices-rotations.md), [torseurs et statique](torseurs-statique.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · géométrie : produit scalaire (définition par le projeté orthogonal, expression avec le cosinus, expression dans une base orthonormée), orthogonalité, formule d'Al-Kashi, applications au calcul d'angles et de longueurs
+
 # Ce que la notion représente
 
 ## L'ombre d'un vecteur sur un autre
 
 Un vérin pousse un chariot, mais pas tout à fait dans la direction du rail. Quelle part de sa poussée fait réellement avancer le chariot ? On éclaire la flèche de la force perpendiculairement au rail : son **ombre** sur le rail est la partie utile. Cette ombre s'appelle la **projection orthogonale** de la force sur la direction du rail.
 
-Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\vec{u}$ sur $\vec{v}$, multipliée par la longueur de $\vec{v}$. C'est un **nombre**, pas une flèche. Il est grand quand les deux vecteurs vont dans le même sens, nul quand ils sont perpendiculaires (l'ombre se réduit à un point), et négatif quand ils vont plutôt en sens contraire (l'ombre tombe derrière).
+Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\vec{u}$ sur $\vec{v}$, multipliée par la longueur de $\vec{v}$. C'est un **nombre**, pas une flèche :
+
+- il est grand quand les deux vecteurs vont dans le même sens ;
+- il est nul quand ils sont perpendiculaires (l'ombre se réduit à un point) ;
+- il est négatif quand ils vont plutôt en sens contraire (l'ombre tombe derrière).
 
 ## Deux façons de le calculer
 
-Avec l'angle $\theta$ entre les deux vecteurs, la longueur de l'ombre vaut $\lVert\vec{u}\rVert\cos\theta$ (c'est le côté adjacent du triangle rectangle, vu au [fil 3](../fil-3-trigonometrie/trigonometrie-triangle.md)). Avec les coordonnées, le calcul est encore plus simple : on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne. Les deux calculs donnent le même nombre, et c'est cette égalité qui permet de **trouver un angle** à partir de coordonnées.
+Avec l'angle $\theta$ entre les deux vecteurs, la longueur de l'ombre vaut $\lVert\vec{u}\rVert\cos\theta$ : c'est le côté adjacent du triangle rectangle, vu au [fil 3](../fil-3-trigonometrie/trigonometrie-triangle.md).
+
+Avec les coordonnées dans une base orthonormée, le calcul est encore plus simple : on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne. Les deux calculs donnent le même nombre. C'est cette égalité qui permet de **trouver un angle** à partir de coordonnées.
 
 ## Perpendiculaires : produit nul
 
@@ -53,13 +61,15 @@ On en tire l'angle :
 
 $$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}\rVert}$$
 
-**Ce que cela représente.** Sur le dessin, $\vec{u} = (3 \,; 4)$ et $\vec{v} = (5 \,; 0)$. L'ombre de $\vec{u}$ sur $\vec{v}$ mesure 3 (on lit l'abscisse de la pointe de $\vec{u}$). Le produit scalaire vaut donc $3 \times 5 = 15$. En coordonnées :
+**Ce que cela représente.**
 
-$$\vec{u} \cdot \vec{v} = 3 \times 5 + 4 \times 0 = 15$$
+- **Données.** Sur le dessin, $\vec{u} = (3 \,; 4)$ et $\vec{v} = (5 \,; 0)$.
+- **Méthode.** L'ombre (le projeté orthogonal) de $\vec{u}$ sur $\vec{v}$ mesure 3 : $\vec{u} \cdot \vec{v} = 3 \times 5 = 15$. En coordonnées : $3 \times 5 + 4 \times 0 = 15$.
+- **Résultat.** On divise par le produit des normes, et la calculatrice donne $\theta \approx 53{,}1°$ :
 
-Et l'angle :
+  $$\cos\theta = \frac{15}{5 \times 5} = 0{,}6$$
 
-$$\cos\theta = \frac{15}{5 \times 5} = 0{,}6 \qquad \theta \approx 53{,}1°$$
+- **Interprétation.** Les deux calculs donnent le même nombre : c'est ce qui permet de trouver l'angle.
 
 ![Le vecteur u = (3 ; 4) et le vecteur v = (5 ; 0) ; l'ombre de u sur v mesure 3 ; l'angle entre eux vaut 53,1° ; u · v = 3 × 5 = 15](img/ps-projection.svg)
 
@@ -67,7 +77,12 @@ $$\cos\theta = \frac{15}{5 \times 5} = 0{,}6 \qquad \theta \approx 53{,}1°$$
 
 $$\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$$
 
-**Ce que cela représente.** Le dessin garde $\vec{v} = (5 \,; 0)$ et fait tourner $\vec{u}$, de longueur 5. À 53,1°, l'ombre est devant (3) : produit $+15$. À 90°, $\vec{u} = (0 \,; 5)$, l'ombre est un point : produit $0$. À 126,9°, $\vec{u} = (-3 \,; 4)$, l'ombre tombe derrière ($-3$) : produit $-15$.
+**Ce que cela représente.**
+
+- **Données.** Le dessin garde $\vec{v} = (5 \,; 0)$ et fait tourner $\vec{u}$, de longueur 5.
+- **Méthode.** On lit l'ombre de $\vec{u}$ et on la multiplie par 5 : $\vec{u} \cdot \vec{v} = 5 \times \text{ombre}$.
+- **Résultat.** À 53,1°, ombre 3 et produit $+15$ ; à 90°, $\vec{u} = (0 \,; 5)$ et produit $0$ ; à 126,9°, $\vec{u} = (-3 \,; 4)$ et produit $-15$.
+- **Interprétation.** Le signe dit si l'angle est aigu, droit ou obtus.
 
 ![Trois positions de u (longueur 5) face à v = (5 ; 0) : angle 53,1°, ombre +3, produit +15 ; angle 90°, ombre nulle, produit 0 ; angle 126,9°, ombre −3, produit −15](img/ps-signe.svg)
 
@@ -77,11 +92,15 @@ Dans un triangle $ABC$, avec l'angle $\widehat{A}$ :
 
 $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
 
-**Ce que cela représente.** C'est Pythagore plus un terme de correction. Sur le dessin, $AB = 6$, $AC = 7$ et $BC = 10$. Pythagore donnerait $6^2 + 7^2 = 85$, mais $BC^2 = 100$ : il manque 15. Ce sont les 15 du terme de correction, parce que l'angle est obtus ($\cos\widehat{A} < 0$) :
+**Ce que cela représente.**
 
-$$-2 \times 6 \times 7 \cos\widehat{A} = 15 \qquad \cos\widehat{A} = -\frac{15}{84} \approx -0{,}179 \qquad \widehat{A} \approx 100{,}3°$$
+- **Données.** Sur le dessin, $AB = 6$, $AC = 7$ et $BC = 10$.
+- **Méthode.** Pythagore donnerait $6^2 + 7^2 = 85$, mais $BC^2 = 100$ : le terme de correction vaut $-2 \times 6 \times 7 \cos\widehat{A} = 15$.
+- **Résultat.** On divise par 84, et la calculatrice donne $\widehat{A} \approx 100{,}3°$ :
 
-C'est l'angle annoncé dans le chapitre [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
+  $$\cos\widehat{A} = -\frac{15}{84} \approx -0{,}179$$
+
+- **Interprétation.** Le cosinus est négatif : l'angle est obtus. C'est l'angle annoncé dans le chapitre [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
 
 ![Le triangle 6-7-10 : angle en A de 100,3° ; à côté, les aires 36 + 49 = 85 et le carré de 100 ; l'écart de 15 est le terme de correction d'Al-Kashi](img/ps-alkashi.svg)
 
@@ -104,7 +123,9 @@ flowchart TB
     E --> R["Torseurs, RDM<br/>(BUT)"]
 ```
 
-Le chapitre [repères et vecteurs](reperes-vecteurs.md) savait **additionner** des flèches ; le produit scalaire sait **mesurer** leur interaction. C'est le premier produit qui transforme deux vecteurs en un nombre. Il relie le fil 2 au fil 3 (le $\cos\theta$ vient du triangle rectangle) et au fil 1 (le travail d'une force est une énergie). Dans l'[espace](geometrie-espace.md), il donne les équations de plans par leur vecteur normal ; dans les [torseurs](torseurs-statique.md), il sert à projeter les efforts sur les axes.
+Le chapitre [repères et vecteurs](reperes-vecteurs.md) savait **additionner** des flèches ; le produit scalaire sait **mesurer** leur interaction. C'est le premier produit qui transforme deux vecteurs en un nombre. Il relie le fil 2 au fil 3 (le $\cos\theta$ vient du triangle rectangle) et au fil 1 (le travail d'une force est une énergie).
+
+Dans l'[espace](geometrie-espace.md), il donne les équations de plans par leur vecteur normal ; dans les [torseurs](torseurs-statique.md), il sert à projeter les efforts sur les axes.
 
 # Exemple travaillé
 
@@ -124,7 +145,11 @@ Le vérin n'utilise que 80 % de sa poussée pour faire avancer le plateau.
 
 ![La force F = (400 ; 300) N inclinée de 36,9° sur le rail ; sa projection de 400 N le long du déplacement d = 1,5 m ; la composante de 300 N perpendiculaire au rail](img/ps-graphe-ex.svg)
 
-**Sur le graphe.** La force (bleue) est décomposée en deux flèches : son ombre sur le rail (verte, 400 N), qui travaille, et la composante perpendiculaire (orange, 300 N), qui ne travaille pas. Le travail ne compte que la flèche verte : $400 \times 1{,}5 = 600$ J.
+**Sur le graphe.**
+
+- **Ombre verte.** La projection de la force sur le rail, 400 N : c'est elle qui travaille.
+- **Composante orange.** 300 N, perpendiculaire au rail : elle ne travaille pas.
+- **Interprétation.** Le travail ne compte que la flèche verte : $W = 400 \times 1{,}5 = 600$ J.
 
 # Pièges classiques
 
@@ -151,7 +176,9 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
    $$\lVert\vec{u}\rVert = \sqrt{1 + 4} = \sqrt{5} \qquad \lVert\vec{v}\rVert = \sqrt{9 + 1} = \sqrt{10}$$
 
-   $$\cos\theta = \frac{5}{\sqrt{5} \times \sqrt{10}} = \frac{5}{\sqrt{50}} \approx 0{,}707 \qquad \theta = 45°$$
+   $$\cos\theta = \frac{5}{\sqrt{5} \times \sqrt{10}} = \frac{5}{5\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+
+   C'est le cosinus de 45° : $\theta = 45°$.
 
 2. **Orthogonalité.**
 
@@ -159,9 +186,49 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
    Le produit scalaire est nul : les vecteurs sont perpendiculaires.
 
+::: demonstration
+
+**Données.** $\vec{u}(1 \,; 2)$, $\vec{v}(3 \,; 1)$, $\vec{a}(2 \,; 5)$, $\vec{b}(5 \,; -2)$ dans une base orthonormée.
+
+On calcule le produit scalaire avec les coordonnées :
+
+$$\vec{u} \cdot \vec{v} = 1 \times 3 + 2 \times 1 = 5$$
+
+On calcule les normes :
+
+$$\lVert\vec{u}\rVert = \sqrt{1^2 + 2^2} = \sqrt{5} \qquad \lVert\vec{v}\rVert = \sqrt{3^2 + 1^2} = \sqrt{10}$$
+
+On divise le produit scalaire par le produit des normes :
+
+$$\cos\theta = \frac{5}{\sqrt{5}\,\sqrt{10}} = \frac{5}{\sqrt{50}}$$
+
+Comme $\sqrt{50} = 5\sqrt{2}$, on simplifie par 5 :
+
+$$\cos\theta = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+
+Pour $\vec{a}$ et $\vec{b}$, on calcule le produit scalaire :
+
+$$\vec{a} \cdot \vec{b} = 2 \times 5 + 5 \times (-2) = 10 - 10 = 0$$
+
+**Conclusion.** $\cos\theta = \frac{\sqrt{2}}{2}$, donc $\theta = 45°$ ; $\vec{a} \cdot \vec{b} = 0$, donc $\vec{a} \perp \vec{b}$.
+
+:::
+
+```python run
+from math import sqrt, acos, degrees
+u, v, a, b = (1, 2), (3, 1), (2, 5), (5, -2)
+dot = lambda p, q: p[0] * q[0] + p[1] * q[1]
+cos_t = dot(u, v) / (sqrt(dot(u, u)) * sqrt(dot(v, v)))
+print(f"cos θ = {cos_t:.3f} ; θ = {degrees(acos(cos_t)):.0f}° ; a · b = {dot(a, b)}")
+```
+
 ![1. Les vecteurs u = (1 ; 2) et v = (3 ; 1), séparés de 45°. 2. Les vecteurs a = (2 ; 5) et b = (5 ; −2), à angle droit](img/ps-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : $\vec{u}$ fait environ 63,4° avec l'horizontale, $\vec{v}$ environ 18,4° ; l'écart vaut bien 45°. Panneau 2 : $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour (on échange les coordonnées et on change un signe), d'où l'angle droit.
+**Sur le graphe.**
+
+- **Panneau 1.** $\vec{u}$ fait environ 63,4° avec l'horizontale, $\vec{v}$ environ 18,4° : l'écart vaut bien 45°.
+- **Panneau 2.** $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour : on échange les coordonnées et on change un signe.
+- **Interprétation.** D'où l'angle droit, et le produit scalaire nul.
 
 ## Exercice 2 — Angle d'une articulation connue par trois longueurs
 
@@ -176,7 +243,7 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 
    $$\cos\widehat{A} = \frac{AB^2 + AC^2 - BC^2}{2\,AB \times AC} = \frac{36 + 49 - 100}{84} = -\frac{15}{84} \approx -0{,}179$$
 
-   $$\widehat{A} \approx 100{,}3°$$
+   La calculatrice donne $\widehat{A} \approx 100{,}3°$.
 
    Le cosinus est négatif : l'angle est obtus, comme l'annonçait la comparaison $100 > 85$ du chapitre Pythagore.
 
@@ -184,9 +251,48 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 
    $$BC = \sqrt{36 + 49} = \sqrt{85} \approx 9{,}22 \text{ dm}$$
 
+::: demonstration
+
+**Données.** $AB = 6$ dm, $AC = 7$ dm, $BC = 10$ dm.
+
+On écrit la formule d'Al-Kashi dans le triangle $ABC$ :
+
+$$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
+
+On isole le terme en $\cos\widehat{A}$ :
+
+$$2\,AB \times AC \cos\widehat{A} = AB^2 + AC^2 - BC^2$$
+
+On divise par $2\,AB \times AC$ :
+
+$$\cos\widehat{A} = \frac{AB^2 + AC^2 - BC^2}{2\,AB \times AC}$$
+
+On remplace par les longueurs :
+
+$$\cos\widehat{A} = \frac{36 + 49 - 100}{2 \times 6 \times 7} = -\frac{15}{84} \approx -0{,}179$$
+
+Pour un angle droit, $\cos\widehat{A} = 0$ et la formule devient celle de Pythagore :
+
+$$BC = \sqrt{36 + 49} = \sqrt{85} \approx 9{,}22$$
+
+**Conclusion.** $\cos\widehat{A} \approx -0{,}179$, soit $\widehat{A} \approx 100{,}3°$ (angle obtus) ; l'angle serait droit pour $BC \approx 9{,}22$ dm.
+
+:::
+
+```python run
+from math import sqrt, acos, degrees
+AB, AC, BC = 6, 7, 10
+cos_A = (AB**2 + AC**2 - BC**2) / (2 * AB * AC)
+print(f"cos A = {cos_A:.3f} ; A = {degrees(acos(cos_A)):.1f}° ; BC pour 90° : {sqrt(AB**2 + AC**2):.2f} dm")
+```
+
 ![L'écartement BC en fonction de l'angle A de l'articulation, de 0° à 180° : BC = √(85 − 84 cos A) ; à 90°, BC = 9,22 dm ; BC = 10 dm correspond à 100,3°](img/ps-graphe-ex2.svg)
 
-**Sur le graphe.** La courbe part de $BC = 1$ dm (barres repliées l'une sur l'autre, $7 - 6$) et monte jusqu'à $BC = 13$ dm (barres alignées, $6 + 7$). Le point à 90° donne 9,22 dm ; la lecture 10 dm correspond à 100,3°.
+**Sur le graphe.**
+
+- **Courbe.** Elle part de $BC = 1$ dm (barres repliées, $7 - 6$) et monte jusqu'à $BC = 13$ dm (barres alignées, $6 + 7$).
+- **Lectures.** À 90°, $BC = 9{,}22$ dm ; la lecture 10 dm correspond à 100,3°.
+- **Interprétation.** Plus l'articulation s'ouvre, plus l'écartement grandit.
 
 ## Exercice 3 — Effort d'avance et effort d'écartement en contournage (exercice pivot : usinage)
 
@@ -211,7 +317,7 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 
    $$F_p = \sqrt{100\,000 - 180^2} = \sqrt{67\,600} = 260 \text{ N}$$
 
-   C'est l'**effort d'écartement** : il ne consomme pas de puissance (il est perpendiculaire au mouvement), mais il pousse la pièce hors de son bridage.
+   C'est l'**effort d'écartement**. Il ne consomme pas de puissance, car il est perpendiculaire au mouvement, mais il pousse la pièce hors de son bridage.
 
 3. **Puissance d'avance.** Puissance = force dans la direction du mouvement × vitesse :
 
@@ -222,6 +328,34 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 4. **Bridage.**
 
    $$2 \times 260 = 520 \text{ N}$$
+
+::: demonstration
+
+**Données.** $\vec{F} = (300 \,; -100)$ N ; $\vec{e} = (0{,}8 \,; 0{,}6)$, de norme 1 ; frottements 120 N ; vitesse 0,2 m/s ; moteur de 80 W ; sécurité 2.
+
+Comme $\lVert\vec{e}\rVert = 1$, la composante d'avance est le produit scalaire :
+
+$$F_a = \vec{F} \cdot \vec{e} = 300 \times 0{,}8 + (-100) \times 0{,}6 = 180$$
+
+On calcule le carré de la norme de l'effort :
+
+$$\lVert\vec{F}\rVert^2 = 300^2 + 100^2 = 100\,000$$
+
+La composante perpendiculaire complète le triangle rectangle (Pythagore) :
+
+$$F_p = \sqrt{100\,000 - 180^2} = \sqrt{67\,600} = 260$$
+
+La puissance est la force dans la direction du mouvement fois la vitesse :
+
+$$P = (180 + 120) \times 0{,}2 = 60$$
+
+Le bridage reprend l'effort d'écartement avec le coefficient de sécurité :
+
+$$F_b = 2 \times 260 = 520$$
+
+**Conclusion.** Composante d'avance 180 N, écartement 260 N ; le moteur absorbe 60 W < 80 W ; bridage de 520 N.
+
+:::
 
 ```python run
 from math import hypot
@@ -234,7 +368,11 @@ print(f"puissance d'avance : {(Fa + 120) * 0.2:.0f} W ; bridage : {2 * Fp:.0f} N
 
 ![L'effort F = (300 ; −100) N décomposé selon la direction d'avance e : composante d'avance 180 N, composante d'écartement 260 N, à angle droit](img/ps-graphe-ex3.svg)
 
-**Sur le graphe.** L'effort (bleu) est la diagonale d'un rectangle dont les côtés sont la composante d'avance (verte, 180 N, le long de $\vec{e}$) et la composante d'écartement (orange, 260 N, perpendiculaire). On vérifie Pythagore : $180^2 + 260^2 = 100\,000 = \lVert\vec{F}\rVert^2$. La composante d'écartement est la plus grande : c'est elle qui dimensionne le bridage.
+**Sur le graphe.**
+
+- **Rectangle.** L'effort (bleu) en est la diagonale ; ses côtés sont la composante d'avance (verte, 180 N, le long de $\vec{e}$) et l'écartement (orange, 260 N).
+- **Pythagore.** $180^2 + 260^2 = 100\,000 = \lVert\vec{F}\rVert^2$.
+- **Interprétation.** L'écartement est la plus grande composante : c'est lui qui dimensionne le bridage.
 
 **Décision : le moteur d'avance de 80 W convient (60 W absorbés) ; le bridage est dimensionné pour 520 N, car l'effort d'écartement (260 N), qui ne coûte aucune puissance, est plus grand que l'effort d'avance.**
 
