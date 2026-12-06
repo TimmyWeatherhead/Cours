@@ -1,13 +1,15 @@
 ---
 titre: Modéliser des relations avec des graphes : sommets, arêtes, degrés
-niveau: debutant
-classe: Seconde
-tags: [seconde, graphes, sommets, arêtes, degrés, modélisation]
+niveau: intermediaire
+classe: Terminale
+tags: [terminale, maths expertes, graphes, sommets, arêtes, degrés, modélisation]
 ordre: 1
 resume: Un graphe remplace de longues phrases par des points et des traits. En comptant les traits qui touchent chaque point, on repère l'élément central d'un atelier ou d'un montage, et on vérifie un comptage en deux secondes.
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Point de départ du fil** · voisin de [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [chaînes, cycles et parcours eulériens](graphes-chaines-cycles-euler.md) (Tle), [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) (Tle), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
+
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe non orienté, sommet, arête, sommets adjacents, degré, ordre d'un graphe, graphe complet ; modéliser une situation par un graphe · les graphes ne figurent pas au programme de seconde (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
 
 # Ce que la notion représente
 
@@ -62,7 +64,12 @@ $$\sum_{\text{sommets}} \deg(v) = 2 \times \text{nombre d'arêtes}$$
 
 Le symbole $\sum$ (« somme ») veut dire qu'on additionne $\deg(v)$ pour tous les sommets $v$ du graphe.
 
-**Ce que cela représente.** Dans le dessin 1, chaque point orange est un bout d'arête. Compter les degrés, c'est compter les points orange sommet par sommet ; compter les arêtes, c'est compter les traits. Il y a toujours deux fois plus de points orange que de traits.
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : un graphe à 6 arêtes ; chaque bout d'arête est marqué d'un point orange.
+- **Méthode.** Les points orange comptés sommet par sommet donnent $\sum \deg(v)$, les traits donnent $a$, et chaque trait porte deux points : $\sum \deg(v) = 2a$.
+- **Résultat.** $12$ points orange pour $6$ traits, soit $12 = 2 \times 6$.
+- **Interprétation.** Chaque trait porte deux points : il y a toujours deux fois plus de bouts que d'arêtes.
 
 ![1. Graphe A, B, C, D, E à 6 arêtes, chaque bout d'arête marqué d'un point orange : 12 bouts. 2. Tableau : deg(A) = 2, deg(B) = 3, deg(C) = 3, deg(D) = 3, deg(E) = 1, somme 12 = 2 × 6 arêtes](img/rel-degres.svg)
 
@@ -80,7 +87,12 @@ La somme des degrés vaut $2 \times$ (nombre d'arêtes) : c'est un nombre **pair
 
 $$\text{nombre de sommets de degré impair} = \text{nombre pair}$$
 
-**Ce que cela représente.** Dans le dessin 1 ci-dessous, ajouter l'arête orange U–V fait passer U de 2 à 3 (il devient impair) et V de 1 à 2 (il devient pair) : une arête change toujours la parité de **deux** sommets à la fois, et le nombre de sommets impairs reste pair. Le dessin 2 montre la conséquence : aucun graphe ne peut avoir les degrés 1, 2, 2, 2, car leur somme 7 est impaire.
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : on ajoute l'arête orange U–V. Dessin 2 : on demande les degrés 1, 2, 2, 2.
+- **Méthode.** $\deg(U) : 2 \to 3$ et $\deg(V) : 1 \to 2$ ; une arête change la parité de **deux** sommets à la fois.
+- **Résultat.** Dessin 2 : $1 + 2 + 2 + 2 = 7$, une somme impaire, donc aucun graphe possible.
+- **Interprétation.** Le nombre de sommets de degré impair reste toujours pair.
 
 ![1. Graphe U, V, W, X : l'arête orange U-V fait passer U de 2 à 3 et V de 1 à 2. 2. Degrés 1, 2, 2, 2 : somme 7 impaire, aucun graphe possible](img/rel-impairs.svg)
 
@@ -94,7 +106,12 @@ $$\text{arêtes} = \frac{n(n-1)}{2}$$
 
 On divise par 2 parce que l'arête P1–P2 a été comptée deux fois : une fois depuis P1, une fois depuis P2.
 
-**Ce que cela représente.** Le dessin montre les graphes complets à 3, 4, 5 et 6 sommets. Le nombre d'arêtes grimpe vite : 3, 6, 10, 15. Chaque nouveau sommet apporte autant d'arêtes qu'il y avait déjà de sommets.
+**Ce que cela représente.**
+
+- **Données.** Les graphes complets à 3, 4, 5 et 6 sommets.
+- **Méthode.** On compte les arêtes avec $a = \dfrac{n(n-1)}{2}$.
+- **Résultat.** $a_3 = 3$, $a_4 = 6$, $a_5 = 10$ et $a_6 = 15$.
+- **Interprétation.** Chaque nouveau sommet apporte autant d'arêtes qu'il y avait déjà de sommets.
 
 ![Graphes complets : 3 sommets et 3 arêtes, 4 sommets et 6 arêtes, 5 sommets et 10 arêtes, 6 sommets et 15 arêtes](img/rel-complet.svg)
 
@@ -116,16 +133,18 @@ C'est le même calcul que « combien de matchs dans un championnat où chacun re
 
 ```mermaid
 flowchart TB
-    P["Compter, dénombrer<br/>(collège)"] --> N["Sommets, arêtes,<br/>degrés (2nde)"]
+    P["Compter, dénombrer<br/>(collège)"] --> N["Sommets, arêtes,<br/>degrés (Tle)"]
     N --> E1["Chaînes, cycles,<br/>eulérien (Tle)"]
     N --> E2["Plus court chemin,<br/>Dijkstra (Tle)"]
     E2 --> E3["Ordonnancement,<br/>PERT (BUT)"]
     F5["Fil 5 :<br/>algorithmique"] --> E2
 ```
 
-Ce cours est le point de départ du fil 6. Il ne demande que de savoir compter, mais il change la façon de regarder un système : on ne décrit plus les objets un par un, on dessine **leurs relations**. Le [fil 5](../fil-5-algorithmique/algorithmique-boucles.md) fait tourner des calculs sur des nombres ; le fil 6 raisonne sur des liaisons. Les deux se rejoignent quand un algorithme parcourt un graphe.
+Ce cours est le point de départ du fil 6. Il ne demande que de savoir compter, mais il change la façon de regarder un système : on ne décrit plus les objets un par un, on dessine **leurs relations**.
 
-En Terminale, les [chaînes et cycles](graphes-chaines-cycles-euler.md) suivent les arêtes les unes après les autres : le nombre de sommets de degré impair dira si une tournée de contrôle peut passer partout sans repasser. Le [plus court chemin](graphes-pondere-dijkstra.md) ajoute une longueur à chaque arête. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) oriente les arêtes pour planifier des tâches.
+Le [fil 5](../fil-5-algorithmique/algorithmique-boucles.md) fait tourner des calculs sur des nombres ; le fil 6 raisonne sur des liaisons. Les deux se rejoignent quand un algorithme parcourt un graphe.
+
+Toujours en terminale, les [chaînes et cycles](graphes-chaines-cycles-euler.md) suivent les arêtes les unes après les autres : le nombre de sommets de degré impair dira si une tournée de contrôle peut passer partout sans repasser. Le [plus court chemin](graphes-pondere-dijkstra.md) ajoute une longueur à chaque arête. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) oriente les arêtes pour planifier des tâches.
 
 # Exemple travaillé
 
@@ -153,13 +172,17 @@ Le comptage est juste. La somme est paire, et il y a 4 sommets de degré impair 
 
 ![Graphe de la ligne : A-B, A-C, B-C, B-D, C-D, D-E ; degrés A 2, B 3, C 3, D 3, E 1 ; l'arête D-E est le seul passage vers E](img/rel-graphe-ex.svg)
 
-**Sur le graphe.** Les degrés écrits sous chaque sommet sont ceux de l'étape 2 : leur somme 12 vaut bien 2 × 6 arêtes. L'arête orange D–E est la seule à toucher E, d'où son degré 1. Le dessin montre ce que la liste des échanges cachait : D est le poste à surveiller en priorité, car sa panne isole E. Le degré seul ne suffit pas à le voir (B, C et D ont le même) : il faut regarder **où** passent les liaisons.
+**Sur le graphe.**
+
+- **Degrés.** Ceux écrits sous chaque sommet sont ceux de l'étape 2 : $2 + 3 + 3 + 3 + 1 = 12 = 2 \times 6$.
+- **Arête orange.** D–E est la seule arête qui touche E, d'où son degré 1.
+- **Interprétation.** B, C et D ont le même degré, mais seule la panne de D isole E : il faut regarder **où** passent les liaisons.
 
 # Pièges classiques
 
 > **Piège classique** : oublier une arête en comptant un degré. Dans l'exemple, compter « B touche A et D » donne 2 au lieu de 3, et la somme des degrés tombe à 11, un nombre impair : c'est forcément faux. Méthode sûre : pointer chaque arête au crayon, la cocher, et vérifier la somme avec la formule des degrés.
 
-> **Piège n°2** : croire que la position des sommets a un sens. Dans le dessin de l'atelier, P3 est au centre ; dans le graphe redessiné, il est en haut à gauche. Ce n'est pas lui qui a changé, c'est le dessin. Deux graphes sont identiques quand leurs **listes de liaisons** sont identiques, même si les dessins ne se ressemblent pas.
+> **Piège n°2** : croire que la position des sommets a un sens. Dans le dessin de l'atelier, P3 est au centre ; dans le graphe redessiné, il est en haut à gauche. C'est le dessin qui a changé, pas le graphe : deux graphes sont identiques quand leurs **listes de liaisons** sont identiques.
 
 > **Piège n°3** : compter deux fois les arêtes d'un graphe complet. Pour 6 postes, « chacun se relie à 5 autres » donne $6 \times 5 = 30$, mais l'arête P1–P2 est comptée depuis P1 et depuis P2. Le bon nombre est $30 / 2 = 15$. Contrôle rapide avec 3 postes : un triangle a 3 arêtes, et $3 \times 2 / 2 = 3$ ✓.
 
@@ -185,13 +208,58 @@ Un graphe a 5 sommets de degrés 1, 2, 2, 3 et 4.
 
    $$\text{arêtes} = \frac{12}{2} = 6$$
 
-2. On part du sommet de plus haut degré. V5 doit avoir 4 voisins : on le relie à V1, V2, V3 et V4. V1 a alors son degré 1. V4 doit avoir le degré 3 : il lui manque 2 liaisons, on le relie à V2 et V3, qui atteignent chacun le degré 2. On a tracé 4 + 2 = 6 arêtes ✓.
+2. On part du sommet de plus haut degré. V5 doit avoir 4 voisins : on le relie à V1, V2, V3 et V4 ; V1 a alors son degré 1.
+
+   V4 doit avoir le degré 3 : on le relie aussi à V2 et V3, qui atteignent le degré 2. On a tracé $4 + 2 = 6$ arêtes ✓.
 
 3. La somme vaudrait $1 + 2 + 2 + 2 = 7$, un nombre impair. Or la somme des degrés est toujours paire (le double du nombre d'arêtes). Un tel graphe **n'existe pas**.
 
+::: demonstration
+
+**Données.** Cinq sommets de degrés $1, 2, 2, 3, 4$ ; puis quatre sommets de degrés $1, 2, 2, 2$.
+
+Notons $a$ le nombre d'arêtes. La formule des degrés s'écrit :
+
+$$\sum \deg(v) = 2a$$
+
+On remplace par les degrés donnés :
+
+$$1 + 2 + 2 + 3 + 4 = 2a$$
+
+On calcule la somme :
+
+$$12 = 2a$$
+
+On divise par 2 :
+
+$$a = 6$$
+
+Pour les degrés $1, 2, 2, 2$, la somme vaut :
+
+$$1 + 2 + 2 + 2 = 7$$
+
+Une somme de degrés vaut $2a$, donc elle est paire. Or $7$ est impair : aucun entier $a$ ne vérifie $2a = 7$.
+
+**Conclusion.** Le premier graphe a 6 arêtes ; un graphe de degrés 1, 2, 2, 2 n'existe pas.
+
+:::
+
+```python run
+degres = [1, 2, 2, 3, 4]
+print(f"somme = {sum(degres)} ; arêtes = {sum(degres) // 2}")
+aretes = [("V5", "V1"), ("V5", "V2"), ("V5", "V3"), ("V5", "V4"), ("V4", "V2"), ("V4", "V3")]
+deg = {v: sum(v in a for a in aretes) for v in ["V1", "V2", "V3", "V4", "V5"]}
+print(deg)
+print(f"1 + 2 + 2 + 2 = {1 + 2 + 2 + 2} : paire ? {(1 + 2 + 2 + 2) % 2 == 0}")
+```
+
 ![1. Graphe à 5 sommets : V5 relié à V1, V2, V3, V4 (arêtes violettes), V4 relié à V2 et V3 (arêtes bleues) ; degrés 1, 2, 2, 3, 4. 2. Le compte : 1 + 2 + 2 + 3 + 4 = 12, arêtes = 12 / 2 = 6](img/rel-graphe-ex1.svg)
 
-**Sur le graphe.** On retrouve les degrés demandés en comptant les traits qui touchent chaque point : 4 pour V5, 3 pour V4 (V5, V2, V3), 2 pour V2 et V3, 1 pour V1. Les 4 arêtes violettes et les 2 bleues font bien les 6 arêtes calculées à la question 1.
+**Sur le graphe.**
+
+- **Degrés.** On compte les traits de chaque point : 4 pour V5, 3 pour V4 (V5, V2, V3), 2 pour V2 et V3, 1 pour V1.
+- **Couleurs.** 4 arêtes violettes et 2 bleues.
+- **Interprétation.** On retrouve les 6 arêtes calculées à la question 1.
 
 ## Exercice 2 — Relier tous les postes
 
@@ -213,9 +281,48 @@ Six postes doivent tous pouvoir communiquer deux à deux par une liaison directe
 
    $$\frac{7 \times 6}{2} = 21 \quad ✓$$
 
+::: demonstration
+
+**Données.** Un graphe complet à $n$ sommets, avec $n = 6$ puis $n = 7$.
+
+Chaque sommet est relié aux $n - 1$ autres, donc la somme des degrés vaut :
+
+$$\sum \deg(v) = n(n-1)$$
+
+La formule des degrés donne le nombre $a_n$ d'arêtes :
+
+$$a_n = \frac{n(n-1)}{2}$$
+
+Pour $n = 6$ :
+
+$$a_6 = \frac{6 \times 5}{2} = 15$$
+
+Pour $n = 7$ :
+
+$$a_7 = \frac{7 \times 6}{2} = 21$$
+
+La différence compte les liaisons du septième poste :
+
+$$a_7 - a_6 = 21 - 15 = 6$$
+
+**Conclusion.** Il faut 15 liaisons pour 6 postes, puis 6 de plus, soit 21, pour 7 postes.
+
+:::
+
+```python run
+from itertools import combinations
+for n in (6, 7):
+    aretes = list(combinations(range(1, n + 1), 2))
+    print(f"n = {n} : {len(aretes)} liaisons ; formule {n * (n - 1) // 2}")
+```
+
 ![Six postes P1 à P6 reliés deux à deux par 15 arêtes violettes ; un septième poste P7 relié aux six par 6 arêtes orange en pointillé, total 21](img/rel-graphe-ex2.svg)
 
-**Sur le graphe.** Chaque sommet de l'hexagone a 5 traits violets : la somme des degrés vaut $6 \times 5 = 30$, soit 15 arêtes. Le poste P7 apporte 6 traits orange, un vers chaque poste. On voit pourquoi le nombre de liaisons grimpe si vite : chaque nouveau poste en ajoute autant qu'il y a déjà de postes.
+**Sur le graphe.**
+
+- **Hexagone.** Chaque sommet a 5 traits violets : $6 \times 5 = 30$ bouts, soit 15 arêtes.
+- **Poste P7.** Il apporte 6 traits orange, un vers chaque poste.
+- **Interprétation.** Chaque nouveau poste ajoute autant de liaisons qu'il y a déjà de postes : le total grimpe vite.
 
 ## Exercice 3 — Le graphe des liaisons d'un montage (exercice pivot : conception mécanique)
 
@@ -238,13 +345,53 @@ Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les r
 
    $$2 \times 5 = 10 \quad ✓$$
 
-3. L'arbre S2 a le plus grand degré (3) : c'est la **pièce pivot**. Si on le retire, la poulie S4 n'est plus reliée à rien : elle ne tient que par l'arbre. La gamme de montage s'organise donc autour de l'arbre : on monte roulements et joint sur lui, puis on l'insère dans le carter, et on finit par la poulie.
+3. L'arbre S2 a le plus grand degré (3) : c'est la **pièce pivot**. Si on le retire, la poulie S4 n'est plus reliée à rien : elle ne tient que par l'arbre.
+
+   La gamme de montage s'organise donc autour de l'arbre : on monte roulements et joint sur lui, on l'insère dans le carter, puis on finit par la poulie.
 
 4. En partant du carter, on peut rejoindre l'arbre par deux chemins : par les roulements, ou par le joint. Les deux chemins doivent « tomber juste » au même endroit : les cotes du carter, des roulements, du joint et de l'arbre doivent être compatibles. C'est une **chaîne de cotes** fermée, étudiée dans le fil 7.
 
+::: demonstration
+
+**Données.** Pièces S1 à S5 ; contacts S1–S3, S3–S2, S2–S4, S1–S5, S5–S2, donc $a = 5$ arêtes.
+
+On compte les degrés sommet par sommet :
+
+$$\deg(S_1) = 2 \qquad \deg(S_2) = 3 \qquad \deg(S_3) = 2 \qquad \deg(S_4) = 1 \qquad \deg(S_5) = 2$$
+
+On additionne :
+
+$$2 + 3 + 2 + 1 + 2 = 10$$
+
+On compare au double du nombre d'arêtes :
+
+$$2a = 2 \times 5 = 10$$
+
+Les deux nombres sont égaux : le comptage est juste.
+
+Le seul voisin de $S_4$ est $S_2$, car $\deg(S_4) = 1$. Retirer $S_2$ laisse donc $S_4$ sans arête.
+
+**Conclusion.** L'arbre $S_2$, de degré maximal 3, est la pièce pivot ; sans lui, la poulie $S_4$ est isolée.
+
+:::
+
+```python run
+contacts = [("S1", "S3"), ("S3", "S2"), ("S2", "S4"), ("S1", "S5"), ("S5", "S2")]
+pieces = ["S1", "S2", "S3", "S4", "S5"]
+deg = {p: sum(p in a for a in contacts) for p in pieces}
+print(deg, "somme =", sum(deg.values()), "= 2 x", len(contacts))
+sans_arbre = [a for a in contacts if "S2" not in a]
+print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
+```
+
 ![1. Graphe des liaisons : S1 carter, S3 roulements, S2 arbre, S5 joint forment un cycle en pointillé orange ; S4 poulie est reliée seulement à S2. 2. Degrés : 2, 3, 2, 1, 2, somme 10 = 2 × 5 liaisons](img/rel-graphe-ex3.svg)
 
-**Sur le graphe.** Les cinq arêtes sont les cinq contacts de la coupe. La somme des degrés lue dans le tableau, 10, vaut bien 2 × 5. Le cycle orange est la boucle de la question 4 : deux chemins mènent du carter à l'arbre. L'arête noire S2–S4 est la seule à toucher la poulie (degré 1) : on voit que retirer S2 isolerait S4, comme dit à la question 3.
+**Sur le graphe.**
+
+- **Arêtes.** Ce sont les cinq contacts de la coupe ; la somme des degrés du tableau vaut $10 = 2 \times 5$.
+- **Cycle orange.** C'est la boucle de la question 4 : deux chemins mènent du carter à l'arbre.
+- **Arête S2–S4.** C'est la seule qui touche la poulie (degré 1).
+- **Interprétation.** Retirer S2 isolerait S4, comme dit à la question 3.
 
 # Ce qu'il faut retenir
 
