@@ -1,35 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
   <title>Exercice 3 : couvertures 55 k€ et 120 k€ face aux besoins simulés P90 indépendant 108, P90 corrélé 120, P99 150 k€</title>
-  <rect x="5" y="5" width="910" height="370" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 (pivot) — les réserves couvrent le P90 identifié ; au-delà, on décide</text>
-
-  <!-- Barres horizontales de couverture : 0 a 160 kE -> longueur v*4,6 ; base x=160 -->
-  <g font-family="Arial, sans-serif" font-size="13" fill="#374151">
-    <!-- 55 -->
-    <rect x="160" y="90" width="253" height="44" fill="#2563eb" opacity="0.45"/>
-    <text x="425" y="118" font-weight="bold" fill="#2563eb">55 k€</text>
-    <text x="150" y="118" text-anchor="end">réserve imprévus seule</text>
-    <!-- 120 -->
-    <rect x="160" y="160" width="552" height="44" fill="#2563eb" opacity="0.85"/>
-    <text x="724" y="188" font-weight="bold" fill="#2563eb">120 k€</text>
-    <text x="150" y="188" text-anchor="end">imprévus 55 + gestion 65</text>
-  </g>
-
-  <!-- Repères verticaux : 108 -> x=657 ; 120 -> x=712 ; 150 -> x=850 -->
-  <g font-family="Arial, sans-serif" font-size="12">
-    <line x1="657" y1="60" x2="657" y2="260" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
-    <text x="657" y="50" text-anchor="middle" fill="#059669" font-weight="bold">P90 indép. : 108</text>
-    <line x1="712" y1="60" x2="712" y2="260" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
-    <text x="712" y="282" text-anchor="middle" fill="#ea580c" font-weight="bold">P90 corrélé : 120 — zéro marge</text>
-    <line x1="850" y1="60" x2="850" y2="260" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="10 6"/>
-    <text x="846" y="50" text-anchor="end" fill="#dc2626" font-weight="bold">P99 : 150</text>
-  </g>
-
-  <!-- Zone rouge : au-dela de 120 -->
-  <rect x="712" y="60" width="138" height="200" fill="#dc2626" opacity="0.10"/>
-  <text x="781" y="250" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">découvert : 30 k€ au P99</text>
-
-  <!-- Verdict -->
-  <text x="160" y="322" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" font-weight="bold">Décision : garder les 65 k€ de gestion. Le scénario combiné R2 × R4 se traite par le déclencheur (phasage si l'autorisation n'est pas instruite au 15 du mois 4).</text>
-  <text x="160" y="344" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Les réserves couvrent le P90 des risques identifiés ; le P99 se traite par le périmètre et les déclencheurs, pas par de la trésorerie immobilisée.</text>
+  <rect x="5" y="5" width="910" height="410" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 (pivot) — les réserves couvrent le P90 identifié ; au-delà, on décide</text>
+  <rect x="680.0" y="85.0" width="112.5" height="185.0" fill="#dc2626" opacity="0.10"/>
+  <line x1="230.0" y1="270.0" x2="830.0" y2="270.0" stroke="#374151" stroke-width="2"/>
+  <line x1="230.0" y1="270.0" x2="230.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="230.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <line x1="305.0" y1="270.0" x2="305.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="305.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
+  <line x1="380.0" y1="270.0" x2="380.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="380.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">40</text>
+  <line x1="455.0" y1="270.0" x2="455.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="455.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">60</text>
+  <line x1="530.0" y1="270.0" x2="530.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="530.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">80</text>
+  <line x1="605.0" y1="270.0" x2="605.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="605.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">100</text>
+  <line x1="680.0" y1="270.0" x2="680.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="680.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">120</text>
+  <line x1="755.0" y1="270.0" x2="755.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="755.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">140</text>
+  <line x1="830.0" y1="270.0" x2="830.0" y2="275.0" stroke="#374151" stroke-width="1"/>
+  <text x="830.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">160</text>
+  <text x="846.0" y="289.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="start">k€</text>
+  <rect x="230.0" y="110.0" width="206.2" height="44.0" fill="#2563eb" opacity="0.45"/>
+  <text x="220.0" y="129.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="end">réserve pour</text>
+  <text x="220.0" y="146.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="end">imprévus seule</text>
+  <rect x="230.0" y="180.0" width="450.0" height="44.0" fill="#2563eb" opacity="0.85"/>
+  <text x="220.0" y="199.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="end">imprévus 55</text>
+  <text x="220.0" y="216.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="end">+ gestion 65</text>
+  <text x="446.2" y="136.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">55 k€</text>
+  <text x="627.0" y="207.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">120 k€</text>
+  <line x1="635.0" y1="75.0" x2="635.0" y2="270.0" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="680.0" y1="75.0" x2="680.0" y2="270.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="792.5" y1="75.0" x2="792.5" y2="270.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="631.0" y="70.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">P90 indép. : 108</text>
+  <text x="684.0" y="70.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="start">P90 corrélé : 120</text>
+  <text x="796.5" y="70.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="start">P99 : 150</text>
+  <text x="631.0" y="250.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">marge 12 k€</text>
+  <text x="684.0" y="250.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">marge 0</text>
+  <text x="736.2" y="160.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">découvert</text>
+  <text x="736.2" y="176.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">30 k€ au P99</text>
+  <text x="40.0" y="330.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">Décision : garder les 65 k€ de gestion (une gestion à 45 k€ donnerait 100 k€, sous le P90 indépendant).</text>
+  <text x="40.0" y="352.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="start">Le scénario combiné R2 × R4 se traite par son déclencheur : phasage si l'autorisation n'est pas instruite au 15 du mois 4.</text>
+  <text x="40.0" y="374.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="start">Les réserves couvrent le P90 des risques identifiés ; le P99 se traite par le périmètre et les déclencheurs, pas par de la trésorerie immobilisée.</text>
 </svg>

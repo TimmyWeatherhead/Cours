@@ -7,10 +7,10 @@
   <line x1="100" y1="280" x2="700" y2="280" stroke="#374151" stroke-width="2"/>
   <line x1="100" y1="280" x2="100" y2="60" stroke="#374151" stroke-width="2"/>
   <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
-    <text x="92" y="284">0</text><text x="92" y="210">20</text><text x="92" y="140">40</text><text x="92" y="70">60</text>
+    <text x="92" y="284">0</text><text x="92" y="214">20</text><text x="92" y="144">40</text><text x="92" y="74">60</text>
   </g>
   <g stroke="#9ca3af" stroke-width="1">
-    <line x1="97" y1="206" x2="103" y2="206"/><line x1="97" y1="136" x2="103" y2="136"/><line x1="97" y1="66" x2="103" y2="66"/>
+    <line x1="97" y1="210" x2="103" y2="210"/><line x1="97" y1="140" x2="103" y2="140"/><line x1="97" y1="70" x2="103" y2="70"/>
   </g>
   <text x="45" y="180" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 45 180)">coût espéré (k€)</text>
 
@@ -37,7 +37,6 @@
   <text x="720" y="140" font-family="Arial, sans-serif" font-size="14" fill="#dc2626" font-weight="bold">200 k€</text>
   <text x="720" y="160" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">&gt; réserve de gestion</text>
   <text x="720" y="176" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">entière (65 k€)</text>
-  <text x="720" y="198" font-family="Arial, sans-serif" font-size="12" fill="#059669" font-weight="bold">(b) l'écrase : pire cas</text>
-  <text x="720" y="214" font-family="Arial, sans-serif" font-size="12" fill="#059669" font-weight="bold">= prime 20 + franchise 40</text>
-  <path d="M 715 120 Q 660 190 640 218" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="720" y="198" font-family="Arial, sans-serif" font-size="12" fill="#059669" font-weight="bold">(b) le plafonne : pire cas</text>
+  <text x="720" y="214" font-family="Arial, sans-serif" font-size="12" fill="#059669" font-weight="bold">= 20 + 40 = 60 k€</text>
 </svg>

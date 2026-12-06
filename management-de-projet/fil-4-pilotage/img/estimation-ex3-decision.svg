@@ -1,51 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
-  <title>Exercice 3 : enveloppe 140 j-h — option A (P90 = 147) déborde de 7 j-h, option B (P90 = 139) tient</title>
-  <rect x="5" y="5" width="910" height="370" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 — engager (A) ou re-scoper (B) sous l'enveloppe de 140 j-h</text>
-
-  <!-- Echelle : 120 a 150 j-h -> y = 300 - (v-120)*8 ; enveloppe 140 -> y = 140 -->
-  <line x1="120" y1="300" x2="860" y2="300" stroke="#374151" stroke-width="2"/>
-  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
-    <text x="200" y="322">120</text><text x="360" y="322">130</text><text x="520" y="322">140</text><text x="680" y="322">150</text>
-  </g>
-  <g stroke="#9ca3af" stroke-width="1">
-    <line x1="200" y1="297" x2="200" y2="303"/><line x1="360" y1="297" x2="360" y2="303"/><line x1="520" y1="297" x2="520" y2="303"/><line x1="680" y1="297" x2="680" y2="303"/>
-  </g>
-  <text x="50" y="200" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 50 200)">jours-homme (P50 → P90)</text>
-
-  <!-- Enveloppe 140 : y = 300 - 20*8 = 140 -->
-  <line x1="120" y1="140" x2="860" y2="140" stroke="#dc2626" stroke-width="3"/>
-  <text x="856" y="130" font-family="Arial, sans-serif" font-size="14" fill="#dc2626" font-weight="bold" text-anchor="end">enveloppe direction : 140 j-h</text>
-
-  <!-- Option A : P50 136 (y=108) -> P90 147 (y=20) : barre de 108 a 20, x=220 w=160 -->
-  <rect x="220" y="20" width="160" height="88" fill="#2563eb" opacity="0.75"/>
-  <rect x="220" y="108" width="160" height="28" fill="#2563eb" opacity="0.3"/>
-  <line x1="220" y1="108" x2="380" y2="108" stroke="#2563eb" stroke-width="2"/>
-  <g font-family="Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">
-    <text x="300" y="60">A : périmètre complet</text>
-    <text x="300" y="78">P50 = 136</text>
-  </g>
-  <text x="300" y="126" font-family="Arial, sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">P90 = 147 → 7 j-h au-dessus de l'enveloppe</text>
-  <!-- Zone debordement hachee : y 20 a 40 -->
-  <g stroke="#dc2626" stroke-width="1.5">
-    <line x1="220" y1="40" x2="236" y2="24"/><line x1="250" y1="40" x2="266" y2="24"/>
-    <line x1="280" y1="40" x2="296" y2="24"/><line x1="310" y1="40" x2="326" y2="24"/>
-    <line x1="340" y1="40" x2="356" y2="24"/><line x1="370" y1="40" x2="380" y2="30"/>
-  </g>
-
-  <!-- Option B : P50 128,17 (y=175) -> P90 138,7 (y=150) : barre de 175 a 150, x=560 w=160 -->
-  <rect x="560" y="150" width="160" height="25" fill="#059669" opacity="0.75"/>
-  <rect x="560" y="175" width="160" height="65" fill="#059669" opacity="0.25"/>
-  <line x1="560" y1="175" x2="720" y2="175" stroke="#059669" stroke-width="2"/>
-  <g font-family="Arial, sans-serif" font-size="12" fill="#059669" font-weight="bold" text-anchor="middle">
-    <text x="640" y="162">B : re-scopé</text>
-  </g>
-  <text x="640" y="192" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="middle">P50 = 128</text>
-  <text x="640" y="260" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="middle">P90 = 128,17 + 1,645×6,38 = 138,7 → tient</text>
-
-  <!-- Flèche de re-scopage -->
-  <path d="M 390 170 Q 470 120 552 158" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
-  <text x="470" y="118" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" font-weight="bold" text-anchor="middle">re-scoper : L8 à 3 ans (−2,67) ; L12 sorti (−5,17)</text>
-
-  <text x="120" y="352" font-family="Arial, sans-serif" font-size="12" fill="#374151">A planifie 7 j-h de dépassement ; B tient avec 1,3 j-h de marge — la différence se paye en périmètre, pas en euros.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+  <title>Exercice 3 : option A (P90 = 144) dépasse l'enveloppe de 140 j-h de 4 j-h, option B (P90 = 136) tient</title>
+  <rect x="5" y="5" width="910" height="410" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 — engager (A) ou re-scoper (B) sous l'enveloppe de 140 j-h</text>
+  <text x="460.0" y="56.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Axe vertical à partir de 110 j-h ; chaque barre va du P50 (trait plein) au P90 (haut de la barre)</text>
+  <line x1="120.0" y1="330.0" x2="820.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="334.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">110</text>
+  <line x1="120.0" y1="275.0" x2="820.0" y2="275.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="279.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">120</text>
+  <line x1="120.0" y1="220.0" x2="820.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="224.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">130</text>
+  <line x1="120.0" y1="165.0" x2="820.0" y2="165.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="169.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">140</text>
+  <line x1="120.0" y1="110.0" x2="820.0" y2="110.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="114.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">150</text>
+  <text x="40.0" y="200.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" transform="rotate(-90 40 200)">jours-homme</text>
+  <rect x="220.0" y="140.8" width="160.0" height="46.2" fill="#2563eb" opacity="0.35"/>
+  <rect x="220.0" y="187.0" width="160.0" height="143.0" fill="#2563eb" opacity="0.85"/>
+  <line x1="220.0" y1="187.0" x2="380.0" y2="187.0" stroke="#2563eb" stroke-width="3"/>
+  <text x="300.0" y="207.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">P50 = 136</text>
+  <text x="300.0" y="352.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">A : périmètre complet</text>
+  <text x="300.0" y="370.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">12 lots</text>
+  <rect x="560.0" y="185.1" width="160.0" height="45.0" fill="#059669" opacity="0.35"/>
+  <rect x="560.0" y="230.1" width="160.0" height="99.9" fill="#059669" opacity="0.85"/>
+  <line x1="560.0" y1="230.1" x2="720.0" y2="230.1" stroke="#059669" stroke-width="3"/>
+  <text x="640.0" y="250.1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">P50 = 128,17</text>
+  <text x="640.0" y="352.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">B : re-scopé</text>
+  <text x="640.0" y="370.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">L8 sur 3 ans, L12 sorti</text>
+  <rect x="220" y="140.8" width="160" height="24.2" fill="#dc2626" opacity="0.35"/>
+  <line x1="120.0" y1="165.0" x2="820.0" y2="165.0" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="820.0" y="157.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">enveloppe : 140 j-h</text>
+  <text x="390.0" y="144.8" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">P90 = 144,4 : 4 j-h au-dessus</text>
+  <text x="730.0" y="189.1" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">P90 = 136,3 : 3,7 j-h de marge</text>
+  <text x="460.0" y="404.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">P90 = Σt_e + 1,28 σ : A = 136,0 + 1,28 × 6,56 ; B = 128,17 + 1,28 × 6,38. A planifie un dépassement ; B tient, au prix du périmètre.</text>
 </svg>

@@ -40,12 +40,12 @@
   <text x="800" y="122" font-size="12" fill="#6b7280">(plafonné)</text>
   <text x="800" y="141" font-size="12.5" font-weight="bold" fill="#ea580c">0,93</text>
   <text x="800" y="163" font-size="12.5" font-weight="bold" fill="#7c3aed">0,88</text>
-  <line x1="700" y1="66" x2="712" y2="66" stroke="#2563eb" stroke-width="3"/>
-  <text x="718" y="70" font-size="12" fill="#374151">KR1.1 · part de CA</text>
-  <line x1="700" y1="86" x2="712" y2="86" stroke="#ea580c" stroke-width="3"/>
-  <text x="718" y="90" font-size="12" fill="#374151">KR2.2 · taux de service</text>
-  <line x1="700" y1="106" x2="712" y2="106" stroke="#7c3aed" stroke-width="3"/>
-  <text x="718" y="110" font-size="12" fill="#374151">KR3.1 · numérisation</text>
-  <line x1="700" y1="126" x2="712" y2="126" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 3"/>
-  <text x="718" y="130" font-size="12" fill="#374151">cible (diagonale)</text>
+  <line x1="640" y1="370" x2="652" y2="370" stroke="#2563eb" stroke-width="3"/>
+  <text x="658" y="374" font-size="12" fill="#374151">KR1.1 · part de CA</text>
+  <line x1="640" y1="390" x2="652" y2="390" stroke="#ea580c" stroke-width="3"/>
+  <text x="658" y="394" font-size="12" fill="#374151">KR2.2 · taux de service</text>
+  <line x1="640" y1="410" x2="652" y2="410" stroke="#7c3aed" stroke-width="3"/>
+  <text x="658" y="414" font-size="12" fill="#374151">KR3.1 · numérisation</text>
+  <line x1="640" y1="430" x2="652" y2="430" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="658" y="434" font-size="12" fill="#374151">cible (diagonale)</text>
 </svg>

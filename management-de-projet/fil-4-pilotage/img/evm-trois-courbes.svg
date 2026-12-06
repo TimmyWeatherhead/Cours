@@ -8,23 +8,26 @@
   <text x="820" y="415" font-size="13" fill="#6b7280">temps →</text>
   <!-- courbes -->
   <polyline points="90,392 200,382 320,352 440,302 520,264 610,216 710,162 855,96" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5"/>
-  <polyline points="90,392 200,386 320,368 440,336 520,312 610,282 710,250 855,205" fill="none" stroke="#059669" stroke-width="3"/>
-  <polyline points="90,392 200,384 320,362 440,320 520,294 610,262 710,230 855,182" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <polyline points="90,392 200,386 320,368 440,336 520,312" fill="none" stroke="#059669" stroke-width="3"/>
+  <polyline points="90,392 200,384 320,362 440,320 520,294" fill="none" stroke="#ea580c" stroke-width="3"/>
   <!-- date de pointage -->
   <line x1="520" y1="60" x2="520" y2="392" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="528" y="74" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">date de pointage</text>
+  <text x="528" y="74" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">date de pointage : au-delà, EV et AC ne sont pas encore connus</text>
   <!-- points mesurés à la date -->
   <circle cx="520" cy="264" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
   <circle cx="520" cy="294" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
   <circle cx="520" cy="312" r="5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
-  <!-- étiquettes de fin de courbe -->
   <text x="862" y="90" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">PV — prévu</text>
-  <text x="862" y="178" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">AC — dépensé</text>
-  <text x="862" y="222" font-size="13" font-weight="bold" fill="#059669" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EV — acquis</text>
-  <!-- annotations SV et CV -->
-  <text x="322" y="246" font-size="13" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">SV = EV − PV &lt; 0 : retard</text>
-  <path d="M 420 252 Q 470 258 505 284" fill="none" stroke="#6b7280" stroke-width="1.5"/>
-  <text x="560" y="345" font-size="13" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CV = EV − AC &lt; 0 : surcoût</text>
-  <path d="M 590 336 Q 555 328 537 304" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="510" y="290" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">AC — dépensé</text>
+  <text x="515" y="356" font-size="13" font-weight="bold" fill="#059669" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EV — acquis</text>
+  <!-- ecarts SV et CV, lus verticalement -->
+  <line x1="545" y1="264" x2="545" y2="312" stroke="#2563eb" stroke-width="2"/>
+  <line x1="539" y1="264" x2="551" y2="264" stroke="#2563eb" stroke-width="2"/>
+  <line x1="539" y1="312" x2="551" y2="312" stroke="#2563eb" stroke-width="2"/>
+  <text x="558" y="282" font-size="13" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">SV = EV − PV &lt; 0 : retard</text>
+  <line x1="575" y1="294" x2="575" y2="312" stroke="#ea580c" stroke-width="2"/>
+  <line x1="569" y1="294" x2="581" y2="294" stroke="#ea580c" stroke-width="2"/>
+  <line x1="569" y1="312" x2="581" y2="312" stroke="#ea580c" stroke-width="2"/>
+  <text x="588" y="318" font-size="13" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">CV = EV − AC &lt; 0 : surcoût</text>
   <text x="30" y="452" font-size="12" fill="#374151">Les trois courbes partagent la même échelle : les écarts SV et CV se lisent verticalement, à date figée.</text>
 </svg>

@@ -60,9 +60,9 @@ $$\text{Couverture} = \frac{\sum_i c_i}{\text{besoin du KR}} = \frac{8 + 5 + 2}{
 
 Une couverture de 1,88 dépasse largement le besoin : c'est voulu. Tous les projets ne tiendront pas leur promesse — le rendement historique des engagements du groupe est de 65 % — et le contrôle se fait sur l'espérance : à 65 % de rendement, 15 points engagés rendent $15 \times 0{,}65 = 9{,}75$ points, soit plus que les 8 attendus. ✓ En dessous d'une couverture de 1,3, le KR repose sur trop peu d'épaules ; au-dessus de 2,0, les moyens sont probablement doublonnés.
 
-Ce que cela représente : le dessin 3 est le tableau de contribution du comité — six projets en lignes, trois OKR en colonnes, les engagements en cellules, et les couvertures en dernière ligne : 1,88 pour O1, 1,17 pour O2 (6+4+2 points de service pour un besoin de 12), 1,18 pour O3 (40+18 points de numérisation pour un besoin de 49). La ligne d'E est rouge : trois tirets, zéro engagement.
+Ce que cela représente : le dessin 3 est le tableau de contribution du comité — six projets en lignes, trois OKR en colonnes, les engagements en cellules, et les couvertures en dernière ligne : 1,88 pour O1, 1,00 pour O2 (6+4+2 = 12 points de service pour un besoin de 12), 1,18 pour O3 (40+18 points de numérisation pour un besoin de 49). La ligne d'E est rouge : trois tirets, zéro engagement.
 
-![Dessin 3 : tableau de contribution — G engage 8,0 pts sur O1 et 18 sur O3 ; A 5,0 et 6 ; C 2,0 et 40 ; B 4 sur O2 ; D 2 sur O2 ; E rien du tout (ligne orange, candidat à l'arrêt) ; couvertures 1,88, 1,17 et 1,18](img/okr-contribution.svg)
+![Dessin 3 : tableau de contribution — G engage 8,0 pts sur O1 et 18 sur O3 ; A 5,0 et 6 ; C 2,0 et 40 ; B 4 sur O2 ; D 2 sur O2 ; E rien du tout (ligne orange, candidat à l'arrêt) ; couvertures 1,88, 1,00 et 1,18](img/okr-contribution.svg)
 
 ## Règle 3 — Un projet qui ne porte aucun KR est un candidat à l'arrêt
 
@@ -146,7 +146,7 @@ C'est ici que la boucle du fil 4 se ferme. Le fil avait commencé par mesurer l'
 | O3 · Catalogue numérique | aspiration | KR3.1 catalogue numérisé | 41 % → 90 % | 0,6 |
 | O3 | aspiration | KR3.2 devis générés en ligne | 12 % → 35 % | 0,4 |
 
-**Étape 2 — Cascader et couvrir.** Chaque KR reçoit des cibles trimestrielles (KR1.1 : 24, 26, 28, 30 % ; KR2.2 : 84, 87, 90, 93 % ; KR3.1 : 53, 65, 78, 90 %) et un tableau de couverture (dessin 3) : 1,88 pour O1, 1,17 pour O2, 1,18 pour O3. Deux couvertures passent sous le plancher de 1,3 : O2 (1,17) et surtout O3 (1,18), que le PMO note risque n° 1 de l'année. ✓ (contrôle : à 65 % de rendement, les 58 points de numérisation engagés rendent $58 \times 0{,}65 = 37{,}7$ points pour un besoin de 49 — c'est le signe d'une aspiration, pas d'un engagement.)
+**Étape 2 — Cascader et couvrir.** Chaque KR reçoit des cibles trimestrielles (KR1.1 : 24, 26, 28, 30 % ; KR2.2 : 84, 87, 90, 93 % ; KR3.1 : 53, 65, 78, 90 %) et un tableau de couverture (dessin 3) : 1,88 pour O1, 1,00 pour O2, 1,18 pour O3. Deux couvertures passent sous le plancher de 1,3 : O2 (1,00, aucune marge : à 65 % de rendement, 12 points engagés n'en rendent que 7,8) et O3 (1,18), que le PMO note risque n° 1 de l'année parce que son besoin est le plus gros. ✓ (contrôle : à 65 % de rendement, les 58 points de numérisation engagés rendent $58 \times 0{,}65 = 37{,}7$ points pour un besoin de 49 — c'est le signe d'une aspiration, pas d'un engagement.)
 
 **Étape 3 — Scorer le premier trimestre.** Au T1, les réalisations donnent KR1.1 à 23,5 % ($s = 0{,}19$), KR1.2 à 19 j ($s = 0{,}18$), KR2.1 à 24,6 % ($s = 0{,}15$), KR2.2 à 82,5 % ($s = 0{,}13$), KR3.1 à 49 % ($s = 0{,}16$), KR3.2 à 15 % ($s = 0{,}13$). Les scores d'OKR valent 0,19, 0,14 et 0,15 : un démarrage lent mais normal, les projets montent en charge.
 

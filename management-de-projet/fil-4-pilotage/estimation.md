@@ -20,7 +20,7 @@ Trois causes se combinent. **L'ancrage** : le premier chiffre prononcé (celui d
 
 ## Estimer n'est pas s'engager
 
-Une estimation honnête n'est pas un nombre, c'est une **plage avec un niveau de confiance**. « 136 jours-homme, avec 90 chances sur 100 de tenir 147 » est une estimation exploitable ; « 130 jours-homme » est un vœu. La différence entre les deux chiffres n'est pas de la prudence : elle se calcule, et elle devient la **réserve pour imprévus** du projet (voir [Risques et incertitudes](risques.md)).
+Une estimation honnête n'est pas un nombre, c'est une **plage avec un niveau de confiance**. « 136 jours-homme, avec 90 chances sur 100 de tenir 144 » est une estimation exploitable ; « 130 jours-homme » est un vœu. La différence entre les deux chiffres n'est pas de la prudence : elle se calcule, et elle devient la **réserve pour imprévus** du projet (voir [Risques et incertitudes](risques.md)).
 
 ```mermaid
 flowchart TB
@@ -86,9 +86,9 @@ Le ratio moyen vaut $\frac{0{,}92 + 1{,}04 + 0{,}98 + 1{,}10 + 0{,}95}{5} \appro
 
 ## Règle 4 — Le cône d'incertitude : l'estimation se resserre en apprenant
 
-Au cadrage, on connaît peu : l'incertitude réelle est de l'ordre de $-50\,\%$ à $+300\,\%$ autour de l'estimation (facteur 4). Au cahier des charges final, elle est resserrée à environ $\pm 25\,\%$ (facteur 1,25). Le projet n'élargit jamais le cône : il apprend, et chaque lot livré resserre la plage.
+Au cadrage, on connaît peu : l'incertitude réelle est de l'ordre de $-75\,\%$ à $+300\,\%$ autour de l'estimation (de 0,25× à 4× : un facteur 4 dans chaque sens). Au cahier des charges final, elle est resserrée à environ $\pm 25\,\%$ (de 0,8× à 1,25× : facteur 1,25). Le projet n'élargit jamais le cône : il apprend, et chaque lot livré resserre la plage.
 
-![Cône d'incertitude : de ±4× au cadrage à ±1,25× au cahier des charges final](img/estimation-cone.svg)
+![Cône d'incertitude : de 0,25× à 4× au cadrage, de 0,8× à 1,25× au cahier des charges final, de 0,9× à 1,1× au contrat](img/estimation-cone.svg)
 
 **Ce que cela représente.** Le cône justifie les réserves à étages du [PMBOK](../fil-1-predictif/pmbok.md) : une provision grossière au cadrage, affinée à chaque jalon Stage-Gate. Il justifie aussi le refus des engagements précoces : s'engager à $\pm 5\,\%$ au mois 1, c'est promettre de sortir du cône — personne n'y arrive.
 
@@ -100,7 +100,7 @@ Au cadrage, on connaît peu : l'incertitude réelle est de l'ordre de $-50\,\%$ 
 | $t_e$ | espérance du lot, $\frac{a+4m+b}{6}$ | L4 : 17 j-h |
 | $\sigma$ | écart-type du lot, $\frac{b-a}{6}$ | L4 : 3 j-h |
 | P50 | valeur médiane : une chance sur deux de passer dessous | 136 j-h |
-| P90 | valeur à 90 % de confiance : le budget honnête | 147 j-h |
+| P90 | valeur à 90 % de confiance : le budget honnête | 144 j-h |
 | Ratio paramétrique | j-h par unité de besoin, issu de l'historique | 1,0 j-h/point |
 
 # Le lien dans le fil rouge
@@ -149,9 +149,11 @@ $$\sigma_{\text{total}} = \sqrt{43{,}0} \approx 6{,}56 \text{ j-h}$$
 
 **Étape 4 — Lire les niveaux de confiance.** Avec 12 lots, la somme suit approximativement une loi normale : P50 = 136 j-h, et le budget à 90 % de confiance vaut :
 
-$$\text{P90} = 136{,}0 + 1{,}645 \times 6{,}56 \approx 136{,}0 + 10{,}8 = 146{,}8 \approx 147 \text{ j-h}$$
+$$\text{P90} = 136{,}0 + 1{,}28 \times 6{,}56 \approx 136{,}0 + 8{,}4 = 144{,}4 \approx 144 \text{ j-h}$$
 
-Vérification : 147 j-h à 1,0 j-h/point paramétrique correspondrait à 147 points de complexité, cohérent avec les 130 points annoncés une fois les aléas ajoutés. ✓
+Le coefficient 1,28 est le quantile à 90 % de la loi normale : 90 % de l'aire se trouve à gauche de la moyenne augmentée de 1,28 écart-type (1,645 donnerait le P95).
+
+Vérification : l'estimation paramétrique (130 points × 1,0 j-h/point = 130 j-h) retombe sur la somme des probables : les deux chiffres « sans aléas » se rejoignent, et le PERT y ajoute les 6 j-h d'aléas. ✓
 
 ```python run
 # Monte Carlo sur les 12 lots du module de paie (5000 tirages)
@@ -161,12 +163,10 @@ lots = [(8,12,20),(12,18,30),(6,10,16),(10,16,28),(5,8,12),
         (8,12,18),(10,15,24),(6,9,15),(4,6,9),(5,7,11),
         (8,12,20),(3,5,8)]
 def tirage_lot(a, m, b):
-    # échantillonnage triangulaire (approximation de la loi bêta PERT)
-    u = random.random()
-    c = (m - a) / (b - a)
-    if u < c:
-        return a + (b - a) * (u * c) ** 0.5
-    return b - (b - a) * ((1 - u) * (1 - c)) ** 0.5
+    # loi bêta PERT : même espérance (a + 4m + b) / 6 que le calcul à la main
+    alpha = 1 + 4 * (m - a) / (b - a)
+    beta = 1 + 4 * (b - m) / (b - a)
+    return a + (b - a) * random.betavariate(alpha, beta)
 sim = [sum(tirage_lot(a, m, b) for a, m, b in lots) for _ in range(5000)]
 sim.sort()
 p50 = sim[2500]
@@ -177,17 +177,17 @@ print(f"P90 Monte Carlo : {p90:.0f} j-h")
 print(f"Moyenne         : {moy:.0f} j-h  (PERT : 136 j-h)")
 ```
 
-Le tirage donne P50 ≈ 135 j-h et P90 ≈ 146 j-h : la simulation indépendante retombe sur les valeurs fermées du calcul (136 et 147). C'est la vérification mutuelle des deux méthodes. ✓
+Le tirage donne P50 ≈ 136 j-h et P90 ≈ 146 j-h : la simulation indépendante retombe sur les valeurs fermées du calcul (136 et 144) à 1 % près ; le P90 simulé est un peu plus haut parce que chaque lot a une queue étirée vers la droite. C'est la vérification mutuelle des deux méthodes. ✓
 
-![Distribution de la charge totale : loi normale N(136 ; 6,56), engagement naïf à 130, P90 à 147](img/estimation-ex-graphe.svg)
+![Distribution de la charge totale : loi normale N(136 ; 6,56), engagement naïf à 130, P90 à 144](img/estimation-ex-graphe.svg)
 
-**Sur le graphe.** La courbe est la densité de $\mathcal{N}(136{,}0\,;\,6{,}56^2)$, tracée à partir de sa formule : le sommet tombe à 136,0, l'abscisse du P50. La ligne orange de l'engagement naïf (130) coupe la densité à gauche du sommet : il y a environ $1 - \Phi\!\left(\frac{136-130}{6{,}56}\right) = 1 - \Phi(0{,}91) \approx 18\,\%$ de chances de dépasser 130 — un engagement sur cinq qui dérape dès le départ. La ligne violette du P90 (146,8) place la queue droite : la zone hachurée à sa droite vaut exactement 10 % de l'aire. L'écart 147 − 130 = 17 j-h est la réserve qui sépare un budget réel d'un budget espéré.
+**Sur le graphe.** La courbe est la densité de $\mathcal{N}(136{,}0\,;\,6{,}56^2)$, tracée à partir de sa formule : le sommet tombe à 136,0, l'abscisse du P50. La ligne orange de l'engagement naïf (130) coupe la densité à gauche du sommet : toute l'aire à droite de cette ligne est un dépassement, soit $\Phi\!\left(\frac{136-130}{6{,}56}\right) = \Phi(0{,}91) \approx 82\,\%$ de chances de dépasser 130 — quatre engagements sur cinq qui dérapent dès le départ. La ligne violette du P90 (144,4) place la queue droite : la zone colorée à sa droite vaut exactement 10 % de l'aire. L'écart 144 − 130 = 14 j-h est la réserve qui sépare un budget réel d'un budget espéré.
 
 # Pièges classiques
 
-> **Piège classique** : transformer l'estimation en engagement sans réserve. La direction retient 130 j-h (le chiffre bas), le projet dérape à 147, et la dérive paraît être une faute d'exécution. Contre-exemple chiffré : un projet engagé à P50 sans réserve dérape dans 50 % des cas — c'est la définition même de la médiane. Le remède : engager sur P90, piloter sur P50.
+> **Piège classique** : transformer l'estimation en engagement sans réserve. La direction retient 130 j-h (le chiffre bas), le projet dérape vers 144, et la dérive paraît être une faute d'exécution. Contre-exemple chiffré : un projet engagé à P50 sans réserve dérape dans 50 % des cas — c'est la définition même de la médiane. Le remède : engager sur P90, piloter sur P50.
 
-> **Piège n°2** : additionner les pires cas. La somme des $b$ vaut ici 211 j-h : un budget immunisé contre tout, jamais financé, et qui discrédite la démarche d'estimation. Contre-exemple chiffré : la bonne somme des incertitudes donne $\sigma = 6{,}56$, soit P90 = 147 ; additionner les pires cas surestime de 64 j-h (44 %). On additionne les espérances et les variances, jamais les bornes.
+> **Piège n°2** : additionner les pires cas. La somme des $b$ vaut ici 211 j-h : un budget immunisé contre tout, jamais financé, et qui discrédite la démarche d'estimation. Contre-exemple chiffré : la bonne somme des incertitudes donne $\sigma = 6{,}56$, soit P90 = 144 ; additionner les pires cas surestime de 67 j-h (47 %). On additionne les espérances et les variances, jamais les bornes.
 
 > **Piège n°3** : oublier les tâches invisibles (tests, intégration, corrections, documentation). Elles n'appartiennent à aucun lot, donc aucune estimation ne les porte. Contre-exemple chiffré : sur l'historique, les tâches de test et d'intégration représentent 15 à 20 % de la charge réelle ; sur 130 j-h estimées « de mémoire », cela fait 20 à 26 j-h absents — plus que tout l'écart P50/P90. Le remède : un lot L7 « tests d'intégration » explicite (15,67 j-h ici) plutôt qu'une supposition diffuse.
 
@@ -211,29 +211,29 @@ Pour les lots L1 (8, 12, 20), L4 (10, 16, 28) et L7 (10, 15, 24) : calculer $t_e
 
 ![Rangs a-m-b des trois lots avec les marqueurs t_e : compensation des fourchettes à la somme](img/estimation-ex1-graphe.svg)
 
-**Sur le graphe.** Chaque lot est une ligne de $a$ à $b$, avec le marqueur de $t_e$ : L1 (8 → 20, marqueur 12,67), L4 (10 → 28, marqueur 17,00), L7 (10 → 24, marqueur 15,67). Le trait du bas empile les trois : son espérance vaut 45,34 = 12,67 + 17,00 + 15,67, exactement la somme des marqueurs ; sa fourchette P90 ($45{,}34 + 1{,}645 \times 4{,}29 = 52{,}4$) ne dépasse pas la somme des $b$ (72) : la compensation se lit comme l'écart entre la fin du trait empilé et l'extrémité droite impossible à atteindre.
+**Sur le graphe.** Chaque lot est une ligne de $a$ à $b$, avec le marqueur de $t_e$ : L1 (8 → 20, marqueur 12,67), L4 (10 → 28, marqueur 17,00), L7 (10 → 24, marqueur 15,67). Le trait du bas empile les trois : son espérance vaut 45,34 = 12,67 + 17,00 + 15,67, exactement la somme des marqueurs ; son P90 ($45{,}34 + 1{,}28 \times 4{,}29 = 50{,}8$) ne dépasse pas la somme des $b$ (72) : la compensation se lit comme l'écart entre la fin du trait empilé et l'extrémité droite impossible à atteindre.
 
 ## Exercice 2 — Pourquoi on n'additionne pas les pires cas
 
-Sur les 12 lots du module de paie : calculer la somme des $b$ (pires cas), la comparer au P90 = 147 j-h, puis expliquer pourquoi un budget « pires cas » est inutilisable même s'il est sûr.
+Sur les 12 lots du module de paie : calculer la somme des $b$ (pires cas), la comparer au P90 = 144 j-h, puis expliquer pourquoi un budget « pires cas » est inutilisable même s'il est sûr.
 
 1. Sommer les 12 valeurs de $b$.
 2. Calculer le surcoût du budget pires cas par rapport au P90.
-3. Un concurrent propose un budget à la somme des $m$ (130) et un autre au P90 (147) : quel risque chacun prend-il ?
+3. Un concurrent propose un budget à la somme des $m$ (130) et un autre au P90 (144) : quel risque chacun prend-il ?
 
 **Solution.**
 
 1. $\sum b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8 = 211$ j-h.
-2. $211 - 147 = 64$ j-h de plus que le P90, soit $+44\,\%$ : un budget garanti à 99,9 % mais 44 % plus cher que le budget honnête à 90 %.
-3. Le budget à 130 j-h (somme des $m$) dérape dans environ 18 % des cas (calcul du chapitre, graphe ci-dessus) : un projet sur cinq. Le budget à 147 j-h dérape dans 10 % des cas par construction. Entre les deux, 17 j-h (environ 11 % du budget) achètent 8 points de confiance : c'est le prix de la tranquillité, à négocier en connaissance de cause. ✓
+2. $211 - 144 = 67$ j-h de plus que le P90, soit $+47\,\%$ : un budget garanti à 99,9 % mais 47 % plus cher que le budget honnête à 90 %.
+3. Le budget à 130 j-h (somme des $m$) dérape dans environ 82 % des cas (calcul du chapitre, graphe ci-dessus) : quatre projets sur cinq. Le budget à 144 j-h dérape dans 10 % des cas par construction. Entre les deux, 14 j-h (environ 10 % du budget) achètent 72 points de confiance : c'est le prix de la tranquillité, à négocier en connaissance de cause. ✓
 
-![Histogramme Monte Carlo (5000 tirages) : les trois repères 130, 136, 147 et la queue des pires cas à 211](img/estimation-ex2-graphe.svg)
+![Histogramme Monte Carlo (5000 tirages) : les trois repères 130, 136, 144 et la queue des pires cas à 211](img/estimation-ex2-graphe.svg)
 
-**Sur le graphe.** L'histogramme est celui du programme Python (5000 tirages, lots triangulaires) : le mode tombe entre 132 et 136, la médiane à 135, le P90 à 146 — les trois repères du calcul fermé (130, 136, 147) encadrent la simulation à moins de 1,5 %. La queue droite s'étire jusqu'à environ 170 j-h, loin du pire cas de 211 jamais tiré en 5000 échantillons : la probabilité d'un scénario où les 12 lots tombent tous sur $b$ est inférieure à 0,02 %. Financer 211 j-h pour l'éradiquer n'a pas de sens économique.
+**Sur le graphe.** L'histogramme est celui du programme Python (5000 tirages, lots en loi bêta PERT) : le mode tombe entre 134 et 138, la médiane à 136, le P90 à 146 — à 1 % près des repères du calcul fermé (136 et 144). Seuls 21 % des tirages restent sous 130. La queue droite s'arrête vers 162 j-h, loin du pire cas de 211 jamais tiré en 5000 échantillons : la probabilité d'un scénario où les 12 lots tombent tous sur $b$ est inférieure à 0,02 %. Financer 211 j-h pour l'éradiquer n'a pas de sens économique.
 
 ## Exercice 3 — Engager ou re-scoper sous une enveloppe de 140 j-h (exercice pivot : décision)
 
-La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 147 j-h : l'engagement dépasse l'enveloppe. Deux options : **A** engager le périmètre complet avec la réserve tolérée par la direction ; **B** re-scoper avant d'engager (limiter la reprise d'historique aux trois dernières années : L8 passe à $a=4$, $m=7$, $b=9$ ; sortir la documentation L12 du périmètre projet).
+La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 144 j-h : l'engagement dépasse l'enveloppe. Deux options : **A** engager le périmètre complet avec la réserve tolérée par la direction ; **B** re-scoper avant d'engager (limiter la reprise d'historique aux trois dernières années : L8 passe à $a=4$, $m=7$, $b=9$ ; sortir la documentation L12 du périmètre projet).
 
 1. Recalculer $\sum t_e$ et $\sum \sigma^2$ avec le nouveau L8 (4, 7, 9) et L12 sorti.
 2. Calculer le nouveau P90. L'option B tient-elle dans l'enveloppe de 140 j-h ?
@@ -242,12 +242,12 @@ La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 1
 **Solution.**
 
 1. Nouveau L8 : $t_e = \frac{4 + 28 + 9}{6} = 6{,}83$ j-h (au lieu de 9,50), $\sigma = \frac{9-4}{6} = 0{,}83$ (au lieu de 1,50). Nouvelles sommes : $\sum t_e = 136{,}0 - 2{,}67 - 5{,}17 = 128{,}17$ j-h ; $\sum \sigma^2 = 43{,}0 - 0{,}69 - (2{,}25 - 0{,}69) = 40{,}75$, d'où $\sigma_{\text{total}} = 6{,}38$ j-h.
-2. $\text{P90} = 128{,}17 + 1{,}645 \times 6{,}38 = 128{,}17 + 10{,}50 = 138{,}7 \approx 139$ j-h : l'option B tient dans l'enveloppe de 140 avec 1,3 j-h de marge. ✓
+2. $\text{P90} = 128{,}17 + 1{,}28 \times 6{,}38 = 128{,}17 + 8{,}17 = 136{,}3 \approx 136$ j-h : l'option B tient dans l'enveloppe de 140 avec 3,7 j-h de marge. ✓
 3. On perd la documentation (qu'il faudra financer ailleurs — 5,17 j-h, ou l'assumer comme dette) et la reprise de l'historique ancien (au-delà de 3 ans, les anciens bulletins resteront en archive consultable, pas dans le nouveau module). Le choix n'est pas purement budgétaire : il déplace un besoin vers les utilisateurs, et doit passer par les parties prenantes — c'est exactement l'arbitrage de type go/kill partiel d'une porte Stage-Gate, éclairé ici par des chiffres d'estimation plutôt que par une négociation de force.
 
-![Décision sous enveloppe : option A (P90 = 147) déborde de 7 j-h, option B (P90 = 139) tient dans les 140 j-h](img/estimation-ex3-decision.svg)
+![Décision sous enveloppe : option A (P90 = 144) déborde de 4 j-h, option B (P90 = 136) tient dans les 140 j-h](img/estimation-ex3-decision.svg)
 
-**Sur le graphe.** La ligne rouge de l'enveloppe (140 j-h) sert de règle commune aux deux options. La barre A monte jusqu'à son P90 à 147 : la zone hachurée au-dessus de l'enveloppe vaut 147 − 140 = 7 j-h de dépassement prévisible — engager l'option A, c'est planifier une dérive. La barre B s'arrête à 139, sous la règle : sa P50 à 128 laisse 12 j-h visibles entre engagement probable et plafond. Le calcul du point 2 donne les deux hauteurs exactes ($128{,}17 + 1{,}645 \times 6{,}38 = 138{,}7$) : le dessin ne montre rien que la formule ne calcule, il montre seulement ce que la formule décide.
+**Sur le graphe.** La ligne rouge de l'enveloppe (140 j-h) sert de règle commune aux deux options. La barre A monte jusqu'à son P90 à 144 : la zone rouge au-dessus de l'enveloppe vaut 144 − 140 = 4 j-h de dépassement prévisible — engager l'option A, c'est planifier une dérive. La barre B s'arrête à 136, sous la règle : sa P50 à 128 laisse 12 j-h visibles entre engagement probable et plafond. Le calcul du point 2 donne les deux hauteurs exactes ($136{,}0 + 1{,}28 \times 6{,}56 = 144{,}4$ et $128{,}17 + 1{,}28 \times 6{,}38 = 136{,}3$) : le dessin ne montre rien que la formule ne calcule, il montre seulement ce que la formule décide.
 
 # Ce qu'il faut retenir
 
@@ -261,11 +261,11 @@ La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 1
 
 - On engage sur le P90 et on pilote sur le P50 : la réserve P90 − P50 est calculée, pas négociée.
 
-  - $\boldsymbol{\text{P90} = \text{P50} + 1{,}645\,\sigma_{\text{total}}}$
+  - $\boldsymbol{\text{P90} = \text{P50} + 1{,}28\,\sigma_{\text{total}}}$
 
 - L'historique (ratio paramétrique) porte en lui tous les oublis passés : deux méthodes qui convergent valent mieux qu'une.
 
-- L'incertitude se resserre en apprenant (cône de ±4× à ±1,25×) : les engagements précoces à ±5 % sont des paris.
+- L'incertitude se resserre en apprenant (cône du facteur 4 au cadrage au facteur 1,25 au cahier des charges final) : les engagements précoces à ±5 % sont des paris.
 
 # Récapitulatif / antisèche
 
@@ -275,7 +275,7 @@ La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 1
 | Estimer sans ancrage | Planning Poker, points relatifs | Règle 2 |
 | Utiliser l'historique | Ratio paramétrique j-h/point | Règle 3 |
 | Savoir où j'en suis dans l'incertitude | Cône d'incertitude | Règle 4 |
-| Fixer le budget à engager | P90 = P50 + 1,645 σ | Exemple travaillé |
+| Fixer le budget à engager | P90 = P50 + 1,28 σ | Exemple travaillé |
 | Ne pas surdimensionner | Ne jamais additionner les pires cas | Piège n°2 |
 | Tenir une enveloppe serrée | Re-scoper avant d'engager | Exercice 3 |
 
