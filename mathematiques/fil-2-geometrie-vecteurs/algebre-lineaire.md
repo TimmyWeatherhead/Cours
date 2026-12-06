@@ -9,6 +9,8 @@ resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F212 (S2)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [changement de base](changement-de-base-complexes.md) · [géométrie de l'espace](geometrie-espace.md) · second degré (fil 1) · **Sert à** : [torseurs et statique](torseurs-statique.md), fonctions de plusieurs variables (F311), courbes (F411), RDM
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.04 « Mathématiques appliquées et outils scientifiques » (calcul matriciel, systèmes linéaires) ; repère : fiche F212 (algèbre linéaire : matrices, déterminants, systèmes linéaires, valeurs et vecteurs propres, diagonalisation) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## Une matrice est une machine à transformer les vecteurs
@@ -27,13 +29,20 @@ $\vec{x}$ regroupe les inconnues, $\vec{b}$ les données, et $A$ les coefficient
 
 ## Le déterminant dit si on peut revenir en arrière
 
-Une machine qui **écrase** une direction perd de l'information : deux vecteurs différents peuvent donner le même résultat, et on ne sait plus lequel était au départ. Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux volumes (en 3D) : il les multiplie par $\det A$. Si $\det A = 0$, tout est aplati, on ne peut pas revenir en arrière. Si $\det A \ne 0$, la machine est **inversible** et le système a **une seule** solution.
+Une machine qui **écrase** une direction perd de l'information : deux vecteurs différents peuvent donner le même résultat, et on ne sait plus lequel était au départ.
+
+Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux volumes (en 3D) : il les multiplie par $\det A$.
+
+- Si $\det A = 0$, tout est aplati : on ne peut pas revenir en arrière.
+- Si $\det A \ne 0$, la machine est **inversible** et le système a **une seule** solution.
 
 En mécanique, un déterminant nul n'est jamais un hasard : il signale un système **hyperstatique** (trop d'appuis pour les équations disponibles) ou une liaison mal modélisée.
 
 ## Diagonaliser, c'est trouver le bon repère
 
-Certaines directions sont spéciales : la matrice ne les fait pas tourner, elle se contente de les **allonger** (ou de les raccourcir, ou de les retourner). Ce sont les **vecteurs propres**, et le coefficient d'allongement est la **valeur propre** $\lambda$. Si on prend ces directions comme repère, la matrice devient **diagonale** : chaque axe est seulement multiplié par son $\lambda$, sans mélange entre les axes. Tous les calculs deviennent simples.
+Certaines directions sont spéciales : la matrice ne les fait pas tourner, elle se contente de les **allonger** (ou de les raccourcir, ou de les retourner). Ce sont les **vecteurs propres**, et le coefficient d'allongement est la **valeur propre** $\lambda$.
+
+Si on prend ces directions comme repère, la matrice devient **diagonale** : chaque axe est seulement multiplié par son $\lambda$, sans mélange entre les axes. Tous les calculs deviennent simples.
 
 ```mermaid
 flowchart TB
@@ -75,11 +84,12 @@ $$\det(A - \lambda I) = 0 \qquad A = P\,D\,P^{-1} \qquad A^n = P\,D^n\,P^{-1}$$
 
 $D$ est diagonale (les $\lambda$), et les colonnes de $P$ sont les vecteurs propres. Pour une matrice $2 \times 2$, l'équation $\det(A - \lambda I) = 0$ est un **second degré**.
 
-**Ce que cela représente.** Le dessin suit une seule matrice, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, à travers les trois formules.
+**Ce que cela représente.**
 
-- **Le produit** (panneau 1). Avec le vecteur $\vec{e}_1 = (1 \,; 0)$, la formule donne $(2 \times 1 + 1 \times 0 \,;\, 1 \times 1 + 2 \times 0) = (2 \,; 1)$ : la première colonne de $A$. De même, $A\,\vec{e}_2 = (1 \,; 2)$, la deuxième colonne. Les colonnes d'une matrice sont donc les **images des flèches de base** ; tout le reste s'en déduit, puisque $(x \,; y) = x\,\vec{e}_1 + y\,\vec{e}_2$.
-- **Le déterminant** (panneau 2). Le carré construit sur $\vec{e}_1$ et $\vec{e}_2$, d'aire 1, devient le parallélogramme construit sur $(2 \,; 1)$ et $(1 \,; 2)$. Son aire est le déterminant, $2 \times 2 - 1 \times 1 = 3$ : la matrice multiplie toutes les aires par 3. Un déterminant nul écraserait le parallélogramme sur une droite, et l'on ne pourrait plus revenir en arrière : c'est pour cela que l'inverse divise par $\det A$.
-- **Les valeurs propres** (panneau 3). L'équation $\det(A - \lambda I) = (2 - \lambda)^2 - 1 = 0$ donne $\lambda = 3$ ou $\lambda = 1$. Pour $\vec{v}_1 = (1 \,; 1)$, $A\,\vec{v}_1 = (3 \,; 3) = 3\,\vec{v}_1$ : même direction, trois fois plus long. Pour $\vec{v}_2 = (1 \,; -1)$, $A\,\vec{v}_2 = (2 - 1 \,;\, 1 - 2) = (1 \,; -1)$ : inchangé. Les autres flèches tournent, comme $\vec{e}_1$ qui part en $(2 \,; 1)$. Le produit des valeurs propres redonne l'aire, $3 \times 1 = 3 = \det A$.
+- **Données.** Le dessin suit une seule matrice, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, à travers les trois formules.
+- **Méthode.** Produit (panneau 1) : $A\,\vec{e}_1 = (2 \,; 1)$ et $A\,\vec{e}_2 = (1 \,; 2)$, les colonnes. Déterminant (panneau 2) : $\det A = 2 \times 2 - 1 \times 1 = 3$. Valeurs propres (panneau 3) : $(2 - \lambda)^2 - 1 = 0$.
+- **Résultat.** $\lambda = 3$ pour $\vec{v}_1 = (1 \,; 1)$, car $A\,\vec{v}_1 = (3 \,; 3)$ ; $\lambda = 1$ pour $\vec{v}_2 = (1 \,; -1)$, car $A\,\vec{v}_2 = \vec{v}_2$ ; et $3 \times 1 = 3 = \det A$.
+- **Interprétation.** Les colonnes sont les images des flèches de base ; le carré unité devient un parallélogramme d'aire 3 ; seules les deux diagonales gardent leur direction.
 
 ![Matrice A = (2 1 ; 1 2). 1. Les colonnes sont les images de e₁ et e₂ : (2 ; 1) et (1 ; 2). 2. Le carré unité devient un parallélogramme d'aire det A = 3. 3. Directions propres : (1 ; 1) allongé ×3, (1 ; −1) inchangé, e₁ tourne](img/algebre-lineaire-formules.svg)
 
@@ -142,7 +152,9 @@ $$3 \times (R_B + 2R_C) - (3R_B + R_C) = 3 \times 900 - 1\,260 \iff 5\,R_C = 1\,
 
 $$R_C = 288 \text{ N} \qquad R_B = \frac{1\,260 - 288}{3} = 324 \text{ N} \qquad R_A = 900 - 324 - 288 = 288 \text{ N}$$
 
-**Étape 4, vérifier et interpréter.** $3 \times 324 + 288 = 1\,260$ ✓ et $324 + 2 \times 288 = 900$ ✓. Les trois réactions sont **positives** : chaque appui pousse vers le haut, la plaque est stable. Ce n'est pas un hasard, G est **à l'intérieur** du triangle ABC (en pointillés). Si on déplaçait la charge hors du triangle, une réaction deviendrait négative : l'appui devrait **tirer** la plaque vers le bas, ce qu'un simple appui ne sait pas faire, et la plaque basculerait.
+**Étape 4, vérifier et interpréter.** $3 \times 324 + 288 = 1\,260$ ✓ et $324 + 2 \times 288 = 900$ ✓. Les trois réactions sont **positives** : chaque appui pousse vers le haut, la plaque est stable.
+
+Ce n'est pas un hasard : G est **à l'intérieur** du triangle ABC (en pointillés). Hors du triangle, une réaction deviendrait négative : l'appui devrait **tirer** la plaque vers le bas, ce qu'un simple appui ne sait pas faire, et la plaque basculerait.
 
 **Le graphe des réactions.** Pour voir exactement où se trouve la limite, on garde la charge sur la droite $y = 1$ et on la fait glisser : son abscisse $x$ devient une variable. Seul le second membre change, $(900 \,;\, 900\,x \,;\, 900)$. On refait le pivot avec $x$ à la place de 1,4 :
 
@@ -154,15 +166,13 @@ Les trois réactions sont des **fonctions affines** de $x$ : on les trace.
 
 ![Graphe des réactions en fonction de l'abscisse x de la charge : la droite orange RA = RC = 540 − 180x descend, la droite bleue RB = −180 + 360x monte ; elles valent 288 et 324 en x = 1,4 ; zone verte entre x = 0,5 et x = 3 où tout est positif](img/algebre-lineaire-graphe-ex.svg)
 
-**Sur le graphe.** La droite bleue $R_B$ coupe l'axe quand $-180 + 360\,x = 0$, soit
+**Sur le graphe.**
 
-$$x = \frac{180}{360} = 0{,}5$$
-
-La droite orange coupe l'axe quand $540 - 180\,x = 0$, soit
-
-$$x = \frac{540}{180} = 3$$
-
-Entre les deux (zone verte), toutes les réactions sont positives. Le trait pointillé en $x = 1{,}4$ retrouve nos valeurs : $540 - 180 \times 1{,}4 = 288$ et $-180 + 360 \times 1{,}4 = 324$. Les bornes 0,5 et 3 ne sont pas quelconques : à la hauteur $y = 1$, le côté AC du triangle passe par $x = 0{,}5$ (milieu de A (0 ; 0) et C (1 ; 2)) et le sommet B est en $x = 3$. Le graphe dit la même chose que le dessin : stable tant que G reste dans le triangle.
+- **Droite bleue.** $R_B$ s'annule quand $-180 + 360\,x = 0$, soit $x = 0{,}5$.
+- **Droite orange.** $R_A = R_C$ s'annule quand $540 - 180\,x = 0$, soit $x = 3$.
+- **Trait pointillé.** En $x = 1{,}4$, on retrouve $540 - 180 \times 1{,}4 = 288$ et $-180 + 360 \times 1{,}4 = 324$.
+- **Bornes.** À la hauteur $y = 1$, le côté AC passe par $x = 0{,}5$ (milieu de A et C) et le sommet B est en $x = 3$.
+- **Interprétation.** Entre 0,5 et 3 (zone verte), toutes les réactions sont positives : stable tant que G reste dans le triangle.
 
 # Pièges classiques
 
@@ -196,9 +206,46 @@ Résoudre $\begin{cases} 3x + y = 10 \\ 2x + y = 7 \end{cases}$ avec la matrice 
 
    Vérification dans les équations de départ : $9 + 1 = 10$ ✓ et $6 + 1 = 7$ ✓.
 
+::: demonstration
+
+**Données.** Le système $3x + y = 10$ et $2x + y = 7$.
+
+On range les coefficients dans la matrice $A$ et on calcule son déterminant :
+
+$$\det A = 3 \times 1 - 1 \times 2 = 1$$
+
+Le déterminant n'est pas nul : $A$ est inversible. On échange les termes de la diagonale, on change le signe des autres et on divise par $\det A$ :
+
+$$A^{-1} = \begin{pmatrix} 1 & -1 \\ -2 & 3 \end{pmatrix}$$
+
+On multiplie $A^{-1}$ par le second membre, ligne par ligne :
+
+$$x = 1 \times 10 + (-1) \times 7 = 3 \qquad y = (-2) \times 10 + 3 \times 7 = 1$$
+
+On vérifie dans les équations de départ :
+
+$$3 \times 3 + 1 = 10 \qquad 2 \times 3 + 1 = 7$$
+
+**Conclusion.** Le système a une seule solution, $(x \,; y) = (3 \,; 1)$.
+
+:::
+
+```python run
+A, b = [[3, 1], [2, 1]], [10, 7]
+det = A[0][0] * A[1][1] - A[0][1] * A[1][0]
+inv = [[A[1][1] / det, -A[0][1] / det], [-A[1][0] / det, A[0][0] / det]]
+x = inv[0][0] * b[0] + inv[0][1] * b[1]
+y = inv[1][0] * b[0] + inv[1][1] * b[1]
+print(f"det = {det} ; x = {x:.0f} ; y = {y:.0f}")
+```
+
 ![Les deux droites 3x + y = 10 (bleue) et 2x + y = 7 (orange) se coupent au point (3 ; 1)](img/algebre-lineaire-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque équation est une droite : $3x + y = 10$ s'écrit $y = 10 - 3x$ (pente $-3$, coupe l'axe $y$ en 10) et $2x + y = 7$ s'écrit $y = 7 - 2x$ (pente $-2$, coupe l'axe $y$ en 7). La solution du système est le point qui est sur les deux droites à la fois, $(3 \,; 1)$. Le déterminant non nul se voit : les pentes sont différentes, donc les droites ne sont pas parallèles et se coupent en un seul point.
+**Sur le graphe.**
+
+- **Droites.** $3x + y = 10$ s'écrit $y = 10 - 3x$ (pente $-3$) ; $2x + y = 7$ s'écrit $y = 7 - 2x$ (pente $-2$).
+- **Intersection.** La solution est le point commun aux deux droites, $(3 \,; 1)$.
+- **Interprétation.** Le déterminant non nul se voit : les pentes diffèrent, les droites se coupent en un seul point.
 
 ## Exercice 2 — Diagonaliser pour calculer une puissance
 
@@ -212,7 +259,9 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
 
    $$\det(A - \lambda I) = (2 - \lambda)^2 - 1 = \lambda^2 - 4\lambda + 3 = 0 \qquad \lambda = 3 \ \text{ou} \ \lambda = 1$$
 
-2. **Vecteurs propres** : pour $\lambda = 3$, $(A - 3I)\vec{v} = \vec{0}$ donne $-x + y = 0$, soit $(1 \,; 1)$. Pour $\lambda = 1$, $x + y = 0$ donne $(1 \,; -1)$. Géométriquement, $A$ étire la diagonale d'un facteur 3 et laisse l'autre diagonale telle quelle.
+2. **Vecteurs propres** : pour $\lambda = 3$, $(A - 3I)\vec{v} = \vec{0}$ donne $-x + y = 0$, soit $(1 \,; 1)$. Pour $\lambda = 1$, $x + y = 0$ donne $(1 \,; -1)$.
+
+   Géométriquement, $A$ étire la diagonale d'un facteur 3 et laisse l'autre diagonale telle quelle.
 
    $$P = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} \qquad D = \begin{pmatrix} 3 & 0 \\ 0 & 1 \end{pmatrix} \qquad P^{-1} = \frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$$
 
@@ -222,9 +271,52 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
 
    Contrôle avec $n = 1$ : la même formule redonne $\frac{1}{2}\begin{pmatrix} 4 & 2 \\ 2 & 4 \end{pmatrix} = A$ ✓.
 
+::: demonstration
+
+**Données.** $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
+
+On écrit l'équation des valeurs propres :
+
+$$\det(A - \lambda I) = (2 - \lambda)^2 - 1 = 0$$
+
+On développe le carré :
+
+$$\lambda^2 - 4\lambda + 3 = 0$$
+
+Le discriminant vaut $16 - 12 = 4$ ; les racines sont :
+
+$$\lambda = \frac{4 \pm 2}{2} \qquad \lambda_1 = 3 \qquad \lambda_2 = 1$$
+
+On range les vecteurs propres $(1 \,; 1)$ et $(1 \,; -1)$ dans $P$, et on élève $D$ à la puissance 5 case par case :
+
+$$D^5 = \begin{pmatrix} 3^5 & 0 \\ 0 & 1^5 \end{pmatrix} = \begin{pmatrix} 243 & 0 \\ 0 & 1 \end{pmatrix}$$
+
+On calcule le produit $P\,D^5\,P^{-1}$ :
+
+$$A^5 = \frac{1}{2}\begin{pmatrix} 243 + 1 & 243 - 1 \\ 243 - 1 & 243 + 1 \end{pmatrix} = \begin{pmatrix} 122 & 121 \\ 121 & 122 \end{pmatrix}$$
+
+**Conclusion.** $A = P\,D\,P^{-1}$ avec $\lambda = 3$ et $\lambda = 1$, et $A^5 = \begin{pmatrix} 122 & 121 \\ 121 & 122 \end{pmatrix}$.
+
+:::
+
+```python run
+def mul(X, Y):
+    return [[sum(X[i][k] * Y[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
+A = [[2, 1], [1, 2]]
+P = A
+for _ in range(4):
+    P = mul(P, A)
+print("A⁵ =", P)
+```
+
 ![1. Le cercle unité et son image par A, une ellipse ; le vecteur (1 ; 0) devient (2 ; 1). 2. Sur la diagonale (1 ; 1), A multiplie par 3 ; sur la diagonale (1 ; −1), A ne change rien](img/algebre-lineaire-graphe-ex2.svg)
 
-**Sur le graphe.** On applique $A$ à tous les points du cercle de rayon 1 : le point $(\cos t \,;\, \sin t)$ va en $(2\cos t + \sin t \,;\, \cos t + 2\sin t)$, et le cercle devient l'ellipse orange. Par exemple, $(1 \,; 0)$ va en $(2 \times 1 + 0 \,;\, 1 + 0) = (2 \,; 1)$ : la flèche s'allonge **et** tourne. Sur les deux diagonales, en revanche, la flèche garde sa direction : le grand axe de l'ellipse est sur la diagonale $(1 \,; 1)$, à la distance 3 du centre ($\lambda = 3$), le petit axe sur $(1 \,; -1)$, à la distance 1 ($\lambda = 1$). Appliquer $A$ cinq fois multiplie le grand axe par $3^5 = 243$ et laisse le petit à 1 : c'est exactement $D^5$.
+**Sur le graphe.**
+
+- **Ellipse.** Le point $(\cos t \,;\, \sin t)$ du cercle va en $(2\cos t + \sin t \,;\, \cos t + 2\sin t)$ : le cercle devient l'ellipse orange.
+- **Flèche $(1 \,; 0)$.** Elle va en $(2 \,; 1)$ : elle s'allonge **et** tourne.
+- **Diagonales.** Le grand axe est sur $(1 \,; 1)$, à la distance 3 ($\lambda = 3$) ; le petit axe sur $(1 \,; -1)$, à la distance 1 ($\lambda = 1$).
+- **Interprétation.** Appliquer $A$ cinq fois multiplie le grand axe par $3^5 = 243$ et laisse le petit à 1 : c'est $D^5$.
 
 ## Exercice 3 — Contraintes principales dans un arbre (exercice pivot : RDM)
 
@@ -289,29 +381,61 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    C'est le dessin 3 : dans un repère tourné de 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
 
+::: demonstration
+
+**Données.** $\sigma = \begin{pmatrix} 80 & 30 \\ 30 & 0 \end{pmatrix}$ (MPa) ; résistance admise 120 MPa.
+
+On écrit l'équation caractéristique :
+
+$$\det(\sigma - \lambda I) = (80 - \lambda)(0 - \lambda) - 30^2 = 0$$
+
+On développe :
+
+$$\lambda^2 - 80\lambda - 900 = 0$$
+
+Le discriminant vaut $6\,400 + 3\,600 = 10\,000$, de racine 100 ; les racines sont :
+
+$$\sigma_1 = \frac{80 + 100}{2} = 90 \qquad \sigma_2 = \frac{80 - 100}{2} = -10$$
+
+Pour la direction de $\sigma_1$, on résout la première ligne de $(\sigma - 90\,I)\,\vec{v} = \vec{0}$ :
+
+$$-10\,x + 30\,y = 0$$
+
+On choisit $x = 3$ ; l'équation donne $y = 1$, et la tangente de l'angle vaut :
+
+$$\tan\theta = \frac{1}{3}$$
+
+On compare la plus grande traction à la résistance admise :
+
+$$\frac{120}{90} \approx 1{,}3$$
+
+**Conclusion.** Contraintes principales $\sigma_1 = 90$ MPa et $\sigma_2 = -10$ MPa ; $\sigma_1$ agit à $\theta \approx 18{,}4°$ de l'axe ; la pièce tient, avec un coefficient de sécurité d'environ 1,3.
+
+:::
+
+```python run
+from math import sqrt, atan, degrees
+sx, sy, t = 80, 0, 30
+centre, rayon = (sx + sy) / 2, sqrt(((sx - sy) / 2) ** 2 + t**2)
+s1, s2 = centre + rayon, centre - rayon
+print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f}° ; sécurité = {120 / s1:.2f}")
+```
+
 ![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ = 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, la parabole $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe exactement aux deux contraintes principales, $-10$ et $90$. Son sommet est au milieu des racines, en
+**Sur le graphe.**
 
-$$\lambda = \frac{-10 + 90}{2} = 40$$
-
-la moitié de la trace $80$. À droite, le **cercle de Mohr**, l'outil graphique de la RDM, montre le même calcul. Son centre est en
-
-$$\frac{\sigma_x + \sigma_y}{2} = \frac{80 + 0}{2} = 40$$
-
-il passe par le point $(\sigma_x \,;\, \tau) = (80 \,; 30)$, donc son rayon vaut
-
-$$R = \sqrt{(80 - 40)^2 + 30^2} = \sqrt{1\,600 + 900} = 50$$
-
-Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres. L'angle au centre entre l'axe et le point $(80 \,; 30)$ vérifie
-
-$$\tan 2\theta = \frac{30}{80 - 40} = 0{,}75$$
-
-c'est l'angle de 36,9°, le double de 18,4°. Sur le cercle, les angles sont doublés ; c'est pour cela que la formule de RDM donne $2\theta$.
+- **Parabole.** À gauche, $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe aux deux contraintes principales, $-10$ et $90$ ; son sommet est en $\lambda = 40$, la moitié de la trace.
+- **Cercle de Mohr.** À droite, son centre est en $(80 + 0)/2 = 40$ ; il passe par $(80 \,; 30)$, donc son rayon vaut $R = \sqrt{40^2 + 30^2} = 50$.
+- **Intersections.** Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres.
+- **Angle.** Au centre, $\tan 2\theta = 30/40 = 0{,}75$, soit $2\theta \approx 36{,}9°$, le double de 18,4°.
+- **Interprétation.** Sur le cercle de Mohr, les angles sont doublés : c'est pour cela que la formule de RDM donne $2\theta$.
 
 3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa admis. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
 
-   Regarder seulement le 80 MPa de la flexion aurait **sous-estimé** la contrainte réelle de 10 MPa, soit environ 11 %. La torsion, qui semblait « à part », s'ajoute à la flexion dans la direction inclinée. C'est la raison d'être des contraintes principales : les critères de résistance de la RDM (Tresca, von Mises) se calculent tous à partir de $\sigma_1$ et $\sigma_2$, jamais à partir des valeurs lues dans le repère du dessin.
+   Regarder seulement le 80 MPa de la flexion aurait **sous-estimé** la contrainte réelle de 10 MPa, soit environ 11 %. La torsion, qui semblait « à part », s'ajoute à la flexion dans la direction inclinée.
+
+   C'est la raison d'être des contraintes principales : les critères de résistance de la RDM (Tresca, von Mises) se calculent à partir de $\sigma_1$ et $\sigma_2$, jamais à partir des valeurs lues dans le repère du dessin.
 
 # Ce qu'il faut retenir
 
