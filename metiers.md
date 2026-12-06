@@ -69,7 +69,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Proportionnalité et fonctions](mathematiques/fil-1-linearite/proportionnalite-fonctions.md)
 - cours : [Statistiques descriptives](mathematiques/fil-4-statistiques/statistiques-descriptives.md)
 - cours : [Loi normale et échantillonnage](mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md)
-- à venir : Gestion des stocks et calcul des besoins (MRP)
+- cours : [Lot économique de Wilson](mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md)
+- cours : [Plus court chemin (Dijkstra)](mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md)
+- à venir : Calcul des besoins (MRP)
 
 ## Fonction : Qualité fournisseurs
 
@@ -95,6 +97,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Formule de Taylor](mathematiques/fil-1-linearite/formule-taylor.md)
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [Chemin critique](management-de-projet/fil-1-predictif/waterfall-chemin-critique.md)
+- cours : [Ordonnancement PERT](mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md)
+- cours : [Programmation linéaire](mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md)
+- cours : [Files d'attente](mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md)
 
 ## Fonction : Maintenance
 
