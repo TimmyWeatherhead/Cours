@@ -26,6 +26,13 @@ Chaque semaine, le tour est disponible 100 heures et le magasin fournit 60 kg de
 
 On appelle $x$ le nombre de pièces A et $y$ le nombre de pièces B produites dans la semaine. Un **plan de production** est un couple $(x \,;\, y)$. La question est : quel plan rapporte le plus, sans dépasser ni les heures de tour ni la matière ?
 
+::: facile
+Un atelier fabrique 2 pièces : A et B.
+Le tour et la matière sont limités.
+On choisit combien de pièces A et B fabriquer.
+On cherche le choix qui rapporte le plus.
+:::
+
 ## Chaque limite coupe le plan en deux
 
 Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour. Il est possible seulement si $2x + y \leq 100$. Dans un repère, la droite $2x + y = 100$ sépare les plans qui tiennent dans les 100 heures (d'un côté) de ceux qui les dépassent (de l'autre). Une **inéquation** à deux inconnues dessine donc un **demi-plan**.
@@ -42,6 +49,14 @@ flowchart TB
     S --> O["Meilleur plan :<br/>un sommet"]
 ```
 
+::: facile
+Chaque limite donne une droite.
+La droite coupe le plan en 2 parties.
+On garde la partie possible.
+On garde toutes les parties possibles ensemble.
+Il reste une zone : la **région des possibles**.
+:::
+
 ## Le meilleur plan est sur un sommet
 
 Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rapportent la même somme, par exemple 1 200 €, sont sur une droite $30x + 20y = 1\,200$. Quand on demande plus, la droite se déplace parallèlement à elle-même, vers le haut et la droite.
@@ -49,6 +64,13 @@ Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rappor
 Le meilleur plan est le **dernier point** de la région que la droite touche encore avant de la quitter. C'est toujours un **sommet** du polygone, ou toute une arête si la droite est parallèle à cette arête.
 
 Il suffit donc de calculer le profit aux sommets, quelques points seulement, au lieu de tester tous les plans possibles.
+
+::: facile
+Le gain dépend de $x$ et de $y$.
+On fait glisser la droite du gain.
+Le meilleur choix est sur un **sommet** de la zone.
+On calcule donc le gain seulement aux sommets.
+:::
 
 ## Le vocabulaire
 

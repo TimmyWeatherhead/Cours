@@ -40,6 +40,14 @@ flowchart TB
 - **Dessin 3.** E est le passage le plus fréquent, juste devant C.
 - **Interprétation.** Les trois mesures ne désignent pas le même poste : il faut choisir celle qui répond à la question posée.
 
+::: facile
+Certains sommets sont plus importants que d'autres.
+On mesure cette importance : c'est la **centralité**.
+Le **degré** compte les voisins.
+La **proximité** regarde la distance aux autres sommets.
+L'**intermédiarité** regarde si le sommet est un passage.
+:::
+
 ## Le lecteur au hasard : l'idée du PageRank
 
 Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour les graphes orientés. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite.
@@ -47,6 +55,14 @@ Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour les gra
 Au bout d'un long moment, on regarde la part du temps qu'il a passée sur chaque page. Une page vers laquelle pointent beaucoup de pages, elles-mêmes souvent visitées, reçoit une grande part. Cette part est le **PageRank** de la page.
 
 Les articles de Smals Research cités en ressources rappellent que ces mesures servent bien au-delà du web. On les utilise en logistique, pour la détection de fraude, en biologie ou pour recommander des documents.
+
+::: facile
+Un lecteur clique au hasard sur des liens.
+Il va de page en page pendant longtemps.
+On regarde le temps passé sur chaque page.
+Une page souvent visitée est importante.
+C'est l'idée du **PageRank**.
+:::
 
 ## Le vocabulaire
 

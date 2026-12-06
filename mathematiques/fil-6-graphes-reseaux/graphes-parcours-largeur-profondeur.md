@@ -34,11 +34,25 @@ flowchart TB
     P --> R2["Cycles,<br/>sortie de labyrinthe"]
 ```
 
+::: facile
+On veut visiter tous les sommets d'un grand réseau.
+On marque chaque sommet déjà vu.
+On met ses voisins en attente.
+On s'arrête quand la liste d'attente est vide.
+:::
+
 ## En largeur : couche par couche
 
 Dans le **parcours en largeur**, on reprend toujours le sommet en attente **le plus ancien**. On visite d'abord les voisins du départ, puis les voisins de ces voisins, et ainsi de suite.
 
 Le parcours avance comme une onde autour d'un caillou jeté dans l'eau. La **distance** d'un sommet au départ est le plus petit nombre de liaisons à suivre pour l'atteindre. Le parcours en largeur rencontre les sommets par distance croissante.
+
+::: facile
+Dans le **parcours en largeur**, on visite d'abord les voisins proches.
+Ensuite, on visite les voisins des voisins.
+On avance comme une vague dans l'eau.
+Ce parcours donne la **distance** de chaque sommet au départ.
+:::
 
 ## En profondeur : jusqu'au bout
 
@@ -54,6 +68,13 @@ C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur. Elle ne d
 - **Dessin 2.** Les flèches orange suivent l'ordre n° 1 à n° 7 : M, A, C, B, D, E, K.
 - **Interprétation.** Le même graphe, parcouru selon deux règles, donne deux ordres de visite différents.
 
+::: facile
+Dans le **parcours en profondeur**, on va le plus loin possible.
+Quand on est bloqué, on revient en arrière.
+C'est comme sortir d'un labyrinthe en suivant un mur.
+Ce parcours trouve les **cycles**.
+:::
+
 ## La file et la pile
 
 Les sommets en attente sont rangés dans une structure de l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md) :
@@ -68,6 +89,14 @@ Les sommets en attente sont rangés dans une structure de l'[algorithmique du fi
 - **Dessin 1.** B est entré le premier dans la file : il sortira avant C et D.
 - **Dessin 2.** K est posé en dernier sur la pile : il sortira avant E et B.
 - **Interprétation.** Changer la file en pile suffit à passer du parcours en largeur au parcours en profondeur.
+
+::: facile
+Une **file** marche comme une file d'attente.
+Le 1er arrivé sort en 1er.
+Une **pile** marche comme une pile d'assiettes.
+Le dernier arrivé sort en 1er.
+La file donne le parcours en largeur. La pile donne le parcours en profondeur.
+:::
 
 ## Le vocabulaire
 
