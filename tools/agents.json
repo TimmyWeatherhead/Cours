@@ -1,5 +1,5 @@
 {
-  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours.",
+  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, humaniseur, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente.",
   "agents": [
     {
       "id": "prof",
@@ -89,6 +89,105 @@
         "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf",
         "https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure",
         "https://www.francecompetences.fr/recherche/rncp/39056/"
+      ]
+    },
+    {
+      "id": "humaniseur",
+      "name": "Agent humaniseur",
+      "function": "Rend naturels et vivants à lire les cours écrits par IA, comme ceux d'un vrai professeur : rythme varié (phrases courtes et longues alternées, une idée par phrase), transitions naturelles, mots concrets ; retire les tics d'IA (formules creuses, emphase, antithèses dramatiques, récapitulatifs, listes artificielles, répétitions). Ne change jamais le sens : formules, valeurs, nombres, code, liens, titres, étiquettes de structure et vocabulaire officiel restent identiques (empreinte des invariants contrôlée).",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Créer l'agent qui humanise les textes des cours »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (guides de style)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3 (tools/humanizer.py : tics, phrases, rythme, lisibilité, invariants)",
+        "Playwright + Chromium (captures avant/après)"
+      ],
+      "guide": "guide-redaction/humaniseur/README.md",
+      "languages": [
+        "fr"
+      ],
+      "languages_note": "français d'abord ; l'anglais et d'autres langues viendront plus tard (un guide et une liste de tics par langue, format-rules.json humanizer.languages).",
+      "passes": 3,
+      "focus": [
+        "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare)."
+      ],
+      "folders_from": "humanizer",
+      "after": [
+        "prof"
+      ],
+      "amends": [
+        "prof"
+      ],
+      "keeps_invariants": true,
+      "sources": [
+        "https://believemy.com/fr/r/humaniser-un-texte-ia-la-methode-complete",
+        "https://justdone.com/blog/ai/best-ai-humanizer",
+        "https://www.pangram.com/fr/blog/comprehensive-guide-to-spotting-ai-writing-patterns",
+        "https://pasqualepillitteri.it/fr/news/11196/nouveau-em-dash-9-signes-ecriture-ia",
+        "https://gpt-watermark-remover.com/fr/blog/mots-typiques-ia-eviter",
+        "https://www.modernisation.gouv.fr/files/2024-04/support_presentation_webinaire_langageclair.pdf",
+        "https://arxiv.org/pdf/2208.12924",
+        "guide-redaction/README.md"
       ]
     },
     {
@@ -232,7 +331,8 @@
       ],
       "folders_from": "writing",
       "amends": [
-        "prof"
+        "prof",
+        "humaniseur"
       ],
       "sources": [
         "https://www.acadomia.fr/ressources/matieres-scientifiques/comment-bien-rediger-une-demonstration-de-maths-exemples/",
@@ -242,6 +342,10 @@
         "https://www.mathreference.org/",
         "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt",
         "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm"
+      ],
+      "after": [
+        "prof",
+        "humaniseur"
       ]
     },
     {
@@ -325,7 +429,8 @@
       ],
       "folders_from": "writing",
       "amends": [
-        "prof"
+        "prof",
+        "humaniseur"
       ],
       "sources": [
         "https://docs.python.org/fr/3/",
@@ -335,6 +440,10 @@
         "https://pyodide.org/en/stable/usage/packages-in-pyodide.html",
         "https://docs.python.org/fr/3/library/statistics.html",
         "https://docs.python.org/fr/3/library/random.html"
+      ],
+      "after": [
+        "prof",
+        "humaniseur"
       ]
     }
   ]
