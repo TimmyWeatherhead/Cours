@@ -19,6 +19,14 @@ Sur un plan à l'échelle 1:2,5, chaque longueur réelle est **divisée par 2,5*
 
 Le nombre par lequel on multiplie, ici 0,4, est le **coefficient de proportionnalité** $k$. Il suffit de le connaître pour passer de l'une à l'autre dans les deux sens : du réel au plan, on multiplie par $k$ ; du plan au réel, on divise par $k$.
 
+::: facile
+Sur un plan, on dessine une pièce plus petite.
+On multiplie chaque longueur par le même nombre : 0,4.
+La pièce réelle double : la pièce du plan double aussi.
+On dit que les 2 longueurs sont **proportionnelles**.
+Le nombre 0,4 est le **coefficient de proportionnalité**.
+:::
+
 ## Une situation de proportionnalité se représente par une droite qui passe par l'origine
 
 Si on place les points (longueur réelle ; longueur sur le plan) dans un repère, tous les points sont **alignés sur une droite qui passe par l'origine du repère** : une pièce de longueur nulle a une longueur nulle sur le plan.
@@ -26,6 +34,13 @@ Si on place les points (longueur réelle ; longueur sur le plan) dans un repère
 On reconnaît la **représentation graphique d'une fonction linéaire** $f : x \mapsto 0{,}4\,x$. Le coefficient $k$ se lit sur la droite : quand on avance de 1 mm réel, on monte de 0,4 mm sur le plan.
 
 ![1. Le tableau de proportionnalité à l'échelle 1:2,5 : 100, 200, 240 mm réels donnent 40, 80, 96 mm sur le plan. 2. Les points sont alignés sur la droite y = 0,4 x qui passe par l'origine ; la pente se lit sur un triangle : avancer de 100, monter de 40](img/prop-droite.svg)
+
+::: facile
+On place les points dans un repère.
+Les points forment une **droite**.
+Cette droite passe par l'**origine**, le point 0.
+C'est la courbe d'une **fonction linéaire**.
+:::
 
 ## Une fonction, c'est une machine plus générale
 
@@ -38,6 +53,15 @@ Doubler le nombre de pièces ne double pas le coût, à cause des 1500 € fixes
 C'est encore un procédé qui, à chaque nombre $n$, associe **un seul** nombre, le coût : c'est une **fonction**, et $C(n)$ est l'**image** de $n$. Cette fonction est **affine** : sa représentation graphique est encore une droite, mais elle ne passe plus par l'origine.
 
 ![1. La droite C(n) = 8n + 1500 coupe l'axe vertical à 1500 € (le coût fixe) ; sa pente se lit sur un triangle : 100 pièces de plus coûtent 800 € de plus. 2. La droite 8n, parallèle, passe par l'origine : c'est la partie proportionnelle](img/prop-affine.svg)
+
+::: facile
+Pour faire des pièces, on paie d'abord le réglage de la machine.
+Ce réglage coûte 1500 €, une seule fois.
+Ensuite, chaque pièce coûte 8 €.
+Avec 2 fois plus de pièces, le coût fait moins que doubler.
+Le coût est une **fonction affine** du nombre de pièces.
+Sa courbe est une droite qui passe à côté de l'origine.
+:::
 
 ## Les pourcentages sont des multiplications
 
@@ -61,6 +85,15 @@ flowchart TB
 > - **Proportionnalité.** On multiplie toujours par le même nombre $k$ : droite **qui passe par l'origine**.
 > - **Fonction affine.** On ajoute un terme fixe $b$ : droite **qui coupe l'axe des ordonnées en $b$**.
 > - **Dans les deux cas.** Le coefficient directeur dit ce que coûte une unité de plus.
+
+::: facile
+Un prix monte de 8 %.
+On multiplie le prix par 1,08.
+Un prix baisse de 10 %.
+On multiplie le prix par 0,9.
+Ce nombre est le **coefficient multiplicateur**.
+2 hausses de suite : on **multiplie** les 2 coefficients.
+:::
 
 # Les formules
 

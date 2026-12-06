@@ -39,7 +39,7 @@
 <circle cx="266.7" cy="229.5" r="7" fill="#7c3aed"/>
 <circle cx="266.7" cy="294.8" r="6" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266.7" y="205.5" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">minimum : 720 €</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254.7" y="318.8" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">360 € = 360 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="350" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">360 € = 360 €</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266.7" y="396.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q* = 300</text>
 <rect x="680" y="90" width="220" height="230" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="122" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">passation</text>

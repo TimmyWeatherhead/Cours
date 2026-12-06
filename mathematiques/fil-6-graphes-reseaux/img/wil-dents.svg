@@ -5,7 +5,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le stock en dents de scie : en moyenne, un demi-lot</text>
 <line x1="76.0" y1="310.0" x2="794.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="80.0" y1="314.0" x2="80.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">semaines</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="788" y="352" font-size="14" fill="#374151" text-anchor="end" font-weight="bold" font-style="italic">semaines</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">pièces en stock</text>
 <line x1="80.0" y1="307.0" x2="80.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>

@@ -148,7 +148,8 @@ flowchart TB
 ```mermaid
 flowchart TB
     G1["Modéliser par<br/>un graphe · 2nde"] --> G2["Chaînes, cycles,<br/>Euler · Tle"]
-    G2 --> G3["Dijkstra<br/>Tle"] --> G4["PERT, chemin<br/>critique · BUT"]
+    G2 --> GP["Parcours largeur,<br/>profondeur · Tle"] --> G3["Dijkstra<br/>Tle"]
+    G3 --> GC["Centralités,<br/>PageRank · Tle"] --> G4["PERT, chemin<br/>critique · BUT"]
     G4 --> G5["Arbres couvrants,<br/>coloration · BUT"] --> G6["Programmation<br/>linéaire · BUT"]
     G6 --> G7["Lot de Wilson<br/>BUT"] --> G8["Files d'attente<br/>BUT"]
 ```
@@ -157,7 +158,9 @@ flowchart TB
 |---|---|---|
 | [Modéliser par un graphe](../fil-6-graphes-reseaux/graphes-modeles-relations.md) | $\sum \deg(v) = 2 \times \text{nombre d'arêtes}$ | Sommets et arêtes : seule la liste des liaisons compte |
 | [Chaînes, cycles, Euler](../fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md) | 0 ou 2 sommets de degré impair | Les ponts de Königsberg, parcours qui passe une fois par chaque arête |
+| [Parcours en largeur et en profondeur](../fil-6-graphes-reseaux/graphes-parcours-largeur-profondeur.md) | $d(v) = d(u) + 1$ | Distances couche par couche, file et pile, cycles et connexité |
 | [Dijkstra](../fil-6-graphes-reseaux/graphes-pondere-dijkstra.md) | $\text{coût}(V) \leftarrow \min\big(\text{coût}(V) \,;\, \text{coût}(S) + w(S, V)\big)$ | Graphe pondéré, sommets rendus définitifs un à un |
+| [Centralités et PageRank](../fil-6-graphes-reseaux/graphes-centralite-pagerank.md) | $\pi = \pi \, P$ | Sommet clé d'un réseau, passage obligé, lecteur au hasard |
 | [PERT, chemin critique](../fil-6-graphes-reseaux/graphes-ordonnancement-pert.md) | $m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)$ | Réseau de tâches, chemin critique en rouge |
 | [Arbres couvrants, coloration, couplages](../fil-6-graphes-reseaux/graphes-applications-industrielles.md) | un arbre couvrant a $n - 1$ arêtes | Câblage au moindre coût (Kruskal), graphe coloré |
 | [Programmation linéaire](../fil-6-graphes-reseaux/programmation-lineaire.md) | $\max Z = ax + by$ sous $a_i x + b_i y \leq c_i$ | Polygone des possibles, droite d'objectif qui glisse jusqu'au sommet optimal |

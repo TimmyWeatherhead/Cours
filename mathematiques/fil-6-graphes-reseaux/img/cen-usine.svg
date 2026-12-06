@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan de l'usine de l'exercice 3 : îlot A d'usinage (A1 à A4), îlot B d'assemblage (B1 à B3) ; entre les deux, la cellule de transfert X, reliée à A2, A3, B1 et B2 par des convoyeurs</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux îlots et une cellule de transfert</text>
+<rect x="40.0" y="70.0" width="330.0" height="280.0" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="95.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">îlot A : usinage</text>
+<rect x="600.0" y="70.0" width="280.0" height="280.0" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="95.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">îlot B : assemblage</text>
+<rect x="70.0" y="132.0" width="80.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A1</text>
+<rect x="240.0" y="132.0" width="80.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A2</text>
+<rect x="240.0" y="262.0" width="80.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A3</text>
+<rect x="70.0" y="262.0" width="80.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A4</text>
+<rect x="640.0" y="132.0" width="80.0" height="56.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B1</text>
+<rect x="640.0" y="262.0" width="80.0" height="56.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B2</text>
+<rect x="780.0" y="197.0" width="80.0" height="56.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B3</text>
+<rect x="440.0" y="190.0" width="90.0" height="70.0" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="485.0" y="222.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="485.0" y="242.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">transfert</text>
+<line x1="152.0" y1="160.0" x2="238.0" y2="160.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="143.4" y1="185.5" x2="246.6" y2="264.5" stroke="#6b7280" stroke-width="4"/>
+<line x1="280.0" y1="202.0" x2="280.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="110.0" y1="202.0" x2="110.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="246.6" y1="185.5" x2="143.4" y2="264.5" stroke="#6b7280" stroke-width="4"/>
+<line x1="320.0" y1="172.7" x2="445.0" y2="212.3" stroke="#6b7280" stroke-width="4"/>
+<line x1="320.0" y1="277.3" x2="445.0" y2="237.7" stroke="#6b7280" stroke-width="4"/>
+<line x1="524.8" y1="211.7" x2="640.2" y2="173.3" stroke="#6b7280" stroke-width="4"/>
+<line x1="524.8" y1="238.3" x2="640.2" y2="276.7" stroke="#6b7280" stroke-width="4"/>
+<line x1="680.0" y1="202.0" x2="680.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="718.1" y1="177.7" x2="781.9" y2="207.3" stroke="#6b7280" stroke-width="4"/>
+<line x1="718.1" y1="272.3" x2="781.9" y2="242.7" stroke="#6b7280" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">traits gris : convoyeurs (12 liaisons)</text>
+</svg>

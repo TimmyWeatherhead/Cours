@@ -352,3 +352,35 @@ Conception par le domaine (DDD), dans [`tools/official_sources/`](../tools/offic
 - `repository.py` : lecture du registre JSON.
 
 Les tests sont dans `tests/test_official_sources.py` (domaine, contrôle, vrai registre) et dans la classe `TestOfficialSources` de `tests/test_check_format.py` (vérificateur).
+
+## 9. L'agent schémas : chaque dessin lu comme une image
+
+Demande de Timmy (6 décembre 2026) : un agent qui vérifie les schémas **en les lisant comme une image**, pour les mathématiques, les statistiques et la physique, sur les nouveaux cours et sur tous les cours.
+
+### Ce qu'il fait
+
+1. Il rend la **planche** du cours : tous ses dessins, numérotés, chacun sous le texte que le cours en donne (texte de l'image).
+
+   ```
+   python3 tools/check_figures.py <cours.md> --sheet planche.html
+   chromium --headless --screenshot=planche.png --window-size=1000,6000 planche.html
+   ```
+
+2. Il **lit l'image**, dessin par dessin, comme un élève : chaque valeur, étiquette, angle, échelle, flèche, couleur et légende est-elle juste, lisible, et conforme au texte et aux calculs du cours ? Une figure géométrique a la même échelle sur x et y ; une flèche de lecture est à l'abscisse exacte ; aucune étiquette n'en cache une autre ou un trait.
+3. Il **corrige** le dessin (ou le texte), puis enregistre sa passe : `python3 tools/agent_pass.py schemas <cours.md> "<constats>"`. La passe garde l'empreinte du cours **et de ses dessins** : si un dessin change ensuite, le vérificateur demande une nouvelle passe.
+
+Il passe sur chaque cours **qui a des dessins** dans les dossiers de `figures.folders` (`format-rules.json` : `mathematiques`, statistiques comprises, et `physique`), **1 passe** par cours (réglage `passes` de l'agent dans `tools/agents.json`). Il peut corriger les cours des agents prof, sources, humaniseur et texte français sans qu'ils repassent (`amends`).
+
+### Ce que contrôle le vérificateur, sur tous les dessins de ces dossiers
+
+| Code | Règle |
+|---|---|
+| `schema-hors-cadre` | aucune étiquette ne sort du cadre (`viewBox`) : sa largeur est calculée caractère par caractère sur la police des dessins (Arial, métriques dans `tools/figure_reading/font-metrics.json`), en gras si elle l'est |
+| `schema-coquille` | pas de coquille dans le titre ni dans une étiquette : termes du § 3.7, virgule décimale, usage du français (agent texte français) |
+| `schema-chevauchement` | avertissement : deux étiquettes qui se recouvrent ; l'agent regarde l'image et les écarte |
+| `schema-valeur` | avertissement : une valeur décimale que le texte de l'image annonce et qu'on ne lit pas sur le dessin ; l'agent vérifie qu'elle se lit autrement (graduation, aire) ou l'ajoute |
+| `agents` | la passe de l'agent schémas sur chaque cours à dessins, faite sur le cours et les dessins actuels |
+
+### Code
+
+Conception par le domaine (DDD), dans [`tools/figure_reading/`](../tools/figure_reading/) : `domain.py` (`Label`, `Drawing`, `FigureRules`, `Finding`), `drawing.py` (lecture d'un SVG : étiquettes, taille, gras et ancrage hérités des groupes), `repository.py` (règles de `format-rules.json` et métriques de police), `review.py` (relecture automatique), `sheet.py` (planche). Tests : `tests/test_figure_reading.py` et la classe `TestFigureAgent` de `tests/test_check_format.py`.

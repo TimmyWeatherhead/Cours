@@ -30,7 +30,7 @@
 <line x1="220.0" y1="285.0" x2="286.0" y2="285.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253" y="273" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v(1,5 s)</text>
 <line x1="220.0" y1="325.0" x2="330.0" y2="325.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="313" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v(2,5 s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="345" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v(2,5 s)</text>
 <line x1="286.0" y1="305.0" x2="330.0" y2="305.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="310" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Δv : 0,4 m/s vers l'avant</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="290" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Δv ≠ 0 : d'après le principe d'inertie,</text>

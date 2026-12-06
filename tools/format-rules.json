@@ -200,7 +200,9 @@
       "mathematiques/fil-3-trigonometrie",
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
-      "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs"
+      "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
+      "mathematiques/fil-6-graphes-reseaux"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -228,7 +230,9 @@
       "mathematiques/fil-3-trigonometrie",
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
-      "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs"
+      "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
+      "mathematiques/fil-6-graphes-reseaux"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -246,7 +250,8 @@
       "Terminale": [
         "Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
         "Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
-        "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)"
+        "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)",
+        "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
       ],
       "BAC+1": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)"
@@ -358,14 +363,15 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs"],
+    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux"],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
         "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs",
         "mathematiques/fil-3-trigonometrie",
         "mathematiques/fil-4-statistiques",
-        "mathematiques/fil-5-algorithmique"
+        "mathematiques/fil-5-algorithmique",
+        "mathematiques/fil-6-graphes-reseaux"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -1029,6 +1035,21 @@
       "number_words": "\\b(?:deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|mille)s?\\b",
       "italic": "(?<![*\\w])\\*(?!\\*)[^*\\n]+\\*(?!\\*)|(?<![_\\w])_(?!_)[^_\\n]+_(?!_)",
       "semicolon": ";"
+    }
+  },
+  "figures": {
+    "$comment": "Agent schémas (tools/figure_reading/, agent « schemas » de tools/agents.json) : chaque dessin des cours de ces dossiers est lu comme une image. Contrôle automatique : étiquette hors du cadre, étiquettes qui se recouvrent (avertissement), coquille dans le titre ou une étiquette (vocabulaire du guide, virgule décimale, usage du français), valeur décimale annoncée par le texte de l'image (« ![…] ») et absente du dessin (avertissement). Lecture par image : planche du cours (python3 tools/check_figures.py <cours> --sheet <page.html>) rendue par un navigateur puis lue par l'agent. La largeur d'une étiquette est estimée à char_width × taille × nombre de caractères ; sa hauteur à ascent × taille au-dessus de la ligne et descent × taille en dessous.",
+    "folders": [
+      "mathematiques",
+      "physique"
+    ],
+    "reading": {
+      "metrics": "figure_reading/font-metrics.json",
+      "char_width": 0.55,
+      "ascent": 0.75,
+      "descent": 0.2,
+      "overlap_margin": 2,
+      "value_pattern": "\\d+,\\d+"
     }
   }
 }

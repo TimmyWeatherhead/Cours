@@ -50,8 +50,8 @@
 <line x1="487.0" y1="70.0" x2="493.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="484.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">0,6</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="50" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Recentrée sur 25,00</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="563.9999999999903" y="180.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">aire rouge : 31 ppm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="563.9999999999903" y="180.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">aire rouge : 15 ppm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="563.9999999999903" y="216.66666666666666" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">hauteur en 25,05 : 0,006</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Même échelle : densité 0 à 0,6 (la cloche entière monte à 33). z = 0,04/0,012 = 3,33 avant, 0,05/0,012 = 4,17 après</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="362" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Le recentrage de 0,01 mm divise les pièces trop grandes par 14</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="362" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Recentrer de 0,01 mm divise les pièces trop grandes par 28 (les rebuts par 14)</text>
 </svg>

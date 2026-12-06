@@ -23,6 +23,14 @@ Pour savoir quelle part de la force va dans chaque direction, on la partage en d
 
 ![Une force F de 500 N inclinée de 30° sur l'horizontale, partagée en une part horizontale de 433 N qui fait avancer et une part verticale de 250 N qui soulève ; les trois flèches forment un triangle rectangle](img/trigo-triangle-decomposition.svg)
 
+::: facile
+On tire une caisse avec une poignée penchée.
+Une partie de la force fait **avancer** la caisse.
+Une autre partie **soulève** la caisse.
+On coupe la force en 2 parts.
+Les 2 parts et la force forment un **triangle rectangle**.
+:::
+
 ## Les trois côtés d'un triangle rectangle
 
 Dans un triangle rectangle, le côté opposé à l'angle droit est le plus long : c'est l'**hypoténuse**. Les deux autres côtés se nomment **par rapport à l'angle aigu que l'on étudie**. Dans le triangle $ABC$ rectangle en $B$, pour l'angle $\widehat{BAC}$ :
@@ -33,6 +41,16 @@ Dans un triangle rectangle, le côté opposé à l'angle droit est le plus long 
 Si l'on étudie l'autre angle aigu, $\widehat{BCA}$, les deux noms s'**échangent** : le côté adjacent à $\widehat{BAC}$ est le côté opposé à $\widehat{BCA}$ (dessin 2). C'est la source de la plupart des erreurs.
 
 ![1. Le triangle ABC rectangle en B, vu depuis l'angle A : hypoténuse AC, côté adjacent AB, côté opposé BC. 2. Le même triangle vu depuis l'angle C : l'hypoténuse ne change pas, mais adjacent et opposé s'échangent](img/trigo-triangle-cotes.svg)
+
+::: facile
+Un triangle rectangle a un angle droit.
+Le côté en face de l'angle droit est le plus long.
+Ce côté s'appelle l'**hypoténuse**.
+On regarde un autre angle, l'angle A.
+Le **côté adjacent** touche l'angle A.
+Le **côté opposé** est en face de l'angle A.
+Attention : avec l'autre angle, ces 2 noms changent de place.
+:::
 
 ## Des quotients qui ne dépendent que de l'angle
 
@@ -53,6 +71,16 @@ flowchart TB
 ```
 
 > **À retenir** : dans un triangle rectangle, le **cosinus** d'un angle aigu est le quotient du côté adjacent par l'hypoténuse, le **sinus** celui du côté opposé par l'hypoténuse, la **tangente** celui du côté opposé par le côté adjacent. Pour une force inclinée de 30°, la part qui fait avancer vaut environ 87 % de la force, car $\cos 30° \approx 0{,}87$.
+
+::: facile
+On prend 2 côtés du triangle.
+On divise un côté par l'autre.
+Le résultat dépend de l'angle.
+Il reste le même si le triangle est plus grand.
+Le **cosinus** = côté adjacent divisé par hypoténuse.
+Le **sinus** = côté opposé divisé par hypoténuse.
+La **tangente** = côté opposé divisé par côté adjacent.
+:::
 
 # Les formules
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : 1. Cinq postes en ligne P1 à P5 : intermédiarités 0, 3, 4, 3, 0 ; P3 est au milieu de 4 trajets. 2. Avec la liaison directe P2-P4 (violet) : P3 tombe à 0, P2 et P4 gardent 3</title>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="45.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. En ligne</text>
+<circle cx="180.0" cy="110.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<circle cx="320.0" cy="110.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 3</text>
+<circle cx="460.0" cy="110.0" r="20" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="148.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">B = 4</text>
+<circle cx="600.0" cy="110.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 3</text>
+<circle cx="740.0" cy="110.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<line x1="200.0" y1="110.0" x2="300.0" y2="110.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="340.0" y1="110.0" x2="440.0" y2="110.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="480.0" y1="110.0" x2="580.0" y2="110.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="620.0" y1="110.0" x2="720.0" y2="110.0" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="190.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Avec la liaison P2–P4</text>
+<circle cx="180.0" cy="280.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="318.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<circle cx="320.0" cy="280.0" r="20" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="318.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">B = 3</text>
+<circle cx="460.0" cy="280.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="318.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<circle cx="600.0" cy="280.0" r="20" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="318.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">B = 3</text>
+<circle cx="740.0" cy="280.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="318.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<line x1="200.0" y1="280.0" x2="300.0" y2="280.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="340.0" y1="280.0" x2="440.0" y2="280.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="480.0" y1="280.0" x2="580.0" y2="280.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="620.0" y1="280.0" x2="720.0" y2="280.0" stroke="#6b7280" stroke-width="2"/>
+<path d="M 320,260 C 360,215 560,215 600,260" fill="none" stroke="#7c3aed" stroke-width="3"/>
+</svg>
