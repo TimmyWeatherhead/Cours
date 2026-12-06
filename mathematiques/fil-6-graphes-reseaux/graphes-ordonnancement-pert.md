@@ -237,6 +237,8 @@ Deux tâches arrivent à l'assemblage : M dure 10 jours et commence au jour 0 ; 
 
 **Données.** M : début 0, durée 10 ; N : début au plus tôt 6, durée 3.
 
+**Raisonnement.** Démonstration directe : la date au plus tôt est le maximum des fins des tâches précédentes, puis la date au plus tard donne la marge.
+
 L'assemblage attend la fin des deux tâches :
 
 $$t_{\text{tôt}}(\text{assemblage}) = \max(0 + 10 \,;\, 6 + 3)$$
@@ -294,6 +296,8 @@ Dans le réducteur de l'exemple, deux incidents sont possibles.
 ::: demonstration
 
 **Données.** A 1 j, B 6 j, C 4 j, D 2 j (après B), E 3 j (après A, C, D), F 1 j (après E) ; marge de C égale à 4.
+
+**Raisonnement.** Raisonnement par disjonction de cas : un retard sur la tâche critique B, puis un retard sur la tâche C qui a de la marge.
 
 Avec B à 7 jours, D commence à 7. E attend A, C et D :
 
@@ -372,6 +376,8 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 ::: demonstration
 
 **Données.** B 6 j (gain au plus 2 j, 800 € par jour), D 2 j (gain 1 j, 400 €), C 4 j, A 1 j, E 3 j, F 1 j.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on compare les plans de réduction pour 10 jours, puis pour 9 jours.
 
 La durée du projet est celle de la plus longue branche avant E, plus E et F :
 

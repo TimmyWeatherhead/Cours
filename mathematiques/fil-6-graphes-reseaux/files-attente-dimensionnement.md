@@ -98,6 +98,8 @@ $$L_q = L - \rho = \frac{\rho^2}{1 - \rho}$$
 
 **Données.** $P(n) = (1 - \rho) \rho^n$ pour $n = 0, 1, 2, \dots$, avec $0 < \rho < 1$.
 
+**Raisonnement.** Démonstration directe : la moyenne de la loi géométrique donne $L$, puis on retire la pièce en cours de service.
+
 La moyenne d'une loi géométrique de ce type vaut :
 
 $$L = \sum_{n \geq 0} n \, (1 - \rho) \, \rho^n = \frac{\rho}{1 - \rho}$$
@@ -274,6 +276,8 @@ La charge a été multipliée par $11 / 6 \approx 1{,}8$, et l'attente par $55 /
 
 **Données.** $\mu = 12$ pièces par heure ; $\lambda = 6$, puis $9$, puis $11$.
 
+**Raisonnement.** Raisonnement par disjonction de cas : on applique la formule de l'attente pour chacune des trois cadences.
+
 Pour chaque $\lambda$, on calcule l'occupation :
 
 $$\rho = \frac{\lambda}{12}$$
@@ -357,6 +361,8 @@ Sans formation, l'atelier s'enfonce ; avec elle, la montée en cadence passe. La
 ::: demonstration
 
 **Données.** $\lambda = 8$ puis $9{,}5$ ; $\mu = 10$ sans formation, $12$ avec ; 25 € par pièce en file et par heure.
+
+**Raisonnement.** Raisonnement par disjonction de cas : sans puis avec formation, à la cadence actuelle puis à la cadence augmentée.
 
 Le coût horaire de l'attente est le coût unitaire fois la file :
 
@@ -454,6 +460,8 @@ Le temps de traversée baisse de 15 minutes. Accélérer le détourage, déjà p
 ::: demonstration
 
 **Données.** $\lambda = 8$ ; détourage $\mu = 15$, perçage $\mu = 10$ puis $12$, contrôle $\mu = 12$.
+
+**Raisonnement.** Démonstration directe : le plus grand taux d'occupation désigne le goulot, puis on additionne les temps passés aux trois postes.
 
 Le goulot est le poste au $\rho$ le plus grand. On compare les trois occupations :
 
