@@ -20,9 +20,22 @@ La MSP répond à deux questions que se pose chaque jour le responsable d'une li
 1. **La machine est-elle capable ?** Sa dispersion naturelle tient-elle dans la tolérance du dessin, avec de la marge ? C'est la **capabilité**, qu'on juge avant de lancer la série et qu'on vérifie régulièrement.
 2. **La machine dérive-t-elle ?** Le réglage reste-t-il là où on l'a mis, ou l'usure de l'outil, la chauffe de la broche le déplacent-elles ? C'est la **carte de contrôle**, qu'on remplit pendant toute la production.
 
+::: facile
+La maîtrise statistique des procédés pose 2 questions.
+1re question : la machine fait-elle assez de bonnes pièces ?
+2e question : le réglage de la machine bouge-t-il ?
+:::
+
 ## La capabilité : la cloche dans la tolérance
 
 On a vu au chapitre [loi normale](loi-normale-echantillonnage.md) que presque toutes les pièces (99,73 %) tombent dans $\mu \pm 3\sigma$, une largeur de $6\sigma$. La capabilité compare cette largeur à l'intervalle de tolérance (IT) du dessin. Si $6\sigma$ est plus petit que l'IT, la cloche entre dans la tolérance ; encore faut-il qu'elle soit **centrée**, sinon elle déborde d'un côté.
+
+::: facile
+La tolérance est la zone permise par le dessin.
+On compare la largeur de la cloche à la tolérance.
+La cloche doit tenir dans la tolérance, avec de la marge.
+Ce calcul s'appelle la **capabilité**.
+:::
 
 ## La carte de contrôle : surveiller la moyenne dans le temps
 
@@ -39,6 +52,13 @@ flowchart TB
 ```
 
 > **À retenir** : la capabilité juge la **dispersion** et le **centrage** ; la carte de contrôle surveille la **stabilité dans le temps**. Ensemble, elles pilotent la production par les statistiques plutôt que par les rebuts.
+
+::: facile
+Chaque heure, on mesure quelques pièces.
+On écrit leur moyenne sur un graphique.
+Ce graphique est la **carte de contrôle**.
+Un point sort des limites : on règle la machine.
+:::
 
 # Les formules
 
