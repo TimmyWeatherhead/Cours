@@ -238,9 +238,11 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
 **On cherche.** Les valeurs exactes de $\sin 75°$ et $\cos 75°$.
 
+**Raisonnement.** Démonstration directe : on décompose 75° en 45° + 30°, puis on applique les formules d'addition.
+
 **Étape 1, décomposer l'angle.** $75° = 45° + 30°$, somme de deux angles dont on connaît les valeurs exactes.
 
-**Étape 2, le sinus.** D'après la formule d'addition $\sin(a + b) = \sin a \cos b + \cos a \sin b$ :
+**Étape 2, le sinus.** D'après la formule d'addition $\sin(a + b) = \sin a \cos b + \cos a \sin b$ ([sa démonstration](https://www.demonstrations-mathematiques.com/formules-des-operations-trigonometriques/)) :
 
 $$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30°$$
 
@@ -320,6 +322,8 @@ On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le 
 
 **On cherche.** $\sin a$, $\sin 2a$ et $\cos 2a$.
 
+**Raisonnement.** Démonstration directe : la relation $\cos^2 a + \sin^2 a = 1$ donne le sinus, puis les formules de duplication donnent $\sin 2a$ et $\cos 2a$.
+
 **Étape 1, le sinus.** Pour tout réel $a$, $\cos^2 a + \sin^2 a = 1$, donc :
 
 $$\sin^2 a = 1 - \cos^2 a$$
@@ -332,7 +336,7 @@ L'angle $a$ est aigu, donc $\sin a > 0$ et :
 
 $$\sin a = \sqrt{0{,}36} = 0{,}6$$
 
-**Étape 2, le sinus double.** D'après la formule de duplication :
+**Étape 2, le sinus double.** D'après la formule de duplication ([sa démonstration](https://www.demonstrations-mathematiques.com/formules-des-operations-trigonometriques/)) :
 
 $$\sin 2a = 2 \sin a \cos a$$
 
@@ -416,6 +420,8 @@ print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):
 **Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t)$, en µm.
 
 **On cherche.** $R > 0$ et $\varphi$ tels que $x_1(t) + x_2(t) = R\cos(\omega t - \varphi)$ pour tout $t$.
+
+**Raisonnement.** Démonstration directe : on développe la forme cherchée, puis on identifie les coefficients de $\cos(\omega t)$ et de $\sin(\omega t)$.
 
 **Étape 1, développer la forme cherchée.** D'après la formule $\cos(a - b) = \cos a \cos b + \sin a \sin b$ :
 
