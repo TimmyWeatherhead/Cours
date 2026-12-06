@@ -10782,6 +10782,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "81f78ec2aa6c",
         "invariants": "4ffb7fb13169"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+2 (BUT GMP R3.08/R4.07, PMBOK 7) : paragraphes découpés, explications Données/Méthode/Résultat/Interprétation, démonstrations des 3 exercices, bloc calcul du P90, vérifications Python.",
+        "fingerprint": "1f06c95c75d2",
+        "invariants": "cabd41e7906e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : Σte 136,0, Σσ² 43,0, σ 6,56, P90 144,4, Φ(0,91) ≈ 0,82, Monte-Carlo P50 136 / P90 146, option B 128,17 / 6,38 / 136,3, groupe 4,29 / 50,8 recalculés et conformes.",
+        "fingerprint": "1f06c95c75d2",
+        "invariants": "cabd41e7906e"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : cône d'incertitude écrit en encadrement 25 ≤ C ≤ 400, limite du ratio paramétrique sortie de la puce Interprétation, vocabulaire défini à la première apparition.",
+        "fingerprint": "1f06c95c75d2",
+        "invariants": "cabd41e7906e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "1f06c95c75d2",
+        "invariants": "cabd41e7906e"
       }
     ],
     "management-de-projet/fil-4-pilotage/evm.md": [
@@ -10811,6 +10847,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "9d64eb4b27b7",
         "invariants": "f958c79b61e3"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+2 (R3.08/R4.07, PMBOK 7) : explications structurées, démonstrations pas à pas des exercices, une étape par formule, Python de contrôle.",
+        "fingerprint": "feda40ffbb27",
+        "invariants": "9ee3a0374d4d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : exercice 2 corrigé (EAC 302,5, ETC 174,5, manque 29,5, dépassement 42,5 au lieu de 302,6 / 42,6) ; graphe evm-ex2 mis à jour ; CPI, SPI, TCPI recalculés.",
+        "fingerprint": "feda40ffbb27",
+        "invariants": "9ee3a0374d4d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : phrases courtes, sigles PV/EV/AC/BAC développés, transitions annoncées entre les formules.",
+        "fingerprint": "feda40ffbb27",
+        "invariants": "9ee3a0374d4d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "feda40ffbb27",
+        "invariants": "9ee3a0374d4d"
       }
     ],
     "management-de-projet/fil-4-pilotage/hybrides.md": [
@@ -10840,6 +10912,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "e2fd97ef2380",
         "invariants": "53403faad81e"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+3 : matériel/logiciel, gouvernance double, release map, EV au DoD en Ce que cela représente ; démonstrations (directe, disjonction de cas) et Python des exercices 1 et 3.",
+        "fingerprint": "30f18bba69d2",
+        "invariants": "ce731e436a7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : EV 896 / CPI 0,94, 152 points et 1,2 sprint de marge, simulation 19 % puis 100 %, probabilités 95,2 % et 97,7 % recalculées ; 90 j-h de dérive sans « 9 j-h par mois » non justifié ; lien OKR rétabli (cours suivant du fil).",
+        "fingerprint": "30f18bba69d2",
+        "invariants": "ce731e436a7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : anglicismes remplacés (matériel, revue de sprint, connecteur, progiciel), phrase « le cadre de l'une protège le contenu de l'autre » corrigée.",
+        "fingerprint": "30f18bba69d2",
+        "invariants": "ce731e436a7e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "30f18bba69d2",
+        "invariants": "ce731e436a7e"
       }
     ],
     "management-de-projet/fil-4-pilotage/okr.md": [
@@ -10869,6 +10977,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "0ef1b4010329",
         "invariants": "5b345aef6d63"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+3 (R5.08/R6.05, MPI) : OKR/KPI/projet en liste, couverture en Ce que cela représente, roue du trimestre, démonstrations et Python des 3 exercices.",
+        "fingerprint": "d019ed7657e3",
+        "invariants": "1a19cc171de2"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : bilan de capacité corrigé (gel de E : 2 360 − 480 + 760 + 160 = 2 800, au lieu de réallouer 480 j-h en plus de G) ; revue de 30 KR à 2 min = 1 h et non 5 h ; manque du T3 = 0,2 point de marge (et non 0,6) ; pente KR3.1 +0,29 au T3 / +0,18 au T2.",
+        "fingerprint": "d019ed7657e3",
+        "invariants": "1a19cc171de2"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : sigles OKR, KR, KPI, PMO, CA développés ; indices KR écrits en texte (s_KR2.1) ; détection du sandbagging démontrée cas par cas.",
+        "fingerprint": "d019ed7657e3",
+        "invariants": "1a19cc171de2"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "d019ed7657e3",
+        "invariants": "1a19cc171de2"
       }
     ],
     "management-de-projet/fil-4-pilotage/portefeuille.md": [
@@ -10898,6 +11042,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "e5431899c19e",
         "invariants": "fe40c728fd08"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+2 (R4.07, R4.MPI.12, ISO 21502) : projet/programme/portefeuille en liste, règles découpées, graphes en puces étiquetées ; démonstrations et Python des 3 exercices.",
+        "fingerprint": "89cfbda7be51",
+        "invariants": "299527f6346c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : projet R corrigé (EAC 750 × 465/260 ≈ 1 341, ETC 876, solde −276, écart 346 au lieu de 1 342/877/−277/347) dans le texte et le dessin ; scores, matrice, CPI agrégés vérifiés.",
+        "fingerprint": "89cfbda7be51",
+        "invariants": "299527f6346c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : sunk cost et kill expliqués en français (coût irrécupérable, arrêt), quadrants nommés en clair, preuve que le passé s'élimine dans la différence des soldes.",
+        "fingerprint": "89cfbda7be51",
+        "invariants": "299527f6346c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "89cfbda7be51",
+        "invariants": "299527f6346c"
       }
     ],
     "management-de-projet/fil-4-pilotage/risques.md": [
@@ -10927,6 +11107,42 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "74bf85c6d0cf",
         "invariants": "f0b7c9287185"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.",
+        "findings": "Réécriture BAC+2 (R3.08/R4.07, maths espérance, PMBOK incertitude) : grille, EMV, réponses, corrélation P_R2(R4), réserves ; démonstrations et Python pour les 3 exercices.",
+        "fingerprint": "bc3e3a1ac244",
+        "invariants": "85bc63faf02d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : suivi sur 10 mois corrigé (la franchise de R1 reste au registre : M3 53, M4 62, M5 56, M6 38, M7 44 k€ au lieu de 49/58/52/34/40) et graphe refait ; simulation relancée (P90 108 → 120, moyenne 53 → 57) ; R5 renommé départ du chef de chantier.",
+        "fingerprint": "bc3e3a1ac244",
+        "invariants": "85bc63faf02d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notation lycée P_A(B), tableau des résultats de simulation, étapes du registre vérifiées une à une, pièges découpés en constat / chiffre / détection.",
+        "fingerprint": "bc3e3a1ac244",
+        "invariants": "85bc63faf02d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources : BUT GMP BO spécial n° 4 du 17-6-2021 et du 26-5-2022 (registre, en vigueur) ; PMBOK 7 et ISO 21502 cités comme référentiels du métier, pas comme textes officiels.",
+        "fingerprint": "bc3e3a1ac244",
+        "invariants": "85bc63faf02d"
       }
     ],
     "informatique/bases-de-donnees/bases-orientees-graphe.md": [
