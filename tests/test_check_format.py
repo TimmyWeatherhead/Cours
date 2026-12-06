@@ -1355,6 +1355,10 @@ class TestExplanations(BaseTest):
         long = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] + 1))
         self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{long}. Mettez en pratique.')), 'paragraphe-long')
 
+    def test_heading_ends_the_list(self):
+        """Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes."""
+        self.assertOnly(self.check(self.replace("\n\n**On calcule une masse par une aire.**\n\n# Ce qu'il faut retenir", "\n\n# Ce qu'il faut retenir")))
+
     def test_formula_counts_as_one_word(self):
         """Explications : une formule $…$ compte pour un seul mot."""
         formula = '$' + ' + '.join(['x'] * 40) + '$'

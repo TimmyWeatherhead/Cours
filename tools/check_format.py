@@ -1076,6 +1076,7 @@ def prose_units(course: Course) -> list[tuple[int, int, str]]:
 def check_explanations(course: Course, report: Report) -> None:
     """Guide § 4: a result is explained by a marker alone on its line and short labelled items, never a block of text."""
     units = prose_units(course)
+    headings = [number for number, line in course.text if line.startswith('#')]
     explained: set[int] = set()
     for k, (number, indent, text) in enumerate(units):
         if not MARKER_START.match(text):
@@ -1089,7 +1090,8 @@ def check_explanations(course: Course, report: Report) -> None:
         end = course.text[-1][0] + 1 if course.text else number
         for j in range(k + 1, len(units)):
             n2, indent2, text2 = units[j]
-            if indent2 < indent or (indent2 == indent and not text2.startswith('- ')):
+            closed = any(units[j - 1][0] < h < n2 for h in headings)
+            if closed or indent2 < indent or (indent2 == indent and not text2.startswith('- ')):
                 end = n2
                 break
             if indent2 == indent:
