@@ -19,6 +19,13 @@ Cet intervalle est un **contrat** entre le bureau d'études, qui sait ce dont la
 
 ![1. Un arbre coté Ø 50 g6 : diamètre entre 49,975 et 49,991 mm. 2. Le même intervalle agrandi autour de la ligne zéro 50,000 : écart supérieur −9 µm, écart inférieur −25 µm, tolérance 16 µm](img/tol-cote.svg)
 
+::: facile
+Une machine fait des pièces un peu différentes.
+Le dessin donne donc un **intervalle** pour chaque cote.
+La pièce est bonne si sa cote est dans l'intervalle.
+Un intervalle étroit rend la pièce plus chère.
+:::
+
 ## Une nominale et deux écarts
 
 Une cote se lit en trois morceaux :
@@ -38,6 +45,14 @@ flowchart TB
     M --> T["Tolérance<br/>T = 16 µm"]
     P --> T
 ```
+
+::: facile
+Une cote a 3 parties.
+La **cote nominale** est la valeur de référence.
+L'**écart supérieur** dit de combien on peut monter.
+L'**écart inférieur** dit de combien on peut descendre.
+Les écarts peuvent être positifs ou négatifs.
+:::
 
 ## Le vocabulaire
 
