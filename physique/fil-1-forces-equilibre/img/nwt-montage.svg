@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Fraisage d'une pièce de 8 kg : la pièce repose sur la table, une butée fixe la retient à droite, une bride appuie dessus avec 400 N ; la fraise exerce un effort de coupe de 600 N horizontal vers la droite et de 200 N vertical vers le bas</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Pièce bridée sur la table, butée en face de l'effort de coupe</text>
+<rect x="100" y="330" width="720" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="100.0" y1="330.0" x2="820.0" y2="330.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="356" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">table de la fraiseuse</text>
+<rect x="330" y="240" width="240" height="90" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="290" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce 8 kg</text>
+<rect x="570" y="280" width="40" height="50" rx="4" fill="#e5e7eb" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="370" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">butée</text>
+<line x1="590.0" y1="355.0" x2="590.0" y2="334.0" stroke="#6b7280" stroke-width="1"/>
+<rect x="480" y="200" width="200" height="20" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="500.0" y1="220.0" x2="500.0" y2="240.0" stroke="#ea580c" stroke-width="5"/>
+<line x1="660.0" y1="220.0" x2="660.0" y2="330.0" stroke="#6b7280" stroke-width="6"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="192" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">bride</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="672" y="290" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">goujon</text>
+<rect x="296" y="150" width="44" height="110" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285" y="140" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">fraise</text>
+<line x1="318.0" y1="70.0" x2="318.0" y2="150.0" stroke="#6b7280" stroke-width="8"/>
+<line x1="230.0" y1="205.0" x2="285.0" y2="205.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="257" y="195" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">avance</text>
+</svg>

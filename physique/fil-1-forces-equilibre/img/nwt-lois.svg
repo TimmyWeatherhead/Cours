@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Deuxième loi : la somme des forces qui reste, 500 N vers la droite sur un chariot de 200 kg, donne une accélération de 2,5 m/s² dans le même sens. 2. Troisième loi : la bride appuie de 400 N sur la pièce, la pièce repousse la bride de 400 N ; ces deux forces s'exercent sur deux objets différents</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Σ F = m a</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Action et réaction</text>
+<rect x="50" y="260" width="370" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="50.0" y1="260.0" x2="420.0" y2="260.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="140" y="170" width="160" height="80" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="165" cy="250" r="10" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="275" cy="250" r="10" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="215" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">200 kg</text>
+<line x1="300.0" y1="210.0" x2="400.0" y2="210.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="300.0" cy="210.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="200" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Σ F = 500 N</text>
+<line x1="160.0" y1="130.0" x2="260.0" y2="130.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="118" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">a = 2,5 m/s²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">a = Σ F / m = 500 / 200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="334" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">même sens que la force qui reste</text>
+<rect x="600" y="90" width="180" height="50" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="121" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">bride</text>
+<rect x="600" y="230" width="180" height="70" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="270" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
+<line x1="720.0" y1="230.0" x2="720.0" y2="290.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="720.0" cy="230.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="280" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">F bride/pièce = 400 N</text>
+<line x1="720.0" y1="140.0" x2="720.0" y2="80.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="720.0" cy="140.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="100" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F pièce/bride = 400 N</text>
+<line x1="560.0" y1="185.0" x2="840.0" y2="185.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="180" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">vue éclatée : on sépare les deux objets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">même intensité, sens opposés,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="360" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sur deux objets différents</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+</svg>

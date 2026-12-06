@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Transport du moment de R = (600 ; 0) N appliquée en A(0,2 ; 0,1) : la ligne d'action est la droite y = 0,1 ; O et Q sont à 0,1 m de cette droite, le moment y vaut −60 N·m ; P est sur la ligne d'action, le moment y est nul</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="76.0" y1="290.0" x2="564.0" y2="290.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="116.2" y1="354.0" x2="116.2" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566" y="295.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.15384615384616" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (m)</text>
+<line x1="116.2" y1="287.0" x2="116.2" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.15384615384616" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="188.5" y1="287.0" x2="188.5" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.46153846153845" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,1</text>
+<line x1="260.8" y1="287.0" x2="260.8" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.7692307692307" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="333.1" y1="287.0" x2="333.1" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="333.0769230769231" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,3</text>
+<line x1="405.4" y1="287.0" x2="405.4" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.38461538461536" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="477.7" y1="287.0" x2="477.7" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.6923076923077" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+<line x1="550.0" y1="287.0" x2="550.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">0,6</text>
+<line x1="113.2" y1="290.0" x2="119.2" y2="290.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.15384615384616" y="294.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="113.2" y1="230.0" x2="119.2" y2="230.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.15384615384616" y="234.0" font-size="12" fill="#374151" text-anchor="end">0,05</text>
+<line x1="113.2" y1="170.0" x2="119.2" y2="170.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.15384615384616" y="173.99999999999997" font-size="12" fill="#374151" text-anchor="end">0,1</text>
+<line x1="113.2" y1="110.0" x2="119.2" y2="110.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.15384615384616" y="114.0" font-size="12" fill="#374151" text-anchor="end">0,15</text>
+<line x1="113.2" y1="50.0" x2="119.2" y2="50.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.15384615384616" y="54.0" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="116.2" y1="170.0" x2="550.0" y2="170.0" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.15384615384613" y="159.99999999999997" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">ligne d'action</text>
+<line x1="260.8" y1="170.0" x2="370.8" y2="170.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.7692307692307" y="157.99999999999997" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">R = 600 N</text>
+<circle cx="116.2" cy="290.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.15384615384616" y="312.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<circle cx="260.8" cy="290.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.7692307692307" y="312.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">Q</text>
+<circle cx="260.8" cy="170.0" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.76923076923072" y="157.99999999999997" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">A</text>
+<circle cx="477.7" cy="170.0" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.6923076923077" y="193.99999999999997" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">P</text>
+<line x1="137.8" y1="290.0" x2="137.8" y2="170.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="145.84615384615384" y="235.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">0,1 m</text>
+<line x1="271.6" y1="290.0" x2="271.6" y2="170.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="279.61538461538464" y="235.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">0,1 m</text>
+<rect x="640" y="70" width="260" height="290" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Moments de R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="136" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">M_O = − 0,1 × 600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="158" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">= − 60 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="196" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">M_Q = − 0,1 × 600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="218" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">= − 60 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="256" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">P sur la ligne d'action</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="278" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">M_P = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="326" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">flèche R : sens seul</text>
+</svg>

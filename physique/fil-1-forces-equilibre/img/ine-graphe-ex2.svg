@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chariot de 150 kg poussé à vitesse constante par une force de 250 N inclinée de 20° vers le bas, toutes les flèches à l'échelle 1 cm pour 125 N : Fx = 234,9 N compense le frottement f = 234,9 N ; la réaction R = 1 557,0 N compense le poids P = 1 471,5 N plus la composante Fy = 85,5 N</title>
+<rect x="1" y="1" width="918" height="508" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Chariot poussé vers le bas à 20°</text>
+<rect x="60" y="310" width="540" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="310.0" x2="600.0" y2="310.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="220" y="210" width="220" height="80" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="250" cy="300" r="10" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="410" cy="300" r="10" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262" y="245" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">150 kg</text>
+<line x1="182.4" y1="196.3" x2="220.0" y2="210.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="220" cy="210" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.41229516856367" y="186.31919426697326" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">F = 250 N</text>
+<line x1="182.4" y1="196.3" x2="242.4" y2="196.3" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.41229516856367" y="208.31919426697326" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">20°</text>
+<line x1="410.0" y1="310.0" x2="372.4" y2="310.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="410" cy="310" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="340" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">f = 234,9 N</text>
+<line x1="340.0" y1="250.0" x2="340.0" y2="485.4" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="340.0" cy="250.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352" y="479.44" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 1 471,5 N</text>
+<line x1="320.0" y1="310.0" x2="320.0" y2="60.9" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="320.0" cy="310.0" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308" y="74.88" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">R = 1 557,0 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="410" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">toutes les flèches : 1 cm pour 125 N</text>
+<rect x="620" y="80" width="270" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Composantes de F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="140" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Fx = 250 cos 20° = 234,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="162" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Fy = 250 sin 20° = 85,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="200" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">horizontal : f = Fx</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="222" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">f = 234,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="260" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">vertical : R = P + Fy</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="282" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">1 471,5 + 85,5 = 1 557,0 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="325" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">pousser vers le bas</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="345" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">charge davantage le sol</text>
+</svg>
