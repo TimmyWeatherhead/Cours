@@ -20,13 +20,36 @@ Quand on contrôle cinq pièces, on obtient cinq nombres : 25,02 · 24,97 · 25,
 - **le centre** : autour de quelle valeur les mesures se regroupent-elles ? C'est le rôle de la **moyenne** et de la **médiane** ;
 - **la dispersion** : à quel point les mesures s'écartent-elles de ce centre ? C'est le rôle de l'**étendue** et des **quartiles** (puis, en seconde, de l'**écart type**).
 
+::: facile
+On mesure 5 pièces : on obtient 5 nombres.
+Ces nombres forment une **série statistique**.
+On résume la série avec 2 idées.
+Le **centre** : autour de quelle valeur sont les mesures ?
+La **dispersion** : les mesures sont-elles proches les unes des autres ?
+:::
+
 ## La moyenne, un point d'équilibre
 
 Posez les cinq mesures comme des masses égales sur une règle graduée. La règle tient en équilibre sur un seul point : la moyenne. À cet endroit, les écarts des mesures placées à gauche compensent exactement ceux des mesures placées à droite.
 
+::: facile
+On additionne toutes les mesures.
+On divise par le nombre de mesures.
+On obtient la **moyenne**.
+La moyenne est le point d'équilibre des mesures.
+:::
+
 ## La médiane, la valeur du milieu
 
 On range les mesures dans l'ordre, et on prend celle du milieu. La médiane ne regarde que l'**ordre** des valeurs, pas leur grandeur : une mesure aberrante, même énorme, ne la déplace presque pas. La moyenne, elle, est tirée par cette valeur.
+
+::: facile
+On range les mesures de la plus petite à la plus grande.
+On prend la mesure du milieu.
+C'est la **médiane**.
+Une mesure très bizarre change peu la médiane.
+Elle change beaucoup la moyenne.
+:::
 
 ## La dispersion : même moyenne ne veut pas dire même qualité
 
@@ -52,6 +75,14 @@ flowchart TB
 ```
 
 > **À retenir** : la moyenne et la médiane disent **où l'on vise**, l'étendue et les quartiles disent **à quel point on est régulier**. Pour juger une production, il faut toujours les deux.
+
+::: facile
+2 lots peuvent avoir la même moyenne.
+Les pièces d'un lot peuvent être plus écartées.
+L'**étendue** : la plus grande mesure moins la plus petite.
+Les **quartiles** montrent où est la moitié du milieu des mesures.
+L'**écart type** utilise toutes les mesures.
+:::
 
 # Les formules
 
