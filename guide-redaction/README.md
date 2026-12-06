@@ -164,14 +164,25 @@ Pour les dossiers de `writing.folders` :
 | `virgule-decimale` | pas de point décimal dans le texte ni dans les formules (`maths-virgule` pour les chapitres de maths) |
 | `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
 | `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
+| `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, guide, sources, passes) |
 
 Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
 
-## 6. Réécrire un fil, pas à pas
+
+## 6. Les agents IA et leurs passes
+
+Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) : pour chaque agent, son **nom**, sa **fonction**, son **guide** et les **sources** de sa fonction (ici les programmes officiels). L'**agent prof**, c'est ce guide appliqué à un cours.
+
+- **Nombre de passes** : réglage global `passes` de l'agent dans `tools/agents.json` (**3** pour l'agent prof). Le vérificateur l'applique à tous les cours des dossiers de l'agent (`folders_from` : pour l'agent prof, `writing.folders`).
+- **Objet de chaque passe** (`focus`) : 1, réécriture (programme, ton, vocabulaire, démonstrations, Python) ; 2, exactitude (chaque calcul refait, chaque dessin confronté au texte) ; 3, lecture de l'élève (notions hors programme, étapes et phrases au niveau de la classe, liens).
+- **Enregistrer une passe**, une fois le cours relu et corrigé : `python3 tools/agent_pass.py prof <cours.md> "<constats>"`. L'outil ajoute le numéro, la date, l'objet et l'**empreinte** du cours. Si le cours change après sa dernière passe, le vérificateur demande une nouvelle passe.
+
+## 7. Réécrire un fil, pas à pas
 
 1. Relire chaque cours avec le § 3 de sa classe : termes, notations, notions hors programme (à mettre en approfondissement).
 2. Ajouter la ligne `> **Programme officiel**` ; vérifier que la partie citée existe bien dans le programme.
 3. Réécrire les explications dans le ton du § 2 ; refaire chaque calcul et chaque dessin.
 4. Ajouter à chaque exercice sa démonstration (§ 4) et sa vérification Python ; lancer chaque bloc Python.
-5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`, puis `python3 tools/check_format.py .` à 0 erreur.
-6. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.
+5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`.
+6. Faire les 3 passes de l'agent prof (§ 6) et les enregistrer, puis `python3 tools/check_format.py .` à 0 erreur.
+7. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.
