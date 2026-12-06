@@ -9,7 +9,7 @@ resume: La valeur acquise compare ce qui était prévu, ce qui est réellement a
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), contrôle des coûts** · **Vient de** : [PRINCE2](../fil-1-predictif/prince2.md) · **Sert à** : [Estimation](estimation.md), [Risques et incertitudes](risques.md), [Portefeuille de projets](portefeuille.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (suivi des coûts et des délais) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « mesure », et ISO 21502:2020
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (suivi des coûts et des délais) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « finances », et ISO 21502:2020
 
 # Ce que la méthode représente
 
@@ -283,13 +283,13 @@ Le tableau d'avancement mensuel permet de recalculer tous les indicateurs et leu
 ```python run
 # Indicateurs EVM du chantier — pointages mensuels (k€)
 bac = 480
-mois = [1, 2, 3, 4]
+month = [1, 2, 3, 4]
 pv = [40, 95, 165, 240]   # prévu cumulé
 ev = [32, 82, 140, 204]   # acquis cumulé (jalons validés)
 ac = [36, 90, 152, 222]   # dépensé cumulé (factures + engagements)
 
 print(f"{'Mois':>4} {'PV':>5} {'EV':>5} {'AC':>5} {'CV':>6} {'SV':>6} {'CPI':>6} {'SPI':>6}")
-for m, p, e, a in zip(mois, pv, ev, ac):
+for m, p, e, a in zip(month, pv, ev, ac):
     print(f"{m:>4} {p:>5} {e:>5} {a:>5} {e-a:>6} {e-p:>6} {e/a:>6.2f} {e/p:>6.2f}")
 
 cpi = ev[-1] / ac[-1]

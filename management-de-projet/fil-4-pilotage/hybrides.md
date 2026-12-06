@@ -9,7 +9,7 @@ resume: L'hybride structuré qui couvre la majorité des grandes organisations �
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMI Pulse of the Profession (l'hybride gagne) + State of Agile** · **Vient de** : [EVM — valeur acquise](evm.md), [Portefeuille de projets](portefeuille.md), [Scrum](../fil-2-agilite/scrum.md), [PRINCE2](../fil-1-predictif/prince2.md) · **Sert à** : c'est le dernier maillon du fil — au-delà, la pratique du terrain
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiels du métier : PMBOK Guide 7e édition (PMI) et Guide Scrum (2020)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiels du métier : PMBOK Guide 8e édition (PMI, 2025) et Guide Scrum (2020)
 
 # Ce que la méthode représente
 
@@ -189,22 +189,24 @@ Prévision de fin par simulation de vélocité :
 import random
 random.seed(42)
 
-restant, V, sigma = 210, 40, 5      # backlog au sprint 7, vélocité moyenne, écart type
-sprints_dispo = 5                    # sprints 8 à 12 avant la release imposée
+remaining, V, sigma = 210, 40, 5      # backlog au sprint 7, vélocité moyenne, écart type
+available_sprints = 5                    # sprints 8 à 12 avant la release imposée
 
-def finit_a_temps():
-    livrable = 0
-    for s in range(sprints_dispo):
-        livrable += max(0, random.gauss(V, sigma))
-        if livrable >= restant:
+
+def on_time():
+    deliverable = 0
+    for s in range(available_sprints):
+        deliverable += max(0, random.gauss(V, sigma))
+        if deliverable >= remaining:
             return True
     return False
 
-essais = 5000
-ok = sum(finit_a_temps() for _ in range(essais))
-print(f"Points nécessaires : {restant} ; capacité prévue : {V * sprints_dispo} points")
-print(f"P(tenir la release du sprint 12) = {100 * ok / essais:.0f} %")
-print(f"Sans re-négociation, sprints nécessaires : {restant / V:.2f} → sprint {7 + restant / V:.1f}")
+
+trials = 5000
+ok = sum(on_time() for _ in range(trials))
+print(f"Points nécessaires : {remaining} ; capacité prévue : {V * available_sprints} points")
+print(f"P(tenir la release du sprint 12) = {100 * ok / trials:.0f} %")
+print(f"Sans re-négociation, sprints nécessaires : {remaining / V:.2f} → sprint {7 + remaining / V:.1f}")
 ```
 
 Le programme affiche une probabilité d'environ 19 % de tenir la release avant la re-négociation : moins d'une chance sur cinq, ce n'est pas un plan. Il faut 5,25 sprints au lieu des 5 disponibles.
