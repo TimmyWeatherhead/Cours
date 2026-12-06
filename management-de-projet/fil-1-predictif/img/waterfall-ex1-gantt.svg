@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" font-family="Arial, Helvetica, sans-serif">
   <title>Gantt de l'exercice 1 : convoyeur en 20 jours, chemin critique en rouge, marges de 6 jours hachurées</title>
   <rect x="2" y="2" width="916" height="356" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <defs><pattern id="hachure" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f3f4f6"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9ca3af" stroke-width="2"/></pattern></defs>
   <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 1 — le convoyeur : 20 jours, chemin critique B → D → E → F</text>
+  <g transform="translate(20,0)">
 
   <line x1="170" y1="55" x2="170" y2="300" stroke="#f3f4f6" stroke-width="1"/>
   <line x1="290" y1="55" x2="290" y2="300" stroke="#f3f4f6" stroke-width="1"/>
@@ -12,7 +14,7 @@
 
   <text x="105" y="80" font-size="12" fill="#374151" text-anchor="end">A Tranchée</text>
   <rect x="110" y="66" width="150" height="24" fill="#2563eb"/>
-  <rect x="260" y="66" width="180" height="24" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="260" y="66" width="180" height="24" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
   <text x="185" y="83" font-size="12" fill="#ffffff" text-anchor="middle">A · 5 j</text>
 
   <text x="105" y="120" font-size="12" fill="#374151" text-anchor="end">B Commande ⚑</text>
@@ -21,7 +23,7 @@
 
   <text x="105" y="160" font-size="12" fill="#374151" text-anchor="end">C Pose du câble</text>
   <rect x="260" y="146" width="90" height="24" fill="#2563eb"/>
-  <rect x="350" y="146" width="180" height="24" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="350" y="146" width="180" height="24" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
   <text x="305" y="163" font-size="12" fill="#ffffff" text-anchor="middle">C · 3 j</text>
 
   <text x="105" y="200" font-size="12" fill="#374151" text-anchor="end">D Montage ⚑</text>
@@ -43,4 +45,5 @@
   <text x="590" y="322" font-size="12" fill="#6b7280" text-anchor="middle">16</text>
   <text x="710" y="322" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
   <text x="460" y="344" font-size="12" fill="#374151" text-anchor="middle">Vérification du chemin critique : 8 + 6 + 2 + 4 = 20 jours = durée du projet ; tranchée et câble : 6 j de marge chacun.</text>
+  </g>
 </svg>

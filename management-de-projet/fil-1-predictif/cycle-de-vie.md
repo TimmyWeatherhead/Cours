@@ -43,7 +43,7 @@ flowchart TB
     J3 --> D["Phase 4 · Clôture<br/>et bilan<br/>transfert, écarts, leçons"]
 ```
 
-![Les quatre phases du projet Technoplast sur 11 mois : bandes bleues proportionnelles aux durées (M0→M3, M3→M5, M5→M10, M10→M11), jalons violets aux frontières (GO / NO-GO à M3, plan approuvé à M5, bascule à M10, bilan à M11), budget engagé cumulé inscrit dans chaque phase : 75, 135, 450 puis 480 k€](img/cycle-de-vie-phases.svg)
+![Les quatre phases du projet Technoplast sur 11 mois : bandes bleues proportionnelles aux durées (M0→M3, M3→M5, M5→M10, M10→M11), jalons violets aux frontières (GO / NO-GO à M3, plan approuvé à M5, bascule à M10, bilan à M11), budget de chaque phase inscrit dedans (75, 60, 315 et 30 k€), soit un engagé cumulé de 75, 135, 450 puis 480 k€](img/cycle-de-vie-phases.svg)
 
 > **À retenir** : le cycle de vie n'est pas un planning, c'est une succession de décisions. Chaque phase existe pour produire l'information qui manque à la décision suivante ; un projet qui « avance » sans franchir de jalon avançait peut-être en ligne droite vers un mur.
 

@@ -41,7 +41,7 @@
 
   <!-- Zoom -->
   <path d="M 478 282 Q 560 250 650 205" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche4)"/>
-  <text x="560" y="268" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">zoom sur G3</text>
+  <text x="560" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">zoom sur G3</text>
 
   <rect x="640" y="150" width="240" height="240" rx="10" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
   <text x="760" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Zoom sur G3</text>

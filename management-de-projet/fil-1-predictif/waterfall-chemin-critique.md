@@ -205,7 +205,7 @@ Sur le chantier de conditionnement (70 jours), le câblage F a 4 jours de marge 
 
 ![Graphe de l'exercice 2 : marges restantes des tâches F et G au fil des jours, la marge du câblage qui descend de 4 à 2 jours sans effet projet, puis le retard critique de l'automatisme qui décale la fin de 1 jour](img/waterfall-ex2-graphe.svg)
 
-**Sur le graphe.** La ligne bleue (marge du câblage) descend de 4 à 2 jours au jour 53 sans que la date de fin (ligne grise) bouge — c'est la marge qui absorbe. La ligne orange (marge de l'automatisme) touche zéro au jour 57 et la ligne de fin saute de 70 à 71 jours. Le calcul vérifie la lecture : $4 - 2 = 2$ jours de marge restante côté câblage ; $0 + 1 = 1$ jour de glissement côté critique. ✓
+**Sur le graphe.** La ligne bleue (marge du câblage) descend de 4 à 2 jours au jour 53 et la fin reste à 70 jours — c'est la marge qui absorbe. La ligne rouge (marge de l'automatisme) est à zéro depuis le départ : le jour de retard constaté au jour 57 n'a rien pour l'absorber, et la fin passe de 70 à 71 jours. Le calcul vérifie la lecture : $4 - 2 = 2$ jours de marge restante côté câblage ; $0 + 1 = 1$ jour de glissement côté critique. ✓
 
 ## Exercice 3 — Tenir une date imposée (exercice pivot : décision)
 
@@ -219,15 +219,15 @@ La direction commerciale a promis la première production au **jour 60**. Le ré
 
 1. Il manque $70 - 60 = 10$ jours sur le chemin critique B → C → E → G → H → I → J → L. ✓
 2. Par coût croissant : B (2 000 €/j, 6 j max), G (2 800 €/j, 3 j max), E (3 500 €/j, 3 j max), J (4 000 €/j, 2 j max). B + G = $6 + 3 = 9$ jours pour $12\,000 + 8\,400 = 20\,400\ €$ : il manque 1 jour. Ajouter E (3 500 €) : 10 jours gagnés pour $20\,400 + 3\,500 = 23\,900\ €$. J, le plus cher, n'est pas nécessaire. ✓
-3. Chemin critique recalculé : B 24 + C 5 + E 7 + G 9 + H 4 + I 3 + J 5 + L 1 = **58 jours**. ✓ Mieux que 60 : il reste 2 jours de réserve intégrée, absente du plan initial — le plan à 60 jours avec crash partial est **plus solide** que le plan à 70 jours sans réserve, au prix de 23 900 €.
+3. E n'est accéléré que d'un jour, de 10 à 9. Chemin critique recalculé : B 24 + C 5 + E 9 + G 9 + H 4 + I 3 + J 5 + L 1 = **60 jours**. ✓ La date promise tient au coût minimal de 23 900 €, mais sans aucune réserve. Accélérer E de ses 3 jours donnerait 58 jours pour $23\,900 + 2 \times 3\,500 = 30\,900\ €$ : 7 000 € pour acheter 2 jours de réserve. C'est une décision à soumettre à la direction, pas le coût minimal demandé ; ce qu'on abandonne, c'est le levier J et toute marge de sécurité.
 
-![Situation de l'exercice 3 : les quatre leviers de raccourcissement classés par coût par jour gagné, les choix B puis G puis E cochés pour 10 jours gagnés à 23 900 euros, et le chemin critique recalculé à 58 jours laissant 2 jours de réserve](img/waterfall-ex3-situation.svg)
+![Situation de l'exercice 3 : les quatre leviers de raccourcissement classés par coût par jour gagné, les choix B, G puis un seul jour de E cochés pour 10 jours gagnés à 23 900 euros, et le chemin critique recalculé à 60 jours, sans réserve](img/waterfall-ex3-situation.svg)
 
-**Sur le graphe.** Les quatre barres de levier sont triées par coût unitaire croissant ; les trois cochées (B, G, E) totalisent $6 + 3 + 3 = 12$ jours potentiels dont on n'active que 10 — on peut économiser un jour de montage en n'accélérant que partiellement. La vérification finale : $58 \leq 60$ avec 2 jours de marge, et le coût $6 \times 2\,000 + 3 \times 2\,800 + 3 \times 3\,500 = 23\,900\ €$. ✓ Le levier J (essais renforcés), le plus cher au jour, reste en réserve si un imprévu consomme les 2 jours de réserve (dessin 8).
+**Sur le graphe.** Les quatre barres de levier sont triées par coût unitaire croissant ; les trois cochées (B, G, E) totalisent $6 + 3 + 3 = 12$ jours potentiels dont on n'active que 10 : E n'est accéléré que d'un jour sur trois. La vérification finale : $60 \leq 60$, sans marge, et le coût $6 \times 2\,000 + 3 \times 2\,800 + 1 \times 3\,500 = 23\,900\ €$. ✓ Les 2 jours restants de E (7 000 €), puis le levier J (essais renforcés), le plus cher au jour, restent disponibles si un imprévu survient (dessin 8).
 
-![Graphe de l'exercice 3 : durées du chemin critique au fil des compressions, 70 jours au départ, 64 après B, 61 après B et G, 58 après B, G et E, avec la ligne cible à 60 jours franchie au troisième levier](img/waterfall-ex3-graphe.svg)
+![Graphe de l'exercice 3 : durées du chemin critique au fil des compressions, 70 jours au départ, 64 après B, 61 après B et G, 60 après un jour de E, la ligne cible à 60 jours atteinte au troisième levier et l'option à 58 jours en pointillés](img/waterfall-ex3-graphe.svg)
 
-**Sur le graphe.** L'escalier bleu descend de 70 à 64, 61 puis 58 jours à chaque levier activé ; la ligne cible rouge à 60 jours est franchie au troisième cran, avec 2 jours d'avance. La lecture se vérifie par les sommes : $70-6=64$ ; $64-3=61$ ; $61-3=58$. ✓ L'écart de 2 jours entre 58 et la cible 60 est la réserve que le plan initial n'avait pas.
+**Sur le graphe.** L'escalier bleu descend de 70 à 64, 61 puis 60 jours à chaque levier activé ; il atteint la ligne cible rouge au troisième cran, avec un seul jour de montage accéléré. La lecture se vérifie par les sommes : $70-6=64$ ; $64-3=61$ ; $61-1=60$. ✓ Les pointillés montrent l'option à 58 jours : 2 jours de réserve, payés 7 000 € de plus.
 
 # Ce qu'il faut retenir
 

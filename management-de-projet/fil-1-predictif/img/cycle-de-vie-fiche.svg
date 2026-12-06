@@ -7,20 +7,20 @@
   <rect x="40" y="60" width="400" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
   <text x="240" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Fiche d'identité du projet</text>
   <text x="60" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Projet :</text>
-  <text x="120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">refonte de la chaîne logistique</text>
+  <text x="178" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">refonte de la chaîne logistique</text>
   <text x="60" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Budget :</text>
-  <text x="130" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">480 k€</text>
+  <text x="178" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">480 k€</text>
   <text x="60" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Durée :</text>
-  <text x="120" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">M0 → M11 (11 mois)</text>
+  <text x="178" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">M0 → M11 (11 mois)</text>
   <text x="60" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Livrable :</text>
-  <text x="140" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">chaîne logistique basculée +</text>
-  <text x="140" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">dossier d'exploitation</text>
+  <text x="178" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">chaîne logistique basculée +</text>
+  <text x="178" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">dossier d'exploitation</text>
   <text x="60" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Sponsor :</text>
-  <text x="135" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">direction générale</text>
+  <text x="178" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">direction générale</text>
   <text x="60" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Chef de projet :</text>
-  <text x="170" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Laurence Ferreira (logistique)</text>
+  <text x="178" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Laurence Ferreira (logistique)</text>
   <text x="60" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Déclencheur :</text>
-  <text x="155" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">coût logistique à 14 % du CA</text>
+  <text x="178" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">coût logistique à 14 % du CA</text>
 
   <!-- niveaux d'assemblage -->
   <rect x="480" y="60" width="400" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
