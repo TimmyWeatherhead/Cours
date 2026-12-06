@@ -9,13 +9,15 @@ resume: Le nombre dérivé est la pente de la tangente, limite des pentes des s�
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md), [fonctions de référence et second degré](fonctions-reference-second-degre.md) · **Sert à** : [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md), [intégrales](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [équations différentielles](equations-differentielles.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · dérivation : taux de variation, sécante, nombre dérivé, tangente, approximation affine, fonction dérivée, dérivées des fonctions usuelles, opérations, sens de variation et extremums · la dérivée seconde est utilisée ici comme en physique ; elle est étudiée en terminale
+
 # Ce que la notion représente
 
 ## La vitesse moyenne est la pente d'une sécante
 
 Un chariot avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
 
-Sur le graphe de la position, ce calcul a un sens très simple : c'est la **pente de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$. Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**. C'est exactement la pente $a$ d'une fonction affine, vue au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
+Sur la courbe représentative de la position, ce calcul a un sens très simple : c'est le **coefficient directeur** (la **pente**) **de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$. Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**, et ce quotient est le **taux de variation** de $x$ entre 2 et 3. C'est exactement le coefficient directeur $a$ d'une fonction affine, vue au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
 
 ## Raccourcir la durée : la sécante devient tangente
 
@@ -109,7 +111,7 @@ Si $f'$ s'annule en $c$ **en changeant de signe**, $f$ a un extremum en $c$ : un
 
 ## Position, vitesse, accélération
 
-En mécanique, on dérive deux fois : la vitesse est la dérivée de la position, l'accélération la dérivée de la vitesse.
+En mécanique, on dérive deux fois : la vitesse est la dérivée de la position, l'accélération la dérivée de la vitesse. La dérivée de la dérivée s'appelle la **dérivée seconde** ; elle sera étudiée en terminale (convexité), mais la physique l'utilise dès la première.
 
 $$v(t) = x'(t)$$
 
@@ -171,7 +173,7 @@ $$x'(t) = 6t - 1$$
 
 $$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
 
-**Étape 5, l'accélération.** On dérive encore : $x''(t) = 6$ m/s². L'accélération est constante, le chariot gagne 6 m/s chaque seconde.
+**Étape 5, l'accélération.** On dérive encore la vitesse : la **dérivée seconde** (notion de terminale, d'usage courant en physique) vaut $x''(t) = 6$ m/s². L'accélération est constante, le chariot gagne 6 m/s chaque seconde.
 
 ![1. La position x(t) = 3t² − t pour t de 0 à 3,5 avec la sécante entre t = 2 et t = 3 (pente 14) et la tangente en t = 2 (pente 11). 2. La vitesse v(t) = 6t − 1 : v(2) = 11 m/s, v(3) = 17 m/s, et la vitesse moyenne 14 m/s atteinte à t = 2,5 s](img/deriv-graphe-ex.svg)
 
@@ -216,6 +218,40 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
    $$g\!\left(\frac{2}{7}\right) = \frac{8}{7} - \frac{4}{7} = \frac{4}{7} \approx 0{,}571$$
 
+::: demonstration
+
+**Données.** $f(x) = 5x^3$, $g(t) = 4t - 7t^2$, $h(x) = 3 - \dfrac{x^4}{2}$.
+
+**On cherche.** Les fonctions dérivées, puis le maximum de $g$.
+
+**Étape 1.** Par $(x^n)' = n\,x^{n-1}$, $(k\,u)' = k\,u'$ et $(u + v)' = u' + v'$ :
+
+$$f'(x) = 5 \times 3x^2 = 15x^2 \qquad g'(t) = 4 - 7 \times 2t = 4 - 14t \qquad h'(x) = 0 - \frac{4x^3}{2} = -2x^3$$
+
+**Étape 2.** $g'(t) = 4 - 14t$ est une fonction affine de coefficient directeur $-14 < 0$ qui s'annule pour
+
+$$t = \frac{4}{14} = \frac{2}{7}$$
+
+donc $g'(t) > 0$ si $t < \dfrac{2}{7}$ et $g'(t) < 0$ si $t > \dfrac{2}{7}$.
+
+**Étape 3.** $g$ est croissante puis décroissante : elle admet un maximum en $\dfrac{2}{7}$, égal à
+
+$$g\left(\frac{2}{7}\right) = \frac{8}{7} - 7 \times \frac{4}{49} = \frac{8}{7} - \frac{4}{7} = \frac{4}{7}$$
+
+**Conclusion.** $f'(x) = 15x^2$, $g'(t) = 4 - 14t$, $h'(x) = -2x^3$ ; $g$ atteint son maximum $\frac{4}{7}$, environ 0,571, pour $t = \frac{2}{7}$, environ 0,286.
+
+:::
+
+```python run
+from fractions import Fraction as F
+g = lambda t: 4 * t - 7 * t**2
+t0 = F(4, 14)
+print("t0 =", t0, "≈", round(float(t0), 3), " g(t0) =", g(t0), "≈", round(float(g(t0)), 3))
+eps = 1e-6
+for nom, f, x, d in [("f", lambda x: 5 * x**3, 1.5, 15 * 1.5**2), ("h", lambda x: 3 - x**4 / 2, 1.5, -2 * 1.5**3)]:
+    print(nom, "' (1,5) : taux de variation", round((f(x + eps) - f(x)) / eps, 3), "formule", d)
+```
+
 ![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
 
 **Sur le graphe.** Panneau 1 : la parabole $g$ monte jusqu'au sommet, où la tangente est horizontale, puis redescend. Panneau 2 : la dérivée est une droite qui coupe l'axe exactement sous le sommet, en $t \approx 0{,}286$. Au-dessus de l'axe, $g$ monte ; en dessous, $g$ descend. On retrouve le sommet $-\frac{b}{2a} = -\frac{4}{2 \times (-7)} = \frac{2}{7}$ du chapitre [second degré](fonctions-reference-second-degre.md).
@@ -245,6 +281,35 @@ Pour $f(x) = x^2 - 4x + 3$ :
 |---|---|---|---|---|---|
 | signe de $f'(x)$ | | − | 0 | + | |
 | variations de $f$ | | ↘ | $-1$ | ↗ | |
+
+::: demonstration
+
+**Données.** $f(x) = x^2 - 4x + 3$ sur $\mathbb{R}$.
+
+**On cherche.** $f'(x)$, la tangente au point d'abscisse 1, les variations de $f$.
+
+**Étape 1.** Par les dérivées usuelles, $f'(x) = 2x - 4$.
+
+**Étape 2.** $f(1) = 1 - 4 + 3 = 0$ et $f'(1) = 2 - 4 = -2$. La tangente a pour équation $y = f'(1)(x - 1) + f(1)$, soit :
+
+$$y = -2(x - 1) = -2x + 2$$
+
+**Étape 3.** $f'(x) = 2x - 4 < 0$ pour $x < 2$ et $f'(x) > 0$ pour $x > 2$ : $f$ est décroissante sur $]-\infty \,; 2]$ et croissante sur $[2 \,; +\infty[$.
+
+**Étape 4.** La dérivée s'annule en 2 en passant de − à + : $f$ admet un minimum en 2, égal à $f(2) = 4 - 8 + 3 = -1$.
+
+**Conclusion.** $f'(x) = 2x - 4$ ; la tangente au point d'abscisse 1 est $y = -2x + 2$ ; $f$ décroît jusqu'à son minimum $-1$ atteint en 2, puis croît.
+
+:::
+
+```python run
+f = lambda x: x**2 - 4 * x + 3
+h = 1e-6
+print("f'(1) ≈", round((f(1 + h) - f(1)) / h, 4), " tangente en 1 : y =", round((f(1 + h) - f(1)) / h), "x +", round(f(1) + 2))
+xs = [k / 100 for k in range(-200, 601)]
+xm = min(xs, key=f)
+print("minimum sur la grille : f(", xm, ") =", f(xm))
+```
 
 ![1. La parabole f(x) = x² − 4x + 3, la tangente y = −2x + 2 au point (1 ; 0) et le minimum (2 ; −1). 2. La droite f′(x) = 2x − 4, négative avant 2, positive après, qui vaut −2 en x = 1](img/deriv-graphe-ex2.svg)
 
@@ -313,6 +378,45 @@ for T in [2, 1.8, 1.5]:
     amax = 600 / T**2       # mm/s², au départ et à l'arrivée
     ok = vmax <= 5000 / 60 + 1e-9 and amax <= 200
     print(f"T = {T} s : vmax = {vmax:.1f} mm/s, amax = {amax:.1f} mm/s² -> {'conforme' if ok else 'refusé'}")
+```
+
+::: demonstration
+
+**Données.** $x(t) = 75t^2 - 25t^3$ (mm, s) pour $t \in [0 \,; 2]$ ; limites 5 m/min et 0,2 m/s².
+
+**On cherche.** $v$, $a$, les vitesses aux bornes, les maximums et la durée $T$ la plus courte.
+
+**Étape 1.** $x(2) = 300 - 200 = 100$. En dérivant deux fois :
+
+$$v(t) = 150t - 75t^2 \qquad a(t) = 150 - 150t$$
+
+**Étape 2.** $v(0) = 0$ et $v(2) = 300 - 300 = 0$.
+
+**Étape 3.** $v'(t) = a(t)$ est positive sur $[0 \,; 1[$, nulle en 1, négative sur $]1 \,; 2]$ : $v$ est maximale en 1, $v(1) = 75$ mm/s. La fonction affine $a$ est décroissante, donc $|a(t)| \le \max(|a(0)|, |a(2)|) = 150$ mm/s².
+
+**Étape 4.** La limite d'accélération vaut 200 mm/s² et celle de vitesse :
+
+$$\frac{5000}{60} = \frac{250}{3} \approx 83{,}3 \text{ mm/s}$$
+
+Pour une durée $T$, il faut :
+
+$$\frac{150}{T} \le \frac{250}{3} \iff T \ge 1{,}8 \qquad \frac{600}{T^2} \le 200 \iff T^2 \ge 3 \iff T \ge \sqrt{3}$$
+
+Comme $\sqrt{3} \approx 1{,}73 < 1{,}8$, la condition sur la vitesse est la plus forte.
+
+**Conclusion.** Le profil de 2 s est conforme (75 mm/s et 150 mm/s²) ; $T = 1{,}5$ s est refusé (100 mm/s) ; la durée la plus courte est $T = 1{,}8$ s.
+
+:::
+
+```python run
+x = lambda t: 75 * t**2 - 25 * t**3
+v = lambda t: 150 * t - 75 * t**2
+a = lambda t: 150 - 150 * t
+ts = [k / 1000 for k in range(2001)]
+print("x(2) =", x(2), " v(0) =", v(0), " v(2) =", v(2))
+print("vmax =", max(v(t) for t in ts), "mm/s, |a|max =", max(abs(a(t)) for t in ts), "mm/s²")
+vlim = 5000 / 60
+print("Tmin vitesse =", round(150 / vlim, 3), "s ; Tmin accélération =", round(3**0.5, 3), "s")
 ```
 
 ![Trois graphes pour T = 2 s (trait plein) et T = 1,8 s (pointillés) : 1. la position monte de 0 à 100 mm ; 2. la vitesse, maximale à 75 mm/s (T = 2) et 83,3 mm/s (T = 1,8), sous la limite de 83,3 mm/s ; 3. l'accélération, droite de 150 à −150 mm/s² (T = 2) et de 185 à −185 (T = 1,8), entre les limites ±200](img/deriv-graphe-ex3.svg)
