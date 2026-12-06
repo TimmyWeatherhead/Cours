@@ -13,7 +13,11 @@ resume: Dans le référentiel terrestre, un système soumis à des forces qui se
 
 ## Système, référentiel et vecteur vitesse
 
-Décrire un mouvement suppose d'abord de préciser **ce que l'on étudie** et **par rapport à quoi**. On appelle **système** l'objet étudié ; en Seconde, on le modélise par un **point matériel**, un point unique auquel on attribue toute la masse. On appelle **référentiel** l'objet de référence par rapport auquel on décrit le mouvement. Pour les machines d'un atelier, on choisit le **référentiel terrestre** : le sol, les bâtis, les murs.
+Décrire un mouvement suppose d'abord de préciser **ce que l'on étudie** et **par rapport à quoi**.
+
+On appelle **système** l'objet étudié ; en Seconde, on le modélise par un **point matériel**, un point unique auquel on attribue toute la masse.
+
+On appelle **référentiel** l'objet de référence par rapport auquel on décrit le mouvement. Pour les machines d'un atelier, on choisit le **référentiel terrestre** : le sol, les bâtis, les murs.
 
 À chaque instant, la vitesse du système est décrite par un **vecteur vitesse** $\vec{v}$, tangent à la trajectoire, orienté dans le sens du mouvement, de valeur $v$ en m/s. Un mouvement dont la trajectoire est une droite et la valeur de la vitesse constante est dit **rectiligne uniforme** : le vecteur vitesse ne change ni de direction ni de valeur.
 
@@ -27,7 +31,11 @@ On utilise très souvent la **contraposée** de ce principe : si le vecteur vite
 
 ## Voir la vitesse sur une chronophotographie
 
-Une **chronophotographie** enregistre les positions successives du système à intervalles de temps réguliers, par exemple toutes les 0,2 s. Si les points sont alignés et **régulièrement espacés**, le système parcourt la même distance pendant chaque intervalle : le mouvement est rectiligne uniforme, et l'on en déduit que les forces se compensent. Si les écarts augmentent, la valeur de la vitesse augmente : d'après la contraposée du principe d'inertie, les forces ne se compensent pas.
+Une **chronophotographie** enregistre les positions successives du système à intervalles de temps réguliers, par exemple toutes les 0,2 s.
+
+Si les points sont alignés et **régulièrement espacés**, le système parcourt la même distance pendant chaque intervalle : le mouvement est rectiligne uniforme, et l'on en déduit que les forces se compensent.
+
+Si les écarts augmentent, la valeur de la vitesse augmente : d'après la contraposée du principe d'inertie, les forces ne se compensent pas.
 
 ![Chronophotographie toutes les 0,2 s : 1. points également espacés, vitesse constante, forces qui se compensent. 2. écarts qui grandissent, l'objet accélère, les forces ne se compensent pas](img/ine-chrono.svg)
 
@@ -60,7 +68,11 @@ $$\vec{v} \text{ constant} \iff \sum \vec{F} = \vec{0}$$
 
 Le symbole $\iff$ se lit « équivaut à » : l'implication est vraie dans les deux sens. Le vecteur vitesse est constant lorsque le système est immobile ($\vec{v} = \vec{0}$) ou en mouvement rectiligne uniforme.
 
-**Ce que cela représente.** Sur la chronophotographie, les points également espacés de la ligne 1 correspondent à $\sum \vec{F} = \vec{0}$ ; les écarts qui grandissent de la ligne 2 correspondent à $\sum \vec{F} \neq \vec{0}$. On peut donc lire l'équilibre des forces sur un simple relevé de positions.
+**Ce que cela représente.**
+
+- **Données.** Une chronophotographie : la ligne 1 a des points également espacés, la ligne 2 des écarts qui grandissent.
+- **Résultat.** La ligne 1 correspond à $\sum \vec{F} = \vec{0}$ ; la ligne 2 à $\sum \vec{F} \neq \vec{0}$.
+- **Interprétation.** On peut lire l'équilibre des forces sur un simple relevé de positions.
 
 ## Décomposer une force inclinée
 
@@ -70,7 +82,12 @@ $$F_x = F \cos \alpha$$
 
 $$F_y = F \sin \alpha$$
 
-**Ce que cela représente.** La force inclinée $F$ est l'hypoténuse du triangle rectangle. Sa composante horizontale $F_x$ est le côté adjacent à l'angle, sa composante verticale $F_y$ le côté opposé : c'est la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) vue en 3ème. Pour une poussée de 250 N inclinée de 20° :
+**Ce que cela représente.**
+
+- **Données.** Une poussée $F$ de 250 N, inclinée de 20° sur l'horizontale.
+- **Méthode.** $F$ est l'hypoténuse du triangle rectangle ; $F_x$ est le côté adjacent à l'angle, $F_y$ le côté opposé.
+- **Résultat.** $F_x = 234{,}9$ N et $F_y = 85{,}5$ N, d'après les calculs ci-dessous.
+- **Interprétation.** C'est la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) vue en 3ème, appliquée à une force.
 
 $$F_x = 250 \times \cos 20° = 250 \times 0{,}940 = 234{,}9 \text{ N}$$
 
@@ -128,7 +145,11 @@ $$R - P = 0 \quad \Rightarrow \quad R = P = 245{,}3 \text{ N}$$
 
 ![La pièce de 25 kg et ses quatre forces : F = 30 N du vérin vers l'avant, f = 30 N de frottement vers l'arrière, P = 245,3 N vers le bas, R = 245,3 N vers le haut](img/ine-graphe-ex.svg)
 
-**Sur le schéma.** Les quatre flèches forment deux paires qui se compensent : $F$ et $f$ sur l'horizontale, $P$ et $R$ sur la verticale. La poussée du vérin ne sert pas à « faire avancer » la pièce : elle compense seulement le frottement. Si le vérin poussait plus fort que 30 N, la pièce accélérerait ; s'il poussait moins, elle ralentirait jusqu'à s'arrêter.
+**Sur le schéma.**
+
+- **Horizontale.** La poussée $F$ et le frottement $f$ se compensent.
+- **Verticale.** Le poids $P$ et la réaction $R$ se compensent.
+- **Interprétation.** La poussée du vérin ne sert pas à « faire avancer » la pièce : elle compense le frottement. Plus de 30 N, la pièce accélérerait ; moins, elle ralentirait jusqu'à s'arrêter.
 
 # Pièges classiques
 
@@ -193,7 +214,11 @@ print(f"câble à {T} N : il reste {P - T:.1f} N vers le bas, la caisse accélè
 
 ![1. Descente régulière : T = P = 392,4 N, flèches de même longueur. 2. Câble à 300 N : il reste 92,4 N vers le bas, la descente accélère](img/ine-graphe-ex1.svg)
 
-**Sur le schéma.** Dans le dessin 1, la flèche du câble et celle du poids ont la même longueur. Dans le dessin 2, la flèche du câble est plus courte : la différence, 92,4 N, est la flèche rouge qui reste. Le sens du mouvement (ici vers le bas) ne dit rien sur les forces ; seul un **changement** de vitesse révèle une force non compensée.
+**Sur le schéma.**
+
+- **Dessin 1.** La flèche du câble et celle du poids ont la même longueur.
+- **Dessin 2.** La flèche du câble est plus courte : la différence, 92,4 N, est la flèche rouge qui reste.
+- **Interprétation.** Le sens du mouvement, ici vers le bas, ne dit rien sur les forces ; seul un **changement** de vitesse révèle une force non compensée.
 
 ## Exercice 2 — Pousser un chariot vers le bas
 
@@ -259,7 +284,12 @@ print(f"f = {f:.1f} N ; P = {P:.1f} N ; R = {R:.1f} N")
 
 ![Chariot de 150 kg, toutes les flèches à l'échelle 1 cm pour 125 N : F = 250 N inclinée de 20°, f = 234,9 N, P = 1 471,5 N, R = 1 557,0 N](img/ine-graphe-ex2.svg)
 
-**Sur le schéma.** Toutes les flèches sont à la même échelle. La réaction $R$ est un peu plus longue que le poids $P$ : la différence, 85,5 N, est la composante verticale de la poussée. Le frottement $f$, très court à côté du poids, a la même longueur que la composante horizontale de $F$ : c'est la paire qui se compense sur l'axe horizontal.
+**Sur le schéma.**
+
+- **Échelle.** Toutes les flèches sont à la même échelle.
+- **Verticale.** La réaction $R$ est un peu plus longue que le poids $P$ : la différence, 85,5 N, est la composante verticale de la poussée.
+- **Horizontale.** Le frottement $f$, très court à côté du poids, a la même longueur que la composante horizontale de $F$.
+- **Interprétation.** Sur chaque axe, les forces forment une paire qui se compense.
 
 ## Exercice 3 — La glissière d'alimentation (exercice pivot : manutention)
 
@@ -331,7 +361,12 @@ print(f"P = {P:.2f} N ; f = {f:.2f} N ; R = {R:.2f} N ; f/P = {f / P:.2f}")
 
 ![Les forces sur la pièce dans la glissière : P = 19,6 N vertical, décomposé en 3,4 N le long de la pente et 19,3 N perpendiculairement ; f = 3,4 N vers le haut de la pente ; R = 19,3 N perpendiculaire à la glissière](img/ine-graphe-ex3.svg)
 
-**Sur le schéma.** Les composantes du poids sont en pointillé violet : 3,4 N le long de la pente, 19,3 N contre la glissière. Le frottement rouge a la même longueur que la petite composante et le sens opposé ; la réaction orange a la même longueur que la grande. Avec des axes collés à la pente, l'équilibre se lit en deux paires, comme dans l'exemple du plan horizontal.
+**Sur le schéma.**
+
+- **Pointillés violets.** Les composantes du poids : 3,4 N le long de la pente, 19,3 N contre la glissière.
+- **Flèche rouge.** Le frottement a la même longueur que la petite composante et le sens opposé.
+- **Flèche orange.** La réaction a la même longueur que la grande composante.
+- **Interprétation.** Avec des axes collés à la pente, l'équilibre se lit en deux paires, comme sur le plan horizontal.
 
 # Ce qu'il faut retenir
 

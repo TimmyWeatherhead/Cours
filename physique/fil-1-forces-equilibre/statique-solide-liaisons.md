@@ -13,13 +13,19 @@ resume: On isole un solide, on modélise chaque liaison par ses inconnues statiq
 
 ## Du point matériel au solide
 
-Jusqu'en Terminale, on a raisonné sur des objets assimilés à des points : il suffisait que la somme des forces soit nulle. Un solide réel peut aussi **tourner**. Une clé posée sur un écrou, soumise à deux forces opposées de même valeur mais décalées, a une résultante nulle et pourtant elle tourne. Pour décrire complètement une action mécanique sur un solide, il faut donc deux grandeurs : la **résultante** $\vec{R}$, qui tend à le translater, et le **moment** $\vec{M}_A$ en un point $A$, qui tend à le faire tourner autour de ce point.
+Jusqu'en Terminale, on a raisonné sur des objets assimilés à des points : il suffisait que la somme des forces soit nulle. Un solide réel peut aussi **tourner**.
+
+Une clé posée sur un écrou, soumise à deux forces opposées de même valeur mais décalées, a une résultante nulle et pourtant elle tourne.
+
+Pour décrire complètement une action mécanique sur un solide, il faut donc deux grandeurs : la **résultante** $\vec{R}$, qui tend à le translater, et le **moment** $\vec{M}_A$ en un point $A$, qui tend à le faire tourner autour de ce point.
 
 Le couple formé de ces deux vecteurs s'appelle le **torseur de l'action mécanique**, écrit au point $A$ :
 
 $$\left\{\mathcal{T}_{1 \to 2}\right\} = \left\{ \begin{array}{c} \vec{R}_{1 \to 2} \\ \vec{M}_{A,\,1 \to 2} \end{array} \right\}_A$$
 
-La résultante est la même en tout point ; le moment, lui, dépend du point où on l'écrit. Le cours de mathématiques sur les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) détaille les propriétés de cet outil ; on s'en sert ici en **modélisation plane**, où les forces sont dans le plan $(x, y)$ et les moments portés par $\vec{z}$ : chaque torseur se réduit alors à trois nombres, $X$, $Y$ et $M$.
+La résultante est la même en tout point ; le moment, lui, dépend du point où on l'écrit. Le cours de mathématiques sur les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) détaille les propriétés de cet outil.
+
+On s'en sert ici en **modélisation plane**, où les forces sont dans le plan $(x, y)$ et les moments portés par $\vec{z}$ : chaque torseur se réduit alors à trois nombres, $X$, $Y$ et $M$.
 
 ## Les liaisons et leurs inconnues statiques
 
@@ -44,7 +50,9 @@ flowchart TB
     P --> R["Résoudre :<br/>3 équations en plan"]
 ```
 
-Le **principe fondamental de la statique** (PFS) affirme qu'un solide en équilibre dans un référentiel galiléen est soumis à un ensemble d'actions extérieures dont le torseur somme est nul : la somme des résultantes est nulle, **et** la somme des moments en un point quelconque est nulle. En plan, cela fournit trois équations scalaires : deux en résultante, une en moment.
+Le **principe fondamental de la statique** (PFS) affirme qu'un solide en équilibre dans un référentiel galiléen est soumis à un ensemble d'actions extérieures dont le torseur somme est nul.
+
+La somme des résultantes est nulle, **et** la somme des moments en un point quelconque est nulle. En plan, cela fournit trois équations scalaires : deux en résultante, une en moment.
 
 ## Isostatique ou hyperstatique
 
@@ -52,7 +60,9 @@ Trois équations ne permettent de trouver que trois inconnues. Si le montage en 
 
 $$h = r - 3p + m$$
 
-où $r$ est le nombre total d'inconnues statiques des liaisons, $p$ le nombre de pièces isolables (hors bâti) et $m$ le nombre de mobilités du mécanisme. Pour $h = 0$, le montage est **isostatique** : toutes les actions se calculent. C'est aussi l'idée de la **mise en position isostatique** d'une pièce à usiner, en trois dimensions cette fois : trois appuis sur la face principale, deux sur la face secondaire et un sur la face tertiaire, soit six points pour six mobilités.
+où $r$ est le nombre total d'inconnues statiques des liaisons, $p$ le nombre de pièces isolables (hors bâti) et $m$ le nombre de mobilités du mécanisme. Pour $h = 0$, le montage est **isostatique** : toutes les actions se calculent.
+
+C'est aussi l'idée de la **mise en position isostatique** d'une pièce à usiner, en trois dimensions cette fois : trois appuis sur la face principale, deux sur la face secondaire et un sur la face tertiaire, soit six points pour six mobilités.
 
 > **À retenir** : on isole le solide, on remplace chaque liaison par ses inconnues statiques, puis on écrit le PFS (somme des forces nulle et somme des moments nulle). En plan, il donne trois équations : le calcul est possible si h = r − 3p + m vaut 0.
 
@@ -70,7 +80,12 @@ $$M_O = \pm F \times d$$
 
 avec le signe $+$ si la force fait tourner dans le sens trigonométrique autour de $O$, et le signe $-$ dans le sens horaire.
 
-**Ce que cela représente.** Le moment mesure l'aptitude d'une force à faire tourner le solide autour d'un point. Il est d'autant plus grand que la force est intense et que sa ligne d'action passe loin du point ; il est nul si la ligne d'action passe par le point. Sur le dessin, la force de 200 N passe à 0,15 m de $O$ et tend à faire tourner dans le sens horaire : $M_O = -200 \times 0{,}15 = -30$ N·m.
+**Ce que cela représente.**
+
+- **Données.** Une force de 200 N dont la ligne d'action passe à 0,15 m du point $O$, et qui tend à faire tourner dans le sens horaire.
+- **Méthode.** Le moment est le produit de la force par la distance de sa ligne d'action au point, compté négatif dans le sens horaire.
+- **Résultat.** $M_O = -200 \times 0{,}15 = -30$ N·m.
+- **Interprétation.** Le moment mesure l'aptitude d'une force à faire tourner le solide : il est nul si la ligne d'action passe par le point.
 
 ![Bras de levier : F = 200 N verticale en A, ligne d'action à d = 0,15 m de O, rotation dans le sens horaire, M_O = − 30 N·m](img/stq-moment.svg)
 
@@ -84,7 +99,12 @@ En plan, avec $\vec{R} = (R_x ; R_y)$, la composante sur $\vec{z}$ s'écrit :
 
 $$M_B = M_A + (x_A - x_B)\,R_y - (y_A - y_B)\,R_x$$
 
-**Ce que cela représente.** On ne choisit pas le point où l'on écrit l'équation des moments au hasard : en le plaçant sur la ligne d'action d'une inconnue, celle-ci disparaît de l'équation. C'est la principale astuce de résolution d'un PFS.
+**Ce que cela représente.**
+
+- **Données.** Un solide soumis à plusieurs actions, dont certaines sont inconnues.
+- **Méthode.** On place le point où l'on écrit l'équation des moments sur la ligne d'action d'une inconnue.
+- **Résultat.** Cette inconnue disparaît de l'équation des moments.
+- **Interprétation.** C'est la principale astuce de résolution d'un PFS : on ne choisit pas ce point au hasard.
 
 ## Le principe fondamental de la statique en plan
 
@@ -94,7 +114,11 @@ soit, en projection :
 
 $$\sum X = 0 \qquad \sum Y = 0 \qquad \sum M_A = 0$$
 
-**Ce que cela représente.** Les deux premières équations disent que le solide ne se translate pas, la troisième qu'il ne tourne pas. Le point $A$ est libre : on le choisit là où passent le plus d'inconnues.
+**Ce que cela représente.**
+
+- **Données.** Les composantes $X$, $Y$ et le moment $M$ de chaque action extérieure.
+- **Résultat.** Les deux premières équations disent que le solide ne se translate pas, la troisième qu'il ne tourne pas.
+- **Interprétation.** Le point $A$ est libre : on le choisit là où passent le plus d'inconnues.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -118,15 +142,21 @@ flowchart TB
     S --> R["RDM et<br/>dimensionnement"]
 ```
 
-Ce cours termine le fil 1. Depuis la 3ème, on écrivait « les forces se compensent » ; au BUT, on ajoute la seconde moitié de l'équilibre, **les moments se compensent**, et l'on remplace les supports par des liaisons normalisées. Les outils mathématiques sont ceux du cours sur les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport) et de l'[algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) quand le système d'équations grandit. Le [frottement](frottement-adherence.md) vu en Terminale s'y ajoute dès qu'une liaison n'est plus parfaite.
+Ce cours termine le fil 1. Depuis la 3ème, on écrivait « les forces se compensent » ; au BUT, on ajoute la seconde moitié de l'équilibre, **les moments se compensent**, et l'on remplace les supports par des liaisons normalisées.
+
+Les outils mathématiques sont ceux du cours sur les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport) et de l'[algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) quand le système d'équations grandit. Le [frottement](frottement-adherence.md) vu en Terminale s'y ajoute dès qu'une liaison n'est plus parfaite.
 
 # Exemple travaillé
 
-**Un bras de grue de 1,5 m est articulé en $O$ sur le bâti par une liaison pivot.** Un vérin, perpendiculaire au bras, le pousse en $A$ à 0,4 m de $O$. Une charge de 2000 N est suspendue en $B$, à l'extrémité. Le bras est horizontal et immobile ; son poids est négligé devant la charge. On cherche l'effort du vérin et l'action de la pivot.
+**Un bras de grue de 1,5 m est articulé en $O$ sur le bâti par une liaison pivot.** Un vérin, perpendiculaire au bras, le pousse en $A$ à 0,4 m de $O$. Une charge de 2000 N est suspendue en $B$, à l'extrémité.
+
+Le bras est horizontal et immobile ; son poids est négligé devant la charge. On cherche l'effort du vérin et l'action de la pivot.
 
 **Étape 1, isoler le solide.** On isole le bras. Les actions extérieures sont exercées par le bâti (pivot en $O$), le vérin (en $A$) et la charge (en $B$).
 
-**Étape 2, faire le bilan des actions extérieures.** La pivot en $O$ apporte deux inconnues, $X_O$ et $Y_O$. Le vérin est une bielle (pièce à deux liaisons, non chargée par ailleurs) : son action est dirigée selon son axe, ici verticale, de valeur inconnue $F$. La charge est connue : 2000 N vers le bas. On a trois inconnues, et le PFS plan donne trois équations : le problème est isostatique.
+**Étape 2, faire le bilan des actions extérieures.** La pivot en $O$ apporte deux inconnues, $X_O$ et $Y_O$. Le vérin est une bielle (pièce à deux liaisons, non chargée par ailleurs) : son action est dirigée selon son axe, ici verticale, de valeur inconnue $F$.
+
+La charge est connue : 2000 N vers le bas. On a trois inconnues, et le PFS plan donne trois équations : le problème est isostatique.
 
 **Étape 3, écrire l'équation des moments en $O$.** On choisit $O$ parce que les deux inconnues de la pivot y passent : elles disparaissent de l'équation.
 
@@ -140,7 +170,11 @@ Le signe négatif indique que l'action de la pivot est dirigée vers le bas, de 
 
 ![Bras de grue isolé, échelle 1 cm pour 1000 N : pivot O, vérin en A à 0,4 m (7500 N vers le haut), charge en B à 1,5 m (2000 N vers le bas), réaction de la pivot 5500 N vers le bas](img/stq-graphe-ex.svg)
 
-**Sur le schéma.** La flèche du vérin est presque quatre fois plus longue que celle de la charge : un bras de levier de 0,4 m contre 1,5 m impose un effort multiplié par $1{,}5 / 0{,}4 = 3{,}75$. La pivot, elle, est tirée vers le bas : elle retient le bras qui, sans elle, basculerait autour de $A$. C'est elle qu'il faut dimensionner en premier, avec l'axe et ses paliers.
+**Sur le schéma.**
+
+- **Flèche du vérin.** Elle est presque quatre fois plus longue que celle de la charge : un bras de levier de 0,4 m contre 1,5 m multiplie l'effort par $1{,}5 / 0{,}4 = 3{,}75$.
+- **Pivot.** Elle est tirée vers le bas : sans elle, le bras basculerait autour de $A$.
+- **Interprétation.** C'est la pivot qu'il faut dimensionner en premier, avec l'axe et ses paliers.
 
 # Pièges classiques
 
@@ -219,7 +253,12 @@ for nom, pt in (("O", (0, 0)), ("Q", (0.2, 0)), ("P", (0.5, 0.1))):
 
 ![Repère en mètres : R = 600 N horizontale en A(0,2 ; 0,1), ligne d'action y = 0,1 ; O et Q à 0,1 m, moment − 60 N·m ; P sur la ligne d'action, moment nul](img/stq-graphe-ex1.svg)
 
-**Sur le graphe.** La ligne d'action orange est la droite $y = 0{,}1$. Les deux flèches violettes mesurent la même distance, 0,1 m : $O$ et $Q$ ont le même moment, bien qu'ils soient à des distances différentes du point $A$. Le point vert $P$ est sur la ligne d'action : la force ne peut pas faire tourner le solide autour de lui.
+**Sur le graphe.**
+
+- **Ligne orange.** La ligne d'action de la force est la droite $y = 0{,}1$.
+- **Flèches violettes.** Elles mesurent la même distance, 0,1 m : $O$ et $Q$ ont le même moment, bien qu'ils soient à des distances différentes de $A$.
+- **Point vert.** $P$ est sur la ligne d'action.
+- **Interprétation.** La force ne peut pas faire tourner le solide autour de $P$ : son moment en $P$ est nul.
 
 ## Exercice 2 — Poutre sur deux appuis, puis sur trois
 
@@ -289,7 +328,12 @@ for r in (3, 4):
 
 ![1. Poutre sur une pivot en A et un appui en B, charge 1200 N à 0,3 m, troisième appui en pointillés. 2. Poutre isolée, 1 cm pour 250 N : R_A = 840 N et R_B = 360 N vers le haut ; h = 0 avec deux appuis, h = 1 avec trois](img/stq-graphe-ex2.svg)
 
-**Sur le schéma.** L'appui le plus proche de la charge porte le plus : 840 N en $A$, à 0,3 m, contre 360 N en $B$, à 0,7 m. Les réactions sont dans le rapport inverse des distances, $840 / 360 = 0{,}7 / 0{,}3$. Le troisième appui en pointillés n'apporte aucune équation nouvelle mais une inconnue de plus : c'est exactement ce que mesure $h = 1$.
+**Sur le schéma.**
+
+- **Appuis $A$ et $B$.** L'appui le plus proche de la charge porte le plus : 840 N en $A$, à 0,3 m, contre 360 N en $B$, à 0,7 m.
+- **Rapport.** Les réactions sont dans le rapport inverse des distances, $840 / 360 = 0{,}7 / 0{,}3$.
+- **Troisième appui.** En pointillés, il n'apporte aucune équation nouvelle mais une inconnue de plus.
+- **Interprétation.** C'est exactement ce que mesure $h = 1$ : le montage est hyperstatique d'ordre 1.
 
 ## Exercice 3 — Plaque sur trois appuis (exercice pivot : mise en position d'un montage)
 
@@ -368,7 +412,11 @@ print("R1 = {:.1f} N ; R2 = {:.1f} N ; R3 = {:.1f} N".format(*R))
 
 ![1. Vue de dessus : axe A1A2 en rouge, G à 70 mm et A3 à 140 mm de cet axe ; R1 = R2 = 130 N, R3 = 260 N. 2. Vue de face à l'échelle 1 cm pour 80 N : trois réactions vers le haut, 520 N vers le bas](img/stq-graphe-ex3.svg)
 
-**Sur le schéma.** Dans la vue de dessus, $G$ est exactement à mi-distance entre l'axe $A_1A_2$ et l'appui $A_3$ : le poids se partage donc en deux moitiés, 260 N pour $A_3$ seul et 260 N pour le couple $A_1A_2$, soit 130 N chacun. Dans la vue de face, la flèche du milieu est deux fois plus longue que les deux autres, et les trois réunies équilibrent le poids. Rapprocher $G$ de l'axe $A_1A_2$ déchargerait $A_3$ : si $G$ sortait du triangle $A_1A_2A_3$, une réaction deviendrait négative et la plaque basculerait.
+**Sur le schéma.**
+
+- **Vue de dessus.** $G$ est à mi-distance entre l'axe $A_1A_2$ et l'appui $A_3$ : 260 N pour $A_3$ seul et 260 N pour $A_1A_2$, soit 130 N chacun.
+- **Vue de face.** La flèche du milieu est deux fois plus longue que les deux autres ; les trois réunies équilibrent le poids.
+- **Interprétation.** Rapprocher $G$ de l'axe $A_1A_2$ déchargerait $A_3$ ; si $G$ sortait du triangle $A_1A_2A_3$, une réaction deviendrait négative et la plaque basculerait.
 
 # Ce qu'il faut retenir
 

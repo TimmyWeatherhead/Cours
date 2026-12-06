@@ -29,7 +29,9 @@ Pour raisonner sur une action mécanique, le physicien la **modélise par une fo
 
 ## Le diagramme objet-interaction
 
-Avant de dessiner la moindre flèche, on commence toujours de la même façon : on choisit le **système étudié**, c'est-à-dire l'objet dont on veut comprendre le comportement, puis on fait l'inventaire de tout ce qui agit sur lui. Le **diagramme objet-interaction** sert à cela : on écrit le système au centre, les objets qui interagissent avec lui tout autour, et l'on relie chaque objet au système par un trait plein pour une action de contact, en pointillés pour une action à distance.
+Avant de dessiner la moindre flèche, on commence toujours de la même façon : on choisit le **système étudié**, c'est-à-dire l'objet dont on veut comprendre le comportement, puis on fait l'inventaire de tout ce qui agit sur lui.
+
+Le **diagramme objet-interaction** sert à cela : on écrit le système au centre et les objets qui interagissent avec lui tout autour. On relie chaque objet au système par un trait plein pour une action de contact, en pointillés pour une action à distance.
 
 ```mermaid
 flowchart TB
@@ -42,15 +44,21 @@ Chaque trait du diagramme deviendra une force sur le schéma. C'est la meilleure
 
 ## Le poids, une action à distance
 
-La Terre attire vers elle tous les objets situés à son voisinage. Cette action à distance est modélisée par une force appelée **poids**, notée $\vec{P}$. Ses caractéristiques sont toujours les mêmes : le point d'application est le **centre de gravité** de l'objet, la direction est la **verticale** du lieu, le sens est **vers le bas** (vers le centre de la Terre).
+La Terre attire vers elle tous les objets situés à son voisinage. Cette action à distance est modélisée par une force appelée **poids**, notée $\vec{P}$.
 
-Il ne faut pas confondre le poids et la **masse**. La masse, exprimée en kilogrammes (kg), mesure la quantité de matière qui constitue l'objet : elle se mesure avec une balance et ne dépend pas du lieu. Une pièce de 5 kg a la même masse à Paris, au sommet du mont Blanc ou sur la Lune. Le poids, exprimé en newtons, est une force : il dépend du lieu, parce que l'attraction n'est pas la même partout.
+Ses caractéristiques sont toujours les mêmes : le point d'application est le **centre de gravité** de l'objet, la direction est la **verticale** du lieu, le sens est **vers le bas** (vers le centre de la Terre).
+
+Il ne faut pas confondre le poids et la **masse**. La masse, exprimée en kilogrammes (kg), mesure la quantité de matière qui constitue l'objet : elle se mesure avec une balance et ne dépend pas du lieu.
+
+Une pièce de 5 kg a la même masse à Paris, au sommet du mont Blanc ou sur la Lune. Le poids, exprimé en newtons, est une force : il dépend du lieu, parce que l'attraction n'est pas la même partout.
 
 ## Deux forces qui se compensent
 
 Une pièce posée sur une table reste immobile. Pourtant, son poids la tire vers le bas. Si elle ne tombe pas, c'est que la table exerce sur elle une action de contact dirigée vers le haut : c'est la **réaction** de la table, notée $\vec{R}$.
 
-Deux forces qui ont la **même direction**, la **même valeur** et des **sens opposés** se **compensent** : leurs effets s'annulent. Un objet immobile est soumis à des forces qui se compensent. Ce constat simple est un outil puissant : il permet de calculer une force que l'on ne sait pas mesurer directement, comme la réaction d'un appui ou la tension d'un câble.
+Deux forces qui ont la **même direction**, la **même valeur** et des **sens opposés** se **compensent** : leurs effets s'annulent. Un objet immobile est soumis à des forces qui se compensent.
+
+Ce constat simple est un outil puissant : il permet de calculer une force que l'on ne sait pas mesurer directement, comme la réaction d'un appui ou la tension d'un câble.
 
 > **À retenir** : pour étudier un objet, on choisit le système, on fait l'inventaire des actions qu'il subit (diagramme objet-interaction), puis on modélise chacune par une force. Si l'objet est immobile, les forces se compensent.
 
@@ -64,7 +72,11 @@ $$P = m \times g$$
 
 où $g$ est l'**intensité de la pesanteur** du lieu, exprimée en newtons par kilogramme (N/kg). Sur Terre, $g \approx 9{,}81$ N/kg : chaque kilogramme de matière est attiré avec une force de 9,81 N. Attention aux unités : la masse doit être en kilogrammes pour obtenir un poids en newtons.
 
-**Ce que cela représente.** Le poids est **proportionnel** à la masse, et $g$ est le coefficient de proportionnalité. La représentation graphique de $P$ en fonction de $m$ est donc une droite qui passe par l'origine, de coefficient directeur $g$ : une masse nulle a un poids nul, et si la masse double, le poids double. On lit sur la droite qu'une pièce de 5 kg a un poids de 49,1 N et qu'une pièce de 12 kg a un poids de 117,7 N.
+**Ce que cela représente.**
+
+- **Données.** La masse $m$ de l'objet, en kg, et l'intensité de la pesanteur $g$, en N/kg.
+- **Résultat.** Le poids est **proportionnel** à la masse, et $g$ est le coefficient de proportionnalité : si la masse double, le poids double.
+- **Interprétation.** Le graphique de $P$ en fonction de $m$ est une droite qui passe par l'origine. On y lit qu'une pièce de 5 kg pèse 49,1 N et une pièce de 12 kg, 117,7 N.
 
 ![Droite P = 9,81 × m passant par l'origine ; 5 kg donnent 49,1 N, 12 kg donnent 117,7 N](img/frc-poids.svg)
 
@@ -80,7 +92,12 @@ $$\vec{P} + \vec{R} = \vec{0}$$
 
 Pour additionner deux forces sur un schéma, on place les flèches **bout à bout** : on trace la première, puis la seconde à partir de l'extrémité de la première. Si l'on revient au point de départ, la somme est le vecteur nul.
 
-**Ce que cela représente.** Sur le premier dessin, la flèche du poids (118 N) descend, puis celle de la réaction (118 N) remonte exactement jusqu'au point de départ : la somme est nulle, l'objet est en équilibre. Sur le second dessin, la réaction ne vaut que 59 N : il reste une flèche de 59 N dirigée vers le bas, les forces ne se compensent pas et l'objet se met en mouvement.
+**Ce que cela représente.**
+
+- **Données.** Un objet soumis à son poids, 118 N, et à la réaction de son support.
+- **Méthode.** On place les flèches bout à bout et on regarde si l'on revient au point de départ.
+- **Résultat.** Premier dessin : la réaction, 118 N, ramène au départ, la somme est nulle. Second dessin : la réaction ne vaut que 59 N, il reste 59 N vers le bas.
+- **Interprétation.** Dans le premier cas, l'objet est en équilibre ; dans le second, les forces ne se compensent pas et l'objet se met en mouvement.
 
 ![1. P puis R bout à bout : on revient au départ, somme nulle. 2. R plus courte que P : il reste 59 N vers le bas, pas d'équilibre](img/frc-somme.svg)
 
@@ -135,7 +152,11 @@ $$\frac{117{,}7}{20} \approx 5{,}9 \text{ cm}$$
 
 ![Pièce de 12 kg sur la table, échelle 1 cm pour 20 N : P = 117,7 N vers le bas depuis le centre, R = 117,7 N vers le haut depuis le contact, deux flèches de 5,9 cm](img/frc-graphe-ex.svg)
 
-**Sur le schéma.** Les deux flèches mesurent 5,9 cm : elles ont la même longueur, donc la même valeur, 117,7 N. Le poids est appliqué au centre de gravité de la pièce, la réaction au milieu de la surface de contact avec la table. Remarquez que la table n'exerce pas une force fixée à l'avance : elle s'adapte à ce qu'on pose dessus. Avec une pièce de 24 kg, la réaction serait deux fois plus grande.
+**Sur le schéma.**
+
+- **Les deux flèches.** Elles mesurent 5,9 cm : même longueur, donc même valeur, 117,7 N.
+- **Points d'application.** Le poids part du centre de gravité de la pièce, la réaction du milieu de la surface de contact.
+- **Interprétation.** La table n'exerce pas une force fixée à l'avance : elle s'adapte à ce qu'on pose dessus. Avec une pièce de 24 kg, la réaction serait deux fois plus grande.
 
 # Pièges classiques
 
@@ -208,7 +229,11 @@ print(f"P = {P:.2f} N, donc T = {T:.1f} N vers le haut")
 
 ![Palan montant une caisse de 8 kg à vitesse constante : T = 78,5 N vers le haut, P = 78,5 N vers le bas, flèches de même longueur](img/frc-graphe-ex1.svg)
 
-**Sur le schéma.** La flèche orange de la tension et la flèche violette du poids ont la même longueur : 78,5 N chacune. La flèche verte en pointillés indique le sens du mouvement ; ce n'est pas une force. Une vitesse ne « demande » pas de force supplémentaire : tant qu'elle reste constante, les forces se compensent.
+**Sur le schéma.**
+
+- **Flèches orange et violette.** La tension et le poids ont la même longueur : 78,5 N chacune.
+- **Flèche verte.** En pointillés, elle indique le sens du mouvement ; ce n'est pas une force.
+- **Interprétation.** Une vitesse ne « demande » pas de force supplémentaire : tant qu'elle reste constante, les forces se compensent.
 
 ## Exercice 2 — La même pièce sur la Lune
 
@@ -270,7 +295,11 @@ print(f"rapport : {P_terre / P_lune:.1f}")
 
 ![Barres du poids de la même pièce de 5 kg : 49,1 N sur Terre, 8,1 N sur la Lune](img/frc-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux barres représentent le poids d'une **même** masse de 5 kg. La barre de la Lune est environ 6 fois plus courte, comme le rapport $9{,}81 / 1{,}62 \approx 6{,}1$. La masse et le poids sont bien deux grandeurs différentes : l'une s'exprime en kilogrammes et ne change pas, l'autre s'exprime en newtons et dépend de $g$.
+**Sur le graphe.**
+
+- **Les deux barres.** Elles représentent le poids d'une **même** masse de 5 kg, sur la Terre et sur la Lune.
+- **Barre de la Lune.** Elle est environ 6 fois plus courte, comme le rapport $9{,}81 / 1{,}62 \approx 6{,}1$.
+- **Interprétation.** La masse s'exprime en kilogrammes et ne change pas ; le poids s'exprime en newtons et dépend de $g$.
 
 ## Exercice 3 — Le carter sur deux cales (exercice pivot : contrôle sur marbre)
 
@@ -338,7 +367,11 @@ print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
 
 ![Le carter et ses trois forces : P = 176,6 N au milieu vers le bas, R1 = R2 = 88,3 N sous les cales vers le haut ; bout à bout, P puis R1 puis R2 reviennent au départ](img/frc-graphe-ex3.svg)
 
-**Sur le schéma.** Chaque flèche orange mesure la moitié de la flèche violette : chaque cale porte la moitié du poids. Dans l'encadré, les flèches placées bout à bout reviennent au point de départ : la somme des forces est nulle. Si l'on rapprochait une cale du milieu, elle porterait plus que l'autre ; pour calculer ce partage, il faudra tenir compte des distances, ce que fera la [statique du solide](statique-solide-liaisons.md) avec la notion de moment.
+**Sur le schéma.**
+
+- **Flèches orange.** Chacune mesure la moitié de la flèche violette : chaque cale porte la moitié du poids.
+- **Encadré.** Les flèches placées bout à bout reviennent au point de départ : la somme des forces est nulle.
+- **Interprétation.** Si l'on rapprochait une cale du milieu, elle porterait plus que l'autre ; ce partage se calcule avec la notion de moment, en [statique du solide](statique-solide-liaisons.md).
 
 # Ce qu'il faut retenir
 

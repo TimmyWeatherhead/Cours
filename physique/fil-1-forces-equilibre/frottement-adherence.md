@@ -13,7 +13,9 @@ resume: La composante tangentielle de la réaction d'un contact s'adapte à l'é
 
 ## Les deux composantes de la réaction d'un support
 
-Jusqu'à présent, on a modélisé la réaction d'un support par une force perpendiculaire à la surface de contact : c'était l'hypothèse d'un **contact sans frottement**. Ce modèle est commode, mais il ne rend pas compte d'une observation banale : une pièce posée sur une table légèrement inclinée reste en place. Le support exerce donc aussi une action **parallèle** à la surface de contact.
+Jusqu'à présent, on a modélisé la réaction d'un support par une force perpendiculaire à la surface de contact : c'était l'hypothèse d'un **contact sans frottement**.
+
+Ce modèle est commode, mais il ne rend pas compte d'une observation banale : une pièce posée sur une table légèrement inclinée reste en place. Le support exerce donc aussi une action **parallèle** à la surface de contact.
 
 On décompose ainsi la réaction totale $\vec{R}$ du support en deux composantes :
 
@@ -24,13 +26,17 @@ Deux régimes sont à distinguer. Tant que la pièce ne glisse pas sur son suppo
 
 ## Le modèle de Coulomb
 
-Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe siècle, que cette valeur limite vaut $f \times N$, où $f$ est le **coefficient de frottement**, un nombre sans unité qui dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses). Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
+Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe siècle, que cette valeur limite vaut $f \times N$. Le nombre $f$ est le **coefficient de frottement** : il est sans unité et dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses).
+
+Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
 
 Contrairement à l'intuition, cette valeur limite ne dépend pas, en première approximation, de l'aire de contact : poser une pièce sur une grande face ou sur une petite face ne change pas la force qu'il faut pour la faire glisser.
 
 ## Le cône de frottement
 
-La réaction totale $R$ du contact est la somme de $N$ et de $T$. Plus $T$ est grand par rapport à $N$, plus $R$ s'incline par rapport à la perpendiculaire au contact. Le plafond $T \leq fN$ revient à dire que $R$ ne peut pas s'incliner au-delà d'un angle $\varphi$, l'**angle de frottement**. Toutes les directions possibles de $R$ forment un **cône** autour de la perpendiculaire.
+La réaction totale $R$ du contact est la somme de $N$ et de $T$. Plus $T$ est grand par rapport à $N$, plus $R$ s'incline par rapport à la perpendiculaire au contact.
+
+Le plafond $T \leq fN$ revient à dire que $R$ ne peut pas s'incliner au-delà d'un angle $\varphi$, l'**angle de frottement**. Toutes les directions possibles de $R$ forment un **cône** autour de la perpendiculaire.
 
 ```mermaid
 flowchart TB
@@ -50,7 +56,12 @@ $$T \leq f \times N$$
 
 L'égalité $T = f \times N$ n'est vraie qu'**à la limite du glissement**, ou pendant le glissement.
 
-**Ce que cela représente.** On tire horizontalement sur une pièce de 20 kg posée sur une table, avec $f = 0{,}3$. La réaction normale vaut $N = 20 \times 9{,}81 = 196{,}2$ N et le plafond $f N = 0{,}3 \times 196{,}2 = 58{,}9$ N. Tant que la force $F$ reste inférieure à 58,9 N, le frottement vaut exactement $F$ (droite bleue) : la pièce adhère. Au-delà, le frottement reste égal à sa valeur limite, 58,9 N (palier rouge), et la pièce glisse.
+**Ce que cela représente.**
+
+- **Données.** Une pièce de 20 kg posée sur une table, tirée horizontalement par une force $F$, avec $f = 0{,}3$.
+- **Méthode.** La réaction normale vaut $N = 20 \times 9{,}81 = 196{,}2$ N ; le plafond vaut $f N = 0{,}3 \times 196{,}2 = 58{,}9$ N.
+- **Résultat.** Tant que $F$ reste inférieure à 58,9 N, le frottement vaut exactement $F$ (droite bleue). Au-delà, il reste égal à 58,9 N (palier rouge).
+- **Interprétation.** Sous 58,9 N, la pièce adhère ; au-delà, elle glisse.
 
 ![Frottement T en fonction de la force de traction F, pièce de 20 kg, f = 0,3 : T = F jusqu'à 58,9 N (adhérence), puis T reste à 58,9 N (glissement)](img/frt-coulomb.svg)
 
@@ -60,7 +71,12 @@ L'égalité $T = f \times N$ n'est vraie qu'**à la limite du glissement**, ou p
 
 $$\tan \varphi = \frac{T}{N} = f$$
 
-**Ce que cela représente.** Dans le triangle rectangle formé par $N$, $T$ et $R$, la tangente de l'angle entre $R$ et $N$ vaut $T / N$ (côté opposé sur côté adjacent, comme en [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md)). À la limite, ce rapport vaut $f$. Pour $f = 0{,}3$ : $\varphi = \arctan 0{,}3 \approx 16{,}7°$.
+**Ce que cela représente.**
+
+- **Données.** Le triangle rectangle formé par $N$, $T$ et $R$, et le coefficient de frottement $f$.
+- **Méthode.** La tangente de l'angle entre $R$ et $N$ vaut $T / N$, côté opposé sur côté adjacent, comme en [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md).
+- **Résultat.** À la limite, ce rapport vaut $f$ : pour $f = 0{,}3$, $\varphi = \arctan 0{,}3 \approx 16{,}7°$.
+- **Interprétation.** La réaction totale ne peut pas s'écarter de plus de 16,7° de la perpendiculaire au contact.
 
 ![Le cône de frottement de demi-angle φ autour de la perpendiculaire au contact : la réaction totale R = N + T reste dans le cône tant que la pièce adhère ; f = 0,3 donne φ = 16,7°](img/frt-cone.svg)
 
@@ -114,7 +130,12 @@ L'angle de frottement vaut donc $\varphi = 17°$. La masse de la pièce n'interv
 
 ![Fraction du poids en fonction de l'angle α : sin α (ce qui entraîne) croise f cos α (ce qui retient) à α = 17°, d'où f = tan 17° = 0,31](img/frt-graphe-ex.svg)
 
-**Sur le graphe.** La courbe violette $\sin\alpha$ est ce qui entraîne la pièce vers le bas, la courbe verte $f\cos\alpha$ ce que le frottement peut retenir au maximum, toutes deux en fraction du poids. Tant que la violette est sous la verte, la pièce tient. Les courbes se croisent à 17° : c'est l'angle de glissement. Les deux grandeurs étant proportionnelles au poids, le croisement ne dépend pas de la masse.
+**Sur le graphe.**
+
+- **Courbe violette.** $\sin\alpha$ est ce qui entraîne la pièce vers le bas, en fraction du poids.
+- **Courbe verte.** $f\cos\alpha$ est ce que le frottement peut retenir au maximum, en fraction du poids.
+- **Croisement.** Tant que la violette est sous la verte, la pièce tient ; les courbes se croisent à 17°, l'angle de glissement.
+- **Interprétation.** Les deux grandeurs étant proportionnelles au poids, l'angle de glissement ne dépend pas de la masse.
 
 # Pièges classiques
 
@@ -184,7 +205,11 @@ for F in (40, 58, 60):
 
 ![Pièce de 20 kg à la limite du glissement, échelle 1 cm pour 25 N : F = 58,9 N, T = 58,9 N, N = P = 196,2 N ; la réaction totale R est sur le bord du cône de 16,7°](img/frt-graphe-ex1.svg)
 
-**Sur le schéma.** À la limite, la flèche bleue de la traction et la flèche rouge du frottement ont la même longueur. La réaction totale orange, somme de $N$ et de $T$, est couchée exactement sur le bord vert du cône de frottement : un newton de plus et elle devrait en sortir, ce qui est impossible. La pièce glisse.
+**Sur le schéma.**
+
+- **Flèches bleue et rouge.** À la limite, la traction et le frottement ont la même longueur.
+- **Flèche orange.** La réaction totale, somme de $N$ et de $T$, est couchée exactement sur le bord vert du cône de frottement.
+- **Interprétation.** Un newton de plus et elle devrait sortir du cône, ce qui est impossible : la pièce glisse.
 
 ## Exercice 2 — Tirer une caisse avec une sangle inclinée
 
@@ -256,11 +281,18 @@ print(f"sangle à 100 N : N = {N:.1f} N, f N = {f * N:.1f} N, F cos θ = {100 * 
 
 ![Traction minimale F en fonction de l'angle θ de la sangle : 58,9 N à 0°, minimum 56,4 N à 16,7°, 57,9 N à 30° ; la sangle tire 100 N, au-dessus de la courbe : la caisse glisse](img/frt-graphe-ex2.svg)
 
-**Sur le graphe.** La courbe bleue donne la traction qu'il faut pour faire glisser la caisse, selon l'angle de la sangle. Elle descend légèrement jusqu'à 16,7°, puis remonte : au-delà, on tire surtout vers le haut et plus assez vers l'avant. La droite orange des 100 N est partout au-dessus : quel que soit l'angle, la caisse glisse. Le gain du meilleur angle reste faible, 2,5 N sur 58,9.
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est la traction qu'il faut pour faire glisser la caisse, selon l'angle de la sangle ; elle descend légèrement jusqu'à 16,7°, puis remonte.
+- **Au-delà de 16,7°.** On tire surtout vers le haut et plus assez vers l'avant.
+- **Droite orange.** Les 100 N sont partout au-dessus de la courbe : quel que soit l'angle, la caisse glisse.
+- **Interprétation.** Le gain du meilleur angle reste faible : 2,5 N sur 58,9 N.
 
 ## Exercice 3 — Un bridage tenu par la seule friction (exercice pivot : montage d'usinage)
 
-Une pièce de 4 kg est serrée sur la table d'une fraiseuse par une bride qui appuie avec 500 N. Il n'y a **pas de butée** : seule la friction retient la pièce. Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau des méthodes exige une marge d'au moins 2 entre le frottement disponible et l'effort de coupe.
+Une pièce de 4 kg est serrée sur la table d'une fraiseuse par une bride qui appuie avec 500 N. Il n'y a **pas de butée** : seule la friction retient la pièce.
+
+Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau des méthodes exige une marge d'au moins 2 entre le frottement disponible et l'effort de coupe.
 
 ![Pièce de 4 kg serrée par une bride de 500 N sur la table, sans butée ; la fraise exerce un effort de coupe horizontal ; deux contacts frottants : bride sur pièce et pièce sur table](img/frt-montage.svg)
 
@@ -337,7 +369,12 @@ print(f"serrage nécessaire pour une marge de 2 à 200 N : {S_min:.0f} N")
 
 ![Frottement disponible 259,8 N (134,8 N sur la table et 125 N sous la bride) comparé aux efforts de coupe : 120 N, marge 2,2 acceptée ; 200 N, marge 1,3 refusée](img/frt-graphe-ex3.svg)
 
-**Sur le graphe.** La barre de gauche empile les deux frottements disponibles : 134,8 N sur la table (vert) et 125 N sous la bride (orange). La barre bleue de 120 N tient moins de la moitié de la hauteur : marge supérieure à 2. La barre rouge de 200 N dépasse la moitié : la marge tombe à 1,3. Un frottement réel varie avec l'huile de coupe et les copeaux ; c'est pourquoi on ne compte jamais sur lui seul pour un effort de coupe important.
+**Sur le graphe.**
+
+- **Barre de gauche.** Elle empile les deux frottements disponibles : 134,8 N sur la table (vert) et 125 N sous la bride (orange).
+- **Barre bleue.** L'effort de 120 N tient moins de la moitié de la hauteur : la marge est supérieure à 2.
+- **Barre rouge.** L'effort de 200 N dépasse la moitié : la marge tombe à 1,3.
+- **Interprétation.** Un frottement réel varie avec l'huile de coupe et les copeaux : on ne compte jamais sur lui seul pour un effort de coupe important.
 
 # Ce qu'il faut retenir
 
