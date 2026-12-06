@@ -147,7 +147,7 @@ La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$ a son sommet en $(1 \,; 4)$, au
 | $\arg z = \theta$ | angle de la flèche | phase d'une vibration, angle d'un bras |
 | $e^{i\theta}$ | rotation de $\theta$ | changement de repère, rotation d'une pièce |
 
-En classe : les complexes sont au programme de l'option **maths expertes** de Terminale, puis du BUT (électricité, vibrations, repères).
+En classe : les complexes sont au programme de l'enseignement optionnel **mathématiques expertes** de terminale, puis du BUT (électricité, vibrations, repères).
 
 # Le lien dans le fil rouge
 

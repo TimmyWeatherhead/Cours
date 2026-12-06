@@ -80,6 +80,33 @@
         "findings": "Passe 3, lecture à voix haute : paragraphe de la parabole remis au rythme (avertissement « rythme » levé), tournure « fait passer » lue en classe ; une reformulation qui retirait une formule refusée par --compare et annulée. Invariants identiques à la version du prof, 0 tic, 0 phrase de plus de 30 mots, lisibilité 84 → 86.",
         "fingerprint": "49e0c4a10c6f",
         "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1 : orthographe et usage relus au TLFi, au Robert et au Larousse ; « maths expertes » (familier, Larousse) remplacé par « mathématiques expertes », « l'option » par « l'enseignement optionnel », terme du programme. Le lien imposé « Annuaire des sites de maths » (format-rules.json, maths) est gardé.",
+        "fingerprint": "5d2d1326a888",
+        "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2 : typographie relue (espaces avant : ; ! ?, guillemets « », capitales accentuées, ligatures) ; « Terminale » en minuscule dans le texte (nom de classe) ; sigles BUT et BO dans la liste des sigles du site, aucun autre sigle.",
+        "fingerprint": "5d2d1326a888",
+        "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3 : relu pour un élève de terminale (CECRL B2) ; lisibilité Kandel et Moles 85 ; invariants identiques (formules, nombres, code, liens, titres).",
+        "fingerprint": "5d2d1326a888",
+        "invariants": "95d077aaf9a3"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
