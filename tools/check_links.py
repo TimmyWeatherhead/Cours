@@ -15,7 +15,7 @@ the Monday workflow posts as the GitHub issue « Liens morts ».
 
 What to do with a dead link (Timmy's choice, 2026-12-06: A and C):
 - nothing is blocked: the exit code is 0 unless --strict is given;
-- with --reparer, a dead web page is replaced in the courses by its latest
+- with --repair, a dead web page is replaced in the courses by its latest
   copy on archive.org (Wayback Machine), when one exists; the report lists
   what was replaced and what is still dead.
 Only the standard library is used.
@@ -146,7 +146,7 @@ def main() -> int:
         "search": "Recherches YouTube à remplacer par une vidéo choisie",
         "ok": "Liens qui répondent",
     }
-    repaired = repair(root, found, groups["broken"]) if "--reparer" in sys.argv else []
+    repaired = repair(root, found, groups["broken"]) if "--repair" in sys.argv else []
     fixed = {old for old, _ in repaired}
     groups["broken"] = [(u, k) for u, k in groups["broken"] if u not in fixed]
     lines = [f"# Vérification des liens : {len(found)} liens\n"]
@@ -170,7 +170,7 @@ def main() -> int:
         Path(summary).write_text(report, encoding="utf-8")
     Path("verif-liens.md").write_text(report, encoding="utf-8")
     result = {k: [u for u, _ in v] for k, v in groups.items()}
-    result["archive"] = [{"avant": old, "apres": new} for old, new in repaired]
+    result["archive"] = [{"before": old, "after": new} for old, new in repaired]
     Path("verif-liens.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     return 1 if groups["broken"] and "--strict" in sys.argv else 0
 
