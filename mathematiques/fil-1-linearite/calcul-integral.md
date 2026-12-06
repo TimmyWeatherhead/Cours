@@ -367,11 +367,11 @@ $$R_1(8000) = e^{-1} \approx 0{,}37 \qquad R_2(8000) = \frac{1}{9} \approx 0{,}1
 :::
 
 ```python run
-from math import exp
+from math import exp, log
 R = {1: lambda t: exp(-t / 8000), 2: lambda t: 1 / (1 + t / 1000), 3: lambda t: 1 / (1 + t / 1000)**2}
 for k, f in R.items():
     print(f"R{k}(8000) = {f(8000):.4f}")
-print("primitive 2 en N = 1e6 et 1e9 :", round(1000 * __import__('math').log(1 + 1e3)), round(1000 * __import__('math').log(1 + 1e6)), "(croît sans borne)")
+print("primitive 2 en N = 1e6 et 1e9 :", round(1000 * log(1 + 1e3)), round(1000 * log(1 + 1e6)), "(croît sans borne)")
 ```
 
 ![1. Les trois courbes de survie R₁, R₂, R₃ de 0 à 20 000 h ; à 8 000 h : 37 %, 11 %, 1,2 %. 2. L'aire sous chaque courbe de 0 à N, avec N de 10² à 10⁸ h en échelle logarithmique : R₁ se stabilise à 8 000 h, R₃ à 1 000 h, R₂ grandit sans fin et dépasse 8 000 vers N ≈ 3 millions d'heures](img/calc-graphe-ex3.svg)

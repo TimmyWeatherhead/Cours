@@ -135,6 +135,8 @@ Chaque exercice corrigé a, après sa solution, une **démonstration rédigée c
 
 **On cherche.** La grandeur demandée.
 
+**Raisonnement.** Démonstration directe : des données au résultat, par le théorème de Pythagore.
+
 **Étape 1, nom de l'étape.** La propriété utilisée, puis le calcul :
 
 $$AC^2 = AB^2 + BC^2$$
@@ -156,6 +158,14 @@ print((3**2 + 4**2) ** 0.5)
 ```
 ~~~
 
+- Une ligne `**Raisonnement.**` nomme le type de démonstration, pris dans la page [Acadomia « Comment bien rédiger une démonstration de maths »](https://www.acadomia.fr/ressources/matieres-scientifiques/comment-bien-rediger-une-demonstration-de-maths-exemples/) (`writing.reasoning_kinds`) :
+  - **Démonstration directe** : des hypothèses à la conclusion, chaque déduction justifiée (« on sait que », « donc ») ; c'est le cas de presque tous les calculs ;
+  - **Démonstration par contraposée** : pour « si P, alors Q », on démontre « si non Q, alors non P » ;
+  - **Démonstration par récurrence** : initialisation, hérédité (on suppose P(k) vraie, on démontre P(k + 1)), conclusion ;
+  - **Démonstration par l'absurde** : « Supposons que … », conséquences, contradiction (« cela contredit … »), donc la supposition est fausse ;
+  - **Raisonnement par disjonction de cas** : on traite séparément des cas qui couvrent toutes les possibilités.
+- Connecteurs logiques de la page Acadomia : « or », « donc », « ainsi », « alors », « supposons que », « cela contredit ».
+- Quand le cours énonce une formule démontrée ailleurs, un lien mène à sa démonstration : [demonstrations-mathematiques.com](https://www.demonstrations-mathematiques.com/) d'abord, sinon [bibmath.net](https://www.bibmath.net/index.php).
 - Une égalité par ligne, chaque formule `$$…$$` entourée de lignes vides, même dans la démonstration.
 - **Étapes justifiées** (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : chaque transformation algébrique est **montrée** sur sa propre ligne et **annoncée par une courte phrase** (« on ajoute $P$ aux deux membres », « on divise par $2f$, qui est positif : le sens de l'inégalité ne change pas », « application numérique »). Aucune étape sautée, aucune flèche ⟹ qui condense plusieurs transformations en une.
 - Chaque étape nomme la propriété ou le théorème utilisé, avec les mots de la classe.
@@ -202,6 +212,7 @@ Pour les dossiers de `writing.folders` :
 | `virgule-decimale` | pas de point décimal dans le texte ni dans les formules (`maths-virgule` pour les chapitres de maths) |
 | `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
 | `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
+| `raisonnement` | chaque démonstration a une ligne `**Raisonnement.**` qui nomme l'un des cinq types de la page Acadomia (`writing.reasoning_kinds`), dans les fils de `writing.reasoning_folders` : un fil y entre quand il est réécrit avec cette ligne, ou quand l'agent vérificateur l'a ajoutée |
 | `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, distribution, origine, nationalité, pile MCP, guide, sources, passes) |
 
 Pour les dossiers de `writing.explanation.folders` :
@@ -233,15 +244,18 @@ Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) :
 - **Objet de chaque passe** (`focus`) : 1, réécriture (programme, ton, vocabulaire, démonstrations, Python) ; 2, exactitude (chaque calcul refait, chaque dessin confronté au texte) ; 3, lecture de l'élève (notions hors programme, étapes et phrases au niveau de la classe, liens).
 - **Agent des sources officielles** (`sources`, 1 passe par cours des mêmes dossiers) : il confronte le programme et les textes cités au registre et au site de l'autorité qui les publie, et tient le registre à jour ; méthode au § 8. Ordre des agents : prof, puis sources officielles, puis humaniseur et vérificateurs.
 - **Enregistrer une passe**, une fois le cours relu et corrigé : `python3 tools/agent_pass.py prof <cours.md> "<constats>"`. L'outil ajoute le numéro, la date, l'objet et l'**empreinte** du cours. Si le cours change après sa dernière passe, le vérificateur demande une nouvelle passe.
+- **Agent vérificateur (calcul littéral)**, `verificateur` : il passe **après** l'agent prof, **3 passes** sur chaque calcul littéral (en symboles, avant l'application numérique) et chaque démonstration de chaque cours réécrit (demande de Timmy) : 1, calculs (chaque valeur refaite, unités, arrondis, accord entre énoncé, démonstration, Python et dessins) ; 2, démonstrations (type de raisonnement, hypothèses, justification de chaque étape, connecteurs, conclusion, lien vers la démonstration d'une formule) ; 3, contre-calcul (chaque calcul refait par un autre chemin, puis relecture de correcteur). Il entre en service à la **fin de la réécriture de tous les cours** : jusque-là `"active": false` dans le registre, et le vérificateur ne demande pas ses passes ; ensuite `true`, et il passe sur tous les cours, une PR par fil. Ses sources : la page Acadomia, demonstrations-mathematiques.com, bibmath.net, mathformulas.in, mathreference.org, Éduscol et le programme du BUT. Il corrige lui-même les erreurs : son registre porte `"amends": ["prof"]`, donc quand il corrige un cours après les passes du prof, sa propre passe sur le texte corrigé suffit, le prof n'a pas à repasser. `python3 tools/agent_pass.py verificateur <cours.md> "<constats>"`.
+
+- **Agent vérificateur de Python**, `verificateur-python` : son outil [`tools/check_python.py`](../tools/check_python.py) tourne **dès maintenant sur tous les cours**, lancé par `check_format.py` : chaque bloc ` ```python run ` est exécuté deux fois dans un Python isolé (`python -I`, avertissements traités comme des erreurs, dossier vide, durée et mémoire limitées). Erreurs : syntaxe (une chaîne non brute avec `\s` casse le LaTeX), module absent du navigateur (pas de numpy), `input`/`open`/`eval`…, plantage, durée, aucune sortie ou plus de 40 lignes, sortie qui change (hasard sans `random.seed(1)` ou `random.Random(1)`, ordre d'un ensemble). Avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée dans la sortie. Ses **3 passes** (exécution, concordance avec le texte et la démonstration littérale, lecture du code : noms, PEP 8, une étape par ligne) commencent avec celles de l'agent vérificateur du calcul littéral, à la fin de la réécriture (`"active": false` jusque-là). Sources : documentation Python en français, PEP 8, contraintes de Pyodide. Les valeurs (modules permis, limites) sont dans la section `python_check` de `format-rules.json`.
 
 ## 7. Réécrire un fil, pas à pas
 
 1. Relire chaque cours avec le § 3 de sa classe : termes, notations, notions hors programme (à mettre en approfondissement).
 2. Ajouter la ligne `> **Programme officiel**` ; vérifier que la partie citée existe bien dans le programme.
 3. Réécrire les explications dans le ton du § 2 ; refaire chaque calcul et chaque dessin.
-4. Ajouter à chaque exercice sa démonstration (§ 4) et sa vérification Python ; lancer chaque bloc Python.
+4. Ajouter à chaque exercice sa démonstration (§ 4) et sa vérification Python ; `check_format.py` lance chaque bloc Python (§ 6, agent vérificateur de Python).
 5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`.
-6. Faire les 3 passes de l'agent prof (§ 6) et les enregistrer, puis `python3 tools/check_format.py .` à 0 erreur.
+6. Faire les 3 passes de l'agent prof (§ 6) et, quand il est en service, les 3 passes de l'agent vérificateur et les enregistrer, puis `python3 tools/check_format.py .` à 0 erreur.
 7. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.
 
 ## 8. L'agent des sources officielles
