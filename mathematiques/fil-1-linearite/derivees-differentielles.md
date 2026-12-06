@@ -6,7 +6,7 @@ ordre: 7
 resume: Près d'un point, toute courbe ressemble à sa tangente. La différentielle dy = f′(x) dx en tire la propagation des incertitudes ; le développement limité ajoute la courbure. Avec la dérivée des composées, arcsin, arctan, cosh et sinh, c'est la fiche F111.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4, incertitudes)
+> **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [formule de Taylor](formule-taylor.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4, incertitudes)
 
 # Ce que la notion représente
 
@@ -127,6 +127,7 @@ $$(\cosh x)' = \sinh x \qquad (\sinh x)' = \cosh x \qquad \cosh^2 x - \sinh^2 x 
 flowchart TB
     D["Dérivation :<br/>pente de la tangente"] --> F["Différentielle,<br/>développement (F111)"]
     E["Exponentielle"] --> F
+    F --> TY["Formule de Taylor :<br/>ordre n + reste"]
     F --> C["Calcul intégral<br/>(F211)"]
     F --> P["Plusieurs variables (F311) :<br/>dV = ∂V/∂D dD + ∂V/∂L dL"]
     F --> Q["Équations différentielles :<br/>linéariser sin θ ≈ θ"]
