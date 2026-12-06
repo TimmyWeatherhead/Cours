@@ -171,3 +171,146 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format.
 - Terminale : Le vecteur des dérivées partielles d'une fonction de plusieurs variables ; il pointe dans la direction où la fonction augmente le plus vite.
 - BAC+2 : Pour f(x, y, z), le vecteur grad f = (∂f/∂x ; ∂f/∂y ; ∂f/∂z), normal aux surfaces de niveau de f.
 - source : ISO 80000-2:2019, article 2-18.16
+
+## Aire
+
+- formes : aire, aires
+- apprise en : 3ème
+- 3ème : La mesure de l'étendue d'une surface ; elle s'exprime en mètres carrés (m²). Celle d'un rectangle est longueur × largeur.
+- Terminale : L'étendue d'une surface ; sous la courbe d'une fonction positive, elle se calcule par une intégrale.
+- source : ISO 80000-3:2019 (espace et temps), grandeur « aire »
+
+## Longueur
+
+- formes : longueur, longueurs
+- apprise en : 3ème
+- 3ème : La mesure d'une étendue d'un bout à l'autre ; c'est une grandeur de base, qui s'exprime en mètres (m).
+- source : ISO 80000-3:2019 (espace et temps), grandeur « longueur »
+
+## Distance
+
+- formes : distance, distances
+- apprise en : 3ème
+- 3ème : La longueur du chemin le plus court entre deux points ; elle s'exprime en mètres (m).
+- Seconde : Dans un repère orthonormé, la distance entre A(x ; y) et B(x′ ; y′) vaut √((x′ − x)² + (y′ − y)²).
+- source : ISO 80000-3:2019 (espace et temps), grandeur « distance »
+
+## Vitesse
+
+- formes : vitesse, vitesses
+- apprise en : 3ème
+- 3ème : La distance parcourue par unité de temps ; elle s'exprime en mètres par seconde (m/s) ou en km/h.
+- Première : La dérivée de la position par rapport au temps : v = dx/dt.
+- source : ISO 80000-3:2019 (espace et temps), grandeur « vitesse »
+
+## Accélération
+
+- formes : accélération, accélérations
+- apprise en : Seconde
+- 3ème : La façon dont la vitesse change : de combien elle augmente (ou diminue) chaque seconde.
+- Seconde : La variation de la vitesse par unité de temps ; elle s'exprime en mètres par seconde au carré (m/s²).
+- Première : La dérivée de la vitesse par rapport au temps : a = dv/dt.
+- source : ISO 80000-3:2019 (espace et temps), grandeur « accélération »
+
+## Fréquence
+
+- formes : fréquence, fréquences
+- apprise en : Seconde
+- 3ème : Le nombre de fois qu'un phénomène se répète en une seconde ; elle s'exprime en hertz (Hz).
+- Seconde : L'inverse de la période : f = 1/T, en hertz (Hz). En statistique, c'est aussi la part d'une valeur dans une série (effectif ÷ effectif total).
+- source : ISO 80000-3:2019 (espace et temps), grandeur « fréquence » ; ISO 3534-1:2006 (fréquence relative)
+
+## Masse
+
+- formes : masse, masses
+- apprise en : 3ème
+- 3ème : La quantité de matière d'un objet ; elle s'exprime en kilogrammes (kg). Elle ne change pas d'un lieu à l'autre, contrairement au poids.
+- Seconde : La propriété d'un corps qui se traduit par son inertie (il résiste aux changements de mouvement) et par son attraction des autres corps.
+- source : ISO 80000-4:2019 (mécanique), article 4-1
+
+## Force
+
+- formes : force, forces
+- apprise en : 3ème
+- 3ème : Une action qui pousse, tire ou déforme un objet ; elle a une direction, un sens et une valeur en newtons (N).
+- Seconde : Un vecteur qui décrit l'interaction entre deux corps ; sa norme s'exprime en newtons (N).
+- source : ISO 80000-4:2019 (mécanique), article 4-9.1
+
+## Pression
+
+- formes : pression, pressions
+- apprise en : Seconde
+- 3ème : La force qui s'exerce sur chaque mètre carré d'une surface ; elle s'exprime en pascals (Pa) ou en bars.
+- Seconde : Le quotient p = F / S de la force pressante par l'aire de la surface ; 1 Pa = 1 N/m².
+- source : ISO 80000-4:2019 (mécanique), article 4-14.1
+
+## Énergie
+
+- formes : énergie, énergies
+- apprise en : 3ème
+- 3ème : Ce qui permet de mettre en mouvement, de chauffer ou d'éclairer ; elle s'exprime en joules (J) ou en kilowattheures (kWh).
+- Première : La grandeur qui mesure la capacité d'un système à fournir un travail, par exemple l'énergie cinétique ½ m v².
+- source : ISO 80000-4:2019 (mécanique), grandeur « énergie »
+
+## Puissance
+
+- formes : puissance, puissances
+- apprise en : 3ème
+- 3ème : L'énergie fournie ou consommée chaque seconde ; elle s'exprime en watts (W).
+- Première : L'énergie transférée par unité de temps, P = E / t ; en mécanique, P = F × v.
+- source : ISO 80000-4:2019 (mécanique), grandeur « puissance »
+
+## Somme
+
+- formes : somme, sommes
+- apprise en : 3ème
+- 3ème : Le résultat d'une addition.
+- Première : Le résultat de l'addition de plusieurs termes ; Σ uₖ, pour k de 1 à n, note la somme u₁ + u₂ + … + uₙ.
+- source : ISO 80000-2:2019 (signes et symboles mathématiques), symbole Σ
+
+## Limite
+
+- formes : limite, limites
+- apprise en : Première
+- 3ème : La valeur dont un résultat s'approche de plus en plus, sans forcément l'atteindre, quand on continue le calcul.
+- Première : Le nombre ℓ dont uₙ (ou f(x)) s'approche autant qu'on veut quand n devient grand (ou quand x s'approche de a).
+- source : ISO 80000-2:2019 (analyse), symbole lim
+
+## Moyenne
+
+- formes : moyenne, moyennes
+- apprise en : 3ème
+- 3ème : La somme des valeurs d'une série divisée par le nombre de valeurs.
+- Seconde : La moyenne arithmétique x̄ = (x₁ + x₂ + … + xₙ) / n ; pondérée, chaque valeur compte autant de fois que son effectif.
+- source : ISO 3534-1:2006 (statistique), moyenne arithmétique
+
+## Médiane
+
+- formes : médiane, médianes
+- apprise en : 3ème
+- 3ème : La valeur qui partage une série rangée dans l'ordre en deux moitiés de même effectif.
+- source : ISO 3534-1:2006 (statistique), médiane de l'échantillon
+
+## Variance
+
+- formes : variance, variances
+- apprise en : Seconde
+- 3ème : Un nombre qui mesure si les valeurs d'une série sont dispersées autour de la moyenne ; c'est le carré de l'écart-type.
+- Seconde : La moyenne des carrés des écarts à la moyenne : V = ((x₁ − x̄)² + … + (xₙ − x̄)²) / n.
+- source : ISO 3534-1:2006 (statistique), variance
+
+## Probabilité
+
+- formes : probabilité, probabilités
+- apprise en : 3ème
+- 3ème : Un nombre entre 0 et 1 qui dit à quel point un événement a des chances d'arriver : 0 s'il est impossible, 1 s'il est certain.
+- Seconde : Pour des issues équiprobables, le nombre d'issues favorables divisé par le nombre total d'issues.
+- source : ISO 3534-1:2006 (statistique), probabilité
+
+## Risque
+
+- formes : risque, risques
+- apprise en : BAC+1
+- 3ème : Ce qui pourrait arriver et empêcher d'atteindre le but, en bien ou en mal.
+- BAC+1 : L'effet de l'incertitude sur les objectifs ; on l'estime souvent par sa probabilité et son impact.
+- source : ISO 31000:2018 (management du risque), article 3.1
