@@ -19,6 +19,13 @@ Une **matrice** est un tableau de nombres. Ce tableau n'est pas là pour être j
 
 Ces transformations sont dites **linéaires** : doubler l'entrée double la sortie, et la sortie d'une somme est la somme des sorties. C'est exactement le comportement de la plupart des lois de la mécanique tant qu'on reste dans le domaine élastique : deux fois plus de charge, deux fois plus de réaction, deux fois plus de contrainte.
 
+::: facile
+Une **matrice** transforme un vecteur en un autre vecteur.
+On double l'entrée : la sortie double aussi.
+On dit que la transformation est **linéaire**.
+Beaucoup de lois de la mécanique marchent ainsi.
+:::
+
 ## Un système d'équations est une matrice qu'on fait marcher à l'envers
 
 Quand on écrit l'équilibre d'une pièce, on obtient plusieurs équations qui relient les inconnues (les réactions d'appui) aux données (les charges). Rangées dans un tableau, ces équations deviennent
@@ -26,6 +33,14 @@ Quand on écrit l'équilibre d'une pièce, on obtient plusieurs équations qui r
 $$A\,\vec{x} = \vec{b}$$
 
 $\vec{x}$ regroupe les inconnues, $\vec{b}$ les données, et $A$ les coefficients qui viennent de la géométrie (bras de levier, angles). Résoudre le système, c'est chercher **quel vecteur la machine $A$ transforme en $\vec{b}$** : on fait marcher la machine à l'envers.
+
+::: facile
+On écrit l'équilibre d'une pièce.
+On obtient plusieurs équations.
+On range ces équations dans une matrice.
+On cherche le vecteur de départ.
+C'est **résoudre le système**.
+:::
 
 ## Le déterminant dit si on peut revenir en arrière
 
@@ -37,6 +52,13 @@ Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux vo
 - Si $\det A \ne 0$, la machine est **inversible** et le système a **une seule** solution.
 
 En mécanique, un déterminant nul n'est jamais un hasard : il signale un système **hyperstatique** (trop d'appuis pour les équations disponibles) ou une liaison mal modélisée.
+
+::: facile
+Le **déterminant** est un nombre calculé avec la matrice.
+Il mesure comment la matrice change les surfaces.
+Si le déterminant vaut 0, la matrice écrase tout.
+Alors on peut perdre la solution du système.
+:::
 
 ## Diagonaliser, c'est trouver le bon repère
 
@@ -53,6 +75,14 @@ flowchart TB
 ```
 
 > **À retenir** : $\det A \ne 0$ veut dire « la machine n'écrase rien », donc on peut l'inverser et le système a **une seule** solution. Diagonaliser, c'est trouver **le repère où la matrice ne fait qu'allonger**.
+
+::: facile
+Certaines flèches gardent leur direction.
+La matrice les allonge seulement.
+Ce sont les **vecteurs propres**.
+Le nombre qui allonge s'appelle la **valeur propre**.
+Avec ces flèches, la matrice devient simple.
+:::
 
 # Les formules
 

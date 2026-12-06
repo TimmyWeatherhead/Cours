@@ -17,15 +17,35 @@ resume: Une base, c'est deux flèches ; changer de base, c'est tourner la bousso
 
 Pour lire les coordonnées d'un point, il faut une **base** : deux flèches de longueur 1, perpendiculaires, $\vec{e}_1$ et $\vec{e}_2$. Les coordonnées $(x \,; y)$ disent combien de fois avancer selon $\vec{e}_1$, puis selon $\vec{e}_2$. Une base est une **boussole** : elle donne les directions de lecture.
 
+::: facile
+Une **base** est faite de 2 flèches.
+Ces flèches ont une longueur égale à 1.
+Elles forment un angle droit.
+Les coordonnées disent combien de fois avancer sur chaque flèche.
+:::
+
 ## Changer de base : le point reste, la lecture change
 
 Sur une fraiseuse, la machine a sa base (axes X et Y de la table). Une pièce posée de travers a la sienne, tournée d'un angle $\theta$.
 
 Un trou de la pièce est **un seul point physique**, mais il a deux jeux de coordonnées : celles du dessin de la pièce et celles de la machine. Changer de base, c'est passer de l'un à l'autre, sans bouger le trou.
 
+::: facile
+Une pièce est posée de travers sur la machine.
+Un trou de la pièce reste au même endroit.
+La machine et le dessin donnent 2 adresses différentes pour ce trou.
+On passe d'une adresse à l'autre : c'est un **changement de base**.
+:::
+
 ## Le nombre i est un quart de tour
 
 Dans le plan complexe, le point $(x \,; y)$ s'écrit $z = x + iy$. Multiplier par $i$ envoie $1$ sur $i$ (la flèche horizontale devient verticale), puis $i$ sur $i^2 = -1$ (encore un quart de tour). Multiplier par $i$, c'est **tourner de 90°**.
+
+::: facile
+On écrit un point comme un nombre complexe : $z = x + iy$.
+On multiplie par $i$.
+Le point tourne d'un **quart de tour**, soit 90°.
+:::
 
 ## Multiplier par eⁱᶿ : tourner de θ
 
@@ -43,6 +63,13 @@ flowchart TB
 ```
 
 > **À retenir** : une base = deux flèches. Changer de base, c'est tourner la boussole, pas le point. **Multiplier par $e^{i\theta}$, c'est tourner de $\theta$.**
+
+::: facile
+Le nombre $e^{i\theta}$ est sur le cercle de rayon 1.
+On multiplie un point par $e^{i\theta}$.
+Le point tourne de l'angle $\theta$.
+Sa distance au centre reste la même.
+:::
 
 # Les formules
 
