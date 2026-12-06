@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le réducteur à livrer : carter usiné (tâche B) puis traité (D), arbre usiné (C), roulements et joints reçus (A), assemblage (E) puis essais au banc (F)</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réducteur et les tâches qui le fabriquent</text>
+<path d="M150,90 H520 V150 H490 V230 H520 V290 H150 V230 H180 V150 H150 Z" fill="url(#hatch)" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="110" y="172" width="560" height="36" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="100.0" y1="190.0" x2="680.0" y2="190.0" stroke="#1f2937" stroke-width="1" stroke-dasharray="10 4 2 4"/>
+<rect x="180" y="150" width="50" height="22" fill="#fff" stroke="#059669" stroke-width="2.5"/>
+<line x1="180.0" y1="150.0" x2="230.0" y2="172.0" stroke="#059669" stroke-width="1.5"/>
+<line x1="230.0" y1="150.0" x2="180.0" y2="172.0" stroke="#059669" stroke-width="1.5"/>
+<rect x="180" y="208" width="50" height="22" fill="#fff" stroke="#059669" stroke-width="2.5"/>
+<line x1="180.0" y1="208.0" x2="230.0" y2="230.0" stroke="#059669" stroke-width="1.5"/>
+<line x1="230.0" y1="208.0" x2="180.0" y2="230.0" stroke="#059669" stroke-width="1.5"/>
+<rect x="440" y="150" width="50" height="22" fill="#fff" stroke="#059669" stroke-width="2.5"/>
+<line x1="440.0" y1="150.0" x2="490.0" y2="172.0" stroke="#059669" stroke-width="1.5"/>
+<line x1="490.0" y1="150.0" x2="440.0" y2="172.0" stroke="#059669" stroke-width="1.5"/>
+<rect x="440" y="208" width="50" height="22" fill="#fff" stroke="#059669" stroke-width="2.5"/>
+<line x1="440.0" y1="208.0" x2="490.0" y2="230.0" stroke="#059669" stroke-width="1.5"/>
+<line x1="490.0" y1="208.0" x2="440.0" y2="230.0" stroke="#059669" stroke-width="1.5"/>
+<path d="M590,110 H650 V172 H590 Z M590,208 H650 V270 H590 Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335" y="78" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">carter : B usinage 6 j, D traitement 2 j</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="196" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre : C usinage 4 j</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205" y="330" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">roulements : A réception 1 j</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="300" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">roue : A réception</text>
+<path d="M205,316 Q200,290 205,232" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#ag)"/>
+<rect x="700" y="110" width="190" height="170" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="140" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">E assemblage 3 j</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="170" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F essais au banc 1 j</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="210" font-size="13" fill="#1f2937" text-anchor="middle">délai demandé :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="236" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">10 jours au lieu de 12</text>
+</svg>
