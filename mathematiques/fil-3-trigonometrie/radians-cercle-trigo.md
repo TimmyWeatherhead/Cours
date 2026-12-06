@@ -21,6 +21,15 @@ Il faut donc des angles de 120°, de 270°, de plusieurs tours, et des cosinus e
 
 L'idée est de garder le triangle d'hypoténuse 1 du cours précédent, mais de faire **tourner** son hypoténuse autour d'un point fixe. Son extrémité décrit un cercle de rayon 1. Muni d'un sens de parcours, le sens inverse des aiguilles d'une montre appelé **sens direct**, ce cercle est le **cercle trigonométrique**.
 
+::: facile
+À l'atelier, beaucoup de pièces **tournent**.
+Il faut des angles plus grands que 90°.
+On prend un cercle de rayon 1.
+Un point tourne sur ce cercle.
+Il tourne dans le **sens direct** : le sens contraire des aiguilles d'une montre.
+Ce cercle s'appelle le **cercle trigonométrique**.
+:::
+
 ## Mesurer un angle par une longueur d'arc
 
 Le degré est une convention : on a découpé le tour en 360 parts. Il existe une mesure plus naturelle. On regarde **la longueur de l'arc** que l'angle découpe sur le cercle, et on la compare au rayon :
@@ -30,6 +39,16 @@ $$\theta = \frac{\ell}{r}$$
 Si l'arc a la même longueur que le rayon, l'angle vaut **1 radian** (environ 57,3°). Le tour complet a pour longueur $2\pi r$ : il mesure donc $2\pi$ radians. Le radian n'a pas d'unité, puisque c'est le quotient de deux longueurs.
 
 ![1. Sur un cercle de rayon r, un arc de longueur r découpe un angle de 1 radian, environ 57,3°. 2. Sur le cercle de rayon 1, les angles courants en radians : π/6, π/4, π/3, π/2, π et 3π/2](img/radians-arc.svg)
+
+::: facile
+Un angle coupe un morceau du cercle.
+Ce morceau s'appelle un **arc**.
+On mesure l'angle avec la longueur de l'arc.
+Cette mesure est le **radian**.
+Un arc de la longueur du rayon donne 1 radian.
+1 radian fait environ 57 degrés.
+Le tour complet fait $2\pi$ radians.
+:::
 
 ## Un point qui tourne : cosinus et sinus deviennent ses coordonnées
 
@@ -43,6 +62,14 @@ Chaque réel $\theta$ vient se poser sur un point $M$ du cercle, l'**image du r�
 Pour un angle aigu, on retrouve exactement le cosinus et le sinus du triangle rectangle d'hypoténuse 1 du cours précédent. Mais la définition vaut pour tout réel. Au-delà de 90°, le point passe à gauche de l'axe vertical : son abscisse, donc le cosinus, devient **négative**. Par exemple, à 120°, soit $\frac{2\pi}{3}$ rad, $\cos\theta = -0{,}5$ et $\sin\theta \approx 0{,}87$.
 
 ![Le cercle trigonométrique : le point M à l'angle 2π/3 (120°) a pour abscisse cos = −0,5 et pour ordonnée sin ≈ 0,87 ; les signes de cos et sin dans chaque quart du cercle](img/radians-cercle.svg)
+
+::: facile
+Le point M est sur le cercle.
+Le **cosinus** est la place de M sur l'axe horizontal.
+Le **sinus** est la place de M sur l'axe vertical.
+Après 90°, le point passe à gauche.
+Alors le cosinus devient **négatif**.
+:::
 
 ## Quand le point tourne sans arrêt, cosinus et sinus deviennent des fonctions
 
@@ -64,6 +91,15 @@ flowchart TB
 ```
 
 > **À retenir** : en radians, **un angle est une longueur d'arc** sur le cercle trigonométrique. Le cosinus et le sinus d'un réel $\theta$ sont **l'abscisse et l'ordonnée de son point image** sur ce cercle.
+
+::: facile
+Le point M tourne sans arrêt.
+On dessine sa hauteur pour chaque angle.
+On obtient une **vague**.
+Cette vague est la courbe de la **fonction sinus**.
+La vague recommence à chaque tour, tous les $2\pi$.
+On dit que la fonction est **périodique**.
+:::
 
 # Les formules
 
