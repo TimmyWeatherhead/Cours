@@ -69,7 +69,7 @@
 <rect x="656.0" y="196.0" width="58.0" height="58.0" rx="0" fill="#9ca3af" stroke="#6b7280" stroke-width="1.5"/>
 <rect x="656.0" y="138.0" width="58.0" height="58.0" rx="0" fill="#9ca3af" stroke="#6b7280" stroke-width="1.5"/>
 <rect x="656.0" y="80.0" width="58.0" height="58.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685.0" y="114.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold">palette</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685.0" y="114.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">palette</text>
 <rect x="714.0" y="254.0" width="58.0" height="58.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="743.0" y="289.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">–</text>
 <rect x="714.0" y="196.0" width="58.0" height="58.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>

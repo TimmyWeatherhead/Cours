@@ -210,7 +210,7 @@ Une chaîne fermée qui passe **une seule fois par chaque sommet** s'appelle un 
 
 Pour $n$ sommets, un cycle fixé au départ laisse ranger les $n - 1$ autres sommets :
 
-$$N_{	ext{ordres}} = (n-1)!$$
+$$N_{\text{ordres}} = (n-1)!$$
 
 Avec 10 machines, cela fait déjà $9! = 362\,880$ ordres à essayer. C'est pourquoi les logiciels de tournées utilisent des méthodes approchées.
 

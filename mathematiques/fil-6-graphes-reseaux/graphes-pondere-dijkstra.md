@@ -3,7 +3,7 @@ titre: Graphes pondérés et plus court chemin : l'algorithme de Dijkstra
 niveau: intermediaire
 classe: Terminale
 tags: [terminale, graphes, graphe pondéré, plus court chemin, Dijkstra, algorithme]
-ordre: 3
+ordre: 4
 resume: Quand chaque liaison a une longueur, un temps ou un coût, l'algorithme de Dijkstra trouve le trajet le moins cher en remplissant un tableau, tour après tour. Le plus court chemin n'est pas toujours le plus direct.
 ---
 

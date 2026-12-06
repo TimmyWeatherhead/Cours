@@ -3,7 +3,7 @@ titre: Graphes orientés et ordonnancement : PERT et chemin critique
 niveau: avance
 classe: BAC+2
 tags: [but-gmp, graphe orienté, ordonnancement, PERT, chemin critique, marge, planification]
-ordre: 4
+ordre: 6
 resume: Quand certaines tâches doivent finir avant que d'autres commencent, le graphe des tâches donne la date de fin du projet, la marge de chaque tâche et le chemin critique, la chaîne de tâches où le moindre retard décale la livraison.
 ---
 
