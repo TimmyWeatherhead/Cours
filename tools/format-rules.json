@@ -346,6 +346,11 @@
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
+      "literal": {
+        "$comment": "Calcul littéral (demande de Timmy) : les puces « Méthode » et « Résultat » écrivent le calcul avec les symboles, dans une formule $…$ ou $$…$$ qui contient une relation (=, ≈, <…), pas en phrases.",
+        "labels": ["Méthode", "Résultat"],
+        "relations": ["=", "\\approx", "\\simeq", "<", ">", "\\leq", "\\geq", "\\leqslant", "\\geqslant", "\\le ", "\\ge ", "\\neq", "\\in", "\\Leftrightarrow", "\\iff", "\\to"]
+      },
       "header_quotes": [
         "> **Fil rouge",
         "> **Programme officiel**"
