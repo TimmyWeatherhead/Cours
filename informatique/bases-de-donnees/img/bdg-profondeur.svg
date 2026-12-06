@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Temps de réponse pour trouver les amis d'amis jusqu'à la profondeur 2 à 5 dans un réseau d'un million de personnes, échelle logarithmique : SGBD relationnel 0,016 s, 30,3 s, 1 543,5 s, non terminé ; Neo4j 0,010 s, 0,168 s, 1,359 s, 2,132 s (étude citée par Smals Research, 2017)</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Temps de réponse selon la profondeur (échelle logarithmique)</text>
+<line x1="135.0" y1="340.0" x2="140.0" y2="340.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="345.0" font-size="12" fill="#1f2937" text-anchor="end">0,01</text>
+<line x1="140.0" y1="340.0" x2="860.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="296.7" x2="140.0" y2="296.7" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="301.7" font-size="12" fill="#1f2937" text-anchor="end">0,1</text>
+<line x1="140.0" y1="296.7" x2="860.0" y2="296.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="253.3" x2="140.0" y2="253.3" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="258.3" font-size="12" fill="#1f2937" text-anchor="end">1</text>
+<line x1="140.0" y1="253.3" x2="860.0" y2="253.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="210.0" x2="140.0" y2="210.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="215.0" font-size="12" fill="#1f2937" text-anchor="end">10</text>
+<line x1="140.0" y1="210.0" x2="860.0" y2="210.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="166.7" x2="140.0" y2="166.7" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="171.7" font-size="12" fill="#1f2937" text-anchor="end">100</text>
+<line x1="140.0" y1="166.7" x2="860.0" y2="166.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="123.3" x2="140.0" y2="123.3" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="128.3" font-size="12" fill="#1f2937" text-anchor="end">1 000</text>
+<line x1="140.0" y1="123.3" x2="860.0" y2="123.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="135.0" y1="80.0" x2="140.0" y2="80.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="85.0" font-size="12" fill="#1f2937" text-anchor="end">10 000</text>
+<line x1="140.0" y1="80.0" x2="860.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="140.0" y1="340.0" x2="870.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="140.0" y1="340.0" x2="140.0" y2="60.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="52.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">secondes</text>
+<rect x="220.0" y="331.2" width="50.0" height="8.8" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="323.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,016</text>
+<rect x="276.0" y="340.0" width="50.0" height="0.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.0" y="332.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">0,010</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="273.0" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">profondeur 2</text>
+<rect x="385.0" y="189.2" width="50.0" height="150.8" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="181.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">30,3</text>
+<rect x="441.0" y="286.9" width="50.0" height="53.1" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="466.0" y="278.9" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">0,168</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.0" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">profondeur 3</text>
+<rect x="550.0" y="115.2" width="50.0" height="224.8" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="107.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">1 543,5</text>
+<rect x="606.0" y="247.6" width="50.0" height="92.4" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.0" y="239.6" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1,359</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="603.0" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">profondeur 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="260.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">non</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="276.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">terminé</text>
+<rect x="771.0" y="239.1" width="50.0" height="100.9" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796.0" y="231.1" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">2,132</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="768.0" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">profondeur 5</text>
+<rect x="640.0" y="62.0" width="16.0" height="16.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.0" y="76.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">SGBD relationnel</text>
+<rect x="640.0" y="86.0" width="16.0" height="16.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.0" y="100.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">base graphe (Neo4j)</text>
+</svg>
