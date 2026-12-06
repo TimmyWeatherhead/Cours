@@ -195,6 +195,7 @@ $$m = 7{,}85 \\times 9 = 70{,}65$$
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral](https://youtu.be/pFKzXZrMVxs)
 - [YouTube — intégrales](https://www.youtube.com/results?search_query=integrale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
 """
@@ -720,6 +721,18 @@ class TestCourseEnd(BaseTest):
         """Vidéo dans le corps du cours."""
         chapter = self.replace_in_model('On découpe l\'aire', '[Vidéo](https://www.youtube.com/watch?v=abc) On découpe l\'aire')
         self.assertOnly(self.check(chapter), 'maths-video')
+
+    def test_course_without_chosen_video(self):
+        """Ressources sans vidéo choisie (seulement des recherches YouTube) : avertissement."""
+        chapter = self.replace_in_model('- [Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral](https://youtu.be/pFKzXZrMVxs)\n', '')
+        report = self.check(chapter)
+        self.assertOnly(report, 'maths-video-choisie')
+        self.assertReports(report, 'maths-video-choisie', cf.WARNING)
+
+    def test_chosen_video_must_name_its_author(self):
+        """Vidéo choisie sans « Vidéo — Auteur » : non reconnue."""
+        chapter = self.replace_in_model('[Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral]', '[calcul intégral]')
+        self.assertOnly(self.check(chapter), 'maths-video-choisie')
 
     def test_embedded_video(self):
         """Vidéo intégrée."""

@@ -456,6 +456,8 @@ print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Reconnaître une situation de proportionnalité](https://youtu.be/dz5hBWSaWPc)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Appliquer une situation de proportionnalité](https://youtu.be/FhqOfIHSs-8)
 - [YouTube — proportionnalité, 3ème, cours et exemples](https://www.youtube.com/results?search_query=proportionnalit%C3%A9+3%C3%A8me+cours)
 - [YouTube — fonctions affines, 3ème](https://www.youtube.com/results?search_query=fonction+affine+3%C3%A8me+cours)
 - [YouTube — pourcentages et coefficients multiplicateurs](https://www.youtube.com/results?search_query=coefficient+multiplicateur+pourcentages+%C3%A9volutions+successives)
