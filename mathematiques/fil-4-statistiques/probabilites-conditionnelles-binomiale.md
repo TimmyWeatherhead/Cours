@@ -247,6 +247,8 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
 
 **On cherche.** $P(R)$ puis $P_R(T_2)$.
 
+**Raisonnement.** Démonstration directe : la formule des probabilités totales, puis la définition de la probabilité conditionnelle.
+
 **Étape 1.** $T_1$ et $T_2$ forment une partition de la production. D'après la formule des probabilités totales :
 
 $$P(R) = P(T_1) \times P_{T_1}(R) + P(T_2) \times P_{T_2}(R)$$
@@ -307,6 +309,8 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 **Données.** Chaque pièce est défectueuse avec la probabilité 0,02, indépendamment des autres ; on prélève $n$ pièces.
 
 **On cherche.** $P(X \geq 1)$ en fonction de $n$, puis le plus petit $n$ tel que $P(X \geq 1) \geq 0{,}5$.
+
+**Raisonnement.** Démonstration directe : l'événement contraire donne $P(X \geq 1)$, puis la décroissance de $(0{,}98^n)$ justifie la recherche du seuil.
 
 **Étape 1.** Le chemin « aucune défectueuse » a pour probabilité $0{,}98^n$ (épreuves indépendantes). Par l'événement contraire :
 
@@ -392,6 +396,8 @@ for p in (0.04, 0.20):
 **Données.** Échantillon de 10 pièces indépendantes ; probabilité d'une défectueuse 0,04 (lot normal) ou 0,2 (lot dégradé).
 
 **On cherche.** Les probabilités de refus des deux règles, et la règle à choisir.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on étudie le lot normal, puis le lot dégradé.
 
 **Étape 1.** Lot normal : $P(X = 0) = 0{,}96^{10} \approx 0{,}665$. La règle 1 refuse dès que $X \geq 1$ :
 

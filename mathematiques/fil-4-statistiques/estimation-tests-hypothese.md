@@ -226,6 +226,8 @@ Sur 400 pièces contrôlées, 28 sont défectueuses.
 
 **On cherche.** La fréquence observée, son intervalle de confiance, puis la taille $n$ qui donne une demi-largeur de 0,0125.
 
+**Raisonnement.** Démonstration directe : la formule de l'intervalle de confiance, puis une inéquation en $n$.
+
 **Étape 1.** Fréquence observée :
 
 $$f = \frac{28}{400} = 0{,}07$$
@@ -294,6 +296,8 @@ print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}")
 
 **On cherche.** Si l'on rejette l'hypothèse $H_0 : \mu = 12{,}000$.
 
+**Raisonnement.** Démonstration directe : sous $H_0$, on calcule la statistique du test, puis on applique la règle de décision.
+
 **Étape 1.** Sous $H_0$, $\bar{X}$ suit $\mathcal{N}\left(12{,}000 \,; \frac{\sigma^2}{n}\right)$, d'écart type
 
 $$\frac{0{,}008}{\sqrt{16}} = 0{,}002 \text{ mm}$$
@@ -304,7 +308,7 @@ $$Z = \frac{12{,}005 - 12{,}000}{0{,}002} = 2{,}5$$
 
 **Étape 3.** Règle de décision au seuil 5 % (test bilatéral) : on rejette $H_0$ si $|Z| > 1{,}96$. Ici $2{,}5 > 1{,}96$. La probabilité critique vaut $2 \times (1 - \Phi(2{,}5)) \approx 0{,}0124$.
 
-**Conclusion.** On rejette $H_0$ au seuil de 5 % : le réglage a bougé, on le corrige de −0,005 mm.
+**Conclusion.** Comme $Z = 2{,}5 > 1{,}96$, on rejette $H_0$ au seuil de 5 % : le réglage a bougé, on le corrige de −0,005 mm.
 
 :::
 
@@ -376,6 +380,8 @@ for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 **On cherche.** Les intervalles de confiance des moyennes, le centrage et la dispersion de chaque machine.
 
+**Raisonnement.** Démonstration directe : les intervalles de confiance jugent le centrage, puis $6s$ comparé à la tolérance juge la dispersion.
+
 **Étape 1.** Avec $n = 50$ grand, l'intervalle de confiance à 95 % de la moyenne est $\bar{x} \pm 1{,}96 \frac{s}{\sqrt{n}}$ :
 
 $$IC_X = [17{,}9992 \,; 18{,}0048] \qquad IC_Y = [18{,}0103 \,; 18{,}0137]$$
@@ -384,7 +390,7 @@ $$IC_X = [17{,}9992 \,; 18{,}0048] \qquad IC_Y = [18{,}0103 \,; 18{,}0137]$$
 
 **Étape 3.** Dispersions comparées à l'intervalle de tolérance, de largeur 0,060 mm : $6s_X = 0{,}060$ mm et $6s_Y = 0{,}036$ mm.
 
-**Conclusion.** Y est plus précise mais décentrée de +0,012 mm, ce qui se corrige par un décalage d'origine ; X est centrée mais sa dispersion remplit toute la tolérance : on choisit Y.
+**Conclusion.** Y est plus précise ($6s_Y = 0{,}036$ mm contre $6s_X = 0{,}060$ mm) mais décentrée de +0,012 mm, ce qui se corrige par un décalage d'origine ; X est centrée mais sa dispersion remplit toute la tolérance : on choisit Y.
 
 :::
 
