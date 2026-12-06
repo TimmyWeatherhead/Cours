@@ -9,6 +9,8 @@ resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) (l'exercice des poulies) · [nombres complexes](nombres-complexes.md) · [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2) · **Sert à** : [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4), conception des transmissions, maintenance vibratoire, CAO
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F321 (transmissions de puissance, engrenages), F314 (énergétique, vibrations) et F411 (courbes) ; au BUT GMP, ressources « Mécanique » et « Mathématiques appliquées et outils scientifiques »
+
 # Ce que la notion représente
 
 ## Un engrenage, c'est une poulie dentée
@@ -244,6 +246,55 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
    **la même valeur**, car les deux roues échangent le même nombre de dents par seconde. C'est un bon moyen de vérifier son calcul.
 
+::: demonstration
+
+**Données.** $N_e = 1450$ tr/min ; $C_e = 4$ N·m ; $Z_e = 17$ dents ; $Z_s = 68$ dents ; rendement $\eta = 0{,}95$ ; tambour de diamètre $d = 0{,}200$ m.
+
+**On cherche.** Le rapport de réduction $i$, la vitesse $N_s$, le couple $C_s$, la vitesse $v$ du tapis et les fréquences du spectre.
+
+**Étape 1, rapport et vitesse de sortie.** Les cercles primitifs roulent sans glisser, donc :
+
+$$i = \frac{Z_s}{Z_e} = \frac{68}{17} = 4$$
+
+$$N_s = \frac{N_e}{i} = \frac{1450}{4} = 362{,}5 \text{ tr/min}$$
+
+**Étape 2, couple de sortie.** La puissance de sortie vaut $\eta$ fois la puissance d'entrée : $C_s\,\omega_s = \eta\,C_e\,\omega_e$, et $\omega_e = i\,\omega_s$, donc :
+
+$$C_s = \eta \, i \, C_e$$
+
+$$C_s = 0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
+
+**Étape 3, vitesse du tapis.** C'est la vitesse périphérique du tambour, $v = r\,\omega_s$ :
+
+$$v = \frac{\pi \, d \, N_s}{60}$$
+
+$$v = \frac{\pi \times 0{,}200 \times 362{,}5}{60} \approx 3{,}80 \text{ m/s}$$
+
+**Étape 4, fréquences.** Une fréquence de rotation en hertz est le nombre de tours par seconde, et la fréquence d'engrènement le nombre de dents en prise par seconde :
+
+$$f_e = \frac{1450}{60} \approx 24{,}2 \text{ Hz} \qquad f_s = \frac{362{,}5}{60} \approx 6{,}04 \text{ Hz}$$
+
+$$f_{\text{eng}} = f_e \times Z_e \approx 24{,}17 \times 17 \approx 410{,}8 \text{ Hz}$$
+
+**Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m, $v \approx 3{,}80$ m/s ; le spectre doit montrer des raies à 6,04 Hz, 24,2 Hz et 410,8 Hz.
+
+:::
+
+```python run
+from math import pi
+
+N_e, C_e, Z_e, Z_s, eta, d = 1450, 4, 17, 68, 0.95, 0.200
+i = Z_s / Z_e
+N_s = N_e / i
+C_s = eta * i * C_e
+P_e = C_e * 2 * pi * N_e / 60
+P_s = C_s * 2 * pi * N_s / 60
+v = pi * d * N_s / 60
+print(f"i = {i:.0f} ; Ns = {N_s} tr/min ; Cs = {C_s:.1f} N·m")
+print(f"Pe = {P_e:.0f} W ; Ps = {P_s:.0f} W ; tapis : {v:.2f} m/s")
+print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 60 * Z_e:.1f} Hz")
+```
+
 ![Le spectre attendu du réducteur : trois raies, à 6,04 Hz (arbre de sortie), 24,2 Hz (arbre moteur) et 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
 
 **Sur le graphe.** Le spectre range les vibrations par fréquence. On y place les trois raies calculées : l'arbre de sortie à 6,04 Hz, l'arbre moteur à 24,2 Hz et l'engrènement à 410,8 Hz, loin à droite. Les hauteurs des raies dépendent de l'état de la machine et ne se calculent pas ici ; seules leurs **positions** sont prévues par le calcul. Un technicien de maintenance compare ce spectre prévu au spectre mesuré : une raie qui grandit au fil des mois signale la pièce qui s'use.
@@ -278,15 +329,55 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
 3. **Directions de départ et d'arrivée.** La courbe part de $P_0$ en direction de $P_1$, donc **horizontalement** (vers la droite), et arrive en $P_3$ en venant de $P_2$, donc horizontalement aussi. Les points $P_1$ et $P_2$ fixent les tangentes aux extrémités : c'est ainsi qu'on raccorde deux morceaux de profil sans cassure en CAO.
 
+::: demonstration
+
+**Données.** $P_0(0\,;\,0)$, $P_1(20\,;\,0)$, $P_2(20\,;\,30)$, $P_3(50\,;\,30)$ en mm.
+
+**On cherche.** Les points $B(0{,}5)$ et $B(0{,}25)$, puis les tangentes aux extrémités.
+
+**Étape 1, la définition.** La courbe de Bézier cubique est définie, pour $t \in [0\,;\,1]$, par :
+
+$$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t \, P_1 + 3(1-t) t^2 \, P_2 + t^3 P_3$$
+
+**Étape 2, $t = 0{,}5$.** Les poids valent $\frac{1}{8}$, $\frac{3}{8}$, $\frac{3}{8}$ et $\frac{1}{8}$ :
+
+$$x = \frac{0 + 3 \times 20 + 3 \times 20 + 50}{8} = \frac{170}{8} = 21{,}25$$
+
+$$y = \frac{0 + 0 + 3 \times 30 + 30}{8} = \frac{120}{8} = 15$$
+
+**Étape 3, $t = 0{,}25$.** Les poids valent $\frac{27}{64}$, $\frac{27}{64}$, $\frac{9}{64}$ et $\frac{1}{64}$ :
+
+$$x = \frac{27 \times 20 + 9 \times 20 + 50}{64} = \frac{770}{64} \approx 12{,}03$$
+
+$$y = \frac{9 \times 30 + 30}{64} = \frac{300}{64} \approx 4{,}69$$
+
+**Étape 4, les tangentes.** En dérivant, $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$. Or $\overrightarrow{P_0P_1}(20\,;\,0)$ et $\overrightarrow{P_2P_3}(30\,;\,0)$ sont horizontaux.
+
+**Conclusion.** $B(0{,}5) = (21{,}25\,;\,15)$, $B(0{,}25) \approx (12{,}03\,;\,4{,}69)$, et la courbe part et arrive horizontalement.
+
+:::
+
+```python run
+P = [(0, 0), (20, 0), (20, 30), (50, 30)]
+
+def bezier(t):
+    w = [(1 - t) ** 3, 3 * (1 - t) ** 2 * t, 3 * (1 - t) * t**2, t**3]
+    return tuple(sum(wk * pk[c] for wk, pk in zip(w, P)) for c in (0, 1))
+
+for t in (0.5, 0.25):
+    x, y = bezier(t)
+    print(f"B({t}) = ({x:.2f} ; {y:.2f})")
+```
+
 ![La courbe de Bézier exacte de points de contrôle P0(0;0), P1(20;0), P2(20;30), P3(50;30), avec son polygone de contrôle ; les points t = 0,25 (12,03 ; 4,69) et t = 0,5 (21,25 ; 15)](img/transmissions-graphe-ex2.svg)
 
 **Sur le graphe.** La courbe est tracée à partir de la formule $B(t)$, pour $t$ de 0 à 1. Elle reste à l'intérieur du polygone de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux. Les deux points calculés sont dessus : $(12{,}03 ; 4{,}69)$ et $(21{,}25 ; 15)$. Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme prévu.
 
 ## Exercice 3 — Un pic de vibration sur une broche (exercice pivot : maintenance)
 
-**Énoncé.** Sur un centre d'usinage, la broche tourne à 6000 tr/min. Elle est entraînée par un accouplement direct : un pignon de 30 dents, sur l'arbre de la broche, mène une roue de 90 dents. Un accéléromètre posé sur le palier de broche montre un pic net à 500 Hz pendant l'usinage. La fraise montée a 5 dents.
+**Énoncé.** Sur un centre d'usinage, la broche tourne à 6000 tr/min. Elle est entraînée par un engrenage multiplicateur : une roue de 90 dents, sur l'arbre moteur, mène un pignon de 30 dents calé sur la broche. Un accéléromètre posé sur le palier de broche montre un pic net à 500 Hz pendant l'usinage. La fraise montée a 5 dents.
 
-![1. La broche, son pignon de 30 dents qui mène une roue de 90 dents, la fraise à 5 dents et l'accéléromètre sur le palier. 2. Les fréquences à comparer au pic de 500 Hz : rotation 100 Hz, passage des dents de la fraise 500 Hz, engrènement 3000 Hz](img/transmissions-broche.svg)
+![1. La broche, son pignon de 30 dents mené par une roue de 90 dents, la fraise à 5 dents et l'accéléromètre sur le palier. 2. Les fréquences à comparer au pic de 500 Hz : rotation 100 Hz, passage des dents de la fraise 500 Hz, engrènement 3000 Hz](img/transmissions-broche.svg)
 
 1. Calculer la fréquence de rotation de la broche.
 2. Calculer la fréquence d'engrènement.
@@ -302,7 +393,7 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
    $$f_{\text{eng}} = 100 \times 30 = 3000 \text{ Hz}$$
 
-   Côté roue : elle tourne à
+   Côté roue, sur l'arbre moteur : elle tourne trois fois moins vite que le pignon, à
 
    $$\frac{100}{3} \approx 33{,}3\text{ Hz}$$
 
@@ -319,6 +410,44 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
    Pour voir l'effet sur le signal, on prend un modèle simple, en unités arbitraires : une vibration de rotation d'amplitude 1 et une vibration de passage des dents d'amplitude 0,4,
 
    $$x(t) = \sin(2\pi \times 100\,t) + 0{,}4\sin(2\pi \times 500\,t)$$
+
+::: demonstration
+
+**Données.** Broche à $N = 6000$ tr/min ; pignon de broche $Z_p = 30$ dents, mené par une roue de $Z_r = 90$ dents ; fraise à $z = 5$ dents ; pic mesuré à 500 Hz.
+
+**On cherche.** Les fréquences de rotation, d'engrènement et de passage des dents, puis l'origine du pic.
+
+**Étape 1, rotation de la broche.**
+
+$$f_{\text{rot}} = \frac{N}{60} = \frac{6000}{60} = 100 \text{ Hz}$$
+
+**Étape 2, engrènement.** Le pignon fait passer $Z_p$ dents par tour :
+
+$$f_{\text{eng}} = Z_p \, f_{\text{rot}} = 30 \times 100 = 3000 \text{ Hz}$$
+
+Contrôle côté roue, qui tourne à $\frac{Z_p}{Z_r} f_{\text{rot}} = \frac{100}{3}$ Hz :
+
+$$f_{\text{eng}} = 90 \times \frac{100}{3} = 3000 \text{ Hz}$$
+
+**Étape 3, passage des dents de la fraise.** Chaque dent attaque la matière une fois par tour :
+
+$$f_{\text{dents}} = z \, f_{\text{rot}} = 5 \times 100 = 500 \text{ Hz}$$
+
+**Étape 4, comparaison.** Le pic mesuré vaut $500 \text{ Hz} = 5 \times f_{\text{rot}} = f_{\text{dents}}$, et $500 \neq 3000$.
+
+**Conclusion.** Le pic à 500 Hz est la fréquence de passage des dents de la fraise : il est normal pendant la coupe, et c'est son amplitude qu'il faut suivre dans le temps.
+
+:::
+
+```python run
+N, Z_p, Z_r, z = 6000, 30, 90, 5
+f_rot = N / 60
+f_eng = Z_p * f_rot
+f_roue = f_rot * Z_p / Z_r
+f_dents = z * f_rot
+print(f"rotation {f_rot:.0f} Hz ; engrènement {f_eng:.0f} Hz (côté roue : {Z_r * f_roue:.0f} Hz)")
+print(f"passage des dents : {f_dents:.0f} Hz ; le pic de 500 Hz vaut {500 / f_rot:.0f} × la rotation")
+```
 
 ![1. Le signal x(t) = sin(2π·100 t) + 0,4 sin(2π·500 t) sur 20 ms, soit deux tours de broche : une grande ondulation par tour, avec 5 petites bosses par tour. 2. Le spectre : une raie à 100 Hz (hauteur 1), une raie à 500 Hz (hauteur 0,4), et la position de l'engrènement à 3000 Hz, sans raie](img/transmissions-graphe-ex3.svg)
 
