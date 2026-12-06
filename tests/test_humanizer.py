@@ -132,6 +132,12 @@ class TestRhythm(unittest.TestCase):
         body = f'# {words}\n\n| {words} |\n|---|\n\n$$\n{words}\n$$\n'
         self.assertEqual(self.review(body), [])
 
+    def test_chapter_lines_are_not_sentences(self):
+        """Humaniseur : les lignes de repère du chapitre (« > **Fil rouge** · … », « > **Programme officiel** · … ») ne sont pas mesurées comme des phrases."""
+        words = ' · '.join(['mot de programme'] * 12)
+        body = f'> **Fil rouge 3 (trigonométrie)** · {words}\n\n> **Programme officiel** · {words}\n'
+        self.assertEqual(self.review(body), [])
+
     def test_uniform_rhythm_is_a_warning(self):
         """Humaniseur : un paragraphe dont toutes les phrases ont la même longueur donne un avertissement « rythme »."""
         same = 'Le module vaut cinq unités ici. ' * 4

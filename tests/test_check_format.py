@@ -1392,19 +1392,19 @@ class TestHumanizer(BaseTest):
 
     def test_tic_in_a_humanized_folder(self):
         """Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia »."""
-        chapter = WRITTEN_CHAPTER.replace('**Sert à**', 'Il est important de noter que ce chapitre compte.\n\n**Sert à**', 1)
+        chapter = WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', 'Il est important de noter que l\'on découpe l\'aire en rectangles fins.', 1)
         self.assertOnly(self.journal_check(chapter=chapter), 'tic-ia')
 
     def test_tic_outside_the_humanized_folders(self):
         """Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics."""
-        chapter = WRITTEN_CHAPTER.replace('**Sert à**', 'Il est important de noter que ce chapitre compte.\n\n**Sert à**', 1)
+        chapter = WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', 'Il est important de noter que l\'on découpe l\'aire en rectangles fins.', 1)
         with mock.patch.object(cf, 'HUMANIZER_FOLDERS', []):
             self.assertOnly(self.journal_check(chapter=chapter))
 
     def test_long_sentence_in_a_humanized_folder(self):
         """Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue »."""
         sentence = 'On ' + ' '.join(['calcule'] * 31) + '.\n\n'
-        self.assertOnly(self.journal_check(chapter=WRITTEN_CHAPTER.replace('**Sert à**', sentence + '**Sert à**', 1)), 'phrase-longue')
+        self.assertOnly(self.journal_check(chapter=WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', sentence + 'On découpe l\'aire en rectangles fins.', 1)), 'phrase-longue')
 
     def test_missing_humanizer_passes(self):
         """Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents »."""
@@ -1418,7 +1418,7 @@ class TestHumanizer(BaseTest):
         def swap(root, journal):
             name = f'{WRITTEN_FOLDER}/integrales.md'
             entries = journal['courses'][name]
-            journal['courses'][name] = [e for e in entries if e['agent'] == 'humaniseur'] + [e for e in entries if e['agent'] != 'humaniseur']
+            journal['courses'][name] = entries[:1] + [e for e in entries if e['agent'] == 'humaniseur'] + [e for e in entries[1:] if e['agent'] != 'humaniseur']
         self.assertOnly(self.journal_check(swap), 'agents')
 
     def test_humanizer_changed_the_meaning(self):
@@ -1440,7 +1440,7 @@ class TestHumanizer(BaseTest):
         """Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse."""
         def humanize(root, journal):
             path = root / WRITTEN_FOLDER / 'integrales.md'
-            path.write_text(path.read_text(encoding='utf-8').replace('**Sert à**', 'Un mot de plus.\n\n**Sert à**', 1), encoding='utf-8')
+            path.write_text(path.read_text(encoding='utf-8').replace('On découpe l\'aire', 'Un mot de plus. On découpe l\'aire', 1), encoding='utf-8')
             for entry in self.entries(journal, 'humaniseur'):
                 entry['fingerprint'] = cf.fingerprint(path)
             path.write_text(path.read_text(encoding='utf-8').replace('Un mot de plus.', 'Un mot.', 1), encoding='utf-8')
@@ -1462,7 +1462,7 @@ class TestHumanizer(BaseTest):
         for command in (['init', '-q'], ['add', '-A'], ['-c', 'user.name=T', '-c', 'user.email=t@t', 'commit', '-qm', 'docs: cours']):
             subprocess.run(['git', *command], cwd=repo.root, check=True)
         before = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
-        path.write_text(path.read_text(encoding='utf-8').replace('**Sert à**', 'Un mot.\n\n**Sert à**', 1), encoding='utf-8')
+        path.write_text(path.read_text(encoding='utf-8').replace('On découpe l\'aire', 'Un mot. On découpe l\'aire', 1), encoding='utf-8')
         entry = agent_pass.record(repo.root, 'humaniseur', name, 'Tics retirés.', date='2026-12-07')
         journal = json.loads((repo.root / cf.JOURNAL_FILE).read_text(encoding='utf-8'))
         self.assertEqual(entry['invariants'], before)
