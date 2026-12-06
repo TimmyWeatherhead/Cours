@@ -28,6 +28,13 @@ Le **GUM** (*Guide pour l'expression de l'incertitude de mesure*, document JCGM 
 
 ![Mesurer le diamètre d'un arbre au palmer : quatre sources d'incertitude ; la résolution de l'affichage (1 µm), l'étalonnage du palmer (± 1 µm), la température de la pièce (± 1 °C), la répétabilité (5 mesures qui diffèrent un peu)](img/gum-sources.svg)
 
+::: facile
+On mesure un arbre avec un palmer.
+Le nombre affiché est un peu différent du vrai diamètre.
+Plusieurs causes créent cette différence.
+Un guide officiel donne une méthode pour calculer ce flou.
+:::
+
 ## Erreur et incertitude
 
 L'**erreur** est l'écart entre la valeur mesurée et la vraie valeur : on ne la connaît jamais, sinon on la corrigerait. L'**incertitude** est la largeur de l'intervalle où la vraie valeur se trouve très probablement : elle, on peut l'estimer. Un résultat de mesure complet s'écrit donc :
@@ -43,6 +50,13 @@ flowchart TB
     C --> E["Élargissement :<br/>U = k × u_c, k = 2"]
     E --> R["Résultat :<br/>valeur ± U"]
 ```
+
+::: facile
+L'**erreur** est l'écart avec la vraie valeur.
+On ignore toujours la vraie valeur.
+L'**incertitude** donne un intervalle autour de la mesure.
+La vraie valeur est dans cet intervalle 95 fois sur 100.
+:::
 
 ## Le vocabulaire
 

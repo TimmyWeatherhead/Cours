@@ -17,6 +17,13 @@ resume: Vue de très près, une surface usinée est un relief de sillons et de c
 
 Une portée d'arbre rectifiée paraît lisse. Au microscope, c'est un paysage de sillons laissés par l'outil, de petits creux et de pics, hauts de quelques micromètres. L'**état de surface** décrit ce relief. Deux arbres au même diamètre peuvent avoir des états de surface dix fois différents : l'un tournera des années dans son roulement, l'autre grippera.
 
+::: facile
+Une pièce semble lisse.
+Au microscope, on voit des creux et des pics.
+Ces creux et ces pics sont très petits.
+L'**état de surface** décrit ce relief.
+:::
+
 ## Du relief au profil, puis à deux nombres
 
 Le **rugosimètre** promène un palpeur à pointe fine le long d'une ligne de la surface. Il enregistre la hauteur $y$ du relief en fonction de la position $x$ : c'est le **profil**.
@@ -31,6 +38,12 @@ flowchart TB
     A --> F["Fonction : frottement,<br/>étanchéité, fatigue"]
     Z --> F
 ```
+
+::: facile
+Un **rugosimètre** passe une pointe fine sur la pièce.
+Il dessine la hauteur du relief : c'est le **profil**.
+On résume ce profil avec 2 nombres.
+:::
 
 ## Le vocabulaire
 
