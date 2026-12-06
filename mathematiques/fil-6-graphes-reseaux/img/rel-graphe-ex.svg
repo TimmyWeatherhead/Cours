@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ligne de 5 postes : A-B, A-C, B-C, B-D, C-D, D-E ; degrés A 2, B 3, C 3, D 3, E 1 ; D est le seul passage vers E</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les échanges de pièces de la ligne</text>
+<circle cx="130" cy="190" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="236" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="300" cy="100" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="105.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="60" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="300" cy="280" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="285.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="326" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="500" cy="190" r="26" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="236" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="720" cy="190" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="236" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 1</text>
+<line x1="153.0" y1="177.8" x2="277.0" y2="112.2" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="153.0" y1="202.2" x2="277.0" y2="267.8" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="300.0" y1="126.0" x2="300.0" y2="254.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="323.7" y1="110.7" x2="476.3" y2="179.3" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="323.7" y1="269.3" x2="476.3" y2="200.7" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="526.0" y1="190.0" x2="694.0" y2="190.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="178.68" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">seul passage vers E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="330" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">si D tombe en panne, E est coupé du reste</text>
+</svg>

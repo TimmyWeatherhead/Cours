@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Plan de l'atelier : quatre postes et un magasin, reliés par des passages, poste 5 sans passage. 2. Le même graphe redessiné autrement : mêmes sommets, mêmes arêtes</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le plan de l'atelier</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le même graphe, redessiné</text>
+<rect x="30" y="56" width="400" height="340" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="100.0" y1="120.0" x2="330.0" y2="120.0" stroke="#9ca3af" stroke-width="14"/>
+<line x1="100.0" y1="120.0" x2="215.0" y2="230.0" stroke="#9ca3af" stroke-width="14"/>
+<line x1="330.0" y1="120.0" x2="215.0" y2="230.0" stroke="#9ca3af" stroke-width="14"/>
+<line x1="215.0" y1="230.0" x2="215.0" y2="345.0" stroke="#9ca3af" stroke-width="14"/>
+<rect x="52" y="100" width="96" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="125" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Poste 1</text>
+<rect x="282" y="100" width="96" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="125" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Poste 2</text>
+<rect x="167" y="210" width="96" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215" y="235" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Poste 3</text>
+<rect x="167" y="325" width="96" height="40" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215" y="350" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Magasin</text>
+<rect x="312" y="310" width="96" height="40" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="335" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Poste 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="388" font-size="12" fill="#374151" text-anchor="middle">gris = passage pour les pièces</text>
+<circle cx="560" cy="120" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="125.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<circle cx="560" cy="300" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<circle cx="690" cy="210" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="215.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<circle cx="820" cy="120" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="125.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="820" cy="300" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P5</text>
+<line x1="579.7" y1="286.3" x2="670.3" y2="223.7" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="560.0" y1="276.0" x2="560.0" y2="144.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="670.3" y1="196.3" x2="579.7" y2="133.7" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="584.0" y1="120.0" x2="796.0" y2="120.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="360" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">P5 : sommet isolé (degré 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="385" font-size="13" fill="#374151" text-anchor="middle">les positions ont changé, pas les liaisons</text>
+</svg>
