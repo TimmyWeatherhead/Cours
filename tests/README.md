@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 964 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 969 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -254,7 +254,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof. | — |
 | Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
 
-### Explications de résultat : formelles et aérées (11)
+### Explications de résultat : formelles et aérées (12)
 
 | Test | Code vérifié |
 |---|---|
@@ -269,6 +269,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Explications : puce de plus de mots que la limite de format-rules.json. | `explication` |
 | Explications : paragraphe de prose plus long que la limite de format-rules.json. | `paragraphe-long` |
 | Explications : une formule $…$ compte pour un seul mot. | — |
+| Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes. | — |
 
 ### Calcul littéral : avec les symboles, pas en phrases (4)
 
@@ -278,6 +279,15 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Calcul littéral : une « Méthode » racontée sans formule. | `calcul-litteral` |
 | Calcul littéral : un symbole seul ($Q_1$ est la 3e valeur) n'est pas un calcul. | `calcul-litteral` |
 | Calcul littéral : une formule centrée $$…$$ placée sous la puce compte. | — |
+
+### Étapes justifiées : une transformation par ligne, annoncée par une phrase (4)
+
+| Test | Code vérifié |
+|---|---|
+| Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien. | — |
+| Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul. | `etape-justifiee` |
+| Étapes justifiées : deux formules empilées sans phrase entre elles. | `etape-justifiee` |
+| Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre. | — |
 
 ### Le rapport affiché et le fichier JSON (1)
 

@@ -1389,3 +1389,32 @@ class TestLiteralCalculation(BaseTest):
         """Calcul littéral : une formule centrée $$…$$ placée sous la puce compte."""
         display = "- **Résultat.** L'aire vaut :\n\n  $$\\mathcal{A} = \\frac{8}{3} \\approx 2{,}67$$\n\n"
         self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n', display)))
+
+
+class TestJustifiedSteps(BaseTest):
+    """Étapes justifiées : dans une démonstration, une transformation par ligne, chacune annoncée par une courte phrase."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestExplanations.check
+    replace = TestExplanations.replace
+    STEP = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = 9$$"
+
+    def test_justified_steps_pass(self):
+        """Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien."""
+        steps = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = \\int_0^3 x^2 \\,\\mathrm{d}x$$\n\nUne primitive de $x^2$ est $x^3/3$, donc :\n\n$$I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, steps)))
+
+    def test_implication_skips_steps(self):
+        """Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul."""
+        jump = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$3I = 27 \\Longrightarrow I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, jump)), 'etape-justifiee')
+
+    def test_stacked_formulas_without_sentence(self):
+        """Étapes justifiées : deux formules empilées sans phrase entre elles."""
+        stacked = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = \\frac{27}{3}$$\n\n$$I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, stacked)), 'etape-justifiee')
+
+    def test_outside_demonstration_is_free(self):
+        """Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre."""
+        stacked = "$$m = 7{,}85 \\times 9 = 70{,}65$$\n\n$$m \\approx 70{,}7$$"
+        self.assertOnly(self.check(self.replace("$$m = 7{,}85 \\times 9 = 70{,}65$$", stacked)))
