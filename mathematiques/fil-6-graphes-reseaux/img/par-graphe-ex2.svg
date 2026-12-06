@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2 : 1. Câble 4-7 coupé (croix rouge) : depuis la machine 1 on atteint encore les 8 machines par 4, 5, 6 : réseau connexe. 2. Câble 5-6 coupé aussi : deux morceaux, machines 1 à 5 en bleu, machines 6, 7, 8 en orange, injoignables depuis 1</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Câble 4–7 coupé : encore connexe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Câble 5–6 coupé aussi : 2 morceaux</text>
+<circle cx="30.0" cy="130.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="30.0" cy="270.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="140.0" cy="200.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="240.0" cy="200.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="330.0" cy="130.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="420.0" cy="200.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="330.0" cy="280.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="420.0" cy="340.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="345.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<line x1="30.0" y1="152.0" x2="30.0" y2="248.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="48.6" y1="141.8" x2="121.4" y2="188.2" stroke="#1f2937" stroke-width="2"/>
+<line x1="48.6" y1="258.2" x2="121.4" y2="211.8" stroke="#1f2937" stroke-width="2"/>
+<line x1="162.0" y1="200.0" x2="218.0" y2="200.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="257.4" y1="186.5" x2="312.6" y2="143.5" stroke="#1f2937" stroke-width="2"/>
+<line x1="347.4" y1="143.5" x2="402.6" y2="186.5" stroke="#1f2937" stroke-width="2"/>
+<line x1="403.6" y1="214.6" x2="346.4" y2="265.4" stroke="#1f2937" stroke-width="2"/>
+<line x1="420.0" y1="222.0" x2="420.0" y2="318.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="348.3" y1="292.2" x2="401.7" y2="327.8" stroke="#1f2937" stroke-width="2"/>
+<line x1="256.4" y1="214.6" x2="313.6" y2="265.4" stroke="#6b7280" stroke-width="2" stroke-dasharray="3 5"/>
+<line x1="276.0" y1="231.0" x2="294.0" y2="249.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="276.0" y1="249.0" x2="294.0" y2="231.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="490.0" cy="130.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="490.0" cy="270.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="600.0" cy="200.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="700.0" cy="200.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="790.0" cy="130.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="880.0" cy="200.0" r="22" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="790.0" cy="280.0" r="22" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="880.0" cy="340.0" r="22" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880.0" y="345.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<line x1="490.0" y1="152.0" x2="490.0" y2="248.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="508.6" y1="141.8" x2="581.4" y2="188.2" stroke="#1f2937" stroke-width="2"/>
+<line x1="508.6" y1="258.2" x2="581.4" y2="211.8" stroke="#1f2937" stroke-width="2"/>
+<line x1="622.0" y1="200.0" x2="678.0" y2="200.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="717.4" y1="186.5" x2="772.6" y2="143.5" stroke="#1f2937" stroke-width="2"/>
+<line x1="807.4" y1="143.5" x2="862.6" y2="186.5" stroke="#6b7280" stroke-width="2" stroke-dasharray="3 5"/>
+<line x1="826.0" y1="156.0" x2="844.0" y2="174.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="826.0" y1="174.0" x2="844.0" y2="156.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="863.6" y1="214.6" x2="806.4" y2="265.4" stroke="#ea580c" stroke-width="2"/>
+<line x1="880.0" y1="222.0" x2="880.0" y2="318.0" stroke="#ea580c" stroke-width="2"/>
+<line x1="808.3" y1="292.2" x2="861.7" y2="327.8" stroke="#ea580c" stroke-width="2"/>
+<line x1="716.4" y1="214.6" x2="773.6" y2="265.4" stroke="#6b7280" stroke-width="2" stroke-dasharray="3 5"/>
+<line x1="736.0" y1="231.0" x2="754.0" y2="249.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="736.0" y1="249.0" x2="754.0" y2="231.0" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="385.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">atteintes depuis 1 : 8 machines sur 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="385.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">atteintes depuis 1 : 5 sur 8 ; 6, 7, 8 isolées</text>
+</svg>
