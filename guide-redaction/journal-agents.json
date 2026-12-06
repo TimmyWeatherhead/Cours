@@ -1419,6 +1419,33 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "1e66eaf23d04",
         "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "beb6f4cade43",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "beb6f4cade43",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "beb6f4cade43",
+        "invariants": "7c3663fa67e9"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -1558,6 +1585,33 @@
         "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "78395bac5a8a",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "78395bac5a8a",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "78395bac5a8a",
         "invariants": "170894f809b7"
       }
     ],
@@ -1699,6 +1753,33 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "961f4d0c5a98",
         "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "fd5e6c9b9c33",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "fd5e6c9b9c33",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "fd5e6c9b9c33",
+        "invariants": "1e50f0eeb1c3"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -1839,6 +1920,33 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "e978db9433e1",
         "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "c62b772a9868",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "c62b772a9868",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "c62b772a9868",
+        "invariants": "0a93c43b1f43"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -1954,6 +2062,33 @@
         "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "cc84c16a3e85",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "cc84c16a3e85",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "cc84c16a3e85",
         "invariants": "f38220a29ab8"
       }
     ],
@@ -2071,6 +2206,33 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "066ea4048789",
         "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "9f4e753866da",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "9f4e753866da",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "9f4e753866da",
+        "invariants": "78157fb951f2"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -2186,6 +2348,33 @@
         "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "7ad80a8c5644",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigle MSP écrit en toutes lettres.",
+        "fingerprint": "7ad80a8c5644",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "7ad80a8c5644",
         "invariants": "7c9b9e5c6ab2"
       }
     ],
