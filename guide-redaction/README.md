@@ -117,7 +117,7 @@ La liste exacte est dans `writing.vocabulary` de `tools/format-rules.json`. Un t
 ### 3.8 Management de projet
 
 - **Programme** : BUT GMP, ressource R2.09 « Organisation et pilotage industriel » (puis R3.08…), parcours Management de process industriel (compétence Manager) ; PPN 2010 F233 « Conduite et Gestion de Projet », F334 « Qualité – Maintenance » ; Cnam GDN100, FAB121, MTR107.
-- **Référentiels du métier** cités par leur nom exact : ISO 21502:2020 (management de projet), ISO 9001:2015 (management de la qualité), PMBOK Guide 7e édition (PMI), PRINCE2 7e édition, Guide Scrum (2020).
+- **Référentiels du métier** cités par leur nom exact : ISO 21502:2020 (management de projet), ISO 9001:2015 (management de la qualité), PMBOK Guide 8e édition (PMI, 2025), PRINCE2 7e édition, Guide Scrum (2020).
 
 ### 3.9 Informatique
 

@@ -9,7 +9,7 @@ resume: Le registre des risques chiffre chaque menace identifiée (probabilité 
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), domaine « incertitude »** · **Vient de** : [Estimation](estimation.md), [EVM — valeur acquise](evm.md) · **Sert à** : [Portefeuille de projets](portefeuille.md), [PMBOK et domaines de pratique](../fil-1-predictif/pmbok.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; outils de probabilités des ressources de mathématiques (espérance) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « incertitude »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; outils de probabilités des ressources de mathématiques (espérance) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « risques »
 
 # Ce que la méthode représente
 
@@ -249,7 +249,7 @@ flowchart TB
     A["Estimation<br/>coûts de base,<br/>unités chiffrées"] --> C["Risques et incertitudes<br/>registre, EMV,<br/>réserves"]
     B["EVM — valeur acquise<br/>PV, EV, AC,<br/>EAC"] --> C
     C --> D["Portefeuille de projets<br/>consolider les réserves,<br/>arbitrer"]
-    C --> E["PMBOK<br/>domaine « incertitude »"]
+    C --> E["PMBOK<br/>domaine « risques »"]
 ```
 
 Le chapitre s'appuie sur les deux maillons précédents. L'[estimation](estimation.md) fournit les unités et les bases de chiffrage : un impact se chiffre en k€ avec les mêmes prix que le devis. Un impact en jours se convertit en k€ avec le coût du jour de retard, pénalités comprises.
@@ -304,8 +304,10 @@ POST = [("R1 franchise", 0.50, 8), ("R2 autorisation", 0.30, 60), ("R4 météo",
 DRAWS = 50000
 PLANNING_SHOCK = 25.0   # décompression du planning si R2 et R4 tombent ensemble (k€)
 
+
 def percentile(totals, p):
     return totals[int(p / 100 * (len(totals) - 1))]
+
 
 def simulate(risks, correlated=False):
     totals = []
@@ -320,6 +322,7 @@ def simulate(risks, correlated=False):
     totals.sort()
     return (sum(totals) / DRAWS, percentile(totals, 50),
             percentile(totals, 90), percentile(totals, 99))
+
 
 for label, risks, corr in [("Registre brut          ", BRUT, False),
                            ("Registre brut corrélé   ", BRUT, True),

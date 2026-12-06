@@ -41,7 +41,7 @@
   <!-- option C -->
   <rect x="430" y="230" width="450" height="70" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1.8"/>
   <text x="448" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Option C — NO-GO : arrêter le projet</text>
-  <text x="448" y="276" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">45 k€ de cadrage déjà engagés, perdus ; aucun bénéfice</text>
+  <text x="448" y="276" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">45 k€ de dédits (contrats d'études résiliés) ; aucun bénéfice</text>
 
   <text x="460" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">Le cadrage a révélé le risque : le seul prestataire WMS du marché est en surcharge.</text>
 </svg>
