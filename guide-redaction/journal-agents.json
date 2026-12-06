@@ -2679,6 +2679,52 @@
         "fingerprint": "099ed7f646e2",
         "invariants": "86d17fc7057d",
         "drawings": "b929a81db16c"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (BUT GMP, ressource R2.09, repère F233) ; paragraphes découpés, données de l'exemple en liste ; explications en puces étiquetées avec calcul littéral (t_tôt, t_tard, m) ; démonstrations pas à pas et Python dans les 3 exercices.",
+        "fingerprint": "08bf46929f1a",
+        "invariants": "d6a05095f650"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : dates au plus tôt/au plus tard, marges (7, 0, 4, 0, 0, 0), retards (13 j et 12 j), plans de compression (11 j 400 €, 10 j 1 200 €, 9 j 2 000 €) recalculés ; 3 blocs Python exécutés, identiques au texte.",
+        "fingerprint": "08bf46929f1a",
+        "invariants": "d6a05095f650"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : pièges raccourcis (une idée par phrase) ; formule T = max(A ; C ; B + D) + E + F annoncée avant usage dans l'exercice 3.",
+        "fingerprint": "08bf46929f1a",
+        "invariants": "d6a05095f650"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) en vigueur ; PPN DUT 2010 cité seulement comme repère (remplacé par le BUT) ; conforme au registre.",
+        "fingerprint": "08bf46929f1a",
+        "invariants": "d6a05095f650"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (9 dessins) : dates vertes et violettes, marges, Gantt (A 7 j, C 4 j), retards B 7 j (fin 13, hachures A et C jusqu'à 9) et C 7 j (fin 12, 1 j de marge), courbe coût-durée (12/0, 11/400, 10/1 200, 9/2 000) et Gantt à 10 j recalculés : conformes ; aucune correction.",
+        "fingerprint": "08bf46929f1a",
+        "invariants": "d6a05095f650",
+        "drawings": "01a623caf0ec"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
