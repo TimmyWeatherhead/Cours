@@ -296,6 +296,8 @@ On lit $a = 1$, $b = 2$, $c = 5$.
 
 **On cherche.** Ses solutions dans $\mathbb{C}$.
 
+**Raisonnement.** Démonstration directe : le signe du discriminant donne la forme des solutions, puis on vérifie en remplaçant.
+
 **Étape 1, le discriminant.**
 
 $$\Delta = b^2 - 4ac$$
@@ -386,6 +388,8 @@ Soit $z = -2 + 2i$.
 
 **On cherche.** Le module, un argument et la forme exponentielle de $z$, puis $z^3$.
 
+**Raisonnement.** Démonstration directe : le module et un argument donnent la forme exponentielle, puis la formule de Moivre donne $z^3$.
+
 **Étape 1, le module.**
 
 $$|z| = \sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
@@ -398,7 +402,7 @@ Ce sont le cosinus et le sinus de $\frac{3\pi}{4}$, donc $\theta = \frac{3\pi}{4
 
 $$z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$$
 
-**Étape 3, la puissance.** D'après la formule de Moivre, $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
+**Étape 3, la puissance.** D'après la formule de Moivre ([sa démonstration](https://www.demonstrations-mathematiques.com/formule-de-moivre/)), $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
 
 $$z^3 = \left(2\sqrt{2}\right)^3 e^{i\frac{9\pi}{4}} = 16\sqrt{2}\,e^{i\frac{9\pi}{4}}$$
 
@@ -479,6 +483,8 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 **Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t) = 4\cos\left(\omega t - \frac{\pi}{2}\right)$, en µm.
 
 **On cherche.** L'amplitude $R$ et la phase $\varphi$ de $x = x_1 + x_2 = R\cos(\omega t + \varphi)$.
+
+**Raisonnement.** Démonstration directe : on associe à chaque vibration son amplitude complexe, on les additionne, puis le module et l'argument donnent $R$ et $\varphi$.
 
 **Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$ :
 
