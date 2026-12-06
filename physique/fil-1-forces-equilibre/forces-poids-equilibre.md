@@ -75,7 +75,7 @@ où $g$ est l'**intensité de la pesanteur** du lieu, exprimée en newtons par k
 **Ce que cela représente.**
 
 - **Données.** La masse $m$ de l'objet, en kg, et l'intensité de la pesanteur $g$, en N/kg.
-- **Résultat.** Le poids est **proportionnel** à la masse, et $g$ est le coefficient de proportionnalité : si la masse double, le poids double.
+- **Résultat.** $P = m \times g$ : le poids est **proportionnel** à la masse, de coefficient $g$ ; si $m$ double, $P$ double.
 - **Interprétation.** Le graphique de $P$ en fonction de $m$ est une droite qui passe par l'origine. On y lit qu'une pièce de 5 kg pèse 49,1 N et une pièce de 12 kg, 117,7 N.
 
 ![Droite P = 9,81 × m passant par l'origine ; 5 kg donnent 49,1 N, 12 kg donnent 117,7 N](img/frc-poids.svg)
@@ -95,8 +95,8 @@ Pour additionner deux forces sur un schéma, on place les flèches **bout à bou
 **Ce que cela représente.**
 
 - **Données.** Un objet soumis à son poids, 118 N, et à la réaction de son support.
-- **Méthode.** On place les flèches bout à bout et on regarde si l'on revient au point de départ.
-- **Résultat.** Premier dessin : la réaction, 118 N, ramène au départ, la somme est nulle. Second dessin : la réaction ne vaut que 59 N, il reste 59 N vers le bas.
+- **Méthode.** On place les flèches bout à bout : si l'on revient au point de départ, $\vec{P} + \vec{R} = \vec{0}$.
+- **Résultat.** Premier dessin : $R = P = 118$ N, donc $\vec{P} + \vec{R} = \vec{0}$. Second dessin : $R = 59$ N, il reste $P - R = 59$ N vers le bas.
 - **Interprétation.** Dans le premier cas, l'objet est en équilibre ; dans le second, les forces ne se compensent pas et l'objet se met en mouvement.
 
 ![1. P puis R bout à bout : on revient au départ, somme nulle. 2. R plus courte que P : il reste 59 N vers le bas, pas d'équilibre](img/frc-somme.svg)
