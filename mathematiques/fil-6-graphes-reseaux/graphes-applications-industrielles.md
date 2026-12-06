@@ -30,17 +30,40 @@ flowchart TB
     Q3["Opérateurs<br/>et machines"] --> O3["Couplage<br/>maximum"]
 ```
 
+::: facile
+Dans un atelier, on se pose 3 questions.
+Comment relier tous les postes pour le moins cher ?
+Combien de créneaux faut-il pour des essais qui se gênent ?
+Comment donner 1 machine à chaque opérateur ?
+Un graphe aide à répondre à chaque question.
+:::
+
 ## Un arbre : relier sans rien payer deux fois
 
 Un **arbre** est un graphe connexe sans cycle. Connexe, parce que tous les postes doivent être reliés ; sans cycle, parce qu'un cycle relie deux postes par deux chemins : une des liaisons est en trop.
 
 Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Parmi tous les arbres couvrants, on cherche celui dont la somme des poids est la plus petite : l'**arbre couvrant minimal**.
 
+::: facile
+Un **arbre** relie tous les sommets.
+Il est sans boucle.
+Chaque câble sert donc une seule fois.
+On cherche l'arbre le moins cher : l'**arbre couvrant minimal**.
+:::
+
 ## Colorer : séparer ce qui ne va pas ensemble
 
 On dessine un sommet par essai et une arête entre deux essais incompatibles. **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur.
 
 Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi »).
+
+::: facile
+Chaque essai est un sommet.
+On relie 2 essais qui se gênent.
+On donne une couleur à chaque sommet.
+2 sommets reliés ont des couleurs différentes.
+Une couleur correspond à un créneau.
+:::
 
 ## Coupler : chacun sa machine
 
@@ -55,6 +78,13 @@ On dessine les opérateurs d'un côté, les machines de l'autre, et une arête q
 | couplage | arêtes sans sommet commun | affectations opérateur-machine |
 
 > **À retenir** : pour câbler au moindre coût, on cherche un arbre couvrant minimal (Kruskal) ; pour séparer des ressources incompatibles, on colore le graphe ; pour affecter sans conflit, on cherche un couplage maximum. Les trois remplacent l'essai de toutes les combinaisons par une méthode pas à pas.
+
+::: facile
+On dessine les opérateurs d'un côté.
+On dessine les machines de l'autre côté.
+On relie un opérateur aux machines qu'il sait conduire.
+Un **couplage** donne 1 machine à chaque opérateur, au plus.
+:::
 
 # Les formules
 
