@@ -8405,6 +8405,79 @@
         "drawings": "673ba40d93d0"
       },
       {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "08a998f065be",
+        "invariants": "b9ef02b37465"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "08a998f065be",
+        "invariants": "b9ef02b37465"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "08a998f065be",
+        "invariants": "b9ef02b37465"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "e8555e57c527",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "e8555e57c527",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "e8555e57c527",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "e8555e57c527",
+        "invariants": "2e2e8ed5a934"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "e8555e57c527",
+        "invariants": "2e2e8ed5a934",
+        "drawings": "29c1c090dd1c"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -8515,6 +8588,79 @@
         "fingerprint": "07bc4fbff6f2",
         "invariants": "b860efd00d3a",
         "drawings": "481355b733e5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "ff68da3df97c",
+        "invariants": "dd0088d953a5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "ff68da3df97c",
+        "invariants": "dd0088d953a5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "ff68da3df97c",
+        "invariants": "dd0088d953a5"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "0f5c75ef4258",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "0f5c75ef4258",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "0f5c75ef4258",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "0f5c75ef4258",
+        "invariants": "b860efd00d3a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "0f5c75ef4258",
+        "invariants": "b860efd00d3a",
+        "drawings": "80bb192d7153"
       },
       {
         "agent": "verificateur",
@@ -8629,6 +8775,79 @@
         "drawings": "fe37b947e5dc"
       },
       {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "4799b9ae447f",
+        "invariants": "32969b5d9b04"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "4799b9ae447f",
+        "invariants": "32969b5d9b04"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "4799b9ae447f",
+        "invariants": "32969b5d9b04"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "cfe5263cae64",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "cfe5263cae64",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "cfe5263cae64",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "cfe5263cae64",
+        "invariants": "47de32136250"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "cfe5263cae64",
+        "invariants": "47de32136250",
+        "drawings": "eed99245ee70"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -8739,6 +8958,79 @@
         "fingerprint": "08183314b86c",
         "invariants": "5b1094280f93",
         "drawings": "7214cdbc4a58"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "3c9533ac9640",
+        "invariants": "6babe181f913"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "3c9533ac9640",
+        "invariants": "6babe181f913"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "3c9533ac9640",
+        "invariants": "6babe181f913"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "6ea5f136088f",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "6ea5f136088f",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "6ea5f136088f",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "6ea5f136088f",
+        "invariants": "5b1094280f93"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "6ea5f136088f",
+        "invariants": "5b1094280f93",
+        "drawings": "bba00416e4e6"
       },
       {
         "agent": "verificateur",
@@ -8853,6 +9145,79 @@
         "drawings": "67cd13b9a095"
       },
       {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "531aa7455d13",
+        "invariants": "7408018a7b4b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "531aa7455d13",
+        "invariants": "7408018a7b4b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "531aa7455d13",
+        "invariants": "7408018a7b4b"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "e55a535ea60e",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "e55a535ea60e",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "e55a535ea60e",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "e55a535ea60e",
+        "invariants": "ca185a381c80"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "e55a535ea60e",
+        "invariants": "ca185a381c80",
+        "drawings": "4c40332c8f76"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -8963,6 +9328,79 @@
         "fingerprint": "c053b9075d14",
         "invariants": "fcaa33f3ebcf",
         "drawings": "2528a6fa4f45"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "36e0e8f319d2",
+        "invariants": "47165cb4923f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "36e0e8f319d2",
+        "invariants": "47165cb4923f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "36e0e8f319d2",
+        "invariants": "47165cb4923f"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "7a2066f38dd7",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "7a2066f38dd7",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "7a2066f38dd7",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "7a2066f38dd7",
+        "invariants": "fcaa33f3ebcf"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "7a2066f38dd7",
+        "invariants": "fcaa33f3ebcf",
+        "drawings": "2c204498299e"
       },
       {
         "agent": "verificateur",
@@ -9077,6 +9515,79 @@
         "drawings": "6a4df3a090ee"
       },
       {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "5507e402b8e4",
+        "invariants": "5ef3808e5c3a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "5507e402b8e4",
+        "invariants": "5ef3808e5c3a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "5507e402b8e4",
+        "invariants": "5ef3808e5c3a"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "2de903830be2",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "2de903830be2",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "2de903830be2",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "2de903830be2",
+        "invariants": "e13dac13ce2b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "2de903830be2",
+        "invariants": "e13dac13ce2b",
+        "drawings": "a64156c3db91"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -9187,6 +9698,79 @@
         "fingerprint": "3f8f0c581887",
         "invariants": "f1f1d2807b26",
         "drawings": "9160e2678968"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "f40ae3bd58ad",
+        "invariants": "64abea92a0e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; sigles écrits en toutes lettres.",
+        "fingerprint": "f40ae3bd58ad",
+        "invariants": "64abea92a0e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "f40ae3bd58ad",
+        "invariants": "64abea92a0e1"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Fusion de main : blocs « Facile à lire » insérés dans la réécriture, placés en fin de sous-partie ; texte réécrit, démonstrations et calculs inchangés.",
+        "fingerprint": "3427ba4269cb",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude relue après fusion : aucune valeur ni formule modifiée par les blocs « Facile à lire ».",
+        "fingerprint": "3427ba4269cb",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève après fusion : chaque bloc « Facile à lire » suit la sous-partie qu'il résume.",
+        "fingerprint": "3427ba4269cb",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, présent au registre et en vigueur.",
+        "fingerprint": "3427ba4269cb",
+        "invariants": "f1f1d2807b26"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; seuls des blocs « Facile à lire » ajoutés par la fusion de main, sans valeur nouvelle à reporter sur les dessins.",
+        "fingerprint": "3427ba4269cb",
+        "invariants": "f1f1d2807b26",
+        "drawings": "927d6a7e419c"
       },
       {
         "agent": "verificateur",
