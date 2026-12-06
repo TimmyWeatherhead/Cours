@@ -24,6 +24,16 @@ Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se
 
 Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et cette multiplication a un sens géométrique très simple. C'est ce qui les rend si pratiques pour tout ce qui tourne.
 
+::: facile
+Un nombre complexe est un **point** du plan.
+On écrit ce nombre $z = a + ib$.
+Les lettres $a$ et $b$ sont 2 nombres réels.
+On lit $a$ sur l'axe horizontal : c'est la **partie réelle**.
+On lit $b$ sur l'axe vertical : c'est la **partie imaginaire**.
+On peut multiplier 2 nombres complexes.
+Le produit allonge la flèche et la fait tourner.
+:::
+
 ## Le nombre i : un quart de tour
 
 Le nombre $i$ est le point $(0 \,; 1)$, un cran au-dessus de l'origine. On décide que **multiplier par $i$ fait tourner d'un quart de tour** dans le sens direct. En partant de 1 et en multipliant plusieurs fois par $i$, on fait le tour : $1 \to i \to -1 \to -i \to 1$.
@@ -33,6 +43,14 @@ Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1
 $$i^2 = -1$$
 
 Un demi-tour fait exactement cela. Aucun nombre réel n'a un carré négatif. Un nombre qui **tourne**, si.
+
+::: facile
+Le nombre $i$ est le point $(0 \,; 1)$.
+Multiplier par $i$ fait tourner d'**1 quart de tour**.
+2 quarts de tour font 1 demi-tour.
+1 demi-tour envoie le point 1 sur le point $-1$.
+Donc $i \times i = -1$.
+:::
 
 ## Le vecteur : une longueur et un angle
 
@@ -58,6 +76,13 @@ flowchart TB
     A --> E
     E --> P["Produit z₁·z₂<br/>longueurs ×<br/>angles +"]
 ```
+
+::: facile
+Pour multiplier 2 nombres complexes, on fait 2 choses.
+- On **multiplie** les longueurs des flèches.
+- On **additionne** leurs angles.
+Multiplier par $i$ ajoute 90° : c'est 1 quart de tour.
+:::
 
 ## Pourquoi un mécanicien s'en sert
 
