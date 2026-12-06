@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chronophotographie : une image toutes les 0,2 s. 1. Pièce poussée à vitesse constante : les points sont également espacés, les forces se compensent. 2. Pièce qui accélère : l'écart entre deux points augmente, les forces ne se compensent pas</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une position toutes les 0,2 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="100" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">1. Vitesse constante</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="122" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">les forces se compensent</text>
+<circle cx="300" cy="112" r="8" fill="#2563eb"/>
+<circle cx="370" cy="112" r="8" fill="#2563eb"/>
+<circle cx="440" cy="112" r="8" fill="#2563eb"/>
+<circle cx="510" cy="112" r="8" fill="#2563eb"/>
+<circle cx="580" cy="112" r="8" fill="#2563eb"/>
+<circle cx="650" cy="112" r="8" fill="#2563eb"/>
+<circle cx="720" cy="112" r="8" fill="#2563eb"/>
+<circle cx="790" cy="112" r="8" fill="#2563eb"/>
+<circle cx="860" cy="112" r="8" fill="#2563eb"/>
+<line x1="300.0" y1="140.0" x2="860.0" y2="140.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="300.0" y1="136.0" x2="300.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="370.0" y1="136.0" x2="370.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="440.0" y1="136.0" x2="440.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="510.0" y1="136.0" x2="510.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="580.0" y1="136.0" x2="580.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="650.0" y1="136.0" x2="650.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="720.0" y1="136.0" x2="720.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="790.0" y1="136.0" x2="790.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="860.0" y1="136.0" x2="860.0" y2="144.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335" y="162" font-size="12" fill="#374151" text-anchor="middle">70</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405" y="162" font-size="12" fill="#374151" text-anchor="middle">70</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475" y="162" font-size="12" fill="#374151" text-anchor="middle">70</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="162" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">écarts égaux</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="230" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">2. Vitesse qui augmente</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="252" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">les forces ne se compensent pas</text>
+<circle cx="300" cy="242" r="8" fill="#ea580c"/>
+<circle cx="307" cy="242" r="8" fill="#ea580c"/>
+<circle cx="328" cy="242" r="8" fill="#ea580c"/>
+<circle cx="363" cy="242" r="8" fill="#ea580c"/>
+<circle cx="412" cy="242" r="8" fill="#ea580c"/>
+<circle cx="475" cy="242" r="8" fill="#ea580c"/>
+<circle cx="552" cy="242" r="8" fill="#ea580c"/>
+<circle cx="643" cy="242" r="8" fill="#ea580c"/>
+<circle cx="748" cy="242" r="8" fill="#ea580c"/>
+<line x1="300.0" y1="270.0" x2="860.0" y2="270.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="300.0" y1="266.0" x2="300.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="307.0" y1="266.0" x2="307.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="328.0" y1="266.0" x2="328.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="363.0" y1="266.0" x2="363.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="412.0" y1="266.0" x2="412.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="475.0" y1="266.0" x2="475.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="552.0" y1="266.0" x2="552.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="643.0" y1="266.0" x2="643.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="748.0" y1="266.0" x2="748.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="387.5" y="292" font-size="12" fill="#374151" text-anchor="middle">49</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="443.5" y="292" font-size="12" fill="#374151" text-anchor="middle">63</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.5" y="292" font-size="12" fill="#374151" text-anchor="middle">77</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="292" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">écarts qui grandissent</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="345" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Le principe d'inertie : écarts égaux en ligne droite ⟺ somme des forces nulle</text>
+</svg>

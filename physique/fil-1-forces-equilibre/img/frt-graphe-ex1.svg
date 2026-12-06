@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pièce de 20 kg tirée horizontalement à la limite du glissement, toutes les flèches à l'échelle 1 cm pour 25 N : P = 196,2 N, N = 196,2 N, la force F = 58,9 N compense T = 58,9 N ; la réaction totale R est sur le bord du cône de frottement, inclinée de 16,7° sur la verticale</title>
+<rect x="1" y="1" width="918" height="488" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">À la limite du glissement</text>
+<rect x="60" y="300" width="500" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="300.0" x2="560.0" y2="300.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="200" y="220" width="200" height="80" rx="4" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="250" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">20 kg</text>
+<line x1="400.0" y1="260.0" x2="447.1" y2="260.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="400.0" cy="260.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.12" y="265" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">F = 58,9 N</text>
+<line x1="320.0" y1="260.0" x2="320.0" y2="417.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="320.0" cy="260.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="412.96000000000004" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 196,2 N</text>
+<line x1="300.0" y1="300.0" x2="300.0" y2="143.0" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308" y="157.04" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">N = 196,2 N</text>
+<line x1="300.0" y1="300.0" x2="252.9" y2="300.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="246.88" y="324" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">T = 58,9 N</text>
+<line x1="300.0" y1="300.0" x2="252.9" y2="143.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="244.88" y="137.04" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">R</text>
+<circle cx="300" cy="300" r="4.5" fill="#ea580c"/>
+<line x1="300.0" y1="300.0" x2="243.0" y2="110.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="300.0" y1="300.0" x2="357.0" y2="110.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="361.0" y="114" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">cône φ = 16,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="475" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">toutes les flèches : 1 cm pour 25 N</text>
+<rect x="620" y="80" width="270" height="260" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Calcul</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="145" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">N = P = 20 × 9,81</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="167" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">N = 196,2 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="205" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">T max = 0,3 × 196,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="227" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">T max = 58,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="270" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">il faut F > 58,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="295" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">pour la faire glisser</text>
+</svg>

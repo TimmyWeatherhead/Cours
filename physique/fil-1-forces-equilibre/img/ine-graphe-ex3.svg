@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les forces sur la pièce de 2 kg dans la glissière à 10° : le poids P = 19,6 N se décompose en 3,4 N le long de la pente et 19,3 N perpendiculairement ; le frottement f = 3,4 N remonte la pente, la réaction R = 19,3 N est perpendiculaire à la glissière</title>
+<rect x="1" y="1" width="918" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Axes le long et perpendiculaire à la pente</text>
+<polygon points="40.0,330.0 611.2,229.3 611.2,330.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<polygon points="246.8,293.5 345.3,276.2 336.6,226.9 238.1,244.3" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="281.3" y1="287.5" x2="247.7" y2="97.2" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="281.3" cy="287.5" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="237.72572342774288" y="91.1723503725045" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">R = 19,3 N</text>
+<line x1="345.3" y1="276.2" x2="378.8" y2="270.3" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.8425794940326" y="262.2529110223492" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">f = 3,4 N</text>
+<line x1="291.7" y1="260.2" x2="291.7" y2="456.4" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="291.7" cy="260.2" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="281.70881134150085" y="450.43127998129296" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 19,6 N</text>
+<line x1="291.7" y1="260.2" x2="258.2" y2="266.1" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="228.15663528125276" y="300.1474338821953" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">3,4 N</text>
+<line x1="230.2" y1="292.1" x2="254.2" y2="270.1" stroke="#7c3aed" stroke-width="1"/>
+<line x1="292.7" y1="260.2" x2="326.3" y2="450.5" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="339.26098740174893" y="446.5151260803905" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">19,3 N</text>
+<path d="M130.0,330.0 A90,90 0 0 0 128.6,314.4" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.56239028055074" y="324.65708958401933" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10°</text>
+<rect x="650" y="80" width="240" height="270" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Bilan</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="145" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">le long de la pente :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="167" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">f = P sin 10°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="189" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">= 3,4 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="228" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">perpendiculaire :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="250" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">R = P cos 10°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="272" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">= 19,3 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="315" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">f vaut 17 % du poids</text>
+</svg>

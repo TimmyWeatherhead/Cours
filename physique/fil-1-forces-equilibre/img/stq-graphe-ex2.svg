@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poutre de 1 m sur une pivot en A et un appui simple en B, chargée de 1200 N à 0,3 m de A ; isolée, à l'échelle 1 cm pour 250 N : R_A = 840 N et R_B = 360 N vers le haut ; un troisième appui (en pointillés) rendrait le montage hyperstatique de degré 1</title>
+<rect x="1" y="1" width="918" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="32" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le montage</text>
+<rect x="100" y="104.0" width="520" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="110.0,120.0 92.0,170.0 128.0,170.0" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="110" cy="120" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="80" y="170" width="60" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="80.0" y1="170.0" x2="140.0" y2="170.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="610,120 594,160 626,160" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="602" cy="165" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="618" cy="165" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="580" y="170" width="60" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="580.0" y1="170.0" x2="640.0" y2="170.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="435.0,120 419.0,160 451.0,160" fill="#ffffff" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="427.0" cy="165" r="5" fill="#ffffff" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="443.0" cy="165" r="5" fill="#ffffff" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="405.0" y1="170.0" x2="465.0" y2="170.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435.0" y="192" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">3e appui ?</text>
+<line x1="260.0" y1="30.0" x2="260.0" y2="103.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="50" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">1200 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88" y="124" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632" y="124" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="222" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. La poutre isolée</text>
+<rect x="80" y="240" width="560" height="195" rx="14" fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="7 5"/>
+<rect x="110" y="342.0" width="500" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="260.0" y1="246.0" x2="260.0" y2="342.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="260.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">F = 1200 N</text>
+<line x1="110.0" y1="425.2" x2="110.0" y2="358.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="400" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">R_A = 840 N</text>
+<line x1="610.0" y1="386.8" x2="610.0" y2="358.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="386" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">R_B = 360 N</text>
+<line x1="110.0" y1="465.0" x2="260.0" y2="465.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="457.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,3 m</text>
+<line x1="260.0" y1="465.0" x2="610.0" y2="465.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435.0" y="457.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,7 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">forces : 1 cm pour 250 N</text>
+<rect x="680" y="60" width="220" height="360" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="90" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Moments en A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="120" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">1 × R_B − 0,3 × 1200 = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="144" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">R_B = 360 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="182" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Forces sur y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="212" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">R_A + R_B = 1200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="236" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">R_A = 840 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="282" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">h = r − 3p + m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="312" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2 appuis : 3 − 3 = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="334" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">isostatique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="370" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">3 appuis : 4 − 3 = 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="392" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">hyperstatique</text>
+</svg>
