@@ -259,17 +259,23 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 $$\theta = 90 \times \frac{\pi}{180}$$
 
+On simplifie la fraction par 90 :
+
 $$\theta = \frac{\pi}{2} \approx 1{,}571 \text{ rad}$$
 
 **Étape 2, $\frac{5\pi}{6}$ rad en degrés.** On remplace $\pi$ rad par 180° :
 
 $$\frac{5\pi}{6} \text{ rad} = \frac{5 \times 180}{6} \text{ degrés}$$
 
+On calcule $5 \times 180 = 900$, puis $900 \div 6 = 150$ :
+
 $$\frac{5\pi}{6} \text{ rad} = 150°$$
 
 **Étape 3, 0,75 tour en radians.**
 
 $$\theta = 0{,}75 \times 2\pi$$
+
+On calcule $0{,}75 \times 2 = 1{,}5$ :
 
 $$\theta = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
 
@@ -352,6 +358,8 @@ $$X_k = 40\cos\left(k\frac{\pi}{3}\right) \qquad Y_k = 40\sin\left(k\frac{\pi}{3
 
 $$X_1 = 40 \times \frac{1}{2} = 20 \text{ mm}$$
 
+De même pour l'ordonnée, avec le sinus :
+
 $$Y_1 = 40 \times \frac{\sqrt{3}}{2} = 20\sqrt{3} \approx 34{,}64 \text{ mm}$$
 
 **Étape 4, les autres trous par les angles associés.** $\frac{2\pi}{3} = \pi - \frac{\pi}{3}$, donc $\cos\frac{2\pi}{3} = -\cos\frac{\pi}{3}$ et $\sin\frac{2\pi}{3} = \sin\frac{\pi}{3}$ : le trou 2 est en $(-20\,;\,34{,}64)$. De même, $\frac{4\pi}{3} = \pi + \frac{\pi}{3}$ donne $(-20\,;\,-34{,}64)$ et $\frac{5\pi}{3} = 2\pi - \frac{\pi}{3}$ donne $(20\,;\,-34{,}64)$. Les trous 0 et 3 sont en $(40\,;\,0)$ et $(-40\,;\,0)$.
@@ -394,6 +402,8 @@ La broche porte une fraise de diamètre 63 mm ; le fabricant conseille une vites
 **Solution**
 
 1. **Vitesse angulaire du moteur.**
+
+   Application numérique, avec $N_m = 1450$ tr/min :
 
    $$\omega_m = \frac{2\pi \times 1450}{60} \approx 151{,}8 \text{ rad/s}$$
 
@@ -439,11 +449,15 @@ La broche porte une fraise de diamètre 63 mm ; le fabricant conseille une vites
 
 $$\omega_m = \frac{2\pi N_m}{60}$$
 
+Application numérique, avec $N_m = 1450$ tr/min :
+
 $$\omega_m = \frac{2\pi \times 1450}{60} \approx 151{,}8 \text{ rad/s}$$
 
 **Étape 2, vitesse de la courroie.** Elle est égale à la vitesse périphérique de la poulie motrice, de rayon $r_1 = 0{,}040$ m :
 
 $$v = r_1\,\omega_m$$
+
+Application numérique :
 
 $$v \approx 0{,}040 \times 151{,}8 \approx 6{,}07 \text{ m/s}$$
 
@@ -451,11 +465,15 @@ $$v \approx 0{,}040 \times 151{,}8 \approx 6{,}07 \text{ m/s}$$
 
 $$\omega_b = \frac{v}{r_2} \approx \frac{6{,}07}{0{,}100} \approx 60{,}7 \text{ rad/s}$$
 
+On repasse en tours par minute : un tour vaut $2\pi$ rad et une minute 60 s.
+
 $$N_b = \frac{60\,\omega_b}{2\pi} \approx 580 \text{ tr/min}$$
 
 **Étape 4, vitesse de coupe.**
 
 $$V_c = \frac{\pi D N_b}{1000}$$
+
+Application numérique, avec $D = 63$ mm et $N_b \approx 580$ tr/min :
 
 $$V_c \approx \frac{\pi \times 63 \times 580}{1000} \approx 114{,}8 \text{ m/min}$$
 
