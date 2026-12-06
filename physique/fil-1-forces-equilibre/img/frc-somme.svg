@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Équilibre : on met les flèches bout à bout, P puis R ; on revient au point de départ, la somme est nulle. 2. Pas d'équilibre : R plus courte que P ; il reste une flèche, la somme n'est pas nulle et l'objet se met en mouvement</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. P + R = 0 : équilibre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. P + R ≠ 0 : pas d'équilibre</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="200.0" y1="90.0" x2="200.0" y2="290.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="200.0" cy="90.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186" y="200" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 118 N</text>
+<line x1="200.0" y1="290.0" x2="240.0" y2="290.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="240.0" y1="290.0" x2="240.0" y2="90.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="200.0" y1="90.0" x2="240.0" y2="90.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254" y="200" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">R = 118 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="340" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">on revient au départ : somme nulle</text>
+<line x1="640.0" y1="90.0" x2="640.0" y2="290.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="640.0" cy="90.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626" y="200" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 118 N</text>
+<line x1="640.0" y1="290.0" x2="680.0" y2="290.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="680.0" y1="290.0" x2="680.0" y2="190.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="694" y="245" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">R = 59 N</text>
+<line x1="760.0" y1="90.0" x2="760.0" y2="190.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774" y="145" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">reste 59 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774" y="165" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">vers le bas</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="340" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">il reste une flèche : l'objet bouge</text>
+</svg>
