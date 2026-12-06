@@ -653,5 +653,304 @@
         ]
       }
     }
+  },
+  "french_text": {
+    "$comment": "Agent texte français (guide-redaction/texte-fr/) : relit chaque cours comme un correcteur professionnel (profil « standard ») et contrôle le texte facile à lire destiné aux lecteurs reconnus par la MDPH (profil « accessible »). « folders » : dossiers (matière, fil ou cours) déjà relus par l'agent ; leurs cours doivent avoir toutes ses passes et aucune erreur du profil standard. « severities » : gravité de chaque code. « usage » : fautes d'orthographe d'usage, tournures fautives, anglicismes et registre familier ; chaque règle cite l'ouvrage qui la fonde. Les motifs sont des expressions régulières lues sans tenir compte des majuscules (sauf « typography.accented_capitals » et « acronym »), sur la prose seule : formules, code, adresses, citations « … » et titres d'œuvres en italique retirés. Sources : guide-redaction/texte-fr/README.md.",
+    "guide": "guide-redaction/texte-fr/README.md",
+    "folders": [
+      "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
+    ],
+    "imposed_from": [
+      [
+        "maths",
+        "directory_links"
+      ],
+      [
+        "maths",
+        "trap_titles"
+      ],
+      [
+        "maths",
+        "exercises_sentence"
+      ]
+    ],
+    "imposed_note": "Textes imposés par d'autres règles de ce fichier (chemins de clés) : l'agent ne les relit pas, une correction se fait dans la règle elle-même.",
+    "severities": {
+      "typo-espace": "error",
+      "typo-guillemets": "error",
+      "typo-majuscule": "error",
+      "typo-ligature": "error",
+      "typo-points": "warning",
+      "orthographe": "error",
+      "anglicisme": "warning",
+      "registre": "warning",
+      "sigle": "warning",
+      "facile-phrase": "error",
+      "facile-italique": "error",
+      "facile-sigle": "error",
+      "facile-negation": "warning",
+      "facile-passif": "warning",
+      "facile-subjonctif": "warning",
+      "facile-nombre": "warning",
+      "facile-ponctuation": "warning",
+      "facile-lisibilite": "warning"
+    },
+    "profiles": {
+      "standard": {
+        "reader": "élève ou professionnel francophone, lecteur indépendant : texte de cours exact, soutenu et sans faute",
+        "cefr_level": "B2",
+        "anlci_degree": null,
+        "checks": [
+          "typography",
+          "usage",
+          "acronyms"
+        ],
+        "sources": [
+          "https://www.cnrtl.fr/",
+          "https://dictionnaire.lerobert.com/",
+          "https://www.larousse.fr/",
+          "https://www.ortolang.fr/fr/accueil/ortolang/",
+          "https://www.dlf-suisse.ch/Liens/Liens-utiles/Langue-francaise-ressources-linguistiques",
+          "https://www.quebec.ca/culture/ressources-linguistiques",
+          "https://languedutravail.org/organismes-langue-francaise-fr",
+          "https://www.culture.gouv.fr/thematiques/langue-francaise-et-langues-de-france/agir-pour-les-langues/innover-dans-le-domaine-des-langues-et-du-numerique",
+          "https://rm.coe.int/cadre-europeen-commun-de-reference-pour-les-langues-apprendre-enseigne/16802fc3a8"
+        ]
+      },
+      "accessible": {
+        "reader": "lecteur reconnu par la MDPH (handicap intellectuel, troubles dys, illettrisme) ou qui lit difficilement : texte facile à lire et à comprendre",
+        "cefr_level": "A2",
+        "anlci_degree": 3,
+        "checks": [
+          "typography",
+          "usage",
+          "easy_read"
+        ],
+        "sentence_max_words": 15,
+        "long_parenthesis_words": 5,
+        "reading_ease": {
+          "$comment": "Kandel et Moles (format-rules.json, humanizer.languages.fr.reading_ease) : 70 = assez facile ; mesuré sur un passage d'au moins min_words mots.",
+          "min": 70,
+          "min_words": 20
+        },
+        "sources": [
+          "https://www.illettrisme.org/",
+          "https://parlera.fr/wp/ressources/publics-francophones/les-4-degres-dillettrisme/",
+          "https://www.akto.fr/content/uploads/2021/01/Les-differents-degres-de-maitrise-des-competences-cles.pdf",
+          "https://reseau-cria.fr/reseau-national/",
+          "https://www.ebgb.admin.ch/dam/fr/sd-web/ZHKNDzIYahOc/Guide%20langue%20facile%20%C3%A0%20lire.pdf",
+          "https://www.info.gouv.fr/accessibilite/accessibilite-des-documents-cap-sur-l-information-pour-tous",
+          "https://rm.coe.int/cadre-europeen-commun-de-reference-pour-les-langues-apprendre-enseigne/16802fc3a8",
+          "https://www.education.gouv.fr/le-diplome-de-competence-en-langue-dcl-2978"
+        ]
+      }
+    },
+    "typography": {
+      "source": "Lexique des règles typographiques en usage à l'Imprimerie nationale ; Office québécois de la langue française, Banque de dépannage linguistique",
+      "space_before": "[^\\s([{/][:;!?»](?![\\d/])",
+      "space_after": "«[^\\s ]",
+      "straight_quote": "\"",
+      "accented_capitals": "\\b(?:Etats?|Etre|Etant|Etait|Etapes?|Equations?|Energies?|Egalit[ée]s?|Etudes?|Etudier|Ecarts?|Ecrire|Ecrit|El[eè]ves?|Electricit[ée]|Echelles?|Ecoles?|Eviter|Evaluer|Ecoulement|Enonc[ée]s?)\\b|(?:^|[.!?]\\s+)A\\s+(?:partir|la|l['’]|chaque|noter|ce|cette|ces|cet|titre|propos|cause|condition|moins|nouveau|savoir)\\b",
+      "ligatures": "\\b(?:[csnvmb]|ch)oeu\\w*|\\boeuvr\\w*|\\boeil\\w*|\\bmanoeuvr\\w*|\\boesophag\\w*",
+      "ellipsis": "\\.\\.\\."
+    },
+    "usage": [
+      {
+        "pattern": "\\bquelques? soi(?:t|ent)\\b",
+        "code": "orthographe",
+        "advice": "écrire « quel(le)(s) que soi(en)t », accordé avec le nom",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bmalgré qu['’e]",
+        "code": "orthographe",
+        "advice": "écrire « bien que » ou « malgré + nom »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bpalli\\w*\\s+(?:à|au|aux)\\b",
+        "code": "orthographe",
+        "advice": "« pallier » est transitif direct : « pallier un défaut »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bparmis\\b",
+        "code": "orthographe",
+        "advice": "écrire « parmi », sans s",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "(?-i:\\blanguages?\\b)",
+        "code": "orthographe",
+        "advice": "en français : « langage » (le mot anglais est « language »)",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bau jour d['’]aujourd['’]hui\\b",
+        "code": "orthographe",
+        "advice": "pléonasme : écrire « aujourd'hui »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bcomme même\\b",
+        "code": "orthographe",
+        "advice": "écrire « quand même »",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bsoit-disant\\b",
+        "code": "orthographe",
+        "advice": "écrire « soi-disant »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "(?-i:\\bd[ée]velop(?!p)\\w*)",
+        "code": "orthographe",
+        "advice": "deux p : « développer, développement »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bapercu\\b",
+        "code": "orthographe",
+        "advice": "écrire « aperçu »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bacceuil\\w*",
+        "code": "orthographe",
+        "advice": "écrire « accueil »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bdilemne\\b",
+        "code": "orthographe",
+        "advice": "écrire « dilemme »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bdisfonction\\w*",
+        "code": "orthographe",
+        "advice": "écrire « dysfonctionnement » (préfixe dys-)",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bhormi\\b",
+        "code": "orthographe",
+        "advice": "écrire « hormis »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bnotament\\b",
+        "code": "orthographe",
+        "advice": "écrire « notamment »",
+        "source": "TLFi, portail lexical du CNRTL (cnrtl.fr)"
+      },
+      {
+        "pattern": "\\bimpact(?:e|es|er|ent|ant|é|ée|és|ées)\\b",
+        "code": "anglicisme",
+        "advice": "dire « toucher, influer sur, avoir un effet sur »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bdeadlines?\\b",
+        "code": "anglicisme",
+        "advice": "dire « échéance » ou « date limite »",
+        "source": "FranceTerme, ministère de la Culture (termes recommandés au Journal officiel)"
+      },
+      {
+        "pattern": "\\bfeedbacks?\\b",
+        "code": "anglicisme",
+        "advice": "dire « retour » ou « rétroaction »",
+        "source": "FranceTerme, ministère de la Culture (termes recommandés au Journal officiel)"
+      },
+      {
+        "pattern": "\\bréalis\\w* que\\b",
+        "code": "anglicisme",
+        "advice": "au sens de « to realize » : dire « se rendre compte que »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\bchallenger\\b",
+        "code": "anglicisme",
+        "advice": "dire « mettre au défi » ou « remettre en question »",
+        "source": "Larousse, difficultés du français (larousse.fr)"
+      },
+      {
+        "pattern": "\\btrucs?\\b",
+        "code": "registre",
+        "advice": "familier : nommer la chose",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bsuper\\b",
+        "code": "registre",
+        "advice": "familier : « très bon », « excellent »",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bplein de\\b",
+        "code": "registre",
+        "advice": "familier : « beaucoup de »",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\b(?:bosser|boulot)\\b",
+        "code": "registre",
+        "advice": "familier : « travailler », « travail »",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bok(?:ay)?\\b",
+        "code": "registre",
+        "advice": "familier : « d'accord », « correct »",
+        "source": "Le Robert, dictionnaire en ligne (dictionnaire.lerobert.com)"
+      },
+      {
+        "pattern": "\\bmaths\\b",
+        "code": "registre",
+        "advice": "abréviation familière : écrire « mathématiques » (« mathématiques expertes »)",
+        "source": "Larousse, dictionnaire de français (larousse.fr), « maths » : familier"
+      }
+    ],
+    "acronym": {
+      "pattern": "\\b[A-ZÀ-Ý][A-ZÀ-Ý]{1,4}\\d*\\b",
+      "roman_numeral": "^[IVXLCDM]+$",
+      "known": [
+        "PDF",
+        "ISO",
+        "URL",
+        "HTML",
+        "CSS",
+        "IA",
+        "PIB",
+        "TVA",
+        "USB",
+        "GPS",
+        "QCM",
+        "CV",
+        "PME",
+        "UE",
+        "ONU",
+        "BAC",
+        "BUT",
+        "DUT",
+        "BTS",
+        "CAP",
+        "BEP",
+        "GMP",
+        "BO",
+        "PPN"
+      ],
+      "known_note": "Sigles d'usage courant, ou cadre du site (diplômes et classes de index.md, Bulletin officiel), compris sans explication au profil standard ; le profil accessible les fait tous expliquer."
+    },
+    "easy_read": {
+      "source": "Guide « Langue facile à lire » (Bureau fédéral de l'égalité pour les personnes handicapées, Suisse) ; règles européennes du FALC (Inclusion Europe, 2009) ; info.gouv.fr, accessibilité des documents",
+      "negation": "\\b(?:ne|n['’])\\s*\\S+\\s+(?:pas|plus|jamais|rien|guère|point)\\b|\\baucune?\\b|\\bpersonne ne\\b",
+      "passive": "\\b(?:est|sont|était|étaient|sera|seront|été)\\s+\\w+(?:é|ée|és|ées|i|ie|is|ies|it|ite|u|ue|us|ues)\\s+par\\b",
+      "subjunctive": "\\b(?:il faut|bien|pour|afin|avant|sans|à moins) qu['’e]",
+      "number_words": "\\b(?:deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|mille)s?\\b",
+      "italic": "(?<![*\\w])\\*(?!\\*)[^*\\n]+\\*(?!\\*)|(?<![_\\w])_(?!_)[^_\\n]+_(?!_)",
+      "semicolon": ";"
+    }
   }
 }
