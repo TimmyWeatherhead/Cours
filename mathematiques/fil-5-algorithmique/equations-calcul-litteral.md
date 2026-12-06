@@ -31,7 +31,11 @@ Pour remonter la chaîne, on **défait** chaque opération par l'opération cont
 
 ## Une équation est une balance
 
-Une **équation** est une égalité dans laquelle figure un nombre inconnu, désigné par une lettre, l'**inconnue**. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue pour lesquelles l'égalité est vraie : ce sont les **solutions**. Une égalité dit que deux quantités sont égales, comme les deux plateaux d'une balance en équilibre. On peut faire n'importe quelle opération, à condition de la faire **sur les deux plateaux** : l'équilibre est conservé. Dans $2x + 5 = 13$, on retire 5 des deux côtés, puis on partage les deux côtés en deux : il reste $x = 4$.
+Une **équation** est une égalité dans laquelle figure un nombre inconnu, désigné par une lettre, l'**inconnue**. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue pour lesquelles l'égalité est vraie : ce sont les **solutions**.
+
+Une égalité est une balance en équilibre. On peut faire n'importe quelle opération, à condition de la faire **sur les deux plateaux** : l'équilibre est conservé. Par exemple :
+
+$$2x + 5 = 13 \iff 2x = 13 - 5 = 8 \iff x = \frac{8}{2} = 4$$
 
 ![La balance 2x + 5 = 13 : 1. deux boîtes x et 5 unités à gauche, 13 unités à droite. 2. On retire 5 unités de chaque côté : 2x = 8. 3. On partage chaque côté en deux : x = 4](img/equations-balance.svg)
 
@@ -63,7 +67,12 @@ Par exemple, pour $2x + 5 = 13$ : $2x = 13 - 5 = 8$, puis
 
 $$x = \frac{8}{2} = 4$$
 
-**Ce que cela représente.** On trace la droite $y = ax + b$, représentation graphique de la fonction affine $x \mapsto ax + b$, et la droite horizontale $y = c$. La solution est l'**abscisse du point où elles se croisent** : c'est l'entrée $x$ qui donne la sortie $c$. Pour $y = 2x + 5$ et $y = 13$, les deux se croisent en $x = 4$ (dessin). Résoudre, c'est lire la droite **à l'envers** : chercher l'**antécédent** de $c$ par la fonction, en partant de la hauteur $c$, en rejoignant la droite, puis en descendant sur l'axe des abscisses.
+**Ce que cela représente.**
+
+- **Données.** La droite $y = ax + b$, représentation graphique de la fonction affine $x \mapsto ax + b$, et la droite horizontale $y = c$.
+- **Méthode.** On part de la hauteur $c$, on rejoint la droite, on descend sur l'axe des abscisses : on cherche l'**antécédent** $x$ de $c$, tel que $ax + b = c$.
+- **Résultat.** Pour $y = 2x + 5$ et $y = 13$ : $2x + 5 = 13 \iff x = 4$, point d'intersection $(4 \,;\, 13)$.
+- **Interprétation.** Résoudre $ax + b = c$, c'est lire la droite **à l'envers** : la solution est l'**abscisse du point où elles se croisent**.
 
 ![La droite y = 2x + 5 et la ligne y = 13 se croisent au point (4 ; 13) : la solution de 2x + 5 = 13 est x = 4](img/equations-droite.svg)
 
@@ -75,9 +84,15 @@ $$N = \frac{1000 \times V_c}{\pi \times D}$$
 
 $$D = \frac{1000 \times V_c}{\pi \times N}$$
 
-**Ce que cela représente.** Pour une vitesse de coupe imposée, la formule de $N$ montre que **plus le diamètre est grand, plus il faut tourner lentement**. Le produit $D \times N$ reste constant : $N$ et $D$ sont **inversement proportionnels**, et la courbe de $N$ en fonction de $D$ est une **hyperbole** (on l'étudiera en Seconde avec la fonction inverse). Pour $V_c = 180$ m/min, un outil de 20 mm doit tourner à environ 2865 tr/min, un outil de 50 mm à environ 1146 tr/min (dessin) :
+**Ce que cela représente.**
 
-$$N = \frac{180\,000}{\pi \times 20} \approx 2865 \qquad N = \frac{180\,000}{\pi \times 50} \approx 1146$$
+- **Données.** Une vitesse de coupe imposée, $V_c = 180$ m/min ; deux outils, $D = 20$ mm et $D = 50$ mm.
+- **Méthode.** La formule de $N$ donne $D \times N = 1000\,V_c / \pi$, constant : $N$ et $D$ sont **inversement proportionnels**.
+- **Résultat.** On obtient (dessin) :
+
+  $$N = \frac{180\,000}{\pi \times 20} \approx 2865 \text{ tr/min} \qquad N = \frac{180\,000}{\pi \times 50} \approx 1146 \text{ tr/min}$$
+
+- **Interprétation.** **Plus le diamètre est grand, plus il faut tourner lentement.** La courbe est une **hyperbole** (étudiée en Seconde avec la fonction inverse).
 
 ![La courbe N = 180 000 / (π D) pour D de 10 à 100 mm, à Vc = 180 m/min : 2865 tr/min pour D = 20 mm, 1146 tr/min pour D = 50 mm](img/equations-hyperbole.svg)
 
@@ -107,7 +122,11 @@ flowchart TB
 
 Le fil 1 a donné la [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md), la formule la plus simple ($y = kx$, qu'on inverse en $x = \frac{y}{k}$). Ce cours généralise le geste à toutes les formules qu'on sait défaire opération par opération.
 
-Mais certaines équations ne se défont pas à la main. La suite du fil répond au même besoin, « je connais la sortie, je cherche l'entrée », avec des moyens de plus en plus puissants : les [boucles](algorithmique-boucles.md) essaient des valeurs une à une, la [dichotomie](dichotomie.md) encadre la solution en coupant l'intervalle en deux, les [moindres carrés](moindres-carres.md) trouvent les paramètres d'un modèle à partir de mesures.
+Mais certaines équations ne se défont pas à la main. La suite du fil répond au même besoin, « je connais la sortie, je cherche l'entrée », avec des moyens de plus en plus puissants :
+
+- **[Boucles](algorithmique-boucles.md).** Elles essaient des valeurs une à une.
+- **[Dichotomie](dichotomie.md).** Elle encadre la solution en coupant l'intervalle en deux.
+- **[Moindres carrés](moindres-carres.md).** Ils trouvent les paramètres d'un modèle à partir de mesures.
 
 # Exemple travaillé
 
@@ -141,11 +160,14 @@ print(f"vérification : Vc = {math.pi * D * N / 1000:.1f} m/min")
 
 ![La droite Vc = π × D × 1200 / 1000 ≈ 3,77 D pour D de 0 à 80 mm, et la ligne Vc = 180 m/min : elles se croisent en D ≈ 47,7 mm](img/equations-graphe-ex.svg)
 
-**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite qui passe par l'origine, de coefficient directeur
+**Sur le graphe.**
 
-$$\frac{\pi \times 1200}{1000} \approx 3{,}77$$
+- **Droite.** À $N = 1200$ tr/min fixé, $V_c$ est **proportionnelle** à $D$ : une droite qui passe par l'origine, de coefficient directeur :
 
-On part de 180 sur l'axe vertical, on rejoint la droite, on descend : 47,7 mm. C'est exactement le calcul de l'étape 3, lu sur le dessin.
+  $$\frac{\pi \times 1200}{1000} \approx 3{,}77$$
+
+- **Lecture.** On part de $V_c = 180$ sur l'axe vertical, on rejoint la droite, on descend : $D = 180 / 3{,}77 \approx 47{,}7$ mm.
+- **Interprétation.** C'est exactement le calcul de l'étape 3, lu sur le dessin.
 
 **Étape 5, interpréter.** En tournage, le diamètre diminue à chaque passe. Si la fréquence reste à 1200 tr/min, la vitesse de coupe baisse avec lui. Sur une pièce de 30 mm, elle ne vaudrait plus que $3{,}77 \times 30 \approx 113$ m/min.
 
@@ -228,7 +250,12 @@ for nom, f, x in (("3x − 7", lambda x: 3 * x - 7, 7), ("x/4 + 2", lambda x: x 
 
 ![Trois graphes : 1. la droite y = 3x − 7 coupe y = 14 en x = 7. 2. la droite y = x/4 + 2 coupe y = 9 en x = 28. 3. la droite y = 5(x + 3) coupe y = 40 en x = 5](img/equations-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque équation est une droite coupée par une ligne horizontale. On lit les trois solutions sur l'axe horizontal : 7, 28 et 5. La droite du panneau 2 monte lentement (coefficient directeur $\frac{1}{4}$) : il faut aller loin, jusqu'à 28, pour atteindre la hauteur 9. Celle du panneau 3 monte vite (coefficient directeur 5) : la solution arrive tôt.
+**Sur le graphe.**
+
+- **Lecture.** Chaque équation est une droite coupée par une ligne horizontale ; on lit les solutions $x = 7$, $x = 28$ et $x = 5$ sur l'axe horizontal.
+- **Panneau 2.** La droite monte lentement (coefficient directeur $1/4$) : il faut aller jusqu'à $x = 28$ pour atteindre $y = 9$.
+- **Panneau 3.** La droite monte vite (coefficient directeur 5) : la solution arrive tôt.
+- **Interprétation.** Plus le coefficient directeur est petit, plus la solution est loin.
 
 ## Exercice 2 — Remonter une chaîne de formules
 
@@ -284,7 +311,11 @@ print(f"x = {x} mm ; d = {d:.1f} mm ; contrôle : F = {k * d / 4} N")
 
 ![1. La droite F = 25 x : la force de 180 N correspond à x = 7,2 mm. 2. La droite x = d / 4 : l'allongement 7,2 mm correspond à d = 28,8 mm](img/equations-graphe-ex2.svg)
 
-**Sur le graphe.** On remonte deux droites l'une après l'autre. Panneau 1 : de 180 N sur l'axe vertical à 7,2 mm sur l'axe horizontal. Panneau 2 : ces 7,2 mm deviennent la hauteur de départ, et on descend sur 28,8 mm. Une chaîne de formules se remonte **étage par étage**, en commençant par le dernier.
+**Sur le graphe.**
+
+- **Panneau 1.** De $F = 180$ N sur l'axe vertical à $x = 180 / 25 = 7{,}2$ mm sur l'axe horizontal.
+- **Panneau 2.** Ces 7,2 mm deviennent la hauteur de départ : $d = 4 \times 7{,}2 = 28{,}8$ mm.
+- **Interprétation.** Une chaîne de formules se remonte **étage par étage**, en commençant par le dernier.
 
 ## Exercice 3 — Fréquence de broche d'une fraise réaffûtée (exercice pivot : usinage)
 
@@ -357,7 +388,11 @@ print(f"diamètre minimal : {1000 * Vc / (pi * N_max):.2f} mm")
 
 ![La courbe N = 250 000 / (π D) pour D de 6 à 20 mm : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm ; la limite de broche 8000 tr/min coupe la courbe en D ≈ 9,95 mm](img/equations-graphe-ex3.svg)
 
-**Sur le graphe.** La courbe est l'hyperbole $N = \frac{250\,000}{\pi D}$. Les deux points calculés y sont : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm. La ligne violette est la limite de la broche, 8000 tr/min. Elle coupe la courbe en $D \approx 9{,}95$ mm : à gauche de ce point, la courbe passe au-dessus de la limite, et la machine ne suit plus.
+**Sur le graphe.**
+
+- **Courbe.** L'hyperbole $N = 250\,000 / (\pi D)$, qui passe par les deux points calculés : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm.
+- **Ligne violette.** La limite de la broche, 8000 tr/min ; elle coupe la courbe en $D = 250\,000 / (8000\,\pi) \approx 9{,}95$ mm.
+- **Interprétation.** À gauche de ce point, la courbe passe au-dessus de la limite : la machine ne suit plus.
 
 **Remonter une formule ne sert pas qu'à trouver une valeur : en y mettant les limites de la machine, on trouve les limites du réglage.**
 
