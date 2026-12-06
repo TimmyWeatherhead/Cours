@@ -2491,6 +2491,52 @@
         "fingerprint": "dfbadb19ad03",
         "invariants": "496e63231426",
         "drawings": "c14cb7c5365a"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : ligne du programme (BUT GMP R2.09, outils de probabilité en approfondissement), loi géométrique admise, démonstration de L à Lq, explications en puces étiquetées, démonstrations et Python des 3 exercices",
+        "fingerprint": "21ab0b14411a",
+        "invariants": "90d1f3ea77c9"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : exactitude recalculée en Python (Wq 5/15/55 min, coûts 80/33/451/75 €, traversée 54 puis 39 min, M/M/2 Lq 0,15)",
+        "fingerprint": "21ab0b14411a",
+        "invariants": "90d1f3ea77c9"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : lecture de l'élève, paragraphes découpés, pièges raccourcis, calcul littéral dans les puces Résultat",
+        "fingerprint": "21ab0b14411a",
+        "invariants": "90d1f3ea77c9"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17 juin 2021) cité au registre, en vigueur",
+        "fingerprint": "21ab0b14411a",
+        "invariants": "90d1f3ea77c9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus : Lq(ρ) 0,5/3,2/8,1/18, Wq(λ) 24/54 min, M/M/2 1,1 min, coûts 80/33/451/75 €, ρ et Lq de la ligne recalculés, conformes",
+        "fingerprint": "21ab0b14411a",
+        "invariants": "90d1f3ea77c9",
+        "drawings": "0cffadf32fad"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
