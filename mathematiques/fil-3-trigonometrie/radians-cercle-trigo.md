@@ -2,12 +2,14 @@
 titre: Radians et cercle trigonométrique : faire tourner l'angle
 niveau: intermediaire
 classe: Première
-tags: [premiere, radians, cercle trigonométrique, fonctions cos et sin, vitesse angulaire, vitesse de coupe]
+tags: [premiere, radians, cercle trigonométrique, fonctions cosinus et sinus, vitesse angulaire, vitesse de coupe]
 ordre: 2
 resume: L'angle devient une longueur d'arc (le radian) et le triangle devient un point qui tourne sur un cercle de rayon 1 ; cos et sin deviennent des fonctions définies pour tout angle. À l'atelier, c'est la vitesse de coupe v = r·ω et la position des trous sur un cercle de perçage.
 ---
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [trigonométrie du triangle rectangle](trigonometrie-triangle.md) · **Sert à** : [formules d'addition](formules-addition.md) → [nombres complexes](nombres-complexes.md) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT), vitesse de coupe en usinage
+
+> **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · trigonométrie : cercle trigonométrique, longueur d'arc, radian, enroulement de la droite sur le cercle, cosinus et sinus d'un nombre réel, fonctions cosinus et sinus
 
 # Ce que la notion représente
 
@@ -15,7 +17,7 @@ resume: L'angle devient une longueur d'arc (le radian) et le triangle devient un
 
 Dans un triangle rectangle, les angles aigus restent entre 0° et 90°. Or à l'atelier, presque tout **tourne** : une broche, une fraise, une poulie, un plateau diviseur. Un point d'une fraise fait des tours complets, 50 fois par seconde. Il faut donc des angles de 120°, de 270°, de plusieurs tours, et des cosinus et sinus qui gardent un sens pour ces angles.
 
-L'idée est de garder le triangle d'hypoténuse 1 du cours précédent, mais de faire **tourner** son hypoténuse autour d'un point fixe. Son extrémité décrit un cercle de rayon 1 : c'est le **cercle trigonométrique**.
+L'idée est de garder le triangle d'hypoténuse 1 du cours précédent, mais de faire **tourner** son hypoténuse autour d'un point fixe. Son extrémité décrit un cercle de rayon 1. Muni d'un sens de parcours, le sens inverse des aiguilles d'une montre appelé **sens direct**, ce cercle est le **cercle trigonométrique**.
 
 ## Mesurer un angle par une longueur d'arc
 
@@ -27,20 +29,20 @@ Si l'arc a la même longueur que le rayon, l'angle vaut **1 radian** (environ 57
 
 ![1. Sur un cercle de rayon r, un arc de longueur r découpe un angle de 1 radian, environ 57,3°. 2. Sur le cercle de rayon 1, les angles courants en radians : π/6, π/4, π/3, π/2, π et 3π/2](img/radians-arc.svg)
 
-## Un point qui tourne : cos et sin deviennent ses coordonnées
+## Un point qui tourne : cosinus et sinus deviennent ses coordonnées
 
-On place un point $M$ sur le cercle de rayon 1, à l'angle $\theta$ compté depuis l'axe horizontal, dans le sens inverse des aiguilles d'une montre. On **définit** alors :
+On enroule la droite des réels autour du cercle trigonométrique, en partant du point $I(1\,;\,0)$ : les réels positifs dans le sens direct, les réels négatifs dans l'autre sens. Chaque réel $\theta$ vient alors se poser sur un point $M$ du cercle, appelé **image du réel** $\theta$ ; la longueur de l'arc de $I$ à $M$ vaut $|\theta|$. Le programme appelle cette construction l'**enroulement de la droite sur le cercle trigonométrique**. On **définit** alors :
 
-- $\cos\theta$ = l'**abscisse** de $M$ (son ombre sur l'axe horizontal) ;
-- $\sin\theta$ = l'**ordonnée** de $M$ (son ombre sur l'axe vertical).
+- le **cosinus** du réel $\theta$, noté $\cos\theta$, est l'**abscisse** de $M$ (son ombre sur l'axe horizontal) ;
+- le **sinus** du réel $\theta$, noté $\sin\theta$, est l'**ordonnée** de $M$ (son ombre sur l'axe vertical).
 
-Pour un angle aigu, c'est exactement le triangle d'hypoténuse 1 du cours précédent. Mais la définition marche pour tout angle. Au-delà de 90°, le point passe à gauche de l'axe vertical : son abscisse, donc le cosinus, devient **négative**. Par exemple, à 120°, soit $\frac{2\pi}{3}$ rad, $\cos\theta = -0{,}5$ et $\sin\theta \approx 0{,}87$.
+Pour un angle aigu, on retrouve exactement le cosinus et le sinus du triangle rectangle d'hypoténuse 1 du cours précédent. Mais la définition vaut pour tout réel. Au-delà de 90°, le point passe à gauche de l'axe vertical : son abscisse, donc le cosinus, devient **négative**. Par exemple, à 120°, soit $\frac{2\pi}{3}$ rad, $\cos\theta = -0{,}5$ et $\sin\theta \approx 0{,}87$.
 
 ![Le cercle trigonométrique : le point M à l'angle 2π/3 (120°) a pour abscisse cos = −0,5 et pour ordonnée sin ≈ 0,87 ; les signes de cos et sin dans chaque quart du cercle](img/radians-cercle.svg)
 
-## Quand le point tourne sans arrêt, cos et sin deviennent des courbes
+## Quand le point tourne sans arrêt, cosinus et sinus deviennent des fonctions
 
-Si on fait tourner $M$ à vitesse constante et qu'on trace son ordonnée en fonction de l'angle, on obtient une **vague** qui se répète à chaque tour : la courbe de $\sin$. L'abscisse donne la même vague, décalée d'un quart de tour : la courbe de $\cos$. Ce sont des fonctions **périodiques**, de période $2\pi$ : c'est le langage de tout ce qui tourne et de tout ce qui vibre.
+Si on fait tourner $M$ à vitesse constante et qu'on trace son ordonnée en fonction de l'angle, on obtient une **vague** qui se répète à chaque tour : la courbe représentative de la **fonction sinus**, $x \mapsto \sin x$. L'abscisse donne la même vague, décalée d'un quart de tour : la courbe de la **fonction cosinus**. Ces deux fonctions sont **périodiques de période** $2\pi$ : pour tout réel $x$, $\cos(x + 2\pi) = \cos x$ et $\sin(x + 2\pi) = \sin x$. C'est le langage de tout ce qui tourne et de tout ce qui vibre.
 
 ![1. Le point M à l'angle π/3 sur le cercle de rayon 1. 2. Les courbes de sin θ et cos θ pour θ de 0 à 2π : en π/3, sin ≈ 0,87 et cos = 0,5 ; la hauteur du point se reporte sur la courbe de sin](img/radians-fonctions.svg)
 
@@ -55,7 +57,7 @@ flowchart TB
     A --> V["v = r ω<br/>vitesse de coupe"]
 ```
 
-> **À retenir** : en radians, **un angle est une longueur d'arc** sur le cercle de rayon 1. Et sur ce cercle, le cosinus et le sinus sont simplement **les coordonnées du point qui tourne**.
+> **À retenir** : en radians, **un angle est une longueur d'arc** sur le cercle trigonométrique. Le cosinus et le sinus d'un réel $\theta$ sont **l'abscisse et l'ordonnée de son point image** sur ce cercle.
 
 # Les formules
 
@@ -99,13 +101,13 @@ $$v = r\,\omega$$
 
 ![Une fraise de rayon 10 mm qui tourne à 3000 tr/min : en 1 ms, elle tourne de 0,314 rad (18°) ; le point A de la périphérie parcourt un arc de 3,14 mm, le point B à 5 mm du centre un arc de 1,57 mm ; leurs vitesses sont tangentes au cercle](img/radians-vitesse.svg)
 
-## L'équation du cercle et les symétries
+## La relation fondamentale et les angles associés
 
-Le point $M(\cos\theta ; \sin\theta)$ est à la distance 1 du centre. Pythagore donne, pour **tout** angle :
+Le point $M(\cos\theta\,;\,\sin\theta)$ est à la distance 1 du centre $O$. D'après le théorème de Pythagore, pour **tout** réel $\theta$ :
 
 $$\cos^2\theta + \sin^2\theta = 1$$
 
-Les symétries du cercle donnent des relations entre angles :
+Les symétries du cercle relient le réel $\theta$ à ses **angles associés** $-\theta$, $\pi - \theta$ et $\pi + \theta$ :
 
 $$\cos(-\theta) = \cos\theta \qquad \sin(-\theta) = -\sin\theta$$
 
@@ -113,7 +115,7 @@ $$\cos(\pi - \theta) = -\cos\theta \qquad \sin(\pi - \theta) = \sin\theta$$
 
 $$\cos(\pi + \theta) = -\cos\theta \qquad \sin(\pi + \theta) = -\sin\theta$$
 
-**Ce que cela représente.** On part du point à $\frac{\pi}{6}$, de coordonnées $(0{,}87 ; 0{,}5)$. Son reflet dans l'axe horizontal est le point à $-\frac{\pi}{6}$ : même abscisse, ordonnée opposée. Son reflet dans l'axe vertical est le point à $\pi - \frac{\pi}{6} = \frac{5\pi}{6}$ : abscisse opposée, même ordonnée. Le point diamétralement opposé, à $\pi + \frac{\pi}{6}$, a les deux coordonnées opposées (dessin). Il suffit donc de connaître les angles de 0 à $\frac{\pi}{2}$ : les autres s'en déduisent par symétrie.
+**Ce que cela représente.** On part du point à $\frac{\pi}{6}$, de coordonnées $(0{,}87 ; 0{,}5)$. Son reflet dans l'axe horizontal est le point à $-\frac{\pi}{6}$ : même abscisse, ordonnée opposée. Son reflet dans l'axe vertical est le point à $\pi - \frac{\pi}{6} = \frac{5\pi}{6}$ : abscisse opposée, même ordonnée. Le point diamétralement opposé, à $\pi + \frac{\pi}{6}$, a les deux coordonnées opposées (dessin). Il suffit donc de connaître les angles de 0 à $\frac{\pi}{2}$ : les autres s'en déduisent par symétrie. La première ligne dit aussi que la fonction cosinus est **paire** (sa courbe est symétrique par rapport à l'axe des ordonnées) et que la fonction sinus est **impaire** (sa courbe est symétrique par rapport à l'origine).
 
 ![Le point à π/6 (0,87 ; 0,5) et ses trois reflets : à −π/6 (0,87 ; −0,5), à 5π/6 (−0,87 ; 0,5), à 7π/6 (−0,87 ; −0,5)](img/radians-symetries.svg)
 
@@ -185,11 +187,11 @@ ce qui fait bien 50 tours par seconde, soit 3000 tr/min.
 
 # Pièges classiques
 
-> **Piège classique** : oublier le mode de la calculatrice. En mode radians, $\cos(30)$ ne donne pas $\cos 30° \approx 0{,}866$ mais $\cos(30 \text{ rad}) \approx 0{,}154$. Avant tout calcul, vérifier le mode (DEG ou RAD). Contrôle rapide : $\cos(60)$ doit donner 0,5 en degrés.
+> **Piège classique** : oublier le mode de la calculatrice. En mode radians, $\cos(30)$ ne donne pas $\cos 30° \approx 0{,}866$ mais $\cos(30 \text{ rad}) \approx 0{,}154$. Avant tout calcul, vérifiez le mode (DEG ou RAD). Contrôle rapide : $\cos(60)$ doit donner 0,5 en degrés.
 
 > **Piège n°2** : confondre tr/min et rad/s. Écrire $\omega = 3000$ rad/s pour une broche à 3000 tr/min est faux : il faut multiplier par $2\pi$ et diviser par 60, ce qui donne 314 rad/s, presque 10 fois moins. La formule $v = r\,\omega$ ne marche **qu'avec** $\omega$ en rad/s.
 
-> **Piège n°3** : appliquer $\cos^2 + \sin^2 = 1$ à deux angles différents. $\cos^2 30° + \sin^2 60° = 0{,}75 + 0{,}75 = 1{,}5$, pas 1. L'identité vient d'**un seul** point du cercle : elle n'est vraie que pour le même angle.
+> **Piège n°3** : appliquer $\cos^2 + \sin^2 = 1$ à deux angles différents. $\cos^2 30° + \sin^2 60° = 0{,}75 + 0{,}75 = 1{,}5$, pas 1. La relation vient d'**un seul** point du cercle : elle n'est vraie que pour le même réel.
 
 # Exercices corrigés
 
@@ -216,6 +218,42 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
    $$0{,}75 \times 2\pi = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
 
    Vérification : 0,75 tour = 270°, et $270 \times \frac{\pi}{180} = 1{,}5\pi$ ✓.
+
+::: demonstration
+
+**Données.** $\pi$ rad $= 180°$ ; un tour $= 2\pi$ rad.
+
+**On cherche.** 90° en radians, $\frac{5\pi}{6}$ rad en degrés, 0,75 tour en radians.
+
+**Étape 1, 90° en radians.** Les mesures en degrés et en radians sont proportionnelles, de coefficient $\frac{\pi}{180}$ :
+
+$$\theta = 90 \times \frac{\pi}{180}$$
+
+$$\theta = \frac{\pi}{2} \approx 1{,}571 \text{ rad}$$
+
+**Étape 2, $\frac{5\pi}{6}$ rad en degrés.** On remplace $\pi$ rad par 180° :
+
+$$\frac{5\pi}{6} \text{ rad} = \frac{5 \times 180}{6} \text{ degrés}$$
+
+$$\frac{5\pi}{6} \text{ rad} = 150°$$
+
+**Étape 3, 0,75 tour en radians.**
+
+$$\theta = 0{,}75 \times 2\pi$$
+
+$$\theta = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
+
+**Conclusion.** $90° = \frac{\pi}{2}$ rad, $\frac{5\pi}{6}$ rad $= 150°$ et 0,75 tour $= \frac{3\pi}{2}$ rad $\approx 4{,}712$ rad.
+
+:::
+
+```python run
+from math import pi, radians, degrees
+
+print(f"90° = {radians(90):.3f} rad (π/2 = {pi / 2:.3f})")
+print(f"5π/6 rad = {degrees(5 * pi / 6):.0f}°")
+print(f"0,75 tour = {0.75 * 2 * pi:.3f} rad")
+```
 
 ![1. Les trois angles sur le cercle : 90° = π/2, 150° = 5π/6, 270° = 3π/2. 2. La droite de conversion θ en rad = θ en degrés × π/180, de 0 à 360° : 1,571 rad à 90°, 2,618 rad à 150°, 4,712 rad à 270°](img/radians-graphe-ex1.svg)
 
@@ -262,6 +300,41 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
    | 5 | $5\pi/3$ | 20 | −34,64 |
 
    Vérification pour le trou 1 : $20^2 + 34{,}64^2 \approx 400 + 1200 = 1600 = 40^2$ ✓.
+
+::: demonstration
+
+**Données.** 6 trous régulièrement répartis ; cercle de perçage de diamètre 80 mm, donc de rayon $R = 40$ mm, centré à l'origine ; trou 0 sur l'axe X.
+
+**On cherche.** L'angle entre deux trous voisins et les coordonnées des six trous.
+
+**Étape 1, l'angle.** Le tour complet, $2\pi$ rad, est partagé en 6 angles égaux :
+
+$$\frac{2\pi}{6} = \frac{\pi}{3} \text{ rad} = 60°$$
+
+**Étape 2, le point image sur le cercle trigonométrique.** Le trou $k$ est l'image du réel $k\frac{\pi}{3}$. Sur le cercle de rayon 1, ses coordonnées sont $\left(\cos k\frac{\pi}{3}\,;\,\sin k\frac{\pi}{3}\right)$. Le cercle de perçage est 40 fois plus grand, donc :
+
+$$X_k = 40\cos\left(k\frac{\pi}{3}\right) \qquad Y_k = 40\sin\left(k\frac{\pi}{3}\right)$$
+
+**Étape 3, le trou 1.** Avec les valeurs remarquables $\cos\frac{\pi}{3} = \frac{1}{2}$ et $\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$ :
+
+$$X_1 = 40 \times \frac{1}{2} = 20 \text{ mm}$$
+
+$$Y_1 = 40 \times \frac{\sqrt{3}}{2} = 20\sqrt{3} \approx 34{,}64 \text{ mm}$$
+
+**Étape 4, les autres trous par les angles associés.** $\frac{2\pi}{3} = \pi - \frac{\pi}{3}$, donc $\cos\frac{2\pi}{3} = -\cos\frac{\pi}{3}$ et $\sin\frac{2\pi}{3} = \sin\frac{\pi}{3}$ : le trou 2 est en $(-20\,;\,34{,}64)$. De même, $\frac{4\pi}{3} = \pi + \frac{\pi}{3}$ donne $(-20\,;\,-34{,}64)$ et $\frac{5\pi}{3} = 2\pi - \frac{\pi}{3}$ donne $(20\,;\,-34{,}64)$. Les trous 0 et 3 sont en $(40\,;\,0)$ et $(-40\,;\,0)$.
+
+**Conclusion.** Deux trous voisins sont séparés de $\frac{\pi}{3}$ rad (60°) ; les coordonnées sont celles du tableau, avec $Y = \pm 20\sqrt{3} \approx \pm 34{,}64$ mm.
+
+:::
+
+```python run
+from math import cos, sin, pi
+
+R = 40  # rayon du cercle de perçage, en mm
+for k in range(6):
+    angle = k * pi / 3
+    print(f"trou {k} : X = {R * cos(angle):6.2f} mm ; Y = {R * sin(angle):6.2f} mm")
+```
 
 ![Le cercle de perçage de rayon 40 mm et ses six trous espacés de 60°, avec leurs coordonnées : (40 ; 0), (20 ; 34,64), (−20 ; 34,64), (−40 ; 0), (−20 ; −34,64), (20 ; −34,64)](img/radians-graphe-ex2.svg)
 
@@ -315,6 +388,54 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
    à
 
    $$D_{\max} = \frac{140 \times 1000}{\pi \times 580} \approx 76{,}8 \text{ mm}$$
+
+::: demonstration
+
+**Données.** $N_m = 1450$ tr/min ; poulie motrice $D_1 = 80$ mm ; poulie de broche $D_2 = 200$ mm ; courroie sans glissement ; fraise $D = 63$ mm ; vitesse de coupe conseillée de 100 à 140 m/min.
+
+**On cherche.** $\omega_m$, la vitesse $v$ de la courroie, la fréquence $N_b$ de la broche, puis la vitesse de coupe $V_c$.
+
+**Étape 1, vitesse angulaire du moteur.** Un tour vaut $2\pi$ rad et une minute 60 s :
+
+$$\omega_m = \frac{2\pi N_m}{60}$$
+
+$$\omega_m = \frac{2\pi \times 1450}{60} \approx 151{,}8 \text{ rad/s}$$
+
+**Étape 2, vitesse de la courroie.** Elle est égale à la vitesse périphérique de la poulie motrice, de rayon $r_1 = 0{,}040$ m :
+
+$$v = r_1\,\omega_m$$
+
+$$v \approx 0{,}040 \times 151{,}8 \approx 6{,}07 \text{ m/s}$$
+
+**Étape 3, vitesse de la broche.** Sans glissement, la poulie de broche, de rayon $r_2 = 0{,}100$ m, a la même vitesse périphérique :
+
+$$\omega_b = \frac{v}{r_2} \approx \frac{6{,}07}{0{,}100} \approx 60{,}7 \text{ rad/s}$$
+
+$$N_b = \frac{60\,\omega_b}{2\pi} \approx 580 \text{ tr/min}$$
+
+**Étape 4, vitesse de coupe.**
+
+$$V_c = \frac{\pi D N_b}{1000}$$
+
+$$V_c \approx \frac{\pi \times 63 \times 580}{1000} \approx 114{,}8 \text{ m/min}$$
+
+**Conclusion.** La broche tourne à 580 tr/min (rapport $0{,}4$) et la fraise de 63 mm coupe à environ 114,8 m/min, dans la plage conseillée ; les fraises de 54,9 à 76,8 mm conviennent.
+
+:::
+
+```python run
+from math import pi
+
+N_m, D1, D2, D = 1450, 80, 200, 63  # tr/min et mm
+omega_m = 2 * pi * N_m / 60
+v = (D1 / 2 / 1000) * omega_m
+omega_b = v / (D2 / 2 / 1000)
+N_b = 60 * omega_b / (2 * pi)
+Vc = pi * D * N_b / 1000
+print(f"ω moteur = {omega_m:.1f} rad/s ; courroie = {v:.2f} m/s")
+print(f"broche : {N_b:.0f} tr/min (rapport {N_b / N_m:.2f}) ; Vc = {Vc:.1f} m/min")
+print(f"diamètres possibles : {100_000 / (pi * N_b):.1f} à {140_000 / (pi * N_b):.1f} mm")
+```
 
 ![La vitesse de coupe Vc = π D × 580 / 1000 en fonction du diamètre D de la fraise, de 0 à 100 mm ; la bande conseillée de 100 à 140 m/min ; la fraise de 63 mm donne 114,8 m/min ; les diamètres de 54,9 à 76,8 mm restent dans la bande](img/radians-graphe-ex3.svg)
 
