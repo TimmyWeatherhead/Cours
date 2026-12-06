@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le poste de contrôle : les pièces arrivent au hasard, 8 par heure en moyenne ; elles attendent dans la file ; le contrôleur en traite 10 par heure en moyenne, chaque contrôle durant un temps aléatoire</title>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Des arrivées au hasard, un service au hasard</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="90" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">arrivées</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="112" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">λ = 8 pièces / h</text>
+<rect x="37.0" y="161.0" width="26" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="82.0" y="161.0" width="26" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="99.0" y="161.0" width="26" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="167.0" y="161.0" width="26" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="30.0" y1="194.0" x2="210.0" y2="194.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="215.0" y1="170.0" x2="262.0" y2="170.0" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag2)"/>
+<rect x="270" y="130" width="300" height="80" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="120" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">file d'attente</text>
+<rect x="497.0" y="161.0" width="26" height="18" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="457.0" y="161.0" width="26" height="18" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="417.0" y="161.0" width="26" height="18" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="236" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Lq pièces en attente, Wq minutes</text>
+<line x1="575.0" y1="170.0" x2="622.0" y2="170.0" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag2)"/>
+<rect x="630.0" y="110.0" width="160" height="120" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="136.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">Contrôle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="174" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 10 pièces / h</text>
+<rect x="695.0" y="202.0" width="30" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<line x1="792.0" y1="170.0" x2="860.0" y2="170.0" stroke="#6b7280" stroke-width="2.5" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="175" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sortie</text>
+<rect x="40" y="266" width="840" height="52" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="298" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">occupation du contrôleur : ρ = λ / μ = 8 / 10 = 0,8</text>
+</svg>
