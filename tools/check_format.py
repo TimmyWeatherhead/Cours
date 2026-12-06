@@ -1059,7 +1059,7 @@ def prose_units(course: Course) -> list[tuple[int, int, str]]:
                 in_display = False
             current = None
             continue
-        if not stripped or stripped.startswith(NOT_PROSE):
+        if stripped in ('', '>') or stripped.startswith(NOT_PROSE):
             current = None
             continue
         indent = len(line) - len(line.lstrip())
