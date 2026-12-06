@@ -7,10 +7,10 @@
   <text x="40" y="72" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151">Capabilité : une aire de pratique</text>
   <line x1="120" y1="110" x2="120" y2="350" stroke="#9ca3af" stroke-width="2"/>
 
-  <text x="110" y="354" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0 — Incomplet</text>
-  <text x="110" y="274" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">1 — Initial</text>
-  <text x="110" y="194" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">2 — Géré</text>
-  <text x="110" y="114" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">3 — Défini</text>
+  <text x="102" y="354" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0 — Incomplet</text>
+  <text x="102" y="274" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">1 — Initial</text>
+  <text x="102" y="194" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">2 — Géré</text>
+  <text x="102" y="114" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">3 — Défini</text>
 
   <circle cx="120" cy="110" r="9" fill="#7c3aed"/>
   <circle cx="120" cy="190" r="9" fill="#2563eb"/>
@@ -23,15 +23,15 @@
   <!-- Panneau 2 : maturité -->
   <text x="480" y="72" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151">Maturité : l'organisation entière</text>
 
-  <circle cx="520" cy="230" r="20" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+  <circle cx="520" cy="230" r="20" fill="#ea580c"/>
   <circle cx="590" cy="230" r="20" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
-  <circle cx="660" cy="230" r="20" fill="#7c3aed"/>
+  <circle cx="660" cy="230" r="20" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
   <circle cx="730" cy="230" r="20" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
   <circle cx="800" cy="230" r="20" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
 
-  <text x="520" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">1</text>
+  <text x="520" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
   <text x="590" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">2</text>
-  <text x="660" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="660" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">3</text>
   <text x="730" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">4</text>
   <text x="800" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">5</text>
 
@@ -42,8 +42,8 @@
   <text x="730" y="281" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">géré</text>
   <text x="800" y="272" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Optimisé</text>
 
-  <text x="480" y="325" font-family="Arial, sans-serif" font-size="12" fill="#374151">Maturité 3 = les aires attendues</text>
-  <text x="480" y="342" font-family="Arial, sans-serif" font-size="12" fill="#374151">sont toutes au niveau demandé.</text>
+  <text x="480" y="325" font-family="Arial, sans-serif" font-size="12" fill="#374151">RDM au niveau 1 bloque tout : l'organisation</text>
+  <text x="480" y="342" font-family="Arial, sans-serif" font-size="12" fill="#374151">reste au niveau 1, malgré CAR (3) et EST (2).</text>
 
   <text x="460" y="400" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Une équipe capable ne rend pas l'organisation mature : EST peut valoir 2 quand la maturité vaut 1.</text>
 </svg>

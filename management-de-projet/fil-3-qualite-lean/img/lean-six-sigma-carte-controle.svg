@@ -14,7 +14,7 @@
   <line x1="80" y1="110" x2="890" y2="110" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
   <line x1="80" y1="215" x2="890" y2="215" stroke="#059669" stroke-width="2"/>
   <line x1="80" y1="320" x2="890" y2="320" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
-  <text x="888" y="103" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">UCL = μ + 3σ (limite haute)</text>
+  <text x="888" y="126" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">UCL = μ + 3σ (limite haute)</text>
   <text x="888" y="208" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">CL = μ (moyenne)</text>
   <text x="888" y="337" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">LCL = μ − 3σ (limite basse)</text>
 
@@ -34,10 +34,10 @@
   <text x="752" y="86" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke">✗</text>
 
   <!-- annotations -->
-  <path d="M 745 60 C 780 45, 830 45, 865 55" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
-  <polygon points="858,48 870,58 856,62" fill="#b91c1c"/>
-  <text x="866" y="42" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">règle 1 : un point hors des limites → arrêt et analyse</text>
-  <text x="520" y="130" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#ffffff" stroke-width="5" paint-order="stroke">dérive montante : la moyenne quitte sa cible</text>
+  <path d="M 486 86 C 580 78, 680 82, 726 92" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="724,86 734,94 722,97" fill="#b91c1c"/>
+  <text x="480" y="90" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">règle 1 : un point hors des limites → arrêt et analyse</text>
+  <text x="380" y="152" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#ffffff" stroke-width="5" paint-order="stroke">dérive montante : la moyenne quitte sa cible</text>
 
   <!-- axis -->
   <line x1="80" y1="380" x2="890" y2="380" stroke="#374151" stroke-width="2"/>

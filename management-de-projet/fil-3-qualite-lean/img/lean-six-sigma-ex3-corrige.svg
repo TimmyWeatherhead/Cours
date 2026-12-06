@@ -5,7 +5,7 @@
 
   <!-- target line -->
   <line x1="70" y1="130" x2="890" y2="130" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
-  <text x="885" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">cible client : Cpk = 1,33</text>
+  <text x="75" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626">cible client : Cpk = 1,33</text>
 
   <!-- bars -->
   <rect x="130" y="246" width="160" height="84" fill="#6b7280"/>
