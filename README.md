@@ -30,7 +30,7 @@ Le vérificateur contrôle la classe des cours, le format du glossaire et le tit
 
 `metiers.md` (racine) alimente l'onglet **Métiers** du site : le visiteur choisit un secteur, une fonction et un poste, et voit les cours utiles en feuille de route (dans l'ordre où les lire) et en graphe en couches (une bande par classe, reliées par les prérequis « Vient de »).
 
-- une entrée par choix : `## Secteur : Nom`, `## Fonction : Nom` (avec `- famille : …`) ou `## Poste : Nom` (avec `- classe visée : …` facultatif) ;
+- une entrée par choix : `## Secteur : Nom`, `## Fonction : Nom` (avec `- famille : …` et, facultatif, `- sous-famille : …`, par exemple Industrie › Acquisition ou Production) ou `## Poste : Nom` (avec `- classe visée : …` facultatif) ;
 - `- cours : [titre](chemin/du/cours.md)` pour chaque cours essentiel, `- à venir : Nom` pour un cours pas encore écrit ;
 - un poste dont la `classe visée` est plus basse qu'un cours essentiel reçoit à la place les prérequis de ce cours.
 
