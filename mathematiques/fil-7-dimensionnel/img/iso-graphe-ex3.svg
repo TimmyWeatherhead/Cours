@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3 : vues de bout très agrandies ; 1. perpendicularité de l'alésage 1 : l'axe dévie de 0,03 mm sur sa longueur, et la zone de Ø 0,05 peut se placer au mieux : il tient dedans ; 2. coaxialité de l'alésage 2 : la zone de Ø 0,08 est centrée sur l'axe B, rayon 0,04 ; l'axe réel est à 0,06 de B : hors de la zone</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. ⊥ Ø 0,05 | A : conforme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. ◎ Ø 0,08 | B : non conforme</text>
+<circle cx="230" cy="220" r="45.0" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<line x1="203.0" y1="220.0" x2="257.0" y2="220.0" stroke="#dc2626" stroke-width="4"/>
+<circle cx="203.0" cy="220" r="5" fill="#dc2626"/>
+<circle cx="257.0" cy="220" r="5" fill="#dc2626"/>
+<line x1="203.0" y1="300.0" x2="257.0" y2="300.0" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="292.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="328" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">l’axe balaie 0,03 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="161.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">zone Ø 0,05, placée au mieux</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="380" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">0,03 ≤ 0,05 : conforme</text>
+<circle cx="690" cy="220" r="72.0" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<circle cx="690" cy="220" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="210" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<line x1="690.0" y1="220.0" x2="762.0" y2="220.0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="240" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">0,04</text>
+<line x1="690.0" y1="220.0" x2="759.4" y2="137.3" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="759.4" cy="137.3" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="771.4210618461462" y="137.26720014315038" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">axe réel à 0,06</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="380" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">0,06 > 0,04 : non conforme</text>
+</svg>

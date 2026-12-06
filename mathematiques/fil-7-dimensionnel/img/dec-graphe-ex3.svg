@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3 : limite basse 49,975 ; votre MMT mesure 49,9710 avec U = 3,2 µm : l'intervalle s'arrête à 49,9742, sous la limite : non-conformité prouvée ; le fournisseur mesure 49,9742 avec U = 4 µm : son intervalle va de 49,9702 à 49,9782 et traverse la limite : il ne prouve rien</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 3 : deux mesures, deux incertitudes</text>
+<line x1="60.0" y1="300.0" x2="866.0" y2="300.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="109.0" y1="296.0" x2="109.0" y2="304.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="109.00000000018012" y="322" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,965</text>
+<line x1="304.0" y1="296.0" x2="304.0" y2="304.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="303.99999999997226" y="322" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,970</text>
+<line x1="499.0" y1="296.0" x2="499.0" y2="304.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="499.0000000000416" y="322" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,975</text>
+<line x1="694.0" y1="296.0" x2="694.0" y2="304.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693.9999999998338" y="322" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,980</text>
+<rect x="70.0" y="70" width="429.0" height="210" fill="#fee2e2" stroke="none"/>
+<rect x="499.0" y="70" width="351.0" height="210" fill="#d1fae5" stroke="none"/>
+<line x1="499.0" y1="64.0" x2="499.0" y2="286.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="507.0000000000416" y="86" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">L min 49,975</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5000000001732" y="86" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">hors tolérance</text>
+<line x1="218.2" y1="150.0" x2="467.8" y2="150.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="218.2" y1="142.0" x2="218.2" y2="158.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="467.8" y1="142.0" x2="467.8" y2="158.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="343.0" cy="150" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="342.9999999998753" y="134" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">vous : 49,9710 ± 3,2 µm</text>
+<line x1="311.8" y1="240.0" x2="623.8" y2="240.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="311.8" y1="232.0" x2="311.8" y2="248.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="623.8" y1="232.0" x2="623.8" y2="248.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="467.8" cy="240" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.80000000011916" y="224" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">fournisseur : 49,9742 ± 4 µm</text>
+</svg>

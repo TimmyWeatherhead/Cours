@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Évaluation de type A : cinq mesures du même diamètre, 49,9826 à 49,9858 mm ; moyenne 49,9840 mm ; écart-type s = 1,2 µm ; l'incertitude de la moyenne vaut s / √5 = 0,54 µm, plus petite que s</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Type A : répéter la mesure</text>
+<line x1="70.0" y1="250.0" x2="636.0" y2="250.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="134.0" y1="246.0" x2="134.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.00000000023022" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,982</text>
+<line x1="242.0" y1="246.0" x2="242.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="241.99999999992326" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,983</text>
+<line x1="350.0" y1="246.0" x2="350.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0000000003837" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,984</text>
+<line x1="458.0" y1="246.0" x2="458.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458.00000000007674" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,985</text>
+<line x1="566.0" y1="246.0" x2="566.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.9999999997698" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,986</text>
+<circle cx="263.6" cy="215" r="7" fill="#7c3aed"/>
+<circle cx="544.4" cy="193" r="7" fill="#7c3aed"/>
+<circle cx="350.0" cy="171" r="7" fill="#7c3aed"/>
+<circle cx="198.8" cy="149" r="7" fill="#7c3aed"/>
+<circle cx="393.2" cy="127" r="7" fill="#7c3aed"/>
+<line x1="350.0" y1="105.0" x2="350.0" y2="250.0" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="349.9999999996163" y="98" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moyenne 49,984</text>
+<rect x="217.7" y="286" width="264.5" height="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.272446110054" y="298" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">± s = 1,2 µm</text>
+<rect x="290.8" y="318" width="118.3" height="14" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="417.1540362102715" y="330" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">± s / √5 = 0,54 µm</text>
+<rect x="680" y="100" width="215" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787" y="134" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5 mesures</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787" y="170" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">s = 1,2 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787" y="210" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">u = s / √n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787" y="236" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">= 1,2 / √5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787" y="262" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">≈ 0,54 µm</text>
+</svg>
