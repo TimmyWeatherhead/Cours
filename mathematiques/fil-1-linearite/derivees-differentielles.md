@@ -9,11 +9,15 @@ resume: Près d'un point, toute courbe ressemble à sa tangente. La différentie
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [formule de Taylor](formule-taylor.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4, incertitudes)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) ; repère : fiche F111 (dérivées et différentielles : dérivée d'une composée, fonctions réciproques arcsin, arccos, arctan, fonctions hyperboliques, différentielle, développements limités, calcul d'incertitudes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## Zoomer sur une courbe : elle devient droite
 
-Prenez n'importe quelle courbe lisse et zoomez sur un de ses points, comme avec une loupe de plus en plus forte. À chaque grossissement, la courbe paraît moins courbée ; au bout de quelques zooms, on ne la distingue plus de sa **tangente**. C'est l'idée centrale de la fiche F111 : **près d'un point, toute fonction dérivable se comporte comme une fonction affine**. On dit qu'on la **linéarise**.
+Prenez n'importe quelle courbe lisse et zoomez sur un de ses points, comme avec une loupe de plus en plus forte. À chaque grossissement, la courbe paraît moins courbée ; au bout de quelques zooms, on ne la distingue plus de sa **tangente**.
+
+C'est l'idée centrale de la fiche F111 : **près d'un point, toute fonction dérivable se comporte comme une fonction affine**. On dit qu'on la **linéarise**.
 
 C'est ce que fait sans le dire tout métrologue : un comparateur, une jauge de contrainte, un capteur inductif donnent une sortie proportionnelle à un petit déplacement, parce que, sur une petite plage, leur loi physique est presque droite.
 
@@ -70,7 +74,12 @@ $$\frac{\mathrm{d}y}{y} = n\,\frac{\mathrm{d}x}{x}$$
 
 Un carré double l'incertitude relative, un cube la triple.
 
-**Ce que cela représente.** Premier dessin : sur la courbe, on avance de $\mathrm{d}x$ ; la tangente monte de $\mathrm{d}y$, la courbe de $\Delta y$. Les deux sont presque égaux, et l'écart (la petite flèche violette) disparaît beaucoup plus vite que $\mathrm{d}x$ quand on réduit $\mathrm{d}x$. Deuxième dessin : pour l'aire d'un disque $A = \pi R^2$, $\mathrm{d}A = 2\pi R\,\mathrm{d}R$ est l'aire d'un **anneau** de circonférence $2\pi R$ et d'épaisseur $\mathrm{d}R$, comme si on déroulait l'anneau en une bande de longueur $2\pi R$.
+**Ce que cela représente.**
+
+- **Données.** Premier dessin : on avance de $\mathrm{d}x$ sur la courbe ; deuxième dessin : un disque d'aire $A = \pi R^2$.
+- **Méthode.** La tangente monte de $\mathrm{d}y = f'(x)\,\mathrm{d}x$, la courbe de $\Delta y$ ; pour le disque, $A'(R) = 2\pi R$.
+- **Résultat.** $\Delta y \approx \mathrm{d}y$, et pour le disque $\mathrm{d}A = 2\pi R\,\mathrm{d}R$.
+- **Interprétation.** L'écart entre $\Delta y$ et $\mathrm{d}y$ (la petite flèche violette) disparaît beaucoup plus vite que $\mathrm{d}x$. $\mathrm{d}A$ est l'aire d'un **anneau** d'épaisseur $\mathrm{d}R$, déroulé en une bande de longueur $2\pi R$.
 
 ![Sur une courbe, à partir du point (x ; f(x)), une avance dx fait monter la tangente de dy = f′(x) dx et la courbe de Δy ; l'écart entre les deux est très petit devant dx](img/diff-dy.svg)
 
@@ -90,11 +99,12 @@ $$e^h \approx 1 + h + \frac{h^2}{2} \qquad \sin h \approx h - \frac{h^3}{6} \qqu
 
 $$\sqrt{1 + h} \approx 1 + \frac{h}{2} - \frac{h^2}{8} \qquad \ln(1 + h) \approx h - \frac{h^2}{2}$$
 
-**Ce que cela représente.** Le dessin montre $\cos x$ et deux approximations. La droite $y = 1$ (ordre 1, la tangente horizontale en 0) n'est bonne que tout près de 0. La parabole $1 - \frac{x^2}{2}$ (ordre 2) colle à la courbe jusqu'à $x \approx \pm 0{,}8$ : à $x = 0{,}5$, $\cos 0{,}5 = 0{,}8776$ et
+**Ce que cela représente.**
 
-$$1 - \frac{0{,}25}{2} = 0{,}875$$
-
-un écart de 0,003.
+- **Données.** La courbe de $\cos x$, la droite $y = 1$ (ordre 1) et la parabole $y = 1 - x^2/2$ (ordre 2).
+- **Méthode.** On compare en $x = 0{,}5$ : $\cos 0{,}5 \approx 0{,}8776$ et $1 - 0{,}5^2/2 = 0{,}875$.
+- **Résultat.** L'écart vaut $0{,}8776 - 0{,}875 \approx 0{,}003$.
+- **Interprétation.** La tangente horizontale n'est bonne que tout près de 0 ; la parabole colle à la courbe jusqu'à $x \approx \pm 0{,}8$.
 
 ![La courbe cos x entre −2 et 2, sa tangente y = 1 en 0 (ordre 1) et la parabole 1 − x²/2 (ordre 2) qui la suit de près jusqu'à environ ±0,8 ; à x = 0,5 : 0,8776 contre 0,875](img/diff-dl.svg)
 
@@ -110,7 +120,12 @@ $$\cosh x = \frac{e^x + e^{-x}}{2} \qquad \sinh x = \frac{e^x - e^{-x}}{2}$$
 
 $$(\cosh x)' = \sinh x \qquad (\sinh x)' = \cosh x \qquad \cosh^2 x - \sinh^2 x = 1$$
 
-**Ce que cela représente.** Panneau 1 : $\arctan$ transforme une pente en angle ; elle monte vite près de 0 (pente 1), puis s'écrase vers $\pm\frac{\pi}{2}$ : une pente très forte donne un angle proche de 90°. Panneau 2 : $\cosh x$, moyenne de $e^x$ et $e^{-x}$, a la forme d'une **chaînette**, la courbe que prend un câble ou une chaîne pendu entre deux points.
+**Ce que cela représente.**
+
+- **Données.** Panneau 1 : la courbe de $\arctan$. Panneau 2 : $\cosh x$, $\sinh x$, $e^x$ et $e^{-x}$.
+- **Méthode.** On lit la pente de $\arctan$ en 0 avec $(\arctan x)' = 1/(1 + x^2)$, et on prend la moyenne de $e^x$ et $e^{-x}$.
+- **Résultat.** $(\arctan)'(0) = 1$, $\arctan x \to \pi/2$ quand $x \to +\infty$, et $\cosh 0 = (1 + 1)/2 = 1$.
+- **Interprétation.** Une pente très forte donne un angle proche de 90° ; $\cosh$ a la forme d'une **chaînette**, la courbe d'un câble pendu entre deux points.
 
 ![1. La courbe arctan x qui part de −π/2, passe par 0 avec une pente 1 et tend vers π/2. 2. cosh x, moyenne de eˣ et e⁻ˣ, en forme de chaînette, et sinh x qui passe par l'origine](img/diff-arc-ch.svg)
 
@@ -135,7 +150,9 @@ flowchart TB
     F --> M["Métrologie :<br/>budget d'incertitude (fil 4)"]
 ```
 
-Au lycée, la [dérivée](derivation-vitesse.md) servait à étudier des variations. Ici, elle devient un **outil de mesure** : la pente dit combien d'erreur sur $x$ atterrit sur $y$. Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 3, et c'est la porte des [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), où l'on combine les incertitudes en somme quadratique.
+Au lycée, la [dérivée](derivation-vitesse.md) servait à étudier des variations. Ici, elle devient un **outil de mesure** : la pente dit combien d'erreur sur $x$ atterrit sur $y$.
+
+Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 3, et c'est la porte des [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), où l'on combine les incertitudes en somme quadratique.
 
 Le développement limité sert aussi dans les [équations différentielles](equations-differentielles.md) : remplacer $\sin\theta$ par $\theta$ pour un petit angle rend linéaire l'équation d'un pendule ou d'un bras oscillant.
 
@@ -163,7 +180,12 @@ La différentielle (15,71) ne se trompe que de $\pi \times 0{,}1^2 \approx 0{,}0
 
 ![1. L'aire A(R) = πR² autour de R = 25 mm et sa tangente de pente 2π × 25 ≈ 157 mm²/mm. 2. De R = 25 à 25,1 : une seule flèche, en R = 25,1, monte de 15,7 mm² ; à cette échelle, courbe et tangente se confondent. 3. Zoom en R = 25,1 : la tangente est à 1979,20 (dA = 15,71), la courbe à 1979,23 (ΔA = 15,74) ; l'écart est de 0,03 mm²](img/diff-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : autour de 25 mm, la parabole $\pi R^2$ et sa tangente (pente $2\pi \times 25 \approx 157$ mm² par mm) sont indiscernables. Panneau 2 : entre 25 et 25,1 mm, la flèche verticale, placée exactement en $R = 25{,}1$, monte de 15,7 mm² ; même à cette échelle, courbe et tangente restent confondues. Panneau 3 : en zoomant encore sur le haut de la flèche, on voit enfin l'écart : la tangente arrive à $1\,963{,}50 + 15{,}71 = 1\,979{,}20$ mm², la courbe à $\pi \times 25{,}1^2 \approx 1\,979{,}23$ mm², soit 0,03 mm² de différence. C'est pourquoi, pour une incertitude de mesure, la différentielle suffit toujours.
+**Sur le graphe.**
+
+- **Panneau 1.** Autour de 25 mm, la parabole $\pi R^2$ et sa tangente, de pente $2\pi \times 25 \approx 157$ mm² par mm, sont indiscernables.
+- **Panneau 2.** La flèche verticale, placée exactement en $R = 25{,}1$, monte de 15,7 mm² ; courbe et tangente restent confondues.
+- **Panneau 3.** Le zoom montre l'écart : tangente à $1\,963{,}495 + 15{,}708 \approx 1\,979{,}20$ mm², courbe à $\pi \times 25{,}1^2 \approx 1\,979{,}23$ mm².
+- **Interprétation.** 0,03 mm² de différence : pour une incertitude de mesure, la différentielle suffit toujours.
 
 # Pièges classiques
 
@@ -195,9 +217,40 @@ Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donn
 
    $$y = 0{,}762\,(x - 1) + 0{,}434$$
 
+::: demonstration
+
+**Données.** $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$, $h(x) = \ln(\cosh x)$.
+
+**On cherche.** $f'$, $g'$, $h'$ et la tangente à la courbe de $h$ au point d'abscisse 1.
+
+**Étape 1.** Par la dérivée d'une composée $(v \circ u)' = u' \times (v' \circ u)$ et $\arcsin'(u) = \dfrac{1}{\sqrt{1 - u^2}}$, avec $u = 2x$ et $|2x| < 1$ :
+
+$$f'(x) = \frac{2}{\sqrt{1 - 4x^2}}$$
+
+**Étape 2.** Comme $\cosh' = \sinh$ : $g'(x) = 3\sinh(3x)$. Comme $\ln'(u) = \dfrac{u'}{u}$ et $\cosh x > 0$ :
+
+$$h'(x) = \frac{\sinh x}{\cosh x} = \tanh x$$
+
+**Étape 3.** La tangente en 1 a pour équation $y = h'(1)(x - 1) + h(1)$, avec $h(1) = \ln(\cosh 1) \approx 0{,}434$ et $h'(1) = \tanh 1 \approx 0{,}762$.
+
+**Conclusion.** $f'(x) = \dfrac{2}{\sqrt{1 - 4x^2}}$ sur $]-\frac{1}{2} \,; \frac{1}{2}[$, $g'(x) = 3\sinh(3x)$, $h'(x) = \tanh x$, et la tangente en 1 est $y \approx 0{,}762\,(x - 1) + 0{,}434$.
+
+:::
+
+```python run
+from math import asin, cosh, log, tanh, sqrt
+d = lambda F, x, e=1e-6: (F(x + e) - F(x - e)) / (2 * e)
+print("f'(0,2) :", round(d(lambda x: asin(2 * x), 0.2), 5), "formule", round(2 / sqrt(1 - 4 * 0.04), 5))
+print("h(1) =", round(log(cosh(1)), 3), " h'(1) ≈", round(d(lambda x: log(cosh(x)), 1), 5), " tanh 1 =", round(tanh(1), 5))
+```
+
 ![1. La courbe h(x) = ln(cosh x) entre −3 et 3, en forme de U arrondi, et sa tangente en x = 1 de pente 0,762. 2. Sa dérivée tanh x, qui passe de −1 à 1 et vaut 0,762 en x = 1](img/diff-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : $\ln(\cosh x)$ est arrondie près de 0 et devient presque droite plus loin (pentes proches de ±1) ; la tangente en 1 a la pente 0,762. Panneau 2 : la dérivée $\tanh x$ se lit au même endroit (0,762 en $x = 1$) et reste comprise entre −1 et 1 : la pente de $h$ ne dépasse jamais 1.
+**Sur le graphe.**
+
+- **Panneau 1.** $\ln(\cosh x)$ est arrondie près de 0 et presque droite plus loin ; la tangente en 1 a la pente $h'(1) \approx 0{,}762$.
+- **Panneau 2.** La dérivée se lit au même endroit : $\tanh 1 \approx 0{,}762$, et $-1 < \tanh x < 1$.
+- **Interprétation.** La pente de $h$ ne dépasse jamais 1.
 
 ## Exercice 2 — Approximation des petits angles sur une règle sinus
 
@@ -231,9 +284,55 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 
    $$\theta \le \sqrt[3]{\frac{6 \times 0{,}01}{100}} \approx 0{,}0843 \text{ rad} \approx 4{,}8°$$
 
+::: demonstration
+
+**Données.** $L = 100$ mm, $H = L\sin\theta$, $\theta = 5°$ ; tolérance d'erreur 0,01 mm.
+
+**On cherche.** L'erreur de l'approximation $\sin\theta \approx \theta$, son estimation par le développement limité et l'angle limite.
+
+**Étape 1.** En radians :
+
+$$\theta = \frac{5\pi}{180} \approx 0{,}087266$$
+
+On calcule $L\sin\theta \approx 8{,}7156$ et $L\theta \approx 8{,}7266$, d'où une erreur de 0,0111 mm.
+
+**Étape 2.** Le développement limité à l'ordre 3 en 0 s'écrit $\sin\theta = \theta - \dfrac{\theta^3}{6} + o(\theta^3)$, donc :
+
+$$L\theta - L\sin\theta = L\,\frac{\theta^3}{6} + o(\theta^3) \approx 100 \times \frac{0{,}087266^3}{6} \approx 0{,}0111$$
+
+**Étape 3.** On cherche les angles positifs tels que l'erreur reste sous 0,01 mm :
+
+$$\frac{100\,\theta^3}{6} \le 0{,}01$$
+
+On multiplie les deux membres par $6/100$, un nombre positif, ce qui garde le sens de l'inégalité :
+
+$$\theta^3 \le 0{,}0006$$
+
+La fonction racine cubique est croissante : on l'applique aux deux membres sans changer le sens.
+
+$$\theta \le \sqrt[3]{0{,}0006} \approx 0{,}0843 \text{ rad}$$
+
+On convertit en degrés en multipliant par $180/\pi$ : environ 4,8°.
+
+**Conclusion.** À 5°, l'approximation $\sin\theta \approx \theta$ fait une erreur de 0,0111 mm, prévue par le terme $\frac{L\theta^3}{6}$ ; l'erreur reste sous 0,01 mm jusqu'à 4,8° environ.
+
+:::
+
+```python run
+from math import sin, radians, degrees
+L, t = 100, radians(5)
+print(f"H = {L * sin(t):.4f} ; Lθ = {L * t:.4f} ; erreur = {L * t - L * sin(t):.4f} ; Lθ³/6 = {L * t**3 / 6:.4f}")
+tmax = (6 * 0.01 / L) ** (1 / 3)
+print(f"θmax = {tmax:.4f} rad = {degrees(tmax):.2f}° ; erreur exacte à θmax : {L * (tmax - sin(tmax)):.5f} mm")
+```
+
 ![1. H = 100 sin θ (exact) et 100 θ (approché) pour θ de 0 à 12° : les deux courbes se séparent peu à peu. 2. L'erreur 100 θ − 100 sin θ, qui croît comme θ³ : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10° ; elle passe la ligne des 0,01 mm à 4,8°](img/diff-graphe-ex2.svg)
 
-**Sur le graphe.** Panneau 1 : la droite $100\,\theta$ (la tangente en 0) et la courbe $100\sin\theta$ sont confondues au début, puis la courbe passe en dessous. Panneau 2 : l'erreur grandit comme $\theta^3$, très lentement puis très vite : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10°. La ligne des 0,01 mm est franchie à 4,8°.
+**Sur le graphe.**
+
+- **Panneau 1.** La droite $100\,\theta$ (la tangente en 0) et la courbe $100\sin\theta$ sont confondues au début, puis la courbe passe en dessous.
+- **Panneau 2.** L'erreur $100\,\theta - 100\sin\theta \approx 100\,\theta^3/6$ grandit très lentement puis très vite : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10°.
+- **Interprétation.** La ligne des 0,01 mm est franchie à 4,8° : au-delà, l'approximation des petits angles ne suffit plus.
 
 ## Exercice 3 — Incertitude sur le volume d'un arbre (exercice pivot : plan de contrôle)
 
@@ -293,9 +392,48 @@ for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005
     print(f"{nom:18s} : dV = {dV:5.0f} mm³, soit {100 * dV / V:.2f} %  -> {'tenu' if dV / V <= 0.0025 else 'non tenu'}")
 ```
 
+::: demonstration
+
+**Données.** $V = \dfrac{\pi D^2}{4}\,L$ ; $D = 40{,}0 \pm 0{,}05$ mm, $L = 120{,}0 \pm 0{,}2$ mm ; exigence $\dfrac{\Delta V}{V} \le 0{,}25\,\%$.
+
+**On cherche.** $\mathrm{d}V$, l'incertitude relative et la mesure à améliorer.
+
+**Étape 1.** On différencie par rapport à chaque variable, l'autre étant fixée :
+
+$$\mathrm{d}V = \frac{\pi D L}{2}\,\mathrm{d}D + \frac{\pi D^2}{4}\,\mathrm{d}L$$
+
+**Étape 2.** En majorant chaque terme par sa valeur absolue :
+
+$$\Delta V = \frac{\pi \times 40 \times 120}{2} \times 0{,}05 + \frac{\pi \times 1600}{4} \times 0{,}2 \approx 377 + 251 = 628$$
+
+**Étape 3.** En divisant par $V$, on obtient la forme logarithmique :
+
+$$\frac{\Delta V}{V} = 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L} = 2 \times \frac{0{,}05}{40} + \frac{0{,}2}{120} \approx 0{,}42\,\%$$
+
+**Étape 4.** Avec $\Delta D = 0{,}005$ : $\dfrac{\Delta V}{V} = 0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$. Avec $\Delta L = 0{,}02$ : $\dfrac{\Delta V}{V} = 0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
+
+**Conclusion.** $V \approx 150\,796$ mm³ à 628 mm³ près (0,42 %) : l'exigence n'est pas tenue ; il faut mesurer le diamètre au micromètre (0,19 %), car améliorer la longueur ne suffit pas (0,27 %).
+
+:::
+
+```python run
+from math import pi
+D, L = 40.0, 120.0
+V = pi * D**2 / 4 * L
+for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005, 0.2), ("banc sur L", 0.05, 0.02)]:
+    rel = 2 * dD / D + dL / L
+    print(f"{nom:18s} : ΔV/V = {100 * rel:.3f} %, ΔV = {rel * V:.0f} mm³")
+print(f"V = {V:.0f} mm³")
+```
+
 ![Barres empilées de l'incertitude sur V pour trois plans de mesure : pied à coulisse 377 (D) + 251 (L) = 628 mm³ ; micromètre sur D 38 + 251 = 289 mm³ ; banc sur L 377 + 25 = 402 mm³ ; ligne de l'exigence à 377 mm³ (0,25 %)](img/diff-graphe-ex3.svg)
 
-**Sur le graphe.** Chaque barre empile la part du diamètre (bleu) et celle de la longueur (orange). Avec le pied à coulisse seul, la barre dépasse largement la ligne de 377 mm³. Améliorer la longueur ne réduit que la petite part orange : la barre reste au-dessus. Améliorer le diamètre écrase la grande part bleue : la barre passe sous la ligne.
+**Sur le graphe.**
+
+- **Barres.** Chaque barre empile la part du diamètre (bleu) et celle de la longueur (orange) : $\Delta V = 377 + 251 = 628$ mm³ au pied à coulisse.
+- **Banc sur L.** Seule la petite part orange baisse : $\Delta V = 377 + 25 = 402 > 377$ mm³.
+- **Micromètre sur D.** La grande part bleue s'écrase : $\Delta V = 38 + 251 = 289 < 377$ mm³.
+- **Interprétation.** On améliore la cote qui pèse le plus, celle qui est au carré.
 
 **Décision : on mesure le diamètre au micromètre et on garde le pied à coulisse pour la longueur ; l'incertitude tombe à 0,19 %, sous l'exigence de 0,25 %. On investit en précision sur la cote qui pèse le plus, celle qui est au carré.**
 
