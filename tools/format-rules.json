@@ -201,6 +201,7 @@
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
       "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux"
     ],
     "opening": "::: demonstration",
@@ -230,6 +231,7 @@
       "mathematiques/fil-5-algorithmique",
       "mathematiques/fil-4-statistiques",
       "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux"
     ],
     "programme_marker": "> **Programme officiel**",
@@ -361,11 +363,11 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-6-graphes-reseaux"],
+    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux"],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
-        "mathematiques/fil-1-linearite",
+        "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs",
         "mathematiques/fil-3-trigonometrie",
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique",
