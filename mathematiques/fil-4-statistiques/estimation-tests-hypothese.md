@@ -20,12 +20,26 @@ On ne mesure jamais toute la production. On prélève un **échantillon** de que
 - **Les vraies valeurs.** Son réglage $\mu$, sa dispersion $\sigma$, son taux de rebut $p$ : elles restent inconnues.
 - **Les estimations.** L'échantillon donne $\bar{x}$, $s$ et $f$, qui changeraient avec un autre échantillon.
 
+::: facile
+On mesure seulement quelques pièces.
+Ces pièces forment un **échantillon**.
+On veut savoir comment marche toute la machine.
+L'échantillon donne des **estimations**.
+:::
+
 ## Un intervalle plutôt qu'un nombre
 
 Dire « le réglage est 25,03 mm » est trop précis pour être honnête : un autre lot de 36 pièces aurait donné 25,028 ou 25,032.
 
 - **Intervalle de confiance.** C'est une fourchette de valeurs plausibles pour $\mu$, construite pour contenir le vrai réglage dans 95 % des échantillons.
 - **Sa largeur.** Elle vient de la loi normale de la moyenne ([chapitre précédent](loi-normale-echantillonnage.md)) : la moyenne de $n$ pièces varie avec l'écart type $\sigma/\sqrt{n}$.
+
+::: facile
+Un autre échantillon donne un résultat un peu différent.
+On donne donc une **fourchette** de valeurs.
+Cette fourchette s'appelle un **intervalle de confiance**.
+Elle contient la vraie valeur 95 fois sur 100.
+:::
 
 ## Un test pour trancher
 
@@ -41,6 +55,14 @@ flowchart TB
 ```
 
 > **À retenir** : l'intervalle de confiance, c'est la loi normale appliquée à la moyenne $\bar{X}$ (écart type $\sigma/\sqrt{n}$) ; le test y ajoute une **décision**.
+
+::: facile
+On fait une hypothèse : la machine est bien réglée.
+On regarde l'échantillon.
+Le résultat est très étonnant avec cette hypothèse ?
+Alors on **rejette** l'hypothèse.
+C'est un **test d'hypothèse**.
+:::
 
 # Les formules
 
