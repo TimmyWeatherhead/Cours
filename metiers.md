@@ -5,7 +5,8 @@ Ce fichier sert à la page **Métiers** du site : le visiteur choisit un secteur
 Une entrée par choix possible, sous un titre qui dit son genre :
 
 - `## Secteur : Nom`, `## Fonction : Nom` ou `## Poste : Nom` ;
-- `famille` (fonctions seulement) : le grand domaine qui regroupe les fonctions dans le menu ;
+- `famille` (fonctions seulement) : le grand domaine qui regroupe les fonctions dans le menu, par exemple Industrie ou Numérique ;
+- `sous-famille` (fonctions seulement, facultatif) : le sous-domaine dans la famille, par exemple Acquisition ou Production dans Industrie ;
 - `description` : une phrase qui présente le choix ;
 - `classe visée` (postes seulement, facultatif) : la classe la plus haute attendue pour ce poste, une des `classes` de `index.md` ; un cours essentiel plus difficile est remplacé par ses prérequis ;
 - `cours` : un lien vers un cours essentiel, un par ligne ; le site ajoute lui-même les cours à lire avant (« Vient de ») ;
@@ -46,9 +47,45 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - description : Prestations chez des clients, au forfait ou en régie.
 - cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
 
+## Fonction : Achats industriels
+
+- famille : Industrie
+- sous-famille : Acquisition
+- description : Choisit les fournisseurs, négocie les prix et les délais, rédige et suit les contrats d'achat.
+- cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
+- cours : [Parties prenantes](management-de-projet/fil-1-predictif/parties-prenantes.md)
+- cours : [Estimation](management-de-projet/fil-4-pilotage/estimation.md)
+- cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
+- cours : [Statistiques descriptives](mathematiques/fil-4-statistiques/statistiques-descriptives.md)
+- à venir : Négociation et coût complet d'achat
+
+## Fonction : Approvisionnement et logistique
+
+- famille : Industrie
+- sous-famille : Acquisition
+- description : Commande au bon moment et en bonne quantité, gère les stocks et les flux jusqu'aux postes de travail.
+- cours : [Kanban](management-de-projet/fil-2-agilite/kanban.md)
+- cours : [Lean](management-de-projet/fil-3-qualite-lean/lean.md)
+- cours : [Proportionnalité et fonctions](mathematiques/fil-1-linearite/proportionnalite-fonctions.md)
+- cours : [Statistiques descriptives](mathematiques/fil-4-statistiques/statistiques-descriptives.md)
+- cours : [Loi normale et échantillonnage](mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md)
+- à venir : Gestion des stocks et calcul des besoins (MRP)
+
+## Fonction : Qualité fournisseurs
+
+- famille : Industrie
+- sous-famille : Acquisition
+- description : Qualifie les fournisseurs, contrôle les lots reçus et les fait progresser.
+- cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
+- cours : [Estimation et tests d'hypothèse](mathematiques/fil-4-statistiques/estimation-tests-hypothese.md)
+- cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
+- cours : [Kaizen](management-de-projet/fil-3-qualite-lean/kaizen.md)
+- à venir : Plans d'échantillonnage pour le contrôle de réception
+
 ## Fonction : Méthodes
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Prépare la fabrication : gammes, posages, temps, choix des machines.
 - cours : [Repères et vecteurs](mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md)
 - cours : [Torseurs et statique](mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md)
@@ -61,7 +98,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Maintenance
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Garde les machines en état : préventif, diagnostic, dépannage.
 - cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
 - cours : [Transmissions et vibrations](mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
@@ -71,7 +109,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Outillage
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Conçoit et réalise les outillages, moules et montages.
 - cours : [Géométrie dans l'espace](mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md)
 - cours : [Torseurs et statique](mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md)
@@ -80,7 +119,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Réglage machine
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Règle et met au point les machines pour produire des pièces bonnes.
 - cours : [Trigonométrie du triangle](mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md)
 - cours : [Repères et vecteurs](mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md)
@@ -89,7 +129,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Programmation machine-outil
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Écrit et optimise les programmes des machines à commande numérique.
 - cours : [Courbes paramétrées](mathematiques/fil-2-geometrie-vecteurs/courbes-parametrees.md)
 - cours : [Formule de Taylor](mathematiques/fil-1-linearite/formule-taylor.md)
@@ -98,7 +139,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Automatisme
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Programme les automates et les régulations des lignes.
 - cours : [Dichotomie](mathematiques/fil-5-algorithmique/dichotomie.md)
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
@@ -107,7 +149,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Électricité
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Installe et dépanne les équipements électriques des machines.
 - cours : [Nombres complexes](mathematiques/fil-3-trigonometrie/nombres-complexes.md)
 - cours : [Transmissions et vibrations](mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
@@ -116,7 +159,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 ## Fonction : Qualité
 
-- famille : Industrie : acquisition et production
+- famille : Industrie
+- sous-famille : Production
 - description : Mesure, contrôle et fait progresser la qualité des produits.
 - cours : [Estimation et tests d'hypothèse](mathematiques/fil-4-statistiques/estimation-tests-hypothese.md)
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
