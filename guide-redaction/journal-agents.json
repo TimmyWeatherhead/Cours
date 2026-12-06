@@ -11268,6 +11268,15 @@
         "findings": "Passe 3, lecture de l'élève : argument de l'égalité FP1-FC6 reformulé (il contredisait la note 0) ; « croît comme le carré de n » précisé en « à peu près comme n²/2 » ; liens ajoutés vers le premier cours du fil (moyen de vissage, évolution du carton) ; aucune notion hors programme BAC+1 repérée.",
         "fingerprint": "4a795636ace2",
         "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 1325 et NF EN 16271 en vigueur, citées en paraphrase seulement ; ligne identique aux cours 1 et 2 ; aucune correction.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -11304,6 +11313,15 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Passe 3, lecture de l'élève : notation « 2 parmi n » lue et justifiée par comptage, sans formule factorielle hors niveau ; terme « consigner » défini dans l'exemple maintenance ; renvoi « le cours 4 » remplacé par un lien vers criteres-niveaux-flexibilite.md ; codes FP1-FP3 et FC1-FC10 vérifiés identiques à fonctions-de-service.md (FC2 maintenance et FC9 nettoyage hors production).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 16271, NF EN 1325 et NF EN 17952 (juin 2024) en vigueur, présentées comme référentiels du métier, sans citation mot pour mot ; ligne identique aux cours 1 et 3 ; aucune correction.",
         "fingerprint": "a3a9363cb3d5",
         "invariants": "ed7d9c5497d6"
       }
@@ -11344,6 +11362,24 @@
         "findings": "Passe 3, lecture de l'élève : notions utilisées sans définition ajoutées (tolérance, disponibilité, décibel pondéré A, dB(A)) ; tournures ambiguës corrigées (« proposer moins que le niveau » devient « moins bien que le niveau » pour couvrir les critères maximum, « dépasse le niveau » des points bleus devient « fait mieux », « marche » devient « convient ») ; liens vers le cycle en V, les contrats et achats et les risques vérifiés ; aucune notion hors du niveau BAC+2.",
         "fingerprint": "6d218bdc7622",
         "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre et aux annexes 10 des BO spéciaux n° 4 du 17 juin 2021 et du 26 mai 2022 : niveau 2 de « Spécifier » exact ; la parenthèse « (caractérisation des exigences techniques du besoin) », absente du programme, remplacée par la composante essentielle officielle « En déterminant les paramètres caractéristiques correspondant au besoin ». NF EN 16271 et NF EN 1325 en vigueur, citées en paraphrase.",
+        "fingerprint": "f47009098f3b",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Relecture de la ligne de programme corrigée par l'agent des sources : composante essentielle officielle « En déterminant les paramètres caractéristiques correspondant au besoin », même forme que le cours 5 ; reste du cours inchangé.",
+        "fingerprint": "f47009098f3b",
+        "invariants": "2b63c693a61d"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
@@ -11373,6 +11409,15 @@
         "findings": "Passe 3, lecture de l'élève : durée d'amortissement définie avant d'être utilisée (règle 4), racine sixième 0,60^(1/6) expliquée et sa saisie à la calculatrice donnée (exercice 2), aucune notion hors programme BAC+1 restante ; liens ajoutés vers Risques (disparition du besoin) et Parties prenantes (utilisateur et acheteur), tous les liens relatifs vérifiés.",
         "fingerprint": "b26d186806e2",
         "invariants": "acadb15df917"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. Normes NF EN 1325 (avril 2014), NF EN 16271 (février 2013) et NF EN 12973 (janvier 2020) présentées comme référentiels du métier, en vigueur sur boutique.afnor.org ; définitions paraphrasées, aucune citation longue ; aucune correction.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
@@ -11400,6 +11445,15 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Passe 3, lecture de l'élève : symbole m_c défini, indices 1 et 2 des formats expliqués, piège n°3 précisé (offre C notée 0 sur la cadence au lieu d'être éliminée) ; notions relues au niveau BAC+2 (FAT et SAT développés, droites d'iso-valeur définies, contenu contractuel ingénieur bien rangé en Approfondissement) ; lien ajouté vers Risques dans le piège classique, liens Contrats et achats, Cycle en V et Parties prenantes vérifiés.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée aux annexes 10 des BO spéciaux n° 4 de 2021 et 2022 : niveaux 2 et 3 de « Spécifier » et composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » exacts. Bloc BC01 du diplôme d'ingénieur du Cnam, spécialité mécanique, vérifié mot pour mot sur la fiche RNCP 42534 (active, France compétences) ; NF EN 16271 (remplace NF X50-151, annulée), NF EN 12973 et NF EN 1325 en vigueur ; aucune correction.",
         "fingerprint": "228e6418e6dd",
         "invariants": "d277c6625d8c"
       }
