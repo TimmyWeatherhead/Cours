@@ -183,6 +183,8 @@ Une pièce de 12 kg est suspendue au crochet d'un pont roulant par deux élingue
 
 ::: demonstration
 
+**Données.** $m = 12$ kg ; $g = 9{,}81$ N/kg ; $\theta = 30°$, puis $60°$.
+
 **Système.** La pièce, dans le référentiel terrestre, immobile. **Forces.** $\vec{P}$, $\vec{T_1}$, $\vec{T_2}$, avec $T_1 = T_2 = T$ par symétrie.
 
 **Repère.** $x$ horizontal vers la droite, $y$ vertical vers le haut ; chaque élingue fait l'angle $\theta = 30°$ avec la verticale.
@@ -202,6 +204,8 @@ $$2\,T\cos\theta - P = 0 \quad \Longrightarrow \quad T = \frac{P}{2\cos\theta}$$
 $$T = \frac{12 \times 9{,}81}{2 \times \cos 30°} = \frac{117{,}72}{1{,}732} = 67{,}97 \text{ N} \approx 68{,}0 \text{ N}$$
 
 $$\theta = 60° \;:\; T = \frac{117{,}72}{2 \times 0{,}5} = 117{,}7 \text{ N}$$
+
+**Conclusion.** $T \approx 68{,}0$ N à 30° et 117,7 N à 60° : plus les élingues s'écartent, plus chacune est tendue.
 
 :::
 
@@ -246,6 +250,8 @@ Un vérin pousse un chariot de 200 kg avec une force horizontale de 500 N. On n�
 
 ::: demonstration
 
+**Données.** $m = 200$ kg ; $F = 500$ N ; départ arrêté ; durée $t = 2$ s.
+
 **Système.** Le chariot, dans le référentiel terrestre. **Forces.** Poids et réaction du sol (verticales, elles se compensent), poussée $\vec{F}$ du vérin, horizontale.
 
 **Deuxième loi, projetée sur l'horizontale.**
@@ -254,11 +260,13 @@ $$F = m\,\frac{\Delta v}{\Delta t} \quad \Longrightarrow \quad \frac{\Delta v}{\
 
 **Vitesse.** Départ arrêté, la vitesse gagne 2,5 m/s par seconde :
 
-$$v(t) = 2{,}5\,t \qquad v(2) = 2{,}5 \times 2 = 5 \text{ m/s}$$
+$$v(t) = \frac{F}{m} \, t \qquad v(2) = 2{,}5 \times 2 = 5 \text{ m/s}$$
 
-**Distance.** Aire sous la courbe $v(t)$ entre 0 et 2 s :
+**Distance.** Aire du triangle sous la courbe $v(t)$ entre 0 et $t$ :
 
-$$d = \frac{1}{2} \times 2 \times 5 = 5 \text{ m}$$
+$$d = \frac{1}{2} \, t \, v(t) = \frac{1}{2} \times 2 \times 5 = 5 \text{ m}$$
+
+**Conclusion.** Après 2 s, le chariot roule à 5 m/s et a parcouru 5 m.
 
 :::
 
@@ -314,19 +322,25 @@ La fraise exerce sur la pièce un effort de coupe de 600 N horizontal (vers la d
 
 ::: demonstration
 
+**Données.** $m = 8$ kg ; $g = 9{,}81$ N/kg ; bride $S = 400$ N vers le bas ; coupe $F_x = 600$ N vers la droite et $F_y = 200$ N vers le bas.
+
 **Système.** La pièce, dans le référentiel terrestre, immobile pendant la coupe (l'avance de la fraise est très lente devant les efforts mis en jeu).
 
-**Inventaire.** $\vec{P}$ (78,5 N vers le bas), bride (400 N vers le bas), coupe $(600 ; -200)$ N, butée $(-B ; 0)$, table $(0 ; R)$.
+**Inventaire.** $\vec{P}$, bride $\vec{S}$, coupe $(F_x \,;\, -F_y)$, butée $(-B \,;\, 0)$, table $(0 \,;\, R)$.
 
-**Équilibre sur $x$** (vers la droite) :
+**Étape 1, équilibre sur $x$** (vers la droite) :
 
-$$600 - B = 0 \quad \Longrightarrow \quad B = 600 \text{ N}$$
+$$F_x - B = 0 \quad \Longrightarrow \quad B = F_x = 600 \text{ N}$$
 
-**Équilibre sur $y$** (vers le haut) :
+**Étape 2, équilibre sur $y$** (vers le haut) :
 
-$$R - 78{,}48 - 400 - 200 = 0 \quad \Longrightarrow \quad R = 678{,}48 \text{ N} \approx 678{,}5 \text{ N}$$
+$$R - m \, g - S - F_y = 0 \quad \Longrightarrow \quad R = m \, g + S + F_y$$
 
-**Actions réciproques.** La pièce exerce sur la butée $\vec{F}_{\text{pièce/butée}} = -\vec{F}_{\text{butée/pièce}}$ : 600 N vers la droite.
+$$R = 8 \times 9{,}81 + 400 + 200 = 678{,}48 \text{ N} \approx 678{,}5 \text{ N}$$
+
+**Étape 3, actions réciproques.** $\vec{F}_{\text{pièce/butée}} = -\vec{F}_{\text{butée/pièce}}$.
+
+**Conclusion.** La butée retient la pièce avec 600 N ; la pièce pousse la butée avec 600 N vers la droite ; la table porte 678,5 N.
 
 :::
 

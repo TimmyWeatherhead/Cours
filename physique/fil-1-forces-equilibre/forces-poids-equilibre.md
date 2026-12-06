@@ -195,8 +195,6 @@ Un palan soulève verticalement une caisse de masse 8 kg, **à vitesse constante
 
 ::: demonstration
 
-On rédige la réponse comme sur une copie.
-
 **Données.** $m = 8$ kg ; $g = 9{,}81$ N/kg ; mouvement rectiligne à vitesse constante.
 
 **Système.** La caisse, dans le référentiel de l'atelier.
@@ -353,6 +351,8 @@ $$R_1 + R_2 - P = 0 \quad \Longrightarrow \quad R_1 + R_2 = P$$
 $$2R = P \quad \Longrightarrow \quad R = \frac{P}{2} = \frac{176{,}58}{2} = 88{,}29 \text{ N} \approx 88{,}3 \text{ N}$$
 
 **Vérification.** $88{,}29 + 88{,}29 - 176{,}58 = 0$ ✓
+
+**Conclusion.** Chaque cale exerce une force verticale, vers le haut, de 88,3 N.
 
 :::
 
