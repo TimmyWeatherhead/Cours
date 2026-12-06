@@ -48,6 +48,12 @@ flowchart TB
     F111 --> F411
     F211 --> F411
     F212 --> F411
+    click F111 href "../fil-1-linearite/derivees-differentielles.md"
+    click F115 href "../fil-4-statistiques/estimation-tests-hypothese.md"
+    click F211 href "../fil-1-linearite/calcul-integral.md"
+    click F212 href "../fil-2-geometrie-vecteurs/algebre-lineaire.md"
+    click F311 href "../fil-1-linearite/fonctions-plusieurs-variables.md"
+    click F411 href "../fil-2-geometrie-vecteurs/courbes-parametrees.md"
 ```
 
 ---
