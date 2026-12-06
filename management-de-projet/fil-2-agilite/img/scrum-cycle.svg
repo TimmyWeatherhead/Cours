@@ -41,7 +41,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 <line x1="711" y1="135" x2="734" y2="135" stroke="#6b7280" stroke-width="2" marker-end="url(#fl)"/>
 
 <path d="M 813 184 C 813 262, 105 262, 105 188" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#fl)"/>
-<text x="459" y="252" class="n" text-anchor="middle" fill="#6b7280">Sprint 7 : le backlog intègre les apprentissages de la review</text>
+<text x="459" y="266" class="n" text-anchor="middle" fill="#6b7280">Sprint 7 : le backlog intègre les apprentissages de la review</text>
 
 <text x="30" y="308" class="n">Cadence fixe : 2 semaines, 10 jours ouvrés. À la fin de chaque sprint, l'incrément doit être livrable — pas « presque fini ».</text>
 </svg>

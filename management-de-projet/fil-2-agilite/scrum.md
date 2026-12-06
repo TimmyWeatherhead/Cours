@@ -126,9 +126,9 @@ $$\text{Sprints nécessaires} = \frac{204}{34} = 6 \text{ sprints, soit } 12 \te
 
 ✓ Vérification : 6 sprints à 34 points couvrent bien $6 \times 34 = 204$ points. Fin de développement estimée fin février, production en mars.
 
-**Étape 2 — Planifier le sprint 6.** En Sprint Planning, l'équipe retient les stories qui portent l'objectif « poser et valider un congé de bout en bout » : US2 (8), US4 (13), US1 (5), US3 (3), US5 (5), US6 (5), soit 34 points — ni plus, ni moins que sa moyenne (dessin 5). La cohérence capacité/vélocité est vérifiée : 300 h disponibles, 34 points ≈ 8,8 h/point.
+**Étape 2 — Planifier le sprint 6.** En Sprint Planning, l'équipe retient les stories qui portent l'objectif « poser et valider un congé de bout en bout » : US2 (8), US4 (13), US1 (5), US3 (3) et US6 (5), soit $8 + 13 + 5 + 3 + 5 = 34$ points — ni plus, ni moins que sa moyenne (dessin 5). La cohérence capacité/vélocité est vérifiée : 300 h disponibles, 34 points ≈ 8,8 h/point.
 
-![Plan du sprint 6 : objectif de sprint, six stories pour 34 points (8, 13, 5, 3, 5, 5), capacité de 300 heures](img/scrum-exemple.svg)
+![Plan du sprint 6 : objectif de sprint, cinq stories pour 34 points (8, 13, 5, 3, 5), capacité de 300 heures](img/scrum-exemple.svg)
 
 **Étape 3 — Suivre le sprint avec le burndown.** Chaque soir, on relève le reste à faire. La ligne idéale descend de 3,4 points par jour ($34 \div 10$). Les relevés réels du sprint 6 :
 

@@ -14,9 +14,9 @@
 
   <!-- points -->
   <circle cx="412" cy="304" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
-  <text x="412" y="290" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP 12 → 2,4 j</text>
+  <text x="402" y="284" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP 12 → 2,4 j</text>
   <circle cx="724" cy="208" r="6" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
-  <text x="724" y="194" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP 24 → 4,8 j</text>
+  <text x="714" y="188" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP 24 → 4,8 j</text>
 
   <!-- axes -->
   <line x1="100" y1="80" x2="100" y2="400" stroke="#374151" stroke-width="1.5"/>

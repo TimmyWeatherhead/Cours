@@ -6,7 +6,6 @@
   <text x="30" y="64" font-size="12.5" fill="#374151">42 + 36 + 30 + 44 + 26 + 32 = 210 points par itération de 2 semaines</text>
 
   <line x1="90" y1="70" x2="880" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <text x="80" y="74" font-size="12" fill="#6b7280" text-anchor="end">50</text>
   <line x1="90" y1="124" x2="880" y2="124" stroke="#e5e7eb" stroke-width="1"/>
   <text x="80" y="128" font-size="12" fill="#6b7280" text-anchor="end">40</text>
   <line x1="90" y1="178" x2="880" y2="178" stroke="#e5e7eb" stroke-width="1"/>
