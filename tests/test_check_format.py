@@ -23,6 +23,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
+import humanizer as hz  # noqa: E402
 
 # --- Fake contents -----------------------------------------------------------
 
@@ -947,18 +948,23 @@ def written_model() -> str:
 
 
 def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the checking agent's passes."""
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the humanizer's passes (courses of its folders), then the checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
     checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
     for path in sorted(root.rglob('*.md')):
         name = path.relative_to(root).as_posix()
         if cf.in_folders(name, cf.WRITING_FOLDERS) and path.name != 'index.md':
+            kept = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
+            humanized = cf.agent('humaniseur')['passes'] if cf.in_folders(name, cf.HUMANIZER_FOLDERS) else 0
             journal['courses'][name] = [
-                {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
+                {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, passes + 1)
             ] + [
-                {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path)}
+                {'agent': 'humaniseur', 'pass': n, 'date': '2026-12-06', 'findings': 'Tics retirés, rythme varié.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, humanized + 1)
+            ] + [
+                {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, checks + 1)
             ]
     target = root / cf.JOURNAL_FILE
@@ -1336,6 +1342,132 @@ class TestAgents(BaseTest):
         self.assertEqual(entry['focus'], cf.agent('prof')['focus'][2])
         with self.assertRaises(ValueError):
             agent_pass.record(repo.root, 'inconnu', name, 'x')
+
+
+class TestHumanizer(BaseTest):
+    """The humanizer agent: AI tics and long sentences in its folders, its passes after the professor's, meaning kept."""
+
+    def setUp(self):
+        TestAgents.setUp(self)
+        patcher = mock.patch.object(cf, 'HUMANIZER_FOLDERS', [WRITTEN_FOLDER])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def repo(self, chapter: str = WRITTEN_CHAPTER) -> FakeRepo:
+        repo = FakeRepo(chapter)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+        return repo
+
+    def journal_check(self, change=None, chapter: str = WRITTEN_CHAPTER) -> cf.Report:
+        repo = self.repo(chapter)
+        journal = write_journal(repo.root)
+        if change:
+            change(repo.root, journal)
+            (repo.root / cf.JOURNAL_FILE).write_text(json.dumps(journal, ensure_ascii=False), encoding='utf-8')
+        return repo.check()
+
+    def entries(self, journal: dict, agent: str) -> list[dict]:
+        return [e for e in journal['courses'][f'{WRITTEN_FOLDER}/integrales.md'] if e['agent'] == agent]
+
+    def test_humanized_model_reports_nothing(self):
+        """Humaniseur : le chapitre modèle réécrit, humanisé avec ses 3 passes après celles du prof, ne déclenche rien."""
+        self.assertOnly(self.journal_check())
+
+    def test_registry_lists_the_humanizer(self):
+        """Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après l'agent prof ; les vérificateurs peuvent corriger ses cours."""
+        agent = cf.agent('humaniseur')
+        self.assertEqual(agent['passes'], 3)
+        self.assertTrue(any('believemy.com' in source for source in agent['sources']))
+        self.assertTrue(any('justdone.com' in source for source in agent['sources']))
+        self.assertEqual(agent['after'], ['prof'])
+        self.assertEqual(agent['amends'], ['prof'])
+        self.assertTrue(agent['keeps_invariants'])
+        self.assertEqual(agent['languages'], ['fr'])
+        self.assertEqual((agent['distribution']['model'], agent['nationality']), ('Claude Opus 5.5', 'États-Unis'))
+        for checker in ('verificateur', 'verificateur-python'):
+            self.assertIn('humaniseur', cf.agent(checker)['amends'])
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_tic_in_a_humanized_folder(self):
+        """Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia »."""
+        chapter = WRITTEN_CHAPTER.replace('**Sert à**', 'Il est important de noter que ce chapitre compte.\n\n**Sert à**', 1)
+        self.assertOnly(self.journal_check(chapter=chapter), 'tic-ia')
+
+    def test_tic_outside_the_humanized_folders(self):
+        """Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics."""
+        chapter = WRITTEN_CHAPTER.replace('**Sert à**', 'Il est important de noter que ce chapitre compte.\n\n**Sert à**', 1)
+        with mock.patch.object(cf, 'HUMANIZER_FOLDERS', []):
+            self.assertOnly(self.journal_check(chapter=chapter))
+
+    def test_long_sentence_in_a_humanized_folder(self):
+        """Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue »."""
+        sentence = 'On ' + ' '.join(['calcule'] * 31) + '.\n\n'
+        self.assertOnly(self.journal_check(chapter=WRITTEN_CHAPTER.replace('**Sert à**', sentence + '**Sert à**', 1)), 'phrase-longue')
+
+    def test_missing_humanizer_passes(self):
+        """Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents »."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = [e for e in journal['courses'][name] if not (e['agent'] == 'humaniseur' and e['pass'] == 3)]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_humanizer_before_the_professor(self):
+        """Humaniseur : ses passes doivent venir après toutes celles de l'agent prof (ordre du registre, « after »)."""
+        def swap(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            entries = journal['courses'][name]
+            journal['courses'][name] = [e for e in entries if e['agent'] == 'humaniseur'] + [e for e in entries if e['agent'] != 'humaniseur']
+        self.assertOnly(self.journal_check(swap), 'agents')
+
+    def test_humanizer_changed_the_meaning(self):
+        """Humaniseur : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie »."""
+        def alter(root, journal):
+            self.entries(journal, 'humaniseur')[0]['invariants'] = 'a' * cf.FINGERPRINT_LENGTH
+            for entry in self.entries(journal, 'humaniseur')[1:] + self.entries(journal, 'verificateur'):
+                entry['invariants'] = 'a' * cf.FINGERPRINT_LENGTH
+        self.assertOnly(self.journal_check(alter), 'sens-modifie')
+
+    def test_humanizer_pass_without_invariants(self):
+        """Humaniseur : une passe sans empreinte des invariants, ou sans passe précédente qui en ait une, est une erreur « sens-modifie »."""
+        def strip(root, journal):
+            for entry in journal['courses'][f'{WRITTEN_FOLDER}/integrales.md']:
+                entry.pop('invariants')
+        self.assertOnly(self.journal_check(strip), 'sens-modifie')
+
+    def test_humanizer_amends_the_professor(self):
+        """Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse."""
+        def humanize(root, journal):
+            path = root / WRITTEN_FOLDER / 'integrales.md'
+            path.write_text(path.read_text(encoding='utf-8').replace('**Sert à**', 'Un mot de plus.\n\n**Sert à**', 1), encoding='utf-8')
+            for entry in self.entries(journal, 'humaniseur'):
+                entry['fingerprint'] = cf.fingerprint(path)
+            path.write_text(path.read_text(encoding='utf-8').replace('Un mot de plus.', 'Un mot.', 1), encoding='utf-8')
+            for entry in self.entries(journal, 'verificateur'):
+                entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(humanize))
+
+    def test_record_keeps_invariants(self):
+        """Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git."""
+        import subprocess
+
+        import agent_pass
+        repo = self.repo()
+        name = f'{WRITTEN_FOLDER}/integrales.md'
+        path = repo.root / name
+        old = [{'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': 'Relu.', 'fingerprint': cf.fingerprint(path)} for n in (1, 2, 3)]
+        (repo.root / cf.JOURNAL_FILE).parent.mkdir(parents=True, exist_ok=True)
+        (repo.root / cf.JOURNAL_FILE).write_text(json.dumps({'courses': {name: old}}), encoding='utf-8')
+        for command in (['init', '-q'], ['add', '-A'], ['-c', 'user.name=T', '-c', 'user.email=t@t', 'commit', '-qm', 'docs: cours']):
+            subprocess.run(['git', *command], cwd=repo.root, check=True)
+        before = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
+        path.write_text(path.read_text(encoding='utf-8').replace('**Sert à**', 'Un mot.\n\n**Sert à**', 1), encoding='utf-8')
+        entry = agent_pass.record(repo.root, 'humaniseur', name, 'Tics retirés.', date='2026-12-07')
+        journal = json.loads((repo.root / cf.JOURNAL_FILE).read_text(encoding='utf-8'))
+        self.assertEqual(entry['invariants'], before)
+        self.assertEqual(journal['courses'][name][2]['invariants'], before)
+        self.assertEqual(entry['focus'], cf.agent('humaniseur')['focus'][0])
 
 
 class TestReport(BaseTest):
