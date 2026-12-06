@@ -23,7 +23,7 @@ Vous allez donc **caractériser** chaque fonction : dire ce que l'on mesure, la 
 
 ::: facile
 Une fonction dit ce que la machine doit faire.
-Il lui manque **combien** et **à quelle vitesse**.
+Il lui manque 2 réponses : **combien** et **à quelle vitesse**.
 Les chiffres permettent de vérifier la machine livrée.
 On ajoute donc des **chiffres** à chaque fonction.
 :::
@@ -54,7 +54,7 @@ Cette mesure prépare la branche droite du [cycle en V](../../management-de-proj
 ::: facile
 On mesure chaque critère le **jour de la réception**.
 On choisit l'outil de mesure à l'avance.
-Un mot comme fiable ne se mesure pas.
+Le mot **fiable** reste trop vague pour une mesure.
 Une durée en minutes se mesure.
 :::
 
@@ -135,7 +135,7 @@ Appliquée au moyen de palettisation, la caractérisation donne le tableau suiva
 
 Deux critères du tableau sont nouveaux. La **disponibilité** est la part du temps d'ouverture pendant laquelle la machine est en état de produire. Le **niveau sonore** se mesure en décibels pondérés A, notés dB(A), au sonomètre.
 
-FC5 a reçu un poids nul au tri croisé, et pourtant sa température de fonctionnement est F0. Le poids dit l'attention à donner au critère, la flexibilité dit ce qui se négocie.
+FC5 a reçu un poids nul au tri croisé, et pourtant son critère de température de fonctionnement est classé F0. Le poids dit l'attention à donner au critère ; la flexibilité dit ce qui se négocie.
 
 ## Règle 4 — Mesurer l'écart d'une offre au niveau
 

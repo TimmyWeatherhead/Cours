@@ -43,7 +43,7 @@ Chaque moment s'appelle une **situation de vie**.
 
 ## Le milieu extérieur : ce qui entoure le produit
 
-Dans une situation de vie donnée, le **milieu extérieur** est l'ensemble de ce qui agit sur le produit ou subit son action. Chacun de ses morceaux est un **élément du milieu extérieur (EME)** : une personne, une matière, une autre machine, une énergie, l'ambiance, le sol, une exigence de sécurité.
+Dans une situation de vie donnée, le **milieu extérieur** est l'ensemble de ce qui agit sur le produit ou subit son action. Chacune de ses parties est un **élément du milieu extérieur (EME)** : une personne, une matière, une autre machine, une énergie, l'ambiance, le sol, une exigence de sécurité.
 
 Le diagramme pieuvre de la méthode APTE (application aux techniques d'entreprise) place le produit au centre et ces éléments autour. Les liens entre eux sont les **fonctions de service** : ce que le produit doit faire pour son entourage. Ce sont elles que le cours suivant classera et hiérarchisera.
 
@@ -51,7 +51,8 @@ Le diagramme pieuvre de la méthode APTE (application aux techniques d'entrepris
 Le **milieu extérieur** est tout ce qui touche la machine.
 On dessine la machine au centre.
 On dessine son entourage autour.
-On trace des traits entre eux : ce sont les **fonctions**.
+On trace des traits entre la machine et son entourage.
+Ces traits sont les **fonctions**.
 :::
 
 # Les règles et les outils
@@ -181,7 +182,7 @@ $$t_p = \frac{3\,600}{c_p}$$
 
 **Ce que cela représente.**
 
-- **Données.** $c_p = 30$ palettes par heure, calculée dans le cours précédent ; un poste dure 7 h.
+- **Données.** Cadence $c_p = 30$ palettes par heure, calculée dans le cours précédent ; un poste dure 7 h.
 - **Méthode.** On divise les secondes d'une heure par la cadence : $t_p = \dfrac{3\,600}{30}$.
 - **Résultat.** $t_p = 120$ s, et $7 \times 30 = 210$ palettes par poste.
 - **Interprétation.** Le lien entre le cariste et les palettes revient 210 fois par poste : c'est une interaction forte, à garder dans la pieuvre.
@@ -289,7 +290,7 @@ print(f"Fonctions de la situation : {len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
 
 # Pièges classiques
 
-> **Piège classique** : mettre une solution dans le milieu extérieur. « Pince à ventouses » ou « barrière immatérielle » sont des morceaux de machine. Aucun des deux n'existe dans l'atelier avant elle.
+> **Piège classique** : mettre une solution dans le milieu extérieur. « Pince à ventouses » ou « barrière immatérielle » sont des organes de machine. Aucun des deux n'existe dans l'atelier avant elle.
 >
 > La pieuvre décrit alors un robot précis, et les autres solutions disparaissent avant d'avoir été comparées.
 >
@@ -297,7 +298,7 @@ print(f"Fonctions de la situation : {len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
 
 > **Piège n°2** : tracer une seule pieuvre pour toute la vie du produit. Le technicien, les pièces de rechange et les cartons se retrouvent sur le même dessin.
 >
-> On ne voit plus que la consignation et la production ne se font jamais en même temps. La pieuvre devient illisible.
+> Le dessin cache alors que la consignation et la production ne se font jamais en même temps. La pieuvre devient illisible.
 >
 > Moyen de détection : si deux éléments ne sont jamais présents ensemble, ils appartiennent à deux situations de vie différentes.
 
@@ -406,7 +407,7 @@ Le temps par palette vaut 120 s ; 10 min font 600 s, soit 5 palettes, donc 200 c
 
 **Raisonnement.** Démonstration directe : on applique les formules des règles 4 et 5.
 
-**Étape 1, les paires.** Pour les deux listes :
+**Étape 1, les paires.** On part de la liste de l'élève :
 
 $$N_p(6) = \frac{6 \times 5}{2} = 15$$
 
@@ -424,7 +425,7 @@ $$t_p = \frac{3\,600}{30} = 120$$
 
 :::: calcul Palettes non produites pendant 10 min
 - [4] On convertit l'arrêt en secondes, l'unité de $t_p$ : $10 \times 60 = 600$ s.
-- [3] Le nombre de palettes perdues vaut durée de l'arrêt divisée par $t_p$.
+- [3] Le nombre de palettes perdues vaut la durée de l'arrêt divisée par $t_p$.
 - [2] On remplace : $\dfrac{600}{120}$.
 - [4] Les secondes se simplifient : le résultat est un nombre de palettes.
 - [1] Résultat :
@@ -485,7 +486,7 @@ L'examen des 55 paires donne trois fonctions principales, toutes autour des pale
 - **FP2 (cariste, palettes EUR).** Permettre au cariste d'évacuer les palettes pleines, une toutes les 120 s.
 - **FP3 (filmeuse, palettes EUR).** Transmettre les palettes pleines à la filmeuse, cartons dans l'emprise de 1 200 × 800 mm.
 
-Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2, pour la maintenance, et FC9 (nettoyage du poste) appartiennent à d'autres situations de vie.
+Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2 (maintenance du poste) et FC9 (nettoyage du poste) appartiennent à d'autres situations de vie.
 
 | Fonction (élément) | Énoncé |
 |---|---|
@@ -517,7 +518,7 @@ Les palettes portent 3 fonctions, les cartons 2 et les 9 autres éléments une c
 
 **Raisonnement.** Démonstration directe : on applique les règles 4 et 5, puis on compare les deux membres de l'égalité de contrôle.
 
-**Étape 1, les paires.** Avant et après le tri :
+**Étape 1, les paires.** Avant le tri :
 
 $$N_p(13) = \frac{13 \times 12}{2} = 78$$
 
@@ -621,5 +622,5 @@ print(f"FP2 toutes les {SECONDS_PER_HOUR / PALLETS_PER_HOUR:.0f} s, {PALLETS_PER
 - [Diagramme pieuvre : fonctions principales et fonctions contraintes](https://www.youtube.com/results?search_query=diagramme+pieuvre+fonction+principale+fonction+contrainte)
 - [Cycle de vie et situations de vie d'un produit (analyse fonctionnelle)](https://www.youtube.com/results?search_query=cycle+de+vie+produit+analyse+fonctionnelle+pieuvre)
 - [Méthode APTE, analyse fonctionnelle du besoin](https://www.youtube.com/results?search_query=m%C3%A9thode+APTE+analyse+fonctionnelle+du+besoin)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
 - [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

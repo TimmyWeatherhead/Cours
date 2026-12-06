@@ -11304,6 +11304,33 @@
         "findings": "Passe 3, lecture à voix haute et fidélité : deux tournures alourdies corrigées (« on y lit », « situations de vie du cours précédent »). humanizer.py --compare entre la version d'origine et la version finale : invariants identiques (formules, nombres 13 fonctions, 6, 15 et 78 comparaisons, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, code, liens et titres inchangés).",
         "fingerprint": "b1093bbde919",
         "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french.py au profil standard à 0 remarque ; accords, tournures et registre vérifiés (« croît », « tomber juste », « l'emporter sur », « orange » invariable dans « Barres orange et brune »). Une correction : l'emploi critiqué de « dédiés » (au sens de « spécifiques ») dans la décision de l'exercice pivot devient « des essais de réception propres à chacune ».",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (Étape, Élément, Écrire), points de suspension (FC1…) et unités (2 h 36 min, 6 bar, 400 V) conformes ; sigles NF, EN, EUR, FP, FC, SAÉ et APTE développés à leur première apparition. BO et BUT restent dans la ligne Programme officiel imposée, et AFNOR dans le texte des liens, identique dans les cinq cours du fil. Aucune correction nécessaire.",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : solution 1 d précisée pour l'élève (« le sujet est écrit alors qu'il doit rester sous-entendu, et il nomme une solution, le robot »), en lien avec le contrôle de la règle 1. Les quatre blocs ::: facile ont été relus au profil accessible : 0 remarque. humanizer.py --compare entre la version d'avant les passes et la version finale : invariants identiques (13 fonctions, 6, 15 et 78 comparaisons, 156 min, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, 85 %, code, liens et titres).",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -11377,6 +11404,33 @@
         "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
         "findings": "Passe 3, lecture à voix haute et fidélité : répétition « raison d'être du produit » retirée, « cette grille évite les oublis » dit à l'actif ; humanizer.py --compare contre la version initiale : invariants identiques (empreinte ed7d9c5497d6), check_format sans erreur hors [agents].",
         "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french.py au profil standard sans remarque. Sept corrections. « Chacun de ses morceaux » devient « Chacune de ses parties », et « morceaux de machine » devient « organes de machine » (registre). La phrase ambiguë « On ne voit plus que la consignation… » devient « Le dessin cache alors que… » (ne… que lu comme une restriction). L'article manquant est ajouté : « vaut la durée de l'arrêt ». « Avant et après le tri » devient « Avant le tri », car un seul calcul suit. La phrase « Deux codes manquent : FC2, pour la maintenance, et FC9 (…) » est rendue symétrique. L'accord de « calculée » est rattaché à « Cadence $c_p$ ».",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : relu les espaces avant « : ; ? », les guillemets « », les capitales accentuées (À, É), l'absence de « ... » et les sigles NF, EN, SAÉ, EME, APTE, FP, FC, EUR. Tous sont développés à leur première apparition. Seul AFNOR ne l'était pas : il est développé dans le lien de ressource NF EN 16271 (« Association française de normalisation (AFNOR) »). La ligne « Programme officiel » (BUT, BO) et les titres « Piège n°2 » et « Piège n°3 » sont imposés et communs au fil : ils restent inchangés.",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : les 3 blocs « ::: facile » sont contrôlés au profil accessible, sans remarque. Dans le 3e bloc, « des traits entre eux » était ambigu : il devient « entre la machine et son entourage », puis « Ces traits sont les fonctions ». À l'étape 1 de l'exercice 2, « Pour les deux listes » ne montrait qu'une liste : la phrase devient « On part de la liste de l'élève ». humanizer.py --compare contre la version d'avant les passes : invariants identiques. check_format sans erreur pour ce cours hors [agents], function_demonstrations sans remarque.",
+        "fingerprint": "f4f2d78ec07b",
         "invariants": "ed7d9c5497d6"
       }
     ],
@@ -11461,6 +11515,33 @@
         "findings": "Passe 3, lecture à voix haute et fidélité : « en deçà » devient « en dessous », l'anglicisme « plus est mieux / moins est mieux » est réécrit (piège n°3), et l'introduction de la caractérisation passe au vouvoiement en trois phrases courtes. humanizer.py --compare : invariants identiques passe par passe et depuis la version d'origine (empreinte 2b63c693a61d). check_format : 0 erreur hors [agents].",
         "fingerprint": "eb6e0bf3df69",
         "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : tout le cours relu, et les mots douteux vérifiés (en lice, au-dessous/au-dessus, en dessous, vert pâle invariable, quelles que soient). Aucune faute d'usage, aucun anglicisme ni mot familier (check_french : 0 remarque). Règle 3 : « sa température de fonctionnement est F0 » devient « son critère de température de fonctionnement est classé F0 », car c'est le critère qui reçoit la classe.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : relu les espaces avant « : ; ! ? », les guillemets « », les capitales accentuées (Étape, État), la ligature de cœur, les points-virgules dans les listes de valeurs et l'espace entre nombre et unité. Une juxtaposition par virgule (« Le poids dit… ; la flexibilité dit… ») est remplacée par un point-virgule. Sigles développés à leur première apparition : NF, EN, FP1, EUR, FC, APTE ; dB(A) est expliqué après le tableau. BO, BUT et AFNOR restent tels que dans le cours modèle, car la ligne du programme et le titre du lien sont repris à l'identique.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un lecteur de BAC+2 (vouvoiement, une idée par phrase) et 3 blocs facile contrôlés au profil accessible. « Il lui manque combien… » devient « Il lui manque 2 réponses : combien et à quelle vitesse » (nombre écrit en chiffres). La négation « Un mot comme fiable ne se mesure pas » devient « Le mot fiable reste trop vague pour une mesure » (forme affirmative, mot clé en gras). Profil accessible : 0 remarque. humanizer --compare : invariants identiques.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
@@ -11526,6 +11607,33 @@
         "findings": "Passe 3, lecture à voix haute et fidélité : relu en entier. Le fragment « Soit environ 101 t par poste… » de l'étape 3 devient une phrase complète, et l'annonce du bloc Python est rendue concrète. humanizer.py --compare entre la version d'avant et celle d'après donne des invariants identiques (empreinte acadb15df917 inchangée) ; check_format : 0 erreur hors [agents].",
         "fingerprint": "eb876612f062",
         "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : tout le cours relu (check_french.py profil standard : 0 remarque). 10 tournures corrigées. « remplir le même but » devient « atteindre le même but ». « retrancher 1 aux deux membres » devient « retrancher 1 des deux membres ». « en utilisant que » devient « en utilisant le fait que ». « se plaignent du poignet » devient « se plaignent de douleurs au poignet ». « on estime sa probabilité » (ambigu) devient « la probabilité de cette disparition ». « avant d'être payée » devient « avant d'être amortie ». Registre relevé : « pour moins cher » devient « pour un coût moindre », « vivra avec la machine » devient « travaillera avec », « Cela fait » devient « Cela représente », « on le tape » devient « on le saisit […] sur la calculatrice ».",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (À, É), ligature œ (matière d'œuvre) et points de suspension contrôlés, sans faute trouvée. Sigles développés à leur première apparition : NF, EN, SAÉ, APTE. Sigles laissés tels quels : BUT, BO et R1.05, dans la ligne imposée du programme, et AFNOR, dans le texte des liens. Titres imposés des pièges (« Piège n°2 ») non modifiés.",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un élève de BAC+1 (niveau B2). Les 3 blocs ::: facile ont été contrôlés au profil accessible (check_french.py --profil accessible : 0 remarque, phrases de 15 mots au plus, aucun sigle, forme affirmative). Invariants identiques à l'état d'avant les passes (humanizer.py --compare : sens gardé). Les données du fil n'ont pas changé : 30 et 24 palettes/h, 14 400 et 11 520 kg/h, P7 ≈ 0,75, seuil 0,70, P6 ≈ 0,53, p ≤ 8,2 %. check_format.py ne signale rien pour ce cours hors [agents].",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
@@ -11590,6 +11698,33 @@
         "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
         "findings": "Passe 3, lecture à voix haute et fidélité : appel à variantes (« découvre parfois une réponse ») et exercice 2 (« L'acheteur peut en faire un objectif de négociation ») relus et ajustés. humanizer.py --compare entre la version de départ et la version finale : invariants identiques (formules, nombres, code, liens et titres inchangés). check_format : 0 erreur hors [agents].",
         "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py profil standard : 0 remarque, aucun anglicisme ni mot familier) ; corrigé « achetée et installée C_a = 260 k€, exploitée C_e = 14 k€ » en « achetée et installée pour … exploitée pour … », « C'est plus du double des autres offres » en « plus du double de la valeur des autres offres » (piège n°3), et le « Il » ambigu de la règle 2 en « Ce tableau reprend celui du cours précédent ».",
+        "fingerprint": "27a35ebca6cf",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant : ; ! ?, guillemets « », capitales accentuées (À, É), absence de guillemets droits et de « ... » contrôlés sans faute ; sigles CdCF, NF EN, EUR, FP/FC, M€, FAT, SAT déjà développés, Cnam développé à sa première apparition (Conservatoire national des arts et métiers) ; « iso-valeur » gardé avec trait d'union pour rester identique au dessin cdcf-valeur.svg.",
+        "fingerprint": "27a35ebca6cf",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : les 4 blocs ::: facile relus au profil accessible (0 remarque) ; « dit le but à tenir … Il tient les nombres du but » réécrit en « dit le **but** à atteindre … Il s'engage à atteindre les nombres du but » ; humanizer.py --compare avant/après : invariants identiques (formules, nombres, code, liens, titres) ; check_format.py : aucune erreur sur ce cours hors [agents].",
+        "fingerprint": "27a35ebca6cf",
         "invariants": "d277c6625d8c"
       }
     ]
