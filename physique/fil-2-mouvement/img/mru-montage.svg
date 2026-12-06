@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Axe de commande numérique : un moteur entraîne une vis à billes qui déplace le chariot de 40 kg portant la pièce ; course de 300 mm ; accélération et décélération limitées à 5 m/s², vitesse de travail 1 m/s</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Axe X d'une machine à commande numérique</text>
+<rect x="60" y="280" width="800" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="280.0" x2="860.0" y2="280.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="70" y="190" width="90" height="70" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="230" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<rect x="160" y="218" width="660" height="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<line x1="165.0" y1="218.0" x2="171.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="177.0" y1="218.0" x2="183.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="189.0" y1="218.0" x2="195.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="201.0" y1="218.0" x2="207.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="213.0" y1="218.0" x2="219.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="225.0" y1="218.0" x2="231.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="237.0" y1="218.0" x2="243.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="249.0" y1="218.0" x2="255.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="261.0" y1="218.0" x2="267.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="273.0" y1="218.0" x2="279.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="285.0" y1="218.0" x2="291.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="297.0" y1="218.0" x2="303.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="309.0" y1="218.0" x2="315.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="321.0" y1="218.0" x2="327.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="333.0" y1="218.0" x2="339.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="345.0" y1="218.0" x2="351.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="357.0" y1="218.0" x2="363.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="369.0" y1="218.0" x2="375.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="381.0" y1="218.0" x2="387.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="393.0" y1="218.0" x2="399.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="405.0" y1="218.0" x2="411.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="417.0" y1="218.0" x2="423.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="429.0" y1="218.0" x2="435.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="441.0" y1="218.0" x2="447.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="453.0" y1="218.0" x2="459.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="465.0" y1="218.0" x2="471.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="477.0" y1="218.0" x2="483.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="489.0" y1="218.0" x2="495.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="501.0" y1="218.0" x2="507.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="513.0" y1="218.0" x2="519.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="525.0" y1="218.0" x2="531.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="537.0" y1="218.0" x2="543.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="549.0" y1="218.0" x2="555.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="561.0" y1="218.0" x2="567.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="573.0" y1="218.0" x2="579.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="585.0" y1="218.0" x2="591.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="597.0" y1="218.0" x2="603.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="609.0" y1="218.0" x2="615.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="621.0" y1="218.0" x2="627.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="633.0" y1="218.0" x2="639.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="645.0" y1="218.0" x2="651.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="657.0" y1="218.0" x2="663.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="669.0" y1="218.0" x2="675.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="681.0" y1="218.0" x2="687.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="693.0" y1="218.0" x2="699.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="705.0" y1="218.0" x2="711.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="717.0" y1="218.0" x2="723.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="729.0" y1="218.0" x2="735.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="741.0" y1="218.0" x2="747.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="753.0" y1="218.0" x2="759.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="765.0" y1="218.0" x2="771.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="777.0" y1="218.0" x2="783.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="789.0" y1="218.0" x2="795.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="801.0" y1="218.0" x2="807.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="813.0" y1="218.0" x2="819.0" y2="232.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="250" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">vis à billes</text>
+<rect x="820" y="200" width="24" height="60" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<line x1="160.0" y1="262.0" x2="820.0" y2="262.0" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="160.0" y1="268.0" x2="820.0" y2="268.0" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="240" y="170" width="150" height="80" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315" y="205" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">chariot</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315" y="225" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">40 kg</text>
+<rect x="270" y="130" width="90" height="40" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315" y="155" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
+<rect x="540" y="170" width="150" height="80" rx="4" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615" y="162" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">position d'arrivée</text>
+<line x1="315.0" y1="312.0" x2="615.0" y2="312.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465" y="334" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">course 300 mm</text>
+<line x1="400.0" y1="130.0" x2="520.0" y2="130.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="120" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">a ≤ 5 m/s², v ≤ 1 m/s</text>
+</svg>
