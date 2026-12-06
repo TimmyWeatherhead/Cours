@@ -6,8 +6,8 @@
 <path d="M110,90 H560 V150 H520 V230 H560 V290 H110 V230 H150 V150 H110 Z" fill="url(#hatch)" stroke="#6b7280" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335" y="82" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">S1 carter</text>
 <rect x="70" y="172" width="740" height="36" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335" y="196" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">S2 arbre</text>
 <line x1="60.0" y1="190.0" x2="820.0" y2="190.0" stroke="#1f2937" stroke-width="1" stroke-dasharray="10 4 2 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335" y="196" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">S2 arbre</text>
 <rect x="150" y="150" width="50" height="22" fill="#fff" stroke="#ea580c" stroke-width="2.5"/>
 <line x1="150.0" y1="150.0" x2="200.0" y2="172.0" stroke="#ea580c" stroke-width="1.5"/>
 <line x1="200.0" y1="150.0" x2="150.0" y2="172.0" stroke="#ea580c" stroke-width="1.5"/>

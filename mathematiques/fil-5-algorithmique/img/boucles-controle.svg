@@ -35,6 +35,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="784" y="240" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">non</text>
 <path d="M 565 318 L 565 350 L 880 350 L 880 134 L 752 134" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
 <line x1="775.0" y1="318.0" x2="775.0" y2="350.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="670.0" y1="350.0" x2="670.0" y2="382.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662" y="370" font-size="12" fill="#374151" text-anchor="end">plus de pièce</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="370" font-size="12" fill="#374151" text-anchor="end">tant qu'il reste des pièces</text>
 <rect x="590" y="382" width="160" height="34" rx="8" fill="#f9fafb" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="404.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">taux = conformes / 10</text>

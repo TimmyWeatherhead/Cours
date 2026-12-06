@@ -17,7 +17,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="348.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">C</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. triangles emboîtés</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="181.0" y="352.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">BC = 7</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="221.11428571428573" y="196.04353957282964" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">MN = 2,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="221.1" y="228" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">MN = 2,8</text>
 <polygon points="637.9,178.9 514.7,340.0 656.7,340.0" fill="#2563eb" fill-opacity="0.08" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="687.1" y1="114.4" x2="637.9" y2="178.9" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="630.3" y1="114.4" x2="637.9" y2="178.9" stroke="#1f2937" stroke-width="2.5"/>
