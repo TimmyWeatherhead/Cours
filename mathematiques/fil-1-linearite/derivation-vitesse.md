@@ -1,6 +1,7 @@
 ---
 titre: La dérivation : de la vitesse moyenne à la vitesse instantanée
 niveau: intermediaire
+classe: Première
 tags: [premiere, dérivation, tangente, vitesse, accélération, profil de mouvement]
 ordre: 3
 resume: Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes. Il donne la vitesse instantanée, le sens de variation et les extremums ; appliqué deux fois, il vérifie qu'un axe de machine respecte ses limites de vitesse et d'accélération.

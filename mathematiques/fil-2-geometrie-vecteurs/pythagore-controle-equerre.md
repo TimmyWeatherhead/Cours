@@ -1,6 +1,7 @@
 ---
 titre: Le théorème de Pythagore : vérifier un angle droit
 niveau: debutant
+classe: 3ème
 tags: [3eme, pythagore, réciproque, contrôle, équerrage, méthode 3-4-5]
 ordre: 1
 resume: Dans un triangle rectangle, le carré de l'hypoténuse vaut la somme des carrés des deux autres côtés. La réciproque détecte un angle droit avec un simple mètre ruban : c'est la méthode 3-4-5 du contrôle d'équerrage.

@@ -1,6 +1,7 @@
 ---
 titre: Dichotomie : la boucle qui coupe en deux
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, dichotomie, théorème des valeurs intermédiaires, résolution approchée, algorithme, Python]
 ordre: 3
 resume: Quand une équation ne se résout pas à la main, la dichotomie encadre la solution en coupant l'intervalle en deux à chaque tour. La précision double à chaque tour, et on sait d'avance combien de tours il faut. À l'atelier : graduer la jauge d'une cuve, trouver un réglage.

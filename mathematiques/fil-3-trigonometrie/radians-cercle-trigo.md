@@ -1,6 +1,7 @@
 ---
 titre: Radians et cercle trigonométrique : faire tourner l'angle
 niveau: intermediaire
+classe: Première
 tags: [premiere, radians, cercle trigonométrique, fonctions cos et sin, vitesse angulaire, vitesse de coupe]
 ordre: 2
 resume: L'angle devient une longueur d'arc (le radian) et le triangle devient un point qui tourne sur un cercle de rayon 1 ; cos et sin deviennent des fonctions définies pour tout angle. À l'atelier, c'est la vitesse de coupe v = r·ω et la position des trous sur un cercle de perçage.

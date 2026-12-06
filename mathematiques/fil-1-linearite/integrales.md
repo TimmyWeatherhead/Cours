@@ -1,6 +1,7 @@
 ---
 titre: Intégrales : de la vitesse à la distance, de la puissance à l'énergie
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, intégrale, primitive, aire, valeur moyenne, énergie]
 ordre: 6
 resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la courbe, limite d'une somme de rectangles. Elle fait le chemin inverse de la dérivée, de la vitesse à la distance et de la puissance à l'énergie.
@@ -40,7 +41,7 @@ flowchart TB
 
 # Les formules
 
-## L'intégrale comme limite d'une somme
+## Approfondissement : l'intégrale comme limite d'une somme
 
 On découpe $[a \,; b]$ en $n$ tranches de largeur $h = \frac{b - a}{n}$, et on prend la hauteur au milieu $m_i$ de chaque tranche :
 

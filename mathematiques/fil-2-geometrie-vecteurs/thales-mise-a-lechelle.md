@@ -1,6 +1,7 @@
 ---
 titre: Le théorème de Thalès : proportions et mises à l'échelle
 niveau: debutant
+classe: 3ème
 tags: [3eme, thalès, triangles semblables, réduction, agrandissement, réciproque]
 ordre: 2
 resume: Deux droites parallèles découpent des triangles emboîtés dont tous les côtés sont dans le même rapport k. Un étalon suffit alors pour mesurer l'inaccessible, et une maquette à l'échelle k multiplie les longueurs par k, les aires par k² et les volumes par k³.

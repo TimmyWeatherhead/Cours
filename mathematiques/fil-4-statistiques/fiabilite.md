@@ -1,6 +1,7 @@
 ---
 titre: Fiabilité : R(t), MTBF et la courbe en baignoire
 niveau: avance
+classe: BAC+2
 tags: [but-gmp, fiabilité, MTBF, taux de défaillance, Weibull, maintenance]
 ordre: 7
 resume: La probabilité de survie d'un équipement dans le temps : R(t) = exp(−λt) en vie utile, MTBF, taux de défaillance, loi de Weibull et maintenance préventive ; la logique statistique du fil 4 appliquée au temps.

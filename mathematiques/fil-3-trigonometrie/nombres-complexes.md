@@ -1,6 +1,7 @@
 ---
 titre: Nombres complexes : un point du plan qu'on peut multiplier
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, complexes, forme algébrique, module, argument, forme exponentielle, vibrations]
 ordre: 4
 resume: La forme algébrique a + ib, le module et l'argument, la forme exponentielle reiθ, puis les complexes comme outil des vibrations : une sinusoïde devient une flèche.
