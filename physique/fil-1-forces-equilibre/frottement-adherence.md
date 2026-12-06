@@ -185,6 +185,8 @@ On ajoute $P$ aux deux membres, puis on remplace $P$ par $m \, g$ :
 
 $$N = P = m \, g$$
 
+Application numérique :
+
 $$N = 20 \times 9{,}81 = 196{,}2 \text{ N}$$
 
 **Condition d'adhérence (Coulomb).**
@@ -321,6 +323,8 @@ On utilise la relation trigonométrique suivante, avec $\cos\varphi > 0$ :
 
 $$1 + \tan^2\varphi = \frac{1}{\cos^2\varphi} \quad \text{donc} \quad \frac{1}{\cos\varphi} = \sqrt{1 + \tan^2\varphi}$$
 
+On remplace $\tan\varphi$ par $f$ :
+
 $$D(\varphi) = \sqrt{1 + f^2}$$
 
 On reporte dans l'expression de $F$ :
@@ -411,7 +415,11 @@ $$N_{\text{t}} = P + S = 39{,}24 + 500 = 539{,}24 \text{ N}$$
 
 $$T_{\text{t}} \leq f\,N_{\text{t}} = 0{,}25 \times 539{,}24 = 134{,}81 \text{ N}$$
 
+Sous la bride, la réaction normale est le serrage $S$ :
+
 $$T_{\text{b}} \leq f\,S = 0{,}25 \times 500 = 125 \text{ N}$$
+
+Le frottement disponible est la somme des deux :
 
 $$T_{\max} = 134{,}81 + 125 = 259{,}81 \text{ N}$$
 
