@@ -250,7 +250,7 @@ print("postes vus :", len(distance), "sur", len(voisins))
 
 > **Piège classique** : oublier de marquer un sommet comme vu au moment où on le met en attente. Il peut alors entrer deux fois dans la file, et sur un graphe avec un cycle, le programme ne s'arrête plus.
 
-> **Piège n°2** : croire que le parcours en profondeur donne les distances. Dans l'exercice 1, il atteint B en troisième position, par M → A → C → B, alors que B est voisin de M : $d(B) = 1$. Seul le parcours en largeur donne les distances.
+> **Piège n°2** : croire que le parcours en profondeur donne les distances. Dans l'exercice 1, il atteint B en quatrième position, par M → A → C → B, alors que B est voisin de M : $d(B) = 1$. Seul le parcours en largeur donne les distances.
 
 > **Piège n°3** : appliquer le parcours en largeur à des liaisons de longueurs différentes. Il compte des liaisons, pas des mètres. Dès que les allées n'ont pas la même longueur, il faut l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md).
 

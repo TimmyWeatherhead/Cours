@@ -95,7 +95,7 @@ $$N_p \approx 50^p$$
 
 **Étape 2, les valeurs.** On calcule pour $p = 2$ à $5$ :
 
-$$50^2 = 2\,500 \qquad 50^3 = 125\,000 \qquad 50^4 = 6\,250\,000$$
+$$50^2 = 2\,500 \qquad 50^3 = 125\,000 \qquad 50^4 = 6\,250\,000 \qquad 50^5 = 312\,500\,000$$
 
 Dès $p = 4$, on dépasse le million de personnes : on retombe sur les mêmes, des milliers de fois.
 
@@ -115,7 +115,7 @@ CONTACTS = 50
 for p in range(2, 6):
     print(f"profondeur {p} : environ {CONTACTS ** p:,} personnes à examiner".replace(",", " "))
 
-sgbd = {2: 0.016, 3: 30.264, 4: 1543.505}
+sgbd = {2: 0.016, 3: 30.267, 4: 1543.505}
 graphe = {2: 0.010, 3: 0.168, 4: 1.359}
 for p in sgbd:
     print(f"profondeur {p} : SGBD {sgbd[p] / graphe[p]:.1f} fois plus lent")

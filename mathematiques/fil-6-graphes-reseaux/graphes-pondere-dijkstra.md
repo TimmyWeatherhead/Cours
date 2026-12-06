@@ -138,14 +138,14 @@ $$V \leftarrow p(V) \leftarrow p\big(p(V)\big) \leftarrow \cdots \leftarrow M$$
 
 Les logiciels de logistique cherchent chaque jour des plus courts chemins. Le poids d'un arc peut y être une distance, une durée ou un coût en euros. Deux variantes de Dijkstra y sont courantes.
 
-- **Bellman-Ford.** Il accepte les poids négatifs, comme une remise. Il applique la mise à jour à **tous** les arcs, et recommence $n - 1$ fois pour $n$ sommets. Il est plus lent, mais il ne déclare rien définitif trop tôt.
+- **Bellman-Ford.** Il accepte les poids négatifs, comme une remise, tant qu'aucun circuit n'a un poids total négatif. Il applique la mise à jour à **tous** les arcs, et recommence $n - 1$ fois pour $n$ sommets. Il est plus lent, mais il ne déclare rien définitif trop tôt.
 - **A\*** (« A étoile »). Il ajoute à chaque coût une estimation $h(V)$ de ce qui reste à parcourir, par exemple la distance à vol d'oiseau jusqu'au but. Il explore d'abord les sommets qui vont dans la bonne direction : c'est l'idée des GPS.
 
 Le sommet choisi par A\* à chaque tour est celui qui rend le plus petit :
 
 $$\text{coût}(V) + h(V)$$
 
-Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra.
+Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra. Pour que A\* trouve bien le plus court chemin, l'estimation $h(V)$ ne doit jamais dépasser le coût réel du reste du trajet.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
