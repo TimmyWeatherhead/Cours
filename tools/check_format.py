@@ -1564,8 +1564,9 @@ def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], r
 
 
 def check_agent_order(name: str, entry: dict, entries: list[dict], report: Report) -> None:
-    """The agent's passes come after every pass of the agents it follows (« after »), when those passed on the course."""
-    first = min(i for i, e in enumerate(entries) if e.get('agent') == entry['id'])
+    """The agent's last series of passes comes after every pass of the agents it follows (« after »), when those passed on the course; an older series, made before a later pass of those agents, no longer counts."""
+    own = [i for i, e in enumerate(entries) if e.get('agent') == entry['id']]
+    first = own[-entry['passes']] if len(own) >= entry['passes'] else own[0]
     for previous in entry.get('after', []):
         last = max((i for i, e in enumerate(entries) if e.get('agent') == previous), default=-1)
         if last > first:
