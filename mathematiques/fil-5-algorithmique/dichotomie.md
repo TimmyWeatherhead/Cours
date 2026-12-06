@@ -162,7 +162,7 @@ while b - a > 0.01:
     else:                  # sinon elle est dans [m ; b]
         a = m
     tours = tours + 1
-print(tours, "tours :", a, "≤ x ≤", b)
+print(tours, "tours :", round(a, 3), "≤ x ≤", round(b, 3))
 ```
 
 ![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
@@ -216,6 +216,8 @@ On part d'un intervalle de largeur 1.
 **Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $\frac{1}{2^n}$.
 
 **On cherche.** Le plus petit entier $n$ tel que $\frac{1}{2^n} \leq 0{,}001$, puis tel que $\frac{1}{2^n} \leq 10^{-6}$.
+
+**Raisonnement.** Démonstration directe : la stricte croissance de $\ln$ transforme chaque inégalité sur $2^n$ en inégalité sur $n$.
 
 **Étape 1.** $\frac{1}{2^n} \leq 0{,}001$ équivaut à $2^n \geq 1000$. La fonction $\ln$ est strictement croissante sur $]0 ; +\infty[$, donc cette inégalité équivaut à $n \ln 2 \geq \ln 1000$, c'est-à-dire, puisque $\ln 2 > 0$ :
 
@@ -287,6 +289,8 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 **Données.** On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$, intervalle de largeur 1.
 
 **On cherche.** Le nombre de tests, au pire, du pas fixe et de la dichotomie pour $\varepsilon = 0{,}01$ et $\varepsilon = 0{,}0001$.
+
+**Raisonnement.** Démonstration directe : on compte les tests au pire pour chaque méthode, puis on compare.
 
 **Étape 1, pas fixe.** On teste $2$, $2 + \varepsilon$, $2 + 2\varepsilon$… : au pire, on parcourt tout l'intervalle, soit $\frac{1}{\varepsilon}$ tests, donc 100 tests pour $\varepsilon = 0{,}01$ et $10\,000$ tests pour $\varepsilon = 0{,}0001$.
 
@@ -390,6 +394,8 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
 **Données.** $V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$ avec $R = 0{,}5$ m et $L = 2$ m ; $V$ est continue et strictement croissante sur $[0 ; 1]$.
 
 **On cherche.** La hauteur $h$ telle que $V(h) = 1$ m³, à 0,001 m près.
+
+**Raisonnement.** Démonstration directe : le théorème des valeurs intermédiaires garantit une solution unique, puis la dichotomie l'encadre.
 
 **Étape 1.** On pose $f(h) = V(h) - 1$. Pour $h = 0{,}5$, $\arccos 0 = \frac{\pi}{2}$ et le second terme est nul :
 
