@@ -165,5 +165,51 @@ class TestArchive(unittest.TestCase):
             self.assertIsNone(cl.archived('https://mort.fr/page'))
 
 
+AGENTS = {'agents': [{'id': 'prof', 'sources': ['https://mort.fr/programme', 'guide-redaction/README.md']},
+                     {'id': 'humaniseur', 'sources': ['https://exemple.fr/norme']}]}
+OFFICIAL = {'texts': [{'id': 'cycle4', 'url': 'https://mort.fr/bo'}]}
+
+
+class TestAgentSources(BaseTest):
+    """Sources of the agents (tools/agents.json) and official texts (tools/official-sources.json), asked by Timmy on 2026-12-06."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        RESPONSES.update({'https://mort.fr/programme': 404, 'https://mort.fr/bo': 410})
+        self.addCleanup(RESPONSES.pop, 'https://mort.fr/programme')
+        self.addCleanup(RESPONSES.pop, 'https://mort.fr/bo')
+        (self.root / 'tools').mkdir()
+        self.agents = self.root / 'tools' / 'agents.json'
+        self.agents.write_text(json.dumps(AGENTS), encoding='utf-8')
+        (self.root / 'tools' / 'official-sources.json').write_text(json.dumps(OFFICIAL), encoding='utf-8')
+
+    def test_dead_sources_listed_apart(self):
+        """Les sources mortes des agents et des textes officiels sont listées à part, avec leur agent ou leur texte."""
+        _, report = self.run_checker()
+        self.assertEqual(report['agent_sources_broken'], ['https://mort.fr/bo', 'https://mort.fr/programme'])
+        issue = (self.root / 'verif-liens.md').read_text(encoding='utf-8')
+        self.assertIn('tools/agents.json · prof', issue)
+        self.assertIn('tools/official-sources.json · cycle4', issue)
+
+    def test_sources_never_replaced_by_archive(self):
+        """Une source d'agent morte n'est jamais remplacée par une archive : l'agent des sources la traite."""
+        _, report = self.run_checker('--repair')
+        self.assertEqual(json.loads(self.agents.read_text(encoding='utf-8')), AGENTS)
+        self.assertIn('https://mort.fr/programme', report['agent_sources_broken'])
+
+    def test_sources_only(self):
+        """Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours."""
+        _, report = self.run_checker('--sources-only')
+        self.assertNotIn('https://mort.fr/page', report['broken'])
+        self.assertEqual(len(report['agent_sources_broken']), 2)
+
+    def test_no_registry(self):
+        """Sans registres, la liste des sources mortes est vide."""
+        self.agents.unlink()
+        (self.root / 'tools' / 'official-sources.json').unlink()
+        _, report = self.run_checker()
+        self.assertEqual(report['agent_sources_broken'], [])
+
+
 if __name__ == '__main__':
     unittest.main()

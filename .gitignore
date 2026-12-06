@@ -3,3 +3,10 @@ __pycache__/
 verif-liens.json
 verif-liens.md
 verif-sources.md
+
+commit-message.txt
+agents.patch
+verif-agents.md
+agents-maintenance-prompt.md
+.claude/settings.local.json
+agents-pr-body.md
