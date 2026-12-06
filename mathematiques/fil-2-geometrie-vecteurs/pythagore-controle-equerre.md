@@ -23,6 +23,14 @@ Prenez un triangle rectangle dont les côtés de l'angle droit mesurent 3 et 4, 
 
 Ce n'est pas un hasard de ces nombres : dans **tout** triangle rectangle, l'aire du carré construit sur l'hypoténuse est égale à la somme des aires des deux autres carrés. C'est le **théorème de Pythagore**.
 
+::: facile
+On prend un triangle rectangle.
+On dessine un carré sur chaque côté.
+On additionne les aires des 2 petits carrés.
+On trouve l'aire du grand carré.
+C'est le **théorème de Pythagore** : $c^2 = a^2 + b^2$.
+:::
+
 ## Pourquoi c'est vrai
 
 Dans un grand carré de côté $a + b$, on place quatre copies du triangle rectangle (côtés $a$, $b$, hypoténuse $c$) :
@@ -33,6 +41,14 @@ Dans un grand carré de côté $a + b$, on place quatre copies du triangle recta
 Le grand carré et les quatre triangles sont les mêmes, donc la place libre aussi :
 
 $$c^2 = a^2 + b^2$$
+
+::: facile
+On place 4 triangles pareils dans un grand carré.
+On les range de 2 façons.
+La place libre reste la même.
+D'un côté, elle vaut $c^2$.
+De l'autre côté, elle vaut $a^2 + b^2$.
+:::
 
 ## La réciproque : détecter un angle droit avec un mètre
 
@@ -50,6 +66,14 @@ flowchart TB
 ```
 
 > **À retenir** : dans un triangle rectangle, **hypoténuse² = côté² + côté²**. La réciproque transforme un contrôle d'angle en un contrôle de longueur : on mesure une diagonale au lieu de mesurer un angle.
+
+::: facile
+On mesure les 3 côtés d'un triangle avec un mètre.
+On vérifie l'égalité de Pythagore.
+Si l'égalité est vraie, l'angle est **droit**.
+C'est la **réciproque** du théorème.
+Grand côté trop long : l'angle est trop ouvert.
+:::
 
 # Les formules
 

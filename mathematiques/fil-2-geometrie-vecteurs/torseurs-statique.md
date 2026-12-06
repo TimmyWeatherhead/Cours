@@ -17,17 +17,39 @@ resume: Une action mécanique pousse (résultante) et fait tourner (moment) ; le
 
 Une clé sur un écrou, une bride sur une pièce, un outil qui coupe : chaque action mécanique fait deux choses. Elle **pousse** le solide dans une direction, et elle le **fait tourner** autour d'un point. La poussée est la **résultante** $\vec{R}$, la somme des forces. La tendance à tourner est le **moment** $\vec{M}$.
 
+::: facile
+Une force fait 2 choses sur une pièce.
+Elle **pousse** la pièce.
+Elle **fait tourner** la pièce.
+La poussée s'appelle la **résultante**.
+L'effet de rotation s'appelle le **moment**.
+:::
+
 ## Le moment : force × bras de levier
 
 Plus on tient une clé loin de l'écrou, plus on serre facilement. Le moment d'une force mesure cet effet : c'est la force multipliée par le **bras de levier**, la distance entre le point de calcul et la droite d'action de la force.
 
 Une force dont la droite d'action passe par le point ne fait pas tourner autour de lui. En 3D, le moment est un vecteur, porté par l'axe de rotation : c'est le **produit vectoriel** $\vec{r} \wedge \vec{F}$.
 
+::: facile
+On serre un écrou avec une clé.
+On tient la clé loin de l'écrou.
+On serre plus facilement.
+Le moment = force × **bras de levier**.
+:::
+
 ## Le torseur, et pourquoi le point compte
 
 Le **torseur** réunit la résultante et le moment calculé en un point $O$. La résultante ne dépend pas du point, mais le moment, si : la même force fait tourner fort autour d'un point éloigné de sa droite d'action, et pas du tout autour d'un point situé sur elle.
 
 On précise donc toujours le point de calcul, et une formule permet de **transporter** le moment d'un point à un autre.
+
+::: facile
+Le **torseur** regroupe la résultante et le moment.
+La résultante reste la même partout.
+Le moment change avec le point choisi.
+On écrit donc toujours le point de calcul.
+:::
 
 ## Le principe fondamental de la statique
 
@@ -45,6 +67,14 @@ flowchart TB
 ```
 
 > **À retenir** : la résultante dit **de combien ça pousse**, le moment dit **autour de quoi et de combien ça tourne**. Le moment dépend du point : on additionne des moments **calculés au même point**.
+
+::: facile
+Une pièce en **équilibre** reste immobile.
+La somme des forces vaut 0.
+La somme des moments vaut 0.
+On calcule tous les moments au même point.
+On obtient des équations à résoudre.
+:::
 
 # Les formules
 
