@@ -18,8 +18,8 @@
   <text x="347" y="204" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">Objectif de capacité cassé</text>
   <rect x="600" y="60" width="250" height="180" rx="10" fill="#e5e7eb" stroke="#6b7280"/>
   <text x="725" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Option C — Arrêter</text>
-  <text x="612" y="110" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">À la porte d'étape 2</text>
-  <text x="612" y="132" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1,10 M€ engagés irrécupérables</text>
+  <text x="612" y="110" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">en cours d'étape 2</text>
+  <text x="612" y="132" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">2,16 M€ déjà dépensés, perdus</text>
   <text x="612" y="154" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">gains : 0 k€/an</text>
   <text x="612" y="176" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">objectif de capacité abandonné</text>
   <text x="612" y="204" text-anchor="start" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Perte sèche garantie</text>
