@@ -15,6 +15,14 @@ resume: Une cote ne dit pas tout. Une pièce aux cotes justes peut être inutili
 
 Un carter de réducteur porte deux alésages Ø 50 H7 dans lesquels tourne un arbre. Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés : l'arbre forcé de passer dans les deux fléchit, et les roulements s'usent en quelques heures. La [cote](tolerances-cotes-limites.md) contrôle la **taille** ; elle ne dit rien de l'**orientation**, de la **position** ou de la **forme**.
 
+::: facile
+Un carter a 2 trous pour un arbre.
+Les 2 trous ont le bon diamètre.
+Pourtant, ils peuvent être mal alignés.
+Alors l'arbre tourne mal.
+Les diamètres seuls suffisent donc rarement.
+:::
+
 ## Une zone, pas un chiffre
 
 La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm ou l'espace entre deux plans distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone. La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage.
@@ -26,6 +34,13 @@ flowchart TB
     R["Référence A :<br/>la face d'appui"] --> Z
     Z --> P
 ```
+
+::: facile
+Une norme ajoute des **tolérances géométriques**.
+Chaque tolérance définit une **zone**.
+Par exemple, un cylindre très fin.
+La surface ou l'axe de la pièce doit rester dans cette zone.
+:::
 
 ## Le vocabulaire
 
