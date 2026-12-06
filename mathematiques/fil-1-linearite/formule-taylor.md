@@ -379,7 +379,11 @@ $$e = \frac{L^2}{8R} + \frac{L^4}{128\,R^3} + o(L^4)$$
 
 $$\frac{\pi R}{2} \approx 78{,}54 \text{ mm}$$
 
-et chaque corde de 2 mm sous-tend un arc de $2R\arcsin\frac{L}{2R} \approx 2{,}0001$ mm, d'où $78{,}54 \div 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
+et chaque corde de 2 mm sous-tend un arc de longueur
+
+$$2R\arcsin\frac{L}{2R} \approx 2{,}0001 \text{ mm}$$
+
+d'où $78{,}54 \div 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
 
 **Étape 4.** Pour $e = 0{,}001$ : $L \le \sqrt{0{,}4} \approx 0{,}632$ mm et $78{,}54 \div 0{,}632 \approx 124{,}2$, soit 125 segments.
 
