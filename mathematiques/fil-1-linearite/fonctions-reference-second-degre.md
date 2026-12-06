@@ -283,6 +283,8 @@ La méthode est la même à chaque fois : on repère la fonction, on vérifie qu
 
 **On cherche.** L'ordre de $2{,}3^2$ et $2{,}4^2$, de $\dfrac{1}{0{,}8}$ et $\dfrac{1}{0{,}9}$, de $\sqrt{50}$ et $7$.
 
+**Raisonnement.** Démonstration directe : le sens de variation de chaque fonction de référence conserve ou inverse l'ordre.
+
 **Étape 1.** La fonction carré est strictement croissante sur $[0 \,; +\infty[$ ; or $2{,}3$ et $2{,}4$ appartiennent à cet intervalle et $2{,}3 < 2{,}4$, donc :
 
 $$2{,}3^2 < 2{,}4^2$$
@@ -355,6 +357,8 @@ On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
 **Données.** $f(x) = 2x^2 - 12x + 10$ pour tout réel $x$.
 
 **On cherche.** La forme canonique, le sommet, la forme factorisée et l'ensemble des $x$ tels que $f(x) \le 0$.
+
+**Raisonnement.** Démonstration directe : on vérifie chaque forme en la développant, puis on lit le minimum et le signe du produit.
 
 **Étape 1.** On développe la forme proposée $2(x - 3)^2 - 8$ :
 
@@ -450,6 +454,8 @@ print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
 **Données.** Bande de 30 cm, deux plis de hauteur $x$ cm, section rectangulaire.
 
 **On cherche.** $S(x)$ et son domaine, le pli qui donne la plus grande section, les plis qui donnent au moins 100 cm².
+
+**Raisonnement.** Démonstration directe : la forme canonique donne le maximum, la forme factorisée de $S(x) - 100$ donne l'intervalle.
 
 **Étape 1.** Le fond mesure $30 - 2x$ et la hauteur $x$, donc :
 

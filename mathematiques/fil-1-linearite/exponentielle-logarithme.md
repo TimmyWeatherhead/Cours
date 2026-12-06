@@ -220,6 +220,8 @@ Une cadence croît au taux continu de 8 % par heure : $P(t) = P_0\,e^{0{,}08\,t}
 
 **On cherche.** Les temps de doublement des deux modèles.
 
+**Raisonnement.** Raisonnement par disjonction de cas : modèle continu, puis modèle par bonds ; le logarithme résout chaque équation.
+
 **Étape 1.** On cherche $t$ tel que $P(t) = 2P_0$ :
 
 $$P_0\,e^{0{,}08\,t} = 2P_0$$
@@ -292,6 +294,8 @@ Le réservoir d'air comprimé d'un poste de bridage fuit : la pression suit $p(t
 **Données.** $p(t) = 6\,e^{-kt}$ ; $p(10) = 5{,}4$ bar ; besoin d'au moins 4 bar.
 
 **On cherche.** $k$, puis la durée pendant laquelle $p(t) \ge 4$.
+
+**Raisonnement.** Démonstration directe : la mesure à 10 min donne $k$, puis le logarithme résout l'inéquation.
 
 **Étape 1.** La mesure à 10 min donne :
 
@@ -399,6 +403,8 @@ for k in (0.03, 0.025):
 **Données.** $T(t) = 20 + 600\,e^{-kt}$ avec $k = 0{,}03$ puis $k = 0{,}025$ ; mesure possible si $T \le 70$.
 
 **On cherche.** $T(30)$, $T(120)$, l'instant à partir duquel $T \le 70$, et la validité de la règle « 1 h 30 ».
+
+**Raisonnement.** Raisonnement par disjonction de cas : on résout l'inéquation pour tout $k > 0$, puis on l'applique aux deux valeurs de $k$.
 
 **Étape 1.** Pour $k = 0{,}03$, on remplace $t$ par 30 puis par 120 : $0{,}03 \times 30 = 0{,}9$, donc $T(30) = 20 + 600\,e^{-0{,}9} \approx 20 + 244 = 264$ ; $0{,}03 \times 120 = 3{,}6$, donc $T(120) = 20 + 600\,e^{-3{,}6} \approx 20 + 16 = 36$.
 
