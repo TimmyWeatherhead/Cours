@@ -1,5 +1,5 @@
 ---
-titre: Les 6 fils rouges, maillon par maillon
+titre: Les 7 fils rouges, maillon par maillon
 niveau: debutant-avance
 tags: [parcours, fils rouges]
 ordre: 2
@@ -165,3 +165,32 @@ flowchart TB
 | [Files d'attente](../fil-6-graphes-reseaux/files-attente-dimensionnement.md) | $\rho = \dfrac{\lambda}{\mu}$, $W_q = \dfrac{\rho}{\mu - \lambda}$ | Attente qui explose quand l'occupation approche 100 % |
 
 **Ancrage GMP** : ordonnancement d'atelier et de projet, tournées de manutention, câblage et réseaux de fluides, plan de production sous contraintes, approvisionnement, dimensionnement des postes et recherche du goulot.
+
+---
+
+# Fil rouge 7 · Du plan à la pièce
+
+> *Idée directrice : le plan promet un intervalle, la fabrication le tient à peu près, la mesure le vérifie avec son propre flou, et la décision de conformité tient compte des deux.*
+
+```mermaid
+flowchart TB
+    D1["Cotes limites,<br/>tolérances · 2nde"] --> D2["Chaînes de cotes,<br/>pire cas et RSS · Tle"]
+    D2 --> D3["Budget d'incertitude<br/>GUM · BUT"] --> D4["Incertitude<br/>sur MMT · BUT"]
+    D4 --> D5["Décision de conformité,<br/>Cg, Cgk · BUT"] --> D6["Tolérancement<br/>ISO 1101 · Tle"]
+    D6 --> D7["État de surface,<br/>Ra, Rz · BUT"] --> D8["Contrôle géométrique<br/>sur MMT · BUT"]
+```
+
+| Maillon | Formule clé | Schéma signature |
+|---|---|---|
+| [Tolérances et cotes limites](../fil-7-dimensionnel/tolerances-cotes-limites.md) | $T = es - ei$ | Zones de l'alésage H7 et de l'arbre g6 autour de la ligne zéro |
+| [Chaînes de cotes](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md) | $T_L = \sum T_i$ (pire cas) ou $\sqrt{\sum T_i^2}$ (RSS) | Chemin de cotes de surface en surface jusqu'au jeu |
+| [Budget d'incertitude GUM](../fil-7-dimensionnel/incertitude-gum-budget.md) | $u_c = \sqrt{\sum u_i^2}$, $U = 2 u_c$ | Barres du budget : chaque source, sa part de $u_c^2$ |
+| [Incertitude sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) | $U = k\sqrt{u_{\text{cal}}^2 + u_p^2 + u_b^2 + u_w^2}$ | Points palpés et cercle des moindres carrés ; lobes invisibles à 3 points |
+| [Décision de conformité](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) | $L_{\min} + U \leq x \leq L_{\max} - U$ | Cinq zones : conformité prouvée au centre, bandes d'incertitude autour des limites |
+| [Tolérancement géométrique ISO 1101](../fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md) | $\tan \theta = t / L$ | Cylindre de zone debout sur la référence, l'axe réel dedans |
+| [État de surface](../fil-7-dimensionnel/etat-surface-rugosite.md) | $R_a = \dfrac{1}{L} \displaystyle\int_0^L \lvert y(x) \rvert \, \mathrm{d}x$ | Profil au rugosimètre, écarts coloriés autour de la ligne moyenne |
+| [Contrôle géométrique sur MMT](../fil-7-dimensionnel/controle-geometrique-mmt.md) | $2 e_{\max} \leq t$, puis $x + U \leq t$ | Centres des sections face à l'axe de référence, puis décision avec $U$ |
+
+**Ancrage GMP** : lecture d'un dessin de définition, ajustement H7/g6, réception de pièces en série, litige avec un fournisseur, choix et qualification des moyens de mesure (palmer, pied à coulisse, MMT), spécifications géométriques (coaxialité, perpendicularité, position), états de surface des portées de roulement et de joint.
+
+**Fil conducteur** : un arbre Ø 50 g6 dans un alésage Ø 50 H7, du dessin à la décision de réception, puis le carter de réducteur et ses deux alésages coaxiaux pour le géométrique.
