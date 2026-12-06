@@ -9,6 +9,8 @@ resume: La probabilité de survie d'un équipement dans le temps : R(t) = exp(�
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [MSP et capabilité](msp-capabilite.md), [estimation et tests (F115)](estimation-tests-hypothese.md), [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F115 (probabilités : loi exponentielle, lois continues) et F334 (qualité, maintenance : fiabilité, MTBF, loi de Weibull, maintenance préventive) ; au BUT GMP, compétence « Exploiter » (évaluer les performances, améliorer)
+
 # Ce que la notion représente
 
 ## De la cote au temps
@@ -193,6 +195,36 @@ Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
    $$\int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{e^{-\lambda t}}{\lambda}\right]_0^{+\infty} = \frac{1}{\lambda} = \frac{1}{0{,}00005} = 20\,000 \text{ h}$$
 
+::: demonstration
+
+**Données.** Loi exponentielle de paramètre $\lambda = 5 \times 10^{-5}$ par heure ; mission de 2 000 h.
+
+**On cherche.** $R(2\,000)$, $F(2\,000)$ et la MTBF.
+
+**Étape 1.** Pour une loi exponentielle, $R(t) = e^{-\lambda t}$ :
+
+$$R(2\,000) = e^{-0{,}1} \approx 0{,}905$$
+
+**Étape 2.** La probabilité de défaillance est le complément : $F(2\,000) = 1 - R(2\,000) \approx 0{,}095$.
+
+**Étape 3.** La MTBF est l'aire sous la courbe de fiabilité. Pour $A > 0$ :
+
+$$\int_0^A e^{-\lambda t}\,\mathrm{d}t = \frac{1 - e^{-\lambda A}}{\lambda}$$
+
+et $e^{-\lambda A}$ tend vers 0 quand $A$ tend vers $+\infty$, donc la MTBF vaut :
+
+$$\text{MTBF} = \frac{1}{\lambda} = 20\,000 \text{ h}$$
+
+**Conclusion.** $R(2\,000) \approx 0{,}905$, $F(2\,000) \approx 0{,}095$ et MTBF $= 20\,000$ h.
+
+:::
+
+```python run
+from math import exp
+lam = 5e-5
+print("R(2000) =", round(exp(-lam * 2000), 3), " F(2000) =", round(1 - exp(-lam * 2000), 3), " MTBF =", round(1 / lam), "h")
+```
+
 ![1. Zoom de R(t) entre 0,8 et 1 sur 3 000 h : R(2 000) = 0,905, flèche rouge F = 0,095 jusqu'à 1. 2. R(t) sur 100 000 h : aire bleue égale au rectangle orange de 1 × 20 000 h](img/fia-graphe-ex1.svg)
 
 **Sur le graphe.** À gauche, un zoom sur l'axe vertical (de 0,8 à 1) : sur la durée de la mission, la courbe est presque une droite et descend de 1 à 0,905 ; la flèche rouge mesure ce qui manque pour atteindre 1, la probabilité de panne 0,095. À droite, la courbe entière : l'aire bleue sous elle, 20 000 h, est celle du rectangle orange.
@@ -230,6 +262,37 @@ lam = sum(lams.values())
 print(f"λ = {lam:.5f} /h, MTBF = {1 / lam:.0f} h, R(1000) = {exp(-lam * 1000):.3f}")
 for nom, l in lams.items():
     print(f"{nom} : {l / lam:.0%} du taux")
+```
+
+::: demonstration
+
+**Données.** Trois éléments en série, de taux constants $\lambda_1 = 4 \times 10^{-5}$, $\lambda_2 = 10^{-5}$, $\lambda_3 = 5 \times 10^{-5}$ par heure, défaillances indépendantes.
+
+**On cherche.** Le taux et la MTBF de la cellule, $R(1\,000)$ et l'élément prioritaire.
+
+**Étape 1.** En série, la cellule fonctionne si les trois fonctionnent ; par indépendance, $R(t) = e^{-\lambda_1 t}\,e^{-\lambda_2 t}\,e^{-\lambda_3 t} = e^{-(\lambda_1 + \lambda_2 + \lambda_3)t}$, d'où :
+
+$$\lambda = 10^{-4} \text{ par heure}$$
+
+et :
+
+$$\text{MTBF} = \frac{1}{\lambda} = 10\,000 \text{ h}$$
+
+**Étape 2.** $R(1\,000) = e^{-0{,}1} \approx 0{,}905$.
+
+**Étape 3.** Part du capteur dans le taux de la cellule :
+
+$$\frac{5 \times 10^{-5}}{10^{-4}} = 0{,}5$$
+
+**Conclusion.** $\lambda = 10^{-4}$ par heure, MTBF $= 10\,000$ h, $R(1\,000) \approx 0{,}905$ ; le capteur, qui pèse la moitié du taux, est à fiabiliser en premier.
+
+:::
+
+```python run
+from math import exp
+lams = [4e-5, 1e-5, 5e-5]
+lam = sum(lams)
+print("λ =", lam, " MTBF =", round(1 / lam), "h  R(1000) =", round(exp(-lam * 1000), 3), " part du capteur :", lams[2] / lam)
 ```
 
 ![R(t) de 0 à 4 000 h pour le variateur (λ = 0,00001), la broche (0,00004), le capteur (0,00005) et le système (0,0001, violet) ; à 1 000 h, système 0,905](img/fia-graphe-ex2.svg)
@@ -288,6 +351,39 @@ print(f"F(4000) = {1 - R(4000):.3f}, F(2000) = {1 - R(2000):.3f}")
 print(f"C(2000) = {C(2000):.3f} €/h ; sans préventif : {8000 / aire(50000):.3f} €/h")
 T = min(range(500, 6001, 10), key=C)
 print(f"optimum : T = {T} h, {C(T):.3f} €/h")
+```
+
+::: demonstration
+
+**Données.** Loi de Weibull $R(t) = e^{-(t/\eta)^\beta}$ avec $\beta = 3$, $\eta = 5\,000$ h ; préventif 500 €, casse 8 000 €.
+
+**On cherche.** $F(4\,000)$, $F(2\,000)$, $C(2\,000)$ et le coût sans préventif.
+
+**Étape 1.** $F(t) = 1 - R(t)$ :
+
+$$F(4\,000) = 1 - e^{-0{,}8^3} = 1 - e^{-0{,}512} \approx 0{,}40$$
+
+$$F(2\,000) = 1 - e^{-0{,}4^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
+
+**Étape 2.** Un cycle coûte 500 € avec la probabilité $R(T)$ et 8 000 € avec la probabilité $F(T)$ ; sa durée moyenne est $\int_0^T R(t)\,\mathrm{d}t$, calculée numériquement : 1 969 h pour $T = 2\,000$ h. D'où :
+
+$$C(2\,000) = \frac{500 \times 0{,}938 + 8\,000 \times 0{,}062}{1\,969} \approx 0{,}49 \text{ €/h}$$
+
+**Étape 3.** Sans préventif, chaque cycle finit par une casse, après une durée moyenne de 4 465 h :
+
+$$C = \frac{8\,000}{4\,465} \approx 1{,}79 \text{ €/h}$$
+
+**Conclusion.** $F(4\,000) \approx 0{,}40$, $F(2\,000) \approx 0{,}062$ ; le préventif à 2 000 h coûte environ 0,49 €/h contre 1,79 €/h sans préventif, et l'optimum est vers 1 600 h (0,47 €/h).
+
+:::
+
+```python run
+from math import exp
+R = lambda t: exp(-(t / 5000) ** 3)
+aire = lambda T, n=4000: sum(R(T * (i + 0.5) / n) for i in range(n)) * T / n
+print("F(4000) =", round(1 - R(4000), 3), " F(2000) =", round(1 - R(2000), 3))
+print("durée moyenne d'un cycle à 2000 h :", round(aire(2000)), "h ; sans préventif :", round(aire(50000)), "h")
+print("C(2000) =", round((500 * R(2000) + 8000 * (1 - R(2000))) / aire(2000), 3), "€/h ; sans préventif :", round(8000 / aire(50000), 3), "€/h")
 ```
 
 ![1. F(t) de la courroie (Weibull β = 3, η = 5 000 h) : F(2 000) ≈ 0,062, F(4 000) ≈ 0,40. 2. Coût par heure C(T) : minimum 0,47 €/h vers 1 600 h, 0,49 €/h à 2 000 h, contre 1,79 €/h sans préventif (trait rouge)](img/fia-graphe-ex3.svg)

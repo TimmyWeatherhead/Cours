@@ -197,7 +197,8 @@
     "folders": [
       "physique",
       "mathematiques/fil-3-trigonometrie",
-      "mathematiques/fil-5-algorithmique"
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -208,7 +209,8 @@
     "guide": "guide-redaction/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie",
-      "mathematiques/fil-5-algorithmique"
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {

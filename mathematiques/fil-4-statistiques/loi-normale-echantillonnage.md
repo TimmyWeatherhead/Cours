@@ -1,25 +1,27 @@
 ---
 titre: Loi normale et échantillonnage
-niveau: intermediaire
-classe: Terminale
-tags: [terminale, loi normale, gauss, échantillonnage, standardisation, tolérance]
+niveau: avance
+classe: BAC+1
+tags: [but-gmp, F115, loi normale, échantillonnage, standardisation, tolérance]
 ordre: 4
-resume: La courbe en cloche de Gauss, modèle des cotes d'un processus stable ; la standardisation, qui ramène tout à la loi N(0 ; 1) ; et l'échantillonnage, où la moyenne de n pièces varie √n fois moins qu'une pièce.
+resume: La courbe en cloche de la loi normale, modèle des cotes d'un processus stable ; la standardisation, qui ramène tout à la loi N(0 ; 1) ; et l'échantillonnage, où la moyenne de n pièces varie √n fois moins qu'une pièce.
 ---
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [probabilités conditionnelles et loi binomiale](probabilites-conditionnelles-binomiale.md), [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md), [fiabilité](fiabilite.md)
+
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F115 (probabilités : loi normale, approximation de la loi binomiale, distribution d'échantillonnage de la moyenne) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (probabilités, statistiques)
 
 # Ce que la notion représente
 
 ## La cloche des cotes usinées
 
-Une machine bien réglée ne donne pas deux fois la même cote. Si l'on mesure des centaines de pièces et qu'on trace leur histogramme, on obtient une forme en cloche : beaucoup de pièces près du réglage, de moins en moins à mesure qu'on s'en éloigne, et presque aucune très loin. Cette forme apparaît dès que la variation est la somme de nombreuses petites causes indépendantes (vibrations, température, usure de l'outil, jeu des glissières) : c'est la **loi normale**, ou loi de Gauss.
+Une machine bien réglée ne donne pas deux fois la même cote. Si l'on mesure des centaines de pièces et qu'on trace leur histogramme, on obtient une forme en cloche : beaucoup de pièces près du réglage, de moins en moins à mesure qu'on s'en éloigne, et presque aucune très loin. Cette forme apparaît dès que la variation est la somme de nombreuses petites causes indépendantes (vibrations, température, usure de l'outil, jeu des glissières) : c'est la **loi normale** (on parle aussi de « courbe de Gauss »).
 
-**Programme.** La loi normale n'est plus au programme de la spécialité mathématiques de terminale générale depuis 2020 ; elle revient en BUT (fiche F115). Ce cours fait le pont.
+**Programme.** La loi normale n'est plus au programme de la spécialité mathématiques de terminale générale (programme de 2019) : ce cours est donc un cours de première année de BUT (fiche F115), qui s'appuie sur la loi binomiale et l'intégrale vues au lycée.
 
 ## Deux paramètres : μ et σ
 
-La cloche est entièrement décrite par deux nombres. La **moyenne** $\mu$ place son sommet : c'est le réglage de la machine. L'**écart-type** $\sigma$ règle sa largeur : c'est la dispersion naturelle du processus, la même notion qu'en [statistiques descriptives](statistiques-descriptives.md). Quelles que soient leurs valeurs, les proportions restent les mêmes : environ 68 % des pièces à moins d'un $\sigma$ du réglage, 95 % à moins de $2\sigma$, 99,7 % à moins de $3\sigma$.
+La cloche est entièrement décrite par deux nombres. La **moyenne** $\mu$ place son sommet : c'est le réglage de la machine. L'**écart type** $\sigma$ règle sa largeur : c'est la dispersion naturelle du processus, la même notion qu'en [statistiques descriptives](statistiques-descriptives.md). Quelles que soient leurs valeurs, les proportions restent les mêmes : environ 68 % des pièces à moins d'un $\sigma$ du réglage, 95 % à moins de $2\sigma$, 99,7 % à moins de $3\sigma$.
 
 ## Une probabilité est une aire
 
@@ -44,7 +46,7 @@ flowchart TB
 
 ## La loi normale et ses repères
 
-On note $X \sim \mathcal{N}(\mu \,; \sigma^2)$ : $X$ suit la loi normale de moyenne $\mu$ et d'écart-type $\sigma$. Sa courbe, la **densité**, a pour équation
+On note $X \sim \mathcal{N}(\mu \,; \sigma^2)$ : $X$ suit la loi normale de moyenne $\mu$ et d'écart type $\sigma$. Sa courbe, la **densité**, a pour équation
 
 $$f(x) = \frac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{1}{2}\left(\frac{x - \mu}{\sigma}\right)^2}$$
 
@@ -72,9 +74,9 @@ $$Z = \frac{X - \mu}{\sigma} \sim \mathcal{N}(0 \,; 1)$$
 
 $$P(X \leq a) = P\left(Z \leq \frac{a - \mu}{\sigma}\right)$$
 
-$Z$ mesure l'écart à la moyenne **en nombre d'écarts-types**. Les probabilités de $Z$ se lisent dans une table, sur une calculatrice ou avec Python.
+$Z$ mesure l'écart à la moyenne **en nombre d'écarts types**. Les probabilités de $Z$ se lisent dans une table, sur une calculatrice ou avec Python.
 
-**Ce que cela représente.** Les deux courbes du dessin ont exactement la même forme : seule l'échelle de l'axe change. La cote $X \sim \mathcal{N}(25 \,; 0{,}01^2)$ vaut 25,015 au trait rouge ; en nombre d'écarts-types, c'est
+**Ce que cela représente.** Les deux courbes du dessin ont exactement la même forme : seule l'échelle de l'axe change. La cote $X \sim \mathcal{N}(25 \,; 0{,}01^2)$ vaut 25,015 au trait rouge ; en nombre d'écarts types, c'est
 
 $$z = \frac{25{,}015 - 25}{0{,}01} = 1{,}5$$
 
@@ -84,7 +86,7 @@ L'aire bleue à gauche du trait est la même sur les deux dessins : $P(X \leq 25
 
 ## Approfondissement : d'où vient la cloche (la binomiale quand n est grand)
 
-Quand $n$ est grand, la loi binomiale $\mathcal{B}(n \,; p)$ est très proche de la loi normale de même moyenne et de même écart-type :
+Quand $n$ est grand, la loi binomiale $\mathcal{B}(n \,; p)$ est très proche de la loi normale de même moyenne et de même écart type :
 
 $$\mu = np \qquad \sigma = \sqrt{np(1-p)}$$
 
@@ -98,7 +100,7 @@ La moyenne $\bar{X}$ de $n$ pièces indépendantes d'un processus $\mathcal{N}(\
 
 $$\bar{X} \sim \mathcal{N}\left(\mu \,;\, \frac{\sigma^2}{n}\right)$$
 
-donc son écart-type est
+donc son écart type est
 
 $$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
 
@@ -117,30 +119,30 @@ Chaque courbe a une aire égale à 1 : deux fois plus étroite, elle est deux fo
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
 | $\mu$ | moyenne du processus | le réglage de la machine |
-| $\sigma$ | écart-type du processus | la dispersion naturelle |
+| $\sigma$ | écart type du processus | la dispersion naturelle |
 | $f(x)$ | densité (hauteur de la cloche) | pas une probabilité : seule l'aire en est une |
 | $Z$ | écart à $\mu$ en nombre de $\sigma$ | $Z = 3$ : à $3\sigma$ au-dessus du réglage |
 | $\bar{X}$ | moyenne d'un échantillon de $n$ pièces | point d'une carte de contrôle |
-| $\sigma / \sqrt{n}$ | écart-type de $\bar{X}$ | largeur des limites de la carte |
+| $\sigma / \sqrt{n}$ | écart type de $\bar{X}$ | largeur des limites de la carte |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
     B["Binomiale :<br/>compter"] --> N["Loi normale :<br/>mesurer"]
-    D["Écart-type σ<br/>(statistiques)"] --> N
+    D["Écart type σ<br/>(statistiques)"] --> N
     N --> E["Estimation, tests<br/>(BUT)"]
     N --> M["Cartes de contrôle,<br/>capabilité (BUT)"]
     N --> F["Fiabilité<br/>(BUT)"]
 ```
 
-La [binomiale](probabilites-conditionnelles-binomiale.md) **comptait** des défectueuses ; la loi normale **mesure** une cote. Le pont entre les deux est la cloche que dessinent les bâtons quand $n$ est grand. L'écart-type des [statistiques descriptives](statistiques-descriptives.md) devient ici le paramètre $\sigma$. Au BUT, [l'estimation](estimation-tests-hypothese.md) utilise $\sigma/\sqrt{n}$ pour encadrer le réglage d'une machine, la [MSP](msp-capabilite.md) place les limites de ses cartes à $\pm 3\sigma/\sqrt{n}$ et compare $6\sigma$ à la tolérance pour juger la capabilité.
+La [binomiale](probabilites-conditionnelles-binomiale.md) **comptait** des défectueuses ; la loi normale **mesure** une cote. Le pont entre les deux est la cloche que dessinent les bâtons quand $n$ est grand. L'écart type des [statistiques descriptives](statistiques-descriptives.md) devient ici le paramètre $\sigma$. Au BUT, [l'estimation](estimation-tests-hypothese.md) utilise $\sigma/\sqrt{n}$ pour encadrer le réglage d'une machine, la [MSP](msp-capabilite.md) place les limites de ses cartes à $\pm 3\sigma/\sqrt{n}$ et compare $6\sigma$ à la tolérance pour juger la capabilité.
 
 # Exemple travaillé
 
 **Une cote usinée suit $X \sim \mathcal{N}(25{,}00 \,; 0{,}01^2)$, en mm. La tolérance est de 24,97 à 25,03 mm. Quelle proportion de pièces est conforme ? Combien de pièces hors tolérance sur 10 000 ?**
 
-**Étape 1, placer les limites en nombre d'écarts-types.**
+**Étape 1, placer les limites en nombre d'écarts types.**
 
 $$z_{\text{haut}} = \frac{25{,}03 - 25{,}00}{0{,}01} = 3 \qquad z_{\text{bas}} = \frac{24{,}97 - 25{,}00}{0{,}01} = -3$$
 
@@ -202,21 +204,50 @@ $X \sim \mathcal{N}(100 \,; 4^2)$. Calculer $P(X \leq 108)$ et $P(96 \leq X \leq
 
    $$P(96 \leq X \leq 104) = P(-1 \leq Z \leq 1) \approx 0{,}683$$
 
+::: demonstration
+
+**Données.** $X \sim \mathcal{N}(100 \,; 4^2)$.
+
+**On cherche.** $P(X \leq 108)$ et $P(96 \leq X \leq 104)$.
+
+**Étape 1.** On pose $Z = \frac{X - 100}{4}$, qui suit $\mathcal{N}(0 \,; 1)$. Pour $x = 108$ :
+
+$$z = \frac{108 - 100}{4} = 2$$
+
+donc $P(X \leq 108) = P(Z \leq 2) = \Phi(2) \approx 0{,}977$, où $\Phi$ est la fonction de répartition de $\mathcal{N}(0 \,; 1)$.
+
+**Étape 2.** Les bornes 96 et 104 donnent $z = -1$ et $z = 1$. Par symétrie de la loi, $\Phi(-1) = 1 - \Phi(1)$, d'où :
+
+$$P(-1 \leq Z \leq 1) = 2\,\Phi(1) - 1$$
+
+$$P(-1 \leq Z \leq 1) \approx 2 \times 0{,}8413 - 1 \approx 0{,}683$$
+
+**Conclusion.** $P(X \leq 108) \approx 0{,}977$ et $P(96 \leq X \leq 104) \approx 0{,}683$.
+
+:::
+
+```python run
+from statistics import NormalDist
+X = NormalDist(100, 4)
+print("P(X ≤ 108) =", round(X.cdf(108), 3))
+print("P(96 ≤ X ≤ 104) =", round(X.cdf(104) - X.cdf(96), 3))
+```
+
 ![1. Cloche N(100 ; 4²), aire à gauche de 108 : 0,977 (z = 2). 2. Même cloche, aire entre 96 et 104 : 0,683 (z = ±1)](img/norm-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, l'aire bleue s'arrête à 108, deux écarts-types au-dessus de 100 : il ne reste que la petite queue de droite, 2,3 %. À droite, l'aire entre 96 et 104 est la bande centrale $\pm\sigma$, 68,3 %.
+**Sur le graphe.** À gauche, l'aire bleue s'arrête à 108, deux écarts types au-dessus de 100 : il ne reste que la petite queue de droite, 2,3 %. À droite, l'aire entre 96 et 104 est la bande centrale $\pm\sigma$, 68,3 %.
 
 ## Exercice 2 — Surveiller une machine par des moyennes de 4 pièces
 
 Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toutes les heures, on mesure 4 arbres et on calcule leur moyenne $\bar{X}$. On déclenche une alerte si $\bar{X}$ dépasse 20,03 mm.
 
-1. Quel est l'écart-type de $\bar{X}$ ? À combien d'écarts-types de 20,00 se trouve la limite 20,03 ?
+1. Quel est l'écart type de $\bar{X}$ ? À combien d'écarts types de 20,00 se trouve la limite 20,03 ?
 2. Si la machine est bien réglée, quelle est la probabilité d'une fausse alerte ?
 3. Le réglage passe à 20,04 mm. Quelle est la probabilité que l'alerte se déclenche à la prochaine mesure ?
 
 **Solution**
 
-1. **Écart-type de la moyenne.**
+1. **Écart type de la moyenne.**
 
    $$\sigma_{\bar{X}} = \frac{0{,}02}{\sqrt{4}} = 0{,}01 \text{ mm} \qquad z = \frac{20{,}03 - 20{,}00}{0{,}01} = 3$$
 
@@ -231,6 +262,41 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
    $$z = \frac{20{,}03 - 20{,}04}{0{,}01} = -1 \qquad P(\bar{X} > 20{,}03) = P(Z > -1) \approx 0{,}841$$
 
    Le décalage est détecté dès la première mesure dans 84 % des cas. Avec des pièces isolées ($\sigma = 0{,}02$), la même limite serait à $z = -0{,}5$, et l'alerte ne se déclencherait que dans 69 % des cas, avec bien plus de fausses alertes.
+
+::: demonstration
+
+**Données.** $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$ ; $\bar{X}$ est la moyenne de 4 arbres indépendants ; alerte si $\bar{X} > 20{,}03$.
+
+**On cherche.** $\sigma_{\bar{X}}$, la probabilité de fausse alerte, puis la probabilité d'alerte quand $\mu = 20{,}04$.
+
+**Étape 1.** La moyenne de $n$ variables indépendantes de même loi normale suit $\mathcal{N}\left(\mu \,; \frac{\sigma^2}{n}\right)$ :
+
+$$\sigma_{\bar{X}} = \frac{0{,}02}{\sqrt{4}} = 0{,}01 \text{ mm}$$
+
+**Étape 2.** Machine centrée :
+
+$$z = \frac{20{,}03 - 20{,}00}{0{,}01} = 3$$
+
+donc $P(\bar{X} > 20{,}03) = 1 - \Phi(3) \approx 0{,}00135$.
+
+**Étape 3.** Machine réglée à 20,04 mm :
+
+$$z = \frac{20{,}03 - 20{,}04}{0{,}01} = -1$$
+
+donc $P(\bar{X} > 20{,}03) = 1 - \Phi(-1) = \Phi(1) \approx 0{,}841$.
+
+**Conclusion.** $\sigma_{\bar{X}} = 0{,}01$ mm, la limite est à $3\sigma_{\bar{X}}$, la probabilité de fausse alerte vaut environ 0,00135, et un décalage à 20,04 mm est détecté avec la probabilité 0,841.
+
+:::
+
+```python run
+from statistics import NormalDist
+s = 0.02 / 4 ** 0.5
+print("σ de la moyenne :", s)
+print("fausse alerte :", round(1 - NormalDist(20.00, s).cdf(20.03), 5))
+print("alerte si μ = 20,04 :", round(1 - NormalDist(20.04, s).cdf(20.03), 3))
+print("avec une pièce isolée :", round(1 - NormalDist(20.04, 0.02).cdf(20.03), 3))
+```
 
 ![Deux cloches de moyennes de 4 pièces (σ = 0,01) : centrée en 20,00 (bleu) et en 20,04 (violet) ; limite d'alerte à 20,03 ; aire violette au-delà de la limite, 84,1 % ; aire bleue au-delà, 0,135 %, invisible](img/norm-graphe-ex2.svg)
 
@@ -252,7 +318,9 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
 
    $$P(\text{conforme}) = P(-3 \leq Z \leq 3) \approx 0{,}9973$$
 
-   $$5\,000 \times 0{,}0027 \approx 14 \text{ rebuts par semaine}$$
+   $$5\,000 \times 0{,}0027 = 13{,}5 \text{ rebuts par semaine}$$
+
+   soit 13 à 14 rebuts par semaine.
 
 2. **Machine décalée.** Les limites sont maintenant à
 
@@ -283,9 +351,44 @@ delta = 0.06 - 0.02 * Z.inv_cdf(0.99)
 print(f"décalage pour 1 % de rebut : {delta:.4f} mm")
 ```
 
+::: demonstration
+
+**Données.** Tolérance $[19{,}94 \,; 20{,}06]$ mm ; $X \sim \mathcal{N}(\mu \,; 0{,}02^2)$ ; 5 000 arbres par semaine.
+
+**On cherche.** La proportion conforme pour $\mu = 20{,}00$ et $\mu = 20{,}04$, et le décalage $\delta$ qui donne 1 % de rebut.
+
+**Étape 1.** Pour $\mu = 20{,}00$, les limites sont à $z = \pm 3$ :
+
+$$P(-3 \leq Z \leq 3) = 2\,\Phi(3) - 1 \approx 0{,}9973$$
+
+soit $5\,000 \times 0{,}0027 = 13{,}5$ rebuts par semaine en moyenne.
+
+**Étape 2.** Pour $\mu = 20{,}04$, les limites sont à $z = -5$ et $z = 1$ :
+
+$$P(-5 \leq Z \leq 1) = \Phi(1) - \Phi(-5) \approx 0{,}841$$
+
+soit $5\,000 \times 0{,}159 \approx 793$ rebuts par semaine.
+
+**Étape 3.** Pour un décalage $\delta > 0$, la queue basse est négligeable ; on cherche $\delta$ tel que que la limite haute soit au quantile 0,99 de $\mathcal{N}(0 \,; 1)$, c'est-à-dire $\Phi^{-1}(0{,}99) \approx 2{,}326$ écarts types au-dessus du réglage :
+
+$$\delta = 0{,}06 - 0{,}02 \times 2{,}326 \approx 0{,}013 \text{ mm}$$
+
+**Conclusion.** Centrée, la machine donne 99,73 % de conformes (13,5 rebuts par semaine en moyenne) ; décalée à 20,04 mm, 84,1 % (793 rebuts) ; un décalage d'environ 0,013 mm suffit pour atteindre 1 % de rebut.
+
+:::
+
+```python run
+from statistics import NormalDist
+for mu in (20.00, 20.04):
+    X = NormalDist(mu, 0.02)
+    p = X.cdf(20.06) - X.cdf(19.94)
+    print(f"μ = {mu:.2f} : conformes {p:.4f}, rebuts {5000 * (1 - p):.0f}")
+print("δ =", round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 4), "mm")
+```
+
 ![Deux cloches N(20 ; 0,02²) en bleu et N(20,04 ; 0,02²) en violet, limites de tolérance 19,94 et 20,06 en rouge ; la cloche décalée déborde au-dessus de 20,06 avec une aire rouge de 15,9 %](img/norm-graphe-ex3.svg)
 
-**Sur le graphe.** La cloche bleue (centrée) tient entre les deux traits rouges ; ses queues au-delà sont invisibles (0,27 %). La cloche violette a glissé de 0,04 mm vers la droite : la limite haute n'est plus qu'à un écart-type de son sommet, et l'aire rouge au-delà de 20,06 représente 15,9 % des arbres.
+**Sur le graphe.** La cloche bleue (centrée) tient entre les deux traits rouges ; ses queues au-delà sont invisibles (0,27 %). La cloche violette a glissé de 0,04 mm vers la droite : la limite haute n'est plus qu'à un écart type de son sommet, et l'aire rouge au-delà de 20,06 représente 15,9 % des arbres.
 
 **Décision : on recentre immédiatement la machine sur 20,00 mm, et on la surveille par la moyenne de 4 arbres toutes les heures (limites 20,00 ± 0,03 mm, exercice 2), parce qu'un décalage de plus de 0,013 mm suffit à dépasser 1 % de rebut, et qu'à 0,04 mm on perd 793 arbres par semaine.**
 
@@ -315,7 +418,7 @@ print(f"décalage pour 1 % de rebut : {delta:.4f} mm")
 
 # Ressources et liens
 
-- [YouTube — loi normale, cours](https://www.youtube.com/results?search_query=loi+normale+cours+terminale+gauss)
+- [YouTube — loi normale, cours](https://www.youtube.com/results?search_query=loi+normale+cours+BUT+statistiques)
 - [YouTube — loi normale centrée réduite et standardisation](https://www.youtube.com/results?search_query=loi+normale+centr%C3%A9e+r%C3%A9duite+standardisation)
 - [YouTube — échantillonnage et moyenne d'un échantillon](https://www.youtube.com/results?search_query=%C3%A9chantillonnage+moyenne+%C3%A9chantillon+sigma+racine+n)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

@@ -9,32 +9,34 @@ resume: Calculer la probabilité d'un événement à partir d'un décompte (taux
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [probabilités conditionnelles et loi binomiale](probabilites-conditionnelles-binomiale.md), [estimation et tests](estimation-tests-hypothese.md), [fiabilité](fiabilite.md)
 
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · probabilités : expérience aléatoire, issue, événement, événement contraire, relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B), fréquence et simulation
+
 # Ce que la notion représente
 
 ## Une proportion annoncée à l'avance
 
-Un lot de 200 pièces contient 4 pièces défectueuses. Si l'on prend une pièce au hasard, toutes les pièces ont la même chance d'être tirées. La **probabilité** de tirer une défectueuse est la part des pièces défectueuses dans le lot : 4 sur 200, soit 0,02 ou 2 %.
+Un lot de 200 pièces contient 4 pièces défectueuses. Prendre une pièce au hasard est une **expérience aléatoire** : on connaît tous les résultats possibles, les **issues** (les 200 pièces), sans savoir lequel sortira. Toutes les pièces ont la même chance d'être tirées : on dit qu'il y a **équiprobabilité**. « La pièce est défectueuse » est un **événement** : il est réalisé par 4 issues. La **probabilité** de tirer une défectueuse est la part des pièces défectueuses dans le lot : 4 sur 200, soit 0,02 ou 2 %.
 
 Une probabilité est donc une proportion, mais annoncée **avant** le tirage. Elle est toujours comprise entre 0 (l'événement est impossible) et 1 (il est certain).
 
 ## L'événement contraire
 
-Tirer une pièce conforme, c'est exactement « ne pas tirer une défectueuse ». Ces deux événements se partagent tout le lot : leurs probabilités s'additionnent pour faire 1. Quand un événement est compliqué à compter, on compte souvent son contraire.
+Tirer une pièce conforme, c'est exactement « ne pas tirer une défectueuse » : c'est l'**événement contraire**, noté $\bar{A}$ quand l'événement est noté $A$. Ces deux événements se partagent tout le lot : leurs probabilités s'additionnent pour faire 1. Quand un événement est compliqué à compter, on compte souvent son contraire.
 
 ## Deux défauts qui peuvent se cumuler
 
-Une pièce peut avoir un défaut de diamètre, un défaut de rugosité, ou les deux. Pour la probabilité d'avoir **au moins un** défaut, on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
+Une pièce peut avoir un défaut de diamètre, un défaut de rugosité, ou les deux. L'événement « au moins un des deux défauts » est la **réunion** des deux événements, notée $A \cup B$ (« $A$ ou $B$ ») ; l'événement « les deux défauts » est leur **intersection**, notée $A \cap B$ (« $A$ et $B$ »). Pour la probabilité d'avoir **au moins un** défaut, on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
 
 ## Fréquence observée et probabilité
 
-Les [statistiques](statistiques-descriptives.md) regardent en arrière : sur 500 pièces contrôlées, 12 étaient défectueuses, soit une **fréquence** de 0,024. Les probabilités regardent en avant : la prochaine pièce a une **probabilité** 0,024 d'être défectueuse. Le lien entre les deux est la **loi des grands nombres** : plus on contrôle de pièces, plus la fréquence observée se rapproche de la probabilité.
+Les [statistiques](statistiques-descriptives.md) regardent en arrière : sur 500 pièces contrôlées, 12 étaient défectueuses, soit une **fréquence** de 0,024. Les probabilités regardent en avant : la prochaine pièce a une **probabilité** 0,024 d'être défectueuse. Quand on répète l'expérience un grand nombre de fois, la fréquence observée **se stabilise** autour de la probabilité : on peut **simuler** l'expérience (avec un tableur ou un programme) pour le voir. En terminale, ce résultat s'appellera la **loi des grands nombres**.
 
 ```mermaid
 flowchart TB
     L["Lot : toutes<br/>les issues possibles"] --> F["Compter les issues<br/>favorables"]
     F --> P["P(A) = favorables<br/>÷ possibles"]
     P --> C["Contraire :<br/>1 − P(A)"]
-    P --> U["A ou B :<br/>retirer le commun"]
+    P --> U["A ∪ B :<br/>retirer A ∩ B"]
     P --> G["Beaucoup de tirages :<br/>fréquence ≈ P(A)"]
 ```
 
@@ -62,9 +64,15 @@ $$P(\text{conforme}) = \frac{196}{200} = 0{,}98 = 1 - 0{,}02$$
 
 ## Probabilité de « A ou B »
 
-$$P(A \text{ ou } B) = P(A) + P(B) - P(A \text{ et } B)$$
+Le programme l'écrit sous la forme :
 
-Si $A$ et $B$ ne peuvent pas arriver ensemble (événements **incompatibles**), le dernier terme est nul et on additionne simplement.
+$$P(A \cup B) + P(A \cap B) = P(A) + P(B)$$
+
+ce qui donne, pour la probabilité de « $A$ ou $B$ » :
+
+$$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$
+
+Si $A$ et $B$ ne peuvent pas être réalisés en même temps (événements **incompatibles**), $A \cap B$ ne contient aucune issue, $P(A \cap B) = 0$, et on additionne simplement.
 
 **Ce que cela représente.** Dans un lot de 100 pièces, 5 ont un défaut de diamètre et 3 un défaut de rugosité ; une seule a les deux. Sur la grille, 4 cases orange (diamètre seul), 2 bleues (rugosité seule) et 1 violette (les deux). La case violette est comptée à la fois dans les 5 et dans les 3 : on la retire une fois.
 
@@ -76,9 +84,9 @@ Il y a bien 7 cases colorées.
 
 ## Fréquence et probabilité
 
-Si l'on répète $n$ fois la même expérience et que $A$ se produit $k$ fois, la **fréquence** de $A$ est $\frac{k}{n}$. Quand $n$ devient grand, elle se rapproche de $P(A)$.
+Si l'on répète $n$ fois la même expérience et que $A$ se produit $k$ fois, la **fréquence** de $A$ est le quotient de $k$ par $n$. Quand $n$ devient grand, elle se stabilise autour de $P(A)$.
 
-**Ce que cela représente.** Le graphe est une simulation : chaque pièce est défectueuse avec la probabilité 0,024, et on trace la fréquence des défectueuses après 1, 2, … 5 000 pièces. Après 10 pièces, une seule défectueuse donne déjà une fréquence de 0,1, quatre fois trop. Après 50 pièces, on lit 0,020 ; après 500, 0,024 ; après 5 000, 0,0224. Les écarts à 0,024 se resserrent : sur un petit lot, la fréquence observée peut être très loin de la probabilité.
+**Ce que cela représente.** Le graphe est une **simulation** : chaque pièce est défectueuse avec la probabilité 0,024, et on trace la fréquence des défectueuses après 1, 2, … 5 000 pièces. Après 10 pièces, une seule défectueuse donne déjà une fréquence de 0,1, quatre fois trop. Après 50 pièces, on lit 0,020 ; après 500, 0,024 ; après 5 000, 0,0224. Les écarts à 0,024 se resserrent : sur un petit lot, la fréquence observée peut être très loin de la probabilité.
 
 ![Fréquence des pièces défectueuses en fonction du nombre de pièces (échelle logarithmique de 1 à 5 000) : la courbe monte à 0,14 au début, passe par 0,1 à 10 pièces, 0,02 à 50, 0,024 à 500 et 0,0224 à 5 000, de plus en plus près de la droite 0,024](img/prob-frequence.svg)
 
@@ -97,9 +105,9 @@ for n in range(1, 5001):
 | $P(A)$ | probabilité de l'événement $A$ | probabilité qu'une pièce soit hors tolérance |
 | issues possibles | tous les résultats, de même chance | les 200 pièces du lot |
 | $\bar{A}$ | événement contraire, « non $A$ » | la pièce est conforme |
-| $A \text{ et } B$ | les deux à la fois | défaut de diamètre et de rugosité |
-| $A \text{ ou } B$ | au moins l'un des deux | pièce à reprendre |
-| fréquence $\frac{k}{n}$ | proportion observée sur $n$ essais | taux de rebut mesuré |
+| $A \cap B$ | intersection, « $A$ et $B$ » : les deux à la fois | défaut de diamètre et de rugosité |
+| $A \cup B$ | réunion, « $A$ ou $B$ » : au moins l'un des deux | pièce à reprendre |
+| fréquence $k \div n$ | proportion observée sur $n$ essais | taux de rebut mesuré |
 
 # Le lien dans le fil rouge
 
@@ -126,7 +134,7 @@ $$P(\text{défectueuse}) = \frac{12}{500} = 0{,}024 = 2{,}4\ \%$$
 
 $$P(\text{conforme}) = 1 - 0{,}024 = 0{,}976 = 97{,}6\ \%$$
 
-**Étape 3, le nombre attendu sur 20 pièces.** Si la production garde ce taux, un échantillon de 20 pièces contient en moyenne
+**Étape 3, le nombre moyen attendu sur 20 pièces.** Si la production garde ce taux, un échantillon de 20 pièces contient en moyenne
 
 $$20 \times 0{,}024 = 0{,}48 \text{ pièce défectueuse}$$
 
@@ -140,7 +148,7 @@ $$20 \times 0{,}024 = 0{,}48 \text{ pièce défectueuse}$$
 
 > **Piège classique** : inverser la fraction. Une probabilité supérieure à 1 (ou à 100 %) est toujours fausse : on a divisé les issues possibles par les favorables. La formule est $\frac{\text{favorables}}{\text{possibles}}$.
 
-> **Piège n°2** : additionner les probabilités de deux défauts qui peuvent se cumuler. « P(diamètre) = 0,05 et P(rugosité) = 0,03, donc P(défaut) = 0,08 » est faux si une pièce peut avoir les deux défauts : il faut retirer $P(\text{les deux})$.
+> **Piège n°2** : additionner les probabilités de deux défauts qui peuvent se cumuler. « P(diamètre) = 0,05 et P(rugosité) = 0,03, donc P(défaut) = 0,08 » est faux si une pièce peut avoir les deux défauts : il faut retirer $P(A \cap B)$, la probabilité d'avoir les deux.
 
 > **Piège n°3** : prendre un nombre attendu pour une certitude. Avec $P = 0{,}024$, un lot de 20 pièces ne contient jamais « 0,48 pièce défectueuse » : il en contient 0, 1 ou plus. Le nombre attendu est une moyenne sur beaucoup de lots.
 
@@ -171,6 +179,38 @@ Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucun
 
    $$\frac{227}{250} = 0{,}908$$
 
+::: demonstration
+
+**Données.** 250 vis équiprobables ; 8 à tête abîmée (événement $T$), 15 trop longues (événement $L$) ; aucune n'a les deux défauts.
+
+**On cherche.** $P(T)$, $P(L)$, $P(T \cup L)$ et la probabilité d'une vis bonne.
+
+**Étape 1.** Par la formule « favorables sur possibles » :
+
+$$P(T) = \frac{8}{250} = 0{,}032$$
+
+$$P(L) = \frac{15}{250} = 0{,}06$$
+
+**Étape 2.** $T$ et $L$ sont incompatibles, donc $P(T \cap L) = 0$ et :
+
+$$P(T \cup L) = 0{,}032 + 0{,}06 = 0{,}092$$
+
+**Étape 3.** « La vis est bonne » est l'événement contraire de $T \cup L$ :
+
+$$1 - 0{,}092 = 0{,}908$$
+
+**Conclusion.** $P(T) = 0{,}032$, $P(L) = 0{,}06$, la probabilité d'une vis défectueuse est 0,092 et celle d'une vis bonne 0,908.
+
+:::
+
+```python run
+from fractions import Fraction
+T, L, total = 8, 15, 250
+pT, pL = Fraction(T, total), Fraction(L, total)
+print("P(T) =", float(pT), " P(L) =", float(pL))
+print("P(T ∪ L) =", float(pT + pL), " P(bonne) =", float(1 - pT - pL), " décompte :", (total - T - L), "/", total)
+```
+
 ![Une grille de 25 × 10 cases représentant 250 vis : 8 orange (tête abîmée) et 15 bleues (trop longues), aucune case des deux couleurs ; défectueuse 23/250 = 0,092, bonne 227/250 = 0,908](img/prob-graphe-ex1.svg)
 
 **Sur le graphe.** Aucune case n'a deux couleurs : les deux défauts n'arrivent jamais ensemble, donc on peut additionner 8 et 15. Les 227 cases blanches sont les vis bonnes.
@@ -188,9 +228,35 @@ Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 
 
 2. **Au moins un défaut.**
 
-   $$P(D \text{ ou } R) = \frac{9}{120} + \frac{6}{120} - \frac{3}{120} = \frac{12}{120} = 0{,}1$$
+   $$P(D \cup R) = \frac{9}{120} + \frac{6}{120} - \frac{3}{120} = \frac{12}{120} = 0{,}1$$
 
    Vérification : $6 + 3 + 3 = 12$ pièces ont au moins un défaut. Additionner $9 + 6 = 15$ aurait compté les 3 pièces aux deux défauts deux fois.
+
+::: demonstration
+
+**Données.** 120 pièces équiprobables ; 9 ont un défaut de diamètre ($D$), 6 un défaut de rugosité ($R$), 3 ont les deux.
+
+**On cherche.** Les défauts seuls et $P(D \cup R)$.
+
+**Étape 1.** Les 3 pièces de $D \cap R$ sont comptées dans les 9 et dans les 6 : diamètre seul $9 - 3 = 6$ pièces, rugosité seule $6 - 3 = 3$ pièces.
+
+**Étape 2.** D'après la relation $P(D \cup R) + P(D \cap R) = P(D) + P(R)$ :
+
+$$P(D \cup R) = \frac{9}{120} + \frac{6}{120} - \frac{3}{120}$$
+
+$$P(D \cup R) = \frac{12}{120} = 0{,}1$$
+
+**Étape 3.** Contrôle par le décompte : $6 + 3 + 3 = 12$ pièces ont au moins un défaut.
+
+**Conclusion.** 6 pièces ont un défaut de diamètre seul, 3 un défaut de rugosité seul, et $P(D \cup R) = 0{,}1$.
+
+:::
+
+```python run
+D, R, DR, total = 9, 6, 3, 120
+print("diamètre seul :", D - DR, " rugosité seule :", R - DR)
+print("P(D ∪ R) =", (D + R - DR) / total, " décompte :", (D - DR) + (R - DR) + DR, "pièces")
+```
 
 ![Une grille de 12 × 10 cases représentant 120 pièces : 6 orange (diamètre seul), 3 bleues (rugosité seule), 3 violettes (les deux) ; P(D ou R) = 9/120 + 6/120 − 3/120 = 12/120 = 0,1](img/prob-graphe-ex2.svg)
 
@@ -212,7 +278,7 @@ Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 
 
    $$P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$$
 
-2. **En 7 heures.** On produit $400 \times 7 = 2\,800$ pièces, dont on peut espérer
+2. **En 7 heures.** On produit $400 \times 7 = 2\,800$ pièces, dont on peut attendre en moyenne
 
    $$2\,800 \times 0{,}985 = 2\,758 \text{ pièces bonnes}$$
 
@@ -242,6 +308,39 @@ print(f"pièces à lancer : {N}")
 print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) * 60)} s")
 ```
 
+::: demonstration
+
+**Données.** 400 pièces par heure ; probabilité de rebut 0,015 ; commande de 2 800 pièces bonnes ; 7 heures de travail.
+
+**On cherche.** La probabilité d'une pièce bonne, le nombre moyen de pièces bonnes en 7 h, le nombre de pièces à lancer et la durée.
+
+**Étape 1.** « Bonne » est l'événement contraire de « rebut » : $P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$.
+
+**Étape 2.** En 7 h, on produit $400 \times 7 = 2\,800$ pièces, soit en moyenne $2\,800 \times 0{,}985 = 2\,758$ pièces bonnes, 42 de moins que la commande.
+
+**Étape 3.** On cherche $N$ tel que $N \times 0{,}985 = 2\,800$ :
+
+$$N = \frac{2\,800}{0{,}985} \approx 2\,842{,}6$$
+
+donc on lance 2 843 pièces.
+
+**Étape 4.** Durée de production :
+
+$$t = \frac{2\,843}{400} \approx 7{,}107 \text{ h}$$
+
+et $0{,}107 \times 60 \approx 6{,}4$ min.
+
+**Conclusion.** $P(\text{bonne}) = 0{,}985$ ; 7 h ne donnent en moyenne que 2 758 pièces bonnes ; il faut lancer 2 843 pièces et produire environ 7 h 07.
+
+:::
+
+```python run
+cadence, rebut, commande = 400, 0.015, 2800
+p = 1 - rebut
+print("P(bonne) =", p, " en 7 h :", round(cadence * 7 * p), "pièces bonnes")
+print("N =", commande / p, " durée :", round(2843 / cadence, 3), "h")
+```
+
 ![Pièces bonnes attendues B(t) = 394 t de 0 à 8 h, avec la commande de 2 800 en pointillé rouge ; zoom de 6,8 à 7,3 h : à 7 h, 2 758 pièces bonnes, 42 sous la commande ; la droite coupe 2 800 à t = 7,107 h, environ 7 h 07](img/prob-graphe-ex3.svg)
 
 **Sur le graphe.** À l'échelle de la journée, la droite semble toucher la commande à 7 h : l'écart de 42 pièces est invisible. Le zoom de droite agrandit la zone de 6,8 à 7,3 h : à 7 h, la droite est à 2 758, sous la ligne rouge ; elle ne la coupe qu'à 7,107 h, soit 7 h 07.
@@ -254,9 +353,9 @@ print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) 
   - $\boldsymbol{P(A) = \frac{\text{favorables}}{\text{possibles}}}$
   - $\boldsymbol{P(\bar{A}) = 1 - P(A)}$
 - Au moins un de deux événements :
-  - $\boldsymbol{P(A \text{ ou } B) = P(A) + P(B) - P(A \text{ et } B)}$
+  - $\boldsymbol{P(A \cup B) + P(A \cap B) = P(A) + P(B)}$
   - simple addition seulement si $\boldsymbol{A}$ et $\boldsymbol{B}$ sont incompatibles
-- Sur beaucoup d'essais, la fréquence observée se rapproche de la probabilité.
+- Sur un grand nombre d'essais, la fréquence observée se stabilise autour de la probabilité.
 - Image mentale : colorier les cases favorables dans la grille de toutes les issues.
 - En GMP : taux de rebut, pièces à reprendre, dimensionnement d'une production.
 
@@ -267,13 +366,13 @@ print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) 
 | Calculer une probabilité simple | favorables ÷ possibles | Les formules |
 | Passer par le contraire | $P(\bar{A}) = 1 - P(A)$ | Exemple travaillé |
 | Combiner deux défauts incompatibles | additionner | Exercice 1 |
-| Combiner deux défauts qui se cumulent | additionner, retirer le commun | Exercice 2 |
+| Combiner deux défauts qui se cumulent | additionner, retirer $P(A \cap B)$ | Exercice 2 |
 | Prévoir un nombre moyen | nombre de tirages × probabilité | Exemple travaillé |
 | Dimensionner une production | quantité voulue ÷ P(bonne) | Exercice 3 |
 
 # Ressources et liens
 
 - [YouTube — probabilités, 3ème](https://www.youtube.com/results?search_query=probabilit%C3%A9s+3%C3%A8me+cours)
-- [YouTube — réunion et intersection d'événements, seconde](https://www.youtube.com/results?search_query=probabilit%C3%A9+r%C3%A9union+intersection+seconde)
+- [YouTube — réunion et intersection d'événements, 3ème](https://www.youtube.com/results?search_query=probabilit%C3%A9+r%C3%A9union+intersection+3%C3%A8me)
 - [YouTube — loi des grands nombres, fréquence et probabilité](https://www.youtube.com/results?search_query=loi+des+grands+nombres+fr%C3%A9quence+probabilit%C3%A9+seconde)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
