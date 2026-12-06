@@ -23,13 +23,36 @@ Au lycée, on intégrait des fonctions dont la primitive se lit directement dans
 
 La fiche F211 apporte un outil pour chacun de ces cas.
 
+::: facile
+Au lycée, on trouve vite la primitive d'une fonction simple.
+À l'atelier, les fonctions sont plus difficiles.
+Parfois, on multiplie 2 fonctions : c'est un **produit**.
+Parfois, une fonction est dans une autre : c'est une **composée**.
+Parfois, on va jusqu'à l'**infini**.
+Ce cours donne 1 outil pour chaque cas.
+:::
+
 ## Par parties : la règle du produit, à l'envers
 
 On sait dériver un produit : $(u\,v)' = u'\,v + u\,v'$. En intégrant cette égalité, on obtient une façon d'intégrer un produit $u\,v'$ : on **échange** l'intégrale difficile contre une autre, $\int u'\,v$, qu'on espère plus simple. Le bon choix consiste à dériver le facteur qui se **simplifie** en dérivant ($t$ devient 1) et à intégrer celui qui se laisse intégrer sans grossir ($e^{-t/10}$).
 
+::: facile
+On sait dériver un produit de 2 fonctions.
+On utilise cette règle à l'envers.
+On change une intégrale difficile en une intégrale plus simple.
+Cette méthode s'appelle l'**intégration par parties**.
+:::
+
 ## Changement de variable : regraduer l'axe
 
 Dans $x\,e^{x^2}$, le facteur $x$ est (à 2 près) la dérivée de $x^2$. Si on pose $u = x^2$, l'intégrale devient celle de $\frac{1}{2}e^u$, immédiate. Géométriquement, on **regradue l'axe horizontal** : l'aire ne change pas, seule la façon de la découper change. Les bornes changent avec la graduation.
+
+::: facile
+On change de variable : on pose par exemple $u = x^2$.
+L'intégrale devient plus simple.
+L'aire reste la même.
+Attention : il faut aussi changer les **bornes**.
+:::
 
 ## Jusqu'à l'infini : additionner sans fin, et rester fini
 
@@ -46,6 +69,14 @@ flowchart TB
 ```
 
 > **À retenir** : un produit → **par parties** ; une composée → **changement de variable** (sans oublier les bornes) ; une borne infinie → **intégrale impropre**, dont on vérifie d'abord qu'elle converge. Décroître vers 0 ne suffit pas : il faut décroître assez vite.
+
+::: facile
+On calcule une aire qui va jusqu'à l'infini.
+Cette aire peut quand même avoir une valeur finie.
+Pour cela, la courbe doit descendre vite vers 0.
+C'est une **intégrale impropre**.
+Si l'aire a une valeur finie, l'intégrale **converge**.
+:::
 
 # Les formules
 

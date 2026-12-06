@@ -35,11 +35,27 @@ flowchart TB
     C --> U["Une seule courbe<br/>la prévision"]
 ```
 
+::: facile
+Les lois de la physique disent comment une grandeur **change**.
+Par exemple : une pièce chaude refroidit vite.
+Une **équation différentielle** relie une grandeur et sa dérivée.
+On résout l'équation pour trouver la grandeur à chaque instant.
+On peut alors **prévoir** ce qui va se passer.
+:::
+
 ## Une loi, une infinité de courbes
 
 La loi du refroidissement est la même pour une pièce sortie à 200 °C et pour une pièce sortie à 80 °C, mais les deux courbes sont différentes.
 
 Une équation différentielle a donc **une infinité** de solutions, une par état de départ. Pour obtenir **la** prévision, il faut ajouter la **condition initiale** : la valeur de la grandeur à l'instant 0.
+
+::: facile
+1 pièce sort à 200 °C, 1 autre sort à 80 °C.
+La loi est la même pour les 2 pièces.
+Les 2 courbes de température sont différentes.
+Il faut connaître la valeur au départ.
+Cette valeur s'appelle la **condition initiale**.
+:::
 
 ## Le premier ordre : rejoindre un équilibre
 
@@ -53,6 +69,15 @@ Une seule durée résume tout le comportement : la **constante de temps** $\tau$
 
 ![1. Un moteur entraîne une charge (un volant) : le couple l'accélère, les frottements la freinent. 2. La vitesse part de 0 et monte vers 150 rad/s ; elle atteint 63 % à τ = 0,5 s et 95 % à 3τ = 1,5 s, et la tangente au départ atteint 150 en τ](img/equadiff-moteur.svg)
 
+::: facile
+Une pièce chaude se rapproche de la température de l'atelier.
+Au début, elle refroidit vite.
+Ensuite, elle refroidit lentement.
+La courbe est une **exponentielle**.
+La **constante de temps** $\tau$ donne la vitesse du système.
+Après $3\tau$, le système a fait 95 % du chemin.
+:::
+
 ## Le second ordre : la masse, le ressort et l'amortisseur
 
 Une machine posée sur des plots élastiques reçoit un choc. Trois forces décident de son mouvement :
@@ -62,6 +87,14 @@ Une machine posée sur des plots élastiques reçoit un choc. Trois forces déci
 - son **inertie** (sa masse $m$) l'empêche de s'arrêter net : la loi de Newton relie la somme des forces à l'accélération, $m\,x''$.
 
 On obtient $m\,x'' = -k\,x - c\,x'$, soit $m\,x'' + c\,x' + k\,x = 0$. La dérivée seconde apparaît : c'est une équation du **second ordre**.
+
+::: facile
+Une machine sur des plots reçoit un choc.
+Le **ressort** la ramène vers sa place.
+L'**amortisseur** la freine.
+Sa **masse** garde son mouvement.
+L'équation contient la dérivée seconde : c'est le **second ordre**.
+:::
 
 ## Trois façons de revenir au repos
 
@@ -74,6 +107,13 @@ Selon le réglage de l'amortisseur, la machine revient au repos de trois façons
 Le calcul dira lequel des trois on obtient avec un simple second degré, et son discriminant.
 
 > **À retenir** : une équation différentielle a une **infinité** de solutions. C'est la **condition initiale** (l'état au départ) qui choisit la bonne.
+
+::: facile
+La machine revient au repos de 3 façons.
+Peu freinée, elle **oscille** de moins en moins.
+Très freinée, elle revient **lentement**.
+Avec le bon réglage, elle revient **vite** et sans osciller.
+:::
 
 # Les formules
 

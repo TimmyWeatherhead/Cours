@@ -25,6 +25,14 @@ Toutes les dépendances ne sont pas des droites :
 
 Ces dépendances dessinent des **courbes**, et reconnaître la forme de la courbe dit déjà comment la grandeur réagit.
 
+::: facile
+Certaines grandeurs suivent une droite.
+D'autres grandeurs suivent une **courbe**.
+Une voiture roule 2 fois plus vite.
+Son énergie devient 4 fois plus grande.
+La forme de la courbe montre comment la grandeur change.
+:::
+
 ## Quatre courbes à reconnaître
 
 Chaque fonction de référence répond à une question simple : **que se passe-t-il si on double $x$ ?**
@@ -43,11 +51,27 @@ flowchart TB
 - Le **cube** $x^3$ : doubler $x$ multiplie le résultat par $2^3 = 8$. Une maquette à l'échelle 1/2 pèse 8 fois moins que la vraie pièce. La courbe monte de plus en plus vite.
 - La **valeur absolue** $|x|$, cinquième fonction de référence de seconde, donne la distance de $x$ à 0 : $|-3| = |3| = 3$. Sa courbe a la forme d'un **V**. En atelier, $|d - 25|$ est l'écart d'un diamètre mesuré $d$ à la cote nominale 25 mm, qu'il soit trop grand ou trop petit.
 
+::: facile
+On double $x$.
+**Carré** $x^2$ : le résultat est 4 fois plus grand.
+**Inverse** $1/x$ : le résultat est 2 fois plus petit.
+**Racine** $\sqrt{x}$ : la courbe monte de moins en moins vite.
+**Cube** $x^3$ : le résultat est 8 fois plus grand.
+**Valeur absolue** $|x|$ : c'est la distance à 0.
+:::
+
 ## La parabole, une courbe en U qu'on déplace
 
 Le **second degré** (étudié en détail en classe de première) généralise le carré : toute fonction $f(x) = ax^2 + bx + c$ (avec $a \ne 0$) dessine une **parabole**. C'est la même courbe en U que $x^2$, mais déplacée, étirée et parfois retournée.
 
 Le nombre $a$ décide de l'allure : si $a > 0$, le U s'ouvre vers le haut et la courbe a un **point le plus bas** ; si $a < 0$, le U est retourné et la courbe a un **point le plus haut**. Plus $|a|$ est grand, plus le U est étroit.
+
+::: facile
+La fonction $ax^2 + bx + c$ dessine une **parabole**.
+C'est un U déplacé ou retourné.
+Si $a$ est positif, le U s'ouvre vers le haut.
+Si $a$ est négatif, le U s'ouvre vers le bas.
+:::
 
 ## Le sommet, le meilleur point
 
@@ -56,6 +80,13 @@ Le point le plus bas (ou le plus haut) s'appelle le **sommet**. En conception, c
 La parabole est **symétrique** par rapport à la droite verticale qui passe par son sommet : deux valeurs de $x$ à égale distance du sommet donnent le même résultat.
 
 Près du sommet, la courbe est presque **plate**. Conséquence pratique : s'écarter un peu du meilleur réglage ne coûte presque rien. C'est ce qui rend les tolérances de fabrication possibles.
+
+::: facile
+Le point le plus bas ou le plus haut s'appelle le **sommet**.
+C'est souvent le meilleur réglage.
+Les 2 côtés du U sont pareils : la courbe est **symétrique**.
+Près du sommet, la courbe est presque plate.
+:::
 
 ## Les racines, là où la courbe coupe l'axe
 
@@ -69,6 +100,12 @@ flowchart TB
 ```
 
 > **À retenir** : reconnaître la **forme** d'une dépendance (droite, U, hyperbole, racine, cube) dit déjà l'essentiel : où elle monte, où elle descend, où se trouve son meilleur point.
+
+::: facile
+Les **racines** sont les points où la courbe coupe l'axe horizontal.
+Il peut y avoir 2 points, 1 point ou 0 point.
+Le **discriminant** $\Delta$ dit combien il y a de points.
+:::
 
 # Les formules
 
