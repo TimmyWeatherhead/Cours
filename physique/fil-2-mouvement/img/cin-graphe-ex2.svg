@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Roue de diamètre 200 mm qui roule sans glisser à 1,2 m/s : ω = 12 rad/s ; contact I immobile, centre 1,2 m/s, point haut 2,4 m/s, point avant 1,70 m/s incliné à 45° vers le bas, perpendiculaire à IM</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="340" width="440" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="340.0" x2="500.0" y2="340.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="250.0" cy="210.0" r="130.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="250.0" cy="210.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="250.0" cy="210.0" r="3" fill="#1f2937"/>
+<circle cx="250" cy="340" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="238" y="328" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">I</text>
+<line x1="250.0" y1="210.0" x2="334.0" y2="210.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.0" y="234" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1,2 m/s</text>
+<line x1="250.0" y1="80.0" x2="418.0" y2="80.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426.0" y="85" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">2,4 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="70" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">H</text>
+<circle cx="380" cy="210" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="202" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">M</text>
+<line x1="250.0" y1="340.0" x2="380.0" y2="210.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="380.0" y1="210.0" x2="464.0" y2="294.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="471.99721453714994" y="297.99721453714994" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">1,70 m/s</text>
+<path d="M233.0,180.6 A34,34 0 0 1 279.4,193.0" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="168" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
+<rect x="580" y="70" width="320" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="102" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Relation de Varignon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="136" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(M) = V(I) + MI ∧ Ω</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="170" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω = 1,2 / 0,1 = 12 rad/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="210" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">H : 2R ω = 2,4 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="240" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">M : IM = 0,1 √2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="266" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v = 0,141 × 12 ≈ 1,70 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="310" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">chaque vitesse est</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="332" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">perpendiculaire à IM</text>
+</svg>

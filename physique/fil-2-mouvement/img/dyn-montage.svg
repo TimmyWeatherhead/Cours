@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Broche de tour : le moteur entraîne la broche, qui porte le mandrin de moment d'inertie 0,08 kg·m² et la pièce, un cylindre plein en acier de 200 mm de long ; diamètre 120 mm, puis 240 mm ; couple moteur maximal 15 N·m, objectif 2000 tr/min en 2 s</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Broche de tour : mandrin et pièce</text>
+<rect x="60" y="120" width="160" height="150" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="190" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="212" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">C max 15 N·m</text>
+<line x1="220.0" y1="195.0" x2="860.0" y2="195.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="10 4 2 4"/>
+<rect x="220" y="180" width="90" height="30" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265" y="172" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">broche</text>
+<rect x="310" y="105" width="70" height="180" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="300" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">mandrin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="320" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,08 kg·m²</text>
+<rect x="380" y="135.0" width="200.0" height="120.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="200" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 120</text>
+<rect x="380" y="75.0" width="200.0" height="240.0" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590" y="92" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">variante Ø 240</text>
+<line x1="380.0" y1="335.0" x2="580.0" y2="335.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="355" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">L = 200 mm, acier</text>
+<path d="M780.0,160.4 A40,40 0 1 0 780.0,229.6" fill="none" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="140" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">2000 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="160" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">en 2 s ?</text>
+</svg>

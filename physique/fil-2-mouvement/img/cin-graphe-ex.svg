@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Manivelle de presse de 50 mm à 600 tr/min : ω = 62,8 rad/s ; le bout A va à 3,14 m/s, le milieu B à 1,57 m/s ; l'accélération du point A est dirigée vers l'axe et vaut 197 m/s², soit environ 20 g</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<circle cx="220.0" cy="230.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="220.0" cy="230.0" r="3" fill="#1f2937"/>
+<line x1="220.0" y1="230.0" x2="319.6" y2="146.4" stroke="#6b7280" stroke-width="7"/>
+<circle cx="319.6" cy="146.4" r="6" fill="#1f2937"/>
+<line x1="319.6" y1="146.4" x2="255.0" y2="69.5" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<circle cx="269.8" cy="188.2" r="6" fill="#1f2937"/>
+<line x1="269.8" y1="188.2" x2="237.5" y2="149.7" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="331.5857776054671" y="152.4376107407499" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="279.79288880273356" y="208.21880537037495" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="246.99847858416365" y="65.46546509615499" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">3,14 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="229.49923929208182" y="151.73273254807748" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">1,57 m/s</text>
+<line x1="325.4" y1="153.3" x2="293.2" y2="180.3" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="327.5857776054671" y="190.4376107407499" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">a = 197 m/s²</text>
+<path d="M232.3,196.2 A36,36 0 0 0 184.5,236.3" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="176" y="196" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="270" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">OA = R = 50 mm</text>
+<rect x="520" y="60" width="380" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="92" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Manivelle à 600 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="128" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω = 2π × 600 / 60 = 62,8 rad/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="166" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A : 0,050 × 62,8 = 3,14 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="194" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">B : 0,025 × 62,8 = 1,57 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="238" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">ω constante : accélération</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="260" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">normale, vers l'axe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="294" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">R ω² = 0,05 × 62,8² ≈ 197 m/s²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="322" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">soit environ 20 g</text>
+</svg>
