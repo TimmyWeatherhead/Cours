@@ -15,7 +15,13 @@ resume: Calculer la probabilité d'un événement à partir d'un décompte (taux
 
 ## Une proportion annoncée à l'avance
 
-Un lot de 200 pièces contient 4 pièces défectueuses. Prendre une pièce au hasard est une **expérience aléatoire** : on connaît tous les résultats possibles, les **issues** (les 200 pièces), sans savoir lequel sortira. Toutes les pièces ont la même chance d'être tirées : on dit qu'il y a **équiprobabilité**. « La pièce est défectueuse » est un **événement** : il est réalisé par 4 issues. La **probabilité** de tirer une défectueuse est la part des pièces défectueuses dans le lot : 4 sur 200, soit 0,02 ou 2 %.
+Un lot de 200 pièces contient 4 pièces défectueuses. On prend une pièce au hasard.
+
+- **Expérience aléatoire.** On connaît tous les résultats possibles, sans savoir lequel sortira.
+- **Issues.** Ce sont ces résultats possibles : ici, les 200 pièces.
+- **Équiprobabilité.** Toutes les pièces ont la même chance d'être tirées.
+- **Événement.** « La pièce est défectueuse » est un événement, réalisé par 4 issues.
+- **Probabilité.** C'est la part des pièces défectueuses dans le lot : 4 sur 200, soit 0,02 ou 2 %.
 
 Une probabilité est donc une proportion, mais annoncée **avant** le tirage. Elle est toujours comprise entre 0 (l'événement est impossible) et 1 (il est certain).
 
@@ -25,11 +31,20 @@ Tirer une pièce conforme, c'est exactement « ne pas tirer une défectueuse » 
 
 ## Deux défauts qui peuvent se cumuler
 
-Une pièce peut avoir un défaut de diamètre, un défaut de rugosité, ou les deux. L'événement « au moins un des deux défauts » est la **réunion** des deux événements, notée $A \cup B$ (« $A$ ou $B$ ») ; l'événement « les deux défauts » est leur **intersection**, notée $A \cap B$ (« $A$ et $B$ »). Pour la probabilité d'avoir **au moins un** défaut, on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
+Une pièce peut avoir un défaut de diamètre ($A$), un défaut de rugosité ($B$), ou les deux.
+
+- **Réunion.** « Au moins un des deux défauts » est l'événement $A \cup B$, qui se lit « $A$ ou $B$ ».
+- **Intersection.** « Les deux défauts » est l'événement $A \cap B$, qui se lit « $A$ et $B$ ».
+- **Attention.** Pour « au moins un défaut », on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
 
 ## Fréquence observée et probabilité
 
-Les [statistiques](statistiques-descriptives.md) regardent en arrière : sur 500 pièces contrôlées, 12 étaient défectueuses, soit une **fréquence** de 0,024. Les probabilités regardent en avant : la prochaine pièce a une **probabilité** 0,024 d'être défectueuse. Quand on répète l'expérience un grand nombre de fois, la fréquence observée **se stabilise** autour de la probabilité : on peut **simuler** l'expérience (avec un tableur ou un programme) pour le voir. En terminale, ce résultat s'appellera la **loi des grands nombres**.
+Statistiques et probabilités regardent la même chose dans deux sens :
+
+- **En arrière : la fréquence.** Sur 500 pièces contrôlées, 12 étaient défectueuses, soit une fréquence de 0,024 ([statistiques](statistiques-descriptives.md)).
+- **En avant : la probabilité.** La prochaine pièce a une probabilité 0,024 d'être défectueuse.
+- **Le lien.** Quand on répète l'expérience un grand nombre de fois, la fréquence observée **se stabilise** autour de la probabilité. On peut **simuler** l'expérience (tableur, programme) pour le voir.
+- **Plus tard.** En terminale, ce résultat s'appellera la **loi des grands nombres**.
 
 ```mermaid
 flowchart TB
@@ -52,13 +67,17 @@ $$P(A) = \frac{\text{nombre d'issues favorables}}{\text{nombre d'issues possible
 
 $$P(\bar{A}) = 1 - P(A)$$
 
-**Ce que cela représente.** Le dessin montre le lot de 200 pièces, une case par pièce. Les 4 cases rouges sont les issues favorables à « défectueuse » :
+**Ce que cela représente.**
 
-$$P(\text{défectueuse}) = \frac{4}{200} = 0{,}02$$
+- **Données.** Le dessin montre le lot de 200 pièces, une case par pièce ; 4 cases rouges sont défectueuses.
+- **Méthode.** Les 4 cases rouges sont les issues favorables à « défectueuse » ; les 196 cases blanches forment l'événement contraire.
+- **Résultat.** On compte les cases :
 
-Les 196 cases blanches forment l'événement contraire :
+  $$P(\text{défectueuse}) = \frac{4}{200} = 0{,}02$$
 
-$$P(\text{conforme}) = \frac{196}{200} = 0{,}98 = 1 - 0{,}02$$
+  $$P(\text{conforme}) = \frac{196}{200} = 0{,}98 = 1 - 0{,}02$$
+
+- **Interprétation.** Un événement et son contraire se partagent toutes les issues : leurs probabilités font 1.
 
 ![Une grille de 20 × 10 cases représentant 200 pièces, dont 4 rouges (défectueuses) et 196 blanches (conformes) ; P(défectueuse) = 4/200 = 0,02 et P(conforme) = 196/200 = 0,98](img/prob-grille.svg)
 
@@ -74,7 +93,12 @@ $$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$
 
 Si $A$ et $B$ ne peuvent pas être réalisés en même temps (événements **incompatibles**), $A \cap B$ ne contient aucune issue, $P(A \cap B) = 0$, et on additionne simplement.
 
-**Ce que cela représente.** Dans un lot de 100 pièces, 5 ont un défaut de diamètre et 3 un défaut de rugosité ; une seule a les deux. Sur la grille, 4 cases orange (diamètre seul), 2 bleues (rugosité seule) et 1 violette (les deux). La case violette est comptée à la fois dans les 5 et dans les 3 : on la retire une fois.
+**Ce que cela représente.**
+
+- **Données.** Lot de 100 pièces : 5 ont un défaut de diamètre, 3 un défaut de rugosité, une seule a les deux.
+- **Méthode.** Sur la grille : 4 cases orange (diamètre seul), 2 bleues (rugosité seule), 1 violette (les deux).
+- **Résultat.** La case violette est comptée à la fois dans les 5 et dans les 3 : on la retire une fois, il reste 7 pièces à défaut.
+- **Interprétation.** C'est exactement ce que fait la formule : $P(A) + P(B) - P(A \cap B)$.
 
 $$P(\text{au moins un défaut}) = \frac{5}{100} + \frac{3}{100} - \frac{1}{100} = \frac{7}{100}$$
 
@@ -86,7 +110,12 @@ Il y a bien 7 cases colorées.
 
 Si l'on répète $n$ fois la même expérience et que $A$ se produit $k$ fois, la **fréquence** de $A$ est le quotient de $k$ par $n$. Quand $n$ devient grand, elle se stabilise autour de $P(A)$.
 
-**Ce que cela représente.** Le graphe est une **simulation** : chaque pièce est défectueuse avec la probabilité 0,024, et on trace la fréquence des défectueuses après 1, 2, … 5 000 pièces. Après 10 pièces, une seule défectueuse donne déjà une fréquence de 0,1, quatre fois trop. Après 50 pièces, on lit 0,020 ; après 500, 0,024 ; après 5 000, 0,0224. Les écarts à 0,024 se resserrent : sur un petit lot, la fréquence observée peut être très loin de la probabilité.
+**Ce que cela représente.**
+
+- **Données.** Une **simulation** : chaque pièce est défectueuse avec la probabilité 0,024.
+- **Méthode.** On trace la fréquence des défectueuses après 1, 2, … 5 000 pièces.
+- **Résultat.** Après 10 pièces, une seule défectueuse donne 0,1, quatre fois trop. On lit 0,020 après 50 pièces, 0,024 après 500, 0,0224 après 5 000.
+- **Interprétation.** Les écarts à 0,024 se resserrent. Sur un petit lot, la fréquence observée peut être très loin de la probabilité.
 
 ![Fréquence des pièces défectueuses en fonction du nombre de pièces (échelle logarithmique de 1 à 5 000) : la courbe monte à 0,14 au début, passe par 0,1 à 10 pièces, 0,02 à 50, 0,024 à 500 et 0,0224 à 5 000, de plus en plus près de la droite 0,024](img/prob-frequence.svg)
 
@@ -120,7 +149,10 @@ flowchart TB
     C --> F["Fiabilité : R(t)<br/>(BUT)"]
 ```
 
-Les [statistiques descriptives](statistiques-descriptives.md) donnent des fréquences ; ce chapitre les transforme en probabilités pour prévoir. La suite, en [première](probabilites-conditionnelles-binomiale.md), répond à deux questions : que devient une probabilité quand on sait déjà quelque chose (le lot vient de la machine 2) ? Et combien de pièces défectueuses trouvera-t-on dans un échantillon de 20 ? Au BUT, [l'estimation](estimation-tests-hypothese.md) fait le chemin inverse (déduire la probabilité de la fréquence observée), et la [fiabilité](fiabilite.md) calcule la probabilité qu'une machine fonctionne encore après $t$ heures.
+Les [statistiques descriptives](statistiques-descriptives.md) donnent des fréquences ; ce chapitre les transforme en probabilités pour prévoir.
+
+- **En première.** La [suite](probabilites-conditionnelles-binomiale.md) répond à deux questions. Que devient une probabilité quand on sait déjà quelque chose (le lot vient de la machine 2) ? Combien de pièces défectueuses dans un échantillon de 20 ?
+- **Au BUT.** [L'estimation](estimation-tests-hypothese.md) déduit la probabilité de la fréquence observée ; la [fiabilité](fiabilite.md) calcule la probabilité qu'une machine fonctionne encore après $t$ heures.
 
 # Exemple travaillé
 
@@ -142,7 +174,11 @@ $$20 \times 0{,}024 = 0{,}48 \text{ pièce défectueuse}$$
 
 ![Une grille de 25 × 20 cases représentant 500 pièces, dont 12 rouges ; une barre empilée 97,6 % conformes et 2,4 % défectueuses ; sur 20 pièces, 0,48 défectueuse en moyenne](img/prob-graphe-ex.svg)
 
-**Sur le graphe.** Les 12 cases rouges sont dispersées dans les 500 : on ne sait pas où tombera la prochaine. La barre de droite montre le partage du lot, 97,6 % de conformes et 2,4 % de défectueuses ; les deux parts font 100 %, c'est la règle de l'événement contraire.
+**Sur le graphe.**
+
+- **Cases rouges.** Les 12 défectueuses sont dispersées dans les 500 : on ne sait pas où tombera la prochaine.
+- **Barre de droite.** Elle partage le lot : 97,6 % de conformes et 2,4 % de défectueuses.
+- **Interprétation.** Les deux parts font 100 % : c'est la règle de l'événement contraire.
 
 # Pièges classiques
 
@@ -213,7 +249,11 @@ print("P(T ∪ L) =", float(pT + pL), " P(bonne) =", float(1 - pT - pL), " déco
 
 ![Une grille de 25 × 10 cases représentant 250 vis : 8 orange (tête abîmée) et 15 bleues (trop longues), aucune case des deux couleurs ; défectueuse 23/250 = 0,092, bonne 227/250 = 0,908](img/prob-graphe-ex1.svg)
 
-**Sur le graphe.** Aucune case n'a deux couleurs : les deux défauts n'arrivent jamais ensemble, donc on peut additionner 8 et 15. Les 227 cases blanches sont les vis bonnes.
+**Sur le graphe.**
+
+- **Cases colorées.** Aucune case n'a deux couleurs : les deux défauts n'arrivent jamais ensemble.
+- **Cases blanches.** Les 227 cases blanches sont les vis bonnes.
+- **Interprétation.** Les événements sont incompatibles : on peut additionner 8 et 15.
 
 ## Exercice 2 — Deux défauts qui se cumulent
 
@@ -260,7 +300,10 @@ print("P(D ∪ R) =", (D + R - DR) / total, " décompte :", (D - DR) + (R - DR) 
 
 ![Une grille de 12 × 10 cases représentant 120 pièces : 6 orange (diamètre seul), 3 bleues (rugosité seule), 3 violettes (les deux) ; P(D ou R) = 9/120 + 6/120 − 3/120 = 12/120 = 0,1](img/prob-graphe-ex2.svg)
 
-**Sur le graphe.** On compte 12 cases colorées : 6 orange, 3 bleues et 3 violettes. Les cases violettes sont celles que la formule retire une fois.
+**Sur le graphe.**
+
+- **Cases colorées.** On compte 12 cases : 6 orange, 3 bleues et 3 violettes.
+- **Interprétation.** Les cases violettes ont les deux défauts : ce sont celles que la formule retire une fois.
 
 ## Exercice 3 — Combien de temps produire pour livrer la commande ? (exercice pivot : production)
 
@@ -343,7 +386,11 @@ print("N =", commande / p, " durée :", round(2843 / cadence, 3), "h")
 
 ![Pièces bonnes attendues B(t) = 394 t de 0 à 8 h, avec la commande de 2 800 en pointillé rouge ; zoom de 6,8 à 7,3 h : à 7 h, 2 758 pièces bonnes, 42 sous la commande ; la droite coupe 2 800 à t = 7,107 h, environ 7 h 07](img/prob-graphe-ex3.svg)
 
-**Sur le graphe.** À l'échelle de la journée, la droite semble toucher la commande à 7 h : l'écart de 42 pièces est invisible. Le zoom de droite agrandit la zone de 6,8 à 7,3 h : à 7 h, la droite est à 2 758, sous la ligne rouge ; elle ne la coupe qu'à 7,107 h, soit 7 h 07.
+**Sur le graphe.**
+
+- **Vue de la journée.** La droite semble toucher la commande à 7 h : l'écart de 42 pièces est invisible.
+- **Zoom.** Il agrandit la zone de 6,8 à 7,3 h : à 7 h, la droite est à 2 758, sous la ligne rouge.
+- **Interprétation.** La droite ne coupe la ligne rouge qu'à 7,107 h, soit 7 h 07.
 
 **Décision : on lance 2 843 pièces et on prolonge la production de 7 minutes (7 h 07 au lieu de 7 h) ; sinon, il manquera en moyenne 42 pièces bonnes à la livraison.**
 
