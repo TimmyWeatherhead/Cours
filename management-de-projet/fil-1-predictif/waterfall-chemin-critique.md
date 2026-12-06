@@ -1,20 +1,32 @@
 ---
 titre: Waterfall et chemin critique : séquencer quand tout se tient
 niveau: intermediaire
+classe: BAC+1
 tags: [industrie, waterfall, planning]
 ordre: 3
 resume: Le séquencement prédictif complet — phases en cascade, réseau de tâches, calcul du chemin critique avec dates au plus tôt et au plus tard, marges totales et libres, diagramme de Gantt — appliqué à l'installation d'une ligne de conditionnement de 70 jours.
 ---
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK (PMI), ordonnancement** · **Vient de** : [Cycle en V](cycle-en-v.md) · **Sert à** : [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md)
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (planification : PERT, Gantt, chemin critique) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « échéancier »
 
 # Ce que la méthode représente
 
 ## Le problème que le séquencement résout
 
-Le [cycle en V](cycle-en-v.md) définit **quoi** valider à chaque étape ; il ne dit pas **quand** chaque tâche peut démarrer ni **combien de retard** chaque tâche peut prendre sans décaler la fin. Or un chantier d'installation n'est pas une file de tâches égales : certaines en bloquent dix autres, d'autres peuvent glisser de deux semaines sans conséquence. LeWaterfall répond par deux outils qui se complètent : la **cascade de phases** (on n'ouvre une phase que la précédente est terminée et validée) et le **réseau de tâches** (les dépendances dessinées, sur lequel on calcule le chemin critique).
+Le [cycle en V](cycle-en-v.md) dit **quoi** valider à chaque niveau. Il ne dit pas **quand** chaque tâche peut démarrer, ni **combien de retard** elle peut prendre sans décaler la fin.
 
-La cascade n'est pas une caricature à abattre : quand les phases sont physiquement cumulatives — on ne monte pas une machine avant le génie civil, on ne câble pas avant le montage, on ne qualifie pas avant le câblage —, le séquencement strict est la réalité du chantier, pas une contrainte administrative. L'erreur est de l'imposer là où les tâches sont indépendantes.
+Or un chantier d'installation n'est pas une file de tâches égales. Certaines en bloquent dix autres ; d'autres peuvent glisser de deux semaines sans conséquence.
+
+Le modèle en cascade (Waterfall) répond avec deux outils complémentaires :
+
+- la **cascade de phases** : on n'ouvre une phase que lorsque la précédente est terminée et validée ;
+- le **réseau de tâches** : les dépendances sont dessinées, et l'on calcule sur ce réseau le chemin critique.
+
+La cascade n'est pas une caricature à abattre. Quand les phases s'empilent physiquement, le séquencement strict est la réalité du chantier : on ne monte pas une machine avant le génie civil, on ne câble pas avant le montage.
+
+L'erreur est de l'imposer là où les tâches sont indépendantes.
 
 ::: facile
 Certaines tâches doivent attendre la fin d'autres tâches.
@@ -25,7 +37,9 @@ On veut aussi savoir quel retard chaque tâche peut prendre.
 
 ## Le réseau de tâches : dessiner les dépendances
 
-Chaque tâche est un nœud avec sa durée ; chaque flèche dit « ne peut commencer que si ». Le modèle de base est la dépendance fin-début : B démarre quand A finit. Les autres (début-début, avec avance) existent, mais un réseau propre en fin-début suffit à calculer tout le reste (dessin 1).
+Chaque tâche est un nœud qui porte sa durée. Chaque flèche se lit « ne peut commencer que si ».
+
+Le modèle de base est la dépendance fin-début : B démarre quand A finit. D'autres liens existent (début-début, avec avance), mais un réseau propre en fin-début suffit pour tout calculer (dessin 1).
 
 ```mermaid
 flowchart TB
@@ -44,9 +58,9 @@ flowchart TB
     K --> L
 ```
 
-Ce réseau est celui de l'exemple travaillé : 12 tâches, un démarrage à deux branches (le local et la commande des équipements), une jonction au montage mécanique, et deux qualifications en fin de chantier.
+Ce réseau est celui de l'exemple travaillé. Il compte 12 tâches, deux départs (le local et la commande des équipements), une jonction au montage mécanique et deux qualifications en fin de chantier : la qualification d'installation (QI) puis la qualification opérationnelle (QO).
 
-> **À retenir** : le chemin critique est la chaîne de dépendances la plus longue du réseau — c'est elle qui fixe la durée du projet, et toute tâche qui la compose ne tolère aucun jour de retard.
+> **À retenir** : le chemin critique est la chaîne de dépendances la plus longue du réseau. C'est elle qui fixe la durée du projet, et aucune de ses tâches ne tolère un jour de retard.
 
 ::: facile
 Chaque tâche a une durée.
@@ -59,58 +73,113 @@ Les tâches sans marge forment le **chemin critique**.
 
 ## Les dates au plus tôt : quand peut-on démarrer ?
 
-La date au plus tôt se calcule de gauche à droite. Une tâche sans prédécesseur démarre au jour 0 ; une tâche avec prédécesseurs démarre au **maximum** des fins au plus tôt de ses prédécesseurs — c'est la règle de la jonction.
+On note $ES$ (*early start*) le début au plus tôt d'une tâche, $EF$ (*early finish*) sa fin au plus tôt et $d$ sa durée. Le calcul va de gauche à droite.
+
+- Une tâche sans prédécesseur démarre au jour 0.
+- Une tâche qui a des prédécesseurs démarre au **maximum** de leurs fins au plus tôt : c'est la règle de la jonction.
+- Sa fin au plus tôt vaut $EF = ES + d$.
 
 $$ES_{\text{E}} = \max(EF_{\text{C}},\ EF_{\text{D}})$$
 
-Sur le réseau de l'exemple : le montage E ne peut commencer que quand la réception C **et** le génie civil D sont terminés. Si C finit au jour 35 et D au jour 25, E démarre à $\max(35, 25) = 35$. La règle du maximum est ce qui rend le réseau réaliste : on attend toujours le dernier arrivé.
+Le montage E ne peut commencer que lorsque la réception C **et** le génie civil D sont terminés.
 
-Ce que cela représente : les dates au plus tôt dessinent le scénario du chantier pressé, celui où chaque équipe enchaîne dès qu'elle le peut. C'est la borne inférieure de la durée : rien ne peut finir avant (dessin 2).
+**Ce que cela représente.**
+
+- **Données.** La réception C finit au jour 35, le génie civil D au jour 25.
+- **Méthode.** On prend le dernier arrivé : $ES_{\text{E}} = \max(35,\ 25)$.
+- **Résultat.** Le montage démarre au jour $ES_{\text{E}} = 35$.
+- **Interprétation.** Les dates au plus tôt décrivent le chantier pressé, où chaque équipe enchaîne dès qu'elle le peut. Rien ne peut finir avant (dessin 2).
 
 ![Réseau de tâches du chantier de conditionnement avec dates au plus tôt affichées sur chaque nœud, chemin critique B → C → E → G → H → I → J → L en rouge et 70 jours de durée totale](img/waterfall-reseau.svg)
 
+**Sur le schéma.**
+
+- **Nœuds.** Chaque nœud affiche sa durée, puis $ES$ et $EF$ : par exemple « ES 35 · EF 45 » pour le montage.
+- **Chaîne rouge.** B → C → E → G → H → I → J → L, de durée 70 jours.
+- **Interprétation.** La fin au plus tôt du lancement, $EF_{\text{L}} = 70$, est la durée minimale du projet.
+
 ## Les dates au plus tard et la marge totale
 
-La date au plus tard se calcule en sens inverse, à partir de la fin imposée. La marge totale d'une tâche est le retard qu'elle peut prendre sans décaler la fin du projet :
+On note $LS$ (*late start*) et $LF$ (*late finish*) le début et la fin au plus tard. Le calcul va de droite à gauche, à partir de la date de fin.
+
+- La dernière tâche finit au plus tard à la durée du projet.
+- Une tâche qui a des successeurs finit au plus tard au **minimum** de leurs débuts au plus tard.
+- Son début au plus tard vaut $LS = LF - d$.
+
+La **marge totale** $MT$ d'une tâche est le retard qu'elle peut prendre sans décaler la fin du projet :
 
 $$MT = LS - ES = LF - EF$$
 
-Une tâche à marge nulle est sur le **chemin critique**. Sur l'exemple, la formation K finit au plus tard le jour 69 pour que le lancement L démarre ; elle démarre au plus tôt le jour 61 : sa marge vaut $65 - 61 = 4$ jours. Le génie civil D, lui, dispose de $35 - 25 = 10$ jours de marge.
+Une tâche de marge totale nulle est sur le **chemin critique**.
 
-Ce que cela représente : la marge est un stock de temps. Elle se consomme silencieusement — une tâche peut prendre 4 jours de retard sans que rien ne bouge dans le planning, puis la cinquième journée décale tout. La gestion du risque du chantier, c'est le suivi des marges restantes, pas seulement des dates (dessin 3).
+**Ce que cela représente.**
 
-## La marge libre : le retard sans dommage pour les autres tâches
+- **Données.** La formation K démarre au plus tôt au jour 61 ; elle doit finir au plus tard au jour 69, pour que le lancement L démarre.
+- **Méthode.** $LS_{\text{K}} = 69 - 4 = 65$, puis $MT_{\text{K}} = 65 - 61$.
+- **Résultat.** La formation dispose de $MT_{\text{K}} = 4$ jours de marge.
+- **Interprétation.** La marge est un stock de temps qui se consomme en silence. Quatre jours de retard ne changent rien ; le cinquième décale tout le chantier.
 
-La marge libre est plus restrictive : le retard qu'une tâche peut prendre **sans décaler aucune autre tâche**.
+Le pilotage du chantier consiste donc à suivre les marges restantes, pas seulement les dates (dessin 3).
 
-$$ML = ES_{\text{successeur}} - EF$$
+## La marge libre : le retard sans gêner personne
 
-Sur l'exemple, la formation K a une marge libre de $ES_{\text{L}} - EF_{\text{K}} = 69 - 65 = 4$ jours, égale à sa marge totale : son successeur L attend déjà, au jour 69, la fin de la chaîne critique qui passe par J. La marge libre n'est jamais supérieure à la marge totale ; elle lui est inférieure quand la tâche alimente plusieurs successeurs dont un est tendu. C'est elle qui dit à qui le retard est facturé : à la tâche elle-même (libre) ou au projet entier (au-delà).
+La **marge libre** $ML$ est plus stricte : c'est le retard qu'une tâche peut prendre **sans décaler aucune autre tâche**. Pour une tâche qui a des successeurs :
+
+$$ML = \min\left(ES_{\text{successeurs}}\right) - EF$$
+
+La marge libre n'est jamais supérieure à la marge totale. Elle lui est inférieure quand la marge est **partagée** avec les tâches qui suivent sur la même branche.
+
+**Ce que cela représente.**
+
+- **Données.** La préparation A finit au plus tôt au jour 10 ; son seul successeur, le génie civil D, démarre au plus tôt au jour 10.
+- **Méthode.** $ML_{\text{A}} = ES_{\text{D}} - EF_{\text{A}} = 10 - 10$, alors que $MT_{\text{A}} = 20 - 10 = 10$.
+- **Résultat.** $ML_{\text{A}} = 0$ jour pour $MT_{\text{A}} = 10$ jours.
+- **Interprétation.** Les 10 jours de marge appartiennent à la branche A → D. Si A les consomme, D n'en a plus aucun.
+
+La formation K, elle, a $ML_{\text{K}} = ES_{\text{L}} - EF_{\text{K}} = 69 - 65 = 4$ jours, égale à sa marge totale : son successeur L attend déjà la fin de la qualification J.
+
+La marge libre dit qui paie le retard : la tâche seule, tant qu'elle reste dans sa marge libre ; les tâches suivantes au-delà ; le projet entier au-delà de la marge totale.
 
 ## Le diagramme de Gantt : le réseau vu dans le temps
 
-Le Gantt translate le réseau sur un calendrier : une barre par tâche, les marges en hachuré derrière chaque barre, le chemin critique surligné. C'est le document de pilotage du chantier — mais c'est un dérivé du réseau : si les dépendances changent, le Gantt recalculé change, jamais l'inverse (dessin 3).
+Le diagramme de Gantt reporte le réseau sur un calendrier. Chaque tâche est une barre ; les marges sont hachurées derrière les barres ; le chemin critique est mis en évidence.
+
+C'est le document de pilotage du chantier, mais il **dérive** du réseau. Si les dépendances changent, on recalcule le réseau, puis le Gantt ; jamais l'inverse (dessin 3).
 
 ![Diagramme de Gantt du chantier de conditionnement : les 12 tâches en barres bleues, les 8 tâches du chemin critique surlignées en rouge, les marges en hachuré gris derrière les barres non critiques (génie civil 10 jours, câblage 4 jours, formation 4 jours), durée totale 70 jours](img/waterfall-gantt.svg)
 
-## Le raccourcissement : crashing et fast-tracking
+**Sur le schéma.**
 
-Quand la durée critique est trop longue, deux leviers existent. Le **crashing** ajoute des ressources sur une tâche critique, contre un coût par jour gagné :
+- **Drapeaux.** Les 8 tâches marquées ⚑ ont une marge totale nulle.
+- **Hachures.** 10 jours derrière A et D, qui se partagent la même marge ; 4 jours derrière F et K.
+- **Interprétation.** La ligne pointillée du jour 70 est calculée par le réseau, pas choisie.
 
-$$\text{Coût/jour} = \frac{\text{coût de l'accélération}}{\text{jours gagnés}}$$
+## Le raccourcissement : compression et chevauchement
 
-Le **fast-tracking** fait se chevaucher deux tâches critiques séquentielles, contre un risque de reprise : câbler pendant que le montage finit, c'est gagner 3 jours, mais risquer de refaire du câblage si le montage se corrige. La règle de choix : on craque d'abord la tâche critique la **moins chère par jour gagné**, et on ne fast-track que les chevauchements à conséquence réversible (dessin 4).
+Quand la durée critique est trop longue, deux leviers existent.
+
+La **compression** (*crashing*) ajoute des moyens sur une tâche critique, contre un coût par jour gagné :
+
+$$c = \frac{\text{coût de l'accélération}}{\text{nombre de jours gagnés}}$$
+
+Le **chevauchement** (*fast-tracking*) fait se recouvrir deux tâches critiques successives, contre un risque de reprise. Câbler pendant que le montage se termine fait gagner quelques jours, mais oblige à refaire du câblage si le montage est corrigé.
+
+Les règles de choix :
+
+- on comprime d'abord la tâche critique au **plus faible coût par jour gagné** ;
+- on recalcule le chemin critique après chaque compression, car une autre chaîne peut devenir critique ;
+- on ne chevauche que des tâches dont la reprise reste réversible et bon marché (dessin 4).
 
 ## Tableau des symboles et termes
 
 | Terme | Signification | Exemple de terrain |
 |---|---|---|
-| ES / EF | Début / fin au plus tôt | Montage E : ES 35, EF 45 |
-| LS / LF | Début / fin au plus tard | Formation K : LS 65, LF 69 |
-| MT | Marge totale, en jours | Génie civil D : 10 jours |
-| ML | Marge libre, en jours | Câblage F : 4 jours |
+| $ES$ / $EF$ | Début / fin au plus tôt | Montage E : ES 35, EF 45 |
+| $LS$ / $LF$ | Début / fin au plus tard | Formation K : LS 65, LF 69 |
+| $MT$ | Marge totale, en jours | Génie civil D : 10 jours |
+| $ML$ | Marge libre, en jours | Câblage F : 4 jours ; préparation A : 0 jour |
 | Chemin critique | Chaîne la plus longue, marge nulle | B → C → E → G → H → I → J → L |
-| Crashing | Accélération payante d'une tâche critique | Commande expresse : 2 000 €/jour |
+| Compression | Accélération payante d'une tâche critique | Commande expresse : 2 000 € par jour |
 
 # Le lien dans le fil rouge
 
@@ -121,127 +190,381 @@ flowchart TB
     W --> SG["Stage-Gate<br/>décider aux portes"]
 ```
 
-Waterfall prolonge le [cycle en V](cycle-en-v.md) en lui donnant une horloge. Le V dit que la qualification opérationnelle J valide les exigences ; le réseau dit qu'elle démarre au jour 64 et qu'aucun jour de retard sur les 8 tâches qui la précèdent ne lui est pardonné. La pensée en phases et en validation reste celle du V ; l'apport de Waterfall est le calcul des marges.
+Le réseau donne une horloge au [cycle en V](cycle-en-v.md). Le V dit que la qualification opérationnelle J valide les exigences du client. Le réseau dit qu'elle démarre au jour 64, et qu'aucun retard n'est pardonné aux 6 tâches critiques qui la précèdent.
 
-Vers la suite du fil, [PRINCE2](prince2.md) gouverne exactement ces cascades : chaque stage est un paquet de tâches avec ses tolérances temps/coût, et le planning à marge calculée est ce qui rend les tolérances vérifiables. [Stage-Gate](stage-gate.md) réutilise la même logique aux portes : la gate d'entrée en développement exige un planning critique credible — c'est-à-dire un réseau, pas une liste de souhaits.
+La pensée en phases et en preuves reste celle du V ; l'apport du réseau est le calcul des marges.
+
+[PRINCE2](prince2.md) gouverne ensuite ces cascades : chaque étape est un paquet de tâches avec ses tolérances de délai et de coût. Un planning à marges calculées rend ces tolérances vérifiables.
+
+[Stage-Gate](stage-gate.md) reprend la même logique aux portes : la porte d'entrée en développement exige un planning critique crédible, c'est-à-dire un réseau, pas une liste de souhaits.
 
 # Exemple travaillé
 
-Une usine de boissons installe une ligne de conditionnement. 12 tâches, durées en jours ouvrés, réseau de la section « Ce que la méthode représente ». Objectif : produire en 70 jours.
+Une usine de boissons installe une ligne de conditionnement. Le réseau compte 12 tâches, durées en jours ouvrés (dessin 1). La direction veut produire en 70 jours.
 
-**Étape 1 — Dates au plus tôt, de gauche à droite.** A démarre à 0 et finit à 10 ; B démarre à 0 et finit à 30. D suit A : $10 + 15 = 25$. C suit B : $30 + 5 = 35$. E attend le dernier des deux : $\max(25, 35) = 35$, finit à 45. F : 45 → 53 ; G : 45 → 57. H attend le max : $\max(53, 57) = 57$, finit à 61. I : 61 → 64 ; K : 61 → 65. J suit I : 64 → 69. L attend le max de J et K : $\max(69, 65) = 69$, finit à 70. ✓
+**Étape 1 — Dates au plus tôt, de gauche à droite.**
 
-**Étape 2 — Dates au plus tard, de droite à gauche.** L doit finir à 70, donc démarrer à 69. J : LF 69, LS 64. I : LF 64, LS 61. K : LF 69 (le lancement), LS 65. H : LF 61, LS 57. G : LF 57, LS 45. F : LF 57, LS 49. E : LF 45, LS 35. C : LF 35, LS 30. B : LF 30, LS 0. D : LF 35 (le début de E), LS 20. A : LF 20, LS 10. ✓
+- A : 0 → 10 ; B : 0 → 30.
+- D suit A : 10 → 25. C suit B : 30 → 35.
+- E attend le dernier des deux : $\max(25,\ 35) = 35$, donc 35 → 45.
+- F : 45 → 53 ; G : 45 → 57.
+- H attend le dernier : $\max(53,\ 57) = 57$, donc 57 → 61.
+- I : 61 → 64 ; K : 61 → 65 ; J suit I : 64 → 69.
+- L attend J et K : $\max(69,\ 65) = 69$, donc 69 → 70.
 
-**Étape 3 — Marges et chemin critique.** MT de chaque tâche : A $20-10=10$ ; B $0$ ; C $0$ ; D $35-25=10$ ; E $0$ ; F $57-53=4$ ; G $0$ ; H $0$ ; I $0$ ; J $0$ ; K $65-61=4$ ; L $0$. Le chemin critique est **B → C → E → G → H → I → J → L**, durée 70 jours. ✓ Vérification : la somme des durées critiques vaut $30+5+10+12+4+3+5+1 = 70$. ✓
+**Étape 2 — Dates au plus tard, de droite à gauche.**
 
-**Étape 4 — Lire les marges comme des risques.** Le génie civil peut glisser de 10 jours sans conséquence ; le câblage et la formation de 4 jours chacun. Tout retard sur les 8 tâches critiques se reporte intégralement sur la mise en production. La surveillance du chantier se concentre sur la commande des équipements B : c'est la tâche critique la plus longue et la moins maîtrisable (fournisseur extérieur) (dessin 2).
+- L : LF 70, LS 69. J : LF 69, LS 64. K : LF 69, LS 65.
+- I : LF 64, LS 61. H : LF $\min(61,\ 65) = 61$, LS 57.
+- G : LF 57, LS 45. F : LF 57, LS 49.
+- E : LF $\min(49,\ 45) = 45$, LS 35.
+- C : LF 35, LS 30. B : LF 30, LS 0.
+- D : LF 35, LS 20. A : LF 20, LS 10.
 
-**Étape 5 — Raccourcir si le marché l'exige.** La direction demande 64 jours. Options chiffrées : commande expresse des équipements, $30 \to 24$ jours à 2 000 € par jour gagné ; équipe de montage doublée, $10 \to 7$ jours à 3 500 €/jour ; automatisme confié à un prestataire, $12 \to 9$ jours à 2 800 €/jour. Le premier levier vaut $12 \, 000\ €$ pour 6 jours ; les deux suivants se cumulent sur le même chemin : $7 \times 3\,500 + 3 \times 2\,800 = 24\,500 + 8\,400 = 32\,900\ €$ pour 6 jours. La commande expresse seule suffit : elle amène la durée à $70 - 6 = 64$ jours pour 12 000 € (dessin 4).
+**Étape 3 — Marges et chemin critique.** Les marges totales valent $MT = LS - ES$ :
+
+- A : $10 - 0 = 10$ ; D : $20 - 10 = 10$ ;
+- F : $49 - 45 = 4$ ; K : $65 - 61 = 4$ ;
+- toutes les autres tâches : 0.
+
+Le chemin critique est **B → C → E → G → H → I → J → L**. La somme de ses durées vaut $30 + 5 + 10 + 12 + 4 + 3 + 5 + 1 = 70$ jours : c'est bien la durée du projet. ✓
+
+**Étape 4 — Lire les marges comme des risques.** Le génie civil peut glisser de 10 jours, à condition que la préparation n'ait rien consommé : leur marge est commune. Le câblage et la formation tolèrent 4 jours chacun.
+
+Tout retard sur une tâche critique se reporte en entier sur la mise en production. La surveillance se concentre sur la commande B : c'est la tâche critique la plus longue, et elle dépend d'un fournisseur extérieur (dessin 2).
+
+**Étape 5 — Raccourcir si le marché l'exige.** La direction demande 64 jours. Trois leviers sont chiffrés :
+
+- commande expresse B : de 30 à 24 jours, à 2 000 € par jour gagné ;
+- automatisme G confié à un prestataire : de 12 à 9 jours, à 2 800 € par jour ;
+- montage E par une équipe doublée : de 10 à 7 jours, à 3 500 € par jour.
+
+:::: calcul Le coût de chaque scénario à 64 jours
+
+- [2] Le coût d'un levier est le coût par jour multiplié par les jours gagnés :
+
+  $$\text{coût} = c \times n$$
+
+- [3] Commande expresse seule, 6 jours gagnés :
+
+  $$6 \times 2\,000 = 12\,000\ \text{€}$$
+
+- [4] Automatisme et montage réunis, $3 + 3 = 6$ jours gagnés :
+
+  $$3 \times 2\,800 + 3 \times 3\,500 = 8\,400 + 10\,500$$
+
+- [3] Le second scénario coûte donc :
+
+  $$8\,400 + 10\,500 = 18\,900\ \text{€}$$
+
+- [1] Résultat :
+
+  $$12\,000\ \text{€} < 18\,900\ \text{€}$$
+
+::::
+
+La commande expresse seule suffit. Le chemin critique recalculé vaut $24 + 5 + 10 + 12 + 4 + 3 + 5 + 1 = 64$ jours. La branche A → D finit au jour 25, avant la réception au jour 29 : elle ne devient pas critique (dessin 4).
 
 ![Arbitrage crashing : trois barres de coût par jour gagné (commande expresse 2 000 €/jour, automatisme 2 800 €/jour, montage doublé 3 500 €/jour) et le total de chaque scénario ; la commande expresse seule atteint 64 jours pour 12 000 euros](img/waterfall-crashing.svg)
 
-**Sur le graphe.** Les barres se lisent en euros par jour gagné. La barre la plus courte est la commande expresse (2 000 €/jour) ; les scénarios cumulés n'ajoutent des jours gagnés qu'en allongeant la barre totale. Vérification par le calcul : le scénario « commande seule » retire 6 jours à B, le chemin critique devient $24+5+10+12+4+3+5+1 = 64$ jours ✓, pour $6 \times 2\,000 = 12\,000\ €$. Les deux autres leviers donnent le même gain pour 32 900 € : ils ne sont justifiés que si la commande expresse est refusée par le fournisseur.
+**Sur le schéma.**
 
-Suivi de chantier : où en sont les marges après 30 jours ?
+- **Barres.** Elles se lisent en euros par jour gagné ; la plus courte est la commande expresse, à 2 000 €.
+- **Totaux.** 12 000 € pour B ; $8\,400 + 10\,500 = 18\,900$ € pour G et E réunis.
+- **Interprétation.** G et E ne servent que si le fournisseur refuse la commande expresse.
+
+Suivi de chantier : où en est-on au jour 30 ? La préparation A a pris 3 jours de retard, le génie civil D 1 jour, la commande B 2 jours. Le programme refait le calcul au plus tôt avec ces retards.
 
 ```python run
-# Marges restantes au jour 30 du chantier
-plan = {  # tâche : (debut_prevu, fin_prevue, marge_totale)
-    'A Préparation local'    : (0, 10, 10),
-    'B Commande équipements' : (0, 30, 0),
-    'C Réception'            : (30, 35, 0),
-    'D Génie civil'          : (10, 25, 10),
-    'E Montage mécanique'    : (35, 45, 0),
-    'F Câblage'              : (45, 53, 4),
-    'G Automatisme'          : (45, 57, 0),
-    'H Paramétrage'          : (57, 61, 0),
-    'I QI'                   : (61, 64, 0),
-    'K Formation'            : (61, 65, 4),
-    'J QO'                   : (64, 69, 0),
-    'L Lancement'            : (69, 70, 0),
-}
-retards_reels = {'A Préparation local': 3, 'B Commande équipements': 2, 'D Génie civil': 1}
-jour = 30
-for t, (es, ef, mt) in plan.items():
-    retard = retards_reels.get(t, 0)
-    marge_restante = mt - max(0, retard)
-    etat = 'TERMINEE' if ef + retard <= jour else ('EN COURS' if es + retard <= jour else 'A VENIR')
-    alerte = ' ← CRITIQUE SANS MARGE' if marge_restante == 0 and etat != 'TERMINEE' else ''
-    print(f"{t:24s} {etat:9s} retard {retard} j ; marge restante {max(marge_restante,0)} j{alerte}")
+# Recalcul au plus tôt du chantier avec les retards constatés au jour 30
+durations = {"A": 10, "B": 30, "C": 5, "D": 15, "E": 10, "F": 8,
+             "G": 12, "H": 4, "I": 3, "K": 4, "J": 5, "L": 1}
+predecessors = {"A": [], "B": [], "C": ["B"], "D": ["A"], "E": ["C", "D"],
+                "F": ["E"], "G": ["E"], "H": ["F", "G"], "I": ["H"],
+                "K": ["H"], "J": ["I"], "L": ["J", "K"]}
+delays = {"A": 3, "D": 1, "B": 2}
+
+
+def finish_dates(extra):
+    finish = {}
+    for task in durations:  # tâches rangées dans l'ordre des dépendances
+        start = max((finish[p] for p in predecessors[task]), default=0)
+        finish[task] = start + durations[task] + extra.get(task, 0)
+    return finish
+
+
+planned = finish_dates({})
+actual = finish_dates(delays)
+print(f"fin prévue : jour {planned['L']}")
+print(f"génie civil D : fin au jour {actual['D']} (réception C au jour {actual['C']})")
+print(f"fin recalculée : jour {actual['L']} ; glissement : {actual['L'] - planned['L']} j")
 ```
 
-Le programme affiche la marge restante de chaque tâche au jour 30. La commande B a pris 2 jours de retard **sans alerte de marge** — mais sa marge est nulle : ces 2 jours sont déjà reportés sur la fin du chantier, qui passe de 70 à 72 jours si rien ne change. La préparation A a perdu 3 de ses 10 jours de marge sans dommage : c'est la différence entre une alerte et du bruit.
+La branche A → D a perdu $3 + 1 = 4$ de ses 10 jours de marge : elle finit au jour 29, avant la réception retardée au jour 37. La commande B, elle, n'avait aucune marge : ses 2 jours de retard repoussent la fin de 70 à 72 jours.
+
+C'est toute la différence entre du bruit et une alerte.
 
 # Pièges classiques
 
-> **Piège classique** : prendre la tâche la plus longue pour la tâche critique. La commande B (30 j) est la plus longue, mais une tâche de 25 jours hors du chemin le plus long peut avoir 10 jours de marge. Le chemin critique est une propriété du **réseau**, pas des durées individuelles. Contre-exemple : raccourcir D (génie civil) de 15 à 5 jours ne raccourcit pas le projet d'un jour — E attend toujours C qui finit au jour 35. Détection : recalculer la durée du chemin après chaque compression, jamais raisonner « tâche par tâche ».
+> **Piège classique** : prendre la tâche la plus longue pour la tâche critique. Le chemin critique est une propriété du **réseau**, pas des durées prises une à une.
+>
+> Contre-exemple : raccourcir le génie civil D de 15 à 5 jours ne fait gagner aucun jour, car le montage E attend toujours la réception C, au jour 35.
+>
+> Détection : recalculer le chemin critique après chaque modification, jamais raisonner tâche par tâche.
 
-> **Piège n°2** : fixer la date de fin au plus tôt et la traiter comme un engagement. Le chemin critique au plus tôt ne contient **aucune réserve** : un seul jour de pluie sur le génie civil critique et l'engagement est cassé. Un chantier réaliste se donne une réserve projet (ici 5 à 7 jours sur 70, soit 10 %) placée **en fin de réseau**, et s'engage sur la date avec réserve. Détection : comparer la date annoncée à la somme des durées critiques — si elles sont égales, il n'y a aucune réserve.
+> **Piège n°2** : annoncer la date au plus tôt comme un engagement. Le chemin critique au plus tôt ne contient **aucune réserve** : un jour de pluie sur une tâche critique, et l'engagement est rompu.
+>
+> Un chantier réaliste garde une réserve de projet, ici 5 à 7 jours sur 70 (7 à 10 %), placée **en fin de réseau**, et s'engage sur la date qui l'inclut.
+>
+> Détection : si la date annoncée est égale à la somme des durées critiques, il n'y a aucune réserve.
 
-> **Piège n°3** : lire le Gantt comme un contrat et le remplir après coup. Un Gantt dessiné à la main « pour le client » sans réseau derrière invente des chevauchements impossibles (le câblage F démarrant avant le montage E) ou des marges fantômes. Le calcul au plus tôt / au plus tard donne des dates **démontrables** ; le Gantt décoratif ne survit pas à la première revue de chantier. Détection : reprendre trois tâches au hasard et vérifier que leur début est le max des fins de leurs prédécesseurs réels.
+> **Piège n°3** : dessiner le Gantt à la main, sans réseau derrière. Un tel Gantt invente des chevauchements impossibles, comme un câblage F qui démarre avant la fin du montage E, ou des marges fantômes.
+>
+> Le calcul au plus tôt et au plus tard donne des dates **démontrables** ; le Gantt décoratif ne survit pas à la première revue de chantier.
+>
+> Détection : prendre trois tâches au hasard et vérifier que chaque début est le maximum des fins de ses prédécesseurs réels.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer un chemin critique sur un mini-réseau
+## Exercice 1 — Calculer un chemin critique sur un petit réseau
 
-L'installation d'un convoyeur entre deux ateliers : A Tranchée (5 j) ; B Commande du convoyeur (8 j) ; C Pose du câble (3 j, après A) ; D Montage du convoyeur (6 j, après B) ; E Raccordement (2 j, après C et D) ; F Essais (4 j, après E). Calculer durée, marges, chemin critique.
+On installe un convoyeur entre deux ateliers. Les tâches sont :
 
-1. Calculer les dates au plus tôt.
-2. Calculer les dates au plus tard et les marges.
+- A Tranchée, 5 j ; B Commande du convoyeur, 8 j ;
+- C Pose du câble, 3 j, après A ; D Montage du convoyeur, 6 j, après B ;
+- E Raccordement, 2 j, après C et D ; F Essais, 4 j, après E.
+
+1. Calculer les dates au plus tôt et la durée du projet.
+2. Calculer les dates au plus tard et les marges totales.
 3. Identifier le chemin critique et le vérifier par la somme des durées.
 
-**Solution complète.**
+**Solution.**
 
-1. ES/EF : A 0→5 ; B 0→8 ; C 5→8 ; D 8→14 ; E $\max(8,14)=14$→16 ; F 16→20. Durée : 20 jours. ✓
-2. F : LS 16, LF 20. E : LF 16, LS 14, MT 0. C : LF 14, LS 11, MT $11-5=6$ j. D : LF 14, LS 8, MT 0. A : LF 11, LS 6, MT $6-0=6$ j. B : LF 8, LS 0, MT 0. ✓
-3. Chemin critique : **B → D → E → F**, $8+6+2+4 = 20$ jours = durée du projet. ✓ Les tâches A et C portent 6 jours de marge chacune (dessin 5).
+1. Au plus tôt : A 0 → 5 ; B 0 → 8 ; C 5 → 8 ; D 8 → 14. E attend le dernier : $\max(8,\ 14) = 14$, donc 14 → 16. F : 16 → 20. Le projet dure 20 jours.
+
+2. Au plus tard : F (16 ; 20), E (14 ; 16), D (8 ; 14), C (11 ; 14), B (0 ; 8), A (6 ; 11). Les marges totales valent 6 jours pour A et C, 0 pour les autres.
+
+3. Le chemin critique est **B → D → E → F**. La tranchée et le câble se partagent 6 jours de marge (dessin 5).
+
+::: demonstration
+
+**Données.** Durées $d_{\text{A}} = 5$, $d_{\text{B}} = 8$, $d_{\text{C}} = 3$, $d_{\text{D}} = 6$, $d_{\text{E}} = 2$, $d_{\text{F}} = 4$ ; liens A → C, B → D, C → E, D → E, E → F.
+
+**On cherche.** La durée du projet et la marge totale de chaque tâche.
+
+**Raisonnement.** Démonstration directe : on applique la règle de la jonction au plus tôt, puis la règle du minimum au plus tard.
+
+Le raccordement attend la fin de C et de D :
+
+$$ES_{\text{E}} = \max(EF_{\text{C}},\ EF_{\text{D}}) = \max(5 + 3,\ 8 + 6) = 14$$
+
+La fin du projet s'en déduit :
+
+$$EF_{\text{F}} = 14 + 2 + 4 = 20$$
+
+Au plus tard, la pose du câble doit finir quand le raccordement doit commencer :
+
+$$LF_{\text{C}} = LS_{\text{E}} = 20 - 4 - 2 = 14$$
+
+Sa marge totale est donc :
+
+$$MT_{\text{C}} = LF_{\text{C}} - EF_{\text{C}} = 14 - 8 = 6$$
+
+La tranchée doit finir quand la pose doit commencer :
+
+$$MT_{\text{A}} = LS_{\text{C}} - EF_{\text{A}} = (14 - 3) - 5 = 6$$
+
+Sur la branche B → D, le même calcul donne une marge nulle :
+
+$$MT_{\text{D}} = LS_{\text{E}} - EF_{\text{D}} = 14 - 14 = 0$$
+
+**Conclusion.** Le projet dure 20 jours ; le chemin critique est B → D → E → F, de durée $8 + 6 + 2 + 4 = 20$ jours, et A et C ont 6 jours de marge totale.
+
+:::
+
+```python run
+durations = {"A": 5, "B": 8, "C": 3, "D": 6, "E": 2, "F": 4}
+predecessors = {"A": [], "B": [], "C": ["A"], "D": ["B"], "E": ["C", "D"], "F": ["E"]}
+successors = {t: [s for s in durations if t in predecessors[s]] for t in durations}
+
+early_finish = {}
+for task in durations:
+    start = max((early_finish[p] for p in predecessors[task]), default=0)
+    early_finish[task] = start + durations[task]
+project = max(early_finish.values())
+
+late_start = {}
+for task in reversed(list(durations)):
+    finish = min((late_start[s] for s in successors[task]), default=project)
+    late_start[task] = finish - durations[task]
+
+print(f"durée du projet : {project} jours")
+for task in durations:
+    margin = late_start[task] - (early_finish[task] - durations[task])
+    print(f"{task} : marge totale {margin} j{' (critique)' if margin == 0 else ''}")
+```
 
 ![Gantt de l'exercice 1 : convoyeur en 20 jours, chemin critique B → D → E → F en rouge, tranchée et câble en bleu avec 6 jours de marge hachurée](img/waterfall-ex1-gantt.svg)
 
-**Sur le graphe.** Les barres rouges (commande, montage, raccordement, essais) se touchent sans espace : c'est la lecture du chemin critique, aucune marge entre elles. Les barres bleues (tranchée, câble) sont suivies d'un hachuré gris de 6 jours — la marge totale se lit comme la distance entre la fin de la barre et la barre critique suivante. Vérification : $8 + 6 + 2 + 4 = 20$. ✓
+**Sur le schéma.**
+
+- **Barres rouges.** Commande, montage, raccordement et essais se suivent sans espace : aucune marge entre elles.
+- **Barres bleues.** La tranchée et le câble sont suivis de 6 jours hachurés avant le raccordement.
+- **Interprétation.** La somme $8 + 6 + 2 + 4 = 20$ jours retrouve la durée du projet.
 
 ## Exercice 2 — Suivre la consommation des marges
 
-Sur le chantier de conditionnement (70 jours), le câblage F a 4 jours de marge et démarre au jour 45. Le câblage prend 2 jours de retard, puis l'automatisme G (critique) en prend 1. Le projet glisse-t-il ? De combien ?
+Sur le chantier de conditionnement (70 jours), le câblage F démarre au jour 45 avec 4 jours de marge. Le câblage prend 2 jours de retard, puis l'automatisme G, critique, en prend 1.
 
-1. Vérifier l'effet du retard du câblage.
-2. Calculer l'effet du retard de l'automatisme.
+1. Le retard du câblage décale-t-il le paramétrage H ?
+2. Quel est l'effet du retard de l'automatisme ?
 3. Conclure sur la date de mise en production.
 
-**Solution complète.**
+**Solution.**
 
-1. F finit au lieu de 53 à $53 + 2 = 55$ : sa marge tombe de 4 à 2 jours, H démarre toujours au jour 57. **Aucun effet sur la fin.** ✓
-2. G critique + 1 jour : H démarre à 58, toute la chaîne critique glisse d'1 jour, fin à 71. ✓
-3. Mise en production au jour 71 au lieu de 70 : seul le retard de la tâche critique compte ; le câblage a « mangé » silencieusement la moitié de sa marge (dessin 6).
+1. Le câblage finit au jour $53 + 2 = 55$, avant la fin de l'automatisme au jour 57. Le paramétrage démarre toujours au jour 57 ; il reste 2 jours de marge au câblage.
+
+2. L'automatisme finit au jour 58 au lieu de 57. Le paramétrage démarre au jour 58, et toute la fin de la chaîne critique glisse d'un jour.
+
+3. La mise en production passe du jour 70 au jour 71. Seul le retard de la tâche critique compte ; le câblage a consommé en silence la moitié de sa marge (dessin 6).
+
+::: demonstration
+
+**Données.** $EF_{\text{F}} = 53$ avec un retard de 2 jours ; $EF_{\text{G}} = 57$ avec un retard de 1 jour ; durée prévue 70 jours.
+
+**On cherche.** La nouvelle date de début du paramétrage H et la nouvelle fin du projet.
+
+**Raisonnement.** Démonstration directe : on applique la règle de la jonction en H avec les fins retardées.
+
+Le câblage retardé finit au jour :
+
+$$EF'_{\text{F}} = 53 + 2 = 55$$
+
+L'automatisme retardé finit au jour :
+
+$$EF'_{\text{G}} = 57 + 1 = 58$$
+
+Le paramétrage attend le dernier des deux :
+
+$$ES'_{\text{H}} = \max(55,\ 58) = 58$$
+
+Toutes les tâches suivantes sont critiques, donc la fin glisse du même écart :
+
+$$70 + (58 - 57) = 71$$
+
+**Conclusion.** Le paramétrage démarre au jour 58 et la mise en production passe au jour 71 : seul le jour de retard critique se reporte sur la fin.
+
+:::
+
+```python run
+early_finish_wiring, delay_wiring = 53, 2
+early_finish_automation, delay_automation = 57, 1
+planned_end = 70
+
+start_setup = max(early_finish_wiring + delay_wiring,
+                  early_finish_automation + delay_automation)
+remaining_margin = early_finish_automation - (early_finish_wiring + delay_wiring)
+print(f"début du paramétrage : jour {start_setup}")
+print(f"marge restante du câblage avant le retard de G : {remaining_margin} j")
+print(f"mise en production : jour {planned_end + start_setup - early_finish_automation}")
+```
 
 ![Graphe de l'exercice 2 : marges restantes des tâches F et G au fil des jours, la marge du câblage qui descend de 4 à 2 jours sans effet projet, puis le retard critique de l'automatisme qui décale la fin de 1 jour](img/waterfall-ex2-graphe.svg)
 
-**Sur le graphe.** La ligne bleue (marge du câblage) descend de 4 à 2 jours au jour 53 et la fin reste à 70 jours — c'est la marge qui absorbe. La ligne rouge (marge de l'automatisme) est à zéro depuis le départ : le jour de retard constaté au jour 57 n'a rien pour l'absorber, et la fin passe de 70 à 71 jours. Le calcul vérifie la lecture : $4 - 2 = 2$ jours de marge restante côté câblage ; $0 + 1 = 1$ jour de glissement côté critique. ✓
+**Sur le graphe.**
+
+- **Ligne bleue.** La marge du câblage descend de 4 à 2 jours au jour 53 ; la fin reste au jour 70.
+- **Ligne rouge.** La marge de l'automatisme est nulle dès le départ : le retard du jour 57 n'a rien pour l'absorber.
+- **Interprétation.** $4 - 2 = 2$ jours de marge restent au câblage ; le projet glisse de $0 + 1 = 1$ jour.
 
 ## Exercice 3 — Tenir une date imposée (exercice pivot : décision)
 
-La direction commerciale a promis la première production au **jour 60**. Le réseau initial donne 70 jours. Le fournisseur propose : commande expresse B $30 \to 24$ à 2 000 €/jour ; montage doublé E $10 \to 7$ à 3 500 €/jour ; automatisme G $12 \to 9$ à 2 800 €/jour ; essais renforcés J $5 \to 3$ à 4 000 €/jour. Construire le plan à 60 jours au coût minimal, et dire ce qu'on abandonne (dessin 7).
+La direction commerciale a promis la première production au **jour 60**. Le réseau initial donne 70 jours. Quatre leviers sont chiffrés :
 
-1. Calculer les jours à gagner sur le chemin critique.
-2. Ordonner les leviers par coût par jour gagné et tester leur cumul.
-3. Décider, chiffrer le coût, et vérifier que le chemin critique recalculé tient 60 jours.
+- commande expresse B : de 30 à 24 jours, à 2 000 € par jour gagné ;
+- montage doublé E : de 10 à 7 jours, à 3 500 € par jour ;
+- automatisme sous-traité G : de 12 à 9 jours, à 2 800 € par jour ;
+- essais renforcés J : de 5 à 3 jours, à 4 000 € par jour.
 
-**Solution complète.**
+1. Combien de jours faut-il gagner sur le chemin critique ?
+2. Classer les leviers par coût par jour gagné et les cumuler jusqu'à l'objectif.
+3. Décider, chiffrer, et vérifier que le chemin critique recalculé tient 60 jours (dessin 7).
 
-1. Il manque $70 - 60 = 10$ jours sur le chemin critique B → C → E → G → H → I → J → L. ✓
-2. Par coût croissant : B (2 000 €/j, 6 j max), G (2 800 €/j, 3 j max), E (3 500 €/j, 3 j max), J (4 000 €/j, 2 j max). B + G = $6 + 3 = 9$ jours pour $12\,000 + 8\,400 = 20\,400\ €$ : il manque 1 jour. Ajouter E (3 500 €) : 10 jours gagnés pour $20\,400 + 3\,500 = 23\,900\ €$. J, le plus cher, n'est pas nécessaire. ✓
-3. E n'est accéléré que d'un jour, de 10 à 9. Chemin critique recalculé : B 24 + C 5 + E 9 + G 9 + H 4 + I 3 + J 5 + L 1 = **60 jours**. ✓ La date promise tient au coût minimal de 23 900 €, mais sans aucune réserve. Accélérer E de ses 3 jours donnerait 58 jours pour $23\,900 + 2 \times 3\,500 = 30\,900\ €$ : 7 000 € pour acheter 2 jours de réserve. C'est une décision à soumettre à la direction, pas le coût minimal demandé ; ce qu'on abandonne, c'est le levier J et toute marge de sécurité.
+**Solution.**
+
+1. Il faut gagner $70 - 60 = 10$ jours sur le chemin critique B → C → E → G → H → I → J → L.
+
+2. Par coût croissant : B (6 jours au plus), G (3 jours), E (3 jours), J (2 jours). B et G donnent 9 jours ; il manque un jour, que l'on prend sur E, moins cher que J.
+
+3. On active B en entier, G en entier et un seul jour de E, pour 23 900 €. Le chemin critique recalculé dure 60 jours, sans aucune réserve.
+
+Accélérer E de ses 3 jours donnerait 58 jours pour 7 000 € de plus. Ces 2 jours de réserve sont une décision à soumettre à la direction, pas le coût minimal demandé.
+
+::: demonstration
+
+**Données.** Durée initiale 70 jours, objectif 60 jours ; coûts par jour gagné $c_{\text{B}} = 2\,000$, $c_{\text{G}} = 2\,800$, $c_{\text{E}} = 3\,500$, $c_{\text{J}} = 4\,000$ € ; gains possibles 6, 3, 3 et 2 jours.
+
+**On cherche.** Le plan de compression de 10 jours au coût minimal, et sa durée critique.
+
+**Raisonnement.** Démonstration directe : on cumule les leviers dans l'ordre des coûts croissants, en recalculant la durée critique à chaque cran.
+
+Le nombre de jours à gagner vaut :
+
+$$70 - 60 = 10$$
+
+Les deux leviers les moins chers apportent :
+
+$$6 + 3 = 9 < 10$$
+
+Il manque donc un jour, pris sur E, le moins cher des leviers restants :
+
+$$c_{\text{E}} = 3\,500 < c_{\text{J}} = 4\,000$$
+
+Le coût total du plan est :
+
+$$6 \times 2\,000 + 3 \times 2\,800 + 1 \times 3\,500 = 23\,900$$
+
+La durée critique recalculée est :
+
+$$24 + 5 + 9 + 9 + 4 + 3 + 5 + 1 = 60$$
+
+Les autres branches restent plus courtes : A → D finit au jour 25, avant la réception au jour 29, et le câblage (8 jours) reste plus court que l'automatisme accéléré (9 jours).
+
+**Conclusion.** Le plan B + G + 1 jour de E tient exactement 60 jours, pour un coût minimal de 23 900 €, sans aucune réserve.
+
+:::
+
+```python run
+levers = [("B", 2000, 6), ("G", 2800, 3), ("E", 3500, 3), ("J", 4000, 2)]
+to_gain, cost, duration = 70 - 60, 0, 70
+for name, unit_cost, max_days in sorted(levers, key=lambda lever: lever[1]):
+    days = min(max_days, to_gain)
+    if days == 0:
+        break
+    to_gain -= days
+    cost += days * unit_cost
+    duration -= days
+    print(f"levier {name} : {days} j gagnés à {unit_cost} €/j -> {duration} jours, {cost} €")
+print(f"réserve de 2 jours en plus sur E : {2 * 3500} €")
+```
 
 ![Situation de l'exercice 3 : les quatre leviers de raccourcissement classés par coût par jour gagné, les choix B, G puis un seul jour de E cochés pour 10 jours gagnés à 23 900 euros, et le chemin critique recalculé à 60 jours, sans réserve](img/waterfall-ex3-situation.svg)
 
-**Sur le graphe.** Les quatre barres de levier sont triées par coût unitaire croissant ; les trois cochées (B, G, E) totalisent $6 + 3 + 3 = 12$ jours potentiels dont on n'active que 10 : E n'est accéléré que d'un jour sur trois. La vérification finale : $60 \leq 60$, sans marge, et le coût $6 \times 2\,000 + 3 \times 2\,800 + 1 \times 3\,500 = 23\,900\ €$. ✓ Les 2 jours restants de E (7 000 €), puis le levier J (essais renforcés), le plus cher au jour, restent disponibles si un imprévu survient (dessin 8).
+**Sur le schéma.**
+
+- **Leviers cochés.** B, G et E totalisent $6 + 3 + 3 = 12$ jours possibles ; on n'en active que 10.
+- **Coût.** $12\,000 + 8\,400 + 3\,500 = 23\,900$ €.
+- **Interprétation.** Le levier J, le plus cher, et les 2 jours restants de E forment la seule réserve disponible en cas d'imprévu (dessin 8).
 
 ![Graphe de l'exercice 3 : durées du chemin critique au fil des compressions, 70 jours au départ, 64 après B, 61 après B et G, 60 après un jour de E, la ligne cible à 60 jours atteinte au troisième levier et l'option à 58 jours en pointillés](img/waterfall-ex3-graphe.svg)
 
-**Sur le graphe.** L'escalier bleu descend de 70 à 64, 61 puis 60 jours à chaque levier activé ; il atteint la ligne cible rouge au troisième cran, avec un seul jour de montage accéléré. La lecture se vérifie par les sommes : $70-6=64$ ; $64-3=61$ ; $61-1=60$. ✓ Les pointillés montrent l'option à 58 jours : 2 jours de réserve, payés 7 000 € de plus.
+**Sur le graphe.**
+
+- **Escalier bleu.** La durée descend de 70 à 64, puis 61, puis 60 jours : $70 - 6 = 64$ ; $64 - 3 = 61$ ; $61 - 1 = 60$.
+- **Ligne rouge.** La cible de 60 jours est atteinte au troisième cran.
+- **Interprétation.** Les pointillés montrent l'option à 58 jours : 2 jours de réserve, payés 7 000 € de plus.
 
 # Ce qu'il faut retenir
 
@@ -257,9 +580,13 @@ La direction commerciale a promis la première production au **jour 60**. Le ré
 
   - $\boldsymbol{MT = LS - ES}$
 
+- La marge libre est le retard qui ne gêne aucune autre tâche ; elle est plus petite quand la marge est partagée sur une branche.
+
+  - $\boldsymbol{ML = \min(ES_{\text{successeurs}}) - EF}$
+
 - Un raccourcissement se choisit au coût par jour gagné, sur le chemin critique recalculé.
 
-  - $\boldsymbol{\text{Coût/jour} = \dfrac{\text{coût d'accélération}}{\text{jours gagnés}}}$
+  - $\boldsymbol{c = \dfrac{\text{coût de l'accélération}}{\text{nombre de jours gagnés}}}$
 
 # Récapitulatif / antisèche
 
@@ -267,10 +594,11 @@ La direction commerciale a promis la première production au **jour 60**. Le ré
 |---|---|---|
 | Savoir quand une tâche peut démarrer | Dates au plus tôt, règle du max aux jonctions | Les règles |
 | Savoir de combien une tâche peut glisser | Marge totale $MT = LS - ES$ | Les règles |
+| Savoir si un retard gêne la tâche suivante | Marge libre $ML = \min(ES_{\text{successeurs}}) - EF$ | Les règles |
 | Trouver la durée minimale du chantier | Chemin critique : somme des durées critiques | Les règles |
-| Raccourcir le chantier au moindre coût | Crashing trié par coût/jour gagné | Les règles |
-| Chevaucher deux tâches critiques | Fast-tracking, si la reprise est réversible | Les règles |
-| Protéger une date d'engagement | Réserve projet en fin de réseau (≈ 10 %) | Piège n°2 |
+| Raccourcir le chantier au moindre coût | Compression triée par coût par jour gagné | Les règles |
+| Chevaucher deux tâches critiques | Chevauchement, si la reprise est réversible | Les règles |
+| Protéger une date d'engagement | Réserve projet en fin de réseau (7 à 10 %) | Piège n°2 |
 | Savoir si le chantier dérive | Suivre les marges restantes, pas seulement les dates | Exemple travaillé |
 
 # Ressources et liens

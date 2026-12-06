@@ -13205,6 +13205,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "112ce6af450e",
         "invariants": "08bc2962d6b4"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : forfait / régie / forfait plafonné en calcul littéral, clauses en puces, facteur espéré et coûts espérés en blocs de calcul pas à pas.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : régie espérée 293,8, plafonné 303,4, forfait 320 ; ex. 3 : 237,3 / 234,4 / 273 / 41,2 ; ex. 2 : 25 k€ à la semaine 10, 3 % de 840 ; 4 blocs Python relancés.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : « T&M » remplacé par « forfait plafonné », mentions de pixels retirées, puces > 40 mots découpées.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "9e2e9b988b33",
+        "invariants": "f2a88882e4be"
       }
     ],
     "management-de-projet/fil-1-predictif/cycle-de-vie.md": [
@@ -13234,6 +13324,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "72e8cd8a59d3",
         "invariants": "67bac284a1f1"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel BUT GMP + référentiel du métier, explications en puces Données/Méthode/Résultat/Interprétation, démonstrations avec raisonnement nommé et Python après chaque correction.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : 4 blocs Python relancés, valeurs identiques au texte ; domaines de focalisation PMBOK 8 cités correctement.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : paragraphes ≤ 60 mots, sigles développés à la première apparition, rien à changer.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "3497af3220a5",
+        "invariants": "bcb310ead25d"
       }
     ],
     "management-de-projet/fil-1-predictif/cycle-en-v.md": [
@@ -13263,6 +13443,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "df226a169099",
         "invariants": "89954cd5bd4f"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : programme BUT GMP cité, branches descendante/montante expliquées en puces, démonstrations pas à pas.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : 4 blocs Python relancés, coûts de correction par niveau identiques au texte.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : paragraphe trop long découpé, rien d'autre.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "d20a86633cac",
+        "invariants": "48d68c331252"
       }
     ],
     "management-de-projet/fil-1-predictif/parties-prenantes.md": [
@@ -13292,6 +13562,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "2ea622e9bad8",
         "invariants": "c1857bb2df3d"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : registre des parties prenantes, matrice pouvoir/intérêt en puces, canaux c(n) en bloc de calcul pas à pas.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : coût du silence HSE recalculé (90 k€ par semaine, 60 jours ouvrés) ; « 40 fois le budget » non justifié retiré ; c(9) = 36, c(11) = 55 vérifiés en Python.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : « caste » remplacé par « registre », CSE développé à la première apparition.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "53282f5b913d",
+        "invariants": "354984631211"
       }
     ],
     "management-de-projet/fil-1-predictif/pmbok.md": [
@@ -13321,6 +13681,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "997add9024e7",
         "invariants": "e3d3d8b73038"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : passage à la 8e édition (PMI, 2025) : 6 principes, 7 domaines de performance, 5 domaines de focalisation ; roue des 7 domaines dessinée.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : double comptage de la réserve corrigé (AC 1 960 dont 160 d'imprévus, CPI 0,92, EAC ≈ 3 550, coût final 3 460 k€, 40 k€ rendus) ; ex. 2 sur 900 k€ de travaux estimés.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : résumé et Dessin 1 encore en « 8 domaines / groupes de processus » : passés en 7 domaines et 5 domaines de focalisation (« Surveillance et maîtrise » sur le dessin).",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "997bda716bb7",
+        "invariants": "8ec91ebbc8d2"
       }
     ],
     "management-de-projet/fil-1-predictif/prince2.md": [
@@ -13350,6 +13800,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "8b98afdd99fd",
         "invariants": "19f0c95b60e1"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : 7e édition (2023) : « pratiques » au lieu de « thèmes », exécutif, délai de récupération ; démonstrations pas à pas.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : ex. 3 : 2,16 M€ déjà dépensés (coût passé, perdu), 1,10 M€ engagés, option B à +10 % de capacité ; dessins prince2-exo3-decision et prince2-courbe-etape2 corrigés.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : tournure familière « on esquive » retirée, paragraphe de l'ex. 3 découpé.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "0f8c0d0d847e",
+        "invariants": "64b5250353dc"
       }
     ],
     "management-de-projet/fil-1-predictif/stage-gate.md": [
@@ -13379,6 +13919,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "a0b767e39c12",
         "invariants": "53aeaea28561"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : titre en double supprimé, critères de chaque gate en puces, démonstrations pas à pas.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : G3 : 62 + 205 = 267 k€ (pas 207) ; marge 36 % contre seuil 35 % ; ex. 2 : marché ET technique suffisent ; écart détaillé.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : puces Méthode complétées par la relation littérale (r = …, p = …).",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "f53702c0905e",
+        "invariants": "42cc0f04fb92"
       }
     ],
     "management-de-projet/fil-1-predictif/waterfall-chemin-critique.md": [
@@ -13408,6 +14038,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "601abd634cc2",
         "invariants": "c28260231824"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : calcul littéral des dates au plus tôt/au plus tard, marges, compression ; démonstrations pas à pas.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : coût de compression corrigé (G + E = 8 400 + 10 500 = 18 900, pas 32 900) ; marge libre ML = min(ES succ) − EF (A : ML 0, MT 10) ; fin à 72 jours recalculée en Python.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : vocabulaire « marge libre / marge totale » défini avant usage, rien d'autre.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) applicable ; référentiels du métier à jour (PMBOK 8e édition 2025, PRINCE2 7e édition 2023) ; régie déguisée : Code du travail L8241-1 et L8231-1 (Légifrance) en vigueur.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ni avertissement ; sortie identique d'une exécution à l'autre.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : chaque valeur affichée comparée au texte, à la démonstration et au bloc de calcul ; arrondis et unités (k€, jours, %) identiques.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms en anglais, PEP 8 sans écart (pycodestyle), constantes nommées, une étape par ligne, pas de numpy ; rien à corriger.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "fff43fbb766b",
+        "invariants": "2f336578a43c"
       }
     ],
     "management-de-projet/fil-2-agilite/kanban.md": [
@@ -13736,6 +14456,42 @@
         "invariants": "cabd41e7906e"
       },
       {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiel du métier passé au PMBOK Guide 8e édition (PMI, 2025) dans la ligne Programme officiel ; contenu inchangé, blocs Python relancés.",
+        "fingerprint": "663706ef295d",
+        "invariants": "1933c3c3448b"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : 4 blocs Python relancés, valeurs identiques au texte ; référence PMBOK 8e édition vérifiée (PMI, novembre 2025).",
+        "fingerprint": "663706ef295d",
+        "invariants": "1933c3c3448b"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : en-tête relu, rien d'autre ne change pour l'élève.",
+        "fingerprint": "663706ef295d",
+        "invariants": "1933c3c3448b"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "PMBOK Guide 8e édition (PMI, 2025) en vigueur, remplace la 7e ; programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) toujours applicable, registre à jour.",
+        "fingerprint": "663706ef295d",
+        "invariants": "1933c3c3448b"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -13788,6 +14544,60 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "1f06c95c75d2",
         "invariants": "cabd41e7906e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ; sorties identiques avant et après les corrections de la passe 3.",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : valeurs affichées comparées au texte et aux démonstrations, arrondies comme le texte, unités présentes.",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : PEP 8 corrigé (espaces après virgule, deux lignes vides autour des fonctions) ; noms français passés en anglais (nom → name, moy → mean, tirage_lot → draw_lot, mois → month, projets → candidate_projects…), sorties inchangées.",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "7434e1e76327",
+        "invariants": "45712e8af966"
       }
     ],
     "management-de-projet/fil-4-pilotage/evm.md": [
@@ -13855,6 +14665,42 @@
         "invariants": "9ee3a0374d4d"
       },
       {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiel du métier passé au PMBOK Guide 8e édition (PMI, 2025) ; noms des domaines de performance alignés sur la 8e édition là où le cours les cite.",
+        "fingerprint": "21ff0c2b215c",
+        "invariants": "946fe02c278c"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : blocs Python relancés, valeurs identiques au texte ; 7 domaines de la 8e édition vérifiés (gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques).",
+        "fingerprint": "21ff0c2b215c",
+        "invariants": "946fe02c278c"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : passages modifiés relus, vocabulaire cohérent avec le cours PMBOK du fil 1.",
+        "fingerprint": "21ff0c2b215c",
+        "invariants": "946fe02c278c"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "PMBOK Guide 8e édition (PMI, 2025) en vigueur, remplace la 7e ; programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) toujours applicable, registre à jour.",
+        "fingerprint": "21ff0c2b215c",
+        "invariants": "946fe02c278c"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -13907,6 +14753,60 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "feda40ffbb27",
         "invariants": "9ee3a0374d4d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ; sorties identiques avant et après les corrections de la passe 3.",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : valeurs affichées comparées au texte et aux démonstrations, arrondies comme le texte, unités présentes.",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : PEP 8 corrigé (espaces après virgule, deux lignes vides autour des fonctions) ; noms français passés en anglais (nom → name, moy → mean, tirage_lot → draw_lot, mois → month, projets → candidate_projects…), sorties inchangées.",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "1a46e576fdc0",
+        "invariants": "5b3f0eef98f6"
       }
     ],
     "management-de-projet/fil-4-pilotage/hybrides.md": [
@@ -13974,6 +14874,42 @@
         "invariants": "ce731e436a7e"
       },
       {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiel du métier passé au PMBOK Guide 8e édition (PMI, 2025) ; noms des domaines de performance alignés sur la 8e édition là où le cours les cite.",
+        "fingerprint": "f0fca5f3f433",
+        "invariants": "f9154456dea5"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : blocs Python relancés, valeurs identiques au texte ; 7 domaines de la 8e édition vérifiés (gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques).",
+        "fingerprint": "f0fca5f3f433",
+        "invariants": "f9154456dea5"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : passages modifiés relus, vocabulaire cohérent avec le cours PMBOK du fil 1.",
+        "fingerprint": "f0fca5f3f433",
+        "invariants": "f9154456dea5"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "PMBOK Guide 8e édition (PMI, 2025) en vigueur, remplace la 7e ; programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) toujours applicable, registre à jour.",
+        "fingerprint": "f0fca5f3f433",
+        "invariants": "f9154456dea5"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -14026,6 +14962,60 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "30f18bba69d2",
         "invariants": "ce731e436a7e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ; sorties identiques avant et après les corrections de la passe 3.",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : valeurs affichées comparées au texte et aux démonstrations, arrondies comme le texte, unités présentes.",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : PEP 8 corrigé (espaces après virgule, deux lignes vides autour des fonctions) ; noms français passés en anglais (nom → name, moy → mean, tirage_lot → draw_lot, mois → month, projets → candidate_projects…), sorties inchangées.",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "a3d9c63a13d5",
+        "invariants": "03a80fb06827"
       }
     ],
     "management-de-projet/fil-4-pilotage/okr.md": [
@@ -14212,6 +15202,42 @@
         "invariants": "299527f6346c"
       },
       {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiel du métier passé au PMBOK Guide 8e édition (PMI, 2025) ; noms des domaines de performance alignés sur la 8e édition là où le cours les cite.",
+        "fingerprint": "d8434e7dd234",
+        "invariants": "940210c88477"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : blocs Python relancés, valeurs identiques au texte ; 7 domaines de la 8e édition vérifiés (gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques).",
+        "fingerprint": "d8434e7dd234",
+        "invariants": "940210c88477"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : passages modifiés relus, vocabulaire cohérent avec le cours PMBOK du fil 1.",
+        "fingerprint": "d8434e7dd234",
+        "invariants": "940210c88477"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "PMBOK Guide 8e édition (PMI, 2025) en vigueur, remplace la 7e ; programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) toujours applicable, registre à jour.",
+        "fingerprint": "d8434e7dd234",
+        "invariants": "940210c88477"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -14264,6 +15290,60 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "89cfbda7be51",
         "invariants": "299527f6346c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ; sorties identiques avant et après les corrections de la passe 3.",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : valeurs affichées comparées au texte et aux démonstrations, arrondies comme le texte, unités présentes.",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : PEP 8 corrigé (espaces après virgule, deux lignes vides autour des fonctions) ; noms français passés en anglais (nom → name, moy → mean, tirage_lot → draw_lot, mois → month, projets → candidate_projects…), sorties inchangées.",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "f1d6b017c72d",
+        "invariants": "7871878c222f"
       }
     ],
     "management-de-projet/fil-4-pilotage/risques.md": [
@@ -14331,6 +15411,42 @@
         "invariants": "85bc63faf02d"
       },
       {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiel du métier passé au PMBOK Guide 8e édition (PMI, 2025) ; noms des domaines de performance alignés sur la 8e édition là où le cours les cite.",
+        "fingerprint": "0b029d11bef2",
+        "invariants": "8a923cc56233"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : blocs Python relancés, valeurs identiques au texte ; 7 domaines de la 8e édition vérifiés (gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques).",
+        "fingerprint": "0b029d11bef2",
+        "invariants": "8a923cc56233"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : passages modifiés relus, vocabulaire cohérent avec le cours PMBOK du fil 1.",
+        "fingerprint": "0b029d11bef2",
+        "invariants": "8a923cc56233"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "PMBOK Guide 8e édition (PMI, 2025) en vigueur, remplace la 7e ; programme BUT GMP (BO spécial n° 4 du 17-6-2021 et du 26-5-2022) toujours applicable, registre à jour.",
+        "fingerprint": "0b029d11bef2",
+        "invariants": "8a923cc56233"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -14383,6 +15499,60 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "bc3e3a1ac244",
         "invariants": "85bc63faf02d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : chaque bloc exécuté par check_python (isolé, deux fois), sans erreur ; sorties identiques avant et après les corrections de la passe 3.",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : valeurs affichées comparées au texte et aux démonstrations, arrondies comme le texte, unités présentes.",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : PEP 8 corrigé (espaces après virgule, deux lignes vides autour des fonctions) ; noms français passés en anglais (nom → name, moy → mean, tirage_lot → draw_lot, mois → month, projets → candidate_projects…), sorties inchangées.",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque calcul écrit avec ses symboles avant l'application numérique ; chaque égalité numérique recalculée automatiquement (script d'évaluation des formules $…$) et avec les blocs Python : aucun écart hors arrondi annoncé.",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé (démonstration directe ou disjonction de cas), données et objectif posés, une étape annoncée par formule, conclusion qui répond à la question ; démonstrations sur une fonction en bloc de calcul [3]/[4].",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs refaites par un autre chemin (ordre de grandeur, somme des parties, pire cas) ; arrondis vérifiés (ex. 0,15 × 270 = 40,5 ≈ 41 ; 1,645 × 12 ≈ 20 ; 0,21 × 97 ≈ 20).",
+        "fingerprint": "7cfcdc82e522",
+        "invariants": "adcfbd0a0533"
       }
     ],
     "informatique/bases-de-donnees/bases-orientees-graphe.md": [
