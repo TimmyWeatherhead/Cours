@@ -78,6 +78,8 @@ EXPLANATION_FOLDERS = EXPLANATION['folders']
 EXPLANATION_MARKERS = EXPLANATION['markers']
 # « **Sur le graphe** (dessin 3). » : a marker written another way.
 MARKER_START = re.compile('^(?:' + '|'.join(re.escape(m.rstrip('.*')) for m in EXPLANATION_MARKERS) + ')')
+LITERAL = EXPLANATION['literal']
+FORMULA = re.compile(r'\$\$(.+?)\$\$|\$(.+?)\$', re.S)
 LABEL = re.compile(r'^- \*\*([^*]+?)\.\*\*(?:\s|$)')
 LIST_ITEM = re.compile(r'^(?:[-*]|\d+\.)\s+')
 NOT_PROSE = ('#', '|', '!', ':::', '<', '$$')
@@ -1084,14 +1086,17 @@ def check_explanations(course: Course, report: Report) -> None:
             report.error('explication', course.name, number, f'« {text[:40]}… » : le marqueur ({" ; ".join(EXPLANATION_MARKERS)}) est seul sur sa ligne, suivi d\'une liste de puces étiquetées')
             continue
         items = []
+        end = course.text[-1][0] + 1 if course.text else number
         for j in range(k + 1, len(units)):
             n2, indent2, text2 = units[j]
             if indent2 < indent or (indent2 == indent and not text2.startswith('- ')):
+                end = n2
                 break
             if indent2 == indent:
                 items.append((n2, text2))
                 explained.add(j)
         check_explanation_items(course, report, number, marker, items)
+        check_literal_calculation(course, report, items, end)
     limit = EXPLANATION['paragraph_max_words']
     for k, (number, _indent, text) in enumerate(units):
         if k in explained or text.startswith(tuple(EXPLANATION['header_quotes'])):
@@ -1099,6 +1104,22 @@ def check_explanations(course: Course, report: Report) -> None:
         body = LIST_ITEM.sub('', text.lstrip('> '))
         if (words := word_count(body)) > limit:
             report.error('paragraphe-long', course.name, number, f'paragraphe de {words} mots (au plus {limit}) : le découper en étapes courtes ou en liste étiquetée')
+
+
+def has_literal_calculation(text: str) -> bool:
+    """True when the text holds a formula that states a relation (a calculation written with symbols)."""
+    return any(relation in (m.group(1) or m.group(2)) for m in FORMULA.finditer(text) for relation in LITERAL['relations'])
+
+
+def check_literal_calculation(course: Course, report: Report, items: list[tuple[int, str]], end: int) -> None:
+    """« Méthode » and « Résultat » items write the calculation with symbols, inline or in a display formula below them."""
+    starts = [n for n, _text in items] + [end]
+    for (n, text), stop in zip(items, starts[1:]):
+        if not (m := LABEL.match(text)) or m.group(1) not in LITERAL['labels']:
+            continue
+        lines = '\n'.join(line for number, line in course.text if n <= number < stop)
+        if not has_literal_calculation(lines):
+            report.error('calcul-litteral', course.name, n, f'« {m.group(1)} » : écrire le calcul littéral avec les symboles (formule $…$ avec =, ≈, <…), pas en phrases')
 
 
 def check_explanation_items(course: Course, report: Report, number: int, marker: str, items: list[tuple[int, str]]) -> None:

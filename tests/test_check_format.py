@@ -1259,8 +1259,8 @@ if __name__ == '__main__':
 EXPLAINED_MEANING = (
     '**Ce que cela représente.**\n\n'
     '- **Données.** La parabole $y = x^2$ sur $[0 \\,; 2]$.\n'
-    '- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.\n'
-    '- **Résultat.** L\'aire vaut environ 2,67.\n'
+    '- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n'
+    '- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n'
     '- **Interprétation.** L\'intégrale est l\'aire sous la courbe.'
 )
 
@@ -1336,8 +1336,8 @@ class TestExplanations(BaseTest):
     def test_labels_out_of_order(self):
         """Explications : « Résultat » avant « Méthode »."""
         swapped = self.replace(
-            "- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.\n- **Résultat.** L'aire vaut environ 2,67.",
-            "- **Résultat.** L'aire vaut environ 2,67.\n- **Méthode.** On additionne des bandes verticales de largeur $\\mathrm{d}x$.",
+            "- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.",
+            "- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.",
         )
         self.assertOnly(self.check(swapped), 'explication')
 
@@ -1348,7 +1348,7 @@ class TestExplanations(BaseTest):
     def test_long_item(self):
         """Explications : puce de plus de mots que la limite de format-rules.json."""
         long = ' '.join(['mot'] * (cf.EXPLANATION['item_max_words'] + 1))
-        self.assertOnly(self.check(self.replace("- **Résultat.** L'aire vaut environ 2,67.", f'- **Résultat.** {long}')), 'explication')
+        self.assertOnly(self.check(self.replace('- **Résultat.** $', f'- **Résultat.** {long} $')), 'explication')
 
     def test_long_paragraph(self):
         """Explications : paragraphe de prose plus long que la limite de format-rules.json."""
@@ -1360,3 +1360,28 @@ class TestExplanations(BaseTest):
         formula = '$' + ' + '.join(['x'] * 40) + '$'
         words = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] - 15))
         self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{words} {formula}. Mettez en pratique.')))
+
+
+class TestLiteralCalculation(BaseTest):
+    """Calcul littéral : « Méthode » et « Résultat » s'écrivent avec les symboles, pas en phrases."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestExplanations.check
+    replace = TestExplanations.replace
+
+    def test_result_in_words(self):
+        """Calcul littéral : un « Résultat » écrit en mots (« l'aire vaut environ 2,67 »)."""
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.', "- **Résultat.** L'aire vaut environ 2,67.")), 'calcul-litteral')
+
+    def test_method_in_words(self):
+        """Calcul littéral : une « Méthode » racontée sans formule."""
+        self.assertOnly(self.check(self.replace(' : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n', '.\n')), 'calcul-litteral')
+
+    def test_symbol_without_relation(self):
+        """Calcul littéral : un symbole seul ($Q_1$ est la 3e valeur) n'est pas un calcul."""
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.', '- **Résultat.** $\\mathcal{A}$ est proche de 2,67.')), 'calcul-litteral')
+
+    def test_display_formula_under_item(self):
+        """Calcul littéral : une formule centrée $$…$$ placée sous la puce compte."""
+        display = "- **Résultat.** L'aire vaut :\n\n  $$\\mathcal{A} = \\frac{8}{3} \\approx 2{,}67$$\n\n"
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n', display)))
