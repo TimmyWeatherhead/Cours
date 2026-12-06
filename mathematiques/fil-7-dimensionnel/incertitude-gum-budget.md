@@ -7,7 +7,7 @@ ordre: 3
 resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en une incertitude-type, les combine par la racine de la somme des carrés, puis élargit le résultat pour couvrir 95 % : on énonce une valeur avec son incertitude, et le budget montre où progresser.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart-type](../fil-4-statistiques/statistiques-descriptives.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
 
 # Ce que la notion représente
 
@@ -39,7 +39,7 @@ flowchart TB
 
 | Terme | Signification | Exemple au palmer |
 |---|---|---|
-| incertitude-type $u_i$ | écart-type attribué à une source | étalonnage : 0,58 µm |
+| incertitude-type $u_i$ | écart type attribué à une source | étalonnage : 0,58 µm |
 | type A | $u_i$ tirée de mesures répétées | 5 mesures : 0,54 µm |
 | type B | $u_i$ tirée d'une autre information (certificat, notice, bornes) | résolution : 0,29 µm |
 | incertitude composée $u_c$ | combinaison de toutes les $u_i$ | 0,90 µm |
@@ -53,7 +53,7 @@ flowchart TB
 
 ## Type B : une erreur bornée
 
-Quand on sait seulement qu'une erreur est comprise entre $-a$ et $+a$, sans valeur plus probable qu'une autre, on la modélise par une **loi rectangulaire**. Son écart-type vaut :
+Quand on sait seulement qu'une erreur est comprise entre $-a$ et $+a$, sans valeur plus probable qu'une autre, on la modélise par une **loi rectangulaire**. Son écart type vaut :
 
 $$u = \frac{a}{\sqrt{3}}$$
 
@@ -65,13 +65,13 @@ Pour la résolution $r$ d'un affichage, l'erreur d'arrondi est au plus une demi-
 
 $$u_{\text{rés}} = \frac{r}{2\sqrt{3}} = \frac{1}{2\sqrt{3}} \approx 0{,}29 \text{ µm}$$
 
-**Ce que cela représente.** Le rectangle orange va de $-a$ à $+a$ : toutes les erreurs y sont également probables. Les traits violets sont à $\pm a/\sqrt{3} \approx \pm 0{,}58\,a$ : c'est l'écart-type du rectangle, plus petit que $a$ parce que les erreurs proches de 0 sont aussi fréquentes que les erreurs extrêmes.
+**Ce que cela représente.** Le rectangle orange va de $-a$ à $+a$ : toutes les erreurs y sont également probables. Les traits violets sont à $\pm a/\sqrt{3} \approx \pm 0{,}58\,a$ : c'est l'écart type du rectangle, plus petit que $a$ parce que les erreurs proches de 0 sont aussi fréquentes que les erreurs extrêmes.
 
-![Évaluation de type B : une erreur dont on sait seulement qu'elle est entre −a et +a suit une loi rectangulaire ; son écart-type vaut a / √3, soit 0,58 a ; pour l'étalonnage ± 1 µm du palmer, u = 0,58 µm](img/gum-rect.svg)
+![Évaluation de type B : une erreur dont on sait seulement qu'elle est entre −a et +a suit une loi rectangulaire ; son écart type vaut a / √3, soit 0,58 a ; pour l'étalonnage ± 1 µm du palmer, u = 0,58 µm](img/gum-rect.svg)
 
 ## Type A : des mesures répétées
 
-Quand on répète la mesure $n$ fois, on calcule l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) $s$ de la série. On retient la **moyenne** des mesures, et l'incertitude de cette moyenne est plus petite que $s$ :
+Quand on répète la mesure $n$ fois, on calcule l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) $s$ de la série. On retient la **moyenne** des mesures, et l'incertitude de cette moyenne est plus petite que $s$ :
 
 $$s = \sqrt{\frac{1}{n - 1} \sum_{i=1}^{n} (x_i - \bar{x})^2}$$
 
@@ -83,7 +83,7 @@ $$u_{\text{rép}} = \frac{1{,}2}{\sqrt{5}} \approx 0{,}54 \text{ µm}$$
 
 **Ce que cela représente.** Les cinq points violets s'étalent sur 3,2 µm ; la barre claire montre $\pm s$, la dispersion d'une mesure isolée. La barre foncée, plus courte, montre $\pm s/\sqrt{5}$ : la moyenne de cinq mesures est plus sûre qu'une seule, c'est le $\sigma/\sqrt{n}$ de l'[échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md).
 
-![Évaluation de type A : cinq mesures du même diamètre, 49,9826 à 49,9858 mm ; moyenne 49,9840 mm ; écart-type s = 1,2 µm ; l'incertitude de la moyenne vaut s / √5 = 0,54 µm, plus petite que s](img/gum-typea.svg)
+![Évaluation de type A : cinq mesures du même diamètre, 49,9826 à 49,9858 mm ; moyenne 49,9840 mm ; écart type s = 1,2 µm ; l'incertitude de la moyenne vaut s / √5 = 0,54 µm, plus petite que s](img/gum-typea.svg)
 
 ## Combiner et élargir
 
@@ -99,9 +99,9 @@ On élargit enfin l'intervalle pour couvrir environ 95 % :
 
 $$U = k \, u_c \qquad k = 2$$
 
-**Ce que cela représente.** La cloche est centrée sur la valeur mesurée, avec un écart-type $u_c = 0{,}90$ µm. La bande violette, à $\pm u_c$, ne couvre que 68 % des cas ; la bande orange, à $\pm 2 u_c$, en couvre 95 % : c'est l'incertitude élargie $U$, celle qu'on écrit à côté du résultat.
+**Ce que cela représente.** La cloche est centrée sur la valeur mesurée, avec un écart type $u_c = 0{,}90$ µm. La bande violette, à $\pm u_c$, ne couvre que 68 % des cas ; la bande orange, à $\pm 2 u_c$, en couvre 95 % : c'est l'incertitude élargie $U$, celle qu'on écrit à côté du résultat.
 
-![Incertitude élargie : la valeur vraie suit une cloche centrée sur la mesure 49,9840 mm, d'écart-type u_c = 0,90 µm ; à ± u_c on couvre 68 %, à ± 2 u_c = ± 1,8 µm on couvre 95 % : c'est l'incertitude élargie U avec k = 2](img/gum-elargi.svg)
+![Incertitude élargie : la valeur vraie suit une cloche centrée sur la mesure 49,9840 mm, d'écart type u_c = 0,90 µm ; à ± u_c on couvre 68 %, à ± 2 u_c = ± 1,8 µm on couvre 95 % : c'est l'incertitude élargie U avec k = 2](img/gum-elargi.svg)
 
 | Symbole | Signification | Exemple au palmer |
 |---|---|---|
@@ -117,13 +117,13 @@ $$U = k \, u_c \qquad k = 2$$
 ```mermaid
 flowchart TB
     C["Chaînes de cotes,<br/>RSS (Tle)"] --> G["GUM, budget<br/>d'incertitude (BUT)"]
-    S["Écart-type, loi<br/>normale (fil 4)"] --> G
+    S["Écart type, loi<br/>normale (fil 4)"] --> G
     F["Dérivées partielles<br/>(fil 1)"] --> G
     G --> M["Incertitude<br/>sur MMT (BUT)"]
     G --> D["Décision de<br/>conformité (BUT)"]
 ```
 
-Le budget d'incertitude reprend la racine de la somme des carrés des [chaînes de cotes](chaine-de-cotes-extremes-rss.md), cette fois pour les erreurs d'une **mesure**. Il s'appuie sur l'écart-type et la loi normale du fil 4, et, quand la grandeur est calculée, sur la différentielle des [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md).
+Le budget d'incertitude reprend la racine de la somme des carrés des [chaînes de cotes](chaine-de-cotes-extremes-rss.md), cette fois pour les erreurs d'une **mesure**. Il s'appuie sur l'écart type et la loi normale du fil 4, et, quand la grandeur est calculée, sur la différentielle des [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md).
 
 Le maillon suivant applique la même méthode à la [machine à mesurer tridimensionnelle](mmt-incertitude-mesure.md). Puis la [décision de conformité](decision-conformite-capabilite-mesure.md) dira quoi faire d'une pièce mesurée près d'une limite, quand l'intervalle $\pm U$ chevauche cette limite.
 
@@ -199,7 +199,7 @@ Sans la résolution, on aurait 1,15 µm : elle n'ajoute que 3 %. Avec la somme d
 
 ## Exercice 2 — Vérifier le budget par simulation
 
-Reprendre le budget du palmer. Tirer chaque source au hasard selon sa loi (rectangulaire pour la résolution, l'étalonnage et la température, normale pour la répétabilité), additionner, et recommencer 100 000 fois. Comparer l'écart-type et l'intervalle à 95 % au calcul du GUM.
+Reprendre le budget du palmer. Tirer chaque source au hasard selon sa loi (rectangulaire pour la résolution, l'étalonnage et la température, normale pour la répétabilité), additionner, et recommencer 100 000 fois. Comparer l'écart type et l'intervalle à 95 % au calcul du GUM.
 
 ```python run
 import random, statistics
@@ -220,9 +220,9 @@ print("intervalle à 95 % :", round(x[2_500], 2), "à", round(x[97_500], 2), "µ
 
 **Solution**
 
-La simulation donne un écart-type de 0,90 µm, comme le calcul, et un intervalle à 95 % de −1,75 à +1,75 µm, très proche de $\pm U = \pm 1{,}8$ µm. Cette méthode, dite de **Monte-Carlo**, est décrite dans le document JCGM 101, compagnon du GUM. Elle ne suppose ni que le modèle est linéaire ni que le résultat suit une loi normale : on s'en sert pour contrôler un budget, ou quand le calcul par les dérivées devient douteux.
+La simulation donne un écart type de 0,90 µm, comme le calcul, et un intervalle à 95 % de −1,75 à +1,75 µm, très proche de $\pm U = \pm 1{,}8$ µm. Cette méthode, dite de **Monte-Carlo**, est décrite dans le document JCGM 101, compagnon du GUM. Elle ne suppose ni que le modèle est linéaire ni que le résultat suit une loi normale : on s'en sert pour contrôler un budget, ou quand le calcul par les dérivées devient douteux.
 
-![Exercice 2 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart-type 0,90 µm du calcul GUM ; 95 % des valeurs sont entre −1,75 et +1,75 µm](img/gum-graphe-ex2.svg)
+![Exercice 2 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart type 0,90 µm du calcul GUM ; 95 % des valeurs sont entre −1,75 et +1,75 µm](img/gum-graphe-ex2.svg)
 
 **Sur le graphe.** L'histogramme violet suit de près la cloche orange du calcul GUM : la somme de quatre sources, dont trois rectangulaires, ressemble déjà à une loi normale. Les barres grises des deux bords sont les 5 % qui sortent de $\pm 1{,}75$ µm.
 
