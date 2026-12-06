@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Une file : on ajoute à la fin et on retire au début, le premier arrivé est le premier servi (parcours en largeur). 2. Une pile : on ajoute et on retire au sommet, le dernier arrivé est le premier servi (parcours en profondeur)</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. File : premier arrivé, premier servi</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Pile : dernier arrivé, premier servi</text>
+<rect x="110.0" y="130.0" width="70.0" height="56.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="145.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<rect x="190.0" y="130.0" width="70.0" height="56.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<rect x="270.0" y="130.0" width="70.0" height="56.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<line x1="400.0" y1="158.0" x2="350.0" y2="158.0" stroke="#059669" stroke-width="3" marker-end="url(#aG)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="120.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">ajout</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="140.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">à la fin</text>
+<line x1="105.0" y1="158.0" x2="50.0" y2="158.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="120.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">retrait</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="140.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">au début</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="240.0" font-size="13" fill="#1f2937" text-anchor="middle">B est arrivé le premier : il sort le premier</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="265.0" font-size="13" fill="#1f2937" text-anchor="middle">les sommets sortent par distance croissante</text>
+<rect x="640.0" y="240.0" width="100.0" height="52.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="272.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<rect x="640.0" y="180.0" width="100.0" height="52.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="212.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<rect x="640.0" y="120.0" width="100.0" height="52.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="152.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">K</text>
+<line x1="800.0" y1="90.0" x2="750.0" y2="128.0" stroke="#059669" stroke-width="3" marker-end="url(#aG)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="80.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">ajout</text>
+<line x1="745.0" y1="140.0" x2="800.0" y2="170.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825.0" y="190.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">retrait</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="315.0" font-size="13" fill="#1f2937" text-anchor="middle">K est arrivé le dernier : il sort le premier</text>
+</svg>

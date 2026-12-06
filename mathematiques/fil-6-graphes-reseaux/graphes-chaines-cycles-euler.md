@@ -9,27 +9,135 @@ resume: Suivre les arêtes sans lever le crayon. Une règle sur les degrés impa
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [sommets, arêtes, degrés](graphes-modeles-relations.md) · [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) (fil 2) · **Sert à** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, chaîne fermée, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chaînes de longueur $n$ lu dans $M^n$ · la condition d'Euler sur les chaînes eulériennes et le cycle hamiltonien n'y figurent pas : ils sont donnés en approfondissement
+
 # Ce que la notion représente
 
-## Suivre les arêtes : chaînes et cycles
+## Suivre les arêtes : chaînes et chaînes fermées
 
-Dans le [cours précédent](graphes-modeles-relations.md), le graphe était une photo des relations. On le parcourt maintenant : on part d'un sommet, on suit une arête, puis une autre, et ainsi de suite. Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son point de départ s'appelle un **cycle**.
+Dans le [cours précédent](graphes-modeles-relations.md), le graphe était une photo des relations. On le parcourt maintenant : on part d'un sommet, on suit une arête, puis une autre, et ainsi de suite.
 
-![1. Une chaîne P1, P2, P3, P4 de longueur 3, en orange. 2. Un cycle P1, P2, P3, P1. 3. Un graphe non connexe : le triangle P1, P2, P3 et l'arête P4-P5 ne sont pas reliés](img/eul-chaine.svg)
+```mermaid
+flowchart TB
+    G["Graphe :<br/>sommets, arêtes"] --> C["Chaîne :<br/>suivre les arêtes"]
+    C --> L["Longueur :<br/>nombre d'arêtes"]
+    C --> F["Chaîne fermée :<br/>retour au départ"]
+    G --> X["Connexe :<br/>une chaîne partout"]
+    G --> M["Matrice :<br/>le graphe en tableau"]
+```
 
-Dans le dessin 1, la chaîne P1 → P2 → P3 → P4 emprunte 3 arêtes. Dans le dessin 2, le trajet P1 → P2 → P3 → P1 revient au départ : c'est un cycle.
+Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son sommet de départ s'appelle une **chaîne fermée** (on dit aussi un cycle).
+
+![1. Une chaîne P1, P2, P3, P4 de longueur 3, en orange. 2. Une chaîne fermée P1, P2, P3, P1. 3. Un graphe non connexe : le triangle P1, P2, P3 et l'arête P4-P5 ne sont pas reliés](img/eul-chaine.svg)
+
+**Sur le schéma.**
+
+- **Dessin 1.** La chaîne P1 → P2 → P3 → P4 emprunte 3 arêtes : sa longueur est 3.
+- **Dessin 2.** Le trajet P1 → P2 → P3 → P1 revient au départ : c'est une chaîne fermée de longueur 3.
+- **Interprétation.** La longueur compte les arêtes, pas les sommets.
 
 ## Pouvoir aller partout : la connexité
 
-Un graphe est **connexe** quand on peut relier n'importe quels deux sommets par une chaîne. Dans le dessin 3, l'arête P3–P4 a disparu : le graphe est coupé en deux morceaux, et aucune chaîne ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
+Un graphe est **connexe** quand deux sommets quelconques sont toujours reliés par une chaîne.
 
-## Les sept ponts de Königsberg
+Dans le dessin 3, l'arête P3–P4 a disparu. Le graphe est coupé en deux morceaux, et aucune chaîne ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
+
+## Ranger un graphe dans un tableau : la matrice d'adjacence
+
+Pour qu'un ordinateur travaille sur un graphe, on le range dans un tableau carré. On numérote les $n$ sommets. La **matrice d'adjacence** $M$ a $n$ lignes et $n$ colonnes, et son coefficient $m_{ij}$ dit si les sommets $i$ et $j$ sont adjacents.
+
+Les matrices du [fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) servaient à tourner des repères. Ici, le même produit de matrices va **compter des trajets**.
+
+## Le vocabulaire
+
+| Terme | Définition | Exemple à l'atelier |
+|---|---|---|
+| chaîne | suite de sommets reliés par des arêtes | un trajet entre deux postes |
+| longueur d'une chaîne | nombre d'arêtes empruntées | nombre de travées parcourues |
+| chaîne fermée (cycle) | chaîne qui revient à son départ | une tournée qui boucle |
+| graphe connexe | une chaîne relie deux sommets quelconques | toutes les zones sont accessibles |
+| matrice d'adjacence | tableau des 1 (adjacents) et des 0 | tableau des travées entre zones |
+| chaîne eulérienne (approfondissement) | chaîne qui emprunte chaque arête une fois | une inspection de toutes les travées |
+
+> **À retenir** : le coefficient $(i, j)$ de $M^n$ est le nombre de chaînes de longueur $n$ qui vont de $i$ à $j$. En approfondissement : une chaîne eulérienne existe quand le graphe est connexe et qu'il a 0 ou 2 sommets de degré impair.
+
+# Les formules
+
+## La matrice d'adjacence
+
+Pour un graphe à $n$ sommets numérotés, le coefficient de la ligne $i$ et de la colonne $j$ vaut :
+
+$$m_{ij} = \begin{cases} 1 & \text{si les sommets } i \text{ et } j \text{ sont adjacents} \\ 0 & \text{sinon} \end{cases}$$
+
+![1. Graphe A, B, C, D avec les arêtes A-B, A-C, B-C, C-D. 2. Sa matrice d'adjacence, lignes A (0, 1, 1, 0), B (1, 0, 1, 0), C (1, 1, 0, 1), D (0, 0, 1, 0) ; sommes des lignes 2, 2, 3, 1, égales aux degrés](img/eul-matrice.svg)
+
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : un graphe à 4 sommets ; dessin 2 : sa matrice $M$.
+- **Méthode.** L'arête A–B donne $m_{AB} = 1$ et $m_{BA} = 1$, donc $m_{ij} = m_{ji}$ : la matrice est symétrique.
+- **Résultat.** La somme de la ligne C vaut $1 + 1 + 0 + 1 = 3 = \deg(C)$.
+- **Interprétation.** Chaque 1 orange est un bout d'arête ; la somme d'une ligne est le degré du sommet.
+
+## Les puissances de M comptent les chaînes
+
+Calculons le coefficient $(i, j)$ de $M^2 = M \times M$. Par la règle du produit de matrices :
+
+$$\left(M^2\right)_{ij} = \sum_{k} m_{ik} \, m_{kj}$$
+
+Le produit $m_{ik} \, m_{kj}$ vaut 1 seulement si $i$ est adjacent à $k$ **et** $k$ est adjacent à $j$. C'est le cas exactement quand $i \to k \to j$ est une chaîne de longueur 2. La somme compte donc ces chaînes.
+
+Le même raisonnement, répété, donne la propriété du programme :
+
+$$\left(M^n\right)_{ij} = \text{nombre de chaînes de longueur } n \text{ de } i \text{ à } j$$
+
+::: demonstration Pourquoi M² compte les chaînes de longueur 2
+
+**Données.** Un graphe à $n$ sommets et sa matrice d'adjacence $M$ ; deux sommets $i$ et $j$.
+
+**Raisonnement.** Démonstration par récurrence : le cas des chaînes de longueur 2, puis le passage de la longueur $n - 1$ à la longueur $n$ par $M^n = M^{n-1} \times M$.
+
+Le coefficient de $M^2$ est le produit de la ligne $i$ par la colonne $j$ :
+
+$$\left(M^2\right)_{ij} = m_{i1} m_{1j} + m_{i2} m_{2j} + \dots + m_{in} m_{nj}$$
+
+Chaque facteur vaut 0 ou 1. Un produit $m_{ik} m_{kj}$ vaut donc 1 quand les deux facteurs valent 1 :
+
+$$m_{ik} = 1 \quad \text{et} \quad m_{kj} = 1$$
+
+Cela veut dire que $i$ est adjacent à $k$ et que $k$ est adjacent à $j$. Le trajet $i \to k \to j$ est alors une chaîne de longueur 2 qui passe par $k$.
+
+Dans tous les autres cas, le produit vaut 0. La somme ajoute donc 1 pour chaque sommet intermédiaire $k$ possible.
+
+Pour une longueur $n$ quelconque, on écrit $M^n = M^{n-1} \times M$ :
+
+$$\left(M^n\right)_{ij} = \sum_{k} \left(M^{n-1}\right)_{ik} \, m_{kj}$$
+
+Chaque terme compte les chaînes de longueur $n - 1$ de $i$ à $k$, prolongées par l'arête de $k$ à $j$.
+
+**Conclusion.** $\left(M^2\right)_{ij}$ est le nombre de chaînes de longueur 2 de $i$ à $j$, et de proche en proche $\left(M^n\right)_{ij}$ est le nombre de chaînes de longueur $n$.
+
+:::
+
+![1. Triangle A, B, C : chaînes de longueur 2 issues de A, A-B-A et A-C-A (2 chaînes vers A), A-C-B (1 chaîne vers B). 2. La matrice M² : 2 sur la diagonale, 1 ailleurs](img/eul-puissance.svg)
+
+**Ce que cela représente.**
+
+- **Données.** Le triangle A, B, C et sa matrice $M^2$ (dessin 2).
+- **Méthode.** Une chaîne par sommet intermédiaire : $\left(M^2\right)_{AA} = m_{AB} m_{BA} + m_{AC} m_{CA} = 1 + 1$ (dessin 1).
+- **Résultat.** Deux reviennent à A, une arrive en B : $\left(M^2\right)_{AA} = 2$ et $\left(M^2\right)_{AB} = 1$.
+- **Interprétation.** Le calcul de la matrice et le comptage sur le dessin donnent les mêmes nombres.
+
+## Approfondissement : la condition d'Euler (hors programme de terminale)
+
+### Les sept ponts de Königsberg
 
 En 1736, les habitants de Königsberg se demandaient s'ils pouvaient faire une promenade qui traverse chacun des sept ponts de la ville une seule fois. La rivière sépare la rive nord A, la rive sud B, l'île C et la rive est D.
 
 ![1. Plan de Königsberg : rive nord A, rive sud B, île C et rive est D séparées par la rivière, 7 ponts en orange (deux entre A et C, deux entre B et C, un entre A et D, un entre B et D, un entre C et D). 2. Le graphe : A degré 3, B degré 3, C degré 5, D degré 3](img/eul-konigsberg.svg)
 
-Le mathématicien Leonhard Euler a eu l'idée de ne garder que l'essentiel : une rive devient un sommet, un pont devient une arête (dessin 2). La question devient : existe-t-il une chaîne qui emprunte **chaque arête exactement une fois** ? Une telle chaîne s'appelle **chaîne eulérienne**. Euler a montré que la réponse est non, et que la raison tient en une phrase sur les degrés. C'est l'acte de naissance de la théorie des graphes.
+Le mathématicien Leonhard Euler ne garde que l'essentiel : une rive devient un sommet, un pont devient une arête (dessin 2). La question devient : existe-t-il une chaîne qui emprunte **chaque arête exactement une fois** ?
+
+Une telle chaîne s'appelle une **chaîne eulérienne**. Euler a montré que la réponse tient en une phrase sur les degrés. C'est l'acte de naissance de la théorie des graphes.
 
 ```mermaid
 flowchart TB
@@ -40,121 +148,141 @@ flowchart TB
     R --> N["4 ou plus : non"]
 ```
 
-## Le vocabulaire
+### La condition
 
-| Terme | Définition | Exemple à l'atelier |
-|---|---|---|
-| chaîne | suite de sommets reliés par des arêtes | un trajet entre deux postes |
-| longueur d'une chaîne | nombre d'arêtes empruntées | nombre de travées parcourues |
-| cycle | chaîne qui revient à son départ | une tournée qui boucle |
-| graphe connexe | une chaîne relie tous les couples de sommets | toutes les zones sont accessibles |
-| chaîne eulérienne | chaîne qui emprunte chaque arête une fois | une inspection de toutes les travées |
+On note $N_{\text{impairs}}$ le nombre de sommets de degré impair. Un graphe connexe a une chaîne eulérienne si et seulement si :
 
-> **À retenir** : une chaîne eulérienne existe quand le graphe est connexe et qu'il a 0 ou 2 sommets de degré impair. Avec 2 sommets impairs, ce sont eux le départ et l'arrivée ; avec 0, la chaîne est un cycle qui revient au départ.
+$$N_{\text{impairs}} = 0 \quad \text{ou} \quad N_{\text{impairs}} = 2$$
 
-# Les formules
+Avec 2 sommets impairs, ce sont eux le départ et l'arrivée. Avec 0, la chaîne est fermée : elle revient au départ.
 
-## La condition d'Euler
+::: demonstration Pourquoi un sommet traversé a un degré pair
 
-Suivons une chaîne eulérienne. Chaque fois qu'elle **traverse** un sommet, elle y entre par une arête et en ressort par une autre : chaque passage « consomme » 2 arêtes du sommet. Un sommet seulement traversé a donc un degré pair. Seuls le départ et l'arrivée font exception : le départ a une arête de sortie sans entrée, l'arrivée une arête d'entrée sans sortie. D'où la condition :
+**Données.** Une chaîne eulérienne d'un graphe connexe : elle emprunte chaque arête une seule fois.
 
-$$\text{chaîne eulérienne} \iff \text{connexe et } N_{\text{impairs}} \in \{0 \,;\, 2\}$$
+**Raisonnement.** Démonstration directe : chaque passage par un sommet utilise deux de ses arêtes, puis on traite à part le départ et l'arrivée.
 
-où $N_{\text{impairs}}$ est le nombre de sommets de degré impair. Le symbole $\iff$ veut dire « si et seulement si » : la condition est nécessaire (le raisonnement ci-dessus) et suffisante (Euler a montré qu'on peut toujours construire la chaîne quand elle est remplie).
+Prenons un sommet $v$ qui n'est ni le départ ni l'arrivée. Chaque fois que la chaîne passe par $v$, elle y entre par une arête et en ressort par une autre.
 
-**Ce que cela représente.** Dans le dessin 1, le sommet V est traversé deux fois : deux arêtes vertes pour entrer, deux orange pour sortir, degré 4. Dans le dessin 2, la chaîne S → X → Y → T traverse X et Y (degré 2, pair) ; seuls S et T, départ et arrivée, ont un degré impair.
+Notons $p$ le nombre de passages par $v$. Chaque passage utilise 2 arêtes de $v$ :
+
+$$\deg(v) = 2p$$
+
+Le degré de $v$ est donc pair.
+
+Le départ a une arête de sortie de plus, sans entrée. L'arrivée a une arête d'entrée de plus, sans sortie. Si le départ et l'arrivée sont distincts, leurs degrés valent :
+
+$$\deg(\text{départ}) = 2p' + 1$$
+
+De même pour l'arrivée :
+
+$$\deg(\text{arrivée}) = 2p'' + 1$$
+
+Ce sont les seuls sommets qui peuvent être impairs. Si la chaîne est fermée, le départ et l'arrivée se confondent et leurs deux arêtes « en plus » s'ajoutent : le degré est pair.
+
+**Conclusion.** Un graphe qui a une chaîne eulérienne a 0 ou 2 sommets de degré impair. La réciproque (la chaîne existe dès que le graphe est connexe avec 0 ou 2 sommets impairs) est le théorème d'Euler, admis ici.
+
+:::
 
 ![1. Le sommet V traversé deux fois : deux arêtes vertes pour entrer, deux orange pour sortir, degré 4 pair. 2. La chaîne S, X, Y, T : S et T de degré 1 impair, X et Y de degré 2 pair](img/eul-condition.svg)
 
-Pour Königsberg, les degrés sont 3, 3, 5 et 3 :
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : le sommet V traversé deux fois ; dessin 2 : la chaîne S → X → Y → T.
+- **Méthode.** Chaque passage consomme une arête d'entrée et une de sortie : $\deg(V) = 2 \times 2$.
+- **Résultat.** $\deg(V) = 4$ ; X et Y ont le degré 2, S et T le degré 1.
+- **Interprétation.** Seuls le départ et l'arrivée peuvent être impairs.
+
+Pour Königsberg, les degrés sont 3, 3, 5 et 3. Quatre sommets sont impairs :
 
 $$N_{\text{impairs}} = 4$$
 
 La promenade est impossible, quel que soit l'itinéraire essayé.
 
-## La matrice d'adjacence
+### Passer par chaque sommet : le cycle hamiltonien
 
-Pour qu'un ordinateur travaille sur un graphe, on le range dans un tableau carré. Pour un graphe à $n$ sommets numérotés, la **matrice d'adjacence** $M$ a $n$ lignes et $n$ colonnes :
+Un technicien de maintenance ne cherche pas toujours à parcourir chaque travée. Souvent, il doit seulement **visiter chaque machine une fois** puis revenir à son point de départ. Les travées qu'il n'emprunte pas ne comptent pas.
 
-$$m_{ij} = \begin{cases} 1 & \text{si les sommets } i \text{ et } j \text{ sont reliés} \\ 0 & \text{sinon} \end{cases}$$
+Une chaîne fermée qui passe **une seule fois par chaque sommet** s'appelle un **cycle hamiltonien**. La question ressemble à celle d'Euler, mais elle est bien plus difficile :
 
-**Ce que cela représente.** Le dessin montre un graphe à 4 sommets et sa matrice. Chaque 1 orange est une arête : A–B donne un 1 en ligne A, colonne B, et un autre en ligne B, colonne A. La matrice est donc **symétrique**. La somme d'une ligne est le degré du sommet.
+- **Euler.** On regarde les degrés, et la réponse tombe en une ligne.
+- **Hamilton.** Aucune règle simple n'est connue. Il faut essayer les ordres de visite, et leur nombre explose avec le nombre de sommets.
 
-![1. Graphe A, B, C, D avec les arêtes A-B, A-C, B-C, C-D. 2. Sa matrice d'adjacence, lignes A (0, 1, 1, 0), B (1, 0, 1, 0), C (1, 1, 0, 1), D (0, 0, 1, 0) ; sommes des lignes 2, 2, 3, 1, égales aux degrés](img/eul-matrice.svg)
+Pour $n$ sommets, un cycle fixé au départ laisse ranger les $n - 1$ autres sommets :
 
-Contrôle sur la ligne C :
+$$N_{\text{ordres}} = (n-1)!$$
 
-$$1 + 1 + 0 + 1 = 3 = \deg(C) \quad ✓$$
-
-## Les puissances de M comptent les chaînes
-
-Calculons le coefficient $(i, j)$ de $M^2 = M \times M$. Par la règle du produit de matrices :
-
-$$\left(M^2\right)_{ij} = \sum_{k} m_{ik} \, m_{kj}$$
-
-Le produit $m_{ik} \, m_{kj}$ vaut 1 seulement si $i$ est relié à $k$ **et** $k$ est relié à $j$, c'est-à-dire si $i \to k \to j$ est une chaîne de longueur 2. La somme compte donc ces chaînes. Plus généralement, le coefficient $(i, j)$ de $M^p$ compte les chaînes de longueur $p$ qui vont de $i$ à $j$.
-
-**Ce que cela représente.** Pour le triangle A, B, C, le dessin 1 montre les chaînes de longueur 2 qui partent de A : deux reviennent à A (par B ou par C), une seule arrive en B (par C). Ce sont exactement les coefficients 2 et 1 de la première ligne de $M^2$ (dessin 2).
-
-![1. Triangle A, B, C : chaînes de longueur 2 issues de A, A-B-A et A-C-A (2 chaînes vers A), A-C-B (1 chaîne vers B). 2. La matrice M² : 2 sur la diagonale, 1 ailleurs](img/eul-puissance.svg)
-
-Les matrices du [fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) servaient à tourner des repères ; ici, le même calcul **compte des trajets**.
+Avec 10 machines, cela fait déjà $9! = 362\,880$ ordres à essayer. C'est pourquoi les logiciels de tournées utilisent des méthodes approchées.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $N_{\text{impairs}}$ | nombre de sommets de degré impair | 4 zones impaires dans le parc |
-| $\iff$ | si et seulement si | la condition d'Euler marche dans les deux sens |
 | $M$ | matrice d'adjacence | tableau des travées entre zones |
-| $m_{ij}$ | 1 si $i$ et $j$ sont reliés, 0 sinon | 1 s'il existe une travée de A à B |
-| $M^p$ | puissance $p$ de $M$ | trajets en $p$ travées |
+| $m_{ij}$ | 1 si $i$ et $j$ sont adjacents, 0 sinon | 1 s'il existe une travée de A à B |
+| $M^n$ | puissance $n$ de $M$ | trajets en $n$ travées |
+| $N_{\text{impairs}}$ | nombre de sommets de degré impair | 4 zones impaires dans le parc |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    P["Sommets, arêtes,<br/>degrés (2nde)"] --> N["Chaînes, cycles,<br/>eulérien (Tle)"]
-    M["Matrices<br/>(fil 2, Tle)"] --> N
-    N --> E1["Plus court chemin,<br/>Dijkstra (Tle)"]
+    P["Sommets, arêtes,<br/>degrés (Tle)"] --> N["Chaînes, connexité,<br/>matrice (Tle)"]
+    M["Matrices<br/>(fil 2)"] --> N
+    N --> E1["Plus court chemin,<br/>Dijkstra"]
     N --> E2["Ordonnancement,<br/>PERT (BUT)"]
 ```
 
-En Seconde, la [formule des degrés](graphes-modeles-relations.md) montrait déjà que le nombre de sommets impairs est pair. Ce cours en fait un outil : 0 ou 2 sommets impairs, et une tournée complète existe. Les [matrices du fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) trouvent ici un second métier, le comptage de trajets.
+Le [cours précédent](graphes-modeles-relations.md) a établi la formule des degrés : le nombre de sommets impairs est toujours pair. Ce cours en fait un outil. Avec 0 ou 2 sommets impairs, une tournée complète existe.
 
-Le maillon suivant pose une autre question : parmi toutes les chaînes d'un point à un autre, laquelle est **la plus courte** ? Chaque arête reçoit alors une longueur ou un coût, et l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md) trouve la réponse. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) cherche au contraire la chaîne la plus longue d'un graphe orienté : elle fixe la durée d'un projet.
+Les [matrices du fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) trouvent ici un second métier : le comptage de trajets.
+
+Le maillon suivant pose une autre question : parmi toutes les chaînes d'un point à un autre, laquelle est **la plus courte** ? Chaque arête reçoit une longueur, et l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md) trouve la réponse. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) cherche au contraire la chaîne la plus longue : elle fixe la durée d'un projet.
 
 # Exemple travaillé
 
-**Inspecter toutes les travées d'un parc machines.** Un magasinier doit passer dans chaque travée d'un parc. Les travées relient le magasin M et les zones A, B, C, D : M–A, M–B, A–B, A–C, B–C et C–D. Peut-il tout parcourir sans repasser dans une travée ? Sinon, combien de travées doit-il refaire au minimum ?
+**Inspecter toutes les travées d'un parc machines.** Un magasinier doit passer dans chaque travée d'un parc. Les travées relient le magasin M et les zones A, B, C, D : M–A, M–B, A–B, A–C, B–C et C–D.
 
-**Étape 1, vérifier la connexité.** Depuis M, on atteint A et B, puis C par A, puis D par C : tous les sommets sont atteignables. Le graphe est connexe.
+Peut-il tout parcourir sans repasser dans une travée ? Sinon, combien de travées doit-il refaire au minimum ?
+
+**Étape 1, vérifier la connexité.** Depuis M, on atteint A et B, puis C par A, puis D par C. Tous les sommets sont atteignables : le graphe est connexe.
 
 **Étape 2, compter les degrés.** M touche A et B : degré 2. A touche M, B, C : degré 3. B touche M, A, C : degré 3. C touche A, B, D : degré 3. D touche C : degré 1. On contrôle avec la formule des degrés :
 
-$$2 + 3 + 3 + 3 + 1 = 12 = 2 \times 6 \quad ✓$$
+$$2 + 3 + 3 + 3 + 1 = 12$$
 
-**Étape 3, appliquer la condition d'Euler.** Il y a quatre sommets impairs : A, B, C et D.
+$$2 \times 6 = 12 \quad ✓$$
+
+**Étape 3, appliquer la condition d'Euler (approfondissement).** Quatre sommets sont impairs : A, B, C et D.
 
 $$N_{\text{impairs}} = 4$$
 
 Pas de chaîne eulérienne : le magasinier devra repasser au moins une fois dans une travée.
 
-**Étape 4, choisir les travées à refaire.** Repasser dans une travée revient à la doubler dans le graphe : cela ajoute 1 au degré de ses deux bouts. Pour rendre pairs les quatre sommets impairs, il faut les grouper par deux et doubler une travée entre chaque paire. A et B sont voisins, C et D aussi : on double A–B et C–D. Il faut au moins 2 travées doublées, puisqu'une travée doublée ne corrige que 2 sommets impairs sur 4. Les nouveaux degrés sont tous pairs :
+**Étape 4, choisir les travées à refaire.** Repasser dans une travée revient à la doubler dans le graphe : cela ajoute 1 au degré de ses deux bouts.
+
+Pour rendre pairs les quatre sommets impairs, on les groupe par deux. A et B sont voisins, C et D aussi : on double A–B et C–D. Une travée doublée ne corrige que 2 sommets impairs sur 4 : il en faut au moins 2. Les nouveaux degrés sont tous pairs :
 
 $$M = 2, \quad A = 4, \quad B = 4, \quad C = 4, \quad D = 2$$
 
-**Étape 5, écrire la tournée.** Avec tous les degrés pairs, il existe un cycle qui part du magasin et y revient. On le construit pas à pas : M → A → B → A → C → D → C → B → M. Il emprunte 8 travées : les 6 du parc, plus A–B et C–D une seconde fois.
+**Étape 5, écrire la tournée.** Avec tous les degrés pairs, il existe une chaîne fermée qui part du magasin et y revient. On la construit pas à pas : M → A → B → A → C → D → C → B → M.
+
+Elle emprunte 8 travées : les 6 du parc, plus A–B et C–D une seconde fois.
 
 ![1. Le parc : A, B, C, D sont impairs (orange), degrés A 3, B 3, C 3, D 1, M 2. 2. Les travées A-B et C-D doublées en pointillé ; la tournée numérotée de 1 à 8 : M, A, B, A, C, D, C, B, M](img/eul-graphe-ex.svg)
 
-**Sur le graphe.** Le dessin 1 montre les quatre sommets impairs de l'étape 3 en orange. Dans le dessin 2, les deux arcs en pointillé sont les travées doublées de l'étape 4. Les numéros 1 à 8 suivent la tournée de l'étape 5 : chaque trait est emprunté une fois, et les deux travées doublées (2 et 3, puis 5 et 6) deux fois. On revient bien au magasin à l'étape 8.
+**Sur le graphe.**
+
+- **Dessin 1.** Les quatre sommets impairs de l'étape 3 sont en orange.
+- **Dessin 2.** Les deux arcs en pointillé sont les travées doublées de l'étape 4.
+- **Numéros 1 à 8.** Ils suivent la tournée de l'étape 5 ; A–B porte 2 et 3, C–D porte 5 et 6.
+- **Interprétation.** La tournée revient au magasin à l'étape 8, avec 2 travées refaites seulement.
 
 # Pièges classiques
 
-> **Piège classique** : confondre chaîne eulérienne et chaîne hamiltonienne. Une chaîne eulérienne passe par chaque **arête** une fois ; une chaîne hamiltonienne passe par chaque **sommet** une fois. Dans le triangle A, B, C, la chaîne A → B → C est hamiltonienne mais pas eulérienne (l'arête C–A n'est pas prise). La règle des degrés impairs ne vaut que pour les chaînes eulériennes.
+> **Piège classique** : confondre chaîne eulérienne et chaîne hamiltonienne. Une chaîne eulérienne passe par chaque **arête** une fois ; une chaîne hamiltonienne passe par chaque **sommet** une fois. Dans le triangle A, B, C, la chaîne A → B → C est hamiltonienne mais pas eulérienne (l'arête C–A n'est pas prise).
 
-> **Piège n°2** : oublier la connexité. Deux triangles séparés ont six sommets de degré 2, donc aucun sommet impair, et pourtant aucune chaîne ne passe par toutes les arêtes : on ne peut pas sauter d'un triangle à l'autre. On vérifie toujours la connexité **avant** de compter les degrés.
+> **Piège n°2** : oublier la connexité. Deux triangles séparés ont six sommets de degré 2, donc aucun sommet impair. Pourtant aucune chaîne ne passe par toutes les arêtes : on ne peut pas sauter d'un triangle à l'autre. On vérifie toujours la connexité **avant** de compter les degrés.
 
-> **Piège n°3** : croire qu'un sommet impair empêche le parcours. Une chaîne A → B → C dans une ligne A–B–C a deux sommets impairs (A et C, degré 1) et elle est eulérienne. Le parcours n'est impossible qu'à partir de 4 sommets impairs. Avec 2, il faut seulement partir de l'un et arriver à l'autre.
+> **Piège n°3** : compter les sommets au lieu des arêtes. La chaîne A → B → C passe par 3 sommets mais sa longueur est 2. C'est cette longueur que donne l'exposant $n$ de $M^n$.
 
 # Exercices corrigés
 
@@ -169,21 +297,73 @@ On reprend le graphe des sept ponts : A et C sont reliés par deux ponts, B et C
 
 **Solution**
 
-1. A touche deux ponts vers C et un vers D : degré 3. De même, B a le degré 3. C touche quatre ponts vers A et B et un vers D : degré 5. D touche A, B et C : degré 3. Contrôle :
+1. A touche deux ponts vers C et un vers D : degré 3. De même, B a le degré 3. C touche quatre ponts vers A et B et un vers D : degré 5. D touche A, B et C : degré 3. Quatre sommets impairs : la promenade est impossible.
 
-   $$3 + 3 + 5 + 3 = 14 = 2 \times 7 \quad ✓$$
+2. Le nouveau pont ajoute 1 au degré de B et de D, qui passent à 4. Il reste deux sommets impairs, A et C. La promenade devient possible, de A à C : par exemple A → C → A → D → B → C → B → D → C.
 
-   Quatre sommets impairs : la promenade est impossible.
+::: demonstration
 
-2. Le nouveau pont ajoute 1 au degré de B et de D, qui passent à 4. Il reste deux sommets impairs, A (degré 3) et C (degré 5). Contrôle :
+**Données.** Sept ponts : deux A–C, deux B–C, un A–D, un B–D, un C–D ; puis un huitième pont B–D.
 
-   $$3 + 4 + 5 + 4 = 16 = 2 \times 8 \quad ✓$$
+**Raisonnement.** Raisonnement par disjonction de cas : avec sept ponts, puis avec le huitième pont, on compte les sommets de degré impair.
 
-   La promenade devient possible : elle part de A et finit en C (ou l'inverse). Par exemple : A → C → A → D → B → C → B → D → C.
+On contrôle les degrés par la formule des degrés, avec 7 arêtes :
+
+$$3 + 3 + 5 + 3 = 14$$
+
+Le double du nombre de ponts donne la même valeur :
+
+$$2 \times 7 = 14 \quad ✓$$
+
+Les quatre degrés sont impairs :
+
+$$N_{\text{impairs}} = 4$$
+
+Le huitième pont ajoute 1 au degré de B et de D. Les degrés deviennent :
+
+$$\deg(A) = 3, \quad \deg(B) = 4, \quad \deg(C) = 5, \quad \deg(D) = 4$$
+
+On contrôle avec 8 arêtes :
+
+$$3 + 4 + 5 + 4 = 16$$
+
+Le double du nombre de ponts donne la même valeur :
+
+$$2 \times 8 = 16 \quad ✓$$
+
+Il reste deux sommets impairs, et le graphe est connexe :
+
+$$N_{\text{impairs}} = 2$$
+
+**Conclusion.** Avec sept ponts, la promenade est impossible ; avec le huitième pont B–D, elle existe et va de A à C.
+
+:::
+
+```python run
+ponts = [("A", "C"), ("A", "C"), ("B", "C"), ("B", "C"), ("A", "D"), ("B", "D"), ("C", "D")]
+
+
+def degres(aretes):
+    return {v: sum(a.count(v) for a in aretes) for v in "ABCD"}
+
+
+for liste in (ponts, ponts + [("B", "D")]):
+    d = degres(liste)
+    impairs = [v for v in d if d[v] % 2 == 1]
+    print(d, "impairs :", impairs)
+
+tournee = ["A", "C", "A", "D", "B", "C", "B", "D", "C"]
+prises = sorted(tuple(sorted(p)) for p in zip(tournee, tournee[1:]))
+print("chaque pont une fois :", prises == sorted(tuple(sorted(p)) for p in ponts + [("B", "D")]))
+```
 
 ![1. Les sept ponts : A degré 3, B degré 3, C degré 5, D degré 3, quatre sommets impairs en orange, promenade impossible. 2. Avec un huitième pont B-D en violet : B et D passent au degré 4, il reste A et C impairs, promenade possible de A à C](img/eul-graphe-ex1.svg)
 
-**Sur le graphe.** Dans le dessin 1, les quatre sommets sont orange : tous impairs, comme calculé à la question 1. Dans le dessin 2, l'arête violette est le huitième pont : B et D deviennent bleus (degré 4, pair). Seuls A et C restent orange, et ce sont le départ et l'arrivée de la promenade. On peut vérifier l'itinéraire de la question 2 en suivant les arêtes : il en prend 8, chacune une fois.
+**Sur le graphe.**
+
+- **Dessin 1.** Les quatre sommets sont orange : tous impairs, comme à la question 1.
+- **Dessin 2.** L'arête violette est le huitième pont ; B et D deviennent bleus (degré 4).
+- **Interprétation.** Seuls A et C restent orange : ce sont le départ et l'arrivée, et l'itinéraire prend les 8 ponts une fois chacun.
 
 ## Exercice 2 — Compter des trajets avec une matrice
 
@@ -194,37 +374,70 @@ On reprend le triangle A–B, B–C, A–C.
 
 **Solution**
 
-1. Chaque sommet est relié aux deux autres :
-
-   $$M = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$$
-
-   Le coefficient $(A, A)$ de $M^2$ est le produit de la ligne A par la colonne A :
-
-   $$0 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
-
-   et le coefficient $(A, B)$ est le produit de la ligne A par la colonne B :
-
-   $$0 \times 1 + 1 \times 0 + 1 \times 1 = 1$$
-
-   Par symétrie, on obtient :
-
-   $$M^2 = \begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}$$
-
-   On calcule ensuite $M^3 = M^2 \times M$. Coefficient $(A, B)$ : ligne A de $M^2$ par colonne B de $M$ :
-
-   $$2 \times 1 + 1 \times 0 + 1 \times 1 = 3$$
-
-   Coefficient $(A, A)$ :
-
-   $$2 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
-
-   $$M^3 = \begin{pmatrix} 2 & 3 & 3 \\ 3 & 2 & 3 \\ 3 & 3 & 2 \end{pmatrix}$$
+1. Chaque sommet est adjacent aux deux autres. On trouve 2 sur la diagonale de $M^2$ et 1 ailleurs, puis 2 sur la diagonale de $M^3$ et 3 ailleurs (calcul ci-dessous).
 
 2. Le coefficient $(A, B)$ de $M^3$ vaut 3 : il y a **3 chaînes** de longueur 3 de A à B. Ce sont A → B → A → B, A → C → A → B et A → B → C → B.
 
+::: demonstration
+
+**Données.** Le triangle A, B, C, rangé dans l'ordre A, B, C.
+
+**Raisonnement.** Démonstration directe : on calcule $M^2$ puis $M^3$ coefficient par coefficient, en utilisant la symétrie du triangle.
+
+Chaque sommet est adjacent aux deux autres :
+
+$$M = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$$
+
+Le coefficient $(A, A)$ de $M^2$ est le produit de la ligne A par la colonne A :
+
+$$0 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
+
+Le coefficient $(A, B)$ est le produit de la ligne A par la colonne B :
+
+$$0 \times 1 + 1 \times 0 + 1 \times 1 = 1$$
+
+Les trois sommets jouent le même rôle, donc les autres coefficients suivent :
+
+$$M^2 = \begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}$$
+
+On calcule $M^3 = M^2 \times M$. Le coefficient $(A, B)$ est le produit de la ligne A de $M^2$ par la colonne B de $M$ :
+
+$$2 \times 1 + 1 \times 0 + 1 \times 1 = 3$$
+
+Le coefficient $(A, A)$ est le produit de la ligne A de $M^2$ par la colonne A de $M$ :
+
+$$2 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
+
+Par la même symétrie :
+
+$$M^3 = \begin{pmatrix} 2 & 3 & 3 \\ 3 & 2 & 3 \\ 3 & 3 & 2 \end{pmatrix}$$
+
+**Conclusion.** $\left(M^3\right)_{AB} = 3$ : il y a 3 chaînes de longueur 3 de A à B.
+
+:::
+
+```python run
+def produit(a, b):
+    n = len(a)
+    return [[sum(a[i][k] * b[k][j] for k in range(n)) for j in range(n)] for i in range(n)]
+
+
+M = [[0, 1, 1], [1, 0, 1], [1, 1, 0]]
+M2 = produit(M, M)
+M3 = produit(M2, M)
+print("M² =", M2)
+print("M³ =", M3)
+print("chaînes de longueur 3 de A à B :", M3[0][1])
+```
+
 ![Trois copies du triangle A, B, C, chacune avec une chaîne de longueur 3 de A à B numérotée 1, 2, 3 : A-B-A-B en bleu, A-C-A-B en violet, A-B-C-B en orange](img/eul-graphe-ex2.svg)
 
-**Sur le graphe.** Chaque triangle montre une des chaînes trouvées, avec ses arêtes numérotées dans l'ordre. Elles arrivent toutes en B après 3 arêtes. On n'en trouve pas d'autre : la deuxième arête doit revenir vers A ou aller vers C, et la troisième doit finir en B. Le calcul de $M^3$ et le dessin donnent bien le même nombre, 3.
+**Sur le graphe.**
+
+- **Triangle bleu.** A → B → A → B.
+- **Triangle violet.** A → C → A → B.
+- **Triangle orange.** A → B → C → B.
+- **Interprétation.** Les trois chaînes arrivent en B après 3 arêtes : le dessin et $\left(M^3\right)_{AB} = 3$ donnent le même nombre.
 
 ## Exercice 3 — Une tournée d'inspection après travaux (exercice pivot : maintenance)
 
@@ -238,44 +451,99 @@ Le parc de l'exemple a été réaménagé : une nouvelle travée relie la zone D
 
 **Solution**
 
-1. Avec D–M, M touche A, B et D : degré 3. A, B et C gardent le degré 3. D touche C et M : degré 2. Contrôle :
+1. Avec D–M, M touche A, B et D : degré 3. A, B et C gardent le degré 3. D touche C et M : degré 2. Quatre sommets impairs (M, A, B, C) : la tournée sans répétition est impossible. La nouvelle travée a rendu D pair mais M impair.
 
-   $$3 + 3 + 3 + 3 + 2 = 14 = 2 \times 7 \quad ✓$$
+2. Sans A–B, A et B passent au degré 2. Il reste deux sommets impairs, M et C, et le graphe reste connexe : la tournée est possible, du magasin M vers la zone C.
 
-   Quatre sommets impairs (M, A, B, C) : la tournée sans répétition est impossible. La nouvelle travée a rendu D pair mais a rendu M impair.
+3. On part de M et on avance sans s'enfermer : M → A → C → D → M → B → C. Les 6 travées ouvertes sont prises chacune une fois.
 
-2. Sans A–B, A et B perdent chacun une arête et passent au degré 2. Les degrés deviennent M = 3, A = 2, B = 2, C = 3, D = 2. Contrôle :
+::: demonstration
 
-   $$3 + 2 + 2 + 3 + 2 = 12 = 2 \times 6 \quad ✓$$
+**Données.** Travées M–A, M–B, A–B, A–C, B–C, C–D et D–M ; puis A–B fermée.
 
-   Il reste deux sommets impairs, M et C, et le graphe est toujours connexe : la tournée est possible, du magasin M vers la zone C.
+**Raisonnement.** Raisonnement par disjonction de cas : avec la travée D–M, puis sans la travée A–B, on compte les sommets de degré impair.
 
-3. On part de M et on avance en évitant de s'enfermer : M → A → C → D → M → B → C. Les 6 travées ouvertes sont prises chacune une fois.
+Avec D–M, il y a 7 travées. On contrôle les degrés de M, A, B, C, D :
+
+$$3 + 3 + 3 + 3 + 2 = 14$$
+
+Le double du nombre de travées donne la même valeur :
+
+$$2 \times 7 = 14 \quad ✓$$
+
+Quatre sommets sont impairs :
+
+$$N_{\text{impairs}} = 4$$
+
+La fermeture de A–B retire 1 au degré de A et de B. Les degrés deviennent :
+
+$$\deg(M) = 3, \quad \deg(A) = 2, \quad \deg(B) = 2, \quad \deg(C) = 3, \quad \deg(D) = 2$$
+
+On contrôle avec 6 travées :
+
+$$3 + 2 + 2 + 3 + 2 = 12$$
+
+Le double du nombre de travées donne la même valeur :
+
+$$2 \times 6 = 12 \quad ✓$$
+
+Il reste deux sommets impairs, M et C :
+
+$$N_{\text{impairs}} = 2$$
+
+**Conclusion.** Avec D–M, la tournée est impossible ; sans A–B, elle existe et va du magasin M à la zone C, par exemple M → A → C → D → M → B → C.
+
+:::
+
+```python run
+travees = [("M", "A"), ("M", "B"), ("A", "B"), ("A", "C"), ("B", "C"), ("C", "D"), ("D", "M")]
+
+
+def impairs(aretes):
+    sommets = sorted({v for a in aretes for v in a})
+    return [v for v in sommets if sum(a.count(v) for a in aretes) % 2 == 1]
+
+
+print("avec D–M :", impairs(travees))
+ouvertes = [a for a in travees if a != ("A", "B")]
+print("sans A–B :", impairs(ouvertes))
+tournee = ["M", "A", "C", "D", "M", "B", "C"]
+prises = sorted(tuple(sorted(p)) for p in zip(tournee, tournee[1:]))
+print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ouvertes))
+```
 
 ![1. Avec la travée D-M : M, A, B, C de degré 3 en orange, D de degré 2, quatre impairs, tournée impossible. 2. Sans la travée A-B (pointillé rouge) : M et C de degré 3, A, B, D de degré 2 ; tournée numérotée M, A, C, D, M, B, C](img/eul-graphe-ex3.svg)
 
-**Sur le graphe.** Le dessin 1 reprend la question 1 : quatre sommets orange, donc impairs. Dans le dessin 2, la travée A–B fermée est en pointillé rouge ; il ne reste que deux sommets orange, M et C, le départ et l'arrivée. Les numéros 1 à 6 suivent la tournée de la question 3 : chaque travée ouverte porte un seul numéro, et la tournée finit bien en C. Leçon pour la maintenance : chaque modification du réseau change les degrés, il faut refaire le bilan à chaque fois.
+**Sur le graphe.**
+
+- **Dessin 1.** Quatre sommets orange, donc impairs, comme à la question 1.
+- **Dessin 2.** La travée A–B fermée est en pointillé rouge ; il ne reste que M et C en orange.
+- **Numéros 1 à 6.** Ils suivent la tournée de la question 3 : chaque travée ouverte porte un seul numéro.
+- **Interprétation.** Chaque modification du réseau change les degrés : la maintenance refait le bilan à chaque fois.
 
 # Ce qu'il faut retenir
 
-- Une chaîne est un trajet le long des arêtes ; un cycle revient au départ ; un graphe connexe permet d'aller partout.
-- Une chaîne eulérienne prend chaque arête une fois ; elle existe si le graphe est connexe avec 0 ou 2 sommets impairs.
-  - $\boldsymbol{N_{\text{impairs}} \in \{0 \,;\, 2\}}$
-- Avec 2 sommets impairs, ils sont le départ et l'arrivée ; avec 0, la tournée revient au départ.
-- Pour une tournée impossible, on double des arêtes entre sommets impairs voisins, deux par deux.
+- Une chaîne est un trajet le long des arêtes ; sa longueur est son nombre d'arêtes ; une chaîne fermée revient au départ.
+- Un graphe connexe permet d'aller de n'importe quel sommet à n'importe quel autre.
 - La matrice d'adjacence range le graphe ; ses puissances comptent les chaînes.
-  - $\boldsymbol{\left(M^p\right)_{ij} = \text{nombre de chaînes de longueur } p \text{ de } i \text{ à } j}$
+  - $\boldsymbol{\left(M^n\right)_{ij} = \text{nombre de chaînes de longueur } n \text{ de } i \text{ à } j}$
+- Approfondissement : une chaîne eulérienne prend chaque arête une fois ; elle existe si le graphe est connexe avec 0 ou 2 sommets impairs.
+  - $\boldsymbol{N_{\text{impairs}} \in \{0 \,;\, 2\}}$
+- Pour une tournée impossible, on double des arêtes entre sommets impairs voisins, deux par deux.
+- Approfondissement : un cycle hamiltonien passe une fois par chaque sommet ; aucune règle simple ne dit s'il existe.
+  - $\boldsymbol{N_{\text{ordres}} = (n-1)!}$
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Savoir si on peut aller partout | chercher une chaîne entre chaque couple (connexité) | Ce que la notion représente |
-| Savoir si un parcours complet existe | connexe et 0 ou 2 sommets impairs | Les formules |
+| Ranger un graphe pour l'ordinateur | matrice d'adjacence $M$ | Les formules |
+| Compter les trajets de longueur $n$ | coefficient de $M^n$ | Exercice 2 |
+| Savoir si un parcours complet existe | connexe et 0 ou 2 sommets impairs | Approfondissement |
 | Choisir le départ et l'arrivée | les 2 sommets impairs | Exercice 3 |
 | Rendre une tournée possible | doubler une arête entre deux sommets impairs | Exemple travaillé |
-| Ranger un graphe pour l'ordinateur | matrice d'adjacence $M$ | Les formules |
-| Compter les trajets de longueur $p$ | coefficient de $M^p$ | Exercice 2 |
+| Visiter chaque machine une fois | cycle hamiltonien, essais d'ordres de visite | Approfondissement |
 
 # Ressources et liens
 
@@ -283,4 +551,5 @@ Le parc de l'exemple a été réaménagé : une nouvelle travée relie la zone D
 - [Vidéos : chaîne eulérienne, théorème d'Euler, terminale maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+eul%C3%A9rienne+th%C3%A9or%C3%A8me+euler+maths+expertes)
 - [Vidéos : matrice d'adjacence et nombre de chemins (YouTube)](https://www.youtube.com/results?search_query=matrice+d%27adjacence+nombre+de+chemins+puissance)
 - [Yvan Monka, les graphes (PDF)](https://www.maths-et-tiques.fr/telech/GraphesTESL1.pdf)
+- [Cours de graphes de CPGE : Euler, Hamilton, parcours et Dijkstra (SlideShare)](https://fr.slideshare.net/slideshow/cours-graphes1/94678181)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
