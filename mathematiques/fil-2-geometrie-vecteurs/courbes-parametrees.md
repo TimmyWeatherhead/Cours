@@ -9,6 +9,8 @@ resume: Décrire une trajectoire par un point qui bouge, calculer sa vitesse et 
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F411 (S4)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md) (fil 1) · [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) (fil 1) · [algèbre linéaire (F212)](algebre-lineaire.md) · **Sert à** : CAO (profils, raccordements), FAO (trajectoires d'outil, interpolation hélicoïdale), cames, métrologie de forme
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques « Mathématiques appliquées et outils scientifiques » de deuxième année, au service de la fabrication (trajectoires d'outil en FAO) ; repère : fiche F411 (courbes paramétrées : vecteur vitesse, longueur d'arc, coordonnées polaires, courbure, courbes de l'espace) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## Une courbe décrite par un point qui bouge
@@ -31,11 +33,12 @@ Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin
 
 ![1. Un point M(t) parcourt une ellipse x = 40 cos t, y = 20 sin t ; ses positions à t = 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5, et à chaque fois la flèche vitesse, tangente à la courbe. 2. Les deux fonctions x(t) = 40 cos t et y(t) = 20 sin t tracées en fonction de t](img/courbes-trajectoire.svg)
 
-**Ce que cela représente.** À gauche, la trajectoire dans le plan ; à droite, ce que fait chaque coordonnée au cours du temps. Le point de départ, en $t = 0$, est $(40 \cos 0 \,;\, 20 \sin 0) = (40 \,; 0)$ : le bout droit de l'ellipse. En
+**Ce que cela représente.**
 
-$$t = \frac{\pi}{2} \approx 1{,}57$$
-
-il est en $(0 \,; 20)$, en haut. La courbe de gauche se lit en suivant les deux courbes de droite en même temps.
+- **Données.** À gauche, la trajectoire dans le plan ; à droite, ce que fait chaque coordonnée au cours du temps.
+- **Méthode.** On remplace $t$ dans $M(t) = (40\cos t \,;\, 20\sin t)$ : en $t = 0$, $M = (40 \,; 0)$ ; en $t = \pi/2 \approx 1{,}57$, $M = (0 \,; 20)$.
+- **Résultat.** $M(0) = (40 \,; 0)$, le bout droit de l'ellipse, et $M(\pi/2) = (0 \,; 20)$, en haut, un quart de tour plus tard.
+- **Interprétation.** La courbe de gauche se lit en suivant les deux courbes de droite en même temps.
 
 ## La longueur : additionner des petits segments
 
@@ -84,7 +87,12 @@ Pour le graphe d'une fonction, $y = f(x)$, on prend $x$ comme paramètre ($x' = 
 
 $$L = \int_a^b \sqrt{1 + f'(x)^2}\;\mathrm{d}x$$
 
-**Ce que cela représente.** On remplace la courbe par une ligne brisée (dessin 1). Avec 4 segments, la longueur est un peu trop courte, car un segment coupe toujours au plus court ; avec 40 ou 400 segments, on s'approche de la vraie longueur. Le zoom (dessin 2) montre un seul petit segment : il avance de $\mathrm{d}x$, monte de $\mathrm{d}y$, et sa longueur est l'hypoténuse $\mathrm{d}s$. L'intégrale additionne ces hypoténuses, comme l'intégrale du lycée additionnait des rectangles.
+**Ce que cela représente.**
+
+- **Données.** La courbe est remplacée par une ligne brisée (dessin 1) ; le zoom (dessin 2) montre un seul petit segment.
+- **Méthode.** Le segment avance de $\mathrm{d}x$, monte de $\mathrm{d}y$, et sa longueur est l'hypoténuse : $\mathrm{d}s = \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2}$.
+- **Résultat.** Avec 4 segments, $L \approx 4{,}66$, un peu moins que $14/3 \approx 4{,}67$ : un segment coupe toujours au plus court.
+- **Interprétation.** L'intégrale additionne ces hypoténuses, comme l'intégrale du lycée additionnait des rectangles.
 
 ![1. L'arc x = t², y = (2/3)t³ pour t de 0 à √3, et une ligne brisée de 4 segments qui l'approche : 4,66 au lieu de 14/3 ≈ 4,67. 2. Zoom sur un petit morceau : le segment ds est l'hypoténuse du triangle de côtés dx = x′(t) dt et dy = y′(t) dt](img/courbes-longueur.svg)
 
@@ -102,7 +110,12 @@ $$r = \sqrt{x^2 + y^2} \qquad \tan\theta = \frac{y}{x}$$
 
 Pour une courbe polaire $r(\theta)$, le petit segment s'écrit $\mathrm{d}s = \sqrt{r^2 + r'^2}\;\mathrm{d}\theta$ : le terme $r\,\mathrm{d}\theta$ est l'arc parcouru en tournant, le terme $r'\,\mathrm{d}\theta$ celui parcouru en s'éloignant du centre.
 
-**Ce que cela représente.** À gauche, le point M est à la distance $r$ du centre, dans la direction $\theta$ ; ses coordonnées sont les projections $r\cos\theta$ et $r\sin\theta$ (le triangle rectangle du cours de trigonométrie). À droite, une came en **spirale d'Archimède** : $r = 20 + \frac{10}{\pi}\,\theta$. En $\theta = 0$, $r = 20$ ; en $\theta = \frac{\pi}{2}$, $r = 20 + 5 = 25$ ; en $\theta = \pi$, $r = 30$. Le rayon grandit **régulièrement** avec l'angle : un poussoir appuyé sur cette came monte de 10 mm à vitesse constante pendant un demi-tour, puis retombe.
+**Ce que cela représente.**
+
+- **Données.** À gauche, le point M à la distance $r$ du centre, dans la direction $\theta$. À droite, une came en **spirale d'Archimède**, $r = 20 + \frac{10}{\pi}\,\theta$.
+- **Méthode.** Ses coordonnées sont les projections $x = r\cos\theta$ et $y = r\sin\theta$ ; pour la came, on remplace $\theta$ par $0$, $\pi/2$ et $\pi$.
+- **Résultat.** $r = 20$, puis $r = 25$, puis $r = 30$.
+- **Interprétation.** Le rayon grandit régulièrement avec l'angle : le poussoir monte de 10 mm à vitesse constante pendant un demi-tour, puis retombe.
 
 ![1. Le point M repéré par sa distance r et son angle θ, avec ses projections r cos θ et r sin θ. 2. Une came en spirale r = 20 + 10θ/π : r = 20 en θ = 0, 25 en θ = π/2, 30 en θ = π, puis un arc de cercle de rayon 20](img/courbes-polaire.svg)
 
@@ -118,7 +131,12 @@ $$\kappa = \frac{|f''(x)|}{\left(1 + f'(x)^2\right)^{3/2}}$$
 
 Le numérateur mesure à quel point la direction change (il fait intervenir les dérivées secondes, l'accélération) ; le dénominateur ramène ce changement à la distance parcourue, pour que le résultat ne dépende pas de la vitesse à laquelle on parcourt la courbe.
 
-**Ce que cela représente.** En trois points de l'ellipse, on a tracé le cercle qui l'épouse. Au bout de l'ellipse, la courbe tourne fort : le cercle est petit, $R = 10$ mm. Au milieu du grand côté, elle est presque droite : le cercle est grand, $R = 80$ mm. Entre les deux, $R \approx 39{,}5$ mm. Le centre du cercle est toujours du côté **intérieur** du virage, sur la perpendiculaire à la tangente. Ces trois valeurs sont calculées dans l'exemple travaillé.
+**Ce que cela représente.**
+
+- **Données.** En trois points de l'ellipse, on a tracé le cercle qui l'épouse.
+- **Méthode.** On lit son rayon, $R = 1/\kappa$, calculé dans l'exemple travaillé.
+- **Résultat.** Au bout de l'ellipse, $R = 10$ mm ; au milieu du grand côté, $R = 80$ mm ; entre les deux, $R \approx 39{,}5$ mm.
+- **Interprétation.** Là où la courbe tourne fort, le cercle est petit. Son centre est toujours du côté intérieur du virage.
 
 ![Une ellipse et trois cercles osculateurs : petit au bout de l'ellipse (R = 10), grand au milieu du grand côté (R = 80), moyen entre les deux (R ≈ 39,5)](img/courbes-courbure.svg)
 
@@ -136,7 +154,12 @@ $$\kappa = \frac{a}{a^2 + c^2} \qquad \tau = \frac{c}{a^2 + c^2}$$
 
 Le **pas** est la montée sur un tour : $p = 2\pi c$.
 
-**Ce que cela représente.** Si on déroule le cylindre sur lequel l'hélice est enroulée, un tour d'hélice devient l'**hypoténuse** d'un triangle rectangle : la base est le tour du cylindre, $2\pi a$, la hauteur est le pas $p$ (dessin 2 de l'exercice 3). La pente de cette hypoténuse est constante : l'hélice monte toujours au même rythme, et sa torsion est constante. Si $c = 0$, le triangle est plat, l'hélice redevient un cercle : $\kappa = 1/a$ et $\tau = 0$.
+**Ce que cela représente.**
+
+- **Données.** L'hélice est enroulée sur un cylindre de rayon $a$ ; on déroule le cylindre (dessin 2 de l'exercice 3).
+- **Méthode.** Un tour devient l'hypoténuse d'un triangle rectangle de base $2\pi a$ et de hauteur le pas $p = 2\pi c$.
+- **Résultat.** La pente $p / (2\pi a)$ est constante, donc la torsion aussi ; si $c = 0$, $\kappa = 1/a$ et $\tau = 0$.
+- **Interprétation.** L'hélice monte toujours au même rythme ; sans montée, elle redevient un cercle.
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -195,11 +218,18 @@ Entre les deux, en $t = \frac{\pi}{4}$, $\sin^2 t = \cos^2 t = \frac{1}{2}$ :
 
 $$R = \frac{(800 + 200)^{3/2}}{800} = \frac{31\,623}{800} \approx 39{,}5 \text{ mm}$$
 
-**Étape 4, conclure pour la fraise.** Le plus petit rayon de courbure vaut 10 mm, aux deux bouts. Une fraise de rayon 10 mm (diamètre 20) y touche juste le contour ; une fraise plus grosse laisserait de la matière dans les bouts. On choisit en pratique un diamètre un peu plus petit, par exemple 16 mm, pour ne pas usiner au rayon limite.
+**Étape 4, conclure pour la fraise.** Le plus petit rayon de courbure vaut 10 mm, aux deux bouts. Une fraise de rayon 10 mm (diamètre 20) y touche juste le contour ; une fraise plus grosse laisserait de la matière dans les bouts.
+
+On choisit en pratique un diamètre un peu plus petit, par exemple 16 mm, pour ne pas usiner au rayon limite.
 
 ![1. La poche elliptique 80 × 40 mm avec une fraise de rayon 10 mm au bout et le cercle osculateur de rayon 80 au milieu du grand côté. 2. Le rayon de courbure R(t) de 0 à 2π : minimum 10 en t = 0, π et 2π, maximum 80 en t = π/2 et 3π/2, 39,5 en t = π/4](img/courbes-ex.svg)
 
-**Sur le graphe.** À gauche, la fraise de rayon 10 mm est dessinée au bout de la poche : son contour se confond avec celui de l'ellipse sur une petite longueur, c'est le cercle osculateur. Le grand cercle en pointillés, de rayon 80, épouse le milieu du grand côté, presque droit. À droite, la courbe exacte de $R(t)$ : elle descend à 10 aux bouts ($t = 0$, $\pi$, $2\pi$) et monte à 80 au milieu des grands côtés ($t = \frac{\pi}{2}$, $\frac{3\pi}{2}$), en passant par 39,5 en $t = \frac{\pi}{4}$. Le plus gros rayon de fraise se lit au **minimum** de cette courbe, la ligne orange.
+**Sur le graphe.**
+
+- **Fraise.** À gauche, la fraise de rayon 10 mm, au bout de la poche, se confond avec l'ellipse sur une petite longueur : c'est le cercle osculateur.
+- **Grand cercle.** En pointillés, de rayon 80, il épouse le milieu du grand côté, presque droit.
+- **Courbe $R(t)$.** À droite, elle descend à 10 aux bouts ($t = 0$, $\pi$, $2\pi$), monte à 80 au milieu des grands côtés et passe par 39,5 en $t = \pi/4$.
+- **Interprétation.** Le plus gros rayon de fraise se lit au **minimum** de cette courbe, la ligne orange.
 
 **Étape 5, la longueur du contour.** La formule donne
 
@@ -269,9 +299,50 @@ On considère la courbe $x = t^2$, $y = \frac{2}{3}t^3$, pour $t$ de 0 à $\sqrt
 
    Contrôle de bon sens : la corde, en ligne droite de $(0 \,; 0)$ à $(3 \,; 3{,}46)$, mesure $\sqrt{9 + 12} = \sqrt{21} \approx 4{,}58$. L'arc est un peu plus long, ce qui est logique : la ligne droite est le plus court chemin.
 
+::: demonstration
+
+**Données.** $x = t^2$, $y = \frac{2}{3}t^3$, $t \in [0 \,; \sqrt{3}]$.
+
+On dérive chaque coordonnée :
+
+$$x'(t) = 2t \qquad y'(t) = 2t^2$$
+
+On écrit la norme de la vitesse :
+
+$$\|\vec{v}\| = \sqrt{4t^2 + 4t^4}$$
+
+On met $4t^2$ en facteur sous la racine ; comme $t \ge 0$, $\sqrt{4t^2} = 2t$ :
+
+$$\|\vec{v}\| = 2t\sqrt{1 + t^2}$$
+
+On pose $u = 1 + t^2$, donc $\mathrm{d}u = 2t\,\mathrm{d}t$ ; $u$ va de 1 à 4 :
+
+$$L = \int_0^{\sqrt{3}} 2t\sqrt{1 + t^2}\;\mathrm{d}t = \int_1^4 \sqrt{u}\;\mathrm{d}u$$
+
+Une primitive de $\sqrt{u}$ est $\frac{2}{3}u^{3/2}$ :
+
+$$L = \frac{2}{3}\left(4^{3/2} - 1^{3/2}\right) = \frac{2}{3}(8 - 1) = \frac{14}{3}$$
+
+**Conclusion.** L'arc va de $(0 \,; 0)$ à $(3 \,; 2\sqrt{3})$, la vitesse en $t = 1$ est $(2 \,; 2)$, et la longueur vaut $14/3 \approx 4{,}67$.
+
+:::
+
+```python run
+from math import sqrt
+n, a, b = 100000, 0, sqrt(3)
+h = (b - a) / n
+L = sum(2 * t * sqrt(1 + t * t) * h for t in (a + (k + 0.5) * h for k in range(n)))
+print(f"L ≈ {L:.4f} ; 14/3 = {14 / 3:.4f}")
+```
+
 ![1. L'arc de (0 ; 0) à (3 ; 2√3), le point de paramètre t = 1 en (1 ; 2/3) et sa vitesse (2 ; 2). 2. La courbe de la vitesse v(t) = 2t √(1 + t²) : elle vaut 2√2 en t = 1 et 4√3 en t = √3 ; l'aire dessous, de 0 à √3, vaut 14/3](img/courbes-ex1.svg)
 
-**Sur le graphe.** À gauche, l'arc exact, tracé à partir de $x = t^2$ et $y = \frac{2}{3}t^3$, avec la flèche vitesse $(2 \,; 2)$ en $t = 1$, tangente à la courbe. À droite, la courbe de la vitesse $v(t) = 2t\sqrt{1 + t^2}$ : elle vaut $2\sqrt{2} \approx 2{,}83$ en $t = 1$ et $2\sqrt{3} \times 2 = 4\sqrt{3} \approx 6{,}93$ en $t = \sqrt{3}$. L'aire orange sous cette courbe, de 0 à $\sqrt{3}$, est exactement l'intégrale calculée, $\frac{14}{3}$ : la longueur de l'arc est la **distance parcourue**, l'aire sous la vitesse.
+**Sur le graphe.**
+
+- **Arc.** À gauche, l'arc exact, avec la flèche vitesse $(2 \,; 2)$ en $t = 1$, tangente à la courbe.
+- **Vitesse.** À droite, $v(t) = 2t\sqrt{1 + t^2}$ vaut $2\sqrt{2} \approx 2{,}83$ en $t = 1$ et $4\sqrt{3} \approx 6{,}93$ en $t = \sqrt{3}$.
+- **Aire orange.** Sous cette courbe, de 0 à $\sqrt{3}$, elle vaut exactement $\frac{14}{3}$.
+- **Interprétation.** La longueur de l'arc est la distance parcourue : l'aire sous la vitesse.
 
 ## Exercice 2 — Rayon de courbure d'un profil de came
 
@@ -300,11 +371,53 @@ Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ 
 
    et $3{,}25^{3/2} \approx 5{,}86$, donc $R \approx 117$ mm.
 
-2. **Galet.** Le profil est le plus serré au fond, en $x = 0$, avec $R = 20$ mm : c'est le minimum de $R(x)$, car $1 + \frac{x^2}{400}$ est le plus petit en $x = 0$. Un galet de rayon 20 mm épouse juste le fond ; plus gros, il resterait coincé sur les flancs sans toucher le fond. Un galet de rayon **15 mm** convient : il touche le fond en un seul point et laisse une marge de 5 mm.
+2. **Galet.** Le profil est le plus serré au fond, en $x = 0$, avec $R = 20$ mm : c'est le minimum de $R(x)$, car $1 + \frac{x^2}{400}$ est le plus petit en $x = 0$.
+
+   Un galet de rayon 20 mm épouse juste le fond ; plus gros, il resterait coincé sur les flancs sans toucher le fond. Un galet de rayon **15 mm** convient : il touche le fond en un seul point et laisse une marge de 5 mm.
+
+::: demonstration
+
+**Données.** $f(x) = \frac{x^2}{40}$ (mm), $x \in [-30 \,; 30]$ ; galet de rayon 15 mm.
+
+On dérive deux fois :
+
+$$f'(x) = \frac{x}{20} \qquad f''(x) = \frac{1}{20}$$
+
+Le rayon de courbure est l'inverse de la courbure du graphe :
+
+$$R(x) = \frac{\left(1 + f'(x)^2\right)^{3/2}}{\lvert f''(x) \rvert} = 20\left(1 + \frac{x^2}{400}\right)^{3/2}$$
+
+On remplace $x$ par 0, 20 et 30 :
+
+$$R(0) = 20 \qquad R(20) = 20 \times 2^{3/2} \approx 56{,}6 \qquad R(30) = 20 \times 3{,}25^{3/2} \approx 117$$
+
+La parenthèse $1 + \frac{x^2}{400}$ est la plus petite en $x = 0$, donc le minimum de $R$ est :
+
+$$R_{\min} = R(0) = 20$$
+
+Le galet touche le fond si son rayon est au plus ce minimum :
+
+$$15 \le 20$$
+
+**Conclusion.** $R = 20$ mm au fond, $56{,}6$ mm en $x = 20$, $117$ mm en $x = 30$ ; un galet de rayon 15 mm convient.
+
+:::
+
+```python run
+R = lambda x: 20 * (1 + x**2 / 400) ** 1.5
+for x in (0, 20, 30):
+    print(f"R({x}) = {R(x):.1f} mm")
+print("galet de 15 mm :", "convient" if 15 <= min(R(x / 10) for x in range(-300, 301)) else "trop gros")
+```
 
 ![1. Le profil y = x²/40, le cercle osculateur de rayon 20 au fond, celui de rayon 56,6 en x = 20, et un galet de rayon 15 posé au fond. 2. La courbe R(x) = 20 (1 + x²/400)^(3/2) : minimum 20 en x = 0, 56,6 en x = ±20, 117 en x = 30, et la ligne du galet à 15](img/courbes-ex2.svg)
 
-**Sur le graphe.** À gauche, la parabole exacte $y = \frac{x^2}{40}$. Le cercle orange de rayon 20, centré en $(0 \,; 20)$, épouse le fond ; le cercle violet de rayon 56,6 épouse la courbe en $x = 20$, où elle est plus ouverte ; le galet vert de rayon 15 tient dans le fond. À droite, la courbe exacte de $R(x)$, symétrique : elle est la plus basse en $x = 0$ (20 mm) et monte vite sur les côtés. Le galet convient tant que son rayon reste sous le minimum de cette courbe : la ligne verte, à 15, est bien en dessous.
+**Sur le graphe.**
+
+- **Cercles.** À gauche, le cercle orange de rayon 20, centré en $(0 \,; 20)$, épouse le fond ; le violet, de rayon 56,6, épouse la courbe en $x = 20$.
+- **Galet.** Le galet vert de rayon 15 tient dans le fond.
+- **Courbe $R(x)$.** À droite, symétrique, elle est la plus basse en $x = 0$ (20 mm) et monte vite sur les côtés.
+- **Interprétation.** Le galet convient tant que son rayon reste sous le minimum de cette courbe : la ligne verte, à 15, est bien en dessous.
 
 ## Exercice 3 — Interpolation hélicoïdale (exercice pivot : FAO)
 
@@ -345,19 +458,63 @@ Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ 
 
    $$\tau = \frac{0{,}318}{100{,}101} \approx 0{,}0032 \text{ mm}^{-1}$$
 
-   Le rayon de courbure, 10,01 mm, est presque celui du cercle de base (10 mm) : vue de près, l'hélice tourne presque comme un cercle. La torsion est faible, environ 30 fois plus petite que la courbure : l'hélice sort lentement de son plan, puisqu'elle ne monte que de 2 mm pendant qu'elle parcourt 63 mm.
+   Le rayon de courbure, 10,01 mm, est presque celui du cercle de base (10 mm) : vue de près, l'hélice tourne presque comme un cercle.
+
+      La torsion est faible, environ 30 fois plus petite que la courbure : l'hélice sort lentement de son plan, puisqu'elle ne monte que de 2 mm pendant qu'elle parcourt 63 mm.
 
 4. **Angle d'hélice.** C'est l'angle de la trajectoire avec le plan horizontal. Sur le tour déroulé, c'est l'angle du triangle rectangle :
 
    $$\tan\alpha = \frac{p}{2\pi a} = \frac{2}{62{,}83} \approx 0{,}0318 \qquad \alpha \approx 1{,}82°$$
 
-**Sur le graphe.** À gauche, l'hélice exacte, tracée à partir de $M(t)$ sur 3 tours (le pas est dessiné 4 fois plus grand pour qu'on voie les spires). À droite, un tour déroulé à plat : la base est le tour du cercle, $2\pi \times 10 \approx 62{,}83$ mm, la hauteur est le pas, 2 mm (dessinée 10 fois plus grande). L'hypoténuse est la longueur d'un tour :
+**Sur le graphe.**
 
-$$L_1 = \sqrt{62{,}83^2 + 2^2} = \sqrt{3\,947{,}8 + 4} \approx 62{,}86 \text{ mm}$$
+- **Hélice.** À gauche, l'hélice exacte sur 3 tours (le pas est dessiné 4 fois plus grand pour qu'on voie les spires).
+- **Tour déroulé.** À droite, la base vaut $2\pi \times 10 \approx 62{,}83$ mm et la hauteur 2 mm (dessinée 10 fois plus grande) ; l'hypoténuse est la longueur d'un tour :
 
-C'est la même valeur que l'intégrale : sur un cylindre déroulé, l'hélice devient une droite, et sa longueur se calcule par Pythagore. C'est aussi pourquoi le pas ne change presque pas la longueur : 2 mm de montée ajoutent seulement 0,03 mm à un tour de 62,83 mm.
+  $$L_1 = \sqrt{62{,}83^2 + 2^2} \approx 62{,}86 \text{ mm}$$
+
+- **Interprétation.** Sur un cylindre déroulé, l'hélice devient une droite : 2 mm de montée ajoutent seulement 0,03 mm à un tour.
 
 En FAO, ce calcul donne le temps de cycle ; la courbure, proche de $1/10$, dit que la machine doit tenir le même effort de virage que sur un cercle de rayon 10 mm, ce qui fixe l'avance maximale en interpolation.
+
+::: demonstration
+
+**Données.** Rayon $a = 10$ mm, pas $p = 2$ mm, 3 tours, avance 400 mm/min.
+
+Pour monter de $p$ en un tour de $2\pi$, la montée par radian vaut :
+
+$$c = \frac{p}{2\pi} = \frac{1}{\pi} \approx 0{,}318$$
+
+On dérive $M(t) = (10\cos t \,; 10\sin t \,; c\,t)$ et on calcule la norme de la vitesse :
+
+$$\|\vec{v}\| = \sqrt{100\sin^2 t + 100\cos^2 t + c^2} = \sqrt{100 + c^2} \approx 10{,}005$$
+
+La norme est constante ; la longueur des 3 tours est cette norme fois la durée en radians :
+
+$$L = 6\pi \times 10{,}005 \approx 188{,}6$$
+
+On divise par l'avance :
+
+$$T = \frac{188{,}6}{400} \approx 0{,}47$$
+
+Avec $a^2 + c^2 \approx 100{,}101$, les formules de l'hélice donnent :
+
+$$\kappa = \frac{10}{100{,}101} \approx 0{,}0999 \qquad \tau = \frac{0{,}318}{100{,}101} \approx 0{,}0032$$
+
+**Conclusion.** Trajectoire de 188,6 mm en environ 0,47 min (28 s) ; $R = 1/\kappa \approx 10{,}01$ mm et $\tau \approx 0{,}0032$ mm⁻¹.
+
+:::
+
+```python run
+from math import pi, sqrt, atan, degrees
+a, p, tours, avance = 10, 2, 3, 400
+c = p / (2 * pi)
+v = sqrt(a**2 + c**2)
+L = 2 * pi * tours * v
+print(f"L = {L:.1f} mm ; durée = {L / avance * 60:.0f} s ; R = {(a**2 + c**2) / a:.2f} mm")
+print(f"τ = {c / (a**2 + c**2):.4f} /mm ; angle d'hélice = {degrees(atan(p / (2 * pi * a))):.2f}°")
+```
+
 
 # Ce qu'il faut retenir
 

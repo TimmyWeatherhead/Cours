@@ -2000,6 +2000,386 @@
         "fingerprint": "04aaa5e0d4da",
         "invariants": "8bb6ce49c436"
       }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "38c5d5e11042",
+        "invariants": "21fec2df73c1"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "38c5d5e11042",
+        "invariants": "21fec2df73c1"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "38c5d5e11042",
+        "invariants": "21fec2df73c1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "38c5d5e11042",
+        "invariants": "21fec2df73c1"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "1b0f02234f31",
+        "invariants": "4565bdb5bcc6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "1b0f02234f31",
+        "invariants": "4565bdb5bcc6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "1b0f02234f31",
+        "invariants": "4565bdb5bcc6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "1b0f02234f31",
+        "invariants": "4565bdb5bcc6"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/courbes-parametrees.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "919ccdb99fed",
+        "invariants": "ce077bab0f8a"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "919ccdb99fed",
+        "invariants": "ce077bab0f8a"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "919ccdb99fed",
+        "invariants": "ce077bab0f8a"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "919ccdb99fed",
+        "invariants": "ce077bab0f8a"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "507d7f27593f",
+        "invariants": "02a59ebc81d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "507d7f27593f",
+        "invariants": "02a59ebc81d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "507d7f27593f",
+        "invariants": "02a59ebc81d6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "507d7f27593f",
+        "invariants": "02a59ebc81d6"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/matrices-rotations.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "58b59f53b958",
+        "invariants": "c85d4bc10380"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "58b59f53b958",
+        "invariants": "c85d4bc10380"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "58b59f53b958",
+        "invariants": "c85d4bc10380"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "58b59f53b958",
+        "invariants": "c85d4bc10380"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "6e02f4c90247",
+        "invariants": "6ed42e2d47f2"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "6e02f4c90247",
+        "invariants": "6ed42e2d47f2"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "6e02f4c90247",
+        "invariants": "6ed42e2d47f2"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "6e02f4c90247",
+        "invariants": "6ed42e2d47f2"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "42c7677a097d",
+        "invariants": "2e3a04867526"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "42c7677a097d",
+        "invariants": "2e3a04867526"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "42c7677a097d",
+        "invariants": "2e3a04867526"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "42c7677a097d",
+        "invariants": "2e3a04867526"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "ed10d0808939",
+        "invariants": "e0d1b921a50d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "ed10d0808939",
+        "invariants": "e0d1b921a50d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "ed10d0808939",
+        "invariants": "e0d1b921a50d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "ed10d0808939",
+        "invariants": "e0d1b921a50d"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "36e5a9c4ac95",
+        "invariants": "31fe940d38a8"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "36e5a9c4ac95",
+        "invariants": "31fe940d38a8"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "36e5a9c4ac95",
+        "invariants": "31fe940d38a8"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "36e5a9c4ac95",
+        "invariants": "31fe940d38a8"
+      }
+    ],
+    "mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire du programme (projeté orthogonal, déterminant, triangles semblables…), explications en puces étiquetées, démonstrations pas à pas finies par Conclusion, vérification Python dans chaque exercice.",
+        "fingerprint": "8a636088019c",
+        "invariants": "f939b50477fc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés (vérificateur de Python), valeurs des démonstrations, des explications et des dessins comparées au texte ; aucune différence.",
+        "fingerprint": "8a636088019c",
+        "invariants": "f939b50477fc"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions hors programme signalées (arccos remplacé par « la calculatrice donne » au lycée), une transformation par ligne annoncée par une phrase, paragraphes de moins de 60 mots.",
+        "fingerprint": "8a636088019c",
+        "invariants": "f939b50477fc"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité vérifié au registre des sources officielles (texte en vigueur, lien officiel) ; repère PPN DUT signalé comme remplacé par le BUT.",
+        "fingerprint": "8a636088019c",
+        "invariants": "f939b50477fc"
+      }
     ]
   }
 }
