@@ -240,7 +240,7 @@ $$M_Q = M_O + 0 = -60 \text{ N·m}$$
 
 $$M_P = (0{,}2 - 0{,}5) \times 0 - (0{,}1 - 0{,}1) \times 600 = 0$$
 
-**Conclusion.** Le moment ne dépend que de la distance du point à la ligne d'action $y = 0{,}1$ : 0,1 m pour $O$ et $Q$, 0 pour $P$.
+**Conclusion.** $M_O = M_Q = -60$ N·m et $M_P = 0$ : le moment ne dépend que de la distance du point à la ligne d'action $y = 0{,}1$ (0,1 m pour $O$ et $Q$, 0 pour $P$).
 
 :::
 
