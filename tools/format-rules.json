@@ -191,5 +191,13 @@
       "sector",
       "function"
     ]
+  },
+  "demonstrations": {
+    "folders": [
+      "physique"
+    ],
+    "opening": "::: demonstration",
+    "closing": ":::",
+    "python": "```python run"
   }
 }

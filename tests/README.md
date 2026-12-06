@@ -2,16 +2,16 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 886 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 916 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 105 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 108 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 760 dans 115 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 787 dans 120 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
@@ -199,7 +199,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Même entrée écrite deux fois | — |
 | Poste sans cours propre : accepté (il garde ceux de la fonction) | — |
 
-### Chapitres de physique, au même modèle que les maths (4)
+### Chapitres de physique, au même modèle que les maths (7)
 
 | Test | Code vérifié |
 |---|---|
@@ -207,6 +207,9 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Chapitre de physique sans « Pièges classiques » | `maths-sections` |
 | « Sur le schéma. » vaut « Sur le graphe. » (schémas de forces) | — |
 | Chapitre de physique qui renvoie à l'annuaire de maths | `maths-ressources` |
+| Exercice de physique corrigé sans démonstration pas à pas masquable | `demonstration` |
+| Exercice de physique corrigé sans vérification en Python | `demonstration` |
+| Bloc « ::: demonstration » jamais refermé par « ::: » | `demonstration` |
 
 ### Le rapport affiché et le fichier JSON (1)
 
@@ -269,7 +272,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Un seul commit avec un coauteur fait échouer
 - Les commits déjà dans la base ne sont pas relus
 
-# 2. Dépôt site-cours : les tests du site (760)
+# 2. Dépôt site-cours : les tests du site (787)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -442,6 +445,19 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/app/header/__tests__/HeaderTabName.spec.ts` (2)
+
+**Vérifie** : —
+
+**Simule** : routeur en mémoire ; composant monté dans jsdom (@vue/test-utils).
+
+<details><summary>Les tests</summary>
+
+- lays the three tab names in the same cell, so changing tab never moves the header
+- names the courses tab on any other page
+
+</details>
+
 ### `src/app/header/__tests__/SiteLogo.spec.ts` (4)
 
 **Vérifie** : Le cube du logo : rythme de Fibonacci, forme inverse au survol.
@@ -485,6 +501,23 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - holds each shape for the next number of the sequence, then changes
 - starts the sequence again once it reaches the end, on the cube
 - moves a value toward its target by a step, without going past it
+
+</details>
+
+### `src/app/header/__tests__/tabNameFit.spec.ts` (6)
+
+**Vérifie** : —
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- keeps the full size when the name has room
+- shrinks the name just enough to fit the room left on the line
+- grows back to the full size when the room comes back
+- scales from the current size, since the width follows the font size
+- never goes under the smallest readable size
+- keeps the current size while the name is not laid out yet
 
 </details>
 
@@ -576,6 +609,25 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - leaves out what is unknown
 - says what a Creative Commons licence allows
 - says nothing about an unknown licence
+
+</details>
+
+### `src/app/printing/__tests__/printingLock.spec.ts` (8)
+
+**Vérifie** : —
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- marks the page so that its print style shows nothing but a notice
+- marks a page only once
+- leaves a file without an html tag as it is
+- allows printing unless the published page says otherwise
+- recognises Ctrl + P and ⌘ + P, in capitals too
+- ignores the letter alone and other shortcuts
+- stops the print shortcut when printing is off
+- does nothing when printing is allowed
 
 </details>
 
@@ -1219,6 +1271,24 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/catalog/infrastructure/build/__tests__/markdownItDemonstration.spec.ts` (7)
+
+**Vérifie** : Les démonstrations pas à pas repliables (`::: demonstration` … `:::`).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a ::: demonstration block into a closed details element
+- uses the words written after the keyword as the summary
+- escapes the summary
+- renders the formulas written inside the block
+- keeps the text of the block in the search index
+- leaves an unclosed block as plain text
+- ignores another keyword
+
+</details>
+
 ### `src/catalog/infrastructure/build/__tests__/markdownItMermaid.spec.ts` (4)
 
 **Vérifie** : Les schémas Mermaid dessinés à la publication, une image par thème.
@@ -1331,7 +1401,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/ui/__tests__/CoursePage.spec.ts` (37)
+### `src/catalog/ui/__tests__/CoursePage.spec.ts` (38)
 
 **Vérifie** : La page de cours : chargement, sommaire, temps de lecture, barre « $ réviser », erreurs.
 
@@ -1370,6 +1440,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - offers a button to go back to the top while the reader scrolls up, a screen down
 - « $ réviser » › marks the course read by hand, or takes it back, and keeps it in the browser
 - « $ réviser » › prints the course, or saves it as PDF, from the same bar
+- « $ réviser » › has no print button when the site is published with printing off
 - « $ réviser » › records how far down the text the reader is
 - reads the course at its own level until the visitor picks a year
 - ends the course with the cloud of its words defined by a standard
@@ -1475,6 +1546,18 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - leaves out the credits without author nor licence, even from a catalog written before them
 - still offers the pages and the sources when the catalog cannot be loaded
 - says who made the site, even without the catalog
+
+</details>
+
+### `src/catalog/ui/__tests__/demonstrations.spec.ts` (1)
+
+**Vérifie** : Les démonstrations pas à pas s'ouvrent toutes avant l'impression.
+
+**Simule** : une page (DOM de test).
+
+<details><summary>Les tests</summary>
+
+- opens every step-by-step demonstration, so paper shows them all
 
 </details>
 
@@ -1927,7 +2010,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Réglages globaux du site
 
-### `src/config/__tests__/siteConfig.spec.ts` (7)
+### `src/config/__tests__/siteConfig.spec.ts` (8)
 
 **Vérifie** : Le fichier des réglages globaux config/site.json (maintenance, vitesses de lecture, marge de réflexion) : valeurs lues, erreurs signalées.
 
@@ -1938,6 +2021,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - reads the maintenance switch, and ignores the comment
 - keeps the default value of a missing setting
 - refuses a setting of the wrong type rather than guess
+- reads the printing switch, printing allowed by default
 - names an unknown setting, a typing mistake for instance
 - reads the paces of reading by school year and the time to think
 - refuses a pace that is not a number of words, or a margin out of bounds
@@ -2097,7 +2181,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Outils de publication
 
-### `tools/__tests__/apply-site-config.spec.ts` (3)
+### `tools/__tests__/apply-site-config.spec.ts` (4)
 
 **Vérifie** : L'outil qui applique les réglages du site à la publication : maintenance à toutes les adresses, réglage invalide refusé.
 
@@ -2107,6 +2191,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - leaves the site as built when maintenance is off
 - shows the maintenance page at every address when maintenance is on
+- marks every page so that it cannot be printed when printing is off
 - stops the publication on an invalid setting, and says why
 
 </details>
