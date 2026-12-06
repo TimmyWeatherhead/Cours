@@ -1,0 +1,141 @@
+# Passes the agents on a course dropped in a-valider/ (asked by Timmy,
+# 2026-12-06). Timmy uploads a .md (new course or update) into a-valider/
+# on a new branch and opens the pull request GitHub offers. Then:
+#   1. job « agents » (read only): Claude Code files the course in its
+#      subject and chapter, passes every agent in service in the « after »
+#      order of tools/agents.json (tools/agent_pipeline.py, sub-agents of
+#      .claude/agents/), each with all its passes recorded in the journal;
+#      the result is checked (agent_pipeline verify, tests, check_format);
+#   2. job « propose » (write): the result is committed by Marklhor alone
+#      on the branch of the pull request, check-format.yml is run on it,
+#      and a comment sums up what was done. Nothing is ever merged here.
+#
+# Needs one secret in Settings → Secrets and variables → Actions:
+# ANTHROPIC_API_KEY (paid API key, console.anthropic.com) or
+# CLAUDE_CODE_OAUTH_TOKEN (Claude Pro or Max plan, `claude setup-token`).
+# Runs only on pull requests opened by the owner of the repository.
+name: Pass the agents on a dropped course
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths: ['a-valider/**']
+
+permissions: {}
+
+concurrency:
+  group: agents-${{ github.head_ref }}
+  cancel-in-progress: false
+
+jobs:
+  agents:
+    name: Agents on the dropped course
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Read the dropped files and the agents' chain
+        id: chain
+        run: |
+          files=$(python3 tools/agent_pipeline.py inbox)
+          if [ -z "$files" ]; then echo "Rien à traiter dans a-valider/."; echo "todo=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "todo=true" >> "$GITHUB_OUTPUT"
+          python3 tools/agent_definitions.py --check
+          {
+            echo 'prompt<<END_OF_PROMPT'
+            python3 tools/agent_pipeline.py prompt
+            echo 'END_OF_PROMPT'
+            echo "args=$(python3 tools/agent_pipeline.py claude-args)"
+          } >> "$GITHUB_OUTPUT"
+          echo "### Agents dans l'ordre" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/agent_pipeline.py plan >> "$GITHUB_STEP_SUMMARY"
+      - name: Pass the agents with Claude Code
+        if: steps.chain.outputs.todo == 'true'
+        id: claude
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          prompt: ${{ steps.chain.outputs.prompt }}
+          claude_args: ${{ steps.chain.outputs.args }}
+          show_full_output: false
+      - name: Check the result
+        if: steps.chain.outputs.todo == 'true'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 tools/agent_pipeline.py verify "$BASE"
+          python3 -m unittest discover -s tests
+          python3 tools/check_format.py .
+          python3 tools/agent_pipeline.py commit-message "$BASE" > commit-message.txt
+          git add --all -- . ':!commit-message.txt'
+          git diff --cached --binary > agents.patch
+      - name: Keep the result for the next job
+        if: steps.chain.outputs.todo == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: agents-result
+          path: |
+            agents.patch
+            commit-message.txt
+          retention-days: 7
+    outputs:
+      todo: ${{ steps.chain.outputs.todo }}
+
+  propose:
+    name: Push the result on the pull request
+    needs: agents
+    if: needs.agents.outputs.todo == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+      PULL: ${{ github.event.pull_request.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: agents-result
+          path: ${{ runner.temp }}/agents
+      - name: Commit as Marklhor and push on the branch of the pull request
+        env:
+          RESULT: ${{ runner.temp }}/agents
+        run: |
+          git apply --index "$RESULT/agents.patch"
+          git -c user.name="$(jq -r .commit.name tools/agents-pipeline.json)" \
+              -c user.email="$(jq -r .commit.email tools/agents-pipeline.json)" \
+              commit -q -F "$RESULT/commit-message.txt"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$BRANCH"
+      - name: Run the format check on the new commit
+        run: gh workflow run check-format.yml --ref "$BRANCH"
+      - name: Sum up on the pull request
+        run: |
+          {
+            echo "Les agents sont passés sur le cours déposé : $(git log -1 --format=%s)."
+            echo
+            echo "Fichiers : $(git show --stat --format= HEAD | tail -1)"
+            echo
+            echo "Détail des passes : guide-redaction/journal-agents.json ; déroulé : ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo
+            echo "À relire, puis à fusionner par Timmy."
+          } > summary.md
+          gh pr comment "$PULL" --body-file summary.md
