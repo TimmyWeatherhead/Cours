@@ -2,15 +2,17 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1020 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1072 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 164 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 192 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
+| Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
+| Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
 | site-cours | tests unitaires et de composants (Vitest) | 787 dans 120 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
@@ -245,7 +247,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
 | Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
 
-### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (24)
+### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (26)
 
 | Test | Code vérifié |
 |---|---|
@@ -271,6 +273,8 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée. | `agents` |
 | Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler. | — |
 | Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser. | `agents` |
+| Agents IA : une passe qui laisse le texte inchangé (l'agent des sources entre le prof et le humaniseur) ne demande pas au prof de repasser. | — |
+| Agents IA : cours changé par l'agent des sources, qui n'a pas le droit de corriger les cours du prof : le prof doit repasser. | `agents` |
 | Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe. | `agents` |
 | Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
 
@@ -286,10 +290,88 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue ». | `phrase-longue` |
 | Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
 | Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git. | — |
-| Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après l'agent prof ; les vérificateurs peuvent corriger ses cours. | — |
+| Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après les agents prof et sources ; les vérificateurs peuvent corriger ses cours. | — |
 | Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia ». | `tic-ia` |
 | Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics. | — |
 
+### Explications de résultat : formelles et aérées (12)
+
+| Test | Code vérifié |
+|---|---|
+| Explications : le modèle aux explications en listes étiquetées ne déclenche rien. | — |
+| Explications : un dossier non inscrit garde ses paragraphes « Ce que cela représente. ». | — |
+| Explications : du texte sur la ligne du marqueur (paragraphe en bloc). | `explication` |
+| Explications : marqueur écrit autrement (« **Sur le graphe** (dessin 3). »). | `explication` |
+| Explications : puce sans étiquette en gras finie par un point. | `explication` |
+| Explications : « Ce que cela représente » sans puce « Interprétation ». | `explication` |
+| Explications : « Résultat » avant « Méthode ». | `explication` |
+| Explications : lecture du graphe dont la dernière puce n'est pas « Interprétation ». | `explication` |
+| Explications : puce de plus de mots que la limite de format-rules.json. | `explication` |
+| Explications : paragraphe de prose plus long que la limite de format-rules.json. | `paragraphe-long` |
+| Explications : une formule $…$ compte pour un seul mot. | — |
+| Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes. | — |
+
+### Calcul littéral : avec les symboles, pas en phrases (4)
+
+| Test | Code vérifié |
+|---|---|
+| Calcul littéral : un « Résultat » écrit en mots (« l'aire vaut environ 2,67 »). | `calcul-litteral` |
+| Calcul littéral : une « Méthode » racontée sans formule. | `calcul-litteral` |
+| Calcul littéral : un symbole seul ($Q_1$ est la 3e valeur) n'est pas un calcul. | `calcul-litteral` |
+| Calcul littéral : une formule centrée $$…$$ placée sous la puce compte. | — |
+
+### Étapes justifiées : une transformation par ligne, annoncée par une phrase (4)
+
+| Test | Code vérifié |
+|---|---|
+| Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien. | — |
+| Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul. | `etape-justifiee` |
+| Étapes justifiées : deux formules empilées sans phrase entre elles. | `etape-justifiee` |
+| Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre. | — |
+
+### Sources officielles : programme cité, liens, registre à jour (6)
+
+La date du jour est figée sur la dernière vérification du registre (`mock.patch` de `today`), pour que les tests ne changent pas avec le calendrier.
+
+| Test | Code vérifié |
+|---|---|
+| Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé. | `source-officielle` |
+| Sources officielles : un programme absent du registre des sources officielles est refusé. | `source-officielle` |
+| Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé. | `source-lien` |
+| Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle. | `source-registre` |
+| Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification. | — |
+| Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours. | — |
+
+### Agent des sources officielles : domaine, contrôle d'un cours, relevé hebdomadaire (`tests/test_official_sources.py`) (24)
+
+Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) : registres fabriqués dans le test, date du jour donnée au test ; le relevé écrit dans un dossier temporaire.
+
+| Test |
+|---|
+| Sources officielles : une adresse du domaine d'une autorité, ou d'un de ses sous-domaines, est officielle. |
+| Sources officielles : un domaine qui imite un domaine officiel (education.gouv.fr.exemple.com) est refusé. |
+| Sources officielles : un texte s'applique entre sa date de début et sa date de fin, incluses. |
+| Sources officielles : un texte vérifié il y a plus de « max_age_days » jours est à revérifier. |
+| Sources officielles : un registre cohérent n'a aucun problème. |
+| Sources officielles : un texte dont l'adresse n'est pas sur un domaine de son autorité est refusé. |
+| Sources officielles : un texte d'une autorité absente du registre est refusé. |
+| Sources officielles : un texte « remplacé » nomme un texte du registre qui le remplace, et sa date de fin. |
+| Sources officielles : un texte « en vigueur » ne nomme pas de remplaçant ; un état inconnu est refusé. |
+| Sources officielles : un texte vérifié il y a trop longtemps rend le registre « à revérifier ». |
+| Sources officielles : deux textes ne peuvent pas avoir la même citation. |
+| Sources officielles : un cours qui cite un programme du registre, applicable aujourd'hui, passe. |
+| Sources officielles : un programme absent du registre des sources officielles est refusé. |
+| Sources officielles : un programme remplacé est refusé, et le message nomme le texte qui le remplace. |
+| Sources officielles : un programme publié mais pas encore applicable est refusé jusqu'à sa date. |
+| Sources officielles : un lien vers un texte officiel (BO, arrêté…) doit pointer vers un domaine officiel. |
+| Sources officielles : les autres liens (vidéos, sites de cours) ne sont pas contrôlés. |
+| Sources officielles : le relevé annonce les textes à revérifier bientôt et ceux qui cessent de s'appliquer dans l'année. |
+| Sources officielles : sans texte à revérifier ni fin proche, le relevé le dit en une ligne. |
+| Sources officielles : le registre couvre l'État français, l'Union européenne (euro) et l'ONU. |
+| Sources officielles : le vrai registre respecte ses invariants à la date de sa dernière vérification. |
+| Sources officielles : le programme de spécialité de terminale de 2019 s'applique jusqu'au 31 août 2027, puis celui de 2026. |
+| Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut. |
+| Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier. |
 
 ### Le rapport affiché et le fichier JSON (1)
 
