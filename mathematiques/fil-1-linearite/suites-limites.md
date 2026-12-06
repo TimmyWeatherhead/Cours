@@ -21,11 +21,27 @@ Une **suite** est une liste de nombres numérotés $u_0, u_1, u_2, \dots$ : une 
 
 On la décrit souvent par la règle qui fait passer d'un terme au suivant (une **relation de récurrence**), à partir du premier terme $u_0$.
 
+::: facile
+Certaines grandeurs changent étape par étape.
+Par exemple, la valeur d'une machine chaque année.
+On écrit les valeurs dans l'ordre : $u_0$, $u_1$, $u_2$…
+Cette liste s'appelle une **suite**.
+Sur un graphique, on voit des points séparés.
+:::
+
 ## Ajouter toujours la même quantité : la suite arithmétique
 
 Une ligne démarre à 300 pièces/h et gagne 15 pièces/h à chaque heure : 300, 315, 330, 345… On **ajoute** toujours le même nombre $r = 15$, la **raison**. Les points sont alignés : c'est la version « en escalier » d'une fonction affine.
 
 (Suites arithmétiques et géométriques sont vues en première ; la terminale étudie leurs limites.)
+
+::: facile
+Une machine fait 300 pièces par heure.
+Chaque heure, elle en fait 15 de plus.
+On **ajoute** toujours le même nombre.
+Ce nombre s'appelle la **raison**.
+C'est une **suite arithmétique**. Ses points forment une droite.
+:::
 
 ## Multiplier toujours par le même nombre : la suite géométrique
 
@@ -35,6 +51,13 @@ On **multiplie** maintenant à chaque étape par un même nombre $q$ :
 - **$q = 0{,}88$.** Une machine perd 12 % de sa valeur par an : les marches **rapetissent**, la valeur s'écrase vers 0 sans jamais l'atteindre.
 
 C'est la répétition des pourcentages composés du chapitre [proportionnalité](proportionnalite-fonctions.md).
+
+::: facile
+Cette fois, on **multiplie** toujours par le même nombre $q$.
+C'est une **suite géométrique**.
+Si $q$ est plus grand que 1, les valeurs grandissent de plus en plus vite.
+Si $q$ est entre 0 et 1, les valeurs se rapprochent de 0.
+:::
 
 ## Où va la suite ? La limite
 
@@ -53,6 +76,15 @@ flowchart TB
 ```
 
 > **À retenir** : arithmétique = **on ajoute** la même raison $r$, escalier aux marches égales ; géométrique = **on multiplie** par la même raison $q$, escalier aux marches proportionnelles à la hauteur. La limite dit où va la suite quand $n$ devient très grand.
+
+::: facile
+On regarde la suite très loin.
+Parfois, les valeurs se rapprochent d'un nombre.
+Ce nombre s'appelle la **limite**.
+On dit que la suite **converge**.
+Parfois, les valeurs grandissent sans fin.
+On dit que la suite **diverge**.
+:::
 
 # Les formules
 
