@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, sans-serif">
+  <title>Dessin — Exercice 3 : trois modes contractuels pour la refonte du pupitre, un seul à retenir</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin — Exercice 3 : trois modes pour la refonte du pupitre, un seul à retenir</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Facteur de périmètre espéré : 1,13 — périmètre mouvant : les retours opérateurs modifieront l'ergonomie</text>
+  <rect x="40" y="80" width="270" height="250" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="175" y="108" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">A — Régie</text>
+  <text x="175" y="138" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">estimation : 210 k€</text>
+  <text x="175" y="160" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">espéré : 210 × 1,13 = 237,3 k€</text>
+  <text x="175" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">pire cas client : 210 × 1,30 = 273 k€</text>
+  <text x="175" y="204" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">qui porte : le client, à 100 %</text>
+  <rect x="90" y="278" width="170" height="26" rx="13" fill="#fee2e2" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="175" y="296" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">aucun plafond</text>
+  <rect x="325" y="80" width="270" height="250" rx="10" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="460" y="108" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">B — Forfait</text>
+  <text x="460" y="138" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">prix fixe : 250 k€</text>
+  <text x="460" y="160" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">espéré : 250 k€</text>
+  <text x="460" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">pire cas client : 250 k€</text>
+  <text x="460" y="204" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">qui porte : le prestataire</text>
+  <rect x="345" y="278" width="230" height="26" rx="13" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="460" y="296" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">flexibilité facturée : avenants chers</text>
+  <rect x="610" y="80" width="270" height="250" rx="10" fill="#f0fdf4" stroke="#059669" stroke-width="3"/>
+  <text x="745" y="108" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">C — Forfait plafonné</text>
+  <text x="745" y="138" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">plafond 240 k€, taux +3 % : base 216,3 k€</text>
+  <text x="745" y="160" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">espéré : 234,4 k€</text>
+  <text x="745" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">pire cas client : 240 k€</text>
+  <text x="745" y="204" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">au-delà : prestataire (281,2 − 240 = 41,2 k€)</text>
+  <rect x="660" y="278" width="170" height="26" rx="13" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+  <text x="745" y="296" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#059669" stroke-width="5" paint-order="stroke">retenu ✓</text>
+  <text x="460" y="368" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">décision : C — espéré le plus bas (234,4 k€), pire cas borné à 240 k€ contre 273 en régie ;</text>
+  <text x="460" y="386" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">le périmètre mouvant des retours opérateurs interdit le forfait sec</text>
+</svg>

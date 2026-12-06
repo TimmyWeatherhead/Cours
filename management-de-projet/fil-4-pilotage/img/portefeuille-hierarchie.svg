@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490">
+  <title>Projet, programme, portefeuille : le portefeuille de 5 projets contient le programme Atelier du futur et deux projets isolés</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+  </defs>
+  <rect x="4" y="4" width="912" height="482" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 2 · Projet, programme, portefeuille : les trois échelons</text>
+
+  <!-- portefeuille -->
+  <rect x="60" y="70" width="800" height="300" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text class="h" x="80" y="98" font-size="15" font-weight="bold" fill="#7c3aed">Portefeuille — comité d'investissement</text>
+  <text class="s h" x="80" y="118">5 projets admis · 2 360 j-h · 3 500 k€ de budgets en cours</text>
+
+  <!-- programme -->
+  <rect x="90" y="135" width="430" height="215" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="h" x="105" y="160" font-size="14" font-weight="bold" fill="#2563eb">Programme « Atelier du futur »</text>
+  <text class="s h" x="105" y="178">1 400 j-h · un seul objectif : cadence et qualité de ligne</text>
+
+  <rect x="110" y="195" width="190" height="58" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text class="t h b" x="205" y="218" text-anchor="middle">A — Conditionnement</text>
+  <text class="s h" x="205" y="236" text-anchor="middle">620 j-h · 1 400 k€</text>
+
+  <rect x="320" y="195" width="190" height="58" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text class="t h b" x="415" y="218" text-anchor="middle">E — Palettisation</text>
+  <text class="s h" x="415" y="236" text-anchor="middle">480 j-h · 1 200 k€</text>
+
+  <rect x="110" y="268" width="190" height="58" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text class="t h b" x="205" y="291" text-anchor="middle">C — Traçabilité</text>
+  <text class="s h" x="205" y="309" text-anchor="middle">300 j-h · 750 k€</text>
+
+  <!-- projets isolés -->
+  <rect x="550" y="195" width="280" height="58" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+  <text class="t h b" x="690" y="218" text-anchor="middle">B — Automatisation soudure</text>
+  <text class="s h" x="690" y="236" text-anchor="middle">540 j-h · 900 k€</text>
+
+  <rect x="550" y="268" width="280" height="58" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+  <text class="t h b" x="690" y="291" text-anchor="middle">D — Extension stockage</text>
+  <text class="s h" x="690" y="309" text-anchor="middle">420 j-h · 550 k€</text>
+
+  <!-- vivier et pipeline -->
+  <rect x="60" y="400" width="420" height="60" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text class="t h b" x="80" y="424">Vivier &amp; pipeline</text>
+  <text class="s h" x="80" y="444">G (760 j-h) attend le prochain arbitrage</text>
+
+  <!-- légende -->
+  <circle cx="500" cy="414" r="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text class="s h" x="514" y="418">Portefeuille : l'ensemble financé, arbitré par le comité</text>
+  <circle cx="500" cy="436" r="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="s h" x="514" y="440">Programme : projets liés par un même objectif</text>
+  <circle cx="500" cy="458" r="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text class="s h" x="514" y="462">Projet : l'unité de base, un chef, un budget</text>
+</svg>

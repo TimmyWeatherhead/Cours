@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
+  <title>Exercice 3, correction : Cpk de la situation actuelle (0,56), de l'option A (1,33) et de l'option B (1,80), avec la cible client à 1,33</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3, correction : Cpk obtenu selon l'option choisie</text>
+
+  <!-- target line -->
+  <line x1="70" y1="130" x2="890" y2="130" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
+  <text x="885" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">cible client : Cpk = 1,33</text>
+
+  <!-- bars -->
+  <rect x="130" y="246" width="160" height="84" fill="#6b7280"/>
+  <rect x="380" y="130" width="160" height="200" fill="#059669"/>
+  <rect x="630" y="60" width="160" height="270" fill="#ea580c"/>
+  <text x="210" y="236" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">0,56</text>
+  <text x="460" y="120" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">1,33 ✓</text>
+  <text x="710" y="50" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ea580c" text-anchor="middle">1,80</text>
+
+  <line x1="70" y1="330" x2="890" y2="330" stroke="#374151" stroke-width="2"/>
+  <text x="210" y="356" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">actuel</text>
+  <text x="460" y="356" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Option A (12 k€)</text>
+  <text x="710" y="356" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Option B (180 k€)</text>
+  <text x="460" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">seule l'option A touche exactement la cible : 0,028 ÷ (3 × 0,007) = 1,33</text>
+</svg>

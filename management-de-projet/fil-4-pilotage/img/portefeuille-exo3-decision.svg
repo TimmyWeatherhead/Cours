@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500">
+  <title>Projet R : continuer coûte −877 k€ pour +600 k€ de valeur (solde −277 k€), arrêter rapporte +70 k€ net, écart 347 k€</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+    <marker id="fl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="912" height="492" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Exercice 3 (pivot) · Projet R : continuer ou arrêter, chiffres à l'appui</text>
+
+  <!-- dossier du projet -->
+  <rect x="60" y="80" width="320" height="150" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+  <text class="t h b" x="80" y="108">R — Ligne d'emballage export</text>
+  <text class="t h" x="80" y="132">BAC : 750 k€ · charge : 1 100 j-h</text>
+  <text class="t h" x="80" y="154">déjà dépensé (AC) : 465 k€ — sunk cost</text>
+  <text class="t h" x="80" y="176">EV : 260 k€ → CPI = 0,56</text>
+  <text class="t h" x="80" y="198">valeur attendue réestimée : 600 k€</text>
+  <text class="t h" x="80" y="220">l'arrêt libère 530 j-h de capacité</text>
+
+  <!-- branches -->
+  <path d="M385,140 Q430,120 462,128" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+  <path d="M385,175 Q430,300 462,315" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+
+  <rect x="470" y="80" width="400" height="110" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text class="t h b" x="490" y="108">Continuer</text>
+  <text class="t h" x="490" y="132">dépenser encore (ETC) : − 877 k€</text>
+  <text class="t h" x="490" y="156">recevoir la valeur : + 600 k€</text>
+  <text class="t h b" x="490" y="180" fill="#dc2626">solde futur : − 277 k€</text>
+
+  <rect x="470" y="270" width="400" height="110" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text class="t h b" x="490" y="298">Arrêter (kill)</text>
+  <text class="t h" x="490" y="322">fermeture du chantier : − 50 k€</text>
+  <text class="t h" x="490" y="346">revente du matériel : + 120 k€</text>
+  <text class="t h b" x="490" y="370" fill="#059669">solde futur : + 70 k€</text>
+
+  <text class="s h" x="670" y="228" text-anchor="middle">les 465 k€ déjà dépensés sont perdus dans les deux cas :</text>
+  <text class="s h" x="670" y="246" text-anchor="middle">ils ne figurent dans aucun solde futur (coût irrécupérable)</text>
+
+  <!-- décision -->
+  <text class="t h b" x="60" y="425">Décision : arrêter R.</text>
+  <text class="t h" x="60" y="449">Écart en faveur de l'arrêt : +70 − (−277) = 347 k€, et 530 j-h libérés — de quoi faire entrer T (520 j-h) du vivier.</text>
+  <text class="t h" x="60" y="471">Finir au BAC exigerait TCPI = 490 / 285 = 1,72 là où le projet fait 0,56 : irréaliste.</text>
+</svg>

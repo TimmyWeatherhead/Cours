@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="fr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#dc2626"/></marker>
+    <marker id="fg" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#6b7280"/></marker>
+  </defs>
+  <title>Réseau de tâches du chantier de conditionnement avec dates au plus tôt et chemin critique en rouge</title>
+  <rect x="2" y="2" width="916" height="556" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="30" font-size="16" font-weight="bold" fill="#1f2937">2. Le réseau au plus tôt — chemin critique en rouge</text>
+
+  <line x1="108" y1="69" x2="125" y2="69" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+  <line x1="108" y1="209" x2="125" y2="209" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="223" y1="209" x2="240" y2="140" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="223" y1="69" x2="240" y2="138" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+  <line x1="338" y1="140" x2="355" y2="69" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+  <line x1="338" y1="140" x2="355" y2="208" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="453" y1="69" x2="470" y2="138" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+  <line x1="453" y1="209" x2="470" y2="140" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="568" y1="140" x2="585" y2="69" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="568" y1="140" x2="585" y2="208" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+  <line x1="683" y1="69" x2="700" y2="138" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="798" y1="139" x2="815" y2="139" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
+  <line x1="683" y1="209" x2="815" y2="147" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
+
+  <rect x="10" y="40" width="98" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="59" y="58" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">A Préparation</text>
+  <text x="59" y="73" font-size="12" fill="#374151" text-anchor="middle">10 j</text>
+  <text x="59" y="89" font-size="12" fill="#2563eb" text-anchor="middle">ES 0 · EF 10</text>
+
+  <rect x="10" y="180" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="59" y="198" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">B Commande</text>
+  <text x="59" y="213" font-size="12" fill="#374151" text-anchor="middle">30 j</text>
+  <text x="59" y="229" font-size="12" fill="#dc2626" text-anchor="middle">ES 0 · EF 30</text>
+
+  <rect x="125" y="40" width="98" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="174" y="58" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">D Génie civil</text>
+  <text x="174" y="73" font-size="12" fill="#374151" text-anchor="middle">15 j</text>
+  <text x="174" y="89" font-size="12" fill="#2563eb" text-anchor="middle">ES 10 · EF 25</text>
+
+  <rect x="125" y="180" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="174" y="198" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">C Réception</text>
+  <text x="174" y="213" font-size="12" fill="#374151" text-anchor="middle">5 j</text>
+  <text x="174" y="229" font-size="12" fill="#dc2626" text-anchor="middle">ES 30 · EF 35</text>
+
+  <rect x="240" y="110" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="289" y="128" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">E Montage</text>
+  <text x="289" y="143" font-size="12" fill="#374151" text-anchor="middle">10 j</text>
+  <text x="289" y="159" font-size="12" fill="#dc2626" text-anchor="middle">ES 35 · EF 45</text>
+
+  <rect x="355" y="40" width="98" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="404" y="58" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">F Câblage</text>
+  <text x="404" y="73" font-size="12" fill="#374151" text-anchor="middle">8 j</text>
+  <text x="404" y="89" font-size="12" fill="#2563eb" text-anchor="middle">ES 45 · EF 53</text>
+
+  <rect x="355" y="180" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="404" y="198" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">G Automatisme</text>
+  <text x="404" y="213" font-size="12" fill="#374151" text-anchor="middle">12 j</text>
+  <text x="404" y="229" font-size="12" fill="#dc2626" text-anchor="middle">ES 45 · EF 57</text>
+
+  <rect x="470" y="110" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="519" y="128" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">H Paramétrage</text>
+  <text x="519" y="143" font-size="12" fill="#374151" text-anchor="middle">4 j</text>
+  <text x="519" y="159" font-size="12" fill="#dc2626" text-anchor="middle">ES 57 · EF 61</text>
+
+  <rect x="585" y="40" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="634" y="58" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">I QI</text>
+  <text x="634" y="73" font-size="12" fill="#374151" text-anchor="middle">3 j</text>
+  <text x="634" y="89" font-size="12" fill="#dc2626" text-anchor="middle">ES 61 · EF 64</text>
+
+  <rect x="585" y="180" width="98" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="634" y="198" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">K Formation</text>
+  <text x="634" y="213" font-size="12" fill="#374151" text-anchor="middle">4 j</text>
+  <text x="634" y="229" font-size="12" fill="#2563eb" text-anchor="middle">ES 61 · EF 65</text>
+
+  <rect x="700" y="110" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="749" y="128" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">J QO</text>
+  <text x="749" y="143" font-size="12" fill="#374151" text-anchor="middle">5 j</text>
+  <text x="749" y="159" font-size="12" fill="#dc2626" text-anchor="middle">ES 64 · EF 69</text>
+
+  <rect x="815" y="110" width="98" height="58" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="864" y="128" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">L Lancement</text>
+  <text x="864" y="143" font-size="12" fill="#374151" text-anchor="middle">1 j</text>
+  <text x="864" y="159" font-size="12" fill="#dc2626" text-anchor="middle">ES 69 · EF 70</text>
+
+  <text x="460" y="290" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">Chemin critique : B → C → E → G → H → I → J → L</text>
+  <text x="460" y="312" font-size="13" fill="#374151" text-anchor="middle">Durée critique : 30 + 5 + 10 + 12 + 4 + 3 + 5 + 1 = 70 jours</text>
+  <text x="460" y="338" font-size="12" fill="#374151" text-anchor="middle">Marges hors critique : génie civil D et préparation A : 10 j ; câblage F : 4 j ; formation K : 4 j</text>
+  <text x="460" y="364" font-size="12" fill="#374151" text-anchor="middle">Règle de la jonction E : ES = max(EF de C = 35 ; EF de D = 25) = 35 — on attend le dernier arrivé.</text>
+</svg>

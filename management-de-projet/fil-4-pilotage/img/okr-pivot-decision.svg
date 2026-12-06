@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="Segoe UI, Arial, sans-serif">
+  <title>Exercice 3 : décision du comité sur les 480 j-h du projet E</title>
+  <defs>
+    <marker id="fl11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="520" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 · La décision du comité : que faire des 480 j-h du projet E ?</text>
+  <rect x="260" y="60" width="400" height="72" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="460" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Fin T2 — O3 à 0,35 (cible 0,50)</text>
+  <text x="460" y="108" text-anchor="middle" font-size="12" fill="#374151">E — palettisation : 480 j-h, 0 KR, 1,8 → 1,4 €/palette</text>
+  <line x1="440" y1="132" x2="165" y2="222" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl11)"/>
+  <line x1="460" y1="132" x2="460" y2="222" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl11)"/>
+  <line x1="480" y1="132" x2="755" y2="222" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl11)"/>
+  <text x="255" y="168" font-size="12" fill="#374151">statu quo</text>
+  <text x="480" y="182" font-size="12" font-weight="bold" fill="#059669">gel + réallocation</text>
+  <text x="640" y="168" font-size="12" fill="#374151">kill → vivier</text>
+  <rect x="25" y="230" width="270" height="150" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="160" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Option A · Continuer E</text>
+  <text x="160" y="290" text-anchor="middle" font-size="12" fill="#374151">O3 prévu fin d'année : 0,71</text>
+  <text x="160" y="310" text-anchor="middle" font-size="12" fill="#374151">E garde ses 480 j-h</text>
+  <text x="160" y="330" text-anchor="middle" font-size="12" fill="#374151">sans faire bouger un KR</text>
+  <text x="160" y="350" text-anchor="middle" font-size="12" fill="#374151">la productivité reste une</text>
+  <text x="160" y="368" text-anchor="middle" font-size="12" fill="#374151">métrique de santé suivie</text>
+  <rect x="325" y="230" width="270" height="150" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <rect x="345" y="240" width="96" height="20" rx="4" fill="#059669"/>
+  <text x="393" y="254" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">choix retenu</text>
+  <text x="460" y="280" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Option B · Geler et réallouer</text>
+  <text x="460" y="304" text-anchor="middle" font-size="12" fill="#374151">480 j-h vers C et G</text>
+  <text x="460" y="324" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669">O3 prévu : 0,88</text>
+  <text x="460" y="344" text-anchor="middle" font-size="12" fill="#374151">E repréable l'an prochain</text>
+  <text x="460" y="364" text-anchor="middle" font-size="12" fill="#374151">l'équipe reste constituée</text>
+  <rect x="625" y="230" width="270" height="150" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="760" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Option C · Arrêter (kill)</text>
+  <text x="760" y="290" text-anchor="middle" font-size="12" fill="#374151">capacité rendue au vivier</text>
+  <text x="760" y="310" text-anchor="middle" font-size="12" fill="#374151">O3 prévu : 0,71</text>
+  <text x="760" y="330" text-anchor="middle" font-size="12" fill="#374151">l'équipe formée se disperse</text>
+  <text x="760" y="350" text-anchor="middle" font-size="12" fill="#374151">le vivier ne s'ouvre qu'à</text>
+  <text x="760" y="368" text-anchor="middle" font-size="12" fill="#374151">l'arbitrage suivant</text>
+  <rect x="25" y="410" width="870" height="90" rx="8" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="460" y="438" text-anchor="middle" font-size="12.5" fill="#374151">Pourquoi B : le gel libère la capacité pour les porteurs de O3 dès le T3 (KR3.1 : 0,71 → 0,88), sans détruire l'équipe E.</text>
+  <text x="460" y="462" text-anchor="middle" font-size="12.5" fill="#374151">C donne le même O3 que A (0,71) : la capacité au vivier ne sert pas les KR de l'année en cours.</text>
+  <text x="460" y="486" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">La métrique de santé (1,4 €/palette) reste suivie dans les trois options : elle n'a jamais été un OKR.</text>
+</svg>

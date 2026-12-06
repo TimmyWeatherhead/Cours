@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+  <title>Carte de contrôle X̄ exacte de la phase Analyze : 20 sous-groupes de 5 pièces, dérive de la moyenne, points 19 et 20 hors limite</title>
+  <rect x="4" y="4" width="912" height="452" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Carte X̄ (phase Analyze) : la dérive de la moyenne, sous-groupe après sous-groupe</text>
+
+  <!-- control band -->
+  <rect x="60" y="96" width="830" height="208" fill="#eff6ff" opacity="0.5"/>
+  <!-- tolerance line LSS -->
+  <line x1="60" y1="70" x2="890" y2="70" stroke="#059669" stroke-width="2" stroke-dasharray="3 4"/>
+  <!-- limits -->
+  <line x1="60" y1="96" x2="890" y2="96" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
+  <line x1="60" y1="200" x2="890" y2="200" stroke="#059669" stroke-width="2"/>
+  <line x1="60" y1="304" x2="890" y2="304" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
+
+  <!-- series -->
+  <polyline points="70.5,252 109.5,258.5 148.5,239 187.5,245.5 226.5,265 265.5,232.5 304.5,252 343.5,226 382.5,239 421.5,213 460.5,219.5 499.5,200 538.5,206.5 577.5,187 616.5,174 655.5,180.5 694.5,161 733.5,122" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="733.5,122 772.5,96 811.5,76.5" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <g fill="#2563eb">
+    <circle cx="70.5" cy="252" r="4.5"/><circle cx="109.5" cy="258.5" r="4.5"/><circle cx="148.5" cy="239" r="4.5"/>
+    <circle cx="187.5" cy="245.5" r="4.5"/><circle cx="226.5" cy="265" r="4.5"/><circle cx="265.5" cy="232.5" r="4.5"/>
+    <circle cx="304.5" cy="252" r="4.5"/><circle cx="343.5" cy="226" r="4.5"/><circle cx="382.5" cy="239" r="4.5"/>
+    <circle cx="421.5" cy="213" r="4.5"/><circle cx="460.5" cy="219.5" r="4.5"/><circle cx="499.5" cy="200" r="4.5"/>
+    <circle cx="538.5" cy="206.5" r="4.5"/><circle cx="577.5" cy="187" r="4.5"/><circle cx="616.5" cy="174" r="4.5"/>
+    <circle cx="655.5" cy="180.5" r="4.5"/><circle cx="694.5" cy="161" r="4.5"/><circle cx="733.5" cy="122" r="4.5"/>
+  </g>
+  <circle cx="772.5" cy="96" r="6" fill="#b91c1c"/>
+  <circle cx="811.5" cy="76.5" r="6" fill="#b91c1c"/>
+  <text x="820" y="66" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke">✗</text>
+
+  <!-- annotations -->
+  <path d="M 700 130 C 730 100, 760 85, 795 78" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="788,72 800,76 793,86" fill="#b91c1c"/>
+  <text x="690" y="152" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">points 19 et 20 hors limite :</text>
+  <text x="690" y="170" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">arrêt, réglage, contre-mesure</text>
+  <text x="560" y="92" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">la carte sonne avant la tolérance : UCL (50,026) &lt; LSS (50,030)</text>
+
+  <!-- y labels -->
+  <text x="54" y="74" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">50,030 (LSS)</text>
+  <text x="54" y="100" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">50,026 (UCL)</text>
+  <text x="54" y="204" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">50,010 (CL)</text>
+  <text x="54" y="308" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">49,994 (LCL)</text>
+
+  <!-- x axis -->
+  <line x1="60" y1="380" x2="890" y2="380" stroke="#374151" stroke-width="2"/>
+  <text x="70.5" y="402" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="226.5" y="402" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">5</text>
+  <text x="421.5" y="402" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="616.5" y="402" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">15</text>
+  <text x="811.5" y="402" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
+  <text x="460" y="428" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">n° du sous-groupe de 5 pièces (une journée de production) — moyenne X̄ en mm</text>
+</svg>

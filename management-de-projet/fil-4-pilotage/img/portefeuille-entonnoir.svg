@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+  <title>Entonnoir du vivier au portefeuille : 32 idées, 8 dossiers notés, 6 au-dessus du seuil, 5 admis dans la capacité, G reportée au pipeline</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+    <marker id="fl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="912" height="552" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 1 · Du vivier au portefeuille : les trois filtres d'un comité d'investissement</text>
+
+  <!-- bandes de l'entonnoir -->
+  <polygon points="70,75 610,75 555,145 125,145" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="t h b" x="340" y="108" text-anchor="middle">Vivier d'idées</text>
+  <text class="t h" x="340" y="126" text-anchor="middle">32 idées au 1er janvier</text>
+
+  <polygon points="130,185 550,185 505,255 175,255" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="t h b" x="340" y="218" text-anchor="middle">Candidats notés</text>
+  <text class="t h" x="340" y="236" text-anchor="middle">8 dossiers chiffrés</text>
+
+  <polygon points="180,295 500,295 465,365 215,365" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text class="t h b" x="340" y="328" text-anchor="middle">Passent le seuil 3,00</text>
+  <text class="t h" x="340" y="346" text-anchor="middle">6 dossiers</text>
+
+  <polygon points="220,405 460,405 445,475 235,475" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text class="t h b" x="340" y="438" text-anchor="middle">Entrent au portefeuille</text>
+  <text class="t h" x="340" y="456" text-anchor="middle">5 projets · 2 360 j-h</text>
+
+  <!-- éliminations entre les bandes -->
+  <text class="s h" x="340" y="170" text-anchor="middle">− 24 idées sans dossier chiffré</text>
+  <text class="s h" x="340" y="279" text-anchor="middle">− 2 dossiers sous le seuil</text>
+  <text class="s h" x="340" y="389" text-anchor="middle">− 1 dossier au-delà de la capacité</text>
+
+  <!-- annotations à droite -->
+  <rect x="640" y="90" width="240" height="60" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="656" y="114">Notation pondérée</text>
+  <text class="s h" x="656" y="134">valeur, ROI, urgence, risque</text>
+  <path d="M634,120 Q605,114 585,118" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+
+  <rect x="640" y="300" width="240" height="70" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="656" y="324">Seuil d'entrée : 3,00</text>
+  <text class="s h" x="656" y="344">F (2,95) et H (1,80)</text>
+  <text class="s h" x="656" y="360">retournent au vivier</text>
+  <path d="M634,335 Q565,322 492,328" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+
+  <rect x="640" y="400" width="240" height="70" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="656" y="424">Capacité : 2 400 j-h</text>
+  <text class="s h" x="656" y="444">6 chefs × 400 j</text>
+  <text class="s h" x="656" y="460">G (760 j-h) va au pipeline</text>
+  <path d="M634,435 Q520,428 452,440" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+
+  <!-- pipeline -->
+  <rect x="240" y="505" width="400" height="38" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text class="t h b" x="440" y="529" text-anchor="middle">Pipeline : G — produit export, en tête au prochain arbitrage</text>
+</svg>

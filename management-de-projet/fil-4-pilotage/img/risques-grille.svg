@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+  <title>Grille probabilité × impact 3 × 3 avec les 8 risques du chantier : R1 en rouge (45 k€), R2, R3, R4, R5 en orange, R6, R7, R8 en vert</title>
+  <rect x="5" y="5" width="910" height="430" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">1. La carte de chasse : probabilité × impact, 8 risques positionnés</text>
+
+  <!-- Grille : x 140..800 (220 px par colonne), y 80..320 (80 px par ligne) -->
+  <!-- cellules (couleur par criticité P×I) -->
+  <g>
+    <rect x="140" y="80"  width="220" height="80" fill="#059669" opacity="0.18"/>
+    <rect x="360" y="80"  width="220" height="80" fill="#ea580c" opacity="0.18"/>
+    <rect x="580" y="80"  width="220" height="80" fill="#dc2626" opacity="0.25"/>
+    <rect x="140" y="160" width="220" height="80" fill="#059669" opacity="0.18"/>
+    <rect x="360" y="160" width="220" height="80" fill="#ea580c" opacity="0.22"/>
+    <rect x="580" y="160" width="220" height="80" fill="#ea580c" opacity="0.25"/>
+    <rect x="140" y="240" width="220" height="80" fill="#059669" opacity="0.22"/>
+    <rect x="360" y="240" width="220" height="80" fill="#059669" opacity="0.18"/>
+    <rect x="580" y="240" width="220" height="80" fill="#ea580c" opacity="0.15"/>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <rect x="140" y="80" width="660" height="240"/>
+    <line x1="360" y1="80" x2="360" y2="320"/><line x1="580" y1="80" x2="580" y2="320"/>
+    <line x1="140" y1="160" x2="800" y2="160"/><line x1="140" y1="240" x2="800" y2="240"/>
+  </g>
+
+  <!-- Axes -->
+  <text x="470" y="352" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Impact</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="250" y="372">mineur</text><text x="470" y="372">moyen</text><text x="690" y="372">majeur</text>
+    <text x="250" y="390">&lt; 25 k€ ou 5 j</text><text x="470" y="390">25 à 75 k€</text><text x="690" y="390">&gt; 75 k€</text>
+  </g>
+  <text x="70" y="200" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle" transform="rotate(-90 70 200)" font-weight="bold">Probabilité</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="132" y="124">forte : 50 %</text><text x="132" y="204">moyenne : 30 %</text><text x="132" y="284">faible : 10 %</text>
+  </g>
+
+  <!-- Risques : R1 (majeur, forte) ; R2 (moyen, moyenne) ; R3 (majeur, faible) ; R4 (mineur, forte) ; R5 (moyen, moyenne) ; R6 (moyen, moyenne) ; R7 (moyen, faible) ; R8 (mineur, moyenne) -->
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+    <circle cx="690" cy="120" r="14" fill="#dc2626"/><text x="690" y="125" fill="#ffffff">R1</text>
+    <circle cx="470" cy="200" r="13" fill="#ea580c"/><text x="470" y="205" fill="#ffffff">R2</text>
+    <circle cx="690" cy="280" r="13" fill="#ea580c"/><text x="690" y="285" fill="#ffffff">R3</text>
+    <circle cx="250" cy="120" r="13" fill="#ea580c"/><text x="250" y="125" fill="#ffffff">R4</text>
+    <circle cx="540" cy="200" r="12" fill="#ea580c"/><text x="540" y="205" fill="#ffffff">R5</text>
+    <circle cx="415" cy="200" r="12" fill="#059669"/><text x="415" y="205" fill="#ffffff">R6</text>
+    <circle cx="470" cy="280" r="12" fill="#059669"/><text x="470" y="285" fill="#ffffff">R7</text>
+    <circle cx="250" cy="200" r="12" fill="#059669"/><text x="250" y="205" fill="#ffffff">R8</text>
+  </g>
+
+  <!-- Etiquettes -->
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    <text x="712" y="112">fournisseur unique</text><text x="712" y="128" fill="#dc2626" font-weight="bold">0,50 × 90 = 45 k€</text>
+    <text x="492" y="196">autorisation</text><text x="492" y="212">0,30 × 60 = 18 k€</text>
+    <text x="712" y="276">sol porteur</text><text x="712" y="292">0,10 × 150 = 15 k€</text>
+    <text x="272" y="116">météo</text><text x="272" y="132">0,50 × 20 = 10 k€</text>
+    <text x="540" y="230">équipe</text><text x="540" y="246">0,30 × 40 = 12 k€</text>
+    <text x="415" y="230">acier</text><text x="415" y="246">0,30 × 30 = 9 k€</text>
+    <text x="470" y="310">pont roulant</text><text x="470" y="326">0,10 × 40 = 4 k€</text>
+    <text x="272" y="226">réseaux</text><text x="272" y="242">0,30 × 20 = 6 k€</text>
+  </g>
+</svg>

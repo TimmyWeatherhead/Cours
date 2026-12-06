@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">
+  <title>Espérance monétaire des 8 risques : barres de 45, 18, 15, 10, 12, 9, 4 et 6 k€, somme 119 k€</title>
+  <rect x="5" y="5" width="910" height="320" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">2. La facture moyenne de chaque menace — EMV = P × I</text>
+
+  <!-- Axe : 0 a 50 kE -> y = 280 - v*4,6 ; base 280 -->
+  <line x1="100" y1="280" x2="860" y2="280" stroke="#374151" stroke-width="2"/>
+  <line x1="100" y1="280" x2="100" y2="60" stroke="#374151" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="92" y="284">0</text><text x="92" y="170">24</text><text x="92" y="106">38</text><text x="92" y="66">46</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="97" y1="166" x2="103" y2="166"/><line x1="97" y1="102" x2="103" y2="102"/><line x1="97" y1="62" x2="103" y2="62"/>
+  </g>
+  <text x="45" y="180" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 45 180)">EMV (k€)</text>
+
+  <!-- Barres : largeur 60, pas 90 ; hauteurs : 45->207, 18->83, 15->69, 10->46, 12->55, 9->41, 4->18, 6->28 -->
+  <g font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <rect x="130" y="73"  width="60" height="207" fill="#dc2626" opacity="0.85"/>
+    <text x="160" y="65" fill="#dc2626" font-weight="bold">45</text>
+    <text x="160" y="300" fill="#374151">R1</text>
+
+    <rect x="220" y="197" width="60" height="83" fill="#ea580c" opacity="0.85"/>
+    <text x="250" y="189" fill="#ea580c" font-weight="bold">18</text>
+    <text x="250" y="300" fill="#374151">R2</text>
+
+    <rect x="310" y="211" width="60" height="69" fill="#ea580c" opacity="0.85"/>
+    <text x="340" y="203" fill="#ea580c" font-weight="bold">15</text>
+    <text x="340" y="300" fill="#374151">R3</text>
+
+    <rect x="400" y="234" width="60" height="46" fill="#ea580c" opacity="0.85"/>
+    <text x="430" y="226" fill="#ea580c" font-weight="bold">10</text>
+    <text x="430" y="300" fill="#374151">R4</text>
+
+    <rect x="490" y="225" width="60" height="55" fill="#ea580c" opacity="0.85"/>
+    <text x="520" y="217" fill="#ea580c" font-weight="bold">12</text>
+    <text x="520" y="300" fill="#374151">R5</text>
+
+    <rect x="580" y="239" width="60" height="41" fill="#059669" opacity="0.85"/>
+    <text x="610" y="231" fill="#059669" font-weight="bold">9</text>
+    <text x="610" y="300" fill="#374151">R6</text>
+
+    <rect x="670" y="262" width="60" height="18" fill="#059669" opacity="0.85"/>
+    <text x="700" y="254" fill="#059669" font-weight="bold">4</text>
+    <text x="700" y="300" fill="#374151">R7</text>
+
+    <rect x="760" y="252" width="60" height="28" fill="#059669" opacity="0.85"/>
+    <text x="790" y="244" fill="#059669" font-weight="bold">6</text>
+    <text x="790" y="300" fill="#374151">R8</text>
+  </g>
+
+  <text x="560" y="82" font-family="Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="bold">Σ = 119 k€</text>
+  <text x="560" y="100" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">R1 pèse à lui seul plus du tiers</text>
+  <text x="560" y="116" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">de l'exposition brute du chantier</text>
+</svg>

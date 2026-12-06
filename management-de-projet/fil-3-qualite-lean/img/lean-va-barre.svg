@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>2. Temps de traversée (12 jours) contre temps à valeur ajoutée (40 minutes)</title>
+  <rect x="10" y="10" width="900" height="340" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">2. Sur 12 jours de traversée, une pièce n'est transformée que 40 minutes</text>
+
+  <text x="40" y="70" font-family="Arial, sans-serif" font-size="13" fill="#374151">12 jours de traversée = 17 280 minutes d'attente, de stock et de transport</text>
+
+  <!-- barre principale : 840 px pour 17 280 min -->
+  <rect x="40" y="80" width="840" height="40" fill="#e5e7eb" stroke="#6b7280"/>
+  <rect x="878" y="80" width="2" height="40" fill="#2563eb"/>
+  <text x="52" y="105" font-family="Arial, sans-serif" font-size="13" fill="#374151">stocks et files d'attente : 17 240 min</text>
+  <text x="40" y="145" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">0 j</text>
+  <line x1="250" y1="120" x2="250" y2="128" stroke="#6b7280"/>
+  <text x="250" y="145" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">3 j</text>
+  <line x1="460" y1="120" x2="460" y2="128" stroke="#6b7280"/>
+  <text x="460" y="145" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">6 j</text>
+  <line x1="670" y1="120" x2="670" y2="128" stroke="#6b7280"/>
+  <text x="670" y="145" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">9 j</text>
+  <line x1="880" y1="120" x2="880" y2="128" stroke="#6b7280"/>
+  <text x="880" y="145" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">12 j</text>
+
+  <!-- flèche de zoom courbe -->
+  <path d="M 872 132 Q 858 190 470 205" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M 470 205 L 484 199 L 480 208 Z" fill="#7c3aed"/>
+  <text x="660" y="172" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">zoom sur les 40 min de VA</text>
+
+  <!-- panneau zoom : 480 px pour 40 min -->
+  <rect x="200" y="205" width="520" height="125" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="224" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Les 40 minutes à valeur ajoutée</text>
+  <rect x="220" y="245" width="48" height="40" fill="#2563eb"/>
+  <rect x="268" y="245" width="144" height="40" fill="#3b82f6"/>
+  <rect x="412" y="245" width="180" height="40" fill="#60a5fa"/>
+  <rect x="592" y="245" width="108" height="40" fill="#93c5fd" stroke="#2563eb"/>
+  <text x="244" y="300" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Découpe 4 min</text>
+  <text x="340" y="318" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Tournage 12 min</text>
+  <text x="502" y="300" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Fraisage 15 min</text>
+  <text x="646" y="318" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Contrôle 9 min</text>
+  <text x="880" y="224" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="end">40 / 17 280 ≈ 0,23 %</text>
+</svg>

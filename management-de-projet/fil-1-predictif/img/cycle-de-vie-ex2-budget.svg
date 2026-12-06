@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430">
+  <title>Correction de l'exercice 2 : budget de chaque phase et budget engagé cumulé aux jalons</title>
+  <rect x="10" y="10" width="900" height="410" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Correction de l'exercice 2 : budget de phase et budget engagé au fil des jalons</text>
+
+  <!-- grille -->
+  <line x1="90" y1="96" x2="890" y2="96" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="90" y1="140" x2="890" y2="140" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="90" y1="195" x2="890" y2="195" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="90" y1="250" x2="890" y2="250" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="90" y1="305" x2="890" y2="305" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="80" y="100" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">480 k€</text>
+  <text x="80" y="144" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">400</text>
+  <text x="80" y="199" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">300</text>
+  <text x="80" y="254" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">200</text>
+  <text x="80" y="309" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">100</text>
+  <text x="80" y="364" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">0</text>
+  <line x1="90" y1="100" x2="90" y2="360" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="90" y1="360" x2="890" y2="360" stroke="#6b7280" stroke-width="1.5"/>
+
+  <!-- barres des budgets de phase -->
+  <rect x="120" y="318.8" width="90" height="41.2" fill="#2563eb"/>
+  <rect x="260" y="327" width="90" height="33" fill="#2563eb"/>
+  <rect x="400" y="186.8" width="90" height="173.2" fill="#2563eb"/>
+  <rect x="540" y="343.5" width="90" height="16.5" fill="#2563eb"/>
+  <text x="165" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">75 k€</text>
+  <text x="305" y="349" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">60 k€</text>
+  <text x="445" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">315 k€</text>
+  <text x="585" y="355" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">30 k€</text>
+
+  <!-- budget engagé cumulé -->
+  <polyline points="165,318.8 305,285.8 445,112.5 585,96" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="7,5"/>
+  <circle cx="165" cy="318.8" r="4.5" fill="#ea580c"/>
+  <circle cx="305" cy="285.8" r="4.5" fill="#ea580c"/>
+  <circle cx="445" cy="112.5" r="4.5" fill="#ea580c"/>
+  <circle cx="585" cy="96" r="4.5" fill="#ea580c"/>
+  <text x="165" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">75 (15,6 %)</text>
+  <text x="305" y="271" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">135 (28,1 %)</text>
+  <text x="445" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">450 (93,8 %)</text>
+  <text x="585" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">480 (100 %)</text>
+
+  <!-- jalons -->
+  <polygon points="165,352 174,361 165,370 156,361" fill="#7c3aed"/>
+  <polygon points="305,352 314,361 305,370 296,361" fill="#7c3aed"/>
+  <polygon points="445,352 454,361 445,370 436,361" fill="#7c3aed"/>
+  <polygon points="585,352 594,361 585,370 576,361" fill="#7c3aed"/>
+  <text x="165" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">GO / NO-GO</text>
+  <text x="305" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">plan approuvé</text>
+  <text x="445" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">bascule</text>
+  <text x="585" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">bilan</text>
+
+  <text x="490" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">barres bleues : budget de chaque phase · pointillés orange : budget engagé cumulé au jalon</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" font-family="Arial, Helvetica, sans-serif">
+  <title>Gantt de l'exercice 1 : convoyeur en 20 jours, chemin critique en rouge, marges de 6 jours hachurées</title>
+  <rect x="2" y="2" width="916" height="356" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 1 — le convoyeur : 20 jours, chemin critique B → D → E → F</text>
+
+  <line x1="170" y1="55" x2="170" y2="300" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="290" y1="55" x2="290" y2="300" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="410" y1="55" x2="410" y2="300" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="530" y1="55" x2="530" y2="300" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="650" y1="55" x2="650" y2="300" stroke="#f3f4f6" stroke-width="1"/>
+  <line x1="710" y1="55" x2="710" y2="300" stroke="#1f2937" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <text x="105" y="80" font-size="12" fill="#374151" text-anchor="end">A Tranchée</text>
+  <rect x="110" y="66" width="150" height="24" fill="#2563eb"/>
+  <rect x="260" y="66" width="180" height="24" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="185" y="83" font-size="12" fill="#ffffff" text-anchor="middle">A · 5 j</text>
+
+  <text x="105" y="120" font-size="12" fill="#374151" text-anchor="end">B Commande ⚑</text>
+  <rect x="110" y="106" width="240" height="24" fill="#dc2626"/>
+  <text x="230" y="123" font-size="12" fill="#ffffff" text-anchor="middle">B · 8 j — critique</text>
+
+  <text x="105" y="160" font-size="12" fill="#374151" text-anchor="end">C Pose du câble</text>
+  <rect x="260" y="146" width="90" height="24" fill="#2563eb"/>
+  <rect x="350" y="146" width="180" height="24" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="305" y="163" font-size="12" fill="#ffffff" text-anchor="middle">C · 3 j</text>
+
+  <text x="105" y="200" font-size="12" fill="#374151" text-anchor="end">D Montage ⚑</text>
+  <rect x="350" y="186" width="180" height="24" fill="#dc2626"/>
+  <text x="440" y="203" font-size="12" fill="#ffffff" text-anchor="middle">D · 6 j — critique</text>
+
+  <text x="105" y="240" font-size="12" fill="#374151" text-anchor="end">E Raccordement ⚑</text>
+  <rect x="530" y="226" width="60" height="24" fill="#dc2626"/>
+  <text x="560" y="243" font-size="12" fill="#ffffff" text-anchor="middle">E · 2 j</text>
+
+  <text x="105" y="280" font-size="12" fill="#374151" text-anchor="end">F Essais ⚑</text>
+  <rect x="590" y="266" width="120" height="24" fill="#dc2626"/>
+  <text x="650" y="283" font-size="12" fill="#ffffff" text-anchor="middle">F · 4 j</text>
+
+  <text x="110" y="322" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="230" y="322" font-size="12" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="350" y="322" font-size="12" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="470" y="322" font-size="12" fill="#6b7280" text-anchor="middle">12</text>
+  <text x="590" y="322" font-size="12" fill="#6b7280" text-anchor="middle">16</text>
+  <text x="710" y="322" font-size="12" fill="#6b7280" text-anchor="middle">20</text>
+  <text x="460" y="344" font-size="12" fill="#374151" text-anchor="middle">Vérification du chemin critique : 8 + 6 + 2 + 4 = 20 jours = durée du projet ; tranchée et câble : 6 j de marge chacun.</text>
+</svg>

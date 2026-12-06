@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>Les quatre phases du cycle de vie d'un projet et leurs jalons de décision</title>
+  <rect x="10" y="10" width="900" height="340" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. Les quatre phases et leurs jalons de décision (projet Technoplast, 11 mois)</text>
+
+  <!-- bandes de phases -->
+  <rect x="58" y="75" width="216" height="100" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="166" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Phase 1</text>
+  <text x="166" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Initialisation / cadrage</text>
+  <text x="166" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">besoin · faisabilité</text>
+  <text x="166" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">M0 → M3 · 75 k€</text>
+
+  <rect x="274" y="75" width="144" height="100" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="346" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Phase 2</text>
+  <text x="346" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Définition /</text>
+  <text x="346" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">planification</text>
+  <text x="346" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">M3 → M5 · 60 k€</text>
+
+  <rect x="418" y="75" width="360" height="100" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="598" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Phase 3</text>
+  <text x="598" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Réalisation et suivi</text>
+  <text x="598" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">faire · mesurer · arbitrer</text>
+  <text x="598" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">M5 → M10 · 315 k€</text>
+
+  <rect x="778" y="75" width="72" height="100" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="814" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Phase 4</text>
+  <text x="814" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Clôture /</text>
+  <text x="814" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">bilan</text>
+  <text x="814" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">M10 → M11</text>
+  <text x="814" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">30 k€</text>
+
+  <!-- liens pointillés vers les jalons -->
+  <line x1="274" y1="175" x2="274" y2="200" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="418" y1="175" x2="418" y2="200" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="778" y1="175" x2="778" y2="200" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="850" y1="175" x2="850" y2="200" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- jalons -->
+  <polygon points="274,201 287,214 274,227 261,214" fill="#7c3aed"/>
+  <polygon points="418,201 431,214 418,227 405,214" fill="#7c3aed"/>
+  <polygon points="778,201 791,214 778,227 765,214" fill="#7c3aed"/>
+  <polygon points="850,201 863,214 850,227 837,214" fill="#7c3aed"/>
+  <text x="274" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">GO / NO-GO</text>
+  <text x="418" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">plan approuvé</text>
+  <text x="778" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">bascule</text>
+  <text x="850" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">bilan</text>
+
+  <!-- axe des mois -->
+  <line x1="48" y1="280" x2="880" y2="280" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="58" y1="275" x2="58" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="130" y1="275" x2="130" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="202" y1="275" x2="202" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="274" y1="275" x2="274" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="346" y1="275" x2="346" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="418" y1="275" x2="418" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="490" y1="275" x2="490" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="562" y1="275" x2="562" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="634" y1="275" x2="634" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="706" y1="275" x2="706" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="778" y1="275" x2="778" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="850" y1="275" x2="850" y2="285" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="58" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M0</text>
+  <text x="130" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M1</text>
+  <text x="202" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M2</text>
+  <text x="274" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M3</text>
+  <text x="346" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M4</text>
+  <text x="418" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M5</text>
+  <text x="490" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M6</text>
+  <text x="562" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M7</text>
+  <text x="634" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M8</text>
+  <text x="706" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M9</text>
+  <text x="778" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M10</text>
+  <text x="850" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M11</text>
+
+  <text x="460" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">◆ violet = jalon (point de décision, sans durée) · bande bleue = phase (avec durée) · montant = budget engagé cumulé en fin de phase</text>
+</svg>

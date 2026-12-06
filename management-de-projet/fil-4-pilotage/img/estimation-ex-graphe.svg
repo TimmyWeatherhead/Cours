@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>Distribution de la charge totale N(136 ; 6,56) : engagement naïf 130, P50 136, P90 146,8</title>
+  <rect x="5" y="5" width="910" height="350" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exemple travaillé — la loi de la charge totale : N(136 ; 6,56)</text>
+
+  <!-- Axes : x de 110 a 165 j-h -> x = 110 + (v-110)*26 ; base y=280 -->
+  <line x1="80" y1="280" x2="870" y2="280" stroke="#374151" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="114" y="302">112</text><text x="244" y="302">117</text><text x="374" y="302">122</text><text x="504" y="302">127</text>
+    <text x="634" y="302">132</text><text x="764" y="302">137</text><text x="864" y="302">141</text>
+  </g>
+  <text x="45" y="170" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 45 170)">densité de probabilité</text>
+
+  <!-- Densité N(136; 6.56) sur x 112..160 : y(v) = 280 - 300*exp(-((v-136)^2)/(2*6.56^2))
+       Points (v, hauteur=300*phi) : v=112: exp(-6,695)=0,00124->0,4 ; 116: exp(-4,09)=0,0167->5 ; 120: exp(-2,09)=0,124->37 ; 124: exp(-0,68)=0,506->152 ; 128: exp(-0,42)=0,657->197? recompute
+       2*6,56^2 = 86,07. (128-136)^2=64 -> exp(-64/86,07)=exp(-0,7437)=0,4754 -> h=142,6 ; (132-136)^2=16 -> exp(-0,1859)=0,8303 -> 249 ; 136 -> 300 ; 140: id 128 -> 142,6 ; 144: id 120 -> 37,2 ; 148: 116 -> 5 ; 152: 112 -> 0,4.
+       x = 110 + (v-110)*26 -> v=112:162 ; 116:266 ; 120:370 ; 124:474 ; 128:578 ; 132:682 ; 136:786 ; 140:890 hors cadre ! 910 large -> 140 -> 890, 142->942 hors. Reduisons : x = 80 + (v-110)*17 : v=112:114 ; 116:182 ; 120:250 ; 124:318 ; 128:386 ; 132:454 ; 136:522 ; 140:590 ; 144:658 ; 148:726 ; 152:794 ; 156:862.
+       y = 280 - h : 112:280 ; 116:275 ; 120:243 ; 124:128 ; 128:137?? recompute 124 : (124-136)^2=144 -> exp(-144/86,07)=exp(-1,673)=0,1877 -> h=56,3 -> y=224. Let me redo all:
+       v=116: (−20)^2=400 -> exp(−4,647)=0,00958 -> h=2,9 -> y=277
+       v=120: (−16)^2=256 -> exp(−2,974)=0,0511 -> h=15,3 -> y=265
+       v=124: 144 -> 0,1877 -> 56,3 -> y=224
+       v=128: 64 -> 0,4754 -> 142,6 -> y=137
+       v=132: 16 -> 0,8303 -> 249,1 -> y=31
+       v=136: 0 -> 1 -> 300 -> y=−20 → trop haut (min y=60). Cap : h=300 -> y=-20. Ajustons amplitude 220 : v=136 -> y=60 ; v=132: 182,7->97 ; v=128: 104,6->175 ; v=124: 41,3->239 ; v=120: 11,2->269 ; v=116: 2,1->278 ; v=140 symétrique.
+       Courbe : (80..) points x,y : (114,278) (182,269) (250,239) (318,175) (386,97) (454,60) (522,60)... wait v=136 -> x=522, y=60. v=140 -> x=590, y=97 ; v=144 -> 658, 175 ; v=148 -> 726, 239 ; v=152 -> 794, 269 ; v=156 -> 862, 278.
+       Smooth path via polyline fin : interpolons tous les 2 j-h : v=114 (x=148): (−22)^2=484 -> exp(−5,623)=0,0036 -> h=0,8 -> y=279 ; v=118 (216): (−18)^2=324 -> exp(−3,765)=0,0232 -> h=5,1 -> 275 ; v=122 (284): (−14)^2=196 -> exp(−2,277)=0,1026 -> 22,6 -> 257 ; v=126 (352): (−10)^2=100 -> exp(−1,162)=0,313 -> 68,8 -> 211 ; v=130 (420): (−6)^2=36 -> exp(−0,418)=0,658 -> 144,8 -> 135 ; v=134 (488): (−2)^2=4 -> exp(−0,0465)=0,955 -> 210 -> 70 ; v=136 (522): 60 ; v=138 (556): 210->70 ; v=142 (624): 144,8->135 ; v=146 (692): 68,8->211 ; v=150 (760): 22,6->257 ; v=154 (828): 5,1->275. -->
+  <polyline points="114,279 148,278 182,275 216,275 250,257 284,257 318,239 352,211 386,175 420,135 454,97 488,70 522,60 556,70 590,97 624,135 658,175 692,211 726,239 760,257 794,275 828,275 862,278" fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- Engagement naïf 130 : x=420 -->
+  <line x1="420" y1="60" x2="420" y2="280" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="428" y="72" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" font-weight="bold">engagement naïf : 130 j-h</text>
+  <text x="428" y="90" font-family="Arial, sans-serif" font-size="12" fill="#ea580c">18 % de risque de dépasser</text>
+  <!-- Aire > 130 legee -->
+  <path d="M 420 135 C 440 110 460 85 488 70 L 520 60 L 560 66 L 600 85 L 640 120 L 680 170 L 720 220 L 770 260 L 820 275 L 860 278 L 860 280 L 420 280 Z" fill="#ea580c" opacity="0.15"/>
+
+  <!-- P50 136 : x=522 -->
+  <line x1="522" y1="60" x2="522" y2="280" stroke="#059669" stroke-width="2.5"/>
+  <text x="530" y="52" font-family="Arial, sans-serif" font-size="13" fill="#059669" font-weight="bold">P50 = 136 j-h (sommet)</text>
+
+  <!-- P90 146,8 : x = 80 + 36,8*17 = 705,6 -->
+  <line x1="706" y1="60" x2="706" y2="280" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <text x="714" y="52" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" font-weight="bold">P90 = 136 + 1,645×6,56 = 146,8</text>
+  <!-- Zone > P90 -->
+  <path d="M 706 247 L 730 260 L 770 272 L 810 277 L 860 279 L 860 280 L 706 280 Z" fill="#7c3aed" opacity="0.25"/>
+  <text x="770" y="250" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">10 % de l'aire</text>
+</svg>

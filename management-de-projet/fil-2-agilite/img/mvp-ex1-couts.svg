@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="345" viewBox="0 0 920 345" font-family="Segoe UI, Arial, sans-serif">
+  <title>Comparaison du coût de la PoC (8 960 euros) et de la construction directe (57 600 euros)</title>
+  <rect x="5" y="5" width="910" height="335" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="30" y="40" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Comparer les coûts : PoC contre construction directe</text>
+
+  <line x1="150" y1="90" x2="150" y2="260" stroke="#6b7280" stroke-width="2"/>
+
+  <!-- Barre PoC -->
+  <text x="150" y="88" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">PoC · 18 JH</text>
+  <rect x="150" y="100" width="105" height="50" fill="#ea580c"/>
+  <text x="265" y="130" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">8 960 €</text>
+
+  <!-- Barre construction directe -->
+  <text x="150" y="188" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Construction directe · 90 JH</text>
+  <rect x="150" y="200" width="672" height="50" fill="#2563eb"/>
+  <text x="812" y="230" text-anchor="end" font-size="13" font-weight="bold" fill="#ffffff" stroke="none">57 600 €</text>
+
+  <!-- Annotations -->
+  <text x="150" y="292" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">ratio : 8 960 ÷ 57 600 ≈ 0,16 — la PoC vaut environ 16 % de la construction directe</text>
+  <text x="150" y="316" font-size="12" font-style="italic" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">on peut échouer ≈ 6 fois en PoC pour le prix d'une construction directe ratée (57 600 ÷ 8 960)</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
+  <title>Carte de regroupement de l'exemple : demandes reçues et tickets livrés cumulés sur dix jours, WIP 12</title>
+  <defs>
+    <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#6b7280"/></marker>
+    <marker id="fb" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#6b7280"/></marker>
+    <marker id="fc" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#374151"/></marker>
+  </defs>
+  <rect x="6" y="6" width="908" height="548" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="40" font-size="18" font-weight="bold" fill="#1f2937">Carte de regroupement de l'exemple : demandes et livraisons cumulées</text>
+
+  <rect x="100" y="56" width="14" height="14" fill="#6b7280"/>
+  <text x="120" y="68" font-size="12.5" fill="#374151">Demandes reçues (cumul)</text>
+  <rect x="330" y="56" width="14" height="14" fill="#059669"/>
+  <text x="350" y="68" font-size="12.5" fill="#374151">Tickets livrés (cumul)</text>
+
+  <!-- bandes de fond -->
+  <polygon points="100,434 880,91 880,160 802,194 724,229 646,263 568,297 490,343 412,389 334,411 256,434 178,457 100,480" fill="#2563eb" fill-opacity="0.12"/>
+
+  <!-- gridlines -->
+  <g stroke="#f3f4f6" stroke-width="1">
+    <line x1="100" y1="366" x2="880" y2="366"/>
+    <line x1="100" y1="251" x2="880" y2="251"/>
+    <line x1="100" y1="137" x2="880" y2="137"/>
+  </g>
+
+  <!-- courbe des arrivees -->
+  <line x1="100" y1="434" x2="880" y2="91" stroke="#6b7280" stroke-width="3"/>
+  <g fill="#6b7280">
+    <circle cx="100" cy="434" r="3.5"/><circle cx="178" cy="400" r="3.5"/><circle cx="256" cy="365" r="3.5"/>
+    <circle cx="334" cy="331" r="3.5"/><circle cx="412" cy="297" r="3.5"/><circle cx="490" cy="262" r="3.5"/>
+    <circle cx="568" cy="228" r="3.5"/><circle cx="646" cy="194" r="3.5"/><circle cx="724" cy="159" r="3.5"/>
+    <circle cx="802" cy="125" r="3.5"/><circle cx="880" cy="91" r="3.5"/>
+  </g>
+
+  <!-- courbe des livraisons -->
+  <polyline points="100,480 178,457 256,434 334,411 412,389 490,343 568,297 646,263 724,229 802,194 880,160" fill="none" stroke="#059669" stroke-width="3"/>
+  <g fill="#059669">
+    <circle cx="100" cy="480" r="3.5"/><circle cx="178" cy="457" r="3.5"/><circle cx="256" cy="434" r="3.5"/>
+    <circle cx="334" cy="411" r="3.5"/><circle cx="412" cy="389" r="3.5"/><circle cx="490" cy="343" r="3.5"/>
+    <circle cx="568" cy="297" r="3.5"/><circle cx="646" cy="263" r="3.5"/><circle cx="724" cy="229" r="3.5"/>
+    <circle cx="802" cy="194" r="3.5"/><circle cx="880" cy="160" r="3.5"/>
+  </g>
+
+  <!-- axes -->
+  <line x1="100" y1="80" x2="100" y2="480" stroke="#374151" stroke-width="1.5"/>
+  <line x1="100" y1="480" x2="880" y2="480" stroke="#374151" stroke-width="1.5"/>
+  <g font-size="12" fill="#374151">
+    <text x="92" y="484" text-anchor="end">0</text>
+    <text x="92" y="370" text-anchor="end">20</text>
+    <text x="92" y="255" text-anchor="end">40</text>
+    <text x="92" y="141" text-anchor="end">60</text>
+    <text x="100" y="498" text-anchor="middle">0</text>
+    <text x="178" y="498" text-anchor="middle">1</text>
+    <text x="256" y="498" text-anchor="middle">2</text>
+    <text x="334" y="498" text-anchor="middle">3</text>
+    <text x="412" y="498" text-anchor="middle">4</text>
+    <text x="490" y="498" text-anchor="middle">5</text>
+    <text x="568" y="498" text-anchor="middle">6</text>
+    <text x="646" y="498" text-anchor="middle">7</text>
+    <text x="724" y="498" text-anchor="middle">8</text>
+    <text x="802" y="498" text-anchor="middle">9</text>
+    <text x="880" y="498" text-anchor="middle">10</text>
+  </g>
+  <text x="490" y="520" font-size="13" fill="#374151" text-anchor="middle">Jours ouvrés</text>
+
+  <!-- phases -->
+  <g font-size="12.5" fill="#6b7280" text-anchor="middle">
+    <text x="256" y="544">jours 1-4 : sans limite, débit 4/jour</text>
+    <text x="490" y="544">jours 5-6 : fin du stock</text>
+    <text x="724" y="544">jours 7-10 : régime stabilisé, débit 6/jour</text>
+  </g>
+
+  <!-- ecart vertical = WIP -->
+  <line x1="862" y1="91" x2="862" y2="160" stroke="#6b7280" stroke-width="1.5" marker-start="url(#fb)" marker-end="url(#fa)"/>
+  <text x="848" y="132" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">WIP = 68 − 56 = 12</text>
+
+  <!-- ecart horizontal = temps de cycle -->
+  <line x1="516" y1="251" x2="673" y2="251" stroke="#374151" stroke-width="1.5" marker-start="url(#fb)" marker-end="url(#fa)"/>
+  <text x="330" y="228" font-size="13" font-weight="bold" fill="#1f2937">temps de cycle ≈ 2 jours</text>
+  <path d="M 470 232 Q 540 242 600 250" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#fc)"/>
+
+  <!-- depart -->
+  <text x="110" y="415" font-size="12" fill="#374151">8 tickets déjà en cours au départ</text>
+</svg>

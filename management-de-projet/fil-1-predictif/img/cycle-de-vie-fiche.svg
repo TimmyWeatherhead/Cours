@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350">
+  <title>Le projet Technoplast : fiche d'identité et place dans portefeuille, programme, projet</title>
+  <rect x="10" y="10" width="900" height="330" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. Le projet et sa place : fiche d'identité, programme, portefeuille</text>
+
+  <!-- fiche d'identité -->
+  <rect x="40" y="60" width="400" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="240" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Fiche d'identité du projet</text>
+  <text x="60" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Projet :</text>
+  <text x="120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">refonte de la chaîne logistique</text>
+  <text x="60" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Budget :</text>
+  <text x="130" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">480 k€</text>
+  <text x="60" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Durée :</text>
+  <text x="120" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">M0 → M11 (11 mois)</text>
+  <text x="60" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Livrable :</text>
+  <text x="140" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">chaîne logistique basculée +</text>
+  <text x="140" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">dossier d'exploitation</text>
+  <text x="60" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Sponsor :</text>
+  <text x="135" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">direction générale</text>
+  <text x="60" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Chef de projet :</text>
+  <text x="170" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Laurence Ferreira (logistique)</text>
+  <text x="60" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Déclencheur :</text>
+  <text x="155" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">coût logistique à 14 % du CA</text>
+
+  <!-- niveaux d'assemblage -->
+  <rect x="480" y="60" width="400" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="680" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#374151">Portefeuille de la direction</text>
+  <text x="680" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">arbitre : quels projets sont financés ?</text>
+
+  <rect x="498" y="112" width="364" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="680" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2563eb">Programme « excellence supply chain »</text>
+  <text x="680" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">coordonne 3 projets, un bénéfice commun</text>
+
+  <rect x="512" y="160" width="200" height="118" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="612" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1f2937">Projet : refonte de la</text>
+  <text x="612" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1f2937">chaîne logistique</text>
+  <text x="612" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#2563eb">(ce cours)</text>
+
+  <rect x="728" y="160" width="120" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="788" y="181" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Projet parc</text>
+  <text x="788" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">manutention</text>
+
+  <rect x="728" y="222" width="120" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="788" y="243" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">Projet</text>
+  <text x="788" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">formation</text>
+</svg>

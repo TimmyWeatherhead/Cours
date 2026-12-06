@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, sans-serif">
+  <title>Exercice 2 — Frise de l'étape : fin prévue J100, tolérance +14 jours jusqu'à J114, prévision J118, soit 4 jours au-delà</title>
+  <rect x="4" y="4" width="912" height="292" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Tolérance de délai : l'exception se déclenche sur la prévision</text>
+  <line x1="110" y1="150" x2="820" y2="150" stroke="#6b7280" stroke-width="2"/>
+  <rect x="656.2" y="142" width="76.5" height="16" fill="#fed7aa" stroke="#ea580c"/>
+  <circle cx="383.1" cy="150" r="6" fill="#2563eb"/>
+  <text x="383.1" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">jalon mi-étape J50</text>
+  <text x="383.1" y="200" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">réalisé 44 % contre 50 % prévu</text>
+  <line x1="656.2" y1="150" x2="656.2" y2="120" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="656.2" y="110" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">fin prévue J100</text>
+  <line x1="732.7" y1="158" x2="732.7" y2="196" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="732.7" y="214" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">tolérance +14 j → plafond J114</text>
+  <circle cx="754.5" cy="150" r="6" fill="#dc2626"/>
+  <line x1="754.5" y1="144" x2="754.5" y2="96" stroke="#dc2626" stroke-width="2"/>
+  <text x="790" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">prévision J118</text>
+  <text x="790" y="88" text-anchor="middle" font-size="12" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">4 j au-delà du plafond</text>
+  <text x="115" y="172" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">J0</text>
+  <text x="826" y="172" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">J130</text>
+  <text x="460" y="262" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">118 − 100 = 18 j de retard prévu, contre une tolérance de 14 j : 18 &gt; 14, l'exception est déclenchée dès J50.</text>
+</svg>
