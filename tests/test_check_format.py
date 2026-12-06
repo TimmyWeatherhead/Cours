@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import contextlib
 import io
+import json
 import sys
 import tempfile
 import unittest
@@ -944,6 +945,23 @@ def written_model() -> str:
     return chapter
 
 
+def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.') -> dict:
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes."""
+    passes = cf.agent('prof')['passes'] if passes is None else passes
+    journal: dict = {'courses': {}}
+    for path in sorted(root.rglob('*.md')):
+        name = path.relative_to(root).as_posix()
+        if cf.in_folders(name, cf.WRITING_FOLDERS) and path.name != 'index.md':
+            journal['courses'][name] = [
+                {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
+                for n in range(1, passes + 1)
+            ]
+    target = root / cf.JOURNAL_FILE
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(journal, ensure_ascii=False, indent=2), encoding='utf-8')
+    return journal
+
+
 WRITTEN_CHAPTER = written_model()
 
 
@@ -963,6 +981,7 @@ class TestWritingGuide(BaseTest):
         neighbour = WRITTEN_CHAPTER if cf.WRITING_FOLDERS else MODEL_CHAPTER
         for name in ('derivation.md', 'equations.md'):
             (repo.root / WRITTEN_FOLDER / name).write_text(neighbour, encoding='utf-8')
+        write_journal(repo.root)
         return repo.check()
 
     def replace_in_written(self, old: str, new: str) -> str:
@@ -1049,6 +1068,120 @@ class TestWritingGuide(BaseTest):
         it = IT_COURSE + '\n::: demonstration\n\nUne étape.\n'
         with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
             self.assertOnly(self.check(it=it), 'demonstration')
+
+
+class TestAgents(BaseTest):
+    """The AI agents: their registry (tools/agents.json) and the passes recorded in their journal."""
+
+    setUp = TestWritingGuide.setUp
+
+    def repo(self) -> FakeRepo:
+        repo = FakeRepo(WRITTEN_CHAPTER)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+        return repo
+
+    def journal_check(self, change=None) -> cf.Report:
+        """Writes a complete journal, lets change() break one point, then checks."""
+        repo = self.repo()
+        journal = write_journal(repo.root)
+        if change:
+            change(repo.root, journal)
+            (repo.root / cf.JOURNAL_FILE).write_text(json.dumps(journal, ensure_ascii=False), encoding='utf-8')
+        return repo.check()
+
+    def test_registry_lists_the_professor_agent(self):
+        """Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours."""
+        prof = cf.agent('prof')
+        self.assertTrue(prof['name'] and prof['function'])
+        self.assertTrue(any('education.gouv.fr' in source or 'enseignementsup-recherche' in source for source in prof['sources']))
+        self.assertEqual(prof['passes'], 3)
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_registry_agent_without_sources(self):
+        """Agents IA : un agent du registre sans sources pour sa fonction est refusé."""
+        broken = {'agents': [dict(cf.agent('prof'), sources=[])]}
+        self.assertTrue(cf.check_registry(broken))
+
+    def test_all_passes_report_nothing(self):
+        """Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler."""
+        self.assertOnly(self.journal_check())
+
+    def test_missing_pass(self):
+        """Agents IA : cours qui n'a eu que 2 passes de l'agent prof sur les 3 du réglage."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = journal['courses'][name][:2]
+            journal['courses'][name][-1]['fingerprint'] = cf.fingerprint(root / name)
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_global_number_of_passes(self):
+        """Agents IA : le nombre de passes vient du réglage global ; à 4, les cours à 3 passes sont signalés."""
+        with mock.patch.dict(cf.agent('prof'), passes=4):
+            repo = self.repo()
+            write_journal(repo.root, passes=3)
+            self.assertOnly(repo.check(), 'agents')
+
+    def test_course_changed_after_last_pass(self):
+        """Agents IA : cours modifié après la dernière passe (empreinte différente) : il faut une nouvelle passe."""
+        def edit(root, journal):
+            path = root / WRITTEN_FOLDER / 'integrales.md'
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+        self.assertOnly(self.journal_check(edit), 'agents')
+
+    def test_passes_out_of_order(self):
+        """Agents IA : passes mal numérotées (1, 3, 3)."""
+        def renumber(root, journal):
+            journal['courses'][f'{WRITTEN_FOLDER}/integrales.md'][1]['pass'] = 3
+        self.assertOnly(self.journal_check(renumber), 'agents')
+
+    def test_pass_without_findings(self):
+        """Agents IA : passe sans constats (ce que l'agent a relu et corrigé)."""
+        def empty(root, journal):
+            journal['courses'][f'{WRITTEN_FOLDER}/integrales.md'][0]['findings'] = ' '
+        self.assertOnly(self.journal_check(empty), 'agents')
+
+    def test_unknown_agent(self):
+        """Agents IA : passe d'un agent absent du registre."""
+        def unknown(root, journal):
+            journal['courses'][f'{WRITTEN_FOLDER}/integrales.md'][0]['agent'] = 'inconnu'
+        self.assertReports(self.journal_check(unknown), 'agents')
+
+    def test_journal_of_a_missing_course(self):
+        """Agents IA : le journal parle d'un cours qui n'existe plus."""
+        def ghost(root, journal):
+            journal['courses']['mathematiques/fil-9/disparu.md'] = journal['courses'][f'{WRITTEN_FOLDER}/integrales.md']
+        self.assertOnly(self.journal_check(ghost), 'agents')
+
+    def test_unreadable_journal(self):
+        """Agents IA : journal des agents illisible (JSON cassé)."""
+        repo = self.repo()
+        (repo.root / cf.JOURNAL_FILE).parent.mkdir(parents=True, exist_ok=True)
+        (repo.root / cf.JOURNAL_FILE).write_text('{ pas du json', encoding='utf-8')
+        self.assertReports(repo.check(), 'agents')
+
+    def test_folder_not_rewritten_needs_no_pass(self):
+        """Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof."""
+        with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
+            repo = FakeRepo()
+            self.addCleanup(repo.close)
+            self.assertOnly(repo.check())
+
+    def test_record_a_pass(self):
+        """Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours."""
+        import agent_pass
+        repo = self.repo()
+        journal = write_journal(repo.root, passes=2)
+        name = f'{WRITTEN_FOLDER}/integrales.md'
+        entry = agent_pass.record(repo.root, 'prof', name, 'Ton du BUT relu.', date='2026-12-07')
+        journal = json.loads((repo.root / cf.JOURNAL_FILE).read_text(encoding='utf-8'))
+        self.assertEqual(entry['pass'], 3)
+        self.assertEqual(journal['courses'][name][-1], entry)
+        self.assertEqual(entry['fingerprint'], cf.fingerprint(repo.root / name))
+        self.assertEqual(entry['focus'], cf.agent('prof')['focus'][2])
+        with self.assertRaises(ValueError):
+            agent_pass.record(repo.root, 'inconnu', name, 'x')
 
 
 class TestReport(BaseTest):
