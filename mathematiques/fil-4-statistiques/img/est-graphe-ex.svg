@@ -43,5 +43,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="143.0909090909091" font-size="12" fill="#374151" text-anchor="end">150</text>
 <line x1="77.0" y1="75.5" x2="83.0" y2="75.5" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="79.45454545454547" font-size="12" fill="#374151" text-anchor="end">200</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="400" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">La cible est à (25,03 − 25,00)/0,002 = 15 écarts-types de la moyenne : hors intervalle.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="400" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">La cible est à (25,03 − 25,00)/0,002 = 15 écarts types de la moyenne : hors intervalle.</text>
 </svg>
