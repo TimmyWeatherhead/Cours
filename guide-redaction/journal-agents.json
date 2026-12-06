@@ -2527,6 +2527,88 @@
         "fingerprint": "7f3847651526",
         "invariants": "db5910a1df89",
         "drawings": "1da8a5ff365f"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (maths expertes 2019) ; vocabulaire du programme (chaîne fermée, adjacents, longueur) ; matrice et puissances en notions du programme, condition d'Euler passée en approfondissement hors programme ; démonstration M² ; démonstrations pas à pas et Python dans les 3 exercices ; explications en puces étiquetées.",
+        "fingerprint": "e0c770e2dc83",
+        "invariants": "402fdf698834"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : valeurs recalculées (degrés, M², M³, tournées) et vérifiées en Python ; démonstration de M^n complétée (M^n = M^(n-1) × M, chaînes prolongées par une arête) au lieu d'un « de proche en proche » non justifié.",
+        "fingerprint": "e1b3443cf847",
+        "invariants": "7befb2823f02"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : renvoi explicite à l'approfondissement dans l'étape 3 de l'exemple ; vocabulaire et longueurs de phrases relus ; l'élève de maths expertes sait quelle partie est au programme.",
+        "fingerprint": "c36cff772373",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de mathématiques expertes de terminale (BO spécial n° 8 du 25-7-2019) : en vigueur jusqu'au 31-8-2027, registre tools/official-sources.json à jour ; contenus graphes et matrices cités ; Euler signalé hors programme.",
+        "fingerprint": "c36cff772373",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture, reprise après correction du dessin eul-chaine) : vocabulaire « chaîne fermée » du programme aussi dans le dessin 2 et son texte alternatif.",
+        "fingerprint": "1977db9245ad",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : degrés, M², M³ et tournées recalculés, 3 blocs Python exécutés (impairs A, B, C, D puis A, C ; M³(A,B) = 3 ; M, C), numérotation des tournées des dessins conforme au texte.",
+        "fingerprint": "1977db9245ad",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : partie au programme d'abord (chaînes, connexité, matrice), condition d'Euler annoncée hors programme ; aucune modification.",
+        "fingerprint": "1977db9245ad",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de mathématiques expertes de terminale (BO spécial n° 8 du 25-7-2019), en vigueur jusqu'au 31-8-2027 ; citation conforme au registre.",
+        "fingerprint": "1977db9245ad",
+        "invariants": "1d5a77750a7e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (10 dessins) : dessin eul-chaine renommé « Une chaîne fermée » (vocabulaire du programme) ; numérotations des tournées (8 travées, 3 chaînes de longueur 3, 6 travées sans A–B) conformes aux calculs ; degrés de Königsberg 3, 3, 5, 3 et 3, 4, 5, 4 justes ; matrice et M² justes.",
+        "fingerprint": "1977db9245ad",
+        "invariants": "1d5a77750a7e",
+        "drawings": "4f580e41a697"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
@@ -2539,6 +2621,52 @@
         "fingerprint": "4a94b3f2abef",
         "invariants": "da60686ead39",
         "drawings": "4cb684ac1f47"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (maths expertes 2019, graphes absents de seconde 2026) ; vocabulaire du programme (sommets adjacents, degré, ordre, graphe complet) ; formule des degrés démontrée ; démonstrations et Python dans les 3 exercices ; explications en puces étiquetées.",
+        "fingerprint": "bc5c7ad5cf2b",
+        "invariants": "23620f5f28cd"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : sommes des degrés (12 = 2 × 6 ; 10 = 2 × 5), graphe complet n(n − 1)/2 (15 puis 21) et graphe de liaisons recalculés ; 3 blocs Python exécutés, résultats identiques au texte.",
+        "fingerprint": "bc5c7ad5cf2b",
+        "invariants": "23620f5f28cd"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : phrases courtes, chaque symbole (somme, deg) expliqué à sa première apparition ; « cycle » gardé comme synonyme de chaîne fermée annoncé dans le cours suivant ; aucune modification.",
+        "fingerprint": "bc5c7ad5cf2b",
+        "invariants": "23620f5f28cd"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de mathématiques expertes de terminale (BO spécial n° 8 du 25-7-2019) et programme de seconde (BO n° 14 du 2-4-2026) : en vigueur, citations conformes au registre.",
+        "fingerprint": "bc5c7ad5cf2b",
+        "invariants": "23620f5f28cd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (9 dessins) : degrés et sommes (12 = 2 × 6, 10 = 2 × 5), graphes complets 3, 6, 10, 15 arêtes, 15 + 6 = 21 liaisons, arêtes violettes et bleues du graphe V1…V5 conformes au texte ; aucune correction.",
+        "fingerprint": "bc5c7ad5cf2b",
+        "invariants": "23620f5f28cd",
+        "drawings": "b8746792b897"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
