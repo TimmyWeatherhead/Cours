@@ -45,7 +45,7 @@ Avant de décider, il faut un moyen de mesure assez fin. Trois outils répondent
 | conformité prouvée | $x \pm U$ tient dans la tolérance | 49,9840 ± 3,2 µm |
 | non-conformité prouvée | $x \pm U$ reste hors de la tolérance | 49,9700 ± 3,2 µm |
 | rapport $T/U$ | tolérance divisée par l'incertitude | 16 / 3,2 = 5 |
-| $s_g$ | écart-type de mesures répétées sur un étalon | 0,4 µm |
+| $s_g$ | écart type de mesures répétées sur un étalon | 0,4 µm |
 | $C_g$, $C_{gk}$ | capabilité du moyen de mesure, sans et avec le biais | 1,33 et 1,08 |
 | étude R&R | part de la tolérance prise par la répétabilité et la reproductibilité | moins de 10 % : bon |
 
@@ -81,7 +81,7 @@ $$\frac{T}{U} \geq 4$$
 
 ## Les indices $C_g$ et $C_{gk}$
 
-On mesure 25 fois un étalon de valeur connue $x_{\text{réf}}$. On obtient la moyenne $\bar{x}$ et l'écart-type $s_g$. La méthode courante en entreprise réserve au moyen de mesure 20 % de la tolérance, et compare cette bande à la largeur $6 s_g$ des mesures :
+On mesure 25 fois un étalon de valeur connue $x_{\text{réf}}$. On obtient la moyenne $\bar{x}$ et l'écart type $s_g$. La méthode courante en entreprise réserve au moyen de mesure 20 % de la tolérance, et compare cette bande à la largeur $6 s_g$ des mesures :
 
 $$C_g = \frac{0{,}2\,T}{6\,s_g}$$
 
@@ -93,7 +93,7 @@ Le seuil usuel est 1,33 pour les deux indices.
 
 **Ce que cela représente.** La cloche violette des mesures doit tenir dans la bande verte de $0{,}2\,T$. Avec $s_g = 0{,}4$ µm, la cloche a une largeur de 2,4 µm pour une bande de 3,2 µm : $C_g = 1{,}33$. Mais la cloche est décalée de 0,3 µm vers la droite, et il ne reste que 1,3 µm jusqu'au bord, pour une demi-largeur de 1,2 µm : $C_{gk} = 1{,}08$.
 
-![Capabilité du moyen de mesure : 25 mesures d'un étalon forment une cloche d'écart-type s_g = 0,4 µm, décalée du biais 0,3 µm ; la bande permise vaut 20 % de la tolérance, soit ± 1,6 µm ; Cg = 3,2 / 2,4 = 1,33 compare la bande à 6 s_g, Cgk = 1,3 / 1,2 = 1,08 compare la distance de la moyenne au bord le plus proche à 3 s_g](img/dec-cg.svg)
+![Capabilité du moyen de mesure : 25 mesures d'un étalon forment une cloche d'écart type s_g = 0,4 µm, décalée du biais 0,3 µm ; la bande permise vaut 20 % de la tolérance, soit ± 1,6 µm ; Cg = 3,2 / 2,4 = 1,33 compare la bande à 6 s_g, Cgk = 1,3 / 1,2 = 1,08 compare la distance de la moyenne au bord le plus proche à 3 s_g](img/dec-cg.svg)
 
 | Symbole | Signification | Exemple sur l'arbre Ø 50 g6 |
 |---|---|---|
@@ -101,7 +101,7 @@ Le seuil usuel est 1,33 pour les deux indices.
 | $T$ | tolérance, $L_{\max} - L_{\min}$ | 16 µm |
 | $U$ | incertitude élargie du moyen de mesure | 3,2 µm |
 | $T/U$ | rapport de la règle du 4:1 | 5 |
-| $s_g$ | écart-type des mesures répétées sur un étalon | 0,4 µm |
+| $s_g$ | écart type des mesures répétées sur un étalon | 0,4 µm |
 | $\bar{x} - x_{\text{réf}}$ | biais du moyen de mesure | 0,3 µm |
 | $C_g$, $C_{gk}$ | capabilité du moyen, seuil 1,33 | 1,33 et 1,08 |
 

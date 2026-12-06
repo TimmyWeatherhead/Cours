@@ -7,7 +7,7 @@ ordre: 7
 resume: Vue de très près, une surface usinée est un relief de sillons et de creux. Le rugosimètre en relève le profil, que l'on résume par Ra, la hauteur moyenne des écarts, et Rz, la hauteur des pics et des creux. Ces paramètres décident du frottement, de l'étanchéité et de la durée de vie, et ils imposent le procédé de finition.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart-type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
 # Ce que la notion représente
 
@@ -38,7 +38,7 @@ flowchart TB
 | longueur d'évaluation | longueur totale exploitée, 5 sections en général | 4 mm |
 | Ra | hauteur moyenne des écarts à la ligne moyenne | 0,74 µm |
 | Rz | moyenne, sur les 5 sections, de la hauteur pic + creux | 4,1 µm |
-| Rq | moyenne quadratique des écarts, l'écart-type du profil | 0,91 µm |
+| Rq | moyenne quadratique des écarts, l'écart type du profil | 0,91 µm |
 
 > **À retenir** : Ra est une moyenne, il lisse les extrêmes ; Rz mesure les pics et les creux. Deux profils de même Ra peuvent avoir des Rz très différents : Ra seul ne suffit pas à décrire une surface.
 
@@ -54,9 +54,9 @@ $$R_a = \frac{1}{L} \int_0^{L} |y(x)| \, \mathrm{d}x$$
 
 **Ce que cela représente.** Les aires coloriées entre le profil et la ligne moyenne, au-dessus comme en dessous, sont mises bout à bout. Ra est la hauteur du rectangle de longueur $L$ qui aurait la même aire. Sans la valeur absolue, les aires au-dessus et en dessous s'annuleraient, et l'on trouverait toujours 0 : c'est la définition même de la ligne moyenne.
 
-## Rq, l'écart-type du profil
+## Rq, l'écart type du profil
 
-Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) des hauteurs du profil :
+Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) des hauteurs du profil :
 
 $$R_q = \sqrt{\frac{1}{L} \int_0^{L} y(x)^2 \, \mathrm{d}x}$$
 
@@ -84,7 +84,7 @@ $$R_z = \frac{1}{5} \sum_{i=1}^{5} \left( Z_{p,i} + Z_{v,i} \right)$$
 | $L$ | longueur d'évaluation | 4 mm, soit 5 × 0,8 mm |
 | $\lambda_c$ | longueur de base (filtre) | 0,8 mm |
 | $R_a$ | moyenne des $\lvert y \rvert$ | 0,74 µm |
-| $R_q$ | moyenne quadratique, écart-type du profil | 0,91 µm |
+| $R_q$ | moyenne quadratique, écart type du profil | 0,91 µm |
 | $Z_{p,i}$, $Z_{v,i}$ | plus haut pic, plus profond creux de la section $i$ | 2,1 et 1,7 µm (section 1) |
 | $R_z$ | moyenne des 5 hauteurs pic + creux | 4,1 µm |
 
@@ -94,11 +94,11 @@ $$R_z = \frac{1}{5} \sum_{i=1}^{5} \left( Z_{p,i} + Z_{v,i} \right)$$
 flowchart TB
     T["Tolérancement<br/>ISO 1101 (Tle)"] --> R["État de surface :<br/>Ra, Rz (BUT)"]
     I["Intégrale,<br/>valeur moyenne (fil 1)"] --> R
-    E["Moyenne,<br/>écart-type (fil 4)"] --> R
+    E["Moyenne,<br/>écart type (fil 4)"] --> R
     R --> M["Contrôle géométrique<br/>sur MMT (BUT)"]
 ```
 
-Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) du profil, exactement comme pour une série de mesures.
+Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) du profil, exactement comme pour une série de mesures.
 
 La rugosité gêne aussi la mesure : une bille de palpeur de MMT de quelques millimètres « survole » les creux et ne voit que les sommets. Le [contrôle géométrique sur MMT](controle-geometrique-mmt.md) en tiendra compte dans le choix du palpeur et du nombre de points.
 
@@ -189,7 +189,7 @@ print("B : Ra, Rq, Rz =", parametres(B))
 
 **Solution**
 
-Le programme affiche $(1{,}0 \,; 1{,}11 \,; 3{,}1)$ pour A et $(1{,}0 \,; 2{,}66 \,; 21{,}0)$ pour B. Pour A, le calcul exact le confirme : une sinusoïde d'amplitude $a$ a pour valeur moyenne de $|y|$ le nombre $2a / \pi$, et pour écart-type $a / \sqrt{2}$ :
+Le programme affiche $(1{,}0 \,; 1{,}11 \,; 3{,}1)$ pour A et $(1{,}0 \,; 2{,}66 \,; 21{,}0)$ pour B. Pour A, le calcul exact le confirme : une sinusoïde d'amplitude $a$ a pour valeur moyenne de $|y|$ le nombre $2a / \pi$, et pour écart type $a / \sqrt{2}$ :
 
 $$R_a = \frac{2}{\pi} \times \frac{\pi}{2} = 1 \text{ µm}$$
 
@@ -197,7 +197,7 @@ $$R_q = \frac{\pi / 2}{\sqrt{2}} \approx 1{,}11 \text{ µm}$$
 
 $$R_z = 2 \times \frac{\pi}{2} = \pi \approx 3{,}1 \text{ µm}$$
 
-Pour B, Rq vaut 2,66 µm : les carrés donnent tout leur poids aux pointes, comme l'écart-type voit les valeurs extrêmes qu'une moyenne écrase. Rz vaut 21 µm, sept fois plus que pour A. Le profil B est le plus dangereux : ses pointes usent la lèvre d'un joint et amorcent des fissures de fatigue. Ra seul ne les aurait pas montrées.
+Pour B, Rq vaut 2,66 µm : les carrés donnent tout leur poids aux pointes, comme l'écart type voit les valeurs extrêmes qu'une moyenne écrase. Rz vaut 21 µm, sept fois plus que pour A. Le profil B est le plus dangereux : ses pointes usent la lèvre d'un joint et amorcent des fissures de fatigue. Ra seul ne les aurait pas montrées.
 
 ![Exercice 2 : deux profils de même Ra = 1 µm ; A, une sinusoïde d'amplitude 1,57 µm : Rq = 1,11 µm, Rz = 3,1 µm ; B, une surface lisse à 95 % avec une pointe de 21 µm par millimètre : Rq = 2,66 µm, Rz = 21 µm](img/rug-graphe-ex2.svg)
 
@@ -233,7 +233,7 @@ L'arbre du carter porte trois zones : la portée de roulement, Ra 0,8 exigé ; l
   - $\boldsymbol{R_a = \dfrac{1}{L} \displaystyle\int_0^{L} |y(x)| \, \mathrm{d}x}$
 - Rz moyenne les hauteurs pic + creux de 5 sections ; il vaut en général de 4 à 7 fois Ra.
   - $\boldsymbol{R_z = \dfrac{1}{5} \displaystyle\sum_{i=1}^{5} (Z_{p,i} + Z_{v,i})}$
-- Un même Ra peut cacher des pointes : on vérifie Rz, ou Rq, l'écart-type du profil.
+- Un même Ra peut cacher des pointes : on vérifie Rz, ou Rq, l'écart type du profil.
 - Le Ra exigé choisit le procédé de finition ; il se fixe pour la fonction, avec ses conditions de mesure.
 
 # Récapitulatif / antisèche

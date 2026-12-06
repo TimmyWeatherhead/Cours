@@ -7,7 +7,7 @@ ordre: 4
 resume: Une machine à mesurer tridimensionnelle palpe quelques points et calcule la forme qui passe au plus près. Son incertitude se construit en mesurant une pièce étalon dans les mêmes conditions (ISO 15530-3) ; le nombre et la place des points, et la température, pèsent autant que la machine elle-même.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [budget d'incertitude GUM](incertitude-gum-budget.md) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · [écart-type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [décision de conformité](decision-conformite-capabilite-mesure.md), [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [budget d'incertitude GUM](incertitude-gum-budget.md) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [décision de conformité](decision-conformite-capabilite-mesure.md), [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
 # Ce que la notion représente
 
@@ -68,7 +68,7 @@ Le diamètre annoncé est $2R$. Les écarts des points à ce cercle mesurent le 
 La norme ISO 15530-3 fait mesurer $n$ fois une pièce étalon, de valeur certifiée connue, avec le même programme que les pièces de série. On en tire trois incertitudes-types :
 
 - $u_{\text{cal}}$, celle du certificat de l'étalon, divisée par son facteur $k$ ;
-- $u_p$, la répétabilité du programme : l'écart-type $s$ des $n$ mesures, car une pièce de série ne sera mesurée qu'une fois ;
+- $u_p$, la répétabilité du programme : l'écart type $s$ des $n$ mesures, car une pièce de série ne sera mesurée qu'une fois ;
 - $u_b$, celle de la correction du biais $b$ : le biais est estimé par une moyenne de $n$ mesures, donc à $s / \sqrt{n}$ près ; on le retranche ensuite des mesures.
 
 S'y ajoute $u_w$ pour ce qui distingue la pièce de série de l'étalon (température, matière, forme). Elles se combinent comme dans le [GUM](incertitude-gum-budget.md) :
@@ -104,18 +104,18 @@ $$u_p = \frac{s}{\sqrt{n}}$$
 flowchart TB
     G["Budget GUM<br/>(BUT)"] --> M["MMT, incertitude<br/>ISO 15530-3 (BUT)"]
     L["Moindres carrés<br/>(fil 5)"] --> M
-    S["Écart-type,<br/>répétabilité (fil 4)"] --> M
+    S["Écart type,<br/>répétabilité (fil 4)"] --> M
     M --> D["Décision de<br/>conformité (BUT)"]
     M --> C["Contrôle géométrique<br/>sur MMT (BUT)"]
 ```
 
-Ce cours applique le [budget GUM](incertitude-gum-budget.md) à un instrument qui calcule au lieu de lire. Le calcul lui-même est un ajustement par [moindres carrés](../fil-5-algorithmique/moindres-carres.md), et la répétabilité est l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) d'une série de mesures.
+Ce cours applique le [budget GUM](incertitude-gum-budget.md) à un instrument qui calcule au lieu de lire. Le calcul lui-même est un ajustement par [moindres carrés](../fil-5-algorithmique/moindres-carres.md), et la répétabilité est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) d'une série de mesures.
 
 Avec $U$ en main, la [décision de conformité](decision-conformite-capabilite-mesure.md) dira si une pièce mesurée près d'une limite peut être acceptée. Le dernier maillon, le [contrôle géométrique sur MMT](controle-geometrique-mmt.md), reprendra les mêmes points palpés pour juger une coaxialité ou une perpendicularité.
 
 # Exemple travaillé
 
-**Qualifier le programme de l'arbre Ø 50 g6.** On dispose d'une pièce étalon de diamètre certifié 49,9830 mm ± 0,8 µm ($k = 2$). On la mesure 20 fois avec le programme de série (4 points par section, 3 sections) : moyenne 49,9836 mm, écart-type $s = 1{,}5$ µm. Quelle incertitude attribuer à une mesure de série ?
+**Qualifier le programme de l'arbre Ø 50 g6.** On dispose d'une pièce étalon de diamètre certifié 49,9830 mm ± 0,8 µm ($k = 2$). On la mesure 20 fois avec le programme de série (4 points par section, 3 sections) : moyenne 49,9836 mm, écart type $s = 1{,}5$ µm. Quelle incertitude attribuer à une mesure de série ?
 
 **Étape 1, le biais.**
 
@@ -127,7 +127,7 @@ La machine lit 0,6 µm trop haut : on retranchera 0,6 µm à chaque mesure de s�
 
 $$u_{\text{cal}} = \frac{0{,}8}{2} = 0{,}4 \text{ µm}$$
 
-**Étape 3, la répétabilité.** Une pièce de série ne sera mesurée qu'une fois : elle porte tout l'écart-type.
+**Étape 3, la répétabilité.** Une pièce de série ne sera mesurée qu'une fois : elle porte tout l'écart type.
 
 $$u_p = s = 1{,}5 \text{ µm}$$
 
