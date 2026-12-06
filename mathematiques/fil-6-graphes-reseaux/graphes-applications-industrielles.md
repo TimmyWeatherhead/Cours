@@ -68,6 +68,8 @@ $$\text{arêtes d'un arbre} = n - 1$$
 
 **Données.** $n$ postes, que l'on relie un à un par des arêtes qui ne créent pas de cycle.
 
+**Raisonnement.** Démonstration directe : chaque arête sans cycle réunit deux morceaux, jusqu'à n'en laisser qu'un.
+
 Au départ, les $n$ postes sont isolés. Le nombre de morceaux vaut :
 
 $$N_0 = n$$
@@ -125,6 +127,8 @@ $$k_{\text{clique}} \le \chi(G) \le \Delta + 1$$
 ::: demonstration Les deux bornes du nombre chromatique
 
 **Données.** Un graphe $G$ ; une clique de $k$ sommets ; le plus grand degré $\Delta$.
+
+**Raisonnement.** Démonstration directe : une clique impose une couleur par sommet, et une coloration gloutonne n'utilise jamais plus de $\Delta + 1$ couleurs.
 
 Dans une clique, deux sommets quelconques sont reliés : ils ont des couleurs différentes. Les $k$ sommets demandent donc $k$ couleurs :
 
@@ -273,6 +277,8 @@ Cinq essais E1 à E5 doivent passer sur des bancs. Certains ne peuvent pas avoir
 
 **Données.** Incompatibilités E1–E2, E1–E3, E2–E3, E3–E4, E4–E5.
 
+**Raisonnement.** Démonstration directe : l'encadrement par la clique et le degré maximal, puis une coloration qui atteint la borne basse.
+
 On compte les arêtes qui touchent chaque essai :
 
 $$\deg(E1) = 2, \quad \deg(E2) = 2, \quad \deg(E3) = 3, \quad \deg(E4) = 2, \quad \deg(E5) = 1$$
@@ -340,6 +346,8 @@ On reprend l'exemple, mais la liaison C–E est interdite : elle traverserait un
 ::: demonstration
 
 **Données.** Liaisons sans C–E : B–C 2, A–C 3, D–E 3, A–B 4, B–D 5, C–D 6 ; 5 postes.
+
+**Raisonnement.** Démonstration directe : l'algorithme de Kruskal sans l'arête interdite, puis on compare au réseau sans contrainte.
 
 Un arbre couvrant a $5 - 1 = 4$ arêtes. Kruskal garde B–C, A–C, D–E, refuse A–B qui ferme le cycle A, B, C, puis garde B–D. Le coût vaut :
 
@@ -412,6 +420,8 @@ Un îlot d'usinage a trois machines : une fraiseuse F, un tour T et un centre mu
 ::: demonstration
 
 **Données.** Arêtes O1–F, O1–M, O2–T, O2–M, O3–F, O3–T ; couplage de départ $C = \{O1–F, O2–T\}$.
+
+**Raisonnement.** Démonstration directe : une chaîne alternée augmente le couplage d'une arête, et le nombre de machines borne sa taille.
 
 Le couplage de départ a 2 arêtes :
 
