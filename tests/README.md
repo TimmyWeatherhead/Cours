@@ -2,16 +2,16 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 739 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 828 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 86 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 96 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 632 dans 89 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 711 dans 107 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
@@ -179,6 +179,21 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Section « Approfondissement : titre » acceptée | — |
 | Section d'approfondissement sans « : titre » | `approfondissement-titre` |
 
+### TestCareers (10)
+
+| Test | Code vérifié |
+|---|---|
+| Titre d'entrée qui n'est ni Secteur, ni Fonction, ni Poste | — |
+| Lien « cours » qui ne mène à aucun cours | — |
+| Ligne « cours » sans lien Markdown | — |
+| Classe visée absente de la liste « classes » de index.md | — |
+| Fonction sans « famille » | — |
+| Clé réservée à un autre genre (classe visée sur un secteur) | — |
+| Ligne de liste sans « clé : valeur » | — |
+| Secteur sans aucun cours ni cours à venir | — |
+| Même entrée écrite deux fois | — |
+| Poste sans cours propre : accepté (il garde ceux de la fonction) | — |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -240,7 +255,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Un seul commit avec un coauteur fait échouer
 - Les commits déjà dans la base ne sont pas relus
 
-# 2. Dépôt site-cours : les tests du site (632)
+# 2. Dépôt site-cours : les tests du site (711)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -456,6 +471,20 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - holds each shape for the next number of the sequence, then changes
 - starts the sequence again once it reaches the end, on the cube
 - moves a value toward its target by a step, without going past it
+
+</details>
+
+### `src/app/home/__tests__/homeTabs.spec.ts` (3)
+
+**Vérifie** : Les onglets de l'accueil ~/Cours, ~/Parcours, ~/Métiers et le nom affiché dans l'en-tête.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- lists Cours, Parcours and Métiers, each with its address
+- names the tab of the page, the courses for every other page
+- keeps the path chapters of each subject, and the subjects that have one
 
 </details>
 
@@ -908,7 +937,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/application/__tests__/buildContent.spec.ts` (12)
+### `src/catalog/application/__tests__/buildContent.spec.ts` (13)
 
 **Vérifie** : La construction du contenu publié (catalog.json et un fichier par cours) à partir du dépôt Cours.
 
@@ -928,6 +957,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - checks a draft but neither writes it nor copies its images nor links to it
 - leaves a course at the root out of the site and does not render it
 - writes the reading guide: years, prerequisites of each course and glossary
+- writes the career guide from metiers.md, and reports a link to no course
 
 </details>
 
@@ -1221,7 +1251,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/infrastructure/http/__tests__/httpContentRepository.spec.ts` (8)
+### `src/catalog/infrastructure/http/__tests__/httpContentRepository.spec.ts` (9)
 
 **Vérifie** : Le chargement du contenu sur le réseau (cache: no-cache, catalogue chargé une fois).
 
@@ -1237,6 +1267,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - tries the catalog again after a failure
 - reads the search index next to the catalog, once
 - reads the reading guide next to the catalog, once, and again after a failure
+- loads the career guide once, and again after a failure
 
 </details>
 
@@ -1284,7 +1315,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/ui/__tests__/CoursePage.spec.ts` (34)
+### `src/catalog/ui/__tests__/CoursePage.spec.ts` (35)
 
 **Vérifie** : La page de cours : chargement, sommaire, temps de lecture, barre « $ réviser », erreurs.
 
@@ -1326,6 +1357,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - « $ réviser » › records how far down the text the reader is
 - reads the course at its own level until the visitor picks a year
 - for an earlier year: explains the new words, folds the deep sections, shows the path
+- times the course and its path at the pace of the chosen year, time to think included
 
 </details>
 
@@ -1350,7 +1382,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/ui/__tests__/HomePage.spec.ts` (9)
+### `src/catalog/ui/__tests__/HomePage.spec.ts` (11)
 
 **Vérifie** : La page « Tous les cours » : cartes cliquables, séparateurs de chapitres.
 
@@ -1358,6 +1390,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 <details><summary>Les tests</summary>
 
+- shows the tabs Cours, Parcours and Métiers, the current one marked
+- lists only the path chapter of each subject in the Parcours tab
 - lists subjects, chapters and courses in the order of the catalog
 - shows each course as a card with its summary under the title
 - says when no course is published yet
@@ -1597,7 +1631,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Niveaux de lecture (classe, glossaire, chemin, approfondissements)
 
-### `src/reading/application/__tests__/readingGuide.spec.ts` (2)
+### `src/reading/application/__tests__/readingGuide.spec.ts` (4)
 
 **Vérifie** : Le fichier reading.json du niveau de lecture : classes, cours avec classe, prérequis et durée, glossaire.
 
@@ -1607,6 +1641,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - gives the years, each course with the rank of its year, and the glossary
 - reports a course whose year is not in the scale, and keeps it without year
+- times every course at the pace of the reader, with the time to think
+- keeps the time of each course at its own year when the reader has none
 
 </details>
 
@@ -1673,6 +1709,21 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/reading/domain/__tests__/readingSpeed.spec.ts` (4)
+
+**Vérifie** : Le temps de lecture à une classe : vitesse de la classe, marge de réflexion.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads at the pace written for the school year, whatever its spelling
+- reads at the default pace without a year, or for a year without a pace
+- adds the time to think to the time to read
+- never says less than one minute
+
+</details>
+
 ### `src/reading/ui/__tests__/deepSections.spec.ts` (4)
 
 **Vérifie** : Les sections « Approfondissement » repliées pour une classe plus simple, et leur bouton pour les ouvrir.
@@ -1719,6 +1770,239 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+## Profils métier (onglet Métiers)
+
+### `src/careers/application/__tests__/careerGuide.spec.ts` (4)
+
+**Vérifie** : Le guide des métiers careers.json : liens résolus en cours, fonctions par famille, feuille de route d'un choix.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- resolves the course links, groups the functions by family and keeps the courses
+- builds the roadmap of a sector, a function and a post chosen by id
+- stops at the year of the post
+- works without sector, and gives nothing for an unknown function or post
+
+</details>
+
+### `src/careers/domain/__tests__/careerProfiles.spec.ts` (6)
+
+**Vérifie** : La lecture de metiers.md : secteurs, fonctions par famille, postes et leurs cours ; lignes fautives signalées.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the sectors, functions and posts with their courses as written
+- skips a title of an unknown kind and its lines
+- skips a function without family
+- warns about a key of another kind, a line without key, a course without link
+- ignores a target year that is not in the scale, with a warning
+- keeps the first of two entries with the same name
+
+</details>
+
+### `src/careers/domain/__tests__/careerRoadmap.spec.ts` (6)
+
+**Vérifie** : Les cours d'un métier : cours essentiels, cours à lire avant, classe visée du poste, ordre de lecture, boucles de prérequis.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- lists the essential courses and the courses to read before, easiest first
+- joins the courses of the sector, the function and the post, without repeating one
+- replaces an essential course above the year of the post by its prerequisites
+- goes down as many years as needed
+- ignores a course that is not published
+- survives a loop of prerequisites
+
+</details>
+
+### `src/careers/ui/__tests__/CareersPage.spec.ts` (4)
+
+**Vérifie** : L'onglet Métiers : feuille de route par classe, titres courts du graphe, choix gardés dans l'adresse, erreur de chargement.
+
+**Simule** : faux `matchMedia` (largeur d'écran, animation réduite) ; routeur en mémoire ; composant monté dans jsdom (@vue/test-utils).
+
+<details><summary>Les tests</summary>
+
+- shows the roadmap of the first function and post, by school year, easiest first
+- names each course of the graph by the words before the colon
+- writes a new choice in the address
+- offers to try again when the guide cannot be loaded
+
+</details>
+
+### `src/careers/ui/__tests__/careerAddress.spec.ts` (3)
+
+**Vérifie** : Les choix secteur / fonction / poste écrits dans l'adresse, pour partager une feuille de route.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the choices of the address
+- takes the first function and post, and no sector, for a missing or unknown choice
+- writes the choices in the address, without an empty sector
+
+</details>
+
+### `src/careers/ui/__tests__/layeredGraph.spec.ts` (3)
+
+**Vérifie** : La place de chaque cours sur le graphe en couches : une bande par classe, la plus simple en bas.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- puts each school year on its own row, the easiest at the bottom, the job on top
+- wraps a crowded year on several rows and puts the courses without year on top
+- keeps room on the left for the names of the years
+
+</details>
+
+## Réglages globaux du site
+
+### `src/config/__tests__/siteConfig.spec.ts` (7)
+
+**Vérifie** : Le fichier des réglages globaux config/site.json (maintenance, vitesses de lecture, marge de réflexion) : valeurs lues, erreurs signalées.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the maintenance switch, and ignores the comment
+- keeps the default value of a missing setting
+- refuses a setting of the wrong type rather than guess
+- names an unknown setting, a typing mistake for instance
+- reads the paces of reading by school year and the time to think
+- refuses a pace that is not a number of words, or a margin out of bounds
+- tells when the file is not JSON or not an object
+
+</details>
+
+## Page de maintenance
+
+### `src/maintenance/application/__tests__/maintenancePages.spec.ts` (1)
+
+**Vérifie** : Les pages du site remplacées par la page de maintenance.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- replaces every page of the built site, at any depth, by the maintenance page
+
+</details>
+
+### `src/maintenance/application/__tests__/musicPlayer.spec.ts` (3)
+
+**Vérifie** : La musique jouée par le navigateur (Web Audio) : notes à leur heure, reprise en boucle, arrêt.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- plays each note of the score at its time, with its octave above
+- tells which notes were heard, and how long ago
+- starts the score again when it ends, and goes silent when stopped
+
+</details>
+
+### `src/maintenance/application/__tests__/silentNotes.spec.ts` (3)
+
+**Vérifie** : La spirale qui suit la partition sans son avant « Écouter ».
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- follows the score without sound, the notes struck in the last seconds with their age
+- loops over the score and keeps the notes of the previous round
+- draws nothing for an empty score
+
+</details>
+
+### `src/maintenance/domain/__tests__/pitchSpiral.spec.ts` (4)
+
+**Vérifie** : La spirale des hauteurs : do en haut, 30° par demi-ton, distance au centre doublée à chaque octave.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- puts every C at the top, whatever its octave
+- turns a twelfth of a circle, 30°, at each semitone, clockwise
+- doubles the distance to the centre at each octave, like the frequency
+- reaches the given radius with the highest note
+
+</details>
+
+### `src/maintenance/domain/__tests__/score.spec.ts` (5)
+
+**Vérifie** : La partition de la page de maintenance jouée en arpèges, et la fréquence de chaque note.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- plays each bar in the order of the pattern, as many times as asked
+- dates each note by its step and tells its bar
+- skips a step of the pattern that the bar does not have
+- gives the reference note its frequency and doubles it at each octave
+- places middle C at about 261.6 Hz in equal temperament
+
+</details>
+
+### `src/maintenance/ui/__tests__/MaintenancePage.spec.ts` (2)
+
+**Vérifie** : La page de maintenance : texte, musique seulement à la demande.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils).
+
+<details><summary>Les tests</summary>
+
+- says the site comes back soon and names the music it can play
+- plays the music only when asked, and stops it on a second press
+
+</details>
+
+### `src/maintenance/ui/__tests__/maintenanceScene.spec.ts` (5)
+
+**Vérifie** : La scène animée : motifs des cours, couleurs du thème, place de la spirale sur ordinateur et smartphone.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- places the same motifs at each visit, every kind of course theme once at least
+- keeps every motif inside the page
+- takes the colours of the current theme from the CSS variables
+- draws the spiral beside the text on a wide screen, inside the page
+- draws it above the text on a smartphone
+
+</details>
+
+## Outils de développement
+
+### `src/dev/__tests__/devicePreview.spec.ts` (4)
+
+**Vérifie** : L'aperçu smartphone et tablette du serveur de développement (apercu-mobile.html).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- shrinks a device to the height available, never enlarges it
+- opens a page of the site from what is typed, with or without the first slash
+- stays on the site: another site typed opens the home page
+- shows two smartphones and a tablet, in CSS pixels
+
+</details>
+
 ## Adresses et navigation
 
 ### `src/router/__tests__/router.spec.ts` (4)
@@ -1751,6 +2035,20 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 </details>
 
 ## Outils de publication
+
+### `tools/__tests__/apply-site-config.spec.ts` (3)
+
+**Vérifie** : L'outil qui applique les réglages du site à la publication : maintenance à toutes les adresses, réglage invalide refusé.
+
+**Simule** : faux dépôt dans un dossier temporaire.
+
+<details><summary>Les tests</summary>
+
+- leaves the site as built when maintenance is off
+- shows the maintenance page at every address when maintenance is on
+- stops the publication on an invalid setting, and says why
+
+</details>
 
 ### `tools/__tests__/build-content.spec.ts` (8)
 
@@ -1858,7 +2156,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `tools/__tests__/workflows.spec.ts` (4)
+### `tools/__tests__/workflows.spec.ts` (6)
 
 **Vérifie** : Les workflows GitHub : actions épinglées par commit, jeton jamais laissé dans les dossiers, messages des commits relus en CI, outils formatés.
 
@@ -1869,6 +2167,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - pins every action to the exact commit of a release, named in a comment
 - keeps the GitHub token out of every checked-out folder
 - checks the message of every commit of a pull request
+- applies the site settings (maintenance) to the site it publishes
+- reserves the site settings to the admin
 - formats the tools as well as the application
 
 </details>

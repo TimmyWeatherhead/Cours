@@ -26,6 +26,16 @@ Un visiteur peut lire un cours à une classe plus simple que la sienne (de la 3�
 
 Le vérificateur contrôle la classe des cours, le format du glossaire et le titre des approfondissements.
 
+## Profils métier
+
+`metiers.md` (racine) alimente l'onglet **Métiers** du site : le visiteur choisit un secteur, une fonction et un poste, et voit les cours utiles en feuille de route (dans l'ordre où les lire) et en graphe en couches (une bande par classe, reliées par les prérequis « Vient de »).
+
+- une entrée par choix : `## Secteur : Nom`, `## Fonction : Nom` (avec `- famille : …`) ou `## Poste : Nom` (avec `- classe visée : …` facultatif) ;
+- `- cours : [titre](chemin/du/cours.md)` pour chaque cours essentiel, `- à venir : Nom` pour un cours pas encore écrit ;
+- un poste dont la `classe visée` est plus basse qu'un cours essentiel reçoit à la place les prérequis de ce cours.
+
+Le vérificateur contrôle ce fichier (codes `metier-*`) : genre du titre, clés permises, famille des fonctions, classe visée connue, liens vers des cours existants, entrée sans cours, doublons.
+
 ## Règles de code des outils
 
 Les outils du dépôt (`tools/`) suivent les mêmes règles que le site :
