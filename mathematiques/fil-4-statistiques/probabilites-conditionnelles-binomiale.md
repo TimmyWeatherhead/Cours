@@ -15,7 +15,12 @@ resume: Les arbres pondérés (probabilités conditionnelles, probabilités tota
 
 ## Quand on sait déjà quelque chose
 
-Un atelier a deux machines. La machine A fait 60 % des pièces avec 2 % de rebut ; la machine B fait 40 % des pièces avec 5 % de rebut. Si l'on sait qu'une pièce vient de B, sa probabilité d'être un rebut n'est plus la probabilité globale : c'est 5 %. On s'est placé dans une **sous-population**, les pièces de B. C'est une **probabilité conditionnelle** : la probabilité d'un événement **sachant** qu'un autre est réalisé.
+Un atelier a deux machines :
+
+- **Machine A.** Elle fait 60 % des pièces, avec 2 % de rebut.
+- **Machine B.** Elle fait 40 % des pièces, avec 5 % de rebut.
+
+Si l'on sait qu'une pièce vient de B, sa probabilité d'être un rebut n'est plus la probabilité globale : c'est 5 %. On s'est placé dans une **sous-population**, les pièces de B. C'est une **probabilité conditionnelle** : la probabilité d'un événement **sachant** qu'un autre est réalisé.
 
 ## L'arbre pondéré
 
@@ -27,7 +32,15 @@ L'arbre se lit aussi à l'envers. On trouve un rebut : de quelle machine vient-i
 
 ## Répéter un tirage : vers la loi binomiale
 
-Un contrôle prélève 10 pièces. Chaque prélèvement est une **épreuve de Bernoulli** : deux issues, « succès » (la pièce est défectueuse) avec la probabilité $p$, ou « échec ». Les prélèvements sont **indépendants** : le résultat d'une pièce ne change pas la probabilité des autres. Le nombre $X$ de pièces défectueuses dans l'échantillon est une **variable aléatoire** qui peut valoir 0, 1, 2… jusqu'à 10. En première, on calcule sa loi avec un arbre pour 4 épreuves au plus ; en terminale, la **loi binomiale** donne la probabilité de chacune de ces valeurs pour $n$ quelconque. C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échantillon contient au plus une défectueuse ».
+Un contrôle prélève 10 pièces.
+
+- **Épreuve de Bernoulli.** Chaque prélèvement a deux issues : « succès » (la pièce est défectueuse) avec la probabilité $p$, ou « échec ».
+- **Indépendance.** Le résultat d'une pièce ne change pas la probabilité des autres.
+- **Variable aléatoire.** Le nombre $X$ de pièces défectueuses de l'échantillon peut valoir 0, 1, 2… jusqu'à 10.
+- **En première.** On calcule sa loi avec un arbre, pour 4 épreuves au plus.
+- **En terminale.** La **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
+
+C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échantillon contient au plus une défectueuse ».
 
 ```mermaid
 flowchart TB
@@ -57,15 +70,27 @@ Et, si $B$ et $\bar{B}$ séparent toute la production, les probabilités totales
 
 $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
-**Ce que cela représente.** Le premier dessin est l'arbre de l'atelier. Chaque feuille porte le produit des branches : $0{,}6 \times 0{,}02 = 0{,}012$ pour « A et rebut », $0{,}4 \times 0{,}05 = 0{,}020$ pour « B et rebut ». La probabilité d'un rebut additionne ces deux chemins :
+**Ce que cela représente.**
 
-$$P(\text{rebut}) = 0{,}012 + 0{,}020 = 0{,}032$$
+- **Données.** L'arbre de l'atelier (premier dessin) : A (0,6) puis rebut (0,02) ; B (0,4) puis rebut (0,05).
+- **Méthode.** Chaque feuille porte le produit des branches : $0{,}6 \times 0{,}02 = 0{,}012$ pour « A et rebut », $0{,}4 \times 0{,}05 = 0{,}020$ pour « B et rebut ».
+- **Résultat.** La probabilité d'un rebut additionne ces deux chemins :
+
+  $$P(\text{rebut}) = 0{,}012 + 0{,}020 = 0{,}032$$
+
+- **Interprétation.** Un rebut sur 31 environ, toutes machines confondues.
 
 ![Arbre pondéré : machine A (0,6) puis conforme (0,98) ou rebut (0,02), machine B (0,4) puis conforme (0,95) ou rebut (0,05) ; produits 0,588, 0,012, 0,380 et 0,020 ; P(rebut) = 0,012 + 0,020 = 0,032](img/bin-arbre.svg)
 
-**Ce que cela représente aussi.** Le second dessin représente toute la production par un carré d'aire 1. La largeur de chaque colonne est la part de la machine (0,6 et 0,4), la hauteur rouge est son taux de rebut : chaque rectangle rouge a pour aire la probabilité du chemin. À l'échelle exacte, les rebuts sont des bandes très fines ; le panneau 2 les agrandit dix fois en hauteur. La probabilité qu'un rebut vienne de B est la part de l'aire rouge qui est dans la colonne B :
+**Ce que cela représente.**
 
-$$P_{\text{rebut}}(B) = \frac{0{,}020}{0{,}032} = 0{,}625$$
+- **Données.** Toute la production est un carré d'aire 1 (second dessin) : deux colonnes de largeurs 0,6 (A) et 0,4 (B).
+- **Méthode.** Chaque rectangle rouge a pour aire largeur × hauteur, soit $P(A \cap \text{rebut}) = P(A) \times P_A(\text{rebut})$. Le panneau 2 agrandit ces bandes dix fois en hauteur.
+- **Résultat.** La part de l'aire rouge qui est dans la colonne B vaut :
+
+  $$P_{\text{rebut}}(B) = \frac{0{,}020}{0{,}032} = 0{,}625$$
+
+- **Interprétation.** B fait 40 % des pièces mais 62,5 % des rebuts.
 
 ![1. Un carré d'aire 1 partagé en deux colonnes de largeurs 0,6 (A) et 0,4 (B), avec une fine bande rouge en bas de chacune : aires 0,012 et 0,020. 2. Les bandes rouges agrandies dix fois en hauteur ; la part de B dans l'aire rouge vaut 0,020 / 0,032 = 0,625](img/bin-aires.svg)
 
@@ -91,21 +116,29 @@ Son espérance (nombre moyen de succès) et son écart type :
 
 $$E(X) = np \qquad \sigma(X) = \sqrt{np(1-p)}$$
 
-**Ce que cela représente.** Pour 2 défectueuses parmi 5 pièces, chaque façon précise de les placer (par exemple D D C C C) a la probabilité $p \times p \times (1-p)^3 = p^2 (1-p)^3$. Le dessin aligne les 10 façons possibles : c'est le coefficient $\binom{5}{2} = 10$. D'où
+**Ce que cela représente.**
 
-$$P(X = 2) = 10\, p^2 (1-p)^3$$
+- **Données.** 2 pièces défectueuses (D) parmi 5 pièces.
+- **Méthode.** Chaque façon précise de les placer, par exemple D D C C C, a la probabilité $p^2 (1-p)^3$. Le dessin aligne les 10 façons possibles : c'est le coefficient $\binom{5}{2} = 10$.
+- **Résultat.** On additionne les 10 chemins :
+
+  $$P(X = 2) = 10\, p^2 (1-p)^3$$
+
+- **Interprétation.** Le coefficient binomial compte les chemins ; le reste est la probabilité d'un seul chemin.
 
 ![Les 10 façons de placer 2 pièces défectueuses (D) parmi 5 : DDCCC, DCDCC, DCCDC, DCCCD, CDDCC, CDCDC, CDCCD, CCDDC, CCDCD, CCCDD ; chacune a la probabilité p²(1 − p)³](img/bin-arrangements.svg)
 
-**Ce que cela représente aussi.** Le diagramme en bâtons montre la loi $\mathcal{B}(10 \,; 0{,}2)$ : 10 pièces, chacune défectueuse avec la probabilité 0,2. Le bâton le plus haut est en $k = 2$ (0,302), exactement à l'espérance :
+**Ce que cela représente.**
 
-$$E(X) = 10 \times 0{,}2 = 2$$
+- **Données.** La loi $\mathcal{B}(10 \,; 0{,}2)$ : 10 pièces, chacune défectueuse avec la probabilité 0,2.
+- **Méthode.** On calcule l'espérance et l'écart type :
 
-L'écart type vaut
+  $$E(X) = 10 \times 0{,}2 = 2$$
 
-$$\sigma = \sqrt{10 \times 0{,}2 \times 0{,}8} = \sqrt{1{,}6} \approx 1{,}26$$
+  $$\sigma = \sqrt{10 \times 0{,}2 \times 0{,}8} = \sqrt{1{,}6} \approx 1{,}26$$
 
-La bande de $E - \sigma$ à $E + \sigma$, de 0,74 à 3,26, contient les bâtons 1, 2 et 3, soit $0{,}268 + 0{,}302 + 0{,}201 = 0{,}771$ de la probabilité.
+- **Résultat.** Le bâton le plus haut est en $k = 2$ (0,302), à l'espérance. La bande de $E - \sigma$ à $E + \sigma$ (de 0,74 à 3,26) contient les bâtons 1, 2 et 3, soit 0,771 de la probabilité.
+- **Interprétation.** Environ trois échantillons sur quatre contiennent 1 à 3 pièces défectueuses.
 
 ![Diagramme en bâtons de la loi B(10 ; 0,2) : 0,107, 0,268, 0,302, 0,201, 0,088, 0,026, 0,006 pour k = 0 à 6 ; espérance 2 en pointillé violet ; bande E ± σ de 0,74 à 3,26](img/bin-loi.svg)
 
@@ -130,7 +163,11 @@ flowchart TB
     L --> M["MSP, plans<br/>d'échantillonnage (BUT)"]
 ```
 
-Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage. Ici on enchaîne : la pièce vient d'une machine **puis** passe au contrôle, ou l'on prélève $n$ pièces **une par une**. Quand $n$ devient grand, les bâtons de la binomiale dessinent une cloche : c'est la [loi normale](loi-normale-echantillonnage.md), qui prend le relais au BUT. Au BUT, [l'estimation](estimation-tests-hypothese.md) utilise la binomiale pour juger un taux de défectueux, et la [MSP](msp-capabilite.md) s'en sert pour les cartes de contrôle par attributs.
+Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage. Ici on enchaîne : la pièce vient d'une machine **puis** passe au contrôle, ou l'on prélève $n$ pièces **une par une**.
+
+- **Loi normale.** Quand $n$ devient grand, les bâtons de la binomiale dessinent une cloche : c'est la [loi normale](loi-normale-echantillonnage.md), au BUT.
+- **Estimation.** [L'estimation](estimation-tests-hypothese.md) utilise la binomiale pour juger un taux de défectueux.
+- **MSP.** La [MSP](msp-capabilite.md) s'en sert pour les cartes de contrôle par attributs.
 
 # Exemple travaillé
 
@@ -162,7 +199,12 @@ print(f"E(X) = {n * p}")
 
 ![1. Loi B(5 ; 0,02) : bâton de 0,904 en k = 0, 0,092 en k = 1 (en rouge), les autres invisibles. 2. Zoom sur k = 1 à 3 jusqu'à 0,1 : 0,0922, 0,0038 et 0,00008](img/bin-graphe-ex.svg)
 
-**Sur le graphe.** Le bâton de $k = 0$ (0,904) écrase tous les autres : dans 9 échantillons sur 10, on ne trouve aucune défectueuse. Le zoom agrandit la zone de $k = 1$ à 3 : le bâton rouge, 0,0922, est la réponse ; celui de $k = 2$ ne vaut que 0,0038, et celui de $k = 3$ est presque invisible même à cette échelle (0,00008).
+**Sur le graphe.**
+
+- **Bâton $k = 0$.** Il vaut 0,904 et écrase tous les autres : 9 échantillons sur 10 ne contiennent aucune défectueuse.
+- **Zoom.** Il agrandit la zone de $k = 1$ à 3 : le bâton rouge, 0,0922, est la réponse.
+- **Bâtons suivants.** $k = 2$ ne vaut que 0,0038 ; $k = 3$ (0,00008) est presque invisible même au zoom.
+- **Interprétation.** Trouver une défectueuse arrive environ une fois sur onze.
 
 # Pièges classiques
 
@@ -170,7 +212,11 @@ print(f"E(X) = {n * p}")
 
 > **Piège n°2** : confondre $P_B(A)$ et $P_A(B)$. Le taux de rebut de B, $P_B(\text{rebut}) = 0{,}05$, n'est pas la part de B dans les rebuts, $P_{\text{rebut}}(B) = 0{,}625$. La lettre en indice est ce que l'on **sait**.
 
-> **Piège n°3** : confondre « exactement un » et « au moins un ». Au moins une défectueuse se calcule par le contraire : $P(X \geq 1) = 1 - P(X = 0) = 1 - 0{,}98^5 \approx 0{,}096$, un peu plus que $P(X = 1) \approx 0{,}092$. La différence vient des cas à 2, 3, 4 ou 5 défectueuses. Et ces calculs supposent des tirages **indépendants** de même $p$ : un prélèvement sans remise dans un petit lot ne la vérifie pas exactement.
+> **Piège n°3** : confondre « exactement un » et « au moins un ». Au moins une défectueuse se calcule par le contraire :
+>
+> $$P(X \geq 1) = 1 - 0{,}98^5 \approx 0{,}096$$
+>
+> C'est un peu plus que $P(X = 1) \approx 0{,}092$ : la différence vient des cas à 2, 3, 4 ou 5 défectueuses. Ces calculs supposent des tirages **indépendants** de même $p$, ce que ne vérifie pas exactement un prélèvement sans remise dans un petit lot.
 
 # Exercices corrigés
 
@@ -205,11 +251,15 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
 
 $$P(R) = P(T_1) \times P_{T_1}(R) + P(T_2) \times P_{T_2}(R)$$
 
+On calcule chaque produit : $0{,}6 \times 0{,}03 = 0{,}018$ et $0{,}4 \times 0{,}05 = 0{,}020$ ; on les additionne :
+
 $$P(R) = 0{,}018 + 0{,}020 = 0{,}038$$
 
 **Étape 2.** Par définition de la probabilité conditionnelle, avec $P(R) \neq 0$ :
 
 $$P_R(T_2) = \frac{P(T_2 \cap R)}{P(R)} = \frac{0{,}020}{0{,}038}$$
+
+On effectue la division et on arrondit au centième :
 
 $$P_R(T_2) \approx 0{,}53$$
 
@@ -225,7 +275,11 @@ print("P(R) =", round(pR, 3), "  P_R(T2) =", round(pT2 * r2 / pR, 3))
 
 ![1. Carré d'aire 1 : colonnes T1 (0,6) et T2 (0,4), fines bandes rouges d'aires 0,018 et 0,020. 2. Bandes agrandies dix fois en hauteur ; la part de T2 dans les rebuts vaut 0,020 / 0,038 ≈ 0,53](img/bin-graphe-ex1.svg)
 
-**Sur le graphe.** La colonne T2 est plus étroite (0,4 contre 0,6), mais sa bande rouge est plus haute (5 % contre 3 %). Dans le zoom, le rectangle rouge de T2 (0,020) est un peu plus grand que celui de T1 (0,018) : il représente 53 % de l'aire rouge.
+**Sur le graphe.**
+
+- **Colonne T2.** Elle est plus étroite (0,4 contre 0,6), mais sa bande rouge est plus haute (5 % contre 3 %).
+- **Zoom.** Le rectangle rouge de T2 (0,020) est un peu plus grand que celui de T1 (0,018).
+- **Interprétation.** T2 fournit 53 % de l'aire rouge : plus de la moitié des rebuts.
 
 ## Exercice 2 — Combien de pièces prélever pour détecter un défaut ?
 
@@ -277,7 +331,11 @@ print("n = 5 :", round(1 - 0.98 ** 5, 3), "  premier n :", n, " (", round(1 - 0.
 
 ![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : 0,096 pour 5 pièces, 0,497 pour 34, 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
 
-**Sur le graphe.** Chaque point est un nombre entier de pièces, de 5 en 5, et la courbe monte de plus en plus lentement : les premières pièces prélevées apportent le plus. La droite rouge à 0,5 est franchie entre 34 pièces (0,497) et 35 pièces (0,507).
+**Sur le graphe.**
+
+- **Points.** Chaque point est un nombre entier de pièces, de 5 en 5.
+- **Courbe.** Elle monte de plus en plus lentement : les premières pièces prélevées apportent le plus.
+- **Interprétation.** La droite rouge à 0,5 est franchie entre 34 pièces (0,497) et 35 pièces (0,507).
 
 ## Exercice 3 — Choisir une règle d'acceptation (exercice pivot : contrôle de réception)
 
@@ -364,7 +422,12 @@ for p in (0.04, 0.2):
 
 ![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (0,665) et k = 1 (0,277), acceptés à 0,942 ; rouges k ≥ 2, refusés à 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts 0,107 et 0,268, acceptés à 0,376 ; refusés à 0,624](img/bin-graphe-ex3.svg)
 
-**Sur le graphe.** En vert, les bâtons $k = 0$ et $k = 1$, ceux que la règle 2 accepte ; en rouge, ceux qu'elle refuse. Pour le lot normal (à gauche), presque toute la probabilité est en vert (0,942). Pour le lot dégradé (à droite), la cloche s'est décalée vers $k = 2$, et la plus grande part passe en rouge (0,624).
+**Sur le graphe.**
+
+- **Couleurs.** En vert, les bâtons $k = 0$ et $k = 1$, que la règle 2 accepte ; en rouge, ceux qu'elle refuse.
+- **Lot normal (à gauche).** Presque toute la probabilité est en vert : 0,942.
+- **Lot dégradé (à droite).** La cloche s'est décalée vers $k = 2$ ; la plus grande part passe en rouge : 0,624.
+- **Interprétation.** La règle 2 accepte le bon lot et refuse le plus souvent le lot dégradé.
 
 **Décision : on adopte la règle 2 (accepter si au plus 1 défectueuse sur 10) : elle ne refuse que 5,8 % des lots normaux, contre 33,5 % avec la règle 1, et refuse encore 62 % des lots dégradés ; pour arrêter davantage de lots dégradés, il faudra un échantillon plus grand.**
 
