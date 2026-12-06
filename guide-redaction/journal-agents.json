@@ -62,6 +62,16 @@
         "invariants": "2908cc00fa95"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : cos 75° = 0,259, cos² a = (1 + cos 2a)/2, Fresnel 3 et 4 → R = 5 à 53,1°, cos 15° = 0,966 et symétrie 75°/15°, angle double (0,28 ; 0,96), courbes 7 / 5 / 1 refaits : justes. Rien à corriger.",
+        "fingerprint": "f018b3de2a51",
+        "invariants": "2908cc00fa95",
+        "drawings": "f5437f86d7ba"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -116,6 +126,16 @@
         "invariants": "ff5f7b22afe0"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "a642dc60b873",
+        "invariants": "ff5f7b22afe0",
+        "drawings": "b94972a63edf"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -141,6 +161,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "1b238d310876",
         "invariants": "ff5f7b22afe0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#73) : dessins inchangés, relus ; les blocs ajoutés ne citent aucune valeur différente de celles des dessins.",
+        "fingerprint": "1b238d310876",
+        "invariants": "ff5f7b22afe0",
+        "drawings": "42652e785bfc"
       }
     ],
     "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
@@ -286,6 +316,16 @@
         "invariants": "1434db40f7a5"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : z·z̄ = 25, module 5 et 53,1°, racines 1 ± 2i et −1 ± 2i, somme 4 + 2i, produit 11 − 2i et quotient −1 + 2i, z² = −8i et z³ = 16 + 16i, phaseur 3 − 4i → 5 cos(ωt − 53,1°) refaits : justes. Rien à corriger.",
+        "fingerprint": "d6a60c64ed35",
+        "invariants": "1434db40f7a5",
+        "drawings": "4c0c7af3cdc2"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -338,6 +378,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "1d08c624acef",
         "invariants": "0f4d959f25e4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "1d08c624acef",
+        "invariants": "0f4d959f25e4",
+        "drawings": "a90614264b5a"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
@@ -402,6 +452,16 @@
         "invariants": "c46d9fb853b8"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus et lus : 1 rad = 57,3°, M à 2π/3, reflets de π/6, 0,314 rad = 18° et arcs 3,14 / 1,57 mm, conversions 1,571 / 2,618 / 4,712, trous du cercle de perçage, courroie 1450 → 580 tr/min, Vc = 114,8 m/min et plage 54,9–76,8 mm refaits : justes. Rien à corriger.",
+        "fingerprint": "dfe15ab2eb46",
+        "invariants": "c46d9fb853b8",
+        "drawings": "c55a0cbf852c"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -456,6 +516,16 @@
         "invariants": "322b61ff08f0"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "64e16da6b065",
+        "invariants": "322b61ff08f0",
+        "drawings": "add33938fdae"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -481,6 +551,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "15d18e5d18cd",
         "invariants": "322b61ff08f0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#73) : dessins inchangés, relus ; les blocs ajoutés ne citent aucune valeur différente de celles des dessins.",
+        "fingerprint": "15d18e5d18cd",
+        "invariants": "322b61ff08f0",
+        "drawings": "31b8d798089c"
       }
     ],
     "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
@@ -569,6 +649,16 @@
         "invariants": "2764ba362071"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : rapports 3 × 3 = 9 et 106,7 tr/min, couple 45 N·m, période 10 ms, Bézier B(0,5) = (25 ; 22,5) et (12,03 ; 4,69), raies 6,04 / 24,2 / 410,8 Hz et 100 / 500 / 3000 Hz refaites : justes. Rien à corriger.",
+        "fingerprint": "18c2b8cf3fb9",
+        "invariants": "2764ba362071",
+        "drawings": "c43de6619e5d"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -623,6 +713,16 @@
         "invariants": "927506889cb9"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "5338309cfae5",
+        "invariants": "927506889cb9",
+        "drawings": "4858e3356af8"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -648,6 +748,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "ecccd40f212e",
         "invariants": "927506889cb9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#73) : dessins inchangés, relus ; les blocs ajoutés ne citent aucune valeur différente de celles des dessins.",
+        "fingerprint": "ecccd40f212e",
+        "invariants": "927506889cb9",
+        "drawings": "45d32915b071"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
@@ -712,6 +822,16 @@
         "invariants": "fc2afeef7fc5"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : 433 N et 250 N, cos/sin de 10° à 70°, tan 20° = 0,36, tan 60° = 1,73, 354 N à 45°, fraisure 1,73 / 3 / 5,2 mm, pente 0,3 → 16,7°, banc 68,4 N et 187,9 N, limite 30° refaits : justes. Rien à corriger.",
+        "fingerprint": "15ee43a1cc88",
+        "invariants": "fc2afeef7fc5",
+        "drawings": "dbc689cd86be"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -766,6 +886,16 @@
         "invariants": "619549f6d654"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "bbddcf829cb3",
+        "invariants": "619549f6d654",
+        "drawings": "c231da60925f"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -791,6 +921,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "5b99e3e6b87a",
         "invariants": "619549f6d654"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#73) : dessins inchangés, relus ; les blocs ajoutés ne citent aucune valeur différente de celles des dessins.",
+        "fingerprint": "5b99e3e6b87a",
+        "invariants": "619549f6d654",
+        "drawings": "a9a7d02580bc"
       }
     ],
     "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
@@ -855,6 +995,16 @@
         "invariants": "389fcc3eab5e"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : platine en aller-retour, tableau d'état 15 / 30 / 45 s, ∛20 = 2,714, T = 15 n (600 s), s = 0 ; 1 ; 3 ; 6 ; 10, √10 = 3,162, 8 conformes sur 10 refaits : justes. Corrigé : l'organigramme du tri n'avait pas de flèche de sortie de boucle vers « taux = conformes / 10 » (boucles-controle) ; ajoutée, avec « plus de pièce ».",
+        "fingerprint": "1f20746b80a1",
+        "invariants": "389fcc3eab5e",
+        "drawings": "1a87876c318f"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -907,6 +1057,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "572c7d0db4ab",
         "invariants": "3eaed1fb2318"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "572c7d0db4ab",
+        "invariants": "3eaed1fb2318",
+        "drawings": "cc3e7a48b596"
       }
     ],
     "mathematiques/fil-5-algorithmique/dichotomie.md": [
@@ -971,6 +1131,16 @@
         "invariants": "c626fc230c69"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : cinq tours de [2 ; 3] à [2,6875 ; 2,71875], milieux et signes de f, largeurs 1/1 024 et 1/1 048 576, 7 et 14 tests contre 100 et 10 000, cuve : V(0,5) = 0,785 et h = 0,608 m (niveau au-dessus du centre sur les deux vues) refaits : justes. Rien à corriger.",
+        "fingerprint": "40b7306281c6",
+        "invariants": "c626fc230c69",
+        "drawings": "2f9550cff726"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1023,6 +1193,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "c47a7d24c10e",
         "invariants": "53c6577d4293"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "c47a7d24c10e",
+        "invariants": "53c6577d4293",
+        "drawings": "7f82fd838e67"
       }
     ],
     "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
@@ -1087,6 +1267,16 @@
         "invariants": "9c8c77510c72"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : chaîne 47,7 → 179,8 et retour, balance 2x + 5 = 13, N = 180 000/(πD), D ≈ 47,7 mm, x = 7 / 28 / 5, F = 25 x → 7,2 → 28,8 mm, 6 631 et 7 234 tr/min, D ≈ 9,95 mm refaits : justes. Corrigé : la flèche « 7,2 mm devient le point de départ » barrait l'étiquette d'axe « x (mm) » (equations-graphe-ex2) ; tracé repris.",
+        "fingerprint": "452bc31c057a",
+        "invariants": "9c8c77510c72",
+        "drawings": "3f3ba38f9af5"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1139,6 +1329,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "b277e1fc9cf8",
         "invariants": "0c6749fd0c82"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "b277e1fc9cf8",
+        "invariants": "0c6749fd0c82",
+        "drawings": "5609a797d6f9"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -1227,6 +1427,16 @@
         "invariants": "8dbfa3c27c7e"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : résidus 0,01 ; 0,07 ; −0,17 ; 0,09, sommes 1,1 et 0,042, produits 4,575 ; 0,475 ; 0,425 ; 4,725, pente 2,04, S(a) = 0,042 + 5(a − 2,04)², point moyen (150 ; 2,2825), 157,7 N, 384,4 N et b = 2,4 N refaits : justes. Rien à corriger.",
+        "fingerprint": "c8a0a2524716",
+        "invariants": "8dbfa3c27c7e",
+        "drawings": "5ca9a08f9450"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1279,6 +1489,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "5b3e17ae117d",
         "invariants": "21bbb227028e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "5b3e17ae117d",
+        "invariants": "21bbb227028e",
+        "drawings": "585e1d6159c2"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -1367,6 +1587,16 @@
         "invariants": "fa99aca467c4"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : 20 intervalles (demi-largeur 0,0039, n° 9 hors de μ), biais (n − 1)/n = 0,8, zones ±1,96, IC [25,026 ; 25,034], demi-largeurs 0,05 / 0,025 / 0,0125, P(Z > 2,5) = 0,0062, IC de X et Y, cloches recentrées refaits : justes. Rien à corriger.",
+        "fingerprint": "366963f039d5",
+        "invariants": "fa99aca467c4",
+        "drawings": "8938d7f60dd6"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1419,6 +1649,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "1e66eaf23d04",
         "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9",
+        "drawings": "bca9e4b340a1"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -1507,6 +1747,16 @@
         "invariants": "a03f89475804"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus et lus : R(10 000) = 0,37, aire 1/λ, Weibull β = 0,5 / 1 / 3 à 0,37 en η, série 0,607 × 0,368 = 0,223, e^(−0,1) = 0,905, système 0,0001, F(2 000) = 0,062, coût 0,47 €/h contre 1,79 €/h refaits : justes. Rien à corriger.",
+        "fingerprint": "56e1234803d4",
+        "invariants": "a03f89475804",
+        "drawings": "93c5c2bfa1df"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1559,6 +1809,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "4a86420b42b6",
         "invariants": "170894f809b7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7",
+        "drawings": "51108b6caa34"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -1647,6 +1907,16 @@
         "invariants": "728ec2852f5c"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : 68,27 / 95,45 / 99,73 %, 0,9332, B(100 ; 0,2) contre N(20 ; 4²), cloches de hauteur 20 / 40 / 80, queue 0,135 %, 0,977 et 0,683, alerte 84,1 %, 15,9 % et 793 arbres refaits : justes. Rien à corriger.",
+        "fingerprint": "8edaba90670e",
+        "invariants": "728ec2852f5c",
+        "drawings": "3cf1113cd723"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1699,6 +1969,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "961f4d0c5a98",
         "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3",
+        "drawings": "4ec7156b94b8"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -1787,6 +2067,52 @@
         "invariants": "1bfe318cd1ff"
       },
       {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : légende et puces « Sur le graphe » de l'exercice 2 reprises après correction du dessin : 15 ppm au-dessus de 25,05 après recentrage, 31 ppm avec les deux côtés ; vocabulaire BUT conservé.",
+        "fingerprint": "059e90073c64",
+        "invariants": "19977edc80f3"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : 1 − Φ(4,17) = 1,5 × 10⁻⁵ soit 15 ppm, 2 × 15 = 31 ppm, 429/15 ≈ 28 et 429/31 ≈ 14 recalculés ; cohérent avec la conclusion de l'exercice.",
+        "fingerprint": "059e90073c64",
+        "invariants": "19977edc80f3"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : la distinction « pièces trop grandes » / « ensemble des rebuts » est explicite dans l'interprétation ; rien d'autre à reprendre.",
+        "fingerprint": "059e90073c64",
+        "invariants": "19977edc80f3"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » inchangée (BUT GMP) ; aucune nouvelle source citée par la correction.",
+        "fingerprint": "059e90073c64",
+        "invariants": "19977edc80f3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : Cp 0,67 / 1 / 1,33, Cpk 1 et 1,67, limites 30 ± 0,054, Cpk 1,11 et 1,39, 429 ppm, usure de 39,99 à 40,01 en 1 000 pièces refaits. Corrigé : le zoom sur la queue haute annonçait 31 ppm au-dessus de 25,05 après recentrage ; c'est 15 ppm (31 ppm avec les deux côtés). Dessin msp-graphe-ex2 et texte « Sur le graphe » repris : les pièces trop grandes sont divisées par 28, l'ensemble des rebuts par 14.",
+        "fingerprint": "059e90073c64",
+        "invariants": "19977edc80f3",
+        "drawings": "347409b1ecbf"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1839,6 +2165,62 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "e978db9433e1",
         "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 après fusion de main : correctifs du vérificateur et du schéma MSP (15 ppm au-dessus, 31 ppm en tout) réunis, texte relu",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 après fusion de main : correctifs du vérificateur et du schéma MSP (15 ppm au-dessus, 31 ppm en tout) réunis, texte relu",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 après fusion de main : correctifs du vérificateur et du schéma MSP (15 ppm au-dessus, 31 ppm en tout) réunis, texte relu",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion : MSP 429 / 15 / 31 ppm recalculés, dessins inchangés et conformes",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098",
+        "drawings": "e542fdfdeabc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Remarque de Timmy : la flèche « arête qui s'use » s'arrêtait sur le flanc de l'outil ; elle pointe maintenant la pointe de l'outil, au contact de la génératrice de la pièce",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098",
+        "drawings": "cb846de0aced"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -1903,6 +2285,16 @@
         "invariants": "14cf5bf34a64"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : arbre 0,032, part de B 0,625, 10 arrangements, B(10 ; 0,2), B(5 ; 0,02), 1 − 0,98ⁿ (34 et 35 pièces), part de T2 0,53, règle d'acceptation 0,942 et 0,376 refaits : justes. Rien à corriger.",
+        "fingerprint": "1cf1ad18d621",
+        "invariants": "14cf5bf34a64",
+        "drawings": "c1aabad06386"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -1955,6 +2347,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "35dd8b2a08d7",
         "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8",
+        "drawings": "be41747c5829"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-simples.md": [
@@ -2019,6 +2421,16 @@
         "invariants": "08a71cf49535"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : cases comptées une à une (4 sur 200, 4 + 2 + 1 sur 100, 12 sur 500, 8 + 15 sur 250, 6 + 3 + 3 sur 120), fréquences simulées, B(t) = 394 t, 2 758 à 7 h et 7,107 h refaits : justes. Rien à corriger.",
+        "fingerprint": "9631c92dd6f1",
+        "invariants": "08a71cf49535",
+        "drawings": "dff984fb4ad6"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2071,6 +2483,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "066ea4048789",
         "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2",
+        "drawings": "3004ba48ec94"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -2135,6 +2557,16 @@
         "invariants": "587e21ddf207"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "11 dessins rendus et lus : moyennes 25,00 et 8,94, médianes, quartiles 42 / 44,5 / 46, carrés 16/5 = 3,2, σ 0,016 et 0,163, 0,0179, histogramme 42/20, boîtes et zones ±3σ de A et B refaits : justes. Rien à corriger.",
+        "fingerprint": "9bc5777fbfea",
+        "invariants": "587e21ddf207",
+        "drawings": "a5f29bfee438"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2187,6 +2619,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "a90210befa6f",
         "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2",
+        "drawings": "d1db12ff6366"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
@@ -2251,6 +2693,16 @@
         "invariants": "85424d4a6f13"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : échelles 0,4 / 0,2 / 0,1, coût fixe 1 500 € et pente 8 €, 116,64 contre 116, p(100) = 23 € et p(800) = 9,875 €, prix 1,296 / 1,400 / 1,260 €/kg (+ 4,98 %), croisement n ≈ 11 429 refaits : justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "e91a14758b18",
+        "invariants": "85424d4a6f13",
+        "drawings": "afee1700a5aa"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2305,6 +2757,16 @@
         "invariants": "8e639f457290"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "b81fe6ead654",
+        "invariants": "8e639f457290",
+        "drawings": "c7e68916e056"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -2330,6 +2792,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "ef30ffb486c8",
         "invariants": "8e639f457290"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "ef30ffb486c8",
+        "invariants": "8e639f457290",
+        "drawings": "96ad7c5480e3"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
@@ -2394,6 +2866,16 @@
         "invariants": "5815696bade8"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : sommets S(2 ; −1), S(3 ; −8), (−10 ; −4), discriminants 4, 0, −4, d(10) = 3 cm et d(20) = 8 cm, S(7,5) = 112,5 cm² et S = 100 en 5 et 10 refaits : justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "152ba8672f41",
+        "invariants": "5815696bade8",
+        "drawings": "8538b793fe7f"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2448,6 +2930,16 @@
         "invariants": "83b910597b0d"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "7a974cf321ef",
+        "invariants": "83b910597b0d",
+        "drawings": "20167531bcb1"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -2473,6 +2965,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "d691226642d4",
         "invariants": "83b910597b0d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "d691226642d4",
+        "invariants": "83b910597b0d",
+        "drawings": "471cd77736f8"
       }
     ],
     "mathematiques/fil-1-linearite/derivation-vitesse.md": [
@@ -2537,6 +3039,16 @@
         "invariants": "cf9ca6fd2682"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : sécantes (pentes 14 ; 12,5 ; 11,3), tangente de pente 11, carré 4,25, sommet (0,286 ; 0,571), limites 83,3 mm/s et ±200 mm/s² confrontés au texte, justes. Corrigé : étiquette d'axe « t » coupée par le bord (deriv-graphe-ex3).",
+        "fingerprint": "06a5484f8d19",
+        "invariants": "cf9ca6fd2682",
+        "drawings": "88f371062274"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2591,6 +3103,16 @@
         "invariants": "e3b66b0182de"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "ba5e0f0f6eb9",
+        "invariants": "e3b66b0182de",
+        "drawings": "33c775b8f499"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -2616,6 +3138,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "c399a3c37030",
         "invariants": "e3b66b0182de"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "c399a3c37030",
+        "invariants": "e3b66b0182de",
+        "drawings": "8a5056351ccc"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [
@@ -2680,6 +3212,16 @@
         "invariants": "b5dec0dd0f81"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : suites 300 + 15n, 120 × 1,08ⁿ, 100 000 × 0,88ⁿ (52 773, 27 850, 21 567 €, 37 ans), production 704 et 2 025 pièces, cuve 399,4 L à la semaine 40 refaits. Corrigé : marche « +16,4 » de suites-geom devenue « +16,5 » (120 × 1,08⁷ × 0,08 = 16,45 arrondi à 16,5) ; étiquettes d'axe « heures » et « n » coupées par le bord (suites-graphe-ex, suites-graphe-ex1, suites-limites).",
+        "fingerprint": "d08f3586a7d3",
+        "invariants": "b5dec0dd0f81",
+        "drawings": "548b6a334013"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2734,6 +3276,16 @@
         "invariants": "dec5d636e2c5"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "7681c288c132",
+        "invariants": "dec5d636e2c5",
+        "drawings": "39d985a1b7f5"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -2759,6 +3311,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "ba3f289c7ca0",
         "invariants": "dec5d636e2c5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "ba3f289c7ca0",
+        "invariants": "dec5d636e2c5",
+        "drawings": "a372797a7988"
       }
     ],
     "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
@@ -2823,6 +3385,16 @@
         "invariants": "8e2a8a097fad"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : 1,08⁹ ≈ 2, demi-vie 34,7 min, T(60) = 255 °C, T(114) = 100 °C, ln 780 = 6,66, p(38,5) = 4 bar, 83 et 99 min pour 70 °C refaits : justes. Corrigé : étiquette d'axe « t (min) » coupée par le bord (expo-graphe-ex).",
+        "fingerprint": "02a7701d537d",
+        "invariants": "8e2a8a097fad",
+        "drawings": "3c0b94f1fa57"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -2877,6 +3449,16 @@
         "invariants": "2c5da291b921"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "e6bf0d3e5e7a",
+        "invariants": "2c5da291b921",
+        "drawings": "28eb8f098cb5"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -2902,6 +3484,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "41def15d869a",
         "invariants": "2c5da291b921"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "41def15d869a",
+        "invariants": "2c5da291b921",
+        "drawings": "5cabfd072a27"
       }
     ],
     "mathematiques/fil-1-linearite/integrales.md": [
@@ -2966,6 +3558,16 @@
         "invariants": "b9a8c567809f"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : sommes 206,25 / 201 / 200,06, t = 4,2 min pour v = 20, X(5) = 62,5, aires 4 / 1,264 / 4, +45 et −20, 29,45 et 19,99 kJ refaits : justes. Corrigé : étiquettes d'axe « t (min) » coupées par le bord (integ-graphe-ex, integ-graphe-ex2).",
+        "fingerprint": "7533c2ca7bbd",
+        "invariants": "b9a8c567809f",
+        "drawings": "a0ae5be46585"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3020,6 +3622,16 @@
         "invariants": "6ea34bf54ca4"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "bf6a76c0aa84",
+        "invariants": "6ea34bf54ca4",
+        "drawings": "4a14a43fc6f6"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3045,6 +3657,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "b7c5bbcb7470",
         "invariants": "6ea34bf54ca4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "b7c5bbcb7470",
+        "invariants": "6ea34bf54ca4",
+        "drawings": "8e43ba060d9f"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
@@ -3133,6 +3755,16 @@
         "invariants": "583c6fae40f5"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : A(25) = 1 963,5, A(25,1) = 1 979,23 et tangente 1 979,20 (écart 0,03 mm²), ln(cosh 1) = 0,434, tanh 1 = 0,762, erreurs 0,0007 / 0,011 / 0,088 mm, seuil 4,8°, budget 377 + 251 = 628 mm³ refaits : justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "dcc9529a4527",
+        "invariants": "583c6fae40f5",
+        "drawings": "53a93507879c"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3187,6 +3819,16 @@
         "invariants": "6e8287dfe231"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "9415edda718f",
+        "invariants": "6e8287dfe231",
+        "drawings": "e64af5ff742d"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3212,6 +3854,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "fce573bc2d3d",
         "invariants": "6e8287dfe231"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "fce573bc2d3d",
+        "invariants": "6e8287dfe231",
+        "drawings": "171fafc8629f"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -3300,6 +3952,16 @@
         "invariants": "5ef97d9c8224"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : écart 0,08 à l'ordre 7 en π, erreurs 0,0214 / 0,0014 / 0,00007 et bornes de Lagrange, √102 = 10,099505, bornes 0,016 à 1,2·10⁻¹⁰, cordes L = 19,5 et e = 0,96, flèche 4,17 contre 4,00 et e = 0,01 mm en L = 2 mm refaits : justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "6c02cd44360f",
+        "invariants": "5ef97d9c8224",
+        "drawings": "3820a7ccfdee"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3354,6 +4016,16 @@
         "invariants": "dc8376293e01"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "0e61212ba385",
+        "invariants": "dc8376293e01",
+        "drawings": "ea627dd58fa3"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3379,6 +4051,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "f280ad6bbfff",
         "invariants": "dc8376293e01"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "f280ad6bbfff",
+        "invariants": "dc8376293e01",
+        "drawings": "3bfb1d612c79"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
@@ -3503,6 +4185,16 @@
         "invariants": "7649a7c70613"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : valeurs (2,10 ; 26,8 ; 1 472 W ; 32 kJ ; 37 %, 11 %, 1,2 % ; MTBF 8 000 h et 1 000 h) refaites et conformes au texte. Corrigé : courbes 1/t et 1/t² qui partaient de t = 0,9 (calc-impropre), courbes de calc-chgt qui dépassaient les bornes x = 2 et u = 4 ; étiquette « y (mm) » coupée par le bord (calc-graphe-ex2).",
+        "fingerprint": "7fbc745daa43",
+        "invariants": "7649a7c70613",
+        "drawings": "f024246a4429"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3557,6 +4249,16 @@
         "invariants": "4c28ef209b41"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "316ef12120eb",
+        "invariants": "4c28ef209b41",
+        "drawings": "e158d5d89331"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3582,6 +4284,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "4d07026657ab",
         "invariants": "4c28ef209b41"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "4d07026657ab",
+        "invariants": "4c28ef209b41",
+        "drawings": "4046a80ae869"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -3670,6 +4382,16 @@
         "invariants": "880672673284"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "11 dessins rendus et lus : I = 106 667 et 26 667 mm⁴, aire 2 700 et 81 000 (y_G = 30), pentes 4 et 13 en M(1 ; 2 ; 14), ρ = 7,858 et parts 62 / 22 / 16 % refaits ; gradient perpendiculaire à l'isotherme vérifié sur l'image. Rien à corriger.",
+        "fingerprint": "4d5a6b5d4a11",
+        "invariants": "880672673284",
+        "drawings": "578ead150db0"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3724,6 +4446,16 @@
         "invariants": "808617037216"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "ae46692ce0ca",
+        "invariants": "808617037216",
+        "drawings": "0bb5c416057d"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3749,6 +4481,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "31a3f89ea17a",
         "invariants": "808617037216"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "31a3f89ea17a",
+        "invariants": "808617037216",
+        "drawings": "075868e5afd6"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -3837,6 +4579,16 @@
         "invariants": "8bb6ce49c436"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : y(2) = 49,4 et y(6) = 24,0, minimum −0,123 et maximum 0,015, Euler 97,7 contre 94,8 rad/s, 60 °C à 15,0 min, pseudo-période 0,34 s (k = 20 000 N/m) refaits : justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "04aaa5e0d4da",
+        "invariants": "8bb6ce49c436",
+        "drawings": "d346c7f32adf"
+      },
+      {
         "agent": "verificateur",
         "pass": 1,
         "date": "2026-12-06",
@@ -3891,6 +4643,16 @@
         "invariants": "73b785d56fe1"
       },
       {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Après fusion de main : seul le texte des calculs a changé (vérificateur), dessins et légendes inchangés ; valeurs des dessins recomparées au texte, aucun écart nouveau",
+        "fingerprint": "d2ec20e3cc83",
+        "invariants": "73b785d56fe1",
+        "drawings": "6cac0633fcc0"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -3916,6 +4678,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "2317c51bc53c",
         "invariants": "73b785d56fe1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#77) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "2317c51bc53c",
+        "invariants": "73b785d56fe1",
+        "drawings": "001c60b5d173"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md": [
@@ -4010,6 +4782,16 @@
         "invariants": "3561429a72b2"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). images des vecteurs, déterminants, valeurs propres et graphes refaits, justes et conformes au texte. Rien à corriger.",
+        "fingerprint": "9ff088d247b4",
+        "invariants": "3561429a72b2",
+        "drawings": "e2fc372e1d72"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4035,6 +4817,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "9972ba40b839",
         "invariants": "3561429a72b2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "9972ba40b839",
+        "invariants": "3561429a72b2",
+        "drawings": "bafbcf9e6e71"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [
@@ -4129,6 +4921,16 @@
         "invariants": "99f5c726bb01"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). rotations, modules, arguments et cotes de perçage refaits, justes. Reste un avertissement : la graduation « 90 » est cachée par l'étiquette du perçage (cb-graphe-ex3), sans effet sur la lecture.",
+        "fingerprint": "c16f2bb7dd33",
+        "invariants": "99f5c726bb01",
+        "drawings": "314dcec2d38f"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4154,6 +4956,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "a45526c8348d",
         "invariants": "99f5c726bb01"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "a45526c8348d",
+        "invariants": "99f5c726bb01",
+        "drawings": "50b91fd09150"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/courbes-parametrees.md": [
@@ -4248,6 +5060,16 @@
         "invariants": "0ea95448e391"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : vitesses de l'ellipse, longueur 14/3 ≈ 4,67 (4 segments 4,66), spirale r = 20 ; 25 ; 30, rayons de courbure 10 / 80 / 39,5 (ellipse) et 20 / 56,6 / 117 (profil x²/40), hélice 62,86 mm et 1,82° refaits : justes. Rien à corriger.",
+        "fingerprint": "7e99d911f94d",
+        "invariants": "0ea95448e391",
+        "drawings": "5a2e2f1e8ca8"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4273,6 +5095,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "bbae513c24fb",
         "invariants": "0ea95448e391"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "bbae513c24fb",
+        "invariants": "0ea95448e391",
+        "drawings": "0e4ff2462458"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md": [
@@ -4367,6 +5199,16 @@
         "invariants": "374e45609677"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : diagonales 5 et 13, distances 3/√6 ≈ 1,22 et 6/√10 ≈ 1,90, projetés H(2 ; 0,5 ; 1,5) et H(3,4 ; 5 ; −0,8), plan palpé −x − y + 2 000 z − 20 000 = 0, décomposition 500 N / 447 N / 670,8 N refaits : justes. Rien à corriger.",
+        "fingerprint": "ad846ff1a42c",
+        "invariants": "374e45609677",
+        "drawings": "d578b3db2ed9"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4392,6 +5234,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "b9466f23940f",
         "invariants": "374e45609677"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "b9466f23940f",
+        "invariants": "374e45609677",
+        "drawings": "588349f75928"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/matrices-rotations.md": [
@@ -4486,6 +5338,16 @@
         "invariants": "374a9450d4a0"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : images par M, rotation de 30° (1,232 ; 1,866), ordre rotation/miroir, cotes (50 ; 10) → (−10 ; 50), drapeaux tournés et retournés, écart robot 51,8 mm refaits : justes. Rien à corriger.",
+        "fingerprint": "7bcbf10f5df1",
+        "invariants": "374a9450d4a0",
+        "drawings": "9a9e02b23980"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4511,6 +5373,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "90d2d8e8cb4e",
         "invariants": "374a9450d4a0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "90d2d8e8cb4e",
+        "invariants": "374a9450d4a0",
+        "drawings": "a52aa5d376aa"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md": [
@@ -4605,6 +5477,16 @@
         "invariants": "90a14b4b5315"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : ombres ±3 et produits ±15, Al-Kashi 100,3°, BC(90°) = 9,22, travail 600 J, décomposition 180 N / 260 N tracée à l'échelle, refaits : justes. Rien à corriger.",
+        "fingerprint": "b6667c449568",
+        "invariants": "90a14b4b5315",
+        "drawings": "374bf3bc80cd"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4630,6 +5512,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "e74699d70262",
         "invariants": "90a14b4b5315"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "e74699d70262",
+        "invariants": "90a14b4b5315",
+        "drawings": "e8659ed2d582"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md": [
@@ -4724,6 +5616,16 @@
         "invariants": "8e7af9f7aff4"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : 9 + 16 = 25, preuve par les aires, BC = 49 / 50 / 51 pour 87,6° / 90° / 92,4°, diagonales 640 et 660 mm, tolérance 49,79 à 50,21 cm et pente 0,42 cm par degré, refaits : justes. Rien à corriger.",
+        "fingerprint": "2d8663bf0119",
+        "invariants": "8e7af9f7aff4",
+        "drawings": "82b7eca9cf3a"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4749,6 +5651,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "e8ff8213b198",
         "invariants": "8e7af9f7aff4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "e8ff8213b198",
+        "invariants": "8e7af9f7aff4",
+        "drawings": "f821780c2610"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md": [
@@ -4843,6 +5755,16 @@
         "invariants": "bbd305f4999b"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 8 dessins rendus et lus : AB ≈ 92,2, Chasles, colinéarité (déterminant −1), AC ≈ 143,2, PR = 1,5 PQ, milieu (45 ; 35), contour G91 qui finit en (0 ; 5) refaits : justes. Rien à corriger.",
+        "fingerprint": "6b5282b2f755",
+        "invariants": "bbd305f4999b",
+        "drawings": "c4b9dc28a096"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4868,6 +5790,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "3ca76b5d10a0",
         "invariants": "bbd305f4999b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "3ca76b5d10a0",
+        "invariants": "bbd305f4999b",
+        "drawings": "fc09555c467f"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md": [
@@ -4962,6 +5894,16 @@
         "invariants": "147683eac6d1"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). rapports et longueurs de la configuration refaits, justes. Corrigé : l'étiquette « MN = 2,8 » était barrée par le côté AB (thales-config), déplacée.",
+        "fingerprint": "0c0cfac1d228",
+        "invariants": "147683eac6d1",
+        "drawings": "fc10e4bbf7d3"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -4987,6 +5929,16 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "f3ecef5e51d0",
         "invariants": "147683eac6d1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "f3ecef5e51d0",
+        "invariants": "147683eac6d1",
+        "drawings": "4eb350b6ad1f"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md": [
@@ -5081,6 +6033,16 @@
         "invariants": "22fc6f5acd38"
       },
       {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la réécriture du fil 2 : dessins inchangés, relus de nouveau ; chaque valeur des dessins retrouvée dans le nouveau texte (parallélogramme 87,5° : diagonales 639,9 et 660,0 mm recalculées). 9 dessins rendus et lus : moments 20 et 17,3 N·m, r ∧ F = (0 ; 0 ; −20), transport M(P) = −150 N·m, réactions 562,5 et 337,5 N, bridage S = 50 / (0,2 − x) (278 ; 500 ; 5 000 N) refaits : justes. Rien à corriger.",
+        "fingerprint": "b84d179cae71",
+        "invariants": "22fc6f5acd38",
+        "drawings": "a96bdb2697cd"
+      },
+      {
         "agent": "texte-fr",
         "pass": 1,
         "date": "2026-12-06",
@@ -5106,6 +6068,380 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "54eebaa1590f",
         "invariants": "22fc6f5acd38"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "54eebaa1590f",
+        "invariants": "22fc6f5acd38",
+        "drawings": "2e83d08549d3"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : ρ = 0,8, Lq = ρ²/(1 − ρ) (0,5 ; 3,2 ; 8,1 ; 18), Wq 24 et 54 min, deux bornes (Lq 0,15 ; 1,1 min), poste à 12/h (5 ; 15 ; 55 min), coûts 80 / 451 € et 33 / 75 €, ligne de trois postes (54 puis 39 min) refaits : justes. Rien à corriger.",
+        "fingerprint": "dfbadb19ad03",
+        "invariants": "496e63231426",
+        "drawings": "c14cb7c5365a"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : dents de scie 300 / 150, Q* = 300 et 720 €, 732 et 729 €, 2 925 € au lot de 2 400, visserie Q* ≈ 1 697 et 212 €, remise 29 520 / 29 028 €, CL 45 / 15 € (720 / 416 €), pistons 360 / 180 et 1 932 € refaits : justes. Rien à corriger.",
+        "fingerprint": "7d6e0842a674",
+        "invariants": "25dd1a97b6d4",
+        "drawings": "e4b75a95b34b"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : arbre et cycles, Kruskal (12 k€, 13 k€ sans C–E), coloration en 3 créneaux (degrés 2, 2, 3, 2, 1), couplage par chaîne alternée (3 affectations) : justes. Rien à corriger.",
+        "fingerprint": "e3877484480b",
+        "invariants": "a5b3f2cf330a",
+        "drawings": "bae1dd334c36"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus et lus : degrés de Königsberg (3, 3, 5, 3) et du 8e pont, matrice d'adjacence et M², 3 chaînes de longueur 3 de A à B, tournées du parc numérotées (M, A, B, A, C, D, C, B, M et M, A, C, D, M, B, C) : justes. Corrigé : sur le plan du parc, la nouvelle travée D–M s'arrêtait avant le magasin et la zone D (eul-parc) ; elle les rejoint.",
+        "fingerprint": "7f3847651526",
+        "invariants": "db5910a1df89",
+        "drawings": "1da8a5ff365f"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : degrés (somme 12 = 2 × 6, 1 + 2 + 2 + 3 + 4 = 12), graphes complets 3 / 6 / 10 / 15 arêtes, 15 + 6 = 21, liaisons du montage (somme 10 = 2 × 5) : justes. Corrigé : l'axe en trait mixte barrait l'étiquette « S2 arbre » (rel-montage) ; l'étiquette passe au-dessus du trait.",
+        "fingerprint": "4a94b3f2abef",
+        "invariants": "da60686ead39",
+        "drawings": "4cb684ac1f47"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : dates au plus tôt / au plus tard, marges A 7 et C 4, chemin critique B, D, E, F = 12 j, Gantt avec retards (13 j ; 12 j), max(10 ; 9) = 10, objectif 10 j pour 1 200 € refaits : justes. Corrigé : la droite de coût barrait l'étiquette « objectif 10 j : 1 200 € » (pert-graphe-ex3) ; étiquette déplacée.",
+        "fingerprint": "099ed7f646e2",
+        "invariants": "86d17fc7057d",
+        "drawings": "b929a81db16c"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus et lus : quatre tours de Dijkstra (A 3, B 5, C 6, D 9, K 8), arbre des prédécesseurs, chemin M, A, B, C, K = 8 m et D = 9 m, contre-exemple à poids négatif (1 < 2), trajet O, B, A, P = 6 s refaits : justes. Rien à corriger.",
+        "fingerprint": "88d4e9f7dd7a",
+        "invariants": "a1fb38c3b423",
+        "drawings": "f15e49a954c7"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus et lus : sommets O, P, S (40 ; 20), Q et profits 0 / 1 200 / 1 600 / 1 500 €, prix dual 10 €/h, exercice 1 maximum 130 en (20 ; 30), exercice 2 plafond 1 800 €, tôlerie maximum 390 € en (60 ; 30) refaits : justes. Rien à corriger.",
+        "fingerprint": "b4ee88342060",
+        "invariants": "5ea56766ca68",
+        "drawings": "4088be0cd25c"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : L = A − B, pire cas 3,75 à 4,25, RSS √(0,2² + 0,3²) = 0,36, σ = 0,06 et 3,82 à 4,18, limite 4,2, d = L − a − b = 35, simulation σ = 0,104 et 8,3 % dehors, tolérance de B ± 0,05 / ± 0,11 refaits : justes. Rien à corriger.",
+        "fingerprint": "d469f14264da",
+        "invariants": "b9ef02b37465",
+        "drawings": "a50419b030f7"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/controle-geometrique-mmt.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : palpage 3 × 8 points à 0° / 15° / 30°, écarts 0,021 à 0,041, 2e = 0,082 ± 0,003 et 0,077 ± 0,002, perpendicularité 0,041 et 0,049 ± 0,002, trois lobes ± 10 µm, levier 2 µm sur 40 mm → 22 µm à 440 mm refaits : justes. Rien à corriger.",
+        "fingerprint": "3918773ab01d",
+        "invariants": "dd0088d953a5",
+        "drawings": "b07eecacdff7"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : zones ISO 14253-1 (49,9782 / 49,9878), T/U 10 / 5 / 4 / 2, Cg 1,33 et Cgk 1,08, mesures 49,9840 / 49,9890 / 49,9700, alésages 50,001 à 50,028, Cg 40/36 = 1,11, litige 49,9710 et 49,9742 refaits : justes. Rien à corriger.",
+        "fingerprint": "af2922327a09",
+        "invariants": "32969b5d9b04",
+        "drawings": "437c246511b6"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : Ra 0,74 µm, Rz 3,8 / 4,8 / 3,5 / 4,6 / 3,9 → 4,1 µm (5,6 × Ra), dents de scie Ra 3 et Rz 12, sinusoïde Rq 1,11 et Rz 3,1, pointes Rq 2,66 et Rz 21, procédés face aux limites 0,4 et 0,8 refaits : justes. Rien à corriger.",
+        "fingerprint": "258b57229f38",
+        "invariants": "6babe181f913",
+        "drawings": "22a84cf5e2a2"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/incertitude-gum-budget.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : a/√3 = 0,58, s/√5 = 0,54, u_c = √0,81 = 0,90 et U = 1,8, parts 10 / 41 / 14 / 35 %, √(1,15² + 0,29²) = 1,19, simulation ± 1,75, pied à coulisse 41 µm contre palmer 3,6 µm et tolérance 16 µm refaits : justes. Rien à corriger.",
+        "fingerprint": "af24c976e546",
+        "invariants": "7408018a7b4b",
+        "drawings": "3de3e5d6a012"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/mmt-incertitude-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : u_c = √2,52 = 1,59 et U = 3,2, u_p = 1,5/√n (0,75 ; 0,34), biais 0,6 µm, E = 1,8 + L/300 (2,8 µm à 300 mm), programmes A et B (U 4,3 et 2,2 µm), température u_w = 1,33 et U = 4,1 µm refaits : justes. Rien à corriger.",
+        "fingerprint": "bc38bbde826c",
+        "invariants": "47165cb4923f",
+        "drawings": "348241ca7cd4"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus et lus : cadres ⊥ Ø 0,05 | A et ◎ Ø 0,08 | B, isostatisme 3 + 2 + 1, θ = 0,07° (40 mm) et 0,038° (60 mm), perçage à 0,036 et 0,064 du centre, 0,03 ≤ 0,05 et 0,06 > 0,04 refaits : justes. Rien à corriger.",
+        "fingerprint": "a53fea387025",
+        "invariants": "5ef3808e5c3a",
+        "drawings": "25a6f6096418"
+      }
+    ],
+    "mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : g6 49,975 à 49,991 (T = 16 µm), H7 0 à +25, jeux 9 et 50 µm, 60 ± 0,1 et 60,15 hors zone, arbres 49,973 / 49,981 / 49,989, jeu réel 21 à 37 µm refaits : justes. Rien à corriger.",
+        "fingerprint": "b62304a20ffa",
+        "invariants": "64abea92a0e1",
+        "drawings": "2aaecb0998f1"
+      }
+    ],
+    "physique/fil-1-forces-equilibre/forces-poids-equilibre.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus et lus : P = 9,81 m (49,1 et 117,7 N), flèches à l'échelle 1 cm pour 20 N (5,9 cm), palan 78,5 N, Terre 49,1 N et Lune 8,1 N, carter 176,6 N sur deux cales de 88,3 N : longueurs et valeurs justes. Rien à corriger.",
+        "fingerprint": "e1826fc7e5b4",
+        "invariants": "bc069ed1589f",
+        "drawings": "02eaa8289010"
+      }
+    ],
+    "physique/fil-1-forces-equilibre/frottement-adherence.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : T = F puis f N = 58,9 N, cône φ = 16,7°, tan 17° = 0,31, flèches à l'échelle (P 196,2 N, F 58,9 N), F min = f P / (cos θ + f sin θ) (56,4 N à 16,7°), frottement 134,8 + 125 = 259,8 N et marges 2,2 / 1,3 refaits : justes. Rien à corriger.",
+        "fingerprint": "c69200122eff",
+        "invariants": "811d2980f142",
+        "drawings": "fecb00e93899"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après les retouches de présentation du vérificateur (#76) : arrondis écrits ≈, P ≈ 2 450 W recalculé (11,7 × 209,4 = 2 449,98), conclusion du moment complétée ; aucun dessin touché, aucune valeur de dessin contredite.",
+        "fingerprint": "51308e9104d4",
+        "invariants": "d0c477fa38f2",
+        "drawings": "9e43ef9c6cd3"
+      }
+    ],
+    "physique/fil-1-forces-equilibre/lois-newton-equilibre.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "6 dessins rendus et lus : a = 500/200 = 2,5 m/s², plan incliné à 20° (Px 167,8 N, Py 460,9 N, flèches à l'échelle), élingues 68,0 N à 30°, v = 2,5 t et aire 5 m, pièce isolée (B = 600 N, R = 678,5 N) refaits : justes. Corrigé : la composante Px était tracée exactement sur la flèche F du vérin, donc invisible (nwt-graphe-ex) ; décalée et réétiquetée. Étiquettes « F pièce/bride » et « F bride/pièce » qui chevauchaient les cadres (nwt-lois) sorties des cadres.",
+        "fingerprint": "902a7f05e5e7",
+        "invariants": "c2c41226eb69",
+        "drawings": "b0de609aaa88"
+      }
+    ],
+    "physique/fil-1-forces-equilibre/principe-inertie-forces.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : écarts 70 et 49 / 63 / 77, Fx = 234,9 N et Fy = 85,5 N tracés à l'échelle, pièce de 25 kg (245,3 N), câble 392,4 N et 300 N (reste 92,4 N), chariot de 150 kg à 1 cm pour 125 N (R = 1 557 N), glissière à 10° (3,4 N et 19,3 N) refaits : justes. Rien à corriger.",
+        "fingerprint": "2e6c46cbebff",
+        "invariants": "e8533e466ae2",
+        "drawings": "d41a24aa02aa"
+      }
+    ],
+    "physique/fil-1-forces-equilibre/statique-solide-liaisons.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : inconnues des quatre liaisons, M_O = −200 × 0,15 = −30 N·m, bras de grue (F = 7 500 N, Y_O = −5 500 N), M_O = M_Q = −60 N·m et M_P = 0, poutre R_A = 840 N et R_B = 360 N (h = r − 3p + m), plaque 130 / 130 / 260 N refaits : justes. Rien à corriger.",
+        "fingerprint": "ea9eeced2c36",
+        "invariants": "927465d4529a",
+        "drawings": "5b85b6631973"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après les retouches de présentation du vérificateur (#76) : arrondis écrits ≈, P ≈ 2 450 W recalculé (11,7 × 209,4 = 2 449,98), conclusion du moment complétée ; aucun dessin touché, aucune valeur de dessin contredite.",
+        "fingerprint": "6821741fa130",
+        "invariants": "eb79750d0ac8",
+        "drawings": "1e52ad6eb65f"
+      }
+    ],
+    "physique/fil-2-mouvement/cinematique-point-solide.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : vitesses perpendiculaires aux rayons, roue (v, 2 v, √2 v perpendiculaire à IM), manivelle 3,14 et 1,57 m/s et 197 m/s², Vc = π D N / 1000 (796 tr/min), roue de 200 mm à 1,2 m/s (1,70 m/s), équiprojectivité 3,00 m/s → V(B) = 3,07 m/s refaits : justes. Rien à corriger.",
+        "fingerprint": "849a66b9d441",
+        "invariants": "38f8083ab62e",
+        "drawings": "6349107f5516"
+      }
+    ],
+    "physique/fil-2-mouvement/dynamique-solide.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : J disque ½ m R² = 0,2 et couronne m R² = 0,4 kg·m², volant 20 rad/s², 24,7 rad et 247 J, freinage 2 000 N contre 1 962 N, balourd 197 et 790 N (25 g·mm), broche J = 0,112 et 0,591 kg·m² (11,7 et 61,9 N·m, 8,3 s) refaits : justes. Rien à corriger.",
+        "fingerprint": "7e4772698264",
+        "invariants": "068549535df3",
+        "drawings": "60c43384cdd2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après les retouches de présentation du vérificateur (#76) : arrondis écrits ≈, P ≈ 2 450 W recalculé (11,7 × 209,4 = 2 449,98), conclusion du moment complétée ; aucun dessin touché, aucune valeur de dessin contredite.",
+        "fingerprint": "1ac0dc5ed778",
+        "invariants": "37457c17283d",
+        "drawings": "e0b161e3335a"
+      }
+    ],
+    "physique/fil-2-mouvement/mouvement-parabolique-plan-incline.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : parabole 1,25 m (t = 0,505 s, 1,01 m, 5,34 m/s à 68°), copeau y = 1 − 0,545 x² (1,35 m et 0,22 m), plan à 15° (2,54 m/s², 1,59 m/s), plan de chargement à l'échelle (0,40 m, parois à 0,20 et 0,50 m), sortie à 1,06 m/s et impact à 0,26 m refaits : justes. Rien à corriger.",
+        "fingerprint": "3c17293ae65c",
+        "invariants": "3bf00372376f",
+        "drawings": "9449aac3fa0f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après les retouches de présentation du vérificateur (#76) : arrondis écrits ≈, P ≈ 2 450 W recalculé (11,7 × 209,4 = 2 449,98), conclusion du moment complétée ; aucun dessin touché, aucune valeur de dessin contredite.",
+        "fingerprint": "b82d9d2de117",
+        "invariants": "c3981d21d9e5",
+        "drawings": "e69674a22cdc"
+      }
+    ],
+    "physique/fil-2-mouvement/mouvement-vitesse-instantanee.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : écarts croissants de 18 px, vitesses 0,6 / 1 / 1,4 m/s, cordes et tangentes de 0,2 t² (0,6 ; 0,8 ; tableau 0,600 à 0,800), 0,1 (t² + t) (0,4 et 0,7 m/s), Δv vers le centre sur le plateau (1,04 m/s), x = 5 t − t² (6,25 mm à 2,5 s) refaits : justes. Corrigé : l'étiquette « v(2,5 s) » était coupée par la flèche Δv (vit-vecteurs) ; placée sous sa flèche.",
+        "fingerprint": "992e6d33c021",
+        "invariants": "70f1142546a7",
+        "drawings": "287d39c996a8"
+      }
+    ],
+    "physique/fil-2-mouvement/mouvements-vitesse-moyenne.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : écarts égaux / croissants / décroissants, d = 0,3 t, tapis 0,3 m/s contre 0,56 m/s, foret 5 mm/s = 0,3 m/min, convoyeurs A et B à 0,4 m/s, cycle 0,8 + 2,0 = 2,8 s et 0,86 m/s refaits : justes. Rien à corriger.",
+        "fingerprint": "e34d60f2eacb",
+        "invariants": "610943872312",
+        "drawings": "7c30fd40998b"
+      }
+    ],
+    "physique/fil-2-mouvement/mrua-chute-libre.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins rendus et lus : trapèze 0,1 + 0,3 + 0,1 = 0,5 m, aire 0,4 + 1,0 = 1,4 m, arrêt 0,1 m en 0,2 s, chute 0,8 m (positions 0,05 / 0,20 / 0,45 / 0,80 m, 3,96 m/s), course de 90 mm (0,52 m/s, 0,35 s), profil de 300 mm (200 N) refaits : justes. Rien à corriger.",
+        "fingerprint": "7d0309da2c8d",
+        "invariants": "ae01f24d16c8",
+        "drawings": "86d2229c19ce"
       }
     ]
   }

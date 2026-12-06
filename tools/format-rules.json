@@ -1030,5 +1030,20 @@
       "italic": "(?<![*\\w])\\*(?!\\*)[^*\\n]+\\*(?!\\*)|(?<![_\\w])_(?!_)[^_\\n]+_(?!_)",
       "semicolon": ";"
     }
+  },
+  "figures": {
+    "$comment": "Agent schémas (tools/figure_reading/, agent « schemas » de tools/agents.json) : chaque dessin des cours de ces dossiers est lu comme une image. Contrôle automatique : étiquette hors du cadre, étiquettes qui se recouvrent (avertissement), coquille dans le titre ou une étiquette (vocabulaire du guide, virgule décimale, usage du français), valeur décimale annoncée par le texte de l'image (« ![…] ») et absente du dessin (avertissement). Lecture par image : planche du cours (python3 tools/check_figures.py <cours> --sheet <page.html>) rendue par un navigateur puis lue par l'agent. La largeur d'une étiquette est estimée à char_width × taille × nombre de caractères ; sa hauteur à ascent × taille au-dessus de la ligne et descent × taille en dessous.",
+    "folders": [
+      "mathematiques",
+      "physique"
+    ],
+    "reading": {
+      "metrics": "figure_reading/font-metrics.json",
+      "char_width": 0.55,
+      "ascent": 0.75,
+      "descent": 0.2,
+      "overlap_margin": 2,
+      "value_pattern": "\\d+,\\d+"
+    }
   }
 }
