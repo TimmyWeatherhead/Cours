@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1416 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1418 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 234 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 236 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
@@ -409,13 +409,15 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 | Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut. |
 | Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier. |
 
-### Agent texte français : français professionnel, passes après le humaniseur, sens intact (8)
+### Agent texte français : français professionnel, passes après le humaniseur, sens intact (10)
 
 | Test | Code vérifié |
 |---|---|
 | Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets ». | `typo-guillemets` |
 | Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien. | — |
 | Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof, l'agent des sources et le humaniseur ; les vérificateurs peuvent corriger ses cours. | — |
+| Agents IA : après une passe tardive du texte français, une nouvelle série complète des vérificateurs suffit ; leur ancienne série, plus ancienne, ne compte plus pour l'ordre. | — |
+| Agents IA : une passe du texte français après la dernière série des vérificateurs, sans nouvelle série, est une erreur « agents ». | `agents` |
 | Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »). | `agents` |
 | Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
 | Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé. | — |

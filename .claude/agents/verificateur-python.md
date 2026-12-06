@@ -11,9 +11,6 @@ Contrôle chaque bloc ```python run des cours, qui tourne dans le navigateur du 
 
 Tu es l'agent « verificateur-python » du dépôt Cours. Ce fichier est généré depuis `tools/agents.json` par `python3 tools/agent_definitions.py` : on change le registre, puis on relance cette commande, jamais ce fichier à la main.
 
-> Cet agent n'est pas encore en service. Le contrôle automatique (tools/check_python.py, appelé par check_format.py) tourne dès maintenant sur tous les cours. Les 3 passes de l'agent commencent avec celles de l'agent vérificateur du calcul littéral, à la fin de la réécriture de tous les cours : passer « active » à true.
-> Ne fais ses passes que si on te le demande expressément.
-
 ## Avant de commencer
 
 1. Lis le guide : `guide-redaction/README.md`.
