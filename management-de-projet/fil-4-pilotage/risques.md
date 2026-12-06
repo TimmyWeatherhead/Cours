@@ -319,31 +319,31 @@ Après réponses, le registre du chantier vaut 53 k€ d'EMV ; la ligne de base 
 
 - Un risque est identifié et chiffré avant d'arriver ; un problème est un risque arrivé ; une incertitude est ce qu'on n'a pas vu.
 
-  - $\\boldsymbol{\\text{criticité} = P \\times I}$
+  - $\boldsymbol{\text{criticité} = P \times I}$
 
 - L'espérance monétaire chiffre chaque menace et sommée, elle dimensionne la réserve pour imprévus.
 
-  - $\\boldsymbol{\\text{EMV} = P \\times I}$
+  - $\boldsymbol{\text{EMV} = P \times I}$
 
-  - $\\boldsymbol{\\text{réserve pour imprévus} = \\sum \\text{EMV des risques résiduels}}$
+  - $\boldsymbol{\text{réserve pour imprévus} = \sum \text{EMV des risques résiduels}}$
 
 - Chaque risque majeur reçoit l'une des quatre réponses, payée au prix juste : éviter, réduire, transférer, accepter.
 
-  - $\\boldsymbol{\\text{coût de la réponse} \\lt \\text{EMV évité}}$
+  - $\boldsymbol{\text{coût de la réponse} \lt \text{EMV évité}}$
 
 - Deux risques qui partagent une cause se déclenchent ensemble : l'espérance bouge peu, la queue s'épaissit.
 
-  - $\\boldsymbol{P(\\text{A} \\cap \\text{B}) = P(\\text{A}) \\times P(\\text{B} \\mid \\text{A})}$
+  - $\boldsymbol{P(\text{A} \cap \text{B}) = P(\text{A}) \times P(\text{B} \mid \text{A})}$
 
 - Deux réserves, deux décideurs : l'imprévu dans la ligne de base, la gestion au-dessus, à la direction.
 
-  - $\\boldsymbol{\\text{ligne de base} = \\text{coût direct} + \\text{réserve pour imprévus}}$
+  - $\boldsymbol{\text{ligne de base} = \text{coût direct} + \text{réserve pour imprévus}}$
 
-  - $\\boldsymbol{\\text{budget autorisé} = \\text{ligne de base} + \\text{réserve de gestion}}$
+  - $\boldsymbol{\text{budget autorisé} = \text{ligne de base} + \text{réserve de gestion}}$
 
 - La simulation donne ce que la somme ne dit pas : le besoin de trésorerie au P90.
 
-  - $\\boldsymbol{P_{90} = \\text{besoin couvert par l'ensemble des réserves}}$
+  - $\boldsymbol{P_{90} = \text{besoin couvert par l'ensemble des réserves}}$
 
 # Récapitulatif / antisèche
 

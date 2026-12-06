@@ -9,13 +9,17 @@ resume: Une cote de plan n'est jamais une valeur exacte : c'est un intervalle. O
 
 > **Fil rouge 7 (du plan à la pièce)** · **Point de départ du fil** · **Vient de** : [proportionnalité et nombres décimaux](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [chaînes de cotes](chaine-de-cotes-extremes-rss.md) (Tle), [incertitude de mesure](incertitude-gum-budget.md) (BUT), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT), [capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
+> **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · nombres et calculs : intervalles de ℝ, appartenance d'un réel à un intervalle, distance entre deux réels, inéquation |x − a| ≤ r et intervalle [a − r ; a + r], somme d'inégalités, produit d'une inégalité par un réel négatif · les tolérances ISO 286 (H7, g6) sont un repère technique de l'atelier, hors programme
+
 # Ce que la notion représente
 
 ## Un intervalle, pas une valeur
 
-Aucune machine ne fabrique deux pièces exactement identiques : l'outil s'use, la matière chauffe, la mesure elle-même hésite au micromètre près. Un dessin de définition ne demande donc **jamais** une valeur exacte. Quand il porte « Ø 50 g6 », il ne dit pas « 50,000 mm » : il dit « le diamètre réel devra rester entre 49,975 et 49,991 mm ».
+Aucune machine ne fabrique deux pièces exactement identiques. L'outil s'use, la matière chauffe, la mesure elle-même hésite au micromètre près. Un dessin de définition ne demande donc **jamais** une valeur exacte.
 
-Cet intervalle est un **contrat** entre le bureau d'études, qui sait ce dont la pièce a besoin pour fonctionner, et l'atelier, qui doit le tenir. Plus l'intervalle est étroit, plus la pièce coûte cher à fabriquer et à contrôler.
+Quand il porte « Ø 50 g6 », il ne dit pas « 50,000 mm ». Il dit : le diamètre réel $d$ devra appartenir à l'intervalle $[49{,}975\,;\,49{,}991]$.
+
+Cet intervalle est un **contrat**. Le bureau d'études sait ce dont la pièce a besoin pour fonctionner ; l'atelier doit le tenir. Plus l'intervalle est étroit, plus la pièce coûte cher à fabriquer et à contrôler.
 
 ![1. Un arbre coté Ø 50 g6 : diamètre entre 49,975 et 49,991 mm. 2. Le même intervalle agrandi autour de la ligne zéro 50,000 : écart supérieur −9 µm, écart inférieur −25 µm, tolérance 16 µm](img/tol-cote.svg)
 
@@ -54,6 +58,14 @@ L'**écart inférieur** dit de combien on peut descendre.
 Les écarts peuvent être positifs ou négatifs.
 :::
 
+## Une cote ±, c'est une distance
+
+Une cote symétrique comme 60 ± 0,1 se lit avec la **valeur absolue** de seconde. La pièce est bonne quand la distance entre sa cote $x$ et la nominale 60 ne dépasse pas 0,1 :
+
+$$|x - 60| \leq 0{,}1$$
+
+L'ensemble des solutions est l'intervalle de centre 60 et de rayon 0,1, soit $[59{,}9\,;\,60{,}1]$. Le rayon $r$ est la moitié de la tolérance.
+
 ## Le vocabulaire
 
 | Terme | Signification | Exemple (Ø 50 g6) |
@@ -62,11 +74,11 @@ Les écarts peuvent être positifs ou négatifs.
 | écart supérieur $es$ | cote max moins nominale | −0,009 mm |
 | écart inférieur $ei$ | cote min moins nominale | −0,025 mm |
 | cotes limites | bornes de l'intervalle accepté | 49,975 et 49,991 mm |
-| tolérance $T$ | largeur de l'intervalle | 0,016 mm = 16 µm |
+| tolérance $T$ | longueur de l'intervalle | 0,016 mm = 16 µm |
 | ajustement | couple de tolérances d'un alésage et d'un arbre | H7/g6 |
 | jeu | alésage moins arbre, quand il est positif | de 9 à 50 µm pour H7/g6 |
 
-> **À retenir** : une cote de plan est une cote nominale et deux écarts signés. Les cotes limites sont la nominale plus chaque écart ; la tolérance est la largeur de l'intervalle, l'écart supérieur moins l'écart inférieur.
+> **À retenir** : une cote de plan est une cote nominale et deux écarts signés. Les cotes limites sont la nominale plus chaque écart ; la tolérance est la longueur de l'intervalle, l'écart supérieur moins l'écart inférieur.
 
 # Les formules
 
@@ -78,35 +90,64 @@ $$\text{cote}_{\max} = \text{nominale} + es$$
 
 $$\text{cote}_{\min} = \text{nominale} + ei$$
 
-Pour un alésage Ø 50 H7, la norme ISO 286 donne $es = +0{,}025$ mm et $ei = 0$ :
+Pour un alésage Ø 50 H7, la norme ISO 286 donne $es = +0{,}025$ mm et $ei = 0$.
 
-$$\text{cote}_{\max} = 50 + 0{,}025 = 50{,}025 \text{ mm}$$
+:::: calcul Cotes limites de Ø 50 H7
+- [4] On applique la formule de la cote max avec $es = +0{,}025$ :
 
-$$\text{cote}_{\min} = 50 + 0 = 50{,}000 \text{ mm}$$
+  $$\text{cote}_{\max} = 50 + 0{,}025$$
 
-**Ce que cela représente.** Sur le dessin, la ligne zéro est la nominale. L'écart supérieur est la flèche qui monte jusqu'au haut de la zone, l'écart inférieur celle qui va jusqu'au bas. Pour H7, le bas de la zone est posé sur la ligne zéro : un alésage H n'est jamais plus petit que la nominale.
+- [2] La cote max vaut :
+
+  $$\text{cote}_{\max} = 50{,}025 \text{ mm}$$
+
+- [4] On applique la formule de la cote min avec $ei = 0$ :
+
+  $$\text{cote}_{\min} = 50 + 0$$
+
+- [1] Résultat :
+
+  $$d \in [50{,}000\,;\,50{,}025]$$
+
+::::
+
+**Ce que cela représente.**
+
+- **Données.** La nominale 50 et les écarts $es = +0{,}025$, $ei = 0$ de H7.
+- **Méthode.** On ajoute chaque écart à la nominale : $\text{cote} = \text{nominale} + \text{écart}$.
+- **Résultat.** $d \in [50{,}000\,;\,50{,}025]$.
+- **Interprétation.** Sur le dessin, la ligne zéro est la nominale. Pour H7, le bas de la zone est posé dessus : un alésage H n'est jamais plus petit que la nominale.
 
 ## La tolérance
 
-La tolérance est la largeur de l'intervalle :
+La tolérance est la longueur de l'intervalle :
 
 $$T = \text{cote}_{\max} - \text{cote}_{\min} = es - ei$$
 
+Pour H7 :
+
 $$T_{H7} = 0{,}025 - 0 = 0{,}025 \text{ mm} = 25 \text{ µm}$$
+
+Pour g6, on soustrait un nombre négatif :
 
 $$T_{g6} = -0{,}009 - (-0{,}025) = 0{,}016 \text{ mm} = 16 \text{ µm}$$
 
-**Ce que cela représente.** La tolérance est la hauteur du rectangle, pas sa position. Deux cotes peuvent avoir la même tolérance et des écarts très différents : 50 ± 0,008 et Ø 50 g6 ont toutes les deux une tolérance de 16 µm, mais la première est centrée sur 50 et la seconde est entièrement en dessous.
+**Ce que cela représente.**
+
+- **Données.** Les deux écarts d'une cote.
+- **Méthode.** La nominale disparaît de la différence : $T = (\text{nom.} + es) - (\text{nom.} + ei) = es - ei$.
+- **Résultat.** $T_{H7} = 25$ µm et $T_{g6} = 16$ µm.
+- **Interprétation.** La tolérance est la hauteur du rectangle, pas sa position. 50 ± 0,008 et Ø 50 g6 ont la même tolérance, 16 µm, mais la première est centrée sur 50 et la seconde est entièrement en dessous.
 
 ![Les écarts se lisent depuis la cote nominale : cote max = nominale + es, cote min = nominale + ei ; la tolérance est la largeur T = es − ei ; exemple Ø 50 H7 : es = +25 µm, ei = 0, T = 25 µm, cotes limites 50,000 et 50,025](img/tol-ecarts.svg)
 
 ## Le jeu d'un ajustement
 
-Un arbre monté dans un alésage laisse un **jeu**, la différence des deux diamètres. Comme chaque diamètre varie dans son intervalle, le jeu varie aussi. Ses deux valeurs extrêmes sont les **pires cas** :
+Un arbre monté dans un alésage laisse un **jeu** $J = A - a$, la différence entre le diamètre $A$ de l'alésage et le diamètre $a$ de l'arbre. Chaque diamètre varie dans son intervalle, donc le jeu varie aussi. Ses deux valeurs extrêmes sont les **pires cas** :
 
-$$J_{\min} = \text{alésage}_{\min} - \text{arbre}_{\max}$$
+$$J_{\min} = A_{\min} - a_{\max}$$
 
-$$J_{\max} = \text{alésage}_{\max} - \text{arbre}_{\min}$$
+$$J_{\max} = A_{\max} - a_{\min}$$
 
 Pour l'ajustement H7/g6 de diamètre 50 :
 
@@ -114,16 +155,42 @@ $$J_{\min} = 50{,}000 - 49{,}991 = 0{,}009 \text{ mm} = 9 \text{ µm}$$
 
 $$J_{\max} = 50{,}025 - 49{,}975 = 0{,}050 \text{ mm} = 50 \text{ µm}$$
 
-**Ce que cela représente.** Les deux zones ne se chevauchent pas : la zone de l'arbre est entièrement sous celle de l'alésage. Le jeu minimal est l'écart entre le bas de l'alésage et le haut de l'arbre ; le jeu maximal va du haut de l'alésage au bas de l'arbre. Le jeu minimal est positif : l'arbre tourne toujours, quelles que soient les pièces tirées.
+**Ce que cela représente.**
+
+- **Données.** $A \in [A_{\min}\,;\,A_{\max}]$ et $a \in [a_{\min}\,;\,a_{\max}]$.
+- **Méthode.** On multiplie l'encadrement de $a$ par −1, ce qui retourne les inégalités, puis on ajoute les deux encadrements : $A_{\min} - a_{\max} \leq A - a \leq A_{\max} - a_{\min}$.
+- **Résultat.** $9 \text{ µm} \leq J \leq 50 \text{ µm}$ pour H7/g6.
+- **Interprétation.** La zone de l'arbre est entièrement sous celle de l'alésage. Le jeu minimal est positif : l'arbre tourne toujours, quelles que soient les pièces tirées.
 
 ![Ajustement H7/g6 : la zone de l'alésage H7 va de 0 à +25 µm, celle de l'arbre g6 de −25 à −9 µm ; elles ne se chevauchent pas : jeu minimal 9 µm (alésage le plus petit, arbre le plus gros), jeu maximal 50 µm (alésage le plus grand, arbre le plus petit)](img/tol-jeu.svg)
+
+::: demonstration Pourquoi les pires cas encadrent le jeu
+
+**Données.** $A_{\min} \leq A \leq A_{\max}$ et $a_{\min} \leq a \leq a_{\max}$.
+
+**Raisonnement.** Démonstration directe : on combine deux encadrements par les règles des inégalités de seconde.
+
+On multiplie l'encadrement de l'arbre par −1, un réel négatif, ce qui change le sens des inégalités :
+
+$$-a_{\max} \leq -a \leq -a_{\min}$$
+
+On ajoute membre à membre l'encadrement de l'alésage ; la somme d'inégalités de même sens garde ce sens :
+
+$$A_{\min} - a_{\max} \leq A - a \leq A_{\max} - a_{\min}$$
+
+Le terme du milieu est le jeu $J$. Les deux bornes sont atteintes : la première avec le plus petit alésage et le plus gros arbre, la seconde avec le plus grand alésage et le plus petit arbre.
+
+**Conclusion.** $J_{\min} = A_{\min} - a_{\max}$ et $J_{\max} = A_{\max} - a_{\min}$ sont le plus petit et le plus grand jeu possibles.
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | nominale | cote de référence du plan | 50 mm |
 | $es$ | écart supérieur, avec son signe | +0,025 (H7), −0,009 (g6) |
 | $ei$ | écart inférieur, avec son signe | 0 (H7), −0,025 (g6) |
-| $T = es - ei$ | tolérance, largeur de l'intervalle | 25 µm (H7), 16 µm (g6) |
+| $T = es - ei$ | tolérance, longueur de l'intervalle | 25 µm (H7), 16 µm (g6) |
+| $\lvert x - a \rvert \leq r$ | cote $a \pm r$ respectée | 60 ± 0,1 |
 | $J_{\min}$ | jeu des pièces les plus serrées | 9 µm |
 | $J_{\max}$ | jeu des pièces les plus lâches | 50 µm |
 
@@ -138,9 +205,9 @@ flowchart TB
     S["Statistiques,<br/>capabilité (fil 4)"] --> D
 ```
 
-Ce cours n'utilise que des additions de nombres décimaux signés, mais il pose le vocabulaire de tout le fil. Le maillon suivant, les [chaînes de cotes](chaine-de-cotes-extremes-rss.md), calcule le jeu quand il dépend de plusieurs pièces empilées, et non plus de deux seulement.
+Ce cours n'utilise que des nombres décimaux signés, des intervalles et des inégalités, mais il pose le vocabulaire de tout le fil. Le maillon suivant, les [chaînes de cotes](chaine-de-cotes-extremes-rss.md), calcule le jeu quand il dépend de plusieurs pièces empilées.
 
-Ensuite viendra la mesure. Une pièce mesurée à 49,989 mm est-elle vraiment sous 49,991 ? La réponse dépend de l'[incertitude de mesure](incertitude-gum-budget.md), puis de la règle de [décision de conformité](decision-conformite-capabilite-mesure.md). Le fil 4 apporte les outils statistiques de la [capabilité](../fil-4-statistiques/msp-capabilite.md), qui dit si une machine tient la tolérance en série.
+Ensuite viendra la mesure. Une pièce mesurée à 49,989 mm est-elle vraiment sous 49,991 ? La réponse dépend de l'[incertitude de mesure](incertitude-gum-budget.md), puis de la règle de [décision de conformité](decision-conformite-capabilite-mesure.md). Le fil 4 apporte la [capabilité](../fil-4-statistiques/msp-capabilite.md), qui dit si une machine tient la tolérance en série.
 
 # Exemple travaillé
 
@@ -148,15 +215,15 @@ Ensuite viendra la mesure. Une pièce mesurée à 49,989 mm est-elle vraiment so
 
 **Étape 1, les cotes limites de l'arbre.**
 
-$$\text{arbre}_{\max} = 50 - 0{,}009 = 49{,}991 \text{ mm}$$
+$$a_{\max} = 50 - 0{,}009 = 49{,}991 \text{ mm}$$
 
-$$\text{arbre}_{\min} = 50 - 0{,}025 = 49{,}975 \text{ mm}$$
+$$a_{\min} = 50 - 0{,}025 = 49{,}975 \text{ mm}$$
 
 **Étape 2, les cotes limites de l'alésage.**
 
-$$\text{alésage}_{\max} = 50 + 0{,}025 = 50{,}025 \text{ mm}$$
+$$A_{\max} = 50 + 0{,}025 = 50{,}025 \text{ mm}$$
 
-$$\text{alésage}_{\min} = 50 + 0 = 50{,}000 \text{ mm}$$
+$$A_{\min} = 50 + 0 = 50{,}000 \text{ mm}$$
 
 **Étape 3, les tolérances.**
 
@@ -176,13 +243,17 @@ L'arbre tourne toujours librement (au moins 9 µm de jeu) sans jamais flotter (a
 
 ![Exemple : les deux pires cas de l'ajustement Ø 50 H7/g6, jeu agrandi ; 1. alésage le plus petit (50,000) et arbre le plus gros (49,991) : jeu 9 µm ; 2. alésage le plus grand (50,025) et arbre le plus petit (49,975) : jeu 50 µm](img/tol-graphe-ex.svg)
 
-**Sur le graphe.** Le jeu est agrandi, mais dans la bonne proportion : à gauche, l'anneau blanc entre l'arbre bleu et l'alésage orange est fin, c'est le jeu de 9 µm ; à droite, il est un peu plus de cinq fois plus large, c'est le jeu de 50 µm. Toutes les autres paires de pièces donnent un anneau entre les deux.
+**Sur le graphe.**
+
+- **À gauche.** L'anneau blanc entre l'arbre bleu et l'alésage orange est fin : c'est le jeu de 9 µm.
+- **À droite.** L'anneau est un peu plus de cinq fois plus large : c'est le jeu de 50 µm, car $50 / 9 \approx 5{,}6$.
+- **Interprétation.** Le jeu est agrandi, mais dans la bonne proportion. Toute autre paire de pièces donne un anneau entre les deux.
 
 # Pièges classiques
 
 > **Piège classique** : oublier le signe de l'écart. L'écart −0,009 est **sous** la nominale : la cote max de Ø 50 g6 est 49,991, pas 50,009. Après le calcul, toujours vérifier que la cote min est plus petite que la cote max.
 
-> **Piège n°2** : confondre tolérance et écart. Pour Ø 50 H7, les écarts sont 0 et +0,025 ; dire « tolérance 0 » est faux. La tolérance est une **largeur** : $T = es - ei = 25$ µm.
+> **Piège n°2** : confondre tolérance et écart. Pour Ø 50 H7, les écarts sont 0 et +0,025 ; dire « tolérance 0 » est faux. La tolérance est une **longueur** : $T = es - ei = 25$ µm.
 
 > **Piège n°3** : mélanger les unités. Le plan écrit les écarts en millimètres (0,025), l'atelier en parle en micromètres (25 µm), avec 1 mm = 1 000 µm. Écrire 0,25 mm au lieu de 0,025 mm multiplie la tolérance par dix.
 
@@ -196,19 +267,56 @@ Un plan indique 60 ± 0,1. Donner les cotes limites et la tolérance. Une pièce
 
 **Solution**
 
-Les deux écarts sont +0,1 et −0,1 :
+La pièce est bonne si $|x - 60| \leq 0{,}1$, c'est-à-dire si $x \in [59{,}9\,;\,60{,}1]$. La tolérance vaut 0,2 mm. La pièce à 60,15 mm est **hors tolérance** : elle est trop grande, donc elle peut encore être reprise en usinage.
 
-$$\text{cote}_{\max} = 60 + 0{,}1 = 60{,}1 \text{ mm}$$
+::: demonstration
 
-$$\text{cote}_{\min} = 60 - 0{,}1 = 59{,}9 \text{ mm}$$
+**Données.** Cote 60 ± 0,1 ; pièce mesurée $x = 60{,}15$ mm.
 
-$$T = 0{,}1 - (-0{,}1) = 0{,}2 \text{ mm}$$
+**Raisonnement.** Démonstration directe : on traduit la cote par une inéquation en valeur absolue, puis on teste la mesure.
 
-La pièce mesure 60,15 mm, plus que 60,1 mm : elle est **hors tolérance**. Elle est trop grande, donc elle peut encore être reprise en usinage.
+La cote ± dit que la distance entre $x$ et 60 ne dépasse pas 0,1 :
+
+$$|x - 60| \leq 0{,}1$$
+
+Cette inéquation équivaut à l'appartenance à l'intervalle de centre 60 et de rayon 0,1 :
+
+$$59{,}9 \leq x \leq 60{,}1$$
+
+La tolérance est la longueur de cet intervalle :
+
+$$T = 60{,}1 - 59{,}9 = 0{,}2 \text{ mm}$$
+
+Pour la pièce mesurée, on calcule la distance à la nominale :
+
+$$|60{,}15 - 60| = 0{,}15$$
+
+Cette distance dépasse le rayon :
+
+$$0{,}15 > 0{,}1$$
+
+**Conclusion.** Les cotes limites sont 59,9 et 60,1 mm, la tolérance est 0,2 mm, et la pièce à 60,15 mm est hors tolérance, trop grande de 0,05 mm.
+
+:::
+
+```python run
+nominale, r = 60.0, 0.1
+x = 60.15
+print(f"cotes limites : {nominale - r:.1f} et {nominale + r:.1f} mm")
+print(f"tolérance : {2 * r:.1f} mm")
+distance = abs(x - nominale)
+print(f"distance à la nominale : {distance:.2f} mm ->",
+      "bonne" if distance <= r else "hors tolérance")
+print(f"dépassement : {distance - r:.2f} mm")
+```
 
 ![Exercice 1 : la cote 60 ± 0,1 autorise de 59,9 à 60,1 mm (zone verte, tolérance 0,2 mm) ; la pièce mesurée à 60,15 mm est à droite de la zone : hors tolérance](img/tol-graphe-ex1.svg)
 
-**Sur le graphe.** La zone verte va de 59,9 à 60,1, centrée sur la nominale 60. Le point rouge à 60,15 est à droite du bord de la zone, à mi-chemin de 60,2 : il dépasse de 0,05 mm.
+**Sur le graphe.**
+
+- **Zone verte.** Elle va de 59,9 à 60,1, centrée sur la nominale 60.
+- **Point rouge.** Il est à 60,15, à droite du bord de la zone, à mi-chemin de 60,2.
+- **Interprétation.** La pièce dépasse de 0,05 mm : elle est hors tolérance, mais reprenable.
 
 ## Exercice 2 — Trier trois arbres
 
@@ -216,17 +324,61 @@ Trois arbres Ø 50 g6 (écarts −0,009 et −0,025) sont mesurés : A à 49,989
 
 **Solution**
 
-Les cotes limites sont 49,975 et 49,991 mm.
+Les cotes limites sont 49,975 et 49,991 mm. A et C sont bons ; B est **trop petit** de 2 µm. Il est au rebut, car on ne peut pas remettre de la matière.
 
-- A : $49{,}975 \leq 49{,}989 \leq 49{,}991$, il est bon.
-- B : $49{,}973 < 49{,}975$, il est **trop petit** de 2 µm. Il est au rebut, car on ne peut pas remettre de la matière.
-- C : $49{,}975 \leq 49{,}981 \leq 49{,}991$, il est bon.
+L'arbre A n'est qu'à 2 µm du bord. Si l'instrument se trompe de 3 µm, A peut en réalité être hors tolérance : c'est la question de l'[incertitude de mesure](incertitude-gum-budget.md).
 
-L'arbre A est à $49{,}991 - 49{,}989 = 0{,}002$ mm du bord. Si l'instrument se trompe de 3 µm, A peut en réalité être hors tolérance : c'est la question de l'[incertitude de mesure](incertitude-gum-budget.md).
+::: demonstration
+
+**Données.** Intervalle g6 : $[49{,}975\,;\,49{,}991]$ ; mesures 49,989, 49,973 et 49,981 mm.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on teste l'appartenance de chaque mesure à l'intervalle.
+
+Cas de A : la mesure est entre les deux bornes.
+
+$$49{,}975 \leq 49{,}989 \leq 49{,}991$$
+
+Cas de B : la mesure est sous la borne inférieure.
+
+$$49{,}973 < 49{,}975$$
+
+Il manque la différence :
+
+$$49{,}975 - 49{,}973 = 0{,}002 \text{ mm} = 2 \text{ µm}$$
+
+Cas de C : la mesure est entre les deux bornes.
+
+$$49{,}975 \leq 49{,}981 \leq 49{,}991$$
+
+La marge de A avant le bord supérieur vaut :
+
+$$49{,}991 - 49{,}989 = 0{,}002 \text{ mm} = 2 \text{ µm}$$
+
+**Conclusion.** A et C appartiennent à l'intervalle et sont bons ; B est trop petit de 2 µm ; A n'a que 2 µm de marge.
+
+:::
+
+```python run
+cote_min, cote_max = 49.975, 49.991
+mesures = {"A": 49.989, "B": 49.973, "C": 49.981}
+for nom, d in mesures.items():
+    if d < cote_min:
+        print(f"{nom} : {d} mm -> trop petit de {(cote_min - d) * 1000:.0f} µm")
+    elif d > cote_max:
+        print(f"{nom} : {d} mm -> trop gros de {(d - cote_max) * 1000:.0f} µm")
+    else:
+        marge = min(d - cote_min, cote_max - d)
+        print(f"{nom} : {d} mm -> bon, marge {marge * 1000:.0f} µm")
+```
 
 ![Exercice 2 : zone g6 de 49,975 à 49,991 mm ; l'arbre A à 49,989 est dedans, à 2 µm du bord ; l'arbre B à 49,973 est sous la zone, trop petit ; l'arbre C à 49,981 est dedans](img/tol-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux points verts (C et A) sont dans la zone bleue ; le point rouge B est juste à gauche de son bord. Le petit trait orange montre les 2 µm qui séparent A du bord droit : à cette échelle, c'est un cheveu.
+**Sur le graphe.**
+
+- **Points verts.** C et A sont dans la zone bleue.
+- **Point rouge.** B est juste à gauche du bord de la zone.
+- **Trait orange.** Il montre les 2 µm qui séparent A du bord droit.
+- **Interprétation.** À cette échelle, 2 µm est un cheveu : la mesure doit être sûre pour trancher.
 
 ## Exercice 3 — Le jeu réel d'un palier (exercice pivot : montage d'un arbre)
 
@@ -240,32 +392,72 @@ Un carter de réducteur a été usiné : son alésage mesure 50,012 mm. On veut 
 
 **Solution**
 
-1. Le jeu est l'alésage moins l'arbre ; pour qu'il vaille au moins 0,005 mm, l'arbre ne doit pas dépasser :
-
-$$\text{arbre} \leq 50{,}012 - 0{,}005 = 50{,}007 \text{ mm}$$
-
+1. L'arbre ne doit pas dépasser 50,007 mm.
 2. Un arbre g6 mesure au plus 49,991 mm, moins que 50,007 mm : **tout arbre g6 convient**.
+3. Le jeu réel est compris entre 21 et 37 µm, bien dans la plage prévue par le plan (9 à 50 µm). Le calcul du plan prend le pire cas sur les deux pièces ; une fois l'alésage connu, la plage se resserre.
 
-3. L'alésage est fixé à 50,012 mm ; seul l'arbre varie :
+::: demonstration
 
-$$J_{\min} = 50{,}012 - 49{,}991 = 0{,}021 \text{ mm} = 21 \text{ µm}$$
+**Données.** Alésage mesuré $A = 50{,}012$ mm ; jeu voulu $J \geq 0{,}005$ mm ; arbre g6, $a \in [49{,}975\,;\,49{,}991]$.
 
-$$J_{\max} = 50{,}012 - 49{,}975 = 0{,}037 \text{ mm} = 37 \text{ µm}$$
+**Raisonnement.** Démonstration directe : on résout une inéquation du premier degré, puis on encadre le jeu.
 
-Le jeu réel est compris entre 21 et 37 µm, bien dans la plage prévue par le plan (9 à 50 µm). Le calcul du plan prend le pire cas sur les deux pièces ; une fois l'alésage connu, la plage se resserre.
+Le jeu est l'alésage moins l'arbre ; on écrit la condition :
 
-**Sur le graphe.** La ligne orange de l'alésage est à +12 µm. La ligne rouge en tirets, 5 µm plus bas, à +7 µm, est la limite à ne pas dépasser pour l'arbre. Le rectangle g6 est bien en dessous. Les deux flèches vont de l'alésage au haut et au bas du rectangle : 21 µm en vert, 37 µm en violet.
+$$50{,}012 - a \geq 0{,}005$$
+
+On isole $a$ en ajoutant $a - 0{,}005$ aux deux membres :
+
+$$a \leq 50{,}012 - 0{,}005 = 50{,}007$$
+
+Le plus gros arbre g6 respecte cette borne :
+
+$$a_{\max} = 49{,}991 \leq 50{,}007$$
+
+L'alésage est fixé ; le jeu le plus petit vient de l'arbre le plus gros :
+
+$$J_{\min} = 50{,}012 - 49{,}991 = 0{,}021 \text{ mm}$$
+
+Le jeu le plus grand vient de l'arbre le plus petit :
+
+$$J_{\max} = 50{,}012 - 49{,}975 = 0{,}037 \text{ mm}$$
+
+**Conclusion.** L'arbre doit rester sous 50,007 mm, tout arbre g6 convient, et le jeu réel est compris entre 21 et 37 µm.
+
+:::
+
+```python run
+alesage = 50.012
+jeu_voulu = 0.005
+a_min, a_max = 49.975, 49.991
+limite = alesage - jeu_voulu
+print(f"arbre au plus : {limite:.3f} mm")
+print("tout arbre g6 convient" if a_max <= limite else "g6 ne convient pas")
+j_min = alesage - a_max
+j_max = alesage - a_min
+print(f"jeu réel : de {j_min * 1000:.0f} à {j_max * 1000:.0f} µm")
+```
+
+**Sur le graphe.**
+
+- **Ligne orange.** L'alésage réel est à +12 µm.
+- **Ligne rouge en tirets.** À +7 µm, 5 µm plus bas : la limite à ne pas dépasser pour l'arbre.
+- **Rectangle g6.** Il va de −25 à −9 µm, bien en dessous de la limite.
+- **Flèches.** De l'alésage au haut du rectangle, 21 µm en vert ; jusqu'au bas, 37 µm en violet.
+- **Interprétation.** Le jeu réel tient dans une plage de 16 µm, la tolérance de l'arbre seul.
 
 # Ce qu'il faut retenir
 
 - Une cote de plan est une cote nominale et deux écarts signés ; les cotes limites s'obtiennent en ajoutant chaque écart.
   - $\boldsymbol{\text{cote}_{\max} = \text{nominale} + es}$
   - $\boldsymbol{\text{cote}_{\min} = \text{nominale} + ei}$
-- La tolérance est la largeur de l'intervalle, pas un écart.
+- La tolérance est la longueur de l'intervalle, pas un écart.
   - $\boldsymbol{T = es - ei}$
+- Une cote $a \pm r$ est une inéquation en valeur absolue.
+  - $\boldsymbol{|x - a| \leq r \iff x \in [a - r\,;\,a + r]}$
 - Un ajustement fixe le jeu entre un alésage et un arbre ; on calcule ses pires cas.
-  - $\boldsymbol{J_{\min} = \text{alésage}_{\min} - \text{arbre}_{\max}}$
-  - $\boldsymbol{J_{\max} = \text{alésage}_{\max} - \text{arbre}_{\min}}$
+  - $\boldsymbol{J_{\min} = A_{\min} - a_{\max}}$
+  - $\boldsymbol{J_{\max} = A_{\max} - a_{\min}}$
 - Les tolérances se discutent en micromètres : 1 mm = 1 000 µm.
 
 # Récapitulatif / antisèche
@@ -274,9 +466,9 @@ Le jeu réel est compris entre 21 et 37 µm, bien dans la plage prévue par le p
 |---|---|---|
 | Lire une cote avec ses écarts | nominale + $es$, nominale + $ei$ | Les formules |
 | Calculer une tolérance | $T = es - ei$ | Les formules |
+| Lire une cote ± | $\lvert x - a \rvert \leq r$ | Exercice 1 |
 | Calculer le jeu d'un ajustement | $J_{\min}$ et $J_{\max}$ par les pires cas | Exemple travaillé |
-| Lire une cote ± | même écart au-dessus et au-dessous | Exercice 1 |
-| Trier des pièces mesurées | comparer aux deux cotes limites | Exercice 2 |
+| Trier des pièces mesurées | appartenance à l'intervalle | Exercice 2 |
 | Garantir un jeu minimal | arbre ≤ alésage − jeu visé | Exercice 3 |
 
 # Ressources et liens

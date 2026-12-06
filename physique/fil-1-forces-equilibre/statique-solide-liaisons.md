@@ -27,6 +27,13 @@ La résultante est la même en tout point ; le moment, lui, dépend du point où
 
 On s'en sert ici en **modélisation plane**, où les forces sont dans le plan $(x, y)$ et les moments portés par $\vec{z}$ : chaque torseur se réduit alors à trois nombres, $X$, $Y$ et $M$.
 
+::: facile
+Un vrai solide peut avancer et tourner.
+La **résultante** fait avancer le solide.
+Le **moment** fait tourner le solide.
+On regroupe les 2 dans un **torseur**.
+:::
+
 ## Les liaisons et leurs inconnues statiques
 
 Deux pièces en contact forment une **liaison**. Une liaison parfaite (sans frottement, sans jeu) transmet exactement les actions qui s'opposent aux mouvements qu'elle interdit : à chaque mouvement interdit correspond une **inconnue statique**. Dans le plan, un solide a trois mobilités, deux translations et une rotation, d'où les cas courants :
@@ -37,6 +44,13 @@ Deux pièces en contact forment une **liaison**. Une liaison parfaite (sans frot
 - l'**encastrement** interdit tout mouvement : trois inconnues, $X$, $Y$ et $M$.
 
 ![Les quatre liaisons planes courantes : appui ponctuel (Y), pivot (X, Y), glissière d'axe x (Y, M), encastrement (X, Y, M), avec le mouvement que chacune laisse libre](img/stq-liaisons.svg)
+
+::: facile
+2 pièces en contact forment une **liaison**.
+Une liaison bloque certains mouvements.
+Pour chaque mouvement bloqué, il y a 1 force ou 1 moment inconnu.
+L'**encastrement** bloque tout : 3 inconnues.
+:::
 
 ## Isoler, faire le bilan, appliquer le PFS
 
@@ -54,6 +68,15 @@ Le **principe fondamental de la statique** (PFS) affirme qu'un solide en équili
 
 La somme des résultantes est nulle, **et** la somme des moments en un point quelconque est nulle. En plan, cela fournit trois équations scalaires : deux en résultante, une en moment.
 
+::: facile
+On isole la pièce.
+On fait la liste des actions extérieures.
+On applique le **principe fondamental de la statique**.
+La somme des forces vaut 0.
+La somme des moments vaut 0.
+On obtient 3 équations.
+:::
+
 ## Isostatique ou hyperstatique
 
 Trois équations ne permettent de trouver que trois inconnues. Si le montage en comporte davantage, la statique seule ne suffit plus : le système est **hyperstatique**, et il faudra faire intervenir les déformations (c'est l'objet de la RDM). Le **degré d'hyperstatisme** compte l'excédent d'inconnues :
@@ -65,6 +88,14 @@ où $r$ est le nombre total d'inconnues statiques des liaisons, $p$ le nombre de
 C'est aussi l'idée de la **mise en position isostatique** d'une pièce à usiner, en trois dimensions cette fois : trois appuis sur la face principale, deux sur la face secondaire et un sur la face tertiaire, soit six points pour six mobilités.
 
 > **À retenir** : on isole le solide, on remplace chaque liaison par ses inconnues statiques, puis on écrit le PFS (somme des forces nulle et somme des moments nulle). En plan, il donne trois équations : le calcul est possible si h = r − 3p + m vaut 0.
+
+::: facile
+On a 3 équations.
+On peut donc trouver 3 inconnues.
+On a juste 3 inconnues : le montage est **isostatique**.
+On a plus de 3 inconnues : il est **hyperstatique**.
+Alors on calcule mal toutes les forces.
+:::
 
 # Les formules
 

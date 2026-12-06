@@ -21,6 +21,14 @@ On appelle **référentiel** l'objet de référence par rapport auquel on décri
 
 À chaque instant, la vitesse du système est décrite par un **vecteur vitesse** $\vec{v}$, tangent à la trajectoire, orienté dans le sens du mouvement, de valeur $v$ en m/s. Un mouvement dont la trajectoire est une droite et la valeur de la vitesse constante est dit **rectiligne uniforme** : le vecteur vitesse ne change ni de direction ni de valeur.
 
+::: facile
+Le **système** est l'objet étudié.
+Le **référentiel** est l'objet de référence, souvent le sol.
+On décrit le mouvement par rapport au référentiel.
+Le **vecteur vitesse** est une flèche.
+Il montre le sens du mouvement et la vitesse.
+:::
+
 ## Le principe d'inertie
 
 On croit spontanément qu'un objet qui avance a besoin d'une force pour continuer d'avancer. C'est une idée fausse, que Galilée puis Newton ont corrigée. Une pièce lancée sur une glace parfaite continuerait tout droit, à la même vitesse, sans que rien ne la pousse ; si un chariot finit par s'arrêter, c'est que des frottements le freinent.
@@ -28,6 +36,14 @@ On croit spontanément qu'un objet qui avance a besoin d'une force pour continue
 Le **principe d'inertie** s'énonce ainsi : dans le référentiel terrestre, si les forces qui s'exercent sur un système **se compensent**, alors ce système est **immobile** ou en **mouvement rectiligne uniforme**, et réciproquement. L'objet immobile étudié en 3ème n'est donc qu'un cas particulier, celui d'une vitesse nulle.
 
 On utilise très souvent la **contraposée** de ce principe : si le vecteur vitesse d'un système varie (le système accélère, ralentit ou change de direction), alors les forces qui s'exercent sur lui **ne se compensent pas**.
+
+::: facile
+Les forces se compensent.
+Alors l'objet reste immobile.
+Ou alors il avance tout droit à vitesse constante.
+C'est le **principe d'inertie**.
+Un objet qui avance garde son mouvement tout seul.
+:::
 
 ## Voir la vitesse sur une chronophotographie
 
@@ -38,6 +54,14 @@ Si les points sont alignés et **régulièrement espacés**, le système parcour
 Si les écarts augmentent, la valeur de la vitesse augmente : d'après la contraposée du principe d'inertie, les forces ne se compensent pas.
 
 ![Chronophotographie toutes les 0,2 s : 1. points également espacés, vitesse constante, forces qui se compensent. 2. écarts qui grandissent, l'objet accélère, les forces ne se compensent pas](img/ine-chrono.svg)
+
+::: facile
+On prend une photo de l'objet toutes les 0,2 s.
+Cette suite de photos est une **chronophotographie**.
+Les points ont le même écart : la vitesse reste la même.
+Les écarts grandissent : la vitesse augmente.
+Alors les forces se compensent mal.
+:::
 
 ## Le schéma des forces en quatre gestes
 
@@ -57,6 +81,14 @@ flowchart TB
 ```
 
 > **À retenir** : dans le référentiel terrestre, un système est immobile ou en mouvement rectiligne uniforme si et seulement si les forces qu'il subit se compensent. Un vecteur vitesse qui varie signale des forces qui ne se compensent pas.
+
+::: facile
+On suit 4 étapes.
+1. On choisit le système.
+2. On fait la liste des forces.
+3. On choisit 2 axes.
+4. On écrit que les forces se compensent sur chaque axe.
+:::
 
 # Les formules
 

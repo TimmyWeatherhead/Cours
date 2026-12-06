@@ -23,6 +23,14 @@ Elle s'exprime en mètres par seconde par seconde, notés m/s². Une accélérat
 
 Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue. En Terminale, l'accélération sera définie comme la dérivée de la vitesse par rapport au temps.
 
+::: facile
+La vitesse d'un objet change.
+L'**accélération** dit de combien elle change en 1 seconde.
+Elle se mesure en m/s².
+Parfois, l'accélération reste la même.
+On dit alors que le mouvement est **uniformément accéléré**.
+:::
+
 ## Pourquoi l'accélération reste constante : la deuxième loi de Newton
 
 La [deuxième loi de Newton](../fil-1-forces-equilibre/lois-newton-equilibre.md), dans sa forme approchée vue en Première, relie la somme des forces à la variation du vecteur vitesse :
@@ -31,6 +39,13 @@ $$\sum \vec{F} \approx m \, \frac{\Delta \vec{v}}{\Delta t}$$
 
 Si la somme des forces est **constante** et dirigée selon la trajectoire, la variation de vitesse par seconde est elle aussi constante : le mouvement est uniformément accéléré. C'est le cas d'un chariot de machine poussé par un moteur qui fournit un effort constant.
 
+::: facile
+La **2e loi de Newton** relie les forces et la vitesse.
+Les forces restent les mêmes.
+Alors la vitesse change de la même quantité chaque seconde.
+L'accélération reste la même.
+:::
+
 ## La chute libre
 
 Un objet est en **chute libre** lorsqu'il n'est soumis qu'à son poids : les frottements de l'air sont négligeables devant le poids, ce qui est le cas pour un objet compact qui tombe de faible hauteur. La deuxième loi de Newton donne alors :
@@ -38,6 +53,14 @@ Un objet est en **chute libre** lorsqu'il n'est soumis qu'à son poids : les fro
 $$m \, \vec{g} \approx m \, \frac{\Delta \vec{v}}{\Delta t} \quad \Longrightarrow \quad a = g \approx 9{,}81 \text{ m/s}^2$$
 
 La masse se simplifie : dans le vide, **tous les objets tombent avec la même accélération**, quelle que soit leur masse. Une vis et un carter lâchés ensemble touchent le sol en même temps, tant que l'air ne freine ni l'un ni l'autre.
+
+::: facile
+Un objet tombe.
+Seul son poids agit sur lui.
+C'est la **chute libre**.
+Son accélération vaut environ 9,81 m/s².
+Dans le vide, tous les objets tombent de la même façon.
+:::
 
 ## Le profil trapézoïdal d'un axe de machine
 
@@ -55,6 +78,14 @@ flowchart TB
 ```
 
 > **À retenir** : un mouvement rectiligne est uniformément accéléré lorsque la vitesse varie de la même quantité à chaque seconde. Le graphe de la vitesse est une droite, celui de la position un arc de parabole. La chute libre en est un exemple, avec une accélération égale à g, la même pour tous les objets.
+
+::: facile
+Un axe de machine bouge en 3 phases.
+1. Il accélère.
+2. Il garde la même vitesse.
+3. Il ralentit jusqu'à l'arrêt.
+Le graphique de la vitesse a la forme d'un **trapèze**.
+:::
 
 # Les formules
 
