@@ -9,6 +9,8 @@ resume: Une formule se lit dans les deux sens : dans l'un elle calcule, dans l'a
 
 > **Fil rouge 5 (logique & algorithmique)** · **Point de départ du fil** · **Vient de** : [proportionnalité et fonctions](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [boucles et organigrammes](algorithmique-boucles.md) → [dichotomie](dichotomie.md) → [moindres carrés](moindres-carres.md), réglage des machines
 
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · calcul littéral, équations du premier degré, formules littérales
+
 # Ce que la notion représente
 
 ## Une formule est une machine à calculer
@@ -29,7 +31,7 @@ Pour remonter la chaîne, on **défait** chaque opération par l'opération cont
 
 ## Une équation est une balance
 
-Une équation dit que deux quantités sont **égales**, comme les deux plateaux d'une balance en équilibre. On peut faire n'importe quelle opération, à condition de la faire **sur les deux plateaux** : l'équilibre est conservé. Dans $2x + 5 = 13$, on retire 5 des deux côtés, puis on partage les deux côtés en deux : il reste $x = 4$.
+Une **équation** est une égalité dans laquelle figure un nombre inconnu, désigné par une lettre, l'**inconnue**. **Résoudre** l'équation, c'est trouver toutes les valeurs de l'inconnue pour lesquelles l'égalité est vraie : ce sont les **solutions**. Une égalité dit que deux quantités sont égales, comme les deux plateaux d'une balance en équilibre. On peut faire n'importe quelle opération, à condition de la faire **sur les deux plateaux** : l'équilibre est conservé. Dans $2x + 5 = 13$, on retire 5 des deux côtés, puis on partage les deux côtés en deux : il reste $x = 4$.
 
 ![La balance 2x + 5 = 13 : 1. deux boîtes x et 5 unités à gauche, 13 unités à droite. 2. On retire 5 unités de chaque côté : 2x = 8. 3. On partage chaque côté en deux : x = 4](img/equations-balance.svg)
 
@@ -49,7 +51,7 @@ flowchart TB
 
 ## L'équation du premier degré
 
-Pour une équation $ax + b = c$ (avec $a \neq 0$), on défait d'abord l'addition, puis la multiplication :
+Une équation de la forme $ax + b = c$, où $a$, $b$, $c$ sont des nombres connus et $a \neq 0$, est une **équation du premier degré** d'inconnue $x$. On défait d'abord l'addition, puis la multiplication :
 
 $$ax + b = c$$
 
@@ -61,7 +63,7 @@ Par exemple, pour $2x + 5 = 13$ : $2x = 13 - 5 = 8$, puis
 
 $$x = \frac{8}{2} = 4$$
 
-**Ce que cela représente.** On trace la droite $y = ax + b$ et la ligne horizontale $y = c$. La solution est l'**abscisse du point où elles se croisent** : c'est l'entrée $x$ qui donne la sortie $c$. Pour $y = 2x + 5$ et $y = 13$, les deux se croisent en $x = 4$ (dessin). Résoudre, c'est lire la droite **à l'envers** : partir de la hauteur, rejoindre la droite, descendre sur l'axe.
+**Ce que cela représente.** On trace la droite $y = ax + b$, représentation graphique de la fonction affine $x \mapsto ax + b$, et la droite horizontale $y = c$. La solution est l'**abscisse du point où elles se croisent** : c'est l'entrée $x$ qui donne la sortie $c$. Pour $y = 2x + 5$ et $y = 13$, les deux se croisent en $x = 4$ (dessin). Résoudre, c'est lire la droite **à l'envers** : chercher l'**antécédent** de $c$ par la fonction, en partant de la hauteur $c$, en rejoignant la droite, puis en descendant sur l'axe des abscisses.
 
 ![La droite y = 2x + 5 et la ligne y = 13 se croisent au point (4 ; 13) : la solution de 2x + 5 = 13 est x = 4](img/equations-droite.svg)
 
@@ -73,7 +75,7 @@ $$N = \frac{1000 \times V_c}{\pi \times D}$$
 
 $$D = \frac{1000 \times V_c}{\pi \times N}$$
 
-**Ce que cela représente.** Pour une vitesse de coupe imposée, la formule de $N$ montre que **plus le diamètre est grand, plus il faut tourner lentement**. Le produit $D \times N$ reste constant : la courbe de $N$ en fonction de $D$ est une **hyperbole**. Pour $V_c = 180$ m/min, un outil de 20 mm doit tourner à environ 2865 tr/min, un outil de 50 mm à environ 1146 tr/min (dessin) :
+**Ce que cela représente.** Pour une vitesse de coupe imposée, la formule de $N$ montre que **plus le diamètre est grand, plus il faut tourner lentement**. Le produit $D \times N$ reste constant : $N$ et $D$ sont **inversement proportionnels**, et la courbe de $N$ en fonction de $D$ est une **hyperbole** (on l'étudiera en Seconde avec la fonction inverse). Pour $V_c = 180$ m/min, un outil de 20 mm doit tourner à environ 2865 tr/min, un outil de 50 mm à environ 1146 tr/min (dessin) :
 
 $$N = \frac{180\,000}{\pi \times 20} \approx 2865 \qquad N = \frac{180\,000}{\pi \times 50} \approx 1146$$
 
@@ -139,7 +141,7 @@ print(f"vérification : Vc = {math.pi * D * N / 1000:.1f} m/min")
 
 ![La droite Vc = π × D × 1200 / 1000 ≈ 3,77 D pour D de 0 à 80 mm, et la ligne Vc = 180 m/min : elles se croisent en D ≈ 47,7 mm](img/equations-graphe-ex.svg)
 
-**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite de pente
+**Sur le graphe.** À fréquence fixée (1200 tr/min), la vitesse de coupe est **proportionnelle** au diamètre : c'est une droite qui passe par l'origine, de coefficient directeur
 
 $$\frac{\pi \times 1200}{1000} \approx 3{,}77$$
 
@@ -189,13 +191,48 @@ Résoudre :
 
    Vérification : $5 \times (5 + 3) = 40$ ✓.
 
+::: demonstration
+
+**Données.** Les trois équations de l'énoncé.
+
+**On cherche.** La solution de chaque équation.
+
+**Étape 1, première équation.** On ajoute 7 aux deux membres, puis on divise les deux membres par 3 :
+
+$$3x - 7 = 14$$
+
+$$3x = 21$$
+
+$$x = 7$$
+
+**Étape 2, deuxième équation.** On soustrait 2 aux deux membres, puis on multiplie les deux membres par 4 :
+
+$$\frac{x}{4} = 7$$
+
+$$x = 28$$
+
+**Étape 3, troisième équation.** On divise les deux membres par 5, puis on soustrait 3 aux deux membres :
+
+$$x + 3 = 8$$
+
+$$x = 5$$
+
+**Conclusion.** Les solutions sont respectivement 7, 28 et 5.
+
+:::
+
+```python run
+for nom, f, x in (("3x − 7", lambda x: 3 * x - 7, 7), ("x/4 + 2", lambda x: x / 4 + 2, 28), ("5(x + 3)", lambda x: 5 * (x + 3), 5)):
+    print(f"x = {x} : {nom} = {f(x)}")
+```
+
 ![Trois graphes : 1. la droite y = 3x − 7 coupe y = 14 en x = 7. 2. la droite y = x/4 + 2 coupe y = 9 en x = 28. 3. la droite y = 5(x + 3) coupe y = 40 en x = 5](img/equations-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque équation est une droite coupée par une ligne horizontale. On lit les trois solutions sur l'axe horizontal : 7, 28 et 5. La droite du panneau 2 monte lentement (pente $\frac{1}{4}$) : il faut aller loin, jusqu'à 28, pour atteindre la hauteur 9. Celle du panneau 3 monte vite (pente 5) : la solution arrive tôt.
+**Sur le graphe.** Chaque équation est une droite coupée par une ligne horizontale. On lit les trois solutions sur l'axe horizontal : 7, 28 et 5. La droite du panneau 2 monte lentement (coefficient directeur $\frac{1}{4}$) : il faut aller loin, jusqu'à 28, pour atteindre la hauteur 9. Celle du panneau 3 monte vite (coefficient directeur 5) : la solution arrive tôt.
 
 ## Exercice 2 — Remonter une chaîne de formules
 
-Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesure un effort $F = 180$ N. Dans le mécanisme, l'allongement $x$ du ressort vaut le quart du débattement $d$ de la pédale : $x = \frac{d}{4}$.
+Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesure une force de valeur $F = 180$ N. Dans le mécanisme, l'allongement $x$ du ressort vaut le quart du débattement $d$ de la pédale : $x = \frac{d}{4}$.
 
 1. Calculer l'allongement $x$.
 2. En déduire le débattement $d$.
@@ -216,7 +253,36 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
 
    puis $F = 25 \times 7{,}2 = 180$ N ✓.
 
-![1. La droite F = 25 x : l'effort 180 N correspond à x = 7,2 mm. 2. La droite x = d / 4 : l'allongement 7,2 mm correspond à d = 28,8 mm](img/equations-graphe-ex2.svg)
+::: demonstration
+
+**Données.** $F = k \times x$ avec $k = 25$ N/mm et $F = 180$ N ; $x = \frac{d}{4}$.
+
+**On cherche.** L'allongement $x$, puis le débattement $d$.
+
+**Étape 1, l'allongement.** On divise les deux membres de $F = k \times x$ par $k$, qui n'est pas nul :
+
+$$x = \frac{F}{k}$$
+
+$$x = \frac{180}{25} = 7{,}2 \text{ mm}$$
+
+**Étape 2, le débattement.** On multiplie les deux membres de $x = \frac{d}{4}$ par 4 :
+
+$$d = 4 \times x$$
+
+$$d = 4 \times 7{,}2 = 28{,}8 \text{ mm}$$
+
+**Conclusion.** L'allongement vaut 7,2 mm et le débattement de la pédale 28,8 mm.
+
+:::
+
+```python run
+k, F = 25, 180
+x = F / k
+d = 4 * x
+print(f"x = {x} mm ; d = {d:.1f} mm ; contrôle : F = {k * d / 4} N")
+```
+
+![1. La droite F = 25 x : la force de 180 N correspond à x = 7,2 mm. 2. La droite x = d / 4 : l'allongement 7,2 mm correspond à d = 28,8 mm](img/equations-graphe-ex2.svg)
 
 **Sur le graphe.** On remonte deux droites l'une après l'autre. Panneau 1 : de 180 N sur l'axe vertical à 7,2 mm sur l'axe horizontal. Panneau 2 : ces 7,2 mm deviennent la hauteur de départ, et on descend sur 28,8 mm. Une chaîne de formules se remonte **étage par étage**, en commençant par le dernier.
 
@@ -251,6 +317,43 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
    $$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
 
    En dessous d'environ 10 mm, la broche ne tourne plus assez vite pour tenir 250 m/min. **Décision** : on peut réaffûter la fraise jusqu'à 10 mm ; plus petite, elle travaillera en dessous de la vitesse conseillée (moins bon état de surface en aluminium), ou elle ira sur une machine plus rapide.
+
+::: demonstration
+
+**Données.** $V_c = 250$ m/min ; $D = 12$ mm, puis $D = 11$ mm ; $N_{\max} = 8000$ tr/min.
+
+**On cherche.** La fréquence $N$ pour chaque diamètre, puis le diamètre minimal.
+
+**Étape 1, isoler $N$.** On multiplie les deux membres de $V_c = \frac{\pi D N}{1000}$ par 1000, puis on les divise par $\pi D$ :
+
+$$N = \frac{1000 \times V_c}{\pi \times D}$$
+
+**Étape 2, fraise neuve.**
+
+$$N = \frac{250\,000}{\pi \times 12} \approx 6631 \text{ tr/min}$$
+
+**Étape 3, fraise réaffûtée.**
+
+$$N = \frac{250\,000}{\pi \times 11} \approx 7234 \text{ tr/min}$$
+
+**Étape 4, diamètre minimal.** On isole $D$ de la même façon et on prend $N = 8000$ :
+
+$$D = \frac{1000 \times V_c}{\pi \times N}$$
+
+$$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
+
+**Conclusion.** Il faut 6631 tr/min avec la fraise neuve et 7234 tr/min avec la fraise de 11 mm ; on peut la réaffûter jusqu'à environ 10 mm.
+
+:::
+
+```python run
+from math import pi
+
+Vc, N_max = 250, 8000
+for D in (12, 11):
+    print(f"D = {D} mm : N = {1000 * Vc / (pi * D):.0f} tr/min")
+print(f"diamètre minimal : {1000 * Vc / (pi * N_max):.2f} mm")
+```
 
 ![La courbe N = 250 000 / (π D) pour D de 6 à 20 mm : 6631 tr/min à 12 mm, 7234 tr/min à 11 mm ; la limite de broche 8000 tr/min coupe la courbe en D ≈ 9,95 mm](img/equations-graphe-ex3.svg)
 
