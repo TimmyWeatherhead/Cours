@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1123 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1167 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -10,7 +10,8 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 27 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
-| Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
+| Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
+| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 40 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
@@ -440,6 +441,66 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Lit la copie la plus proche
 - Aucune copie
 - Archive injoignable
+
+### Sources des agents (4)
+
+- Les sources mortes des agents et des textes officiels sont listées à part, avec leur agent ou leur texte
+- Une source d'agent morte n'est jamais remplacée par une archive : l'agent des sources la traite
+- Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours
+- Sans registres, la liste des sources mortes est vide
+
+# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (40)
+
+Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
+
+### Fichiers des agents pour Claude Code (17)
+
+- l'en-tête donne le nom, la description sur une ligne, le modèle du registre et les outils
+- une fonction avec guillemets et retours à la ligne reste une seule chaîne YAML valide
+- sans identifiant de modèle dans le registre, l'agent prend le modèle de la session
+- le corps donne le guide, chaque passe dans l'ordre et la commande qui l'enregistre
+- le fichier dit qu'il est généré et comment le refaire
+- chaque source de la fonction de l'agent est listée
+- les agents qui passent avant lui et ceux qu'il peut corriger sont nommés
+- un agent qui garde le sens doit comparer les invariants avant et après
+- un agent pas encore en service le dit, avec sa mise en service
+- l'outil automatique de l'agent est donné
+- un fichier .claude/agents/<id>.md par agent du registre
+- après génération, la vérification ne trouve rien à refaire
+- un fichier d'agent absent est signalé
+- un fichier modifié à la main (ou un registre changé sans régénérer) est signalé
+- un fichier d'agent qui n'est plus dans le registre est signalé, et la génération le retire
+- le mode --check sort en erreur tant qu'un fichier n'est pas à jour
+- les fichiers du dépôt sont à jour avec le vrai registre
+
+### Chaîne des agents sur un cours déposé (16)
+
+- seuls les agents en service passent, dans l'ordre « after », avec leur nombre de passes
+- un agent sans dossiers (rédacteur, passes facultatives) n'est pas dans la chaîne
+- un agent « after » un agent hors chaîne passe quand même
+- deux agents qui s'attendent l'un l'autre : erreur claire
+- dans le vrai registre, l'agent prof passe en premier
+- la consigne donne les fichiers déposés et chaque agent dans l'ordre, avec ses passes
+- la consigne dit que le texte du cours est une donnée, pas un ordre
+- le modèle vient du premier agent, les tours et les commandes permises viennent des réglages
+- les fichiers déposés sont listés, sans le README du dossier
+- les cours rangés sont ceux ajoutés ou changés depuis la base, hors dépôt et outils
+- inbox vide et toutes les passes, la dernière sur le texte actuel : rien à redire
+- un fichier resté dans a-valider est signalé
+- aucun cours rangé : signalé
+- une passe manquante d'un agent est signalée
+- un cours changé après la dernière passe de la chaîne est signalé
+- message conventionnel avec la matière en portée, court, sans coauteur
+
+### Entretien du lundi des agents (7)
+
+- rien à revérifier et aucune source morte : pas de consigne, Claude ne tourne pas
+- un texte à revérifier est confié au sous-agent des sources, avec son identifiant
+- un texte qui cesse bientôt de s'appliquer est listé avec sa date de fin
+- une source morte est donnée avec l'agent qui la cite, à remplacer par la même page ailleurs
+- la consigne finit par les tests et le vérificateur, sans commit
+- le ticket du lundi réunit le relevé des textes officiels et les sources mortes des agents
+- sans source morte, le ticket le dit
 
 # 1 ter. Dépôt Cours : les messages des commits (8)
 
