@@ -399,6 +399,8 @@ for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Démontrer qu'un triangle est rectangle](https://youtu.be/puXyHcU5Awg)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Démontrer qu'un triangle n'est pas rectangle](https://youtu.be/8vexpFayTbI)
 - [YouTube — théorème de Pythagore, 3ème](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+de+pythagore+3%C3%A8me+cours)
 - [YouTube — réciproque du théorème de Pythagore](https://www.youtube.com/results?search_query=r%C3%A9ciproque+th%C3%A9or%C3%A8me+de+pythagore)
 - [YouTube — démonstration de Pythagore par découpage](https://www.youtube.com/results?search_query=d%C3%A9monstration+pythagore+puzzle+carr%C3%A9s)
