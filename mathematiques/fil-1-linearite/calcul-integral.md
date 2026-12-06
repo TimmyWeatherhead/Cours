@@ -9,7 +9,7 @@ resume: Trois outils pour intégrer les vraies courbes de l'atelier : par partie
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F211 (S2)** · **Vient de** : [intégrales (Tle)](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [formule de Taylor](formule-taylor.md) · **Sert à** : [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F211 (calcul intégral : primitives, intégration par parties, changement de variable, intégrales impropres, applications aux moments et aux grandeurs moyennes) ; au BUT GMP, ressources de mathématiques R1.04 puis R2.04 « Mathématiques appliquées et outils scientifiques »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques R1.04 puis R2.04 « Mathématiques appliquées et outils scientifiques » ; repère : fiche F211 (calcul intégral : primitives, intégration par parties, changement de variable, intégrales impropres, applications aux moments et aux grandeurs moyennes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

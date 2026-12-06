@@ -9,7 +9,7 @@ resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à r�
 
 > **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F115 (statistiques : ajustement affine par la méthode des moindres carrés, coefficient de détermination) ; au BUT GMP, ressources R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.08 « Métrologie »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.08 « Métrologie » ; repère : fiche F115 (statistiques : ajustement affine par la méthode des moindres carrés, coefficient de détermination) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

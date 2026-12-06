@@ -10,15 +10,17 @@ Ce dossier n'est pas un cours : le site ne le publie pas (`readme.md` est ignor�
 
 On s'appuie sur les textes eux-mêmes, pas sur des résumés. Chaque cours réécrit cite son programme dans la ligne `> **Programme officiel** · …` (voir § 5).
 
+**Le registre fait foi.** Les textes officiels cités par les cours sont dans [`tools/official-sources.json`](../tools/official-sources.json), avec leur état, leurs dates d'application, leur remplaçant et la date de leur dernière vérification. L'**agent des sources officielles** le tient à jour (§ 8) ; le vérificateur refuse un programme absent du registre, remplacé ou pas encore applicable.
+
 | Classe | Texte de référence | En vigueur en 2026-2027 | Où le lire |
 |---|---|---|---|
 | 3ème | Programme de mathématiques du cycle 4, **BO n° 10 du 5 mars 2026** | oui, depuis la rentrée 2026, sans année de transition au collège | [BO n° 10 du 5 mars 2026](https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A) ; [présentation académique](https://ent2d.ac-bordeaux.fr/disciplines/mathematiques/wp-content/uploads/sites/3/2026/07/Presentation-des_nouveaux_programmes_de_Cycle_4.pdf) |
 | Seconde | Programme de mathématiques de seconde générale et technologique, **BO n° 14 du 2 avril 2026** | oui, depuis la rentrée 2026 | [BO n° 14 du 2 avril 2026](https://www.education.gouv.fr/bo/2026/Hebdo14) |
-| Première | Spécialité mathématiques de première générale ; mathématiques de première technologique : **BO n° 14 du 2 avril 2026**. Physique-chimie et mathématiques de première STI2D : **BO spécial n° 1 du 22 janvier 2019** | oui, depuis la rentrée 2026 (STI2D : programme 2019) | [BO n° 14](https://www.education.gouv.fr/bo/2026/Hebdo14) ; [programme STI2D](https://www.snes.edu/IMG/pdf/sti2d_annexe-2_pc_et_maths_bo.pdf) |
-| Terminale | Spécialité mathématiques, mathématiques expertes, physique-chimie et mathématiques STI2D : **BO spécial n° 8 du 25 juillet 2019** | oui jusqu'en juin 2027 ; les nouveaux programmes de terminale (BO n° 14 du 2 avril 2026) entrent en vigueur à la **rentrée 2027** | [Éduscol, voie générale et technologique](https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt) |
+| Première | Spécialité mathématiques de première générale ; mathématiques de première technologique : **BO n° 14 du 2 avril 2026**. Physique-chimie et mathématiques de première STI2D : **BO spécial n° 1 du 22 janvier 2019** | oui, depuis la rentrée 2026 (STI2D : programme 2019) | [BO n° 14](https://www.education.gouv.fr/bo/2026/Hebdo14) ; [programme STI2D](https://www.education.gouv.fr/bo/19/Special1/MENE1901591A.htm) |
+| Terminale | Spécialité mathématiques, mathématiques expertes, physique-chimie et mathématiques STI2D : **BO spécial n° 8 du 25 juillet 2019** | oui jusqu'au 31 août 2027 ; le nouveau programme de spécialité de terminale (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) s'applique à la **rentrée 2027** | [Éduscol, voie générale et technologique](https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt) |
 | BAC+1 à BAC+3 | Programme national du **BUT Génie mécanique et productique** : **BO spécial n° 4 du 17 juin 2021** (1re année), complété au **BO spécial n° 4 du 26 mai 2022** (2e et 3e années) | oui | [arrêté des programmes de BUT](https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm) ; [annexe 10, GMP 1re année](https://cache.media.education.gouv.fr/file/SPE4-MESRI-17-6-2021/34/1/Annexe_10_GMP_BUT_annee_1_1411341.pdf) ; [annexe 10, GMP 2e et 3e années](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf) |
-| BAC+1, BAC+2 | **PPN du DUT Génie mécanique et productique (2010)** : les fiches F111, F112… que citent nos cours | remplacé par le BUT depuis 2021, mais ses fiches restent la description la plus détaillée des contenus | [PPN GMP 2010](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf) |
-| Ingénieur (BAC+3 à BAC+5) | **Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure** (code CYC9403A), certification **RNCP 39056** (inactive), remplacée par **RNCP 42534** | oui | [fiche Cnam](https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure) ; [RNCP 39056](https://www.francecompetences.fr/recherche/rncp/39056/) |
+| BAC+1, BAC+2 | **PPN du DUT Génie mécanique et productique (2010)** : les fiches F111, F112… | **non** : remplacé par le BUT depuis la rentrée 2021. On cite le BUT comme programme, et la fiche du PPN seulement comme repère, après lui (« repère : fiche F111 du PPN du DUT… ») | [PPN GMP 2010](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf) |
+| Ingénieur (BAC+3 à BAC+5) | **Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure** (code CYC9403A), certification **RNCP 39056** (inactive), remplacée par **RNCP 42534** | oui | [fiche Cnam](https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure) ; [RNCP 39056](https://www.francecompetences.fr/recherche/rncp/39056/) ; [RNCP 42534](https://www.francecompetences.fr/recherche/rncp/42534/) |
 
 Pour le management de projet et l'informatique, il n'y a pas de programme scolaire : on cite la ressource du BUT GMP qui les enseigne, et la norme ou le référentiel du métier (§ 3.8 et § 3.9).
 
@@ -212,7 +214,15 @@ Pour les dossiers de `writing.explanation.folders` :
 
 | `etape-justifiee` | dans une démonstration, pas de flèche d'implication (`writing.explanation.steps.implications`) dans une formule, et jamais deux formules `$$…$$` qui se suivent sans une phrase entre elles |
 
-Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
+Pour tous les cours :
+
+| Code | Règle |
+|---|---|
+| `source-officielle` | le programme de la ligne `> **Programme officiel**` est un texte du registre des sources officielles (`tools/official-sources.json`) qui s'applique aujourd'hui ; un texte remplacé est refusé, avec le nom de son remplaçant |
+| `source-lien` | un lien dont le texte nomme un texte officiel (`official_sources.official_markers` : BO, arrêté, décret, Journal officiel, règlement (UE)…) pointe vers un domaine officiel du registre (État français, Union européenne, ONU), jamais vers une copie |
+| `source-registre` | le registre garde ses invariants (adresse sur un domaine de son autorité, remplaçant connu, date de fin d'un texte remplacé) et chaque texte est revérifié au plus tard `policy.max_age_days` jours (31) après sa dernière vérification |
+
+Un bloc `::: demonstration` est toujours refermé par `:::`.
 
 
 ## 6. Les agents IA et leurs passes
@@ -221,6 +231,7 @@ Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) :
 
 - **Nombre de passes** : réglage global `passes` de l'agent dans `tools/agents.json` (**3** pour l'agent prof). Le vérificateur l'applique à tous les cours des dossiers de l'agent (`folders_from` : pour l'agent prof, `writing.folders`).
 - **Objet de chaque passe** (`focus`) : 1, réécriture (programme, ton, vocabulaire, démonstrations, Python) ; 2, exactitude (chaque calcul refait, chaque dessin confronté au texte) ; 3, lecture de l'élève (notions hors programme, étapes et phrases au niveau de la classe, liens).
+- **Agent des sources officielles** (`sources`, 1 passe par cours des mêmes dossiers) : il confronte le programme et les textes cités au registre et au site de l'autorité qui les publie, et tient le registre à jour ; méthode au § 8. Ordre des agents : prof, puis sources officielles, puis humaniseur et vérificateurs.
 - **Enregistrer une passe**, une fois le cours relu et corrigé : `python3 tools/agent_pass.py prof <cours.md> "<constats>"`. L'outil ajoute le numéro, la date, l'objet et l'**empreinte** du cours. Si le cours change après sa dernière passe, le vérificateur demande une nouvelle passe.
 
 ## 7. Réécrire un fil, pas à pas
@@ -232,3 +243,59 @@ Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) :
 5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`.
 6. Faire les 3 passes de l'agent prof (§ 6) et les enregistrer, puis `python3 tools/check_format.py .` à 0 erreur.
 7. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.
+
+## 8. L'agent des sources officielles
+
+Demande de Timmy (6 décembre 2026) : un agent spécialisé dans les **sources officielles**, qui utilise les textes de l'**État français**, de l'**Union européenne et de la zone euro** et de l'**ONU** pour tout ce qui est officiel ou réglementaire, qui est **toujours à jour**, et qui sert pour les sources dans le contrôle des cours.
+
+### Ce qu'il fait
+
+1. **Il tient le registre** [`tools/official-sources.json`](../tools/official-sources.json) : les autorités et leurs domaines web, puis chaque texte cité par les cours, avec :
+   - sa **citation**, écrite exactement comme dans la ligne `> **Programme officiel**` des cours ;
+   - son **adresse** sur le site de l'autorité qui le publie (jamais une copie) ;
+   - son **état** : `en vigueur`, `remplacé` (avec le texte qui le remplace) ou `abrogé` ;
+   - ses **dates d'application** (`applies_from`, `applies_until`) ;
+   - la date de sa **dernière vérification** (`verified`) et une note.
+2. **Il passe sur chaque cours réécrit** (1 passe, enregistrée par `python3 tools/agent_pass.py sources <cours.md> "<constats>"`) : il confronte le programme cité et les textes officiels nommés au registre, et le registre au site officiel.
+3. **Il revérifie le registre** au plus tard tous les 31 jours (`policy.max_age_days`). Le relevé du lundi le prévient une semaine avant (`policy.warn_after_days`), et annonce les textes qui cessent de s'appliquer dans l'année (`policy.horizon_days`).
+
+### Où chercher, dans l'ordre
+
+| Autorité | Textes | Sites |
+|---|---|---|
+| État français | lois, décrets, arrêtés (version consolidée, en vigueur à une date) | [Légifrance](https://www.legifrance.gouv.fr/), [Journal officiel](https://www.journal-officiel.gouv.fr/) |
+| État français | programmes scolaires et universitaires | [BO de l'Éducation nationale](https://www.education.gouv.fr/bulletin-officiel), [BO de l'Enseignement supérieur](https://www.enseignementsup-recherche.gouv.fr/fr/bulletin-officiel), [Éduscol](https://eduscol.education.gouv.fr/) |
+| État français | certifications professionnelles | [France compétences, RNCP](https://www.francecompetences.fr/recherche_certificationprofessionnelle/) |
+| Union européenne, zone euro | règlements, directives, décisions ; textes de la Banque centrale européenne | [EUR-Lex](https://eur-lex.europa.eu/), [BCE, l'euro](https://www.ecb.europa.eu/euro/) |
+| ONU et institutions | traités, conventions, recommandations | [Collection des traités](https://treaties.un.org/), [ONU](https://www.un.org/fr/), [Unesco](https://www.unesco.org/fr), [OIT](https://www.ilo.org/fr) |
+
+Un résumé (site de cours, syndicat, éditeur, encyclopédie) peut aider à trouver un texte, jamais à le citer.
+
+### Comment vérifier un texte
+
+1. Ouvrir le texte sur le site de l'autorité ; pour une loi ou un arrêté, prendre la **version en vigueur** à la date du jour sur Légifrance.
+2. Lire l'article d'**application** (« entrent en application à la rentrée… ») et l'article qui **remplace** ou **abroge** un texte plus ancien.
+3. Chercher un texte plus récent sur le même objet (BO récents, Légifrance « texte modifié par »).
+4. Mettre le registre à jour : état, dates, remplaçant, `verified` à la date du jour, note qui dit ce qui a été lu.
+5. Lancer `python3 tools/check_format.py .` : un cours qui cite un texte remplacé ou pas encore applicable apparaît en erreur `source-officielle` ; on corrige sa ligne de programme, puis on refait les passes demandées.
+
+### Ce que contrôle le vérificateur
+
+| Code | Règle |
+|---|---|
+| `source-officielle` | le programme cité est un texte du registre qui s'applique aujourd'hui |
+| `source-lien` | un lien qui nomme un texte officiel pointe vers un domaine officiel du registre |
+| `source-registre` | le registre est cohérent et revérifié depuis moins de 31 jours |
+| `agents` | chaque cours réécrit a sa passe de l'agent des sources, faite sur le texte actuel |
+
+Le relevé hebdomadaire est `python3 tools/check_sources.py` : il écrit `verif-sources.md`, que le contrôle du lundi publie dans le ticket GitHub « Sources officielles à revérifier ».
+
+### Code
+
+Conception par le domaine (DDD), dans [`tools/official_sources/`](../tools/official_sources/) :
+
+- `domain.py` : `Authority`, `OfficialText`, `Policy` et l'agrégat `SourceRegistry` avec ses invariants ;
+- `citations.py` et `review.py` : services d'application (contrôle d'un cours, relevé hebdomadaire) ;
+- `repository.py` : lecture du registre JSON.
+
+Les tests sont dans `tests/test_official_sources.py` (domaine, contrôle, vrai registre) et dans la classe `TestOfficialSources` de `tests/test_check_format.py` (vérificateur).
