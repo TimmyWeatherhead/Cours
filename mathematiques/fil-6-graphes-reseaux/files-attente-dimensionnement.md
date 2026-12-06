@@ -91,7 +91,9 @@ $$L_q = L - \rho = \frac{\rho^2}{1 - \rho}$$
 
 La **loi de Little** relie un nombre de pièces et un temps : le nombre moyen de pièces dans un système est la cadence d'arrivée fois le temps moyen qu'elles y passent. On l'applique à la file seule, puis au poste entier :
 
-$$L_q = \lambda \, W_q \qquad L = \lambda \, W$$
+$$L_q = \lambda \, W_q$$
+
+$$L = \lambda \, W$$
 
 On en tire les temps :
 
@@ -184,15 +186,27 @@ Un poste traite $\mu = 12$ pièces par heure. Les arrivées valent $\lambda = 6$
 
 Pour $\lambda = 6$ :
 
-$$\rho = \frac{6}{12} = 0{,}5 \qquad W_q = \frac{0{,}5}{12 - 6} \text{ h} = 5 \text{ min} \qquad L_q = \frac{0{,}25}{0{,}5} = 0{,}5$$
+$$\rho = \frac{6}{12} = 0{,}5$$
+
+$$W_q = \frac{0{,}5}{12 - 6} \text{ h} = 5 \text{ min}$$
+
+$$L_q = \frac{0{,}25}{0{,}5} = 0{,}5$$
 
 Pour $\lambda = 9$ :
 
-$$\rho = \frac{9}{12} = 0{,}75 \qquad W_q = \frac{0{,}75}{12 - 9} \text{ h} = 15 \text{ min} \qquad L_q = \frac{0{,}5625}{0{,}25} = 2{,}25$$
+$$\rho = \frac{9}{12} = 0{,}75$$
+
+$$W_q = \frac{0{,}75}{12 - 9} \text{ h} = 15 \text{ min}$$
+
+$$L_q = \frac{0{,}5625}{0{,}25} = 2{,}25$$
 
 Pour $\lambda = 11$ :
 
-$$\rho = \frac{11}{12} \approx 0{,}917 \qquad W_q = \frac{0{,}917}{12 - 11} \text{ h} \approx 55 \text{ min} \qquad L_q \approx \frac{0{,}840}{0{,}083} \approx 10{,}1$$
+$$\rho = \frac{11}{12} \approx 0{,}917$$
+
+$$W_q = \frac{0{,}917}{12 - 11} \text{ h} \approx 55 \text{ min}$$
+
+$$L_q \approx \frac{0{,}840}{0{,}083} \approx 10{,}1$$
 
 La charge a été multipliée par $11 / 6 \approx 1{,}8$, et l'attente par $55 / 5 = 11$.
 
@@ -216,7 +230,9 @@ $$25 \times 3{,}2 = 80 \text{ € par heure}$$
 
 2. Avec $\mu = 12$ :
 
-$$\rho = \frac{8}{12} \approx 0{,}667 \qquad L_q = \frac{0{,}444}{0{,}333} \approx 1{,}33 \text{ pièce}$$
+$$\rho = \frac{8}{12} \approx 0{,}667$$
+
+$$L_q = \frac{0{,}444}{0{,}333} \approx 1{,}33 \text{ pièce}$$
 
 $$25 \times 1{,}33 \approx 33 \text{ € par heure}$$
 
@@ -224,11 +240,15 @@ Le gain est de $80 - 33 = 47$ € par heure, pour 5 € par heure de formation :
 
 3. Sans formation, $\rho = 9{,}5 / 10 = 0{,}95$ :
 
-$$W_q = \frac{0{,}95}{10 - 9{,}5} = 1{,}9 \text{ h} = 114 \text{ min} \qquad L_q = \frac{0{,}9025}{0{,}05} \approx 18 \text{ pièces, soit } 451 \text{ € par heure}$$
+$$W_q = \frac{0{,}95}{10 - 9{,}5} = 1{,}9 \text{ h} = 114 \text{ min}$$
+
+$$L_q = \frac{0{,}9025}{0{,}05} \approx 18 \text{ pièces, soit } 451 \text{ € par heure}$$
 
 Avec formation, $\rho = 9{,}5 / 12 \approx 0{,}792$ :
 
-$$W_q = \frac{0{,}792}{12 - 9{,}5} \approx 0{,}317 \text{ h} \approx 19 \text{ min} \qquad L_q \approx \frac{0{,}627}{0{,}208} \approx 3{,}0 \text{ pièces, soit } 75 \text{ € par heure}$$
+$$W_q = \frac{0{,}792}{12 - 9{,}5} \approx 0{,}317 \text{ h} \approx 19 \text{ min}$$
+
+$$L_q \approx \frac{0{,}627}{0{,}208} \approx 3{,}0 \text{ pièces, soit } 75 \text{ € par heure}$$
 
 Sans formation, l'atelier s'enfonce ; avec elle, la montée en cadence passe. La formation doit être faite **avant** la hausse de cadence.
 
@@ -250,11 +270,19 @@ Une ligne enchaîne trois postes : détourage ($\mu = 15$ pièces par heure), pe
 
 1. Les occupations :
 
-$$\rho_{\text{dét}} = \frac{8}{15} \approx 0{,}53 \qquad \rho_{\text{per}} = \frac{8}{10} = 0{,}8 \qquad \rho_{\text{con}} = \frac{8}{12} \approx 0{,}67$$
+$$\rho_{\text{dét}} = \frac{8}{15} \approx 0{,}53$$
+
+$$\rho_{\text{per}} = \frac{8}{10} = 0{,}8$$
+
+$$\rho_{\text{con}} = \frac{8}{12} \approx 0{,}67$$
 
 Les files :
 
-$$L_q \approx \frac{0{,}284}{0{,}467} \approx 0{,}6 \qquad L_q = \frac{0{,}64}{0{,}2} = 3{,}2 \qquad L_q \approx \frac{0{,}444}{0{,}333} \approx 1{,}3$$
+$$L_q \approx \frac{0{,}284}{0{,}467} \approx 0{,}6$$
+
+$$L_q = \frac{0{,}64}{0{,}2} = 3{,}2$$
+
+$$L_q \approx \frac{0{,}444}{0{,}333} \approx 1{,}3$$
 
 Le goulot est le perçage : son $\rho$ est le plus grand, et c'est devant lui que la file est la plus longue. Sur le terrain, on confirme en comptant les pièces qui attendent devant chaque poste.
 
@@ -266,7 +294,9 @@ Le perçage prend à lui seul 30 de ces 54 minutes.
 
 3. Avec $\mu = 12$ au perçage, il ressemble au contrôle :
 
-$$\rho = \frac{8}{12} \approx 0{,}67 \qquad L_q \approx 1{,}3$$
+$$\rho = \frac{8}{12} \approx 0{,}67$$
+
+$$L_q \approx 1{,}3$$
 
 $$W = \frac{1}{7} + \frac{1}{4} + \frac{1}{4} \approx 0{,}643 \text{ h} \approx 39 \text{ min}$$
 
