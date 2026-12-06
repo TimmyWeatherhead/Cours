@@ -9,15 +9,15 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="143.10558398667982" y="362.18700561059916" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">tige du vérin</text>
 <line x1="264.7" y1="286.3" x2="317.2" y2="267.2" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
 <circle cx="264.7" cy="286.3" r="4.5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253.09929484412783" y="250.32904515374565" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">F = 167,8 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253" y="242" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">F = 167,8 N</text>
 <line x1="340.7" y1="290.6" x2="288.2" y2="146.2" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <circle cx="340.7" cy="290.6" r="4.5" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.15375155961607" y="150.17942091080954" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">R = 460,9 N</text>
 <line x1="311.6" y1="269.2" x2="311.6" y2="432.7" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="311.6" cy="269.2" r="4.5" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.6471819360024" y="428.7031783787221" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 490,5 N</text>
-<line x1="311.6" y1="269.2" x2="259.1" y2="288.3" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253.09929484412783" y="272.32904515374565" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">Px = 167,8 N</text>
+<line x1="305.4" y1="252.3" x2="252.9" y2="271.4" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="247" y="266" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">Px = 167,8 N</text>
 <line x1="311.6" y1="269.2" x2="364.2" y2="413.6" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="374.195069027877" y="417.57731160369855" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">Py = 460,9 N</text>
 <path d="M120.0,400.0 A80,80 0 0 0 115.2,372.6" fill="none" stroke="#1f2937" stroke-width="1.8"/>

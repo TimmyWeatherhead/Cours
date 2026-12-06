@@ -1,5 +1,5 @@
 {
-  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, sources, humaniseur, texte français, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente.",
+  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, sources, humaniseur, texte français, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente. « watches » : « drawings » pour un agent qui lit aussi les dessins (agent schémas) : sa passe garde l'empreinte du cours et de ses dessins, et un dessin modifié demande une nouvelle passe ; seuls les cours qui ont des dessins attendent sa passe.",
   "agents": [
     {
       "id": "prof",
@@ -404,6 +404,93 @@
         "https://cvchercheurs.ulb.ac.be/Site/unite/ULB719.php",
         "guide-redaction/README.md",
         "guide-redaction/humaniseur/README.md"
+      ]
+    },
+    {
+      "id": "schemas",
+      "name": "Agent schémas",
+      "function": "Lit chaque dessin des cours de mathématiques (statistiques comprises) et de physique comme une image, à la place de l'élève : la planche du cours (tous ses dessins numérotés, avec le texte que le cours en donne) est rendue par un navigateur puis lue à l'écran. Il vérifie que chaque valeur, étiquette, angle, échelle, flèche et légende de l'image est juste, lisible et conforme au texte et aux calculs du cours ; il corrige le dessin ou le texte, puis enregistre sa passe avec l'empreinte du cours et de ses dessins. Son contrôle automatique (tools/figure_reading/, appelé par check_format.py) signale les étiquettes hors du cadre, les étiquettes qui se recouvrent, les coquilles et les valeurs annoncées absentes du dessin.",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Réécrire les cours selon les programmes officiels »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read (lecture des images rendues)",
+        "Edit",
+        "Write",
+        "git",
+        "Python 3 (tools/check_figures.py)",
+        "Playwright + Chromium (rendu de la planche en image)"
+      ],
+      "guide": "guide-redaction/README.md",
+      "tool": "tools/check_figures.py",
+      "passes": 1,
+      "focus": [
+        "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés."
+      ],
+      "folders_from": "figures",
+      "watches": "drawings",
+      "amends": [
+        "prof",
+        "sources",
+        "humaniseur",
+        "texte-fr"
+      ],
+      "sources": [
+        "guide-redaction/README.md",
+        "https://www.w3.org/TR/WCAG21/#non-text-content",
+        "https://www.w3.org/TR/WCAG21/#contrast-minimum",
+        "https://www.w3.org/TR/SVG2/text.html"
       ]
     },
     {
