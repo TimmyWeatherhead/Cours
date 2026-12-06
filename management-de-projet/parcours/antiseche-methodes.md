@@ -3,16 +3,16 @@ titre: Antisèche des méthodes : quelle méthode pour quelle question
 niveau: debutant
 tags: [transversal, antisèche, comparaison]
 ordre: 3
-resume: Les 15 méthodes du site sur une page, classées par intention (définir, livrer petit, améliorer, décider), avec la question à laquelle chacune répond et le lien vers son cours.
+resume: Les 23 cours du site sur une page, classées par intention (définir, livrer petit, améliorer, décider), avec la question à laquelle chacune répond et le lien vers son cours.
 ---
 
 > **Page transversale** · à lire avec la [Carte des méthodes par domaine](carte-methodes.md) et le [Mode d'emploi](mode-demploi.md)
 
 # Les quatre intentions
 
-Toute méthode de gestion de projet répond d'abord à une question simple. Les quinze cours du site se classent en quatre intentions ; dans un vrai projet, on en combine plusieurs.
+Toute méthode de gestion de projet répond d'abord à une question simple. Les vingt-trois cours du site se classent en quatre intentions, comme les quatre fils rouges ; dans un vrai projet, on en combine plusieurs.
 
-![Antisèche comparative des 15 méthodes classées en quatre intentions](img/antiseche-methodes.svg)
+![Antisèche des 23 cours classés en quatre intentions : définir avant de faire (8 cours, fil 1), livrer petit (5, fil 2), améliorer en continu (4, fil 3), décider avec des chiffres (6, fil 4)](img/antiseche-methodes.svg)
 
 1. **Définir avant de faire** — quand le périmètre est connu et que l'erreur coûte cher (industrie, réglementaire, contrats).
 2. **Livrer petit, apprendre vite** — quand le besoin s'apprend en faisant (logiciel, produit numérique, innovation).
