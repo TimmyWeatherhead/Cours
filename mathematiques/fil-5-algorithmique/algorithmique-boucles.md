@@ -73,7 +73,7 @@ while x**3 < 20:      # tant que le cube est trop petit...
 print(x)              # premier x tel que x³ ≥ 20
 ```
 
-**Ce que cela représente.** Sur la courbe de $x^3$, la boucle essaie les valeurs 1 ; 1,5 ; 2 ; 2,5 ; 3. Les quatre premiers essais donnent un cube inférieur à 20 (1 ; 3,375 ; 8 ; 15,625) : la condition est vraie, on continue. Au cinquième, $3^3 = 27 \ge 20$ : la condition devient fausse, la boucle s'arrête avec $x = 3$ (dessin). La vraie solution, $\sqrt[3]{20} \approx 2{,}714$, est entre les deux derniers essais. Avec un pas de 0,01, la boucle ferait 172 tours et s'arrêterait à 2,72.
+**Ce que cela représente.** Sur la courbe de $x^3$, la boucle essaie les valeurs 1 ; 1,5 ; 2 ; 2,5 ; 3. Les quatre premiers essais donnent un cube inférieur à 20 (1 ; 3,375 ; 8 ; 15,625) : la condition est vraie, on continue. Au cinquième, $3^3 = 27 \ge 20$ : la condition devient fausse, la boucle s'arrête avec $x = 3$ (dessin). La vraie solution, le nombre positif dont le cube vaut 20 (sa **racine cubique**, notée $\sqrt[3]{20}$, environ 2,714), est entre les deux derniers essais. Avec un pas de 0,01, la boucle ferait 172 tours et s'arrêterait à 2,72.
 
 ![La courbe y = x³ et la ligne y = 20 ; les essais de la boucle à x = 1 ; 1,5 ; 2 ; 2,5 (cube inférieur à 20, on continue) et x = 3 (cube 27, on s'arrête) ; la solution exacte 2,714 est entre 2,5 et 3](img/boucles-while.svg)
 

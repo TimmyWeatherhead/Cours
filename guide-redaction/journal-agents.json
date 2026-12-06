@@ -1,0 +1,238 @@
+{
+  "courses": {
+    "mathematiques/fil-3-trigonometrie/formules-addition.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "5ab6cfbb1cec"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "99b13653bc81"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "9ff52739414e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart. Sur le graphe de l'exercice 1 : « pente » remplacé par « coefficient directeur » (vocabulaire de première).",
+        "fingerprint": "426ea53eebea"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "426ea53eebea"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "47c114482673"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "d2a507e22693"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "6a81540bf735"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "6a81540bf735"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (seconde) : la notation ∛20, absente du programme, est maintenant définie (« le nombre positif dont le cube vaut 20, sa racine cubique ») ; étapes et liens relus.",
+        "fingerprint": "225c32bafd73"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/dichotomie.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "8a9e3883f0a3"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "ced11e6b7c11"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/moindres-carres.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "db7daf1f6c6f"
+      }
+    ]
+  }
+}

@@ -257,7 +257,7 @@ print(f"0,75 tour = {0.75 * 2 * pi:.3f} rad")
 
 ![1. Les trois angles sur le cercle : 90° = π/2, 150° = 5π/6, 270° = 3π/2. 2. La droite de conversion θ en rad = θ en degrés × π/180, de 0 à 360° : 1,571 rad à 90°, 2,618 rad à 150°, 4,712 rad à 270°](img/radians-graphe-ex1.svg)
 
-**Sur le graphe.** La conversion est une **droite** passant par l'origine, de pente
+**Sur le graphe.** La conversion est une **droite** passant par l'origine, de coefficient directeur
 
 $$\frac{\pi}{180} \approx 0{,}0175$$
 
