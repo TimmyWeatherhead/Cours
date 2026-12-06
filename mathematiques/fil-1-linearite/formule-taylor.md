@@ -238,6 +238,8 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
 **On cherche.** $P_1(102)$, $P_2(102)$ et une borne de l'erreur $|f(102) - P_2(102)|$.
 
+**Raisonnement.** Démonstration directe : la formule de Taylor donne le polynôme, puis la formule de Taylor-Lagrange borne l'erreur.
+
 **Étape 1.** $f(100) = 10$, $f'(100) = \dfrac{1}{20}$, $f''(100) = -\dfrac{1}{4000}$ et $f'''(x) = \dfrac{3}{8\,x^{5/2}}$.
 
 **Étape 2.** La formule de Taylor à l'ordre 2 en $a = 100$ avec $h = 2$ donne :
@@ -255,7 +257,7 @@ $$0 < f(102) - P_2(102) \le 3{,}75 \times 10^{-6} \times \frac{8}{6} = 5 \times 
 ```python run
 from math import sqrt
 P2 = 10 + 2 / 20 - (1 / 4000) * 4 / 2
-print("P1 =", 10 + 2 / 20, " P2 =", P2, " √102 =", round(sqrt(102), 7))
+print("P1 =", 10 + 2 / 20, " P2 =", round(P2, 4), " √102 =", round(sqrt(102), 6))
 print("erreur réelle =", f"{sqrt(102) - P2:.2e}", " borne =", f"{3 / (8 * 100**2.5) * 8 / 6:.2e}")
 ```
 
@@ -311,6 +313,8 @@ for m in range(1, 6):
 **Données.** $\cos$ sur $[0 \,; \frac{\pi}{4}]$, polynôme $P_{2m}$ ; erreur exigée inférieure à $10^{-9}$.
 
 **On cherche.** Une borne de l'erreur et le plus petit degré qui convient.
+
+**Raisonnement.** Démonstration directe : l'inégalité de Taylor-Lagrange donne une borne, puis on la calcule pour les degrés successifs.
 
 **Étape 1.** Toutes les dérivées de $\cos$ valent $\pm\cos$ ou $\pm\sin$, donc $|\cos^{(k)}(x)| \le 1$ pour tout $k$ et tout $x$.
 
@@ -402,7 +406,9 @@ for e in (0.01, 0.001):
 
 **On cherche.** L'expression exacte de $e$, son approximation, la longueur de corde maximale et le nombre de segments.
 
-**Étape 1.** Dans le triangle $OHA$ rectangle en $H$ ($H$ milieu de $[AB]$), $OA = R$, $AH = L/2$ et $OH = R - e$. Par le théorème de Pythagore :
+**Raisonnement.** Démonstration directe : le théorème de Pythagore donne $e$, puis le développement limité de $\sqrt{1 - u}$ et une inéquation donnent la corde.
+
+**Étape 1.** Dans le triangle $OHA$ rectangle en $H$ ($H$ milieu de $[AB]$), $OA = R$, $AH = L/2$ et $OH = R - e$. Par le théorème de Pythagore ([sa démonstration](https://www.demonstrations-mathematiques.com/theoreme-de-pythagore/)) :
 
 $$(R - e)^2 + \frac{L^2}{4} = R^2$$
 
@@ -452,7 +458,7 @@ R = 50.0
 for e in (0.01, 0.001):
     L = sqrt(8 * R * e)
     arc = 2 * R * asin(L / (2 * R))
-    print(f"e = {e} : L = {L:.4f} mm, flèche exacte {R - sqrt(R**2 - L**2 / 4):.7f}, terme 2 = {L**4 / (128 * R**3):.1e}, n = {pi * R / 2 / arc:.1f} → {ceil(pi * R / 2 / arc)}")
+    print(f"e = {e} : L = {L:.4f} mm, flèche exacte {R - sqrt(R**2 - L**2 / 4):.6f}, terme 2 = {L**4 / (128 * R**3):.1e}, n = {pi * R / 2 / arc:.1f} → {ceil(pi * R / 2 / arc)}")
 ```
 
 ![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)

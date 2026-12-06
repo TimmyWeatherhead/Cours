@@ -228,6 +228,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **On cherche.** Une primitive de chacune, puis les trois intégrales.
 
+**Raisonnement.** Démonstration directe : une primitive vérifiée en dérivant, puis le théorème fondamental de l'analyse.
+
 **Étape 1.** Par lecture inverse du tableau des dérivées : $F(x) = \dfrac{x^4}{4}$, $G(t) = -2\,e^{-0{,}5t}$, $H(t) = 4\sin t$. On vérifie en dérivant : $F'(x) = x^3$, $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$, $H'(t) = 4\cos t$.
 
 **Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. Pour la première, on évalue $F$ en 2 puis en 0 :
@@ -294,6 +296,8 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 **Données.** $v(t) = 30 - 10t$ (m/min) pour $t \in [0 \,; 5]$.
 
 **On cherche.** L'instant d'arrêt, le déplacement $\int_0^5 v$ et la distance $\int_0^5 |v|$.
+
+**Raisonnement.** Démonstration directe : le signe de $v$, une primitive, puis la relation de Chasles là où $v$ change de signe.
 
 **Étape 1.** $v(t) = 0 \iff t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
 
@@ -376,6 +380,8 @@ print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
 **Données.** $P(t) = 15\,e^{-t/2}$ et $P_2(t) = 20\,e^{-t}$ (kW) sur $[0 \,; 8]$ ; 1 kWh = 3 600 kJ ; 0,15 €/kWh.
 
 **On cherche.** Les énergies par cycle, le coût de 10 000 cycles et le gain annuel sur un million de cycles.
+
+**Raisonnement.** Démonstration directe : une primitive de chaque puissance donne l'énergie, puis la positivité de l'intégrale contrôle l'ordre de grandeur.
 
 **Étape 1.** $-30\,e^{-t/2}$ est une primitive de $P$, donc :
 
