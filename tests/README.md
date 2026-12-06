@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1176 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1184 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 799 dans 123 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 807 dans 124 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
@@ -645,7 +645,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
 | Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
 
-# 2. Dépôt site-cours : les tests du site (799)
+# 2. Dépôt site-cours : les tests du site (807)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -1069,7 +1069,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/styles/__tests__/base.spec.ts` (10)
+### `src/app/styles/__tests__/base.spec.ts` (11)
 
 **Vérifie** : Les contrastes de couleurs (WCAG) sur les deux thèmes, et les styles de base.
 
@@ -1084,6 +1084,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the text readable on the glow at the top of the page (dark theme)
 - keeps the text readable on the glow at the top of the page (light theme)
 - reads the text in Inter and the code in JetBrains Mono, served with the site
+- paints the light theme in cream, not pure white, to rest the eyes
 - stops a section reached by its anchor below the fixed header
 - shows where the keyboard focus is, in the accent colour
 - lets a wide table scroll sideways in its own frame, not the whole page
@@ -1624,6 +1625,24 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 </details>
 
 ## Rendu Markdown, réseau et moteur de recherche
+
+### `src/catalog/infrastructure/build/__tests__/markdownItEasyRead.spec.ts` (7)
+
+**Vérifie** : Les blocs « ::: facile » (texte facile à lire, une phrase par ligne).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a ::: facile block into a closed details element in French
+- keeps one sentence per line, as the easy-to-read guides ask
+- leaves the line breaks of the rest of the course as they are
+- renders the formulas and lists written inside the block
+- keeps the easy text in the search index
+- leaves an unclosed block as plain text
+- does not change the step-by-step demonstrations
+
+</details>
 
 ### `src/catalog/infrastructure/build/__tests__/markdownItMath.spec.ts` (8)
 
@@ -2326,6 +2345,98 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the year chosen by the visitor in the browser
 - forgets it when the visitor goes back to the level of the course
 - reads nothing when the storage refuses
+
+</details>
+
+## Fiche « Nouveautés » de l'appli installée
+
+### `src/updates/application/__tests__/siteVersion.spec.ts` (4)
+
+**Vérifie** : Le nom de chaque publication du site (empreinte du site et des cours).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- names the publication by a short fingerprint of the site and of its courses
+- gives another name as soon as a course or the code of the site changes
+- reads a publication written by the build
+- refuses anything else
+
+</details>
+
+### `src/updates/domain/__tests__/releaseNotes.spec.ts` (3)
+
+**Vérifie** : La liste des nouveautés entre deux publications : nouveaux cours, cours mis à jour, site changé.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- finds nothing between two identical versions
+- lists the new courses, then the courses updated, then says if the site changed
+- counts a path changed like a course, flagged as a path
+
+</details>
+
+### `src/updates/ui/__tests__/UpdateSheet.spec.ts` (5)
+
+**Vérifie** : La fiche « Nouveautés » de l'appli installée.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils).
+
+<details><summary>Les tests</summary>
+
+- lists what a newer publication brings and offers to update or wait
+- after a visit, tells what changed and links to the courses
+- shows only the first lines and counts the others
+- explains how to update by hand when the update failed
+- shows nothing when hidden
+
+</details>
+
+### `src/updates/ui/__tests__/browserDevice.spec.ts` (2)
+
+**Vérifie** : Reconnaît l'appli installée (fenêtre à elle) d'un onglet du navigateur.
+
+**Simule** : faux `matchMedia`.
+
+<details><summary>Les tests</summary>
+
+- knows the installed application by its own window, on every system
+- leaves a browser tab out
+
+</details>
+
+### `src/updates/ui/__tests__/siteUpdates.spec.ts` (6)
+
+**Vérifie** : Quand l'appli installée annonce les nouveautés, et le badge.
+
+**Simule** : faux stockage local et fausse lecture de la publication en ligne.
+
+<details><summary>Les tests</summary>
+
+- shows nothing on a first visit
+- tells what changed since the last visit
+- says the update failed when the application still shows the old publication
+- does nothing in a browser tab: only the installed application announces
+- offers to update when a newer publication goes online, with a badge
+- remembers the publication seen, and clears the badge once read
+
+</details>
+
+### `src/updates/ui/__tests__/updateWatch.spec.ts` (4)
+
+**Vérifie** : La vérification régulière d'une publication plus récente.
+
+**Simule** : faux minuteurs (Vitest) et faux réseau.
+
+<details><summary>Les tests</summary>
+
+- takes the publication shown at start as its baseline
+- announces a newer publication found by the regular check, once
+- checks again when the visitor comes back to the application
+- announces nothing offline, and stops checking once stopped
 
 </details>
 
