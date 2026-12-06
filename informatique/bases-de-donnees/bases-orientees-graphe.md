@@ -32,11 +32,25 @@ Ce modèle s'appelle un **graphe de propriétés**. C'est celui de Neo4j, de Mem
 - **Flèches violettes.** Le flux de production, que la base relationnelle rangeait dans une table Flux à part.
 - **Interprétation.** La table Intervention de la [base relationnelle](bases-relationnelles-sql.md) a disparu : chaque ligne est devenue une flèche.
 
+::: facile
+Une **base orientée graphe** range les objets et leurs liens.
+Les objets sont des **nœuds**.
+Les liens sont des **relations**, avec une flèche et un nom.
+Les nœuds et les relations portent des **propriétés**, comme un nom ou une durée.
+:::
+
 ## Pourquoi c'est rapide pour les parcours
 
 Chaque nœud garde la liste de ses voisins directs, comme la liste d'adjacence d'un graphe. Pour aller d'un nœud à son voisin, la base suit un lien déjà rangé. Elle n'a pas à chercher une clé dans un index.
 
 Le coût d'un pas dépend donc du **nombre de voisins** du nœud, et non de la taille de toute la base. Une jointure, elle, consulte un index dont la taille grandit avec la table.
+
+::: facile
+Chaque nœud garde la liste de ses voisins.
+Pour aller au voisin, la base suit le lien.
+Le temps dépend du nombre de voisins.
+La taille de toute la base compte peu.
+:::
 
 ## Le vocabulaire
 
