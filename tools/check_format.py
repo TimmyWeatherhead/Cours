@@ -73,6 +73,14 @@ WRITING_FOLDERS = WRITING['folders']
 PROGRAMME_MARKER = WRITING['programme_marker']
 PROGRAMMES_BY_GRADE = WRITING['programmes_by_grade']
 CONCLUSION = WRITING['demonstration_conclusion']
+EXPLANATION = WRITING['explanation']
+EXPLANATION_FOLDERS = EXPLANATION['folders']
+EXPLANATION_MARKERS = EXPLANATION['markers']
+# « **Sur le graphe** (dessin 3). » : a marker written another way.
+MARKER_START = re.compile('^(?:' + '|'.join(re.escape(m.rstrip('.*')) for m in EXPLANATION_MARKERS) + ')')
+LABEL = re.compile(r'^- \*\*([^*]+?)\.\*\*(?:\s|$)')
+LIST_ITEM = re.compile(r'^(?:[-*]|\d+\.)\s+')
+NOT_PROSE = ('#', '|', '!', ':::', '<', '$$')
 VOCABULARY = [
     (re.compile(term['avoid']), term['use'], set(term.get('grades', [])))
     for term in WRITING['vocabulary']
@@ -1031,6 +1039,91 @@ def check_writing(course: Course, report: Report, formulas: bool) -> None:
     check_demonstration_conclusions(course, report)
 
 
+def word_count(text: str) -> int:
+    """Words of a prose text: a formula $…$ and a link count as what they show, one word for a formula."""
+    text = re.sub(r'\$[^$]+\$', 'F', text.replace('\\$', ''))
+    return len(LINK_TARGET.sub(']', text).replace('[', '').replace(']', '').split())
+
+
+def prose_units(course: Course) -> list[tuple[int, int, str]]:
+    """Paragraphs and list items of the body, with their first line and indentation, display formulas left out."""
+    units: list[tuple[int, int, str]] = []
+    in_display = False
+    current: list | None = None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith('$$') or in_display:
+            if stripped.startswith('$$') and not (len(stripped) > 2 and stripped.endswith('$$')):
+                in_display = not in_display
+            elif in_display and stripped.endswith('$$'):
+                in_display = False
+            current = None
+            continue
+        if not stripped or stripped.startswith(NOT_PROSE):
+            current = None
+            continue
+        indent = len(line) - len(line.lstrip())
+        if current is None or LIST_ITEM.match(stripped) or stripped.startswith('>') != current[3]:
+            current = [number, indent, stripped, stripped.startswith('>')]
+            units.append(current)
+        else:
+            current[2] += ' ' + stripped.lstrip('> ')
+    return [(n, i, t) for n, i, t, _q in units]
+
+
+def check_explanations(course: Course, report: Report) -> None:
+    """Guide § 4: a result is explained by a marker alone on its line and short labelled items, never a block of text."""
+    units = prose_units(course)
+    explained: set[int] = set()
+    for k, (number, indent, text) in enumerate(units):
+        if not MARKER_START.match(text):
+            continue
+        explained.add(k)
+        marker = text if text in EXPLANATION_MARKERS else None
+        if marker is None:
+            report.error('explication', course.name, number, f'« {text[:40]}… » : le marqueur ({" ; ".join(EXPLANATION_MARKERS)}) est seul sur sa ligne, suivi d\'une liste de puces étiquetées')
+            continue
+        items = []
+        for j in range(k + 1, len(units)):
+            n2, indent2, text2 = units[j]
+            if indent2 < indent or (indent2 == indent and not text2.startswith('- ')):
+                break
+            if indent2 == indent:
+                items.append((n2, text2))
+                explained.add(j)
+        check_explanation_items(course, report, number, marker, items)
+    limit = EXPLANATION['paragraph_max_words']
+    for k, (number, _indent, text) in enumerate(units):
+        if k in explained or text.startswith(tuple(EXPLANATION['header_quotes'])):
+            continue
+        body = LIST_ITEM.sub('', text.lstrip('> '))
+        if (words := word_count(body)) > limit:
+            report.error('paragraphe-long', course.name, number, f'paragraphe de {words} mots (au plus {limit}) : le découper en étapes courtes ou en liste étiquetée')
+
+
+def check_explanation_items(course: Course, report: Report, number: int, marker: str, items: list[tuple[int, str]]) -> None:
+    rule = EXPLANATION_MARKERS[marker]
+    if not items:
+        report.error('explication', course.name, number, f'« {marker} » doit être suivi d\'une liste de puces « - **Étiquette.** … »')
+        return
+    labels = []
+    for n, text in items:
+        if not (m := LABEL.match(text)):
+            report.error('explication', course.name, n, f'puce sans étiquette en gras finie par un point (« - **Données.** … ») : « {text[:40]}… »')
+            continue
+        labels.append(m.group(1))
+        limit = EXPLANATION['item_max_words']
+        if (words := word_count(text[2:])) > limit:
+            report.error('explication', course.name, n, f'puce de {words} mots (au plus {limit}) : la découper')
+    if allowed := rule.get('labels'):
+        ranks = [allowed.index(label) if label in allowed else -1 for label in labels]
+        missing = [label for label in rule.get('required', []) if label not in labels]
+        if -1 in ranks or ranks != sorted(ranks) or missing:
+            report.error('explication', course.name, number, f'« {marker} » : étiquettes {" → ".join(allowed)} dans cet ordre, au moins {", ".join(rule.get("required", []))} ; trouvé {labels}')
+    if (last := rule.get('last')) and labels and labels[-1] != last:
+        report.error('explication', course.name, number, f'« {marker} » : la dernière puce est « **{last}.** »')
+
+
 def check_programme_line(course: Course, report: Report) -> None:
     """Under the chapter line, « > **Programme officiel** · <programme of the course's grade> · <part of it> »."""
     grade = course.header.get(GRADE_FIELD, '')
@@ -1186,6 +1279,8 @@ def check(root: Path) -> Report:
         check_deep_sections(course, report)
         if in_folders(course.name, WRITING_FOLDERS):
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
+        if in_folders(course.name, EXPLANATION_FOLDERS):
+            check_explanations(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:

@@ -153,6 +153,31 @@ print((3**2 + 4**2) ** 0.5)
 - La démonstration finit par une ligne `**Conclusion.**` qui répond à la question avec son unité.
 - La vérification Python n'utilise que la bibliothèque standard (pas de numpy dans le navigateur) et retrouve le résultat de la conclusion.
 
+## 4 bis. Expliquer un résultat : formel et aéré
+
+Demande de Timmy (6 décembre 2026) : **aucun bloc de texte**. Toute explication d'un résultat suit les bonnes pratiques d'explication : on dit d'où l'on part, ce que l'on fait, ce que l'on trouve, puis ce que cela veut dire. Chaque idée tient sur une puce courte.
+
+~~~markdown
+**Ce que cela représente.**
+
+- **Données.** 12 temps de cycle rangés, en secondes : 41 · 42 · … · 52.
+- **Méthode.** Le quart de 12 est 3 : $Q_1$ est la 3e valeur.
+- **Résultat.** $Q_1 = 42$ s, $\text{Me} = 44{,}5$ s, $Q_3 = 46$ s.
+- **Interprétation.** La boîte est étroite : la moitié des cycles sont réguliers.
+
+**Sur le graphe.**
+
+- **Boîte.** Elle va de $Q_1 = 42$ à $Q_3 = 46$ s.
+- **Moustache de droite.** Elle est longue : deux cycles lents, 49 et 52 s.
+- **Interprétation.** Ce sont ces deux cycles qu'il faut expliquer.
+~~~
+
+- Le marqueur (« Ce que cela représente. », « Sur le graphe. », « Sur les graphes. », « Sur le schéma. ») est **seul sur sa ligne**, suivi d'une ligne vide et d'une liste.
+- Chaque puce commence par une **étiquette en gras finie par un point**.
+- « Ce que cela représente. » : **Données.**, **Méthode.** (s'il y a un calcul), **Résultat.**, **Interprétation.**, dans cet ordre.
+- « Sur le graphe. » : une puce par élément du dessin (« **Panneau 1.** », « **Courbe orange.** »), la dernière est **Interprétation.**
+- Une puce fait au plus **40 mots** ; un paragraphe de prose au plus **60 mots** (une formule compte pour un mot). Un calcul long va dans un bloc `$$…$$` sur sa propre ligne.
+
 ## 5. Ce que contrôle le vérificateur
 
 Pour les dossiers de `writing.folders` :
@@ -165,6 +190,13 @@ Pour les dossiers de `writing.folders` :
 | `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
 | `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
 | `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, distribution, origine, nationalité, pile MCP, guide, sources, passes) |
+
+Pour les dossiers de `writing.explanation.folders` :
+
+| Code | Règle |
+|---|---|
+| `explication` | marqueur seul sur sa ligne, liste de puces « - **Étiquette.** … » ; étiquettes dans l'ordre et puce finale **Interprétation.** (`writing.explanation.markers`) ; puce d'au plus `item_max_words` mots |
+| `paragraphe-long` | aucun paragraphe de prose de plus de `paragraph_max_words` mots |
 
 Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
 

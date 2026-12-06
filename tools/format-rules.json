@@ -335,7 +335,46 @@
         "use": "PFS (principe fondamental de la statique)",
         "why": "terme du programme BUT GMP (ressource Mécanique)"
       }
-    ]
+    ],
+    "explanation": {
+      "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
+      "folders": [
+        "mathematiques/fil-1-linearite",
+        "mathematiques/fil-3-trigonometrie",
+        "mathematiques/fil-4-statistiques",
+        "mathematiques/fil-5-algorithmique"
+      ],
+      "paragraph_max_words": 60,
+      "item_max_words": 40,
+      "header_quotes": [
+        "> **Fil rouge",
+        "> **Programme officiel**"
+      ],
+      "markers": {
+        "**Ce que cela représente.**": {
+          "labels": [
+            "Données",
+            "Méthode",
+            "Résultat",
+            "Interprétation"
+          ],
+          "required": [
+            "Données",
+            "Résultat",
+            "Interprétation"
+          ]
+        },
+        "**Sur le graphe.**": {
+          "last": "Interprétation"
+        },
+        "**Sur les graphes.**": {
+          "last": "Interprétation"
+        },
+        "**Sur le schéma.**": {
+          "last": "Interprétation"
+        }
+      }
+    }
   },
   "agents": {
     "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
