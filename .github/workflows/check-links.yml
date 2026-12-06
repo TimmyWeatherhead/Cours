@@ -4,7 +4,9 @@
 # - Every Monday morning (and on demand): dead pages are replaced by their
 #   archive.org copy in a pull request « Liens morts remplacés par leur
 #   archive », and the issue « Liens morts » lists what was found (choice of
-#   Timmy, 2026-12-06: A + C). Nothing is merged without Timmy.
+#   Timmy, 2026-12-06: A + C). Nothing is merged without Timmy. Commits by
+#   Marklhor alone, conventional header (rule of Timmy). The agents' sources
+#   are checked apart, by check-sources.yml.
 name: Check the links
 
 on:
@@ -51,11 +53,11 @@ jobs:
       - name: Open a pull request with the replaced links
         run: |
           if git diff --quiet -- '*.md'; then echo "Aucun lien remplacé."; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "$(jq -r .commit.name tools/agents-pipeline.json)"
+          git config user.email "$(jq -r .commit.email tools/agents-pipeline.json)"
           git switch -C "$BRANCH"
           git add -- '*.md'
-          git commit -m "Liens morts remplacés par leur copie sur archive.org"
+          git commit -m "fix: replace dead links by their archive.org copy"
           git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BRANCH"
           gh pr view "$BRANCH" >/dev/null 2>&1 || gh pr create --head "$BRANCH" --title "Liens morts remplacés par leur archive" --body-file verif-liens.md
       - name: Update the issue « Liens morts »
