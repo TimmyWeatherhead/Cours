@@ -23,6 +23,14 @@ Une machine bien réglée ne donne pas deux fois la même cote. On mesure des ce
 
 **Programme.** La loi normale n'est plus au programme de la spécialité mathématiques de terminale générale (programme de 2019) : ce cours est donc un cours de première année de BUT (fiche F115), qui s'appuie sur la loi binomiale et l'intégrale vues au lycée.
 
+::: facile
+Une machine fait des pièces un peu différentes.
+On dessine les mesures de beaucoup de pièces.
+Le dessin a la forme d'une **cloche**.
+Beaucoup de pièces sont près du réglage.
+Cette loi s'appelle la **loi normale**.
+:::
+
 ## Deux paramètres : μ et σ
 
 La cloche est entièrement décrite par deux nombres :
@@ -31,9 +39,22 @@ La cloche est entièrement décrite par deux nombres :
 - **Écart type $\sigma$.** Il règle la largeur : c'est la dispersion naturelle du processus, comme en [statistiques descriptives](statistiques-descriptives.md).
 - **Proportions.** Quels que soient $\mu$ et $\sigma$ : environ 68 % des pièces à moins d'un $\sigma$ du réglage, 95 % à moins de $2\sigma$, 99,7 % à moins de $3\sigma$.
 
+::: facile
+La cloche dépend de 2 nombres.
+La **moyenne** $\mu$ place le sommet.
+L'**écart type** $\sigma$ donne la largeur.
+Presque toutes les pièces sont entre $\mu - 3\sigma$ et $\mu + 3\sigma$.
+:::
+
 ## Une probabilité est une aire
 
 La cote est une grandeur **continue** : elle peut prendre n'importe quelle valeur, pas seulement des entiers comme le nombre de défectueuses de la [loi binomiale](probabilites-conditionnelles-binomiale.md). La probabilité qu'elle tombe entre deux valeurs est l'**aire** sous la courbe entre ces deux valeurs. L'aire totale vaut 1.
+
+::: facile
+Une mesure peut prendre beaucoup de valeurs.
+On cherche la probabilité d'être entre 2 valeurs.
+Cette probabilité est une **aire** sous la cloche.
+:::
 
 ## La moyenne d'un échantillon varie moins qu'une pièce
 
@@ -49,6 +70,13 @@ flowchart TB
 ```
 
 > **À retenir** : $\mu$ dit **où** la machine est réglée, $\sigma$ dit **à quel point** elle varie. Les repères $\pm\sigma$, $\pm 2\sigma$, $\pm 3\sigma$ (68 %, 95 %, 99,7 %) sont à connaître par cœur.
+
+::: facile
+On prend 4 pièces et on fait leur moyenne.
+Les écarts des pièces se compensent un peu.
+La moyenne de 4 pièces varie 2 fois moins qu'une pièce.
+Plus on prend de pièces, plus la moyenne est stable.
+:::
 
 # Les formules
 
