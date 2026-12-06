@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Boîte à moustaches des 12 temps de cycle : min 41, Q1 42, médiane 44,5, Q3 46, max 52 s</title>
+<rect x="1" y="1" width="818" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="250.0" x2="756.0" y2="250.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="246.0" x2="110.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="200.0" y1="246.0" x2="200.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">42</text>
+<line x1="290.0" y1="246.0" x2="290.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">44</text>
+<line x1="380.0" y1="246.0" x2="380.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">46</text>
+<line x1="470.0" y1="246.0" x2="470.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">48</text>
+<line x1="560.0" y1="246.0" x2="560.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<line x1="650.0" y1="246.0" x2="650.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">52</text>
+<line x1="740.0" y1="246.0" x2="740.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="270.0" font-size="12" fill="#374151" text-anchor="middle">54</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="762.0" y="255.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">s</text>
+<circle cx="155.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="200.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="200.0" cy="56.0" r="6" fill="#6b7280"/>
+<circle cx="245.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="290.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="290.0" cy="56.0" r="6" fill="#6b7280"/>
+<circle cx="335.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="335.0" cy="56.0" r="6" fill="#6b7280"/>
+<circle cx="380.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="425.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="515.0" cy="70.0" r="6" fill="#6b7280"/>
+<circle cx="650.0" cy="70.0" r="6" fill="#6b7280"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="74.0" font-size="13" fill="#374151" text-anchor="middle">mesures</text>
+<line x1="155.0" y1="160.0" x2="200.0" y2="160.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="380.0" y1="160.0" x2="650.0" y2="160.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="155.0" y1="146.0" x2="155.0" y2="174.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="650.0" y1="146.0" x2="650.0" y2="174.0" stroke="#2563eb" stroke-width="2"/>
+<rect x="200.0" y="132.0" width="180.0" height="56.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<line x1="312.5" y1="132.0" x2="312.5" y2="188.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="200.0" y1="92.0" x2="200.0" y2="126.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="116.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Q1 = 42</text>
+<line x1="312.5" y1="92.0" x2="312.5" y2="126.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.5" y="108.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Me = 44,5</text>
+<line x1="380.0" y1="92.0" x2="380.0" y2="126.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="116.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Q3 = 46</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="147.0" y="165.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">min 41</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="658.0" y="165.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">max 52</text>
+<line x1="200.0" y1="205.0" x2="380.0" y2="205.0" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="225.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart interquartile 46 − 42 = 4 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="161.0" y="300.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">étendue 52 − 41 = 11 s</text>
+<line x1="155.0" y1="284.0" x2="650.0" y2="284.0" stroke="#7c3aed" stroke-width="2"/>
+</svg>
