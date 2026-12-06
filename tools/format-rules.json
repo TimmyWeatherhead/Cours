@@ -133,8 +133,10 @@
     "glossary_keys": {
       "forms": "formes",
       "learned_at": "apprise en",
-      "source": "source"
+      "source": "source",
+      "link": "lien"
     },
+    "glossary_link_pattern": "^https://\\S+$",
     "deep_section_prefix": "Approfondissement",
     "deep_section_title": "^#{2,3} Approfondissement : \\S"
   },
