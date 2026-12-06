@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Décomposer une force inclinée : la poussée F = 250 N, inclinée de 20° sous l'horizontale, se remplace par Fx = F cos 20° = 234,9 N horizontale et Fy = F sin 20° = 85,5 N verticale vers le bas ; les deux composantes forment un triangle rectangle avec F</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F inclinée = Fx + Fy</text>
+<line x1="110.0" y1="120.0" x2="391.9" y2="222.6" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="110" cy="120" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.95389311788625" y="199.3030214988503" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">F = 250 N</text>
+<line x1="110.0" y1="120.0" x2="391.9" y2="120.0" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.95389311788625" y="108" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Fx = 234,9 N</text>
+<line x1="391.9" y1="120.0" x2="391.9" y2="222.6" stroke="#ea580c" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="403.9077862357725" y="176.3030214988503" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">Fy = 85,5 N</text>
+<path d="M175.8,143.9 A70,70 0 0 0 180.0,120.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.60231327712313" y="140.6556323453576" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">20°</text>
+<rect x="379.9" y="120.0" width="12" height="12" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="600" y="80" width="290" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="115" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Triangle rectangle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="150" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">côté adjacent à l'angle :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="172" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Fx = F × cos α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="205" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">côté opposé à l'angle :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="227" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Fy = F × sin α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="265" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">250 × cos 20° = 234,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="290" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">250 × sin 20° = 85,5 N</text>
+</svg>
