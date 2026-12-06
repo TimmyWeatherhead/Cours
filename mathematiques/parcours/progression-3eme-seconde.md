@@ -254,7 +254,7 @@ flowchart TB
 > **Cours** : [Statistiques descriptives : moyenne, médiane, écart-type](../fil-4-statistiques/statistiques-descriptives.md)
 
 - **Prérequis** : calcul numérique.
-- **Extension** : probabilités (P1.10), loi binomiale (P2.11), loi normale (P2.12), **MSP et capabilité** (BUT).
+- **Extension** : probabilités (P1.10), loi binomiale (P2.12), loi normale (BAC+1, ressource R1.04 du BUT), **MSP et capabilité** (BUT).
 - **Application GMP** : contrôle par échantillonnage d'une série de pièces, moyenne et dispersion d'un diamètre usiné.
 - **Formules clés** :
 

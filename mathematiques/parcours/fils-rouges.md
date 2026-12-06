@@ -101,7 +101,7 @@ flowchart TB
 ```mermaid
 flowchart TB
     S1["Statistiques<br/>descriptives · 3ème-2nde"] --> S2["Probabilités<br/>simples · 3ème-2nde"]
-    S2 --> S3["Conditionnelles,<br/>binomiale · 1ère"] --> S4["Loi normale<br/>Tle"]
+    S2 --> S3["Conditionnelles · 1ère<br/>binomiale · Tle"] --> S4["Loi normale<br/>BAC+1 · BUT"]
     S4 --> S5["F115 · Estimation,<br/>tests · BUT"] --> S6["MSP, capabilité<br/>BUT"]
     S6 --> S7["Fiabilité<br/>BUT"]
 ```
