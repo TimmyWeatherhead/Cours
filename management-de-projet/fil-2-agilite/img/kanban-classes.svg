@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="482" viewBox="0 0 920 482" font-family="Arial, Helvetica, sans-serif">
+  <title>Les quatre classes de service : accéléré, date fixe, standard, information</title>
+  <rect x="6" y="6" width="908" height="470" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Les quatre classes de service du board support</text>
+
+  <rect x="30" y="80" width="425" height="165" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="50" y="110" font-size="15" font-weight="bold" fill="#ea580c">Accéléré — expedite</text>
+  <text x="50" y="136" font-size="12.5" fill="#374151">Règle : passe devant tout ; un seul à la fois dans le flux.</text>
+  <text x="50" y="156" font-size="12.5" fill="#374151">Coût de retard : très élevé, immédiat (production arrêtée).</text>
+  <text x="50" y="176" font-size="12.5" fill="#374151">Exemple : application RH inaccessible pour 180 salariés.</text>
+  <text x="50" y="196" font-size="12.5" fill="#374151">On le démarre même si toutes les places sont prises.</text>
+
+  <rect x="465" y="80" width="425" height="165" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="485" y="110" font-size="15" font-weight="bold" fill="#7c3aed">Date fixe — fixed date</text>
+  <text x="485" y="136" font-size="12.5" fill="#374151">Règle : on programme son démarrage pour tenir la date.</text>
+  <text x="485" y="156" font-size="12.5" fill="#374151">Coût de retard : saut brutal à une date précise.</text>
+  <text x="485" y="176" font-size="12.5" fill="#374151">Exemple : interface paie imposée par la clôture comptable.</text>
+  <text x="485" y="196" font-size="12.5" fill="#374151">Inutile de le démarrer trop tôt : il attendrait fini.</text>
+
+  <rect x="30" y="265" width="425" height="165" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="50" y="295" font-size="15" font-weight="bold" fill="#2563eb">Standard — FIFO</text>
+  <text x="50" y="321" font-size="12.5" fill="#374151">Règle : premier arrivé, premier servi, dans les places libres.</text>
+  <text x="50" y="341" font-size="12.5" fill="#374151">Coût de retard : modéré, régulier, supportable un temps.</text>
+  <text x="50" y="361" font-size="12.5" fill="#374151">Exemple : anomalies et petites demandes du portail.</text>
+  <text x="50" y="381" font-size="12.5" fill="#374151">C'est le régime par défaut de l'équipe.</text>
+
+  <rect x="465" y="265" width="425" height="165" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+  <text x="485" y="295" font-size="15" font-weight="bold" fill="#6b7280">Information — intangible</text>
+  <text x="485" y="321" font-size="12.5" fill="#374151">Règle : démarre seulement s'il reste une place libre.</text>
+  <text x="485" y="341" font-size="12.5" fill="#374151">Coût de retard : faible aujourd'hui, grand dans un an.</text>
+  <text x="485" y="361" font-size="12.5" fill="#374151">Exemple : dette technique, documentation, outillage.</text>
+  <text x="485" y="381" font-size="12.5" fill="#374151">À faire quand le flux standard ne demande rien.</text>
+
+  <text x="460" y="465" font-size="13" fill="#374151" text-anchor="middle">Une classe de service est une politique explicite de passage : chacun sait qui passe devant, sans réunion de priorisation.</text>
+</svg>

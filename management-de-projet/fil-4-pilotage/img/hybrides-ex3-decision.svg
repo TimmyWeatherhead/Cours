@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+  <title>Exercice 3 : le lot R3 hardware prend 3 sprints de retard, la release passe du sprint 12 au sprint 15, entre R3a (120 points) et R3b</title>
+  <rect x="5" y="5" width="910" height="410" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 — arbitrage : R3a au sprint 12 ou R3b au sprint 15 ?</text>
+
+  <!-- Retard hardware -->
+  <rect x="430" y="60" width="220" height="36" rx="6" fill="#ea580c" opacity="0.15"/>
+  <rect x="430" y="60" width="220" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="540" y="83" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">R3 hardware : +3 sprints de retard</text>
+
+  <!-- Axe sprints : s8 (x=140) à s15 (x=770), 90 px par sprint -->
+  <line x1="100" y1="250" x2="850" y2="250" stroke="#374151" stroke-width="2"/>
+  <polygon points="850,250 838,244 838,256" fill="#374151"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="140" y="275">s8</text><text x="230" y="275">s9</text><text x="320" y="275">s10</text>
+    <text x="410" y="275">s11</text><text x="500" y="275">s12</text><text x="590" y="275">s13</text>
+    <text x="680" y="275">s14</text><text x="770" y="275">s15</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="230" y1="247" x2="230" y2="253"/><line x1="320" y1="247" x2="320" y2="253"/>
+    <line x1="410" y1="247" x2="410" y2="253"/><line x1="500" y1="247" x2="500" y2="253"/>
+    <line x1="590" y1="247" x2="590" y2="253"/><line x1="680" y1="247" x2="680" y2="253"/>
+    <line x1="770" y1="247" x2="770" y2="253"/>
+  </g>
+
+  <!-- R3 initiale s12 barrée -->
+  <line x1="500" y1="110" x2="500" y2="250" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="440" y="90" width="120" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="500" y="112" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" text-decoration="line-through">R3 : sprint 12</text>
+
+  <!-- Option A : R3a s12 -->
+  <rect x="560" y="150" width="180" height="44" rx="8" fill="#059669" opacity="0.14"/>
+  <rect x="560" y="150" width="180" height="44" rx="8" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <text x="650" y="170" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Option A : R3a au sprint 12</text>
+  <text x="650" y="188" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="middle">120 pts sans le hardware</text>
+  <path d="M 630 194 Q 620 230 505 248" fill="none" stroke="#059669" stroke-width="2"/>
+
+  <!-- Option B : R3b s15 -->
+  <rect x="560" y="310" width="180" height="44" rx="8" fill="#7c3aed" opacity="0.14"/>
+  <rect x="560" y="310" width="180" height="44" rx="8" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="650" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">Option B : R3b au sprint 15</text>
+  <text x="650" y="348" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="middle">120 pts avec le hardware</text>
+  <path d="M 690 310 Q 720 290 762 254" fill="none" stroke="#7c3aed" stroke-width="2"/>
+
+  <!-- Retard flèche -->
+  <path d="M 545 96 Q 610 70 690 130" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="700" y="132" font-family="Arial, sans-serif" font-size="12" fill="#ea580c">retard reporté</text>
+
+  <!-- Note décision -->
+  <text x="100" y="385" font-family="Arial, sans-serif" font-size="12" fill="#374151">Décision au comité de pilotage : le périmètre (120 pts) ne change pas — c'est la date ou la composition qui bouge.</text>
+  <text x="100" y="403" font-family="Arial, sans-serif" font-size="12" fill="#374151">Trois mois de valeur en moins (option A) contre trois mois de marché en moins (option B) : le choix est économique, pas technique.</text>
+</svg>

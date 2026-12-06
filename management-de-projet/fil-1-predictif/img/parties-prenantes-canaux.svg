@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, sans-serif">
+  <title>Dessin 3 — Coût de la communication : canaux n(n−1)/2 et jours de validation selon le nombre d'acteurs</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 3 — Le coût de la communication explose avec le nombre d'acteurs</text>
+  <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Canaux = n(n−1)/2 (bleu) · jours de validation si chaque valideur rend en 3 jours (orange)</text>
+  <!-- grille -->
+  <line x1="110" y1="350" x2="600" y2="350" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="110" y1="312.9" x2="600" y2="312.9" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="275.7" x2="600" y2="275.7" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="238.6" x2="600" y2="238.6" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="201.4" x2="600" y2="201.4" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="164.3" x2="600" y2="164.3" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="127.1" x2="600" y2="127.1" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110" y1="90" x2="600" y2="90" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102" y="354" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <text x="102" y="317" text-anchor="end" font-size="12" fill="#6b7280">10</text>
+  <text x="102" y="280" text-anchor="end" font-size="12" fill="#6b7280">20</text>
+  <text x="102" y="243" text-anchor="end" font-size="12" fill="#6b7280">30</text>
+  <text x="102" y="205" text-anchor="end" font-size="12" fill="#6b7280">40</text>
+  <text x="102" y="168" text-anchor="end" font-size="12" fill="#6b7280">50</text>
+  <text x="102" y="131" text-anchor="end" font-size="12" fill="#6b7280">60</text>
+  <text x="102" y="94" text-anchor="end" font-size="12" fill="#6b7280">70</text>
+  <!-- courbe orange : jours de validation 3n -->
+  <polyline points="110,338.9 154.5,327.7 199,316.6 243.5,305.4 288,294.3 332.5,283.1 377,272 421.5,260.9 466,249.7 510.5,238.6 555,227.4 599.5,216.3" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <!-- courbe bleue : canaux n(n-1)/2 -->
+  <polyline points="110,350 154.5,346.3 199,338.9 243.5,327.7 288,312.9 332.5,294.3 377,272 421.5,246 466,216.3 510.5,182.9 555,145.7 599.5,104.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <!-- axes -->
+  <line x1="110" y1="350" x2="610" y2="350" stroke="#374151" stroke-width="2"/>
+  <polygon points="610,350 600,345 600,355" fill="#374151"/>
+  <line x1="110" y1="350" x2="110" y2="80" stroke="#374151" stroke-width="2"/>
+  <polygon points="110,80 105,90 115,90" fill="#374151"/>
+  <text x="355" y="378" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Nombre d'acteurs impliqués n →</text>
+  <text x="355" y="396" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">graduations : 1 à 12 acteurs</text>
+  <text x="76" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke" transform="rotate(-90 76 220)">Valeur (canaux ou jours)</text>
+  <!-- points bleus marques -->
+  <circle cx="288" cy="312.9" r="5" fill="#2563eb"/>
+  <text x="288" y="300" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">10</text>
+  <circle cx="421.5" cy="246" r="5" fill="#2563eb"/>
+  <text x="421.5" y="233" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">28</text>
+  <circle cx="555" cy="145.7" r="5" fill="#2563eb"/>
+  <text x="555" y="133" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">55</text>
+  <!-- points orange marques -->
+  <circle cx="288" cy="294.3" r="5" fill="#ea580c"/>
+  <text x="308" y="292" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">15 j</text>
+  <circle cx="421.5" cy="260.9" r="5" fill="#ea580c"/>
+  <text x="441" y="259" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">24 j</text>
+  <circle cx="555" cy="227.4" r="5" fill="#ea580c"/>
+  <text x="573" y="225" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">33 j</text>
+  <!-- legende courbes -->
+  <line x1="130" y1="110" x2="170" y2="110" stroke="#2563eb" stroke-width="3"/>
+  <text x="178" y="114" font-size="12" fill="#374151">canaux = n(n−1)/2</text>
+  <line x1="130" y1="132" x2="170" y2="132" stroke="#ea580c" stroke-width="3"/>
+  <text x="178" y="136" font-size="12" fill="#374151">validation : 3 jours par acteur</text>
+  <!-- panneau valeurs -->
+  <text x="650" y="110" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Valeurs calculées</text>
+  <text x="650" y="136" font-size="12" font-weight="bold" fill="#374151">n</text>
+  <text x="710" y="136" font-size="12" font-weight="bold" fill="#2563eb">canaux</text>
+  <text x="800" y="136" font-size="12" font-weight="bold" fill="#ea580c">validation</text>
+  <line x1="650" y1="144" x2="890" y2="144" stroke="#e5e7eb"/>
+  <text x="650" y="164" font-size="12" fill="#374151">5</text>
+  <text x="710" y="164" font-size="12" fill="#2563eb">10</text>
+  <text x="800" y="164" font-size="12" fill="#ea580c">15 j</text>
+  <text x="650" y="188" font-size="12" fill="#374151">8</text>
+  <text x="710" y="188" font-size="12" fill="#2563eb">28</text>
+  <text x="800" y="188" font-size="12" fill="#ea580c">24 j</text>
+  <text x="650" y="212" font-size="12" fill="#374151">11</text>
+  <text x="710" y="212" font-size="12" fill="#2563eb">55</text>
+  <text x="800" y="212" font-size="12" fill="#ea580c">33 j</text>
+  <text x="650" y="236" font-size="12" fill="#374151">15</text>
+  <text x="710" y="236" font-size="12" fill="#2563eb">105</text>
+  <text x="800" y="236" font-size="12" fill="#ea580c">45 j</text>
+  <text x="650" y="272" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Coût du projet de conditionnement :</text>
+  <text x="650" y="292" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">55 canaux × 2 h/mois × 60 €/h</text>
+  <text x="650" y="310" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">= 6 600 €/mois, soit 59 400 € sur 9 mois</text>
+  <text x="650" y="344" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">La courbe bleue croît plus vite</text>
+  <text x="650" y="362" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">que la ligne droite orange : chaque</text>
+  <text x="650" y="380" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">acteur ajouté crée n nouveaux canaux.</text>
+  <text x="650" y="410" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">Hypothèse de coût : 2 h/mois par canal à 60 €/h.</text>
+</svg>

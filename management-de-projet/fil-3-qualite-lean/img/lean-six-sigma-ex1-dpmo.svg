@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
+  <title>Exercice 1 : DPMO de l'atelier de câblage avant (15 000) et après (1 600) l'action Kaizen, échelle logarithmique</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 1 : DPMO de l'atelier de câblage (échelle logarithmique)</text>
+
+  <!-- bars -->
+  <rect x="200" y="81" width="160" height="259" fill="#2563eb"/>
+  <rect x="540" y="141" width="160" height="199" fill="#059669"/>
+  <text x="280" y="71" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">15 000 DPMO</text>
+  <text x="620" y="131" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">1 600 DPMO</text>
+
+  <line x1="60" y1="340" x2="890" y2="340" stroke="#374151" stroke-width="2"/>
+  <text x="280" y="366" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151" text-anchor="middle">avant : 3,7σ</text>
+  <text x="620" y="366" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151" text-anchor="middle">après : 4,4σ</text>
+
+  <!-- ratio annotation -->
+  <path d="M 370 110 C 420 80, 470 80, 520 105" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="512,98 528,109 511,114" fill="#ea580c"/>
+  <text x="445" y="66" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">÷ 9,4</text>
+
+  <text x="460" y="386" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">75 défauts pour 5 000 connexions → 8 défauts pour 5 000 connexions</text>
+</svg>

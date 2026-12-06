@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="Segoe UI, Arial, sans-serif">
+  <title>OKR, KPI et projet : trois objets, trois rôles</title>
+  <rect x="10" y="10" width="900" height="500" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 · OKR, KPI, projet : trois objets qui n'ont pas le même rôle</text>
+  <rect x="25" y="70" width="280" height="300" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="165" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#7c3aed">L'OKR</text>
+  <text x="165" y="124" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Objectif qualitatif</text>
+  <text x="165" y="142" text-anchor="middle" font-size="12" fill="#374151">inspirant, daté, sans chiffre</text>
+  <text x="165" y="170" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">3 à 4 Résultats (KR)</text>
+  <text x="165" y="188" text-anchor="middle" font-size="12" fill="#374151">chiffrés, mesurables, bornés</text>
+  <text x="165" y="216" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Cadence : trimestrielle</text>
+  <text x="165" y="234" text-anchor="middle" font-size="12" fill="#374151">fixé au cadrage, scoré au bilan</text>
+  <rect x="40" y="252" width="250" height="100" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-dasharray="4 3"/>
+  <text x="165" y="274" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151">Exemple — O1</text>
+  <text x="165" y="294" text-anchor="middle" font-size="12" fill="#374151">« Devenir la référence export »</text>
+  <text x="165" y="314" text-anchor="middle" font-size="12" fill="#374151">KR1.1 : 22 → 30 % du CA</text>
+  <text x="165" y="334" text-anchor="middle" font-size="12" fill="#374151">KR1.2 : délai 21 → 10 j</text>
+  <rect x="320" y="70" width="280" height="300" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="460" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#2563eb">Le KPI</text>
+  <text x="460" y="124" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Métrique de santé</text>
+  <text x="460" y="142" text-anchor="middle" font-size="12" fill="#374151">surveillée en continu</text>
+  <text x="460" y="170" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Valeur de routine</text>
+  <text x="460" y="188" text-anchor="middle" font-size="12" fill="#374151">à maintenir, pas à faire sauter</text>
+  <text x="460" y="216" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Pas de cadence imposée</text>
+  <text x="460" y="234" text-anchor="middle" font-size="12" fill="#374151">lu au tableau de bord mensuel</text>
+  <rect x="335" y="252" width="250" height="100" rx="6" fill="#ffffff" stroke="#2563eb" stroke-dasharray="4 3"/>
+  <text x="460" y="274" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151">Exemple — KPI</text>
+  <text x="460" y="294" text-anchor="middle" font-size="12" fill="#374151">Disponibilité soudure : 96,2 %</text>
+  <text x="460" y="314" text-anchor="middle" font-size="12" fill="#374151">on veut la garder, pas la faire</text>
+  <text x="460" y="334" text-anchor="middle" font-size="12" fill="#374151">passer à 120 %</text>
+  <rect x="615" y="70" width="280" height="300" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="755" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#ea580c">Le projet</text>
+  <text x="755" y="124" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Le moyen</text>
+  <text x="755" y="142" text-anchor="middle" font-size="12" fill="#374151">budget, chef, jalons, jours-homme</text>
+  <text x="755" y="170" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Durée finie</text>
+  <text x="755" y="188" text-anchor="middle" font-size="12" fill="#374151">il s'arrête quand c'est livré</text>
+  <text x="755" y="216" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Rattaché aux KR</text>
+  <text x="755" y="234" text-anchor="middle" font-size="12" fill="#374151">par une contribution chiffrée</text>
+  <rect x="630" y="252" width="250" height="100" rx="6" fill="#ffffff" stroke="#ea580c" stroke-dasharray="4 3"/>
+  <text x="755" y="274" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151">Exemple — G</text>
+  <text x="755" y="294" text-anchor="middle" font-size="12" fill="#374151">Produit export, 760 j-h</text>
+  <text x="755" y="314" text-anchor="middle" font-size="12" fill="#374151">contribue à KR1.1 (+8 pts)</text>
+  <text x="755" y="334" text-anchor="middle" font-size="12" fill="#374151">et à KR3.1 (+18 pts)</text>
+  <rect x="25" y="400" width="870" height="90" rx="8" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="460" y="428" text-anchor="middle" font-size="12.5" fill="#374151">Le projet contribue aux KR de l'OKR ; le KPI surveille le même terrain sans objectif de rupture.</text>
+  <text x="460" y="450" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ea580c">Un projet qui ne contribue à aucun KR est un candidat à l'arrêt (projet E du dessin 3).</text>
+  <text x="460" y="474" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">L'OKR dit où aller, le KPI dit que ça tient, le projet dit comment on y va.</text>
+</svg>

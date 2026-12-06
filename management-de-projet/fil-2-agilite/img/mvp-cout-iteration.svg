@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Segoe UI, Arial, sans-serif">
+  <title>Coût d'un cycle d'apprentissage selon le stade, et risque du MVP devenu produit définitif</title>
+  <rect x="5" y="5" width="910" height="460" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="30" y="40" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">1. Le prix d'un apprentissage selon le stade</text>
+
+  <!-- Axes du panneau 1 -->
+  <line x1="90" y1="90" x2="90" y2="380" stroke="#6b7280" stroke-width="2"/>
+  <line x1="90" y1="380" x2="560" y2="380" stroke="#6b7280" stroke-width="2"/>
+  <text transform="rotate(-90 48 235)" x="48" y="235" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">coût d'un cycle (JH)</text>
+
+  <!-- Courbe -->
+  <path d="M 150 371 C 220 368 250 362 290 358 C 340 352 380 330 430 293 C 470 263 505 190 540 90" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="150" cy="371" r="5" fill="#ea580c"/>
+  <circle cx="290" cy="358" r="5" fill="#2563eb"/>
+  <circle cx="430" cy="293" r="5" fill="#2563eb"/>
+  <circle cx="540" cy="90" r="5" fill="#7c3aed"/>
+
+  <text x="150" y="356" text-anchor="middle" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">12</text>
+  <text x="290" y="343" text-anchor="middle" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">30</text>
+  <text x="430" y="278" text-anchor="middle" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">120</text>
+  <text x="522" y="98" text-anchor="end" font-size="13" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">400</text>
+
+  <text x="150" y="402" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">PoC</text>
+  <text x="290" y="402" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">MVP</text>
+  <text x="430" y="402" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">V1</text>
+  <text x="540" y="402" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">déploiement</text>
+
+  <text x="410" y="130" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">une erreur ici coûte ≈ 33 PoC</text>
+  <text x="410" y="148" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">(400 ÷ 12 ≈ 33)</text>
+
+  <!-- Panneau 2 -->
+  <text x="745" y="80" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">2. Le MVP devenu produit</text>
+
+  <rect x="650" y="105" width="190" height="48" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+  <text x="745" y="134" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">MVP livré · 30 JH</text>
+
+  <line x1="745" y1="153" x2="745" y2="185" stroke="#6b7280" stroke-width="2" marker-end="url(#flecheCout)"/>
+  <text x="757" y="174" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">aucune refonte financée</text>
+
+  <rect x="650" y="190" width="190" height="48" rx="8" fill="#7c3aed" fill-opacity="0.10" stroke="#7c3aed" stroke-width="2"/>
+  <text x="745" y="219" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">produit de facto</text>
+
+  <line x1="745" y1="238" x2="745" y2="270" stroke="#6b7280" stroke-width="2" marker-end="url(#flecheCout)"/>
+  <text x="757" y="259" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">la dette s'accumule (3 ans)</text>
+
+  <rect x="650" y="275" width="190" height="48" rx="8" fill="#ea580c" fill-opacity="0.10" stroke="#ea580c" stroke-width="2"/>
+  <text x="745" y="297" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">reprise estimée :</text>
+  <text x="745" y="315" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">180 JH</text>
+
+  <text x="745" y="355" text-anchor="middle" font-size="12" font-style="italic" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">la ligne « refonte » doit exister</text>
+  <text x="745" y="373" text-anchor="middle" font-size="12" font-style="italic" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">au budget dès le premier jour</text>
+
+  <text x="30" y="445" font-size="13" font-style="italic" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Chaque étage franchi multiplie le coût du prochain tour de boucle : apprendre tôt coûte des jours, apprendre tard coûte des mois.</text>
+
+  <defs>
+    <marker id="flecheCout" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>

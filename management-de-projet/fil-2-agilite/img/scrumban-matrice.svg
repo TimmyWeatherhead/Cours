@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Matrice de choix entre Scrum, Kanban et Scrumban selon la cadence et les interruptions</title>
+  <rect x="2" y="2" width="916" height="416" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">2. Choisir entre Scrum, Kanban et Scrumban</text>
+
+  <rect x="30" y="70" width="260" height="280" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="30" y="70" width="260" height="36" fill="#2563eb"/>
+  <text x="160" y="94" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Scrum</text>
+  <text x="50" y="140" font-size="13" fill="#1f2937">· Besoins à découvrir</text>
+  <text x="50" y="170" font-size="13" fill="#1f2937">· Flux de demandes régulier</text>
+  <text x="50" y="200" font-size="13" fill="#1f2937">· Peu d'interruptions attendues</text>
+  <text x="50" y="230" font-size="13" fill="#1f2937">· Engagement à 100 % possible</text>
+  <text x="160" y="320" font-size="12" fill="#374151" text-anchor="middle">Produit en construction</text>
+
+  <rect x="330" y="70" width="260" height="280" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="330" y="70" width="260" height="36" fill="#059669"/>
+  <text x="460" y="94" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Kanban</text>
+  <text x="350" y="140" font-size="13" fill="#1f2937">· Flux continu permanent</text>
+  <text x="350" y="170" font-size="13" fill="#1f2937">· Pas de cadence imposée</text>
+  <text x="350" y="200" font-size="13" fill="#1f2937">· Priorités instables</text>
+  <text x="350" y="230" font-size="13" fill="#1f2937">· WIP limité partout</text>
+  <text x="460" y="320" font-size="12" fill="#374151" text-anchor="middle">Support et maintenance</text>
+
+  <rect x="630" y="70" width="260" height="280" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <rect x="630" y="70" width="260" height="36" fill="#ea580c"/>
+  <text x="760" y="94" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Scrumban</text>
+  <text x="650" y="140" font-size="13" fill="#1f2937">· Cadence ET interruptions</text>
+  <text x="650" y="170" font-size="13" fill="#1f2937">· Produit en production</text>
+  <text x="650" y="200" font-size="13" fill="#1f2937">· Releases régulières</text>
+  <text x="650" y="230" font-size="13" fill="#1f2937">· Engagement + buffer</text>
+  <text x="760" y="320" font-size="12" fill="#374151" text-anchor="middle">Produit maintenu et évolué</text>
+
+  <text x="460" y="390" font-size="13" fill="#374151" text-anchor="middle">Règle simple : une cadence est-elle nécessaire ? des interruptions arrivent-elles chaque semaine ?</text>
+  <text x="460" y="408" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Deux fois oui → Scrumban.</text>
+</svg>

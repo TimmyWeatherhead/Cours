@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<title>Le backlog produit ordonné par la valeur et la Definition of Done comme porte de sortie d'une story</title>
+<defs>
+<marker id="fl3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:16px;font-weight:bold;}
+.it{font-size:13px;}
+.b{font-size:13px;font-weight:bold;fill:#fff;stroke:none;}
+.l{font-size:12.5px;fill:#374151;}
+</style>
+<rect x="4" y="4" width="912" height="412" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. Le backlog produit, ordonné par la valeur (Product Owner)</text>
+
+<rect x="30" y="60" width="420" height="42" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="46" y="86" class="it">US4 — Workflow de validation du manager</text>
+<rect x="392" y="66" width="46" height="30" rx="15" fill="#ea580c"/>
+<text x="415" y="86" class="b" text-anchor="middle">13</text>
+
+<rect x="30" y="108" width="420" height="42" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="46" y="134" class="it">US2 — Demande de congé en ligne</text>
+<rect x="392" y="114" width="46" height="30" rx="15" fill="#ea580c"/>
+<text x="415" y="134" class="b" text-anchor="middle">8</text>
+
+<rect x="30" y="156" width="420" height="42" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="46" y="182" class="it">US1 — Consulter le solde de congés</text>
+<rect x="392" y="162" width="46" height="30" rx="15" fill="#ea580c"/>
+<text x="415" y="182" class="b" text-anchor="middle">5</text>
+
+<rect x="30" y="204" width="420" height="42" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="46" y="230" class="it">US6 — Justificatif maladie (upload)</text>
+<rect x="392" y="210" width="46" height="30" rx="15" fill="#ea580c"/>
+<text x="415" y="230" class="b" text-anchor="middle">5</text>
+
+<rect x="30" y="258" width="420" height="42" rx="6" fill="#f9fafb" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="46" y="284" class="it" fill="#6b7280">US9 — Statistiques (épic) : grossier, sera affiné plus tard</text>
+
+<rect x="30" y="306" width="420" height="42" rx="6" fill="#f9fafb" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="46" y="332" class="it" fill="#6b7280">… 12 items non estimés précisément</text>
+
+<text x="30" y="376" class="l">Le haut de liste est affiné : prêt pour un sprint. Le bas reste grossier :</text>
+<text x="30" y="396" class="l">on ne l'estime pas trop tôt, l'ordre changera en apprenant.</text>
+
+<text x="486" y="42" class="t">2. La Definition of Done : la porte de sortie d'une story</text>
+
+<rect x="486" y="80" width="120" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="546" y="110" class="it" text-anchor="middle" font-weight="bold">US2</text>
+<text x="546" y="132" class="it" text-anchor="middle">8 points</text>
+<line x1="606" y1="115" x2="644" y2="115" stroke="#6b7280" stroke-width="2" marker-end="url(#fl3)"/>
+
+<rect x="650" y="60" width="120" height="200" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="710" y="84" class="it" text-anchor="middle" font-weight="bold" fill="#ea580c">DoD</text>
+<text x="710" y="112" class="l" text-anchor="middle">Code relu ✓</text>
+<text x="710" y="136" class="l" text-anchor="middle">Tests ≥ 80 % ✓</text>
+<text x="710" y="160" class="l" text-anchor="middle">Déployé en recette ✓</text>
+<text x="710" y="184" class="l" text-anchor="middle">Doc à jour ✓</text>
+<text x="710" y="208" class="l" text-anchor="middle">Critères client ✓</text>
+<text x="710" y="238" class="l" text-anchor="middle" fill="#ea580c">une case manque</text>
+<text x="710" y="254" class="l" text-anchor="middle" fill="#ea580c">→ pas Terminée</text>
+
+<line x1="770" y1="115" x2="806" y2="115" stroke="#6b7280" stroke-width="2" marker-end="url(#fl3)"/>
+<rect x="810" y="85" width="80" height="60" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="850" y="120" class="it" text-anchor="middle" font-weight="bold" fill="#059669">Terminée</text>
+
+<path d="M 710 262 L 710 312 L 754 312" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#fl3)"/>
+<rect x="758" y="288" width="132" height="50" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="824" y="309" class="l" text-anchor="middle">Retour au sprint</text>
+<text x="824" y="327" class="l" text-anchor="middle">backlog</text>
+<text x="486" y="380" class="l">La DoD est la même pour toutes les stories : « fini » ne veut</text>
+<text x="486" y="400" class="l">dire qu'une seule chose, cochée case par case.</text>
+</svg>

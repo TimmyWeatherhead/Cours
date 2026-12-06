@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+  <title>Matrice valeur / risque : les huit projets positionnés, seuils risque 2,5 et valeur 700 k€</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+      .q{font-size:13px;font-weight:bold;fill:#1f2937}
+    </style>
+  </defs>
+  <rect x="4" y="4" width="912" height="552" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 5 · Matrice valeur / risque : les huit candidats positionnés</text>
+
+  <!-- quadrants -->
+  <rect x="90" y="70" width="175" height="273" fill="#ecfdf5"/>
+  <rect x="265" y="70" width="355" height="273" fill="#eff6ff"/>
+  <rect x="90" y="343" width="175" height="127" fill="#f9fafb"/>
+  <rect x="265" y="343" width="355" height="127" fill="#fef2f2"/>
+
+  <!-- seuils -->
+  <line x1="265" y1="70" x2="265" y2="470" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="90" y1="343" x2="620" y2="343" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="s h" x="271" y="84">risque 2,5</text>
+  <text class="s h" x="614" y="338" text-anchor="end">valeur 700 k€</text>
+
+  <!-- cadre et axes -->
+  <rect x="90" y="70" width="530" height="400" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+  <text class="s h" x="100" y="488" text-anchor="middle">1</text>
+  <text class="s h" x="210" y="488" text-anchor="middle">2</text>
+  <text class="s h" x="320" y="488" text-anchor="middle">3</text>
+  <text class="s h" x="430" y="488" text-anchor="middle">4</text>
+  <text class="s h" x="540" y="488" text-anchor="middle">5</text>
+  <text class="t h" x="355" y="512" text-anchor="middle">Risque perçu (1 = faible → 5 = élevé)</text>
+  <text class="s h" x="82" y="474" text-anchor="end">0</text>
+  <text class="s h" x="82" y="383" text-anchor="end">500</text>
+  <text class="s h" x="82" y="292" text-anchor="end">1 000</text>
+  <text class="s h" x="82" y="201" text-anchor="end">1 500</text>
+  <text class="s h" x="82" y="110" text-anchor="end">2 000</text>
+  <text class="t h" transform="rotate(-90 48 270)" x="48" y="270" text-anchor="middle">Valeur actualisée attendue (k€)</text>
+
+  <!-- étiquettes des quadrants -->
+  <text class="q h" x="177" y="120" text-anchor="middle">Priorités</text>
+  <text class="s h" x="177" y="138" text-anchor="middle">valeur ≥ 700 k€, risque &lt; 2,5</text>
+  <text class="q h" x="442" y="100" text-anchor="middle">Paris stratégiques</text>
+  <text class="s h" x="442" y="118" text-anchor="middle">valeur ≥ 700 k€, risque ≥ 2,5</text>
+  <text class="q h" x="177" y="428" text-anchor="middle">Remplissage</text>
+  <text class="s h" x="177" y="466" text-anchor="middle">valeur &lt; 700 k€, risque &lt; 2,5</text>
+  <text class="q h" x="442" y="400" text-anchor="middle">À tuer avant lancement</text>
+  <text class="s h" x="442" y="420" text-anchor="middle">aucun candidat —</text>
+  <text class="s h" x="442" y="436" text-anchor="middle">quadrant vérifié à chaque revue</text>
+
+  <!-- points : x = 100 + (risque-1)*110 ; y = 470 - valeur*0,18182 -->
+  <circle cx="430" cy="216" r="8" fill="#2563eb"/>
+  <text class="t h b" x="444" y="220">A — 1 400 k€</text>
+  <circle cx="430" cy="252" r="8" fill="#2563eb"/>
+  <text class="t h b" x="444" y="256">E — 1 200 k€</text>
+  <circle cx="320" cy="306" r="8" fill="#2563eb"/>
+  <text class="t h b" x="332" y="310">B — 900 k€</text>
+  <circle cx="540" cy="88" r="8" fill="#ea580c"/>
+  <text class="t h b" x="528" y="86" text-anchor="end">G — 2 100 k€</text>
+  <circle cx="210" cy="334" r="8" fill="#2563eb"/>
+  <text class="t h b" x="210" y="318" text-anchor="middle">C — 750 k€</text>
+  <circle cx="210" cy="370" r="8" fill="#2563eb"/>
+  <text class="t h b" x="198" y="378" text-anchor="end">D — 550 k€</text>
+  <circle cx="100" cy="401" r="8" fill="#9ca3af"/>
+  <text class="t h" x="112" y="398">F — 380 k€</text>
+  <circle cx="100" cy="448" r="8" fill="#9ca3af"/>
+  <text class="t h" x="112" y="444">H — 120 k€</text>
+
+  <!-- légende -->
+  <text class="t h b" x="640" y="120">Couleurs :</text>
+  <circle cx="648" cy="144" r="6" fill="#2563eb"/>
+  <text class="s h" x="662" y="148">A, B, E, D, C : admis au portefeuille</text>
+  <circle cx="648" cy="172" r="6" fill="#ea580c"/>
+  <text class="s h" x="662" y="176">G : reportée au pipeline</text>
+  <circle cx="648" cy="200" r="6" fill="#9ca3af"/>
+  <text class="s h" x="662" y="204">F, H : sous le seuil d'entrée</text>
+  <text class="s h" x="640" y="250">Seuils du comité :</text>
+  <text class="s h" x="640" y="270">valeur 700 k€ · risque 2,5</text>
+  <text class="s h" x="640" y="310">C est la seule priorité : forte valeur</text>
+  <text class="s h" x="640" y="328">et risque faible. Les paris A, B, E, G</text>
+  <text class="s h" x="640" y="346">portent 2 350 k€ des 3 500 k€ suivis.</text>
+</svg>

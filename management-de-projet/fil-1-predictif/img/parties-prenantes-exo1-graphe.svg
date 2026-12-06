@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
+  <title>Graphe — Exercice 1 : canaux n(n−1)/2 pour 9, 11 et 13 parties prenantes</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 1 — Canaux de communication : 36 → 55 → 78</text>
+  <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Ligne d'embouteillage : 9 acteurs identifiés, puis 2 de plus apparaissent (bureau de contrôle, association de riverains)</text>
+  <!-- axe -->
+  <line x1="90" y1="310" x2="880" y2="310" stroke="#374151" stroke-width="2"/>
+  <line x1="90" y1="310" x2="90" y2="80" stroke="#374151" stroke-width="2"/>
+  <polygon points="90,80 85,90 95,90" fill="#374151"/>
+  <text x="70" y="92" text-anchor="end" font-size="12" fill="#6b7280">80</text>
+  <text x="70" y="167" text-anchor="end" font-size="12" fill="#6b7280">40</text>
+  <text x="70" y="242" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <line x1="85" y1="242" x2="880" y2="242" stroke="#e5e7eb"/>
+  <line x1="85" y1="167" x2="880" y2="167" stroke="#e5e7eb"/>
+  <!-- barres : echelle 2.125 px par canal -->
+  <rect x="170" y="165.5" width="140" height="76.5" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="240" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">36 canaux</text>
+  <text x="240" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">n = 9 acteurs</text>
+  <text x="240" y="356" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">9 × 8 / 2 = 36</text>
+  <rect x="390" y="123.1" width="140" height="118.9" fill="#2563eb"/>
+  <text x="460" y="110" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">55 canaux</text>
+  <text x="460" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">n = 11 acteurs</text>
+  <text x="460" y="356" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">11 × 10 / 2 = 55</text>
+  <rect x="610" y="74.3" width="140" height="167.7" fill="#1f2937"/>
+  <text x="680" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">78 canaux</text>
+  <text x="680" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">n = 13 acteurs</text>
+  <text x="680" y="356" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">13 × 12 / 2 = 78</text>
+  <!-- annotations -->
+  <path d="M 330 180 Q 380 130 430 160" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="360" y="120" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">+19 canaux pour +2 acteurs</text>
+  <text x="760" y="200" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Coût à 11 acteurs :</text>
+  <text x="760" y="220" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">55 × 2 h × 60 €/h</text>
+  <text x="760" y="240" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">= 6 600 €/mois</text>
+</svg>

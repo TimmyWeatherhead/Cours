@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="Segoe UI, Arial, sans-serif">
+  <title>Cercle construire–mesurer–apprendre du test and learn</title>
+  <rect x="5" y="5" width="910" height="490" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="30" y="38" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">1. Le cercle construire–mesurer–apprendre (test and learn)</text>
+  <text x="30" y="62" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Exemple : « 60 % des 20 pilotes utiliseront la version minimale chaque semaine »</text>
+
+  <!-- Boîte CONSTRUIRE -->
+  <rect x="350" y="90" width="220" height="66" rx="10" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="117" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">CONSTRUIRE</text>
+  <text x="460" y="140" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">le produit minimal qui teste l'idée</text>
+
+  <!-- Boîte MESURER -->
+  <rect x="620" y="340" width="220" height="66" rx="10" fill="#ea580c" fill-opacity="0.10" stroke="#ea580c" stroke-width="2"/>
+  <text x="730" y="367" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">MESURER</text>
+  <text x="730" y="390" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">sur des faits d'usage</text>
+
+  <!-- Boîte APPRENDRE -->
+  <rect x="80" y="340" width="220" height="66" rx="10" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-width="2"/>
+  <text x="190" y="367" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">APPRENDRE</text>
+  <text x="190" y="390" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">pivoter ou persévérer</text>
+
+  <!-- Arcs -->
+  <path d="M 578 128 Q 735 165 736 336" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#flecheGris)"/>
+  <path d="M 614 402 Q 460 460 308 402" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#flecheGris)"/>
+  <path d="M 182 336 Q 200 150 346 112" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#flecheGris)"/>
+
+  <!-- Étiquettes des arcs -->
+  <text x="790" y="215" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">on livre pour</text>
+  <text x="790" y="233" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">observer, pas</text>
+  <text x="790" y="251" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">pour installer</text>
+
+  <text x="462" y="480" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">faits d'usage hebdomadaires, pas des impressions de réunion</text>
+
+  <text x="52" y="205" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">pivot ou</text>
+  <text x="52" y="223" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">persévérer</text>
+
+  <!-- Centre -->
+  <text x="460" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">chaque tour de boucle</text>
+  <text x="460" y="265" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">coûte 12 à 30 jours-homme</text>
+
+  <defs>
+    <marker id="flecheGris" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>

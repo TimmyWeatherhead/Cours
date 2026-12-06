@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img">
+  <title>Coûts cumulés prévus et réalisés aux portes G1 à G4, avec zoom sur G3 : prévu 240 k€, réalisé 267 k€, écart 27 k€ soit 11,3 %</title>
+  <defs>
+    <marker id="fleche4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="912" height="422" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">4. Coût cumulé aux portes : prévu contre réalisé (k€)</text>
+
+  <!-- Légende -->
+  <line x1="95" y1="72" x2="135" y2="72" stroke="#2563eb" stroke-width="3"/>
+  <text x="142" y="77" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">prévu</text>
+  <line x1="195" y1="72" x2="235" y2="72" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+  <text x="242" y="77" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">réalisé</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="140" x2="80" y2="360" stroke="#6b7280" stroke-width="2"/>
+  <line x1="80" y1="360" x2="600" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="80" y1="288" x2="600" y2="288" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="80" y1="153" x2="600" y2="153" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="72" y="364" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+  <text x="72" y="292" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">240</text>
+  <text x="72" y="157" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">690</text>
+
+  <!-- Courbes -->
+  <polyline points="150,354 300,342 450,288 590,153" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="150,354 300,341 450,280" fill="none" stroke="#ea580c" stroke-width="3" stroke-dasharray="7,4"/>
+  <circle cx="150" cy="354" r="4" fill="#2563eb"/>
+  <circle cx="300" cy="342" r="4" fill="#2563eb"/>
+  <circle cx="450" cy="288" r="4" fill="#2563eb"/>
+  <circle cx="590" cy="153" r="4" fill="#2563eb"/>
+  <circle cx="150" cy="354" r="4" fill="#ea580c"/>
+  <circle cx="300" cy="341" r="4" fill="#ea580c"/>
+  <circle cx="450" cy="280" r="4" fill="#ea580c"/>
+
+  <text x="150" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G1</text>
+  <text x="300" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G2</text>
+  <text x="450" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G3</text>
+  <text x="590" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G4</text>
+
+  <!-- Zoom -->
+  <path d="M 478 282 Q 560 250 650 205" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche4)"/>
+  <text x="560" y="268" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">zoom sur G3</text>
+
+  <rect x="640" y="150" width="240" height="240" rx="10" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="760" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Zoom sur G3</text>
+  <rect x="670" y="252" width="60" height="108" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+  <rect x="760" y="240" width="60" height="120" fill="#fdba74" stroke="#ea580c" stroke-width="2"/>
+  <text x="700" y="244" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">240</text>
+  <text x="790" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">267</text>
+  <line x1="660" y1="360" x2="870" y2="360" stroke="#374151" stroke-width="2"/>
+  <text x="700" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">prévu</text>
+  <text x="790" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">réalisé</text>
+  <text x="832" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">+27 k€</text>
+  <text x="832" y="258" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">+11,3 %</text>
+</svg>

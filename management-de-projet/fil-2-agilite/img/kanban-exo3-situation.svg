@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="508" viewBox="0 0 920 508" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 3 : le directeur demande de tout démarrer ; deux boards comparés et trois options</title>
+  <defs>
+    <marker id="sa" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#374151"/></marker>
+  </defs>
+  <rect x="6" y="6" width="908" height="496" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Exercice 3 (pivot) : « Démarrez tout, sinon les clients attendent ! »</text>
+
+  <!-- directeur -->
+  <rect x="30" y="80" width="220" height="74" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="140" y="104" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Directeur des opérations</text>
+  <text x="140" y="126" font-size="12" fill="#374151" text-anchor="middle">« Démarrez tous les tickets,</text>
+  <text x="140" y="142" font-size="12" fill="#374151" text-anchor="middle">sinon les clients attendent ! »</text>
+  <path d="M 250 117 Q 280 120 298 132" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#sa)"/>
+
+  <!-- board A -->
+  <rect x="300" y="80" width="270" height="260" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="435" y="104" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Tenir la limite (aujourd'hui)</text>
+  <text x="351" y="128" font-size="12" font-weight="bold" fill="#6b7280" text-anchor="middle">À faire</text>
+  <g fill="#f3f4f6" stroke="#9ca3af">
+    <rect x="320" y="138" width="62" height="18" rx="3"/><rect x="320" y="159" width="62" height="18" rx="3"/>
+    <rect x="320" y="180" width="62" height="18" rx="3"/><rect x="320" y="201" width="62" height="18" rx="3"/>
+    <rect x="320" y="222" width="62" height="18" rx="3"/>
+  </g>
+  <text x="351" y="262" font-size="12" fill="#6b7280" text-anchor="middle">… la file attend</text>
+  <text x="480" y="128" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle">En cours (WIP ≤ 12)</text>
+  <g fill="#2563eb">
+    <rect x="412" y="138" width="64" height="18" rx="3"/><rect x="412" y="159" width="64" height="18" rx="3"/>
+    <rect x="412" y="180" width="64" height="18" rx="3"/><rect x="412" y="201" width="64" height="18" rx="3"/>
+    <rect x="412" y="222" width="64" height="18" rx="3"/><rect x="412" y="243" width="64" height="18" rx="3"/>
+    <rect x="482" y="138" width="64" height="18" rx="3"/><rect x="482" y="159" width="64" height="18" rx="3"/>
+    <rect x="482" y="180" width="64" height="18" rx="3"/><rect x="482" y="201" width="64" height="18" rx="3"/>
+    <rect x="482" y="222" width="64" height="18" rx="3"/><rect x="482" y="243" width="64" height="18" rx="3"/>
+  </g>
+  <text x="435" y="300" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">WIP = 12 · débit = 5/jour</text>
+  <text x="435" y="320" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Tc = 12 ÷ 5 = 2,4 jours</text>
+
+  <!-- fleche vers board B -->
+  <line x1="574" y1="150" x2="596" y2="150" stroke="#374151" stroke-width="2" marker-end="url(#sa)"/>
+
+  <!-- board B -->
+  <rect x="600" y="80" width="290" height="260" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="745" y="104" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Suivre le directeur</text>
+  <text x="745" y="128" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="middle">En cours — sans limite</text>
+  <g fill="#ea580c" fill-opacity="0.75">
+    <rect x="612" y="138" width="76" height="16" rx="3"/><rect x="612" y="157" width="76" height="16" rx="3"/>
+    <rect x="612" y="176" width="76" height="16" rx="3"/><rect x="612" y="195" width="76" height="16" rx="3"/>
+    <rect x="612" y="214" width="76" height="16" rx="3"/><rect x="612" y="233" width="76" height="16" rx="3"/>
+    <rect x="612" y="252" width="76" height="16" rx="3"/>
+    <rect x="696" y="138" width="76" height="16" rx="3"/><rect x="696" y="157" width="76" height="16" rx="3"/>
+    <rect x="696" y="176" width="76" height="16" rx="3"/><rect x="696" y="195" width="76" height="16" rx="3"/>
+    <rect x="696" y="214" width="76" height="16" rx="3"/><rect x="696" y="233" width="76" height="16" rx="3"/>
+    <rect x="696" y="252" width="76" height="16" rx="3"/>
+    <rect x="780" y="138" width="76" height="16" rx="3"/><rect x="780" y="157" width="76" height="16" rx="3"/>
+    <rect x="780" y="176" width="76" height="16" rx="3"/><rect x="780" y="195" width="76" height="16" rx="3"/>
+    <rect x="780" y="214" width="76" height="16" rx="3"/><rect x="780" y="233" width="76" height="16" rx="3"/>
+    <rect x="780" y="252" width="76" height="16" rx="3"/>
+  </g>
+  <text x="745" y="300" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">WIP = 24 · débit = 5/jour (inchangé)</text>
+  <text x="745" y="320" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Tc = 24 ÷ 5 = 4,8 jours</text>
+
+  <!-- options -->
+  <text x="460" y="368" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Trois options — que recommandez-vous ?</text>
+  <rect x="30" y="384" width="275" height="100" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="167" y="408" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Option A — tout démarrer</text>
+  <text x="167" y="430" font-size="12" fill="#374151" text-anchor="middle">délai doublé : 4,8 jours</text>
+  <text x="167" y="448" font-size="12" fill="#374151" text-anchor="middle">débit inchangé : 5/jour</text>
+  <text x="167" y="466" font-size="12" fill="#374151" text-anchor="middle">qualité en baisse (interruptions)</text>
+  <rect x="322" y="384" width="275" height="100" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="459" y="408" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Option B — tenir la limite</text>
+  <text x="459" y="430" font-size="12" fill="#374151" text-anchor="middle">et traiter la source de la file :</text>
+  <text x="459" y="448" font-size="12" fill="#374151" text-anchor="middle">30 % des demandes sont redondantes</text>
+  <text x="459" y="466" font-size="12" fill="#374151" text-anchor="middle">→ auto-service, modèles, accords</text>
+  <rect x="614" y="384" width="276" height="100" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="752" y="408" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Option C — tenir la limite</text>
+  <text x="752" y="430" font-size="12" fill="#374151" text-anchor="middle">et renforcer l'équipe (+1 développeur)</text>
+  <text x="752" y="448" font-size="12" fill="#374151" text-anchor="middle">débit : 6/jour</text>
+  <text x="752" y="466" font-size="12" fill="#374151" text-anchor="middle">Tc = 12 ÷ 6 = 2,0 jours</text>
+</svg>

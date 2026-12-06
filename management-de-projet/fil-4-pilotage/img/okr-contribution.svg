@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="Segoe UI, Arial, sans-serif">
+  <title>Tableau de contribution des 6 projets aux 3 OKR avec poids</title>
+  <rect x="10" y="10" width="900" height="520" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 3 · Contribution des 6 projets aux 3 OKR (engagements au cadrage)</text>
+  <rect x="60" y="70" width="840" height="52" fill="#f5f3ff" stroke="#7c3aed"/>
+  <text x="185" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Projet</text>
+  <text x="407" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">O1 — part de CA</text>
+  <text x="407" y="110" text-anchor="middle" font-size="12" fill="#374151">KR1.1 · besoin +8 pts</text>
+  <text x="602" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">O2 — taux de service</text>
+  <text x="602" y="110" text-anchor="middle" font-size="12" fill="#374151">KR2.2 · besoin +12 pts</text>
+  <text x="800" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">O3 — numérisation</text>
+  <text x="800" y="110" text-anchor="middle" font-size="12" fill="#374151">KR3.1 · besoin +49 pts</text>
+  <rect x="60" y="122" width="840" height="44" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="72" y="149" font-size="12.5" fill="#1f2937" font-weight="bold">G — produit export</text>
+  <text x="407" y="149" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">8,0</text>
+  <text x="602" y="149" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="800" y="149" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">18</text>
+  <rect x="60" y="166" width="840" height="44" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="72" y="193" font-size="12.5" fill="#1f2937" font-weight="bold">A — conditionnement</text>
+  <text x="407" y="193" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">5,0</text>
+  <text x="602" y="193" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">6</text>
+  <text x="800" y="193" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <rect x="60" y="210" width="840" height="44" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="72" y="237" font-size="12.5" fill="#1f2937" font-weight="bold">C — traçabilité</text>
+  <text x="407" y="237" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">2,0</text>
+  <text x="602" y="237" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="800" y="237" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">40</text>
+  <rect x="60" y="254" width="840" height="44" fill="#fafafa" stroke="#d1d5db"/>
+  <text x="72" y="281" font-size="12.5" fill="#1f2937" font-weight="bold">B — soudure</text>
+  <text x="407" y="281" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="602" y="281" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">4</text>
+  <text x="800" y="281" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <rect x="60" y="298" width="840" height="44" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="72" y="325" font-size="12.5" fill="#1f2937" font-weight="bold">D — stockage</text>
+  <text x="407" y="325" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="602" y="325" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2563eb">2</text>
+  <text x="800" y="325" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <rect x="60" y="342" width="840" height="44" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="72" y="369" font-size="12.5" fill="#1f2937" font-weight="bold">E — palettisation</text>
+  <text x="407" y="369" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="602" y="369" text-anchor="middle" font-size="12.5" fill="#6b7280">—</text>
+  <text x="800" y="369" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c">0 OKR — candidat à l'arrêt</text>
+  <rect x="60" y="386" width="840" height="44" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="72" y="413" font-size="12.5" fill="#1f2937" font-weight="bold">Somme des engagements</text>
+  <text x="407" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">15,0</text>
+  <text x="602" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">14</text>
+  <text x="800" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">58</text>
+  <rect x="60" y="430" width="840" height="44" fill="#fff7ed" stroke="#ea580c"/>
+  <text x="72" y="457" font-size="12.5" fill="#1f2937" font-weight="bold">Couverture (÷ besoin)</text>
+  <text x="407" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,88</text>
+  <text x="602" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,17</text>
+  <text x="800" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,18</text>
+  <text x="460" y="500" text-anchor="middle" font-size="12" fill="#374151">Engagement dans l'unité du KR vedette : points de part de CA (O1), points de taux de service (O2), points de numérisation (O3).</text>
+  <text x="460" y="519" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Couverture &gt; 1 : les engagements dépassent le besoin — voulu, car tous les projets ne tiendront pas leur promesse.</text>
+</svg>

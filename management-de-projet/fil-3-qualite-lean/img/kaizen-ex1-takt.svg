@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 1 : takt time de 33 secondes, la station 3 à 35 secondes dépasse la ligne de 2 secondes</title>
+  <rect x="2" y="2" width="916" height="336" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 1 — le takt time fixe la limite, la station 3 la dépasse</text>
+
+  <line x1="160" y1="260" x2="780" y2="260" stroke="#1f2937" stroke-width="2"/>
+  <line x1="90" y1="260" x2="90" y2="80" stroke="#1f2937" stroke-width="2"/>
+
+  <rect x="160" y="152" width="140" height="108" fill="#2563eb"/>
+  <rect x="400" y="134" width="140" height="126" fill="#2563eb"/>
+  <rect x="640" y="98" width="140" height="162" fill="#ea580c"/>
+  <text x="230" y="140" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">31 s</text>
+  <text x="470" y="122" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">32 s</text>
+  <text x="710" y="86" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="middle">35 s</text>
+
+  <line x1="120" y1="144" x2="820" y2="144" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="824" y="140" font-size="13" fill="#dc2626" font-weight="bold">takt : 33 s</text>
+
+  <text x="230" y="284" font-size="12" fill="#374151" text-anchor="middle">Station 1</text>
+  <text x="470" y="284" font-size="12" fill="#374151" text-anchor="middle">Station 2</text>
+  <text x="710" y="284" font-size="12" fill="#374151" text-anchor="middle">Station 3</text>
+  <text x="710" y="302" font-size="12" fill="#ea580c" font-weight="bold" text-anchor="middle">dépassement : 2 s/pièce</text>
+
+  <text x="460" y="330" font-size="13" fill="#374151" text-anchor="middle">Déficit : 800 × 2 = 1 600 s = 26,7 min par jour — un pas kaizen au poste 3, pas une machine neuve.</text>
+</svg>

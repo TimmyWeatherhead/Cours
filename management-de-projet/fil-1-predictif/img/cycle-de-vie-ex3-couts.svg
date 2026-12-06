@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390">
+  <title>Correction de l'exercice 3 : coût espéré et retard espéré des trois options</title>
+  <rect x="10" y="10" width="900" height="370" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Correction de l'exercice 3 : coût espéré et retard espéré des trois options</text>
+
+  <!-- panneau 1 : coût espéré -->
+  <text x="250" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Coût espéré (k€)</text>
+  <rect x="90" y="122" width="90" height="198" fill="#ea580c"/>
+  <rect x="230" y="175.8" width="90" height="144.2" fill="#2563eb"/>
+  <rect x="370" y="100" width="90" height="220" fill="#6b7280"/>
+  <line x1="70" y1="320" x2="470" y2="320" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="135" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">40,5</text>
+  <text x="275" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">29,5</text>
+  <text x="415" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">45</text>
+  <text x="135" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">A · GO immédiat</text>
+  <text x="275" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">B · recadrer</text>
+  <text x="415" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">C · NO-GO</text>
+
+  <!-- panneau 2 : retard espéré -->
+  <text x="690" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Retard espéré (mois)</text>
+  <rect x="560" y="100" width="80" height="220" fill="#ea580c"/>
+  <rect x="690" y="295.5" width="80" height="24.5" fill="#2563eb"/>
+  <line x1="540" y1="320" x2="900" y2="320" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="600" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">1,35</text>
+  <text x="730" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">0,15</text>
+  <text x="860" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <text x="600" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">A</text>
+  <text x="730" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">B</text>
+  <text x="860" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">C (annulé)</text>
+
+  <text x="460" y="372" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">Option B : 29,5 k€ espérés (le moins cher) et 0,15 mois de retard espéré (le plus court) — c'est elle qu'on recommande.</text>
+</svg>

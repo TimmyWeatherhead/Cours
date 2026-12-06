@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 3 : à mi-sprint 15, engagers et buffers affichés, urgence de 4 points fractionnée en correctif minimal de 2 points et suite renvoyée au sprint 16</title>
+  <rect x="2" y="2" width="916" height="456" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 3 — mi-sprint 15 (jour 5) : une urgence de 4 points frappe</text>
+
+  <text x="60" y="80" font-size="13" font-weight="bold" fill="#1f2937">Réservoirs au jour 5</text>
+  <text x="60" y="108" font-size="12" fill="#374151">Engagement : 13 / 27 pts</text>
+  <rect x="60" y="116" width="360" height="26" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="60" y="116" width="173" height="26" fill="#2563eb"/>
+  <text x="60" y="166" font-size="12" fill="#374151">Buffer : 5 / 7 pts</text>
+  <rect x="60" y="174" width="360" height="26" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="60" y="174" width="257" height="26" fill="#ea580c"/>
+  <text x="60" y="224" font-size="12" fill="#374151">File urgences : 3 / 3 cartes (pleine)</text>
+  <rect x="60" y="232" width="360" height="26" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="60" y="232" width="360" height="26" fill="#dc2626"/>
+
+  <text x="520" y="80" font-size="13" font-weight="bold" fill="#1f2937">L'urgence de 4 points, fractionnée</text>
+  <rect x="520" y="116" width="360" height="40" fill="#ea580c"/>
+  <text x="700" y="142" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">correctif minimal : 2 pts → buffer restant</text>
+  <rect x="520" y="164" width="360" height="40" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="7,5"/>
+  <text x="700" y="190" font-size="13" fill="#6b7280" text-anchor="middle">approfondissement : 2 pts → sprint 16</text>
+
+  <path d="M 520 140 Q 470 150 424 188" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="430" y="150" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="end">fractionner</text>
+  <path d="M 520 180 Q 470 260 424 240" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="7,5"/>
+
+  <text x="460" y="300" font-size="13" fill="#374151" text-anchor="middle">Décision conforme aux classes de service : « Expédier » entre, mais réduite au correctif actif.</text>
+  <text x="460" y="322" font-size="13" fill="#374151" text-anchor="middle">Vérification : buffer 7 − 5 − 2 = 0 ; engagement intact à 27 ; file urgences à sa limite de 3.</text>
+
+  <text x="460" y="366" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Ce que la décision coûte et rapporte</text>
+  <text x="460" y="392" font-size="12" fill="#374151" text-anchor="middle">Coût : le buffer est soldé ; tout dépassement supplémentaire devra être annoncé en revue.</text>
+  <text x="460" y="414" font-size="12" fill="#374151" text-anchor="middle">Gain : correctif client sous 48 h au lieu de 5 jours, engagement des 27 points tenu.</text>
+  <text x="460" y="440" font-size="12" fill="#374151" text-anchor="middle">WIP total : 9 + 1 carte pendant un jour, cycle 10 / 3 ≈ 3,3 j au lieu de 3,0 j — contenu.</text>
+</svg>
