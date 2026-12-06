@@ -9,6 +9,8 @@ resume: Une base, c'est deux flèches ; changer de base, c'est tourner la bousso
 
 > **Fil rouge 2 (géométrie & vecteurs)** et **3 (trigonométrie)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [repères et vecteurs](reperes-vecteurs.md) · [nombres complexes](../fil-3-trigonometrie/nombres-complexes.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [torseurs et statique](torseurs-statique.md), [algèbre linéaire](algebre-lineaire.md), changements de repère en FAO et robotique (BUT)
 
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes, point de vue géométrique : image d'un nombre complexe, module et argument, forme exponentielle, formule de Moivre, transformation z ↦ e^{iθ} z (rotation) ; les changements de repère en sont une application
+
 # Ce que la notion représente
 
 ## Une base, c'est deux flèches
@@ -17,7 +19,9 @@ Pour lire les coordonnées d'un point, il faut une **base** : deux flèches de l
 
 ## Changer de base : le point reste, la lecture change
 
-Sur une fraiseuse, la machine a sa base (axes X et Y de la table). Une pièce posée de travers a la sienne, tournée d'un angle $\theta$. Un trou de la pièce est **un seul point physique**, mais il a deux jeux de coordonnées : celles du dessin de la pièce et celles de la machine. Changer de base, c'est passer de l'un à l'autre, sans bouger le trou.
+Sur une fraiseuse, la machine a sa base (axes X et Y de la table). Une pièce posée de travers a la sienne, tournée d'un angle $\theta$.
+
+Un trou de la pièce est **un seul point physique**, mais il a deux jeux de coordonnées : celles du dessin de la pièce et celles de la machine. Changer de base, c'est passer de l'un à l'autre, sans bouger le trou.
 
 ## Le nombre i est un quart de tour
 
@@ -25,7 +29,9 @@ Dans le plan complexe, le point $(x \,; y)$ s'écrit $z = x + iy$. Multiplier pa
 
 ## Multiplier par eⁱᶿ : tourner de θ
 
-Le complexe $e^{i\theta} = \cos\theta + i\sin\theta$ est le point du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) à l'angle $\theta$. Multiplier par lui fait tourner de $\theta$ sans rien allonger (son module vaut 1). Et comme les arguments s'additionnent, enchaîner deux rotations revient à **additionner les angles**. C'est exactement la [matrice de rotation](matrices-rotations.md), écrite en une seule multiplication.
+Le complexe $e^{i\theta} = \cos\theta + i\sin\theta$ est le point du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) à l'angle $\theta$. Multiplier par lui fait tourner de $\theta$ sans rien allonger : son module vaut 1.
+
+Comme les arguments s'additionnent, enchaîner deux rotations revient à **additionner les angles**. C'est exactement la [matrice de rotation](matrices-rotations.md), écrite en une seule multiplication.
 
 ```mermaid
 flowchart TB
@@ -56,11 +62,15 @@ Et pour revenir de la machine à la pièce :
 
 $$z = z' \cdot e^{-i\theta}$$
 
-**Ce que cela représente.** Sur le dessin, $\theta = 30°$ et le point $M$ a pour coordonnées $(2 \,; 1)$ dans la base de la pièce (flèches orange). Lu dans la base de la machine (flèches grises), c'est
+**Ce que cela représente.**
 
-$$z' = (2 + i)(0{,}866 + 0{,}5\,i) = (1{,}732 - 0{,}5) + (1 + 0{,}866)\,i \approx 1{,}232 + 1{,}866\,i$$
+- **Données.** Sur le dessin, $\theta = 30°$ ; le point $M$ a pour coordonnées $(2 \,; 1)$ dans la base de la pièce (flèches orange).
+- **Méthode.** On le lit dans la base de la machine (flèches grises) :
 
-Le point n'a pas bougé : seules les directions de lecture ont changé.
+  $$z' = (2 + i)(0{,}866 + 0{,}5\,i) = (1{,}732 - 0{,}5) + (1 + 0{,}866)\,i$$
+
+- **Résultat.** $z' \approx 1{,}232 + 1{,}866\,i$.
+- **Interprétation.** Le point n'a pas bougé : seules les directions de lecture ont changé.
 
 ![Les axes de la machine et ceux de la pièce tournés de 30° ; le point M se lit (2 ; 1) en avançant de 2 sur e₁′ puis de 1 sur e₂′, et (1,232 ; 1,866) dans les axes de la machine](img/cb-base.svg)
 
@@ -68,11 +78,12 @@ Le point n'a pas bougé : seules les directions de lecture ont changé.
 
 $$i \times 1 = i \qquad i \times i = -1 \qquad i\,(x + iy) = -y + ix$$
 
-**Ce que cela représente.** Sur le dessin, les quatre points $1$, $i$, $-1$, $-i$ du cercle unité se suivent par quarts de tour. Le point $1 + 2i$, multiplié par $i$, donne
+**Ce que cela représente.**
 
-$$i\,(1 + 2i) = i + 2i^2 = -2 + i$$
-
-c'est le même point tourné de 90°, à la même distance $\sqrt{5}$ de l'origine.
+- **Données.** Sur le dessin, les quatre points $1$, $i$, $-1$, $-i$ du cercle unité, et le point $1 + 2i$.
+- **Méthode.** On multiplie par $i$ : $i\,(1 + 2i) = i + 2i^2 = -2 + i$.
+- **Résultat.** $\lvert -2 + i \rvert = \lvert 1 + 2i \rvert = \sqrt{5}$ : le point est à la même distance de l'origine.
+- **Interprétation.** C'est le même point tourné de 90° : les quatre points du cercle se suivent par quarts de tour.
 
 ![Le cercle unité et les points 1, i, −1, −i reliés par des quarts de tour ; le point 1 + 2i et son image −2 + i après multiplication par i, à angle droit](img/cb-i.svg)
 
@@ -82,7 +93,12 @@ $$r_1 e^{i\theta_1} \times r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_
 
 Multiplier par $r\,e^{i\theta}$ allonge de $r$ et tourne de $\theta$.
 
-**Ce que cela représente.** Sur le dessin, $z_1 = 2\,e^{i\,20°}$ et $z_2 = 1{,}5\,e^{i\,40°}$. Leur produit a pour module $2 \times 1{,}5 = 3$ et pour argument $20° + 40° = 60°$ : $z_1 z_2 = 3\,e^{i\,60°} = 1{,}5 + 2{,}598\,i$.
+**Ce que cela représente.**
+
+- **Données.** Sur le dessin, $z_1 = 2\,e^{i\,20°}$ et $z_2 = 1{,}5\,e^{i\,40°}$.
+- **Méthode.** On multiplie les modules et on additionne les arguments : $2 \times 1{,}5 = 3$ et $20° + 40° = 60°$.
+- **Résultat.** $z_1 z_2 = 3\,e^{i\,60°} = 1{,}5 + 2{,}598\,i$.
+- **Interprétation.** Multiplier par $z_2$ allonge de 1,5 et tourne de 40°.
 
 ![Les flèches z₁ (module 2, angle 20°), z₂ (module 1,5, angle 40°) et leur produit (module 3, angle 60°)](img/cb-produit.svg)
 
@@ -104,7 +120,9 @@ flowchart TB
     B --> F["FAO, robotique :<br/>repère pièce et machine"]
 ```
 
-Le chapitre [matrices et rotations](matrices-rotations.md) tournait les vecteurs avec $R(\theta)$ ; ici, le même geste s'écrit en **une multiplication complexe** : $x' = x\cos\theta - y\sin\theta$ et $y' = x\sin\theta + y\cos\theta$ sont exactement les lignes de $R(\theta)\,\vec{v}$. Les complexes sont plus rapides en 2D ; en 3D, ils ne suffisent plus et on revient aux matrices $3 \times 3$ de l'[algèbre linéaire](algebre-lineaire.md). Les [torseurs](torseurs-statique.md) utilisent ces changements de repère pour écrire un même effort dans plusieurs repères.
+Le chapitre [matrices et rotations](matrices-rotations.md) tournait les vecteurs avec $R(\theta)$ ; ici, le même geste s'écrit en **une multiplication complexe**. Les formules $x' = x\cos\theta - y\sin\theta$ et $y' = x\sin\theta + y\cos\theta$ sont exactement les lignes de $R(\theta)\,\vec{v}$.
+
+Les complexes sont plus rapides en 2D ; en 3D, ils ne suffisent plus et on revient aux matrices $3 \times 3$ de l'[algèbre linéaire](algebre-lineaire.md). Les [torseurs](torseurs-statique.md) utilisent ces changements de repère pour écrire un même effort dans plusieurs repères.
 
 # Exemple travaillé
 
@@ -126,7 +144,11 @@ Le trou est aux cotes machine $(-2 \,; 3)$, à la même distance de l'origine : 
 
 ![Le repère machine et le repère pièce tourné de 90° ; le trou se lit (3 ; 2) sur les axes de la pièce et (−2 ; 3) sur ceux de la machine](img/cb-graphe-ex.svg)
 
-**Sur le graphe.** En suivant les axes de la pièce (orange), on avance de 3 sur $x$ pièce (qui pointe vers le haut) puis de 2 sur $y$ pièce (qui pointe vers la gauche). On arrive au trou, que les axes de la machine lisent en $(-2 \,; 3)$.
+**Sur le graphe.**
+
+- **Axes de la pièce (orange).** On avance de 3 sur $x$ pièce (qui pointe vers le haut), puis de 2 sur $y$ pièce (qui pointe vers la gauche).
+- **Axes de la machine.** Ils lisent le même trou en $(-2 \,; 3)$.
+- **Interprétation.** Un seul point, deux lectures, à la même distance $\sqrt{13}$ de l'origine.
 
 # Pièges classiques
 
@@ -160,9 +182,49 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 3. **Interprétation.** À chaque multiplication par $z$, la flèche est allongée de 2 et tournée de 60° : après quatre, elle est 16 fois plus longue et tournée de 240°.
 
+::: demonstration
+
+**Données.** $z = 1 + i\sqrt{3}$.
+
+On calcule le module :
+
+$$\lvert z \rvert = \sqrt{1^2 + \left(\sqrt{3}\right)^2} = \sqrt{4} = 2$$
+
+On divise la partie réelle et la partie imaginaire par le module :
+
+$$\cos\theta = \frac{1}{2} \qquad \sin\theta = \frac{\sqrt{3}}{2}$$
+
+Ce sont le cosinus et le sinus de $\frac{\pi}{3}$ ; on en déduit la forme exponentielle :
+
+$$z = 2\,e^{i\pi/3}$$
+
+Par la formule de Moivre, le module est élevé à la puissance 4 et l'argument multiplié par 4 :
+
+$$z^4 = 2^4\,e^{i\,4\pi/3} = 16\,e^{i\,4\pi/3}$$
+
+On remplace $\cos\frac{4\pi}{3} = -\frac{1}{2}$ et $\sin\frac{4\pi}{3} = -\frac{\sqrt{3}}{2}$ :
+
+$$z^4 = 16\left(-\frac{1}{2} - i\,\frac{\sqrt{3}}{2}\right) = -8 - 8\sqrt{3}\,i$$
+
+**Conclusion.** $z = 2\,e^{i\pi/3}$ et $z^4 = 16\,e^{i\,4\pi/3} = -8 - 8\sqrt{3}\,i \approx -8 - 13{,}86\,i$.
+
+:::
+
+```python run
+import cmath, math
+z = 1 + 1j * math.sqrt(3)
+r, t = cmath.polar(z)
+z4 = z**4
+print(f"module {r:.0f}, argument {math.degrees(t):.0f}° ; z⁴ = {z4.real:.2f} {z4.imag:+.2f} i")
+```
+
 ![Les points z, z², z³, z⁴ en spirale : modules 2, 4, 8, 16 et angles 60°, 120°, 180°, 240°](img/cb-graphe-ex1.svg)
 
-**Sur le graphe.** Les quatre flèches forment une spirale : chacune est deux fois plus longue que la précédente et tournée de 60° de plus. $z^3 = 8\,e^{i\pi} = -8$ tombe sur l'axe réel négatif, $z^4 = (-8 \,; -13{,}86)$ sous l'axe.
+**Sur le graphe.**
+
+- **Spirale.** Chaque flèche est deux fois plus longue que la précédente et tournée de 60° de plus.
+- **Points.** $z^3 = 8\,e^{i\pi} = -8$ tombe sur l'axe réel négatif ; $z^4 = (-8 \,; -13{,}86)$ est sous l'axe.
+- **Interprétation.** Élever à la puissance 4, c'est allonger quatre fois de 2 et tourner quatre fois de 60°.
 
 ## Exercice 2 — Enchaîner deux rotations
 
@@ -174,11 +236,46 @@ Deux multiplications successives ; les arguments s'additionnent :
 
 $$z'' = z \cdot e^{i\,45°} \cdot e^{-i\,75°} = 5\,e^{i\,(20° + 45° - 75°)} = 5\,e^{-i\,10°}$$
 
-Le point reste à 5 de l'axe et arrive à l'angle $-10°$, soit $(4{,}924 \,; -0{,}868)$. Une seule rotation de $45° - 75° = -30°$ donne le même résultat.
+Le point reste à 5 de l'origine et arrive à l'angle $-10°$, soit $(4{,}924 \,; -0{,}868)$. Une seule rotation de $45° - 75° = -30°$ donne le même résultat.
+
+::: demonstration
+
+**Données.** $z = 5\,e^{i\,20°}$ ; rotations de $45°$ puis de $-75°$.
+
+Tourner, c'est multiplier par $e^{i\theta}$ ; on enchaîne les deux multiplications :
+
+$$z'' = 5\,e^{i\,20°} \times e^{i\,45°} \times e^{-i\,75°}$$
+
+Les arguments s'additionnent :
+
+$$z'' = 5\,e^{i\,(20° + 45° - 75°)} = 5\,e^{-i\,10°}$$
+
+On revient à la forme algébrique avec $\cos 10° \approx 0{,}9848$ et $\sin 10° \approx 0{,}1736$ :
+
+$$z'' = 5\cos 10° - 5\,i\sin 10° \approx 4{,}924 - 0{,}868\,i$$
+
+Les deux rotations se combinent en une seule, d'angle :
+
+$$45° + (-75°) = -30°$$
+
+**Conclusion.** Le point arrive en $5\,e^{-i\,10°} \approx 4{,}924 - 0{,}868\,i$ ; une rotation unique de $-30°$ donne le même résultat.
+
+:::
+
+```python run
+import cmath, math
+z = cmath.rect(5, math.radians(20))
+z2 = z * cmath.exp(1j * math.radians(45)) * cmath.exp(-1j * math.radians(75))
+print(f"arrivée : {z2.real:.3f} {z2.imag:+.3f} i ; angle {math.degrees(cmath.phase(z2)):.0f}°")
+```
 
 ![Le cercle de rayon 5 : le point à 20°, puis à 65° après +45°, puis à −10° après −75° ; la flèche unique de −30° relie directement 20° à −10°](img/cb-graphe-ex2.svg)
 
-**Sur le graphe.** Le point monte d'abord jusqu'à 65° (arc orange), puis redescend jusqu'à $-10°$ (arc vert). L'arc violet, de $-30°$, va directement du départ à l'arrivée : c'est la rotation équivalente.
+**Sur le graphe.**
+
+- **Arc orange.** Le point monte d'abord jusqu'à 65°.
+- **Arc vert.** Il redescend ensuite jusqu'à $-10°$.
+- **Interprétation.** L'arc violet, de $-30°$, va directement du départ à l'arrivée : c'est la rotation équivalente.
 
 ## Exercice 3 — Pièce posée de travers sur la table (exercice pivot : programmation FAO)
 
@@ -214,6 +311,34 @@ Le point reste à 5 de l'axe et arrive à l'angle $-10°$, soit $(4{,}924 \,; -0
 
    Le trou palpé est en $(27{,}32 \,; 7{,}32)$ dans le repère pièce : on peut le comparer directement à la cote du dessin.
 
+::: demonstration
+
+**Données.** $\theta = 30°$, $e^{i\pi/6} \approx 0{,}866 + 0{,}5\,i$ ; origine pièce $z_O = 120 + 80\,i$ ; perçage $z = 10 + 4{,}6\,i$ ; trou palpé $140 + 100\,i$.
+
+On tourne le perçage de $\theta$ ; partie réelle et partie imaginaire du produit :
+
+$$x = 10 \times 0{,}866 - 4{,}6 \times 0{,}5 = 6{,}36 \qquad y = 10 \times 0{,}5 + 4{,}6 \times 0{,}866 \approx 8{,}98$$
+
+On ajoute le décalage d'origine :
+
+$$z' = (6{,}36 + 120) + (8{,}98 + 80)\,i = 126{,}36 + 88{,}98\,i$$
+
+Sans rotation, on obtiendrait $z + z_O = 130 + 84{,}6\,i$ ; l'écart est le module de la différence :
+
+$$\sqrt{(130 - 126{,}36)^2 + (84{,}6 - 88{,}98)^2} = \sqrt{3{,}64^2 + 4{,}38^2} \approx 5{,}7$$
+
+Pour le trou palpé, on retire d'abord l'origine :
+
+$$z' - z_O = 20 + 20\,i$$
+
+Puis on tourne de $-30°$ :
+
+$$(20 + 20\,i)(0{,}866 - 0{,}5\,i) = (17{,}32 + 10) + (17{,}32 - 10)\,i = 27{,}32 + 7{,}32\,i$$
+
+**Conclusion.** Perçage en $(126{,}36 \,; 88{,}98)$ machine ; l'oubli de la rotation décale de 5,7 mm ; le trou palpé est en $(27{,}32 \,; 7{,}32)$ dans la pièce.
+
+:::
+
 ```python run
 import cmath, math
 rot = cmath.exp(1j * math.radians(30))
@@ -228,7 +353,12 @@ print(f"trou palpé, repère pièce : ({piece.real:.2f} ; {piece.imag:.2f})")
 
 ![Vue de dessus exacte : l'origine pièce en (120 ; 80), les axes de la pièce à 30°, le perçage en (126,36 ; 88,98) ; le point faux (130 ; 84,6) à 5,7 mm ; le trou palpé (140 ; 100), lu (27,32 ; 7,32) dans la pièce](img/cb-graphe-ex3.svg)
 
-**Sur le graphe.** Les axes de la pièce (orange) partent de $(120 \,; 80)$ avec une pente de 30°. Le bon perçage (vert) est sur le chemin « 10 sur $x$ pièce, puis 4,6 sur $y$ pièce ». Le point faux (rouge), calculé sans rotation, est décalé de 5,7 mm. Le trou palpé (violet) se lit 27,32 sur $x$ pièce et 7,32 sur $y$ pièce.
+**Sur le graphe.**
+
+- **Axes de la pièce (orange).** Ils partent de $(120 \,; 80)$ avec une pente de 30°.
+- **Bon perçage (vert).** Il est au bout du chemin « 10 sur $x$ pièce, puis 4,6 sur $y$ pièce ».
+- **Point faux (rouge).** Calculé sans rotation, il est décalé de 5,7 mm.
+- **Interprétation.** Le trou palpé (violet) se lit 27,32 sur $x$ pièce et 7,32 sur $y$ pièce.
 
 **Décision : on programme les cotes machine avec la rotation et le décalage d'origine, $z' = z\,e^{i\theta} + z_O$ (perçage en 126,36 ; 88,98) ; oublier la rotation coûte 5,7 mm, 57 fois la tolérance, et les palpages se relisent dans le repère pièce par $z = (z' - z_O)\,e^{-i\theta}$.**
 
