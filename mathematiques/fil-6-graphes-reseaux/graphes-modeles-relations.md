@@ -28,6 +28,13 @@ flowchart TB
     G --> D["Degrés : qui est<br/>central, qui est isolé"]
 ```
 
+::: facile
+Une longue phrase décrit des liens entre des postes.
+Un **graphe** montre ces liens avec un dessin.
+Chaque objet devient un point : un **sommet**.
+Chaque lien devient un trait : une **arête**.
+:::
+
 ## Seules comptent les liaisons
 
 Un graphe n'est pas un plan à l'échelle. Dans le dessin 1 ci-dessous, les postes sont placés comme dans l'atelier. Dans le dessin 2, on les a déplacés librement : P3 est en haut, le magasin M est à droite. C'est pourtant **le même graphe**, parce que les liaisons sont les mêmes : P1–P2, P1–P3, P2–P3 et P3–M.
@@ -36,11 +43,25 @@ Un graphe n'est pas un plan à l'échelle. Dans le dessin 1 ci-dessous, les post
 
 On déplace les sommets pour rendre le dessin **lisible** (moins de croisements), jamais pour changer le sens. Un plan de métro fonctionne ainsi : les distances y sont fausses, mais les correspondances sont exactes.
 
+::: facile
+On peut déplacer les points du dessin.
+Le graphe reste le même.
+Seuls les liens comptent.
+C'est comme un plan de métro.
+:::
+
 ## Le degré : combien de liaisons touchent un sommet
 
 Le **degré** d'un sommet est le nombre d'arêtes qui le touchent. Dans le dessin 2, P3 a le degré 3 (P1, P2, M), P1 et P2 ont le degré 2, M le degré 1, et P5 le degré 0 : c'est un **sommet isolé**.
 
 Le degré mesure l'importance d'un sommet dans le système. Un poste de degré élevé échange avec beaucoup d'autres : s'il s'arrête, beaucoup de flux s'arrêtent avec lui. Un sommet de degré 1 ne tient au reste que par un seul lien : ce lien est fragile.
+
+::: facile
+On compte les arêtes qui touchent un sommet.
+Ce nombre s'appelle le **degré**.
+Un sommet avec un grand degré est important.
+S'il s'arrête, beaucoup de liens s'arrêtent aussi.
+:::
 
 ## Orienter et pondérer les arêtes
 
@@ -51,6 +72,14 @@ On dessine alors une flèche, qu'on appelle un **arc**. Un graphe dont les liais
 Les réseaux qu'étudient les entreprises sont souvent les deux à la fois. Dans un réseau de transport, chaque arc a un sens et une durée. Dans un réseau social, un abonnement a un sens et un nombre de messages échangés. Le [cours sur Dijkstra](graphes-pondere-dijkstra.md) cherche le plus court chemin dans un graphe pondéré.
 
 Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Son tableau d'adjacence est donc presque entièrement rempli de zéros. Les logiciels ne gardent alors que la liste des liaisons qui existent : on parle de **matrice creuse**.
+
+::: facile
+Parfois, un lien va dans 1 seul sens.
+On dessine alors une flèche : un **arc**.
+Le graphe est **orienté**.
+Parfois, on écrit un nombre sur chaque lien.
+Le graphe est **pondéré**.
+:::
 
 ## Le vocabulaire
 

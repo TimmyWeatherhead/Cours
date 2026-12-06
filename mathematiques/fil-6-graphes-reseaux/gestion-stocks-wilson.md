@@ -24,6 +24,14 @@ Entre deux livraisons, les roulements attendent au magasin : ils immobilisent de
 
 Entre les deux, il existe une taille de commande qui rend la facture totale la plus petite possible : le **lot économique**, calculé par la formule de Wilson (1934).
 
+::: facile
+Chaque commande coûte des frais fixes.
+Garder des pièces au magasin coûte aussi de l'argent.
+Commander beaucoup : le magasin coûte cher.
+Commander peu : les commandes coûtent cher.
+La **formule de Wilson** donne la meilleure quantité à commander.
+:::
+
 ## Le stock en dents de scie
 
 On suppose la consommation régulière. Si l'on commande $Q$ pièces à chaque fois, le stock monte d'un coup à $Q$ à la livraison, puis descend en ligne droite jusqu'à 0, juste au moment de la livraison suivante. Le dessin du stock dans le temps ressemble à une lame de scie.
@@ -41,6 +49,13 @@ flowchart TB
     P --> T["Coût total :<br/>un minimum"]
     H --> T
 ```
+
+::: facile
+À la livraison, le stock monte d'un coup.
+Ensuite, le stock baisse régulièrement.
+Le dessin ressemble à une **scie**.
+En moyenne, le magasin garde la moitié d'une commande.
+:::
 
 ## Le vocabulaire
 
