@@ -243,6 +243,8 @@ Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
 **On cherche.** $R(2\,000)$, $F(2\,000)$ et la MTBF.
 
+**Raisonnement.** Démonstration directe : la loi exponentielle donne $R$, le complément donne $F$, puis une intégrale et sa limite donnent la MTBF.
+
 **Étape 1.** Pour une loi exponentielle, $R(t) = e^{-\lambda t}$ :
 
 $$R(2\,000) = e^{-0{,}1} \approx 0{,}905$$
@@ -316,6 +318,8 @@ for nom, l in lams.items():
 **Données.** Trois éléments en série, de taux constants $\lambda_1 = 4 \times 10^{-5}$, $\lambda_2 = 10^{-5}$, $\lambda_3 = 5 \times 10^{-5}$ par heure, défaillances indépendantes.
 
 **On cherche.** Le taux et la MTBF de la cellule, $R(1\,000)$ et l'élément prioritaire.
+
+**Raisonnement.** Démonstration directe : l'indépendance des éléments en série additionne les taux, d'où la MTBF, la fiabilité et la part de chaque élément.
 
 **Étape 1.** En série, la cellule fonctionne si les trois fonctionnent ; par indépendance, $R(t) = e^{-\lambda_1 t}\,e^{-\lambda_2 t}\,e^{-\lambda_3 t} = e^{-(\lambda_1 + \lambda_2 + \lambda_3)t}$, d'où :
 
@@ -409,6 +413,8 @@ print(f"optimum : T = {T} h, {C(T):.3f} €/h")
 **Données.** Loi de Weibull $R(t) = e^{-(t/\eta)^\beta}$ avec $\beta = 3$, $\eta = 5\,000$ h ; préventif 500 €, casse 8 000 €.
 
 **On cherche.** $F(4\,000)$, $F(2\,000)$, $C(2\,000)$ et le coût sans préventif.
+
+**Raisonnement.** Raisonnement par disjonction de cas : avec un préventif à 2 000 h, puis sans préventif.
 
 **Étape 1.** $F(t) = 1 - R(t)$ :
 

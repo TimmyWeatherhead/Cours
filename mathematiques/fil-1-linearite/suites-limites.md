@@ -233,6 +233,8 @@ Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure, pendant 
 
 **On cherche.** $u_5$ et la somme $u_0 + \dots + u_5$.
 
+**Raisonnement.** Démonstration directe : on reconnaît une suite arithmétique, puis on applique la formule de la somme de termes consécutifs.
+
 **Étape 1.** On passe d'une heure à la suivante en ajoutant 15 : $u_{n+1} = u_n + 15$, donc $(u_n)$ est arithmétique de raison $r = 15$ et $u_n = 300 + 15n$.
 
 **Étape 2.** La 6ᵉ heure correspond à $n = 5$ :
@@ -300,6 +302,8 @@ print(f"n = {n} ans : V = {V:.0f} €")
 **Données.** $V_0 = 100\,000$ €, perte de 12 % par an.
 
 **On cherche.** $V_5$, $V_{10}$, la limite de $(V_n)$ et le premier $n$ tel que $V_n < 1\,000$.
+
+**Raisonnement.** Démonstration directe : on reconnaît une suite géométrique de raison comprise entre −1 et 1, puis le logarithme résout l'inéquation.
 
 **Étape 1.** Perdre 12 %, c'est multiplier par $1 - 0{,}12 = 0{,}88$ : $V_{n+1} = 0{,}88\,V_n$, donc $(V_n)$ est géométrique de raison $0{,}88$ et $V_n = 100\,000 \times 0{,}88^n$. La calculatrice donne $0{,}88^5 \approx 0{,}52773$ et $0{,}88^{10} \approx 0{,}27850$, d'où $V_5 \approx 52\,773$ et $V_{10} \approx 27\,850$.
 
@@ -401,6 +405,8 @@ print(f"semaine {n} : u = {u:.1f} L")
 **Données.** $u_0 = 500$ L, $u_{n+1} = 0{,}96\,u_n + 15$ ; seuil de la pompe 400 L.
 
 **On cherche.** La limite de $(u_n)$, la première semaine sous 400 L et l'apport minimal $b$.
+
+**Raisonnement.** Démonstration directe : une suite auxiliaire géométrique donne la forme explicite, puis une disjonction de cas sur le niveau d'équilibre donne l'apport minimal.
 
 **Étape 1.** On pose $v_n = u_n - 375$. Alors :
 

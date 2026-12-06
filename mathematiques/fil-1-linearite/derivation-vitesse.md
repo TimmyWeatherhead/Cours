@@ -255,6 +255,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **On cherche.** Les fonctions dérivées, puis le maximum de $g$.
 
+**Raisonnement.** Démonstration directe : les règles de dérivation, puis le signe de $g'$ donne les variations et le maximum.
+
 **Étape 1.** Par $(x^n)' = n\,x^{n-1}$, $(k\,u)' = k\,u'$ et $(u + v)' = u' + v'$ :
 
 $$f'(x) = 5 \times 3x^2 = 15x^2 \qquad g'(t) = 4 - 7 \times 2t = 4 - 14t \qquad h'(x) = 0 - \frac{4x^3}{2} = -2x^3$$
@@ -323,6 +325,8 @@ Pour $f(x) = x^2 - 4x + 3$ :
 **Données.** $f(x) = x^2 - 4x + 3$ sur $\mathbb{R}$.
 
 **On cherche.** $f'(x)$, la tangente au point d'abscisse 1, les variations de $f$.
+
+**Raisonnement.** Démonstration directe : la dérivée donne la pente de la tangente, puis son signe donne les variations.
 
 **Étape 1.** Par les dérivées usuelles, $f'(x) = 2x - 4$.
 
@@ -425,6 +429,8 @@ for T in [2, 1.8, 1.5]:
 **Données.** $x(t) = 75t^2 - 25t^3$ (mm, s) pour $t \in [0 \,; 2]$ ; limites 5 m/min et 0,2 m/s².
 
 **On cherche.** $v$, $a$, les vitesses aux bornes, les maximums et la durée $T$ la plus courte.
+
+**Raisonnement.** Démonstration directe : on dérive deux fois, on étudie les maximums, puis on résout les deux inéquations en $T$.
 
 **Étape 1.** $x(2) = 300 - 200 = 100$. En dérivant deux fois :
 

@@ -206,6 +206,8 @@ Sur une carte des moyennes ($n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm), 
 
 **On cherche.** Les limites de contrôle et le point qui déclenche l'action.
 
+**Raisonnement.** Démonstration directe : l'écart type de la moyenne donne les limites, puis on compare chaque point.
+
 **Étape 1.** La moyenne d'un prélèvement de 5 pièces a pour écart type :
 
 $$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
@@ -279,6 +281,8 @@ for mu in (25.01, 25.00):
 **Données.** Tolérance $25 \pm 0{,}05$ mm ; $X \sim \mathcal{N}(\mu \,; 0{,}012^2)$ ; réglage $\mu = 25{,}01$ puis $\mu = 25{,}00$ mm.
 
 **On cherche.** Les proportions de pièces hors tolérance, en pièces par million (ppm).
+
+**Raisonnement.** Raisonnement par disjonction de cas : réglage à 25,01 mm, puis réglage à 25,00 mm.
 
 **Étape 1.** Pour $\mu = 25{,}01$ : la limite haute est à
 
@@ -357,6 +361,8 @@ for depart in (40.00, lo):
 **Données.** Tolérance $40 \pm 0{,}03$ mm ; $\sigma = 0{,}005$ mm ; dérive de 0,002 mm pour 100 pièces ; exigence $C_{pk} \geq \frac{4}{3}$.
 
 **On cherche.** $C_p$, la zone de réglage, et le nombre de pièces avant changement d'outil.
+
+**Raisonnement.** Démonstration directe : la définition de $C_{pk}$ donne la zone de réglage, puis la dérive donne le nombre de pièces.
 
 **Étape 1.** Capabilité potentielle :
 
