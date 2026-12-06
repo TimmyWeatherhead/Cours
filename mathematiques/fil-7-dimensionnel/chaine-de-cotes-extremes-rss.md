@@ -21,6 +21,14 @@ $$L = A - B$$
 
 ![Le jeu de fond : le logement du carter mesure A = 80 ± 0,1 mm, l'arbre entre épaulements B = 76 ± 0,15 mm ; le jeu L entre le bout de l'arbre et le fond du logement vaut L = A − B = 4 mm ; en bas, la chaîne : A vers la droite, B en retour, L ferme la boucle](img/chc-chaine.svg)
 
+::: facile
+Un arbre est dans un carter.
+Il reste un petit espace au bout : le **jeu**.
+Ce jeu dépend des cotes de plusieurs pièces.
+On suit les cotes comme les maillons d'une **chaîne**.
+On obtient une équation : $L = A - B$.
+:::
+
 ## Deux réponses à la même question
 
 Si $A$ et $B$ ont chacune leur tolérance, quelle est celle de $L$ ? Il y a deux façons de répondre.
@@ -37,6 +45,15 @@ flowchart TB
     W --> D["Comparer aux<br/>limites du jeu"]
     R --> D
 ```
+
+::: facile
+On cherche la tolérance du jeu.
+1re méthode : le **pire cas**. Toutes les cotes sont au pire en même temps.
+Cette méthode est sûre, mais sévère.
+2e méthode : la **méthode statistique**.
+Les cotes sont rarement toutes au pire en même temps.
+Cette méthode donne une tolérance plus large.
+:::
 
 ## Le vocabulaire
 

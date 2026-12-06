@@ -30,9 +30,24 @@ flowchart TB
     A4 --> I["Zone d'incertitude :<br/>mesurer mieux"]
 ```
 
+::: facile
+Le dessin donne une tolérance dans un cadre.
+La machine à mesurer suit 4 étapes.
+Elle touche la référence.
+Elle touche la surface à contrôler.
+Elle calcule l'écart.
+On décide si la pièce est bonne.
+:::
+
 ## Rejouer le montage
 
 Le programme pose la pièce comme dans son montage réel : les références du plan deviennent les appuis du contrôle. Une référence mal palpée fausse tout ce qui en dépend, car c'est elle qui fixe le repère de la mesure.
+
+::: facile
+Le programme place la pièce comme dans la machine réelle.
+Les références du dessin servent d'appuis.
+Une référence mal mesurée fausse toutes les autres mesures.
+:::
 
 ## Le vocabulaire
 
