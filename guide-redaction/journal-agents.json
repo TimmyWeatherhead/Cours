@@ -4790,6 +4790,43 @@
         "fingerprint": "9ff088d247b4",
         "invariants": "3561429a72b2",
         "drawings": "e2fc372e1d72"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "9972ba40b839",
+        "invariants": "3561429a72b2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "9972ba40b839",
+        "invariants": "3561429a72b2"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "9972ba40b839",
+        "invariants": "3561429a72b2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "9972ba40b839",
+        "invariants": "3561429a72b2",
+        "drawings": "bafbcf9e6e71"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [
@@ -4892,6 +4929,43 @@
         "fingerprint": "c16f2bb7dd33",
         "invariants": "99f5c726bb01",
         "drawings": "314dcec2d38f"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "a45526c8348d",
+        "invariants": "99f5c726bb01"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "a45526c8348d",
+        "invariants": "99f5c726bb01"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "a45526c8348d",
+        "invariants": "99f5c726bb01"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "a45526c8348d",
+        "invariants": "99f5c726bb01",
+        "drawings": "50b91fd09150"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/courbes-parametrees.md": [
@@ -4994,6 +5068,43 @@
         "fingerprint": "7e99d911f94d",
         "invariants": "0ea95448e391",
         "drawings": "5a2e2f1e8ca8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "bbae513c24fb",
+        "invariants": "0ea95448e391"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "bbae513c24fb",
+        "invariants": "0ea95448e391"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "bbae513c24fb",
+        "invariants": "0ea95448e391"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "bbae513c24fb",
+        "invariants": "0ea95448e391",
+        "drawings": "0e4ff2462458"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md": [
@@ -5096,6 +5207,43 @@
         "fingerprint": "ad846ff1a42c",
         "invariants": "374e45609677",
         "drawings": "d578b3db2ed9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "b9466f23940f",
+        "invariants": "374e45609677"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "b9466f23940f",
+        "invariants": "374e45609677"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "b9466f23940f",
+        "invariants": "374e45609677"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "b9466f23940f",
+        "invariants": "374e45609677",
+        "drawings": "588349f75928"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/matrices-rotations.md": [
@@ -5198,6 +5346,43 @@
         "fingerprint": "7bcbf10f5df1",
         "invariants": "374a9450d4a0",
         "drawings": "9a9e02b23980"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "90d2d8e8cb4e",
+        "invariants": "374a9450d4a0"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "90d2d8e8cb4e",
+        "invariants": "374a9450d4a0"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "90d2d8e8cb4e",
+        "invariants": "374a9450d4a0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "90d2d8e8cb4e",
+        "invariants": "374a9450d4a0",
+        "drawings": "a52aa5d376aa"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md": [
@@ -5300,6 +5485,43 @@
         "fingerprint": "b6667c449568",
         "invariants": "90a14b4b5315",
         "drawings": "374bf3bc80cd"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "e74699d70262",
+        "invariants": "90a14b4b5315"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "e74699d70262",
+        "invariants": "90a14b4b5315"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "e74699d70262",
+        "invariants": "90a14b4b5315"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "e74699d70262",
+        "invariants": "90a14b4b5315",
+        "drawings": "e8659ed2d582"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md": [
@@ -5402,6 +5624,43 @@
         "fingerprint": "2d8663bf0119",
         "invariants": "8e7af9f7aff4",
         "drawings": "82b7eca9cf3a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "e8ff8213b198",
+        "invariants": "8e7af9f7aff4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "e8ff8213b198",
+        "invariants": "8e7af9f7aff4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "e8ff8213b198",
+        "invariants": "8e7af9f7aff4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "e8ff8213b198",
+        "invariants": "8e7af9f7aff4",
+        "drawings": "f821780c2610"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md": [
@@ -5504,6 +5763,43 @@
         "fingerprint": "6b5282b2f755",
         "invariants": "bbd305f4999b",
         "drawings": "c4b9dc28a096"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "3ca76b5d10a0",
+        "invariants": "bbd305f4999b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "3ca76b5d10a0",
+        "invariants": "bbd305f4999b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "3ca76b5d10a0",
+        "invariants": "bbd305f4999b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "3ca76b5d10a0",
+        "invariants": "bbd305f4999b",
+        "drawings": "fc09555c467f"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md": [
@@ -5606,6 +5902,43 @@
         "fingerprint": "0c0cfac1d228",
         "invariants": "147683eac6d1",
         "drawings": "fc10e4bbf7d3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "f3ecef5e51d0",
+        "invariants": "147683eac6d1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "f3ecef5e51d0",
+        "invariants": "147683eac6d1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "f3ecef5e51d0",
+        "invariants": "147683eac6d1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "f3ecef5e51d0",
+        "invariants": "147683eac6d1",
+        "drawings": "4eb350b6ad1f"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md": [
@@ -5708,6 +6041,43 @@
         "fingerprint": "b84d179cae71",
         "invariants": "22fc6f5acd38",
         "drawings": "a96bdb2697cd"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Blocs « Facile à lire » ajoutés en fin de sous-partie de « Ce que la notion représente » : orthographe et usage vérifiés, vocabulaire du cours gardé.",
+        "fingerprint": "54eebaa1590f",
+        "invariants": "22fc6f5acd38"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Typographie des blocs vérifiée : une phrase par ligne, chiffres, gras pour les mots importants, pas d'italique ni de point-virgule ; aucun sigle.",
+        "fingerprint": "54eebaa1590f",
+        "invariants": "22fc6f5acd38"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
+        "fingerprint": "54eebaa1590f",
+        "invariants": "22fc6f5acd38"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après l'ajout des blocs « facile à lire » (#81) : dessins inchangés, relus ; les blocs ajoutés ne contredisent aucune valeur des dessins.",
+        "fingerprint": "54eebaa1590f",
+        "invariants": "22fc6f5acd38",
+        "drawings": "2e83d08549d3"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md": [

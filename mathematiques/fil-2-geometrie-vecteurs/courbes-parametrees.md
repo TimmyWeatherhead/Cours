@@ -23,6 +23,14 @@ $$M(t) = \big(x(t) \,;\, y(t)\big)$$
 
 Les deux coordonnées sont deux fonctions ordinaires du même **paramètre** $t$. C'est une **courbe paramétrée**. Le paramètre est souvent un temps, mais pas toujours : ce peut être un angle, ou n'importe quel nombre qui fait avancer le point.
 
+::: facile
+On regarde un point qui bouge, comme le centre d'une fraise.
+À chaque instant $t$, le point a 2 coordonnées.
+Ces 2 coordonnées dépendent de $t$.
+Le nombre $t$ s'appelle le **paramètre**.
+La trace du point est une **courbe paramétrée**.
+:::
+
 ## La vitesse : une flèche tangente
 
 Si on dérive chaque coordonnée, on obtient le **vecteur vitesse** :
@@ -40,6 +48,14 @@ Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin
 - **Résultat.** $M(0) = (40 \,; 0)$, le bout droit de l'ellipse, et $M(\pi/2) = (0 \,; 20)$, en haut, un quart de tour plus tard.
 - **Interprétation.** La courbe de gauche se lit en suivant les deux courbes de droite en même temps.
 
+::: facile
+On dérive chaque coordonnée.
+On obtient le **vecteur vitesse**.
+Cette flèche touche la courbe : elle est **tangente**.
+Elle montre le sens du mouvement.
+Sa longueur est la vitesse de l'outil.
+:::
+
 ## La longueur : additionner des petits segments
 
 Pour mesurer la longueur d'une trajectoire, on la remplace par des segments. Sur un petit intervalle de temps $\mathrm{d}t$, le point avance de $\mathrm{d}x = x'(t)\,\mathrm{d}t$ et monte de $\mathrm{d}y = y'(t)\,\mathrm{d}t$. Le petit segment parcouru est l'hypoténuse d'un triangle rectangle (Pythagore) :
@@ -48,15 +64,37 @@ $$\mathrm{d}s = \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2} = \sqrt{x'(t)^2 + y'(t)^2}\
 
 La longueur est la somme de tous ces petits segments : une intégrale.
 
+::: facile
+On coupe la courbe en tout petits segments.
+On calcule chaque segment avec Pythagore.
+On additionne tous les segments.
+On obtient la **longueur** de la courbe.
+:::
+
 ## Les coordonnées polaires : distance et angle
 
 Pour une came, un engrenage ou un perçage en couronne, il est plus naturel de repérer un point par sa **distance** $r$ au centre et son **angle** $\theta$. Ce sont les **coordonnées polaires**. Une courbe polaire donne la distance en fonction de l'angle, $r = r(\theta)$ : c'est une courbe paramétrée dont le paramètre est l'angle.
+
+::: facile
+On repère un point par 2 nombres.
+Le 1er nombre est la **distance** au centre.
+Le 2e nombre est l'**angle**.
+Ce sont les **coordonnées polaires**.
+Elles servent pour les cames et les engrenages.
+:::
 
 ## La courbure : à quel point la courbe tourne
 
 Sur une droite, la direction ne change pas. Sur un petit cercle, elle change vite ; sur un grand cercle, lentement. En chaque point d'une courbe, on cherche le cercle qui l'**épouse** le mieux, le **cercle osculateur**. Son rayon $R$ est le **rayon de courbure**, et la **courbure** est $\kappa = 1/R$.
 
 C'est la grandeur clé de la FAO : une fraise de rayon $r$ ne peut pas entrer dans un creux dont le rayon de courbure est plus petit que $r$. La courbure dit où la forme est **la plus serrée**.
+
+::: facile
+Une courbe tourne plus ou moins fort.
+En chaque point, on cherche le cercle qui suit le mieux la courbe.
+Le rayon de ce cercle est le **rayon de courbure**.
+Une fraise trop grosse entre mal dans un creux serré.
+:::
 
 ## L'hélice : une courbe qui quitte le plan
 
@@ -72,6 +110,13 @@ flowchart TB
 ```
 
 > **À retenir** : une courbe paramétrée, c'est un point qui bouge. Ses dérivées donnent la **vitesse**, tangente ; la somme des petits segments donne la **longueur** ; le cercle qui l'épouse donne la **courbure**.
+
+::: facile
+Une **hélice** tourne et monte en même temps.
+Par exemple, le filet d'une vis.
+Elle sort du plan.
+La **torsion** mesure cette sortie.
+:::
 
 # Les formules
 
