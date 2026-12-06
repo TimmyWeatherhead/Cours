@@ -148,6 +148,7 @@
     },
     "keys": {
       "family": "famille",
+      "subfamily": "sous-famille",
       "description": "description",
       "target_grade": "classe visée",
       "course": "cours",
@@ -161,6 +162,7 @@
       ],
       "function": [
         "family",
+        "subfamily",
         "description",
         "course",
         "upcoming"

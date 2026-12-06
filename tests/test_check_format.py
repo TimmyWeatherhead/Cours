@@ -801,6 +801,14 @@ class TestCareers(BaseTest):
         """Fonction sans « famille »."""
         self.assertOnly(self.check(careers=self.careers('- famille : Industrie\n', '')), 'metier-famille')
 
+    def test_function_with_subfamily(self):
+        """Fonction rangée dans un sous-domaine de sa famille (« sous-famille »), acceptée."""
+        self.assertOnly(self.check(careers=self.careers('- famille : Industrie\n', '- famille : Industrie\n- sous-famille : Production\n')))
+
+    def test_subfamily_on_a_sector(self):
+        """« sous-famille » réservée aux fonctions, refusée sur un secteur."""
+        self.assertOnly(self.check(careers=self.careers('- description : Pièces', '- sous-famille : Production\n- description : Pièces')), 'metier-cle')
+
     def test_key_of_another_kind(self):
         """Clé réservée à un autre genre (classe visée sur un secteur)."""
         self.assertOnly(self.check(careers=self.careers('- description : Pièces', '- classe visée : BAC+1\n- description : Pièces')), 'metier-cle')
