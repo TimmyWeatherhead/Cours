@@ -14,7 +14,10 @@
     "expert"
   ],
   "maths": {
-    "subject_folder": "mathematiques",
+    "subject_folders": [
+      "mathematiques",
+      "physique"
+    ],
     "chapter_folder_prefix": "fil-",
     "sections": [
       "Ce que la notion représente",
@@ -41,7 +44,10 @@
       "Piège n°3"
     ],
     "cheat_sheet_header": "| Ce que je veux faire | Outil / formule | Section |",
-    "directory_link": "[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)",
+    "directory_links": {
+      "mathematiques": "[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)",
+      "physique": "[Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)"
+    },
     "section_keys": [
       "representation",
       "formulas",
@@ -65,7 +71,7 @@
       "first_step": "**Étape 1",
       "pivot": "(exercice pivot",
       "solution": "**Solution**",
-      "on_the_graph": "\\*\\*Sur (le graphe|les graphes)",
+      "on_the_graph": "\\*\\*Sur (le graphe|les graphes|le schéma|les schémas)",
       "exercise_title": "^## Exercice (\\d+) — \\S",
       "sheet_in_title": "\\((F\\d{3})\\)"
     }

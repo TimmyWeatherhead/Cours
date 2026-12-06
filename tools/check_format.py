@@ -12,7 +12,7 @@ tools/format-rules.json; this file only holds the logic.
 
 Two families of rules:
 - common rules: every course (any .md except index.md and README.md);
-- maths chapter rules: the courses in mathematiques/fil-*.
+- chapter rules: the courses in mathematiques/fil-* and physique/fil-* (same model).
 
 Each problem has a code ("maths-sections", "svg-titre"...), a file, a line
 and a message. Messages are in French: they are the tool's interface.
@@ -44,7 +44,7 @@ SKIPPED_FOLDERS = set(RULES['skipped_folders'])
 LEVEL_WORDS = re.compile(r'\b(' + '|'.join(map(re.escape, RULES['level_words'])) + r')\b')
 
 MATHS = RULES['maths']
-MATHS_FOLDER = MATHS['subject_folder']
+MODEL_FOLDERS = set(MATHS['subject_folders'])
 CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
 MATHS_SECTIONS = MATHS['sections']
 SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
@@ -52,7 +52,7 @@ LEVEL_BY_CLASS = MATHS['level_by_class']
 EXERCISES_SENTENCE = MATHS['exercises_sentence']
 TRAP_TITLES = MATHS['trap_titles']
 CHEAT_SHEET_HEADER = MATHS['cheat_sheet_header']
-DIRECTORY_LINK = MATHS['directory_link']
+DIRECTORY_LINKS = MATHS['directory_links']
 MARK = MATHS['markers']
 ON_THE_GRAPH = re.compile(MARK['on_the_graph'])
 EXERCISE_TITLE = re.compile(MARK['exercise_title'])
@@ -603,8 +603,10 @@ class MathsChapter:
             return
         n, lines = s
         filled = [(k, l) for k, l in lines if l.strip()]
-        if not filled or filled[-1][1].strip() != '- ' + DIRECTORY_LINK:
-            self.error('maths-ressources', filled[-1][0] if filled else n, 'la dernière ligne doit être le lien vers l\'annuaire des sites de maths')
+        subject = Path(self.name).parts[0]
+        directory = DIRECTORY_LINKS[subject]
+        if not filled or filled[-1][1].strip() != '- ' + directory:
+            self.error('maths-ressources', filled[-1][0] if filled else n, f'la dernière ligne doit être le lien vers l\'annuaire : « - {directory} »')
 
     def check_videos(self) -> None:
         """Videos only as links, at the end of the course."""
@@ -923,7 +925,7 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
 
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
-    return len(parts) == 3 and parts[0] == MATHS_FOLDER and parts[1].startswith(CHAPTER_PREFIX)
+    return len(parts) == 3 and parts[0] in MODEL_FOLDERS and parts[1].startswith(CHAPTER_PREFIX)
 
 
 def is_course_file(relative: Path) -> bool:
@@ -951,7 +953,7 @@ def check(root: Path) -> Report:
         check_deep_sections(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
-        elif relative.parts[0] == MATHS_FOLDER:
+        elif relative.parts[0] in MODEL_FOLDERS:
             for block in (b for b in course.blocks if b.language == 'mermaid'):
                 check_mermaid(block, course.name, report)
         # The drawings of every course follow the same rules.
