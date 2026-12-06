@@ -9,7 +9,7 @@ resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier
 
 > **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · second degré (fil 1) · nombres complexes (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) ; au BUT GMP, ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes · l'équation y′ = ay + b est au programme de spécialité de terminale
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes ; repère : fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 · l'équation y′ = ay + b est au programme de spécialité de terminale
 
 # Ce que la notion représente
 

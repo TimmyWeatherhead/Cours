@@ -9,7 +9,7 @@ resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gr
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F311 (S3)** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md) · [calcul intégral (F211)](calcul-integral.md) · [repères et vecteurs](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) (fil 2) · **Sert à** : métrologie (budget d'incertitude), RDM (moments quadratiques), thermique, [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) ; au BUT GMP, ressources de mathématiques R3.04 et métrologie (budget d'incertitude)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques R3.04 et métrologie (budget d'incertitude) ; repère : fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

@@ -9,7 +9,7 @@ resume: La probabilité de survie d'un équipement dans le temps : R(t) = exp(�
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [MSP et capabilité](msp-capabilite.md), [estimation et tests (F115)](estimation-tests-hypothese.md), [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) · **Sert à** : maintenance préventive, sûreté de fonctionnement, dimensionnement de parcs machines (BUT)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F115 (probabilités : loi exponentielle, lois continues) et F334 (qualité, maintenance : fiabilité, MTBF, loi de Weibull, maintenance préventive) ; au BUT GMP, compétence « Exploiter » (évaluer les performances, améliorer)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Exploiter » (évaluer les performances, améliorer) ; repère : fiches F115 (probabilités : loi exponentielle, lois continues) et F334 (qualité, maintenance : fiabilité, MTBF, loi de Weibull, maintenance préventive) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

@@ -9,7 +9,7 @@ resume: Un polynôme qui a la même valeur, la même pente, la même courbure…
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1), approfondissement** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md), [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication) ; repère : fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

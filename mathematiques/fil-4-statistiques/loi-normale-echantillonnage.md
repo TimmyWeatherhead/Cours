@@ -9,7 +9,7 @@ resume: La courbe en cloche de la loi normale, modèle des cotes d'un processus 
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [probabilités conditionnelles et loi binomiale](probabilites-conditionnelles-binomiale.md), [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md), [fiabilité](fiabilite.md)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F115 (probabilités : loi normale, approximation de la loi binomiale, distribution d'échantillonnage de la moyenne) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (probabilités, statistiques)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R1.04 « Mathématiques appliquées et outils scientifiques » (probabilités, statistiques) ; repère : fiche F115 (probabilités : loi normale, approximation de la loi binomiale, distribution d'échantillonnage de la moyenne) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
