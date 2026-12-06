@@ -57,6 +57,9 @@ SKIPPED_FOLDERS = set(RULES['skipped_folders'])
 LEVEL_WORDS = re.compile(r'\b(' + '|'.join(map(re.escape, RULES['level_words'])) + r')\b')
 
 MATHS = RULES['maths']
+KATEX_COMMANDS = '|'.join(RULES['katex']['brace_commands'])
+# A backslash run of even length (0 or 2…) before a command name: KaTeX prints the name as text.
+MISSING_BACKSLASH = re.compile(r'(?<![\\A-Za-z])((?:\\\\)*)(?:(' + KATEX_COMMANDS + r')\{|(?<=\\\\)([A-Za-z]+))')
 MODEL_FOLDERS = set(MATHS['subject_folders'])
 CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
 MATHS_SECTIONS = MATHS['sections']
@@ -419,6 +422,10 @@ def check_katex(course: Course, report: Report) -> None:
         for formula in maths_pieces(line) + ([bare.strip()] if opened and '$$' not in bare else []):
             if re.search(r'\\text\{[^}]*(?<!\\)%[^}]*\}', formula):
                 report.error('katex-pourcent', course.name, n, 'un « % » dans \\text{} casse KaTeX : écrire \\ \\% hors du \\text{}')
+            for match in MISSING_BACKSLASH.finditer(formula):
+                command = match.group(2) or match.group(3)
+                report.error('katex-commande', course.name, n,
+                             f'commande « {command} » sans une seule barre oblique inverse : KaTeX affiche son nom en texte (écrire \\{command})')
     if opened is not None:
         report.error('katex-bloc-ouvert', course.name, opened, 'bloc $$ jamais refermé')
 
