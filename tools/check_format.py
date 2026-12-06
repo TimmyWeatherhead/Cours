@@ -12,7 +12,9 @@ tools/format-rules.json; this file only holds the logic.
 
 Two families of rules:
 - common rules: every course (any .md except index.md and README.md);
-- maths chapter rules: the courses in mathematiques/fil-*.
+- chapter rules: the courses in mathematiques/fil-* and physique/fil-* (same model);
+  in physique, each solution also has a hideable step-by-step demonstration
+  (« ::: demonstration ») and a Python check (```python run).
 
 Each problem has a code ("maths-sections", "svg-titre"...), a file, a line
 and a message. Messages are in French: they are the tool's interface.
@@ -44,7 +46,7 @@ SKIPPED_FOLDERS = set(RULES['skipped_folders'])
 LEVEL_WORDS = re.compile(r'\b(' + '|'.join(map(re.escape, RULES['level_words'])) + r')\b')
 
 MATHS = RULES['maths']
-MATHS_FOLDER = MATHS['subject_folder']
+MODEL_FOLDERS = set(MATHS['subject_folders'])
 CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
 MATHS_SECTIONS = MATHS['sections']
 SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
@@ -52,12 +54,18 @@ LEVEL_BY_CLASS = MATHS['level_by_class']
 EXERCISES_SENTENCE = MATHS['exercises_sentence']
 TRAP_TITLES = MATHS['trap_titles']
 CHEAT_SHEET_HEADER = MATHS['cheat_sheet_header']
-DIRECTORY_LINK = MATHS['directory_link']
+DIRECTORY_LINKS = MATHS['directory_links']
 MARK = MATHS['markers']
 ON_THE_GRAPH = re.compile(MARK['on_the_graph'])
 EXERCISE_TITLE = re.compile(MARK['exercise_title'])
 SHEET_IN_TITLE = re.compile(MARK['sheet_in_title'])
 TRAP_NAME = re.compile(r'> \*\*(' + re.escape(MARK['trap'][len('> **'):]) + r'[^*]*)\*\*')
+
+DEMONSTRATIONS = RULES['demonstrations']
+DEMONSTRATION_FOLDERS = set(DEMONSTRATIONS['folders'])
+DEMONSTRATION_OPENING = DEMONSTRATIONS['opening']
+DEMONSTRATION_CLOSING = DEMONSTRATIONS['closing']
+PYTHON_RUN = DEMONSTRATIONS['python']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -239,8 +247,24 @@ def check_common(course: Course, report: Report) -> None:
         report.error('titre-repete', name, first[0], 'le texte recommence par « # titre » : le site affiche déjà le titre')
 
     check_heading_levels(course, report)
+    check_demonstration_blocks(course, report)
     check_katex(course, report)
     check_images_and_links(course, report)
+
+
+def check_demonstration_blocks(course: Course, report: Report) -> None:
+    """Every « ::: demonstration » block is closed by a « ::: » line."""
+    opened = None
+    for n, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            if opened is not None:
+                report.error('demonstration', course.name, opened, f'bloc « {DEMONSTRATION_OPENING} » non refermé avant le suivant')
+            opened = n
+        elif stripped == DEMONSTRATION_CLOSING and opened is not None:
+            opened = None
+    if opened is not None:
+        report.error('demonstration', course.name, opened, f'bloc « {DEMONSTRATION_OPENING} » jamais refermé par « {DEMONSTRATION_CLOSING} »')
 
 
 def check_heading_levels(course: Course, report: Report) -> None:
@@ -566,8 +590,23 @@ class MathsChapter:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit finir par un graphe exact (dessin SVG)')
         if not reads_graph:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit avoir un paragraphe « **Sur le graphe.** »')
+        if Path(self.name).parts[0] in DEMONSTRATION_FOLDERS:
+            self.check_demonstration(line_number, title, after)
         if MARK['pivot'] in title_line and not svg_lines([(m, t) for m, t in body if m < solution]):
             self.error('maths-pivot', line_number, 'l\'exercice pivot doit avoir un vrai dessin de la pièce ou du montage avant la solution')
+
+    def check_demonstration(self, line_number: int, title: str, solution: Lines) -> None:
+        """The solution has a hideable step-by-step demonstration and a Python check."""
+        texts = [t.strip() for _, t in solution]
+        first, last = solution[0][0] if solution else 0, solution[-1][0] if solution else 0
+        python = any(
+            first < b.start < last and self.course.lines[b.start - 1].strip() == PYTHON_RUN
+            for b in self.course.blocks
+        )
+        if not any(t.startswith(DEMONSTRATION_OPENING) for t in texts):
+            self.error('demonstration', line_number, f'« {title} » : la solution doit avoir une démonstration pas à pas « {DEMONSTRATION_OPENING} … {DEMONSTRATION_CLOSING} »')
+        if not python:
+            self.error('demonstration', line_number, f'« {title} » : la solution doit avoir une vérification en Python « {PYTHON_RUN} »')
 
     def check_key_points(self) -> None:
         """Section 7: formulas in bold, one per line."""
@@ -603,8 +642,10 @@ class MathsChapter:
             return
         n, lines = s
         filled = [(k, l) for k, l in lines if l.strip()]
-        if not filled or filled[-1][1].strip() != '- ' + DIRECTORY_LINK:
-            self.error('maths-ressources', filled[-1][0] if filled else n, 'la dernière ligne doit être le lien vers l\'annuaire des sites de maths')
+        subject = Path(self.name).parts[0]
+        directory = DIRECTORY_LINKS[subject]
+        if not filled or filled[-1][1].strip() != '- ' + directory:
+            self.error('maths-ressources', filled[-1][0] if filled else n, f'la dernière ligne doit être le lien vers l\'annuaire : « - {directory} »')
 
     def check_videos(self) -> None:
         """Videos only as links, at the end of the course."""
@@ -923,7 +964,7 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
 
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
-    return len(parts) == 3 and parts[0] == MATHS_FOLDER and parts[1].startswith(CHAPTER_PREFIX)
+    return len(parts) == 3 and parts[0] in MODEL_FOLDERS and parts[1].startswith(CHAPTER_PREFIX)
 
 
 def is_course_file(relative: Path) -> bool:
@@ -951,7 +992,7 @@ def check(root: Path) -> Report:
         check_deep_sections(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
-        elif relative.parts[0] == MATHS_FOLDER:
+        elif relative.parts[0] in MODEL_FOLDERS:
             for block in (b for b in course.blocks if b.language == 'mermaid'):
                 check_mermaid(block, course.name, report)
         # The drawings of every course follow the same rules.

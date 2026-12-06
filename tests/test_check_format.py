@@ -843,6 +843,72 @@ class TestCareers(BaseTest):
         self.assertOnly(self.check(careers=self.careers('- classe visée : BAC+2\n', '')))
 
 
+class TestPhysics(BaseTest):
+    """The physics chapters (physique/fil-*) follow the maths chapter model."""
+
+    MATHS_DIRECTORY = '- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)'
+    PHYSICS_DIRECTORY = '- [Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)'
+
+    DEMONSTRATION = '**Solution**\n\n::: demonstration\n\n$$R = P$$\n\n:::\n\n```python run\nprint(1)\n```\n'
+
+    @classmethod
+    def with_demonstrations(cls, chapter: str) -> str:
+        return chapter.replace('**Solution**\n', cls.DEMONSTRATION)
+
+    def check_physics(self, chapter: str, directory: str = PHYSICS_DIRECTORY) -> cf.Report:
+        repo = FakeRepo()
+        self.addCleanup(repo.close)
+        chapter_dir = repo.root / 'physique' / 'fil-1-forces-equilibre'
+        (chapter_dir / 'img').mkdir(parents=True)
+        (chapter_dir / 'index.md').write_text('---\nnom: Fil 1\n---\n', encoding='utf-8')
+        for name in IMAGES:
+            (chapter_dir / 'img' / f'{name}.svg').write_text(MODEL_SVG, encoding='utf-8')
+        physics = chapter.replace(self.MATHS_DIRECTORY, directory)
+        other = self.with_demonstrations(MODEL_CHAPTER).replace(self.MATHS_DIRECTORY, self.PHYSICS_DIRECTORY)
+        for name in ('integrales.md', 'derivation.md', 'equations.md'):
+            (chapter_dir / name).write_text(physics if name == 'integrales.md' else other, encoding='utf-8')
+        path_folder = repo.root / 'physique' / 'parcours'
+        path_folder.mkdir(parents=True)
+        (path_folder / 'ressources.md').write_text(RESOURCES, encoding='utf-8')
+        return repo.check()
+
+    def test_physics_model_reports_nothing(self):
+        """Un chapitre de physique au format modèle ne déclenche rien."""
+        report = self.check_physics(self.with_demonstrations(MODEL_CHAPTER))
+        self.assertEqual(report.problems, [], cf.render(report))
+
+    def test_physics_exercise_needs_a_demonstration(self):
+        """Exercice de physique corrigé sans démonstration pas à pas masquable."""
+        chapter = self.with_demonstrations(MODEL_CHAPTER).replace('::: demonstration\n\n$$R = P$$\n\n:::\n\n', '', 1)
+        self.assertOnly(self.check_physics(chapter), 'demonstration')
+
+    def test_physics_exercise_needs_python(self):
+        """Exercice de physique corrigé sans vérification en Python."""
+        chapter = self.with_demonstrations(MODEL_CHAPTER).replace('```python run\nprint(1)\n```\n', '', 1)
+        self.assertOnly(self.check_physics(chapter), 'demonstration')
+
+    def test_unclosed_demonstration(self):
+        """Bloc « ::: demonstration » jamais refermé par « ::: »."""
+        chapter = self.with_demonstrations(MODEL_CHAPTER).replace('$$R = P$$\n\n:::\n', '$$R = P$$\n\n', 1)
+        self.assertReports(self.check_physics(chapter), 'demonstration')
+
+    def test_physics_missing_section(self):
+        """Chapitre de physique sans « Pièges classiques »."""
+        report = self.check_physics(self.with_demonstrations(MODEL_CHAPTER).replace('# Pièges classiques', '# Pièges'))
+        self.assertReports(report, 'maths-sections')
+
+    def test_physics_on_the_drawing(self):
+        """« Sur le schéma. » vaut « Sur le graphe. » (schémas de forces)."""
+        chapter = self.with_demonstrations(MODEL_CHAPTER).replace('**Sur le graphe.**', '**Sur le schéma.**')
+        report = self.check_physics(chapter)
+        self.assertEqual(report.problems, [], cf.render(report))
+
+    def test_physics_needs_its_own_directory(self):
+        """Chapitre de physique qui renvoie à l'annuaire de maths."""
+        report = self.check_physics(self.with_demonstrations(MODEL_CHAPTER), directory=self.MATHS_DIRECTORY)
+        self.assertReports(report, 'maths-ressources')
+
+
 class TestReport(BaseTest):
     def test_json_and_github_summary(self):
         """JSON et résumé GitHub."""

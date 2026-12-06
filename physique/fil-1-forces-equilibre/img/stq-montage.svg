@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plaque de 520 N posée sur trois appuis, vue de dessus (cotes en mm) : A1 (30 ; 30), A2 (270 ; 30), A3 (150 ; 170) ; le centre de gravité G (150 ; 100) porte le poids, qui entre dans la feuille ; vue de face : la plaque sur ses trois touches</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Vue de dessus (mm)</text>
+<rect x="70.0" y="100.0" width="390.0" height="260.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="109.0" cy="321.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.0" y="309.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">A1</text>
+<circle cx="421.0" cy="321.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="407.0" y="309.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">A2</text>
+<circle cx="265.0" cy="139.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="279.0" y="127.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">A3</text>
+<circle cx="265.0" cy="230.0" r="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="258.0" y1="223.0" x2="272.0" y2="237.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="258.0" y1="237.0" x2="272.0" y2="223.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="281.0" y="235.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">G : 520 N</text>
+<line x1="70.0" y1="390.0" x2="460.0" y2="390.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="70.0" y1="382.0" x2="109.0" y2="382.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="89.5" y="376.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">30</text>
+<line x1="109.0" y1="382.0" x2="265.0" y2="382.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="187.0" y="376.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">120</text>
+<line x1="265.0" y1="382.0" x2="421.0" y2="382.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.0" y="376.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">120</text>
+<line x1="482.0" y1="360.0" x2="482.0" y2="321.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="344.5" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">30</text>
+<line x1="482.0" y1="321.0" x2="482.0" y2="230.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="279.5" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">70</text>
+<line x1="482.0" y1="230.0" x2="482.0" y2="139.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="188.5" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">70</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vue de face</text>
+<rect x="590" y="200" width="300" height="24" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="613" y="224" width="14" height="56" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="316" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A1</text>
+<rect x="853" y="224" width="14" height="56" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="316" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A2</text>
+<rect x="733" y="224" width="14" height="56" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="316" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A3</text>
+<rect x="580" y="280" width="320" height="12" fill="url(#hatch)" opacity="0.7"/>
+<line x1="580.0" y1="280.0" x2="900.0" y2="280.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="740.0" y1="110.0" x2="740.0" y2="196.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="130" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 520 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="345" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">A3 est derrière, au milieu</text>
+</svg>

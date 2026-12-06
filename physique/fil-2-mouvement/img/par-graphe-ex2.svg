@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pièce de 2 kg sur un plan incliné à 15° sans frottement : poids 19,6 N, composante le long du plan 5,08 N, réaction normale 18,95 N ; accélération 2,54 m/s², vitesse 1,59 m/s après 0,5 m</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<polygon points="60.0,150.0 600.9,294.9 60.0,294.9" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M510.9,294.9 A90,90 0 0 1 514.0,271.6" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="485.9108588025162" y="284.47762695988564" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">15°</text>
+<polygon points="233.9,196.6 330.5,222.5 346.0,164.5 249.4,138.6" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.9275113995613" y="130.55060558490771" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">m = 2 kg</text>
+<line x1="289.9" y1="180.6" x2="289.9" y2="327.7" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="289.9" cy="180.6" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="307.9275113995613" y="327.70060558490775" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">P = 19,6 N</text>
+<line x1="289.9" y1="180.6" x2="326.7" y2="190.4" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.7292853811748" y="212.41161120331375" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">5,08 N</text>
+<line x1="258.0" y1="203.1" x2="294.8" y2="65.8" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.79945117445476" y="55.775696184682914" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">R_N = 18,95 N</text>
+<rect x="650" y="70" width="250" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="102" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sans frottement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">a = g sin 15°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="160" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">= 2,54 m/s²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="200" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">après 0,5 m :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="224" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">v = √(2 × 2,54 × 0,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="248" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">= 1,59 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="292" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">contrôle : h = 0,129 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="316" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">√(2 g h) = 1,59 m/s</text>
+</svg>
