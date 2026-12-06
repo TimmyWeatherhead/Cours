@@ -304,8 +304,10 @@ POST = [("R1 franchise", 0.50, 8), ("R2 autorisation", 0.30, 60), ("R4 météo",
 DRAWS = 50000
 PLANNING_SHOCK = 25.0   # décompression du planning si R2 et R4 tombent ensemble (k€)
 
+
 def percentile(totals, p):
     return totals[int(p / 100 * (len(totals) - 1))]
+
 
 def simulate(risks, correlated=False):
     totals = []
@@ -320,6 +322,7 @@ def simulate(risks, correlated=False):
     totals.sort()
     return (sum(totals) / DRAWS, percentile(totals, 50),
             percentile(totals, 90), percentile(totals, 99))
+
 
 for label, risks, corr in [("Registre brut          ", BRUT, False),
                            ("Registre brut corrélé   ", BRUT, True),

@@ -189,22 +189,24 @@ Prévision de fin par simulation de vélocité :
 import random
 random.seed(42)
 
-restant, V, sigma = 210, 40, 5      # backlog au sprint 7, vélocité moyenne, écart type
-sprints_dispo = 5                    # sprints 8 à 12 avant la release imposée
+remaining, V, sigma = 210, 40, 5      # backlog au sprint 7, vélocité moyenne, écart type
+available_sprints = 5                    # sprints 8 à 12 avant la release imposée
 
-def finit_a_temps():
-    livrable = 0
-    for s in range(sprints_dispo):
-        livrable += max(0, random.gauss(V, sigma))
-        if livrable >= restant:
+
+def on_time():
+    deliverable = 0
+    for s in range(available_sprints):
+        deliverable += max(0, random.gauss(V, sigma))
+        if deliverable >= remaining:
             return True
     return False
 
-essais = 5000
-ok = sum(finit_a_temps() for _ in range(essais))
-print(f"Points nécessaires : {restant} ; capacité prévue : {V * sprints_dispo} points")
-print(f"P(tenir la release du sprint 12) = {100 * ok / essais:.0f} %")
-print(f"Sans re-négociation, sprints nécessaires : {restant / V:.2f} → sprint {7 + restant / V:.1f}")
+
+trials = 5000
+ok = sum(on_time() for _ in range(trials))
+print(f"Points nécessaires : {remaining} ; capacité prévue : {V * available_sprints} points")
+print(f"P(tenir la release du sprint 12) = {100 * ok / trials:.0f} %")
+print(f"Sans re-négociation, sprints nécessaires : {remaining / V:.2f} → sprint {7 + remaining / V:.1f}")
 ```
 
 Le programme affiche une probabilité d'environ 19 % de tenir la release avant la re-négociation : moins d'une chance sur cinq, ce n'est pas un plan. Il faut 5,25 sprints au lieu des 5 disponibles.
