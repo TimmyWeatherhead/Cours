@@ -4,8 +4,8 @@
   <text x="30" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Situation mesurée : distribution de la cote de l'alésage (Ø 50,000 ± 0,030 mm)</text>
 
   <!-- legend -->
-  <text x="100" y="88" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" stroke="#ffffff" stroke-width="5" paint-order="stroke">Avant : μ = 50,010 ; σ = 0,012 mm → Cp = 0,83 ; Cpk = 0,56</text>
-  <text x="100" y="110" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" stroke="#ffffff" stroke-width="5" paint-order="stroke">Après : μ = 50,001 ; σ = 0,008 mm → Cp = 1,25 ; Cpk = 1,21</text>
+  <text x="30" y="56" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" stroke="#ffffff" stroke-width="5" paint-order="stroke">Avant : μ = 50,010 ; σ = 0,012 mm → Cp = 0,83 ; Cpk = 0,56</text>
+  <text x="470" y="56" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" stroke="#ffffff" stroke-width="5" paint-order="stroke">Après : μ = 50,001 ; σ = 0,008 mm → Cp = 1,25 ; Cpk = 1,21</text>
 
   <!-- tolerance band -->
   <rect x="220" y="70" width="520" height="290" fill="#ecfdf5" opacity="0.6"/>
@@ -22,10 +22,10 @@
   <line x1="488.7" y1="60" x2="488.7" y2="360" stroke="#059669" stroke-width="2"/>
 
   <!-- defect annotation -->
-  <text x="880" y="272" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">≈ 4,8 % des pièces hors tolérance</text>
-  <text x="880" y="290" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">avant : 48 000 DPMO</text>
-  <path d="M 830 296 C 805 315, 780 330, 758 340" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
-  <polygon points="760,333 752,342 763,345" fill="#b91c1c"/>
+  <text x="752" y="272" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke">≈ 4,8 % hors tolérance</text>
+  <text x="752" y="288" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke">avant : 48 000 DPMO</text>
+  <path d="M 805 295 C 805 315, 795 328, 781 334" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="780,328 774,337 785,339" fill="#b91c1c"/>
 
   <!-- axis -->
   <line x1="80" y1="360" x2="890" y2="360" stroke="#374151" stroke-width="2"/>

@@ -10,7 +10,8 @@
   <text x="80" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Define</text>
   <text x="47" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Problème, CTQ client,</text>
   <text x="47" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">périmètre, objectif chiffré</text>
-  <text x="47" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb">Livrable : charte</text>
+  <text x="47" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb">Livrable :</text>
+  <text x="47" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb">charte</text>
 
   <!-- Phase M -->
   <rect x="210" y="70" width="150" height="120" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
@@ -19,7 +20,8 @@
   <text x="255" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Measure</text>
   <text x="222" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Mesure fiable, DPMO,</text>
   <text x="222" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">capabilité de départ</text>
-  <text x="222" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Livrable : ligne de base</text>
+  <text x="222" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Livrable :</text>
+  <text x="222" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">ligne de base</text>
 
   <!-- Phase A -->
   <rect x="385" y="70" width="150" height="120" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
@@ -28,7 +30,8 @@
   <text x="430" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Analyze</text>
   <text x="397" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Causes racines prouvées</text>
   <text x="397" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">par les données</text>
-  <text x="397" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">Livrable : causes chiffrées</text>
+  <text x="397" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">Livrable :</text>
+  <text x="397" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">causes chiffrées</text>
 
   <!-- Phase I -->
   <rect x="560" y="70" width="150" height="120" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
@@ -37,7 +40,8 @@
   <text x="605" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Improve</text>
   <text x="572" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Actions testées,</text>
   <text x="572" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">gains vérifiés</text>
-  <text x="572" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">Livrable : nouveau σ</text>
+  <text x="572" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">Livrable :</text>
+  <text x="572" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">nouveau σ</text>
 
   <!-- Phase C -->
   <rect x="735" y="70" width="150" height="120" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
@@ -46,7 +50,8 @@
   <text x="780" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Control</text>
   <text x="747" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Standard, carte de</text>
   <text x="747" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">contrôle, plan de réaction</text>
-  <text x="747" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Livrable : capabilité tenue</text>
+  <text x="747" y="164" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Livrable :</text>
+  <text x="747" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">capabilité tenue</text>
 
   <!-- arrows between phases -->
   <line x1="185" y1="130" x2="205" y2="130" stroke="#6b7280" stroke-width="2"/>
@@ -61,7 +66,7 @@
   <!-- feedback loop -->
   <path d="M 810 190 C 810 245, 110 245, 110 195" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
   <polygon points="105,196 112,190 114,200" fill="#6b7280"/>
-  <text x="460" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">nouvelle dérive détectée : on relance un DMAIC</text>
+  <text x="460" y="256" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">nouvelle dérive détectée : on relance un DMAIC</text>
 
   <text x="460" y="292" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Un projet DMAIC dure typiquement 3 à 6 mois, piloté par un Black Belt avec une équipe de terrain.</text>
 </svg>

@@ -84,7 +84,7 @@ Le point-clé pour l'évaluation : chaque aire se démontre par des pratiques r�
 
 La **capabilité** note une aire de pratique isolée, de 0 (incomplète) à 3 (définie, adaptée et mesurée). La **maturité** note l'organisation entière : atteindre le niveau de maturité 3 suppose que toutes les aires attendues à ce niveau sont démontrées. La confusion coûte cher en appel d'offres : une équipe brillante en estimation (capabilité 3 sur EST) ne rend pas l'organisation mature, car ses exigences (RDM) et ses revues (VER) ne suivent pas — et le programme dérape quand même.
 
-![Deux panneaux. À gauche, la capabilité : une échelle verticale de 0 Incomplet à 3 Défini porte trois aires de pratique, CAR au niveau 3, EST au niveau 2, RDM au niveau 1. À droite, la maturité : une rangée de cinq cercles numérotés 1 à 5, Initial à Optimisé, avec le niveau 3 en surbrillance.](img/maturite-capabilite.svg)
+![Deux panneaux. À gauche, la capabilité : une échelle verticale de 0 Incomplet à 3 Défini porte trois aires de pratique, CAR au niveau 3, EST au niveau 2, RDM au niveau 1. À droite, la maturité : une rangée de cinq cercles numérotés 1 à 5, Initial à Optimisé, avec le niveau 1 en surbrillance : RDM, resté au niveau 1, maintient toute l'organisation au niveau 1.](img/maturite-capabilite.svg)
 
 **Ce que cela représente.** Le dessin 2 sépare les deux lectures du modèle. À gauche, chaque aire de pratique a son propre niveau : c'est l'outil de diagnostic du PMO, qui montre où investir. À droite, la maturité est une note unique : c'est l'outil du client, qui veut une promesse d'ensemble. On progresse aire par aire, on se fait évaluer organisation par organisation.
 
