@@ -224,6 +224,26 @@
     "result_level": 1,
     "required_levels": [1, 4]
   },
+  "function_demonstrations": {
+    "$comment": "Règle de Timmy (2026-12-06 21:59) : « toute la démonstration des fonctions doivent être détaillées pas à pas dans les cours et les exercices ». Une démonstration « ::: demonstration » qui parle d'une fonction (un motif de « patterns ») contient un bloc « :::: calcul » avec des étapes aux niveaux de « required_levels ». Contrôle bloquant (code demo-fonction) dans les dossiers de « folders » : un fil y entre quand il a été repris ; `python3 tools/function_demonstrations.py` liste les cours qui restent à reprendre dans les dossiers des démonstrations.",
+    "folders": [],
+    "required_levels": [
+      3,
+      4
+    ],
+    "patterns": [
+      "\\b[a-zA-Z](?:_\\{?[a-zA-Z0-9]+\\}?)?\\s*'*\\s*\\(\\s*[a-z]\\s*\\)",
+      "\\\\int\\b",
+      "\\\\lim\\b",
+      "\\\\ln\\b",
+      "\\\\exp\\b",
+      "\\be\\^\\{",
+      "\\\\(?:sin|cos|tan)\\b",
+      "\\b[Dd]érivée",
+      "\\b[Pp]rimitive",
+      "\\b[Ff]onction\\b"
+    ]
+  },
   "writing": {
     "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders. Chaque démonstration nomme son raisonnement sur une ligne « **Raisonnement.** <type> … », type pris dans reasoning_kinds (page Acadomia sur la rédaction des démonstrations). La règle du raisonnement ne vaut que pour reasoning_folders : un fil y entre quand il est réécrit ou vérifié avec elle.",
     "guide": "guide-redaction/README.md",

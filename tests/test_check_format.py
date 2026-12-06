@@ -1960,6 +1960,75 @@ class TestJustifiedSteps(BaseTest):
         self.assertOnly(self.check(self.replace("$$m = 7{,}85 \\times 9 = 70{,}65$$", stacked)))
 
 
+# --- Demonstrations on functions, step by step (règle de Timmy, 2026-12-06) ----
+
+FUNCTION_STEPS = (
+    ':::: calcul Primitive et bornes\n\n'
+    '- [3] Une primitive de $x \\mapsto x^2$ est $F(x) = \\dfrac{x^3}{3}$.\n'
+    '- [4] On vérifie en dérivant : $F\'(x) = \\dfrac{3x^2}{3} = x^2$.\n'
+    '- [1] Résultat : $I = F(3) - F(0) = 9$.\n\n'
+    '::::\n\n'
+)
+CONCLUSION_OF_NINE = '**Conclusion.** $I = 9$.'
+
+
+class TestFunctionDemonstrations(BaseTest):
+    """Démonstrations sur une fonction : chacune détaillée pas à pas, dans un bloc « :::: calcul » qui a ses étapes [3] et [4]."""
+
+    def setUp(self):
+        TestWritingGuide.setUp(self)
+        patcher = mock.patch.object(cf, 'FUNCTION_DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def check(self, chapter: str) -> cf.Report:
+        """The chapter and its two neighbours, all written the same way."""
+        repo = FakeRepo(chapter, MODEL_SVG, IT_COURSE, GLOSSARY, CAREERS)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(chapter, encoding='utf-8')
+        write_journal(repo.root)
+        return repo.check()
+
+    def detailed(self) -> str:
+        """The rewritten model, every demonstration on a function detailed in a calculation block."""
+        chapter = WRITTEN_CHAPTER.replace('**Conclusion.** $I = \\frac{1}{2}$.', FUNCTION_STEPS.replace('9', '\\frac{1}{2}').replace('x^3}{3}', 'x^2}{2}').replace('3x^2}{3} = x^2', '2x}{2} = x').replace('x^2$ est', 'x$ est') + '**Conclusion.** $I = \\frac{1}{2}$.')
+        return chapter.replace(CONCLUSION_OF_NINE, FUNCTION_STEPS + CONCLUSION_OF_NINE)
+
+    def test_detailed_demonstrations_pass(self):
+        """Démonstrations sur une fonction : un calcul détaillé aux niveaux [3] et [4] dans chacune ne déclenche rien."""
+        self.assertOnly(self.check(self.detailed()))
+
+    def test_function_demonstration_without_calculation(self):
+        """Démonstrations sur une fonction : une démonstration qui parle d'une fonction sans bloc « :::: calcul »."""
+        self.assertIn('demo-fonction', codes(self.check(WRITTEN_CHAPTER)))
+
+    def test_calculation_without_detailed_level(self):
+        """Démonstrations sur une fonction : un calcul sans étape [3] (Détaillé) ne suffit pas."""
+        chapter = self.detailed().replace('- [3] Une primitive', '- [2] Une primitive')
+        self.assertIn('demo-fonction', codes(self.check(chapter)))
+
+    def test_demonstration_without_function_is_free(self):
+        """Démonstrations sur une fonction : une démonstration sans fonction (dénombrement, géométrie) n'a pas besoin de calcul détaillé."""
+        chapter = WRITTEN_CHAPTER.replace("La fonction et les bornes de l'énoncé.", "Les valeurs de l'énoncé.")
+        self.assertOnly(self.check(chapter))
+
+    def test_folder_not_enrolled_is_free(self):
+        """Démonstrations sur une fonction : un fil pas encore repris n'est pas bloqué."""
+        with mock.patch.object(cf, 'FUNCTION_DEMONSTRATION_FOLDERS', []):
+            self.assertNotIn('demo-fonction', codes(self.check(WRITTEN_CHAPTER)))
+
+    def test_listing_names_the_courses_to_rework(self):
+        """Démonstrations sur une fonction : la liste des cours à reprendre donne le cours et le nombre de démonstrations à détailler."""
+        import function_demonstrations as fd
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'a.md').write_text(WRITTEN_CHAPTER, encoding='utf-8')
+            (root / 'b.md').write_text(self.detailed(), encoding='utf-8')
+            listing = fd.courses_to_rework(root, ['.'])
+        self.assertEqual([(course.name, len(course.lines)) for course in listing], [('a.md', 3)])
+
+
 # --- Drawings agent (lecture des schémas par image) ------------------------------
 
 
