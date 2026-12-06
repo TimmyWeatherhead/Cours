@@ -207,6 +207,8 @@ for i in range(5):
 
 **On cherche.** La valeur de $s$ en fin d'algorithme.
 
+**Raisonnement.** Démonstration directe : on déroule la boucle bornée tour par tour.
+
 **Étape 1.** La boucle bornée fait un tour pour chacune des valeurs $i = 0, 1, 2, 3, 4$, soit 5 tours.
 
 **Étape 2.** Chaque tour ajoute $i$ à $s$, et $s$ vaut 0 au départ, donc :
@@ -265,6 +267,8 @@ while x**2 < 10:
 **Données.** $x \leftarrow 0$, puis tant que $x^2 < 10$, $x \leftarrow x + 0{,}5$.
 
 **On cherche.** La valeur finale de $x$ et le nombre de tours.
+
+**Raisonnement.** Démonstration directe : on exprime $x$ après $k$ tours, puis on teste la condition aux deux tours qui encadrent l'arrêt.
 
 **Étape 1.** Après $k$ tours, $x = 0{,}5k$. La boucle continue tant que $(0{,}5k)^2 < 10$.
 
@@ -363,6 +367,8 @@ print("racine de 10 :", round(10**0.5, 3))
 **Données.** Dix cotes en mm ; une cote est conforme si $24{,}8 \leq c \leq 25{,}2$ ; le lot est accepté si au moins 90 % des pièces sont conformes.
 
 **On cherche.** Le taux de conformité et la décision.
+
+**Raisonnement.** Raisonnement par disjonction de cas : bornes comprises, puis bornes exclues, avant de comparer au seuil.
 
 **Étape 1.** On teste chaque cote. Sont hors tolérance $25{,}3 > 25{,}2$ et $24{,}7 < 24{,}8$. Les 8 autres vérifient la double inégalité, y compris $25{,}2$ et $24{,}8$, car les bornes sont comprises.
 
