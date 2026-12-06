@@ -3,10 +3,10 @@ titre: Les fils rouges : mode d'emploi
 niveau: debutant-avance
 tags: [parcours, fils rouges, progression]
 ordre: 1
-resume: Apprendre les maths de la 3ème au BUT GMP par cinq fils rouges : le principe, la carte globale et la façon de valider une notion.
+resume: Apprendre les maths de la 3ème au BUT GMP par six fils rouges : le principe, la carte globale et la façon de valider une notion.
 ---
 
-Progression mathématique complète organisée en **5 fils rouges**, de la 3ème au BUT Génie Mécanique et Productique.
+Progression mathématique complète organisée en **6 fils rouges**, de la 3ème au BUT Génie Mécanique et Productique.
 
 Chaque cours est écrit en **Markdown**, affiche les **formules en KaTeX** et les **schémas en Mermaid**.
 Chaque notion est visualisée (schéma de ce qu'elle *représente*), reliée à ses prérequis et à ses extensions, et ancrée par un **exercice pivot** concret de mécanique/productique.
@@ -22,7 +22,7 @@ Une notion n'est acquise que si les 4 conditions sont remplies :
 4. **Avoir fait son exercice pivot** (un exercice concret de GMP où la notion sert vraiment).
 
 
-# Les 5 fils rouges
+# Les 6 fils rouges
 
 | # | Fil rouge | Idée directrice | Aboutissement GMP |
 |---|---|---|---|
@@ -31,8 +31,9 @@ Une notion n'est acquise que si les 4 conditions sont remplies :
 | 3 | **Trigonométrie & angles** | Tourner, projeter, décomposer un mouvement | Transmissions, vibrations, courbes de Bézier |
 | 4 | **Incertitude & statistiques** | Mesurer et décider avec des données imparfaites | Métrologie, tolérancement statistique, MSP, fiabilité |
 | 5 | **Logique & algorithmique** | Rendre un calcul exécutable par une machine | Programmation, automatismes, industrialisation |
+| 6 | **Graphes & réseaux** | Dessiner les relations d'un système pour l'optimiser | Ordonnancement, plan de production, stocks, dimensionnement des postes |
 
-Détail et chaînes complètes : [Les 5 fils rouges, maillon par maillon](fils-rouges.md).
+Détail et chaînes complètes : [Les 6 fils rouges, maillon par maillon](fils-rouges.md).
 
 # Carte globale de la progression
 
