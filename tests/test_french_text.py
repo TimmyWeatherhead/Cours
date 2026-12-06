@@ -30,7 +30,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import check_french  # noqa: E402
 from french_text import rules as fr_rules  # noqa: E402
 from french_text.findings import ERROR, WARNING, Finding  # noqa: E402
-from french_text.review import review, review_lines  # noqa: E402
+from french_text.blocks import easy_read_blocks  # noqa: E402
+from french_text.review import review, review_easy_read, review_lines  # noqa: E402
 
 HEADER = '---\ntitre: Nombres complexes\nclasse: Terminale\n---\n\n'
 
@@ -229,6 +230,38 @@ class TestAccessibleProfile(unittest.TestCase):
         )
         self.assertIn('facile-lisibilite', codes(accessible(*hard), WARNING))
 
+
+class TestEasyReadBlocks(unittest.TestCase):
+    """Blocs « ::: facile » : le texte facile à lire d'une section, dans le même fichier que le cours."""
+
+    BLOCK = HEADER + '# Ce que la notion représente\n\nTexte du cours, plus difficile à lire.\n\n::: facile\nUn vecteur est une flèche.\nLa flèche montre un déplacement.\n:::\n'
+
+    def test_blocks_are_found_with_their_lines(self):
+        """Texte facile : chaque bloc « ::: facile … ::: » est trouvé, avec ses lignes et leurs numéros."""
+        blocks = easy_read_blocks(self.BLOCK)
+        self.assertEqual(len(blocks), 1)
+        self.assertEqual(blocks[0].start, 10)
+        self.assertEqual(blocks[0].lines, [(11, 'Un vecteur est une flèche.'), (12, 'La flèche montre un déplacement.')])
+
+    def test_easy_block_reports_nothing(self):
+        """Texte facile : un bloc écrit au niveau A2 ne déclenche rien."""
+        self.assertEqual(review_easy_read(self.BLOCK), [])
+
+    def test_block_is_reviewed_with_the_accessible_profile(self):
+        """Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué)."""
+        text = self.BLOCK.replace('Un vecteur est une flèche.', 'Le BM dit que le vecteur est une *flèche* qui montre un déplacement avec une direction, un sens et une longueur.')
+        self.assertEqual(sorted({f.code for f in review_easy_read(text)}), ['facile-italique', 'facile-phrase', 'facile-sigle'])
+
+    def test_unclosed_or_empty_block_is_an_error(self):
+        """Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc »."""
+        self.assertEqual(codes(review_easy_read(HEADER + '::: facile\nUn vecteur est une flèche.\n')), ['facile-bloc'])
+        self.assertEqual(codes(review_easy_read(HEADER + '::: facile\n:::\n')), ['facile-bloc'])
+
+    def test_standard_review_leaves_easy_blocks(self):
+        """Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque)."""
+        text = self.BLOCK.replace('Un vecteur est une flèche.', 'Le BM trace une flèche.')
+        self.assertEqual(review(text, 'standard'), [])
+        self.assertEqual(codes(review_easy_read(text)), ['facile-sigle'])
 
 class TestCommandLine(unittest.TestCase):
     """Outil en ligne de commande tools/check_french.py."""

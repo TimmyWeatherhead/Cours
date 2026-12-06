@@ -196,6 +196,14 @@ class TestInvariants(unittest.TestCase):
         self.assertNotEqual(hz.invariants_fingerprint(text.replace('**Données.**', '**Hypothèses.**')), hz.invariants_fingerprint(text))
         self.assertEqual(hz.invariants_fingerprint(text.replace('**tourne**', 'tourne')), hz.invariants_fingerprint(text))
 
+    def test_easy_read_blocks_are_not_invariants(self):
+        """Humaniseur : un bloc « ::: facile » (texte facile à lire, MDPH) ajouté ou repris ne change pas l'empreinte des invariants du cours."""
+        block = '\n::: facile\nLe nombre $i$ fait 1 quart de tour.\n:::\n'
+        self.assertEqual(hz.invariants_fingerprint(TEACHER_TEXT + block), hz.invariants_fingerprint(TEACHER_TEXT))
+        self.assertEqual(hz.invariants_fingerprint(TEACHER_TEXT + block.replace('1 quart', '2 quarts')), hz.invariants_fingerprint(TEACHER_TEXT))
+        demonstration = '\n::: demonstration\n$x = 2$\n:::\n'
+        self.assertNotEqual(hz.invariants_fingerprint(TEACHER_TEXT + demonstration), hz.invariants_fingerprint(TEACHER_TEXT))
+
     def test_compare_lists_the_changes(self):
         """Humaniseur : `humanizer.py --compare avant.md après.md` liste les invariants changés et sort en erreur."""
         with tempfile.TemporaryDirectory() as folder:

@@ -1669,6 +1669,25 @@ class TestFrenchText(BaseTest):
         self.assertOnly(self.journal_check(alter), 'sens-modifie')
 
 
+class TestEasyRead(BaseTest):
+    """Easy-to-read blocks (« ::: facile ») for readers recognised by the MDPH, in every course."""
+
+    def chapter(self, block: str) -> cf.Report:
+        return self.check(self.replace_in_model("On découpe l'aire en rectangles fins.", "On découpe l'aire en rectangles fins.\n\n" + block))
+
+    def test_easy_block_in_a_course(self):
+        """Texte facile : un bloc « ::: facile » écrit au niveau A2 dans un cours ne déclenche rien, et n'est pas pris pour une démonstration."""
+        self.assertOnly(self.chapter('::: facile\nOn coupe l\'aire en bandes fines.\n:::\n'))
+
+    def test_hard_easy_block_in_a_course(self):
+        """Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours."""
+        sentence = 'On coupe ' + ' '.join(['aire'] * 16) + '.'
+        self.assertOnly(self.chapter(f'::: facile\n{sentence}\n:::\n'), 'facile-phrase')
+
+    def test_unclosed_easy_block(self):
+        """Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc »."""
+        self.assertOnly(self.chapter('::: facile\nOn coupe l\'aire en bandes fines.\n'), 'facile-bloc')
+
 class TestReport(BaseTest):
     def test_json_and_github_summary(self):
         """JSON et résumé GitHub."""
