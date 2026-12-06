@@ -221,6 +221,8 @@ Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucun
 
 **On cherche.** $P(T)$, $P(L)$, $P(T \cup L)$ et la probabilité d'une vis bonne.
 
+**Raisonnement.** Démonstration directe : la formule « favorables sur possibles », puis l'incompatibilité et l'événement contraire.
+
 **Étape 1.** Par la formule « favorables sur possibles » :
 
 $$P(T) = \frac{8}{250} = 0{,}032$$
@@ -279,6 +281,8 @@ Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 
 **Données.** 120 pièces équiprobables ; 9 ont un défaut de diamètre ($D$), 6 un défaut de rugosité ($R$), 3 ont les deux.
 
 **On cherche.** Les défauts seuls et $P(D \cup R)$.
+
+**Raisonnement.** Démonstration directe : la relation entre réunion et intersection, puis un contrôle par décompte.
 
 **Étape 1.** Les 3 pièces de $D \cap R$ sont comptées dans les 9 et dans les 6 : diamètre seul $9 - 3 = 6$ pièces, rugosité seule $6 - 3 = 3$ pièces.
 
@@ -361,6 +365,8 @@ print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) 
 
 **On cherche.** La probabilité d'une pièce bonne, le nombre moyen de pièces bonnes en 7 h, le nombre de pièces à lancer et la durée.
 
+**Raisonnement.** Démonstration directe : l'événement contraire donne la probabilité d'une pièce bonne, d'où l'effectif moyen, le nombre à lancer et la durée.
+
 **Étape 1.** « Bonne » est l'événement contraire de « rebut » : $P(\text{bonne}) = 1 - 0{,}015 = 0{,}985$.
 
 **Étape 2.** En 7 h, on produit $400 \times 7 = 2\,800$ pièces, soit en moyenne $2\,800 \times 0{,}985 = 2\,758$ pièces bonnes, 42 de moins que la commande.
@@ -373,9 +379,9 @@ donc on lance 2 843 pièces.
 
 **Étape 4.** Durée de production :
 
-$$t = \frac{2\,843}{400} \approx 7{,}107 \text{ h}$$
+$$t = \frac{2\,843}{400} = 7{,}1075 \text{ h}$$
 
-et $0{,}107 \times 60 \approx 6{,}4$ min.
+et $0{,}1075 \times 60 = 6{,}45$ min, soit 7 h 06 min 27 s, qu'on arrondit au-dessus : 7 h 07.
 
 **Conclusion.** $P(\text{bonne}) = 0{,}985$ ; 7 h ne donnent en moyenne que 2 758 pièces bonnes ; il faut lancer 2 843 pièces et produire environ 7 h 07.
 
@@ -385,7 +391,7 @@ et $0{,}107 \times 60 \approx 6{,}4$ min.
 cadence, rebut, commande = 400, 0.015, 2800
 p = 1 - rebut
 print("P(bonne) =", p, " en 7 h :", round(cadence * 7 * p), "pièces bonnes")
-print("N =", commande / p, " durée :", round(2843 / cadence, 3), "h")
+print("N =", round(commande / p, 1), " durée :", round(2843 / cadence, 3), "h")
 ```
 
 ![Pièces bonnes attendues B(t) = 394 t de 0 à 8 h, avec la commande de 2 800 en pointillé rouge ; zoom de 6,8 à 7,3 h : à 7 h, 2 758 pièces bonnes, 42 sous la commande ; la droite coupe 2 800 à t = 7,107 h, environ 7 h 07](img/prob-graphe-ex3.svg)

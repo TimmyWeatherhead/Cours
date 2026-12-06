@@ -229,6 +229,8 @@ On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
 **On cherche.** La droite d'ajustement $y = ax + b$ par la méthode des moindres carrés.
 
+**Raisonnement.** Démonstration directe : le point moyen et les sommes des écarts donnent $a$, puis $b$.
+
 **Étape 1.** Le point moyen a pour coordonnées $\bar{x} = 2{,}5$ et :
 
 $$\bar{y} = \frac{2 + 4{,}1 + 5{,}9 + 8{,}2}{4} = 5{,}05$$
@@ -297,6 +299,8 @@ On reprend le capteur de l'exemple travaillé, dont la droite est $U = 0{,}01521
 **Données.** Les mesures $(0 ; 0)$, $(100 ; 1{,}52)$, $(200 ; 3{,}05)$, $(300 ; 4{,}56)$ ($F$ en N, $U$ en V) et la droite $U = 0{,}01521\,F + 0{,}001$.
 
 **On cherche.** Les résidus, leur somme et le coefficient de détermination $r^2$.
+
+**Raisonnement.** Démonstration directe : on calcule chaque résidu, puis la somme de leurs carrés donne $r^2$.
 
 **Étape 1.** Le résidu est $e_i = U_i - (0{,}01521\,F_i + 0{,}001)$, soit $-0{,}001$ ; $-0{,}002$ ; $+0{,}007$ ; $-0{,}004$ V. Leur somme est nulle, car la droite passe par le point moyen.
 
@@ -388,6 +392,8 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 **Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04 ; erreur de linéarité admise : 0,5 % de 750 N.
 
 **On cherche.** La droite $U = aF + b$, la force lue pour 3,10 V, le décalage à vide et l'erreur de linéarité.
+
+**Raisonnement.** Démonstration directe : la droite des moindres carrés, puis sa lecture inverse et son plus grand résidu.
 
 **Étape 1.** $\bar{F} = 375$ N, $\bar{U} = 3{,}025$ V, $\sum (F_i - \bar{F})(U_i - \bar{U}) = 2505$ et $\sum (F_i - \bar{F})^2 = 312\,500$, donc :
 
