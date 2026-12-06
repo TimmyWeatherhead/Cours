@@ -374,5 +374,63 @@
       "server",
       "role"
     ]
+  },
+  "python_check": {
+    "$comment": "Contrôle des blocs ```python run (tools/check_python.py, agent verificateur-python) : chaque bloc tourne dans le navigateur du visiteur (Pyodide). Le vérificateur l'exécute deux fois, isolé (python -I, avertissements = erreurs, dossier vide, mémoire et durée limitées), avec deux graines de hachage différentes.",
+    "marker": "```python run",
+    "allowed_modules": [
+      "math",
+      "cmath",
+      "statistics",
+      "fractions",
+      "decimal",
+      "random",
+      "itertools",
+      "functools",
+      "collections",
+      "heapq",
+      "bisect",
+      "string",
+      "datetime",
+      "operator",
+      "dataclasses",
+      "typing",
+      "textwrap"
+    ],
+    "forbidden_calls": [
+      "input",
+      "open",
+      "eval",
+      "exec",
+      "compile",
+      "__import__",
+      "breakpoint",
+      "exit",
+      "quit"
+    ],
+    "random_module": "random",
+    "hash_seeds": [
+      0,
+      1
+    ],
+    "timeout_seconds": 10,
+    "memory_megabytes": 512,
+    "max_output_lines": 40,
+    "max_decimals": 6,
+    "ignored_numbers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scale_factors": [
+      1,
+      100
+    ],
+    "conclusion": "**Conclusion.**",
+    "seed_calls": [
+      "seed",
+      "Random"
+    ]
   }
 }

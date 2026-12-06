@@ -2,11 +2,12 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 961 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 988 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
 | Cours | vérificateur de mise en forme `tests/test_check_format.py` | 153 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -272,6 +273,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe. | `agents` |
 | Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
 
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -287,6 +289,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **Mermaid** : de haut en bas (TB/TD) ; pas de KaTeX dans un schéma ; lignes courtes (avertissement) ;
 - **niveaux de lecture** : `classe` d'un cours prise dans la liste `classes` de `index.md` ; pour les maths, classe cohérente avec la classe en étiquette (`but-gmp` → BAC+1 à BAC+3) ; glossaire `glossaire.md` : chaque mot a « apprise en », au moins une définition, des classes connues, aucune forme en double, des lignes « clé : valeur » ; sous-partie « ## Approfondissement : <titre> » ;
 - **guide de rédaction** (dossiers réécrits, `writing.folders`) : ligne « Programme officiel » avec un programme de la classe du cours ; termes officiels (`vocabulaire`) ; virgule décimale et espace avant l'unité ; chaque exercice avec sa démonstration `::: demonstration` finie par « **Conclusion.** » et sa vérification ` ```python run ` (voir `guide-redaction/README.md`) ;
+- **blocs Python** (`tools/check_python.py`, tous les cours) : chaque bloc ```python run compile (avertissements refusés), n'importe que des modules de `python_check.allowed_modules`, n'appelle ni input, open, eval… ; s'exécute sans erreur en moins de `timeout_seconds`, affiche quelque chose et au plus `max_output_lines` lignes, la même sortie deux fois (graine fixée) ; avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.
 
 
@@ -333,6 +336,60 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Des commits conformes après la base passent
 - Un seul commit avec un coauteur fait échouer
 - Les commits déjà dans la base ne sont pas relus
+
+# 1 quater. Dépôt Cours : le vérificateur de Python (27)
+
+`tools/check_python.py`, appelé par `check_format.py` sur chaque cours, est l'outil de l'agent vérificateur de Python (`verificateur-python`).
+
+Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python isolé (`python -I`, avertissements traités comme des erreurs, dossier vide, durée et mémoire limitées). Mock : aucun, sauf la durée maximale ramenée à 1 s pour la boucle sans fin (`mock.patch.dict`).
+
+### Un bloc seul (17)
+
+| Test | Code vérifié |
+|---|---|
+| Python : bloc correct (bibliothèque standard, sortie arrondie, déterministe) : rien à signaler. | — |
+| Python : erreur de syntaxe (parenthèse non fermée). | `python-syntaxe` |
+| Python : chaîne non brute avec « \\s » (séquence d'échappement invalide, qui casse le LaTeX) refusée. | `python-syntaxe` |
+| Python : module hors de la liste permise (numpy n'est pas chargé dans le navigateur). | `python-module` |
+| Python : appel interdit dans le navigateur (input, open, eval, exec…). | `python-interdit` |
+| Python : bloc qui lève une exception à l'exécution (division par zéro). | `python-execution` |
+| Python : bloc qui déclenche un avertissement de Python (fonction dépréciée), traité comme une erreur. | `python-execution` |
+| Python : boucle sans fin, arrêtée par la durée maximale. | `python-duree` |
+| Python : bloc qui n'affiche rien (pas de print). | `python-sortie` |
+| Python : sortie trop longue pour être lue sous le cours. | `python-sortie` |
+| Python : hasard sans graine (random.seed) : le résultat change d'une visite à l'autre. | `python-hasard` |
+| Python : hasard avec graine fixée : accepté. | — |
+| Python : hasard tiré d'un générateur à graine fixe (random.Random(1)) : accepté. | — |
+| Python : générateur random.Random() créé sans graine : refusé. | `python-hasard` |
+| Python : sortie qui change d'une exécution à l'autre (ordre d'un ensemble de chaînes). | `python-hasard` |
+| Python : nombre affiché avec trop de décimales (2842.6395939086296) : avertissement. | `python-arrondi` |
+| Python : le problème est signalé à la ligne du bloc où il se produit. | — |
+
+### Valeurs de la conclusion retrouvées (4)
+
+| Test | Code vérifié |
+|---|---|
+| Python : une valeur de la conclusion (0,966) est retrouvée dans la sortie (0.9659…, arrondie comme le texte). | — |
+| Python : une valeur en pourcentage (99,73 %) est retrouvée dans une sortie en fraction (0.9973). | — |
+| Python : aucune valeur de la conclusion n'est retrouvée dans la sortie : avertissement. | — |
+| Python : conclusion sans valeur numérique : rien à comparer. | — |
+
+### Les blocs des cours (5)
+
+| Test | Code vérifié |
+|---|---|
+| Python : cours dont le bloc ```python run est correct : rien à signaler. | — |
+| Python : cours dont le bloc ```python run plante : erreur à la ligne du bloc. | `python-execution` |
+| Python : bloc ```python run indenté dans une liste numérotée : exécuté sans l'indentation. | — |
+| Python : un bloc ```python sans « run » est un exemple, il n'est pas exécuté. | — |
+| Python : bloc qui ne retrouve aucune valeur de la conclusion de la démonstration au-dessus : avertissement. | `python-concordance` |
+
+### Agent au registre (1)
+
+| Test | Code vérifié |
+|---|---|
+| Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | — |
+
 
 # 2. Dépôt site-cours : les tests du site (787)
 

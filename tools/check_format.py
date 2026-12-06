@@ -27,6 +27,7 @@ Only the Python standard library is used.
 from __future__ import annotations
 
 import hashlib
+import textwrap
 import json
 import os
 import re
@@ -36,6 +37,8 @@ import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import unquote
+
+import check_python
 
 # --- Rules ---------------------------------------------------------------------
 
@@ -1088,6 +1091,46 @@ def check_demonstration_reasoning(course: Course, report: Report) -> None:
                 report.error('raisonnement', course.name, number, f'raisonnement inconnu « {kind} » : {choices}')
 
 
+# --- Python blocks (tools/check_python.py) ------------------------------------
+
+
+def check_python_blocks(course: Course, report: Report) -> None:
+    """Every ```python run block runs in the visitor's browser: run it, and compare it with the conclusion above it."""
+    marker = check_python.RULES['marker']
+    previous_end = 0
+    for block in course.blocks:
+        if course.lines[block.start - 1].strip() != marker:
+            continue
+        code = textwrap.dedent('\n'.join(block.lines)) + '\n'
+        findings = check_python.check_code(code)
+        for f in findings:
+            add = report.error if f.severity == ERROR else report.warning
+            add(f.code, course.name, block.start + f.line, f.message)
+        conclusion = last_conclusion(course, previous_end, block.start)
+        if conclusion and not findings:
+            output = check_python.run(code, check_python.RULES['hash_seeds'][0]).output
+            if not check_python.agrees(conclusion, output):
+                report.warning('python-concordance', course.name, block.start, 'aucune valeur de la conclusion ci-dessus n\'est retrouvée dans la sortie du bloc')
+        previous_end = block.start + len(block.lines) + 1
+
+
+def last_conclusion(course: Course, start: int, end: int) -> str:
+    """The text of the last « **Conclusion.** » between two lines, up to the end of its demonstration."""
+    marker = check_python.RULES['conclusion']
+    found: list[str] = []
+    for number, line in course.text:
+        if not start < number < end:
+            continue
+        stripped = line.strip()
+        if stripped.startswith(marker):
+            found = [stripped]
+        elif found and stripped == DEMONSTRATION_CLOSING:
+            break
+        elif found:
+            found.append(stripped)
+    return '\n'.join(found)
+
+
 # --- AI agents: registry and journal of passes ----------------------------------
 
 
@@ -1220,6 +1263,7 @@ def check(root: Path) -> Report:
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
+        check_python_blocks(course, report)
         if in_folders(course.name, WRITING_FOLDERS):
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
         if is_maths_chapter(path, root):
