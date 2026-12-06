@@ -9,6 +9,8 @@ resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier
 
 > **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · second degré (fil 1) · nombres complexes (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) ; au BUT GMP, ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes · l'équation y′ = ay + b est au programme de spécialité de terminale
+
 # Ce que la notion représente
 
 ## Connaître la façon de changer pour prévoir l'état
@@ -256,6 +258,36 @@ Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température 
 
    Vérification : $20 + 180\,e^{-1{,}504} \approx 20 + 180 \times 0{,}222 = 60$ °C ✓. Ordre de grandeur cohérent : un peu plus d'une constante de temps et demie, pour faire 78 % du chemin.
 
+::: demonstration
+
+**Données.** $\theta' = -0{,}1\,(\theta - 20)$, $\theta(0) = 200$, $t$ en minutes.
+
+**On cherche.** $\theta(t)$, puis l'instant où $\theta = 60$.
+
+**Étape 1.** On pose $u = \theta - 20$. Alors $u' = \theta' = -0{,}1\,u$ : les solutions de cette équation homogène sont $u(t) = K\,e^{-0{,}1t}$, $K$ réel.
+
+**Étape 2.** La condition initiale donne $u(0) = 200 - 20 = 180 = K$, donc :
+
+$$\theta(t) = 20 + 180\,e^{-0{,}1t}$$
+
+**Étape 3.** $\theta$ est strictement décroissante et :
+
+$$\theta(t) = 60 \iff e^{-0{,}1t} = \frac{2}{9} \iff t = 10\,\ln\frac{9}{2} \approx 15{,}0$$
+
+**Conclusion.** $\theta(t) = 20 + 180\,e^{-0{,}1t}$ ; la pièce descend à 60 °C au bout de 15 min environ et reste ensuite en dessous.
+
+:::
+
+```python run
+from math import exp, log
+t, th, dt = 0.0, 200.0, 1e-4
+while th > 60:
+    th += -0.1 * (th - 20) * dt   # méthode d'Euler
+    t += dt
+print(f"Euler : 60 °C atteints à t ≈ {t:.3f} min ; formule : {10 * log(4.5):.3f} min")
+print("θ(15) =", round(20 + 180 * exp(-1.5), 2), "°C")
+```
+
 ![Courbe θ(t) = 20 + 180 e^(−0,1 t) de 0 à 50 min : part de 200 °C, passe à 60 °C en t ≈ 15 min et tend vers 20 °C ; la tangente au départ atteint 20 °C en t = 10 min](img/equadiff-graphe-ex1.svg)
 
 **Sur le graphe.** La courbe part de $\theta(0) = 20 + 180 = 200$ °C et descend vers l'équilibre de 20 °C (pointillés gris), sans jamais l'atteindre. Au départ, la pente vaut $\theta'(0) = -0{,}1 \times (200 - 20) = -18$ °C/min : si la pièce gardait cette vitesse, elle perdrait ses 180 °C d'écart en
@@ -295,6 +327,34 @@ Résoudre $y'' + 4y' + 13y = 0$ avec $y(0) = 1$ et $y'(0) = 0$.
    $$y(t) = e^{-2t}\left(\cos 3t + \frac{2}{3}\sin 3t\right)$$
 
    Une oscillation de pulsation 3 (période $2\pi/3 \approx 2{,}1$) qui s'éteint comme $e^{-2t}$.
+
+::: demonstration
+
+**Données.** $y'' + 4y' + 13y = 0$, $y(0) = 1$, $y'(0) = 0$.
+
+**On cherche.** L'unique solution vérifiant ces conditions initiales.
+
+**Étape 1.** L'équation caractéristique $r^2 + 4r + 13 = 0$ a pour discriminant $\Delta = 16 - 52 = -36 < 0$ et pour racines complexes conjuguées :
+
+$$r = \frac{-4 \pm 6i}{2} = -2 \pm 3i$$
+
+**Étape 2.** Les solutions réelles sont donc les fonctions $y(t) = e^{-2t}(A\cos 3t + B\sin 3t)$, $A$ et $B$ réels.
+
+**Étape 3.** $y(0) = A = 1$. En dérivant le produit, $y'(0) = -2A + 3B = 0$, d'où $B = \frac{2}{3}$.
+
+**Conclusion.** La solution est $y(t) = e^{-2t}\left(\cos 3t + \frac{2}{3}\sin 3t\right)$ : une oscillation de pulsation 3 amortie comme $e^{-2t}$.
+
+:::
+
+```python run
+from math import exp, cos, sin
+y = lambda t: exp(-2 * t) * (cos(3 * t) + 2 / 3 * sin(3 * t))
+h = 1e-4
+for t in (0.3, 1.0):
+    d1 = (y(t + h) - y(t - h)) / (2 * h); d2 = (y(t + h) - 2 * y(t) + y(t - h)) / h**2
+    print(f"t = {t} : y'' + 4y' + 13y ≈ {d2 + 4 * d1 + 13 * y(t):.1e}")
+print("y(0) =", y(0), " y'(0) ≈", round((y(h) - y(-h)) / (2 * h), 6))
+```
 
 ![1. Courbe de y(t) = e^(−2t) (cos 3t + 2/3 sin 3t) de t = 0 à 3, entre les enveloppes ±1,2 e^(−2t), partant de 1 avec une tangente horizontale. 2. Zoom vertical × 9 : minimum −0,123 en t ≈ 1,05, maximum 0,015 en t ≈ 2,09](img/equadiff-graphe-ex2.svg)
 
@@ -381,6 +441,43 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
   presque trois fois plus.
 
 On voit sur le dessin ce que disent les racines : la verte est la plus rapide des courbes qui ne dépassent pas.
+
+::: demonstration
+
+**Données.** $50\,x'' + c\,x' + 20\,000\,x = 0$ ; $c = 800$ puis $c = 2\,500$.
+
+**On cherche.** Le coefficient critique $c_c$, le régime et le comportement pour chaque réglage.
+
+**Étape 1.** L'équation caractéristique $50r^2 + cr + 20\,000 = 0$ a pour discriminant $\Delta = c^2 - 4\,000\,000$. Le régime est critique pour $\Delta = 0$, soit $c_c = 2\,000$, avec la racine double $r = -20$.
+
+**Étape 2.** Pour $c = 800$, $\Delta = -3\,360\,000 < 0$ et $r = -8 \pm i\,\beta$ avec :
+
+$$\beta = \frac{\sqrt{3\,360\,000}}{100} \approx 18{,}33$$
+
+Les solutions sont $e^{-8t}(A\cos\beta t + B\sin\beta t)$ : régime pseudo-périodique de pseudo-période :
+
+$$T = \frac{2\pi}{\beta} \approx 0{,}343 \text{ s}$$
+
+et l'enveloppe est multipliée par $e^{-8T} \approx 0{,}064$ à chaque pseudo-période.
+
+**Étape 3.** Pour $c = 2\,500$, $\Delta = 2\,250\,000 > 0$, $\sqrt{\Delta} = 1\,500$, $r_1 = -10$ et $r_2 = -40$ : régime apériodique, $x(t) = A\,e^{-10t} + B\,e^{-40t}$. Pour $t$ grand, $x(t)$ se comporte comme $A\,e^{-10t}$, qui décroît moins vite que $e^{-20t}$ du régime critique.
+
+**Conclusion.** $c_c = 2\,000$ N·s/m ; avec $c = 800$, la machine oscille (pseudo-période 0,343 s, il reste 6 % du choc après une oscillation) ; avec $c = 2\,500$, elle n'oscille pas mais revient au repos plus lentement qu'au réglage critique.
+
+:::
+
+```python run
+from math import sqrt, pi, exp
+for c in (800, 2000, 2500):
+    D = c * c - 4 * 50 * 20000
+    if D < 0:
+        b = sqrt(-D) / 100; T = 2 * pi / b
+        print(f"c = {c} : Δ = {D}, r = {-c / 100} ± {b:.2f} i, T = {T:.3f} s, e^(-8T) = {exp(-c / 100 * T):.3f}")
+    else:
+        print(f"c = {c} : Δ = {D}, racines {(-c + sqrt(D)) / 100}, {(-c - sqrt(D)) / 100}")
+print("x(0,25) critique =", round(6 * exp(-5), 3), " apériodique =", round((4 * exp(-2.5) - exp(-10)) / 3, 3))
+```
+
 
 # Ce qu'il faut retenir
 
