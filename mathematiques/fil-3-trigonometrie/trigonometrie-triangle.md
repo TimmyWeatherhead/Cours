@@ -335,7 +335,7 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 
 **On cherche.** Les parts du poids le long du plan et perpendiculairement au plan, puis l'angle limite.
 
-**Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On trace la verticale qui passe par le chariot : elle coupe le sol en $H$ et le plan en $K$. Le triangle formé par le pied du plan $O$, $H$ et $K$ a un angle de 20° en $O$ et un angle droit en $H$. La somme des angles d'un triangle vaut 180°, donc :
+**Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On nomme $O$ le pied du plan incliné, puis on trace la verticale qui passe par le chariot : elle coupe le sol en $H$ et le plan en $K$ (points à ajouter au dessin). Le triangle $OHK$ a un angle de 20° en $O$ et un angle droit en $H$. La somme des angles d'un triangle vaut 180°, donc :
 
 $$\widehat{OKH} = 180° - 90° - 20° = 70°$$
 
