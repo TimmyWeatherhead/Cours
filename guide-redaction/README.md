@@ -240,6 +240,15 @@ Chaque résolution littérale (dérivée, équation, simplification, application
 - Tout calcul a au moins une étape `[4]` : le lecteur qui demande toutes les étapes doit voir plus que les autres.
 - Contrôlé par le vérificateur (code `calcul`, section `calculation_steps` de `tools/format-rules.json`) dans tous les cours.
 
+### Les démonstrations sur une fonction, toujours pas à pas
+
+Règle de Timmy (6 décembre 2026, 21 h 59) : « toute la démonstration des fonctions doivent être détaillées pas à pas dans les cours et les exercices ».
+
+- Toute démonstration `::: demonstration` qui travaille sur une fonction (notation $f(x)$, dérivée, primitive, intégrale, limite, $\ln$, $\exp$, $\sin$, $\cos$…) contient un bloc `:::: calcul` qui écrit chaque transformation.
+- Ce bloc a au moins une étape `[3]` (objets intermédiaires et règle appliquée) et une étape `[4]` (chaque règle citée, chaque simplification, chaque condition).
+- La règle vaut aussi dans le texte du cours, hors exercices : une propriété démontrée dans « Ce que la notion représente » ou « Les règles » suit le même modèle.
+- Contrôlé par le vérificateur (code `demo-fonction`, section `function_demonstrations` de `tools/format-rules.json`) dans les dossiers de `function_demonstrations.folders` : un fil y entre quand il a été repris. `python3 tools/function_demonstrations.py` liste les cours qui restent à reprendre.
+
 ## 5. Ce que contrôle le vérificateur
 
 Pour les dossiers de `writing.folders` :
@@ -263,6 +272,12 @@ Pour les dossiers de `writing.explanation.folders` :
 | `calcul-litteral` | les puces de `writing.explanation.literal.labels` (Méthode, Résultat) contiennent un calcul écrit avec les symboles : une formule `$…$` ou `$$…$$` qui contient l'une des relations de `writing.explanation.literal.relations` |
 
 | `etape-justifiee` | dans une démonstration, pas de flèche d'implication (`writing.explanation.steps.implications`) dans une formule, et jamais deux formules `$$…$$` qui se suivent sans une phrase entre elles |
+
+Pour les dossiers de `function_demonstrations.folders` :
+
+| Code | Règle |
+|---|---|
+| `demo-fonction` | chaque démonstration qui parle d'une fonction (`function_demonstrations.patterns`) contient un bloc `:::: calcul` avec des étapes aux niveaux de `function_demonstrations.required_levels` ([3] et [4]) |
 
 Pour tous les cours :
 
