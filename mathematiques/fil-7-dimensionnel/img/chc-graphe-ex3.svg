@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3 : 1. le carter, l'arbre et le jeu de fond L = A − B. 2. Pour garder le jeu sous 4,15 mm en visant 4, la tolérance de l'arbre B passe de ± 0,15 à ± 0,05 en pire cas, mais seulement à ± 0,11 avec la méthode RSS</title>
+<rect x="1" y="1" width="918" height="538" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 3 : resserrer la tolérance de l’arbre</text>
+<rect x="230" y="60" width="60" height="200" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="690.0" y="60" width="60" height="200" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="290" y="60" width="400.0" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="290" y="220" width="400.0" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="290" y="108" width="380.0" height="104" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="200" y="140" width="90" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="190.0" y1="160.0" x2="760.0" y2="160.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<line x1="670.0" y1="226.0" x2="670.0" y2="282.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="690.0" y1="262.0" x2="690.0" y2="282.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="640.0" y1="276.0" x2="670.0" y2="276.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="720.0" y1="276.0" x2="690.0" y2="276.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="281" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">L</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="120" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">carter A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="165" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre B</text>
+<line x1="180.0" y1="470.0" x2="806.0" y2="470.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="190.0" y1="466.0" x2="190.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">75,8</text>
+<line x1="265.0" y1="466.0" x2="265.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.99999999999466" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">75,85</text>
+<line x1="325.0" y1="466.0" x2="325.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0000000000032" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">75,89</text>
+<line x1="415.0" y1="466.0" x2="415.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.00000000000534" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">75,95</text>
+<line x1="490.0" y1="466.0" x2="490.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">76</text>
+<line x1="565.0" y1="466.0" x2="565.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="564.9999999999947" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">76,05</text>
+<line x1="655.0" y1="466.0" x2="655.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="654.9999999999968" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">76,11</text>
+<line x1="715.0" y1="466.0" x2="715.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.0000000000053" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">76,15</text>
+<line x1="790.0" y1="466.0" x2="790.0" y2="474.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="492" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">76,2</text>
+<rect x="265.0" y="300" width="450.0" height="30" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.99999999999466" y="321" font-size="14" fill="#6b7280" text-anchor="end" font-weight="bold">B actuel : ± 0,15</text>
+<rect x="415.0" y="350" width="150.0" height="30" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.99999999999466" y="371" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">pire cas : ± 0,05</text>
+<rect x="325.0" y="400" width="330.0" height="30" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.99999999999466" y="421" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">RSS : ± 0,11</text>
+</svg>

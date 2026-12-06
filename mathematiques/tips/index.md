@@ -1,0 +1,5 @@
+---
+nom: Tips
+ordre: 8
+description: Une fiche de réflexes par classe : l'astuce qui fait gagner du temps, le contrôle à faire avant de rendre, le piège à éviter, avec un lien vers chaque cours.
+---

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2 : alésage de longueur 60 mm, bande de perpendicularité de largeur 0,04 mm à la face A, très agrandie ; l'axe le plus incliné possible va d'un coin bas de la bande au coin haut opposé : tan θ = 0,04 / 60, θ ≈ 0,038°</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 2 : l’axe le plus incliné (agrandi)</text>
+<rect x="200" y="350" width="400" height="26" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="200.0" y1="350.0" x2="600.0" y2="350.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615" y="368" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">face A</text>
+<rect x="360" y="80" width="80" height="270" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="360.0" y1="350.0" x2="440.0" y2="80.0" stroke="#dc2626" stroke-width="3.5"/>
+<line x1="360.0" y1="350.0" x2="360.0" y2="80.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M360,260 A90,90 0 0 1 385.6,263.7" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="374" y="250" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">θ</text>
+<line x1="360.0" y1="60.0" x2="440.0" y2="60.0" stroke="#059669" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="52.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="52" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">t = 0,04</text>
+<line x1="470.0" y1="80.0" x2="470.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="207.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="220.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">L = 60 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434" y="120" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">axe le plus incliné</text>
+<rect x="640" y="140" width="255" height="110" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="767" y="176" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">tan θ = 0,04 / 60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="767" y="214" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">θ ≈ 0,038°</text>
+</svg>

@@ -33,7 +33,7 @@ Chaque chapitre répond à trois questions :
 2. **À quoi ça sert ?** Vers quelles notions elle mène, et **où elle sert dans le métier** (usinage, contrôle, mécanique, métrologie, fiabilité…).
 3. **Qu'est-ce que ça représente ?** La notion est d'abord **expliquée et dessinée**, puis formulée.
 
-Les 6 fils rouges :
+Les 7 fils rouges :
 
 | # | Fil rouge | Dossier | Idée directrice | Aboutissement GMP |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Les 6 fils rouges :
 | 4 | Incertitude & statistiques | `fil-4-statistiques` | Mesurer et décider avec des données imparfaites | Métrologie, MSP, fiabilité |
 | 5 | Logique & algorithmique | `fil-5-algorithmique` | Rendre un calcul exécutable | Programmation, dichotomie, moindres carrés |
 | 6 | Graphes & réseaux | `fil-6-graphes-reseaux` | Dessiner les relations d'un système pour l'optimiser | PERT, programmation linéaire, stocks, files d'attente |
+| 7 | Du plan à la pièce | `fil-7-dimensionnel` | Tenir une tolérance et prouver qu'elle est tenue | Tolérances, incertitude, MMT, ISO 1101, rugosité |
 
 Maillons de chaque fil :
 
@@ -51,6 +52,8 @@ Maillons de chaque fil :
 - **Fil 3** : trigonométrie du triangle → radians et cercle trigonométrique → formules d'addition → nombres complexes → transmissions, engrenages, vibrations
 - **Fil 4** : statistiques descriptives → probabilités simples → probabilités conditionnelles et loi binomiale → loi normale et échantillonnage → estimation et tests (F115) → MSP et capabilité → fiabilité
 - **Fil 5** : équations et calcul littéral → boucles et tests → dichotomie → moindres carrés
+- **Fil 6** : modéliser par un graphe → chaînes, cycles, Euler → Dijkstra → PERT → arbres couvrants, coloration → programmation linéaire → lot de Wilson → files d'attente
+- **Fil 7** : tolérances et cotes limites → chaînes de cotes → budget d'incertitude GUM → incertitude sur MMT → décision de conformité → tolérancement ISO 1101 → état de surface → contrôle géométrique sur MMT
 
 # Le programme officiel du BUT
 

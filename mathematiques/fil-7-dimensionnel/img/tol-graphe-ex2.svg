@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2 : zone g6 de 49,975 à 49,991 mm ; l'arbre A à 49,989 est dedans, à 2 µm du bord ; l'arbre B à 49,973 est sous la zone, trop petit ; l'arbre C à 49,981 est dedans</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 2 : trois arbres Ø 50 g6</text>
+<line x1="80.0" y1="200.0" x2="846.0" y2="200.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="90.0" y1="196.0" x2="90.0" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,965</text>
+<line x1="195.7" y1="196.0" x2="195.7" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195.7142857141999" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,970</text>
+<line x1="301.4" y1="196.0" x2="301.4" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.42857142854996" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,975</text>
+<line x1="407.1" y1="196.0" x2="407.1" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="407.14285714274985" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,980</text>
+<line x1="512.9" y1="196.0" x2="512.9" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="512.8571428570999" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,985</text>
+<line x1="618.6" y1="196.0" x2="618.6" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="618.57142857145" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,990</text>
+<line x1="724.3" y1="196.0" x2="724.3" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.2857142856499" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,995</text>
+<line x1="830.0" y1="196.0" x2="830.0" y2="204.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830.0" y="222" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">50,000</text>
+<rect x="301.4" y="170" width="338.3" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.57142857140497" y="95" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">zone g6 : 49,975 à 49,991</text>
+<circle cx="597.4" cy="185" r="7" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="597.4285714284899" y="140" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">A 49,989</text>
+<circle cx="259.1" cy="185" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.1428571427799" y="140" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">B 49,973</text>
+<circle cx="428.3" cy="185" r="7" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.28571428571" y="140" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">C 49,981</text>
+<line x1="597.4" y1="160.0" x2="639.7" y2="160.0" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="645.71428571426" y="164" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">2 µm</text>
+</svg>
