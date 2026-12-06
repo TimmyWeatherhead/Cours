@@ -112,6 +112,8 @@ SVG_IMAGE = re.compile(r'!\[.*\]\(([^)\s]+\.svg)\)')
 #: A formula ending with a numeric result ("= 12{,}5", "≈ 34{,}7 mm").
 FINAL_RESULT = re.compile(r'(=|\\approx)\s*[-−]?\s*[\d{},.\\ ]+(\\[,;! ]*\\?(text|mathrm)\{[^}]*\}|\s*\\%|\s*°)?\s*$')
 INLINE_CODE = re.compile(r'`[^`]*`')
+# `click N11 href "../x.md"` or `click N11 "../x.md"`: a box of a diagram that opens a course.
+DIAGRAM_CLICK = re.compile(r'^\s*click\s+(\S+)\s+(?:href\s+)?"([^"]+)"')
 EXTERNAL_TARGET = re.compile(r'^(?:[a-z][a-z0-9+.-]*:|#|/)', re.I)
 
 
@@ -309,6 +311,25 @@ def check_images_and_links(course: Course, report: Report) -> None:
             target_path = unquote(target.split('#', 1)[0])
             if target_path and not (course.path.parent / target_path).exists():
                 report.error('lien-cours', course.name, n, f'lien « {link_text} » vers {target} : fichier introuvable')
+    for block in (b for b in course.blocks if b.language == 'mermaid'):
+        check_diagram_links(block, course, report)
+
+
+def check_diagram_links(block: Block, course: Course, report: Report) -> None:
+    """A clickable box (`click <box> href "<link>"`) names a box of the diagram
+    and leads to a course that exists, like a link of the text."""
+    drawn = '\n'.join(line for line in block.lines if not DIAGRAM_CLICK.match(line))
+    for i, line in enumerate(block.lines, start=block.start + 1):
+        m = DIAGRAM_CLICK.match(line)
+        if not m:
+            continue
+        box, target = m.groups()
+        if not re.search(rf'(?<![\w-]){re.escape(box)}(?![\w-])', drawn):
+            report.error('mermaid-lien', course.name, i, f'lien de schéma sur la case « {box} », absente du schéma')
+        elif not EXTERNAL_TARGET.match(target):
+            target_path = unquote(target.split('#', 1)[0])
+            if target_path and not (course.path.parent / target_path).exists():
+                report.error('mermaid-lien', course.name, i, f'case « {box} » du schéma vers {target} : fichier introuvable')
 
 
 # --- Maths chapter rules ------------------------------------------------------
