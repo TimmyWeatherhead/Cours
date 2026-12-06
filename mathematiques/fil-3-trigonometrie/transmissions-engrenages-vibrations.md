@@ -286,6 +286,8 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
 **On cherche.** Le rapport de réduction $i$, la vitesse $N_s$, le couple $C_s$, la vitesse $v$ du tapis et les fréquences du spectre.
 
+**Raisonnement.** Démonstration directe : le rapport des nombres de dents donne la vitesse de sortie, d'où le couple, la vitesse du tapis et les fréquences.
+
 **Étape 1, rapport et vitesse de sortie.** Les cercles primitifs roulent sans glisser, donc :
 
 $$i = \frac{Z_s}{Z_e} = \frac{68}{17} = 4$$
@@ -382,6 +384,8 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
 **On cherche.** Les points $B(0{,}5)$ et $B(0{,}25)$, puis les tangentes aux extrémités.
 
+**Raisonnement.** Démonstration directe : on applique la définition de la courbe de Bézier pour chaque valeur de $t$, puis sa dérivée aux extrémités.
+
 **Étape 1, la définition.** La courbe de Bézier cubique est définie, pour $t \in [0\,;\,1]$, par :
 
 $$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t \, P_1 + 3(1-t) t^2 \, P_2 + t^3 P_3$$
@@ -475,6 +479,8 @@ for t in (0.5, 0.25):
 **Données.** Broche à $N = 6000$ tr/min ; pignon de broche $Z_p = 30$ dents, mené par une roue de $Z_r = 90$ dents ; fraise à $z = 5$ dents ; pic mesuré à 500 Hz.
 
 **On cherche.** Les fréquences de rotation, d'engrènement et de passage des dents, puis l'origine du pic.
+
+**Raisonnement.** Démonstration directe : on calcule les trois fréquences possibles, puis on compare le pic mesuré à chacune.
 
 **Étape 1, rotation de la broche.**
 
