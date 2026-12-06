@@ -337,7 +337,7 @@ print(f"puissance en fin de montée (Ø 120) : {J * w / 2 * w:.0f} W ; énergie 
 **Sur le graphe.**
 
 - **Droites.** Sous un couple constant, la vitesse angulaire croît en ligne droite, avec une pente $C / J$.
-- **Droite orange.** Elle est cinq fois moins pentue que la bleue : doubler le diamètre de la pièce multiplie son moment d'inertie par 16.
+- **Droite orange.** Sa pente, 25 rad/s², est environ quatre fois plus faible que celle de la bleue, 105 rad/s² : doubler le diamètre de la pièce multiplie son moment d'inertie par 16.
 - **Interprétation.** Le temps de montée de la broche passe de 2 s à plus de 8 s ; il faudrait 61,9 N·m pour tenir les 2 s.
 
 # Ce qu'il faut retenir
