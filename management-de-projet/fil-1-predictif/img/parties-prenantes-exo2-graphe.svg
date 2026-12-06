@@ -8,10 +8,10 @@
   <line x1="110" y1="310" x2="110" y2="80" stroke="#374151" stroke-width="2"/>
   <polygon points="110,80 105,90 115,90" fill="#374151"/>
   <text x="100" y="94" text-anchor="end" font-size="12" fill="#6b7280">80</text>
-  <text x="100" y="169" text-anchor="end" font-size="12" fill="#6b7280">40</text>
-  <text x="100" y="244" text-anchor="end" font-size="12" fill="#6b7280">0</text>
-  <line x1="105" y1="244" x2="880" y2="244" stroke="#e5e7eb"/>
-  <line x1="105" y1="169" x2="880" y2="169" stroke="#e5e7eb"/>
+  <text x="100" y="204" text-anchor="end" font-size="12" fill="#6b7280">40</text>
+  <text x="100" y="314" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <line x1="105" y1="90" x2="880" y2="90" stroke="#e5e7eb"/>
+  <line x1="105" y1="200" x2="880" y2="200" stroke="#e5e7eb"/>
   <!-- barres : echelle 2.75 px par jour -->
   <rect x="220" y="112" width="180" height="198" fill="#ea580c"/>
   <text x="310" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">72 jours</text>

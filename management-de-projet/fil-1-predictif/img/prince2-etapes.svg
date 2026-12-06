@@ -6,7 +6,7 @@
   <text x="460" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Comité de pilotage</text>
   <path d="M 440 91 Q 395 105 372 128" fill="none" stroke="#7c3aed" stroke-width="2"/>
   <polygon points="369,133 368,122 377,126" fill="#7c3aed"/>
-  <text x="470" y="112" text-anchor="start" font-size="12" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">décision : continuer /<br/>modifier / arrêter</text>
+  <text x="572" y="78" text-anchor="start" font-size="12" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">décision : continuer / modifier / arrêter</text>
   <rect x="80" y="150" width="110" height="46" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
   <text x="135" y="169" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Initialisation</text>
   <text x="135" y="187" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0,15 M€</text>

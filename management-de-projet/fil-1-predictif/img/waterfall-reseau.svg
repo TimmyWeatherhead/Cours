@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
   <defs>
     <marker id="fr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#dc2626"/></marker>
     <marker id="fg" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#6b7280"/></marker>
   </defs>
   <title>Réseau de tâches du chantier de conditionnement avec dates au plus tôt et chemin critique en rouge</title>
-  <rect x="2" y="2" width="916" height="556" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <rect x="2" y="2" width="916" height="416" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
   <text x="30" y="30" font-size="16" font-weight="bold" fill="#1f2937">2. Le réseau au plus tôt — chemin critique en rouge</text>
+  <g transform="translate(0,24)">
 
   <line x1="108" y1="69" x2="125" y2="69" stroke="#6b7280" stroke-width="2" marker-end="url(#fg)"/>
   <line x1="108" y1="209" x2="125" y2="209" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/>
@@ -85,4 +86,5 @@
   <text x="460" y="312" font-size="13" fill="#374151" text-anchor="middle">Durée critique : 30 + 5 + 10 + 12 + 4 + 3 + 5 + 1 = 70 jours</text>
   <text x="460" y="338" font-size="12" fill="#374151" text-anchor="middle">Marges hors critique : génie civil D et préparation A : 10 j ; câblage F : 4 j ; formation K : 4 j</text>
   <text x="460" y="364" font-size="12" fill="#374151" text-anchor="middle">Règle de la jonction E : ES = max(EF de C = 35 ; EF de D = 25) = 35 — on attend le dernier arrivé.</text>
+  </g>
 </svg>

@@ -51,12 +51,12 @@
   <line x1="424.3" y1="178.3" x2="424.3" y2="204.3" stroke="#374151" stroke-width="2"/>
   <line x1="419.3" y1="178.3" x2="429.3" y2="178.3" stroke="#374151" stroke-width="2"/>
   <line x1="419.3" y1="204.3" x2="429.3" y2="204.3" stroke="#374151" stroke-width="2"/>
-  <path d="M 350,112 Q 405,118 420,172" fill="none" stroke="#374151" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <path d="M 422,112 Q 432,140 425,172" fill="none" stroke="#374151" stroke-width="1.5" stroke-dasharray="4,4"/>
   <text x="112" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1f2937">écart en S4 : 70 − 58 = 12 exigences (10 % du total)</text>
 
   <!-- légende -->
-  <line x1="640" y1="52" x2="670" y2="52" stroke="#2563eb" stroke-width="2.5"/>
-  <text x="676" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f2937">plan (8 semaines)</text>
-  <line x1="790" y1="52" x2="820" y2="52" stroke="#ea580c" stroke-width="2.5"/>
-  <text x="826" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f2937">réalisé (S1–S4)</text>
+  <line x1="560" y1="52" x2="590" y2="52" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="596" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f2937">plan (8 semaines)</text>
+  <line x1="720" y1="52" x2="750" y2="52" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="756" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f2937">réalisé (S1–S4)</text>
 </svg>

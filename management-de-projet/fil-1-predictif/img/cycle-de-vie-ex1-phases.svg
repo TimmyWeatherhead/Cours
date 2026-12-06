@@ -11,7 +11,7 @@
   <rect x="407" y="85" width="397" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
   <text x="605" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">phase 3 (16 sem.)</text>
   <rect x="804" y="85" width="74" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
-  <text x="841" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">phase 4 (3 sem.)</text>
+  <text x="841" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">phase 4</text><text x="841" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2937">(3 sem.)</text>
 
   <!-- jalons -->
   <line x1="283" y1="135" x2="283" y2="153" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,4"/>

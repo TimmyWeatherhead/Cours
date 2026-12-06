@@ -59,6 +59,7 @@
 
   <!-- Porte G5 -->
   <line x1="460" y1="512" x2="460" y2="548" stroke="#6b7280" stroke-width="2" marker-end="url(#fleche)"/>
+  <rect x="105" y="516" width="34" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
   <text x="122" y="536" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="4" paint-order="stroke">G5</text>
   <text x="880" y="536" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">revue post-lancement</text>
 

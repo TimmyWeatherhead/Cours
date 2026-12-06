@@ -13,7 +13,6 @@
   <text x="52" y="264" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">200</text>
   <text x="52" y="184" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">300</text>
   <text x="52" y="104" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">400</text>
-  <text x="52" y="24" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">500</text>
   <text x="24" y="240" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke" transform="rotate(-90 24 240)">k€ consommés</text>
   <line x1="60" y1="52" x2="830" y2="52" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
   <text x="70" y="44" text-anchor="start" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">plafond total des réserves : 240 + 220 = 460 k€ (décision de la direction)</text>
@@ -30,7 +29,7 @@
   <circle cx="676" cy="260" r="4" fill="#2563eb"/>
   <text x="684" y="250" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M8 : robots +40</text>
   <circle cx="830" cy="260" r="4" fill="#2563eb"/>
-  <text x="826" y="284" text-anchor="end" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">solde rendu : 240 − 200 = 40 k€</text>
+  <text x="826" y="312" text-anchor="end" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">solde rendu : 240 − 200 = 40 k€</text>
   <text x="60" y="444" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M0</text>
   <text x="214" y="444" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M2</text>
   <text x="368" y="444" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M4</text>

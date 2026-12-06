@@ -27,7 +27,7 @@
   <text x="600" y="374" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G4</text>
   <text x="750" y="374" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">G5</text>
 
-  <text x="90" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">100 %</text>
-  <text x="90" y="228" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">50 %</text>
-  <text x="90" y="354" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">0 %</text>
+  <text x="86" y="154" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">100 %</text>
+  <text x="86" y="254" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">50 %</text>
+  <text x="86" y="354" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">0 %</text>
 </svg>

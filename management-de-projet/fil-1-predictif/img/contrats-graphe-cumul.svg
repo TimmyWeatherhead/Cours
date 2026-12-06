@@ -14,11 +14,11 @@
   <text x="100" y="159" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">300</text>
   <text x="100" y="84" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">400</text>
   <line x1="110" y1="140" x2="860" y2="140" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 5"/>
-  <text x="150" y="135" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">enveloppe forfait : 320 k€</text>
+  <text x="150" y="157" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">enveloppe forfait : 320 k€</text>
   <line x1="110" y1="132" x2="860" y2="132" stroke="#7c3aed" stroke-width="2" stroke-dasharray="3 4"/>
-  <text x="855" y="127" text-anchor="end" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">plafond T&amp;M : 330 k€</text>
+  <text x="855" y="157" text-anchor="end" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">plafond T&amp;M : 330 k€</text>
   <line x1="110" y1="95" x2="860" y2="95" stroke="#6b7280" stroke-width="2" stroke-dasharray="2 4"/>
-  <text x="855" y="90" text-anchor="end" font-size="12" font-weight="bold" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">dérive finale régie : 380 k€</text>
+  <text x="800" y="87" text-anchor="end" font-size="12" font-weight="bold" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">dérive finale régie : 380 k€</text>
   <polyline points="152,362 235,341 318,314 402,281 485,242 568,200 652,158 735,119 818,95" fill="none" stroke="#2563eb" stroke-width="3"/>
   <circle cx="152" cy="362" r="4" fill="#2563eb"/>
   <circle cx="235" cy="341" r="4" fill="#2563eb"/>
@@ -33,9 +33,9 @@
   <text x="152" y="350" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">24</text>
   <text x="318" y="302" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">88</text>
   <text x="485" y="230" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">184</text>
-  <path d="M 690 66 Q 690 95 690 130" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M 690 70 Q 690 100 690 130" fill="none" stroke="#ea580c" stroke-width="1.5"/>
   <path d="M 690 130 L 685 120 M 690 130 L 695 120" stroke="#ea580c" stroke-width="1.5" fill="none"/>
-  <text x="690" y="60" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">franchit 320 k€ vers 7,5 mois</text>
+  <text x="682" y="80" text-anchor="end" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">franchit 320 k€ vers 7,5 mois</text>
   <text x="152" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M1</text>
   <text x="235" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M2</text>
   <text x="318" y="398" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">M3</text>
