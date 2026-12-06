@@ -12,7 +12,7 @@
 <line x1="106.0" y1="350.0" x2="724.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="354.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">α (°)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">effort (N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">force (N)</text>
 <line x1="210.0" y1="347.0" x2="210.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">10°</text>
 <line x1="310.0" y1="347.0" x2="310.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
