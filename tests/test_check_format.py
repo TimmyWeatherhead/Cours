@@ -1085,7 +1085,11 @@ class TestWritingGuide(BaseTest):
 class TestReasoning(BaseTest):
     """Each demonstration of a rewritten course names its kind of reasoning (page Acadomia)."""
 
-    setUp = TestWritingGuide.setUp
+    def setUp(self):
+        TestWritingGuide.setUp(self)
+        patcher = mock.patch.object(cf, 'REASONING_FOLDERS', [WRITTEN_FOLDER])
+        patcher.start()
+        self.addCleanup(patcher.stop)
 
     def check(self, chapter: str) -> cf.Report:
         repo = FakeRepo(chapter)
@@ -1127,7 +1131,11 @@ class TestReasoning(BaseTest):
 class TestAgents(BaseTest):
     """The AI agents: their registry (tools/agents.json) and the passes recorded in their journal."""
 
-    setUp = TestWritingGuide.setUp
+    def setUp(self):
+        TestWritingGuide.setUp(self)
+        patcher = mock.patch.dict(cf.agent('verificateur'), active=True)
+        patcher.start()
+        self.addCleanup(patcher.stop)
 
     def repo(self) -> FakeRepo:
         repo = FakeRepo(WRITTEN_CHAPTER)
@@ -1249,9 +1257,9 @@ class TestAgents(BaseTest):
             self.assertOnly(repo.check())
 
     def test_registry_lists_the_checking_agent(self):
-        """Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 2 passes et les sources données par Timmy."""
+        """Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 3 passes sur chaque calcul et les sources données par Timmy."""
         checker = cf.agent('verificateur')
-        self.assertEqual(checker['passes'], 2)
+        self.assertEqual(checker['passes'], 3)
         self.assertEqual(checker['folders_from'], 'writing')
         self.assertIn('prof', checker['amends'])
         for site in ('bibmath.net', 'mathformulas.in', 'mathreference.org', 'demonstrations-mathematiques.com', 'acadomia.fr'):
@@ -1265,10 +1273,19 @@ class TestAgents(BaseTest):
             self.assertTrue(any(site in source for source in writer['sources']), site)
 
     def test_missing_checking_pass(self):
-        """Agents IA : cours qui n'a eu qu'une passe de l'agent vérificateur sur les 2 demandées."""
+        """Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées."""
         def drop(root, journal):
             name = f'{WRITTEN_FOLDER}/integrales.md'
             journal['courses'][name] = journal['courses'][name][:-1]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_inactive_agent_needs_no_pass(self):
+        """Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée."""
+        def drop(root, journal):
+            for name, entries in journal['courses'].items():
+                journal['courses'][name] = [e for e in entries if e['agent'] != 'verificateur']
+        with mock.patch.dict(cf.agent('verificateur'), active=False):
+            self.assertOnly(self.journal_check(drop))
         self.assertOnly(self.journal_check(drop), 'agents')
 
     def test_correction_by_the_checking_agent(self):
