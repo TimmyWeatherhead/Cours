@@ -23,6 +23,16 @@ Mais à l'atelier, la vitesse et la puissance changent sans cesse : on ne peut p
 - **Multiplier.** Dans chaque tranche, vitesse × durée donne un petit rectangle.
 - **Additionner.** La somme de toutes les tranches est l'**aire sous la courbe**.
 
+::: facile
+Un plateau roule à 20 m/min pendant 10 min.
+Il parcourt $20 \times 10 = 200$ m.
+Sur le graphique, c'est l'aire d'un rectangle.
+Souvent, la vitesse change tout le temps.
+On coupe le temps en tranches très fines.
+On additionne les petits rectangles.
+On obtient l'**aire sous la courbe**.
+:::
+
 ## Plus les tranches sont fines, plus c'est exact
 
 Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini.
@@ -32,6 +42,14 @@ En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
 Le signe $\int$ est un S allongé, pour « somme » ; $f(x)\,\mathrm{d}x$ rappelle un rectangle de hauteur $f(x)$ et de largeur minuscule $\mathrm{d}x$.
+
+::: facile
+Avec des tranches larges, on fait une erreur.
+Avec des tranches fines, l'erreur devient petite.
+L'**intégrale** est l'aire exacte sous la courbe.
+On l'écrit $\int_a^b f(x)\,\mathrm{d}x$.
+Le signe $\int$ est un S, comme « somme ».
+:::
 
 ## Intégrer, c'est dériver à l'envers
 
@@ -46,6 +64,14 @@ flowchart TB
 ```
 
 > **À retenir** : l'intégrale **additionne une grandeur qui varie**. C'est l'aire sous la courbe. Distance = intégrale de la vitesse, énergie = intégrale de la puissance. On la calcule avec une primitive, la fonction dont la dérivée est celle qu'on intègre.
+
+::: facile
+Dériver : on passe de la position à la vitesse.
+Intégrer : on passe de la vitesse à la position.
+Intégrer, c'est donc dériver à l'envers.
+On cherche une fonction $F$ dont la dérivée est $f$.
+Cette fonction $F$ s'appelle une **primitive**.
+:::
 
 # Les formules
 
