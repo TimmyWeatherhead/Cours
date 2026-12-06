@@ -21,6 +21,14 @@ Une **base de données relationnelle** évite ces doublons. Chaque sorte d'objet
 
 Le logiciel qui garde ces tables, contrôle leur cohérence et répond aux questions est un **système de gestion de bases de données** (SGBD). PostgreSQL, MySQL, SQLite ou Oracle en sont des exemples.
 
+::: facile
+Un atelier note chaque réparation de machine.
+Dans un tableur, on recopie souvent les mêmes noms.
+Une **base de données** range chaque sorte d'objet dans une **table**.
+Une table pour les machines, une table pour les techniciens.
+Un logiciel garde ces tables et répond aux questions.
+:::
+
 ## Les clés relient les tables
 
 Chaque ligne porte un identifiant unique, la **clé primaire**. Dans la table Machine, c'est la colonne `id` : la presse est la machine n° 3, et aucune autre machine n'a ce numéro.
@@ -34,6 +42,14 @@ Une intervention ne recopie pas le nom de la machine. Elle note seulement son nu
 - **En orange.** Les clés primaires `id` de chaque table.
 - **En violet.** Les clés étrangères de la table Intervention, et les flèches vers les lignes qu'elles désignent.
 - **Interprétation.** Pour connaître le nom de la machine d'une intervention, il faut suivre la flèche : c'est le travail de la jointure.
+
+::: facile
+Chaque ligne a un numéro unique : la **clé primaire**.
+Une réparation note seulement le numéro de la machine.
+Ce numéro s'appelle une **clé étrangère**.
+Il relie la réparation à la bonne machine.
+On suit ce lien pour retrouver le nom de la machine.
+:::
 
 ## Le vocabulaire
 
