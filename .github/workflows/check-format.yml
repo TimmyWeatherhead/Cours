@@ -20,6 +20,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Vérifier les messages des commits de la PR
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+        run: python3 tools/check_commits.py "origin/$BASE"
       - name: Tester le vérificateur
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les cours
