@@ -154,8 +154,8 @@
     },
     {
       "id": "verificateur",
-      "name": "Agent vérificateur (mathématiques manuscrites)",
-      "function": "Relit chaque calcul et chaque démonstration pas à pas comme une copie manuscrite : recalcule chaque valeur, contrôle chaque étape, sa justification et sa rédaction (type de raisonnement, hypothèses, connecteurs, conclusion), relie les formules du cours à leur démonstration en ligne, et corrige les erreurs.",
+      "name": "Agent vérificateur (calcul littéral)",
+      "function": "Relit chaque calcul littéral et chaque démonstration en notation symbolique (KaTeX) : la formule écrite avec ses symboles avant toute valeur numérique, chaque transformation justifiée, puis l'application numérique ; recalcule chaque valeur, contrôle le type de raisonnement, les hypothèses, les connecteurs et la conclusion, relie les formules du cours à leur démonstration en ligne, et corrige les erreurs.",
       "distribution": {
         "model": "Claude Opus 5.5",
         "model_id": "claude-opus-5-5",
@@ -226,9 +226,9 @@
       "active": false,
       "activation": "En service à la fin de la réécriture de tous les cours par l'agent prof (demande de Timmy du 2026-12-06) : passer « active » à true, puis 3 passes sur tous les cours, une PR par fil.",
       "focus": [
-        "Passe 1, calculs : chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
         "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
-        "Passe 3, contre-calcul : chaque calcul manuscrit refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier), et relecture de la copie comme un correcteur."
+        "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur."
       ],
       "folders_from": "writing",
       "amends": [

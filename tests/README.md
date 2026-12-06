@@ -263,7 +263,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : le journal parle d'un cours qui n'existe plus. | `agents` |
 | Agents IA : journal des agents illisible (JSON cassé). | `agents` |
 | Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof. | — |
-| Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 3 passes sur chaque calcul et les sources données par Timmy. | — |
+| Agents IA : le registre nomme l'agent vérificateur (calcul littéral), ses 3 passes sur chaque calcul et les sources données par Timmy. | — |
 | Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia. | — |
 | Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées. | `agents` |
 | Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée. | `agents` |
