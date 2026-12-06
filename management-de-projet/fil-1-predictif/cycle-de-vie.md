@@ -7,9 +7,9 @@ ordre: 1
 resume: Les quatre phases universelles d'un projet, de la première idée au bilan de fin : ce qui s'y fait, ce qui s'y décide, qui entre et qui sort de l'équipe. Ce chapitre pose le vocabulaire (projet, programme, portefeuille, phase, jalon, livrable) sur lequel tout le fil prédictif se construit.
 ---
 
-> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK (groupes de processus)** · **Vient de** : aucun cours — c'est le premier maillon du fil ; la différence projet / programme / portefeuille y est posée en texte, sans prérequis · **Sert à** : [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md)
+> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK (domaines de focalisation)** · **Vient de** : aucun cours — c'est le premier maillon du fil ; la différence projet / programme / portefeuille y est posée en texte, sans prérequis · **Sert à** : [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet, phases et jalons) ; référentiel du métier : PMBOK Guide 7e édition (PMI) et ISO 21502:2020
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet, phases et jalons) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025) et ISO 21502:2020
 
 # Ce que la méthode représente
 

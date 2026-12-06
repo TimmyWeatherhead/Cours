@@ -9,7 +9,7 @@ resume: Identifier exhaustivement les acteurs d'un projet, les classer par pouvo
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK, domaine « parties prenantes »** · **Vient de** : [PMBOK et domaines de pratique](pmbok.md), [Cycle de vie](cycle-de-vie.md) · **Sert à** : refermer le fil prédictif — le [portefeuille de projets](../fil-4-pilotage/portefeuille.md) et les [approches hybrides](../fil-4-pilotage/hybrides.md) gouvernent à leur tour des parties prenantes
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (communication et organisation du projet) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « parties prenantes »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (communication et organisation du projet) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « parties prenantes »
 
 # Ce que la méthode représente
 
@@ -160,7 +160,7 @@ Ce que cela représente. Le dessin 3 superpose deux courbes : les canaux (bleu),
 
 ```mermaid
 flowchart TB
-    CY["Cycle de vie<br/>phases et jalons"] --> PB["PMBOK<br/>8 domaines de performance"]
+    CY["Cycle de vie<br/>phases et jalons"] --> PB["PMBOK<br/>7 domaines de performance"]
     PB --> PP["Parties prenantes<br/>caste, matrice, RACI"]
     PP --> PORT["Fil 4 : portefeuille<br/>gouverner les sponsors"]
     PP --> HY["Fil 4 : hybrides<br/>aligner les acteurs"]

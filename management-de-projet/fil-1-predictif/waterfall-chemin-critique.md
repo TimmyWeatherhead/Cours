@@ -9,7 +9,7 @@ resume: Le séquencement prédictif complet — phases en cascade, réseau de t�
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK (PMI), ordonnancement** · **Vient de** : [Cycle en V](cycle-en-v.md) · **Sert à** : [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (planification : PERT, Gantt, chemin critique) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « planification »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (planification : PERT, Gantt, chemin critique) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « échéancier »
 
 # Ce que la méthode représente
 
