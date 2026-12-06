@@ -19,6 +19,13 @@ Le **référentiel** est l'objet de référence par rapport auquel on décrit le
 
 La position du point est repérée par ses coordonnées dans un repère lié au référentiel, par exemple l'abscisse $x$ le long d'une glissière.
 
+::: facile
+Le **système** est l'objet étudié.
+Souvent, on le remplace par un point.
+Le **référentiel** est l'objet de référence, souvent le sol.
+On repère la position du point avec des coordonnées.
+:::
+
 ## Le vecteur vitesse
 
 La vitesse ne se réduit pas à un nombre : il faut aussi savoir **dans quelle direction** et **dans quel sens** le système se déplace. On la représente donc par un **vecteur vitesse** $\vec{v}$, qui a pour :
@@ -33,11 +40,25 @@ $$\vec{v}_i \approx \frac{\overrightarrow{M_i M_{i+1}}}{\Delta t}$$
 
 ![Chronophotographie d'un chariot qui accélère en ligne droite : vecteurs vitesse tangents à la trajectoire, de plus en plus longs ; entre 1,5 s et 2,5 s, le vecteur variation de vitesse Δv vaut 0,4 m/s vers l'avant](img/vit-vecteurs.svg)
 
+::: facile
+La vitesse est une flèche : le **vecteur vitesse**.
+Elle touche la trajectoire.
+Elle montre le sens du mouvement.
+Sa longueur donne la vitesse en m/s.
+:::
+
 ## De la vitesse moyenne à la vitesse instantanée
 
 La vitesse moyenne entre deux instants mélange tout ce qui s'est passé entre eux. Pour connaître la vitesse **à un instant précis**, celle qu'indiquerait un compteur, on calcule la vitesse moyenne sur une durée $\Delta t$ de plus en plus courte autour de cet instant. Les valeurs obtenues se stabilisent : leur limite est la **vitesse instantanée**.
 
 Graphiquement, sur la courbe de la position $x$ en fonction du temps, la vitesse moyenne est la pente d'une **corde** reliant deux points de la courbe. Quand les deux instants se rapprochent, la corde tend vers la **tangente** à la courbe, et sa pente vers la vitesse instantanée.
+
+::: facile
+On veut la vitesse à 1 instant précis.
+On mesure sur des durées de plus en plus courtes.
+On obtient la **vitesse instantanée**.
+C'est la vitesse d'un compteur.
+:::
 
 ## La variation du vecteur vitesse
 
@@ -52,6 +73,12 @@ flowchart TB
 ```
 
 > **À retenir** : le vecteur vitesse est tangent à la trajectoire et orienté dans le sens du mouvement. La vitesse instantanée est la limite de la vitesse moyenne quand la durée tend vers zéro. Un vecteur vitesse qui varie, en valeur ou en direction, signale des forces qui ne se compensent pas.
+
+::: facile
+Les forces se compensent : la vitesse reste la même.
+Les forces se compensent mal : la vitesse change.
+La vitesse peut changer de valeur ou de direction.
+:::
 
 # Les formules
 

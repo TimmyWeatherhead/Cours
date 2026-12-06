@@ -27,6 +27,14 @@ Pour raisonner sur une action mécanique, le physicien la **modélise par une fo
 
 ![1. Une flèche de force : point d'application, direction, sens et longueur proportionnelle à la valeur. 2. Pièce posée sur une table : le poids P vers le bas, la réaction R de la table vers le haut, même longueur](img/frc-fleche.svg)
 
+::: facile
+Un objet peut agir sur un autre objet.
+Il peut le toucher, comme une main qui pousse.
+Il peut agir de loin, comme un aimant.
+On dessine cette action avec une flèche : une **force**.
+La valeur d'une force se mesure en **newtons**, avec le symbole N.
+:::
+
 ## Le diagramme objet-interaction
 
 Avant de dessiner la moindre flèche, on commence toujours de la même façon : on choisit le **système étudié**, c'est-à-dire l'objet dont on veut comprendre le comportement, puis on fait l'inventaire de tout ce qui agit sur lui.
@@ -42,6 +50,14 @@ flowchart TB
 
 Chaque trait du diagramme deviendra une force sur le schéma. C'est la meilleure garantie de n'en oublier aucune, et de n'en inventer aucune.
 
+::: facile
+On choisit l'objet étudié : le **système**.
+On écrit le système au centre.
+On écrit autour les objets qui agissent sur lui.
+On relie chaque objet au système par un trait.
+Chaque trait donne une force.
+:::
+
 ## Le poids, une action à distance
 
 La Terre attire vers elle tous les objets situés à son voisinage. Cette action à distance est modélisée par une force appelée **poids**, notée $\vec{P}$.
@@ -52,6 +68,14 @@ Il ne faut pas confondre le poids et la **masse**. La masse, exprimée en kilogr
 
 Une pièce de 5 kg a la même masse à Paris, au sommet du mont Blanc ou sur la Lune. Le poids, exprimé en newtons, est une force : il dépend du lieu, parce que l'attraction n'est pas la même partout.
 
+::: facile
+La Terre attire tous les objets.
+Cette force s'appelle le **poids**.
+Le poids va vers le bas.
+La **masse** est la quantité de matière, en kilogrammes.
+La masse reste la même partout. Le poids change selon le lieu.
+:::
+
 ## Deux forces qui se compensent
 
 Une pièce posée sur une table reste immobile. Pourtant, son poids la tire vers le bas. Si elle ne tombe pas, c'est que la table exerce sur elle une action de contact dirigée vers le haut : c'est la **réaction** de la table, notée $\vec{R}$.
@@ -61,6 +85,14 @@ Deux forces qui ont la **même direction**, la **même valeur** et des **sens op
 Ce constat simple est un outil puissant : il permet de calculer une force que l'on ne sait pas mesurer directement, comme la réaction d'un appui ou la tension d'un câble.
 
 > **À retenir** : pour étudier un objet, on choisit le système, on fait l'inventaire des actions qu'il subit (diagramme objet-interaction), puis on modélise chacune par une force. Si l'objet est immobile, les forces se compensent.
+
+::: facile
+Une pièce est posée sur une table.
+Son poids la tire vers le bas.
+La table la pousse vers le haut.
+Les 2 forces ont la même valeur.
+Elles **se compensent** : la pièce reste immobile.
+:::
 
 # Les formules
 
