@@ -15,7 +15,9 @@ resume: Dans un triangle rectangle, le cosinus, le sinus et la tangente d'un ang
 
 ## Une force inclinée ne tire pas tout droit
 
-Quand on tire une caisse par une poignée inclinée, une partie de la force la fait **avancer** et une autre partie la **soulève**. Plus la poignée est relevée, moins la force sert à avancer. À l'atelier, on rencontre cette situation partout : un vérin monté de biais, une charge posée sur une rampe, un outil qui attaque la pièce en biais. Les techniciens appellent ces forces des « efforts ».
+Quand on tire une caisse par une poignée inclinée, une partie de la force la fait **avancer** et une autre partie la **soulève**. Plus la poignée est relevée, moins la force sert à avancer.
+
+À l'atelier, on rencontre cette situation partout : un vérin monté de biais, une charge posée sur une rampe, un outil qui attaque la pièce en biais. Les techniciens appellent ces forces des « efforts ».
 
 Pour savoir quelle part de la force va dans chaque direction, on la partage en deux parts perpendiculaires. La flèche de la force et ses deux parts forment un **triangle rectangle** : la force en est le plus grand côté, les deux parts sont les deux autres côtés.
 
@@ -34,7 +36,9 @@ Si l'on étudie l'autre angle aigu, $\widehat{BCA}$, les deux noms s'**échangen
 
 ## Des quotients qui ne dépendent que de l'angle
 
-Agrandir un triangle rectangle sans changer ses angles multiplie toutes ses longueurs par le même nombre : c'est la propriété de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md). Le **quotient** de deux de ses longueurs, lui, ne change pas : il ne dépend **que de l'angle**. Ces quotients portent un nom : le cosinus, le sinus et la tangente de l'angle. Le programme les appelle les **lignes trigonométriques**.
+Agrandir un triangle rectangle sans changer ses angles multiplie toutes ses longueurs par le même nombre : c'est la propriété de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md).
+
+Le **quotient** de deux de ses longueurs, lui, ne change pas : il ne dépend **que de l'angle**. Ces quotients sont le cosinus, le sinus et la tangente de l'angle ; le programme les appelle les **lignes trigonométriques**.
 
 C'est ce qui les rend si utiles. Connaître l'angle suffit pour connaître la proportion de la force dans chaque direction, quelle que soit la valeur de la force.
 
@@ -70,7 +74,12 @@ $$\sin \widehat{BAC} = \frac{\text{côté opposé à } \widehat{BAC}}{\text{hypo
 
 De même, $BC = AC \times \sin \widehat{BAC}$, et la part perpendiculaire d'une force vaut $F \times \sin\theta$.
 
-**Ce que cela représente.** Prenons un triangle rectangle dont l'hypoténuse mesure exactement **1**. Le côté adjacent mesure alors $\cos \widehat{A}$ et le côté opposé $\sin \widehat{A}$ : le cosinus et le sinus **sont** des longueurs (dessin 1). Quand l'angle augmente, le côté adjacent raccourcit et le côté opposé s'allonge (dessin 2).
+**Ce que cela représente.**
+
+- **Données.** Un triangle rectangle d'hypoténuse $AC = 1$ et d'angle $\widehat{A}$.
+- **Méthode.** On remplace l'hypoténuse par 1 dans les quotients : $\cos \widehat{A} = \dfrac{AB}{1} = AB$ et $\sin \widehat{A} = \dfrac{BC}{1} = BC$.
+- **Résultat.** Pour $\widehat{A} = 30°$ : $AB = \cos 30° \approx 0{,}87$ et $BC = \sin 30° = 0{,}5$ (dessin 1).
+- **Interprétation.** Le cosinus et le sinus **sont** des longueurs : quand l'angle augmente, le côté adjacent raccourcit et le côté opposé s'allonge (dessin 2).
 
 ![1. Un triangle rectangle d'hypoténuse 1 et d'angle 30° : le côté adjacent mesure cos 30° ≈ 0,87, le côté opposé sin 30° = 0,5. 2. Le même triangle pour 10°, 30°, 50° et 70° : plus l'angle augmente, plus le côté adjacent (cosinus) raccourcit et plus le côté opposé (sinus) s'allonge](img/trigo-triangle-unite.svg)
 
@@ -80,7 +89,12 @@ $$\tan \widehat{BAC} = \frac{\text{côté opposé à } \widehat{BAC}}{\text{côt
 
 La tangente compare les deux côtés de l'angle droit : c'est une **pente**, la hauteur dont on monte quand on avance de 1.
 
-**Ce que cela représente.** Sur une rampe, on avance de 1 à l'horizontale et on monte de $\tan \widehat{A}$. À 45°, on monte autant qu'on avance : $\tan 45° = 1$. Plus l'angle se rapproche de 90°, plus la rampe est raide et plus la tangente est grande (dessin). Une pente de 10 %, indiquée sur les panneaux routiers, correspond à une tangente de 0,1, soit un angle d'environ 5,7°.
+**Ce que cela représente.**
+
+- **Données.** Une rampe : on avance de 1 à l'horizontale et on monte de $\tan \widehat{A}$.
+- **Méthode.** $\tan \widehat{A} = \dfrac{\text{montée}}{\text{avancée}}$, la pente de la rampe.
+- **Résultat.** $\tan 45° = 1$ : on monte autant qu'on avance. Une pente de 10 % donne $\tan \widehat{A} = 0{,}1$, soit $\widehat{A} \approx 5{,}7°$.
+- **Interprétation.** Plus l'angle se rapproche de 90°, plus la rampe est raide et plus la tangente est grande (dessin).
 
 ![Une rampe : on avance de 1 et on monte de tan A. Pour 20°, la montée vaut 0,36 ; pour 45°, elle vaut 1 ; pour 60°, elle vaut 1,73](img/trigo-triangle-tangente.svg)
 
@@ -155,11 +169,15 @@ On retrouve bien la valeur de la force.
 
 ![Les courbes de la part horizontale 500 cos θ (bleu) et de la part verticale 500 sin θ (orange) pour θ de 0° à 90° ; en 30°, 433 N et 250 N ; les deux courbes se croisent en 45° à 354 N](img/trigo-triangle-graphe-ex.svg)
 
-**Sur le graphe.** À 0°, la poignée est horizontale : toute la force fait avancer ($500 \times \cos 0° = 500$ N) et rien ne soulève. À 90°, c'est l'inverse. Entre les deux, la part horizontale (bleu) diminue et la part verticale (orange) augmente. En 30°, on lit les valeurs calculées, 433 N et 250 N. Les deux courbes se croisent en 45°, où les deux parts sont égales :
+**Sur le graphe.**
 
-$$500 \times \cos 45° \approx 500 \times 0{,}707 \approx 354 \text{ N}$$
+- **À 0°.** La poignée est horizontale : $500 \times \cos 0° = 500$ N font avancer, rien ne soulève. À 90°, c'est l'inverse.
+- **En 30°.** On lit les valeurs calculées, 433 N (bleu) et 250 N (orange).
+- **En 45°.** Les deux courbes se croisent, les deux parts sont égales :
 
-La courbe bleue diminue lentement au début : entre 0° et 30°, on ne perd que $500 - 433 = 67$ N. Relever un peu la poignée coûte peu ; la relever beaucoup coûte cher.
+  $$500 \times \cos 45° \approx 500 \times 0{,}707 \approx 354 \text{ N}$$
+
+- **Interprétation.** La courbe bleue diminue lentement au début : de 0° à 30°, on ne perd que $500 - 433 = 67$ N. Relever un peu la poignée coûte peu ; la relever beaucoup coûte cher.
 
 # Pièges classiques
 
@@ -232,7 +250,11 @@ for alpha in (45, 30):
 
 ![1. Coupe d'une fraisure de profondeur 3 mm et de demi-angle α : l'élargissement est le côté opposé. 2. La courbe de l'élargissement 3 tan α pour α de 0° à 60° : 1,73 mm à 30°, 3 mm à 45°, 5,2 mm à 60°](img/trigo-triangle-graphe-ex1.svg)
 
-**Sur le graphe.** La courbe exacte de $3 \times \tan\alpha$ part de 0 (une fraisure de demi-angle nul serait un simple trou droit) et monte de plus en plus vite. On lit 1,73 mm à 30° et 3 mm à 45°. À 60°, $3 \times \tan 60° \approx 3 \times 1{,}732 \approx 5{,}2$ mm : la tangente augmente très vite quand l'angle se rapproche de 90°, et une fraisure très ouverte devient très large.
+**Sur le graphe.**
+
+- **Courbe.** Celle de $3 \times \tan\alpha$ part de 0 (une fraisure de demi-angle nul serait un simple trou droit).
+- **Lectures.** $3 \times \tan 30° \approx 1{,}73$ mm ; $3 \times \tan 45° = 3$ mm ; $3 \times \tan 60° \approx 3 \times 1{,}732 \approx 5{,}2$ mm.
+- **Interprétation.** La tangente augmente très vite quand l'angle se rapproche de 90° : une fraisure très ouverte devient très large.
 
 ## Exercice 2 — Angle d'une rampe de chargement
 
@@ -299,7 +321,12 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 
 ![La courbe de la pente tan α pour α de 0° à 30° : la pente 0,3 correspond à 16,7°, et l'angle limite 20° à une pente de 0,36](img/trigo-triangle-graphe-ex2.svg)
 
-**Sur le graphe.** On lit la courbe de $\tan\alpha$ **à l'envers** : on part de la pente 0,3 sur l'axe vertical, on rejoint la courbe, puis on descend sur l'axe des angles : 16,7°. C'est exactement ce que fait la touche Arctan de la calculatrice. La limite des chariots, 20°, est plus à droite, à la pente 0,36 : il reste de la marge.
+**Sur le graphe.**
+
+- **Lecture à l'envers.** On part de la pente 0,3 sur l'axe vertical, on rejoint la courbe, on descend : $\tan\alpha = 0{,}3$ donne $\alpha \approx 16{,}7°$.
+- **Calculatrice.** C'est exactement ce que fait la touche Arctan.
+- **Limite des chariots.** $\tan 20° \approx 0{,}36 > 0{,}3$ : elle est plus à droite.
+- **Interprétation.** $16{,}7° < 20°$ : il reste de la marge.
 
 ## Exercice 3 — Retenir un chariot sur un banc incliné (exercice pivot : conception)
 
@@ -335,7 +362,9 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 
 **On cherche.** Les parts du poids le long du plan et perpendiculairement au plan, puis l'angle limite.
 
-**Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On nomme $O$ le pied du plan incliné, puis on trace la verticale qui passe par le chariot : elle coupe le sol en $H$ et le plan en $K$ (points à ajouter au dessin). Le triangle $OHK$ a un angle de 20° en $O$ et un angle droit en $H$. La somme des angles d'un triangle vaut 180°, donc :
+**Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On nomme $O$ le pied du plan incliné. La verticale qui passe par le chariot coupe le sol en $H$ et le plan en $K$ (points à ajouter au dessin).
+
+Le triangle $OHK$ a un angle de 20° en $O$ et un angle droit en $H$. La somme des angles d'un triangle vaut 180°, donc :
 
 $$\widehat{OKH} = 180° - 90° - 20° = 70°$$
 
@@ -378,7 +407,12 @@ print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 
 ![Les courbes de la part retenue par le vérin, 200 sin α (orange), et de la part sur les roulements, 200 cos α (bleu), pour α de 0° à 60° ; en 20°, 68,4 N et 187,9 N ; la ligne des 100 N du vérin coupe la courbe orange en 30°](img/trigo-triangle-graphe-ex3.svg)
 
-**Sur le graphe.** La courbe orange, $200 \times \sin\alpha$, est la force que le vérin doit retenir ; elle augmente avec l'angle. La ligne violette à 100 N est la force du vérin : tant que la courbe orange reste en dessous, il tient. Elles se croisent en 30°. La courbe bleue, $200 \times \cos\alpha$, diminue : plus le banc est incliné, moins les roulements sont chargés.
+**Sur le graphe.**
+
+- **Courbe orange.** $200 \times \sin\alpha$, la force que le vérin doit retenir ; elle augmente avec l'angle.
+- **Ligne violette.** La force du vérin, 100 N ; elle coupe la courbe orange en $\alpha = 30°$, car $200 \times \sin 30° = 100$ N.
+- **Courbe bleue.** $200 \times \cos\alpha$ diminue : plus le banc est incliné, moins les roulements sont chargés.
+- **Interprétation.** Tant que la courbe orange reste sous la ligne violette, le vérin tient.
 
 **Le vérin se choisit avec le sinus, les roulements avec le cosinus** : partager la force en deux donne les deux cahiers des charges.
 
