@@ -293,6 +293,8 @@ $$x + 2y \leq 80 \qquad 3x + y \leq 90 \qquad x \geq 0 \,;\; y \geq 0$$
 
 **Données.** Contraintes $x + 2y \leq 80$, $3x + y \leq 90$, $x \geq 0$, $y \geq 0$ ; objectif $Z = 2x + 3y$.
 
+**Raisonnement.** Démonstration directe : l'intersection des deux frontières donne un sommet, puis on compare l'objectif aux sommets du polygone.
+
 On tire $y$ de la seconde frontière :
 
 $$y = 90 - 3x$$
@@ -390,6 +392,8 @@ Dans l'atelier de l'exemple, le plan optimal est 40 A et 20 B, pour 1 600 €. U
 
 **Données.** Frontières $2x + y = 100 + h$ et $x + y = 60$ ; profit $Z = 30x + 20y$ ; heure achetée 12 €.
 
+**Raisonnement.** Démonstration directe : on résout le système des deux frontières en fonction de $h$, puis on reporte dans le profit.
+
 On soustrait la seconde frontière à la première :
 
 $$x = 100 + h - 60 = 40 + h$$
@@ -486,6 +490,8 @@ Chaque jour, le laser et la presse plieuse sont disponibles 240 minutes chacun, 
 ::: demonstration
 
 **Données.** $\max Z = 4x + 5y$ ; laser $3x + 2y \leq 240$ ; pliage $2x + 4y \leq 240$ ; marché $y \leq 50$ ; $x, y \geq 0$.
+
+**Raisonnement.** Démonstration directe : l'intersection des frontières du laser et du pliage, puis on compare le profit aux autres sommets.
 
 On multiplie la frontière du laser par 2 :
 

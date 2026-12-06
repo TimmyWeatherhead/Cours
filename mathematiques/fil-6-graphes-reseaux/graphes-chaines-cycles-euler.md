@@ -94,6 +94,8 @@ $$\left(M^n\right)_{ij} = \text{nombre de chaînes de longueur } n \text{ de } i
 
 **Données.** Un graphe à $n$ sommets et sa matrice d'adjacence $M$ ; deux sommets $i$ et $j$.
 
+**Raisonnement.** Démonstration par récurrence : le cas des chaînes de longueur 2, puis le passage de la longueur $n - 1$ à la longueur $n$ par $M^n = M^{n-1} \times M$.
+
 Le coefficient de $M^2$ est le produit de la ligne $i$ par la colonne $j$ :
 
 $$\left(M^2\right)_{ij} = m_{i1} m_{1j} + m_{i2} m_{2j} + \dots + m_{in} m_{nj}$$
@@ -157,6 +159,8 @@ Avec 2 sommets impairs, ce sont eux le départ et l'arrivée. Avec 0, la chaîne
 ::: demonstration Pourquoi un sommet traversé a un degré pair
 
 **Données.** Une chaîne eulérienne d'un graphe connexe : elle emprunte chaque arête une seule fois.
+
+**Raisonnement.** Démonstration directe : chaque passage par un sommet utilise deux de ses arêtes, puis on traite à part le départ et l'arrivée.
 
 Prenons un sommet $v$ qui n'est ni le départ ni l'arrivée. Chaque fois que la chaîne passe par $v$, elle y entre par une arête et en ressort par une autre.
 
@@ -286,6 +290,8 @@ On reprend le graphe des sept ponts : A et C sont reliés par deux ponts, B et C
 
 **Données.** Sept ponts : deux A–C, deux B–C, un A–D, un B–D, un C–D ; puis un huitième pont B–D.
 
+**Raisonnement.** Raisonnement par disjonction de cas : avec sept ponts, puis avec le huitième pont, on compte les sommets de degré impair.
+
 On contrôle les degrés par la formule des degrés, avec 7 arêtes :
 
 $$3 + 3 + 5 + 3 = 14$$
@@ -360,6 +366,8 @@ On reprend le triangle A–B, B–C, A–C.
 ::: demonstration
 
 **Données.** Le triangle A, B, C, rangé dans l'ordre A, B, C.
+
+**Raisonnement.** Démonstration directe : on calcule $M^2$ puis $M^3$ coefficient par coefficient, en utilisant la symétrie du triangle.
 
 Chaque sommet est adjacent aux deux autres :
 
@@ -437,6 +445,8 @@ Le parc de l'exemple a été réaménagé : une nouvelle travée relie la zone D
 ::: demonstration
 
 **Données.** Travées M–A, M–B, A–B, A–C, B–C, C–D et D–M ; puis A–B fermée.
+
+**Raisonnement.** Raisonnement par disjonction de cas : avec la travée D–M, puis sans la travée A–B, on compte les sommets de degré impair.
 
 Avec D–M, il y a 7 travées. On contrôle les degrés de M, A, B, C, D :
 

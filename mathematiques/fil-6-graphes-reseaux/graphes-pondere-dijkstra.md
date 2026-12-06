@@ -88,6 +88,8 @@ Le sommet non visité le moins cher a un coût **définitif** : aucun autre chem
 
 **Données.** À un tour donné, B est le sommet non visité de plus petit coût provisoire $c_B$ ; tous les poids sont positifs ou nuls.
 
+**Raisonnement.** Démonstration directe : tout autre chemin sort de la zone visitée par un sommet de coût au moins $c_B$, et les poids positifs ne font qu'ajouter.
+
 Prenons un autre chemin de M à B. Il part de la zone visitée et doit en sortir par un premier sommet non visité, noté $C$.
 
 Le coût provisoire de $C$ est au moins celui de B, sinon on aurait choisi $C$ :
@@ -267,6 +269,8 @@ On reprend la dernière ligne du tableau de l'exemple : M 0, A 3 (M), B 5 (A), C
 
 **Données.** Dernière ligne du tableau : $p(A) = M$, $p(B) = A$, $p(C) = B$, $p(D) = B$, $p(K) = C$.
 
+**Raisonnement.** Démonstration directe : on remonte les prédécesseurs, puis la somme des poids retrouve le coût final.
+
 On remonte les prédécesseurs à partir de D :
 
 $$p(D) = B, \quad p(B) = A, \quad p(A) = M$$
@@ -332,6 +336,8 @@ Un graphe **orienté** (chaque arête a un sens) a trois liaisons : S → A de c
 ::: demonstration
 
 **Données.** Arcs S → A (2), S → B (3), B → A (−2).
+
+**Raisonnement.** Démonstration directe : un contre-exemple : le chemin S → B → A coûte moins que le coût déclaré définitif, car l'hypothèse $r \geq 0$ tombe.
 
 Au tour 2, A est marqué avec le plus petit coût provisoire :
 
@@ -415,6 +421,8 @@ Une fraiseuse à commande numérique doit aller de l'origine O au point de contr
 ::: demonstration
 
 **Données.** Durées en s : O–A 4, O–B 2, B–A 1, A–P 3, B–P 7, A–C 2, C–P 2.
+
+**Raisonnement.** Démonstration directe : on compare les coûts des chemins concurrents vers A puis vers P.
 
 On compare les deux façons d'atteindre A :
 
