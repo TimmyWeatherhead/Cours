@@ -79,6 +79,7 @@ Esprit du PPN, valable à tous les niveaux : *« donner la maîtrise des outils 
 ---
 titre: Nom de la notion (F311) : ce qu'elle permet de faire
 niveau: debutant | intermediaire | avance
+classe: 3ème | Seconde | Première | Terminale | BAC+1 | BAC+2 | BAC+3
 tags: [classe, notion 1, notion 2, …]
 ordre: N
 resume: Une ou deux phrases qui disent ce que couvre le cours et à quoi il sert.
@@ -87,7 +88,9 @@ resume: Une ou deux phrases qui disent ce que couvre le cours et à quoi il sert
 
 - `niveau` : `debutant` pour la 3ème et la 2nde, `intermediaire` pour la 1ère et la Terminale, `avance` pour le BUT.
 - La **première étiquette** est la classe : `3eme`, `seconde`, `premiere`, `terminale` ou `but-gmp`. Pour le BUT, la deuxième est le code de la fiche (`F212`).
+- `classe` : l'année où le cours se lit, prise dans la liste `classes` de `index.md` (3ème, Seconde, Première, Terminale, BAC+1, BAC+2, BAC+3). Elle suit l'étiquette : `but-gmp` → BAC+1 (S1, S2) ou BAC+2 (S3, S4). Elle sert au **niveau de lecture** du site.
 - `ordre` : la place du cours dans son fil rouge (1 = premier maillon).
+- **Niveau de lecture** : une sous-partie plus poussée que le cœur du cours s'intitule `## Approfondissement : <titre>` ; elle est repliée pour un lecteur d'une classe plus simple. Les mots techniques du cours ont leur entrée dans `glossaire.md` (à la racine), avec une définition par classe.
 - **Pas de niveau dans le titre** (il est déjà affiché sous le titre). Pas de `# Titre` en tête du texte : le site affiche `titre`.
 - Dans `titre` et `resume`, pas de KaTeX : les exposants s'écrivent en caractères Unicode (`eⁱᶿ`, `x²`, `σ₁`).
 

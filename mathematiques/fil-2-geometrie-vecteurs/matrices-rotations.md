@@ -1,6 +1,7 @@
 ---
 titre: Matrices et rotations : tourner les vecteurs
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, matrices, rotation, transformation, produit matriciel, déterminant, 3D]
 ordre: 6
 resume: Une matrice est une machine qui transforme les vecteurs ; ses colonnes sont les images des vecteurs de base. La matrice de rotation R(θ) tourne sans déformer, enchaîner deux transformations revient à multiplier leurs matrices, et l'ordre compte : c'est le cœur des changements de repère en commande numérique et en robotique.

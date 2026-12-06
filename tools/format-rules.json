@@ -97,10 +97,44 @@
   },
   "skipped_files": [
     "index.md",
-    "README.md"
+    "README.md",
+    "glossaire.md"
   ],
   "skipped_folders": [
     "tools",
     "tests"
-  ]
+  ],
+  "reading": {
+    "$comment": "Niveaux de lecture : classe de chaque cours, glossaire commun, sections d'approfondissement repliées.",
+    "root_index": "index.md",
+    "grades_field": "classes",
+    "grade_field": "classe",
+    "grade_by_class_tag": {
+      "3eme": [
+        "3ème"
+      ],
+      "seconde": [
+        "Seconde"
+      ],
+      "premiere": [
+        "Première"
+      ],
+      "terminale": [
+        "Terminale"
+      ],
+      "but-gmp": [
+        "BAC+1",
+        "BAC+2",
+        "BAC+3"
+      ]
+    },
+    "glossary_file": "glossaire.md",
+    "glossary_keys": {
+      "forms": "formes",
+      "learned_at": "apprise en",
+      "source": "source"
+    },
+    "deep_section_prefix": "Approfondissement",
+    "deep_section_title": "^#{2,3} Approfondissement : \\S"
+  }
 }

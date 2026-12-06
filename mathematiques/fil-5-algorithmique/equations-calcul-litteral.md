@@ -1,6 +1,7 @@
 ---
 titre: Équations et calcul littéral : remonter une formule
 niveau: debutant
+classe: 3ème
 tags: [3eme, équations, calcul littéral, inverser une formule, vitesse de coupe]
 ordre: 1
 resume: Une formule se lit dans les deux sens : dans l'un elle calcule, dans l'autre on la résout en défaisant les opérations dans l'ordre inverse. À l'atelier, c'est trouver la fréquence de broche ou le diamètre à partir d'une vitesse de coupe imposée.

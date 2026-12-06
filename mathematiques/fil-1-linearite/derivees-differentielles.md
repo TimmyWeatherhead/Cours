@@ -1,6 +1,7 @@
 ---
 titre: Dérivées et différentielles (F111)
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, F111, différentielle, développement limité, fonctions réciproques, hyperboliques, incertitude]
 ordre: 7
 resume: Près d'un point, toute courbe ressemble à sa tangente. La différentielle dy = f′(x) dx en tire la propagation des incertitudes ; le développement limité ajoute la courbure. Avec la dérivée des composées, arcsin, arctan, cosh et sinh, c'est la fiche F111.

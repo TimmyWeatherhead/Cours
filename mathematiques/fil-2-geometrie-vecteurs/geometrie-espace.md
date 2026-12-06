@@ -1,6 +1,7 @@
 ---
 titre: Géométrie dans l'espace : vecteurs normaux et équations de plans
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, espace, plan, vecteur normal, équation de plan, distance, 3D]
 ordre: 5
 resume: Dans l'espace, chaque point a trois cotes (x ; y ; z), comme sur une machine-outil. Un plan entier se décrit par un point et une seule flèche perpendiculaire, le vecteur normal n, et son équation ax + by + cz + d = 0 sert à tester un point, mesurer une distance ou décomposer un effort sur un appui.

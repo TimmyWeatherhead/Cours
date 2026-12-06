@@ -67,6 +67,21 @@ DRAWING_PALETTE = set(DRAWINGS['palette'])
 MIN_TEXT_SIZE = float(DRAWINGS['min_text_size'])
 MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
+READING = RULES['reading']
+ROOT_INDEX = READING['root_index']
+GRADES_FIELD = READING['grades_field']
+GRADE_FIELD = READING['grade_field']
+GRADES_BY_CLASS_TAG = READING['grade_by_class_tag']
+GLOSSARY_FILE = READING['glossary_file']
+GLOSSARY_KEYS = READING['glossary_keys']
+DEEP_SECTION_PREFIX = READING['deep_section_prefix']
+DEEP_SECTION_TITLE = re.compile(READING['deep_section_title'])
+#: A glossary entry: "## Mot".
+GLOSSARY_TITLE = re.compile(r'^##[ \t]+(.+?)[ \t]*$')
+#: A glossary line "- key : value" (the key holds no colon).
+GLOSSARY_KEY_LINE = re.compile(r'^[-*][ \t]+([^:]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
+GLOSSARY_LIST_LINE = re.compile(r'^[-*][ \t]')
+
 ERROR = 'error'
 WARNING = 'warning'
 
@@ -107,6 +122,11 @@ class Report:
 
 
 # --- Reading a course ---------------------------------------------------------
+
+
+def grade_key(grade: str) -> str:
+    """A school year compared without accents, case or spaces (« BAC + 1 » = « bac+1 »)."""
+    return strip_accents(grade).replace(' ', '')
 
 
 def strip_accents(text: str) -> str:
@@ -385,6 +405,11 @@ class MathsChapter:
             # A course spanning two classes may declare a range
             # ("debutant-intermediaire"): it starts at the first class's level.
             self.error('maths-niveau', 3, f'classe « {school_class} » : le niveau doit être « {LEVEL_BY_CLASS[school_class]} », pas « {level} »')
+        grade = header.get(GRADE_FIELD, '')
+        expected = GRADES_BY_CLASS_TAG.get(school_class, [])
+        if grade_key(grade) not in {grade_key(g) for g in expected}:
+            choices = ' ou '.join(expected) or 'la classe de l\'étiquette'
+            self.error('maths-classe-lecture', 2, f'champ « {GRADE_FIELD} » : « {choices} » attendu pour la classe « {school_class} », pas « {grade} »')
         sheet = SHEET_IN_TITLE.search(header.get(FIELDS['title'], ''))
         if sheet and (len(tags) < 2 or tags[1] != sheet.group(1)):
             self.error('maths-fiche', 4, f'titre avec la fiche {sheet.group(1)} : la deuxième étiquette doit être {sheet.group(1)}')
@@ -735,6 +760,84 @@ def check_svg(path: Path, name: str, report: Report) -> None:
 # --- Program --------------------------------------------------------------------
 
 
+# --- Reading levels ------------------------------------------------------------
+
+
+def declared_grades(root: Path) -> set[str]:
+    """The school years listed in the root index.md (field « classes »)."""
+    index = root / ROOT_INDEX
+    course = read_course(index, root) if index.is_file() else None
+    return {grade_key(g) for g in yaml_list(course.header.get(GRADES_FIELD, ''))} if course else set()
+
+
+def check_grade(course: Course, grades: set[str], report: Report) -> None:
+    grade = course.header.get(GRADE_FIELD)
+    if grade and grade_key(grade) not in grades:
+        report.error('classe-inconnue', course.name, 1, f'classe « {grade} » absente du champ « {GRADES_FIELD} » de {ROOT_INDEX}')
+
+
+def check_deep_sections(course: Course, report: Report) -> None:
+    """A folded section is titled « ## Approfondissement : <titre> »."""
+    for number, line in course.text:
+        if line.startswith('#') and line.lstrip('#').strip().startswith(DEEP_SECTION_PREFIX) and not DEEP_SECTION_TITLE.match(line):
+            report.error('approfondissement-titre', course.name, number, f'écrire « ## {DEEP_SECTION_PREFIX} : <titre> » (ou ###)')
+
+
+def check_glossary(root: Path, grades: set[str], report: Report) -> None:
+    """The shared glossary: one « ## Mot » per entry, then « - clé : valeur » lines."""
+    path = root / GLOSSARY_FILE
+    if not path.is_file():
+        return
+    name = GLOSSARY_FILE
+    owner_of_form: dict[str, str] = {}
+    entry: dict | None = None
+
+    def close() -> None:
+        if entry is None:
+            return
+        term, line = entry['term'], entry['line']
+        if not entry['learned'] and not entry['learned_unknown']:
+            report.error('glossaire-apprise', name, line, f'« {term} » : ligne « {GLOSSARY_KEYS["learned_at"]} : <classe> » absente')
+        if not entry['definitions']:
+            report.error('glossaire-definition', name, line, f'« {term} » : aucune définition « - <classe> : <texte> »')
+        for form in entry['forms'] or [term]:
+            key = strip_accents(form)
+            if key in owner_of_form:
+                report.error('glossaire-doublon', name, line, f'« {form} » est déjà une forme de « {owner_of_form[key]} »')
+            else:
+                owner_of_form[key] = term
+
+    for number, raw in enumerate(path.read_text(encoding='utf-8').split('\n'), start=1):
+        title = GLOSSARY_TITLE.match(raw)
+        if title:
+            close()
+            entry = {'term': title.group(1), 'line': number, 'forms': [], 'learned': False, 'learned_unknown': False, 'definitions': 0}
+            continue
+        if entry is None or not raw.strip():
+            continue
+        keyed = GLOSSARY_KEY_LINE.match(raw)
+        if not keyed:
+            if GLOSSARY_LIST_LINE.match(raw):
+                report.error('glossaire-ligne', name, number, 'ligne de liste sans « clé : valeur »')
+            continue
+        key, value = keyed.group(1), keyed.group(2)
+        if strip_accents(key) == strip_accents(GLOSSARY_KEYS['forms']):
+            entry['forms'] = [f.strip() for f in value.split(',') if f.strip()]
+        elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['source']):
+            continue
+        elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['learned_at']):
+            if grade_key(value) in grades:
+                entry['learned'] = True
+            else:
+                entry['learned_unknown'] = True
+                report.error('glossaire-classe', name, number, f'classe « {value} » absente du champ « {GRADES_FIELD} » de {ROOT_INDEX}')
+        elif grade_key(key) in grades:
+            entry['definitions'] += 1
+        else:
+            report.error('glossaire-classe', name, number, f'« {key} » n\'est ni une classe de {ROOT_INDEX} ni une clé du glossaire')
+    close()
+
+
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
     return len(parts) == 3 and parts[0] == MATHS_FOLDER and parts[1].startswith(CHAPTER_PREFIX)
@@ -748,6 +851,8 @@ def is_course_file(relative: Path) -> bool:
 def check(root: Path) -> Report:
     report = Report()
     drawings: set[Path] = set()
+    grades = declared_grades(root)
+    check_glossary(root, grades, report)
     for path in sorted(root.rglob('*.md')):
         relative = path.relative_to(root)
         if not is_course_file(relative):
@@ -758,6 +863,8 @@ def check(root: Path) -> Report:
             continue
         report.courses += 1
         check_common(course, report)
+        check_grade(course, grades, report)
+        check_deep_sections(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] == MATHS_FOLDER:

@@ -1,6 +1,7 @@
 ---
 titre: Trigonométrie du triangle rectangle : cos, sin, tan
 niveau: debutant
+classe: 3ème
 tags: [3eme, cosinus, sinus, tangente, angle, projection, effort incliné]
 ordre: 1
 resume: Décomposer un effort incliné ou une pente avec le cosinus, le sinus et la tangente du triangle rectangle, puis retrouver un angle à partir de deux longueurs.

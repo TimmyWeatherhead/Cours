@@ -1,6 +1,7 @@
 ---
 titre: Suites arithmétiques, géométriques et limites
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, suites, arithmétique, géométrique, limites, convergence, algorithme de seuil]
 ordre: 4
 resume: Ajouter toujours la même quantité ou multiplier toujours par le même nombre : deux escaliers qui décrivent cadences, amortissements et niveaux de cuve. La limite dit si un processus s'envole ou se stabilise, et à quel niveau.

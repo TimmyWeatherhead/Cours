@@ -1,6 +1,7 @@
 ---
 titre: Formule de Taylor : remplacer une fonction par un polynôme
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, F111, Taylor, développement limité, approximation, reste de Lagrange, FAO]
 ordre: 8
 resume: Un polynôme qui a la même valeur, la même pente, la même courbure… qu'une fonction en un point la copie autour de ce point. La formule de Taylor le construit et le reste de Lagrange dit de combien il se trompe. Application : la tolérance de corde d'un parcours d'outil en FAO.

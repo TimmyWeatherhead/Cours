@@ -1,6 +1,7 @@
 ---
 titre: Statistiques descriptives : moyenne, médiane, écart-type
 niveau: debutant
+classe: 3ème
 tags: [3eme, statistiques, moyenne, médiane, écart-type, contrôle qualité]
 ordre: 1
 resume: Décrire une série de mesures par quelques nombres : le centre (moyenne, médiane) et la dispersion (étendue, écart-type). C'est le premier outil du contrôle qualité, celui qui permet de comparer deux machines.

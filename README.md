@@ -15,6 +15,17 @@ contrôle et son test existent.
 - La CI (`.github/workflows/check-format.yml`) lance les deux à chaque PR et push sur main.
 - L'inventaire de tous les tests est dans [`tests/README.md`](tests/README.md).
 
+## Niveaux de lecture
+
+Un visiteur peut lire un cours à une classe plus simple que la sienne (de la 3ème au BAC+3) :
+
+- `index.md` (racine) liste les classes dans le champ `classes` ; chaque cours de maths a son champ `classe` ;
+- `glossaire.md` (racine) est le glossaire commun : pour chaque mot, la classe où il est appris et une définition par classe ; le site colore le mot et affiche la définition au survol ou au toucher ;
+- le site propose d'abord les cours de la ligne « **Vient de** » entre la classe du lecteur et celle du cours ;
+- une sous-partie `## Approfondissement : <titre>` est repliée pour un lecteur d'une classe plus simple.
+
+Le vérificateur contrôle la classe des cours, le format du glossaire et le titre des approfondissements.
+
 ## Règles de code des outils
 
 Les outils du dépôt (`tools/`) suivent les mêmes règles que le site :
