@@ -302,7 +302,17 @@ Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui sim
 
 **PFS, moments en $A$.**
 
-$$\sum M_A = 0 \;:\; L \, Y_B - a \, F = 0 \quad \Longrightarrow \quad Y_B = \frac{a \, F}{L}$$
+Chaque moment vaut la force multipliée par son bras de levier ; la charge tourne en sens horaire, elle compte négativement :
+
+$$\sum M_A = 0 \;:\; L \, Y_B - a \, F = 0$$
+
+On ajoute $a \, F$ aux deux membres :
+
+$$L \, Y_B = a \, F$$
+
+On divise les deux membres par $L$ :
+
+$$Y_B = \frac{a \, F}{L}$$
 
 $$Y_B = \frac{0{,}3 \times 1200}{1} = 360 \text{ N}$$
 
@@ -310,7 +320,11 @@ $$Y_B = \frac{0{,}3 \times 1200}{1} = 360 \text{ N}$$
 
 $$\sum X = 0 \;:\; X_A = 0$$
 
-$$\sum Y = 0 \;:\; Y_A + Y_B - F = 0 \quad \Longrightarrow \quad Y_A = F - Y_B = 1200 - 360 = 840 \text{ N}$$
+$$\sum Y = 0 \;:\; Y_A + Y_B - F = 0$$
+
+On retranche $Y_B$ et on ajoute $F$ aux deux membres :
+
+$$Y_A = F - Y_B = 1200 - 360 = 840 \text{ N}$$
 
 **Contrôle par les moments en $B$.**
 
@@ -385,13 +399,39 @@ $$30\,R_1 + 30\,R_2 + 170\,R_3 - 100 \times 520 = 0$$
 
 $$30\,R_1 + 270\,R_2 + 150\,R_3 - 150 \times 520 = 0$$
 
+**Mise en forme.** Dans chaque équation, on ajoute le terme connu aux deux membres :
+
+$$R_1 + R_2 + R_3 = 520 \qquad 30\,R_1 + 30\,R_2 + 170\,R_3 = 52\,000 \qquad 30\,R_1 + 270\,R_2 + 150\,R_3 = 78\,000$$
+
 **Résolution.** On retranche 30 fois la première équation de la deuxième :
 
-$$140\,R_3 = 52\,000 - 15\,600 = 36\,400 \quad \Longrightarrow \quad R_3 = 260 \text{ N}$$
+$$(30\,R_1 + 30\,R_2 + 170\,R_3) - 30\,(R_1 + R_2 + R_3) = 52\,000 - 30 \times 520$$
+
+On développe : les termes en $R_1$ et en $R_2$ s'annulent, et $170 - 30 = 140$ :
+
+$$140\,R_3 = 52\,000 - 15\,600 = 36\,400$$
+
+On divise les deux membres par 140 :
+
+$$R_3 = \frac{36\,400}{140} = 260 \text{ N}$$
 
 On retranche 30 fois la première équation de la troisième :
 
-$$240\,R_2 + 120\,R_3 = 78\,000 - 15\,600 = 62\,400 \quad \Longrightarrow \quad R_2 = \frac{62\,400 - 31\,200}{240} = 130 \text{ N}$$
+$$(30\,R_1 + 270\,R_2 + 150\,R_3) - 30\,(R_1 + R_2 + R_3) = 78\,000 - 30 \times 520$$
+
+On développe : les termes en $R_1$ s'annulent, $270 - 30 = 240$ et $150 - 30 = 120$ :
+
+$$240\,R_2 + 120\,R_3 = 62\,400$$
+
+On remplace $R_3$ par 260 N, puis on retranche $120 \times 260 = 31\,200$ aux deux membres :
+
+$$240\,R_2 = 62\,400 - 31\,200 = 31\,200$$
+
+On divise les deux membres par 240 :
+
+$$R_2 = \frac{31\,200}{240} = 130 \text{ N}$$
+
+La première équation donne $R_1$ en retranchant $R_2$ et $R_3$ :
 
 $$R_1 = 520 - 130 - 260 = 130 \text{ N}$$
 
