@@ -2,7 +2,7 @@
   <title>Échelle des niveaux sigma : plus le niveau monte, plus les DPMO chutent</title>
   <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Du niveau sigma aux DPMO (table standard, décalage de 1,5 σ)</text>
-  <text x="30" y="56" font-family="Arial, sans-serif" font-size="12" fill="#374151">Échelle logarithmique : chaque niveau sigma divise les défauts par 10 ou plus</text>
+  <text x="30" y="56" font-family="Arial, sans-serif" font-size="12" fill="#374151">Échelle logarithmique : chaque niveau sigma divise les défauts par 5 à 70 environ</text>
 
   <!-- bars -->
   <rect x="80" y="110" width="120" height="220" fill="#6b7280"/>
@@ -27,8 +27,8 @@
   <line x1="70" y1="330" x2="890" y2="330" stroke="#374151" stroke-width="2"/>
 
   <!-- project marker -->
-  <path d="M 350 70 C 320 70, 305 95, 302 128" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
-  <polygon points="298,122 300,132 308,126" fill="#b91c1c"/>
+  <path d="M 350 70 C 335 74, 336 92, 336 104" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <polygon points="331,102 336,112 341,102" fill="#b91c1c"/>
   <text x="360" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke">point de départ du projet du chapitre : 48 000 DPMO ≈ 3,2σ</text>
 
   <text x="460" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">défauts par million d'opportunités (DPMO) — exemple du chapitre : 48 000 → 200 DPMO, soit 3,2σ → 5,0σ</text>

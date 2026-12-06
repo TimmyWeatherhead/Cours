@@ -34,10 +34,19 @@
   <text x="480" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">nominale</text>
   <text x="675" y="382" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">LSS = 25,020</text>
   <text x="519" y="404" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle">μ = 25,004</text>
-  <text x="133" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,97</text>
-  <text x="307" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,99</text>
-  <text x="480" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,00</text>
-  <text x="653" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,01</text>
-  <text x="827" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,03</text>
   <text x="895" y="384" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">cote (mm)</text>
+  <line x1="187.5" y1="360" x2="187.5" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="187.5" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,97</text>
+  <line x1="285.0" y1="360" x2="285.0" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="285.0" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,98</text>
+  <line x1="382.5" y1="360" x2="382.5" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="382.5" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,99</text>
+  <line x1="480.0" y1="360" x2="480.0" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="480.0" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,00</text>
+  <line x1="577.5" y1="360" x2="577.5" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="577.5" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,01</text>
+  <line x1="675.0" y1="360" x2="675.0" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="675.0" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,02</text>
+  <line x1="772.5" y1="360" x2="772.5" y2="366" stroke="#374151" stroke-width="1.5"/>
+  <text x="772.5" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,03</text>
 </svg>

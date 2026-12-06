@@ -32,11 +32,10 @@
   <line x1="717" y1="140" x2="717" y2="148" stroke="#6b7280"/>
   <text x="717" y="166" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
   <line x1="850" y1="140" x2="850" y2="148" stroke="#6b7280"/>
-  <text x="850" y="166" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">12</text>
-  <text x="880" y="166" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">jours</text>
+  <text x="850" y="166" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">12 jours</text>
 
   <!-- zoom VA -->
-  <path d="M 845 145 Q 835 195 715 200" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M 790 176 Q 780 198 722 200" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
   <path d="M 715 200 L 730 194 L 726 203 Z" fill="#7c3aed"/>
   <rect x="560" y="200" width="300" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
   <text x="580" y="224" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">Les 40 min de VA pèsent 40 / 17 280 ≈ 0,23 %</text>
