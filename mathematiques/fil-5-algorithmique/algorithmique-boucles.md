@@ -19,6 +19,14 @@ Au cours précédent, on remontait une formule en défaisant ses opérations. Ç
 
 On peut pourtant s'en sortir en **essayant** : $2^3 = 8$, trop petit ; $3^3 = 27$, trop grand ; la réponse est entre 2 et 3. On essaie 2,5, puis 2,7… C'est long à la main, mais une machine fait ça très vite, à condition de lui dire exactement **quoi répéter** et **quand s'arrêter**. C'est ce qu'on appelle un **algorithme**.
 
+::: facile
+Parfois, la formule est trop difficile à défaire.
+On **essaie** alors des nombres.
+On se rapproche de la réponse petit à petit.
+C'est long à la main.
+Un ordinateur le fait très vite.
+:::
+
 ## Trois briques suffisent
 
 Tout algorithme, du plus simple au programme d'une commande numérique, est fait de trois briques :
@@ -30,6 +38,15 @@ Tout algorithme, du plus simple au programme d'une commande numérique, est fait
 Les valeurs que l'algorithme manipule sont rangées dans des **variables** : une boîte qui porte un nom (`temps`, `x`, `conformes`) et dont le contenu peut changer à chaque tour.
 
 Donner une valeur à une variable s'appelle une **affectation**. En Python, `s = s + i` se lit « $s$ prend la valeur $s + i$ » : ce n'est pas une équation.
+
+::: facile
+Un **algorithme** est une suite d'instructions.
+Il utilise 3 briques.
+La **séquence** : les instructions, l'une après l'autre.
+La **condition** : si… alors… sinon…
+La **boucle** : on répète des instructions.
+Une **variable** est une boîte avec un nom. Son contenu peut changer.
+:::
 
 ## Un organigramme pour voir le chemin
 
@@ -46,6 +63,14 @@ flowchart TB
 ```
 
 > **À retenir** : un algorithme, c'est **séquence + condition + boucle**. La boucle remplace l'astuce de calcul par la répétition disciplinée d'un geste simple, jusqu'à ce que le travail soit fait.
+
+::: facile
+Un **organigramme** est le dessin d'un algorithme.
+Les cases sont les actions.
+Les losanges sont les questions.
+Les flèches montrent le chemin.
+Une flèche qui revient en arrière montre une boucle.
+:::
 
 # Les formules
 
