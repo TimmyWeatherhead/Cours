@@ -19,7 +19,7 @@ contrôle et son test existent.
 
 Les cours sont réécrits pour parler comme un professeur de la classe visée, avec le vocabulaire, les notations et les définitions des programmes officiels (cycle 4, lycée, BUT GMP, Cnam). Le guide est dans [`guide-redaction/README.md`](guide-redaction/README.md) ; ses règles contrôlables sont dans la section `writing` de `tools/format-rules.json` et s'appliquent aux dossiers déjà réécrits.
 
-**Agents IA.** Le registre [`tools/agents.json`](tools/agents.json) liste les agents IA qui travaillent sur les cours : nom, fonction, guide, sources de leur fonction et nombre de passes par cours (réglage global : 3 pour l'agent prof). Chaque passe est enregistrée dans `guide-redaction/journal-agents.json` par `python3 tools/agent_pass.py`, et le vérificateur contrôle que chaque cours réécrit a toutes ses passes, la dernière faite sur son texte actuel (code `agents`).
+**Agents IA.** Le registre [`tools/agents.json`](tools/agents.json) liste les agents IA qui travaillent sur les cours : nom, fonction, distribution (modèle et éditeur), origine, nationalité, pile MCP complète, guide, sources de leur fonction et nombre de passes par cours (réglage global : 3 pour l'agent prof). Chaque passe est enregistrée dans `guide-redaction/journal-agents.json` par `python3 tools/agent_pass.py`, et le vérificateur contrôle que chaque cours réécrit a toutes ses passes, la dernière faite sur son texte actuel (code `agents`).
 
 ## Niveaux de lecture
 
