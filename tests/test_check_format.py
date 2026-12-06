@@ -437,6 +437,64 @@ class TestCommon(BaseTest):
         self.assertOnly(self.check(it=it))
 
 
+
+# --- Detail of the calculations (« :::: calcul ») -----------------------------
+
+CALCULATION = """
+:::: calcul Dérivée de √(1 + x²)
+- [3] On repère une fonction composée : l'intérieur est $u(x) = 1 + x^2$.
+- [4] La constante 1 a pour dérivée 0 et $(x^2)' = 2x$.
+- [3] Dérivée de l'intérieur : $u'(x) = 2x$.
+- [2] On remplace $u$ et $u'$ :
+
+  $$\\left(\\sqrt{1 + x^2}\\right)' = \\frac{2x}{2\\sqrt{1 + x^2}}$$
+
+- [4] On simplifie par 2, en haut et en bas.
+- [1] $\\left(\\sqrt{1 + x^2}\\right)' = \\frac{x}{\\sqrt{1 + x^2}}$
+::::
+"""
+
+
+class TestCalculationSteps(BaseTest):
+    def test_calculation_with_every_level(self):
+        """Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier."""
+        self.assertOnly(self.check(it=IT_COURSE + CALCULATION))
+
+    def test_unclosed_calculation(self):
+        """Bloc « :::: calcul » jamais refermé par « :::: »."""
+        it = IT_COURSE + CALCULATION.replace('\n::::\n', '\n')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_line_outside_a_step(self):
+        """Ligne d'un calcul qui n'est pas une étape « - [niveau] … »."""
+        it = IT_COURSE + CALCULATION.replace('- [4] On simplifie', 'On simplifie')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_unknown_detail_level(self):
+        """Niveau de détail hors de la liste (1 à 4)."""
+        it = IT_COURSE + CALCULATION.replace('- [4] On simplifie', '- [5] On simplifie')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_result_not_last(self):
+        """La dernière étape d'un calcul n'est pas le résultat (niveau 1)."""
+        it = IT_COURSE + CALCULATION.replace('- [1] $', '- [2] $')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_deepest_level_missing(self):
+        """Calcul sans aucune étape au niveau « Toutes les étapes »."""
+        it = IT_COURSE + CALCULATION.replace('- [4] ', '- [3] ')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_empty_step(self):
+        """Étape sans texte ni formule."""
+        it = IT_COURSE + CALCULATION.replace('- [4] On simplifie par 2, en haut et en bas.', '- [4]')
+        self.assertOnly(self.check(it=it), 'calcul')
+
+    def test_calculation_inside_a_demonstration(self):
+        """Un calcul dans une démonstration ne referme pas la démonstration."""
+        it = IT_COURSE + '\n::: demonstration\n' + CALCULATION + '\nFin de la démonstration.\n\n:::\n'
+        self.assertOnly(self.check(it=it))
+
 # --- Header and chapter line of maths chapters ----------------------
 
 
