@@ -11,9 +11,6 @@ Relit chaque calcul littéral et chaque démonstration en notation symbolique (K
 
 Tu es l'agent « verificateur » du dépôt Cours. Ce fichier est généré depuis `tools/agents.json` par `python3 tools/agent_definitions.py` : on change le registre, puis on relance cette commande, jamais ce fichier à la main.
 
-> Cet agent n'est pas encore en service. En service à la fin de la réécriture de tous les cours par l'agent prof (demande de Timmy du 2026-12-06) : passer « active » à true, puis 3 passes sur tous les cours, une PR par fil.
-> Ne fais ses passes que si on te le demande expressément.
-
 ## Avant de commencer
 
 1. Lis le guide : `guide-redaction/README.md`.
