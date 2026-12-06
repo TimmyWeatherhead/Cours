@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les quatre liaisons du plan les plus courantes et leurs inconnues : l'appui ponctuel transmet une force normale Y (1 inconnue), la pivot une force de direction quelconque X, Y (2 inconnues), la glissière d'axe x une force Y et un moment M (2 inconnues), l'encastrement X, Y et M (3 inconnues)</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Appui ponctuel</text>
+<rect x="35" y="174.0" width="140" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="105,190 89,240 121,240" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="97" cy="245" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="113" cy="245" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="75" y="250" width="60" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="75.0" y1="250.0" x2="135.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="105.0" y1="190.0" x2="105.0" y2="95.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="105.0" cy="190.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="119" y="105" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="305" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1 inconnue : Y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="330" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">libre : x et rotation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Pivot</text>
+<rect x="265" y="168.0" width="140" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="335.0,176.0 317.0,250.0 353.0,250.0" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="335" cy="176" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="305" y="250" width="60" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="305.0" y1="250.0" x2="365.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="335.0" y1="176.0" x2="335.0" y2="91.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="335.0" cy="176.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="349" y="101" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Y</text>
+<line x1="335.0" y1="176.0" x2="405.0" y2="176.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="335.0" cy="176.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="409" y="198" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">X</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="305" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2 inconnues : X, Y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="330" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">libre : rotation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Glissière d'axe x</text>
+<rect x="480" y="168.0" width="170" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="530" y="156" width="60" height="40" rx="3" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="560.0" y1="196.0" x2="560.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="530" y="250" width="60" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="530.0" y1="250.0" x2="590.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="560.0" y1="156.0" x2="560.0" y2="86.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="560.0" cy="156.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574" y="96" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Y</text>
+<path d="M516.8,191.7 A46,46 0 0 0 599.8,199.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615" y="224" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">M</text>
+<line x1="605.0" y1="138.0" x2="660.0" y2="138.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575" y="305" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2 inconnues : Y, M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575" y="330" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">libre : translation x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="805" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Encastrement</text>
+<rect x="705" y="120" width="20" height="110" fill="url(#hatch)" opacity="0.7"/>
+<line x1="725.0" y1="120.0" x2="725.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="725" y="168.0" width="150" height="16" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="755.0" y1="176.0" x2="755.0" y2="96.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="755.0" cy="176.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="769" y="106" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Y</text>
+<line x1="755.0" y1="176.0" x2="830.0" y2="176.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="755.0" cy="176.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="834" y="198" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">X</text>
+<path d="M713.7,191.0 A44,44 0 0 0 793.1,198.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="807" y="230" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="805" y="305" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3 inconnues : X, Y, M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="805" y="330" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">aucun mouvement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="380" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">flèches bleues : forces inconnues ; arc violet : moment inconnu ; vert : mouvement permis</text>
+</svg>

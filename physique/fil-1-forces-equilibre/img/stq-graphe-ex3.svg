@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Réactions des trois appuis, à l'échelle 1 cm pour 80 N : R1 = R2 = 130 N et R3 = 260 N vers le haut, le poids de 520 N vers le bas ; vue de dessus : G est à 70 mm de l'axe A1A2 et A3 à 140 mm, d'où R3 × 140 = 520 × 70</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Moments autour de l'axe A1A2</text>
+<rect x="70.0" y="100.0" width="390.0" height="260.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="109.0" cy="321.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.0" y="309.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">A1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.0" y="345.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">R1 = 130 N</text>
+<circle cx="421.0" cy="321.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="407.0" y="309.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">A2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="407.0" y="345.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">R2 = 130 N</text>
+<circle cx="265.0" cy="139.0" r="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="279.0" y="127.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">A3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="279.0" y="163.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">R3 = 260 N</text>
+<circle cx="265.0" cy="230.0" r="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="258.0" y1="223.0" x2="272.0" y2="237.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="258.0" y1="237.0" x2="272.0" y2="223.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="281.0" y="235.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">G : 520 N</text>
+<line x1="63.5" y1="321.0" x2="466.5" y2="321.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="291.0" y="313.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">axe A1A2</text>
+<line x1="228.6" y1="321.0" x2="228.6" y2="230.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.6" y="280.5" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">70</text>
+<line x1="187.0" y1="321.0" x2="187.0" y2="139.0" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)" marker-start="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="181.0" y="209.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">140</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vue de face, forces</text>
+<rect x="590" y="226" width="300" height="24" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="620.0" y1="282.5" x2="620.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="620" cy="250" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="302.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">130 N</text>
+<line x1="860.0" y1="282.5" x2="860.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="860" cy="250" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="302.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">130 N</text>
+<line x1="754.0" y1="315.0" x2="754.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="754" cy="250" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="754" y="335.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">260 N</text>
+<line x1="726.0" y1="96.0" x2="726.0" y2="226.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716" y="110.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">520 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="375" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">forces : 1 cm pour 80 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="400" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">130 + 130 + 260 = 520 N ✓</text>
+</svg>

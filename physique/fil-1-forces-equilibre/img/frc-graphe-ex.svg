@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pièce d'aluminium de 12 kg sur la table de la fraiseuse, dessinée à l'échelle 1 cm pour 20 N : le poids P = 117,7 N et la réaction R = 117,7 N sont deux flèches de 5,9 cm, de même longueur et de sens opposés</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Pièce de 12 kg sur la table : échelle 1 cm pour 20 N</text>
+<rect x="200" y="250" width="520" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="200.0" y1="250.0" x2="720.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="282" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">table de la fraiseuse</text>
+<rect x="380" y="180" width="200" height="70" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 kg</text>
+<line x1="470.0" y1="215.0" x2="470.0" y2="332.7" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="470.0" cy="215.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458" y="310" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 117,7 N</text>
+<line x1="490.0" y1="250.0" x2="490.0" y2="132.3" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="490.0" cy="250.0" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="502" y="150" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">R = 117,7 N</text>
+<line x1="660.0" y1="250.0" x2="660.0" y2="132.3" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="183.15" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674" y="196.15" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">5,9 cm</text>
+<line x1="620.0" y1="215.0" x2="620.0" y2="332.7" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="265.85" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632" y="300" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">5,9 cm</text>
+<line x1="760.0" y1="390.0" x2="780.0" y2="390.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="792" y="395" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">1 cm = 20 N</text>
+</svg>
