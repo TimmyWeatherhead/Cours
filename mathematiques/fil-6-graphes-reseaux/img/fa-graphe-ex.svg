@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple : attente moyenne dans la file, 24 minutes avec un contrôleur à 10 pièces par heure, 53 minutes s'il ralentit à 9, environ 1 minute avec deux bornes à 10 pièces par heure chacune</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois choix pour le poste de contrôle</text>
+<line x1="86.0" y1="340.0" x2="664.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="90.0" y1="344.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Wq (min)</text>
+<line x1="87.0" y1="340.0" x2="93.0" y2="340.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="344.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="87.0" y1="232.0" x2="93.0" y2="232.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="236.0" font-size="12" fill="#374151" text-anchor="end">24</text>
+<line x1="87.0" y1="101.5" x2="93.0" y2="101.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="105.5" font-size="12" fill="#374151" text-anchor="end">53</text>
+<line x1="87.0" y1="70.0" x2="93.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<rect x="127.3" y="232.0" width="112.0" height="108.0" fill="#7c3aed" opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="183.3" y="222.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">24 min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="183.3" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">actuel : μ = 10</text>
+<rect x="314.0" y="100.0" width="112.0" height="240.0" fill="#dc2626" opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="90.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">53 min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ralenti : μ = 9</text>
+<rect x="500.7" y="334.9" width="112.0" height="5.1" fill="#059669" opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.7" y="324.9" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">1,1 min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.7" y="362.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2 bornes</text>
+<rect x="690" y="90" width="210" height="230" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="122" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Lq (pièces)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="160" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">actuel : 3,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="190" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">ralenti : 7,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="220" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2 bornes : 0,15</text>
+</svg>
