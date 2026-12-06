@@ -1,6 +1,7 @@
 ---
 titre: Fonctions de référence et second degré : carré, inverse, racine, parabole
 niveau: debutant-intermediaire
+classe: Seconde
 tags: [seconde, premiere, fonctions de référence, second degré, parabole, discriminant, optimisation]
 ordre: 2
 resume: Les quatre courbes à reconnaître (x², 1/x, √x, x³), puis la parabole du second degré : sommet, racines et discriminant, appliqués au meilleur pliage d'une tôle.

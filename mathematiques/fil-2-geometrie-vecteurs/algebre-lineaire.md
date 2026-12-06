@@ -1,6 +1,7 @@
 ---
 titre: Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, F212, matrices, systèmes linéaires, déterminant, inverse, diagonalisation, RDM]
 ordre: 9
 resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque sur trois appuis, savoir quand un système a une seule solution (déterminant), puis diagonaliser pour trouver les contraintes principales dans un arbre en flexion et torsion.

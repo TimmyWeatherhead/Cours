@@ -1,6 +1,7 @@
 ---
 titre: Courbes paramétrées (F411) : trajectoires, longueur, courbure
 niveau: avance
+classe: BAC+2
 tags: [but-gmp, F411, courbe paramétrée, coordonnées polaires, longueur d'arc, courbure, torsion, hélice, CAO, FAO]
 ordre: 10
 resume: Décrire une trajectoire par un point qui bouge, calculer sa vitesse et sa longueur, mesurer à quel point elle tourne (courbure) pour choisir un rayon de fraise ou de galet, et suivre une hélice en interpolation hélicoïdale.

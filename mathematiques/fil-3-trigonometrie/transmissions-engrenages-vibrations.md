@@ -1,6 +1,7 @@
 ---
 titre: Transmissions, engrenages et vibrations : l'angle dans la machine
 niveau: avance
+classe: BAC+2
 tags: [but-gmp, engrenages, rapport de réduction, train d'engrenages, vibrations, analyse vibratoire, Bézier]
 ordre: 5
 resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et courbes de Bézier. Le radian et la trigonométrie deviennent des outils de conception et de maintenance des machines.

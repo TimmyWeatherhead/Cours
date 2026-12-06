@@ -1,6 +1,7 @@
 ---
 titre: Torseurs et statique : les vecteurs qui poussent et qui tournent
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, torseur, statique, PFS, moment, produit vectoriel, bridage]
 ordre: 8
 resume: Une action mécanique pousse (résultante) et fait tourner (moment) ; le torseur réunit les deux. Le moment d'une force est un produit vectoriel, il dépend du point où on le calcule, et le principe fondamental de la statique (somme des forces et somme des moments nulles) dimensionne appuis et bridages.

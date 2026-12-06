@@ -35,6 +35,7 @@ MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
 MODEL_CHAPTER = """---
 titre: Intégrales (F211) : calculer une aire
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, F211, intégrale]
 ordre: 3
 resume: L'aire sous une courbe, x² compris, et ce qu'elle sert à calculer à l'atelier.
@@ -189,6 +190,31 @@ Du texte.
 IMAGES = ['integ-aire', 'integ-graphe-ex', 'integ-graphe-ex1', 'integ-graphe-ex2', 'integ-tole', 'integ-graphe-ex3']
 
 
+ROOT_INDEX = """---
+nom: Cours
+classes: [3ème, Seconde, Première, Terminale, BAC+1, BAC+2, BAC+3]
+---
+"""
+
+GLOSSARY = """# Glossaire
+
+Une entrée par mot.
+
+## Intégrale
+
+- formes : intégrale, intégrales
+- apprise en : Terminale
+- 3ème : L'aire sous une courbe.
+- Première : La limite d'une somme de rectangles.
+- source : ISO 80000-2:2019
+
+## Dérivée
+
+- apprise en : Première
+- 3ème : La pente d'une courbe.
+"""
+
+
 RESOURCES = """---
 titre: Annuaire des ressources
 niveau: debutant
@@ -204,9 +230,11 @@ Les liens utiles.
 class FakeRepo:
     """A temporary course repository: the model chapter, its drawings, an IT course."""
 
-    def __init__(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE):
+    def __init__(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY):
         self._folder = tempfile.TemporaryDirectory()
         self.root = Path(self._folder.name)
+        (self.root / 'index.md').write_text(ROOT_INDEX, encoding='utf-8')
+        (self.root / 'glossaire.md').write_text(glossary, encoding='utf-8')
         chapter_dir = self.root / 'mathematiques' / 'fil-1-linearite'
         (chapter_dir / 'img').mkdir(parents=True)
         (chapter_dir / 'index.md').write_text('---\nnom: Fil 1\n---\n', encoding='utf-8')
@@ -236,8 +264,8 @@ def codes(report: cf.Report, severity: str | None = None) -> list[str]:
 
 
 class BaseTest(unittest.TestCase):
-    def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE) -> cf.Report:
-        repo = FakeRepo(chapter, svg, it)
+    def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY) -> cf.Report:
+        repo = FakeRepo(chapter, svg, it, glossary)
         self.addCleanup(repo.close)
         return repo.check()
 
@@ -658,6 +686,63 @@ class TestDrawings(BaseTest):
     def test_white_text_on_coloured_shape_allowed(self):
         """Texte blanc sur forme colorée permis."""
         self.assertOnly(self.check(svg=MODEL_SVG.replace('fill="#2563eb"', 'fill="#fff"')))
+
+
+class TestReading(BaseTest):
+    """Niveaux de lecture : classe des cours, glossaire commun, approfondissements."""
+
+    def test_grade_not_in_root_list(self):
+        """Classe d'un cours absente de la liste « classes » de index.md."""
+        it = IT_COURSE.replace('ordre: 1\n', 'ordre: 1\nclasse: BTS\n')
+        self.assertOnly(self.check(it=it), 'classe-inconnue')
+
+    def test_grade_from_the_list_accepted(self):
+        """Classe d'un cours prise dans la liste : rien à signaler."""
+        it = IT_COURSE.replace('ordre: 1\n', 'ordre: 1\nclasse: Terminale\n')
+        self.assertOnly(self.check(it=it))
+
+    def test_maths_chapter_without_grade(self):
+        """Cours de maths sans champ « classe »."""
+        self.assertOnly(self.check(self.replace_in_model('classe: BAC+1\n', '')), 'maths-classe-lecture')
+
+    def test_maths_grade_inconsistent_with_class_tag(self):
+        """Classe de lecture incohérente avec la classe en étiquette."""
+        self.assertOnly(self.check(self.replace_in_model('classe: BAC+1', 'classe: Terminale')), 'maths-classe-lecture')
+
+    def test_glossary_entry_without_learned_grade(self):
+        """Mot du glossaire sans « apprise en »."""
+        glossary = GLOSSARY.replace('- apprise en : Première\n', '')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-apprise')
+
+    def test_glossary_definition_for_unknown_grade(self):
+        """Définition écrite pour une classe inconnue."""
+        glossary = GLOSSARY.replace('- Première : La limite', '- CM2 : La limite')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-classe')
+
+    def test_glossary_entry_without_definition(self):
+        """Mot du glossaire sans aucune définition."""
+        glossary = GLOSSARY.replace('- 3ème : La pente d\'une courbe.\n', '')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-definition')
+
+    def test_glossary_form_listed_twice(self):
+        """Même forme de mot dans deux entrées du glossaire."""
+        glossary = GLOSSARY.replace('- apprise en : Première', '- formes : dérivée, intégrale\n- apprise en : Première')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-doublon')
+
+    def test_glossary_line_without_key(self):
+        """Ligne de liste du glossaire sans « clé : valeur »."""
+        glossary = GLOSSARY.replace('- source : ISO 80000-2:2019', '- source ISO 80000-2')
+        self.assertOnly(self.check(glossary=glossary), 'glossaire-ligne')
+
+    def test_deep_section_with_title(self):
+        """Section « Approfondissement : titre » acceptée."""
+        chapter = self.replace_in_model("## Une somme qui se stabilise", "## Approfondissement : une somme qui se stabilise")
+        self.assertOnly(self.check(chapter))
+
+    def test_deep_section_without_title(self):
+        """Section d'approfondissement sans « : titre »."""
+        chapter = self.replace_in_model("## Une somme qui se stabilise", "## Approfondissement")
+        self.assertOnly(self.check(chapter), 'approfondissement-titre')
 
 
 class TestReport(BaseTest):

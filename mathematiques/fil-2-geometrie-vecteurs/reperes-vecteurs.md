@@ -1,6 +1,7 @@
 ---
 titre: Repères, coordonnées et vecteurs : le plan cartésien
 niveau: debutant
+classe: Seconde
 tags: [seconde, repère, coordonnées, vecteurs, Chasles, colinéarité, commande numérique]
 ordre: 3
 resume: Un repère donne une adresse à chaque point, un vecteur décrit un déplacement. La relation de Chasles enchaîne les déplacements, Pythagore donne leur longueur, et la colinéarité teste un alignement : c'est le langage des programmes de commande numérique.

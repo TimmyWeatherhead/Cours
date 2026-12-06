@@ -1,6 +1,7 @@
 ---
 titre: Probabilités simples : quantifier le hasard d'un lot
 niveau: debutant
+classe: 3ème
 tags: [3eme, probabilités, cas favorables, événement contraire, rebut, lot]
 ordre: 2
 resume: Calculer la probabilité d'un événement à partir d'un décompte (taux de rebut, tirage au hasard dans un lot), passer par l'événement contraire, combiner deux défauts, et relier probabilité et fréquence observée.

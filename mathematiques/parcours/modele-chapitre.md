@@ -16,6 +16,7 @@ resume: Le squelette Markdown d'un cours de maths, section par section, à copie
 ---
 titre: [Nom de la notion] ([code de fiche s'il y en a un]) : [ce qu'elle permet de faire]
 niveau: [debutant | intermediaire | avance]
+classe: [3ème | Seconde | Première | Terminale | BAC+1 | BAC+2 | BAC+3]
 tags: [[classe : 3eme | seconde | premiere | terminale | but-gmp], [code fiche], [notion], [notion], [application GMP]]
 ordre: [N]
 resume: [Une ou deux phrases : ce que couvre le cours et à quoi il sert à l'atelier. Exposants en Unicode : x², eⁱᶿ.]
