@@ -23,11 +23,26 @@ Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait 
 
 On écrit $f(x, y)$, ou $f(x, y, z)$ : une fonction de **plusieurs variables**. Elle associe un nombre à chaque combinaison des entrées.
 
+::: facile
+Le volume d'un arbre dépend de 2 choses.
+Il dépend du diamètre et de la longueur.
+On écrit $f(x, y)$.
+C'est une fonction de **plusieurs variables**.
+:::
+
 ## Une carte plutôt qu'une courbe
 
 Une fonction d'une variable se dessine par une courbe. Une fonction de deux variables se dessine comme une **carte** : à chaque point $(x \,; y)$ du plan, on associe une valeur, comme l'altitude sur une carte de randonnée.
 
 Pour la lire, on trace les **lignes de niveau** : les points où la fonction a la même valeur. Sur une carte, ce sont les courbes d'altitude ; sur une plaque chauffée, les **isothermes** (dessin 1 ci-dessous). Là où les lignes sont serrées, la valeur change vite ; là où elles sont espacées, elle change lentement.
+
+::: facile
+On dessine une fonction de 2 variables comme une **carte**.
+Chaque point du plan a une valeur, comme une altitude.
+On relie les points de même valeur.
+On obtient des **lignes de niveau**.
+Lignes serrées : la valeur change vite.
+:::
 
 ## Une pente par direction : les dérivées partielles
 
@@ -40,6 +55,14 @@ L'idée la plus simple est de ne bouger **qu'une seule variable à la fois**, en
 
 Le symbole $\partial$ (un « d rond ») rappelle qu'on ne dérive que **partiellement**, par rapport à une seule variable. C'est exactement ce qu'on fait sur un banc d'essai : on change un seul réglage à la fois pour voir son effet.
 
+::: facile
+Sur une carte, la pente dépend de la direction.
+On bouge 1 seule variable.
+On garde l'autre variable fixe.
+On dérive : c'est une **dérivée partielle**.
+On l'écrit avec le symbole $\partial$, un « d rond ».
+:::
+
 ## Le gradient : la montée la plus raide
 
 On range les dérivées partielles dans un vecteur, le **gradient** :
@@ -50,6 +73,13 @@ Ce vecteur a un sens physique fort : il pointe dans la direction où $f$ **augme
 
 ![1. Une plaque chauffée dans un coin : les isothermes à 80, 60, 40 et 30 °C forment des arcs autour de la source, et le point M est sur l'isotherme 40 °C. 2. Au point M : la flèche ∂T/∂x, la flèche ∂T/∂y, et leur somme, le gradient, qui pointe vers le coin chaud, perpendiculaire à l'isotherme](img/plusieurs-variables-carte.svg)
 
+::: facile
+On met les dérivées partielles dans un vecteur.
+Ce vecteur s'appelle le **gradient**.
+Il montre la direction où la valeur monte le plus vite.
+Il coupe les lignes de niveau à angle droit.
+:::
+
 ## Petites variations : la différentielle totale
 
 Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**.
@@ -57,6 +87,14 @@ Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie
 C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
 
 C'est l'outil de base de la **métrologie** : chaque mesure a son incertitude, et la différentielle totale dit combien chacune pèse dans le résultat final.
+
+::: facile
+Toutes les entrées changent un peu.
+Chaque entrée fait changer un peu la sortie.
+On **additionne** ces petits changements.
+C'est la **différentielle totale**.
+Elle sert à calculer l'erreur d'une mesure.
+:::
 
 ## Additionner sur une surface : l'intégrale double
 
@@ -72,6 +110,13 @@ flowchart TB
 ```
 
 > **À retenir** : une **dérivée partielle**, c'est dériver par rapport à une variable en **gelant** les autres. Les petites variations de toutes les entrées **s'additionnent**, chacune pesée par sa dérivée partielle.
+
+::: facile
+On coupe une surface en tout petits morceaux.
+On additionne tous les morceaux.
+C'est une **intégrale double**.
+Elle donne l'aire ou le **centre de gravité** d'une pièce.
+:::
 
 # Les formules
 
