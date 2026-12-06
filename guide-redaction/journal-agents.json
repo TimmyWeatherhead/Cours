@@ -2933,6 +2933,52 @@
         "fingerprint": "b4ee88342060",
         "invariants": "5ea56766ca68",
         "drawings": "4088be0cd25c"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (BUT GMP, ressources de maths au service de R2.09 ; inéquations et systèmes vus en seconde 2026 ; optimisation linéaire en approfondissement) ; données en listes ; explications en puces étiquetées avec calcul littéral ; démonstrations pas à pas (une transformation par ligne) et Python dans les 3 exercices.",
+        "fingerprint": "72a39ad22156",
+        "invariants": "db84fe8d060c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : sommets et profits (1 600 € ; 130 ; 390 €), prix dual 10 €/h jusqu'à 20 h (1 800 €), bilan −2 €/h à 12 €, marché non actif (390 € avec 50 ou 70) recalculés ; 4 blocs Python exécutés, identiques au texte.",
+        "fingerprint": "72a39ad22156",
+        "invariants": "db84fe8d060c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : paragraphes du lien dans le fil coupés (une idée chacun), piège n°3 raccourci ; vocabulaire (variables de décision, contrainte active, prix dual) défini dans le tableau avant usage.",
+        "fingerprint": "72a39ad22156",
+        "invariants": "db84fe8d060c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17-6-2021) et programme de seconde (BO n° 14 du 2-4-2026) en vigueur ; conformes au registre.",
+        "fingerprint": "72a39ad22156",
+        "invariants": "db84fe8d060c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (10 dessins) : frontières et intersections avec les axes (100/50, 60/60, 80/120, 120/80), sommets S (40 ; 20), S' (50 ; 10), (20 ; 30), (60 ; 30), droites de profit (600, 1 200, 1 600, 130, 390) et courbes gain/coût (10 et 12 €/h, plafond 200 €) recalculées : conformes ; aucune correction.",
+        "fingerprint": "72a39ad22156",
+        "invariants": "db84fe8d060c",
+        "drawings": "deb16ddf0651"
       }
     ],
     "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
