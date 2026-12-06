@@ -194,7 +194,15 @@ Un palan descend une caisse de 40 kg **à vitesse constante**.
 
 **Étape 1, descente à vitesse constante.** Le mouvement est rectiligne uniforme ; d'après le principe d'inertie :
 
-$$\vec{T} + \vec{P} = \vec{0} \quad \Longrightarrow \quad T = P = m \, g$$
+$$\vec{T} + \vec{P} = \vec{0}$$
+
+On retranche $\vec{P}$ aux deux membres :
+
+$$\vec{T} = -\vec{P}$$
+
+Deux vecteurs opposés ont la même valeur ; on remplace $P$ par $m \, g$ :
+
+$$T = P = m \, g$$
 
 $$T = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
 
@@ -269,11 +277,23 @@ $$F_y = -F \sin \alpha = -250 \times \sin 20° = -85{,}5 \text{ N}$$
 
 **Étape 2, principe d'inertie sur $x$.**
 
-$$F_x - f = 0 \quad \Longrightarrow \quad f = F \cos \alpha = 234{,}9 \text{ N}$$
+$$F_x - f = 0$$
+
+On ajoute $f$ aux deux membres, puis on remplace $F_x$ par $F \cos \alpha$ :
+
+$$f = F_x = F \cos \alpha = 234{,}9 \text{ N}$$
 
 **Étape 3, principe d'inertie sur $y$.**
 
-$$R - P + F_y = 0 \quad \Longrightarrow \quad R = m \, g + F \sin \alpha$$
+$$R - P + F_y = 0$$
+
+On ajoute $P$ et on retranche $F_y$ aux deux membres :
+
+$$R = P - F_y$$
+
+On remplace $P$ par $m \, g$ et $F_y$ par $-F \sin \alpha$ ; moins par moins donne plus :
+
+$$R = m \, g - (-F \sin \alpha) = m \, g + F \sin \alpha$$
 
 $$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
 
@@ -350,15 +370,33 @@ Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par un
 
 $$\vec{P} \begin{pmatrix} P \sin \alpha \\ -P \cos \alpha \end{pmatrix} \qquad \vec{R} \begin{pmatrix} 0 \\ R \end{pmatrix} \qquad \vec{f} \begin{pmatrix} -f \\ 0 \end{pmatrix}$$
 
-**Étape 2, principe d'inertie.** $\vec{P} + \vec{R} + \vec{f} = \vec{0}$, soit sur chaque axe :
+**Étape 2, principe d'inertie.** La pièce avance à vitesse constante :
 
-$$f = P \sin \alpha = m \, g \sin \alpha \qquad R = P \cos \alpha = m \, g \cos \alpha$$
+$$\vec{P} + \vec{R} + \vec{f} = \vec{0}$$
+
+On additionne les coordonnées sur chaque axe :
+
+$$\text{sur } x : \; P \sin \alpha + 0 - f = 0 \qquad \text{sur } y : \; -P \cos \alpha + R + 0 = 0$$
+
+Sur $x$, on ajoute $f$ aux deux membres ; sur $y$, on ajoute $P \cos \alpha$ :
+
+$$f = P \sin \alpha \qquad R = P \cos \alpha$$
+
+On remplace $P$ par $m \, g$ :
+
+$$f = m \, g \sin \alpha \qquad R = m \, g \cos \alpha$$
+
+Application numérique :
 
 $$f = 2 \times 9{,}81 \times \sin 10° = 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° = 19{,}32 \text{ N}$$
 
 **Étape 3, rapport.**
 
-$$\frac{f}{P} = \frac{P \sin \alpha}{P} = \sin \alpha = \sin 10° \approx 0{,}17$$
+$$\frac{f}{P} = \frac{P \sin \alpha}{P}$$
+
+$P$ est un facteur commun non nul : on simplifie par $P$.
+
+$$\frac{f}{P} = \sin \alpha = \sin 10° \approx 0{,}17$$
 
 **Conclusion.** $f \approx 3{,}4$ N et $R \approx 19{,}3$ N ; le frottement vaut 17 % du poids, quelle que soit la masse.
 

@@ -197,7 +197,19 @@ $$\vec{T_1} \begin{pmatrix} -T\sin\theta \\ T\cos\theta \end{pmatrix} \qquad \ve
 
 **Équilibre sur $y$.**
 
-$$2\,T\cos\theta - P = 0 \quad \Longrightarrow \quad T = \frac{P}{2\cos\theta}$$
+$$T\cos\theta + T\cos\theta - P = 0$$
+
+On regroupe les deux termes identiques :
+
+$$2\,T\cos\theta - P = 0$$
+
+On ajoute $P$ aux deux membres :
+
+$$2\,T\cos\theta = P$$
+
+On divise les deux membres par $2\cos\theta$, non nul pour $\theta < 90°$ :
+
+$$T = \frac{P}{2\cos\theta}$$
 
 **Application numérique.**
 
@@ -256,7 +268,15 @@ Un vérin pousse un chariot de 200 kg avec une force horizontale de 500 N. On n�
 
 **Deuxième loi, projetée sur l'horizontale.**
 
-$$F = m\,\frac{\Delta v}{\Delta t} \quad \Longrightarrow \quad \frac{\Delta v}{\Delta t} = \frac{F}{m} = \frac{500}{200} = 2{,}5 \text{ m/s}^2$$
+$$F = m\,\frac{\Delta v}{\Delta t}$$
+
+On divise les deux membres par la masse $m$ :
+
+$$\frac{\Delta v}{\Delta t} = \frac{F}{m}$$
+
+Application numérique :
+
+$$\frac{\Delta v}{\Delta t} = \frac{500}{200} = 2{,}5 \text{ m/s}^2$$
 
 **Vitesse.** Départ arrêté, la vitesse gagne 2,5 m/s par seconde :
 
@@ -330,11 +350,19 @@ La fraise exerce sur la pièce un effort de coupe de 600 N horizontal (vers la d
 
 **Étape 1, équilibre sur $x$** (vers la droite) :
 
-$$F_x - B = 0 \quad \Longrightarrow \quad B = F_x = 600 \text{ N}$$
+$$F_x - B = 0$$
+
+On ajoute $B$ aux deux membres :
+
+$$B = F_x = 600 \text{ N}$$
 
 **Étape 2, équilibre sur $y$** (vers le haut) :
 
-$$R - m \, g - S - F_y = 0 \quad \Longrightarrow \quad R = m \, g + S + F_y$$
+$$R - m \, g - S - F_y = 0$$
+
+On ajoute $m \, g$, $S$ et $F_y$ aux deux membres :
+
+$$R = m \, g + S + F_y$$
 
 $$R = 8 \times 9{,}81 + 400 + 200 = 678{,}48 \text{ N} \approx 678{,}5 \text{ N}$$
 

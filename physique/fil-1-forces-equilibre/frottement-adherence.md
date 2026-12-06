@@ -179,7 +179,13 @@ Une pièce de 20 kg repose sur une table horizontale. Le coefficient de frotteme
 
 **Équilibre vertical.**
 
-$$N - P = 0 \quad \Longrightarrow \quad N = m\,g = 20 \times 9{,}81 = 196{,}2 \text{ N}$$
+$$N - P = 0$$
+
+On ajoute $P$ aux deux membres, puis on remplace $P$ par $m \, g$ :
+
+$$N = P = m \, g$$
+
+$$N = 20 \times 9{,}81 = 196{,}2 \text{ N}$$
 
 **Condition d'adhérence (Coulomb).**
 
@@ -187,7 +193,15 @@ $$T \leq f\,N = 0{,}3 \times 196{,}2 = 58{,}86 \text{ N}$$
 
 **Équilibre horizontal, tant que la pièce adhère.**
 
-$$F - T = 0 \quad \Longrightarrow \quad T = F$$
+$$F - T = 0$$
+
+On ajoute $T$ aux deux membres :
+
+$$T = F$$
+
+On reporte dans la condition d'adhérence $T \leq f \, N$ :
+
+$$F \leq f \, N \quad \text{soit} \quad F \leq f \, m \, g$$
 
 La pièce adhère si et seulement si $F \leq f \, m \, g = 58{,}86$ N.
 
@@ -253,21 +267,69 @@ Un opérateur tire une caisse de 20 kg avec une sangle qui fait un angle $\theta
 
 **Équilibre vertical.**
 
-$$N + F\sin\theta - P = 0 \quad \Longrightarrow \quad N = P - F\sin\theta$$
+$$N + F\sin\theta - P = 0$$
+
+On retranche $F \sin \theta$ et on ajoute $P$ aux deux membres :
+
+$$N = P - F\sin\theta$$
 
 **Limite du glissement.** Équilibre horizontal avec $T = fN$ :
 
 $$F\cos\theta = f\,(P - F\sin\theta)$$
 
-$$F\,(\cos\theta + f\sin\theta) = f\,P \quad \Longrightarrow \quad F = \frac{f\,P}{\cos\theta + f\sin\theta}$$
+On développe le membre de droite :
+
+$$F\cos\theta = f\,P - f\,F\sin\theta$$
+
+On ajoute $f \, F \sin \theta$ aux deux membres pour regrouper les termes en $F$ à gauche :
+
+$$F\cos\theta + f\,F\sin\theta = f\,P$$
+
+On factorise par $F$ :
+
+$$F\,(\cos\theta + f\sin\theta) = f\,P$$
+
+On divise les deux membres par $\cos\theta + f\sin\theta$, qui est strictement positif pour $0° \leq \theta < 90°$ :
+
+$$F = \frac{f\,P}{\cos\theta + f\sin\theta}$$
 
 **Application à 30°.**
 
 $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}{1{,}016} = 57{,}93 \text{ N}$$
 
-**Angle optimal.** On pose $g(\theta) = \cos\theta + f\sin\theta$ ; $g'(\theta) = -\sin\theta + f\cos\theta$ s'annule pour $\tan\theta = f$, soit $\theta = \varphi = 16{,}7°$. Alors $g(\varphi) = \sqrt{1 + f^2}$ et :
+**Angle optimal.** $F$ est minimale quand son dénominateur est maximal. On pose :
 
-$$F_{\min} = \frac{f\,P}{\sqrt{1 + f^2}} = \frac{58{,}86}{1{,}044} = 56{,}38 \text{ N}$$
+$$D(\theta) = \cos\theta + f\sin\theta$$
+
+On dérive, sachant que la dérivée de $\cos$ est $-\sin$ et celle de $\sin$ est $\cos$ :
+
+$$D'(\theta) = -\sin\theta + f\cos\theta$$
+
+On cherche l'angle où la dérivée s'annule :
+
+$$-\sin\theta + f\cos\theta = 0 \quad \text{soit} \quad \sin\theta = f\cos\theta$$
+
+On divise les deux membres par $\cos\theta$, non nul entre 0° et 90° :
+
+$$\tan\theta = f \quad \text{soit} \quad \theta = \varphi = \arctan 0{,}3 \approx 16{,}7°$$
+
+On calcule $D(\varphi)$ en remplaçant $f$ par $\tan\varphi$, puis en mettant au même dénominateur :
+
+$$D(\varphi) = \cos\varphi + \frac{\sin\varphi}{\cos\varphi} \, \sin\varphi = \frac{\cos^2\varphi + \sin^2\varphi}{\cos\varphi} = \frac{1}{\cos\varphi}$$
+
+On utilise la relation trigonométrique suivante, avec $\cos\varphi > 0$ :
+
+$$1 + \tan^2\varphi = \frac{1}{\cos^2\varphi} \quad \text{donc} \quad \frac{1}{\cos\varphi} = \sqrt{1 + \tan^2\varphi}$$
+
+$$D(\varphi) = \sqrt{1 + f^2}$$
+
+On reporte dans l'expression de $F$ :
+
+$$F_{\min} = \frac{f\,P}{\sqrt{1 + f^2}}$$
+
+Application numérique :
+
+$$F_{\min} = \frac{0{,}3 \times 196{,}2}{\sqrt{1 + 0{,}3^2}} = \frac{58{,}86}{1{,}044} = 56{,}38 \text{ N}$$
 
 **Conclusion.** 57,9 N à 30°, 56,4 N au mieux : les 100 N font glisser la caisse quel que soit l'angle.
 
@@ -353,13 +415,37 @@ $$T_{\text{b}} \leq f\,S = 0{,}25 \times 500 = 125 \text{ N}$$
 
 $$T_{\max} = 134{,}81 + 125 = 259{,}81 \text{ N}$$
 
-**Coefficient de sécurité.** $k = T_{\max} / F_c$ :
+**Coefficient de sécurité.** C'est le rapport du frottement disponible à l'effort de coupe :
+
+$$k = \frac{T_{\max}}{F_c}$$
+
+Application numérique pour les deux efforts :
 
 $$k_{120} = \frac{259{,}81}{120} = 2{,}17 \qquad k_{200} = \frac{259{,}81}{200} = 1{,}30$$
 
 **Serrage nécessaire pour $k = 2$ sous 200 N.**
 
-$$f \, (P + S) + f \, S \geq k \, F_c \quad \Longrightarrow \quad S \geq \frac{1}{2} \left( \frac{k \, F_c}{f} - P \right)$$
+Le frottement disponible doit valoir au moins $k$ fois l'effort de coupe :
+
+$$f \, (P + S) + f \, S \geq k \, F_c$$
+
+On factorise le membre de gauche par $f$ :
+
+$$f \, (P + S + S) \geq k \, F_c \quad \text{soit} \quad f \, (P + 2 \, S) \geq k \, F_c$$
+
+On divise les deux membres par $f$, strictement positif, ce qui conserve le sens de l'inégalité :
+
+$$P + 2 \, S \geq \frac{k \, F_c}{f}$$
+
+On retranche $P$ aux deux membres :
+
+$$2 \, S \geq \frac{k \, F_c}{f} - P$$
+
+On divise les deux membres par 2 :
+
+$$S \geq \frac{1}{2} \left( \frac{k \, F_c}{f} - P \right)$$
+
+Application numérique :
 
 $$S \geq \frac{1}{2} \left( \frac{2 \times 200}{0{,}25} - 39{,}24 \right) = 780{,}4 \text{ N}$$
 

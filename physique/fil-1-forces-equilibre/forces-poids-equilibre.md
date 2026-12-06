@@ -211,7 +211,15 @@ $$P = 78{,}48 \text{ N} \approx 78{,}5 \text{ N}$$
 
 **Condition d'équilibre.** La vitesse est constante, donc les forces se compensent :
 
-$$\vec{T} + \vec{P} = \vec{0} \quad \Longrightarrow \quad T = P$$
+$$\vec{T} + \vec{P} = \vec{0}$$
+
+On isole $\vec{T}$ en retranchant $\vec{P}$ aux deux membres :
+
+$$\vec{T} = -\vec{P}$$
+
+Deux vecteurs opposés ont la même valeur et des sens contraires :
+
+$$T = P$$
 
 **Conclusion.** $T = 78{,}5$ N, verticale, vers le haut.
 
@@ -273,9 +281,17 @@ $$P_{\text{Terre}} = m \times g_{\text{Terre}} = 5 \times 9{,}81 = 49{,}05 \text
 
 $$P_{\text{Lune}} = m \times g_{\text{Lune}} = 5 \times 1{,}62 = 8{,}1 \text{ N}$$
 
-**Comparaison.** La masse se simplifie dans le quotient :
+**Comparaison.** On remplace chaque poids par son expression :
 
-$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{m \times g_{\text{Terre}}}{m \times g_{\text{Lune}}} = \frac{9{,}81}{1{,}62} \approx 6{,}1$$
+$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{m \times g_{\text{Terre}}}{m \times g_{\text{Lune}}}$$
+
+La masse $m$ est un facteur commun au numérateur et au dénominateur, et elle n'est pas nulle : on simplifie par $m$.
+
+$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{g_{\text{Terre}}}{g_{\text{Lune}}}$$
+
+Application numérique :
+
+$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{9{,}81}{1{,}62} \approx 6{,}1$$
 
 **Conclusion.** Le rapport ne dépend que des deux valeurs de $g$ : il serait le même pour n'importe quel objet.
 
@@ -344,11 +360,25 @@ $$\vec{P} + \vec{R_1} + \vec{R_2} = \vec{0}$$
 
 Les trois forces sont verticales ; en valeurs (vers le haut compté positivement) :
 
-$$R_1 + R_2 - P = 0 \quad \Longrightarrow \quad R_1 + R_2 = P$$
+$$R_1 + R_2 - P = 0$$
+
+On ajoute $P$ aux deux membres :
+
+$$R_1 + R_2 = P$$
 
 **Symétrie.** Les cales sont à la même distance du centre de gravité, donc $R_1 = R_2 = R$ :
 
-$$2R = P \quad \Longrightarrow \quad R = \frac{P}{2} = \frac{176{,}58}{2} = 88{,}29 \text{ N} \approx 88{,}3 \text{ N}$$
+On remplace $R_1$ et $R_2$ par $R$ :
+
+$$R + R = P \quad \text{soit} \quad 2 \, R = P$$
+
+On divise les deux membres par 2 :
+
+$$R = \frac{P}{2}$$
+
+Application numérique :
+
+$$R = \frac{176{,}58}{2} = 88{,}29 \text{ N} \approx 88{,}3 \text{ N}$$
 
 **Vérification.** $88{,}29 + 88{,}29 - 176{,}58 = 0$ ✓
 
