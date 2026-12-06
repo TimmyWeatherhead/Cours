@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1283 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1322 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 207 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 215 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
@@ -17,7 +17,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 906 dans 139 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 937 dans 142 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | voix libres `tools/voices.ts` | licences relues, empreintes MD5, genre mesuré de chaque voix | `npm run voices -- check`, `fetch voix-local`, `pitch voix-local --survey` | `ci.yml` (job voices) à chaque PR ; `deploy.yml` (check + fetch) |
@@ -78,6 +78,19 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Lien de schéma posé sur une case qui n'existe pas | `mermaid-lien` |
 | Case de schéma cliquable vers un cours present | — |
 | Un bloc de code n'est pas lu comme du texte | — |
+
+### Détail des calculs (« :::: calcul ») (8)
+
+| Test | Code vérifié |
+|---|---|
+| Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier | — |
+| Bloc « :::: calcul » jamais refermé par « :::: » | `calcul` |
+| Ligne d'un calcul qui n'est pas une étape « - [niveau] … » | `calcul` |
+| Niveau de détail hors de la liste (1 à 4) | `calcul` |
+| La dernière étape d'un calcul n'est pas le résultat (niveau 1) | `calcul` |
+| Calcul sans aucune étape au niveau « Toutes les étapes » | `calcul` |
+| Étape sans texte ni formule | `calcul` |
+| Un calcul dans une démonstration ne referme pas la démonstration | — |
 
 ### En-tête des cours de maths (8)
 
@@ -420,7 +433,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.
 
 
-# 1 bis. Dépôt Cours : le vérificateur de liens externes (13)
+# 1 bis. Dépôt Cours : le vérificateur de liens externes (17)
 
 `tools/check_links.py` essaie chaque lien web des cours : la page doit répondre, une vidéo YouTube doit encore se lancer (oEmbed de YouTube), une recherche YouTube est listée à part. Un site qui refuse les robots est « à vérifier à la main ».
 
@@ -646,7 +659,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
 | Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
 
-# 2. Dépôt site-cours : les tests du site (906)
+# 2. Dépôt site-cours : les tests du site (937)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -1665,6 +1678,27 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/catalog/infrastructure/build/__tests__/markdownItCalculation.spec.ts` (10)
+
+**Vérifie** : Le détail des calculs (`:::: calcul` … `::::`) : une étape par puce, marquée de son niveau `[1]` à `[4]`.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a :::: calcul block into a group of steps marked with their detail level
+- takes the level out of the text of the step
+- renders the formulas of the steps
+- leaves no empty paragraph when a step is only a formula
+- names the group « Calcul » when the block has no title
+- escapes the title
+- marks only the steps, not the items of a list inside a step
+- can sit inside a demonstration, which ends after it
+- leaves an unclosed block as plain text
+- keeps the words of every step in the search index
+
+</details>
+
 ### `src/catalog/infrastructure/build/__tests__/markdownItDemonstration.spec.ts` (7)
 
 **Vérifie** : Les démonstrations pas à pas repliables (`::: demonstration` … `:::`).
@@ -1824,7 +1858,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/ui/__tests__/CoursePage.spec.ts` (38)
+### `src/catalog/ui/__tests__/CoursePage.spec.ts` (43)
 
 **Vérifie** : La page de cours : chargement, sommaire, temps de lecture, barre « $ réviser », erreurs.
 
@@ -1871,6 +1905,11 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - for an earlier year: explains the new words, folds the deep sections, shows the path
 - times the course and its path at the pace of the chosen year, time to think included
 
+- offers no list for a course without calculation
+- shows the detailed calculations until the visitor chooses
+- sets every calculation from the list, and keeps the choice in the browser
+- gives each calculation its « − détail » and « + détail » buttons
+- names the list apart from the reading level
 </details>
 
 ### `src/catalog/ui/__tests__/CoursePage.style.spec.ts` (10)
@@ -2188,6 +2227,23 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/reading/domain/__tests__/calculationDetail.spec.ts` (6)
+
+**Vérifie** : Les 4 niveaux de détail des calculs, du résultat seul à toutes les étapes, et l'étape montrée ou cachée.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- goes from the result alone to every step, in that order
+- shows the detailed calculations until the reader chooses
+- shows a step whose level is at most the chosen one
+- always shows a step without level
+- adds or removes one level, within the scale
+- reads a level written in a page or kept in the browser, known levels only
+
+</details>
+
 ### `src/reading/domain/__tests__/glossary.spec.ts` (8)
 
 **Vérifie** : La lecture du glossaire commun (glossaire.md) : formes, classe où le mot est appris, définition par classe, erreurs signalées.
@@ -2333,6 +2389,27 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - opens the explanation of the term touched and closes the others
 - leaves the explanation open when the reader touches inside it, to follow the source link
 - gives each counted notion with the definition shown in the text
+
+</details>
+
+### `src/reading/ui/__tests__/calculationDetail.spec.ts` (10)
+
+**Vérifie** : La liste « Détail des calculs » gardée dans le navigateur, et les boutons « − détail » / « + détail » de chaque calcul.
+
+**Simule** : **faux stockage** (`localStorage` en mémoire) et un article construit dans **jsdom**.
+
+<details><summary>Les tests</summary>
+
+- keeps the level chosen by the visitor
+- falls back to the detailed calculations for an unknown or missing level
+- reads the default when the storage refuses
+- shows in every calculation the steps up to the chosen level
+- says next to each calculation the level it is shown at
+- gives more or less detail to one calculation only
+- disables the buttons at the ends of the scale
+- names the buttons for screen readers
+- puts every calculation back at the chosen level when the list changes
+- adds the buttons only once
 
 </details>
 
