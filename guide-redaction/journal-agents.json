@@ -2515,6 +2515,52 @@
         "fingerprint": "e3877484480b",
         "invariants": "a5b3f2cf330a",
         "drawings": "bae1dd334c36"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (BUT GMP R2.09, recherche opérationnelle en approfondissement) ; démonstrations « n − 1 arêtes » et « bornes du nombre chromatique » ; Welsh-Powell en liste numérotée ; explications en puces étiquetées avec calcul littéral ; démonstrations et Python dans les 3 exercices.",
+        "fingerprint": "6d367321ad70",
+        "invariants": "76f006b5fb83"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : Kruskal (12 k€, puis 13 k€ sans C–E), Welsh-Powell (ordre E3, E1, E2, E4, E5 ; 3 créneaux), encadrement 3 ≤ χ ≤ 4, couplage 2 → 3 recalculés ; 3 blocs Python exécutés, identiques au texte.",
+        "fingerprint": "6d367321ad70",
+        "invariants": "76f006b5fb83"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : paragraphes coupés (une idée par paragraphe), lien glouton / bornes / chaînes alternées dit en trois phrases ; symboles k_clique, Δ, |C| définis avant usage.",
+        "fingerprint": "6d367321ad70",
+        "invariants": "76f006b5fb83"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17-6-2021) en vigueur, ressource R2.09 ; conforme au registre.",
+        "fingerprint": "6d367321ad70",
+        "invariants": "76f006b5fb83"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (9 dessins) : arbre 6 sommets/5 arêtes, cycle 3-4-6-5, Kruskal en 4 étapes, réseau 12 k€ et 13 k€, coloration (créneaux E3+E5, E1+E4, E2), couplages 2 puis 3 arêtes : conformes au texte ; aucune correction.",
+        "fingerprint": "6d367321ad70",
+        "invariants": "76f006b5fb83",
+        "drawings": "6c0742aea6c9"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
