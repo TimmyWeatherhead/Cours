@@ -189,6 +189,8 @@ $$v_{\text{moy}} = \frac{x(t_2) - x(t_1)}{t_2 - t_1} = \frac{1{,}2 - 0}{3 - 0} =
 
 $$v(t_2) \approx \frac{x(t_2) - x(t_2 - \Delta t)}{\Delta t}$$
 
+Application numérique :
+
 $$x(2{,}99) = 0{,}1 \times (2{,}99^2 + 2{,}99) = 1{,}19301 \text{ m} \qquad v(3) \approx \frac{1{,}2 - 1{,}19301}{0{,}01} = 0{,}699 \text{ m/s}$$
 
 **Conclusion.** $v_{\text{moy}} = 0{,}4$ m/s et $v(3) \approx 0{,}7$ m/s : à 3 s, le chariot va presque deux fois plus vite que sa vitesse moyenne.
@@ -239,7 +241,15 @@ Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tour
 
 **Étape 1, corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle $\theta$ en deux :
 
-$$\frac{M_1M_2}{2} = R \sin \frac{\theta}{2} \quad \Longrightarrow \quad M_1M_2 = 2 \, R \sin \frac{\theta}{2}$$
+Dans le triangle rectangle formé par $O$, $M_1$ et le pied $H$ de la hauteur, le sinus de l'angle en $O$ est le côté opposé sur l'hypoténuse :
+
+$$\sin \frac{\theta}{2} = \frac{M_1H}{OM_1} = \frac{M_1M_2 / 2}{R}$$
+
+On multiplie les deux membres par $2 \, R$ :
+
+$$M_1M_2 = 2 \, R \sin \frac{\theta}{2}$$
+
+Application numérique :
 
 $$M_1M_2 = 2 \times 0{,}2 \times \sin 15° \approx 0{,}1035 \text{ m}$$
 
@@ -312,11 +322,23 @@ $$x(0{,}5) = 2{,}25 \qquad x(1) = 4 \qquad x(1{,}5) = 5{,}25 \qquad x(2) = 6 \qq
 
 $$v_{\text{moy}} = \frac{x(t + \Delta t) - x(t)}{\Delta t}$$
 
+Application numérique :
+
 $$\frac{2{,}25 - 0}{0{,}5} = 4{,}5 \quad \frac{4 - 2{,}25}{0{,}5} = 3{,}5 \quad \frac{5{,}25 - 4}{0{,}5} = 2{,}5 \quad \frac{6 - 5{,}25}{0{,}5} = 1{,}5 \quad \frac{6{,}25 - 6}{0{,}5} = 0{,}5$$
 
 **Étape 3, symétrie.** Pour tout $h$ :
 
-$$x(2{,}5 + h) = 5 \, (2{,}5 + h) - (2{,}5 + h)^2 = 6{,}25 - h^2 = x(2{,}5 - h)$$
+$$x(2{,}5 + h) = 5 \, (2{,}5 + h) - (2{,}5 + h)^2$$
+
+On développe, avec $(2{,}5 + h)^2 = 6{,}25 + 5 \, h + h^2$ :
+
+$$x(2{,}5 + h) = 12{,}5 + 5 \, h - 6{,}25 - 5 \, h - h^2 = 6{,}25 - h^2$$
+
+Le même calcul avec $-h$ donne aussi $6{,}25 - h^2$, car $(-h)^2 = h^2$ :
+
+$$x(2{,}5 + h) = x(2{,}5 - h) = 6{,}25 - h^2$$
+
+Un carré est positif ou nul, donc $6{,}25 - h^2 \leq 6{,}25$.
 
 **Conclusion.** $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : c'est la position d'arrêt.
 

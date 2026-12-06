@@ -189,9 +189,13 @@ $$F_{\text{vis}} = m \, \Gamma = 200 \times (-10) = -2000 \text{ N}$$
 
 $$P = m \, g = 200 \times 9{,}81 = 1962 \text{ N}$$
 
-**Étape 4, distance de freinage.** Relation sans le temps :
+**Étape 4, distance de freinage.** Relation sans le temps, avec $v = 0$ :
 
-$$d = \frac{v_0^2}{2 \, |\Gamma|} = \frac{1^2}{2 \times 10} = 0{,}05 \text{ m}$$
+$$v^2 - v_0^2 = 2 \, \Gamma \, d \quad \text{soit} \quad -v_0^2 = 2 \, \Gamma \, d$$
+
+On divise les deux membres par $2 \, \Gamma$ ; comme $\Gamma < 0$, on écrit $-\Gamma = |\Gamma|$ :
+
+$$d = \frac{-v_0^2}{2 \, \Gamma} = \frac{v_0^2}{2 \, |\Gamma|} = \frac{1^2}{2 \times 10} = 0{,}05 \text{ m}$$
 
 **Conclusion.** La vis exerce 2000 N vers l'arrière, plus que le poids de 1962 N, et la table s'arrête en 5 cm.
 
@@ -246,11 +250,27 @@ $$F = m \, r \, \omega^2 = 0{,}020 \times 0{,}100 \times 628{,}3^2 \approx 790 \
 
 **Étape 3, à 3000 tr/min.** $F$ est proportionnelle à $\omega^2$ ; $\omega$ est divisée par 2 :
 
-$$F' = F \, \left(\frac{\omega'}{\omega}\right)^2 = \frac{790}{2^2} \approx 197 \text{ N}$$
+$$\frac{F'}{F} = \frac{m \, r \, \omega'^2}{m \, r \, \omega^2}$$
+
+On simplifie par $m \, r$ :
+
+$$\frac{F'}{F} = \left(\frac{\omega'}{\omega}\right)^2 = \left(\frac{1}{2}\right)^2 = \frac{1}{4}$$
+
+On multiplie les deux membres par $F$ :
+
+$$F' = \frac{F}{4} = \frac{790}{4} \approx 197 \text{ N}$$
 
 **Étape 4, balourd admissible.**
 
-$$m \, r \, \omega^2 < F_{\text{adm}} \quad \Longrightarrow \quad m \, r < \frac{F_{\text{adm}}}{\omega^2} = \frac{10}{628{,}3^2} \approx 25{,}3 \text{ g·mm}$$
+$$m \, r \, \omega^2 < F_{\text{adm}}$$
+
+On divise les deux membres par $\omega^2$, strictement positif, ce qui conserve le sens de l'inégalité :
+
+$$m \, r < \frac{F_{\text{adm}}}{\omega^2}$$
+
+Application numérique, avec 1 kg·m = $10^6$ g·mm :
+
+$$m \, r < \frac{10}{628{,}3^2} \approx 2{,}53 \times 10^{-5} \text{ kg·m} = 25{,}3 \text{ g·mm}$$
 
 **Conclusion.** 790 N à 6000 tr/min, 197 N à 3000 tr/min ; il faut un balourd inférieur à 25,3 g·mm.
 
@@ -305,11 +325,17 @@ Le moteur fournit un couple maximal de 15 N·m. On souhaite atteindre 2000 tr/mi
 
 $$m = \rho \, \pi \, R^2 \, L \qquad J_p = \frac{1}{2} \, m \, R^2 \qquad J = J_m + J_p$$
 
+Application numérique :
+
 $$m = 7850 \times \pi \times 0{,}06^2 \times 0{,}2 \approx 17{,}76 \text{ kg} \qquad J_p \approx 0{,}0320 \text{ kg·m}^2 \qquad J \approx 0{,}112 \text{ kg·m}^2$$
 
 **Étape 2, accélération angulaire**, constante :
 
-$$\omega = \frac{2 \pi N}{60} \approx 209{,}4 \text{ rad/s} \qquad \ddot{\theta} = \frac{\omega}{t} = \frac{209{,}4}{2} \approx 104{,}7 \text{ rad/s}^2$$
+$$\omega = \frac{2 \pi N}{60} = \frac{2 \pi \times 2000}{60} \approx 209{,}4 \text{ rad/s}$$
+
+Partant de l'arrêt à accélération angulaire constante, $\omega = \ddot{\theta} \, t$ ; on divise par $t$ :
+
+$$\ddot{\theta} = \frac{\omega}{t} = \frac{209{,}4}{2} \approx 104{,}7 \text{ rad/s}^2$$
 
 **Étape 3, théorème du moment dynamique** autour de l'axe de la broche :
 
@@ -319,11 +345,29 @@ $$C = J \, \ddot{\theta} = 0{,}112 \times 104{,}7 \approx 11{,}7 \text{ N·m}$$
 
 $$P = C \, \omega = 11{,}7 \times 209{,}4 \approx 2460 \text{ W}$$
 
-**Étape 5, pièce de diamètre 240 mm.** $m$ varie comme $R^2$ et $J_p$ comme $R^4$ :
+**Étape 5, pièce de diamètre 240 mm.** On remplace $R$ par $R' = 2 \, R$ :
+
+$$m' = \rho \, \pi \, (2 \, R)^2 \, L = 4 \, \rho \, \pi \, R^2 \, L = 4 \, m$$
+
+De même pour le moment d'inertie, avec $R'^2 = 4 \, R^2$ :
+
+$$J_p' = \frac{1}{2} \, m' \, R'^2 = \frac{1}{2} \times 4 \, m \times 4 \, R^2 = 16 \times \frac{1}{2} \, m \, R^2 = 16 \, J_p$$
+
+Application numérique :
 
 $$m' = 4 \, m \approx 71{,}0 \text{ kg} \qquad J_p' = 16 \, J_p \approx 0{,}511 \text{ kg·m}^2 \qquad J' \approx 0{,}591 \text{ kg·m}^2$$
 
-$$C' = J' \, \ddot{\theta} \approx 61{,}9 \text{ N·m} \qquad t_{\min} = \frac{J' \, \omega}{C_{\max}} = \frac{0{,}591 \times 209{,}4}{15} \approx 8{,}3 \text{ s}$$
+Couple nécessaire pour monter en 2 s :
+
+$$C' = J' \, \ddot{\theta} = 0{,}591 \times 104{,}7 \approx 61{,}9 \text{ N·m}$$
+
+Avec le couple maximal, $C_{\max} = J' \, \ddot{\theta}_{\max}$ et $\omega = \ddot{\theta}_{\max} \, t_{\min}$. On divise la première par $J'$, puis on reporte dans la seconde :
+
+$$\ddot{\theta}_{\max} = \frac{C_{\max}}{J'} \qquad t_{\min} = \frac{\omega}{\ddot{\theta}_{\max}} = \frac{J' \, \omega}{C_{\max}}$$
+
+Application numérique :
+
+$$t_{\min} = \frac{0{,}591 \times 209{,}4}{15} \approx 8{,}3 \text{ s}$$
 
 **Conclusion.** Avec la pièce de 120 mm, 11,7 N·m suffisent ($< 15$ N·m) ; avec celle de 240 mm, il faudrait 61,9 N·m, et le moteur met 8,3 s.
 
