@@ -88,6 +88,14 @@ La grandeur part de $y_0$ et rejoint $y_\infty$. À $t = \tau$, l'écart est mul
 |---|---|---|---|
 | Chemin parcouru vers $y_\infty$ | 63 % | 95 % | 99 % |
 
+**Ce que cela représente.** Le dessin trace $y(t) = 20 + 80\,e^{-t/2}$ : on part de $y_0 = 100$, l'équilibre est $y_\infty = 20$ et $\tau = 2$. La **tangente au départ** (en orange) a pour pente $y'(0) = -\frac{80}{2}$, soit $-40$ par unité de temps : si la grandeur gardait cette vitesse, elle atteindrait l'équilibre exactement en $t = \tau$. C'est la lecture graphique de $\tau$. La vraie courbe ralentit, car sa vitesse est proportionnelle à l'écart qui diminue. En $t = \tau = 2$ :
+
+$$y(2) = 20 + 80\,e^{-1} \approx 49{,}4$$
+
+L'écart est passé de 80 à 29,4, il en reste 37 % : 63 % du chemin est fait. En $t = 3\tau = 6$, $y(6) = 20 + 80\,e^{-3} \approx 24{,}0$ : il reste 4 sur 80, soit 5 %.
+
+![Premier ordre : y(t) = 20 + 80 e^(−t/2) part de 100 et rejoint l'équilibre 20 ; la tangente au départ atteint 20 en t = τ = 2 ; y(2) ≈ 49,4 (63 % du chemin) et y(6) ≈ 24,0 (95 %)](img/equadiff-premier-ordre.svg)
+
 ## Second ordre : $a\,y'' + b\,y' + c\,y = 0$
 
 Au premier ordre, l'exponentielle marchait parce que sa dérivée lui est proportionnelle. On essaie donc une solution de la forme $y = e^{rt}$. Ses dérivées sont $y' = r\,e^{rt}$ et $y'' = r^2 e^{rt}$. En remplaçant :
@@ -107,6 +115,18 @@ Le signe de son discriminant $\Delta = b^2 - 4ac$ donne la forme des solutions, 
 | $\Delta < 0$ | $\alpha \pm i\beta$ | $e^{\alpha t}(A\cos\beta t + B\sin\beta t)$ | pseudo-périodique : oscille en s'amortissant |
 
 Pourquoi des oscillations quand $\Delta < 0$ ? Les racines sont complexes, $r = \alpha \pm i\beta$, et $e^{(\alpha + i\beta)t} = e^{\alpha t}\,e^{i\beta t}$. Le premier facteur fait **décroître** (car $\alpha < 0$), le second fait **tourner** une flèche, dont la projection est un cosinus ([nombres complexes](../fil-3-trigonometrie/nombres-complexes.md), fil 3). D'où une oscillation de pulsation $\beta$, enfermée dans l'enveloppe $e^{\alpha t}$ qui se resserre.
+
+**Ce que cela représente.** Le dessin lance trois systèmes du même point, $y(0) = 1$ avec une vitesse nulle, et ne change que l'amortissement :
+
+- $y'' + 5y' + 4y = 0$ : $\Delta = 25 - 16 = 9 > 0$, racines $-1$ et $-4$. Les conditions initiales donnent $C_1 + C_2 = 1$ et $-C_1 - 4C_2 = 0$, donc $C_1 = \frac{4}{3}$, $C_2 = -\frac{1}{3}$ : la courbe verte, qui revient lentement sans jamais passer sous l'axe.
+- $y'' + 4y' + 4y = 0$ : $\Delta = 16 - 16 = 0$, racine double $-2$, et $y = (1 + 2t)\,e^{-2t}$ : la courbe violette, le retour le plus rapide sans dépassement.
+- $y'' + 2y' + 10y = 0$ : $\Delta = 4 - 40 = -36 < 0$, racines $-1 \pm 3i$. On trouve $y = e^{-t}\left(\cos 3t + \frac{1}{3}\sin 3t\right)$ : la courbe orange passe sous l'axe et oscille. Elle reste entre les deux pointillés gris, l'enveloppe $\pm\sqrt{1 + \frac{1}{9}}\,e^{-t} \approx \pm 1{,}054\,e^{-t}$ : la partie réelle $-1$ des racines la resserre, la partie imaginaire $3$ fait osciller.
+
+La période des oscillations se lit entre deux passages dans le même sens :
+
+$$T = \frac{2\pi}{3} \approx 2{,}09$$
+
+![Second ordre, départ y(0) = 1 et vitesse nulle : Δ > 0, y = (4e^(−t) − e^(−4t))/3 (vert) ; Δ = 0, y = (1 + 2t) e^(−2t) (violet) ; Δ < 0, y = e^(−t)(cos 3t + ⅓ sin 3t) (orange) qui oscille dans l'enveloppe ± 1,054 e^(−t)](img/equadiff-regimes.svg)
 
 Les deux constantes ($C_1$ et $C_2$, ou $A$ et $B$) se fixent avec **deux** conditions initiales : la position de départ $y(0)$ et la vitesse de départ $y'(0)$.
 
@@ -184,7 +204,11 @@ Euler donne 97,7 rad/s à 0,5 s, au lieu de 94,8 : la méthode approche la courb
 
 ![Courbe exacte ω(t) = 150 (1 − e^(−2t)) en bleu et les 32 points de la méthode d'Euler (pas 0,05 s) en orange : à 0,5 s, 94,8 rad/s pour la courbe exacte et 97,7 pour Euler ; les deux tendent vers 150](img/equadiff-graphe-ex.svg)
 
-**Sur le graphe.** La courbe bleue est la solution exacte, $150\,(1 - e^{-2t})$. Les points orange sont ceux du programme : chacun part du précédent et avance de $h = 0{,}05$ s avec la pente donnée par l'équation. Au départ, la pente vaut $\frac{150 - 0}{0{,}5} = 300$ rad/s², donc le premier point est à $0 + 0{,}05 \times 300 = 15$ rad/s. Comme la vraie pente diminue pendant le pas, Euler, qui garde la pente du début, va un peu trop haut. Chaque pas multiplie l'écart à l'équilibre par $1 - 0{,}05 \times 2 = 0{,}9$, d'où, à 0,5 s (10 pas) :
+**Sur le graphe.** La courbe bleue est la solution exacte, $150\,(1 - e^{-2t})$. Les points orange sont ceux du programme : chacun part du précédent et avance de $h = 0{,}05$ s avec la pente donnée par l'équation. Au départ, la pente vaut
+
+$$\frac{150 - 0}{0{,}5} = 300\text{ rad/s²}$$
+
+donc le premier point est à $0 + 0{,}05 \times 300 = 15$ rad/s. Comme la vraie pente diminue pendant le pas, Euler, qui garde la pente du début, va un peu trop haut. Chaque pas multiplie l'écart à l'équilibre par $1 - 0{,}05 \times 2 = 0{,}9$, d'où, à 0,5 s (10 pas) :
 
 $$\omega \approx 150\,(1 - 0{,}9^{10}) \approx 150 \times 0{,}651 \approx 97{,}7 \text{ rad/s}$$
 
@@ -233,7 +257,11 @@ Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température 
 
 ![Courbe θ(t) = 20 + 180 e^(−0,1 t) de 0 à 50 min : part de 200 °C, passe à 60 °C en t ≈ 15 min et tend vers 20 °C ; la tangente au départ atteint 20 °C en t = 10 min](img/equadiff-graphe-ex1.svg)
 
-**Sur le graphe.** La courbe part de $\theta(0) = 20 + 180 = 200$ °C et descend vers l'équilibre de 20 °C (pointillés gris), sans jamais l'atteindre. Au départ, la pente vaut $\theta'(0) = -0{,}1 \times (200 - 20) = -18$ °C/min : si la pièce gardait cette vitesse, elle perdrait ses 180 °C d'écart en $\frac{180}{18} = 10$ min, c'est la tangente orange, qui touche 20 °C en $t = \tau$. La vraie courbe ralentit, car l'écart diminue. Elle croise la ligne violette de 60 °C en $t = 10\,\ln 4{,}5 \approx 15{,}0$ min, la réponse à la question 2.
+**Sur le graphe.** La courbe part de $\theta(0) = 20 + 180 = 200$ °C et descend vers l'équilibre de 20 °C (pointillés gris), sans jamais l'atteindre. Au départ, la pente vaut $\theta'(0) = -0{,}1 \times (200 - 20) = -18$ °C/min : si la pièce gardait cette vitesse, elle perdrait ses 180 °C d'écart en
+
+$$\frac{180}{18} = 10\text{ min}$$
+
+c'est la tangente orange, qui touche 20 °C en $t = \tau$. La vraie courbe ralentit, car l'écart diminue. Elle croise la ligne violette de 60 °C en $t = 10\,\ln 4{,}5 \approx 15{,}0$ min, la réponse à la question 2.
 
 ## Exercice 2 — Second ordre, Δ < 0
 
@@ -273,7 +301,15 @@ Résoudre $y'' + 4y' + 13y = 0$ avec $y(0) = 1$ et $y'(0) = 0$.
 
 $$R = \sqrt{1^2 + \left(\tfrac{2}{3}\right)^2} = \sqrt{\tfrac{13}{9}} \approx 1{,}2$$
 
-donc $|y(t)| \le 1{,}2\,e^{-2t}$. Comme $\alpha = -2$ est grand devant $\beta = 3$, l'oscillation est très vite écrasée : à droite, un zoom vertical (× 9) la montre. La dérivée se simplifie en $y'(t) = -\frac{13}{3}\,e^{-2t}\sin 3t$ : elle s'annule quand $\sin 3t = 0$, en $t = \frac{\pi}{3} \approx 1{,}05$ (minimum, $y = -e^{-2\pi/3} \approx -0{,}123$) puis en $t = \frac{2\pi}{3} \approx 2{,}09$ (maximum, $y = e^{-4\pi/3} \approx 0{,}015$). Entre le départ et ce maximum, il s'est écoulé une période ; l'amplitude a été divisée par $e^{4\pi/3} \approx 66$.
+donc $|y(t)| \le 1{,}2\,e^{-2t}$. Comme $\alpha = -2$ est grand devant $\beta = 3$, l'oscillation est très vite écrasée : à droite, un zoom vertical (× 9) la montre. La dérivée se simplifie en $y'(t) = -\frac{13}{3}\,e^{-2t}\sin 3t$ : elle s'annule quand $\sin 3t = 0$, en
+
+$$t = \frac{\pi}{3} \approx 1{,}05$$
+
+(minimum, $y = -e^{-2\pi/3} \approx -0{,}123$) puis en
+
+$$t = \frac{2\pi}{3} \approx 2{,}09$$
+
+(maximum, $y = e^{-4\pi/3} \approx 0{,}015$). Entre le départ et ce maximum, il s'est écoulé une période ; l'amplitude a été divisée par $e^{4\pi/3} \approx 66$.
 
 ## Exercice 3 — Régler l'amortisseur d'une machine (exercice pivot : conception)
 
@@ -337,7 +373,11 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
 
 - $c = 800$ (orange) : $x(t) = e^{-8t}\left(\cos 18{,}33\,t + \frac{8}{18{,}33}\sin 18{,}33\,t\right)$. Elle passe sous l'axe : la machine dépasse sa position de repos, et chaque oscillation dure 0,343 s ;
 - $c = 2\,000$ (vert) : $x(t) = (1 + 20\,t)\,e^{-20t}$. Elle descend sans passer sous l'axe et vaut $6\,e^{-5} \approx 0{,}04$ en 0,25 s ;
-- $c = 2\,500$ (violet) : $x(t) = \frac{4\,e^{-10t} - e^{-40t}}{3}$. Elle ne passe pas sous l'axe non plus, mais reste plus haute que la verte : en 0,25 s, $x \approx \frac{4 \times 0{,}082 - 0}{3} \approx 0{,}11$, presque trois fois plus.
+- $c = 2\,500$ (violet) : $x(t) = \frac{4\,e^{-10t} - e^{-40t}}{3}$. Elle ne passe pas sous l'axe non plus, mais reste plus haute que la verte : en 0,25 s,
+
+  $$x \approx \frac{4 \times 0{,}082 - 0}{3} \approx 0{,}11$$
+
+  presque trois fois plus.
 
 On voit sur le dessin ce que disent les racines : la verte est la plus rapide des courbes qui ne dépassent pas.
 
@@ -346,7 +386,8 @@ On voit sur le dessin ce que disent les racines : la verte est la plus rapide de
 - Premier ordre, la grandeur rejoint sa valeur finale :
   - $\boldsymbol{y' + a\,y = b}$
   - $\boldsymbol{y(t) = y_\infty + (y_0 - y_\infty)\,e^{-t/\tau}}$
-  - $\boldsymbol{\tau = 1/a}$ : 63 % du chemin en $\tau$, 95 % en $3\tau$.
+  - $\boldsymbol{\tau = 1/a}$
+- La constante de temps $\tau$ se lit sur la courbe : 63 % du chemin en $\tau$, 95 % en $3\tau$.
 - Second ordre, on passe par l'équation caractéristique :
   - $\boldsymbol{a\,y'' + b\,y' + c\,y = 0}$
   - $\boldsymbol{a\,r^2 + b\,r + c = 0}$

@@ -93,7 +93,11 @@ La valeur moyenne de $f$ sur $[a \,; b]$ est la hauteur du rectangle qui a la m�
 
 $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 
-**Ce que cela représente.** Pour le plateau, $\mu = \frac{200}{10} = 20$ m/min : le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
+**Ce que cela représente.** Pour le plateau,
+
+$$\mu = \frac{200}{10} = 20\text{ m/min}$$
+
+le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
 
 ## Aire au-dessus et en dessous de l'axe
 
@@ -196,7 +200,9 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle $\frac{\pi}{2} \times 4 \approx 6{,}28$.
+**Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle
+
+$$\frac{\pi}{2} \times 4 \approx 6{,}28$$
 
 ## Exercice 2 — Navette qui dépasse puis recule
 

@@ -155,7 +155,11 @@ print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N")
 
 **Sur le graphe.** Panneau 1 : les quatre points sont si proches de la droite qu'on ne voit pas les résidus (le plus grand vaut 7 mV). Panneau 2, zoom sur le rectangle violet : la droite passe par le point moyen (150 ; 2,2825), marqué d'une croix. Juste au-dessus, la lecture : on part de 2,40 V sur l'axe vertical, on rejoint la droite, et on descend : 157,7 N. C'est la droite lue **à l'envers**. Les deux points sont proches (7,7 N d'écart) mais distincts : le point moyen n'est pas la lecture.
 
-**Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que le capteur est presque parfaitement linéaire sur 0 à 300 N. Le décalage $b = 0{,}001$ V correspond à $\frac{0{,}001}{0{,}01521} \approx 0{,}07$ N : négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
+**Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que le capteur est presque parfaitement linéaire sur 0 à 300 N. Le décalage $b = 0{,}001$ V correspond à
+
+$$\frac{0{,}001}{0{,}01521} \approx 0{,}07\text{ N}$$
+
+négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
 
 # Pièges classiques
 
@@ -272,7 +276,11 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
    $$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
 
-   soit $\frac{2{,}12}{750} \approx 0{,}28\,\%$ de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (2,4 N) et l'erreur de linéarité (0,28 %).
+   soit
+
+   $$\frac{2{,}12}{750} \approx 0{,}28\,\%$$
+
+   de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (2,4 N) et l'erreur de linéarité (0,28 %).
 
 ![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
 

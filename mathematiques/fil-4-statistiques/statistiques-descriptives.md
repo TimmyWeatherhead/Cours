@@ -146,7 +146,7 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 
 **Sur le graphe.** Chaque point est une pièce (25,01 apparaît deux fois, les points sont empilés). La moyenne, 25,00, est au centre de gravité des points ; la médiane, 25,01, est un peu à droite parce que trois pièces sur cinq sont au-dessus de 25,00. Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ (24,982 à 25,018) contient trois pièces sur cinq ; la flèche du bas mesure l'étendue, 0,05 mm.
 
-> **À retenir** : ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart-type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
+**Diviser par n ou par n − 1.** Ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart-type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
 
 # Pièges classiques
 
@@ -243,6 +243,8 @@ print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%
 1. Calculer la moyenne, l'étendue et l'écart-type de chaque machine.
 2. Les 10 pièces sont-elles conformes ? Cela suffit-il à juger les machines ?
 3. En pratique, presque toutes les pièces tombent à moins de $3\sigma$ de la moyenne (on le justifiera avec la [loi normale](loi-normale-echantillonnage.md)). Calculer $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$ pour chaque machine et conclure.
+
+![Une cote de 40,00 ± 0,10 mm (de 39,90 à 40,10 mm), produite par deux centres d'usinage A et B ; on mesure 5 pièces sur chacun au pied à coulisse. A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06](img/desc-pivot.svg)
 
 **Solution**
 

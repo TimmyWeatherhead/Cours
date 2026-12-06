@@ -45,7 +45,11 @@ Si $M \in (AB)$, $N \in (AC)$ et $(MN) \parallel (BC)$, alors
 
 $$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC} = k$$
 
-**Ce que cela représente.** Sur le dessin, $AB = 10$, $AC = 8$, $BC = 7$ et $AM = 4$. Le rapport vaut $k = \frac{4}{10} = 0{,}4$. Les deux autres côtés du petit triangle s'en déduisent :
+**Ce que cela représente.** Sur le dessin, $AB = 10$, $AC = 8$, $BC = 7$ et $AM = 4$. Le rapport vaut
+
+$$k = \frac{4}{10} = 0{,}4$$
+
+Les deux autres côtés du petit triangle s'en déduisent :
 
 $$AN = 0{,}4 \times 8 = 3{,}2 \qquad MN = 0{,}4 \times 7 = 2{,}8$$
 
@@ -71,7 +75,15 @@ $$\frac{AM}{AB} = \frac{AN}{AC}$$
 
 alors $(MN) \parallel (BC)$.
 
-**Ce que cela représente.** Panneau 1 : $\frac{AM}{AB} = \frac{4}{10} = 0{,}4$ et $\frac{AN}{AC} = \frac{3{,}2}{8} = 0{,}4$ : les rapports sont égaux, $(MN)$ est parallèle à $(BC)$. Panneau 2 : on déplace $N$ à $AN = 4$, donc $\frac{AN}{AC} = 0{,}5$ : les rapports diffèrent, $(MN)$ n'est plus parallèle à $(BC)$ (la parallèle est en pointillés).
+**Ce que cela représente.** Panneau 1 :
+
+$$\frac{AM}{AB} = \frac{4}{10} = 0{,}4$$
+
+et
+
+$$\frac{AN}{AC} = \frac{3{,}2}{8} = 0{,}4$$
+
+les rapports sont égaux, $(MN)$ est parallèle à $(BC)$. Panneau 2 : on déplace $N$ à $AN = 4$, donc $\frac{AN}{AC} = 0{,}5$ : les rapports diffèrent, $(MN)$ n'est plus parallèle à $(BC)$ (la parallèle est en pointillés).
 
 ![1. AM/AB = AN/AC = 0,4 : MN est parallèle à BC. 2. AM/AB = 0,4 mais AN/AC = 0,5 : MN penche par rapport à la parallèle dessinée en pointillés](img/thales-reciproque.svg)
 
@@ -112,7 +124,9 @@ La règle sert d'**étalon** : elle donne le rapport hauteur/ombre (ici $\frac{1
 
 ![Le mur de 6 m et son ombre de 4,5 m ; la règle de 1 m placée à 0,75 m du bout de l'ombre ; le même rayon de soleil frôle le haut de la règle et le haut du mur](img/thales-graphe-ex.svg)
 
-**Sur le graphe.** Tout est à l'échelle : le rayon part du bout de l'ombre, passe par le haut de la règle (1 m de haut, 0,75 m plus loin) et atteint le haut du mur (6 m de haut, 4,5 m plus loin). La pente du rayon est la même partout : $\frac{1}{0{,}75} = \frac{6}{4{,}5} \approx 1{,}33$.
+**Sur le graphe.** Tout est à l'échelle : le rayon part du bout de l'ombre, passe par le haut de la règle (1 m de haut, 0,75 m plus loin) et atteint le haut du mur (6 m de haut, 4,5 m plus loin). La pente du rayon est la même partout :
+
+$$\frac{1}{0{,}75} = \frac{6}{4{,}5} \approx 1{,}33$$
 
 # Pièges classiques
 

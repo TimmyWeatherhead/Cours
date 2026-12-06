@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une cote de 40,00 ± 0,10 mm (de 39,90 à 40,10 mm), produite par deux centres d'usinage A et B ; on mesure 5 pièces sur chacun au pied à coulisse. A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La pièce et sa mesure</text>
+<rect x="70" y="140" width="200" height="90" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="70.0" y1="250.0" x2="70.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="270.0" y1="250.0" x2="270.0" y2="270.0" stroke="#6b7280" stroke-width="1"/>
+<line x1="70.0" y1="262.0" x2="270.0" y2="262.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="284.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">40,00 ± 0,10</text>
+<rect x="40" y="86" width="270" height="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M60,102 L60,185 L70,185 L70,102" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<path d="M270,102 L270,185 L280,185 L280,102" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="78" font-size="13" fill="#374151" text-anchor="middle">pied à coulisse</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180" y="325" font-size="14" fill="#374151" text-anchor="middle">de 39,90 à 40,10 mm</text>
+<rect x="380" y="60" width="240" height="270" rx="10" fill="#f9fafb" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="92" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Machine A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="130" font-size="14" fill="#374151" text-anchor="start">pièce 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="130" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,02</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="166" font-size="14" fill="#374151" text-anchor="start">pièce 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="166" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">39,97</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="202" font-size="14" fill="#374151" text-anchor="start">pièce 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="202" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,01</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="238" font-size="14" fill="#374151" text-anchor="start">pièce 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="238" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">39,99</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="274" font-size="14" fill="#374151" text-anchor="start">pièce 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="274" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,01</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="318" font-size="13" fill="#374151" text-anchor="middle">5 mesures (mm)</text>
+<rect x="645" y="60" width="240" height="270" rx="10" fill="#f9fafb" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="92" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">Machine B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="130" font-size="14" fill="#374151" text-anchor="start">pièce 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825" y="130" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,09</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="166" font-size="14" fill="#374151" text-anchor="start">pièce 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825" y="166" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">39,92</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="202" font-size="14" fill="#374151" text-anchor="start">pièce 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825" y="202" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,05</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="238" font-size="14" fill="#374151" text-anchor="start">pièce 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825" y="238" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">39,98</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="274" font-size="14" fill="#374151" text-anchor="start">pièce 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825" y="274" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">40,06</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="318" font-size="13" fill="#374151" text-anchor="middle">5 mesures (mm)</text>
+</svg>

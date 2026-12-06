@@ -89,7 +89,11 @@ $$e^h \approx 1 + h + \frac{h^2}{2} \qquad \sin h \approx h - \frac{h^3}{6} \qqu
 
 $$\sqrt{1 + h} \approx 1 + \frac{h}{2} - \frac{h^2}{8} \qquad \ln(1 + h) \approx h - \frac{h^2}{2}$$
 
-**Ce que cela représente.** Le dessin montre $\cos x$ et deux approximations. La droite $y = 1$ (ordre 1, la tangente horizontale en 0) n'est bonne que tout près de 0. La parabole $1 - \frac{x^2}{2}$ (ordre 2) colle à la courbe jusqu'à $x \approx \pm 0{,}8$ : à $x = 0{,}5$, $\cos 0{,}5 = 0{,}8776$ et $1 - \frac{0{,}25}{2} = 0{,}875$, un écart de 0,003.
+**Ce que cela représente.** Le dessin montre $\cos x$ et deux approximations. La droite $y = 1$ (ordre 1, la tangente horizontale en 0) n'est bonne que tout près de 0. La parabole $1 - \frac{x^2}{2}$ (ordre 2) colle à la courbe jusqu'à $x \approx \pm 0{,}8$ : à $x = 0{,}5$, $\cos 0{,}5 = 0{,}8776$ et
+
+$$1 - \frac{0{,}25}{2} = 0{,}875$$
+
+un écart de 0,003.
 
 ![La courbe cos x entre −2 et 2, sa tangente y = 1 en 0 (ordre 1) et la parabole 1 − x²/2 (ordre 2) qui la suit de près jusqu'à environ ±0,8 ; à x = 0,5 : 0,8776 contre 0,875](img/diff-dl.svg)
 
@@ -203,7 +207,9 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 
 **Solution**
 
-1. **Convertir en radians.** $5° = 5 \times \frac{\pi}{180} \approx 0{,}08727$ rad.
+1. **Convertir en radians.**
+
+   $$5° = 5 \times \frac{\pi}{180} \approx 0{,}08727\text{ rad}$$
 
    $$H = 100 \sin 5° \approx 8{,}7156 \text{ mm}$$
 
@@ -211,7 +217,11 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 
    Erreur : 0,0111 mm.
 
-2. **Le terme négligé.** $L\theta - L\sin\theta \approx L\,\frac{\theta^3}{6}$. Pour 5° : $100 \times \frac{0{,}08727^3}{6} \approx 0{,}0111$ mm ✓, le développement prévoit exactement l'erreur.
+2. **Le terme négligé.** $L\theta - L\sin\theta \approx L\,\frac{\theta^3}{6}$. Pour 5° :
+
+   $$100 \times \frac{0{,}08727^3}{6} \approx 0{,}0111\text{ mm}$$
+
+   ✓, le développement prévoit exactement l'erreur.
 
 3. **Seuil de 0,01 mm.**
 
@@ -261,8 +271,16 @@ Le bureau d'études exige une incertitude sur $V$ d'au plus **0,25 %**.
 
 3. **Comparer les deux options.**
 
-   - Micromètre sur $D$ : part de $D$ = $377 \times \frac{0{,}005}{0{,}05} \approx 38$ mm³, total $38 + 251 = 289$ mm³ (0,19 %) : **tenu**.
-   - Banc sur $L$ : part de $L$ = $251 \times \frac{0{,}02}{0{,}2} \approx 25$ mm³, total $377 + 25 = 402$ mm³ (0,27 %) : **non tenu**.
+   - Micromètre sur $D$ : part de $D$ :
+
+     $$377 \times \frac{0{,}005}{0{,}05} \approx 38\text{ mm³}$$
+
+     total $38 + 251 = 289$ mm³ (0,19 %) : **tenu**.
+   - Banc sur $L$ : part de $L$ :
+
+     $$251 \times \frac{0{,}02}{0{,}2} \approx 25\text{ mm³}$$
+
+     total $377 + 25 = 402$ mm³ (0,27 %) : **non tenu**.
 
 ```python run
 from math import pi
@@ -285,7 +303,7 @@ for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005
   - $\boldsymbol{\big(f(u)\big)' = u' \times f'(u)}$
 - La différentielle propage une petite variation, ou une incertitude :
   - $\boldsymbol{\mathrm{d}y = f'(x)\,\mathrm{d}x}$
-  - $\boldsymbol{\dfrac{\mathrm{d}y}{y} = n\,\dfrac{\mathrm{d}x}{x}}$ pour $y = k\,x^n$
+  - $\boldsymbol{\dfrac{\mathrm{d}y}{y} = n\,\dfrac{\mathrm{d}x}{x} \quad \text{pour } y = k\,x^n}$
 - Le développement limité remplace la courbe par un polynôme près d'un point :
   - $\boldsymbol{f(a + h) \approx f(a) + f'(a)\,h + \dfrac{f''(a)}{2}\,h^2}$
 - Réciproques et hyperboliques :
