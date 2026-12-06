@@ -2,7 +2,7 @@
 titre: Tips BUT GMP : les réflexes du métier
 niveau: avance
 classe: BAC+2
-tags: [but-gmp, tips, astuces, GUM, MMT, capabilité, torseurs, moindres carrés, fiabilité, Bézier]
+tags: [but-gmp, tips, astuces, loi normale, GUM, MMT, capabilité, torseurs, moindres carrés, fiabilité, Bézier]
 ordre: 5
 resume: Les réflexes de l'ingénieur GMP : budget d'incertitude, décision de conformité, torseurs, capabilité, fiabilité, ajustement et trajectoires.
 ---
@@ -30,6 +30,12 @@ flowchart TB
 - **Contrôle** : l'ordre des produits $BA \neq AB$ : en FAO, la composition des transformations se lit **de droite à gauche**.
 - **Réflexe Bézier/courbes** : comparer $R_c = 1/\kappa$ au rayon de l'outil **avant** de programmer la passe : un creux plus serré que l'outil est infraisable. → [Courbes paramétrées (F411) : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md)
 
+# Loi normale et échantillonnage (fil 4, BAC+1)
+
+- **Réflexe** : dessiner **la cloche et ses zones** : ±1σ ≈ 68 %, ±2σ ≈ 95 %, ±3σ ≈ 99,7 % : la plupart des questions de contrôle qualité se tranchent sur ce dessin. → [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md)
+- **Astuce GMP** : standardiser **d'abord** : $Z = (x - \mu)/\sigma$, puis lire la table. Jamais de lecture directe sur $X$.
+- **Piège désamorcé** : l'intervalle de fluctuation d'**échantillon** rétrécit en $1/\sqrt{n}$ : un lot 4 fois plus grand n'est que **2 fois** plus précis.
+
 # Incertitude, MSP, fiabilité (fil 4)
 
 - **Réflexe GUM** : lister les sources **avant** de calculer (étalonnage, résolution, température, répétabilité), loi rectangulaire $u = a/\sqrt{3}$ pour une borne non chiffrée, puis racine des carrés. Un budget sans liste explicite est incomplet. → [L'incertitude de mesure : le GUM et le budget d'incertitude](../fil-7-dimensionnel/incertitude-gum-budget.md)
@@ -53,6 +59,7 @@ flowchart TB
 
 | Ce que je viens de faire | Contrôle en 10 secondes |
 |---|---|
+| Loi normale | $Z$ standardisé avant la table ? |
 | Budget d'incertitude | les sources listées ? $U = 2u_c$ énoncé ? |
 | Verdict de conformité | résultat ± U comparé aux limites ? |
 | Somme de torseurs | même point de réduction ? |

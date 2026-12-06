@@ -3,43 +3,53 @@ titre: Progression · BUT GMP
 niveau: avance
 tags: [parcours, progression, but-gmp]
 ordre: 5
-resume: Palier 3 : les fiches du programme national (F111 à F411) et les modules qui les utilisent.
+resume: Palier 3 : les ressources du programme national du BUT GMP (mathématiques, métrologie, organisation industrielle) et les cours qui les traitent.
 ---
 
-> Objectif du palier : **faire converger les 5 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** (PPN du DUT GMP de 2010, module « Mathématiques et Statistiques »). Depuis 2021, le BUT GMP range les maths dans des « ressources » par semestre, avec des contenus proches : vérifie le programme de ton IUT.
+> Objectif du palier : **faire converger les 7 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** : le programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021 pour la première année, du 26 mai 2022 pour les deuxième et troisième années). Le BUT range les maths dans des **ressources** par semestre (R1.04, R2.04, R3.04 « Mathématiques appliquées et outils scientifiques »), à côté des ressources qui les utilisent (R1.08 et R2.08 « Métrologie », R2.09 « Organisation et pilotage industriel », mécanique).
+>
+> Les **fiches F111 à F411** de l'ancien PPN du DUT GMP (2010) restent citées comme **repères** : elles détaillent les contenus, et beaucoup de manuels sont encore rangés ainsi. Vérifie la répartition exacte dans ton IUT : chaque établissement adapte une part du programme.
 >
 > Chapitre d'exemple complet de ce palier (la charnière palier 2 → 3) : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md).
 
 # Le programme officiel en un coup d'œil
 
-| Fiche | Semestre | Titre | Disciplines utilisatrices |
+| Ressource | Semestre | Contenus des cours | Repère (PPN 2010) |
 |---|---|---|---|
-| **F111** | S1 | Dérivées et différentielles | Mécanique, DDS, Électricité, Automatismes |
-| **F115** | S1 | Probabilités et statistiques | Mécanique, DDS, Électricité, **Métrologie, Qualité** |
-| **F211** | S2 | Calcul intégral | Mécanique, DDS, Électricité |
-| **F212** | S2 | Algèbre linéaire | Mécanique, DDS, Électricité, Automatismes |
-| **F311** | S3 | Fonctions de plusieurs variables, incertitudes | Mécanique, DDS, Électricité, Automatismes, **Métrologie** |
-| **F411** | S4 | Courbes | Mécanique, **CAO, FAO, Métrologie** |
+| **R1.04** | S1 | Dérivées, différentielles, Taylor ; loi normale, estimation, tests ; moindres carrés | F111, F115 |
+| **R1.04 puis R2.04** | S1-S2 | Calcul intégral | F211 |
+| **R2.04** | S2 | Algèbre linéaire : matrices, systèmes ; équations différentielles (avec R3.04) | F212, F211 |
+| **R3.04** | S3 | Fonctions de plusieurs variables, incertitudes | F311 |
+| maths de 2e année | S3-S4 | Courbes paramétrées (trajectoires d'outil en FAO) | F411 |
+| **R1.08 et R2.08** « Métrologie » | S1-S2 | Incertitude de mesure, MMT, état de surface, conformité | F115, F334 |
+| **R2.09** « Organisation et pilotage industriel » | S2 | Ordonnancement, stocks, programmation linéaire, files d'attente | F233 |
+| Mécanique ; compétence « Exploiter » | selon les ressources | Torseurs, transmissions ; MSP, fiabilité | F321, F334 |
 
-Le PPN prévoit aussi en début de S1 un **module d'adaptation (F135)** pour les bacheliers technologiques : proportionnalités, fonctions trigonométriques (projections), calcul numérique, équations aux dimensions — c'est exactement le palier 1 de cette progression.
+Les cours de remise à niveau du palier 1 (proportionnalité, trigonométrie du triangle, calcul littéral) servent aux bacheliers technologiques en début de S1 : c'était le **module d'adaptation F135** du PPN de 2010.
 
-> Esprit officiel du module : *"donner la maîtrise des outils mathématiques utiles aux modules utilisateurs"* — les exemples d'application sont puisés dans les autres disciplines, l'abstraction pure est écartée. C'est le principe d'exercice pivot de cette progression.
+> Esprit du programme : les mathématiques sont des **outils au service des compétences** du métier (concevoir, industrialiser, exploiter). Les exemples d'application sont puisés dans les autres disciplines, l'abstraction pure est écartée. C'est le principe d'exercice pivot de cette progression.
 
 ```mermaid
 flowchart TB
-    subgraph S1["Semestre 1"]
-        F111["F111 · Dérivées<br/>et différentielles"]
-        F115["F115 · Probas<br/>et statistiques"]
+    subgraph S1["Semestre 1 · R1.04"]
+        F111["Dérivées<br/>et différentielles"]
+        F115["Loi normale,<br/>estimation, tests"]
     end
-    subgraph S2["Semestre 2"]
-        F211["F211 · Calcul<br/>intégral"]
-        F212["F212 · Algèbre<br/>linéaire"]
+    subgraph S2["Semestre 2 · R2.04"]
+        F211["Calcul<br/>intégral"]
+        F212["Algèbre<br/>linéaire"]
     end
-    subgraph S3["Semestre 3"]
-        F311["F311 · Plusieurs<br/>variables,<br/>incertitudes"]
+    subgraph S3["Semestre 3 · R3.04"]
+        F311["Plusieurs<br/>variables,<br/>incertitudes"]
     end
-    subgraph S4["Semestre 4"]
-        F411["F411 · Courbes<br/>(CAO, FAO)"]
+    subgraph S4["2e année"]
+        F411["Courbes<br/>(CAO, FAO)"]
+    end
+    subgraph MET["R1.08 · R2.08 Métrologie"]
+        M7["Incertitude,<br/>MMT, conformité"]
+    end
+    subgraph ORG["R2.09 Organisation"]
+        G6["PERT, stocks,<br/>programmation<br/>linéaire"]
     end
     F111 --> F211
     F111 --> F311
@@ -48,17 +58,22 @@ flowchart TB
     F111 --> F411
     F211 --> F411
     F212 --> F411
+    F115 --> M7
+    F311 --> M7
+    F212 --> G6
     click F111 href "../fil-1-linearite/derivees-differentielles.md"
-    click F115 href "../fil-4-statistiques/estimation-tests-hypothese.md"
+    click F115 href "../fil-4-statistiques/loi-normale-echantillonnage.md"
     click F211 href "../fil-1-linearite/calcul-integral.md"
     click F212 href "../fil-2-geometrie-vecteurs/algebre-lineaire.md"
     click F311 href "../fil-1-linearite/fonctions-plusieurs-variables.md"
     click F411 href "../fil-2-geometrie-vecteurs/courbes-parametrees.md"
+    click M7 href "../fil-7-dimensionnel/incertitude-gum-budget.md"
+    click G6 href "../fil-6-graphes-reseaux/graphes-ordonnancement-pert.md"
 ```
 
 ---
 
-# F111 · Dérivées et différentielles *(S1 — fil 1)*
+# R1.04 · Dérivées et différentielles *(S1 — fil 1 · repère F111)*
 
 > **Cours** : [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md)
 
@@ -80,13 +95,37 @@ flowchart TB
 
 - **Exercice pivot** : un rayon usiné vaut $R = 25{,}0$ mm à $\pm 0{,}1$ mm près. Estimer l'incertitude sur l'aire $A = \pi R^2$ par la différentielle. *Rép. : $\mathrm{d}A = 2\pi R\,\mathrm{d}R \approx 15{,}7$ mm², soit $\pm 0{,}1 \times 2\pi \times 25 \approx \pm 15{,}7$ mm² (±0,8 % de l'aire, car l'erreur relative double : $\mathrm{d}A/A = 2\,\mathrm{d}R/R$).*
 
-# F115 · Probabilités et statistiques *(S1 — fil 4)* ⭐ cœur du métier
+# R1.04 · Loi normale et échantillonnage *(S1 — fil 4 · repère F115)*
+
+> **Cours** : [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md)
+
+- **Prérequis** : loi binomiale (P2.12), écart type (P1.9), intégrales (P2.5).
+- **Pourquoi ici** : la loi normale ne figure pas au programme de spécialité de terminale (2019) ; elle s'étudie en BAC+1. C'est la porte d'entrée de toute la statistique du métier.
+- **Extension** : estimation et tests (ci-dessous), MSP et capabilité, chaînes de cotes statistiques, incertitude de mesure.
+- **Application GMP** : dispersion naturelle d'une cote usinée, « les machines produisent selon la cloche de Gauss ».
+- **Formules clés** :
+
+$$Z = \frac{X - \mu}{\sigma} \sim \mathcal{N}(0 \,; 1) \qquad P(\mu - 3\sigma \le X \le \mu + 3\sigma) \approx 0{,}997 \qquad \sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
+
+- **Schéma à produire** (la cloche et ses zones) :
+
+```mermaid
+flowchart TB
+    B["Courbe en cloche<br/>centrée en μ"] --> Z1["±1σ : 68 % des pièces"]
+    B --> Z2["±2σ : 95 %"]
+    B --> Z3["±3σ : 99,7 %<br/>= base de la carte<br/>de contrôle"]
+```
+
+- **Exercice pivot** : une cote usinée suit $\mathcal{N}(25{,}00 \,; 0{,}01^2)$. Le tolérancement est $[24{,}97 \,; 25{,}03]$. Quelle proportion de pièces est théoriquement conforme ? *Rép. : $25{,}03 = \mu + 3\sigma$ et $24{,}97 = \mu - 3\sigma$, donc environ 99,7 %.*
+- **Ressources vidéo** : [YouTube — loi normale](https://www.youtube.com/results?search_query=loi+normale+cours)
+
+# R1.04 · Estimation et tests *(S1 — fil 4 · repère F115)* ⭐ cœur du métier
 
 > **Cours** : [Estimation et tests d'hypothèse (F115)](../fil-4-statistiques/estimation-tests-hypothese.md)
 
-- **Prérequis** : loi binomiale et normale (P2.12).
+- **Prérequis** : loi binomiale (P2.12), loi normale (R1.04, ci-dessus).
 - **Extension** : métrologie et contrôle qualité (modules métrologie/qualité), fonctions de plusieurs variables et incertitudes (F311), fiabilité.
-- **Application GMP** : **contrôle qualité** (le PPN vise explicitement "les applications, en particulier en contrôle-qualité", avec tableur).
+- **Application GMP** : **contrôle qualité** (la fiche F115 du PPN de 2010 visait déjà « les applications, en particulier en contrôle-qualité », avec tableur).
 - **Programme officiel** : statistique descriptive et probabilités ; **loi binomiale, loi normale** ; **échantillonnage, estimation, tests d'hypothèse**.
 - **Formules clés** :
 
@@ -105,7 +144,7 @@ flowchart TB
 
 - **Exercice pivot** : sur 36 pièces, diamètre moyen 25,03 mm, écart-type 0,012 mm. Donner l'intervalle de confiance à 95 % de la moyenne et conclure sur la cible 25,00 mm. *Rép. : $25{,}03 \pm 1{,}96 \times 0{,}012/6 = 25{,}03 \pm 0{,}004$ → [25,026 ; 25,034], la cible 25,00 est hors intervalle : la machine est décentrée.*
 
-# F211 · Calcul intégral *(S2 — fil 1)*
+# R1.04 puis R2.04 · Calcul intégral *(S1-S2 — fil 1 · repère F211)*
 
 > **Cours** : [Calcul intégral (F211)](../fil-1-linearite/calcul-integral.md)
 
@@ -120,7 +159,7 @@ $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\
 - **Schéma à produire** : reprendre le découpage en rectangles du cours sur les [intégrales](../fil-1-linearite/integrales.md) et ajouter le cas $\int_0^{+\infty}$ : des rectangles jusqu'à l'infini dont la somme **reste finie**.
 - **Exercice pivot** : la puissance d'un moteur suit $P(t) = 400\,e^{-t/30}$ (W) lors d'un démarrage. Énergie consommée sur les 2 premières minutes ? *Rép. : $\int_0^{120} P = 12000\,(1 - e^{-4}) \approx 11{,}78$ kJ.*
 
-# F212 · Algèbre linéaire *(S2 — fil 2)*
+# R2.04 · Algèbre linéaire *(S2 — fil 2 · repère F212)*
 
 > **Cours** : [Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md)
 
@@ -135,7 +174,7 @@ $$\vec{v}' = R\,\vec{v} \qquad A\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\vec{b} \
 - **Schéma à produire** : le chapitre pivot [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (bases = flèches) prolongé en 3D : trois flèches $(\vec{i}, \vec{j}, \vec{k})$ tournées par une matrice $3 \times 3$, et la diagonalisation comme "trouver la base dans laquelle la matrice ne fait qu'allonger".
 - **Exercice pivot** : trois appuis exercent les réactions $R_1, R_2, R_3$ sur une plaque ; le PFS donne $R_1 + R_2 + R_3 = 900$ N, $2R_1 + R_2 = 1200$ N, $R_2 + 3R_3 = 675$ N. Résoudre par la matrice inverse. *Rép. : $R_1 = 375$, $R_2 = 450$, $R_3 = 75$ N.*
 
-# F311 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4)*
+# R3.04 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4 · repère F311)*
 
 > **Cours** : [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md)
 
@@ -158,12 +197,12 @@ flowchart TB
 
 - **Exercice pivot** : un réservoir cylindrique a $r = 50 \pm 0{,}2$ mm et $h = 100 \pm 0{,}5$ mm. Incertitude sur le volume $V = \pi r^2 h$ ? *Rép. : $\partial V/\partial r = 2\pi r h$, $\partial V/\partial h = \pi r^2$ ; $\Delta V \approx 2\pi \cdot 50 \cdot 100 \cdot 0{,}2 + \pi \cdot 2500 \cdot 0{,}5 \approx 6283 + 3927 \approx 10\,200$ mm³, pour $V = \pi \cdot 2500 \cdot 100 \approx 785\,000$ mm³ (±1,3 %).*
 
-# F411 · Courbes *(S4 — fils 2 et 3)*
+# Maths de 2e année · Courbes *(S3-S4 — fils 2 et 3 · repère F411)*
 
 > **Cours** : [Courbes paramétrées (F411) : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md)
 
 - **Prérequis** : F111, F211, F212.
-- **Extension** : CAO/FAO (le PPN cite CAO, FAO, Métrologie comme disciplines utilisateurs), cinématique des mécanismes.
+- **Extension** : CAO/FAO (la fiche F411 citait CAO, FAO et métrologie comme disciplines utilisatrices), cinématique des mécanismes.
 - **Application GMP** : trajectoires d'outils, courbes de Bézier en CAO, profils de came, mesure de profils.
 - **Programme officiel** : étude et tracé d'une **courbe paramétrée** ou donnée par son **équation polaire** ; **longueur d'un arc** ; **courbure et torsion**.
 - **Formules clés** :
@@ -183,9 +222,9 @@ flowchart TB
 
 ---
 
-# Au-delà des fiches maths : les outils du métier dans les autres modules
+# Au-delà des ressources de maths : les outils du métier dans les autres ressources
 
-Le PPN place certains outils mathématiques dans les **modules utilisateurs** plutôt que dans le module maths. Ils restent des maillons des fils rouges :
+Le programme place certains outils mathématiques dans les **ressources utilisatrices** (mécanique, métrologie, organisation industrielle) plutôt que dans les ressources de maths. Ils restent des maillons des fils rouges :
 
 ## Torseurs et statique *(via mécanique — fil 2)*
 
@@ -234,6 +273,24 @@ Le PPN place certains outils mathématiques dans les **modules utilisateurs** pl
 - **Prérequis** : dichotomie (P2.13), statistiques (P1.9), estimation (F115).
 - **Formule clé** : $a = \frac{\text{cov}(x,y)}{\text{var}(x)}$, $b = \bar{y} - a\bar{x}$, $r^2$.
 - **Schéma à produire** : nuage de points bruités, droite optimale, résidus en flèches verticales.
+
+## Métrologie : incertitude, MMT, conformité *(R1.08 et R2.08 — fil 7)*
+
+> **Cours** : [L'incertitude de mesure : le GUM et le budget d'incertitude](../fil-7-dimensionnel/incertitude-gum-budget.md), [Mesurer sur une MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md), [Contrôler une tolérance géométrique sur MMT](../fil-7-dimensionnel/controle-geometrique-mmt.md), [État de surface et rugosité](../fil-7-dimensionnel/etat-surface-rugosite.md), [Décider de la conformité et qualifier le moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
+
+- **Prérequis** : loi normale (R1.04), fonctions de plusieurs variables (F311), chaînes de cotes (P2.15), moindres carrés.
+- **Formules clés** : $u_c = \sqrt{u_1^2 + u_2^2 + \dots}$, incertitude élargie $U = k\,u_c$ avec $k = 2$ ; une pièce est déclarée conforme quand sa mesure est dans la tolérance **réduite de $U$ de chaque côté** (règle de l'ISO 14253-1).
+- **Schéma à produire** : la tolérance, puis la zone de conformité plus étroite et les deux zones d'incertitude où l'on ne peut pas décider.
+- **Exercice pivot** : un budget compte l'étalonnage ($0{,}58$ µm), la résolution ($0{,}29$ µm) et la répétabilité ($0{,}60$ µm). Incertitude élargie ? *Rép. : $u_c = \sqrt{0{,}58^2 + 0{,}29^2 + 0{,}60^2} \approx 0{,}88$ µm, $U = 2u_c \approx 1{,}8$ µm.*
+
+## Organisation et pilotage industriel *(R2.09 — fil 6)*
+
+> **Cours** : [PERT et chemin critique](../fil-6-graphes-reseaux/graphes-ordonnancement-pert.md), [Gestion des stocks : le lot économique de Wilson](../fil-6-graphes-reseaux/gestion-stocks-wilson.md), [Programmation linéaire](../fil-6-graphes-reseaux/programmation-lineaire.md), [Files d'attente](../fil-6-graphes-reseaux/files-attente-dimensionnement.md), [Arbres couvrants, coloration, couplages](../fil-6-graphes-reseaux/graphes-applications-industrielles.md)
+
+- **Prérequis** : graphes (P2.14), dérivée et minimum d'une fonction (F111), systèmes linéaires (F212).
+- **Formule clé** : lot économique de Wilson $Q^* = \sqrt{\dfrac{2\,D\,C_L}{p_u\,t}}$ ($D$ demande annuelle, $C_L$ coût d'un lancement, $p_u$ prix unitaire, $t$ taux de possession annuel).
+- **Schéma à produire** : le coût total en fonction de la taille du lot, somme d'une courbe qui descend (lancements) et d'une droite qui monte (stock), minimum en $Q^*$.
+- **Exercice pivot** : $D = 12\,000$ pièces par an, $C_L = 90$ €, $p_u = 15$ €, $t = 0{,}2$ par an. Taille du lot ? *Rép. : $Q^* = \sqrt{2 \times 12\,000 \times 90 / (15 \times 0{,}2)} = \sqrt{720\,000} \approx 849$ pièces.*
 
 ---
 
