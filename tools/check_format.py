@@ -73,6 +73,8 @@ EXERCISES_SENTENCE = MATHS['exercises_sentence']
 TRAP_TITLES = MATHS['trap_titles']
 CHEAT_SHEET_HEADER = MATHS['cheat_sheet_header']
 DIRECTORY_LINKS = MATHS['directory_links']
+#: A chosen video of « Ressources et liens », in addition to the YouTube searches.
+CHOSEN_VIDEO = re.compile(MATHS['chosen_video'])
 MARK = MATHS['markers']
 ON_THE_GRAPH = re.compile(MARK['on_the_graph'])
 EXERCISE_TITLE = re.compile(MARK['exercise_title'])
@@ -572,6 +574,9 @@ class MathsChapter:
     def error(self, code: str, line: int, message: str) -> None:
         self.report.error(code, self.name, line, message)
 
+    def warning(self, code: str, line: int, message: str) -> None:
+        self.report.warning(code, self.name, line, message)
+
     def section(self, key: str) -> tuple[int, Lines] | None:
         return self.by_title.get(SECTION[key])
 
@@ -816,6 +821,8 @@ class MathsChapter:
         directory = DIRECTORY_LINKS[subject]
         if not filled or filled[-1][1].strip() != '- ' + directory:
             self.error('maths-ressources', filled[-1][0] if filled else n, f'la dernière ligne doit être le lien vers l\'annuaire : « - {directory} »')
+        if not any(CHOSEN_VIDEO.match(l.strip()) for _k, l in filled):
+            self.warning('maths-video-choisie', n, 'ajouter au moins une vidéo choisie : « - [Vidéo — Auteur : sujet](https://youtu.be/…) », en plus des recherches YouTube')
 
     def check_videos(self) -> None:
         """Videos only as links, at the end of the course."""

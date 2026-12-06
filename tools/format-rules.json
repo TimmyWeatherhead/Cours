@@ -79,7 +79,8 @@
       "on_the_graph": "\\*\\*Sur (le graphe|les graphes|le schéma|les schémas)",
       "exercise_title": "^## Exercice (\\d+) — \\S",
       "sheet_in_title": "\\((F\\d{3})\\)"
-    }
+    },
+    "chosen_video": "^- \\[Vidéo — [^\\]]+\\]\\(https://(?:youtu\\.be/|www\\.youtube\\.com/watch\\?v=)[\\w-]+\\)$"
   },
   "mermaid": {
     "max_words_per_line": 5
