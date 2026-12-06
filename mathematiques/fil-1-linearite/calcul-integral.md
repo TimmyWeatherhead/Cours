@@ -205,6 +205,8 @@ Calculer $\displaystyle\int_0^1 x\,e^{2x}\,\mathrm{d}x$ et $\displaystyle\int_0^
 
 **On cherche.** Les valeurs exactes de $I$ et $J$.
 
+**Raisonnement.** Démonstration directe : une intégration par parties pour $I$, un changement de variable pour $J$.
+
 **Étape 1.** On intègre $I$ par parties avec $u(x) = x$ et $v(x) = \frac{e^{2x}}{2}$, de classe $C^1$ sur $[0 \,; 1]$ :
 
 $$I = \left[\frac{x\,e^{2x}}{2}\right]_0^1 - \int_0^1 \frac{e^{2x}}{2}\,\mathrm{d}x = \frac{e^2}{2} - \left[\frac{e^{2x}}{4}\right]_0^1 = \frac{e^2}{2} - \frac{e^2 - 1}{4} = \frac{e^2 + 1}{4}$$
@@ -264,6 +266,8 @@ pour une section rectangulaire de largeur $b$ et de hauteur $h$.
 **Données.** Section rectangulaire $b \times h$, $I = \displaystyle\int_{-h/2}^{h/2} b\,y^2\,\mathrm{d}y$ ; barre 20 × 60 mm.
 
 **On cherche.** $I$ en fonction de $b$ et $h$, puis les moments sur chant et à plat.
+
+**Raisonnement.** Démonstration directe : une primitive de $y^2$ donne la formule générale, puis on l'applique aux deux positions.
 
 **Étape 1.** $\frac{y^3}{3}$ est une primitive de $y^2$, et par linéarité :
 
@@ -347,6 +351,8 @@ for N in [1e4, 1e5, 1e6, 1e7, 1e8]:
 **Données.** $R_1(t) = e^{-t/8000}$, $R_2(t) = \dfrac{1}{1 + t/1000}$, $R_3(t) = \dfrac{1}{(1 + t/1000)^2}$ ; $\text{MTBF} = \displaystyle\int_0^{+\infty} R(t)\,\mathrm{d}t$.
 
 **On cherche.** La nature et la valeur des trois intégrales impropres, puis les survies à 8 000 h.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on étudie la limite de l'intégrale sur $[0 \,; N]$ pour chaque fournisseur.
 
 **Étape 1.** Pour $N > 0$, $\displaystyle\int_0^N e^{-t/8000}\,\mathrm{d}t = 8000\,(1 - e^{-N/8000})$, qui tend vers 8 000 quand $N \to +\infty$ : l'intégrale converge.
 
