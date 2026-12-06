@@ -81,6 +81,19 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Case de schéma cliquable vers un cours present | — |
 | Un bloc de code n'est pas lu comme du texte | — |
 
+### Détail des calculs (« :::: calcul ») (8)
+
+| Test | Code vérifié |
+|---|---|
+| Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier | — |
+| Bloc « :::: calcul » jamais refermé par « :::: » | `calcul` |
+| Ligne d'un calcul qui n'est pas une étape « - [niveau] … » | `calcul` |
+| Niveau de détail hors de la liste (1 à 4) | `calcul` |
+| La dernière étape d'un calcul n'est pas le résultat (niveau 1) | `calcul` |
+| Calcul sans aucune étape au niveau « Toutes les étapes » | `calcul` |
+| Étape sans texte ni formule | `calcul` |
+| Un calcul dans une démonstration ne referme pas la démonstration | — |
+
 ### En-tête des cours de maths (8)
 
 | Test | Code vérifié |
