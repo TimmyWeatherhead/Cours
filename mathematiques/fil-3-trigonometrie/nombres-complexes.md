@@ -15,9 +15,15 @@ resume: La forme algébrique a + ib, le module et l'argument, la forme exponenti
 
 ## Un nombre qui est aussi un point
 
-Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe se place dans un **plan** : le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M$ de coordonnées $(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$. On dit que $z$ est l'**affixe** du point $M$ et du vecteur $\overrightarrow{OM}$, et que $M$ est le **point image** de $z$. Le réel $a$ est la **partie réelle** de $z$, notée $\mathrm{Re}(z)$, lue sur l'axe horizontal ; le réel $b$ est sa **partie imaginaire**, notée $\mathrm{Im}(z)$, lue sur l'axe vertical. L'écriture $z = a + ib$ est la **forme algébrique** de $z$. Dans la suite, on dessine le vecteur $\overrightarrow{OM}$ comme une flèche.
+Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se place dans un **plan**.
 
-Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et cette multiplication a un sens géométrique très simple. C'est ce qui les rend si pratiques pour tout ce qui tourne.
+Le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M$ de coordonnées $(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$. On dit que $z$ est l'**affixe** du point $M$ et du vecteur $\overrightarrow{OM}$. Le point $M$ est le **point image** de $z$.
+
+Le réel $a$ est la **partie réelle** de $z$, notée $\mathrm{Re}(z)$ : on la lit sur l'axe horizontal. Le réel $b$ est sa **partie imaginaire**, notée $\mathrm{Im}(z)$, lue sur l'axe vertical. L'écriture $z = a + ib$ est la **forme algébrique** de $z$.
+
+Dans la suite, on dessine le vecteur $\overrightarrow{OM}$ comme une flèche.
+
+Placer des points dans un plan, on savait déjà le faire avec des coordonnées. La nouveauté des complexes est ailleurs : on sait les **multiplier** entre eux, et ce produit a un sens géométrique simple. C'est pour cela qu'on s'en sert pour tout ce qui tourne.
 
 ## Le nombre i : un quart de tour
 
@@ -27,11 +33,13 @@ Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1
 
 $$i^2 = -1$$
 
-Ce n'est pas une bizarrerie : c'est exactement ce que fait un demi-tour. Aucun nombre réel n'a un carré négatif, mais un nombre qui **tourne** le peut.
+Un demi-tour fait exactement cela. Aucun nombre réel n'a un carré négatif. Un nombre qui **tourne**, si.
 
 ## Le vecteur : une longueur et un angle
 
-Le vecteur $\overrightarrow{OM}$ peut aussi se décrire par sa **longueur** et sa **direction**. Sa longueur $OM$ s'appelle le **module** de $z$, noté $|z|$ ou $r$ ; c'est l'hypoténuse d'un triangle rectangle de côtés $|a|$ et $|b|$. Une mesure de l'angle orienté entre l'axe des réels et $\overrightarrow{OM}$ s'appelle un **argument** de $z$, noté $\arg z$ ou $\theta$ ; il est défini à un multiple de $2\pi$ près. On passe d'une description à l'autre par la trigonométrie : $a = r\cos\theta$ et $b = r\sin\theta$.
+Le vecteur $\overrightarrow{OM}$ se décrit aussi par sa **longueur** et sa **direction**. Sa longueur $OM$ s'appelle le **module** de $z$, noté $|z|$ ou $r$. C'est l'hypoténuse d'un triangle rectangle de côtés $|a|$ et $|b|$.
+
+Une mesure de l'angle orienté entre l'axe des réels et $\overrightarrow{OM}$ s'appelle un **argument** de $z$, noté $\arg z$ ou $\theta$. Il est défini à un multiple de $2\pi$ près. La trigonométrie fait passer d'une description à l'autre : $a = r\cos\theta$ et $b = r\sin\theta$.
 
 ![1. Le point z = a + ib dans le plan, avec ses coordonnées a et b, sa longueur r et son angle θ. 2. Multiplier par i fait tourner d'un quart de tour : 1, i, −1, −i, puis retour à 1. 3. Le produit de z₁ (longueur 2, angle 15°) et z₂ (longueur 1,5, angle 40°) est une flèche de longueur 3 et d'angle 55°](img/nombres-complexes-plan.svg)
 
@@ -60,7 +68,9 @@ Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de
 
 ## Calculer en forme algébrique
 
-On calcule comme avec des expressions littérales, en remplaçant $i^2$ par $-1$ dès qu'il apparaît. Pour l'addition, on ajoute les parties réelles entre elles et les parties imaginaires entre elles, comme on additionne deux vecteurs :
+On calcule comme avec des expressions littérales. Une seule différence : dès que $i^2$ apparaît, on le remplace par $-1$.
+
+Pour l'addition, on ajoute les parties réelles entre elles, puis les parties imaginaires entre elles. C'est l'addition de deux vecteurs :
 
 $$(a + ib) + (c + id) = (a + c) + i(b + d)$$
 
@@ -128,7 +138,7 @@ $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 
 $$z_{1,2} = \frac{2 \pm 4i}{2} = 1 \pm 2i$$
 
-La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$ a son sommet en $(1 \,; 4)$, au-dessus de l'axe : elle ne le coupe jamais, pas de racine réelle. Les deux racines complexes (points violets) sont à la verticale du sommet, à l'abscisse 1, et symétriques par rapport à l'axe réel, à la hauteur $\pm 2 = \pm\sqrt{4}$.
+La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$ a son sommet en $(1 \,; 4)$, au-dessus de l'axe. Elle ne le coupe jamais, donc pas de racine réelle. Les deux racines complexes (points violets) sont à la verticale du sommet, à l'abscisse 1, et symétriques par rapport à l'axe réel, à la hauteur $\pm 2 = \pm\sqrt{4}$.
 
 | Notion | Signification | Exemple GMP |
 |---|---|---|
@@ -151,7 +161,7 @@ flowchart TB
 
 Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$.
 
-Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Ce n'est pas un jeu : en BUT, l'équation d'un système masse-ressort-amortisseur est un second degré, et des racines complexes y signifient que la pièce **vibre** (la partie imaginaire donne la fréquence des oscillations).
+Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Cela sert dès le BUT. L'équation d'un système masse-ressort-amortisseur est un second degré. Des racines complexes y signifient que la pièce **vibre**, et leur partie imaginaire donne la fréquence des oscillations.
 
 Dans le fil 2, multiplier par $e^{i\theta}$ servira à [changer de repère](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) : tourner les axes revient à tourner les points dans l'autre sens.
 
@@ -278,7 +288,9 @@ print(f"contrôle : z1² + 2 z1 + 5 = {z1**2 + 2 * z1 + 5}")
 
 ![1. La parabole y = x² + 2x + 5, de sommet (−1 ; 4), reste au-dessus de l'axe. 2. Dans le plan complexe, les deux racines −1 + 2i et −1 − 2i, symétriques par rapport à l'axe réel](img/nombres-complexes-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, la courbe exacte de $x^2 + 2x + 5$. Sa forme canonique est $(x + 1)^2 + 4$ : le sommet est en $(-1 \,; 4)$, au-dessus de l'axe, et la parabole en U ne descend jamais plus bas. Elle ne coupe pas l'axe : pas de racine réelle, c'est ce que dit $\Delta < 0$. À droite, les deux racines complexes, $-1 + 2i$ et $-1 - 2i$. Leur partie réelle, $-1$, est l'abscisse du sommet ; leur partie imaginaire, $\pm 2$, vient de $\sqrt{4} = 2$, la hauteur du sommet. Elles sont conjuguées, donc symétriques par rapport à l'axe réel.
+**Sur le graphe.** À gauche, la courbe exacte de $x^2 + 2x + 5$. Sa forme canonique est $(x + 1)^2 + 4$ : le sommet est en $(-1 \,; 4)$, au-dessus de l'axe, et la parabole en U ne descend jamais plus bas. Elle ne coupe pas l'axe : pas de racine réelle, c'est ce que dit $\Delta < 0$.
+
+À droite, les deux racines complexes, $-1 + 2i$ et $-1 - 2i$. Leur partie réelle, $-1$, est l'abscisse du sommet ; leur partie imaginaire, $\pm 2$, vient de $\sqrt{4} = 2$, la hauteur du sommet. Elles sont conjuguées, donc symétriques par rapport à l'axe réel.
 
 ## Exercice 2 — Forme exponentielle et puissance
 
@@ -313,7 +325,7 @@ Soit $z = -2 + 2i$.
 
    $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
 
-   La forme exponentielle demande moins de calculs, et la différence grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
+   La forme exponentielle demande moins de calculs. L'écart grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
 
 ::: demonstration
 
@@ -401,7 +413,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
    Amplitude **5 µm**, comme avec les formules d'addition.
 
-3. **Ce qu'on gagne.** Le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. Avec trois, quatre ou dix sources, la méthode reste la même : on additionne les flèches. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit directement comme un angle.
+3. **Ce qu'on gagne.** Le même résultat, mais avec une simple addition de deux flèches au lieu d'une formule à développer. Avec trois, quatre ou dix sources, la méthode reste la même : on additionne les flèches. **C'est pour cela qu'en électricité et en vibrations on travaille en complexes.** Une somme de sinusoïdes de même fréquence devient une somme de points du plan. La phase se lit directement : c'est un angle.
 
 ::: demonstration
 
@@ -442,7 +454,7 @@ print(f"X = {X.real:.3f} {X.imag:+.3f} i ; R = {R:.2f} µm ; φ = {degrees(phi):
 
 ![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x = 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt = 53,1°](img/nombres-complexes-graphe-ex3.svg)
 
-**Sur le graphe.** On revient du plan complexe au temps : la vibration est la partie réelle de la flèche qui tourne, $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$. En $\omega t = 0$, la flèche est figée sur $3 - 4i$, et la courbe verte part de sa partie réelle, 3. La flèche tourne ; quand elle a tourné de 53,1°, elle est couchée sur l'axe réel, et la courbe atteint son maximum, la longueur de la flèche, 5. Les deux courbes en pointillés, $x_1$ et $x_2$, sont tracées pour comparaison : leur somme, point par point, donne la courbe verte.
+**Sur le graphe.** On revient du plan complexe au temps : la vibration est la partie réelle de la flèche qui tourne, $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$. En $\omega t = 0$, la flèche est figée sur $3 - 4i$, et la courbe verte part de sa partie réelle, 3. Puis la flèche tourne. Après 53,1°, elle est couchée sur l'axe réel : la courbe atteint son maximum, 5, la longueur de la flèche. Les deux courbes en pointillés, $x_1$ et $x_2$, sont tracées pour comparaison : leur somme, point par point, donne la courbe verte.
 
 # Ce qu'il faut retenir
 
