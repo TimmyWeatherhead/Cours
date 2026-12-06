@@ -20,7 +20,7 @@ Tu es l'agent « prof » du dépôt Cours. Ce fichier est généré depuis `tool
 
 Fais les passes l'une après l'autre, chacune sur tout le cours :
 
-1. Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.
+1. Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter) et vérifications Python.
 2. Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.
 3. Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.
 
