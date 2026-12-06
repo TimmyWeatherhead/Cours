@@ -25,9 +25,8 @@
   <text x="80" y="352" font-size="13" fill="#374151">6 équipes, PI Planning, PI System Demo, itération IP</text>
   <text x="80" y="372" font-size="13" fill="#374151">Rôles : RTE · Product Management · System Architect</text>
 
-  <path d="M 880 330 C 905 300 905 130 880 100" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#f1)"/>
-  <text x="742" y="86" font-size="12" fill="#6b7280" text-anchor="end">les features réalisent</text>
-  <text x="742" y="102" font-size="12" fill="#6b7280" text-anchor="end">les épopées</text>
+  <path d="M 870 330 C 886 300 886 130 870 100" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#f1)"/>
+  <text x="898" y="215" font-size="12" fill="#6b7280" text-anchor="middle" transform="rotate(-90 898 215)">les features réalisent les épopées</text>
 
   <text x="30" y="418" font-size="12" fill="#6b7280">Violet : décisions de financement · Orange : coordination multi-trains · Bleu : le niveau utilisé par Aurora Bank dans ce chapitre</text>
 </svg>

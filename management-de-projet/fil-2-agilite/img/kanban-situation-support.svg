@@ -16,7 +16,7 @@
   </g>
 
   <text x="390" y="84" font-size="14" font-weight="bold" fill="#1f2937">2. Le WIP au fil des dix jours</text>
-  <text x="382" y="104" font-size="12" fill="#6b7280" text-anchor="end">tickets</text>
+  <text x="376" y="88" font-size="12" fill="#6b7280" text-anchor="end">tickets</text>
 
   <!-- barres -->
   <g>
@@ -71,7 +71,7 @@
     <text x="866" y="398">J10</text>
   </g>
 
-  <text x="390" y="428" font-size="13" fill="#374151">Jours 1-4 (orange) : le WIP dérive de 10 à 16, le délai dérive avec lui.</text>
-  <text x="390" y="450" font-size="13" fill="#374151">Jour 5 : limite posée ; jours 7-10 (bleu), le WIP se cale à 12.</text>
+  <text x="390" y="428" font-size="13" fill="#374151">J1-J4 (orange) : le WIP dérive de 10 à 16 ; J5 : limite posée, il redescend à 14.</text>
+  <text x="390" y="450" font-size="13" fill="#374151">J6-J10 (bleu) : le WIP se cale à 12, et le délai avec lui.</text>
   <text x="40" y="472" font-size="12" fill="#6b7280">Orange : avant la limite — bleu : après la limite.</text>
 </svg>

@@ -14,7 +14,7 @@
 
   <!-- Seuil -->
   <line x1="120" y1="177" x2="620" y2="177" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="618" y="169" text-anchor="end" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">seuil : 28 actifs (0,70)</text>
+  <text x="126" y="170" text-anchor="start" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">seuil : 28 actifs (0,70)</text>
 
   <!-- Courbe -->
   <polyline points="180,206 310,170 440,155 570,177" fill="none" stroke="#2563eb" stroke-width="2.5"/>

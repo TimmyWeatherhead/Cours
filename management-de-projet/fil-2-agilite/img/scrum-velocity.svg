@@ -35,7 +35,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 <text x="790" y="94" class="v" text-anchor="middle">37</text>
 
 <line x1="90" y1="125" x2="850" y2="125" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 5"/>
-<text x="560" y="142" class="n" font-weight="bold">moyenne : 34 points</text>
+<text x="186" y="142" class="n" font-weight="bold">moyenne : 34</text>
 
 <text x="150" y="400" class="ax" text-anchor="middle">Sprint 1</text>
 <text x="310" y="400" class="ax" text-anchor="middle">Sprint 2</text>

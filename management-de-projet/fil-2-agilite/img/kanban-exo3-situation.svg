@@ -42,19 +42,32 @@
   <rect x="600" y="80" width="290" height="260" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
   <text x="745" y="104" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Suivre le directeur</text>
   <text x="745" y="128" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="middle">En cours — sans limite</text>
+  <!-- 24 tickets : 3 colonnes de 8 -->
   <g fill="#ea580c" fill-opacity="0.75">
-    <rect x="612" y="138" width="76" height="16" rx="3"/><rect x="612" y="157" width="76" height="16" rx="3"/>
-    <rect x="612" y="176" width="76" height="16" rx="3"/><rect x="612" y="195" width="76" height="16" rx="3"/>
-    <rect x="612" y="214" width="76" height="16" rx="3"/><rect x="612" y="233" width="76" height="16" rx="3"/>
-    <rect x="612" y="252" width="76" height="16" rx="3"/>
-    <rect x="696" y="138" width="76" height="16" rx="3"/><rect x="696" y="157" width="76" height="16" rx="3"/>
-    <rect x="696" y="176" width="76" height="16" rx="3"/><rect x="696" y="195" width="76" height="16" rx="3"/>
-    <rect x="696" y="214" width="76" height="16" rx="3"/><rect x="696" y="233" width="76" height="16" rx="3"/>
-    <rect x="696" y="252" width="76" height="16" rx="3"/>
-    <rect x="780" y="138" width="76" height="16" rx="3"/><rect x="780" y="157" width="76" height="16" rx="3"/>
-    <rect x="780" y="176" width="76" height="16" rx="3"/><rect x="780" y="195" width="76" height="16" rx="3"/>
-    <rect x="780" y="214" width="76" height="16" rx="3"/><rect x="780" y="233" width="76" height="16" rx="3"/>
-    <rect x="780" y="252" width="76" height="16" rx="3"/>
+    <rect x="612" y="138" width="76" height="14" rx="3"/>
+    <rect x="612" y="155" width="76" height="14" rx="3"/>
+    <rect x="612" y="172" width="76" height="14" rx="3"/>
+    <rect x="612" y="189" width="76" height="14" rx="3"/>
+    <rect x="612" y="206" width="76" height="14" rx="3"/>
+    <rect x="612" y="223" width="76" height="14" rx="3"/>
+    <rect x="612" y="240" width="76" height="14" rx="3"/>
+    <rect x="612" y="257" width="76" height="14" rx="3"/>
+    <rect x="696" y="138" width="76" height="14" rx="3"/>
+    <rect x="696" y="155" width="76" height="14" rx="3"/>
+    <rect x="696" y="172" width="76" height="14" rx="3"/>
+    <rect x="696" y="189" width="76" height="14" rx="3"/>
+    <rect x="696" y="206" width="76" height="14" rx="3"/>
+    <rect x="696" y="223" width="76" height="14" rx="3"/>
+    <rect x="696" y="240" width="76" height="14" rx="3"/>
+    <rect x="696" y="257" width="76" height="14" rx="3"/>
+    <rect x="780" y="138" width="76" height="14" rx="3"/>
+    <rect x="780" y="155" width="76" height="14" rx="3"/>
+    <rect x="780" y="172" width="76" height="14" rx="3"/>
+    <rect x="780" y="189" width="76" height="14" rx="3"/>
+    <rect x="780" y="206" width="76" height="14" rx="3"/>
+    <rect x="780" y="223" width="76" height="14" rx="3"/>
+    <rect x="780" y="240" width="76" height="14" rx="3"/>
+    <rect x="780" y="257" width="76" height="14" rx="3"/>
   </g>
   <text x="745" y="300" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">WIP = 24 · débit = 5/jour (inchangé)</text>
   <text x="745" y="320" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Tc = 24 ÷ 5 = 4,8 jours</text>
