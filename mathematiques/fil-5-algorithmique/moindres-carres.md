@@ -9,6 +9,8 @@ resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à r�
 
 > **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F115 (statistiques : ajustement affine par la méthode des moindres carrés, coefficient de détermination) ; au BUT GMP, ressources R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.08 « Métrologie »
+
 # Ce que la notion représente
 
 ## Des mesures qui ne s'alignent jamais tout à fait
@@ -27,7 +29,7 @@ On ne peut pas simplement additionner les résidus : les positifs et les négati
 
 ## Pourquoi le carré
 
-Le carré rend service deux fois. Les écarts positifs et négatifs **ne se compensent plus**, puisqu'un carré est toujours positif. Et les **gros écarts** sont punis plus fort : un écart deux fois plus grand pèse quatre fois plus. C'est le même choix que pour l'écart-type, au fil 4.
+Le carré rend service deux fois. Les écarts positifs et négatifs **ne se compensent plus**, puisqu'un carré est toujours positif. Et les **gros écarts** sont punis plus fort : un écart deux fois plus grand pèse quatre fois plus. C'est le même choix que pour l'écart type, au fil 4.
 
 ```mermaid
 flowchart TB
@@ -199,6 +201,41 @@ On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
    La droite est $y = 2{,}04x - 0{,}05$. L'estimation à vue était à 1,5 % près : estimer avant de calculer permet de repérer une erreur de saisie.
 
+::: demonstration
+
+**Données.** Les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
+
+**On cherche.** La droite d'ajustement $y = ax + b$ par la méthode des moindres carrés.
+
+**Étape 1.** Le point moyen a pour coordonnées $\bar{x} = 2{,}5$ et :
+
+$$\bar{y} = \frac{2 + 4{,}1 + 5{,}9 + 8{,}2}{4} = 5{,}05$$
+
+**Étape 2.** $\sum (x_i - \bar{x})(y_i - \bar{y}) = 4{,}575 + 0{,}475 + 0{,}425 + 4{,}725 = 10{,}2$ et $\sum (x_i - \bar{x})^2 = 5$, donc :
+
+$$a = \frac{10{,}2}{5} = 2{,}04$$
+
+**Étape 3.** La droite passe par le point moyen :
+
+$$b = \bar{y} - a\bar{x} = 5{,}05 - 5{,}1 = -0{,}05$$
+
+**Conclusion.** La droite des moindres carrés a pour équation $y = 2{,}04x - 0{,}05$.
+
+:::
+
+```python run
+x = [1, 2, 3, 4]
+y = [2, 4.1, 5.9, 8.2]
+mx, my = sum(x) / 4, sum(y) / 4
+sxy = sum((xi - mx) * (yi - my) for xi, yi in zip(x, y))
+sxx = sum((xi - mx) ** 2 for xi in x)
+a = sxy / sxx
+b = my - a * mx
+print("pente à vue :", round((8.2 - 2) / 3, 2))
+print(f"y = {a:.2f} x {b:+.2f}")
+print("résidus :", [round(yi - (a * xi + b), 2) for xi, yi in zip(x, y)])
+```
+
 ![Les quatre points, la droite des moindres carrés y = 2,04x − 0,05 en bleu et la droite à vue passant par le premier et le dernier point, de pente 2,07, en pointillés ; les résidus 0,01 ; 0,07 ; −0,17 ; 0,09](img/mc-graphe-ex1.svg)
 
 **Sur le graphe.** La droite à vue (pointillés) passe exactement par le premier et le dernier point, mais elle ignore les deux du milieu. La droite des moindres carrés (bleue) ne passe par aucun point : elle tient compte des quatre. Le plus grand résidu, −0,17, est celui du point $(3 ; 5{,}9)$, sous la droite.
@@ -227,6 +264,36 @@ On reprend le capteur de l'exemple travaillé, dont la droite est $U = 0{,}01521
    $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 
 3. **Tendance.** Les signes alternent sans ordre (−, −, +, −) et restent sous 10 mV : pas de courbure visible. Si les résidus dessinaient un arc (négatifs aux bouts, positifs au milieu), le capteur ne serait pas linéaire, même avec un $r^2$ très proche de 1.
+
+::: demonstration
+
+**Données.** Les mesures $(0 ; 0)$, $(100 ; 1{,}52)$, $(200 ; 3{,}05)$, $(300 ; 4{,}56)$ ($F$ en N, $U$ en V) et la droite $U = 0{,}01521\,F + 0{,}001$.
+
+**On cherche.** Les résidus, leur somme et le coefficient de détermination $r^2$.
+
+**Étape 1.** Le résidu est $e_i = U_i - (0{,}01521\,F_i + 0{,}001)$, soit $-0{,}001$ ; $-0{,}002$ ; $+0{,}007$ ; $-0{,}004$ V. Leur somme est nulle, car la droite passe par le point moyen.
+
+**Étape 2.** La somme des carrés des résidus vaut :
+
+$$\sum e_i^2 = (1 + 4 + 49 + 16) \times 10^{-6} = 7 \times 10^{-5} \text{ V}^2$$
+
+**Étape 3.** Avec $\sum (U_i - \bar{U})^2 \approx 11{,}567$ V² :
+
+$$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
+
+**Conclusion.** Les résidus valent −1, −2, +7 et −4 mV, de somme nulle, sans tendance, et $r^2 \approx 0{,}999994$ : l'ajustement affine est validé.
+
+:::
+
+```python run
+F = [0, 100, 200, 300]
+U = [0.000, 1.520, 3.050, 4.560]
+res = [u - (0.01521 * f + 0.001) for f, u in zip(F, U)]
+print("résidus (mV) :", [round(1000 * r) for r in res], " somme :", round(sum(res), 9))
+mU = sum(U) / 4
+r2 = 1 - sum(r * r for r in res) / sum((u - mU) ** 2 for u in U)
+print("r² =", round(r2, 6))
+```
 
 ![Les résidus du capteur en millivolts, en fonction de la force : −1, −2, +7, −4 mV, sans tendance ; la ligne zéro est la droite d'étalonnage](img/mc-graphe-ex2.svg)
 
@@ -282,6 +349,53 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
    $$\frac{2{,}12}{750} \approx 0{,}28\,\%$$
 
    de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (2,4 N) et l'erreur de linéarité (0,28 %).
+
+::: demonstration
+
+**Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04 ; erreur de linéarité admise : 0,5 % de 750 N.
+
+**On cherche.** La droite $U = aF + b$, la force lue pour 3,10 V, le décalage à vide et l'erreur de linéarité.
+
+**Étape 1.** $\bar{F} = 375$ N, $\bar{U} = 3{,}025$ V, $\sum (F_i - \bar{F})(U_i - \bar{U}) = 2505$ et $\sum (F_i - \bar{F})^2 = 312\,500$, donc :
+
+$$a = \frac{2505}{312\,500} = 0{,}008016 \text{ V/N}$$
+
+$$b = 3{,}025 - 0{,}008016 \times 375 = 0{,}019 \text{ V}$$
+
+**Étape 2.** Pour $U = 3{,}10$ V :
+
+$$F = \frac{U - b}{a} = \frac{3{,}081}{0{,}008016} \approx 384{,}4 \text{ N}$$
+
+**Étape 3.** À vide, le décalage vaut :
+
+$$\frac{b}{a} = \frac{0{,}019}{0{,}008016} \approx 2{,}4 \text{ N}$$
+
+**Étape 4.** Le plus grand résidu, en valeur absolue, vaut 0,017 V (à 500 N), soit :
+
+$$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
+
+$$\frac{2{,}12}{750} \approx 0{,}0028$$
+
+c'est-à-dire 0,28 % de la pleine échelle, inférieur à 0,5 %.
+
+**Conclusion.** $U = 0{,}008016\,F + 0{,}019$ ; 3,10 V correspond à 384,4 N ; le décalage à vide vaut 2,4 N ; l'erreur de linéarité, 0,28 %, respecte le cahier des charges : le capteur est conforme.
+
+:::
+
+```python run
+F = [0, 250, 500, 750]
+U = [0.02, 2.03, 4.01, 6.04]
+mF, mU = sum(F) / 4, sum(U) / 4
+a = sum((f - mF) * (u - mU) for f, u in zip(F, U)) / sum((f - mF) ** 2 for f in F)
+b = mU - a * mF
+res = [u - (a * f + b) for f, u in zip(F, U)]
+print(f"U = {a:.6f} F + {b:.3f}")
+print("lecture 3,10 V :", round((3.10 - b) / a, 1), "N")
+print("décalage à vide :", round(b / a, 1), "N")
+print("résidus (mV) :", [round(1000 * r) for r in res])
+e = max(abs(r) for r in res) / a
+print("erreur de linéarité :", round(e, 2), "N, soit", round(100 * e / 750, 2), "%")
+```
 
 ![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
 

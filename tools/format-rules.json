@@ -196,7 +196,8 @@
   "demonstrations": {
     "folders": [
       "physique",
-      "mathematiques/fil-3-trigonometrie"
+      "mathematiques/fil-3-trigonometrie",
+      "mathematiques/fil-5-algorithmique"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -206,7 +207,8 @@
     "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders.",
     "guide": "guide-redaction/README.md",
     "folders": [
-      "mathematiques/fil-3-trigonometrie"
+      "mathematiques/fil-3-trigonometrie",
+      "mathematiques/fil-5-algorithmique"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
