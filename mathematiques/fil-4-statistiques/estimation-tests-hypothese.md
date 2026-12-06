@@ -74,7 +74,11 @@ Les écarts sont mesurés par rapport à $\bar{x}$, qui est calculée sur les m�
 
 - **Données.** 20 000 échantillons de 5 valeurs, tirés d'une loi de variance $\sigma^2 = 1$.
 - **Méthode.** On fait la moyenne des estimations, en divisant par $n = 5$ puis par $n - 1 = 4$.
-- **Résultat.** Diviser par $n$ donne 0,795 en moyenne, proche de la théorie $\frac{n-1}{n} = 0{,}8$ ; diviser par $n - 1$ donne 0,994.
+- **Résultat.** Diviser par $n$ donne 0,795 en moyenne, proche de la théorie :
+
+  $$\frac{n-1}{n} = \frac{4}{5} = 0{,}8$$
+
+  Diviser par $n - 1$ donne 0,994.
 - **Interprétation.** Seule la division par $n - 1$ tombe sur la vraie variance (trait vert).
 
 ![Deux barres : diviser par n donne en moyenne 0,795, sous la vraie variance 1 ; diviser par n − 1 donne 0,994, au niveau de la vraie variance](img/est-variance.svg)
