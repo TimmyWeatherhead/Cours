@@ -159,7 +159,7 @@
         "git",
         "Python 3"
       ],
-      "guide": "guide-redaction/sources-officielles.md",
+      "guide": "guide-redaction/README.md#8-lagent-des-sources-officielles",
       "passes": 1,
       "focus": [
         "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement."
