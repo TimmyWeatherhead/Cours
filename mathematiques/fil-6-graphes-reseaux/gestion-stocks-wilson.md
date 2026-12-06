@@ -105,6 +105,8 @@ Le nombre de commandes par an vaut alors $N^* = D / Q^*$.
 
 **Données.** $C(Q) = \dfrac{D \, C_L}{Q} + \dfrac{p_u \, t}{2} \, Q$ pour $Q > 0$ ; $D$, $C_L$, $p_u$, $t$ positifs.
 
+**Raisonnement.** Démonstration directe : la dérivée du coût s'annule en $Q^*$ et change de signe : c'est un minimum.
+
 La dérivée de $1/Q$ est $-1/Q^2$, celle de $Q$ est 1. On dérive chaque terme :
 
 $$C'(Q) = -\frac{D \, C_L}{Q^2} + \frac{p_u \, t}{2}$$
@@ -256,6 +258,8 @@ Un atelier consomme 12 000 vis par an, à 0,50 € la vis. Une commande coûte 1
 
 **Données.** $D = 12\,000$ vis par an, $p_u = 0{,}50$ €, $C_L = 15$ €, $t = 0{,}25$.
 
+**Raisonnement.** Démonstration directe : on applique la formule de Wilson, puis celle du coût minimal.
+
 Le loyer d'une vis vaut :
 
 $$p_u \, t = 0{,}50 \times 0{,}25 = 0{,}125$$
@@ -328,6 +332,8 @@ On reprend les roulements de l'exemple : $Q^* = 300$, coût de gestion 720 € p
 ::: demonstration
 
 **Données.** $D = 2\,400$, $p_u = 12$ €, $t = 0{,}20$, $C_L = 45$ € ; remise de 2 % dès 500 pièces ; puis $C_L = 15$ €.
+
+**Raisonnement.** Raisonnement par disjonction de cas : sans remise, avec remise, puis avec un coût de lancement réduit.
 
 Sans remise, au lot de 300, le coût total est l'achat plus la gestion :
 
@@ -423,6 +429,8 @@ La demande est de 4 800 pistons par an, un lancement (réglage du tour) coûte 1
 ::: demonstration
 
 **Données.** Production $p = 50$ par jour, consommation $d = 20$ par jour, $D = 4\,800$, $C_L = 120$ €, $p_u = 30$ €, $t = 0{,}18$.
+
+**Raisonnement.** Démonstration directe : le stock maximal d'une campagne donne le facteur $1 - d/p$, puis la formule de Wilson adaptée.
 
 Pendant la campagne, le stock gagne chaque jour :
 

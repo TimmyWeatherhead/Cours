@@ -231,6 +231,8 @@ Un graphe a 5 sommets de degrés 1, 2, 2, 3 et 4.
 
 **Données.** Cinq sommets de degrés $1, 2, 2, 3, 4$ ; puis quatre sommets de degrés $1, 2, 2, 2$.
 
+**Raisonnement.** Démonstration par l'absurde : la formule des degrés donne le nombre d'arêtes du premier graphe ; si le second existait, la somme de ses degrés, 7, vaudrait $2a$ et serait paire.
+
 Notons $a$ le nombre d'arêtes. La formule des degrés s'écrit :
 
 $$\sum \deg(v) = 2a$$
@@ -297,6 +299,8 @@ Six postes doivent tous pouvoir communiquer deux à deux par une liaison directe
 ::: demonstration
 
 **Données.** Un graphe complet à $n$ sommets, avec $n = 6$ puis $n = 7$.
+
+**Raisonnement.** Démonstration directe : chaque sommet a $n - 1$ voisins, puis la formule des degrés donne le nombre d'arêtes.
 
 Chaque sommet est relié aux $n - 1$ autres, donc la somme des degrés vaut :
 
@@ -367,6 +371,8 @@ Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les r
 ::: demonstration
 
 **Données.** Pièces S1 à S5 ; contacts S1–S3, S3–S2, S2–S4, S1–S5, S5–S2, donc $a = 5$ arêtes.
+
+**Raisonnement.** Démonstration directe : on compte les degrés, on contrôle par la formule des degrés, puis le degré 1 de $S_4$ désigne la pièce pivot.
 
 On compte les degrés sommet par sommet :
 
