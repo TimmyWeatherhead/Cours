@@ -23,11 +23,26 @@ $$V_c = \frac{\pi \times D \times N}{1000}$$
 
 Mais souvent, la question est posée **à l'envers**. Le fabricant d'outils impose la vitesse de coupe ; la machine tourne à une fréquence donnée ; on cherche le diamètre. On connaît la sortie, on cherche l'entrée.
 
+::: facile
+Une formule est comme une **machine**.
+On entre des nombres.
+La machine fait des calculs dans l'ordre.
+Elle donne un résultat.
+Parfois, on connaît le résultat et on cherche un nombre du départ.
+:::
+
 ## Résoudre, c'est faire marcher la machine à l'envers
 
 Pour remonter la chaîne, on **défait** chaque opération par l'opération contraire : une multiplication se défait par une division, une addition par une soustraction. Et on les défait **dans l'ordre inverse** : la dernière opération faite est la première défaite, comme on enlève d'abord ses chaussures avant ses chaussettes.
 
 ![1. Le calcul en avant : D = 47,7 mm, × π, × 1200, ÷ 1000, donne Vc ≈ 180 m/min. 2. Le calcul à l'envers : Vc = 180, × 1000, ÷ 1200, ÷ π, redonne D ≈ 47,7 mm](img/equations-machine.svg)
+
+::: facile
+On fait marcher la machine à l'envers.
+Une multiplication se défait par une division.
+Une addition se défait par une soustraction.
+On défait les calculs du dernier au premier.
+:::
 
 ## Une équation est une balance
 
@@ -50,6 +65,14 @@ flowchart TB
 ```
 
 > **À retenir** : résoudre, ce n'est pas une recette magique, c'est **rembobiner le calcul**. Ce geste, « je connais le résultat, je cherche l'entrée », est le point de départ de tout le fil : quand on ne pourra plus rembobiner à la main, un algorithme le fera par essais.
+
+::: facile
+Une **équation** contient un nombre inconnu, écrit avec une lettre.
+Une équation est comme une **balance** en équilibre.
+On fait la même opération des 2 côtés.
+La balance reste en équilibre.
+On trouve la valeur de l'inconnue : on **résout** l'équation.
+:::
 
 # Les formules
 

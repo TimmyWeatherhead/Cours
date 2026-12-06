@@ -19,6 +19,13 @@ Pour étalonner un capteur de force, on lui applique des efforts connus (0, 100,
 
 Aucune droite ne passe par tous les points. On ne peut donc plus « résoudre » ; on cherche la droite qui passe **au plus près** de tous les points à la fois. C'est un **compromis**, et il faut dire précisément ce qu'on appelle « au plus près ».
 
+::: facile
+On mesure plusieurs points.
+Les points sont presque sur une droite.
+Une droite passe rarement par tous les points.
+On cherche la droite la plus proche de tous les points.
+:::
+
 ## Mesurer l'écart : le résidu
 
 Pour chaque point, on mesure l'écart **vertical** entre la valeur mesurée et la valeur que donne la droite. C'est le **résidu**. Il est positif si le point est au-dessus de la droite, négatif s'il est en dessous.
@@ -28,6 +35,14 @@ On ne peut pas simplement additionner les résidus : les positifs et les négati
 Géométriquement, chaque résidu devient un **carré** dessiné entre le point et la droite. On cherche la droite qui rend la **surface totale des carrés** la plus petite possible : d'où le nom de **moindres carrés**.
 
 ![1. Une droite mal placée, y = 2,5x − 1,2 : les carrés des résidus sont grands, leur somme vaut 1,1. 2. La droite des moindres carrés, y = 2,04x − 0,05 : les carrés sont minuscules, leur somme vaut 0,042](img/mc-residus.svg)
+
+::: facile
+Pour chaque point, on mesure l'écart avec la droite.
+Cet écart s'appelle le **résidu**.
+On met chaque résidu au **carré**.
+On additionne ces carrés.
+On cherche la droite qui donne la plus petite somme.
+:::
 
 ## Pourquoi le carré
 
@@ -43,6 +58,13 @@ flowchart TB
 ```
 
 > **À retenir** : la droite des moindres carrés est celle dont **la somme des carrés des résidus** est la plus petite. Elle passe toujours par le point moyen $(\bar{x} ; \bar{y})$, et sa pente se calcule avec les écarts aux moyennes.
+
+::: facile
+Un carré est toujours positif.
+Les écarts ont donc tous le même signe.
+Un grand écart donne un très grand carré.
+La méthode corrige donc surtout les grands écarts.
+:::
 
 # Les formules
 
