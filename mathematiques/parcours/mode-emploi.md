@@ -62,19 +62,19 @@ flowchart TB
         B6["Radians · cercle trigo"]
         B7["Complexes : forme<br/>exponentielle"]
         B8["Matrices : intro"]
-        B9["Loi binomiale ·<br/>loi normale"]
+        B9["Loi binomiale"]
         B10["Probas conditionnelles"]
         B11["Algorithmique :<br/>fonctions, listes"]
     end
 
-    subgraph P3["Palier 3 · BUT GMP —<br/>fiches du PPN"]
-        C1["F111 · Dérivées et<br/>différentielles (S1)"]
-        C2["F115 · Probas et<br/>statistiques (S1)"]
-        C3["F211 · Calcul<br/>intégral (S2)"]
-        C4["F212 · Algèbre<br/>linéaire (S2)"]
-        C5["F311 · Plusieurs<br/>variables,<br/>incertitudes (S3)"]
-        C6["F411 · Courbes,<br/>CAO-FAO (S4)"]
-        C7["Via les modules<br/>utilisateurs :<br/>torseurs, MSP, fiabilité"]
+    subgraph P3["Palier 3 · BUT GMP —<br/>ressources du BUT"]
+        C1["R1.04 · Dérivées et<br/>différentielles (S1)"]
+        C2["R1.04 · Loi normale,<br/>estimation, tests (S1)"]
+        C3["R2.04 · Calcul<br/>intégral (S2)"]
+        C4["R2.04 · Algèbre<br/>linéaire (S2)"]
+        C5["R3.04 · Plusieurs<br/>variables,<br/>incertitudes (S3)"]
+        C6["Courbes,<br/>CAO-FAO (2e année)"]
+        C7["Via les ressources<br/>utilisatrices :<br/>torseurs, MSP, fiabilité"]
     end
 
     A1 --> A2
