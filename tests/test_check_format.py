@@ -1,11 +1,12 @@
-"""Tests du vérificateur de mise en forme (tools/check_format.py).
+"""Tests of the course layout checker (tools/check_format.py).
 
-Chaque test écrit un faux dépôt de cours dans un dossier temporaire : un
-chapitre de maths modèle, qui respecte toutes les règles, puis une version
-abîmée sur un seul point. Le test vérifie que le vérificateur signale ce
-point, avec le bon code, et rien d'autre.
+Each test writes a fake course repository in a temporary folder: a model
+maths chapter that follows every rule, then a copy broken on one point
+only. The test checks that the checker reports that point, with the right
+code, and nothing else. Each test's docstring says in French what it
+checks: the test inventory (tests/README.md) is built from it.
 
-Lancer : python3 -m unittest discover -s tests -v
+Run: python3 -m unittest discover -s tests -v
 """
 
 from __future__ import annotations
@@ -21,9 +22,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
 
-# --- Faux contenus -----------------------------------------------------------
+# --- Fake contents -----------------------------------------------------------
 
-SVG_MODELE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
+MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
 <title>Dessin modèle</title>
 <rect x="1" y="1" width="918" height="298" rx="12" fill="#fff" stroke="#d1d5db"/>
 <text x="20" y="40" font-size="16" fill="#1f2937">1. Panneau<tspan baseline-shift="sub" font-size="11">i</tspan></text>
@@ -31,7 +32,7 @@ SVG_MODELE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
 </svg>
 """
 
-CHAPITRE_MODELE = """---
+MODEL_CHAPTER = """---
 titre: Intégrales (F211) : calculer une aire
 niveau: avance
 tags: [but-gmp, F211, intégrale]
@@ -172,7 +173,7 @@ $$m = 7{,}85 \\times 9 = 70{,}65$$
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
 """
 
-COURS_INFO = """---
+IT_COURSE = """---
 titre: Les design patterns
 niveau: debutant-avance
 tags: [patterns]
@@ -188,7 +189,7 @@ Du texte.
 IMAGES = ['integ-aire', 'integ-graphe-ex', 'integ-graphe-ex1', 'integ-graphe-ex2', 'integ-tole', 'integ-graphe-ex3']
 
 
-RESSOURCES = """---
+RESOURCES = """---
 titre: Annuaire des ressources
 niveau: debutant
 tags: [parcours]
@@ -200,412 +201,487 @@ Les liens utiles.
 """
 
 
-class FauxDepot:
-    """Un dépôt de cours temporaire : le chapitre modèle, ses dessins, un cours d'info."""
+class FakeRepo:
+    """A temporary course repository: the model chapter, its drawings, an IT course."""
 
-    def __init__(self, chapitre: str = CHAPITRE_MODELE, svg: str = SVG_MODELE, info: str = COURS_INFO):
-        self._dossier = tempfile.TemporaryDirectory()
-        self.racine = Path(self._dossier.name)
-        fil = self.racine / 'mathematiques' / 'fil-1-linearite'
-        (fil / 'img').mkdir(parents=True)
-        (fil / 'index.md').write_text('---\nnom: Fil 1\n---\n', encoding='utf-8')
-        (fil / 'integrales.md').write_text(chapitre, encoding='utf-8')
-        for nom in IMAGES:
-            (fil / 'img' / f'{nom}.svg').write_text(svg, encoding='utf-8')
-        # Les cours voisins cités par les liens du modèle : des copies du modèle,
-        # elles aussi conformes, et la page de ressources du parcours.
-        for voisin in ('derivation.md', 'equations.md'):
-            (fil / voisin).write_text(CHAPITRE_MODELE, encoding='utf-8')
-        parcours = self.racine / 'mathematiques' / 'parcours'
-        parcours.mkdir(parents=True)
-        (parcours / 'ressources.md').write_text(RESSOURCES, encoding='utf-8')
-        info_dir = self.racine / 'informatique' / 'patterns'
-        info_dir.mkdir(parents=True)
-        (info_dir / 'design-patterns.md').write_text(info, encoding='utf-8')
+    def __init__(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE):
+        self._folder = tempfile.TemporaryDirectory()
+        self.root = Path(self._folder.name)
+        chapter_dir = self.root / 'mathematiques' / 'fil-1-linearite'
+        (chapter_dir / 'img').mkdir(parents=True)
+        (chapter_dir / 'index.md').write_text('---\nnom: Fil 1\n---\n', encoding='utf-8')
+        (chapter_dir / 'integrales.md').write_text(chapter, encoding='utf-8')
+        for name in IMAGES:
+            (chapter_dir / 'img' / f'{name}.svg').write_text(svg, encoding='utf-8')
+        # The neighbour courses the model links to: copies of the model, also
+        # valid, and the resources page of the path folder.
+        for neighbour in ('derivation.md', 'equations.md'):
+            (chapter_dir / neighbour).write_text(MODEL_CHAPTER, encoding='utf-8')
+        path_folder = self.root / 'mathematiques' / 'parcours'
+        path_folder.mkdir(parents=True)
+        (path_folder / 'ressources.md').write_text(RESOURCES, encoding='utf-8')
+        it_dir = self.root / 'informatique' / 'patterns'
+        it_dir.mkdir(parents=True)
+        (it_dir / 'design-patterns.md').write_text(it, encoding='utf-8')
 
-    def verifier(self) -> cf.Rapport:
-        return cf.verifier(self.racine)
+    def check(self) -> cf.Report:
+        return cf.check(self.root)
 
-    def fermer(self) -> None:
-        self._dossier.cleanup()
+    def close(self) -> None:
+        self._folder.cleanup()
 
 
-def codes(rapport: cf.Rapport, gravite: str | None = None) -> list[str]:
-    return sorted(p.code for p in rapport.problemes if gravite is None or p.gravite == gravite)
+def codes(report: cf.Report, severity: str | None = None) -> list[str]:
+    return sorted(p.code for p in report.problems if severity is None or p.severity == severity)
 
 
 class BaseTest(unittest.TestCase):
-    def verifier(self, chapitre: str = CHAPITRE_MODELE, svg: str = SVG_MODELE, info: str = COURS_INFO) -> cf.Rapport:
-        depot = FauxDepot(chapitre, svg, info)
-        self.addCleanup(depot.fermer)
-        return depot.verifier()
+    def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE) -> cf.Report:
+        repo = FakeRepo(chapter, svg, it)
+        self.addCleanup(repo.close)
+        return repo.check()
 
-    def remplacer(self, ancien: str, nouveau: str) -> str:
-        self.assertIn(ancien, CHAPITRE_MODELE, 'le modèle doit contenir le texte à remplacer')
-        return CHAPITRE_MODELE.replace(ancien, nouveau, 1)
+    def replace_in_model(self, old: str, new: str) -> str:
+        self.assertIn(old, MODEL_CHAPTER, 'le modèle doit contenir le texte à remplacer')
+        return MODEL_CHAPTER.replace(old, new, 1)
 
-    def assertSignale(self, rapport: cf.Rapport, code: str, gravite: str = 'erreur') -> None:
-        self.assertIn(code, codes(rapport, gravite), cf.afficher(rapport))
+    def assertReports(self, report: cf.Report, code: str, severity: str = cf.ERROR) -> None:
+        self.assertIn(code, codes(report, severity), cf.render(report))
 
-    def assertSeulement(self, rapport: cf.Rapport, *attendus: str) -> None:
-        self.assertEqual(sorted(set(codes(rapport))), sorted(attendus), cf.afficher(rapport))
-
-
-# --- Le modèle passe ----------------------------------------------------------
+    def assertOnly(self, report: cf.Report, *expected: str) -> None:
+        self.assertEqual(sorted(set(codes(report))), sorted(expected), cf.render(report))
 
 
-class TestModele(BaseTest):
-    def test_le_chapitre_modele_ne_declenche_rien(self):
-        rapport = self.verifier()
-        self.assertEqual(rapport.problemes, [], cf.afficher(rapport))
-        self.assertEqual(rapport.cours, 5)  # le modèle, ses 2 voisins, les ressources, le cours d'info
-        self.assertEqual(rapport.dessins, len(IMAGES))
+# --- The model passes ----------------------------------------------------------
 
-    def test_code_de_sortie(self):
-        depot = FauxDepot()
-        self.addCleanup(depot.fermer)
+
+class TestModel(BaseTest):
+    def test_model_chapter_reports_nothing(self):
+        """Le chapitre modèle ne déclenche rien."""
+        report = self.check()
+        self.assertEqual(report.problems, [], cf.render(report))
+        self.assertEqual(report.courses, 5)  # the model, its 2 neighbours, the resources, the IT course
+        self.assertEqual(report.drawings, len(IMAGES))
+
+    def test_exit_code(self):
+        """Code de sortie."""
+        repo = FakeRepo()
+        self.addCleanup(repo.close)
         with contextlib.redirect_stdout(io.StringIO()):
-            self.assertEqual(cf.main([str(depot.racine)]), 0)
-        abime = FauxDepot(CHAPITRE_MODELE.replace('# Pièges classiques', '# Pièges'))
-        self.addCleanup(abime.fermer)
+            self.assertEqual(cf.main([str(repo.root)]), 0)
+        broken = FakeRepo(MODEL_CHAPTER.replace('# Pièges classiques', '# Pièges'))
+        self.addCleanup(broken.close)
         with contextlib.redirect_stdout(io.StringIO()):
-            self.assertEqual(cf.main([str(abime.racine)]), 1)
+            self.assertEqual(cf.main([str(broken.root)]), 1)
 
 
-# --- Règles communes ----------------------------------------------------------
+# --- Common rules ----------------------------------------------------------
 
 
-class TestCommun(BaseTest):
-    def test_champ_obligatoire_absent(self):
-        info = COURS_INFO.replace('resume: Les patrons de conception courants.\n', '')
-        self.assertSeulement(self.verifier(info=info), 'en-tete-champ')
+class TestCommon(BaseTest):
+    def test_missing_required_field(self):
+        """Champ obligatoire absent."""
+        it = IT_COURSE.replace('resume: Les patrons de conception courants.\n', '')
+        self.assertOnly(self.check(it=it), 'en-tete-champ')
 
-    def test_en_tete_absent(self):
-        self.assertSeulement(self.verifier(info='# Sans en-tête\n'), 'en-tete-absent')
+    def test_missing_header(self):
+        """En tête absent."""
+        self.assertOnly(self.check(it='# Sans en-tête\n'), 'en-tete-absent')
 
-    def test_niveau_dans_le_titre(self):
-        info = COURS_INFO.replace('titre: Les design patterns', 'titre: Les design patterns (Débutant)')
-        self.assertSeulement(self.verifier(info=info), 'titre-niveau')
+    def test_level_in_title(self):
+        """Niveau dans le titre."""
+        it = IT_COURSE.replace('titre: Les design patterns', 'titre: Les design patterns (Débutant)')
+        self.assertOnly(self.check(it=it), 'titre-niveau')
 
-    def test_titre_repete_en_tete_du_texte(self):
-        info = COURS_INFO.replace('# Introduction', '# Les design patterns\n\n## Introduction')
-        self.assertSeulement(self.verifier(info=info), 'titre-repete')
+    def test_title_repeated_at_top_of_text(self):
+        """Titre repete en tête du texte."""
+        it = IT_COURSE.replace('# Introduction', '# Les design patterns\n\n## Introduction')
+        self.assertOnly(self.check(it=it), 'titre-repete')
 
-    def test_saut_de_niveau_de_titre(self):
-        info = COURS_INFO + '\n### Trop profond\n'
-        self.assertSeulement(self.verifier(info=info), 'titre-saut')
+    def test_heading_level_jump(self):
+        """Saut de niveau de titre."""
+        it = IT_COURSE + '\n### Trop profond\n'
+        self.assertOnly(self.check(it=it), 'titre-saut')
 
-    def test_pourcent_dans_text(self):
-        info = COURS_INFO + '\nUn taux $t = 5\\text{ %}$.\n'
-        self.assertSeulement(self.verifier(info=info), 'katex-pourcent')
+    def test_percent_in_text_command(self):
+        """Pourcent dans text."""
+        it = IT_COURSE + '\nUn taux $t = 5\\text{ %}$.\n'
+        self.assertOnly(self.check(it=it), 'katex-pourcent')
 
-    def test_pourcent_echappe_permis(self):
-        info = COURS_INFO + '\nUn taux $t = 5\\text{ \\%}$.\n'
-        self.assertSeulement(self.verifier(info=info))
+    def test_escaped_percent_allowed(self):
+        """Pourcent échappé permis."""
+        it = IT_COURSE + '\nUn taux $t = 5\\text{ \\%}$.\n'
+        self.assertOnly(self.check(it=it))
 
-    def test_bloc_katex_non_ferme(self):
-        info = COURS_INFO + '\n$$x = 1\n\nFin.\n'
-        self.assertSeulement(self.verifier(info=info), 'katex-bloc-ouvert')
+    def test_unclosed_katex_block(self):
+        """Bloc KaTeX non fermé."""
+        it = IT_COURSE + '\n$$x = 1\n\nFin.\n'
+        self.assertOnly(self.check(it=it), 'katex-bloc-ouvert')
 
-    def test_image_sans_texte_alternatif(self):
-        info = COURS_INFO + '\n![](img/a.png)\n'
-        self.assertSeulement(self.verifier(info=info), 'image-alt')
+    def test_image_without_alt_text(self):
+        """Image sans texte alternatif."""
+        it = IT_COURSE + '\n![](img/a.png)\n'
+        self.assertOnly(self.check(it=it), 'image-alt')
 
-    def test_lien_vers_un_cours_introuvable(self):
-        rapport = self.verifier(self.remplacer('(derivation.md)', '(derivee.md)'))
-        self.assertSeulement(rapport, 'lien-cours')
+    def test_link_to_missing_course(self):
+        """Lien vers un cours introuvable."""
+        report = self.check(self.replace_in_model('(derivation.md)', '(derivee.md)'))
+        self.assertOnly(report, 'lien-cours')
 
-    def test_lien_avec_ancre_vers_un_cours_present(self):
-        self.assertSeulement(self.verifier(self.remplacer('(derivation.md)', '(derivation.md#les-formules)')))
+    def test_link_with_anchor_to_existing_course(self):
+        """Lien avec ancre vers un cours present."""
+        self.assertOnly(self.check(self.replace_in_model('(derivation.md)', '(derivation.md#les-formules)')))
 
-    def test_lien_externe_non_verifie_ici(self):
-        self.assertSeulement(self.verifier(self.remplacer('(derivation.md)', '(https://exemple.fr/derivation)')))
+    def test_external_link_not_checked_here(self):
+        """Lien externe non verifie ici."""
+        self.assertOnly(self.check(self.replace_in_model('(derivation.md)', '(https://exemple.fr/derivation)')))
 
-    def test_un_bloc_de_code_n_est_pas_lu_comme_du_texte(self):
-        info = COURS_INFO + '\n```python\n# Les design patterns\n### commentaire\n```\n'
-        self.assertSeulement(self.verifier(info=info))
-
-
-# --- En-tête et ligne fil rouge des chapitres de maths ----------------------
-
-
-class TestEnTeteMaths(BaseTest):
-    def test_classe_absente_en_premiere_etiquette(self):
-        self.assertSignale(self.verifier(self.remplacer('tags: [but-gmp, F211', 'tags: [F211, but-gmp')), 'maths-classe')
-
-    def test_niveau_incoherent_avec_la_classe(self):
-        self.assertSeulement(self.verifier(self.remplacer('niveau: avance', 'niveau: debutant')), 'maths-niveau')
-
-    def test_plage_de_niveaux_qui_commence_au_bon_niveau(self):
-        chapitre = self.remplacer('niveau: avance', 'niveau: avance-expert')
-        self.assertSeulement(self.verifier(chapitre))
-
-    def test_fiche_du_titre_absente_des_etiquettes(self):
-        self.assertSeulement(self.verifier(self.remplacer('[but-gmp, F211,', '[but-gmp, intégrale, F211,')), 'maths-fiche')
-
-    def test_katex_dans_le_resume(self):
-        self.assertSeulement(self.verifier(self.remplacer('x² compris', '$x^2$ compris')), 'maths-entete-katex')
-
-    def test_ligne_fil_rouge_absente(self):
-        chapitre = self.remplacer('> **Fil rouge 1', 'Fil rouge 1')
-        self.assertSignale(self.verifier(chapitre), 'maths-fil-rouge')
-
-    def test_ligne_fil_rouge_sans_vient_de(self):
-        self.assertSeulement(self.verifier(self.remplacer('**Vient de** : [dérivation](derivation.md) · ', '')), 'maths-fil-rouge')
-
-    def test_premier_maillon_point_de_depart(self):
-        chapitre = self.remplacer('**Vient de** : [dérivation](derivation.md)', '**Point de départ du fil**')
-        self.assertSeulement(self.verifier(chapitre))
+    def test_code_block_not_read_as_text(self):
+        """Un bloc de code n'est pas lu comme du texte."""
+        it = IT_COURSE + '\n```python\n# Les design patterns\n### commentaire\n```\n'
+        self.assertOnly(self.check(it=it))
 
 
-# --- Sections et contenu -------------------------------------------------------
+# --- Header and chapter line of maths chapters ----------------------
+
+
+class TestMathsHeader(BaseTest):
+    def test_class_missing_as_first_tag(self):
+        """Classe absente en première étiquette."""
+        self.assertReports(self.check(self.replace_in_model('tags: [but-gmp, F211', 'tags: [F211, but-gmp')), 'maths-classe')
+
+    def test_level_inconsistent_with_class(self):
+        """Niveau incohérent avec la classe."""
+        self.assertOnly(self.check(self.replace_in_model('niveau: avance', 'niveau: debutant')), 'maths-niveau')
+
+    def test_level_range_starting_at_right_level(self):
+        """Plage de niveaux qui commence au bon niveau."""
+        chapter = self.replace_in_model('niveau: avance', 'niveau: avance-expert')
+        self.assertOnly(self.check(chapter))
+
+    def test_title_sheet_missing_from_tags(self):
+        """Fiche du titre absente des étiquettes."""
+        self.assertOnly(self.check(self.replace_in_model('[but-gmp, F211,', '[but-gmp, intégrale, F211,')), 'maths-fiche')
+
+    def test_katex_in_summary(self):
+        """KaTeX dans le résumé."""
+        self.assertOnly(self.check(self.replace_in_model('x² compris', '$x^2$ compris')), 'maths-entete-katex')
+
+    def test_missing_chapter_line(self):
+        """Ligne fil rouge absente."""
+        chapter = self.replace_in_model('> **Fil rouge 1', 'Fil rouge 1')
+        self.assertReports(self.check(chapter), 'maths-fil-rouge')
+
+    def test_chapter_line_without_comes_from(self):
+        """Ligne fil rouge sans vient de."""
+        self.assertOnly(self.check(self.replace_in_model('**Vient de** : [dérivation](derivation.md) · ', '')), 'maths-fil-rouge')
+
+    def test_first_link_is_starting_point(self):
+        """Premier maillon point de départ."""
+        chapter = self.replace_in_model('**Vient de** : [dérivation](derivation.md)', '**Point de départ du fil**')
+        self.assertOnly(self.check(chapter))
+
+
+# --- Sections and content -------------------------------------------------------
 
 
 class TestSections(BaseTest):
-    def test_section_manquante(self):
-        chapitre = self.remplacer('# Récapitulatif / antisèche\n', '')
-        self.assertSignale(self.verifier(chapitre), 'maths-sections')
+    def test_missing_section(self):
+        """Section manquante."""
+        chapter = self.replace_in_model('# Récapitulatif / antisèche\n', '')
+        self.assertReports(self.check(chapter), 'maths-sections')
 
-    def test_sections_dans_le_desordre(self):
-        chapitre = CHAPITRE_MODELE.replace('# Les formules', '# TEMP').replace('# Le lien dans le fil rouge', '# Les formules').replace('# TEMP', '# Le lien dans le fil rouge')
-        self.assertSignale(self.verifier(chapitre), 'maths-sections')
+    def test_sections_out_of_order(self):
+        """Sections dans le désordre."""
+        chapter = MODEL_CHAPTER.replace('# Les formules', '# TEMP').replace('# Le lien dans le fil rouge', '# Les formules').replace('# TEMP', '# Le lien dans le fil rouge')
+        self.assertReports(self.check(chapter), 'maths-sections')
 
-    def test_une_seule_sous_partie_dans_representation(self):
-        chapitre = self.remplacer('## Une somme qui se stabilise\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-representation')
+    def test_single_sub_part_in_representation(self):
+        """Une seule sous partie dans représentation."""
+        chapter = self.replace_in_model('## Une somme qui se stabilise\n', '')
+        self.assertOnly(self.check(chapter), 'maths-representation')
 
-    def test_pas_de_mermaid_dans_representation(self):
-        chapitre = self.remplacer('```mermaid\nflowchart TB\n    A["Rectangles<br/>fins"] --> B["Aire<br/>exacte"]\n```\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-representation')
+    def test_no_mermaid_in_representation(self):
+        """Pas de mermaid dans représentation."""
+        chapter = self.replace_in_model('```mermaid\nflowchart TB\n    A["Rectangles<br/>fins"] --> B["Aire<br/>exacte"]\n```\n', '')
+        self.assertOnly(self.check(chapter), 'maths-representation')
 
-    def test_deux_a_retenir(self):
-        chapitre = self.remplacer('La dérivation donnait', '> **À retenir** : encore.\n\nLa dérivation donnait')
-        self.assertSeulement(self.verifier(chapitre), 'maths-a-retenir')
+    def test_two_key_points(self):
+        """Deux à retenir."""
+        chapter = self.replace_in_model('La dérivation donnait', '> **À retenir** : encore.\n\nLa dérivation donnait')
+        self.assertOnly(self.check(chapter), 'maths-a-retenir')
 
-    def test_citation_non_prevue(self):
-        chapitre = self.remplacer('La dérivation donnait', '> Une remarque.\n\nLa dérivation donnait')
-        self.assertSeulement(self.verifier(chapitre), 'maths-citation')
+    def test_unexpected_quote(self):
+        """Citation non prévue."""
+        chapter = self.replace_in_model('La dérivation donnait', '> Une remarque.\n\nLa dérivation donnait')
+        self.assertOnly(self.check(chapter), 'maths-citation')
 
-    def test_formules_sans_ce_que_cela_represente(self):
-        chapitre = self.remplacer('**Ce que cela représente.** L\'aire', 'L\'aire')
-        self.assertSeulement(self.verifier(chapitre), 'maths-formules')
+    def test_formulas_without_meaning(self):
+        """Formules sans ce que cela représente."""
+        chapter = self.replace_in_model('**Ce que cela représente.** L\'aire', 'L\'aire')
+        self.assertOnly(self.check(chapter), 'maths-formules')
 
-    def test_formules_sans_dessin(self):
-        chapitre = self.remplacer('![1. La parabole et son aire grise de 1/3](img/integ-aire.svg)\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-formules')
+    def test_formulas_without_drawing(self):
+        """Formules sans dessin."""
+        chapter = self.replace_in_model('![1. La parabole et son aire grise de 1/3](img/integ-aire.svg)\n', '')
+        self.assertOnly(self.check(chapter), 'maths-formules')
 
-    def test_formules_sans_tableau_des_symboles_est_un_avertissement(self):
-        chapitre = self.remplacer('| Symbole | Signification | Exemple GMP |', '| Lettre | Sens | Exemple |')
-        rapport = self.verifier(chapitre)
-        self.assertSeulement(rapport, 'maths-symboles')
-        self.assertEqual(rapport.erreurs, [])
+    def test_formulas_without_symbols_table_is_a_warning(self):
+        """Formules sans tableau des symboles est un avertissement."""
+        chapter = self.replace_in_model('| Symbole | Signification | Exemple GMP |', '| Lettre | Sens | Exemple |')
+        report = self.check(chapter)
+        self.assertOnly(report, 'maths-symboles')
+        self.assertEqual(report.errors, [])
 
-    def test_lien_fil_rouge_sans_schema(self):
-        chapitre = self.remplacer('```mermaid\nflowchart TB\n    P["Dérivation"] --> N["Intégrale"]\n    N --> E["Équations<br/>différentielles"]\n```\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-lien-fil')
+    def test_chapter_link_without_diagram(self):
+        """Lien fil rouge sans schéma."""
+        chapter = self.replace_in_model('```mermaid\nflowchart TB\n    P["Dérivation"] --> N["Intégrale"]\n    N --> E["Équations<br/>différentielles"]\n```\n', '')
+        self.assertOnly(self.check(chapter), 'maths-lien-fil')
 
-    def test_exemple_sans_etapes(self):
-        chapitre = self.remplacer('**Étape 1, poser', '**Poser')
-        self.assertSeulement(self.verifier(chapitre), 'maths-exemple')
+    def test_example_without_steps(self):
+        """Exemple sans étapes."""
+        chapter = self.replace_in_model('**Étape 1, poser', '**Poser')
+        self.assertOnly(self.check(chapter), 'maths-exemple')
 
-    def test_exemple_sans_sur_le_graphe(self):
-        chapitre = self.remplacer('**Sur le graphe.** L\'aire grise', 'L\'aire grise')
-        self.assertSeulement(self.verifier(chapitre), 'maths-exemple')
+    def test_example_without_on_the_graph(self):
+        """Exemple sans sur le graphe."""
+        chapter = self.replace_in_model('**Sur le graphe.** L\'aire grise', 'L\'aire grise')
+        self.assertOnly(self.check(chapter), 'maths-exemple')
 
-    def test_deux_pieges_seulement(self):
-        chapitre = self.remplacer('> **Piège n°3** : oublier l\'unité.\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-pieges')
+    def test_only_two_traps(self):
+        """Deux pièges seulement."""
+        chapter = self.replace_in_model('> **Piège n°3** : oublier l\'unité.\n', '')
+        self.assertOnly(self.check(chapter), 'maths-pieges')
 
 
-class TestExercices(BaseTest):
-    def test_phrase_d_introduction_absente(self):
-        chapitre = self.remplacer('Mettez en pratique. Essayez chaque exercice avant de regarder la solution.\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-exercices')
+class TestExercises(BaseTest):
+    def test_missing_introduction_sentence(self):
+        """Phrase d'introduction absente."""
+        chapter = self.replace_in_model('Mettez en pratique. Essayez chaque exercice avant de regarder la solution.\n', '')
+        self.assertOnly(self.check(chapter), 'maths-exercices')
 
-    def test_titre_d_exercice_mal_forme(self):
-        chapitre = self.remplacer('## Exercice 2 — Une aire de parabole', '## Exercice 2 : Une aire de parabole')
-        self.assertSignale(self.verifier(chapitre), 'maths-exercices')
+    def test_malformed_exercise_title(self):
+        """Titre d'exercice mal formé."""
+        chapter = self.replace_in_model('## Exercice 2 — Une aire de parabole', '## Exercice 2 : Une aire de parabole')
+        self.assertReports(self.check(chapter), 'maths-exercices')
 
-    def test_exercices_mal_numerotes(self):
-        chapitre = self.remplacer('## Exercice 2 — ', '## Exercice 4 — ')
-        self.assertSeulement(self.verifier(chapitre), 'maths-exercices')
+    def test_badly_numbered_exercises(self):
+        """Exercices mal numérotés."""
+        chapter = self.replace_in_model('## Exercice 2 — ', '## Exercice 4 — ')
+        self.assertOnly(self.check(chapter), 'maths-exercices')
 
-    def test_dernier_exercice_pas_pivot(self):
-        chapitre = self.remplacer(' (exercice pivot : conception)', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-pivot')
+    def test_last_exercise_not_pivot(self):
+        """Dernier exercice pas pivot."""
+        chapter = self.replace_in_model(' (exercice pivot : conception)', '')
+        self.assertOnly(self.check(chapter), 'maths-pivot')
 
-    def test_pivot_sans_dessin_avant_la_solution(self):
-        chapitre = self.remplacer('![1. La tôle à bord parabolique](img/integ-tole.svg)\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-pivot')
+    def test_pivot_without_drawing_before_solution(self):
+        """Pivot sans dessin avant la solution."""
+        chapter = self.replace_in_model('![1. La tôle à bord parabolique](img/integ-tole.svg)\n', '')
+        self.assertOnly(self.check(chapter), 'maths-pivot')
 
-    def test_correction_sans_graphe(self):
-        chapitre = self.remplacer('![Graphe exact de y = x², aire 9](img/integ-graphe-ex2.svg)\n', '')
-        self.assertSeulement(self.verifier(chapitre), 'maths-graphe-exact')
+    def test_solution_without_graph(self):
+        """Correction sans graphe."""
+        chapter = self.replace_in_model('![Graphe exact de y = x², aire 9](img/integ-graphe-ex2.svg)\n', '')
+        self.assertOnly(self.check(chapter), 'maths-graphe-exact')
 
-    def test_graphe_dans_le_dessin_de_l_enonce(self):
-        chapitre = self.remplacer('![Graphe exact du bord de la tôle](img/integ-graphe-ex3.svg)\n\n**Sur le graphe.** L\'aire vaut 9.',
+    def test_graph_in_statement_drawing(self):
+        """Graphe dans le dessin de l'énoncé."""
+        chapter = self.replace_in_model('![Graphe exact du bord de la tôle](img/integ-graphe-ex3.svg)\n\n**Sur le graphe.** L\'aire vaut 9.',
                                   '**Sur le graphe** (dessin 2). L\'aire vaut 9.')
-        self.assertSeulement(self.verifier(chapitre))
+        self.assertOnly(self.check(chapter))
 
-    def test_correction_sans_sur_le_graphe(self):
-        chapitre = self.remplacer('**Sur le graphe.** Le triangle', 'Le triangle')
-        self.assertSeulement(self.verifier(chapitre), 'maths-graphe-exact')
+    def test_solution_without_on_the_graph(self):
+        """Correction sans sur le graphe."""
+        chapter = self.replace_in_model('**Sur le graphe.** Le triangle', 'Le triangle')
+        self.assertOnly(self.check(chapter), 'maths-graphe-exact')
 
-    def test_texte_alternatif_avec_crochets_et_graphes_au_pluriel(self):
-        chapitre = self.remplacer('![Graphe exact de y = x², aire 9](img/integ-graphe-ex2.svg)\n\n**Sur le graphe.** L\'aire vaut 9.',
+    def test_alt_text_with_brackets_and_plural_graphs(self):
+        """Texte alternatif avec crochets et graphes au pluriel."""
+        chapter = self.replace_in_model('![Graphe exact de y = x², aire 9](img/integ-graphe-ex2.svg)\n\n**Sur le graphe.** L\'aire vaut 9.',
                                   '![Graphe exact de y = x² sur [0 ; 3], aire 9](img/integ-graphe-ex2.svg)\n\n**Sur les graphes.** L\'aire vaut 9.')
-        self.assertSeulement(self.verifier(chapitre))
+        self.assertOnly(self.check(chapter))
 
-    def test_exercice_sans_solution(self):
-        chapitre = self.remplacer('Calculer l\'aire sous $x$ entre 0 et 1.\n\n**Solution**', 'Calculer l\'aire sous $x$ entre 0 et 1.\n\n**Réponse**')
-        self.assertSeulement(self.verifier(chapitre), 'maths-solution')
-
-
-class TestFinDeCours(BaseTest):
-    def test_formule_pas_en_gras(self):
-        chapitre = self.remplacer('  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$', '  - $\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}$')
-        self.assertSeulement(self.verifier(chapitre), 'maths-retenir-gras')
-
-    def test_formule_dans_la_phrase_d_une_puce(self):
-        chapitre = self.remplacer('- Image mentale : des rectangles', '- On a $A = 1$ : des rectangles')
-        self.assertSeulement(self.verifier(chapitre), 'maths-retenir-ligne')
-
-    def test_texte_a_cote_de_la_formule_en_gras_est_un_avertissement(self):
-        chapitre = self.remplacer('  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$', '  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$ si $\\boldsymbol{n > 0}$')
-        rapport = self.verifier(chapitre)
-        self.assertSeulement(rapport, 'maths-retenir-ligne')
-        self.assertEqual(rapport.erreurs, [])
-
-    def test_antiseche_sans_son_tableau(self):
-        chapitre = self.remplacer('| Ce que je veux faire | Outil / formule | Section |', '| Action | Outil | Où |')
-        self.assertSeulement(self.verifier(chapitre), 'maths-antiseche')
-
-    def test_annuaire_pas_en_derniere_ligne(self):
-        chapitre = CHAPITRE_MODELE + '- [Un autre lien](https://exemple.fr)\n'
-        self.assertSeulement(self.verifier(chapitre), 'maths-ressources')
-
-    def test_video_dans_le_corps_du_cours(self):
-        chapitre = self.remplacer('On découpe l\'aire', '[Vidéo](https://www.youtube.com/watch?v=abc) On découpe l\'aire')
-        self.assertSeulement(self.verifier(chapitre), 'maths-video')
-
-    def test_video_integree(self):
-        chapitre = self.remplacer('On découpe l\'aire', '<iframe src="x"></iframe>\n\nOn découpe l\'aire')
-        self.assertSignale(self.verifier(chapitre), 'maths-video')
+    def test_exercise_without_solution(self):
+        """Exercice sans solution."""
+        chapter = self.replace_in_model('Calculer l\'aire sous $x$ entre 0 et 1.\n\n**Solution**', 'Calculer l\'aire sous $x$ entre 0 et 1.\n\n**Réponse**')
+        self.assertOnly(self.check(chapter), 'maths-solution')
 
 
-class TestFormules(BaseTest):
-    def test_calcul_a_fraction_dans_la_phrase(self):
-        chapitre = self.remplacer('On découpe l\'aire en rectangles fins.', 'On trouve $\\frac{600}{3{,}24} \\approx 185$ tr/min.')
-        self.assertSeulement(self.verifier(chapitre), 'maths-fraction')
+class TestCourseEnd(BaseTest):
+    def test_formula_not_bold(self):
+        """Formule pas en gras."""
+        chapter = self.replace_in_model('  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$', '  - $\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}$')
+        self.assertOnly(self.check(chapter), 'maths-retenir-gras')
 
-    def test_fraction_qui_nomme_une_fonction_permise(self):
-        chapitre = self.remplacer('On découpe l\'aire en rectangles fins.', 'La fonction $\\frac{1}{x}$ et la relation $\\rho = \\frac{m}{V}$.')
-        self.assertSeulement(self.verifier(chapitre))
+    def test_formula_in_bullet_sentence(self):
+        """Formule dans la phrase d'une puce."""
+        chapter = self.replace_in_model('- Image mentale : des rectangles', '- On a $A = 1$ : des rectangles')
+        self.assertOnly(self.check(chapter), 'maths-retenir-ligne')
 
-    def test_est_calcul_a_fraction(self):
-        self.assertTrue(cf.est_calcul_a_fraction('\\frac{16{,}25 - 10}{0{,}5} = 12{,}5'))
-        self.assertTrue(cf.est_calcul_a_fraction('\\mu = \\frac{200}{10} = 20\\text{ min}'))
-        self.assertFalse(cf.est_calcul_a_fraction('\\frac{1}{t}'))
-        self.assertFalse(cf.est_calcul_a_fraction('\\rho = \\dfrac{4\\,m}{\\pi D^2 L}'))
+    def test_text_next_to_bold_formula_is_a_warning(self):
+        """Texte à côté de la formule en gras est un avertissement."""
+        chapter = self.replace_in_model('  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$', '  - $\\boldsymbol{\\int_0^1 x^n\\,\\mathrm{d}x = \\dfrac{1}{n+1}}$ si $\\boldsymbol{n > 0}$')
+        report = self.check(chapter)
+        self.assertOnly(report, 'maths-retenir-ligne')
+        self.assertEqual(report.errors, [])
 
-    def test_question_d_enonce_permise(self):
-        chapitre = self.remplacer('Calculer l\'aire sous $x$ entre 0 et 1.', 'Résoudre :\n\n1. $\\frac{x}{4} + 2 = 9$')
-        self.assertSeulement(self.verifier(chapitre))
+    def test_cheat_sheet_without_table(self):
+        """Antisèche sans son tableau."""
+        chapter = self.replace_in_model('| Ce que je veux faire | Outil / formule | Section |', '| Action | Outil | Où |')
+        self.assertOnly(self.check(chapter), 'maths-antiseche')
 
-    def test_bloc_colle_au_texte(self):
-        chapitre = self.remplacer('On intègre en remontant la dérivation.\n\n$$', 'On intègre en remontant la dérivation.\n$$')
-        self.assertSeulement(self.verifier(chapitre), 'maths-espace')
+    def test_directory_not_on_last_line(self):
+        """Annuaire pas en dernière ligne."""
+        chapter = MODEL_CHAPTER + '- [Un autre lien](https://exemple.fr)\n'
+        self.assertOnly(self.check(chapter), 'maths-ressources')
 
-    def test_bloc_suivi_sans_ligne_vide(self):
-        chapitre = self.remplacer('= \\frac{1}{3}$$\n\n**Ce que', '= \\frac{1}{3}$$\n**Ce que')
-        self.assertSeulement(self.verifier(chapitre), 'maths-espace')
+    def test_video_in_course_body(self):
+        """Vidéo dans le corps du cours."""
+        chapter = self.replace_in_model('On découpe l\'aire', '[Vidéo](https://www.youtube.com/watch?v=abc) On découpe l\'aire')
+        self.assertOnly(self.check(chapter), 'maths-video')
 
-    def test_point_decimal(self):
-        chapitre = self.remplacer('$$m = 7{,}85 \\times 9', '$$m = 7.85 \\times 9')
-        self.assertSeulement(self.verifier(chapitre), 'maths-virgule')
+    def test_embedded_video(self):
+        """Vidéo intégrée."""
+        chapter = self.replace_in_model('On découpe l\'aire', '<iframe src="x"></iframe>\n\nOn découpe l\'aire')
+        self.assertReports(self.check(chapter), 'maths-video')
+
+
+class TestFormulas(BaseTest):
+    def test_fraction_calculation_in_sentence(self):
+        """Calcul à fraction dans la phrase."""
+        chapter = self.replace_in_model('On découpe l\'aire en rectangles fins.', 'On trouve $\\frac{600}{3{,}24} \\approx 185$ tr/min.')
+        self.assertOnly(self.check(chapter), 'maths-fraction')
+
+    def test_fraction_naming_a_function_allowed(self):
+        """Fraction qui nomme une fonction permise."""
+        chapter = self.replace_in_model('On découpe l\'aire en rectangles fins.', 'La fonction $\\frac{1}{x}$ et la relation $\\rho = \\frac{m}{V}$.')
+        self.assertOnly(self.check(chapter))
+
+    def test_is_fraction_calculation(self):
+        """Est calcul à fraction."""
+        self.assertTrue(cf.is_fraction_calculation('\\frac{16{,}25 - 10}{0{,}5} = 12{,}5'))
+        self.assertTrue(cf.is_fraction_calculation('\\mu = \\frac{200}{10} = 20\\text{ min}'))
+        self.assertFalse(cf.is_fraction_calculation('\\frac{1}{t}'))
+        self.assertFalse(cf.is_fraction_calculation('\\rho = \\dfrac{4\\,m}{\\pi D^2 L}'))
+
+    def test_statement_question_allowed(self):
+        """Question d'énoncé permise."""
+        chapter = self.replace_in_model('Calculer l\'aire sous $x$ entre 0 et 1.', 'Résoudre :\n\n1. $\\frac{x}{4} + 2 = 9$')
+        self.assertOnly(self.check(chapter))
+
+    def test_block_stuck_to_text(self):
+        """Bloc collé au texte."""
+        chapter = self.replace_in_model('On intègre en remontant la dérivation.\n\n$$', 'On intègre en remontant la dérivation.\n$$')
+        self.assertOnly(self.check(chapter), 'maths-espace')
+
+    def test_block_followed_without_empty_line(self):
+        """Bloc suivi sans ligne vide."""
+        chapter = self.replace_in_model('= \\frac{1}{3}$$\n\n**Ce que', '= \\frac{1}{3}$$\n**Ce que')
+        self.assertOnly(self.check(chapter), 'maths-espace')
+
+    def test_decimal_point(self):
+        """Point décimal."""
+        chapter = self.replace_in_model('$$m = 7{,}85 \\times 9', '$$m = 7.85 \\times 9')
+        self.assertOnly(self.check(chapter), 'maths-virgule')
 
 
 class TestMermaid(BaseTest):
-    def test_schema_de_gauche_a_droite(self):
-        chapitre = self.remplacer('flowchart TB\n    A["Rectangles', 'flowchart LR\n    A["Rectangles')
-        self.assertSeulement(self.verifier(chapitre), 'mermaid-sens')
+    def test_left_to_right_diagram(self):
+        """Schéma de gauche à droite."""
+        chapter = self.replace_in_model('flowchart TB\n    A["Rectangles', 'flowchart LR\n    A["Rectangles')
+        self.assertOnly(self.check(chapter), 'mermaid-sens')
 
-    def test_katex_dans_une_etiquette(self):
-        chapitre = self.remplacer('A["Rectangles<br/>fins"]', 'A["$x^2$<br/>fins"]')
-        self.assertSeulement(self.verifier(chapitre), 'mermaid-katex')
+    def test_katex_in_label(self):
+        """KaTeX dans une étiquette."""
+        chapter = self.replace_in_model('A["Rectangles<br/>fins"]', 'A["$x^2$<br/>fins"]')
+        self.assertOnly(self.check(chapter), 'mermaid-katex')
 
-    def test_ligne_d_etiquette_trop_longue_est_un_avertissement(self):
-        chapitre = self.remplacer('A["Rectangles<br/>fins"]', 'A["Des rectangles de plus en plus fins sous la courbe"]')
-        rapport = self.verifier(chapitre)
-        self.assertSeulement(rapport, 'mermaid-ligne-longue')
-        self.assertEqual(rapport.erreurs, [])
+    def test_label_line_too_long_is_a_warning(self):
+        """Ligne d'étiquette trop longue est un avertissement."""
+        chapter = self.replace_in_model('A["Rectangles<br/>fins"]', 'A["Des rectangles de plus en plus fins sous la courbe"]')
+        report = self.check(chapter)
+        self.assertOnly(report, 'mermaid-ligne-longue')
+        self.assertEqual(report.errors, [])
 
-    def test_parcours_aussi_de_haut_en_bas(self):
-        depot = FauxDepot()
-        self.addCleanup(depot.fermer)
-        parcours = depot.racine / 'mathematiques' / 'parcours'
-        parcours.mkdir(exist_ok=True)
-        (parcours / 'fils.md').write_text(COURS_INFO + '\n```mermaid\nflowchart LR\n    A --> B\n```\n', encoding='utf-8')
-        self.assertSeulement(depot.verifier(), 'mermaid-sens')
-
-
-class TestDessins(BaseTest):
-    def test_dessin_introuvable(self):
-        chapitre = self.remplacer('(img/integ-tole.svg)', '(img/absent.svg)')
-        self.assertSeulement(self.verifier(chapitre), 'svg-absent')
-
-    def test_svg_mal_forme(self):
-        rapport = self.verifier(svg=SVG_MODELE.replace('courbe bleue', 'x < 3'))
-        self.assertSeulement(rapport, 'svg-invalide')
-
-    def test_svg_sans_titre(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('<title>Dessin modèle</title>\n', '')), 'svg-titre')
-
-    def test_svg_sans_fond_blanc(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('fill="#fff" stroke', 'fill="#111827" stroke')), 'svg-fond')
-
-    def test_svg_avec_lien_externe(self):
-        svg = SVG_MODELE.replace('</svg>', '<image href="https://exemple.fr/a.png"/></svg>')
-        self.assertSeulement(self.verifier(svg=svg), 'svg-externe')
-
-    def test_texte_trop_petit(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('font-size="14"', 'font-size="11"')), 'svg-texte-petit')
-
-    def test_indice_plus_petit_permis(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('baseline-shift="sub" font-size="11"', 'baseline-shift="sub" font-size="9"')))
-
-    def test_texte_trop_clair(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('fill="#2563eb"', 'fill="#9ca3af"')), 'svg-texte-clair')
-
-    def test_couleur_heritee_d_un_groupe(self):
-        svg = SVG_MODELE.replace('<text x="20" y="80" font-size="14" fill="#2563eb">courbe bleue</text>', '<g fill="#d1d5db"><text x="20" y="80" font-size="14">gris clair</text></g>')
-        self.assertSeulement(self.verifier(svg=svg), 'svg-texte-clair')
-
-    def test_texte_blanc_sur_forme_coloree_permis(self):
-        self.assertSeulement(self.verifier(svg=SVG_MODELE.replace('fill="#2563eb"', 'fill="#fff"')))
+    def test_path_diagrams_also_top_down(self):
+        """Parcours aussi de haut en bas."""
+        repo = FakeRepo()
+        self.addCleanup(repo.close)
+        path_folder = repo.root / 'mathematiques' / 'parcours'
+        path_folder.mkdir(exist_ok=True)
+        (path_folder / 'fils.md').write_text(IT_COURSE + '\n```mermaid\nflowchart LR\n    A --> B\n```\n', encoding='utf-8')
+        self.assertOnly(repo.check(), 'mermaid-sens')
 
 
-class TestRapport(BaseTest):
-    def test_json_et_resume_github(self):
-        depot = FauxDepot(self.remplacer('# Pièges classiques', '# Pièges'))
-        self.addCleanup(depot.fermer)
-        sortie = depot.racine / 'rapport.json'
-        resume = depot.racine / 'resume.md'
+class TestDrawings(BaseTest):
+    def test_missing_drawing(self):
+        """Dessin introuvable."""
+        chapter = self.replace_in_model('(img/integ-tole.svg)', '(img/absent.svg)')
+        self.assertOnly(self.check(chapter), 'svg-absent')
+
+    def test_malformed_svg(self):
+        """SVG mal formé."""
+        report = self.check(svg=MODEL_SVG.replace('courbe bleue', 'x < 3'))
+        self.assertOnly(report, 'svg-invalide')
+
+    def test_svg_without_title(self):
+        """SVG sans titre."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('<title>Dessin modèle</title>\n', '')), 'svg-titre')
+
+    def test_svg_without_white_background(self):
+        """SVG sans fond blanc."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('fill="#fff" stroke', 'fill="#111827" stroke')), 'svg-fond')
+
+    def test_svg_with_external_link(self):
+        """SVG avec lien externe."""
+        svg = MODEL_SVG.replace('</svg>', '<image href="https://exemple.fr/a.png"/></svg>')
+        self.assertOnly(self.check(svg=svg), 'svg-externe')
+
+    def test_text_too_small(self):
+        """Texte trop petit."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('font-size="14"', 'font-size="11"')), 'svg-texte-petit')
+
+    def test_smaller_index_allowed(self):
+        """Indice plus petit permis."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('baseline-shift="sub" font-size="11"', 'baseline-shift="sub" font-size="9"')))
+
+    def test_text_too_light(self):
+        """Texte trop clair."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('fill="#2563eb"', 'fill="#9ca3af"')), 'svg-texte-clair')
+
+    def test_colour_inherited_from_group(self):
+        """Couleur héritée d'un groupe."""
+        svg = MODEL_SVG.replace('<text x="20" y="80" font-size="14" fill="#2563eb">courbe bleue</text>', '<g fill="#d1d5db"><text x="20" y="80" font-size="14">gris clair</text></g>')
+        self.assertOnly(self.check(svg=svg), 'svg-texte-clair')
+
+    def test_white_text_on_coloured_shape_allowed(self):
+        """Texte blanc sur forme colorée permis."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace('fill="#2563eb"', 'fill="#fff"')))
+
+
+class TestReport(BaseTest):
+    def test_json_and_github_summary(self):
+        """JSON et résumé GitHub."""
+        repo = FakeRepo(self.replace_in_model('# Pièges classiques', '# Pièges'))
+        self.addCleanup(repo.close)
+        output = repo.root / 'rapport.json'
+        summary = repo.root / 'resume.md'
         import json
         import os
-        ancien = os.environ.get('GITHUB_STEP_SUMMARY')
-        os.environ['GITHUB_STEP_SUMMARY'] = str(resume)
+        old = os.environ.get('GITHUB_STEP_SUMMARY')
+        os.environ['GITHUB_STEP_SUMMARY'] = str(summary)
         try:
             with contextlib.redirect_stdout(io.StringIO()):
-                self.assertEqual(cf.main([str(depot.racine), '--json', str(sortie)]), 1)
+                self.assertEqual(cf.main([str(repo.root), '--json', str(output)]), 1)
         finally:
-            if ancien is None:
+            if old is None:
                 del os.environ['GITHUB_STEP_SUMMARY']
             else:
-                os.environ['GITHUB_STEP_SUMMARY'] = ancien
-        problemes = json.loads(sortie.read_text(encoding='utf-8'))
-        self.assertIn('maths-sections', [p['code'] for p in problemes])
-        self.assertIn('## Mise en forme des cours', resume.read_text(encoding='utf-8'))
+                os.environ['GITHUB_STEP_SUMMARY'] = old
+        problems = json.loads(output.read_text(encoding='utf-8'))
+        self.assertIn('maths-sections', [p['code'] for p in problems])
+        self.assertIn('## Mise en forme des cours', summary.read_text(encoding='utf-8'))
 
 
 if __name__ == '__main__':
