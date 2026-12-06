@@ -59,7 +59,7 @@ En entreprise, on n'applique jamais une méthode seule. Les trois combinaisons l
 
 - Une méthode répond à une intention : définir, livrer petit, améliorer, ou décider. Commencez par nommer votre question, pas la méthode.
 
-  - $\\boldsymbol{\\text{méthode} = \\text{réponse à une question, pas une étiquette}}$
+  - $\boldsymbol{\text{méthode} = \text{réponse à une question, pas une étiquette}}$
 
 - Les quatre familles se combinent ; la structure du site (4 fils rouges) suit exactement ce découpage.
 
