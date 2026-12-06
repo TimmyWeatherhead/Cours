@@ -25,6 +25,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import check_format as cf  # noqa: E402
 import humanizer as hz  # noqa: E402
 
+#: The checker reads today's date for the official sources (registry freshness,
+#: texts that stop applying). The tests freeze it on the day the registry was
+#: last verified, so that they do not change with the calendar.
+SOURCES_DAY = max(entry.verified for entry in cf.SOURCES.texts)
+_today = mock.patch.object(cf, 'today', return_value=SOURCES_DAY)
+
+
+def setUpModule() -> None:
+    _today.start()
+
+
+def tearDownModule() -> None:
+    _today.stop()
+
 # --- Fake contents -----------------------------------------------------------
 
 MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
@@ -293,6 +307,15 @@ def codes(report: cf.Report, severity: str | None = None) -> list[str]:
 
 
 class BaseTest(unittest.TestCase):
+    def setUp(self):
+        # The fake repository keeps its model chapter in mathematiques/fil-1-linearite :
+        # it follows the writing guide only in the tests that enrol it themselves.
+        for name in ('WRITING_FOLDERS', 'DEMONSTRATION_FOLDERS', 'EXPLANATION_FOLDERS'):
+            kept = [folder for folder in getattr(cf, name) if not cf.in_folders('mathematiques/fil-1-linearite/integrales.md', [folder])]
+            patcher = mock.patch.object(cf, name, kept)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
     def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
         repo = FakeRepo(chapter, svg, it, glossary, careers)
         self.addCleanup(repo.close)
@@ -948,7 +971,7 @@ def written_model() -> str:
 
 
 def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the humanizer's passes (courses of its folders), then the French text agent's passes (courses of its folders), then the checking agent's passes."""
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the official sources agent's pass, the humanizer's passes (courses of its folders), then the French text agent's passes (courses of its folders), then the checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
     checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
@@ -961,6 +984,10 @@ def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabu
             journal['courses'][name] = [
                 {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, passes + 1)
+            ] + [
+                # The official sources agent (every rewritten course), with all its passes.
+                {'agent': 'sources', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, cf.agent('sources')['passes'] + 1)
             ] + [
                 {'agent': 'humaniseur', 'pass': n, 'date': '2026-12-06', 'findings': 'Tics retirés, rythme varié.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, humanized + 1)
@@ -984,7 +1011,7 @@ class TestWritingGuide(BaseTest):
     """Rules of the writing guide, for the folders already rewritten."""
 
     def setUp(self):
-        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER])):
+        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER]), ('EXPLANATION_FOLDERS', [])):
             patcher = mock.patch.object(cf, name, value)
             patcher.start()
             self.addCleanup(patcher.stop)
@@ -1137,6 +1164,56 @@ class TestReasoning(BaseTest):
             self.addCleanup(repo.close)
             self.assertOnly(repo.check())
 
+
+class TestOfficialSources(BaseTest):
+    """The official sources agent in the checker: cited programmes, links to official texts, fresh registry."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestWritingGuide.check
+    replace_in_written = TestWritingGuide.replace_in_written
+
+    def test_replaced_programme_is_refused(self):
+        """Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé."""
+        chapter = self.replace_in_written(BUT_PROGRAMME, 'PPN du DUT Génie mécanique et productique (2010)')
+        report = self.check(chapter)
+        self.assertIn('source-officielle', codes(report))
+        message = next(p.message for p in report.problems if p.code == 'source-officielle')
+        self.assertIn(BUT_PROGRAMME, message)
+
+    def test_programme_outside_the_registry(self):
+        """Sources officielles : un programme absent du registre des sources officielles est refusé."""
+        with mock.patch.dict(cf.PROGRAMMES_BY_GRADE, {'BAC+1': [BUT_PROGRAMME, 'Programme inventé (BO n° 99)']}):
+            chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme inventé (BO n° 99)')
+            self.assertOnly(self.check(chapter), 'source-officielle')
+
+    def test_official_text_linked_to_a_copy(self):
+        """Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé."""
+        copy = '[texte du BO](https://www.snes.edu/but-gmp.pdf) ; ressource « Mathématiques'
+        chapter = self.replace_in_written('ressource « Mathématiques', copy)
+        self.assertOnly(self.check(chapter), 'source-lien')
+
+    def test_stale_registry(self):
+        """Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle."""
+        later = SOURCES_DAY + cf.timedelta(days=cf.SOURCES.policy.max_age_days + 1)
+        with mock.patch.object(cf, 'today', return_value=later):
+            self.assertOnly(self.check(), 'source-registre')
+
+    def test_every_programme_is_registered_and_applies(self):
+        """Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification."""
+        for grade, labels in cf.PROGRAMMES_BY_GRADE.items():
+            for label in labels:
+                entry = cf.SOURCES.by_citation(label)
+                self.assertIsNotNone(entry, f'{grade} : {label}')
+                self.assertTrue(entry.applies_on(SOURCES_DAY), f'{grade} : {label}')
+
+    def test_registry_lists_the_sources_agent(self):
+        """Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours."""
+        sources = cf.agent('sources')
+        self.assertTrue(sources['name'] and sources['function'])
+        self.assertTrue(any('legifrance.gouv.fr' in source for source in sources['sources']))
+        self.assertTrue(any('europa.eu' in source for source in sources['sources']))
+        self.assertTrue(any('un.org' in source for source in sources['sources']))
+        self.assertEqual(sources['passes'], 1)
 
 class TestAgents(BaseTest):
     """The AI agents: their registry (tools/agents.json) and the passes recorded in their journal."""
@@ -1321,6 +1398,28 @@ class TestAgents(BaseTest):
         with mock.patch.dict(cf.agent('verificateur'), amends=[]):
             self.assertOnly(self.journal_check(change), 'agents')
 
+    def test_reading_pass_between_agents(self):
+        """Agents IA : une passe qui laisse le texte inchangé (l'agent des sources entre le prof et le humaniseur) ne demande pas au prof de repasser."""
+        def amend(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] in ('humaniseur', 'verificateur'):
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(amend))
+
+    def test_change_by_the_sources_agent(self):
+        """Agents IA : cours changé par l'agent des sources, qui n'a pas le droit de corriger les cours du prof : le prof doit repasser."""
+        def change(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] != 'prof':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(change), 'agents')
+
     def test_course_changed_after_the_checking_agent(self):
         """Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe."""
         def edit(root, journal):
@@ -1380,13 +1479,13 @@ class TestHumanizer(BaseTest):
         self.assertOnly(self.journal_check())
 
     def test_registry_lists_the_humanizer(self):
-        """Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après l'agent prof ; les vérificateurs peuvent corriger ses cours."""
+        """Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après les agents prof et sources ; les vérificateurs peuvent corriger ses cours."""
         agent = cf.agent('humaniseur')
         self.assertEqual(agent['passes'], 3)
         self.assertTrue(any('believemy.com' in source for source in agent['sources']))
         self.assertTrue(any('justdone.com' in source for source in agent['sources']))
-        self.assertEqual(agent['after'], ['prof'])
-        self.assertEqual(agent['amends'], ['prof'])
+        self.assertEqual(agent['after'], ['prof', 'sources'])
+        self.assertEqual(agent['amends'], ['prof', 'sources'])
         self.assertTrue(agent['keeps_invariants'])
         self.assertEqual(agent['languages'], ['fr'])
         self.assertEqual((agent['distribution']['model'], agent['nationality']), ('Claude Opus 5.5', 'États-Unis'))
@@ -1493,14 +1592,14 @@ class TestFrenchText(BaseTest):
         self.assertOnly(self.journal_check())
 
     def test_registry_lists_the_french_text_agent(self):
-        """Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof et le humaniseur ; les vérificateurs peuvent corriger ses cours."""
+        """Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof, l'agent des sources et le humaniseur ; les vérificateurs peuvent corriger ses cours."""
         agent = cf.agent('texte-fr')
         self.assertEqual(agent['passes'], 3)
         for site in ('cnrtl.fr', 'lerobert.com', 'larousse.fr', 'rm.coe.int', 'illettrisme.org'):
             with self.subTest(source=site):
                 self.assertTrue(any(site in source for source in agent['sources']))
-        self.assertEqual(agent['after'], ['prof', 'humaniseur'])
-        self.assertEqual(agent['amends'], ['prof', 'humaniseur'])
+        self.assertEqual(agent['after'], ['prof', 'sources', 'humaniseur'])
+        self.assertEqual(agent['amends'], ['prof', 'sources', 'humaniseur'])
         self.assertTrue(agent['keeps_invariants'])
         self.assertEqual(agent['profiles'], ['standard', 'accessible'])
         for checker in ('verificateur', 'verificateur-python'):
@@ -1575,3 +1674,169 @@ class TestReport(BaseTest):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+# --- Result explanations: formal and airy, never a block of text --------------
+
+EXPLAINED_MEANING = (
+    '**Ce que cela représente.**\n\n'
+    '- **Données.** La parabole $y = x^2$ sur $[0 \\,; 2]$.\n'
+    '- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n'
+    '- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n'
+    '- **Interprétation.** L\'intégrale est l\'aire sous la courbe.'
+)
+
+
+def explained_graph(reading: str) -> str:
+    """An « on the graph » reading written as a short labelled list."""
+    return (
+        '**Sur le graphe.**\n\n'
+        f'- **Aire grise.** {reading}\n'
+        '- **Interprétation.** Le calcul et le dessin donnent le même nombre.'
+    )
+
+
+def explained_model() -> str:
+    """The rewritten model chapter whose explanations are labelled lists."""
+    chapter = WRITTEN_CHAPTER.replace("**Ce que cela représente.** L'aire sous la parabole.", EXPLAINED_MEANING, 1)
+    for reading in ("L'aire grise vaut 2,67.", 'Le triangle a pour aire 1/2.', "L'aire vaut 9.", "L'aire vaut 9."):
+        chapter = chapter.replace(f'**Sur le graphe.** {reading}', explained_graph(reading), 1)
+    return chapter
+
+
+EXPLAINED_CHAPTER = explained_model()
+
+
+class TestExplanations(BaseTest):
+    """Explications de résultat : marqueur seul, liste d'étiquettes en gras, puces et paragraphes courts."""
+
+    setUp = TestWritingGuide.setUp
+
+    def check(self, chapter: str = EXPLAINED_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
+        with mock.patch.object(cf, 'EXPLANATION_FOLDERS', [WRITTEN_FOLDER]):
+            repo = FakeRepo(chapter, svg, it, glossary, careers)
+            self.addCleanup(repo.close)
+            for name in ('derivation.md', 'equations.md'):
+                (repo.root / WRITTEN_FOLDER / name).write_text(EXPLAINED_CHAPTER, encoding='utf-8')
+            write_journal(repo.root)
+            return repo.check()
+
+    def replace(self, old: str, new: str) -> str:
+        self.assertIn(old, EXPLAINED_CHAPTER, 'le modèle doit contenir le texte à remplacer')
+        return EXPLAINED_CHAPTER.replace(old, new, 1)
+
+    def test_explained_model_reports_nothing(self):
+        """Explications : le modèle aux explications en listes étiquetées ne déclenche rien."""
+        self.assertOnly(self.check())
+
+    def test_folder_not_enrolled_keeps_paragraphs(self):
+        """Explications : un dossier non inscrit garde ses paragraphes « Ce que cela représente. »."""
+        with mock.patch.object(cf, 'EXPLANATION_FOLDERS', []):
+            repo = FakeRepo(WRITTEN_CHAPTER)
+            self.addCleanup(repo.close)
+            for name in ('derivation.md', 'equations.md'):
+                (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+            write_journal(repo.root)
+            self.assertOnly(repo.check())
+
+    def test_text_after_marker(self):
+        """Explications : du texte sur la ligne du marqueur (paragraphe en bloc)."""
+        self.assertOnly(self.check(WRITTEN_CHAPTER), 'explication')
+
+    def test_variant_marker(self):
+        """Explications : marqueur écrit autrement (« **Sur le graphe** (dessin 3). »)."""
+        self.assertOnly(self.check(self.replace('**Sur le graphe.**\n\n- **Aire grise.** Le triangle', '**Sur le graphe** (dessin 3).\n\n- **Aire grise.** Le triangle')), 'explication')
+
+    def test_item_without_label(self):
+        """Explications : puce sans étiquette en gras finie par un point."""
+        self.assertOnly(self.check(self.replace('- **Méthode.** On additionne', '- On additionne')), 'explication')
+
+    def test_missing_required_label(self):
+        """Explications : « Ce que cela représente » sans puce « Interprétation »."""
+        self.assertOnly(self.check(self.replace("\n- **Interprétation.** L'intégrale est l'aire sous la courbe.", '')), 'explication')
+
+    def test_labels_out_of_order(self):
+        """Explications : « Résultat » avant « Méthode »."""
+        swapped = self.replace(
+            "- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.",
+            "- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n- **Méthode.** On additionne des bandes de largeur $\\mathrm{d}x$ : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.",
+        )
+        self.assertOnly(self.check(swapped), 'explication')
+
+    def test_graph_reading_without_interpretation(self):
+        """Explications : lecture du graphe dont la dernière puce n'est pas « Interprétation »."""
+        self.assertOnly(self.check(self.replace('- **Aire grise.** Le triangle a pour aire 1/2.\n- **Interprétation.** Le calcul et le dessin donnent le même nombre.', '- **Aire grise.** Le triangle a pour aire 1/2.')), 'explication')
+
+    def test_long_item(self):
+        """Explications : puce de plus de mots que la limite de format-rules.json."""
+        long = ' '.join(['mot'] * (cf.EXPLANATION['item_max_words'] + 1))
+        self.assertOnly(self.check(self.replace('- **Résultat.** $', f'- **Résultat.** {long} $')), 'explication')
+
+    def test_long_paragraph(self):
+        """Explications : paragraphe de prose plus long que la limite de format-rules.json."""
+        long = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] + 1))
+        self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{long}. Mettez en pratique.')), 'paragraphe-long')
+
+    def test_heading_ends_the_list(self):
+        """Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes."""
+        self.assertOnly(self.check(self.replace("\n\n**On calcule une masse par une aire.**\n\n# Ce qu'il faut retenir", "\n\n# Ce qu'il faut retenir")))
+
+    def test_formula_counts_as_one_word(self):
+        """Explications : une formule $…$ compte pour un seul mot."""
+        formula = '$' + ' + '.join(['x'] * 40) + '$'
+        words = ' '.join(['mot'] * (cf.EXPLANATION['paragraph_max_words'] - 15))
+        self.assertOnly(self.check(self.replace('Mettez en pratique.', f'{words} {formula}. Mettez en pratique.')))
+
+
+class TestLiteralCalculation(BaseTest):
+    """Calcul littéral : « Méthode » et « Résultat » s'écrivent avec les symboles, pas en phrases."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestExplanations.check
+    replace = TestExplanations.replace
+
+    def test_result_in_words(self):
+        """Calcul littéral : un « Résultat » écrit en mots (« l'aire vaut environ 2,67 »)."""
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.', "- **Résultat.** L'aire vaut environ 2,67.")), 'calcul-litteral')
+
+    def test_method_in_words(self):
+        """Calcul littéral : une « Méthode » racontée sans formule."""
+        self.assertOnly(self.check(self.replace(' : $\\mathcal{A} = \\int_0^2 x^2 \\,\\mathrm{d}x$.\n', '.\n')), 'calcul-litteral')
+
+    def test_symbol_without_relation(self):
+        """Calcul littéral : un symbole seul ($Q_1$ est la 3e valeur) n'est pas un calcul."""
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.', '- **Résultat.** $\\mathcal{A}$ est proche de 2,67.')), 'calcul-litteral')
+
+    def test_display_formula_under_item(self):
+        """Calcul littéral : une formule centrée $$…$$ placée sous la puce compte."""
+        display = "- **Résultat.** L'aire vaut :\n\n  $$\\mathcal{A} = \\frac{8}{3} \\approx 2{,}67$$\n\n"
+        self.assertOnly(self.check(self.replace('- **Résultat.** $\\mathcal{A} = 8/3 \\approx 2{,}67$.\n', display)))
+
+
+class TestJustifiedSteps(BaseTest):
+    """Étapes justifiées : dans une démonstration, une transformation par ligne, chacune annoncée par une courte phrase."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestExplanations.check
+    replace = TestExplanations.replace
+    STEP = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = 9$$"
+
+    def test_justified_steps_pass(self):
+        """Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien."""
+        steps = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = \\int_0^3 x^2 \\,\\mathrm{d}x$$\n\nUne primitive de $x^2$ est $x^3/3$, donc :\n\n$$I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, steps)))
+
+    def test_implication_skips_steps(self):
+        """Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul."""
+        jump = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$3I = 27 \\Longrightarrow I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, jump)), 'etape-justifiee')
+
+    def test_stacked_formulas_without_sentence(self):
+        """Étapes justifiées : deux formules empilées sans phrase entre elles."""
+        stacked = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = \\frac{27}{3}$$\n\n$$I = 9$$"
+        self.assertOnly(self.check(self.replace(self.STEP, stacked)), 'etape-justifiee')
+
+    def test_outside_demonstration_is_free(self):
+        """Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre."""
+        stacked = "$$m = 7{,}85 \\times 9 = 70{,}65$$\n\n$$m \\approx 70{,}7$$"
+        self.assertOnly(self.check(self.replace("$$m = 7{,}85 \\times 9 = 70{,}65$$", stacked)))

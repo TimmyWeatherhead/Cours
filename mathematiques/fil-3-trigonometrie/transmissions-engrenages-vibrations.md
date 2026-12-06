@@ -9,7 +9,7 @@ resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) (l'exercice des poulies) · [nombres complexes](nombres-complexes.md) · [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2) · **Sert à** : [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4), conception des transmissions, maintenance vibratoire, CAO
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F321 (transmissions de puissance, engrenages), F314 (énergétique, vibrations) et F411 (courbes) ; au BUT GMP, ressources « Mécanique » et « Mathématiques appliquées et outils scientifiques »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources « Mécanique » et « Mathématiques appliquées et outils scientifiques » ; repère : fiches F321 (transmissions de puissance, engrenages), F314 (énergétique, vibrations) et F411 (courbes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
@@ -17,7 +17,9 @@ resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et
 
 Avec deux poulies et une courroie, la vitesse de la courroie est la même sur les deux poulies : la petite tourne vite, la grande lentement. Le défaut, c'est que la courroie peut **glisser**. Un engrenage remplace la courroie par des **dents** qui s'emboîtent : plus de glissement possible.
 
-Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif**. Les deux cercles primitifs roulent l'un sur l'autre sans glisser : au point de contact, ils ont la même vitesse. On retrouve exactement la loi des poulies, mais on compte les **dents** au lieu de mesurer les diamètres, car le diamètre est proportionnel au nombre de dents.
+Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif**. Les deux cercles primitifs roulent l'un sur l'autre sans glisser : au point de contact, ils ont la même vitesse.
+
+On retrouve exactement la loi des poulies, mais on compte les **dents** au lieu de mesurer les diamètres, car le diamètre est proportionnel au nombre de dents.
 
 ![Un pignon de 20 dents (diamètre primitif 40 mm) entraîne une roue de 60 dents (120 mm), module 2 mm. Au point de contact, les deux cercles primitifs ont la même vitesse ; le pignon à 960 tr/min fait tourner la roue à 320 tr/min](img/transmissions-engrenage.svg)
 
@@ -29,7 +31,9 @@ Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà,
 
 ## Ce qui tourne vibre
 
-Un arbre jamais parfaitement équilibré, des dents qui entrent en contact les unes après les autres : tout ce qui tourne secoue la machine **à son rythme**. Un capteur posé sur un palier enregistre ces secousses. Le signal le plus simple est l'**ombre d'un point qui tourne** : la hauteur d'un point sur un cercle, en fonction du temps. C'est une sinusoïde, et sa fréquence est celle de la rotation.
+Un arbre jamais parfaitement équilibré, des dents qui entrent en contact les unes après les autres : tout ce qui tourne secoue la machine **à son rythme**. Un capteur posé sur un palier enregistre ces secousses.
+
+Le signal le plus simple est l'**ombre d'un point qui tourne** : la hauteur d'un point sur un cercle, en fonction du temps. C'est une sinusoïde, et sa fréquence est celle de la rotation.
 
 ![1. Un point tourne sur un cercle de rayon A = 1 à 100 tours par seconde. 2. Sa hauteur en fonction du temps : la sinusoïde x(t) = A sin(2π × 100 t), de période T = 10 ms et d'amplitude A](img/transmissions-vibration.svg)
 
@@ -62,13 +66,15 @@ $$i = \frac{N_e}{N_s} = \frac{Z_s}{Z_e}$$
 
 L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée). Si $i > 1$, la sortie tourne moins vite : c'est un **réducteur**. Le rapport de transmission $r = \frac{N_s}{N_e}$, vu avec les poulies, est l'inverse : $r = \frac{1}{i}$.
 
-**Ce que cela représente.** Sur le dessin de l'engrenage, le pignon de 20 dents et la roue de 60 dents ont pour diamètres primitifs $2 \times 20 = 40$ mm et $2 \times 60 = 120$ mm. Quand le pignon fait un tour, il fait défiler 20 dents au point de contact ; la roue, qui en a 60, ne fait donc qu'un tiers de tour. D'où
+**Ce que cela représente.**
 
-$$i = \frac{60}{20} = 3$$
+- **Données.** Sur le dessin, un pignon de $Z_e = 20$ dents mène une roue de $Z_s = 60$ dents, de diamètres primitifs $2 \times 20 = 40$ mm et $2 \times 60 = 120$ mm ; le pignon tourne à 960 tr/min.
+- **Méthode.** Un tour de pignon fait défiler 20 dents au contact ; la roue, qui en a 60, ne fait que $20/60 = 1/3$ de tour.
+- **Résultat.** On obtient :
 
-et une roue à
+  $$i = \frac{Z_s}{Z_e} = \frac{60}{20} = 3 \qquad N_s = \frac{N_e}{i} = \frac{960}{3} = 320 \text{ tr/min}$$
 
-$$\frac{960}{3} = 320\text{ tr/min}$$
+- **Interprétation.** La grande roue tourne trois fois moins vite : c'est un réducteur.
 
 ## Train d'engrenages, couple et puissance
 
@@ -82,7 +88,12 @@ $$P_s = \eta\,P_e$$
 
 $$C_s = \eta \times i \times C_e$$
 
-**Ce que cela représente.** Sur le schéma du réducteur à deux étages, la vitesse est divisée par 3 sur chaque arbre : 960, puis 320, puis 106,7 tr/min. Le couple, lui, est multiplié par 3 à chaque étage. Le produit vitesse × couple, la puissance, ne change pas (aux pertes près).
+**Ce que cela représente.**
+
+- **Données.** Le schéma du réducteur à deux étages, $i_1 = i_2 = 3$, moteur à 960 tr/min.
+- **Méthode.** La vitesse est divisée par 3 et le couple multiplié par 3 à chaque étage : $i = i_1 \times i_2 = 9$.
+- **Résultat.** Vitesses : $960$, puis $960/3 = 320$, puis $320/3 \approx 106{,}7$ tr/min.
+- **Interprétation.** Le produit vitesse × couple, la puissance $P = C\,\omega$, ne change pas (aux pertes près).
 
 ## Vibration d'un élément tournant
 
@@ -98,11 +109,16 @@ Un engrenage produit une secousse à chaque dent qui entre en prise. La **fréqu
 
 $$f_{\text{eng}} = \frac{N \times Z}{60}$$
 
-**Ce que cela représente.** Sur le dessin de la vibration, le point fait un tour en
+**Ce que cela représente.**
 
-$$T = \frac{1}{100} = 10\text{ m}$$
+- **Données.** Sur le dessin, un point qui tourne à $f = 100$ Hz sur un cercle de rayon $A$.
+- **Méthode.** Il fait un tour en une période $T = 1/f$.
+- **Résultat.** On obtient :
 
-s : la sinusoïde se répète toutes les 10 ms. Son point le plus haut est à la hauteur $A$, le rayon du cercle. Une vibration de fréquence 100 Hz « est » donc un défaut qui revient une fois par tour d'un arbre tournant à 6000 tr/min.
+  $$T = \frac{1}{100} = 0{,}01 \text{ s} = 10 \text{ ms}$$
+
+  La sinusoïde se répète toutes les 10 ms ; son point le plus haut est à la hauteur $A$.
+- **Interprétation.** Une vibration de 100 Hz « est » un défaut qui revient une fois par tour d'un arbre tournant à $100 \times 60 = 6000$ tr/min.
 
 ## Courbe de Bézier cubique
 
@@ -112,11 +128,19 @@ $$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t\,P_1 + 3(1-t)\,t^2 P_2 + t^3 P_3$$
 
 Les quatre poids sont positifs et leur somme vaut toujours 1, car c'est le développement de $\big((1-t) + t\big)^3 = 1$. En $t = 0$, tout le poids est sur $P_0$ ; en $t = 1$, tout est sur $P_3$.
 
-**Ce que cela représente.** Panneau 1 : pour $t = 0{,}5$, on coupe chaque côté du polygone de contrôle en son milieu, puis on recommence sur les segments obtenus, jusqu'à n'avoir plus qu'un point : c'est $B(0{,}5)$. Pour l'arche de points $P_0(0;0)$, $P_1(10;30)$, $P_2(40;30)$, $P_3(50;0)$, on trouve $(25 ; 22{,}5)$. Panneau 2 : les quatre poids en fonction de $t$ ; en $t = 0{,}5$, ils valent $\frac{1}{8}$, $\frac{3}{8}$, $\frac{3}{8}$, $\frac{1}{8}$. Le calcul direct donne bien :
+**Ce que cela représente.**
 
-$$x = \tfrac{3}{8} \times 10 + \tfrac{3}{8} \times 40 + \tfrac{1}{8} \times 50 = 3{,}75 + 15 + 6{,}25 = 25$$
+- **Données.** L'arche $P_0(0 \,; 0)$, $P_1(10 \,; 30)$, $P_2(40 \,; 30)$, $P_3(50 \,; 0)$ et $t = 0{,}5$.
+- **Méthode.** Panneau 1 : on coupe chaque côté du polygone en son milieu, puis on recommence jusqu'à n'avoir qu'un point, $B(0{,}5)$. Panneau 2 : en $t = 0{,}5$, les poids valent $\frac{1}{8}$, $\frac{3}{8}$, $\frac{3}{8}$, $\frac{1}{8}$.
+- **Résultat.** Le calcul direct donne le même point :
 
-$$y = \tfrac{3}{8} \times 30 + \tfrac{3}{8} \times 30 = 22{,}5$$
+  $$x = \tfrac{3}{8} \times 10 + \tfrac{3}{8} \times 40 + \tfrac{1}{8} \times 50 = 3{,}75 + 15 + 6{,}25 = 25$$
+
+  Pour l'ordonnée, $P_0$ et $P_3$ ont $y = 0$ :
+
+  $$y = \tfrac{3}{8} \times 30 + \tfrac{3}{8} \times 30 = 22{,}5$$
+
+- **Interprétation.** La construction par milieux et la formule donnent le même point $(25 \,; 22{,}5)$.
 
 ![1. La construction de B(0,5) pour l'arche P0(0;0), P1(10;30), P2(40;30), P3(50;0) : milieux des côtés, puis milieux des milieux, jusqu'au point (25 ; 22,5) de la courbe. 2. Les quatre poids (1−t)³, 3(1−t)²t, 3(1−t)t², t³ en fonction de t : en t = 0,5, ils valent 1/8, 3/8, 3/8, 1/8](img/transmissions-bezier.svg)
 
@@ -141,13 +165,19 @@ flowchart TB
     N --> F["Fiabilité<br/>maintenance"]
 ```
 
-L'exercice des poulies du cours sur les [radians](radians-cercle-trigo.md) contenait déjà toute la loi des engrenages : même vitesse au contact, donc des vitesses de rotation inversement proportionnelles aux rayons. Les [nombres complexes](nombres-complexes.md) et les [formules d'addition](formules-addition.md) ont appris à écrire et à additionner des vibrations ; les [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2) ont donné le langage $x(t)$, $y(t)$ des courbes de Bézier.
+Ce cours rassemble le fil :
+
+- **[Radians](radians-cercle-trigo.md).** L'exercice des poulies contenait déjà la loi des engrenages : même vitesse au contact, donc des vitesses de rotation inversement proportionnelles aux rayons.
+- **[Nombres complexes](nombres-complexes.md) et [formules d'addition](formules-addition.md).** Ils ont appris à écrire et à additionner des vibrations.
+- **[Courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2).** Elles ont donné le langage $x(t)$, $y(t)$ des courbes de Bézier.
 
 Ce cours est un point d'arrivée du fil 3. Le couple transmis par un réducteur et les efforts sur les dents se calculent ensuite avec les [torseurs](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2). Les fréquences de vibration servent à la maintenance conditionnelle, qui alimente les études de [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4).
 
 # Exemple travaillé
 
-**Le réducteur de la table d'une fraiseuse.** Un moteur tourne à 960 tr/min et fournit un couple de 5 N·m. Le réducteur a deux étages : un pignon de 20 dents mène une roue de 60 dents, puis un pignon de 25 dents mène une roue de 75 dents. On néglige les pertes. Quelle est la vitesse de sortie, et quel couple est disponible ?
+**Le réducteur de la table d'une fraiseuse.** Un moteur tourne à 960 tr/min et fournit un couple de 5 N·m. Le réducteur a deux étages : un pignon de 20 dents mène une roue de 60 dents, puis un pignon de 25 dents mène une roue de 75 dents.
+
+On néglige les pertes. Quelle est la vitesse de sortie, et quel couple est disponible ?
 
 **Étape 1, rapport de chaque étage.** Dents de sortie sur dents d'entrée :
 
@@ -177,7 +207,11 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 
 ![1. La vitesse de sortie Ns = 960 / i en fonction du rapport i, de 1 à 12 : 106,7 tr/min pour i = 9. 2. Le couple de sortie Cs = 5 i : 45 N·m pour i = 9](img/transmissions-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la vitesse de sortie $\frac{960}{i}$ est une **hyperbole** ; elle chute vite pour les premiers rapports, puis de moins en moins. On lit 106,7 tr/min pour $i = 9$. Panneau 2 : le couple $5i$ est une **droite** ; on lit 45 N·m pour $i = 9$. Le produit des deux reste constant : c'est la puissance qui se conserve.
+**Sur le graphe.**
+
+- **Panneau 1.** La vitesse de sortie $N_s = 960/i$ est une **hyperbole** : elle chute vite pour les premiers rapports, puis de moins en moins ; $960/9 \approx 106{,}7$ tr/min.
+- **Panneau 2.** Le couple $C_s = 5i$ est une **droite** : $5 \times 9 = 45$ N·m.
+- **Interprétation.** Le produit des deux reste constant : c'est la puissance qui se conserve.
 
 **Étape 6, interpréter.** Le réducteur transforme un moteur rapide et peu coupleux en un entraînement lent et puissant, adapté à une vis à billes de table. Avec un rendement réel de 0,97 par étage, le couple serait $45 \times 0{,}97^2 \approx 42{,}3$ N·m.
 
@@ -256,11 +290,15 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
 $$i = \frac{Z_s}{Z_e} = \frac{68}{17} = 4$$
 
+La sortie tourne $i$ fois moins vite que l'entrée :
+
 $$N_s = \frac{N_e}{i} = \frac{1450}{4} = 362{,}5 \text{ tr/min}$$
 
 **Étape 2, couple de sortie.** La puissance de sortie vaut $\eta$ fois la puissance d'entrée : $C_s\,\omega_s = \eta\,C_e\,\omega_e$, et $\omega_e = i\,\omega_s$, donc :
 
 $$C_s = \eta \, i \, C_e$$
+
+Application numérique :
 
 $$C_s = 0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
 
@@ -268,11 +306,15 @@ $$C_s = 0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
 
 $$v = \frac{\pi \, d \, N_s}{60}$$
 
+Application numérique, avec $d$ en mètres :
+
 $$v = \frac{\pi \times 0{,}200 \times 362{,}5}{60} \approx 3{,}80 \text{ m/s}$$
 
 **Étape 4, fréquences.** Une fréquence de rotation en hertz est le nombre de tours par seconde, et la fréquence d'engrènement le nombre de dents en prise par seconde :
 
 $$f_e = \frac{1450}{60} \approx 24{,}2 \text{ Hz} \qquad f_s = \frac{362{,}5}{60} \approx 6{,}04 \text{ Hz}$$
+
+Il passe $Z_e = 17$ dents du pignon à chaque tour d'entrée :
 
 $$f_{\text{eng}} = f_e \times Z_e \approx 24{,}17 \times 17 \approx 410{,}8 \text{ Hz}$$
 
@@ -297,7 +339,12 @@ print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 
 
 ![Le spectre attendu du réducteur : trois raies, à 6,04 Hz (arbre de sortie), 24,2 Hz (arbre moteur) et 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
 
-**Sur le graphe.** Le spectre range les vibrations par fréquence. On y place les trois raies calculées : l'arbre de sortie à 6,04 Hz, l'arbre moteur à 24,2 Hz et l'engrènement à 410,8 Hz, loin à droite. Les hauteurs des raies dépendent de l'état de la machine et ne se calculent pas ici ; seules leurs **positions** sont prévues par le calcul. Un technicien de maintenance compare ce spectre prévu au spectre mesuré : une raie qui grandit au fil des mois signale la pièce qui s'use.
+**Sur le graphe.**
+
+- **Spectre.** Il range les vibrations par fréquence.
+- **Raies.** Arbre de sortie $f_s \approx 6{,}04$ Hz, arbre moteur $f_e \approx 24{,}2$ Hz, engrènement $f_{\text{eng}} \approx 410{,}8$ Hz, loin à droite.
+- **Hauteurs.** Elles dépendent de l'état de la machine et ne se calculent pas ici ; seules les **positions** sont prévues.
+- **Interprétation.** Le technicien compare ce spectre prévu au spectre mesuré : une raie qui grandit au fil des mois signale la pièce qui s'use.
 
 ## Exercice 2 — Le profil d'une poignée (Bézier)
 
@@ -343,11 +390,15 @@ $$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t \, P_1 + 3(1-t) t^2 \, P_2 + t^3 P_3$$
 
 $$x = \frac{0 + 3 \times 20 + 3 \times 20 + 50}{8} = \frac{170}{8} = 21{,}25$$
 
+Même calcul avec les ordonnées :
+
 $$y = \frac{0 + 0 + 3 \times 30 + 30}{8} = \frac{120}{8} = 15$$
 
 **Étape 3, $t = 0{,}25$.** Les poids valent $\frac{27}{64}$, $\frac{27}{64}$, $\frac{9}{64}$ et $\frac{1}{64}$ :
 
 $$x = \frac{27 \times 20 + 9 \times 20 + 50}{64} = \frac{770}{64} \approx 12{,}03$$
+
+Même calcul avec les ordonnées :
 
 $$y = \frac{9 \times 30 + 30}{64} = \frac{300}{64} \approx 4{,}69$$
 
@@ -371,7 +422,11 @@ for t in (0.5, 0.25):
 
 ![La courbe de Bézier exacte de points de contrôle P0(0;0), P1(20;0), P2(20;30), P3(50;30), avec son polygone de contrôle ; les points t = 0,25 (12,03 ; 4,69) et t = 0,5 (21,25 ; 15)](img/transmissions-graphe-ex2.svg)
 
-**Sur le graphe.** La courbe est tracée à partir de la formule $B(t)$, pour $t$ de 0 à 1. Elle reste à l'intérieur du polygone de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux. Les deux points calculés sont dessus : $(12{,}03 ; 4{,}69)$ et $(21{,}25 ; 15)$. Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme prévu.
+**Sur le graphe.**
+
+- **Courbe.** Tracée à partir de $B(t)$, pour $0 \leq t \leq 1$ : elle reste dans le polygone de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux.
+- **Points calculés.** $B(0{,}25) \approx (12{,}03 \,; 4{,}69)$ et $B(0{,}5) = (21{,}25 \,; 15)$ sont sur la courbe.
+- **Interprétation.** Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme le prévoient $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$.
 
 ## Exercice 3 — Un pic de vibration sur une broche (exercice pivot : maintenance)
 
@@ -405,7 +460,11 @@ for t in (0.5, 0.25):
 
    Le phénomène se répète **5 fois par tour** de broche. La fraise a justement 5 dents : chaque dent qui attaque la matière donne un choc. La fréquence de passage des dents vaut $5 \times 100 = 500$ Hz. **Le pic est normal pendant la coupe.**
 
-   Ce qu'il faut surveiller : l'amplitude de ce pic au fil du temps. S'il grandit à conditions de coupe égales, une dent s'use ou s'ébrèche, ou la fraise a du faux-rond. S'il reste présent broche **à vide** (sans usinage), il ne vient pas de la coupe : il faut chercher un défaut répété 5 fois sur l'arbre. À comparer : un balourd donne surtout une raie à $1 \times f_{\text{rot}}$ (100 Hz), un désalignement à $2 \times f_{\text{rot}}$ (200 Hz).
+   Ce qu'il faut surveiller :
+
+   - **Amplitude du pic.** S'il grandit à conditions de coupe égales, une dent s'use ou s'ébrèche, ou la fraise a du faux-rond.
+   - **Broche à vide.** Si le pic reste sans usinage, il ne vient pas de la coupe : chercher un défaut répété 5 fois sur l'arbre.
+   - **Comparaison.** Un balourd donne surtout une raie à $1 \times f_{\text{rot}} = 100$ Hz, un désalignement à $2 \times f_{\text{rot}} = 200$ Hz.
 
    Pour voir l'effet sur le signal, on prend un modèle simple, en unités arbitraires : une vibration de rotation d'amplitude 1 et une vibration de passage des dents d'amplitude 0,4,
 
@@ -451,7 +510,11 @@ print(f"passage des dents : {f_dents:.0f} Hz ; le pic de 500 Hz vaut {500 / f_ro
 
 ![1. Le signal x(t) = sin(2π·100 t) + 0,4 sin(2π·500 t) sur 20 ms, soit deux tours de broche : une grande ondulation par tour, avec 5 petites bosses par tour. 2. Le spectre : une raie à 100 Hz (hauteur 1), une raie à 500 Hz (hauteur 0,4), et la position de l'engrènement à 3000 Hz, sans raie](img/transmissions-graphe-ex3.svg)
 
-**Sur le graphe.** Panneau 1 : le signal tracé à partir de la formule. La grande ondulation dure 10 ms, un tour de broche. Par-dessus, on compte **5 petites bosses par tour** : c'est la composante à 500 Hz, une bosse par dent de fraise. Panneau 2 : le spectre décompose ce signal en ses deux sinusoïdes, une raie de hauteur 1 à 100 Hz et une de hauteur 0,4 à 500 Hz. Sur un signal réel, l'œil ne sépare pas les bosses ; le spectre, lui, les range proprement, et c'est pourquoi la maintenance travaille sur le spectre.
+**Sur le graphe.**
+
+- **Panneau 1.** Le signal tracé à partir de sa formule : la grande ondulation dure $T = 1/100 = 10$ ms, un tour de broche ; par-dessus, **5 petites bosses par tour**, la composante à $5 \times 100 = 500$ Hz, une bosse par dent.
+- **Panneau 2.** Le spectre décompose le signal en deux sinusoïdes : une raie de hauteur 1 à 100 Hz et une de hauteur 0,4 à 500 Hz.
+- **Interprétation.** Sur un signal réel, l'œil ne sépare pas les bosses ; le spectre les range proprement, d'où son usage en maintenance.
 
 **En maintenance, on ne lit pas un pic de vibration seul : on le divise par la fréquence de rotation, et le multiple obtenu désigne la pièce qui vibre.**
 
