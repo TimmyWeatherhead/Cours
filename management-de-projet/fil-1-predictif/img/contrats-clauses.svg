@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, sans-serif">
+  <title>Dessin 3 — Les cinq clauses qui changent la vie du projet</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 3 — Les cinq clauses qui changent la vie du projet</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">un forfait se juge au prix, se vit aux clauses</text>
+  <rect x="330" y="165" width="260" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Contrat de forfait</text>
+  <text x="460" y="217" text-anchor="middle" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">module de vision : 320 k€ — 9 mois</text>
+  <rect x="40" y="70" width="260" height="60" rx="8" fill="#fff" stroke="#ea580c" stroke-width="2"/>
+  <text x="170" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">1. Pénalités de retard</text>
+  <text x="170" y="108" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">3,2 k€ par semaine (1 % de 320)</text>
+  <text x="170" y="124" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">plafond 10 % : 32 k€</text>
+  <rect x="620" y="70" width="260" height="60" rx="8" fill="#fff" stroke="#059669" stroke-width="2"/>
+  <text x="750" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">2. Réception chiffrée</text>
+  <text x="750" y="108" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">95 % des cas passent, 0 bloquant</text>
+  <text x="750" y="124" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">précision 99,2 % sur 5 000 pièces</text>
+  <rect x="40" y="270" width="260" height="60" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="170" y="290" text-anchor="middle" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">3. Propriété intellectuelle</text>
+  <text x="170" y="308" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">framework : au prestataire</text>
+  <text x="170" y="324" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">code du projet : au client, licence perpétuelle</text>
+  <rect x="620" y="270" width="260" height="60" rx="8" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="750" y="290" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">4. Clause de sortie</text>
+  <text x="750" y="308" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">passation forfaitaire : 15 jours</text>
+  <text x="750" y="324" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">rachat du code à prix fixé d'avance</text>
+  <rect x="310" y="315" width="300" height="70" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="337" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">5. Anti-requalification</text>
+  <text x="460" y="355" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">pas de profils nommés, pas de direction quotidienne :</text>
+  <text x="460" y="373" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">sinon régie déguisée, requalification par le juge</text>
+  <path d="M 360 165 Q 300 130 300 100" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M 560 165 Q 620 130 620 100" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M 360 235 Q 300 265 300 300" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M 560 235 Q 620 265 620 300" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M 460 235 Q 460 280 460 315" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+</svg>

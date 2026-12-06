@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450">
+<title>Burndown du sprint 6 : reste à faire réel contre ligne idéale, 7 points de retard à mi-sprint, zéro à J10</title>
+<defs>
+<marker id="fl6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:17px;font-weight:bold;}
+.ax{font-size:12px;fill:#6b7280;}
+.l{font-size:12.5px;}
+.n{font-size:13px;}
+</style>
+<rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. Burndown du sprint 6 — reste à faire (points) au fil des 10 jours ouvrés</text>
+
+<line x1="90" y1="80" x2="90" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="380" x2="850" y2="380" stroke="#6b7280" stroke-width="2"/>
+<line x1="90" y1="305" x2="850" y2="305" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="230" x2="850" y2="230" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="155" x2="850" y2="155" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90" y1="80" x2="850" y2="80" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80" y="384" class="ax" text-anchor="end">0</text>
+<text x="80" y="309" class="ax" text-anchor="end">10</text>
+<text x="80" y="234" class="ax" text-anchor="end">20</text>
+<text x="80" y="159" class="ax" text-anchor="end">30</text>
+<text x="80" y="84" class="ax" text-anchor="end">40</text>
+<text x="30" y="60" class="ax" fill="#374151">points restants</text>
+
+<polyline points="90,125 166,150.5 242,176 318,201.5 394,227 470,252.5 546,278 622,303.5 698,329 774,354.5 850,380" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+<polyline points="90,125 166,125 242,147.5 318,177.5 394,177.5 470,200 546,230 622,260 698,305 774,350 850,380" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="90" cy="125" r="4" fill="#2563eb"/><circle cx="166" cy="125" r="4" fill="#2563eb"/>
+<circle cx="242" cy="147.5" r="4" fill="#2563eb"/><circle cx="318" cy="177.5" r="4" fill="#2563eb"/>
+<circle cx="394" cy="177.5" r="4" fill="#2563eb"/><circle cx="470" cy="200" r="4" fill="#2563eb"/>
+<circle cx="546" cy="230" r="4" fill="#2563eb"/><circle cx="622" cy="260" r="4" fill="#2563eb"/>
+<circle cx="698" cy="305" r="4" fill="#2563eb"/><circle cx="774" cy="350" r="4" fill="#2563eb"/>
+<circle cx="850" cy="380" r="4" fill="#2563eb"/>
+
+<line x1="640" y1="103" x2="680" y2="103" stroke="#2563eb" stroke-width="3"/>
+<text x="688" y="107" class="l">reste réel</text>
+<line x1="640" y1="125" x2="680" y2="125" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="688" y="129" class="l">idéal : 3,4 pts / jour</text>
+
+<rect x="140" y="295" width="320" height="66" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="152" y="319" class="n">J5 (mi-sprint) : réel 24 − idéal 17 = 7 points de retard.</text>
+<text x="152" y="341" class="n">Rythme requis : 24 ÷ 5 = 4,8 pts/jour contre 3,4 prévus.</text>
+<path d="M 330 293 C 380 262, 420 240, 458 230" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#fl6)"/>
+<circle cx="470" cy="226" r="3" fill="#374151"/>
+
+<text x="90" y="400" class="ax" text-anchor="middle">J0</text>
+<text x="166" y="400" class="ax" text-anchor="middle">J1</text>
+<text x="242" y="400" class="ax" text-anchor="middle">J2</text>
+<text x="318" y="400" class="ax" text-anchor="middle">J3</text>
+<text x="394" y="400" class="ax" text-anchor="middle">J4</text>
+<text x="470" y="400" class="ax" text-anchor="middle">J5</text>
+<text x="546" y="400" class="ax" text-anchor="middle">J6</text>
+<text x="622" y="400" class="ax" text-anchor="middle">J7</text>
+<text x="698" y="400" class="ax" text-anchor="middle">J8</text>
+<text x="774" y="400" class="ax" text-anchor="middle">J9</text>
+<text x="850" y="400" class="ax" text-anchor="middle">J10</text>
+<text x="30" y="430" class="n">Fin de sprint : reste = 0 → les 34 points sont Terminés (DoD) et démontrés à la review avec la DRH.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340">
+<title>Le cycle du sprint Scrum : backlog produit, planning, 10 jours de sprint, incrément, review et rétrospective</title>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:17px;font-weight:bold;}
+.bx{font-size:13px;}
+.n{font-size:13px;fill:#374151;}
+</style>
+<rect x="4" y="4" width="912" height="332" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. Le cycle du sprint — deux semaines, dix jours ouvrés</text>
+
+<rect x="30" y="90" width="150" height="90" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="105" y="128" class="bx" text-anchor="middle" font-weight="bold" fill="#2563eb">Backlog produit</text>
+<text x="105" y="150" class="bx" text-anchor="middle">ordonné par la valeur</text>
+
+<rect x="207" y="90" width="150" height="90" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="282" y="118" class="bx" text-anchor="middle" font-weight="bold" fill="#ea580c">Sprint Planning</text>
+<text x="282" y="140" class="bx" text-anchor="middle">jour 1</text>
+<text x="282" y="160" class="bx" text-anchor="middle">objectif + 34 points</text>
+
+<rect x="384" y="90" width="150" height="90" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="459" y="118" class="bx" text-anchor="middle" font-weight="bold" fill="#059669">10 jours de sprint</text>
+<text x="459" y="140" class="bx" text-anchor="middle">Daily Scrum</text>
+<text x="459" y="160" class="bx" text-anchor="middle">15 min / jour</text>
+
+<rect x="561" y="90" width="150" height="90" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="636" y="128" class="bx" text-anchor="middle" font-weight="bold" fill="#7c3aed">Incrément</text>
+<text x="636" y="150" class="bx" text-anchor="middle">conforme au DoD</text>
+
+<rect x="738" y="90" width="150" height="90" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="813" y="118" class="bx" text-anchor="middle" font-weight="bold">Sprint Review</text>
+<text x="813" y="140" class="bx" text-anchor="middle">avec la DRH</text>
+<text x="813" y="160" class="bx" text-anchor="middle">+ Rétrospective</text>
+
+<line x1="180" y1="135" x2="203" y2="135" stroke="#6b7280" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="357" y1="135" x2="380" y2="135" stroke="#6b7280" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="534" y1="135" x2="557" y2="135" stroke="#6b7280" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="711" y1="135" x2="734" y2="135" stroke="#6b7280" stroke-width="2" marker-end="url(#fl)"/>
+
+<path d="M 813 184 C 813 262, 105 262, 105 188" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#fl)"/>
+<text x="459" y="252" class="n" text-anchor="middle" fill="#6b7280">Sprint 7 : le backlog intègre les apprentissages de la review</text>
+
+<text x="30" y="308" class="n">Cadence fixe : 2 semaines, 10 jours ouvrés. À la fin de chaque sprint, l'incrément doit être livrable — pas « presque fini ».</text>
+</svg>

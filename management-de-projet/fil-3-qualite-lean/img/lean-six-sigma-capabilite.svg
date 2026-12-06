@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450">
+  <title>Capabilité : la distribution du processus dans la tolérance, centrée puis décentrée de 8 µm</title>
+  <rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. La capabilité : la distribution du processus dans la tolérance</text>
+  <text x="30" y="56" font-family="Arial, sans-serif" font-size="13" fill="#374151">2. Le même processus, décentré de 8 µm : la même dispersion (Cp inchangé), mais Cpk chute</text>
+
+  <!-- tolerance band -->
+  <rect x="220" y="75" width="520" height="285" fill="#ecfdf5" opacity="0.75"/>
+  <line x1="220" y1="75" x2="220" y2="360" stroke="#059669" stroke-width="2.5"/>
+  <line x1="740" y1="75" x2="740" y2="360" stroke="#059669" stroke-width="2.5"/>
+  <line x1="480" y1="75" x2="480" y2="360" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- tolerance width arrow -->
+  <line x1="222" y1="90" x2="738" y2="90" stroke="#059669" stroke-width="1.5"/>
+  <polygon points="222,85 214,90 222,95" fill="#059669"/>
+  <polygon points="738,85 746,90 738,95" fill="#059669"/>
+  <text x="480" y="82" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">tolérance = 0,060 mm = 6σ quand σ = 0,010 mm</text>
+
+  <!-- curves -->
+  <path d="M90.0,360.0 L98.7,360.0 L107.3,360.0 L116.0,360.0 L124.7,359.9 L133.3,359.9 L142.0,359.9 L150.7,359.8 L159.3,359.7 L168.0,359.6 L176.7,359.5 L185.3,359.3 L194.0,359.0 L202.7,358.6 L211.3,358.0 L220.0,357.3 L228.7,356.4 L237.3,355.2 L246.0,353.7 L254.7,351.8 L263.3,349.5 L272.0,346.5 L280.7,343.0 L289.3,338.7 L298.0,333.5 L306.7,327.5 L315.3,320.5 L324.0,312.5 L332.7,303.4 L341.3,293.3 L350.0,282.1 L358.7,269.9 L367.3,256.9 L376.0,243.2 L384.7,228.9 L393.3,214.4 L402.0,199.9 L410.7,185.7 L419.3,172.2 L428.0,159.5 L436.7,148.2 L445.3,138.5 L454.0,130.6 L462.7,124.8 L471.3,121.2 L480.0,120.0 L488.7,121.2 L497.3,124.8 L506.0,130.6 L514.7,138.5 L523.3,148.2 L532.0,159.5 L540.7,172.2 L549.3,185.7 L558.0,199.9 L566.7,214.4 L575.3,228.9 L584.0,243.2 L592.7,256.9 L601.3,269.9 L610.0,282.1 L618.7,293.3 L627.3,303.4 L636.0,312.5 L644.7,320.5 L653.3,327.5 L662.0,333.5 L670.7,338.7 L679.3,343.0 L688.0,346.5 L696.7,349.5 L705.3,351.8 L714.0,353.7 L722.7,355.2 L731.3,356.4 L740.0,357.3 L748.7,358.0 L757.3,358.6 L766.0,359.0 L774.7,359.3 L783.3,359.5 L792.0,359.6 L800.7,359.7 L809.3,359.8 L818.0,359.9 L826.7,359.9 L835.3,359.9 L844.0,360.0 L852.7,360.0 L861.3,360.0 L870.0,360.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M90.0,360.0 L98.7,360.0 L107.3,360.0 L116.0,360.0 L124.7,360.0 L133.3,360.0 L142.0,360.0 L150.7,360.0 L159.3,360.0 L168.0,360.0 L176.7,360.0 L185.3,360.0 L194.0,359.9 L202.7,359.9 L211.3,359.9 L220.0,359.8 L228.7,359.7 L237.3,359.6 L246.0,359.5 L254.7,359.3 L263.3,359.0 L272.0,358.6 L280.7,358.0 L289.3,357.3 L298.0,356.4 L306.7,355.2 L315.3,353.7 L324.0,351.8 L332.7,349.5 L341.3,346.5 L350.0,343.0 L358.7,338.7 L367.3,333.5 L376.0,327.5 L384.7,320.5 L393.3,312.5 L402.0,303.4 L410.7,293.3 L419.3,282.1 L428.0,269.9 L436.7,256.9 L445.3,243.2 L454.0,228.9 L462.7,214.4 L471.3,199.9 L480.0,185.7 L488.7,172.2 L497.3,159.5 L506.0,148.2 L514.7,138.5 L523.3,130.6 L532.0,124.8 L540.7,121.2 L549.3,120.0 L558.0,121.2 L566.7,124.8 L575.3,130.6 L584.0,138.5 L592.7,148.2 L601.3,159.5 L610.0,172.2 L618.7,185.7 L627.3,199.9 L636.0,214.4 L644.7,228.9 L653.3,243.2 L662.0,256.9 L670.7,269.9 L679.3,282.1 L688.0,293.3 L696.7,303.4 L705.3,312.5 L714.0,320.5 L722.7,327.5 L731.3,333.5 L740.0,338.7 L748.7,343.0 L757.3,346.5 L766.0,349.5 L774.7,351.8 L783.3,353.7 L792.0,355.2 L800.7,356.4 L809.3,357.3 L818.0,358.0 L826.7,358.6 L835.3,359.0 L844.0,359.3 L852.7,359.5 L861.3,359.6 L870.0,359.7" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
+
+  <!-- curve labels -->
+  <text x="340" y="205" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">centré : Cp = 1,00</text>
+  <text x="645" y="205" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">décentré : Cpk = 0,73</text>
+
+  <!-- defect zone annotation -->
+  <text x="905" y="300" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">≈ 1,4 % de pièces hors tolérance</text>
+  <path d="M 810 310 C 790 330, 770 342, 752 348" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="753,343 747,350 757,352" fill="#b91c1c"/>
+
+  <!-- mu markers -->
+  <line x1="480" y1="120" x2="480" y2="360" stroke="#2563eb" stroke-width="2"/>
+  <line x1="549.3" y1="120" x2="549.3" y2="360" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="380" y="408" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">μ = 50,000 mm</text>
+  <text x="640" y="408" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">μ′ = 50,008 mm (décentrage = 8 µm)</text>
+
+  <!-- axis -->
+  <line x1="80" y1="360" x2="890" y2="360" stroke="#374151" stroke-width="2"/>
+  <text x="220" y="382" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">LSI = 49,970</text>
+  <text x="480" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">nominale 50,000</text>
+  <text x="740" y="382" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">LSS = 50,030</text>
+  <text x="133" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">49,96</text>
+  <text x="307" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">49,98</text>
+  <text x="480" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">50,00</text>
+  <text x="653" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">50,02</text>
+  <text x="827" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">50,04</text>
+  <text x="895" y="384" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">cote (mm)</text>
+</svg>

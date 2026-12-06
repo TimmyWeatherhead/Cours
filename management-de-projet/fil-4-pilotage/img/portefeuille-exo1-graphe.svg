@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450">
+  <title>Score du projet T en barres empilées : 3,55 avec les poids du comité, 3,25 avec les poids rééquilibrés, seuil 3,00</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+  </defs>
+  <rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Exercice 1 · Le score de T avec deux jeux de poids</text>
+
+  <!-- ligne de base et seuil -->
+  <line x1="200" y1="340" x2="790" y2="340" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="200" y1="100" x2="790" y2="100" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 5"/>
+  <text class="t h b" x="796" y="104" fill="#ea580c">seuil 3,00</text>
+
+  <!-- colonne 1 : poids du comité (80 px par point) -->
+  <rect x="260" y="256" width="100" height="84" fill="#2563eb"/>
+  <rect x="260" y="160" width="100" height="96" fill="#059669"/>
+  <rect x="260" y="80" width="100" height="80" fill="#7c3aed"/>
+  <rect x="260" y="56" width="100" height="24" fill="#ea580c"/>
+  <text class="t h b" x="310" y="44" text-anchor="middle">3,55</text>
+  <text class="t h b" x="310" y="364" text-anchor="middle">poids du comité</text>
+  <text class="s h" x="310" y="382" text-anchor="middle">urgence 0,20 · maîtrise 0,15</text>
+
+  <text class="t h" x="368" y="302">stratégique : 3 × 0,35 = 1,05</text>
+  <text class="t h" x="368" y="212">ROI : 4 × 0,30 = 1,20</text>
+  <text class="t h" x="368" y="124">urgence : 5 × 0,20 = 1,00</text>
+  <text class="t h" x="368" y="72">maîtrise : 2 × 0,15 = 0,30</text>
+
+  <!-- colonne 2 : poids rééquilibrés -->
+  <rect x="640" y="256" width="100" height="84" fill="#2563eb"/>
+  <rect x="640" y="160" width="100" height="96" fill="#059669"/>
+  <rect x="640" y="120" width="100" height="40" fill="#7c3aed"/>
+  <rect x="640" y="80" width="100" height="40" fill="#ea580c"/>
+  <text class="t h b" x="690" y="68" text-anchor="middle">3,25</text>
+  <text class="t h b" x="690" y="364" text-anchor="middle">poids rééquilibrés</text>
+  <text class="s h" x="690" y="382" text-anchor="middle">urgence 0,10 · maîtrise 0,25</text>
+
+  <text class="t h" x="632" y="302" text-anchor="end">1,05</text>
+  <text class="t h" x="632" y="212" text-anchor="end">1,20</text>
+  <text class="t h" x="632" y="144" text-anchor="end">0,50</text>
+  <text class="t h" x="632" y="104" text-anchor="end">0,50</text>
+
+  <text class="t h" x="460" y="420" text-anchor="middle">Mêmes notes, poids différents : le score passe de 3,55 à 3,25. Les poids sont un choix de gouvernance, voté et figé.</text>
+</svg>

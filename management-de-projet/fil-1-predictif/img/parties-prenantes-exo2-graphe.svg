@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
+  <title>Graphe — Exercice 2 : validation séquentielle 72 jours contre validation parallèle 12 jours</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Validation séquentielle contre validation organisée</text>
+  <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Dossier de qualification relu par 6 valideurs (4 jours chacun), 3 versions du dossier</text>
+  <!-- axe -->
+  <line x1="110" y1="310" x2="880" y2="310" stroke="#374151" stroke-width="2"/>
+  <line x1="110" y1="310" x2="110" y2="80" stroke="#374151" stroke-width="2"/>
+  <polygon points="110,80 105,90 115,90" fill="#374151"/>
+  <text x="100" y="94" text-anchor="end" font-size="12" fill="#6b7280">80</text>
+  <text x="100" y="169" text-anchor="end" font-size="12" fill="#6b7280">40</text>
+  <text x="100" y="244" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <line x1="105" y1="244" x2="880" y2="244" stroke="#e5e7eb"/>
+  <line x1="105" y1="169" x2="880" y2="169" stroke="#e5e7eb"/>
+  <!-- barres : echelle 2.75 px par jour -->
+  <rect x="220" y="112" width="180" height="198" fill="#ea580c"/>
+  <text x="310" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">72 jours</text>
+  <text x="310" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Séquentiel : 6 × 4 × 3</text>
+  <text x="310" y="356" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">chacun relit après le précédent</text>
+  <rect x="520" y="277" width="180" height="33" fill="#059669"/>
+  <text x="610" y="263" text-anchor="middle" font-size="15" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">12 jours</text>
+  <text x="610" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Parallèle : 4 × 3</text>
+  <text x="610" y="356" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1 approbateur, 5 consultés ensemble</text>
+  <!-- annotation -->
+  <path d="M 420 180 Q 470 150 510 250" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="465" y="130" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">60 jours gagnés</text>
+  <text x="465" y="150" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">60 × 8 k€/jour = 480 k€</text>
+  <text x="740" y="200" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Le retard évité vaut</text>
+  <text x="740" y="220" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">40 fois le budget du</text>
+  <text x="740" y="240" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">dossier lui-même.</text>
+</svg>

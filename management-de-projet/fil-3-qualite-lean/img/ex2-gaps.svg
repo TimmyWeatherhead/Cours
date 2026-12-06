@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
+  <title>Écarts de capabilité par aire de pratique pour l'exercice 2, RDM et IPM prioritaires</title>
+  <rect x="5" y="5" width="910" height="390" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">6. Écart de capabilité par aire de pratique — exercice 2</text>
+
+  <!-- axe vertical -->
+  <line x1="300" y1="62" x2="300" y2="340" stroke="#9ca3af" stroke-width="2"/>
+
+  <!-- étiquettes et barres -->
+  <text x="30" y="99" font-family="Arial, sans-serif" font-size="13" fill="#374151">EST — Estimer</text>
+  <rect x="300" y="80" width="110" height="28" fill="#2563eb"/>
+  <text x="418" y="99" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+
+  <text x="30" y="144" font-family="Arial, sans-serif" font-size="13" fill="#374151">RDM — Exigences</text>
+  <rect x="300" y="125" width="220" height="28" fill="#ea580c"/>
+  <text x="528" y="144" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">2</text>
+
+  <text x="30" y="189" font-family="Arial, sans-serif" font-size="13" fill="#374151">MPM — Mesurer la performance</text>
+  <rect x="300" y="170" width="110" height="28" fill="#2563eb"/>
+  <text x="418" y="189" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+
+  <text x="30" y="234" font-family="Arial, sans-serif" font-size="13" fill="#374151">VER — Vérification</text>
+  <rect x="300" y="215" width="110" height="28" fill="#2563eb"/>
+  <text x="418" y="234" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+
+  <text x="30" y="279" font-family="Arial, sans-serif" font-size="13" fill="#374151">CAR — Analyse des causes</text>
+  <text x="308" y="279" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+
+  <text x="30" y="324" font-family="Arial, sans-serif" font-size="13" fill="#374151">IPM — Intégration de projet</text>
+  <rect x="300" y="305" width="220" height="28" fill="#ea580c"/>
+  <text x="528" y="324" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">2</text>
+
+  <!-- graduation -->
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="410" y="360" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="520" y="360" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="410" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">écart = capabilité requise − capabilité constatée</text>
+
+  <text x="890" y="382" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">Priorité : RDM et IPM (écart 2)</text>
+</svg>

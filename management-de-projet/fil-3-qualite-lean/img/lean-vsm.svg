@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">
+  <title>1. VSM simplifiée de l'atelier d'usinage : stocks et temps de cycle</title>
+  <rect x="10" y="10" width="900" height="310" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">1. VSM simplifiée — atelier d'usinage (demande client : 30 pièces/jour)</text>
+  <rect x="30" y="54" width="12" height="12" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="48" y="65" font-family="Arial, sans-serif" font-size="12" fill="#374151">poste (valeur ajoutée)</text>
+  <path d="M 210 66 L 228 58 L 228 74 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="234" y="65" font-family="Arial, sans-serif" font-size="12" fill="#374151">stock (attente)</text>
+
+  <!-- triangle stock matière -->
+  <path d="M 33 132 L 77 132 L 55 98 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="55" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">4 j</text>
+
+  <!-- flèche matière vers découpe -->
+  <line x1="77" y1="115" x2="93" y2="115" stroke="#6b7280" stroke-width="2"/>
+
+  <!-- Découpe -->
+  <rect x="95" y="80" width="104" height="70" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="147" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Découpe</text>
+  <text x="147" y="128" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">TC = 4 min</text>
+
+  <!-- flèche découpe - tournage + stock -->
+  <line x1="199" y1="115" x2="267" y2="115" stroke="#6b7280" stroke-width="2"/>
+  <path d="M 267 111 L 275 115 L 267 119 Z" fill="#6b7280"/>
+  <path d="M 212 132 L 256 132 L 234 98 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="234" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">2 j</text>
+
+  <!-- Tournage -->
+  <rect x="269" y="80" width="104" height="70" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="321" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Tournage</text>
+  <text x="321" y="128" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">TC = 12 min</text>
+
+  <!-- flèche tournage - fraisage + stock -->
+  <line x1="373" y1="115" x2="441" y2="115" stroke="#6b7280" stroke-width="2"/>
+  <path d="M 441 111 L 449 115 L 441 119 Z" fill="#6b7280"/>
+  <path d="M 386 132 L 430 132 L 408 98 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="408" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">3 j</text>
+
+  <!-- Fraisage -->
+  <rect x="443" y="80" width="104" height="70" rx="6" fill="#eff6ff" stroke="#ea580c" stroke-width="2"/>
+  <text x="495" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Fraisage</text>
+  <text x="495" y="128" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">TC = 15 min</text>
+
+  <!-- flèche fraisage - contrôle + stock -->
+  <line x1="547" y1="115" x2="615" y2="115" stroke="#6b7280" stroke-width="2"/>
+  <path d="M 615 111 L 623 115 L 615 119 Z" fill="#6b7280"/>
+  <path d="M 560 132 L 604 132 L 582 98 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="582" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">1 j</text>
+
+  <!-- Contrôle -->
+  <rect x="617" y="80" width="104" height="70" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="669" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Contrôle</text>
+  <text x="669" y="128" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">TC = 9 min</text>
+
+  <!-- flèche contrôle - client + stock PF -->
+  <line x1="721" y1="115" x2="788" y2="115" stroke="#6b7280" stroke-width="2"/>
+  <path d="M 788 111 L 796 115 L 788 119 Z" fill="#6b7280"/>
+  <path d="M 734 132 L 778 132 L 756 98 Z" fill="#fed7aa" stroke="#ea580c"/>
+  <text x="756" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">2 j</text>
+
+  <!-- Client -->
+  <rect x="796" y="80" width="94" height="70" rx="6" fill="#f0fdf4" stroke="#059669" stroke-width="2"/>
+  <text x="843" y="108" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Client</text>
+  <text x="843" y="128" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">30 pièces/j</text>
+  <text x="843" y="144" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="middle">takt 15 min</text>
+
+  <!-- bandeau de synthèse -->
+  <rect x="30" y="190" width="860" height="110" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="50" y="220" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">Somme des stocks = 4 + 2 + 3 + 1 + 2 = <tspan font-weight="bold">12 jours</tspan> de traversée (WIP = 30 × 12 = 360 pièces)</text>
+  <text x="50" y="246" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">Somme des temps de cycle = 4 + 12 + 15 + 9 = <tspan font-weight="bold">40 min</tspan> de valeur ajoutée</text>
+  <text x="50" y="272" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">Ratio VA = 40 / 17 280 ≈ <tspan font-weight="bold">0,23 %</tspan> ; le fraisage (15 min) est exactement au takt : aucune marge</text>
+</svg>

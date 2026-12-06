@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="530" viewBox="0 0 920 530">
+  <title>Scores pondérés des huit projets face au seuil d'entrée de 3,00 : A 4,25 à H 1,80</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+  </defs>
+  <rect x="4" y="4" width="912" height="522" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 4 · Les huit scores pondérés face au seuil d'entrée de 3,00</text>
+
+  <!-- axe vertical -->
+  <line x1="230" y1="60" x2="230" y2="460" stroke="#d1d5db" stroke-width="1.5"/>
+
+  <!-- barres (échelle : 120 px par point) -->
+  <rect x="230" y="80" width="510" height="28" fill="#2563eb"/>
+  <rect x="230" y="128" width="438" height="28" fill="#2563eb"/>
+  <rect x="230" y="176" width="432" height="28" fill="#2563eb"/>
+  <rect x="230" y="224" width="402" height="28" fill="#2563eb"/>
+  <rect x="230" y="272" width="396" height="28" fill="#2563eb"/>
+  <rect x="230" y="320" width="360" height="28" fill="#ea580c"/>
+  <rect x="230" y="368" width="354" height="28" fill="#9ca3af"/>
+  <rect x="230" y="416" width="216" height="28" fill="#9ca3af"/>
+
+  <text class="t h" x="222" y="98" text-anchor="end">A — conditionnement</text>
+  <text class="t h b" x="748" y="98">4,25</text>
+  <text class="t h" x="222" y="146" text-anchor="end">B — soudure</text>
+  <text class="t h b" x="676" y="146">3,65</text>
+  <text class="t h" x="222" y="194" text-anchor="end">E — palettisation</text>
+  <text class="t h b" x="670" y="194">3,60</text>
+  <text class="t h" x="222" y="242" text-anchor="end">D — stockage</text>
+  <text class="t h b" x="640" y="242">3,35</text>
+  <text class="t h" x="222" y="290" text-anchor="end">C — traçabilité</text>
+  <text class="t h b" x="634" y="290">3,30</text>
+  <text class="t h" x="222" y="338" text-anchor="end">G — export</text>
+  <text class="t h b" x="598" y="338">3,00</text>
+  <text class="t h" x="222" y="386" text-anchor="end">F — GMAO</text>
+  <text class="t h b" x="592" y="386">2,95</text>
+  <text class="t h" x="222" y="434" text-anchor="end">H — bureaux</text>
+  <text class="t h b" x="454" y="434">1,80</text>
+
+  <!-- seuil -->
+  <line x1="590" y1="60" x2="590" y2="460" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 5"/>
+  <text class="t h b" x="598" y="70" fill="#ea580c">seuil 3,00</text>
+
+  <!-- légende -->
+  <text class="s h" x="60" y="492">Bleu : admis au portefeuille · Gris : sous le seuil d'entrée (F, H)</text>
+  <text class="s h" x="60" y="510">Orange : G — passe le seuil, mais ne tient pas dans la capacité → pipeline (dessin 8)</text>
+</svg>

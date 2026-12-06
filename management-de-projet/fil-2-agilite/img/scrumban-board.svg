@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
+  <title>Board Scrumban du sprint 14 avec colonne Urgences, limites de WIP et file d'urgences</title>
+  <rect x="2" y="2" width="916" height="436" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">1. Board Scrumban — sprint 14 (jour 10)</text>
+  <text x="890" y="34" font-size="13" fill="#374151" text-anchor="end">Débit : 3 cartes/jour ; Temps de cycle : 3 jours</text>
+
+  <rect x="20" y="56" width="168" height="350" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <rect x="20" y="56" width="168" height="28" fill="#ea580c"/>
+  <text x="104" y="75" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Urgences · max 3</text>
+  <rect x="32" y="98" width="144" height="26" rx="4" fill="#ea580c"/>
+  <text x="104" y="116" font-size="12" fill="#ffffff" text-anchor="middle">BUG-218 bloquant</text>
+  <rect x="32" y="132" width="144" height="26" rx="4" fill="#ea580c"/>
+  <text x="104" y="150" font-size="12" fill="#ffffff" text-anchor="middle">SEC-44 correctif</text>
+  <rect x="32" y="166" width="144" height="26" rx="4" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <text x="104" y="184" font-size="12" fill="#374151" text-anchor="middle">DAT-12 (en attente)</text>
+  <text x="104" y="392" font-size="12" fill="#374151" text-anchor="middle">tire du buffer</text>
+
+  <rect x="196" y="56" width="168" height="350" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="196" y="56" width="168" height="28" fill="#2563eb"/>
+  <text x="280" y="75" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">À faire · seuil 2</text>
+  <rect x="208" y="98" width="144" height="26" rx="4" fill="#2563eb"/>
+  <text x="280" y="116" font-size="12" fill="#ffffff" text-anchor="middle">US-301 · 3 pts</text>
+  <rect x="208" y="132" width="144" height="26" rx="4" fill="#2563eb"/>
+  <text x="280" y="150" font-size="12" fill="#ffffff" text-anchor="middle">US-302 · 5 pts</text>
+  <rect x="208" y="166" width="144" height="26" rx="4" fill="#2563eb"/>
+  <text x="280" y="184" font-size="12" fill="#ffffff" text-anchor="middle">US-303 · 2 pts</text>
+  <rect x="208" y="200" width="144" height="26" rx="4" fill="#2563eb"/>
+  <text x="280" y="218" font-size="12" fill="#ffffff" text-anchor="middle">US-304 · 3 pts</text>
+  <text x="280" y="392" font-size="12" fill="#374151" text-anchor="middle">recharge à 2 cartes restantes</text>
+
+  <rect x="372" y="56" width="168" height="350" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="372" y="56" width="168" height="28" fill="#2563eb"/>
+  <text x="456" y="75" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">En cours · WIP 6</text>
+  <rect x="384" y="98" width="144" height="26" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="456" y="116" font-size="12" fill="#1f2937" text-anchor="middle">US-297</text>
+  <rect x="384" y="132" width="144" height="26" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="456" y="150" font-size="12" fill="#1f2937" text-anchor="middle">US-298</text>
+  <rect x="384" y="166" width="144" height="26" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="456" y="184" font-size="12" fill="#1f2937" text-anchor="middle">US-299</text>
+  <rect x="384" y="200" width="144" height="26" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <text x="456" y="218" font-size="12" fill="#1f2937" text-anchor="middle">US-300</text>
+  <rect x="384" y="234" width="144" height="26" rx="4" fill="#ea580c" stroke="#9a3412" stroke-width="1"/>
+  <text x="456" y="252" font-size="12" fill="#ffffff" text-anchor="middle">BUG-218 (urgent)</text>
+  <text x="456" y="392" font-size="12" fill="#374151" text-anchor="middle">5 cartes actives / 6</text>
+
+  <rect x="548" y="56" width="168" height="350" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="548" y="56" width="168" height="28" fill="#7c3aed"/>
+  <text x="632" y="75" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">En revue · WIP 3</text>
+  <rect x="560" y="98" width="144" height="26" rx="4" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="632" y="116" font-size="12" fill="#1f2937" text-anchor="middle">US-294</text>
+  <rect x="560" y="132" width="144" height="26" rx="4" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="632" y="150" font-size="12" fill="#1f2937" text-anchor="middle">US-295</text>
+  <text x="632" y="392" font-size="12" fill="#374151" text-anchor="middle">2 cartes / 3</text>
+
+  <rect x="724" y="56" width="168" height="350" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="724" y="56" width="168" height="28" fill="#059669"/>
+  <text x="808" y="75" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Terminé</text>
+  <rect x="736" y="98" width="144" height="26" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="1"/>
+  <text x="808" y="116" font-size="12" fill="#1f2937" text-anchor="middle">US-290 · US-291</text>
+  <rect x="736" y="132" width="144" height="26" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="1"/>
+  <text x="808" y="150" font-size="12" fill="#1f2937" text-anchor="middle">US-292 · US-293</text>
+  <rect x="736" y="166" width="144" height="26" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="1"/>
+  <text x="808" y="184" font-size="12" fill="#1f2937" text-anchor="middle">BUG-210 · BUG-214</text>
+  <text x="808" y="392" font-size="12" fill="#374151" text-anchor="middle">14 cartes sorties</text>
+
+  <text x="460" y="428" font-size="12" fill="#374151" text-anchor="middle">Cartes bleues = engagement (27 pts) ; cartes orange = urgences tirées du buffer (7 pts)</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>Revue du mois 7 : R6 monte (P 0,30 → 0,50, criticité 9 → 15 k€), déclencheur « indice acier +10 % → commander ferme » ; R2 et R4 surveillés</title>
+  <rect x="5" y="5" width="910" height="350" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">6. La revue du mois 7 : un risque qui monte, un capteur posé sur sa cause</text>
+
+  <!-- R6 : montee -->
+  <rect x="60" y="60" width="420" height="230" rx="8" fill="#ea580c" opacity="0.08"/>
+  <rect x="60" y="60" width="420" height="230" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="270" y="88" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">R6 — hausse du prix de l'acier : il monte</text>
+  <!-- fleche P -->
+  <line x1="120" y1="250" x2="240" y2="250" stroke="#374151" stroke-width="2"/>
+  <line x1="120" y1="250" x2="120" y2="120" stroke="#374151" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="112" y="254">0</text><text x="112" y="164">0,30</text><text x="112" y="124">0,50</text>
+  </g>
+  <!-- ancien P 0,30 -->
+  <rect x="140" y="164" width="40" height="86" fill="#059669" opacity="0.6"/>
+  <text x="160" y="272" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">mois 1</text>
+  <text x="160" y="156" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="middle">9 k€</text>
+  <!-- nouveau P 0,50 -->
+  <rect x="200" y="124" width="40" height="126" fill="#ea580c" opacity="0.85"/>
+  <text x="220" y="272" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">mois 7</text>
+  <text x="220" y="116" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">15 k€</text>
+  <!-- fleche de montee -->
+  <path d="M 185 155 Q 215 105 235 118" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="270" y="130" font-family="Arial, sans-serif" font-size="12" fill="#374151">P : 0,30 → 0,50</text>
+  <text x="270" y="148" font-family="Arial, sans-serif" font-size="12" fill="#374151">criticité : 9 → 15 k€</text>
+  <!-- Trigger -->
+  <rect x="90" y="300" width="370" height="34" rx="17" fill="#7c3aed" opacity="0.12"/>
+  <rect x="90" y="300" width="370" height="34" rx="17" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="275" y="322" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">déclencheur : indice acier +10 % → commander ferme</text>
+
+  <!-- R2 / R4 surveilles -->
+  <rect x="510" y="60" width="360" height="230" rx="8" fill="#059669" opacity="0.08"/>
+  <rect x="510" y="60" width="360" height="230" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="690" y="88" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">R2 et R4 : surveillés, bornes posées</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    <text x="530" y="122" font-weight="bold" fill="#1f2937">R2 — autorisation (18 k€)</text>
+    <text x="530" y="144">déclencheur : non instruite au 15</text>
+    <text x="530" y="162">du mois 4 → activer le phasage</text>
+    <text x="530" y="204" font-weight="bold" fill="#1f2937">R4 — météo (6 k€ après réduction)</text>
+    <text x="530" y="226">déclencheur : prévisions défavorables</text>
+    <text x="530" y="244">à J−5 → bâches et créneau de secours</text>
+  </g>
+  <text x="690" y="322" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">un déclencheur se vérifie en cinq minutes chaque mois</text>
+</svg>

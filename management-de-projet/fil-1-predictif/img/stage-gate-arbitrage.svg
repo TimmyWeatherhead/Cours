@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img">
+  <title>Graphe exact de l'arbitrage : valeur attendue contre coût du stage pour A (180/950), B (180/400) et C (240/1 400), choix A plus C à 420 k€ pour 2 350 k€</title>
+  <rect x="4" y="4" width="912" height="422" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">6. Graphe exact : valeur attendue contre coût du stage (k€)</text>
+
+  <!-- Légende -->
+  <rect x="95" y="70" width="14" height="14" fill="#2563eb"/>
+  <text x="116" y="82" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">coût du stage</text>
+  <rect x="215" y="70" width="14" height="14" fill="#059669"/>
+  <text x="236" y="82" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">valeur attendue</text>
+
+  <!-- A -->
+  <rect x="155" y="328" width="48" height="22" fill="#2563eb" stroke="#1f2937" stroke-width="1"/>
+  <rect x="217" y="236" width="48" height="114" fill="#059669" stroke="#1f2937" stroke-width="1"/>
+  <text x="179" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">180</text>
+  <text x="241" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">950</text>
+  <text x="210" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">R = 5,28</text>
+
+  <!-- B -->
+  <rect x="415" y="328" width="48" height="22" fill="#2563eb" stroke="#1f2937" stroke-width="1"/>
+  <rect x="477" y="302" width="48" height="48" fill="#059669" stroke="#1f2937" stroke-width="1"/>
+  <text x="439" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">180</text>
+  <text x="501" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">400</text>
+  <text x="470" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">R = 2,22</text>
+
+  <!-- C -->
+  <rect x="675" y="321" width="48" height="29" fill="#2563eb" stroke="#1f2937" stroke-width="1"/>
+  <rect x="737" y="182" width="48" height="168" fill="#059669" stroke="#1f2937" stroke-width="1"/>
+  <text x="699" y="313" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">240</text>
+  <text x="761" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">1 400</text>
+  <text x="730" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">R = 5,83</text>
+
+  <line x1="90" y1="350" x2="850" y2="350" stroke="#374151" stroke-width="2"/>
+  <text x="210" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">A — étanchéité</text>
+  <text x="470" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">B — export</text>
+  <text x="730" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">C — plateforme</text>
+
+  <text x="460" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">Choix : go A + go C = 420 k€ ≤ 500 k€, valeur 2 350 k€, R portefeuille = 5,60</text>
+</svg>
