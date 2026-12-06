@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les écarts se lisent depuis la cote nominale : cote max = nominale + es, cote min = nominale + ei ; la tolérance est la largeur T = es − ei ; exemple Ø 50 H7 : es = +25 µm, ei = 0, T = 25 µm, cotes limites 50,000 et 50,025</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux écarts, une largeur : la tolérance</text>
+<line x1="120.0" y1="300.0" x2="120.0" y2="108.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126" y="106.0" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">écart (µm)</text>
+<line x1="117.0" y1="294.0" x2="123.0" y2="294.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="298.0" font-size="12" fill="#374151" text-anchor="end">−10</text>
+<line x1="117.0" y1="250.0" x2="123.0" y2="250.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="254.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="117.0" y1="206.0" x2="123.0" y2="206.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="210.0" font-size="12" fill="#374151" text-anchor="end">+10</text>
+<line x1="117.0" y1="162.0" x2="123.0" y2="162.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="166.0" font-size="12" fill="#374151" text-anchor="end">+20</text>
+<line x1="117.0" y1="118.0" x2="123.0" y2="118.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="122.0" font-size="12" fill="#374151" text-anchor="end">+30</text>
+<line x1="110.0" y1="250.0" x2="640.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646" y="255.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">nominale : 50,000 mm</text>
+<rect x="250" y="140.0" width="110" height="110.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5" opacity="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="130.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">H7 (alésage)</text>
+<line x1="400.0" y1="250.0" x2="400.0" y2="140.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408" y="188.39999999999998" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">es = +25 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408" y="244.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">ei = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="145.0" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">cote max 50,025</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="272.0" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">cote min 50,000</text>
+<rect x="640" y="80" width="250" height="230" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="114" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cote max = nominale + es</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="140" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">50 + 0,025 = 50,025</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="180" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cote min = nominale + ei</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="206" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">50 + 0 = 50,000</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="248" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">T = es − ei</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="274" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">25 − 0 = 25 µm</text>
+</svg>
