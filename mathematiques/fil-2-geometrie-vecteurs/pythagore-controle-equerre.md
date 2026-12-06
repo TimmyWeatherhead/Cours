@@ -9,17 +9,28 @@ resume: Dans un triangle rectangle, le carré de l'hypoténuse vaut la somme des
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Point de départ du fil** · **Sert à** : [Thalès et mise à l'échelle](thales-mise-a-lechelle.md), [repères et vecteurs](reperes-vecteurs.md) (distance entre deux points), [produit scalaire](produit-scalaire.md), [géométrie dans l'espace](geometrie-espace.md), [torseurs et statique](torseurs-statique.md)
 
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · espace et géométrie : théorème de Pythagore et sa réciproque (vus en 4e, réinvestis en 3e), lignes trigonométriques dans le triangle rectangle
+
 # Ce que la notion représente
 
 ## Trois carrés autour d'un triangle rectangle
 
-Prenez un triangle rectangle dont les côtés de l'angle droit mesurent 3 et 4, et construisez un carré sur chacun de ses trois côtés. Le carré sur le côté 3 contient 9 petits carreaux, celui sur le côté 4 en contient 16. Le carré construit sur le grand côté, l'**hypoténuse** (le côté opposé à l'angle droit), en contient exactement $9 + 16 = 25$ : l'hypoténuse mesure 5.
+Prenez un triangle rectangle dont les côtés de l'angle droit mesurent 3 et 4, et construisez un carré sur chacun de ses trois côtés :
+
+- le carré construit sur le côté 3 contient 9 petits carreaux ;
+- celui construit sur le côté 4 en contient 16 ;
+- celui construit sur le grand côté, l'**hypoténuse** (le côté opposé à l'angle droit), en contient exactement $9 + 16 = 25$ : l'hypoténuse mesure 5.
 
 Ce n'est pas un hasard de ces nombres : dans **tout** triangle rectangle, l'aire du carré construit sur l'hypoténuse est égale à la somme des aires des deux autres carrés. C'est le **théorème de Pythagore**.
 
 ## Pourquoi c'est vrai
 
-Dans un grand carré de côté $a + b$, on place quatre copies du triangle rectangle (côtés $a$, $b$, hypoténuse $c$). Rangées d'une première façon, elles laissent au centre un carré incliné de côté $c$ : la place libre vaut $c^2$. Rangées autrement, deux par deux dans les coins, elles laissent deux carrés, de côtés $a$ et $b$ : la place libre vaut $a^2 + b^2$. Le grand carré et les quatre triangles sont les mêmes, donc la place libre aussi :
+Dans un grand carré de côté $a + b$, on place quatre copies du triangle rectangle (côtés $a$, $b$, hypoténuse $c$) :
+
+- **Première façon.** Les quatre triangles laissent au centre un carré incliné de côté $c$ : la place libre vaut $c^2$.
+- **Deuxième façon.** Rangés deux par deux dans les coins, ils laissent deux carrés, de côtés $a$ et $b$ : la place libre vaut $a^2 + b^2$.
+
+Le grand carré et les quatre triangles sont les mêmes, donc la place libre aussi :
 
 $$c^2 = a^2 + b^2$$
 
@@ -52,7 +63,12 @@ On en tire l'hypoténuse, ou un côté de l'angle droit :
 
 $$BC = \sqrt{AB^2 + AC^2} \qquad AB = \sqrt{BC^2 - AC^2}$$
 
-**Ce que cela représente.** Le premier dessin pose les trois carrés sur un triangle 3-4-5, quadrillés : 9 carreaux et 16 carreaux d'un côté, 25 de l'autre. Le deuxième montre la preuve : le même grand carré de côté $a + b = 7$, rempli des quatre mêmes triangles, laisse libre soit un carré incliné de 25, soit deux carrés de 9 et de 16.
+**Ce que cela représente.**
+
+- **Données.** Premier dessin : un triangle 3-4-5 et un carré quadrillé sur chaque côté. Deuxième dessin : un grand carré de côté $a + b = 7$ et quatre triangles.
+- **Méthode.** On compte les carreaux, puis la place libre des deux rangements : $(a + b)^2 - 4 \times \dfrac{ab}{2} = c^2$ et $(a + b)^2 - 4 \times \dfrac{ab}{2} = a^2 + b^2$.
+- **Résultat.** $3^2 + 4^2 = 9 + 16 = 25 = 5^2$, et la place libre vaut $c^2 = a^2 + b^2$.
+- **Interprétation.** Les deux rangements laissent la même place libre : un carré incliné de 25, ou deux carrés de 9 et de 16.
 
 ![Triangle rectangle de côtés 3 et 4 et d'hypoténuse 5, avec un carré quadrillé sur chaque côté : 9 carreaux, 16 carreaux et 25 carreaux ; 9 + 16 = 25](img/pyth-carres.svg)
 
@@ -66,7 +82,12 @@ $$BC^2 = AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} = 90°$$
 
 $$BC^2 > AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} > 90° \qquad BC^2 < AB^2 + AC^2 \;\Longrightarrow\; \widehat{A} < 90°$$
 
-**Ce que cela représente.** Avec $AB = 30$ et $AC = 40$ fixés, on ouvre ou on ferme l'angle en $A$ comme un compas (dessin). À 90°, $BC = 50$. Si on l'ouvre, $B$ et $C$ s'éloignent : $BC = 51$ correspond à 92,4°. Si on le ferme, ils se rapprochent : $BC = 49$ correspond à 87,6°. Un centimètre sur la diagonale, c'est environ 2,4° sur l'angle.
+**Ce que cela représente.**
+
+- **Données.** $AB = 30$ et $AC = 40$ fixés ; on ouvre ou on ferme l'angle en $A$ comme un compas (dessin).
+- **Méthode.** On compare $BC^2$ à $AB^2 + AC^2 = 900 + 1\,600 = 2\,500$.
+- **Résultat.** À 90°, $BC = \sqrt{2\,500} = 50$ ; ouvert à 92,4°, $BC = 51$ ; fermé à 87,6°, $BC = 49$.
+- **Interprétation.** Quand l'angle s'ouvre, $B$ et $C$ s'éloignent : un centimètre sur la diagonale, c'est environ 2,4° sur l'angle.
 
 ![Trois triangles de côtés AB = 30 et AC = 40 : angle en A de 87,6° (BC = 49), de 90° (BC = 50) et de 92,4° (BC = 51) ; la diagonale BC grandit quand l'angle s'ouvre](img/pyth-reciproque.svg)
 
@@ -88,7 +109,9 @@ flowchart TB
     S --> E["Espace, torseurs<br/>(BUT)"]
 ```
 
-C'est le **premier maillon du fil 2**. Dans un [repère](reperes-vecteurs.md), la distance entre deux points est l'hypoténuse d'un triangle rectangle dont les côtés sont les écarts de coordonnées : $AB = \sqrt{\Delta x^2 + \Delta y^2}$. La longueur d'un vecteur effort se calcule de la même façon. Le [produit scalaire](produit-scalaire.md) généralise le théorème à n'importe quel angle (c'est la loi d'Al-Kashi, qui dit précisément de combien $BC^2$ s'écarte de $AB^2 + AC^2$), et la [géométrie dans l'espace](geometrie-espace.md) l'étend à trois dimensions : $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$.
+C'est le **premier maillon du fil 2**. Dans un [repère](reperes-vecteurs.md), la distance entre deux points est l'hypoténuse d'un triangle rectangle dont les côtés sont les écarts de coordonnées : $AB = \sqrt{\Delta x^2 + \Delta y^2}$. La longueur d'un vecteur effort se calcule de la même façon.
+
+Le [produit scalaire](produit-scalaire.md) généralise le théorème à n'importe quel angle : c'est la loi d'Al-Kashi, qui dit de combien $BC^2$ s'écarte de $AB^2 + AC^2$. La [géométrie dans l'espace](geometrie-espace.md) l'étend à trois dimensions : $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$.
 
 # Exemple travaillé
 
@@ -110,7 +133,11 @@ $$\sqrt{15^2 - 5^2} = \sqrt{225 - 25} = \sqrt{200} \approx 14{,}14 \text{ cm}$$
 
 ![Le triangle 5-12-13 sur un quadrillage, avec son angle droit marqué et les aires des trois carrés : 25 + 144 = 169](img/pyth-graphe-ex.svg)
 
-**Sur le graphe.** Le triangle est tracé à l'échelle sur un quadrillage d'un centimètre : les côtés de 5 et 12 cm suivent les lignes du quadrillage et forment l'angle droit. Les aires des carrés, 25 et 144 cm², s'additionnent pour donner 169 cm², l'aire du carré sur l'hypoténuse de 13 cm.
+**Sur le graphe.**
+
+- **Triangle.** Il est tracé à l'échelle sur un quadrillage d'un centimètre : les côtés de 5 et 12 cm suivent les lignes du quadrillage et forment l'angle droit.
+- **Carrés.** Leurs aires s'additionnent : $25 + 144 = 169$ cm², l'aire du carré construit sur l'hypoténuse.
+- **Interprétation.** $169 = 13^2$ : c'est l'égalité de Pythagore, lue sur les aires.
 
 # Pièges classiques
 
@@ -142,9 +169,48 @@ Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Même questi
 
    $100 > 85$ : le triangle n'est **pas** rectangle, et l'angle opposé au côté de 10 cm est **obtus** (le grand côté est trop long). Il mesure environ 100,3° (on le calculera avec la loi d'Al-Kashi au chapitre [produit scalaire](produit-scalaire.md)).
 
+::: demonstration
+
+**Données.** Deux triangles : côtés 8, 15 et 17 cm ; côtés 6, 7 et 10 cm.
+
+**On cherche.** Si chaque triangle est rectangle, et sinon si l'angle opposé au grand côté est aigu ou obtus.
+
+**Étape 1.** Dans le premier triangle, le plus grand côté mesure 17 cm. On calcule séparément les deux membres :
+
+$$8^2 + 15^2 = 64 + 225 = 289$$
+
+On calcule ensuite le carré du grand côté :
+
+$$17^2 = 289$$
+
+Les deux résultats sont égaux : d'après la réciproque du théorème de Pythagore, le triangle est rectangle.
+
+**Étape 2.** Dans le second triangle, le plus grand côté mesure 10 cm :
+
+$$6^2 + 7^2 = 36 + 49 = 85$$
+
+Le carré du grand côté vaut $10^2 = 100$, et $100 \neq 85$ : d'après le théorème de Pythagore, si le triangle était rectangle, on aurait l'égalité ; il n'est donc pas rectangle.
+
+**Étape 3.** Le grand côté est trop long ($100 > 85$) : l'angle qui lui fait face est plus ouvert qu'un angle droit.
+
+**Conclusion.** Le triangle 8-15-17 est rectangle, l'angle droit étant en face du côté de 17 cm ; le triangle 6-7-10 ne l'est pas, et son angle opposé au côté de 10 cm est obtus.
+
+:::
+
+```python run
+for a, b, c in [(8, 15, 17), (6, 7, 10)]:
+    somme, grand = a**2 + b**2, c**2
+    verdict = "rectangle" if somme == grand else ("obtus" if grand > somme else "aigu")
+    print(f"{a}-{b}-{c} : {a}² + {b}² = {somme}, {c}² = {grand} -> {verdict}")
+```
+
 ![1. Le triangle 8-15-17 à l'échelle, avec un angle droit marqué. 2. Le triangle 6-7-10 à l'échelle : l'angle entre les côtés 6 et 7 mesure environ 100,3°, plus ouvert qu'un angle droit dessiné en pointillés](img/pyth-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : les côtés de 8 et 15 cm se croisent exactement à angle droit. Panneau 2 : les côtés de 6 et 7 cm forment un angle plus ouvert que l'équerre en pointillés ; c'est pour cela que le côté opposé (10 cm) est plus long que l'hypoténuse d'un triangle rectangle de mêmes côtés, $\sqrt{85} \approx 9{,}22$ cm.
+**Sur le graphe.**
+
+- **Panneau 1.** Les côtés de 8 et 15 cm se croisent exactement à angle droit.
+- **Panneau 2.** Les côtés de 6 et 7 cm forment un angle plus ouvert que l'équerre en pointillés.
+- **Interprétation.** Le côté opposé, 10 cm, est donc plus long que l'hypoténuse d'un triangle rectangle de mêmes côtés : $\sqrt{85} \approx 9{,}22$ cm.
 
 ## Exercice 2 — Diagonale de contrôle d'une plaque
 
@@ -161,9 +227,47 @@ Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée.
 
 2. **640 mm est trop court** : $640^2 = 409\,600 < 422\,500$. L'angle du coin concerné est **aigu** : la plaque est un parallélogramme et non un rectangle. L'angle vaut environ 87,5°. On mesure aussi la seconde diagonale : dans un rectangle, les deux sont égales ; ici, l'autre sera trop longue.
 
+::: demonstration
+
+**Données.** Plaque rectangulaire de 600 mm sur 250 mm ; diagonale mesurée : 640 mm.
+
+**On cherche.** La diagonale attendue, puis ce que révèle la mesure.
+
+**Étape 1.** Si l'angle du coin est droit, le théorème de Pythagore s'applique au triangle formé par deux côtés et la diagonale $d$ :
+
+$$d^2 = 600^2 + 250^2 = 360\,000 + 62\,500 = 422\,500$$
+
+La diagonale est la racine carrée de ce nombre :
+
+$$d = \sqrt{422\,500} = 650$$
+
+**Étape 2.** On compare le carré de la mesure à cette valeur :
+
+$$640^2 = 409\,600$$
+
+Comme $409\,600 \neq 422\,500$, d'après le théorème de Pythagore, l'angle du coin n'est pas droit.
+
+**Étape 3.** La diagonale est trop courte ($409\,600 < 422\,500$) : l'angle du coin est plus fermé qu'un angle droit.
+
+**Conclusion.** Une plaque aux angles droits a une diagonale de 650 mm ; la lecture de 640 mm prouve que la plaque n'est pas rectangulaire : c'est un parallélogramme dont l'angle de ce coin est aigu.
+
+:::
+
+```python run
+from math import sqrt, acos, degrees
+L, l, mesure = 600, 250, 640
+print("diagonale attendue :", sqrt(L**2 + l**2), "mm")
+angle = degrees(acos((L**2 + l**2 - mesure**2) / (2 * L * l)))
+print(f"angle du coin pour une diagonale de {mesure} mm : {angle:.1f}°")
+```
+
 ![Le rectangle 600 × 250 de diagonale 650 mm, et en superposition le parallélogramme de mêmes côtés dont un angle mesure 87,5° : une diagonale raccourcit à 640 mm, l'autre s'allonge](img/pyth-graphe-ex2.svg)
 
-**Sur le graphe.** Le rectangle (en bleu) a deux diagonales égales de 650 mm. Le parallélogramme (en orange), déformé de 2,5°, a les mêmes côtés, mais sa diagonale « courte » mesure 640 mm et l'autre s'allonge. C'est pourquoi on contrôle **les deux** diagonales : leur différence révèle immédiatement la déformation.
+**Sur le graphe.**
+
+- **Rectangle bleu.** Ses deux diagonales sont égales : $\sqrt{600^2 + 250^2} = 650$ mm.
+- **Parallélogramme orange.** Déformé de 2,5°, il a les mêmes côtés, mais une diagonale de 640 mm, et l'autre s'allonge.
+- **Interprétation.** On contrôle **les deux** diagonales : leur différence révèle immédiatement la déformation.
 
 ## Exercice 3 — Équerrage d'un plateau par la méthode 3-4-5 (exercice pivot : montage)
 
@@ -192,6 +296,36 @@ Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée.
 
 4. **Tolérance sur la diagonale.** Pour rester entre 89,5° et 90,5°, il faut lire $BC$ entre 49,79 et 50,21 cm, soit **50 cm ± 2 mm**. C'est lisible au ruban, mais serré. En doublant le triangle (60-80-100 cm), la tolérance double : $BC$ entre 99,58 et 100,42 cm, soit **100 cm ± 4 mm**, beaucoup plus confortable.
 
+::: demonstration
+
+**Données.** $AB = 30$ cm sur le montant, $AC = 40$ cm sur le plateau ; diagonale lue : $BC = 51$ cm ; tolérance d'équerrage : ±0,5°.
+
+**On cherche.** La diagonale d'un angle droit, le verdict sur la lecture, le décalage au bout du plateau et la tolérance de lecture.
+
+**Étape 1.** Si l'angle en $A$ est droit, le théorème de Pythagore donne :
+
+$$BC^2 = 30^2 + 40^2 = 900 + 1\,600 = 2\,500$$
+
+On prend la racine carrée :
+
+$$BC = \sqrt{2\,500} = 50$$
+
+**Étape 2.** On calcule le carré de la lecture :
+
+$$51^2 = 2\,601$$
+
+Comme $2\,601 \neq 2\,500$, l'angle n'est pas droit ; la diagonale est trop longue, donc l'angle est trop ouvert.
+
+**Étape 3.** L'angle vaut 92,4° : il dépasse 90° de 2,4°. Dans le triangle rectangle formé par le plateau idéal (1 000 mm) et le décalage $e$, la tangente de cet écart vaut $e / 1\,000$, d'où :
+
+$$e = 1\,000 \times \tan 2{,}4° \approx 42 \text{ mm}$$
+
+**Étape 4.** Les lectures limites 49,79 cm et 50,21 cm s'écartent de 50 cm de $0{,}21$ cm, soit environ 2 mm. Avec le triangle 60-80-100, les longueurs doublent et l'écart aussi : environ 4 mm.
+
+**Conclusion.** Un angle droit donne $BC = 50$ cm ; la lecture de 51 cm montre un angle trop ouvert, qui décale le bout du plateau d'environ 42 mm ; la tolérance de ±0,5° impose de lire $50 \text{ cm} \pm 2$ mm, ou $100 \text{ cm} \pm 4$ mm avec le triangle 60-80-100.
+
+:::
+
 ```python run
 from math import sqrt, cos, radians
 for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
@@ -202,7 +336,11 @@ for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
 
 ![La diagonale BC en fonction de l'angle en A, de 85° à 95°, pour le triangle 30-40 (de 47,9 à 52,0 cm) ; bande de tolérance 89,5°–90,5° (49,79 à 50,21 cm) ; la lecture 51 cm correspond à 92,4°, hors tolérance](img/pyth-graphe-ex3.svg)
 
-**Sur le graphe.** La diagonale grandit presque en ligne droite avec l'angle : environ 0,42 cm par degré. La bande verte est la zone acceptée (de 89,5° à 90,5°) ; elle ne fait que 4 mm de haut. La lecture de 51 cm tombe à 92,4°, nettement au-dessus de la bande.
+**Sur le graphe.**
+
+- **Courbe.** La diagonale grandit presque en ligne droite avec l'angle : $(52{,}0 - 47{,}9) / 10 \approx 0{,}42$ cm par degré.
+- **Bande verte.** La zone acceptée, de 89,5° à 90,5°, ne fait que $50{,}21 - 49{,}79 \approx 0{,}4$ cm de haut.
+- **Interprétation.** La lecture de 51 cm tombe à 92,4°, nettement au-dessus de la bande : le montage est refusé.
 
 **Décision : on refuse le montage (92,4°, hors tolérance), on règle le plateau, puis on recontrôle avec un triangle 60-80-100 cm, qui donne une tolérance de lecture de ±4 mm au lieu de ±2 mm.**
 
