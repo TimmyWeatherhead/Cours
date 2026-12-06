@@ -194,6 +194,8 @@ Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}
 
 **Données.** $A(1 \,; 2 \,; 0)$, $\vec{n}(1 \,; 0 \,; 3)$, $B(4 \,; 5 \,; 1)$.
 
+**Raisonnement.** Démonstration directe : le vecteur normal donne l'équation du plan, puis la distance et le projeté du point.
+
 Un point $M(x \,; y \,; z)$ est dans le plan si $\vec{n} \cdot \vec{AM} = 0$, avec $\vec{AM} = (x - 1 \,; y - 2 \,; z)$ :
 
 $$1 \times (x - 1) + 0 \times (y - 2) + 3 \times z = 0$$
@@ -269,6 +271,8 @@ Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \
 ::: demonstration
 
 **Données.** $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$, $D(100 \,; 80 \,; 10{,}09)$, en mm.
+
+**Raisonnement.** Démonstration directe : deux produits scalaires nuls donnent un vecteur normal, puis on teste le quatrième point dans l'équation du plan.
 
 On calcule deux vecteurs du plan :
 
@@ -353,6 +357,8 @@ print(f"D donne {a * D[0] + b * D[1] + c * D[2] + d:.6f} ; écart maxi : {D[2] -
 ::: demonstration
 
 **Données.** Appui $x + 2y + 2z - 6 = 0$, $\vec{n}(1 \,; 2 \,; 2)$ ; $\vec{F}(300 \,; 600 \,; 0)$ N ; $f = 0{,}15$.
+
+**Raisonnement.** Démonstration directe : le produit scalaire avec le vecteur normal donne la composante normale, Pythagore la tangentielle, puis l'inéquation du frottement donne le bridage.
 
 On calcule les normes :
 
