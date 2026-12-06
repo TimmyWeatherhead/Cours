@@ -23,6 +23,15 @@ Sur la courbe représentative de la position, ce calcul a un sens très simple :
 - **Taux de variation.** Le quotient est le **taux de variation** de $x$ entre 2 et 3.
 - **Lien.** C'est le coefficient directeur $a$ d'une fonction affine, vu au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
 
+::: facile
+Un chariot roule sur un rail.
+En 1 seconde, il avance de 14 m.
+Sa **vitesse moyenne** est donc 14 m/s.
+Sur la courbe, on relie 2 points par une droite.
+Cette droite s'appelle une **sécante**.
+La vitesse moyenne est la **pente** de cette droite.
+:::
+
 ## Raccourcir la durée : la sécante devient tangente
 
 Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne sur une seconde ne dit pas à quelle vitesse il roule **à l'instant** $t = 2$.
@@ -30,6 +39,15 @@ Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne su
 Pour s'en approcher, on raccourcit la durée de mesure : entre 2 s et 2,5 s, puis 2,1 s, puis 2,01 s. Les vitesses moyennes valent 12,5 m/s, 11,3 m/s, 11,03 m/s : elles se rapprochent de **11 m/s**.
 
 Sur le graphe, la sécante **pivote** autour du point $(2 \,; 10)$ et se rapproche d'une droite qui touche la courbe en ce seul point, en la « frôlant » : la **tangente**. La pente de la tangente est la **vitesse instantanée** à $t = 2$. On l'appelle le **nombre dérivé** de $x$ en 2, noté $x'(2)$.
+
+::: facile
+Le chariot accélère.
+On veut sa vitesse à 1 instant précis.
+On mesure sur des durées de plus en plus courtes.
+La sécante tourne et touche la courbe en 1 seul point.
+Cette droite s'appelle la **tangente**.
+Sa pente est le **nombre dérivé**.
+:::
 
 ## La dérivée dit si la fonction monte ou descend
 
@@ -51,6 +69,14 @@ flowchart TB
 ```
 
 > **À retenir** : le nombre dérivé $f'(a)$ est la **pente de la tangente** à la courbe au point d'abscisse $a$. C'est la limite des pentes des sécantes quand le second point se rapproche du premier, c'est-à-dire un **taux de variation instantané** : une vitesse si $f$ est une position.
+
+::: facile
+On calcule la pente en chaque point.
+On obtient une nouvelle fonction : la **dérivée**.
+Pente positive : la courbe **monte**.
+Pente négative : la courbe **descend**.
+Pente égale à 0 : la courbe peut avoir un sommet ou un creux.
+:::
 
 # Les formules
 
