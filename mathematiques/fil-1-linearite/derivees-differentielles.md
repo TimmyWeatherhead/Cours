@@ -9,6 +9,8 @@ resume: Près d'un point, toute courbe ressemble à sa tangente. La différentie
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [formule de Taylor](formule-taylor.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4, incertitudes)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F111 (dérivées et différentielles : dérivée d'une composée, fonctions réciproques arcsin, arccos, arctan, fonctions hyperboliques, différentielle, développements limités, calcul d'incertitudes) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées)
+
 # Ce que la notion représente
 
 ## Zoomer sur une courbe : elle devient droite
@@ -195,6 +197,33 @@ Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donn
 
    $$y = 0{,}762\,(x - 1) + 0{,}434$$
 
+::: demonstration
+
+**Données.** $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$, $h(x) = \ln(\cosh x)$.
+
+**On cherche.** $f'$, $g'$, $h'$ et la tangente à la courbe de $h$ au point d'abscisse 1.
+
+**Étape 1.** Par la dérivée d'une composée $(v \circ u)' = u' \times (v' \circ u)$ et $\arcsin'(u) = \dfrac{1}{\sqrt{1 - u^2}}$, avec $u = 2x$ et $|2x| < 1$ :
+
+$$f'(x) = \frac{2}{\sqrt{1 - 4x^2}}$$
+
+**Étape 2.** Comme $\cosh' = \sinh$ : $g'(x) = 3\sinh(3x)$. Comme $\ln'(u) = \dfrac{u'}{u}$ et $\cosh x > 0$ :
+
+$$h'(x) = \frac{\sinh x}{\cosh x} = \tanh x$$
+
+**Étape 3.** La tangente en 1 a pour équation $y = h'(1)(x - 1) + h(1)$, avec $h(1) = \ln(\cosh 1) \approx 0{,}434$ et $h'(1) = \tanh 1 \approx 0{,}762$.
+
+**Conclusion.** $f'(x) = \dfrac{2}{\sqrt{1 - 4x^2}}$ sur $]-\frac{1}{2} \,; \frac{1}{2}[$, $g'(x) = 3\sinh(3x)$, $h'(x) = \tanh x$, et la tangente en 1 est $y \approx 0{,}762\,(x - 1) + 0{,}434$.
+
+:::
+
+```python run
+from math import asin, cosh, log, tanh, sqrt
+d = lambda F, x, e=1e-6: (F(x + e) - F(x - e)) / (2 * e)
+print("f'(0,2) :", round(d(lambda x: asin(2 * x), 0.2), 5), "formule", round(2 / sqrt(1 - 4 * 0.04), 5))
+print("h(1) =", round(log(cosh(1)), 3), " h'(1) ≈", round(d(lambda x: log(cosh(x)), 1), 5), " tanh 1 =", round(tanh(1), 5))
+```
+
 ![1. La courbe h(x) = ln(cosh x) entre −3 et 3, en forme de U arrondi, et sa tangente en x = 1 de pente 0,762. 2. Sa dérivée tanh x, qui passe de −1 à 1 et vaut 0,762 en x = 1](img/diff-graphe-ex1.svg)
 
 **Sur le graphe.** Panneau 1 : $\ln(\cosh x)$ est arrondie près de 0 et devient presque droite plus loin (pentes proches de ±1) ; la tangente en 1 a la pente 0,762. Panneau 2 : la dérivée $\tanh x$ se lit au même endroit (0,762 en $x = 1$) et reste comprise entre −1 et 1 : la pente de $h$ ne dépasse jamais 1.
@@ -230,6 +259,40 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
    $$\frac{L\,\theta^3}{6} \le 0{,}01$$
 
    $$\theta \le \sqrt[3]{\frac{6 \times 0{,}01}{100}} \approx 0{,}0843 \text{ rad} \approx 4{,}8°$$
+
+::: demonstration
+
+**Données.** $L = 100$ mm, $H = L\sin\theta$, $\theta = 5°$ ; tolérance d'erreur 0,01 mm.
+
+**On cherche.** L'erreur de l'approximation $\sin\theta \approx \theta$, son estimation par le développement limité et l'angle limite.
+
+**Étape 1.** En radians :
+
+$$\theta = \frac{5\pi}{180} \approx 0{,}087266$$
+
+On calcule $L\sin\theta \approx 8{,}7156$ et $L\theta \approx 8{,}7266$, d'où une erreur de 0,0111 mm.
+
+**Étape 2.** Le développement limité à l'ordre 3 en 0 s'écrit $\sin\theta = \theta - \dfrac{\theta^3}{6} + o(\theta^3)$, donc :
+
+$$L\theta - L\sin\theta = L\,\frac{\theta^3}{6} + o(\theta^3) \approx 100 \times \frac{0{,}087266^3}{6} \approx 0{,}0111$$
+
+**Étape 3.** La fonction $\theta \mapsto \dfrac{L\theta^3}{6}$ est croissante sur $[0 \,; +\infty[$, donc :
+
+$$\frac{100\,\theta^3}{6} \le 0{,}01 \iff \theta \le \sqrt[3]{0{,}0006} \approx 0{,}0843 \text{ rad}$$
+
+soit environ 4,8°.
+
+**Conclusion.** À 5°, l'approximation $\sin\theta \approx \theta$ fait une erreur de 0,0111 mm, prévue par le terme $\frac{L\theta^3}{6}$ ; l'erreur reste sous 0,01 mm jusqu'à 4,8° environ.
+
+:::
+
+```python run
+from math import sin, radians, degrees
+L, t = 100, radians(5)
+print(f"H = {L * sin(t):.4f} ; Lθ = {L * t:.4f} ; erreur = {L * t - L * sin(t):.4f} ; Lθ³/6 = {L * t**3 / 6:.4f}")
+tmax = (6 * 0.01 / L) ** (1 / 3)
+print(f"θmax = {tmax:.4f} rad = {degrees(tmax):.2f}° ; erreur exacte à θmax : {L * (tmax - sin(tmax)):.5f} mm")
+```
 
 ![1. H = 100 sin θ (exact) et 100 θ (approché) pour θ de 0 à 12° : les deux courbes se séparent peu à peu. 2. L'erreur 100 θ − 100 sin θ, qui croît comme θ³ : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10° ; elle passe la ligne des 0,01 mm à 4,8°](img/diff-graphe-ex2.svg)
 
@@ -291,6 +354,40 @@ V = pi * D**2 / 4 * L
 for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005, 0.2), ("banc sur L", 0.05, 0.02)]:
     dV = pi * D * L / 2 * dD + pi * D**2 / 4 * dL
     print(f"{nom:18s} : dV = {dV:5.0f} mm³, soit {100 * dV / V:.2f} %  -> {'tenu' if dV / V <= 0.0025 else 'non tenu'}")
+```
+
+::: demonstration
+
+**Données.** $V = \dfrac{\pi D^2}{4}\,L$ ; $D = 40{,}0 \pm 0{,}05$ mm, $L = 120{,}0 \pm 0{,}2$ mm ; exigence $\dfrac{\Delta V}{V} \le 0{,}25\,\%$.
+
+**On cherche.** $\mathrm{d}V$, l'incertitude relative et la mesure à améliorer.
+
+**Étape 1.** On différencie par rapport à chaque variable, l'autre étant fixée :
+
+$$\mathrm{d}V = \frac{\pi D L}{2}\,\mathrm{d}D + \frac{\pi D^2}{4}\,\mathrm{d}L$$
+
+**Étape 2.** En majorant chaque terme par sa valeur absolue :
+
+$$\Delta V = \frac{\pi \times 40 \times 120}{2} \times 0{,}05 + \frac{\pi \times 1600}{4} \times 0{,}2 \approx 377 + 251 = 628$$
+
+**Étape 3.** En divisant par $V$, on obtient la forme logarithmique :
+
+$$\frac{\Delta V}{V} = 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L} = 2 \times \frac{0{,}05}{40} + \frac{0{,}2}{120} \approx 0{,}42\,\%$$
+
+**Étape 4.** Avec $\Delta D = 0{,}005$ : $\dfrac{\Delta V}{V} = 0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$. Avec $\Delta L = 0{,}02$ : $\dfrac{\Delta V}{V} = 0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
+
+**Conclusion.** $V \approx 150\,796$ mm³ à 628 mm³ près (0,42 %) : l'exigence n'est pas tenue ; il faut mesurer le diamètre au micromètre (0,19 %), car améliorer la longueur ne suffit pas (0,27 %).
+
+:::
+
+```python run
+from math import pi
+D, L = 40.0, 120.0
+V = pi * D**2 / 4 * L
+for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005, 0.2), ("banc sur L", 0.05, 0.02)]:
+    rel = 2 * dD / D + dL / L
+    print(f"{nom:18s} : ΔV/V = {100 * rel:.3f} %, ΔV = {rel * V:.0f} mm³")
+print(f"V = {V:.0f} mm³")
 ```
 
 ![Barres empilées de l'incertitude sur V pour trois plans de mesure : pied à coulisse 377 (D) + 251 (L) = 628 mm³ ; micromètre sur D 38 + 251 = 289 mm³ ; banc sur L 377 + 25 = 402 mm³ ; ligne de l'exigence à 377 mm³ (0,25 %)](img/diff-graphe-ex3.svg)
