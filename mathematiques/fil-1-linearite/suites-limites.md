@@ -9,25 +9,39 @@ resume: Ajouter toujours la même quantité ou multiplier toujours par le même 
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md), [dérivation](derivation-vitesse.md) · **Sert à** : [exponentielle et logarithme](exponentielle-logarithme.md), [intégrales](integrales.md), [équations différentielles](equations-differentielles.md), [boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · suites : raisonnement par récurrence, limite finie ou infinie, suite convergente, divergente, limite de qⁿ, opérations et comparaison, algorithme de seuil · les suites arithmétiques et géométriques et leurs sommes sont au programme de spécialité de première (BO n° 14 du 2 avril 2026)
+
 # Ce que la notion représente
 
 ## Une suite, c'est une fonction des entiers
 
-Beaucoup de grandeurs d'atelier ne changent pas en continu, mais **d'une étape à la suivante** : la cadence de l'heure $n$, la valeur d'une machine l'année $n$, le niveau d'une cuve la semaine $n$. Une **suite** est une liste de nombres numérotés $u_0, u_1, u_2, \dots$ : c'est une fonction qui n'est définie que sur les entiers. Son graphe n'est pas une courbe, mais une **série de points** séparés.
+Beaucoup de grandeurs d'atelier ne changent pas en continu, mais **d'une étape à la suivante** : la cadence de l'heure $n$, la valeur d'une machine l'année $n$, le niveau d'une cuve la semaine $n$.
+
+Une **suite** est une liste de nombres numérotés $u_0, u_1, u_2, \dots$ : une fonction définie seulement sur les entiers. Sa représentation graphique n'est pas une courbe, mais un **nuage de points** séparés, d'abscisses $0, 1, 2, \dots$
 
 On la décrit souvent par la règle qui fait passer d'un terme au suivant (une **relation de récurrence**), à partir du premier terme $u_0$.
 
 ## Ajouter toujours la même quantité : la suite arithmétique
 
-Une ligne démarre à 300 pièces/h et gagne 15 pièces/h à chaque heure : 300, 315, 330, 345… On **ajoute** toujours le même nombre $r = 15$, la **raison**. Les points sont alignés : c'est la version « en escalier » d'une fonction affine, avec des marches toutes de même hauteur.
+Une ligne démarre à 300 pièces/h et gagne 15 pièces/h à chaque heure : 300, 315, 330, 345… On **ajoute** toujours le même nombre $r = 15$, la **raison**. Les points sont alignés : c'est la version « en escalier » d'une fonction affine.
+
+(Suites arithmétiques et géométriques sont vues en première ; la terminale étudie leurs limites.)
 
 ## Multiplier toujours par le même nombre : la suite géométrique
 
-Une cadence de 120 pièces/h augmente de 8 % chaque heure : on **multiplie** par $q = 1{,}08$ à chaque étape. Les marches ne sont plus égales : chaque marche vaut 8 % de la hauteur déjà atteinte, donc elles **grandissent**. À l'inverse, une machine qui perd 12 % de sa valeur par an est multipliée par $q = 0{,}88$ : les marches **rapetissent**, la valeur s'écrase vers 0 sans jamais l'atteindre. C'est la répétition des pourcentages composés du chapitre [proportionnalité](proportionnalite-fonctions.md).
+On **multiplie** maintenant à chaque étape par un même nombre $q$ :
+
+- **$q = 1{,}08$.** Une cadence de 120 pièces/h augmente de 8 % chaque heure : chaque marche vaut 8 % de la hauteur déjà atteinte, donc les marches **grandissent**.
+- **$q = 0{,}88$.** Une machine perd 12 % de sa valeur par an : les marches **rapetissent**, la valeur s'écrase vers 0 sans jamais l'atteindre.
+
+C'est la répétition des pourcentages composés du chapitre [proportionnalité](proportionnalite-fonctions.md).
 
 ## Où va la suite ? La limite
 
-Pour un processus répété indéfiniment, la question pratique est : **est-ce que ça s'envole, ou est-ce que ça se stabilise ?** Si les termes se rapprochent autant qu'on veut d'un nombre $\ell$, la suite **converge** vers $\ell$, sa **limite**. Sinon, elle **diverge** (par exemple vers $+\infty$).
+Pour un processus répété indéfiniment, la question pratique est : **est-ce que ça s'envole, ou est-ce que ça se stabilise ?**
+
+- **Convergence.** La suite $(u_n)$ **converge** vers un réel $\ell$, sa **limite**, si tout intervalle ouvert contenant $\ell$ contient tous les termes $u_n$ à partir d'un certain rang. On note $\lim\limits_{n \to +\infty} u_n = \ell$.
+- **Divergence.** Une suite qui ne converge pas **diverge** : elle peut tendre vers $+\infty$ (tout intervalle $]A \,; +\infty[$ contient tous les termes à partir d'un certain rang) ou n'avoir aucune limite.
 
 ```mermaid
 flowchart TB
@@ -50,7 +64,12 @@ $$u_{n+1} = u_n + r$$
 
 $$u_n = u_0 + n\,r$$
 
-**Ce que cela représente.** Sur le dessin, la cadence $u_n = 300 + 15n$ : chaque marche monte de 15, et les points sont sur une droite de pente 15. À la 6ᵉ heure ($n = 5$, car on part de $n = 0$), $u_5 = 300 + 5 \times 15 = 375$.
+**Ce que cela représente.**
+
+- **Données.** La cadence $u_n = 300 + 15n$, de premier terme $u_0 = 300$ et de raison $r = 15$.
+- **Méthode.** La 6ᵉ heure correspond à $n = 5$, car on part de $n = 0$ ; on applique $u_n = u_0 + n\,r$.
+- **Résultat.** $u_5 = 300 + 5 \times 15 = 375$.
+- **Interprétation.** Chaque marche monte de 15 : les points sont sur une droite de pente 15 (dessin).
 
 ![Suite arithmétique u(n) = 300 + 15n pour n de 0 à 5 : 300, 315, 330, 345, 360, 375 ; points alignés, marches toutes de 15](img/suites-arith.svg)
 
@@ -60,7 +79,12 @@ $$u_{n+1} = q \times u_n$$
 
 $$u_n = u_0 \times q^n$$
 
-**Ce que cela représente.** Panneau 1 : $u_n = 120 \times 1{,}08^n$, les marches grandissent (+9,6 au début, +13,1 de $u_4$ à $u_5$) car chacune vaut 8 % d'une hauteur plus grande. Panneau 2 : $V_n = 100\,000 \times 0{,}88^n$, les marches rapetissent (−12 000 la première année, −3 800 la dixième) car chacune vaut 12 % d'une valeur qui a déjà baissé.
+**Ce que cela représente.**
+
+- **Données.** Panneau 1 : $u_n = 120 \times 1{,}08^n$. Panneau 2 : $V_n = 100\,000 \times 0{,}88^n$.
+- **Méthode.** Chaque marche vaut $u_{n+1} - u_n = (q - 1)\,u_n$ : une part fixe de la hauteur atteinte.
+- **Résultat.** Panneau 1 : $u_1 - u_0 = 0{,}08 \times 120 = 9{,}6$, puis $u_5 - u_4 \approx 13{,}1$. Panneau 2 : $V_1 - V_0 = -0{,}12 \times 100\,000 = -12\,000$, puis $V_{10} - V_9 \approx -3\,800$.
+- **Interprétation.** Les marches grandissent quand $q > 1$ et rapetissent quand $0 < q < 1$.
 
 ![1. u(n) = 120 × 1,08ⁿ pour n de 0 à 8 : marches de plus en plus hautes. 2. V(n) = 100 000 × 0,88ⁿ pour n de 0 à 10 : marches de plus en plus petites, la valeur s'écrase vers 0](img/suites-geom.svg)
 
@@ -74,7 +98,15 @@ Somme des $n$ premiers termes d'une suite géométrique ($q \neq 1$) :
 
 $$u_0 + u_1 + \dots + u_{n-1} = u_0 \times \frac{1 - q^n}{1 - q}$$
 
-**Ce que cela représente.** Pour la somme arithmétique, on pose l'escalier 2, 3, 4, 5, 6 et le même escalier **retourné** par-dessus (dessin) : chaque colonne fait $2 + 6 = 8$, et il y a 5 colonnes. Les deux escaliers remplissent un rectangle de $5 \times 8 = 40$ ; un seul en vaut la moitié, 20. C'est exactement $\frac{5\,(2 + 6)}{2}$.
+**Ce que cela représente.**
+
+- **Données.** L'escalier 2, 3, 4, 5, 6 et le même escalier **retourné** par-dessus (dessin).
+- **Méthode.** Chaque colonne fait $2 + 6 = 8$, et il y a 5 colonnes : les deux escaliers remplissent un rectangle.
+- **Résultat.** Le rectangle vaut $5 \times 8 = 40$ ; un seul escalier en vaut la moitié :
+
+  $$2 + 3 + 4 + 5 + 6 = \frac{5\,(2 + 6)}{2} = 20$$
+
+- **Interprétation.** C'est la formule : nombre de termes × moyenne du premier et du dernier.
 
 ![Deux escaliers 2, 3, 4, 5, 6 (bleu) et 6, 5, 4, 3, 2 (orange) emboîtés forment un rectangle de 5 colonnes de hauteur 8, soit 40 ; la somme cherchée est la moitié, 20](img/suites-somme-arith.svg)
 
@@ -86,17 +118,23 @@ $$-1 < q < 1 \;\Longrightarrow\; q^n \to 0$$
 
 $$q > 1 \;\Longrightarrow\; q^n \to +\infty$$
 
-Une suite qui mélange les deux gestes, $u_{n+1} = q\,u_n + b$ avec $0 < q < 1$, ne tend pas vers 0 : elle se stabilise au niveau $\ell$ où ce qu'on perd compense ce qu'on ajoute.
+Une suite qui mélange les deux gestes, $u_{n+1} = q\,u_n + b$ avec $0 < q < 1$ (on dit **arithmético-géométrique**), ne tend pas vers 0 : elle se stabilise au niveau $\ell$ où ce qu'on perd compense ce qu'on ajoute. Ce niveau est le seul nombre qui vérifie :
 
 $$\ell = q\,\ell + b$$
 
 $$\ell = \frac{b}{1 - q}$$
 
-**Ce que cela représente.** Le dessin montre les trois comportements. $120 \times 1{,}08^n$ s'envole ; $100 \times 0{,}88^n$ s'écrase vers 0 ; le niveau d'une cuve qui perd 4 % par semaine et reçoit 15 L ($u_{n+1} = 0{,}96\,u_n + 15$) se stabilise à
+Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle vérifie $v_{n+1} = q\,v_n$, donc elle est géométrique et $v_n = v_0\,q^n \to 0$. Ainsi $u_n = \ell + (u_0 - \ell)\,q^n$ tend vers $\ell$ (démonstration de l'exercice 3).
 
-$$\frac{15}{0{,}04} = 375\text{ L}$$
+**Ce que cela représente.**
 
-qu'on parte de 500 L (il descend) ou de 200 L (il monte). C'est la suite de l'exercice 3.
+- **Données.** Trois suites : $120 \times 1{,}08^n$ ; $100 \times 0{,}88^n$ ; le niveau d'une cuve qui perd 4 % par semaine et reçoit 15 L, $u_{n+1} = 0{,}96\,u_n + 15$.
+- **Méthode.** On applique les limites de $q^n$ et, pour la cuve, $\ell = \dfrac{b}{1 - q}$ avec $b = 15$ et $q = 0{,}96$.
+- **Résultat.** La première tend vers $+\infty$, la deuxième vers 0, et la cuve vers :
+
+  $$\ell = \frac{15}{1 - 0{,}96} = \frac{15}{0{,}04} = 375 \text{ L}$$
+
+- **Interprétation.** La cuve se stabilise à 375 L, qu'on parte de 500 L (elle descend) ou de 200 L (elle monte) : c'est la suite de l'exercice 3.
 
 ![Trois comportements : 1. 120 × 1,08ⁿ diverge vers +∞ ; 2. 100 × 0,88ⁿ converge vers 0 ; 3. u(n+1) = 0,96 u(n) + 15 converge vers 375, en partant de 500 comme de 200](img/suites-limites.svg)
 
@@ -151,7 +189,12 @@ print(f"total sur 5 h : {total:.0f} pièces (contre {5 * 120} sans montée en ca
 
 ![1. Les cadences u(n) = 120 × 1,08ⁿ pour les heures 1 à 5 (120 ; 129,6 ; 140,0 ; 151,2 ; 163,3), au-dessus du niveau constant de 120 ; le gain de chaque heure est hachuré. 2. La production cumulée : 704 pièces contre 600 au bout de 5 h, soit 104 de plus](img/suites-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : chaque barre est la cadence d'une heure ; la partie hachurée au-dessus de 120 est ce que la formation fait gagner, de plus en plus chaque heure (0 ; 9,6 ; 20,0 ; 31,2 ; 43,3). Additionnées, ces parties valent 104 pièces. Panneau 2 : la production cumulée de la suite géométrique s'écarte peu à peu de la droite $120\,n$, jusqu'à 704 contre 600.
+**Sur le graphe.**
+
+- **Panneau 1.** Chaque barre est la cadence $u_n = 120 \times 1{,}08^n$ d'une heure ; la partie hachurée au-dessus de 120 est le gain : 0 ; 9,6 ; 20,0 ; 31,2 ; 43,3.
+- **Somme des gains.** $0 + 9{,}6 + 20{,}0 + 31{,}2 + 43{,}3 \approx 104$ pièces.
+- **Panneau 2.** La production cumulée s'écarte peu à peu de la droite $120\,n$ : $704 = 600 + 104$ au bout de 5 h.
+- **Interprétation.** La formation fait gagner de plus en plus chaque heure.
 
 # Pièges classiques
 
@@ -184,13 +227,43 @@ Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure, pendant 
 
    Vérification : $300 + 315 + 330 + 345 + 360 + 375 = 2\,025$ ✓.
 
+::: demonstration
+
+**Données.** $u_0 = 300$ pièces/h, gain de 15 pièces/h chaque heure, 6 heures.
+
+**On cherche.** $u_5$ et la somme $u_0 + \dots + u_5$.
+
+**Étape 1.** On passe d'une heure à la suivante en ajoutant 15 : $u_{n+1} = u_n + 15$, donc $(u_n)$ est arithmétique de raison $r = 15$ et $u_n = 300 + 15n$.
+
+**Étape 2.** La 6ᵉ heure correspond à $n = 5$ :
+
+$$u_5 = 300 + 15 \times 5 = 375$$
+
+**Étape 3.** La somme de termes consécutifs d'une suite arithmétique vaut le nombre de termes fois la moyenne du premier et du dernier :
+
+$$u_0 + \dots + u_5 = 6 \times \frac{300 + 375}{2} = 3 \times 675 = 2\,025$$
+
+**Conclusion.** La cadence de la 6ᵉ heure est 375 pièces/h et la ligne produit 2 025 pièces en 6 heures.
+
+:::
+
+```python run
+u = [300 + 15 * n for n in range(6)]
+print("cadences :", u)
+print("u5 =", u[5], " somme =", sum(u), " formule :", 6 * (u[0] + u[5]) // 2)
+```
+
 ![1. Les cadences 300, 315, 330, 345, 360, 375 pièces/h des heures 1 à 6, alignées, marches de 15. 2. La production cumulée : 300, 615, 945, 1290, 1650, 2025 pièces](img/suites-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : les six barres montent régulièrement de 15 ; leur hauteur moyenne est
+**Sur le graphe.**
 
-$$\frac{300 + 375}{2} = 337{,}5$$
+- **Panneau 1.** Les six barres montent régulièrement de 15 ; leur hauteur moyenne est la moyenne de la première et de la dernière :
 
-et $6 \times 337{,}5 = 2\,025$. Panneau 2 : la production cumulée monte de plus en plus vite, puisque chaque heure produit 15 pièces de plus que la précédente.
+  $$\frac{300 + 375}{2} = 337{,}5$$
+
+- **Total.** Six heures à 337,5 pièces/h en moyenne : $6 \times 337{,}5 = 2\,025$ pièces.
+- **Panneau 2.** La production cumulée monte de plus en plus vite : chaque heure produit 15 pièces de plus que la précédente.
+- **Interprétation.** Le total se lit comme une aire : nombre d'heures × hauteur moyenne.
 
 ## Exercice 2 — Dépréciation d'un équipement
 
@@ -222,9 +295,55 @@ print(f"n = {n} ans : V = {V:.0f} €")
 
    Il faut **37 ans** ($V_{36} \approx 1\,003$ €, $V_{37} \approx 883$ €). La convergence vers 0 est lente.
 
+::: demonstration
+
+**Données.** $V_0 = 100\,000$ €, perte de 12 % par an.
+
+**On cherche.** $V_5$, $V_{10}$, la limite de $(V_n)$ et le premier $n$ tel que $V_n < 1\,000$.
+
+**Étape 1.** Perdre 12 %, c'est multiplier par $1 - 0{,}12 = 0{,}88$ : $V_{n+1} = 0{,}88\,V_n$, donc $(V_n)$ est géométrique de raison $0{,}88$ et $V_n = 100\,000 \times 0{,}88^n$. La calculatrice donne $0{,}88^5 \approx 0{,}52773$ et $0{,}88^{10} \approx 0{,}27850$, d'où $V_5 \approx 52\,773$ et $V_{10} \approx 27\,850$.
+
+**Étape 2.** Comme $-1 < 0{,}88 < 1$, $\lim\limits_{n \to +\infty} 0{,}88^n = 0$, et par produit par $100\,000$ :
+
+$$\lim_{n \to +\infty} V_n = 0$$
+
+**Étape 3.** On cherche $n$ tel que :
+
+$$100\,000 \times 0{,}88^n < 1\,000$$
+
+On divise les deux membres par $100\,000$, positif :
+
+$$0{,}88^n < 0{,}01$$
+
+La fonction $\ln$ est strictement croissante sur $]0 \,; +\infty[$ : elle conserve l'ordre. Avec $\ln(q^n) = n \ln q$ :
+
+$$n\,\ln(0{,}88) < \ln(0{,}01)$$
+
+On divise par $\ln(0{,}88)$, qui est **négatif** : le sens de l'inégalité change.
+
+$$n > \frac{\ln(0{,}01)}{\ln(0{,}88)} \approx 36{,}02$$
+
+$n$ est un entier, donc le premier qui convient est $n = 37$.
+
+**Conclusion.** $V_5 \approx 52\,773$ €, $V_{10} \approx 27\,850$ € ; la valeur tend vers 0 sans l'atteindre ($V_{12} \approx 21\,567$ €) et passe sous 1 000 € à partir de $n = 37$ ans.
+
+:::
+
+```python run
+from math import log
+V = lambda n: 100_000 * 0.88**n
+print("V5 =", round(V(5)), " V10 =", round(V(10)), " V12 =", round(V(12)))
+print("seuil :", round(log(0.01) / log(0.88), 2), "→ n = 37 ; V36 =", round(V(36)), " V37 =", round(V(37)))
+```
+
 ![La valeur V(n) = 100 000 × 0,88ⁿ pour n de 0 à 40 : 52 773 € à 5 ans, 27 850 € à 10 ans, 21 567 € à 12 ans ; elle passe sous 1 000 € (1 %) à 37 ans](img/suites-graphe-ex2.svg)
 
-**Sur le graphe.** La valeur chute vite les premières années, puis de plus en plus lentement : les points se couchent sur l'axe sans jamais le toucher. À 12 ans, le point est encore nettement au-dessus de zéro (21 567 €) ; la ligne des 1 000 € n'est franchie qu'à 37 ans.
+**Sur le graphe.**
+
+- **Allure.** La valeur chute vite les premières années, puis de plus en plus lentement : les points se couchent sur l'axe sans jamais le toucher.
+- **À 12 ans.** $V_{12} = 100\,000 \times 0{,}88^{12} \approx 21\,567$ €, encore nettement au-dessus de zéro.
+- **Ligne des 1 000 €.** Franchie seulement à $n = 37$ ans.
+- **Interprétation.** Une suite géométrique de raison $0 < q < 1$ tend vers 0 sans l'atteindre.
 
 ## Exercice 3 — Niveau d'une cuve de fluide de coupe (exercice pivot : maintenance)
 
@@ -277,9 +396,47 @@ print(f"semaine {n} : u = {u:.1f} L")
 
    $$\frac{18}{0{,}04} = 450\text{ L}$$
 
+::: demonstration
+
+**Données.** $u_0 = 500$ L, $u_{n+1} = 0{,}96\,u_n + 15$ ; seuil de la pompe 400 L.
+
+**On cherche.** La limite de $(u_n)$, la première semaine sous 400 L et l'apport minimal $b$.
+
+**Étape 1.** On pose $v_n = u_n - 375$. Alors :
+
+$$v_{n+1} = 0{,}96\,u_n + 15 - 375 = 0{,}96\,(u_n - 375) = 0{,}96\,v_n$$
+
+$(v_n)$ est géométrique de raison 0,96 et de premier terme $v_0 = 125$, donc $u_n = 375 + 125 \times 0{,}96^n$.
+
+**Étape 2.** Comme $0 < 0{,}96 < 1$, $0{,}96^n \to 0$, donc $\lim\limits_{n \to +\infty} u_n = 375$.
+
+**Étape 3.** $u_n < 400 \iff 125 \times 0{,}96^n < 25 \iff 0{,}96^n < 0{,}2$, et comme $\ln(0{,}96) < 0$ :
+
+$$n > \frac{\ln(0{,}2)}{\ln(0{,}96)} \approx 39{,}4$$
+
+**Étape 4.** Avec un apport $b$, le niveau d'équilibre vaut $\ell = \dfrac{b}{0{,}04}$ et, comme à l'étape 1, $u_n = \ell + (500 - \ell)\,0{,}96^n$. Si $\ell \le 500$, alors $u_n \ge \ell$ pour tout $n$ ; il suffit donc que $\ell \ge 400$, soit $b \ge 16$. Si $b < 16$, $u_n$ tend vers $\ell < 400$ et finit par passer sous le seuil.
+
+**Conclusion.** Le volume tend vers 375 L et passe sous 400 L à la semaine 40 ; il faut un apport d'au moins 16 L par semaine, et 18 L le stabilisent à 450 L avec 50 L de marge.
+
+:::
+
+```python run
+from math import log
+u = lambda n, b=15: b / 0.04 + (500 - b / 0.04) * 0.96**n
+print("u1 =", round(u(1), 1), " u2 =", round(u(2), 1), " u39 =", round(u(39), 1), " u40 =", round(u(40), 1))
+print("seuil :", round(log(0.2) / log(0.96), 2))
+for b in (15, 16, 18):
+    print(f"apport {b} L : minimum sur 500 semaines = {min(u(n, b) for n in range(500)):.1f} L, limite {b / 0.04:.0f} L")
+```
+
 ![Volume de la cuve semaine par semaine, de 0 à 80, en partant de 500 L : apport 15 L, il tend vers 375 L et passe sous 400 L à la semaine 40 ; apport 16 L, il tend vers 400 L ; apport 18 L, il tend vers 450 L ; ligne rouge à 400 L, minimum de la pompe](img/suites-graphe-ex3.svg)
 
-**Sur le graphe.** Avec 15 L par semaine (orange), la courbe descend lentement vers 375 L et coupe la ligne des 400 L à la semaine 40 : la panne n'arrive qu'au bout de 9 mois, c'est pourquoi on ne la voit pas venir. Avec 16 L (violet), elle frôle les 400 L par le haut. Avec 18 L (vert), elle se stabilise à 450 L, avec 50 L de marge.
+**Sur le graphe.**
+
+- **15 L (orange).** La courbe descend lentement vers $\ell = 15/0{,}04 = 375$ L et coupe la ligne des 400 L à la semaine 40, au bout de 9 mois.
+- **16 L (violet).** Limite $16/0{,}04 = 400$ L : la courbe frôle les 400 L par le haut.
+- **18 L (vert).** Limite $18/0{,}04 = 450$ L : 50 L de marge.
+- **Interprétation.** La panne arrive si lentement qu'on ne la voit pas venir : seule la limite permet de la prévoir.
 
 **Décision : on programme un apport de 18 L par semaine, qui stabilise la cuve à 450 L, au lieu des 15 L actuels qui la mèneraient sous le seuil de la pompe en 40 semaines.**
 

@@ -1,0 +1,2005 @@
+{
+  "courses": {
+    "mathematiques/fil-3-trigonometrie/formules-addition.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "5ab6cfbb1cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "f018b3de2a51",
+        "invariants": "2908cc00fa95"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "f018b3de2a51",
+        "invariants": "2908cc00fa95"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "f018b3de2a51",
+        "invariants": "2908cc00fa95"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) », en vigueur, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "f018b3de2a51",
+        "invariants": "2908cc00fa95"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "99b13653bc81"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "4787a83fc103",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "4787a83fc103",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "4787a83fc103",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) », en vigueur, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "4787a83fc103",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : antithèses dramatiques retirées (« Ce n'est pas une bizarrerie », « Ce n'est pas un jeu »), reprises de la passe du 6 décembre sur le texte réécrit en listes.",
+        "fingerprint": "485e37b80b7d",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : 2 phrases de plus de 30 mots coupées (le plan complexe, l'usage en électricité et vibrations), calcul en forme algébrique en deux phrases.",
+        "fingerprint": "485e37b80b7d",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute : texte relu, sens, formules, nombres et liens inchangés (empreinte des invariants identique).",
+        "fingerprint": "485e37b80b7d",
+        "invariants": "1434db40f7a5"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "9ff52739414e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart. Sur le graphe de l'exercice 1 : « pente » remplacé par « coefficient directeur » (vocabulaire de première).",
+        "fingerprint": "426ea53eebea"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "426ea53eebea"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "dfe15ab2eb46",
+        "invariants": "c46d9fb853b8"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "dfe15ab2eb46",
+        "invariants": "c46d9fb853b8"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "dfe15ab2eb46",
+        "invariants": "c46d9fb853b8"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "dfe15ab2eb46",
+        "invariants": "c46d9fb853b8"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "47c114482673"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "203b9a19eaee"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "18c2b8cf3fb9",
+        "invariants": "2764ba362071"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "18c2b8cf3fb9",
+        "invariants": "2764ba362071"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "18c2b8cf3fb9",
+        "invariants": "2764ba362071"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "18c2b8cf3fb9",
+        "invariants": "2764ba362071"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "d2a507e22693"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "15ee43a1cc88",
+        "invariants": "fc2afeef7fc5"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "15ee43a1cc88",
+        "invariants": "fc2afeef7fc5"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "15ee43a1cc88",
+        "invariants": "fc2afeef7fc5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "15ee43a1cc88",
+        "invariants": "fc2afeef7fc5"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "6a81540bf735"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "6a81540bf735"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (seconde) : la notation ∛20, absente du programme, est maintenant définie (« le nombre positif dont le cube vaut 20, sa racine cubique ») ; étapes et liens relus.",
+        "fingerprint": "225c32bafd73"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "1f20746b80a1",
+        "invariants": "389fcc3eab5e"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "1f20746b80a1",
+        "invariants": "389fcc3eab5e"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "1f20746b80a1",
+        "invariants": "389fcc3eab5e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "1f20746b80a1",
+        "invariants": "389fcc3eab5e"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/dichotomie.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "8a9e3883f0a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "40b7306281c6",
+        "invariants": "c626fc230c69"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "40b7306281c6",
+        "invariants": "c626fc230c69"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "40b7306281c6",
+        "invariants": "c626fc230c69"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "40b7306281c6",
+        "invariants": "c626fc230c69"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "ced11e6b7c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "452bc31c057a",
+        "invariants": "9c8c77510c72"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "452bc31c057a",
+        "invariants": "9c8c77510c72"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "452bc31c057a",
+        "invariants": "9c8c77510c72"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "452bc31c057a",
+        "invariants": "9c8c77510c72"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/moindres-carres.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
+        "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
+        "fingerprint": "db7daf1f6c6f"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "c57a86cb115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "c8a0a2524716",
+        "invariants": "8dbfa3c27c7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "c8a0a2524716",
+        "invariants": "8dbfa3c27c7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "c8a0a2524716",
+        "invariants": "8dbfa3c27c7e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "c8a0a2524716",
+        "invariants": "8dbfa3c27c7e"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "92cc21ce64a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "13ff63d8a5b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "366963f039d5",
+        "invariants": "fa99aca467c4"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "366963f039d5",
+        "invariants": "fa99aca467c4"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "366963f039d5",
+        "invariants": "fa99aca467c4"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "366963f039d5",
+        "invariants": "fa99aca467c4"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/fiabilite.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "f7526f474b17"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "ae77c15d7c5b"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "56e1234803d4",
+        "invariants": "a03f89475804"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "56e1234803d4",
+        "invariants": "a03f89475804"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "56e1234803d4",
+        "invariants": "a03f89475804"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "56e1234803d4",
+        "invariants": "a03f89475804"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "8a469c3069bc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "8a469c3069bc"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (BUT) : cours passé de terminale à BAC+1 (la loi normale n'est pas au programme de terminale), lien vidéo « terminale » remplacé ; Φ défini dans la première démonstration.",
+        "fingerprint": "2b00b28d0e62"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "4a6e16c36b50"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "8edaba90670e",
+        "invariants": "728ec2852f5c"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "8edaba90670e",
+        "invariants": "728ec2852f5c"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "8edaba90670e",
+        "invariants": "728ec2852f5c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "8edaba90670e",
+        "invariants": "728ec2852f5c"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/msp-capabilite.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "94241b8b3a74"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "780a4faf8d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "3d8a26c971e1",
+        "invariants": "1bfe318cd1ff"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "3d8a26c971e1",
+        "invariants": "1bfe318cd1ff"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "3d8a26c971e1",
+        "invariants": "1bfe318cd1ff"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "3d8a26c971e1",
+        "invariants": "1bfe318cd1ff"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "7d05f17a6dda"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "7d05f17a6dda"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève (première) : le schéma du début ne donne plus E(X) = np, formule de la loi binomiale de terminale, mais l'espérance comme nombre moyen ; le reste relu au niveau.",
+        "fingerprint": "4e1f9198523f"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "1cf1ad18d621",
+        "invariants": "14cf5bf34a64"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "1cf1ad18d621",
+        "invariants": "14cf5bf34a64"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "1cf1ad18d621",
+        "invariants": "14cf5bf34a64"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "1cf1ad18d621",
+        "invariants": "14cf5bf34a64"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/probabilites-simples.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart.",
+        "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "ee21c8db0904"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "9631c92dd6f1",
+        "invariants": "08a71cf49535"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "9631c92dd6f1",
+        "invariants": "08a71cf49535"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "9631c92dd6f1",
+        "invariants": "08a71cf49535"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "9631c92dd6f1",
+        "invariants": "08a71cf49535"
+      }
+    ],
+    "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
+        "fingerprint": "b080b6fa9e9f"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : tous les blocs Python relancés et comparés aux conclusions et aux légendes des dessins ; aucun écart. Nouveaux dessins (boîte à moustaches des temps de cycle, boîtes des machines A et B) générés à partir des valeurs et relus en capture ; dessin des boîtes remis dans la question 1 de l'exercice 3 (liste numérotée).",
+        "fingerprint": "c768e829cb39"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
+        "fingerprint": "c768e829cb39"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "9bc5777fbfea",
+        "invariants": "587e21ddf207"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "9bc5777fbfea",
+        "invariants": "587e21ddf207"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "9bc5777fbfea",
+        "invariants": "587e21ddf207"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "9bc5777fbfea",
+        "invariants": "587e21ddf207"
+      }
+    ],
+    "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme cycle 4 (3e) cité ; vocabulaire du programme : représentation graphique, fonction linéaire, coefficient directeur, ordonnée à l'origine, image, antécédent, coefficient multiplicateur ; exercice 3 : l'inéquation est remplacée par l'équation C_A(n) = C_B(n) et une résolution graphique (niveau 3e) ; 3 démonstrations + Python.",
+        "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "e91a14758b18",
+        "invariants": "85424d4a6f13"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "e91a14758b18",
+        "invariants": "85424d4a6f13"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "e91a14758b18",
+        "invariants": "85424d4a6f13"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "e91a14758b18",
+        "invariants": "85424d4a6f13"
+      }
+    ],
+    "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de seconde cité ; valeur absolue ajoutée (fonction de référence de seconde) ; forme canonique, discriminant et signe du second degré passés en approfondissement de première ; démonstrations par développement et signe d'un produit (méthodes de seconde) ; 3 démonstrations + Python.",
+        "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "152ba8672f41",
+        "invariants": "5815696bade8"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "152ba8672f41",
+        "invariants": "5815696bade8"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "152ba8672f41",
+        "invariants": "5815696bade8"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "152ba8672f41",
+        "invariants": "5815696bade8"
+      }
+    ],
+    "mathematiques/fil-1-linearite/derivation-vitesse.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de spécialité de première cité ; taux de variation, sécante, coefficient directeur ; dérivée seconde signalée comme notion de terminale utilisée en physique ; 3 démonstrations + Python.",
+        "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "06a5484f8d19",
+        "invariants": "cf9ca6fd2682"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "06a5484f8d19",
+        "invariants": "cf9ca6fd2682"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "06a5484f8d19",
+        "invariants": "cf9ca6fd2682"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "06a5484f8d19",
+        "invariants": "cf9ca6fd2682"
+      }
+    ],
+    "mathematiques/fil-1-linearite/suites-limites.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité (suites de première rappelées) ; définition de la convergence par les intervalles ouverts ; suite arithmético-géométrique et suite auxiliaire ; seuils par ln ; 3 démonstrations + Python.",
+        "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$ ; arrondi 36,03 corrigé en 36,02 dans les suites).",
+        "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "d08f3586a7d3",
+        "invariants": "b5dec0dd0f81"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "d08f3586a7d3",
+        "invariants": "b5dec0dd0f81"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "d08f3586a7d3",
+        "invariants": "b5dec0dd0f81"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "d08f3586a7d3",
+        "invariants": "b5dec0dd0f81"
+      }
+    ],
+    "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité (exponentielle de première rappelée) ; définition de exp comme unique solution de f' = f, f(0) = 1 ; ln comme fonction réciproque ; 3 démonstrations + Python.",
+        "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "02a7701d537d",
+        "invariants": "8e2a8a097fad"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "02a7701d537d",
+        "invariants": "8e2a8a097fad"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "02a7701d537d",
+        "invariants": "8e2a8a097fad"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "02a7701d537d",
+        "invariants": "8e2a8a097fad"
+      }
+    ],
+    "mathematiques/fil-1-linearite/integrales.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité ; intégrale d'une fonction continue positive comme aire en unités d'aire ; hypothèse de continuité du théorème fondamental ; 3 démonstrations + Python.",
+        "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "7533c2ca7bbd",
+        "invariants": "b9a8c567809f"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "7533c2ca7bbd",
+        "invariants": "b9a8c567809f"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "7533c2ca7bbd",
+        "invariants": "b9a8c567809f"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) », remplacé, vérifié le 2026-12-06 sur https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt ; s'applique jusqu'au 2027-08-31, puis « Programme de spécialité mathématiques de terminale générale (BO n° 14 du 2 avril 2026) ». Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "7533c2ca7bbd",
+        "invariants": "b9a8c567809f"
+      }
+    ],
+    "mathematiques/fil-1-linearite/derivees-differentielles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F111 et R1.04 cités ; dérivée d'une composée, développement limité avec o(θ³), forme logarithmique des incertitudes ; 3 démonstrations + Python.",
+        "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "d43e2fea7885"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "dcc9529a4527",
+        "invariants": "583c6fae40f5"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "dcc9529a4527",
+        "invariants": "583c6fae40f5"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "dcc9529a4527",
+        "invariants": "583c6fae40f5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "dcc9529a4527",
+        "invariants": "583c6fae40f5"
+      }
+    ],
+    "mathematiques/fil-1-linearite/formule-taylor.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F111 et R1.04 cités ; inégalité de Taylor-Lagrange justifiée (sens de variation de f''') ; parité du cosinus pour passer à l'ordre 2m + 1 ; 3 démonstrations + Python.",
+        "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "316f07091236"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "6c02cd44360f",
+        "invariants": "5ef97d9c8224"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "6c02cd44360f",
+        "invariants": "5ef97d9c8224"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "6c02cd44360f",
+        "invariants": "5ef97d9c8224"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "6c02cd44360f",
+        "invariants": "5ef97d9c8224"
+      }
+    ],
+    "mathematiques/fil-1-linearite/calcul-integral.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F211 cité ; hypothèses de l'intégration par parties (classe C1) et du changement de variable ; intégrales impropres traitées par limite en N ; 3 démonstrations + Python.",
+        "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "7176078b2235"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "cdcad69f8241",
+        "invariants": "24e0f8b447a6"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "cdcad69f8241",
+        "invariants": "24e0f8b447a6"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "cdcad69f8241",
+        "invariants": "24e0f8b447a6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "cdcad69f8241",
+        "invariants": "24e0f8b447a6"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : bloc Python de l'exercice 3 sans __import__ (log importé de math), interdit dans le navigateur ; résultat inchangé.",
+        "fingerprint": "7fbc745daa43",
+        "invariants": "7649a7c70613"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : bloc Python exécuté, R1, R2, R3 à 8000 h et primitive de R2 en 1e6 et 1e9 h conformes au texte.",
+        "fingerprint": "7fbc745daa43",
+        "invariants": "7649a7c70613"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : rien à changer, le texte du cours est le même.",
+        "fingerprint": "7fbc745daa43",
+        "invariants": "7649a7c70613"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17 juin 2021) cité, en vigueur ; repère PPN DUT 2010 signalé remplacé.",
+        "fingerprint": "7fbc745daa43",
+        "invariants": "7649a7c70613"
+      }
+    ],
+    "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F311 cité ; différentielle totale, théorème de Fubini pour les bandes, dérivée logarithmique de ρ, incertitude type composée (mesures indépendantes) ; 3 démonstrations + Python.",
+        "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "c42d53f0663e"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "4d5a6b5d4a11",
+        "invariants": "880672673284"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "4d5a6b5d4a11",
+        "invariants": "880672673284"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "4d5a6b5d4a11",
+        "invariants": "880672673284"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "4d5a6b5d4a11",
+        "invariants": "880672673284"
+      }
+    ],
+    "mathematiques/fil-1-linearite/equations-differentielles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F211 cité (y' = ay + b rappelée en terminale) ; changement d'inconnue u = θ − 20, équation caractéristique et régimes ; 3 démonstrations + Python (dont méthode d'Euler).",
+        "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : explications « Ce que cela représente » et « Sur le graphe » en puces étiquetées, calcul littéral avec les symboles dans Méthode et Résultat, transformations des démonstrations une par ligne annoncées par une phrase (règles de Timmy 14:48 et 14:57).",
+        "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des nouvelles puces recalculées (formules, arrondis), confrontées aux dessins et aux blocs Python exécutés sans erreur.",
+        "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque étape justifiée par une phrase courte, paragraphes de 60 mots au plus, puces de 40 mots au plus, vocabulaire de la classe ; check_format à 0 erreur.",
+        "fingerprint": "5f549cc9b118"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Réécriture : ligne « Programme officiel » refaite, le BUT GMP (BO spécial n° 4 du 17 juin 2021) cité comme programme et la fiche du PPN du DUT 2010 en repère, car le DUT est remplacé par le BUT depuis 2021.",
+        "fingerprint": "04aaa5e0d4da",
+        "invariants": "8bb6ce49c436"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : ressources du BUT citées (R1.04, R2.04, R3.04, R1.08, compétence « Exploiter ») conservées telles quelles ; le reste du cours est inchangé.",
+        "fingerprint": "04aaa5e0d4da",
+        "invariants": "8bb6ce49c436"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : la ligne nomme d'abord le programme en vigueur, puis le repère historique ; check_format à 0 erreur.",
+        "fingerprint": "04aaa5e0d4da",
+        "invariants": "8bb6ce49c436"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
+        "fingerprint": "04aaa5e0d4da",
+        "invariants": "8bb6ce49c436"
+      }
+    ]
+  }
+}

@@ -26,6 +26,8 @@ Only the Python standard library is used.
 
 from __future__ import annotations
 
+import hashlib
+import textwrap
 import json
 import os
 import re
@@ -33,8 +35,14 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote
+
+import humanizer
+
+import check_python
+from official_sources import CitationCheck, load_registry
 
 # --- Rules ---------------------------------------------------------------------
 
@@ -62,10 +70,56 @@ SHEET_IN_TITLE = re.compile(MARK['sheet_in_title'])
 TRAP_NAME = re.compile(r'> \*\*(' + re.escape(MARK['trap'][len('> **'):]) + r'[^*]*)\*\*')
 
 DEMONSTRATIONS = RULES['demonstrations']
-DEMONSTRATION_FOLDERS = set(DEMONSTRATIONS['folders'])
+DEMONSTRATION_FOLDERS = DEMONSTRATIONS['folders']
 DEMONSTRATION_OPENING = DEMONSTRATIONS['opening']
 DEMONSTRATION_CLOSING = DEMONSTRATIONS['closing']
 PYTHON_RUN = DEMONSTRATIONS['python']
+
+WRITING = RULES['writing']
+WRITING_FOLDERS = WRITING['folders']
+PROGRAMME_MARKER = WRITING['programme_marker']
+PROGRAMMES_BY_GRADE = WRITING['programmes_by_grade']
+CONCLUSION = WRITING['demonstration_conclusion']
+REASONING_MARKER = WRITING['reasoning_marker']
+REASONING_KINDS = WRITING['reasoning_kinds']
+REASONING_FOLDERS = WRITING['reasoning_folders']
+EXPLANATION = WRITING['explanation']
+EXPLANATION_FOLDERS = EXPLANATION['folders']
+EXPLANATION_MARKERS = EXPLANATION['markers']
+# « **Sur le graphe** (dessin 3). » : a marker written another way.
+MARKER_START = re.compile('^(?:' + '|'.join(re.escape(m.rstrip('.*')) for m in EXPLANATION_MARKERS) + ')')
+LITERAL = EXPLANATION['literal']
+STEPS = EXPLANATION['steps']
+FORMULA = re.compile(r'\$\$(.+?)\$\$|\$(.+?)\$', re.S)
+LABEL = re.compile(r'^- \*\*([^*]+?)\.\*\*(?:\s|$)')
+LIST_ITEM = re.compile(r'^(?:[-*]|\d+\.)\s+')
+NOT_PROSE = ('#', '|', '!', ':::', '<', '$$')
+VOCABULARY = [
+    (re.compile(term['avoid']), term['use'], set(term.get('grades', [])))
+    for term in WRITING['vocabulary']
+]
+UNIT_GLUED = re.compile(r'(?<![\w,.])\d+(?:,\d+)?(' + '|'.join(map(re.escape, WRITING['units'])) + r')(?![\w/])')
+DECIMAL_POINT = re.compile(r'(?<![\w.,/-])\d+\.\d+(?!\w|\.\d)')
+LINK_TARGET = re.compile(r'\]\([^)]*\)')
+URL = re.compile(r'https?://\S+')
+QUOTED = re.compile(r'«[^»]*»')
+
+OFFICIAL_SOURCES = RULES['official_sources']
+SOURCES_FILE = OFFICIAL_SOURCES['registry']
+SOURCES = load_registry(Path(__file__).with_name(SOURCES_FILE))
+OFFICIAL_MARKERS = tuple(OFFICIAL_SOURCES['official_markers'])
+
+AGENTS = RULES['agents']
+REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(encoding='utf-8'))
+JOURNAL_FILE = AGENTS['journal']
+FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
+AGENT_FIELDS = AGENTS['required_fields']
+DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
+ORIGIN_FIELDS = AGENTS['origin_fields']
+MCP_FIELDS = AGENTS['mcp_fields']
+
+HUMANIZER = RULES['humanizer']
+HUMANIZER_FOLDERS = HUMANIZER['folders']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -511,7 +565,8 @@ class MathsChapter:
         every = quotes(self.course.text)
         key_points = [q for q in every if q[1].startswith(MARK['key_point'])]
         traps = [q for q in every if q[1].startswith(MARK['trap'])]
-        others = [q for q in every if q not in key_points and q not in traps and not q[1].startswith(MARK['chapter_line'])]
+        heads = (MARK['chapter_line'], PROGRAMME_MARKER)
+        others = [q for q in every if q not in key_points and q not in traps and not q[1].startswith(heads)]
         bounds = self.section_bounds('representation')
         if len(key_points) != 1:
             line = key_points[1][0] if len(key_points) > 1 else self.first_line_number
@@ -519,7 +574,7 @@ class MathsChapter:
         elif bounds and not bounds[0] < key_points[0][0] < bounds[1]:
             self.error('maths-a-retenir', key_points[0][0], '« À retenir » doit être dans « Ce que la notion représente »')
         for n, _ in others:
-            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, « À retenir » et les trois pièges sont des citations')
+            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, la ligne « Programme officiel », « À retenir » et les trois pièges sont des citations')
 
     def check_representation(self) -> None:
         """Section 1: sub-parts and a Mermaid diagram."""
@@ -611,7 +666,7 @@ class MathsChapter:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit finir par un graphe exact (dessin SVG)')
         if not reads_graph:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit avoir un paragraphe « **Sur le graphe.** »')
-        if Path(self.name).parts[0] in DEMONSTRATION_FOLDERS:
+        if in_folders(self.name, DEMONSTRATION_FOLDERS):
             self.check_demonstration(line_number, title, after)
         if MARK['pivot'] in title_line and not svg_lines([(m, t) for m, t in body if m < solution]):
             self.error('maths-pivot', line_number, 'l\'exercice pivot doit avoir un vrai dessin de la pièce ou du montage avant la solution')
@@ -983,6 +1038,433 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
     close()
 
 
+# --- Writing guide (courses rewritten to the official curricula) ----------------
+
+
+def in_folders(name: str, folders: list[str]) -> bool:
+    """The course lies in one of the folders (a subject or a chapter: « physique », « mathematiques/fil-3-… »)."""
+    path = Path(name).as_posix()
+    return any(path == folder or path.startswith(folder.rstrip('/') + '/') for folder in folders)
+
+
+def without_targets(line: str) -> str:
+    """The line without inline code, link targets and web addresses."""
+    return URL.sub('', LINK_TARGET.sub(']', INLINE_CODE.sub('', line)))
+
+
+def without_formulas(line: str) -> str:
+    return re.sub(r'\$\$.+?\$\$|\$[^$]+\$', '', line.replace('\\$', ''))
+
+
+def check_writing(course: Course, report: Report, formulas: bool) -> None:
+    """Rules of guide-redaction/README.md: official programme, vocabulary, French number and unit writing.
+
+    formulas: also look for decimal points in the formulas (the maths chapters
+    already have their own rule, « maths-virgule »).
+    """
+    name = course.name
+    check_programme_line(course, report)
+    for number, line in course.text:
+        text = without_targets(line)
+        grade = course.header.get(GRADE_FIELD, '')
+        for pattern, official, grades in VOCABULARY:
+            if (not grades or grade in grades) and (m := pattern.search(QUOTED.sub('', text))):
+                report.error('vocabulaire', name, number, f'« {m.group(0)} » : écrire « {official} » (voir le guide de rédaction)')
+        prose = without_formulas(text)
+        if m := DECIMAL_POINT.search(prose):
+            report.error('virgule-decimale', name, number, f'« {m.group(0)} » : en français, la virgule sépare les décimales ({m.group(0).replace(".", ",")})')
+        for formula in maths_pieces(line) if formulas else []:
+            if m := DECIMAL_POINT.search(formula):
+                report.error('virgule-decimale', name, number, f'« {m.group(0)} » dans une formule : écrire {m.group(0).replace(".", "{,}")}')
+        if m := UNIT_GLUED.search(prose):
+            report.error('unite-espace', name, number, f'« {m.group(0)} » : une espace sépare le nombre de son unité')
+    check_demonstration_conclusions(course, report)
+    if in_folders(course.name, REASONING_FOLDERS):
+        check_demonstration_reasoning(course, report)
+
+
+def word_count(text: str) -> int:
+    """Words of a prose text: a formula $…$ and a link count as what they show, one word for a formula."""
+    text = re.sub(r'\$[^$]+\$', 'F', text.replace('\\$', ''))
+    return len(LINK_TARGET.sub(']', text).replace('[', '').replace(']', '').split())
+
+
+def prose_units(course: Course) -> list[tuple[int, int, str]]:
+    """Paragraphs and list items of the body, with their first line and indentation, display formulas left out."""
+    units: list[tuple[int, int, str]] = []
+    in_display = False
+    current: list | None = None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith('$$') or in_display:
+            if stripped.startswith('$$') and not (len(stripped) > 2 and stripped.endswith('$$')):
+                in_display = not in_display
+            elif in_display and stripped.endswith('$$'):
+                in_display = False
+            current = None
+            continue
+        if stripped in ('', '>') or stripped.startswith(NOT_PROSE):
+            current = None
+            continue
+        indent = len(line) - len(line.lstrip())
+        if current is None or LIST_ITEM.match(stripped) or stripped.startswith('>') != current[3]:
+            current = [number, indent, stripped, stripped.startswith('>')]
+            units.append(current)
+        else:
+            current[2] += ' ' + stripped.lstrip('> ')
+    return [(n, i, t) for n, i, t, _q in units]
+
+
+def check_explanations(course: Course, report: Report) -> None:
+    """Guide § 4: a result is explained by a marker alone on its line and short labelled items, never a block of text."""
+    units = prose_units(course)
+    headings = [number for number, line in course.text if line.startswith('#')]
+    explained: set[int] = set()
+    for k, (number, indent, text) in enumerate(units):
+        if not MARKER_START.match(text):
+            continue
+        explained.add(k)
+        marker = text if text in EXPLANATION_MARKERS else None
+        if marker is None:
+            report.error('explication', course.name, number, f'« {text[:40]}… » : le marqueur ({" ; ".join(EXPLANATION_MARKERS)}) est seul sur sa ligne, suivi d\'une liste de puces étiquetées')
+            continue
+        items = []
+        end = course.text[-1][0] + 1 if course.text else number
+        for j in range(k + 1, len(units)):
+            n2, indent2, text2 = units[j]
+            closed = any(units[j - 1][0] < h < n2 for h in headings)
+            if closed or indent2 < indent or (indent2 == indent and not text2.startswith('- ')):
+                end = n2
+                break
+            if indent2 == indent:
+                items.append((n2, text2))
+                explained.add(j)
+        check_explanation_items(course, report, number, marker, items)
+        check_literal_calculation(course, report, items, end)
+    limit = EXPLANATION['paragraph_max_words']
+    for k, (number, _indent, text) in enumerate(units):
+        if k in explained or text.startswith(tuple(EXPLANATION['header_quotes'])):
+            continue
+        body = LIST_ITEM.sub('', text.lstrip('> '))
+        if (words := word_count(body)) > limit:
+            report.error('paragraphe-long', course.name, number, f'paragraphe de {words} mots (au plus {limit}) : le découper en étapes courtes ou en liste étiquetée')
+
+
+def check_justified_steps(course: Course, report: Report) -> None:
+    """In a demonstration, one transformation per display formula, each announced by a short sentence; no implication arrow."""
+    inside, previous_display, sentence_since = False, False, True
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            inside, previous_display, sentence_since = True, False, True
+            continue
+        if not inside:
+            continue
+        if stripped == DEMONSTRATION_CLOSING:
+            inside = False
+        elif stripped.startswith('$$'):
+            if any(arrow in stripped for arrow in STEPS['implications']):
+                report.error('etape-justifiee', course.name, number, 'flèche d\'implication dans un calcul : écrire chaque transformation sur sa ligne, annoncée par une courte phrase (« on ajoute … aux deux membres »)')
+            if previous_display and not sentence_since:
+                report.error('etape-justifiee', course.name, number, 'deux formules se suivent sans phrase : dire en une courte phrase ce que fait cette étape')
+            previous_display, sentence_since = True, False
+        elif stripped:
+            sentence_since = True
+
+
+def has_literal_calculation(text: str) -> bool:
+    """True when the text holds a formula that states a relation (a calculation written with symbols)."""
+    return any(relation in (m.group(1) or m.group(2)) for m in FORMULA.finditer(text) for relation in LITERAL['relations'])
+
+
+def check_literal_calculation(course: Course, report: Report, items: list[tuple[int, str]], end: int) -> None:
+    """« Méthode » and « Résultat » items write the calculation with symbols, inline or in a display formula below them."""
+    starts = [n for n, _text in items] + [end]
+    for (n, text), stop in zip(items, starts[1:]):
+        if not (m := LABEL.match(text)) or m.group(1) not in LITERAL['labels']:
+            continue
+        lines = '\n'.join(line for number, line in course.text if n <= number < stop)
+        if not has_literal_calculation(lines):
+            report.error('calcul-litteral', course.name, n, f'« {m.group(1)} » : écrire le calcul littéral avec les symboles (formule $…$ avec =, ≈, <…), pas en phrases')
+
+
+def check_explanation_items(course: Course, report: Report, number: int, marker: str, items: list[tuple[int, str]]) -> None:
+    rule = EXPLANATION_MARKERS[marker]
+    if not items:
+        report.error('explication', course.name, number, f'« {marker} » doit être suivi d\'une liste de puces « - **Étiquette.** … »')
+        return
+    labels = []
+    for n, text in items:
+        if not (m := LABEL.match(text)):
+            report.error('explication', course.name, n, f'puce sans étiquette en gras finie par un point (« - **Données.** … ») : « {text[:40]}… »')
+            continue
+        labels.append(m.group(1))
+        limit = EXPLANATION['item_max_words']
+        if (words := word_count(text[2:])) > limit:
+            report.error('explication', course.name, n, f'puce de {words} mots (au plus {limit}) : la découper')
+    if allowed := rule.get('labels'):
+        ranks = [allowed.index(label) if label in allowed else -1 for label in labels]
+        missing = [label for label in rule.get('required', []) if label not in labels]
+        if -1 in ranks or ranks != sorted(ranks) or missing:
+            report.error('explication', course.name, number, f'« {marker} » : étiquettes {" → ".join(allowed)} dans cet ordre, au moins {", ".join(rule.get("required", []))} ; trouvé {labels}')
+    if (last := rule.get('last')) and labels and labels[-1] != last:
+        report.error('explication', course.name, number, f'« {marker} » : la dernière puce est « **{last}.** »')
+
+
+def check_programme_line(course: Course, report: Report) -> None:
+    """Under the chapter line, « > **Programme officiel** · <programme of the course's grade> · <part of it> »."""
+    grade = course.header.get(GRADE_FIELD, '')
+    allowed = PROGRAMMES_BY_GRADE.get(grade, [])
+    head = []
+    for number, line in course.text:
+        if line.startswith('# '):
+            break
+        if line.startswith(PROGRAMME_MARKER):
+            head.append((number, line))
+    if not head:
+        report.error('programme', course.name, course.header_end, f'ligne « {PROGRAMME_MARKER} · … » absente sous la ligne du fil rouge')
+        return
+    number, line = head[0]
+    if not any(label in line for label in allowed):
+        choices = ' ; '.join(f'« {label} »' for label in allowed) or 'aucun programme connu pour cette classe'
+        report.error('programme', course.name, number, f'le programme cité n\'est pas celui de la classe « {grade} » : {choices}')
+
+
+def check_demonstration_conclusions(course: Course, report: Report) -> None:
+    """Each demonstration ends, like a written answer, with a « **Conclusion.** » line."""
+    opened, concluded = None, False
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            opened, concluded = number, False
+        elif opened is not None and stripped == DEMONSTRATION_CLOSING:
+            if not concluded:
+                report.error('demonstration', course.name, opened, f'la démonstration doit finir par une ligne « {CONCLUSION} … »')
+            opened = None
+        elif opened is not None and stripped.startswith(CONCLUSION):
+            concluded = True
+
+
+def check_demonstration_reasoning(course: Course, report: Report) -> None:
+    """Each demonstration names its kind of reasoning: « **Raisonnement.** <kind> … » (kinds of the Acadomia page)."""
+    opened, kind = None, None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            opened, kind = number, None
+        elif opened is not None and stripped == DEMONSTRATION_CLOSING:
+            if kind is None:
+                report.error('raisonnement', course.name, opened, f'la démonstration doit nommer son raisonnement : « {REASONING_MARKER} {REASONING_KINDS[0]} … »')
+            opened = None
+        elif opened is not None and stripped.startswith(REASONING_MARKER):
+            kind = stripped[len(REASONING_MARKER):].strip()
+            if not any(kind.lower().startswith(known.lower()) for known in REASONING_KINDS):
+                choices = ' ; '.join(f'« {known} »' for known in REASONING_KINDS)
+                report.error('raisonnement', course.name, number, f'raisonnement inconnu « {kind} » : {choices}')
+
+
+# --- Python blocks (tools/check_python.py) ------------------------------------
+
+
+def check_python_blocks(course: Course, report: Report) -> None:
+    """Every ```python run block runs in the visitor's browser: run it, and compare it with the conclusion above it."""
+    marker = check_python.RULES['marker']
+    previous_end = 0
+    for block in course.blocks:
+        if course.lines[block.start - 1].strip() != marker:
+            continue
+        code = textwrap.dedent('\n'.join(block.lines)) + '\n'
+        findings = check_python.check_code(code)
+        for f in findings:
+            add = report.error if f.severity == ERROR else report.warning
+            add(f.code, course.name, block.start + f.line, f.message)
+        conclusion = last_conclusion(course, previous_end, block.start)
+        if conclusion and not findings:
+            output = check_python.run(code, check_python.RULES['hash_seeds'][0]).output
+            if not check_python.agrees(conclusion, output):
+                report.warning('python-concordance', course.name, block.start, 'aucune valeur de la conclusion ci-dessus n\'est retrouvée dans la sortie du bloc')
+        previous_end = block.start + len(block.lines) + 1
+
+
+def last_conclusion(course: Course, start: int, end: int) -> str:
+    """The text of the last « **Conclusion.** » between two lines, up to the end of its demonstration."""
+    marker = check_python.RULES['conclusion']
+    found: list[str] = []
+    for number, line in course.text:
+        if not start < number < end:
+            continue
+        stripped = line.strip()
+        if stripped.startswith(marker):
+            found = [stripped]
+        elif found and stripped == DEMONSTRATION_CLOSING:
+            break
+        elif found:
+            found.append(stripped)
+    return '\n'.join(found)
+# --- Official sources: cited programmes, links to official texts, fresh registry --
+
+
+def today() -> date:
+    """Today's date, for the official sources (frozen by the tests)."""
+    return date.today()
+
+
+def check_official_sources(course: Course, report: Report) -> None:
+    """The programme cited must be a registered official text that applies today; links to official texts go to official sites."""
+    check = CitationCheck(SOURCES, PROGRAMME_MARKER, OFFICIAL_MARKERS)
+    for finding in check.findings(course.text, today()):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
+def check_sources_registry(report: Report) -> None:
+    """The registry of official sources keeps its invariants and is re-verified in time."""
+    for message in SOURCES.problems(today()):
+        report.error('source-registre', f'tools/{SOURCES_FILE}', 1, message)
+
+
+# --- AI agents: registry and journal of passes ----------------------------------
+
+
+def agent(agent_id: str) -> dict:
+    """The registry entry of an agent; ValueError when the registry does not know it."""
+    for entry in REGISTRY['agents']:
+        if entry['id'] == agent_id:
+            return entry
+    raise ValueError(f'agent inconnu du registre : « {agent_id} »')
+
+
+def agent_folders(entry: dict) -> list[str]:
+    """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
+    if not entry.get('active', True):
+        return []
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS}
+    return lists.get(entry.get('folders_from') or '', [])
+
+
+def fingerprint(path: Path) -> str:
+    """A short fingerprint of a course's text: it changes as soon as the course changes."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def check_registry(registry: dict) -> list[str]:
+    """The problems of the agents' registry: missing fields, no sources, no distribution, origin, nationality or MCP stack, passes below 1."""
+    problems = []
+    for entry in registry.get('agents', []):
+        label = entry.get('id', '?')
+        missing = [field for field in AGENT_FIELDS if field not in entry]
+        if missing:
+            problems.append(f'agent « {label} » : champs absents : {", ".join(missing)}')
+            continue
+        if not entry['sources']:
+            problems.append(f'agent « {label} » : aucune source pour sa fonction')
+        problems += [f'agent « {label} » : distribution sans « {key} » (modèle et éditeur)' for key in DISTRIBUTION_FIELDS if not str(entry['distribution'].get(key, '')).strip()]
+        problems += [f'agent « {label} » : origine sans « {key} »' for key in ORIGIN_FIELDS if not str(entry['origin'].get(key, '')).strip()]
+        if not str(entry['nationality']).strip():
+            problems.append(f'agent « {label} » : nationalité absente')
+        if not entry['mcp_stack']:
+            problems.append(f'agent « {label} » : pile MCP vide')
+        problems += [f'agent « {label} » : serveur MCP sans « {key} »' for server in entry['mcp_stack'] for key in MCP_FIELDS if not str(server.get(key, '')).strip()]
+        if not isinstance(entry['passes'], int) or entry['passes'] < 1:
+            problems.append(f'agent « {label} » : nombre de passes invalide ({entry["passes"]})')
+        if len(entry['focus']) < entry['passes']:
+            problems.append(f'agent « {label} » : chaque passe doit avoir son objet (« focus »)')
+    return problems
+
+
+def check_agents(root: Path, courses: set[str], report: Report) -> None:
+    """Each course of an agent's folders has all the agent's passes, the last one made on its current text."""
+    registry_name = f'tools/{AGENTS["registry"]}'
+    for message in check_registry(REGISTRY):
+        report.error('agents', registry_name, 1, message)
+    known = {entry['id']: entry for entry in REGISTRY['agents']}
+    path = root / JOURNAL_FILE
+    journal: dict = {'courses': {}}
+    if path.is_file():
+        try:
+            journal = json.loads(path.read_text(encoding='utf-8'))
+        except json.JSONDecodeError as error:
+            report.error('agents', JOURNAL_FILE, error.lineno, f'journal des agents illisible : {error.msg}')
+            journal = {'courses': {}}
+    entries_by_course = journal.get('courses', {})
+    for name, entries in sorted(entries_by_course.items()):
+        if name not in courses:
+            report.error('agents', JOURNAL_FILE, 1, f'le journal parle d\'un cours qui n\'existe pas : {name}')
+        for entry in entries:
+            if entry.get('agent') not in known:
+                report.error('agents', JOURNAL_FILE, 1, f'{name} : agent absent du registre « {entry.get("agent")} »')
+    for agent_id, entry in known.items():
+        for name in sorted(c for c in courses if in_folders(c, agent_folders(entry))):
+            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report, entries_by_course.get(name, []))
+
+
+def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report, journal_entries: list[dict]) -> None:
+    label = entry['name']
+    expected = entry['passes']
+    if len(passes) < expected:
+        report.error('agents', name, 1, f'{len(passes)} passe(s) de l\'{label} sur les {expected} demandées (tools/agent_pass.py)')
+        return
+    numbers = [p.get('pass') for p in passes]
+    if numbers != list(range(1, len(passes) + 1)):
+        report.error('agents', name, 1, f'passes de l\'{label} mal numérotées : {numbers}')
+    for p in passes:
+        if not str(p.get('findings', '')).strip():
+            report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
+    if not vouched(root, name, entry['id'], journal_entries):
+        report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+    check_agent_order(name, entry, journal_entries, report)
+    if entry.get('keeps_invariants'):
+        check_kept_meaning(name, entry, journal_entries, report)
+
+
+def check_agent_order(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """The agent's passes come after every pass of the agents it follows (« after »), when those passed on the course."""
+    first = min(i for i, e in enumerate(entries) if e.get('agent') == entry['id'])
+    for previous in entry.get('after', []):
+        last = max((i for i, e in enumerate(entries) if e.get('agent') == previous), default=-1)
+        if last > first:
+            report.error('agents', name, 1, f'les passes de l\'{entry["name"]} doivent venir après celles de l\'{agent(previous)["name"]}')
+
+
+def check_kept_meaning(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """Each pass of an agent that must keep the meaning (« keeps_invariants ») left the invariants of the course as the pass before it found them."""
+    for index, current in enumerate(entries):
+        if current.get('agent') != entry['id']:
+            continue
+        before = next((e['invariants'] for e in reversed(entries[:index]) if e.get('invariants')), None)
+        if not current.get('invariants') or before is None:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : empreinte des invariants absente, avant ou après la passe (tools/agent_pass.py)')
+        elif current['invariants'] != before:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : formules, nombres, code, liens ou titres changés (python3 tools/humanizer.py --compare)')
+
+
+def check_humanized(course: Course, report: Report) -> None:
+    """The humanizer's rules (tools/humanizer.py): no AI tic, no sentence too long, a varied rhythm."""
+    language = course.header.get(HUMANIZER['language_field'], HUMANIZER['default_language'])
+    for finding in humanizer.review(course.path.read_text(encoding='utf-8'), language):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
+def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
+    """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »).
+
+    A later pass that leaves the text as it found it (same fingerprint as the pass before) only read the course: any agent may make it.
+    """
+    current = fingerprint(root / name)
+    last = max(i for i, e in enumerate(entries) if e.get('agent') == agent_id)
+    if entries[last].get('fingerprint') == current:
+        return True
+    later = entries[last + 1:]
+    amending = {e['id'] for e in REGISTRY['agents'] if agent_id in e.get('amends', [])}
+    changes = [
+        entry for before, entry in zip(entries[last:], later)
+        if entry.get('fingerprint') != before.get('fingerprint')
+    ]
+    return bool(later) and all(e.get('agent') in amending for e in changes) and later[-1].get('fingerprint') == current
+
+
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
     return len(parts) == 3 and parts[0] in MODEL_FOLDERS and parts[1].startswith(CHAPTER_PREFIX)
@@ -997,6 +1479,7 @@ def check(root: Path) -> Report:
     report = Report()
     drawings: set[Path] = set()
     grades = declared_grades(root)
+    courses: set[str] = set()
     check_glossary(root, grades, report)
     check_careers(root, grades, report)
     for path in sorted(root.rglob('*.md')):
@@ -1008,9 +1491,19 @@ def check(root: Path) -> Report:
             report.error('en-tete-absent', str(relative), 1, 'le cours doit commencer par un en-tête « --- … --- »')
             continue
         report.courses += 1
+        courses.add(relative.as_posix())
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
+        check_python_blocks(course, report)
+        if in_folders(course.name, WRITING_FOLDERS):
+            check_writing(course, report, formulas=not is_maths_chapter(path, root))
+        if in_folders(course.name, HUMANIZER_FOLDERS):
+            check_humanized(course, report)
+        check_official_sources(course, report)
+        if in_folders(course.name, EXPLANATION_FOLDERS):
+            check_explanations(course, report)
+            check_justified_steps(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
@@ -1024,6 +1517,8 @@ def check(root: Path) -> Report:
                     drawings.add(drawing)
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
+    check_sources_registry(report)
+    check_agents(root, courses, report)
     return report
 
 
