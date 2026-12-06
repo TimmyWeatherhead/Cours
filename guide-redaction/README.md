@@ -160,9 +160,12 @@ Demande de Timmy (6 décembre 2026) : **aucun bloc de texte**. Toute explication
 ~~~markdown
 **Ce que cela représente.**
 
-- **Données.** 12 temps de cycle rangés, en secondes : 41 · 42 · … · 52.
-- **Méthode.** Le quart de 12 est 3 : $Q_1$ est la 3e valeur.
-- **Résultat.** $Q_1 = 42$ s, $\text{Me} = 44{,}5$ s, $Q_3 = 46$ s.
+- **Données.** $n = 12$ temps de cycle rangés, en secondes : $x_1 = 41$, $x_2 = 42$, …, $x_{12} = 52$.
+- **Méthode.** Rangs des quartiles :
+
+  $$\frac{n}{4} = \frac{12}{4} = 3 \qquad \frac{3n}{4} = \frac{3 \times 12}{4} = 9$$
+
+- **Résultat.** $Q_1 = x_3 = 42$ s et $Q_3 = x_9 = 46$ s.
 - **Interprétation.** La boîte est étroite : la moitié des cycles sont réguliers.
 
 **Sur le graphe.**
@@ -176,6 +179,7 @@ Demande de Timmy (6 décembre 2026) : **aucun bloc de texte**. Toute explication
 - Chaque puce commence par une **étiquette en gras finie par un point**.
 - « Ce que cela représente. » : **Données.**, **Méthode.** (s'il y a un calcul), **Résultat.**, **Interprétation.**, dans cet ordre.
 - « Sur le graphe. » : une puce par élément du dessin (« **Panneau 1.** », « **Courbe orange.** »), la dernière est **Interprétation.**
+- **Calcul littéral** (Timmy, 6 décembre 2026 : « manuscrit » veut dire **littéral, avec les symboles**) : les puces **Méthode.** et **Résultat.** écrivent le calcul avec les symboles, dans une formule `$…$` ou un bloc `$$…$$` placé sous la puce, qui contient une relation (=, ≈, <, ≤…). « Le quart de 12 est 3 » s'écrit $\frac{n}{4} = \frac{12}{4} = 3$ ; « $Q_1$ est la 3e valeur, 42 s » s'écrit $Q_1 = x_3 = 42$ s. Il en va de même dans les démonstrations : chaque étape est une égalité ou une inégalité écrite avec les symboles.
 - Une puce fait au plus **40 mots** ; un paragraphe de prose au plus **60 mots** (une formule compte pour un mot). Un calcul long va dans un bloc `$$…$$` sur sa propre ligne.
 
 ## 5. Ce que contrôle le vérificateur
@@ -197,6 +201,7 @@ Pour les dossiers de `writing.explanation.folders` :
 |---|---|
 | `explication` | marqueur seul sur sa ligne, liste de puces « - **Étiquette.** … » ; étiquettes dans l'ordre et puce finale **Interprétation.** (`writing.explanation.markers`) ; puce d'au plus `item_max_words` mots |
 | `paragraphe-long` | aucun paragraphe de prose de plus de `paragraph_max_words` mots |
+| `calcul-litteral` | les puces de `writing.explanation.literal.labels` (Méthode, Résultat) contiennent un calcul écrit avec les symboles : une formule `$…$` ou `$$…$$` qui contient l'une des relations de `writing.explanation.literal.relations` |
 
 Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
 
