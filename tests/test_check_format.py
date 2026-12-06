@@ -1025,6 +1025,13 @@ class TestWritingGuide(BaseTest):
         lycee = self.replace_in_written(sentence, with_notation).replace('classe: BAC+1', 'classe: Terminale', 1)
         self.assertReports(self.check(lycee), 'vocabulaire')
 
+    def test_unit_name_with_capital(self):
+        """Guide de rédaction : nom d'unité avec une majuscule (« 12 Newtons ») ; le triangle de Pascal et les lois de Newton sont acceptés."""
+        sentence = 'On découpe l\'aire en rectangles fins.'
+        self.assertOnly(self.check(self.replace_in_written(sentence, 'Une force de 12 Newtons.')), 'vocabulaire')
+        self.assertOnly(self.check(self.replace_in_written(sentence, 'Une pression exprimée en Pascals.')), 'vocabulaire')
+        self.assertOnly(self.check(self.replace_in_written(sentence, 'Le triangle de Pascal et les lois de Newton.')))
+
     def test_decimal_point_in_text(self):
         """Guide de rédaction : nombre décimal écrit avec un point dans le texte."""
         chapter = self.replace_in_written('**Sur le graphe.** L\'aire grise vaut 2,67.', '**Sur le graphe.** L\'aire grise vaut 2.67.')

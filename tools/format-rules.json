@@ -306,7 +306,7 @@
         "why": "unité SI de force"
       },
       {
-        "avoid": "\\b(?:en|de|des)\\s+(?:Newtons?|Joules?|Watts?|Pascals?)\\b",
+        "avoid": "(?:\\d\\s*|\\ben\\s+)(?:Newtons?|Joules?|Watts?|Pascals?)\\b",
         "use": "newton, joule, watt, pascal (en minuscules)",
         "why": "les noms d'unités SI s'écrivent en minuscules"
       },
