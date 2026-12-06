@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : région x + 2y ≤ 80, 3x + y ≤ 90 ; sommets (0 ; 0), (0 ; 40), (20 ; 30), (30 ; 0) ; Z = 2x + 3y vaut 0, 120, 130 et 60 ; maximum 130 en (20 ; 30)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : sommets et maximum de Z = 2x + 3y</text>
+<line x1="56.0" y1="380.0" x2="494.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60.0" y1="384.0" x2="60.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+<line x1="60.0" y1="377.0" x2="60.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="147.5" y1="377.0" x2="147.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="147.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="235.0" y1="377.0" x2="235.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="322.5" y1="377.0" x2="322.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="410.0" y1="377.0" x2="410.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="57.0" y1="380.0" x2="63.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="57.0" y1="313.3" x2="63.0" y2="313.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="317.3333333333333" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="57.0" y1="246.7" x2="63.0" y2="246.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="250.66666666666666" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="57.0" y1="180.0" x2="63.0" y2="180.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="184.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<line x1="57.0" y1="113.3" x2="63.0" y2="113.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="117.33333333333331" font-size="12" fill="#374151" text-anchor="end">80</text>
+<polygon points="60.0,380.0 60.0,246.7 235.0,280.0 322.5,380.0" fill="#059669" fill-opacity="0.22" stroke="#059669" stroke-width="2.5"/>
+<line x1="60.0" y1="246.7" x2="480.0" y2="326.7" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="60.0" y1="80.0" x2="322.5" y2="380.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="357.5" y="295.3333333333333" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">x + 2y = 80</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="107.0" y="106.66666666666669" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">3x + y = 90</text>
+<line x1="60.0" y1="235.6" x2="480.0" y2="342.2" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.5" y="350.8888888888889" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Z = 130</text>
+<circle cx="60.0" cy="246.7" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="266.66666666666663" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">(0 ; 40)</text>
+<circle cx="235.0" cy="280.0" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="243.0" y="268.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">(20 ; 30)</text>
+<circle cx="322.5" cy="380.0" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="328.5" y="370.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">(30 ; 0)</text>
+<circle cx="60.0" cy="380.0" r="5" fill="#1f2937"/>
+<rect x="540" y="90" width="350" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715" y="122" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Z = 2x + 3y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="166" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(0 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="166" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="208" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(0 ; 40)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="208" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">120</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="250" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">(20 ; 30)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="250" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">40 + 90 = 130</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="292" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(30 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870" y="292" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">60</text>
+</svg>
