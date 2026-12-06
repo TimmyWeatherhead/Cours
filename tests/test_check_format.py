@@ -402,6 +402,21 @@ class TestCommon(BaseTest):
         it = IT_COURSE + '\n$$x = 1\n\nFin.\n'
         self.assertOnly(self.check(it=it), 'katex-bloc-ouvert')
 
+    def test_doubled_backslash_before_command(self):
+        """Commande LaTeX précédée de deux barres obliques inverses (\\\\boldsymbol) : le site affiche « boldsymboltext… »."""
+        it = IT_COURSE + '\nUne règle $\\\\boldsymbol{\\\\text{EMV} = P \\\\times I}$.\n'
+        self.assertOnly(self.check(it=it), 'katex-commande')
+
+    def test_command_without_backslash(self):
+        """Commande LaTeX à accolade écrite sans barre oblique inverse (boldsymbol{…}) refusée."""
+        it = IT_COURSE + '\nUne règle $boldsymbol{text{EMV} = P}$.\n'
+        self.assertOnly(self.check(it=it), 'katex-commande')
+
+    def test_line_break_then_command_allowed(self):
+        """Saut de ligne KaTeX suivi d'une commande (\\\\ \\text, \\\\\\text) permis."""
+        it = IT_COURSE + '\n$$\\begin{aligned}a &= 1 \\\\ \\text{b} &= 2 \\\\\\text{c} &= 3\\end{aligned}$$\n'
+        self.assertOnly(self.check(it=it))
+
     def test_image_without_alt_text(self):
         """Image sans texte alternatif."""
         it = IT_COURSE + '\n![](img/a.png)\n'

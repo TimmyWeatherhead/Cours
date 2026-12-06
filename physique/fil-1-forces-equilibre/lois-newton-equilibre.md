@@ -21,9 +21,24 @@ Dans ses *Principia* (1687), Isaac Newton fonde la mécanique sur trois lois. On
 
 L'équilibre est le cas particulier où le vecteur vitesse ne varie pas. C'est la situation la plus fréquente à l'atelier : une pièce bridée, une charge suspendue, une pièce retenue sur une pente.
 
+::: facile
+Newton a écrit 3 lois.
+1re loi : forces compensées, la vitesse reste la même.
+2e loi : forces non compensées, la vitesse change.
+3e loi : A pousse B, alors B pousse A aussi.
+L'**équilibre** : la vitesse reste la même.
+:::
+
 ## Les actions réciproques : deux objets, deux forces
 
 Quand une bride appuie sur une pièce avec 400 N, la pièce repousse la bride avec 400 N. Ces deux forces ne se compensent **pas**, car elles ne s'exercent pas sur le même système : l'une s'exerce sur la pièce, l'autre sur la bride. Lorsqu'on étudie la pièce, on ne garde que la première.
+
+::: facile
+Une bride appuie sur une pièce avec 400 N.
+La pièce repousse la bride avec 400 N.
+Ces 2 forces agissent sur 2 objets différents.
+Elles se compensent donc mal : il faut les séparer.
+:::
 
 ## Résoudre un équilibre : projeter sur deux axes
 
@@ -39,6 +54,14 @@ flowchart TB
 ```
 
 > **À retenir** : à l'équilibre, la somme des forces est nulle, donc nulle sur chaque axe. Deux axes donnent deux équations, de quoi déterminer deux forces inconnues.
+
+::: facile
+On choisit 2 axes perpendiculaires.
+On regarde chaque force sur chaque axe.
+Sur chaque axe, la somme vaut 0.
+On obtient 2 équations.
+On trouve les forces inconnues.
+:::
 
 # Les formules
 

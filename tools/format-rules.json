@@ -202,7 +202,8 @@
       "mathematiques/fil-4-statistiques",
       "mathematiques/fil-1-linearite",
       "mathematiques/fil-2-geometrie-vecteurs",
-      "mathematiques/fil-6-graphes-reseaux"
+      "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -232,7 +233,8 @@
       "mathematiques/fil-4-statistiques",
       "mathematiques/fil-1-linearite",
       "mathematiques/fil-2-geometrie-vecteurs",
-      "mathematiques/fil-6-graphes-reseaux"
+      "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -363,7 +365,7 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux"],
+    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel"],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
@@ -371,7 +373,8 @@
         "mathematiques/fil-3-trigonometrie",
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique",
-        "mathematiques/fil-6-graphes-reseaux"
+        "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -1051,5 +1054,32 @@
       "overlap_margin": 2,
       "value_pattern": "\\d+,\\d+"
     }
+  },
+  "katex": {
+    "$comment": "Commandes LaTeX à accolade. Écrites sans barre oblique inverse, ou avec deux (\\\\boldsymbol), KaTeX affiche leur nom en texte (« boldsymboltext… ») : contrôle katex-commande.",
+    "brace_commands": [
+      "boldsymbol",
+      "text",
+      "textbf",
+      "mathrm",
+      "mathbf",
+      "mathit",
+      "operatorname",
+      "frac",
+      "dfrac",
+      "tfrac",
+      "sqrt",
+      "overline",
+      "underline",
+      "overrightarrow",
+      "vec",
+      "hat",
+      "bar",
+      "widehat",
+      "left",
+      "right",
+      "begin",
+      "end"
+    ]
   }
 }

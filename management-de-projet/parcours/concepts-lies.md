@@ -50,7 +50,7 @@ un standard (le A3 du Lean, l'Analyse du Lean Six Sigma) qui reste dans un dossi
 
 - Distinguer projet (finit) et produit (vit) : les OKR pilotent le produit, les projets sont des moyens.
 
-  - $\\boldsymbol{\\text{coût produit sur 5 ans} \\approx 3 \\times \\text{coût de construction}}$
+  - $\boldsymbol{\text{coût produit sur 5 ans} \approx 3 \times \text{coût de construction}}$
 
 - Au-delà de SAFe : Nexus (léger, 3–9 équipes) et LeSS (exigeant, une seule backlog).
 
