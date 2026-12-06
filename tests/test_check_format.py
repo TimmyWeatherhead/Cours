@@ -215,6 +215,28 @@ Une entrée par mot.
 """
 
 
+CAREERS = """# Profils métier
+
+Une entrée par choix.
+
+## Secteur : Aéronautique
+
+- description : Pièces de sécurité.
+- cours : [Intégrales](mathematiques/fil-1-linearite/integrales.md)
+
+## Fonction : Méthodes
+
+- famille : Industrie
+- cours : [Design patterns](informatique/patterns/design-patterns.md)
+- à venir : Bases de données, SQL
+
+## Poste : Technicien supérieur
+
+- description : BTS ou BUT.
+- classe visée : BAC+2
+"""
+
+
 RESOURCES = """---
 titre: Annuaire des ressources
 niveau: debutant
@@ -230,11 +252,12 @@ Les liens utiles.
 class FakeRepo:
     """A temporary course repository: the model chapter, its drawings, an IT course."""
 
-    def __init__(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY):
+    def __init__(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS):
         self._folder = tempfile.TemporaryDirectory()
         self.root = Path(self._folder.name)
         (self.root / 'index.md').write_text(ROOT_INDEX, encoding='utf-8')
         (self.root / 'glossaire.md').write_text(glossary, encoding='utf-8')
+        (self.root / 'metiers.md').write_text(careers, encoding='utf-8')
         chapter_dir = self.root / 'mathematiques' / 'fil-1-linearite'
         (chapter_dir / 'img').mkdir(parents=True)
         (chapter_dir / 'index.md').write_text('---\nnom: Fil 1\n---\n', encoding='utf-8')
@@ -264,8 +287,8 @@ def codes(report: cf.Report, severity: str | None = None) -> list[str]:
 
 
 class BaseTest(unittest.TestCase):
-    def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY) -> cf.Report:
-        repo = FakeRepo(chapter, svg, it, glossary)
+    def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
+        repo = FakeRepo(chapter, svg, it, glossary, careers)
         self.addCleanup(repo.close)
         return repo.check()
 
@@ -743,6 +766,55 @@ class TestReading(BaseTest):
         """Section d'approfondissement sans « : titre »."""
         chapter = self.replace_in_model("## Une somme qui se stabilise", "## Approfondissement")
         self.assertOnly(self.check(chapter), 'approfondissement-titre')
+
+
+class TestCareers(BaseTest):
+    """Profils métier : secteurs, fonctions et postes de metiers.md, liés aux cours."""
+
+    def careers(self, old: str, new: str) -> str:
+        self.assertIn(old, CAREERS, 'le fichier modèle doit contenir le texte à remplacer')
+        return CAREERS.replace(old, new, 1)
+
+    def test_unknown_kind(self):
+        """Titre d'entrée qui n'est ni Secteur, ni Fonction, ni Poste."""
+        self.assertOnly(self.check(careers=self.careers('## Poste : Technicien', '## Métier : Technicien')), 'metier-genre')
+
+    def test_link_to_missing_course(self):
+        """Lien « cours » qui ne mène à aucun cours."""
+        self.assertOnly(self.check(careers=self.careers('fil-1-linearite/integrales.md', 'fil-1-linearite/inconnu.md')), 'metier-cours')
+
+    def test_course_without_link(self):
+        """Ligne « cours » sans lien Markdown."""
+        self.assertOnly(self.check(careers=self.careers('[Intégrales](mathematiques/fil-1-linearite/integrales.md)', 'Intégrales')), 'metier-cours')
+
+    def test_unknown_target_grade(self):
+        """Classe visée absente de la liste « classes » de index.md."""
+        self.assertOnly(self.check(careers=self.careers('classe visée : BAC+2', 'classe visée : BTS')), 'metier-classe')
+
+    def test_function_without_family(self):
+        """Fonction sans « famille »."""
+        self.assertOnly(self.check(careers=self.careers('- famille : Industrie\n', '')), 'metier-famille')
+
+    def test_key_of_another_kind(self):
+        """Clé réservée à un autre genre (classe visée sur un secteur)."""
+        self.assertOnly(self.check(careers=self.careers('- description : Pièces', '- classe visée : BAC+1\n- description : Pièces')), 'metier-cle')
+
+    def test_line_without_key(self):
+        """Ligne de liste sans « clé : valeur »."""
+        self.assertOnly(self.check(careers=self.careers('- description : BTS ou BUT.', '- BTS ou BUT')), 'metier-ligne')
+
+    def test_entry_without_course(self):
+        """Secteur sans aucun cours ni cours à venir."""
+        self.assertOnly(self.check(careers=self.careers('- cours : [Intégrales](mathematiques/fil-1-linearite/integrales.md)\n', '')), 'metier-vide')
+
+    def test_entry_written_twice(self):
+        """Même entrée écrite deux fois."""
+        twice = CAREERS + '\n## Secteur : Aéronautique\n\n- cours : [Intégrales](mathematiques/fil-1-linearite/integrales.md)\n'
+        self.assertOnly(self.check(careers=twice), 'metier-doublon')
+
+    def test_post_without_course_accepted(self):
+        """Poste sans cours propre : accepté (il garde ceux de la fonction)."""
+        self.assertOnly(self.check(careers=self.careers('- classe visée : BAC+2\n', '')))
 
 
 class TestReport(BaseTest):

@@ -82,6 +82,16 @@ GLOSSARY_TITLE = re.compile(r'^##[ \t]+(.+?)[ \t]*$')
 GLOSSARY_KEY_LINE = re.compile(r'^[-*][ \t]+([^:]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
 GLOSSARY_LIST_LINE = re.compile(r'^[-*][ \t]')
 
+CAREERS = RULES['careers']
+CAREERS_FILE = CAREERS['file']
+CAREER_KINDS = CAREERS['kinds']
+CAREER_KEYS = CAREERS['keys']
+CAREER_KEYS_BY_KIND = CAREERS['keys_by_kind']
+CAREER_REQUIRED = CAREERS['required_by_kind']
+CAREER_NEEDS_COURSE = set(CAREERS['needs_course'])
+#: A career entry: "## Secteur : Aéronautique".
+CAREER_TITLE = re.compile(r'^##[ \t]+([^:]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
+
 ERROR = 'error'
 WARNING = 'warning'
 
@@ -838,6 +848,69 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
     close()
 
 
+# --- Career profiles -------------------------------------------------------------
+
+
+def check_careers(root: Path, grades: set[str], report: Report) -> None:
+    """The career profiles: « ## Genre : Nom » entries, then « - clé : valeur » lines."""
+    path = root / CAREERS_FILE
+    if not path.is_file():
+        return
+    name = CAREERS_FILE
+    kind_by_word = {strip_accents(word): kind for kind, word in CAREER_KINDS.items()}
+    key_by_word = {strip_accents(word): key for key, word in CAREER_KEYS.items()}
+    seen: set[tuple[str, str]] = set()
+    entry: dict | None = None
+
+    def close() -> None:
+        if entry is None or entry['kind'] is None:
+            return
+        label = f'« {CAREER_KINDS[entry["kind"]]} : {entry["name"]} »'
+        for key in CAREER_REQUIRED.get(entry['kind'], []):
+            if key not in entry['keys']:
+                report.error(f'metier-{CAREER_KEYS[key]}', name, entry['line'], f'{label} : ligne « {CAREER_KEYS[key]} : … » absente')
+        if entry['kind'] in CAREER_NEEDS_COURSE and not ({'course', 'upcoming'} & entry['keys']):
+            report.error('metier-vide', name, entry['line'], f'{label} : aucun « {CAREER_KEYS["course"]} » ni « {CAREER_KEYS["upcoming"]} »')
+
+    for number, raw in enumerate(path.read_text(encoding='utf-8').split('\n'), start=1):
+        if raw.startswith('## '):
+            close()
+            title = CAREER_TITLE.match(raw)
+            kind = kind_by_word.get(strip_accents(title.group(1))) if title else None
+            entry = {'kind': kind, 'name': title.group(2) if title else raw[3:].strip(), 'line': number, 'keys': set()}
+            if kind is None:
+                words = ', '.join(CAREER_KINDS.values())
+                report.error('metier-genre', name, number, f'titre « ## <genre> : <nom> » attendu, genre parmi : {words}')
+                continue
+            identity = (kind, strip_accents(entry['name']))
+            if identity in seen:
+                report.error('metier-doublon', name, number, f'« {raw[3:].strip()} » est déjà écrit plus haut')
+            seen.add(identity)
+            continue
+        if entry is None or entry['kind'] is None or not raw.strip():
+            continue
+        keyed = GLOSSARY_KEY_LINE.match(raw)
+        if not keyed:
+            if GLOSSARY_LIST_LINE.match(raw):
+                report.error('metier-ligne', name, number, 'ligne de liste sans « clé : valeur »')
+            continue
+        key = key_by_word.get(strip_accents(keyed.group(1)))
+        value = keyed.group(2)
+        if key not in CAREER_KEYS_BY_KIND[entry['kind']]:
+            allowed = ', '.join(CAREER_KEYS[k] for k in CAREER_KEYS_BY_KIND[entry['kind']])
+            report.error('metier-cle', name, number, f'clé « {keyed.group(1)} » inconnue ici ; clés possibles : {allowed}')
+            continue
+        entry['keys'].add(key)
+        if key == 'target_grade' and grade_key(value) not in grades:
+            report.error('metier-classe', name, number, f'classe « {value} » absente du champ « {GRADES_FIELD} » de {ROOT_INDEX}')
+        elif key == 'course':
+            link = TEXT_LINK.fullmatch(value)
+            target = (root / link.group(2)) if link else None
+            if target is None or EXTERNAL_TARGET.match(link.group(2)) or not target.is_file():
+                report.error('metier-cours', name, number, f'« {value} » : un lien « [titre](chemin/du/cours.md) » vers un cours existant est attendu')
+    close()
+
+
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
     return len(parts) == 3 and parts[0] == MATHS_FOLDER and parts[1].startswith(CHAPTER_PREFIX)
@@ -853,6 +926,7 @@ def check(root: Path) -> Report:
     drawings: set[Path] = set()
     grades = declared_grades(root)
     check_glossary(root, grades, report)
+    check_careers(root, grades, report)
     for path in sorted(root.rglob('*.md')):
         relative = path.relative_to(root)
         if not is_course_file(relative):
