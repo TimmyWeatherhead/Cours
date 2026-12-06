@@ -20,6 +20,12 @@ Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un
 - **Coût.** Il a fallu 172 tours ; pour une précision de 0,0001, il en faudrait 100 fois plus.
 - **Défaut.** La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
 
+::: facile
+On cherche une solution à petits pas.
+Il faut beaucoup de tours de boucle.
+La boucle avance sans utiliser ce qu'elle apprend.
+:::
+
 ## Couper en deux, garder la bonne moitié
 
 La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
@@ -27,6 +33,14 @@ La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre
 Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié. À chaque tour, l'intervalle est **deux fois plus court**.
 
 ![Cinq tours de dichotomie sur [2 ; 3] pour x³ − 20 = 0 : l'intervalle garde la solution 2,714 et sa largeur passe de 1 à 0,5 ; 0,25 ; 0,125 ; 0,0625 ; 0,03125](img/dicho-intervalles.svg)
+
+::: facile
+On cherche un mot dans un dictionnaire.
+On ouvre au milieu.
+On garde la bonne moitié.
+On recommence avec cette moitié.
+Cette méthode s'appelle la **dichotomie**.
+:::
 
 ## Pourquoi la solution ne peut pas s'échapper
 
@@ -45,6 +59,14 @@ flowchart TB
 ```
 
 > **À retenir** : la dichotomie remplace « résoudre $f(x) = 0$ » par une boucle de **tests de signe**. Chaque tour divise l'incertitude par deux : 10 tours la divisent par environ 1000, 20 tours par environ un million.
+
+::: facile
+La courbe est en dessous de l'axe à gauche.
+Elle est au-dessus de l'axe à droite.
+On la trace sans lever le crayon.
+Donc elle coupe l'axe entre les 2.
+La solution reste dans l'intervalle.
+:::
 
 # Les formules
 
