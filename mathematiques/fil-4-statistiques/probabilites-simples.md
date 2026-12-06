@@ -459,6 +459,8 @@ print("N =", round(commande / p, 1), " durée :", round(2843 / cadence, 3), "h")
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Probabilités : tout le cours en vidéo](https://youtu.be/dvx_O37gfyY)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Utiliser un arbre pondéré](https://youtu.be/dQPd9njK5ZA)
 - [YouTube — probabilités, 3ème](https://www.youtube.com/results?search_query=probabilit%C3%A9s+3%C3%A8me+cours)
 - [YouTube — réunion et intersection d'événements, 3ème](https://www.youtube.com/results?search_query=probabilit%C3%A9+r%C3%A9union+intersection+3%C3%A8me)
 - [YouTube — loi des grands nombres, fréquence et probabilité](https://www.youtube.com/results?search_query=loi+des+grands+nombres+fr%C3%A9quence+probabilit%C3%A9+seconde)
