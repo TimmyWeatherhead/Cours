@@ -9,11 +9,15 @@ resume: Une cote ne dit pas tout. Une pièce aux cotes justes peut être inutili
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérances et cotes limites](tolerances-cotes-limites.md) (Seconde) · [chaînes de cotes](chaine-de-cotes-extremes-rss.md) (Tle) · [produit scalaire](../fil-2-geometrie-vecteurs/produit-scalaire.md) (fil 2) · [trigonométrie dans le triangle](../fil-3-trigonometrie/trigonometrie-triangle.md) (fil 3) · **Sert à** : [état de surface](etat-surface-rugosite.md), [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · géométrie dans l'espace : droites et plans, orthogonalité d'une droite et d'un plan, repère orthonormé, distance entre deux points, produit scalaire ; la tangente d'un angle aigu est au programme du cycle 4 · la norme ISO 1101 est un repère technique de l'atelier, hors programme
+
 # Ce que la notion représente
 
 ## Des cotes justes, une pièce inutilisable
 
-Un carter de réducteur porte deux alésages Ø 50 H7 dans lesquels tourne un arbre. Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés : l'arbre forcé de passer dans les deux fléchit, et les roulements s'usent en quelques heures. La [cote](tolerances-cotes-limites.md) contrôle la **taille** ; elle ne dit rien de l'**orientation**, de la **position** ou de la **forme**.
+Un carter de réducteur porte deux alésages Ø 50 H7 dans lesquels tourne un arbre. Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés. L'arbre, forcé de passer dans les deux, fléchit, et les roulements s'usent en quelques heures.
+
+La [cote](tolerances-cotes-limites.md) contrôle la **taille** ; elle ne dit rien de l'**orientation**, de la **position** ou de la **forme**.
 
 ::: facile
 Un carter a 2 trous pour un arbre.
@@ -25,7 +29,9 @@ Les diamètres seuls suffisent donc rarement.
 
 ## Une zone, pas un chiffre
 
-La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm ou l'espace entre deux plans distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone. La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage.
+La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm ou l'espace entre deux plans distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone.
+
+La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage.
 
 ```mermaid
 flowchart TB
@@ -62,7 +68,12 @@ La surface ou l'axe de la pièce doit rester dans cette zone.
 
 Un cadre se lit de gauche à droite, en trois parties : le **symbole** (quelle exigence), la **valeur** de la zone (quelle taille), puis la ou les **références** (par rapport à quoi). Le signe Ø devant la valeur indique une zone cylindrique ; sans Ø, la zone est comprise entre deux plans ou deux droites parallèles.
 
-**Ce que cela représente.** Le cadre ⊥ │ Ø 0,05 │ A se lit : l'axe de l'alésage reste dans un cylindre de diamètre 0,05 mm, perpendiculaire à la face A. La flèche part du cadre et désigne l'élément tolérancé ; le triangle noir marque la surface de référence.
+**Ce que cela représente.**
+
+- **Données.** Le cadre ⊥ │ Ø 0,05 │ A posé sur un alésage.
+- **Méthode.** On lit le symbole, puis la valeur, puis la référence : la zone est un cylindre de diamètre $t = 0{,}05$ mm.
+- **Résultat.** L'axe de l'alésage doit rester dans ce cylindre, perpendiculaire à la face A : son rayon vaut $t / 2 = 0{,}025$ mm.
+- **Interprétation.** La flèche part du cadre et désigne l'élément tolérancé ; le triangle noir marque la surface de référence.
 
 ![Lire un cadre de tolérance ISO 1101 : trois cases, le symbole (⊥, perpendicularité), la valeur (Ø 0,05 : la zone est un cylindre de diamètre 0,05 mm) et la référence (A, la face d'appui marquée par un triangle noir) ; une flèche relie le cadre à l'élément tolérancé, ici l'axe d'un alésage](img/iso-cadre.svg)
 
@@ -81,19 +92,33 @@ Un cadre se lit de gauche à droite, en trois parties : le **symbole** (quelle e
 
 Une tolérance de **forme** n'a pas de référence : la zone se place au mieux. Une tolérance d'**orientation** fixe la direction de la zone, mais la laisse glisser. Une tolérance de **position** fixe sa direction et son emplacement.
 
-**Ce que cela représente.** À gauche, une surface ondulée tient entre deux plans distants de $t$, placés où l'on veut. Au milieu, les deux plans doivent en plus être parallèles à la face A. À droite, la zone est un cercle (un cylindre vu de dessus) centré sur le point théorique, repéré depuis A et B.
+**Sur le schéma.**
+
+- **Forme.** À gauche, une surface ondulée tient entre deux plans distants de $t$, placés où l'on veut.
+- **Orientation.** Au milieu, les deux plans doivent en plus être parallèles à la face A.
+- **Position.** À droite, la zone est un disque, un cylindre vu de dessus, centré sur le point théorique repéré depuis A et B.
+- **Interprétation.** Plus la famille est exigeante, moins la zone a de liberté pour se placer.
 
 ![Trois familles de tolérances géométriques et leurs zones : forme (planéité, une surface entre deux plans parallèles distants de t, sans référence) ; orientation (parallélisme, deux plans parallèles à la référence A) ; position (un cylindre de diamètre t centré sur la position théorique, repérée depuis A et B)](img/iso-familles.svg)
 
-Pour une zone de position de diamètre $t$, l'écart du point réel $(x \,; y)$ au point théorique $(x_0 \,; y_0)$ se calcule par [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md), et il doit rester sous le **rayon** de la zone :
+Pour une zone de position de diamètre $t$, l'écart du point réel $(x \,; y)$ au point théorique $(x_0 \,; y_0)$ est leur distance dans un repère orthonormé. Elle se calcule par [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md), et doit rester sous le **rayon** de la zone :
 
-$$r = \sqrt{(x - x_0)^2 + (y - y_0)^2} \leq \frac{t}{2}$$
+$$r = \sqrt{(x - x_0)^2 + (y - y_0)^2}$$
+
+$$r \leq \frac{t}{2}$$
 
 ## Les références
 
-Les références se donnent dans l'ordre du montage. La **primaire** A est ce qui appuie : la pièce la touche en 3 points. La **secondaire** B oriente : 2 points. La **tertiaire** C bloque : 1 point. Avec ces 6 points, la pièce ne peut plus bouger, exactement comme dans son montage réel ; le contrôle reproduit ce même système.
+Les références se donnent dans l'ordre du montage. La **primaire** A est ce qui appuie : la pièce la touche en 3 points. La **secondaire** B oriente : 2 points. La **tertiaire** C bloque : 1 point.
 
-**Ce que cela représente.** En vue de face, la pièce repose sur A par trois appuis et touche B par deux. En vue de dessus, un dernier point sur C l'empêche de glisser. Changer l'ordre des références change la façon de poser la pièce, donc la zone et le verdict.
+Avec ces 6 points, la pièce ne peut plus bouger, exactement comme dans son montage réel ; le contrôle reproduit ce même système.
+
+**Ce que cela représente.**
+
+- **Données.** Trois faces de référence A, B et C.
+- **Méthode.** On compte les points de contact : $3 + 2 + 1 = 6$, autant que les mouvements possibles d'un solide.
+- **Résultat.** Les 6 mouvements sont bloqués : $3 + 3 = 6$ translations et rotations.
+- **Interprétation.** Changer l'ordre des références change la façon de poser la pièce, donc la zone et le verdict.
 
 ![Système de références : la pièce posée sur la face A touche trois points (appui), contre la face B deux points (orientation), contre la face C un point (blocage en translation) ; les six points fixent la pièce comme au montage réel](img/iso-refs.svg)
 
@@ -103,7 +128,12 @@ Une zone de perpendicularité de diamètre $t$, sur un alésage de longueur $L$,
 
 $$\tan \theta = \frac{t}{L}$$
 
-**Ce que cela représente.** Le cylindre vert est dessiné des centaines de fois plus large qu'en réalité. Pour $t = 0{,}05$ mm et $L = 40$ mm, $\tan \theta = 0{,}00125$ et $\theta \approx 0{,}07°$ : invisible à l'œil, mais assez pour charger un roulement.
+**Ce que cela représente.**
+
+- **Données.** $t = 0{,}05$ mm et $L = 40$ mm.
+- **Méthode.** Dans le triangle rectangle de côtés $t$ et $L$ : $\tan \theta = t / L$.
+- **Résultat.** $\tan \theta = 0{,}00125$, donc $\theta \approx 0{,}07°$.
+- **Interprétation.** Le cylindre vert est dessiné des centaines de fois plus large qu'en réalité. L'angle est invisible à l'œil, mais assez pour charger un roulement.
 
 ![Zone de perpendicularité, très agrandie : un cylindre de diamètre t = 0,05 mm et de hauteur L, l'axe perpendiculaire à la face A ; l'axe réel de l'alésage doit y tenir ; son inclinaison maximale θ vérifie tan θ = t / L ; pour L = 40 mm, θ ≈ 0,07°](img/iso-zone.svg)
 
@@ -140,9 +170,22 @@ L'[état de surface](etat-surface-rugosite.md) descendra à une échelle plus fi
 
 **Étape 3, l'angle permis.**
 
-$$\tan \theta = \frac{0{,}05}{40} = 0{,}00125$$
+:::: calcul Angle permis par la zone de l'alésage 1
+- [4] L'axe le plus incliné joint deux bords opposés du cylindre : triangle rectangle de côtés $t$ et $L$.
+- [3] On écrit la tangente de l'angle $\theta$ :
 
-$$\theta \approx 0{,}072°$$
+  $$\tan \theta = \frac{t}{L}$$
+
+- [2] On remplace $t = 0{,}05$ et $L = 40$ :
+
+  $$\tan \theta = \frac{0{,}05}{40} = 0{,}00125$$
+
+- [4] La calculatrice, en mode degrés, donne l'angle dont la tangente vaut 0,00125.
+- [1] Résultat :
+
+  $$\theta \approx 0{,}072°$$
+
+::::
 
 **Étape 4, la coaxialité.** L'axe réel de l'alésage 2 doit rester dans un cylindre de diamètre 0,08 mm dont l'axe est B. Ce cylindre ne peut pas bouger : l'axe réel doit être à moins de $0{,}08 / 2 = 0{,}04$ mm de B, en tout point.
 
@@ -150,11 +193,18 @@ $$\theta \approx 0{,}072°$$
 
 ![Exemple : le carter de réducteur en coupe ; deux alésages Ø 50 H7 ; l'alésage 1 porte le cadre perpendicularité Ø 0,05 par rapport à la face A ; son axe devient la référence B ; l'alésage 2 porte le cadre coaxialité Ø 0,08 par rapport à B](img/iso-graphe-ex.svg)
 
-**Sur le graphe.** La coupe montre les deux parois hachurées et les deux alésages, en orange. Le triangle noir à gauche marque la face A. Le premier cadre vise l'alésage 1 ; le triangle accroché sous ce cadre fait de son axe la référence B. Le second cadre vise l'alésage 2 et renvoie à B.
+**Sur le graphe.**
+
+- **Coupe.** Les deux parois sont hachurées, les deux alésages en orange.
+- **Face A.** Le triangle noir à gauche la marque.
+- **Cadres.** Le premier vise l'alésage 1 ; le triangle accroché dessous fait de son axe la référence B. Le second vise l'alésage 2 et renvoie à B.
+- **Interprétation.** Les deux exigences s'enchaînent : A oriente l'alésage 1, qui sert à son tour à placer l'alésage 2.
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'une cote juste suffit. Une section à trois lobes, mesurée avec un micromètre à deux touches, donne le même diamètre dans toutes les directions : la cote est parfaite, mais la circularité ne l'est pas. La taille et la géométrie sont deux exigences distinctes, contrôlées séparément ; le cours sur la [MMT](mmt-incertitude-mesure.md) montre comment voir ce défaut.
+> **Piège classique** : croire qu'une cote juste suffit. Une section à trois lobes, mesurée avec un micromètre à deux touches, donne le même diamètre dans toutes les directions. La cote est parfaite, la circularité ne l'est pas.
+>
+> La taille et la géométrie sont deux exigences distinctes, contrôlées séparément ; le cours sur la [MMT](mmt-incertitude-mesure.md) montre comment voir ce défaut.
 
 > **Piège n°2** : prendre les références dans le désordre. La référence primaire est la surface qui appuie au montage. Prendre l'axe en primaire au lieu de la face d'appui change la façon de poser la pièce au contrôle, donc la zone et le verdict.
 
@@ -175,22 +225,59 @@ Une bride porte un perçage avec le cadre ⌖ │ Ø 0,1 │ A │ B. Sa positio
 **Solution**
 
 1. L'axe réel du perçage doit rester dans un cylindre de diamètre 0,1 mm, centré sur le point $(30 \,; 20)$ et perpendiculaire à A. Vu de dessus, c'est un disque de rayon 0,05 mm.
+2. Le trou 1 est à 0,036 mm du point théorique : il est conforme.
+3. Le trou 2 est à 0,064 mm : il n'est pas conforme. Une tolérance carrée de ± 0,05 sur chaque cote l'accepterait, mais la zone ronde le refuse : seule la distance au point théorique compte, et elle est la même dans toutes les directions.
 
-2. On calcule l'écart :
+::: demonstration
 
-$$r_1 = \sqrt{0{,}03^2 + 0{,}02^2} = \sqrt{0{,}0013} \approx 0{,}036 \text{ mm}$$
+**Données.** Zone de Ø 0,1 centrée en $(30 \,; 20)$ ; trous mesurés en $(30{,}03 \,; 19{,}98)$ et $(30{,}045 \,; 20{,}045)$.
 
-0,036 est sous 0,05 : le trou 1 est conforme.
+**Raisonnement.** Raisonnement par disjonction de cas : pour chaque trou, on calcule la distance au centre et on la compare au rayon.
 
-3. Même calcul :
+Le rayon de la zone est la moitié de son diamètre :
 
-$$r_2 = \sqrt{0{,}045^2 + 0{,}045^2} = 0{,}045\sqrt{2} \approx 0{,}064 \text{ mm}$$
+$$\frac{t}{2} = \frac{0{,}1}{2} = 0{,}05 \text{ mm}$$
 
-0,064 dépasse 0,05 : le trou 2 n'est pas conforme. Il serait accepté par une tolérance carrée de ± 0,05 sur chaque cote, mais la zone ronde le refuse : seule la distance au point théorique compte, et elle est la même dans toutes les directions.
+Cas du trou 1 : les écarts sont 0,03 et −0,02, d'où la distance :
+
+$$r_1 = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013}$$
+
+La calculatrice donne la valeur approchée :
+
+$$r_1 \approx 0{,}036 \text{ mm} < 0{,}05$$
+
+Cas du trou 2 : les deux écarts valent 0,045, d'où :
+
+$$r_2 = \sqrt{0{,}045^2 + 0{,}045^2} = 0{,}045\sqrt{2}$$
+
+On compare au rayon :
+
+$$r_2 \approx 0{,}064 \text{ mm} > 0{,}05$$
+
+**Conclusion.** Le trou 1, à 0,036 mm du centre, est dans la zone ; le trou 2, à 0,064 mm, est dehors.
+
+:::
+
+```python run
+from math import hypot
+
+centre = (30.0, 20.0)
+rayon = 0.1 / 2
+trous = {"trou 1": (30.03, 19.98), "trou 2": (30.045, 20.045)}
+for nom, (x, y) in trous.items():
+    r = hypot(x - centre[0], y - centre[1])
+    verdict = "conforme" if r <= rayon else "non conforme"
+    print(f"{nom} : r = {r:.3f} mm -> {verdict}")
+```
 
 ![Exercice 1 : zone de position d'un perçage en vue de dessus, très agrandie ; position théorique (30 ; 20) ; zone ronde de Ø 0,1 ; le trou mesuré en (30,03 ; 19,98) est à 0,036 mm du centre : dedans ; le trou en (30,045 ; 20,045) est dans le carré ± 0,05 mais à 0,064 mm du centre : hors de la zone ronde](img/iso-graphe-ex1.svg)
 
-**Sur le graphe.** Le disque vert est la zone ronde de Ø 0,1 ; le carré orange en tirets est l'ancienne tolérance ± 0,05 sur chaque cote. Le point vert tombe dans le disque. Le point rouge est dans un coin du carré, mais hors du disque.
+**Sur le graphe.**
+
+- **Disque vert.** La zone ronde de Ø 0,1.
+- **Carré orange en tirets.** L'ancienne tolérance ± 0,05 sur chaque cote.
+- **Points.** Le vert tombe dans le disque ; le rouge est dans un coin du carré, mais hors du disque.
+- **Interprétation.** Les coins du carré sont à $0{,}05\sqrt{2} \approx 0{,}071$ mm du centre : la zone carrée laissait passer des trous trop loin.
 
 ## Exercice 2 — De la zone à l'angle
 
@@ -201,21 +288,53 @@ L'axe d'un alésage de longueur 60 mm doit rester dans une zone de perpendicular
 
 **Solution**
 
-1. L'axe le plus incliné va d'un bord de la zone, en bas, au bord opposé, en haut :
+1. L'inclinaison maximale vaut environ 0,038°.
+2. Avec $\vec{u}$ unitaire porté par l'axe réel et $\vec{v}$ unitaire du plan A, la pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin \theta \approx 6{,}7 \times 10^{-4}$. Pour un angle aussi petit, le sinus et la tangente sont égaux à $10^{-7}$ près.
 
-$$\tan \theta = \frac{0{,}04}{60} \approx 6{,}7 \times 10^{-4}$$
+::: demonstration
+
+**Données.** Longueur $L = 60$ mm ; zone de largeur $t = 0{,}04$ mm, perpendiculaire à A.
+
+**Raisonnement.** Démonstration directe : un triangle rectangle donne l'angle, puis le produit scalaire de deux vecteurs unitaires donne la condition.
+
+L'axe le plus incliné va d'un bord de la zone, en bas, au bord opposé, en haut. Dans ce triangle rectangle :
+
+$$\tan \theta = \frac{t}{L} = \frac{0{,}04}{60} \approx 6{,}7 \times 10^{-4}$$
+
+La calculatrice, en mode degrés, donne :
 
 $$\theta \approx 0{,}038°$$
 
-2. Soit $\vec{u}$ un vecteur unitaire porté par l'axe réel et $\vec{v}$ un vecteur unitaire du plan A, dans la direction de l'inclinaison. L'angle entre $\vec{u}$ et $\vec{v}$ vaut $90° - \theta$, donc :
+L'angle entre l'axe réel et le plan vaut $90° - \theta$. Le produit scalaire de deux vecteurs unitaires est le cosinus de leur angle :
 
-$$\vec{u} \cdot \vec{v} = \cos(90° - \theta) = \sin \theta$$
+$$\vec{u} \cdot \vec{v} = \cos(90° - \theta)$$
 
-La pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin(0{,}038°) \approx 6{,}7 \times 10^{-4}$. Pour un angle aussi petit, le sinus et la tangente sont égaux à $10^{-7}$ près.
+Le cosinus de $90° - \theta$ est le sinus de $\theta$ :
+
+$$\vec{u} \cdot \vec{v} = \sin \theta$$
+
+**Conclusion.** $\theta \approx 0{,}038°$, et la pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin(0{,}038°) \approx 6{,}7 \times 10^{-4}$.
+
+:::
+
+```python run
+from math import atan, degrees, sin, tan
+
+t, L = 0.04, 60
+theta = atan(t / L)
+print(f"tan θ = {t / L:.2e}")
+print(f"θ = {degrees(theta):.3f}°")
+print(f"sin θ = {sin(theta):.2e}")
+print(f"tan θ − sin θ = {tan(theta) - sin(theta):.1e}")
+```
 
 ![Exercice 2 : alésage de longueur 60 mm, bande de perpendicularité de largeur 0,04 mm à la face A, très agrandie ; l'axe le plus incliné possible va d'un coin bas de la bande au coin haut opposé : tan θ = 0,04 / 60, θ ≈ 0,038°](img/iso-graphe-ex2.svg)
 
-**Sur le graphe.** La bande verte, très agrandie, monte perpendiculairement à la face A sur 60 mm. L'axe rouge le plus incliné joint deux coins opposés ; l'angle $\theta$ qu'il fait avec la verticale est la limite permise.
+**Sur le graphe.**
+
+- **Bande verte.** Très agrandie, elle monte perpendiculairement à la face A sur 60 mm.
+- **Axe rouge.** Le plus incliné possible : il joint deux coins opposés de la bande.
+- **Interprétation.** L'angle $\theta$ entre cet axe et la verticale est la limite permise.
 
 ## Exercice 3 — Le contrôle du carter (exercice pivot : réception du carter)
 
@@ -231,23 +350,60 @@ On contrôle le carter de l'exemple avant d'y monter l'arbre. Les mesures donnen
 
 **Solution**
 
-1. **Perpendicularité.** La zone est un cylindre de Ø 0,05 qui peut glisser parallèlement à A. On le centre sur l'axe réel : un axe qui balaie 0,03 mm tient dans un cylindre de 0,05 mm de diamètre. Comme $0{,}03 \leq 0{,}05$, l'alésage 1 est conforme. L'angle correspondant :
+1. L'alésage 1 est conforme : son axe, incliné de 0,043°, tient dans la zone de perpendicularité. L'alésage 2 n'est pas conforme : son axe est à 0,06 mm de B, plus que le rayon 0,04 mm. Lire 0,06 ≤ 0,08 serait l'erreur du piège n°3.
+2. On peut reprendre l'alésage 2 à l'aléseuse en s'alignant sur l'alésage 1. On peut aussi usiner les deux alésages dans la même prise de pièce, avec le même outil, pour qu'ils soient alignés par construction. On ne relâche la tolérance que si l'étude des roulements montre qu'ils acceptent ce décalage.
+
+::: demonstration
+
+**Données.** Perpendicularité Ø 0,05 par rapport à A, alésage de 40 mm, écart mesuré 0,03 mm ; coaxialité Ø 0,08 par rapport à B, écart mesuré 0,06 mm.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on traite chaque exigence avec sa propre zone.
+
+Cas de la perpendicularité. La zone peut glisser parallèlement à A ; on la centre sur l'axe réel. Un segment de 0,03 mm tient dans un disque de 0,05 mm de diamètre :
+
+$$0{,}03 \leq 0{,}05$$
+
+L'angle correspondant vient de la tangente :
 
 $$\tan \theta = \frac{0{,}03}{40} = 0{,}00075$$
 
+La calculatrice donne :
+
 $$\theta \approx 0{,}043°$$
 
-**Coaxialité.** La zone est un cylindre de Ø 0,08 fixé sur l'axe B : il ne peut pas glisser. L'axe réel doit rester à moins de son rayon :
+Cas de la coaxialité. La zone est fixée sur B et ne glisse pas. L'axe réel doit rester à moins du rayon :
 
 $$\frac{0{,}08}{2} = 0{,}04 \text{ mm}$$
 
-Comme $0{,}06 > 0{,}04$, l'alésage 2 n'est pas conforme. Lire 0,06 ≤ 0,08 serait l'erreur du piège n°3.
+L'écart mesuré dépasse ce rayon :
 
-2. On peut reprendre l'alésage 2 à l'aléseuse en s'alignant sur l'alésage 1, ou usiner les deux alésages dans la même prise de pièce, avec le même outil, pour qu'ils soient alignés par construction. On ne relâche la tolérance que si l'étude des roulements montre qu'ils acceptent ce décalage.
+$$0{,}06 > 0{,}04$$
+
+**Conclusion.** L'alésage 1 est conforme, incliné de 0,043° ; l'alésage 2 ne l'est pas, à 0,06 mm de B pour un rayon de 0,04 mm.
+
+:::
+
+```python run
+from math import atan, degrees
+
+L1, ecart1, t_perp = 40, 0.03, 0.05
+ecart2, t_coax = 0.06, 0.08
+theta = degrees(atan(ecart1 / L1))
+print(f"alésage 1 : {ecart1} ≤ {t_perp} ->",
+      "conforme" if ecart1 <= t_perp else "non conforme",
+      f"(θ = {theta:.3f}°)")
+rayon = t_coax / 2
+print(f"alésage 2 : {ecart2} mm pour un rayon de {rayon:.2f} mm ->",
+      "conforme" if ecart2 <= rayon else "non conforme")
+```
 
 ![Exercice 3 : vues de bout très agrandies ; 1. perpendicularité de l'alésage 1 : l'axe dévie de 0,03 mm sur sa longueur, et la zone de Ø 0,05 peut se placer au mieux : il tient dedans ; 2. coaxialité de l'alésage 2 : la zone de Ø 0,08 est centrée sur l'axe B, rayon 0,04 ; l'axe réel est à 0,06 de B : hors de la zone](img/iso-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, l'axe de l'alésage 1 vu de bout est un petit segment de 0,03 mm ; le disque de Ø 0,05, placé au mieux, le contient. À droite, le disque de Ø 0,08 est cloué sur B ; le point rouge de l'axe réel, à 0,06 mm, est dehors.
+**Sur le graphe.**
+
+- **À gauche.** L'axe de l'alésage 1, vu de bout, est un petit segment de 0,03 mm ; le disque de Ø 0,05, placé au mieux, le contient.
+- **À droite.** Le disque de Ø 0,08 est cloué sur B ; le point rouge de l'axe réel, à 0,06 mm, est dehors.
+- **Interprétation.** Une zone qui peut glisser pardonne plus qu'une zone fixée sur une référence.
 
 # Ce qu'il faut retenir
 
