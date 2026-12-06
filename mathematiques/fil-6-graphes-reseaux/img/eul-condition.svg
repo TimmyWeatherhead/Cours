@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Un sommet traversé : chaque passage utilise une arête pour entrer et une pour sortir, le degré est pair. 2. Le départ et l'arrivée gardent une arête seule : ce sont les deux sommets impairs</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Traverser un sommet : entrer et sortir</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Départ et arrivée : une arête seule</text>
+<circle cx="230" cy="200" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="245" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 4 : pair</text>
+<circle cx="90" cy="110" r="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="370" cy="110" r="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="90" cy="300" r="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="370" cy="300" r="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<line x1="96.7" y1="114.3" x2="205.6" y2="184.3" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="158.7382322869352" y="142.22554663593652" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">entre</text>
+<line x1="251.9" y1="185.9" x2="360.7" y2="115.9" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.73823228693516" y="143.84781940987702" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">sort</text>
+<line x1="96.5" y1="295.4" x2="206.4" y2="216.9" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="159.5931332643966" y="272.1752696309448" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">entre</text>
+<line x1="251.2" y1="215.1" x2="361.0" y2="293.6" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="297.9656663219832" y="270.4315550497875" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">sort</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="350" font-size="13" fill="#374151" text-anchor="middle">passage 1 en haut, passage 2 en bas</text>
+<circle cx="520" cy="200" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="244" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">départ</text>
+<circle cx="640" cy="120" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="125.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
+<circle cx="740" cy="280" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="285.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Y</text>
+<circle cx="860" cy="200" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="244" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">arrivée</text>
+<line x1="540.0" y1="186.7" x2="617.5" y2="135.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="652.7" y1="140.4" x2="725.7" y2="257.1" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="760.0" y1="266.7" x2="837.5" y2="215.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="330" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">S et T : degré 1, impair</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="352" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">X et Y : degré 2, pair</text>
+</svg>
