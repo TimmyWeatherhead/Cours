@@ -1153,6 +1153,12 @@ class TestReasoning(BaseTest):
         chapter = WRITTEN_CHAPTER.replace('Démonstration directe', 'Démonstration par intuition', 1)
         self.assertOnly(self.check(chapter), 'raisonnement')
 
+    def test_reasoning_only_in_enrolled_folders(self):
+        """Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle)."""
+        chapter = WRITTEN_CHAPTER.replace('**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n', '', 1)
+        with mock.patch.object(cf, 'REASONING_FOLDERS', []):
+            self.assertOnly(self.check(chapter))
+
     def test_folder_not_rewritten_needs_no_reasoning(self):
         """Raisonnement : la règle ne vaut que pour les dossiers réécrits."""
         with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
