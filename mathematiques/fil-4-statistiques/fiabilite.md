@@ -22,6 +22,13 @@ Deux façons de juger une machine :
 
 La réponse est une fonction $R(t)$, la **fiabilité** ou probabilité de survie. Elle part de $R(0) = 1$ (tout fonctionne à la mise en service) et descend vers 0.
 
+::: facile
+La **fiabilité** regarde le temps.
+Combien de machines marchent encore après un certain temps ?
+Au début, toutes les machines marchent.
+Ensuite, ce nombre baisse.
+:::
+
 ## Le taux de défaillance et la courbe en baignoire
 
 Le **taux de défaillance** $\lambda(t)$ dit à quel rythme tombent en panne les équipements encore en marche. Au cours de la vie d'un parc de machines, il dessine une **courbe en baignoire** :
@@ -29,6 +36,14 @@ Le **taux de défaillance** $\lambda(t)$ dit à quel rythme tombent en panne les
 - **Jeunesse.** Les défauts de fabrication et de montage se révèlent vite : le taux baisse.
 - **Vie utile.** Les pannes arrivent au hasard, à rythme constant.
 - **Usure.** Roulements, courroies, joints se fatiguent : le taux monte.
+
+::: facile
+Le **taux de défaillance** donne le rythme des pannes.
+Au début, les pannes baissent.
+Ensuite, les pannes arrivent au hasard.
+À la fin, les pièces s'usent et les pannes augmentent.
+La courbe a la forme d'une **baignoire**.
+:::
 
 ## Sans mémoire en vie utile
 
@@ -48,6 +63,13 @@ flowchart TB
 > **À retenir** : en vie utile, les pannes arrivent **au hasard** à rythme constant $\lambda$ ; en usure, le risque grandit avec l'âge et le remplacement préventif devient rentable.
 
 ![Courbe en baignoire du taux de défaillance : jeunesse (λ décroît), vie utile (λ constant, loi exponentielle), usure (λ croît)](img/fia-baignoire.svg)
+
+::: facile
+Au milieu de la vie, les pannes arrivent au hasard.
+Une pièce ancienne est aussi solide qu'une pièce neuve.
+On dit que la loi est **sans mémoire**.
+Quand les pièces s'usent, on les change avant la panne.
+:::
 
 # Les formules
 
