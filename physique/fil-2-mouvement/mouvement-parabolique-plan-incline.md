@@ -27,17 +27,27 @@ Dans un **référentiel galiléen**, la somme des forces extérieures appliquée
 
 $$\sum \vec{F}_{\text{ext}} = m \, \vec{a}$$
 
-Le référentiel terrestre est considéré comme galiléen pour les mouvements de courte durée étudiés à l'atelier. La méthode de résolution est toujours la même : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi de Newton pour obtenir $\vec{a}$, puis on remonte à $\vec{v}$ et à $\overrightarrow{OM}$ par **primitives successives**, en utilisant les **conditions initiales**.
+Le référentiel terrestre est considéré comme galiléen pour les mouvements de courte durée étudiés à l'atelier.
+
+La méthode de résolution est toujours la même : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi de Newton pour obtenir $\vec{a}$, puis on remonte à $\vec{v}$ et à $\overrightarrow{OM}$ par **primitives successives**, en utilisant les **conditions initiales**.
 
 ## Mouvement dans un champ de pesanteur uniforme
 
-Un projectile qui n'est soumis qu'à son poids a pour accélération $\vec{a} = \vec{g}$, verticale et dirigée vers le bas. Selon l'axe horizontal, aucune force n'agit : la coordonnée $v_x$ reste constante et le mouvement horizontal est **uniforme**. Selon l'axe vertical, l'accélération vaut $-g$ : c'est une **chute libre**. Ces deux mouvements se déroulent en même temps, sans s'influencer ; leur combinaison donne une trajectoire en forme de **parabole**.
+Un projectile qui n'est soumis qu'à son poids a pour accélération $\vec{a} = \vec{g}$, verticale et dirigée vers le bas.
+
+Selon l'axe horizontal, aucune force n'agit : la coordonnée $v_x$ reste constante et le mouvement horizontal est **uniforme**. Selon l'axe vertical, l'accélération vaut $-g$ : c'est une **chute libre**.
+
+Ces deux mouvements se déroulent en même temps, sans s'influencer ; leur combinaison donne une trajectoire en forme de **parabole**.
 
 ![Lancer horizontal à 2 m/s depuis 1,25 m, une position toutes les 0,1 s : projetées sur l'axe horizontal, les positions sont régulièrement espacées ; projetées sur l'axe vertical, elles s'espacent de plus en plus ; la trajectoire est une parabole](img/par-decomposition.svg)
 
 ## Le plan incliné
 
-Pour un solide qui glisse sur un plan incliné, on choisit un repère **lié au plan** : un axe $(Ox)$ le long de la ligne de plus grande pente, un axe $(Oy)$ perpendiculaire au plan. Le poids se décompose alors en une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui. La réaction du plan a une composante normale $R_N$ et une composante tangentielle $R_T$, le frottement, décrite par le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md).
+Pour un solide qui glisse sur un plan incliné, on choisit un repère **lié au plan** : un axe $(Ox)$ le long de la ligne de plus grande pente, un axe $(Oy)$ perpendiculaire au plan.
+
+Le poids se décompose alors en une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui.
+
+La réaction du plan a une composante normale $R_N$ et une composante tangentielle $R_T$, le frottement, décrite par le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md).
 
 ```mermaid
 flowchart TB
@@ -64,7 +74,12 @@ Pour un **lancer horizontal** depuis la hauteur $h$, on a $\theta = 0$. En élim
 
 $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
-**Ce que cela représente.** Les équations horaires donnent la position à chaque instant, axe par axe. L'équation de la trajectoire ne contient plus le temps : c'est la forme de la courbe, une parabole tournée vers le bas, celle que l'on tracerait en reliant les positions d'une chronophotographie.
+**Ce que cela représente.**
+
+- **Données.** La vitesse initiale $v_0$, la hauteur de départ et l'intensité de la pesanteur $g$.
+- **Méthode.** Les équations horaires donnent la position à chaque instant, axe par axe ; on élimine le temps entre elles.
+- **Résultat.** L'équation de la trajectoire ne contient plus le temps : c'est une parabole tournée vers le bas.
+- **Interprétation.** C'est la courbe que l'on tracerait en reliant les positions d'une chronophotographie.
 
 ## Glissement sur un plan incliné
 
@@ -72,7 +87,12 @@ Pour un solide qui glisse vers le bas d'un plan incliné d'un angle $\alpha$, av
 
 $$R_N = m \, g \cos \alpha \qquad a = g \sin \alpha - f \, g \cos \alpha$$
 
-**Ce que cela représente.** Selon $(Oy)$, le solide ne décolle pas et ne s'enfonce pas : l'accélération est nulle, la réaction normale compense $P \cos \alpha$. Selon $(Ox)$, la composante $P \sin \alpha$ entraîne le solide, et le frottement $R_T = f \, R_N$ le retient. Sans frottement, il reste $a = g \sin \alpha$.
+**Ce que cela représente.**
+
+- **Données.** Le poids $P$, l'angle $\alpha$ du plan et le coefficient de frottement $f$.
+- **Méthode.** Selon $(Oy)$, le solide ne décolle pas et ne s'enfonce pas : l'accélération est nulle, donc $R_N$ compense $P \cos \alpha$.
+- **Résultat.** Selon $(Ox)$, la composante $P \sin \alpha$ entraîne le solide, et le frottement $R_T = f \, R_N$ le retient.
+- **Interprétation.** Sans frottement, il reste $a = g \sin \alpha$ : le plan ne transmet qu'une fraction de $g$.
 
 ![Solide sur un plan incliné d'un angle α : le poids P se décompose en P sin α le long du plan et P cos α perpendiculaire au plan ; R_N compense P cos α ; le frottement R_T s'oppose au glissement ; a = g sin α − f g cos α](img/par-plan.svg)
 
@@ -124,7 +144,12 @@ $$v = \sqrt{2^2 + 4{,}95^2} \approx 5{,}34 \text{ m/s}$$
 
 ![Trajectoire de la goutte : parabole partant de 1,25 m avec 2 m/s horizontalement, une position toutes les 0,1 s ; impact au sol à 1,01 m ; vitesse d'arrivée de composantes 2 m/s et −4,95 m/s, soit 5,34 m/s](img/par-graphe-ex.svg)
 
-**Sur le graphe.** Les positions, une toutes les 0,1 s, avancent toujours de 0,2 m horizontalement, mais descendent de plus en plus vite : c'est la superposition d'un mouvement uniforme et d'une chute libre. Au point d'impact, la composante horizontale de la vitesse, en vert, vaut toujours 2 m/s ; la composante verticale, en violet, a grandi jusqu'à 4,95 m/s.
+**Sur le graphe.**
+
+- **Positions.** Une toutes les 0,1 s : elles avancent toujours de 0,2 m horizontalement, mais descendent de plus en plus vite.
+- **Flèche verte.** Au point d'impact, la composante horizontale de la vitesse vaut toujours 2 m/s.
+- **Flèche violette.** La composante verticale a grandi jusqu'à 4,95 m/s.
+- **Interprétation.** Le mouvement est la superposition d'un mouvement uniforme et d'une chute libre.
 
 # Pièges classiques
 
@@ -201,7 +226,12 @@ print(f"hauteur du copeau en x = 1,2 m : {y_carter:.3f} m ->", "arrêté" if y_c
 
 ![Trajectoire du copeau y = 1 − 0,545 x² : sans obstacle, impact à 1,35 m ; le carter de 0,5 m placé à 1,2 m est touché à 0,22 m de hauteur](img/par-graphe-ex1.svg)
 
-**Sur le graphe.** La parabole bleue part horizontalement de 1 m et descend de plus en plus vite. Elle rencontre le carter violet à 0,22 m du sol, bien sous son bord supérieur : le copeau est arrêté. Le prolongement gris montre le point d'impact qu'il aurait eu sans carter, à 1,35 m.
+**Sur le graphe.**
+
+- **Parabole bleue.** Elle part horizontalement de 1 m et descend de plus en plus vite.
+- **Carter violet.** La parabole le rencontre à 0,22 m du sol, bien sous son bord supérieur.
+- **Prolongement gris.** Il montre le point d'impact sans carter, à 1,35 m.
+- **Interprétation.** Le copeau est arrêté par le carter.
 
 ## Exercice 2 — Une pièce sur un plan incliné sans frottement
 
@@ -260,11 +290,17 @@ print(f"contrôle : h = {d * sin(alpha):.4f} m ; √(2gh) = {sqrt(2 * g * d * si
 
 ![Pièce de 2 kg sur un plan incliné à 15° sans frottement : poids 19,6 N, composante le long du plan 5,08 N, réaction normale 18,95 N ; a = 2,54 m/s², v = 1,59 m/s après 0,5 m](img/par-graphe-ex2.svg)
 
-**Sur le schéma.** Le poids rouge, vertical, est la plus grande force, mais seule sa composante le long du plan, 5,08 N en pointillés, met la pièce en mouvement. La réaction normale bleue compense exactement l'autre composante, 18,95 N. C'est pourquoi l'accélération n'est qu'une fraction de $g$ : $\sin 15° \approx 0{,}26$.
+**Sur le schéma.**
+
+- **Poids rouge.** Vertical, c'est la plus grande force ; seule sa composante le long du plan, 5,08 N en pointillés, met la pièce en mouvement.
+- **Réaction bleue.** Elle compense exactement l'autre composante, 18,95 N.
+- **Interprétation.** L'accélération n'est qu'une fraction de $g$ : $\sin 15° \approx 0{,}26$.
 
 ## Exercice 3 — Du plan de chargement au bac (exercice pivot : manutention)
 
-Une pièce de 2 kg est déposée sans vitesse en haut d'un plan de chargement incliné à 15°, long de 0,5 m. Le coefficient de frottement de glissement entre la pièce et le plan vaut $f = 0{,}15$. Au bas du plan, la pièce quitte le bord à 0,40 m au-dessus du fond d'un bac dont les parois sont à 0,20 m et 0,50 m du bord, mesurés horizontalement. On néglige l'action de l'air.
+Une pièce de 2 kg est déposée sans vitesse en haut d'un plan de chargement incliné à 15°, long de 0,5 m. Le coefficient de frottement de glissement entre la pièce et le plan vaut $f = 0{,}15$.
+
+Au bas du plan, la pièce quitte le bord à 0,40 m au-dessus du fond d'un bac dont les parois sont à 0,20 m et 0,50 m du bord, mesurés horizontalement. On néglige l'action de l'air.
 
 ![Plan de chargement incliné à 15°, long de 0,5 m, f = 0,15 ; la pièce part du repos en haut, quitte le bord à 0,40 m au-dessus du fond du bac, dont les parois sont à 0,20 m et 0,50 m du bord](img/par-montage.svg)
 
@@ -330,7 +366,12 @@ print(f"chute : t = {t:.3f} s ; x = {x:.3f} m ->", "dans le bac" if 0.20 < x < 0
 
 ![Après le bord : la pièce part à 1,06 m/s, à 15° sous l'horizontale, à 0,40 m du fond ; elle touche le fond à 0,26 s, à 0,26 m du bord, entre les parois du bac situées à 0,20 m et 0,50 m](img/par-graphe-ex3.svg)
 
-**Sur le graphe.** La flèche bleue montre la vitesse au bord, dirigée selon le plan. La trajectoire orange s'incurve vers le bas et franchit la paroi proche du bac, à 0,20 m, encore au-dessus de son bord ; elle touche le fond à 0,26 m. Sans frottement sur le plan, la pièce serait arrivée au bord à 1,59 m/s et serait tombée plus loin : le frottement aide ici à viser le bac.
+**Sur le graphe.**
+
+- **Flèche bleue.** C'est la vitesse au bord, 1,06 m/s, dirigée selon le plan.
+- **Trajectoire orange.** Elle franchit la paroi proche, à 0,20 m, encore au-dessus de son bord, et touche le fond à 0,26 m.
+- **Sans frottement.** La pièce arriverait au bord à 1,59 m/s et tomberait à 0,38 m.
+- **Interprétation.** Dans les deux cas, la pièce tombe dans le bac.
 
 # Ce qu'il faut retenir
 

@@ -15,7 +15,9 @@ resume: Pour décrire un mouvement, on précise l'objet de référence, la traje
 
 Une pièce posée sur un tapis roulant est-elle en mouvement ? Pour l'opérateur assis au poste de contrôle, oui : elle se rapproche de lui. Pour une autre pièce posée à côté d'elle sur le même tapis, non : leur distance ne change pas. Les deux réponses sont justes, car elles ne sont pas données **par rapport au même objet**.
 
-On ne peut donc décrire un mouvement qu'après avoir choisi un **objet de référence**, que l'on appelle le **référentiel**. À l'atelier, on choisit le plus souvent le sol, ou ce qui est fixé au sol : un bâti de machine, un mur. C'est ce qu'on appelle la **relativité du mouvement** : un même objet peut être immobile par rapport à un référentiel et en mouvement par rapport à un autre.
+On ne peut donc décrire un mouvement qu'après avoir choisi un **objet de référence**, que l'on appelle le **référentiel**. À l'atelier, on choisit le plus souvent le sol, ou ce qui est fixé au sol : un bâti de machine, un mur.
+
+C'est ce qu'on appelle la **relativité du mouvement** : un même objet peut être immobile par rapport à un référentiel et en mouvement par rapport à un autre.
 
 ## Trajectoire et évolution de la vitesse
 
@@ -30,7 +32,9 @@ Pour savoir lequel, on relève la position de l'objet à intervalles de temps r�
 
 ## La vitesse moyenne
 
-Lorsque la vitesse varie au cours du trajet, on peut tout de même la résumer par un seul nombre : la **vitesse moyenne**. C'est la vitesse constante qu'il aurait fallu garder pour parcourir la même distance dans la même durée. Elle ne tient compte que de la distance totale et de la durée totale, et ignore tout ce qui s'est passé entre le départ et l'arrivée.
+Lorsque la vitesse varie au cours du trajet, on peut tout de même la résumer par un seul nombre : la **vitesse moyenne**. C'est la vitesse constante qu'il aurait fallu garder pour parcourir la même distance dans la même durée.
+
+Elle ne tient compte que de la distance totale et de la durée totale, et ignore tout ce qui s'est passé entre le départ et l'arrivée.
 
 ```mermaid
 flowchart TB
@@ -53,7 +57,11 @@ Dans le Système international d'unités, la distance s'exprime en mètres (m), 
 
 $$d = v \times t \qquad t = \frac{d}{v}$$
 
-**Ce que cela représente.** Pour un mouvement uniforme, la distance parcourue est **proportionnelle** à la durée, et la vitesse est le coefficient de proportionnalité. La représentation graphique de la distance en fonction du temps est une droite qui passe par l'origine, dont la pente est la vitesse : à 0,3 m/s, l'objet parcourt 3 m en 10 s. Un objet deux fois plus rapide donne une droite deux fois plus pentue.
+**Ce que cela représente.**
+
+- **Données.** Un mouvement uniforme : la vitesse garde la même valeur.
+- **Résultat.** La distance parcourue est **proportionnelle** à la durée ; la vitesse est le coefficient de proportionnalité. À 0,3 m/s, l'objet parcourt 3 m en 10 s.
+- **Interprétation.** Le graphique de la distance en fonction du temps est une droite qui passe par l'origine ; un objet deux fois plus rapide donne une droite deux fois plus pentue.
 
 ![Distance en fonction du temps pour un mouvement uniforme : d = 0,3 t, droite passant par l'origine ; en 10 s, 3 m ; à 0,6 m/s la droite est deux fois plus pentue](img/mvt-dt.svg)
 
@@ -63,7 +71,12 @@ Une heure compte 3 600 secondes et un kilomètre 1 000 mètres. Un objet qui ava
 
 $$1 \text{ m/s} = 3{,}6 \text{ km/h}$$
 
-**Ce que cela représente.** Pour passer des m/s aux km/h, on multiplie par 3,6 ; pour passer des km/h aux m/s, on divise par 3,6. Une vitesse en km/h est toujours un nombre plus grand que la même vitesse en m/s.
+**Ce que cela représente.**
+
+- **Données.** Une vitesse exprimée en m/s ou en km/h, avec 1 h = 3600 s et 1 km = 1000 m.
+- **Méthode.** En 1 h, un objet à 1 m/s parcourt 3600 m, soit 3,6 km : 1 m/s = 3,6 km/h.
+- **Résultat.** Pour passer des m/s aux km/h, on multiplie par 3,6 ; pour passer des km/h aux m/s, on divise par 3,6.
+- **Interprétation.** Une vitesse en km/h est toujours un nombre plus grand que la même vitesse en m/s.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -105,7 +118,12 @@ $$v = 0{,}3 \times 3{,}6 = 1{,}08 \text{ km/h}$$
 
 ![Distance parcourue par la pièce en fonction du temps : la droite du tapis passe par (15 s ; 4,5 m) et reste sous la droite de la limite de 2 km/h, soit 0,56 m/s](img/mvt-graphe-ex.svg)
 
-**Sur le graphe.** La droite bleue du tapis passe par le point (15 s ; 4,5 m). La droite rouge en pointillés représente un convoyeur qui roulerait exactement à la limite de 2 km/h. Tant que la droite du tapis reste dans la zone verte, sous la droite rouge, le tapis est conforme. Plus une droite est pentue, plus la vitesse est grande.
+**Sur le graphe.**
+
+- **Droite bleue.** C'est le tapis ; elle passe par le point (15 s ; 4,5 m).
+- **Droite rouge.** En pointillés, elle représente un convoyeur qui roulerait exactement à la limite de 2 km/h.
+- **Zone verte.** Tant que la droite du tapis y reste, sous la droite rouge, le tapis est conforme.
+- **Interprétation.** Plus une droite est pentue, plus la vitesse est grande.
 
 # Pièges classiques
 
@@ -166,7 +184,11 @@ print(f"v = {v} mm/s = {v_mm_min:.0f} mm/min = {v_m_min} m/min")
 
 ![Course du foret en fonction du temps : droite de 0 à 40 mm en 8 s, pente 5 mm/s (10 mm en 2 s) ; 300 mm/min soit 0,3 m/min](img/mvt-graphe-ex1.svg)
 
-**Sur le graphe.** La course du foret est une droite qui passe par l'origine et par le point (8 s ; 40 mm) : le mouvement est uniforme. Le petit triangle vert permet de lire la pente : 10 mm gagnés en 2 s, soit 5 mm chaque seconde. C'est la vitesse d'avance.
+**Sur le graphe.**
+
+- **Droite.** La course du foret passe par l'origine et par le point (8 s ; 40 mm) : le mouvement est uniforme.
+- **Triangle vert.** Il permet de lire la pente : 10 mm gagnés en 2 s, soit 5 mm chaque seconde.
+- **Interprétation.** Cette pente est la vitesse d'avance du foret, 5 mm/s.
 
 ## Exercice 2 — Deux convoyeurs à comparer
 
@@ -208,7 +230,11 @@ print("même vitesse" if abs(v_A - v_B) < 1e-9 else "vitesses différentes")
 
 ![Distance en fonction du temps pour les deux convoyeurs : la droite de A (0,4 m/s) passe par tous les points de B, jusqu'à 24 m en 60 s](img/mvt-graphe-ex2.svg)
 
-**Sur le graphe.** Les points orange de B (4 m toutes les 10 s, jusqu'à 24 m en 60 s) sont tous sur la droite bleue de A : les deux convoyeurs parcourent les mêmes distances dans les mêmes durées. Deux mouvements uniformes de même vitesse ont la même droite.
+**Sur le graphe.**
+
+- **Points orange.** Ce sont les positions de B : 4 m toutes les 10 s, jusqu'à 24 m en 60 s.
+- **Droite bleue.** C'est le convoyeur A ; tous les points de B sont dessus.
+- **Interprétation.** Les deux convoyeurs parcourent les mêmes distances dans les mêmes durées : deux mouvements uniformes de même vitesse ont la même droite.
 
 ## Exercice 3 — Le temps de cycle d'un robot (exercice pivot : production)
 
@@ -277,7 +303,11 @@ print(f"vitesse moyenne : {v_moy:.2f} m/s (et non {(v_aller + v_retour) / 2:.2f}
 
 ![Position de la pince au cours du cycle : montée de 0 à 1,2 m en 0,8 s, puis descente jusqu'à 0 en 2,0 s ; cycle de 2,8 s, vitesse moyenne 0,86 m/s](img/mvt-graphe-ex3.svg)
 
-**Sur le graphe.** Le segment orange de l'aller est très pentu (1,5 m/s) et court en durée ; le segment violet du retour est moins pentu (0,6 m/s) et dure 2,0 s. Le retour occupe donc la plus grande partie du cycle : c'est lui qu'il faudrait accélérer pour gagner en cadence. Si l'on portait le retour à 1,5 m/s, le cycle tomberait à 1,6 s.
+**Sur le graphe.**
+
+- **Segment orange.** L'aller est très pentu, 1,5 m/s, et court en durée.
+- **Segment violet.** Le retour est moins pentu, 0,6 m/s, et dure 2,0 s : il occupe la plus grande partie du cycle.
+- **Interprétation.** C'est le retour qu'il faudrait accélérer pour gagner en cadence : à 1,5 m/s, le cycle tomberait à 1,6 s.
 
 # Ce qu'il faut retenir
 

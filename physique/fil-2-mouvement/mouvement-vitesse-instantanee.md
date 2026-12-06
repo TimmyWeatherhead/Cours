@@ -13,7 +13,11 @@ resume: La vitesse instantanée s'obtient en calculant une vitesse moyenne sur u
 
 ## Système, référentiel, point matériel
 
-En Seconde, on précise les mots employés en 3ème. Le **système** est l'objet dont on étudie le mouvement ; lorsque sa taille et sa rotation n'importent pas, on le **modélise par un point** auquel on attribue toute sa masse. Le **référentiel** est l'objet de référence par rapport auquel on décrit le mouvement ; à l'atelier, c'est le **référentiel terrestre**. La position du point est repérée par ses coordonnées dans un repère lié au référentiel, par exemple l'abscisse $x$ le long d'une glissière.
+En Seconde, on précise les mots employés en 3ème. Le **système** est l'objet dont on étudie le mouvement ; lorsque sa taille et sa rotation n'importent pas, on le **modélise par un point** auquel on attribue toute sa masse.
+
+Le **référentiel** est l'objet de référence par rapport auquel on décrit le mouvement ; à l'atelier, c'est le **référentiel terrestre**.
+
+La position du point est repérée par ses coordonnées dans un repère lié au référentiel, par exemple l'abscisse $x$ le long d'une glissière.
 
 ## Le vecteur vitesse
 
@@ -65,7 +69,12 @@ $$v(t) \approx \frac{x(t + \Delta t) - x(t)}{\Delta t}$$
 
 L'approximation est d'autant meilleure que $\Delta t$ est petit. En Première, les mathématiques donneront à cette limite le nom de **nombre dérivé**.
 
-**Ce que cela représente.** Pour un chariot dont la position vaut $x(t) = 0{,}2\,t^2$ (en mètres), la corde entre 1 s et 2 s a une pente de 0,6 m/s : c'est la vitesse moyenne. En réduisant l'intervalle autour de 2 s à 0,2 s, on trouve 0,80 m/s : la corde est presque confondue avec la tangente, et 0,80 m/s est la vitesse instantanée à 2 s.
+**Ce que cela représente.**
+
+- **Données.** Un chariot dont la position vaut $x(t) = 0{,}2\,t^2$, en mètres.
+- **Méthode.** On calcule la pente de la corde sur des intervalles de plus en plus courts autour de 2 s.
+- **Résultat.** Entre 1 s et 2 s, la corde a une pente de 0,6 m/s ; sur 0,2 s autour de 2 s, on trouve 0,80 m/s.
+- **Interprétation.** La corde est alors presque confondue avec la tangente : 0,80 m/s est la vitesse instantanée à 2 s.
 
 ![Courbe x(t) = 0,2 t² : corde entre 1 s et 2 s de pente 0,6 m/s ; tangente en 2 s de pente 0,8 m/s ; avec Δt = 0,2 s, la vitesse moyenne vaut déjà 0,80 m/s](img/vit-corde.svg)
 
@@ -73,7 +82,12 @@ L'approximation est d'autant meilleure que $\Delta t$ est petit. En Première, l
 
 $$\vec{v}_i \approx \frac{\overrightarrow{M_i M_{i+1}}}{\Delta t} \qquad \Delta\vec{v} = \vec{v}_{i+1} - \vec{v}_i$$
 
-**Ce que cela représente.** La première relation donne un vecteur de même direction et de même sens que le déplacement $\overrightarrow{M_i M_{i+1}}$, et dont la valeur est la longueur $M_i M_{i+1}$ divisée par $\Delta t$. La seconde se construit en plaçant les deux vecteurs vitesse à partir d'un même point : $\Delta\vec{v}$ va de l'extrémité de $\vec{v}_i$ à celle de $\vec{v}_{i+1}$.
+**Ce que cela représente.**
+
+- **Données.** Deux positions successives $M_i$ et $M_{i+1}$, séparées par la durée $\Delta t$.
+- **Méthode.** On divise le déplacement $\overrightarrow{M_i M_{i+1}}$ par $\Delta t$ ; pour $\Delta\vec{v}$, on place les deux vecteurs vitesse à partir d'un même point.
+- **Résultat.** Le vecteur vitesse a la direction et le sens du déplacement ; $\Delta\vec{v}$ va de l'extrémité de $\vec{v}_i$ à celle de $\vec{v}_{i+1}$.
+- **Interprétation.** Si $\Delta\vec{v}$ n'est pas nul, le mouvement n'est pas rectiligne uniforme.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -121,7 +135,11 @@ Avec $\Delta t = 0{,}01$ s, on trouve 0,798 m/s : les valeurs se rapprochent de 
 
 ![Courbe x(t) = 0,2 t² : corde de 1 s à 2 s (0,6 m/s) et tangente en 2 s (0,8 m/s) ; tableau des vitesses moyennes sur [2 − Δt ; 2] : 0,600 ; 0,700 ; 0,780 ; 0,798 m/s](img/vit-graphe-ex.svg)
 
-**Sur le graphe.** La corde orange, de 1 s à 2 s, est moins pentue que la tangente bleue en 2 s : la courbe se redresse, le chariot va de plus en plus vite. Le tableau montre les vitesses moyennes calculées sur des intervalles de plus en plus courts : elles se rapprochent de 0,80 m/s, la pente de la tangente. Un intervalle centré sur 2 s donne directement 0,80 m/s.
+**Sur le graphe.**
+
+- **Corde orange.** De 1 s à 2 s, elle est moins pentue que la tangente bleue en 2 s : la courbe se redresse.
+- **Tableau.** Les vitesses moyennes, calculées sur des intervalles de plus en plus courts, se rapprochent de 0,80 m/s, la pente de la tangente.
+- **Interprétation.** Le chariot va de plus en plus vite ; un intervalle centré sur 2 s donne directement 0,80 m/s.
 
 # Pièges classiques
 
@@ -182,7 +200,11 @@ for dt in (1, 0.1, 0.01, 0.001):
 
 ![Courbe x(t) = 0,1 (t² + t) : corde de 0 à 3 s de pente 0,4 m/s ; tangente en 3 s de pente 0,7 m/s](img/vit-graphe-ex1.svg)
 
-**Sur le graphe.** La corde orange relie l'origine au point (3 s ; 1,2 m) : sa pente est la vitesse moyenne, 0,4 m/s. La tangente bleue en 3 s est nettement plus pentue, 0,7 m/s. Plus la courbe est incurvée, plus l'écart entre vitesse moyenne et vitesse instantanée est grand.
+**Sur le graphe.**
+
+- **Corde orange.** Elle relie l'origine au point (3 s ; 1,2 m) : sa pente est la vitesse moyenne, 0,4 m/s.
+- **Tangente bleue.** En 3 s, elle est nettement plus pentue : 0,7 m/s.
+- **Interprétation.** Plus la courbe est incurvée, plus l'écart entre vitesse moyenne et vitesse instantanée est grand.
 
 ## Exercice 2 — Un point d'un plateau tournant
 
@@ -237,7 +259,12 @@ print(f"Δv = ({dv[0]:.3f} ; {dv[1]:.3f}) m/s, de valeur {(dv[0]**2 + dv[1]**2) 
 
 ![Plateau tournant de rayon 0,2 m, une position toutes les 0,1 s, tous les 30° ; v1 et v2 tangents de même longueur ; placés depuis un même point, Δv est dirigé vers le centre ; v ≈ 1,04 m/s](img/vit-graphe-ex2.svg)
 
-**Sur le schéma.** Les points sont également espacés sur le cercle : la valeur de la vitesse est constante. Les vecteurs $\vec{v}_1$ et $\vec{v}_2$, tangents au cercle, ont la même longueur mais pas la même direction. Reportés à partir d'un même point, ils font apparaître le vecteur orange $\Delta\vec{v}$, orienté vers le centre du plateau : un mouvement de valeur constante n'est pas forcément un mouvement sans force.
+**Sur le schéma.**
+
+- **Points.** Ils sont également espacés sur le cercle : la valeur de la vitesse est constante.
+- **Vecteurs $\vec{v}_1$ et $\vec{v}_2$.** Tangents au cercle, ils ont la même longueur mais pas la même direction.
+- **Vecteur orange.** Reportés à partir d'un même point, ils font apparaître $\Delta\vec{v}$, orienté vers le centre du plateau.
+- **Interprétation.** Un mouvement de valeur constante n'est pas forcément un mouvement sans force.
 
 ## Exercice 3 — La table en fin de course (exercice pivot : usinage)
 
@@ -256,7 +283,10 @@ En fin de course, la table d'une fraiseuse à commande numérique ralentit avant
 
 2. Les vitesses moyennes valent successivement 4,5 ; 3,5 ; 2,5 ; 1,5 et 0,5 mm/s : elles diminuent de 1 mm/s toutes les 0,5 s. Le mouvement est ralenti, et régulièrement ralenti.
 
-3. $x(5) = 25 - 25 = 0$ : la courbe repasse par 0 à 5 s. Une courbe de la forme $5t - t^2$ est une parabole symétrique par rapport à la droite passant par le milieu de $[0 \,;\, 5]$, soit $t = 2{,}5$ s. Son sommet est donc atteint à 2,5 s : la tangente y est horizontale, la vitesse est nulle. La table s'arrête à **2,5 s**, en $x = 6{,}25$ mm. (Après 2,5 s, la commande numérique bloque l'axe : la partie symétrique de la courbe n'est pas parcourue.)
+3. $x(5) = 25 - 25 = 0$ : la courbe repasse par 0 à 5 s.
+   - Une courbe de la forme $5t - t^2$ est une parabole symétrique par rapport à la droite $t = 2{,}5$ s, milieu de $[0 \,;\, 5]$.
+   - Son sommet est donc atteint à 2,5 s : la tangente y est horizontale, la vitesse est nulle.
+   - La table s'arrête à **2,5 s**, en $x = 6{,}25$ mm. Après 2,5 s, la commande numérique bloque l'axe : la partie symétrique n'est pas parcourue.
 
 4. $6{,}25 < 7$ : la table s'arrête 0,75 mm avant la butée.
 
@@ -292,7 +322,12 @@ for t in (0, 2, 2.5):
 
 ![Position de la table x(t) = 5 t − t² : la courbe monte jusqu'à 6,25 mm à 2,5 s, tangente horizontale ; tangentes de pente 5 mm/s en 0 et 1 mm/s en 2 s ; vitesses moyennes 4,5 ; 3,5 ; 2,5 ; 1,5 ; 0,5 mm/s](img/vit-graphe-ex3.svg)
 
-**Sur le graphe.** La courbe bleue est de moins en moins pentue : la tangente verte, en 0 s, a une pente de 5 mm/s ; la violette, en 2 s, de 1 mm/s seulement ; l'orange, en 2,5 s, est horizontale. La partie grise en pointillés, symétrique, montre ce que ferait la table si on la laissait repartir en arrière : c'est elle qui permet de situer le sommet au milieu de $[0 \,;\, 5]$.
+**Sur le graphe.**
+
+- **Courbe bleue.** Elle est de moins en moins pentue.
+- **Tangentes.** La verte, en 0 s, a une pente de 5 mm/s ; la violette, en 2 s, de 1 mm/s seulement ; l'orange, en 2,5 s, est horizontale.
+- **Partie grise.** En pointillés, elle montre ce que ferait la table si on la laissait repartir en arrière.
+- **Interprétation.** La symétrie de la courbe situe le sommet au milieu de $[0 \,;\, 5]$ : la table s'arrête à 2,5 s.
 
 # Ce qu'il faut retenir
 

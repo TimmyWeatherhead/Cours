@@ -13,7 +13,11 @@ resume: La cinématique décrit le mouvement sans en chercher la cause. Pour un 
 
 ## Décrire avant d'expliquer
 
-La **cinématique** étudie le mouvement des solides sans se préoccuper des actions mécaniques qui le provoquent ; c'est le rôle de la dynamique. Tout mouvement est défini **par rapport à un repère** : on note $\vec{V}(M \in S / R)$ la vitesse du point $M$ appartenant au solide $S$ dans son mouvement par rapport au repère $R$. Cette écriture n'est pas une coquetterie : sur un mécanisme, un même point géométrique peut appartenir à plusieurs solides qui n'ont pas la même vitesse.
+La **cinématique** étudie le mouvement des solides sans se préoccuper des actions mécaniques qui le provoquent ; c'est le rôle de la dynamique.
+
+Tout mouvement est défini **par rapport à un repère** : on note $\vec{V}(M \in S / R)$ la vitesse du point $M$ appartenant au solide $S$ dans son mouvement par rapport au repère $R$.
+
+Cette écriture n'est pas une coquetterie : sur un mécanisme, un même point géométrique peut appartenir à plusieurs solides qui n'ont pas la même vitesse.
 
 Pour un point, on retrouve les définitions de Terminale, en précisant le repère de dérivation :
 
@@ -21,7 +25,11 @@ $$\vec{V}(M / R) = \left[\frac{\mathrm{d}\overrightarrow{OM}}{\mathrm{d}t}\right
 
 ## Le solide indéformable
 
-Un **solide indéformable** est un ensemble de points dont les distances mutuelles restent constantes. Cette seule propriété impose une structure très forte au champ des vitesses : connaître la vitesse d'**un** point et le vecteur **vitesse angulaire** $\vec{\Omega}(S / R)$ suffit pour connaître la vitesse de **tous** les points. Les trois mouvements de base sont la **translation**, où tous les points ont la même vitesse, la **rotation autour d'un axe fixe**, et le **mouvement plan** quelconque, combinaison des deux à chaque instant.
+Un **solide indéformable** est un ensemble de points dont les distances mutuelles restent constantes.
+
+Cette seule propriété impose une structure très forte au champ des vitesses : connaître la vitesse d'**un** point et le vecteur **vitesse angulaire** $\vec{\Omega}(S / R)$ suffit pour connaître la vitesse de **tous** les points.
+
+Les trois mouvements de base sont la **translation**, où tous les points ont la même vitesse, la **rotation autour d'un axe fixe**, et le **mouvement plan** quelconque, combinaison des deux à chaque instant.
 
 ## La rotation autour d'un axe fixe
 
@@ -56,19 +64,34 @@ $$\omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} = \frac{2 \pi N}{60} \qquad V = 
 
 $$\Gamma_t = R \, \frac{\mathrm{d}\omega}{\mathrm{d}t} \qquad \Gamma_n = R \, \omega^2 = \frac{V^2}{R}$$
 
-**Ce que cela représente.** La vitesse d'un point est d'autant plus grande qu'il est loin de l'axe. L'accélération a deux composantes : la composante **tangentielle** $\Gamma_t$ n'existe que si $\omega$ varie ; la composante **normale** $\Gamma_n$, dirigée vers l'axe, existe dès que le point tourne, même à vitesse angulaire constante. En usinage, la vitesse de coupe $V_c = \pi D N / 1000$, en m/min avec $D$ en mm, n'est rien d'autre que $V = R \, \omega$ exprimée dans les unités de l'atelier.
+**Ce que cela représente.**
+
+- **Données.** Le rayon $R$ du point et la vitesse angulaire $\omega$ du solide.
+- **Résultat.** La vitesse d'un point est d'autant plus grande qu'il est loin de l'axe.
+- **Résultat.** La composante **tangentielle** $\Gamma_t$ n'existe que si $\omega$ varie ; la composante **normale** $\Gamma_n$, dirigée vers l'axe, existe dès que le point tourne.
+- **Interprétation.** La vitesse de coupe $V_c = \pi D N / 1000$, en m/min avec $D$ en mm, n'est rien d'autre que $V = R \, \omega$ exprimée dans les unités de l'atelier.
 
 ## Équiprojectivité
 
 $$\vec{V}(A \in S / R) \cdot \overrightarrow{AB} = \vec{V}(B \in S / R) \cdot \overrightarrow{AB}$$
 
-**Ce que cela représente.** La distance $AB$ ne varie pas, donc les deux points ne peuvent ni se rapprocher ni s'éloigner : leurs vitesses ont la **même projection** sur la droite $(AB)$. Sur un mécanisme plan, cette propriété donne la vitesse d'un point dont on connaît la direction du mouvement.
+**Ce que cela représente.**
+
+- **Données.** Deux points $A$ et $B$ d'un même solide indéformable.
+- **Méthode.** La distance $AB$ ne varie pas : les deux points ne peuvent ni se rapprocher ni s'éloigner.
+- **Résultat.** Leurs vitesses ont la **même projection** sur la droite $(AB)$.
+- **Interprétation.** Sur un mécanisme plan, cette propriété donne la vitesse d'un point dont on connaît la direction du mouvement.
 
 ## Roulement sans glissement et centre instantané de rotation
 
 $$\vec{V}(I \in 1 / 0) = \vec{0}$$
 
-**Ce que cela représente.** Lorsqu'un solide 1 roule sans glisser sur un solide 0, le point de contact $I$ du solide 1 a une vitesse nulle par rapport à 0. À cet instant, le solide 1 tourne autour de $I$ : c'est son **centre instantané de rotation** (CIR). Chaque vitesse est perpendiculaire à la droite qui joint le point au CIR, et proportionnelle à sa distance au CIR.
+**Ce que cela représente.**
+
+- **Données.** Un solide 1 qui roule sans glisser sur un solide 0, avec un point de contact $I$.
+- **Méthode.** Le point $I$ du solide 1 a une vitesse nulle par rapport à 0 : à cet instant, le solide 1 tourne autour de $I$.
+- **Résultat.** Le point $I$ est le **centre instantané de rotation** (CIR).
+- **Interprétation.** Chaque vitesse est perpendiculaire à la droite qui joint le point au CIR, et proportionnelle à sa distance au CIR.
 
 ![Roue qui roule sans glisser : le point de contact I est le centre instantané de rotation ; le centre avance à v, le point haut à 2 v, le point avant à √2 v, chaque vitesse étant perpendiculaire à la droite qui le joint à I](img/cin-cir.svg)
 
@@ -116,7 +139,11 @@ $$\Gamma_n = R \, \omega^2 = 0{,}05 \times 62{,}8^2 \approx 197 \text{ m/s}^2$$
 
 ![Manivelle de 50 mm à 600 tr/min : vitesse 3,14 m/s en A et 1,57 m/s en B, perpendiculaires à OA ; accélération de A dirigée vers O, 197 m/s²](img/cin-graphe-ex.svg)
 
-**Sur le schéma.** Les deux vecteurs vitesse bleus sont perpendiculaires à la manivelle, et celui de $A$ est deux fois plus long que celui de $B$ : même vitesse angulaire, distance double. La flèche orange, dirigée vers l'axe, rappelle qu'un mouvement à vitesse angulaire constante n'est pas un mouvement sans accélération.
+**Sur le schéma.**
+
+- **Vecteurs bleus.** Ils sont perpendiculaires à la manivelle ; celui de $A$ est deux fois plus long que celui de $B$ : même vitesse angulaire, distance double.
+- **Flèche orange.** Elle est dirigée vers l'axe : c'est l'accélération normale.
+- **Interprétation.** Un mouvement à vitesse angulaire constante n'est pas un mouvement sans accélération.
 
 # Pièges classiques
 
@@ -179,7 +206,11 @@ for d in (80, 60, 40, 20):
 
 ![Vitesse de coupe en fonction du diamètre à 796 tr/min : droite passant par l'origine, 200 m/min au diamètre 80, 50 m/min au diamètre 20 ; il faudrait 3183 tr/min au diamètre 20](img/cin-graphe-ex1.svg)
 
-**Sur le graphe.** À fréquence de rotation constante, la vitesse de coupe est une fonction linéaire du diamètre : la droite bleue passe par l'origine. Elle coupe la vitesse conseillée, en vert, au diamètre 80 mm seulement ; au diamètre 20 mm, l'outil coupe quatre fois trop lentement, ce qui dégrade l'état de surface.
+**Sur le graphe.**
+
+- **Droite bleue.** À fréquence de rotation constante, la vitesse de coupe est une fonction linéaire du diamètre : la droite passe par l'origine.
+- **Droite verte.** C'est la vitesse conseillée ; la droite bleue ne la coupe qu'au diamètre 80 mm.
+- **Interprétation.** Au diamètre 20 mm, l'outil coupe quatre fois trop lentement, ce qui dégrade l'état de surface.
 
 ## Exercice 2 — Une roue de chariot
 
@@ -230,7 +261,12 @@ for nom, P in (("C", (0, 0, 0)), ("H", (0, R, 0)), ("M", (R, 0, 0))):
 
 ![Roue de diamètre 200 mm roulant sans glisser à 1,2 m/s : ω = 12 rad/s ; I immobile, centre 1,2 m/s, point haut 2,4 m/s, point avant 1,70 m/s vers l'avant et vers le bas](img/cin-graphe-ex2.svg)
 
-**Sur le schéma.** Le point de contact rouge est immobile, et toute la roue tourne autour de lui à cet instant. Le point haut, le plus éloigné de $I$, va deux fois plus vite que le centre. La vitesse du point avant est perpendiculaire au segment pointillé $IM$ : le calcul vectoriel et la construction autour du CIR donnent le même résultat.
+**Sur le schéma.**
+
+- **Point rouge.** Le point de contact $I$ est immobile ; toute la roue tourne autour de lui à cet instant.
+- **Point haut.** Le plus éloigné de $I$, il va deux fois plus vite que le centre.
+- **Point avant.** Sa vitesse est perpendiculaire au segment pointillé $IM$.
+- **Interprétation.** Le calcul vectoriel et la construction autour du CIR donnent le même résultat.
 
 ## Exercice 3 — Le coulisseau d'une presse (exercice pivot : bielle-manivelle)
 
@@ -301,7 +337,11 @@ print(f"vitesse maximale du coulisseau : {abs(vB(dmax)):.2f} m/s vers θ = {dmax
 
 ![Équiprojectivité sur la bielle à θ = 60° : V(A) = 3,14 m/s, projection 3,00 m/s sur AB, d'où V(B) = 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, 3,14 m/s à 90° et maximale, 3,24 m/s, vers 77°](img/cin-graphe-ex3.svg)
 
-**Sur le graphe.** En haut, les deux flèches rouges en pointillés, projections de $\vec{V}(A)$ et de $\vec{V}(B)$ sur la bielle, ont la même longueur : c'est l'équiprojectivité. En bas, la vitesse du coulisseau n'est pas une sinusoïde : à cause de l'inclinaison de la bielle, elle culmine vers 77° et dépasse légèrement $R \, \omega$. C'est cette loi entrée-sortie qui fixe la vitesse de frappe de la presse.
+**Sur le graphe.**
+
+- **En haut.** Les deux flèches rouges en pointillés, projections de $\vec{V}(A)$ et de $\vec{V}(B)$ sur la bielle, ont la même longueur : c'est l'équiprojectivité.
+- **En bas.** À cause de l'inclinaison de la bielle, la vitesse du coulisseau n'est pas une sinusoïde : elle culmine vers 77° et dépasse légèrement $R \, \omega$.
+- **Interprétation.** C'est cette loi entrée-sortie qui fixe la vitesse de frappe de la presse.
 
 # Ce qu'il faut retenir
 
