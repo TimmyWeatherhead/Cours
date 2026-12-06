@@ -26,6 +26,7 @@ Only the Python standard library is used.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -81,6 +82,12 @@ DECIMAL_POINT = re.compile(r'(?<![\w.,/-])\d+\.\d+(?!\w|\.\d)')
 LINK_TARGET = re.compile(r'\]\([^)]*\)')
 URL = re.compile(r'https?://\S+')
 QUOTED = re.compile(r'«[^»]*»')
+
+AGENTS = RULES['agents']
+REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(encoding='utf-8'))
+JOURNAL_FILE = AGENTS['journal']
+FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
+AGENT_FIELDS = AGENTS['required_fields']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -1055,6 +1062,88 @@ def check_demonstration_conclusions(course: Course, report: Report) -> None:
             concluded = True
 
 
+# --- AI agents: registry and journal of passes ----------------------------------
+
+
+def agent(agent_id: str) -> dict:
+    """The registry entry of an agent; ValueError when the registry does not know it."""
+    for entry in REGISTRY['agents']:
+        if entry['id'] == agent_id:
+            return entry
+    raise ValueError(f'agent inconnu du registre : « {agent_id} »')
+
+
+def agent_folders(entry: dict) -> list[str]:
+    """The folders where every course must have had all the passes of the agent."""
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS}
+    return lists.get(entry.get('folders_from') or '', [])
+
+
+def fingerprint(path: Path) -> str:
+    """A short fingerprint of a course's text: it changes as soon as the course changes."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def check_registry(registry: dict) -> list[str]:
+    """The problems of the agents' registry: missing fields, no sources, passes below 1."""
+    problems = []
+    for entry in registry.get('agents', []):
+        label = entry.get('id', '?')
+        missing = [field for field in AGENT_FIELDS if field not in entry]
+        if missing:
+            problems.append(f'agent « {label} » : champs absents : {", ".join(missing)}')
+            continue
+        if not entry['sources']:
+            problems.append(f'agent « {label} » : aucune source pour sa fonction')
+        if not isinstance(entry['passes'], int) or entry['passes'] < 1:
+            problems.append(f'agent « {label} » : nombre de passes invalide ({entry["passes"]})')
+        if len(entry['focus']) < entry['passes']:
+            problems.append(f'agent « {label} » : chaque passe doit avoir son objet (« focus »)')
+    return problems
+
+
+def check_agents(root: Path, courses: set[str], report: Report) -> None:
+    """Each course of an agent's folders has all the agent's passes, the last one made on its current text."""
+    registry_name = f'tools/{AGENTS["registry"]}'
+    for message in check_registry(REGISTRY):
+        report.error('agents', registry_name, 1, message)
+    known = {entry['id']: entry for entry in REGISTRY['agents']}
+    path = root / JOURNAL_FILE
+    journal: dict = {'courses': {}}
+    if path.is_file():
+        try:
+            journal = json.loads(path.read_text(encoding='utf-8'))
+        except json.JSONDecodeError as error:
+            report.error('agents', JOURNAL_FILE, error.lineno, f'journal des agents illisible : {error.msg}')
+            journal = {'courses': {}}
+    entries_by_course = journal.get('courses', {})
+    for name, entries in sorted(entries_by_course.items()):
+        if name not in courses:
+            report.error('agents', JOURNAL_FILE, 1, f'le journal parle d\'un cours qui n\'existe pas : {name}')
+        for entry in entries:
+            if entry.get('agent') not in known:
+                report.error('agents', JOURNAL_FILE, 1, f'{name} : agent absent du registre « {entry.get("agent")} »')
+    for agent_id, entry in known.items():
+        for name in sorted(c for c in courses if in_folders(c, agent_folders(entry))):
+            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report)
+
+
+def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report) -> None:
+    label = entry['name']
+    expected = entry['passes']
+    if len(passes) < expected:
+        report.error('agents', name, 1, f'{len(passes)} passe(s) de l\'{label} sur les {expected} demandées (tools/agent_pass.py)')
+        return
+    numbers = [p.get('pass') for p in passes]
+    if numbers != list(range(1, len(passes) + 1)):
+        report.error('agents', name, 1, f'passes de l\'{label} mal numérotées : {numbers}')
+    for p in passes:
+        if not str(p.get('findings', '')).strip():
+            report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
+    if passes[-1].get('fingerprint') != fingerprint(root / name):
+        report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+
+
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
     return len(parts) == 3 and parts[0] in MODEL_FOLDERS and parts[1].startswith(CHAPTER_PREFIX)
@@ -1069,6 +1158,7 @@ def check(root: Path) -> Report:
     report = Report()
     drawings: set[Path] = set()
     grades = declared_grades(root)
+    courses: set[str] = set()
     check_glossary(root, grades, report)
     check_careers(root, grades, report)
     for path in sorted(root.rglob('*.md')):
@@ -1080,6 +1170,7 @@ def check(root: Path) -> Report:
             report.error('en-tete-absent', str(relative), 1, 'le cours doit commencer par un en-tête « --- … --- »')
             continue
         report.courses += 1
+        courses.add(relative.as_posix())
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
@@ -1098,6 +1189,7 @@ def check(root: Path) -> Report:
                     drawings.add(drawing)
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
+    check_agents(root, courses, report)
     return report
 
 
