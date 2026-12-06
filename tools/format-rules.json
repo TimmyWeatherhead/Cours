@@ -436,7 +436,9 @@
   "humanizer": {
     "$comment": "Agent humaniseur (guide-redaction/humaniseur/) : rend naturels les cours écrits par IA sans changer leur sens. « folders » : dossiers (matière ou fil) déjà humanisés ; leurs cours doivent avoir toutes les passes du humaniseur et ne contenir aucun tic de « tics » (erreur), ni plus de « max_per_course » fois un mot de « watch » (avertissement), ni phrase de plus de « sentence_max_words » mots (erreur). « not_sentences » : lignes de repère (fil rouge, programme officiel) qui ne sont pas mesurées comme des phrases. « uniform_rhythm » : avertissement quand un paragraphe d'au moins min_sentences phrases a des longueurs presque égales (écart type / moyenne < max_variation). Une langue par clé de « languages », avec son guide ; la langue d'un cours est le champ « langue » de son en-tête, « fr » sinon. Les motifs sont des expressions régulières lues sans tenir compte des majuscules, sur la prose seule (formules, code, adresses et citations « … » retirés). Sources : guide-redaction/humaniseur/README.md.",
     "guide": "guide-redaction/humaniseur/README.md",
-    "folders": [],
+    "folders": [
+      "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
+    ],
     "language_field": "langue",
     "default_language": "fr",
     "fingerprint_length": 12,

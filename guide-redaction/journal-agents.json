@@ -33,7 +33,8 @@
         "date": "2026-12-06",
         "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
         "findings": "Réécriture : ligne Programme officiel de la classe, vocabulaire et définitions du programme, démonstrations pas à pas finies par Conclusion, vérifications Python dans chaque exercice.",
-        "fingerprint": "99b13653bc81"
+        "fingerprint": "99b13653bc81",
+        "invariants": "95d077aaf9a3"
       },
       {
         "agent": "prof",
@@ -41,7 +42,8 @@
         "date": "2026-12-06",
         "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
         "findings": "Exactitude : blocs Python exécutés et comparés aux conclusions des démonstrations et aux valeurs des dessins ; aucun écart.",
-        "fingerprint": "99b13653bc81"
+        "fingerprint": "99b13653bc81",
+        "invariants": "95d077aaf9a3"
       },
       {
         "agent": "prof",
@@ -49,7 +51,35 @@
         "date": "2026-12-06",
         "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens vers les cours voisins valides ; rien à changer.",
-        "fingerprint": "99b13653bc81"
+        "fingerprint": "99b13653bc81",
+        "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : 2 antithèses dramatiques retirées (« Ce n'est pas une bizarrerie : c'est… », « Ce n'est pas un jeu : … »), emphase retirée (« très simple », « si pratiques »), phrase en gras de 35 mots coupée en trois.",
+        "fingerprint": "6186c2ee355c",
+        "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : 3 paragraphes en bloc aérés (point image, module et argument, graphe de l'exercice 1), 6 phrases longues coupées au connecteur, longueurs alternées (« Un nombre qui tourne, si. »).",
+        "fingerprint": "d15d8333da5b",
+        "invariants": "95d077aaf9a3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute : paragraphe de la parabole remis au rythme (avertissement « rythme » levé), tournure « fait passer » lue en classe ; une reformulation qui retirait une formule refusée par --compare et annulée. Invariants identiques à la version du prof, 0 tic, 0 phrase de plus de 30 mots, lisibilité 84 → 86.",
+        "fingerprint": "49e0c4a10c6f",
+        "invariants": "95d077aaf9a3"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
