@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Planning des essais : E1, E2, E3 en triangle, E3-E4, E4-E5 ; Welsh-Powell donne créneau 1 bleu pour E3 et E5, créneau 2 orange pour E1 et E4, créneau 3 vert pour E2</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le graphe des incompatibilités coloré</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les créneaux</text>
+<circle cx="110" cy="110" r="26" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="114.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">E1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="74" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="110" cy="280" r="26" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="284.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">E2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="326" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="260" cy="195" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="199.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">E3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="241" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="420" cy="195" r="26" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="199.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">E4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="241" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="560" cy="195" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="199.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">E5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="241" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 1</text>
+<line x1="110.0" y1="136.0" x2="110.0" y2="254.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="132.6" y1="122.8" x2="237.4" y2="182.2" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="132.6" y1="267.2" x2="237.4" y2="207.8" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="286.0" y1="195.0" x2="394.0" y2="195.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="446.0" y1="195.0" x2="534.0" y2="195.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="650" y="70" width="240" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="670" y="88" width="200" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="115" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">créneau 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="115" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">E3, E5</text>
+<rect x="670" y="158" width="200" height="44" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="185" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">créneau 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="185" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">E1, E4</text>
+<rect x="670" y="228" width="200" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="255" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">créneau 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="255" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">E2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="345" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">triangle E1, E2, E3 : 3 au minimum</text>
+</svg>
