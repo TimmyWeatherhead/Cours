@@ -570,6 +570,8 @@ print("x(0,25) critique =", round(6 * exp(-5), 3), " apériodique =", round((4 *
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Équations différentielles : tout le cours en vidéo](https://youtu.be/qHF5kiDFkW8)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Résoudre une équation y′ = ay + b](https://youtu.be/F_LQLZ8rUhg)
 - [Yvan Monka — Équations différentielles (Terminale)](https://www.youtube.com/results?search_query=yvan+monka+%C3%A9quations+diff%C3%A9rentielles)
 - [YouTube — équations différentielles du second ordre, cours](https://www.youtube.com/results?search_query=%C3%A9quation+diff%C3%A9rentielle+second+ordre+coefficients+constants+cours)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
