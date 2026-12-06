@@ -17,17 +17,29 @@ resume: Le nombre dérivé est la pente de la tangente, limite des pentes des s�
 
 Un chariot avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
 
-Sur la courbe représentative de la position, ce calcul a un sens très simple : c'est le **coefficient directeur** (la **pente**) **de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$. Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**, et ce quotient est le **taux de variation** de $x$ entre 2 et 3. C'est exactement le coefficient directeur $a$ d'une fonction affine, vue au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
+Sur la courbe représentative de la position, ce calcul a un sens très simple : c'est le **coefficient directeur** (la **pente**) **de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$.
+
+- **Sécante.** Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**.
+- **Taux de variation.** Le quotient est le **taux de variation** de $x$ entre 2 et 3.
+- **Lien.** C'est le coefficient directeur $a$ d'une fonction affine, vu au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
 
 ## Raccourcir la durée : la sécante devient tangente
 
-Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne sur une seconde ne dit pas à quelle vitesse il roule **à l'instant** $t = 2$. Pour s'en approcher, on raccourcit la durée de mesure : entre 2 s et 2,5 s, puis entre 2 s et 2,1 s, puis entre 2 s et 2,01 s. Les vitesses moyennes valent 12,5 m/s, 11,3 m/s, 11,03 m/s : elles se rapprochent de **11 m/s**.
+Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne sur une seconde ne dit pas à quelle vitesse il roule **à l'instant** $t = 2$.
+
+Pour s'en approcher, on raccourcit la durée de mesure : entre 2 s et 2,5 s, puis 2,1 s, puis 2,01 s. Les vitesses moyennes valent 12,5 m/s, 11,3 m/s, 11,03 m/s : elles se rapprochent de **11 m/s**.
 
 Sur le graphe, la sécante **pivote** autour du point $(2 \,; 10)$ et se rapproche d'une droite qui touche la courbe en ce seul point, en la « frôlant » : la **tangente**. La pente de la tangente est la **vitesse instantanée** à $t = 2$. On l'appelle le **nombre dérivé** de $x$ en 2, noté $x'(2)$.
 
 ## La dérivée dit si la fonction monte ou descend
 
-En chaque point, la tangente a une pente : on obtient ainsi une nouvelle fonction, la **fonction dérivée** $x'$. Son **signe** dit tout du sens de variation : là où la pente est positive, la courbe monte ; là où elle est négative, la courbe descend ; là où elle s'annule en changeant de signe, la courbe passe par un **sommet** ou un **creux**. Lire les variations sur un graphique devient un **calcul**.
+En chaque point, la tangente a une pente : on obtient ainsi une nouvelle fonction, la **fonction dérivée** $x'$. Son **signe** dit tout du sens de variation :
+
+- **Pente positive.** La courbe monte.
+- **Pente négative.** La courbe descend.
+- **Pente nulle qui change de signe.** La courbe passe par un **sommet** ou un **creux**.
+
+Lire les variations sur un graphique devient un **calcul**.
 
 ```mermaid
 flowchart TB
@@ -52,15 +64,19 @@ Le nombre dérivé est sa limite quand $h$ tend vers 0 :
 
 $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$$
 
-**Ce que cela représente.** Sur le dessin, la courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$. Pour $h = 1$, la sécante va jusqu'à $(3 \,; 24)$ et sa pente vaut 14. Pour $h = 0{,}5$, elle va jusqu'à $(2{,}5 \,; 16{,}25)$ et sa pente vaut
+**Ce que cela représente.**
 
-$$\frac{16{,}25 - 10}{0{,}5} = 12{,}5$$
+- **Données.** La courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$, pour $h = 1$, $0{,}5$ et $0{,}1$.
+- **Méthode.** La pente de chaque sécante est le taux de variation. Par exemple, pour $h = 0{,}5$ :
 
-Pour $h = 0{,}1$, la pente vaut 11,3. On calcule ces pentes d'un coup :
+  $$\frac{x(2{,}5) - x(2)}{0{,}5} = \frac{16{,}25 - 10}{0{,}5} = 12{,}5$$
 
-$$\frac{x(2+h) - x(2)}{h} = \frac{3(2+h)^2 - (2+h) - 10}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
+  On calcule toutes les pentes d'un coup, en développant $3(2 + h)^2 = 12 + 12h + 3h^2$ :
 
-Quand $h$ tend vers 0, il reste **11** : c'est la pente de la tangente, en rouge orangé sur le dessin.
+  $$\frac{x(2+h) - x(2)}{h} = \frac{3(2+h)^2 - (2+h) - 10}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
+
+- **Résultat.** Pentes $11 + 3 \times 1 = 14$, $11 + 3 \times 0{,}5 = 12{,}5$ et $11 + 3 \times 0{,}1 = 11{,}3$ ; quand $h \to 0$, il reste $x'(2) = 11$.
+- **Interprétation.** Les sécantes pivotent vers la tangente, en rouge orangé sur le dessin, de pente 11.
 
 ![La courbe x(t) = 3t² − t et trois sécantes issues du point (2 ; 10) : h = 1 (pente 14), h = 0,5 (pente 12,5), h = 0,1 (pente 11,3) ; elles pivotent vers la tangente de pente 11](img/deriv-secantes.svg)
 
@@ -91,11 +107,16 @@ $$(u + v)' = u' + v'$$
 
 $$(u\,v)' = u'\,v + u\,v'$$
 
-**Ce que cela représente.** Pourquoi $(x^2)' = 2x$ ? Un carré de côté $x$ a pour aire $x^2$. Si on allonge le côté d'une petite quantité $h$, l'aire gagne deux bandes de $x \times h$ et un petit coin de $h \times h$ (dessin) :
+**Ce que cela représente.**
 
-$$(x + h)^2 - x^2 = 2xh + h^2$$
+- **Données.** Un carré de côté $x$, d'aire $x^2$, dont on allonge le côté de $h$ (dessin : $x = 4$, $h = 0{,}5$).
+- **Méthode.** L'aire gagne deux bandes de $x \times h$ et un petit coin de $h \times h$ :
 
-On divise par $h$ : le taux de variation vaut $2x + h$. Quand $h$ devient minuscule, le petit coin $h^2$ devient négligeable devant les deux bandes, et il reste $2x$. Sur le dessin, $x = 4$ et $h = 0{,}5$ : les bandes valent $2 \times 4 \times 0{,}5 = 4$, le coin $0{,}25$.
+  $$(x + h)^2 - x^2 = 2xh + h^2$$
+
+  On divise par $h$, non nul : le taux de variation vaut $2x + h$.
+- **Résultat.** Quand $h \to 0$, il reste $(x^2)' = 2x$. Sur le dessin, les bandes valent $2 \times 4 \times 0{,}5 = 4$ et le coin $0{,}5^2 = 0{,}25$.
+- **Interprétation.** Le petit coin $h^2$ devient négligeable devant les deux bandes.
 
 ![Un carré de côté x = 4 agrandi de h = 0,5 : l'aire gagne deux bandes de 4 × 0,5 = 2 chacune et un petit coin de 0,5 × 0,5 = 0,25 ; quand h tend vers 0, le coin disparaît et le gain vaut 2x × h](img/deriv-carre.svg)
 
@@ -117,7 +138,12 @@ $$v(t) = x'(t)$$
 
 $$a(t) = v'(t) = x''(t)$$
 
-**Ce que cela représente.** Les trois courbes de l'exercice 3 se lisent l'une sur l'autre : là où la vitesse est maximale, la courbe de position a sa pente la plus forte et l'accélération vaut zéro ; là où la vitesse s'annule, la position a une tangente horizontale.
+**Ce que cela représente.**
+
+- **Données.** Les trois courbes de l'exercice 3 : position $x$, vitesse $v = x'$, accélération $a = v' = x''$.
+- **Méthode.** On les lit l'une sur l'autre, à la même abscisse, avec $v = x'$ et $a = v'$.
+- **Résultat.** Là où $v$ est maximale, $a = v' = 0$ et la position a sa pente la plus forte ; là où $v = 0$, la position a une tangente horizontale.
+- **Interprétation.** Chaque courbe est la pente de la précédente.
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -177,7 +203,12 @@ $$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
 
 ![1. La position x(t) = 3t² − t pour t de 0 à 3,5 avec la sécante entre t = 2 et t = 3 (pente 14) et la tangente en t = 2 (pente 11). 2. La vitesse v(t) = 6t − 1 : v(2) = 11 m/s, v(3) = 17 m/s, et la vitesse moyenne 14 m/s atteinte à t = 2,5 s](img/deriv-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la sécante orange, de pente 14, est plus raide que la tangente violette, de pente 11 ; la courbe se redresse entre 2 et 3 s, car le chariot accélère. Panneau 2 : la vitesse est une droite (pente 6, l'accélération). Elle vaut 11 m/s à 2 s et 17 m/s à 3 s ; la vitesse moyenne de 14 m/s est celle qu'il a à mi-parcours du temps, $t = 2{,}5$ s ($6 \times 2{,}5 - 1 = 14$). L'aire sous la droite entre 2 et 3 vaut 14 m : c'est la distance parcourue, idée que reprendra le chapitre [intégrales](integrales.md).
+**Sur le graphe.**
+
+- **Panneau 1.** La sécante orange, de pente 14, est plus raide que la tangente violette, de pente 11 : la courbe se redresse entre 2 et 3 s.
+- **Panneau 2.** La vitesse $v(t) = 6t - 1$ est une droite de pente 6, l'accélération : $v(2) = 11$ m/s, $v(3) = 17$ m/s, et $v(2{,}5) = 6 \times 2{,}5 - 1 = 14$ m/s, la vitesse moyenne.
+- **Aire.** Sous la droite entre 2 et 3, l'aire du trapèze vaut $(11 + 17) / 2 \times 1 = 14$ m : la distance parcourue, idée que reprendra le chapitre [intégrales](integrales.md).
+- **Interprétation.** Le chariot accélère : la vitesse moyenne est atteinte à mi-parcours du temps.
 
 **Étape 6, interpréter.** La vitesse moyenne (14 m/s) dépasse la vitesse à 2 s (11 m/s) parce que le chariot accélère pendant la seconde de mesure. Les deux ne coïncident que pour un mouvement uniforme, dont la position est une droite.
 
@@ -254,7 +285,12 @@ for nom, f, x, d in [("f", lambda x: 5 * x**3, 1.5, 15 * 1.5**2), ("h", lambda x
 
 ![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : la parabole $g$ monte jusqu'au sommet, où la tangente est horizontale, puis redescend. Panneau 2 : la dérivée est une droite qui coupe l'axe exactement sous le sommet, en $t \approx 0{,}286$. Au-dessus de l'axe, $g$ monte ; en dessous, $g$ descend. On retrouve le sommet $-\frac{b}{2a} = -\frac{4}{2 \times (-7)} = \frac{2}{7}$ du chapitre [second degré](fonctions-reference-second-degre.md).
+**Sur le graphe.**
+
+- **Panneau 1.** La parabole $g$ monte jusqu'au sommet, où la tangente est horizontale, puis redescend.
+- **Panneau 2.** La dérivée $g'(t) = 4 - 14t$ coupe l'axe sous le sommet : $4 - 14t = 0$ pour $t = 2/7 \approx 0{,}286$.
+- **Signe.** $g' > 0$ : $g$ monte ; $g' < 0$ : $g$ descend.
+- **Interprétation.** On retrouve l'abscisse du sommet $-b/(2a) = -4/(2 \times (-7)) = 2/7$ du chapitre [second degré](fonctions-reference-second-degre.md).
 
 ## Exercice 2 — Tangente et variations
 
@@ -313,7 +349,11 @@ print("minimum sur la grille : f(", xm, ") =", f(xm))
 
 ![1. La parabole f(x) = x² − 4x + 3, la tangente y = −2x + 2 au point (1 ; 0) et le minimum (2 ; −1). 2. La droite f′(x) = 2x − 4, négative avant 2, positive après, qui vaut −2 en x = 1](img/deriv-graphe-ex2.svg)
 
-**Sur le graphe.** Panneau 1 : la tangente en $(1 \,; 0)$ descend de 2 quand on avance de 1, comme la courbe à cet endroit. Au minimum $(2 \,; -1)$, la tangente est horizontale. Panneau 2 : la valeur $f'(1) = -2$ se lit sur la droite dérivée ; elle est la pente de la tangente du panneau 1. La droite $f'$ passe de négative à positive en $x = 2$ : creux de la parabole.
+**Sur le graphe.**
+
+- **Panneau 1.** La tangente en $(1 \,; 0)$, $y = -2x + 2$, descend de 2 quand on avance de 1 ; au minimum $(2 \,; -1)$, la tangente est horizontale.
+- **Panneau 2.** La valeur $f'(1) = 2 \times 1 - 4 = -2$ se lit sur la droite dérivée : c'est la pente de la tangente du panneau 1.
+- **Interprétation.** $f'$ passe de négative à positive en $x = 2$ : c'est le creux de la parabole.
 
 ## Exercice 3 — Profil de mouvement d'un axe (exercice pivot : réglage machine)
 
@@ -398,9 +438,29 @@ $$v(t) = 150t - 75t^2 \qquad a(t) = 150 - 150t$$
 
 $$\frac{5000}{60} = \frac{250}{3} \approx 83{,}3 \text{ mm/s}$$
 
-Pour une durée $T$, il faut :
+Pour une durée $T$, le même profil s'écrit $x(t) = 100\left[3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3\right]$ ; pour $T = 2$, on retrouve $75t^2 - 25t^3$. En dérivant comme aux étapes 1 à 3, la vitesse est maximale au milieu et l'accélération aux extrémités :
 
-$$\frac{150}{T} \le \frac{250}{3} \iff T \ge 1{,}8 \qquad \frac{600}{T^2} \le 200 \iff T^2 \ge 3 \iff T \ge \sqrt{3}$$
+$$v_{\max} = \frac{150}{T} \qquad a_{\max} = \frac{600}{T^2}$$
+
+Pour $T = 2$, on retrouve 75 mm/s et 150 mm/s². Condition sur la vitesse :
+
+$$\frac{150}{T} \le \frac{250}{3}$$
+
+On multiplie les deux membres par $\frac{3T}{250}$, qui est positif : le sens de l'inégalité ne change pas.
+
+$$T \ge \frac{3 \times 150}{250} = 1{,}8$$
+
+Condition sur l'accélération :
+
+$$\frac{600}{T^2} \le 200$$
+
+On multiplie les deux membres par $\frac{T^2}{200}$, positif :
+
+$$T^2 \ge \frac{600}{200} = 3$$
+
+$T$ est positif, on prend la racine carrée, fonction croissante :
+
+$$T \ge \sqrt{3} \approx 1{,}73$$
 
 Comme $\sqrt{3} \approx 1{,}73 < 1{,}8$, la condition sur la vitesse est la plus forte.
 
@@ -421,7 +481,12 @@ print("Tmin vitesse =", round(150 / vlim, 3), "s ; Tmin accélération =", round
 
 ![Trois graphes pour T = 2 s (trait plein) et T = 1,8 s (pointillés) : 1. la position monte de 0 à 100 mm ; 2. la vitesse, maximale à 75 mm/s (T = 2) et 83,3 mm/s (T = 1,8), sous la limite de 83,3 mm/s ; 3. l'accélération, droite de 150 à −150 mm/s² (T = 2) et de 185 à −185 (T = 1,8), entre les limites ±200](img/deriv-graphe-ex3.svg)
 
-**Sur le graphe.** Panneau 1 : la position démarre à plat, monte le plus vite au milieu et finit à plat : les tangentes horizontales aux bouts sont les vitesses nulles de la question 2. Panneau 2 : la vitesse est une parabole dont le sommet est sous la limite de 83,3 mm/s ; avec $T = 1{,}8$ s, elle la touche exactement. Panneau 3 : l'accélération est une droite qui s'annule au milieu, là où la vitesse est maximale ; elle reste entre les limites ±200 mm/s² dans les deux cas.
+**Sur le graphe.**
+
+- **Panneau 1.** La position démarre à plat, monte le plus vite au milieu et finit à plat : $v(0) = v(T) = 0$, les vitesses nulles de la question 2.
+- **Panneau 2.** La vitesse est une parabole de sommet $150/T$ : 75 mm/s pour $T = 2$ s, $150/1{,}8 \approx 83{,}3$ mm/s pour $T = 1{,}8$ s, exactement la limite.
+- **Panneau 3.** L'accélération est une droite qui s'annule au milieu : $\pm 150$ mm/s² pour $T = 2$ s, $\pm 600/1{,}8^2 \approx \pm 185$ mm/s² pour $T = 1{,}8$ s.
+- **Interprétation.** L'accélération reste entre les limites ±200 mm/s² dans les deux cas : c'est la vitesse qui fixe $T = 1{,}8$ s.
 
 **Décision : on programme $T = 1{,}8$ s, soit 10 % de temps gagné sur chaque transfert ; descendre plus bas ferait dépasser la vitesse maximale de l'axe.**
 
