@@ -16,7 +16,7 @@ Une méthode ne se choisit pas par mode mais par la nature du risque dominant du
 
 # Le schéma principal
 
-![Carte des méthodes de management de projet par domaine : quatre familles colorées (exploration et innovation en bleu, produit et conception en violet, flux et exploitation en vert, infrastructure et investissement en orange) avec pour chacun des quinze domaines la méthode principale et les compléments ; transversal en dessous : portefeuille, EVM et cycle de vie](img/carte-methodes.svg)
+![Carte des méthodes de management de projet par domaine : quatre familles colorées (exploration et innovation en bleu, produit et conception en violet, flux et exploitation en vert, infrastructure et investissement en orange) avec pour chacun des seize domaines la méthode principale et les compléments ; transversal en dessous : portefeuille, EVM et cycle de vie](img/carte-methodes.svg)
 
 # La même carte en tableau
 
