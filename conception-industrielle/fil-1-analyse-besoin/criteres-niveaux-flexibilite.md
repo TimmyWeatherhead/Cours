@@ -7,15 +7,15 @@ ordre: 4
 resume: Une fonction de service ne se vérifie que si elle porte des chiffres. On la caractérise par un critère mesurable, un niveau avec sa limite d'acceptation et une classe de flexibilité, de F0 (impératif) à F3 (très négociable). Ces trois données servent ensuite à noter les offres des fournisseurs, critère par critère, puis à les comparer par une note pondérée.
 ---
 
-> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md) · **Sert à** : [Le cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md)
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md) · **Sert à** : [Le cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Spécifier », niveau 2, apprentissage critique « Traduire les besoins clients en exigences techniques » ; référentiel du métier : NF EN 16271 et NF EN 1325
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » (caractérisation des exigences techniques du besoin) ; référentiel du métier : NF EN 16271 et NF EN 1325
 
 # Ce que la méthode représente
 
 ## Le problème : une fonction sans chiffre ne se vérifie pas
 
-Le cours précédent a listé les treize fonctions du moyen de palettisation de la biscuiterie. La première fonction principale (FP1) s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
+Le cours précédent a listé les treize fonctions du moyen de palettisation de la biscuiterie. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
 
 Cette phrase ne dit pas encore combien de palettes, ni à quelle vitesse, ni de quelle hauteur. Deux fournisseurs peuvent la lire de deux façons. À la réception, personne ne pourra dire si la machine livrée la remplit.
 
@@ -68,11 +68,11 @@ Pour chaque fonction, on se demande : « À quoi verra-t-on, à la réception, q
 - **Une seule grandeur par critère.** Si la fonction se juge de deux façons, on écrit deux critères.
 - **Une méthode de mesure.** Chronomètre, plan d'implantation, sonomètre au poste de l'opérateur, relevé des arrêts sur 10 jours.
 
-![Caractérisation d'une fonction de service : la fonction (constituer les palettes) porte un critère (cadence de palettes au nouveau format), un niveau (24 palettes par heure au moins), une limite d'acceptation (24 palettes par heure) et une flexibilité (F0, nulle)](img/cr-caracterisation.svg)
+![Caractérisation d'une fonction de service : la fonction FP1 (constituer des palettes EUR à partir des cartons de la ligne 3) porte un critère (cadence de palettes au nouveau format), un niveau (24 palettes par heure au moins), une limite d'acceptation (24 palettes par heure) et une flexibilité (F0, nulle)](img/cr-caracterisation.svg)
 
 **Sur le schéma.**
 
-- **Case violette.** La fonction, reprise telle quelle du cours précédent, sans aucun chiffre.
+- **Case violette.** La fonction FP1, reprise telle quelle du cours précédent, sans aucun chiffre.
 - **Case bleue.** Le critère : la cadence de palettes au nouveau format, une grandeur que l'on mesure au chronomètre à la réception.
 - **Case verte.** Le niveau, au moins 24 palettes/h, et sa limite d'acceptation, égale au niveau.
 - **Case orange.** La classe de flexibilité F0 : le niveau est impératif.
@@ -86,7 +86,7 @@ La hauteur de la palette chargée en donne un exemple. Elle vaut la hauteur de l
 
 $$H = h_p + n \times h_c$$
 
-Ici $h_p$ est la hauteur de la palette européenne (EUR), $n$ le nombre de couches et $h_c$ la hauteur d'un carton.
+Ici $h_p$ est la hauteur de la palette EUR, $n$ le nombre de couches et $h_c$ la hauteur d'un carton.
 
 **Ce que cela représente.**
 
@@ -95,11 +95,11 @@ Ici $h_p$ est la hauteur de la palette européenne (EUR), $n$ le nombre de couch
 - **Résultat.** $H = 1\,144$ mm et $H' = 1\,104$ mm.
 - **Interprétation.** Les clients et les camions acceptent déjà 1 144 mm : on fixe ce maximum, que le nouveau format respecte avec 40 mm de marge.
 
-La **limite d'acceptation** borne l'écart toléré. Pour un critère maximum, elle est au-dessus du niveau ; pour un critère minimum, au-dessous. Quand aucun écart n'est permis, limite et niveau sont égaux.
+La **limite d'acceptation** borne l'écart toléré. Pour un critère maximum, elle est au-dessus du niveau ; pour un critère minimum, au-dessous. Quand aucun écart n'est permis, limite et niveau sont égaux. L'intervalle qui va du niveau à la limite s'appelle la **tolérance**.
 
 ## Règle 3 — Classer la flexibilité de F0 à F3
 
-La flexibilité dit au fournisseur s'il peut proposer moins que le niveau. Le cours retient quatre classes, d'usage courant en bureau d'études.
+La flexibilité dit au fournisseur s'il peut proposer moins bien que le niveau. Le cours retient quatre classes, d'usage courant en bureau d'études.
 
 | Classe | Flexibilité | Ce qu'elle dit au fournisseur | Exemple (moyen de palettisation) |
 |---|---|---|---|
@@ -133,6 +133,8 @@ Appliquée au moyen de palettisation, la caractérisation donne le tableau suiva
 | FC9 (fonction contrainte) : permettre le nettoyage | temps de nettoyage par poste | ≤ 20 min | 30 min | F2 |
 | FC10 (fonction contrainte) : utiliser l'air comprimé | pression d'alimentation | 6 bar | même valeur | F0 |
 
+Deux critères du tableau sont nouveaux. La **disponibilité** est la part du temps d'ouverture pendant laquelle la machine est en état de produire. Le **niveau sonore** se mesure en décibels pondérés A, notés dB(A), au sonomètre.
+
 FC5 a reçu un poids nul au tri croisé, et pourtant sa température de fonctionnement est F0. Le poids dit l'attention à donner ; la flexibilité dit ce qui se négocie. Ce sont deux questions différentes.
 
 ## Règle 4 — Mesurer l'écart d'une offre au niveau
@@ -145,7 +147,29 @@ On compare ensuite cet écart à celui de la limite $x_L$, que l'on note $e_L$. 
 
 $$r = \frac{e}{e_L} = \frac{x - x_N}{x_L - x_N}$$
 
-Le rapport $r$ marche pour un minimum comme pour un maximum, car le dénominateur change de signe avec le sens de l'exigence. Si $r \leq 0$, l'offre atteint le niveau. Entre 0 et 1, elle reste dans la tolérance. Au-delà de 1, elle sort de la limite d'acceptation.
+La seconde écriture se déduit de la première :
+
+:::: calcul Simplification du rapport r
+- [3] L'écart de la limite s'écrit comme celui de l'offre, avec $x_L$ à la place de $x$ :
+
+  $$e_L = \frac{x_L - x_N}{x_N}$$
+
+- [2] On écrit le quotient des deux écarts :
+
+  $$r = \frac{e}{e_L} = \frac{x - x_N}{x_N} \div \frac{x_L - x_N}{x_N}$$
+
+- [4] Diviser par une fraction revient à multiplier par son inverse, ce qui suppose $x_L \neq x_N$ :
+
+  $$r = \frac{x - x_N}{x_N} \times \frac{x_N}{x_L - x_N}$$
+
+- [4] Le facteur $x_N$, non nul, est en haut et en bas : on simplifie par $x_N$.
+- [1] Résultat :
+
+  $$r = \frac{x - x_N}{x_L - x_N}$$
+
+::::
+
+Le rapport $r$ convient pour un minimum comme pour un maximum, car le dénominateur change de signe avec le sens de l'exigence. Si $r \leq 0$, l'offre atteint le niveau. Entre 0 et 1, elle reste dans la tolérance. Au-delà de 1, elle sort de la limite d'acceptation.
 
 **Ce que cela représente.**
 
@@ -251,7 +275,18 @@ $$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}
 
 **Étape 4 — Pondérer.** On somme les produits poids × note :
 
-$$N = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 2 + 0{,}10 \times 2 + 0{,}05 \times 4 = 2{,}80$$
+:::: calcul Note globale de l'offre P
+- [2] On applique $N = \sum_i w_i \, n_i$ aux cinq critères :
+
+  $$N = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 2 + 0{,}10 \times 2 + 0{,}05 \times 4$$
+
+- [3] Les cinq produits valent $1{,}40$ ; $0{,}70$ ; $0{,}30$ ; $0{,}20$ et $0{,}20$.
+- [4] On les additionne de proche en proche : $1{,}40 + 0{,}70 = 2{,}10$, puis $2{,}10 + 0{,}30 = 2{,}40$, puis $2{,}40 + 0{,}20 + 0{,}20 = 2{,}80$.
+- [1] Résultat :
+
+  $$N = 2{,}80$$
+
+::::
 
 **Ce que cela représente.**
 
@@ -269,6 +304,7 @@ LIMITS = [24, 78, 20, 4, 3]
 OFFER_P = [25, 76.5, 17, 3, 1.5]
 IS_MINIMUM = [True, False, False, False, False]
 NOTE_MAX = 4
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
 
 
 def grade(value, level, limit, is_minimum):
@@ -277,22 +313,17 @@ def grade(value, level, limit, is_minimum):
         reached = value >= level if is_minimum else value <= level
         return NOTE_MAX if reached else None
     ratio = (value - level) / (limit - level)
-    if ratio <= 0:
-        return 4
-    if ratio <= 1 / 3:
-        return 3
-    if ratio <= 2 / 3:
-        return 2
-    if ratio <= 1:
-        return 1
+    for bound, note in NOTE_GRID:
+        if ratio <= bound:
+            return note
     return 0
 
 
 notes = [grade(*args) for args in zip(OFFER_P, LEVELS, LIMITS, IS_MINIMUM)]
 global_note = sum(w * n for w, n in zip(WEIGHTS, notes))
 print("Notes de l'offre P :", notes)
-print(f"Note globale N = {global_note:.2f} sur {NOTE_MAX}")
-print(f"Satisfaction S = {global_note / NOTE_MAX:.2f}")
+print(f"Note globale N = {global_note:.2f} sur {NOTE_MAX}".replace(".", ","))
+print(f"Satisfaction S = {global_note / NOTE_MAX:.2f}".replace(".", ","))
 ```
 
 # Pièges classiques
@@ -387,16 +418,15 @@ CRITERIA = [
 ]
 
 
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
+PERCENT = 100
+
+
 def note_from_ratio(ratio):
     """Grid of rule 5: 4, 3, 2, 1 inside the tolerance, 0 beyond the limit."""
-    if ratio <= 0:
-        return 4
-    if ratio <= 1 / 3:
-        return 3
-    if ratio <= 2 / 3:
-        return 2
-    if ratio <= 1:
-        return 1
+    for bound, note in NOTE_GRID:
+        if ratio <= bound:
+            return note
     return 0
 
 
@@ -404,7 +434,8 @@ for name, value, level, limit in CRITERIA:
     gap = (value - level) / level
     ratio = (value - level) / (limit - level)
     status = "dans la limite" if ratio <= 1 else "hors limite"
-    print(f"{name} : e = {gap * 100:.1f} %, r = {ratio:.2f}, {status}, note {note_from_ratio(ratio)}")
+    line = f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, {status}, note {note_from_ratio(ratio)}"
+    print(line.replace(".", ","))
 ```
 
 ## Exercice 2 — Un critère F0 et une feuille intercalaire
@@ -435,9 +466,21 @@ Le souhait devient : critère « temps de nettoyage par poste, mesuré au chrono
 
 $$H = h_p + n \times h_c + (n - 1) \times h_i$$
 
-**Étape 2, format actuel.** Application numérique :
+**Étape 2, format actuel.** On remplace les lettres par les valeurs du format actuel :
 
-$$H = 144 + 5 \times 200 + 4 \times 3 = 1\,156$$
+:::: calcul Hauteur au format actuel
+- [2] Application numérique, avec $n = 5$ :
+
+  $$H = 144 + 5 \times 200 + (5 - 1) \times 3$$
+
+- [4] Entre 5 couches, il y a $5 - 1 = 4$ intercalaires.
+- [3] Les cartons font $5 \times 200 = 1\,000$ mm et les intercalaires $4 \times 3 = 12$ mm.
+- [4] On additionne les trois hauteurs : $144 + 1\,000 + 12 = 1\,156$.
+- [1] Résultat :
+
+  $$H = 1\,156 \text{ mm}$$
+
+::::
 
 **Étape 3, comparaison.** Or $1\,156 > 1\,144$, et le critère est F0, donc la limite est dépassée et l'offre ne peut pas être acceptée ainsi.
 
@@ -459,8 +502,11 @@ FORMATS = [("format actuel", 5, 200), ("nouveau format", 6, 160)]
 
 for name, layers, carton_height in FORMATS:
     height = PALLET_HEIGHT_MM + layers * carton_height + (layers - 1) * SHEET_MM
-    verdict = "conforme" if height <= HEIGHT_LIMIT_MM else "hors limite F0"
-    print(f"{name} : H = {height} mm, marge {HEIGHT_LIMIT_MM - height} mm, {verdict}")
+    margin = HEIGHT_LIMIT_MM - height
+    if margin >= 0:
+        print(f"{name} : H = {height} mm, marge {margin} mm, conforme")
+    else:
+        print(f"{name} : H = {height} mm, dépassement {-margin} mm, hors limite F0")
 ```
 
 ## Exercice 3 — Choisir entre deux offres (exercice pivot : décision)
@@ -495,7 +541,7 @@ On retient B et l'on négocie la formation. À 3 jours, $r = 0{,}5$ et la note p
 - **Trait vert.** Le niveau de chaque critère ; la bande vert pâle va jusqu'à la limite, en trait rouge pointillé.
 - **Ligne C1.** Le niveau et la limite sont confondus (F0) ; le point bleu de l'offre A, à 22, est à gauche du niveau de 24.
 - **Points orange.** L'offre B reste dans la bande pour C2 et C3, atteint le niveau en C5, mais dépasse la limite de 4 jours en C4.
-- **Points bleus.** Hors C1, l'offre A atteint ou dépasse le niveau partout.
+- **Points bleus.** Hors C1, l'offre A atteint le niveau ou fait mieux partout.
 - **Interprétation.** A est la meilleure sur quatre critères, mais elle manque le seul qui ne se négocie pas.
 
 ![Notes globales pondérées : offre A, 2,60 sur 4 mais éliminée car sa cadence au nouveau format (22 palettes/h) est sous le niveau F0 de 24 ; offre B, 2,45 sur 4, soit une satisfaction de 0,61, retenue sous réserve de négocier la durée de formation](img/cr-pivot-notes.svg)
@@ -529,7 +575,19 @@ $$r_4 = \frac{5 - 2}{4 - 2} = 1{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}
 
 **Étape 4, la note globale de B.** On somme les produits poids × note :
 
-$$N_B = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 1 + 0{,}10 \times 0 + 0{,}05 \times 4 = 2{,}45$$
+:::: calcul Note globale de l'offre B
+- [2] On applique $N = \sum_i w_i \, n_i$ aux notes de B :
+
+  $$N_B = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 1 + 0{,}10 \times 0 + 0{,}05 \times 4$$
+
+- [3] Les cinq produits valent $1{,}40$ ; $0{,}70$ ; $0{,}15$ ; $0$ et $0{,}20$.
+- [4] La formation, notée 0, n'apporte rien : $0{,}10 \times 0 = 0$.
+- [4] On additionne de proche en proche : $1{,}40 + 0{,}70 = 2{,}10$, puis $2{,}10 + 0{,}15 = 2{,}25$, puis $2{,}25 + 0{,}20 = 2{,}45$.
+- [1] Résultat :
+
+  $$N_B = 2{,}45$$
+
+::::
 
 La satisfaction s'en déduit :
 
@@ -566,6 +624,7 @@ OFFERS = {"A": [22, 73, 12, 2, 1], "B": [26, 76.5, 19, 5, 1.5]}
 NEGOTIATED_TRAINING_DAYS = 3
 TRAINING_INDEX = 3
 NOTE_MAX = 4
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
 
 
 def grade(value, level, limit, is_minimum):
@@ -574,13 +633,14 @@ def grade(value, level, limit, is_minimum):
         reached = value >= level if is_minimum else value <= level
         return (NOTE_MAX, False) if reached else (0, True)
     ratio = (value - level) / (limit - level)
-    for bound, note in [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]:
+    for bound, note in NOTE_GRID:
         if ratio <= bound:
             return note, False
     return 0, False
 
 
 def evaluate(values):
+    """Return the notes, the global note N and whether an F0 criterion is missed."""
     results = [grade(*args) for args in zip(values, LEVELS, LIMITS, IS_MINIMUM)]
     notes = [note for note, _ in results]
     eliminated = any(out for _, out in results)
@@ -591,12 +651,13 @@ def evaluate(values):
 for name, values in OFFERS.items():
     notes, total, eliminated = evaluate(values)
     verdict = "éliminée (critère F0 manqué)" if eliminated else f"S = {total / NOTE_MAX:.2f}"
-    print(f"Offre {name} : notes {notes}, N = {total:.2f}, {verdict}")
+    print(f"Offre {name} : notes {notes}, N = {total:.2f}, {verdict}".replace(".", ","))
 
 negotiated = list(OFFERS["B"])
 negotiated[TRAINING_INDEX] = NEGOTIATED_TRAINING_DAYS
 notes, total, _ = evaluate(negotiated)
-print(f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : notes {notes}, N = {total:.2f}, S = {total / NOTE_MAX:.2f}")
+line = f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : notes {notes}, N = {total:.2f}, S = {total / NOTE_MAX:.2f}"
+print(line.replace(".", ","))
 ```
 
 # Ce qu'il faut retenir

@@ -100,6 +100,8 @@ Le diagramme pieuvre relie le produit à ses éléments par deux sortes de trait
 - **Fonction principale (FP).** Elle relie **deux** éléments du milieu extérieur **par l'intermédiaire du produit**. Le produit sert de pont entre eux : c'est la raison d'être du produit.
 - **Fonction contrainte (FC).** Elle relie le produit à **un seul** élément. Le produit doit s'adapter à cet élément, le respecter ou lui résister.
 
+Les deux sortes sont des **fonctions de service**. La norme NF EN 16271 réserve le mot « contrainte », employé seul, à une limite imposée au concepteur. Une fonction contrainte, elle, reste un service rendu à un élément.
+
 Chaque fonction s'écrit avec un verbe à l'infinitif, sans solution, comme le but de la bête à cornes. Par exemple, « permettre au cariste d'évacuer les palettes pleines » est une fonction principale. « Utiliser l'énergie électrique 400 V triphasé » est une fonction contrainte.
 
 ![Principe du diagramme pieuvre : le produit au centre ; FP1 (fonction principale, en bleu) relie l'élément A à l'élément B en passant par le produit ; FC1 (vers C) et FC2 (vers D), fonctions contraintes en orange, relient le produit à un seul élément](img/me-pieuvre-principe.svg)
@@ -115,11 +117,23 @@ Chaque fonction s'écrit avec un verbe à l'infinitif, sans solution, comme le b
 
 Une fonction principale relie deux éléments. Pour n'en oublier aucune, on examine **toutes les paires** d'éléments de la situation. Pour chaque paire, on se demande : « le produit doit-il agir entre ces deux éléments ? »
 
-Avec $n$ éléments, le nombre de paires est le nombre de combinaisons de 2 éléments parmi $n$ :
+Avec $n$ éléments, le nombre de paires est le nombre de combinaisons de 2 éléments parmi $n$, noté $\binom{n}{2}$ et lu « 2 parmi $n$ » :
 
 $$N_p = \binom{n}{2} = \frac{n(n - 1)}{2}$$
 
-Chaque élément peut s'associer aux $n - 1$ autres. On obtient ainsi $n(n - 1)$ couples ordonnés, mais la paire (A, B) est la même que la paire (B, A) : on divise par 2.
+La formule se retrouve en comptant les choix un à un.
+
+:::: calcul Nombre de paires parmi n éléments
+- [3] On choisit d'abord un élément : il y a $n$ choix.
+- [3] On choisit ensuite son partenaire parmi les $n - 1$ restants.
+- [4] Un élément ne forme pas de paire avec lui-même : c'est pourquoi il reste $n - 1$ choix, et non $n$.
+- [2] On obtient $n(n - 1)$ couples ordonnés, comme (A, B) puis (B, A).
+- [4] La paire (A, B) est la même que la paire (B, A) : chaque paire est comptée deux fois.
+- [1] On divise par 2 :
+
+  $$N_p = \frac{n(n - 1)}{2}$$
+
+::::
 
 **Ce que cela représente.**
 
@@ -145,6 +159,20 @@ On note $d_i$ le nombre de fonctions qui touchent l'élément $i$, $N_{FP}$ le n
 
 $$\sum_{i=1}^{n} d_i = 2N_{FP} + N_{FC}$$
 
+On obtient cette égalité en comptant deux fois les extrémités des traits.
+
+:::: calcul Somme des d_i
+- [3] On compte les bouts de traits qui arrivent sur les éléments, élément par élément : on trouve $\sum d_i$.
+- [3] On les compte ensuite fonction par fonction.
+- [4] Une FP a deux bouts sur des éléments, A et B : elle apporte 2 au total.
+- [4] Une FC a un bout sur le produit et un seul sur un élément : elle apporte 1.
+- [2] Fonction par fonction, le total vaut donc $2N_{FP} + N_{FC}$.
+- [1] Les deux décomptes portent sur les mêmes bouts de traits :
+
+  $$\sum_{i=1}^{n} d_i = 2N_{FP} + N_{FC}$$
+
+::::
+
 Cette égalité sert de contrôle de calcul. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
 
 Une interaction se qualifie aussi par sa fréquence. À 30 palettes par heure, le temps disponible par palette vaut :
@@ -158,7 +186,7 @@ $$t_p = \frac{3\,600}{c_p}$$
 - **Résultat.** $t_p = 120$ s, et $7 \times 30 = 210$ palettes par poste.
 - **Interprétation.** Le lien entre le cariste et les palettes revient 210 fois par poste : c'est une interaction forte, à garder dans la pieuvre.
 
-Ces durées ne sont pas encore des exigences. Le cours 4 les transformera en critères chiffrés, avec des niveaux et une flexibilité.
+Ces durées ne sont pas encore des exigences. Le cours [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) les transformera en critères chiffrés.
 
 ## Tableau des symboles et termes
 
@@ -205,7 +233,7 @@ $$N_p = \frac{5 \times 4}{2} = 10$$
 **Étape 4 — Examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance : les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
 
 - **M1 (technicien, pièces de rechange).** Permettre au technicien de remplacer les pièces d'usure.
-- **M2 (technicien, énergie électrique).** Permettre au technicien de consigner l'énergie électrique.
+- **M2 (technicien, énergie électrique).** Permettre au technicien de consigner l'énergie électrique. Consigner, c'est couper l'énergie et verrouiller la coupure avant d'intervenir.
 - **M3 (technicien, air comprimé).** Permettre au technicien de purger l'air comprimé.
 
 Les 7 autres paires n'en appellent pas. Les exigences de sécurité ne sont pas une matière sur laquelle le produit agit : elles donnent une fonction contrainte, M4 « respecter les exigences de sécurité des machines ».
@@ -323,12 +351,13 @@ $$N_p(9) = \frac{9 \times 8}{2} = 36$$
   $$N_p(n + 1) - N_p(n) = \frac{(n + 1)n}{2} - \frac{n(n - 1)}{2}$$
 
 - [4] Les deux fractions ont le même dénominateur 2 : on soustrait les numérateurs.
-- [3] On met $n$ en facteur dans les deux numérateurs :
+- [3] Le facteur $n$ est commun aux deux numérateurs : on le met en facteur.
 
   $$N_p(n + 1) - N_p(n) = \frac{n\big((n + 1) - (n - 1)\big)}{2}$$
 
 - [4] On supprime les parenthèses : $(n + 1) - (n - 1) = n + 1 - n + 1 = 2$.
-- [3] Le numérateur vaut donc $2n$, et l'on simplifie par 2 en haut et en bas.
+- [3] La parenthèse vaut 2, le numérateur vaut $2n$ : $\dfrac{2n}{2} = n$.
+- [4] On simplifie par 2, ce qui est permis car $2 \neq 0$.
 - [1] Résultat :
 
   $$N_p(n + 1) - N_p(n) = n$$
@@ -391,13 +420,24 @@ D'après l'exercice 1, l'écart vaut $n = 5$, et l'on a bien $15 - 10 = 5$.
 
 $$t_p = \frac{3\,600}{30} = 120$$
 
-**Étape 3, les palettes perdues.** 10 min font 600 s, donc :
+**Étape 3, les palettes perdues.** On divise la durée de l'arrêt par le temps par palette.
 
-$$\frac{600}{120} = 5$$
+:::: calcul Palettes non produites pendant 10 min
+- [4] On convertit l'arrêt en secondes, l'unité de $t_p$ : $10 \times 60 = 600$ s.
+- [3] Le nombre de palettes perdues vaut durée de l'arrêt divisée par $t_p$.
+- [2] On remplace : $\dfrac{600}{120}$.
+- [4] Les secondes se simplifient : le résultat est un nombre de palettes.
+- [1] Résultat :
+
+  $$\frac{600}{120} = 5$$
+
+::::
 
 **Étape 4, les cartons perdus.** Chaque palette compte 40 cartons :
 
 $$5 \times 40 = 200$$
+
+On retrouve ce nombre par la cadence des cartons : 20 cartons par minute pendant 10 min donnent aussi 200 cartons.
 
 **Conclusion.** On garde un seul élément « cartons » et $n = 5$ : l'élève a examiné 5 paires en trop. Le changement de format coûte 5 palettes, soit 200 cartons non produits.
 
@@ -411,6 +451,7 @@ KEPT = 5
 PALLETS_PER_HOUR = 30
 CARTONS_PER_PALLET = 40
 CHANGEOVER_MIN = 10
+CARTONS_PER_MINUTE = 20
 SECONDS_PER_HOUR = 3600
 SECONDS_PER_MINUTE = 60
 
@@ -419,6 +460,7 @@ lost_pallets = CHANGEOVER_MIN * SECONDS_PER_MINUTE / time_per_pallet
 print(f"Paires en trop : {comb(LISTED, 2) - comb(KEPT, 2)}")
 print(f"Temps par palette : {time_per_pallet:.0f} s")
 print(f"Palettes perdues : {lost_pallets:.0f}, cartons perdus : {lost_pallets * CARTONS_PER_PALLET:.0f}")
+print(f"Contrôle par la cadence des cartons : {CARTONS_PER_MINUTE * CHANGEOVER_MIN} cartons")
 ```
 
 ## Exercice 3 — La pieuvre de la production normale (exercice pivot : décision)

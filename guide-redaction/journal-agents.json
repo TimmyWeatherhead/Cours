@@ -11241,6 +11241,33 @@
         "findings": "Rédaction complète au modèle du chapitre (structure de besoin-bete-a-cornes.md) : fonctions de service, FP/FC, usage/estime, six contrôles de formulation, codes FP1 à FC9, tri croisé noté de 0 à 3, C = n(n-1)/2, poids w = N/S x 100 ; exemple 4 fonctions (S = 8, 37,5/37,5/25/0 %), exercices 1 (45 comparaisons, 90 min), 2 (S = 11, arrondis au dixième annoncés, somme 100,0 %), pivot 6 fonctions (S = 20, 35/35/15/10/5/0 %, 85 % sur FP1, FC6, FC8). Cinq SVG fs-* relus en PNG. Python des 4 blocs exécuté, sorties conformes aux conclusions. Corrigé : phrases longues, tirets d'incise, négations et nombres en lettres des blocs faciles, sigles EUR, APTE, FP1, FC1, FC2.",
         "fingerprint": "5fd91e43d4ef",
         "invariants": "c2c2f9b3fa3d"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme du BUT GMP relu (compétence « Spécifier », R1.05, SAÉ du semestre 1) ; définition de la fonction de service rattachée au vocabulaire NF EN 1325 ; sigles NF et EN développés dans la ligne Référentiel (avertissements levés) ; bloc « :::: calcul » ajouté à l'étape 4 de l'exemple (w = N × 12,5 : 37,5 %, 37,5 %, 25 %, 0 %) ; exercice 1 b précisé (pas de fonction, critère de FP1) et unité ajoutée à D = 156 min.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les quatre blocs Python exécutés (6 et 78 comparaisons, 156 min ; S = 8, 11 et 20 ; poids 63,6/27,3/9,1/0 et 35/10/5/0/35/15 %, 85 % pour FP1, FC6, FC8), sorties alignées sur les conclusions (0 % au lieu de 0,0 %, 25 % au lieu de 25,0 %, somme des poids calculée sur les poids) ; les cinq dessins fs-* rendus et confrontés au texte : cases du tri croisé, totaux, hauteurs des barres et couleurs citées conformes.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : argument de l'égalité FP1-FC6 reformulé (il contredisait la note 0) ; « croît comme le carré de n » précisé en « à peu près comme n²/2 » ; liens ajoutés vers le premier cours du fil (moyen de vissage, évolution du carton) ; aucune notion hors programme BAC+1 repérée.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -11252,6 +11279,33 @@
         "findings": "Rédaction complète au modèle du cours 1 du fil : 3 sections de sens avec blocs faciles, 5 règles (situations de vie, EME sans solution, FP/FC, paires n(n-1)/2, exhaustivité et décompte, t_p = 3600/c_p), exemple maintenance (5 EME, 10 paires, 4 fonctions), 3 exercices dont pivot production normale (13 candidats, 11 gardés, 55 paires, 3 FP + 8 FC, contrôle 14 = 14). 5 SVG relus en PNG. Python vérifié : sorties égales aux conclusions. Sigles FP/FC/EUR développés.",
         "fingerprint": "9be9f9613066",
         "invariants": "7b83b52cc195"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme officiel (PPN BUT GMP 2021, compétence Spécifier niveau 1, R1.05) vérifié identique au modèle du fil ; ajout de trois blocs « :::: calcul » (dénombrement n(n − 1)/2 en règle 4, égalité somme des d_i = 2N_FP + N_FC en règle 5, palettes perdues 600/120 = 5 dans l'exercice 2), bloc calcul de l'exercice 1 réordonné pour que chaque niveau se lise seul ; précision de vocabulaire NF EN 16271 (FP et FC sont des fonctions de service, « contrainte » seul désigne une limite imposée au concepteur).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés (10 paires, 7 = 2 × 3 + 1 et 4 fonctions en maintenance ; 28, 36, +8 paires ; 5 paires en trop, 120 s, 5 palettes, 200 cartons, recoupés par 20 cartons/min × 10 min ; 11 sur 13, 55 au lieu de 78, 14 = 2 × 3 + 8, 11 fonctions, 210 fois par poste) concordent avec les conclusions ; les 5 dessins me-* rendus et relus, valeurs et couleurs conformes ; légende de me-cycle-de-vie corrigée (« situation grise du centre » devenu « après S3, S4 et S5 », S5 étant encadrée en bleu).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notation « 2 parmi n » lue et justifiée par comptage, sans formule factorielle hors niveau ; terme « consigner » défini dans l'exemple maintenance ; renvoi « le cours 4 » remplacé par un lien vers criteres-niveaux-flexibilite.md ; codes FP1-FP3 et FC1-FC10 vérifiés identiques à fonctions-de-service.md (FC2 maintenance et FC9 nettoyage hors production).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md": [
@@ -11263,6 +11317,91 @@
         "findings": "Rédaction au modèle de besoin-bete-a-cornes.md : 5 règles (critère mesurable, niveau et limite, classes F0 à F3 avec tableau de caractérisation FP1 et FC1 à FC9 aligné sur fonctions-de-service.md, écart relatif e et part de tolérance r, notation 0 à 4 et note pondérée N, satisfaction S). Poids repris de l'exercice pivot du cours 3 (35, 35, 15, 10, 5 %). Exemple offre P : N = 2,80, S = 0,70. Exercices : tolérance (notes 3, 1, 1), hauteur avec intercalaires 1 156 mm hors F0, pivot A éliminée F0 (N 2,60) et B retenue (N 2,45, S 0,61 ; 2,65 après négociation). Quatre dessins cr- rendus en PNG et relus ; quatre blocs Python exécutés et conformes aux conclusions.",
         "fingerprint": "a4cb0c37ee8b",
         "invariants": "cd0ed55273a7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : ligne de programme corrigée (l'apprentissage critique « Traduire les besoins clients en exigences techniques », introuvable dans l'annexe 10 du BUT GMP, est remplacé par le libellé du niveau 2 de « Spécifier ») ; sigles NF, EN et EUR développés à leur première apparition ; quatre blocs « :::: calcul » ajoutés (simplification de r = e/e_L, N = 2,80 de l'offre P, H = 1 156 mm de l'exercice 2, N_B = 2,45 de l'exercice 3) ; blocs Python : grille de notation en constante NOTE_GRID, sorties à virgule décimale, « marge -12 mm » remplacé par « dépassement 12 mm ».",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : tous les calculs refaits et les quatre blocs Python exécutés (offre P : notes 4, 2, 2, 2, 4, N = 2,80, S = 0,70 ; exercice 1 : r = 0,2, 0,75 et 1, notes 3, 1, 1 ; exercice 2 : 1 156 et 1 119 mm ; exercice 3 : N_A = 2,60 éliminée, N_B = 2,45, S_B ≈ 0,61, puis 2,65 et 0,66), tous conformes ; dessins rendus et relus : cr-caracterisation montrait une fonction abrégée alors que le texte la dit « reprise telle quelle », remplacée par le libellé exact de FP1 (cadre élargi, texte alternatif mis à jour) ; cr-pivot-offres : l'étiquette « 2 » de l'offre A en C4 chevauchait le trait du niveau, décalée.",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notions utilisées sans définition ajoutées (tolérance, disponibilité, décibel pondéré A, dB(A)) ; tournures ambiguës corrigées (« proposer moins que le niveau » devient « moins bien que le niveau » pour couvrir les critères maximum, « dépasse le niveau » des points bleus devient « fait mieux », « marche » devient « convient ») ; liens vers le cycle en V, les contrats et achats et les risques vérifiés ; aucune notion hors du niveau BAC+2.",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : cours relu en entier face au programme du BUT GMP (Spécifier niveau 1, R1.05) ; ajout de l'attendu officiel « formuler l'ensemble des attentes du client », sigles NF et EN développés dans la ligne du fil, étape 3 de l'exercice 1 écrite avec les symboles (N_min = N/60 = 6), calcul de l'exercice 2 refait sans arrondi intermédiaire (p ≤ 1 − 0,60^(1/6) ≈ 0,082), bloc « :::: calcul » ajouté à l'exercice 3 pour P7 = 0,96^7 ≈ 0,751 (étapes [2] à [4]), énoncé de l'exercice 2 au rythme varié.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés (30 palettes/h, 14 400 et 100 800 kg ; 360 et 6 vissages ; P6 = 0,531 et p max 8,2 % ; 24 palettes/h, 11 520 et 5 760 kg/h, P7 = 0,751) concordent avec les conclusions ; les 4 dessins af-* rendus et confrontés au texte (couleurs, valeurs, courbes à l'échelle) ; corrigé le passage sous le seuil de la courbe orange (« vers 2,2 ans » au lieu de « avant 3 ans »), ajouté la droite violette d'amortissement dans « Sur le graphe », Résultat de l'exemple écrit P7 ≈ 0,75 > 0,70.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : durée d'amortissement définie avant d'être utilisée (règle 4), racine sixième 0,60^(1/6) expliquée et sa saisie à la calculatrice donnée (exercice 2), aucune notion hors programme BAC+1 restante ; liens ajoutés vers Risques (disparition du besoin) et Parties prenantes (utilisateur et acheteur), tous les liens relatifs vérifiés.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : ligne Programme officiel corrigée (l'apprentissage critique « Structurer un cahier des charges contractuel… » est introuvable dans l'annexe 10 du BO spécial n° 4 du 26 mai 2022 ; remplacé par la composante essentielle de Spécifier « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques ») ; exemple travaillé : cadence réécrite avec c_c, n_c, indices définis et bloc « :::: calcul » (30 et 24 palettes/h), blocs « :::: calcul » ajoutés à l'étape 4 de l'exercice 1 (τ = 1, 5 + 5 essais) et à l'étape 4 de l'exercice 2 (C_Y* = S_Y / V_X = 0,200 M€).",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés et chaque valeur refaite (505 kg, 1 144 et 1 104 mm, τ = 0,70 puis 1, V_X = 4,00, V_Y ≈ 3,33, N_A = 3,60, N_B = 3,45, V_A ≈ 2,51, V_B ≈ 2,68, C_A* = 0,336 M€, offre C S = 0,65 et V ≈ 6,37) ; corrigé une contradiction : l'exemple retenait un seul niveau de 30 palettes/h alors que le tableau du cours 4 fixe deux niveaux F0 (30 au format actuel, 24 au nouveau), ligne « cadence au format actuel » ajoutée au tableau de la règle 2 et Python adapté ; masse de palette passée de « au plus 505 kg » à « au moins 505 kg acceptés » ; les 4 dessins cdcf-* rendus et relus, conformes au texte, sans retouche.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : symbole m_c défini, indices 1 et 2 des formats expliqués, piège n°3 précisé (offre C notée 0 sur la cadence au lieu d'être éliminée) ; notions relues au niveau BAC+2 (FAT et SAT développés, droites d'iso-valeur définies, contenu contractuel ingénieur bien rangé en Approfondissement) ; lien ajouté vers Risques dans le piège classique, liens Contrats et achats, Cycle en V et Parties prenantes vérifiés.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
       }
     ]
   }

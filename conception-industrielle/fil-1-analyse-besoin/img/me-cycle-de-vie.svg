@@ -54,7 +54,7 @@
   <polygon points="680.0,348.0 670.2,346.2 674.5,339.7" fill="#6b7280"/>
   <line x1="700.0" y1="348.0" x2="600.0" y2="282.0" stroke="#6b7280" stroke-width="2"/>
   <polygon points="600.0,282.0 609.8,283.8 605.5,290.3" fill="#6b7280"/>
-  <text x="500.0" y="455.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Le produit revient à la production normale après chaque situation grise du centre.</text>
+  <text x="500.0" y="455.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Le produit revient à la production normale après S3, S4 et S5 (flèches doubles grises).</text>
   <text x="125.0" y="185.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">début de vie</text>
   <text x="875.0" y="185.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">fin de vie</text>
 </svg>
