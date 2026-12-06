@@ -255,6 +255,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **On cherche.** 90° en radians, $\frac{5\pi}{6}$ rad en degrés, 0,75 tour en radians.
 
+**Raisonnement.** Démonstration directe : la proportionnalité entre degrés et radians donne les trois conversions.
+
 **Étape 1, 90° en radians.** Les mesures en degrés et en radians sont proportionnelles, de coefficient $\frac{\pi}{180}$ :
 
 $$\theta = 90 \times \frac{\pi}{180}$$
@@ -345,6 +347,8 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
 **Données.** 6 trous régulièrement répartis ; cercle de perçage de diamètre 80 mm, donc de rayon $R = 40$ mm, centré à l'origine ; trou 0 sur l'axe X.
 
 **On cherche.** L'angle entre deux trous voisins et les coordonnées des six trous.
+
+**Raisonnement.** Démonstration directe : le partage du tour donne l'angle, le cosinus et le sinus donnent les coordonnées.
 
 **Étape 1, l'angle.** Le tour complet, $2\pi$ rad, est partagé en 6 angles égaux :
 
@@ -444,6 +448,8 @@ La broche porte une fraise de diamètre 63 mm ; le fabricant conseille une vites
 **Données.** $N_m = 1450$ tr/min ; poulie motrice $D_1 = 80$ mm ; poulie de broche $D_2 = 200$ mm ; courroie sans glissement ; fraise $D = 63$ mm ; vitesse de coupe conseillée de 100 à 140 m/min.
 
 **On cherche.** $\omega_m$, la vitesse $v$ de la courroie, la fréquence $N_b$ de la broche, puis la vitesse de coupe $V_c$.
+
+**Raisonnement.** Démonstration directe : de la vitesse angulaire du moteur à la vitesse de coupe, par la vitesse commune de la courroie.
 
 **Étape 1, vitesse angulaire du moteur.** Un tour vaut $2\pi$ rad et une minute 60 s :
 

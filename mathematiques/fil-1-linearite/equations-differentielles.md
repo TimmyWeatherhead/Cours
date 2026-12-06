@@ -274,6 +274,8 @@ Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température 
 
 **On cherche.** $\theta(t)$, puis l'instant où $\theta = 60$.
 
+**Raisonnement.** Démonstration directe : un changement d'inconnue donne une équation homogène, puis la condition initiale et le logarithme.
+
 **Étape 1.** On pose $u = \theta - 20$. Alors $u' = \theta' = -0{,}1\,u$ : les solutions de cette équation homogène sont $u(t) = K\,e^{-0{,}1t}$, $K$ réel.
 
 **Étape 2.** La condition initiale donne $u(0) = 200 - 20 = 180 = K$, donc :
@@ -354,6 +356,8 @@ Résoudre $y'' + 4y' + 13y = 0$ avec $y(0) = 1$ et $y'(0) = 0$.
 **Données.** $y'' + 4y' + 13y = 0$, $y(0) = 1$, $y'(0) = 0$.
 
 **On cherche.** L'unique solution vérifiant ces conditions initiales.
+
+**Raisonnement.** Démonstration directe : l'équation caractéristique donne la forme des solutions, puis les conditions initiales fixent les constantes.
 
 **Étape 1.** L'équation caractéristique $r^2 + 4r + 13 = 0$ a pour discriminant $\Delta = 16 - 52 = -36 < 0$ et pour racines complexes conjuguées :
 
@@ -461,6 +465,8 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
 **Données.** $50\,x'' + c\,x' + 20\,000\,x = 0$ ; $c = 800$ puis $c = 2\,500$.
 
 **On cherche.** Le coefficient critique $c_c$, le régime et le comportement pour chaque réglage.
+
+**Raisonnement.** Raisonnement par disjonction de cas : selon le signe du discriminant, régime pseudo-périodique, critique ou apériodique.
 
 **Étape 1.** L'équation caractéristique $50r^2 + cr + 20\,000 = 0$ a pour discriminant $\Delta = c^2 - 4\,000\,000$. Le régime est critique pour $\Delta = 0$, soit $c_c = 2\,000$, avec la racine double $r = -20$.
 

@@ -249,6 +249,8 @@ $X \sim \mathcal{N}(100 \,; 4^2)$. Calculer $P(X \leq 108)$ et $P(96 \leq X \leq
 
 **On cherche.** $P(X \leq 108)$ et $P(96 \leq X \leq 104)$.
 
+**Raisonnement.** Démonstration directe : on centre et on réduit, puis la symétrie de la loi normale centrée réduite donne l'intervalle.
+
 **Étape 1.** On pose $Z = \frac{X - 100}{4}$, qui suit $\mathcal{N}(0 \,; 1)$. Pour $x = 108$ :
 
 $$z = \frac{108 - 100}{4} = 2$$
@@ -313,6 +315,8 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
 **Données.** $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$ ; $\bar{X}$ est la moyenne de 4 arbres indépendants ; alerte si $\bar{X} > 20{,}03$.
 
 **On cherche.** $\sigma_{\bar{X}}$, la probabilité de fausse alerte, puis la probabilité d'alerte quand $\mu = 20{,}04$.
+
+**Raisonnement.** Raisonnement par disjonction de cas : machine centrée, puis machine réglée à 20,04 mm.
 
 **Étape 1.** La moyenne de $n$ variables indépendantes de même loi normale suit $\mathcal{N}\left(\mu \,; \frac{\sigma^2}{n}\right)$ :
 
@@ -407,6 +411,8 @@ print(f"décalage pour 1 % de rebut : {delta:.4f} mm")
 
 **On cherche.** La proportion conforme pour $\mu = 20{,}00$ et $\mu = 20{,}04$, et le décalage $\delta$ qui donne 1 % de rebut.
 
+**Raisonnement.** Raisonnement par disjonction de cas : réglage centré, réglage à 20,04 mm, puis décalage cherché.
+
 **Étape 1.** Pour $\mu = 20{,}00$, les limites sont à $z = \pm 3$ :
 
 $$P(-3 \leq Z \leq 3) = 2\,\Phi(3) - 1 \approx 0{,}9973$$
@@ -419,7 +425,7 @@ $$P(-5 \leq Z \leq 1) = \Phi(1) - \Phi(-5) \approx 0{,}841$$
 
 soit $5\,000 \times 0{,}159 \approx 793$ rebuts par semaine.
 
-**Étape 3.** Pour un décalage $\delta > 0$, la queue basse est négligeable ; on cherche $\delta$ tel que que la limite haute soit au quantile 0,99 de $\mathcal{N}(0 \,; 1)$, c'est-à-dire $\Phi^{-1}(0{,}99) \approx 2{,}326$ écarts types au-dessus du réglage :
+**Étape 3.** Pour un décalage $\delta > 0$, la queue basse est négligeable ; on cherche $\delta$ tel que la limite haute soit au quantile 0,99 de $\mathcal{N}(0 \,; 1)$, c'est-à-dire $\Phi^{-1}(0{,}99) \approx 2{,}326$ écarts types au-dessus du réglage :
 
 $$\delta = 0{,}06 - 0{,}02 \times 2{,}326 \approx 0{,}013 \text{ mm}$$
 
