@@ -85,7 +85,7 @@ $$F_y = F \sin \alpha$$
 **Ce que cela représente.**
 
 - **Données.** Une poussée $F$ de 250 N, inclinée de 20° sur l'horizontale.
-- **Méthode.** $F$ est l'hypoténuse du triangle rectangle ; $F_x$ est le côté adjacent à l'angle, $F_y$ le côté opposé.
+- **Méthode.** $F$ est l'hypoténuse du triangle rectangle : $F_x = F \cos \alpha$ (côté adjacent) et $F_y = F \sin \alpha$ (côté opposé).
 - **Résultat.** $F_x = 234{,}9$ N et $F_y = 85{,}5$ N, d'après les calculs ci-dessous.
 - **Interprétation.** C'est la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) vue en 3ème, appliquée à une force.
 

@@ -60,7 +60,7 @@ L'égalité $T = f \times N$ n'est vraie qu'**à la limite du glissement**, ou p
 
 - **Données.** Une pièce de 20 kg posée sur une table, tirée horizontalement par une force $F$, avec $f = 0{,}3$.
 - **Méthode.** La réaction normale vaut $N = 20 \times 9{,}81 = 196{,}2$ N ; le plafond vaut $f N = 0{,}3 \times 196{,}2 = 58{,}9$ N.
-- **Résultat.** Tant que $F$ reste inférieure à 58,9 N, le frottement vaut exactement $F$ (droite bleue). Au-delà, il reste égal à 58,9 N (palier rouge).
+- **Résultat.** Si $F \leq 58{,}9$ N, $T = F$ (droite bleue) ; si $F > 58{,}9$ N, $T = f \, N = 58{,}9$ N (palier rouge).
 - **Interprétation.** Sous 58,9 N, la pièce adhère ; au-delà, elle glisse.
 
 ![Frottement T en fonction de la force de traction F, pièce de 20 kg, f = 0,3 : T = F jusqu'à 58,9 N (adhérence), puis T reste à 58,9 N (glissement)](img/frt-coulomb.svg)
@@ -74,7 +74,7 @@ $$\tan \varphi = \frac{T}{N} = f$$
 **Ce que cela représente.**
 
 - **Données.** Le triangle rectangle formé par $N$, $T$ et $R$, et le coefficient de frottement $f$.
-- **Méthode.** La tangente de l'angle entre $R$ et $N$ vaut $T / N$, côté opposé sur côté adjacent, comme en [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md).
+- **Méthode.** Côté opposé sur côté adjacent, comme en [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : $\tan \varphi = T / N$.
 - **Résultat.** À la limite, ce rapport vaut $f$ : pour $f = 0{,}3$, $\varphi = \arctan 0{,}3 \approx 16{,}7°$.
 - **Interprétation.** La réaction totale ne peut pas s'écarter de plus de 16,7° de la perpendiculaire au contact.
 

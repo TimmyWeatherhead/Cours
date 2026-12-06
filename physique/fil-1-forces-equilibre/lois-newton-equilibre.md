@@ -56,7 +56,7 @@ $m$ est la masse en kg et $\Delta\vec{v}$ la variation du vecteur vitesse pendan
 
 - **Données.** Dans le dessin 1, la seule force non compensée est la poussée de 500 N sur un chariot de 200 kg.
 - **Méthode.** On divise la force par la masse : $500 / 200 = 2{,}5$.
-- **Résultat.** La vitesse varie de 2,5 m/s chaque seconde.
+- **Résultat.** $\Delta v / \Delta t = F / m = 2{,}5$ m/s² : la vitesse gagne 2,5 m/s chaque seconde.
 - **Interprétation.** La flèche verte de la variation de vitesse a la même direction et le même sens que la flèche bleue de la force.
 
 ## L'équilibre projeté sur deux axes
@@ -72,8 +72,8 @@ $$F_x = F \cos \theta \qquad F_y = F \sin \theta$$
 **Ce que cela représente.**
 
 - **Données.** Une force et un axe, défini par son vecteur unitaire.
-- **Méthode.** La projection est l'« ombre » de la force sur l'axe : c'est le [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) de la force par le vecteur unitaire.
-- **Résultat.** Sur un plan incliné, avec $x$ le long de la pente, le poids donne $P \sin \alpha$ le long de la pente et $P \cos \alpha$ contre la pente.
+- **Méthode.** La projection sur un axe de vecteur unitaire $\vec{i}$ est un [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) : $F_x = \vec{F} \cdot \vec{i}$.
+- **Résultat.** Sur un plan incliné, avec $x$ le long de la pente : $P_x = P \sin \alpha$ le long de la pente et $P_y = P \cos \alpha$ contre la pente.
 - **Interprétation.** Avec ce choix d'axes, le poids est la seule force inclinée : le dessin de l'exemple travaillé le montre.
 
 ## Le principe des actions réciproques
@@ -85,7 +85,7 @@ $\vec{F}_{A/B}$ se lit « force exercée par A sur B ». Le signe moins traduit 
 **Ce que cela représente.**
 
 - **Données.** Dans le dessin 2 de la figure des lois, une bride appuie sur une pièce.
-- **Résultat.** La flèche violette agit sur la pièce, la flèche rouge agit sur la bride : même longueur, sens opposés.
+- **Résultat.** $\vec{F}_{\text{bride/pièce}} = -\vec{F}_{\text{pièce/bride}}$ : la flèche violette agit sur la pièce, la rouge sur la bride.
 - **Interprétation.** Ces deux forces s'exercent sur deux objets différents : elles ne figurent jamais sur le même schéma de forces.
 
 | Symbole | Signification | Exemple à l'atelier |

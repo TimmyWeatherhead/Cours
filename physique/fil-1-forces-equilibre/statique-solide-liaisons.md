@@ -83,7 +83,7 @@ avec le signe $+$ si la force fait tourner dans le sens trigonométrique autour 
 **Ce que cela représente.**
 
 - **Données.** Une force de 200 N dont la ligne d'action passe à 0,15 m du point $O$, et qui tend à faire tourner dans le sens horaire.
-- **Méthode.** Le moment est le produit de la force par la distance de sa ligne d'action au point, compté négatif dans le sens horaire.
+- **Méthode.** Le moment vaut la force fois le bras de levier $d$, compté négatif en sens horaire : $M_O = -F \times d$.
 - **Résultat.** $M_O = -200 \times 0{,}15 = -30$ N·m.
 - **Interprétation.** Le moment mesure l'aptitude d'une force à faire tourner le solide : il est nul si la ligne d'action passe par le point.
 
@@ -102,8 +102,8 @@ $$M_B = M_A + (x_A - x_B)\,R_y - (y_A - y_B)\,R_x$$
 **Ce que cela représente.**
 
 - **Données.** Un solide soumis à plusieurs actions, dont certaines sont inconnues.
-- **Méthode.** On place le point où l'on écrit l'équation des moments sur la ligne d'action d'une inconnue.
-- **Résultat.** Cette inconnue disparaît de l'équation des moments.
+- **Méthode.** On écrit $\sum M_A = 0$ en un point $A$ situé sur la ligne d'action d'une inconnue.
+- **Résultat.** Le bras de levier de cette inconnue en $A$ est nul : $M_A = F \times 0 = 0$, elle disparaît de l'équation.
 - **Interprétation.** C'est la principale astuce de résolution d'un PFS : on ne choisit pas ce point au hasard.
 
 ## Le principe fondamental de la statique en plan
@@ -117,7 +117,7 @@ $$\sum X = 0 \qquad \sum Y = 0 \qquad \sum M_A = 0$$
 **Ce que cela représente.**
 
 - **Données.** Les composantes $X$, $Y$ et le moment $M$ de chaque action extérieure.
-- **Résultat.** Les deux premières équations disent que le solide ne se translate pas, la troisième qu'il ne tourne pas.
+- **Résultat.** $\sum X = 0$ et $\sum Y = 0$ : le solide ne se translate pas ; $\sum M_A = 0$ : il ne tourne pas.
 - **Interprétation.** Le point $A$ est libre : on le choisit là où passent le plus d'inconnues.
 
 | Symbole | Signification | Exemple à l'atelier |
