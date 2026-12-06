@@ -205,7 +205,7 @@
     "python": "```python run"
   },
   "writing": {
-    "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders.",
+    "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders. Chaque démonstration nomme son raisonnement sur une ligne « **Raisonnement.** <type> … », type pris dans reasoning_kinds (page Acadomia sur la rédaction des démonstrations). La règle du raisonnement ne vaut que pour reasoning_folders : un fil y entre quand il est réécrit ou vérifié avec elle.",
     "guide": "guide-redaction/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie",
@@ -333,7 +333,16 @@
         "use": "PFS (principe fondamental de la statique)",
         "why": "terme du programme BUT GMP (ressource Mécanique)"
       }
-    ]
+    ],
+    "reasoning_marker": "**Raisonnement.**",
+    "reasoning_kinds": [
+      "Démonstration directe",
+      "Démonstration par contraposée",
+      "Démonstration par récurrence",
+      "Démonstration par l'absurde",
+      "Raisonnement par disjonction de cas"
+    ],
+    "reasoning_folders": []
   },
   "agents": {
     "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",

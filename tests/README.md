@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 949 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 961 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 141 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 153 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -232,7 +232,18 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** ». | `demonstration` |
 | Démonstration jamais refermée par « ::: » (règle commune à tous les cours). | `demonstration` |
 
-### Agents IA : registre et passes de l'agent prof (17)
+### Raisonnement nommé dans chaque démonstration (6)
+
+| Test | Code vérifié |
+|---|---|
+| Raisonnement : démonstrations qui nomment leur raisonnement (démonstration directe) : rien à signaler. | — |
+| Raisonnement : les cinq types de la page Acadomia sont acceptés (directe, contraposée, récurrence, absurde, disjonction de cas). | — |
+| Raisonnement : démonstration sans ligne « **Raisonnement.** ». | `raisonnement` |
+| Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »). | `raisonnement` |
+| Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
+| Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
+
+### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (24)
 
 | Test | Code vérifié |
 |---|---|
@@ -252,6 +263,13 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : le journal parle d'un cours qui n'existe plus. | `agents` |
 | Agents IA : journal des agents illisible (JSON cassé). | `agents` |
 | Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof. | — |
+| Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 3 passes sur chaque calcul et les sources données par Timmy. | — |
+| Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia. | — |
+| Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées. | `agents` |
+| Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée. | `agents` |
+| Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler. | — |
+| Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser. | `agents` |
+| Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe. | `agents` |
 | Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
 
 ### Le rapport affiché et le fichier JSON (1)

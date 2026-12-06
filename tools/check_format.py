@@ -73,6 +73,9 @@ WRITING_FOLDERS = WRITING['folders']
 PROGRAMME_MARKER = WRITING['programme_marker']
 PROGRAMMES_BY_GRADE = WRITING['programmes_by_grade']
 CONCLUSION = WRITING['demonstration_conclusion']
+REASONING_MARKER = WRITING['reasoning_marker']
+REASONING_KINDS = WRITING['reasoning_kinds']
+REASONING_FOLDERS = WRITING['reasoning_folders']
 VOCABULARY = [
     (re.compile(term['avoid']), term['use'], set(term.get('grades', [])))
     for term in WRITING['vocabulary']
@@ -1029,6 +1032,8 @@ def check_writing(course: Course, report: Report, formulas: bool) -> None:
         if m := UNIT_GLUED.search(prose):
             report.error('unite-espace', name, number, f'« {m.group(0)} » : une espace sépare le nombre de son unité')
     check_demonstration_conclusions(course, report)
+    if in_folders(course.name, REASONING_FOLDERS):
+        check_demonstration_reasoning(course, report)
 
 
 def check_programme_line(course: Course, report: Report) -> None:
@@ -1065,6 +1070,24 @@ def check_demonstration_conclusions(course: Course, report: Report) -> None:
             concluded = True
 
 
+def check_demonstration_reasoning(course: Course, report: Report) -> None:
+    """Each demonstration names its kind of reasoning: « **Raisonnement.** <kind> … » (kinds of the Acadomia page)."""
+    opened, kind = None, None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            opened, kind = number, None
+        elif opened is not None and stripped == DEMONSTRATION_CLOSING:
+            if kind is None:
+                report.error('raisonnement', course.name, opened, f'la démonstration doit nommer son raisonnement : « {REASONING_MARKER} {REASONING_KINDS[0]} … »')
+            opened = None
+        elif opened is not None and stripped.startswith(REASONING_MARKER):
+            kind = stripped[len(REASONING_MARKER):].strip()
+            if not any(kind.lower().startswith(known.lower()) for known in REASONING_KINDS):
+                choices = ' ; '.join(f'« {known} »' for known in REASONING_KINDS)
+                report.error('raisonnement', course.name, number, f'raisonnement inconnu « {kind} » : {choices}')
+
+
 # --- AI agents: registry and journal of passes ----------------------------------
 
 
@@ -1077,7 +1100,9 @@ def agent(agent_id: str) -> dict:
 
 
 def agent_folders(entry: dict) -> list[str]:
-    """The folders where every course must have had all the passes of the agent."""
+    """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
+    if not entry.get('active', True):
+        return []
     lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
@@ -1135,10 +1160,10 @@ def check_agents(root: Path, courses: set[str], report: Report) -> None:
                 report.error('agents', JOURNAL_FILE, 1, f'{name} : agent absent du registre « {entry.get("agent")} »')
     for agent_id, entry in known.items():
         for name in sorted(c for c in courses if in_folders(c, agent_folders(entry))):
-            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report)
+            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report, entries_by_course.get(name, []))
 
 
-def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report) -> None:
+def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report, journal_entries: list[dict]) -> None:
     label = entry['name']
     expected = entry['passes']
     if len(passes) < expected:
@@ -1150,8 +1175,19 @@ def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], r
     for p in passes:
         if not str(p.get('findings', '')).strip():
             report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
-    if passes[-1].get('fingerprint') != fingerprint(root / name):
+    if not vouched(root, name, entry['id'], journal_entries):
         report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+
+
+def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
+    """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »)."""
+    current = fingerprint(root / name)
+    last = max(i for i, e in enumerate(entries) if e.get('agent') == agent_id)
+    if entries[last].get('fingerprint') == current:
+        return True
+    later = entries[last + 1:]
+    amending = {e['id'] for e in REGISTRY['agents'] if agent_id in e.get('amends', [])}
+    return bool(later) and all(e.get('agent') in amending for e in later) and later[-1].get('fingerprint') == current
 
 
 def is_maths_chapter(path: Path, root: Path) -> bool:

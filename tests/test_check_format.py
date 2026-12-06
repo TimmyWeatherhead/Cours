@@ -1113,12 +1113,12 @@ class TestReasoning(BaseTest):
     def test_demonstration_without_reasoning(self):
         """Raisonnement : démonstration sans ligne « **Raisonnement.** »."""
         chapter = WRITTEN_CHAPTER.replace('**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n', '', 1)
-        self.assertOnly(self.check(chapter), 'raisonnement', 'agents')
+        self.assertOnly(self.check(chapter), 'raisonnement')
 
     def test_unknown_reasoning(self):
         """Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »)."""
         chapter = WRITTEN_CHAPTER.replace('Démonstration directe', 'Démonstration par intuition', 1)
-        self.assertOnly(self.check(chapter), 'raisonnement', 'agents')
+        self.assertOnly(self.check(chapter), 'raisonnement')
 
     def test_folder_not_rewritten_needs_no_reasoning(self):
         """Raisonnement : la règle ne vaut que pour les dossiers réécrits."""
