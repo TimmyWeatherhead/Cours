@@ -21,6 +21,13 @@ En Terminale, on décrit le mouvement d'un point $M$ dans un repère $(O \,;\, \
 
 L'accélération moyenne $\Delta v / \Delta t$ de Première devient ainsi une grandeur instantanée, qui peut varier en valeur et en direction.
 
+::: facile
+On décrit le mouvement avec 3 flèches.
+La **position** dit où est le point.
+La **vitesse** est la dérivée de la position.
+L'**accélération** est la dérivée de la vitesse.
+:::
+
 ## La deuxième loi de Newton
 
 Dans un **référentiel galiléen**, la somme des forces extérieures appliquées à un système de masse constante est égale au produit de sa masse par son vecteur accélération :
@@ -31,6 +38,14 @@ Le référentiel terrestre est considéré comme galiléen pour les mouvements d
 
 La méthode de résolution est toujours la même : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi de Newton pour obtenir $\vec{a}$, puis on remonte à $\vec{v}$ et à $\overrightarrow{OM}$ par **primitives successives**, en utilisant les **conditions initiales**.
 
+::: facile
+La somme des forces = masse × accélération.
+C'est la **2e loi de Newton**.
+On fait d'abord la liste des forces.
+On applique la loi.
+On trouve l'accélération.
+:::
+
 ## Mouvement dans un champ de pesanteur uniforme
 
 Un projectile qui n'est soumis qu'à son poids a pour accélération $\vec{a} = \vec{g}$, verticale et dirigée vers le bas.
@@ -40,6 +55,14 @@ Selon l'axe horizontal, aucune force n'agit : la coordonnée $v_x$ reste constan
 Ces deux mouvements se déroulent en même temps, sans s'influencer ; leur combinaison donne une trajectoire en forme de **parabole**.
 
 ![Lancer horizontal à 2 m/s depuis 1,25 m, une position toutes les 0,1 s : projetées sur l'axe horizontal, les positions sont régulièrement espacées ; projetées sur l'axe vertical, elles s'espacent de plus en plus ; la trajectoire est une parabole](img/par-decomposition.svg)
+
+::: facile
+On lance un objet.
+Seul son poids agit sur lui.
+À l'horizontale, sa vitesse reste la même.
+À la verticale, il accélère vers le bas.
+Sa trajectoire est une **parabole**.
+:::
 
 ## Le plan incliné
 
@@ -59,6 +82,14 @@ flowchart TB
 ```
 
 > **À retenir** : la deuxième loi de Newton donne le vecteur accélération ; deux primitives successives, avec les conditions initiales, donnent la vitesse puis la position. Dans le champ de pesanteur, le mouvement horizontal est uniforme et le mouvement vertical est une chute libre : la trajectoire est une parabole.
+
+::: facile
+Une pièce glisse sur une pente.
+On choisit un axe le long de la pente.
+Une partie du poids tire la pièce vers le bas de la pente.
+L'autre partie appuie la pièce contre la pente.
+Le frottement freine la pièce.
+:::
 
 # Les formules
 

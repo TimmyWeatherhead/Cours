@@ -19,9 +19,21 @@ Le **principe fondamental de la dynamique** (PFD) affirme qu'il existe des repè
 
 Pour les mécanismes de l'atelier, le repère lié au bâti de la machine est considéré comme galiléen. La [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md) en est le cas particulier où le torseur dynamique est nul.
 
+::: facile
+La **dynamique** cherche la cause du mouvement.
+Cette cause, ce sont les forces.
+Un principe relie les forces et le mouvement.
+C'est le **principe fondamental de la dynamique**.
+:::
+
 ## Le théorème de la résultante dynamique
 
 La résultante du PFD donne le **théorème de la résultante dynamique** : la somme des forces extérieures est égale au produit de la masse par l'accélération du **centre d'inertie** $G$. C'est la deuxième loi de Newton du lycée, appliquée au centre d'inertie du solide ; elle suffit pour un solide en translation, comme la table d'une machine.
+
+::: facile
+Somme des forces = masse × accélération.
+On utilise l'accélération du **centre de gravité**.
+:::
 
 ## Le théorème du moment dynamique autour d'un axe fixe
 
@@ -30,6 +42,13 @@ Pour un solide en rotation autour d'un axe fixe $\Delta$, la projection du momen
 La somme des moments des actions extérieures par rapport à l'axe est égale au produit du **moment d'inertie** $J_\Delta$ par l'**accélération angulaire** $\ddot{\theta}$. Le couple joue le rôle de la force, le moment d'inertie celui de la masse.
 
 ![Translation et rotation : la somme des forces fait accélérer la masse, Σ F = m a ; la somme des moments fait accélérer le moment d'inertie, Σ M = J θ''](img/dyn-analogie.svg)
+
+::: facile
+Une pièce tourne autour d'un axe.
+On additionne les moments des forces.
+Cette somme fait changer la vitesse de rotation.
+Elle vaut **moment d'inertie** × accélération angulaire.
+:::
 
 ## Le moment d'inertie
 
@@ -46,6 +65,13 @@ flowchart TB
 ```
 
 > **À retenir** : la résultante des actions extérieures fait varier la vitesse du centre d'inertie, leur moment autour d'un axe fixe fait varier la vitesse angulaire. Le moment d'inertie joue en rotation le rôle de la masse en translation, et il croît avec le carré de la distance à l'axe.
+
+::: facile
+Le **moment d'inertie** dit si une pièce est difficile à faire tourner.
+Il dépend de la masse.
+Il dépend aussi de la place de la masse.
+Une masse loin de l'axe est plus difficile à faire tourner.
+:::
 
 # Les formules
 

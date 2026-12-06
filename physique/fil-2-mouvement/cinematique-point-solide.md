@@ -23,6 +23,13 @@ Pour un point, on retrouve les définitions de Terminale, en précisant le repè
 
 $$\vec{V}(M / R) = \left[\frac{\mathrm{d}\overrightarrow{OM}}{\mathrm{d}t}\right]_R \qquad \vec{\Gamma}(M / R) = \left[\frac{\mathrm{d}\vec{V}(M / R)}{\mathrm{d}t}\right]_R$$
 
+::: facile
+La **cinématique** décrit le mouvement.
+Elle laisse de côté les forces.
+On écrit toujours le point, le solide et le repère.
+Dans une machine, un point peut appartenir à plusieurs pièces.
+:::
+
 ## Le solide indéformable
 
 Un **solide indéformable** est un ensemble de points dont les distances mutuelles restent constantes.
@@ -31,11 +38,25 @@ Cette seule propriété impose une structure très forte au champ des vitesses :
 
 Les trois mouvements de base sont la **translation**, où tous les points ont la même vitesse, la **rotation autour d'un axe fixe**, et le **mouvement plan** quelconque, combinaison des deux à chaque instant.
 
+::: facile
+Un **solide indéformable** garde sa forme.
+Ses points restent à la même distance les uns des autres.
+Il peut avancer tout droit : c'est une **translation**.
+Il peut tourner autour d'un axe : c'est une **rotation**.
+:::
+
 ## La rotation autour d'un axe fixe
 
 Pour un solide en rotation autour d'un axe fixe passant par $O$, d'angle $\theta(t)$, la vitesse angulaire vaut $\omega = \dfrac{\mathrm{d}\theta}{\mathrm{d}t}$ en rad/s. Chaque point $M$ décrit un cercle de rayon $OM$ ; sa vitesse est perpendiculaire au rayon et proportionnelle à sa distance à l'axe. Tous les points ont la même vitesse angulaire, mais pas la même vitesse.
 
 ![Disque en rotation autour d'un axe fixe O : les vitesses sont perpendiculaires aux rayons et proportionnelles à la distance à l'axe ; le long d'un rayon, les extrémités des vecteurs vitesse sont alignées avec O](img/cin-champ.svg)
+
+::: facile
+Une pièce tourne autour d'un axe.
+La **vitesse angulaire** dit à quelle vitesse elle tourne.
+Elle se mesure en radians par seconde.
+Un point loin de l'axe va plus vite.
+:::
 
 ## Le champ des vitesses et le torseur cinématique
 
@@ -55,6 +76,13 @@ flowchart TB
 ```
 
 > **À retenir** : le mouvement d'un solide indéformable est entièrement décrit par son torseur cinématique : un vecteur vitesse angulaire et la vitesse d'un point. La relation de changement de point donne la vitesse de tous les autres points.
+
+::: facile
+On connaît la vitesse d'un point de la pièce.
+On connaît aussi sa vitesse de rotation.
+Alors on calcule la vitesse de tous les autres points.
+On regroupe ces 2 vitesses dans un **torseur cinématique**.
+:::
 
 # Les formules
 
