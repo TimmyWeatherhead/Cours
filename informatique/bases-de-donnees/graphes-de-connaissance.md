@@ -17,6 +17,13 @@ Une [base orientée graphe](bases-orientees-graphe.md) range des nœuds et des r
 
 Quand on cherche « Union européenne » dans un moteur de recherche, l'encadré à droite des résultats vient d'un graphe de connaissance. Le moteur ne trouve pas seulement des pages : il sait que l'Union européenne est une organisation, qu'elle a des États membres, une monnaie, une date de création.
 
+::: facile
+Un **graphe de connaissance** range des données.
+Il dit aussi ce que ces données veulent dire.
+Les moteurs de recherche s'en servent.
+Ils montrent un encadré avec les faits principaux.
+:::
+
 ## Trois conditions
 
 Les articles de Smals Research reprennent la définition d'Ehrlinger et Wöß (2016). Un graphe de connaissance remplit trois conditions :
@@ -25,6 +32,13 @@ Les articles de Smals Research reprennent la définition d'Ehrlinger et Wöß (2
 - **Ontologie.** Il s'appuie sur une description formelle des concepts, de leurs relations, contraintes et règles.
 - **Inférence.** Il déduit des informations implicites à partir des informations écrites.
 
+::: facile
+Un graphe de connaissance a 3 qualités.
+Il réunit des sources différentes.
+Il s'appuie sur une description des idées du domaine.
+Il **déduit** de nouvelles informations.
+:::
+
 ## L'ontologie : le dictionnaire du domaine
 
 Une **ontologie** décrit un domaine sans contenir de données. Pour un atelier, elle dirait par exemple :
@@ -32,6 +46,13 @@ Une **ontologie** décrit un domaine sans contenir de données. Pour un atelier,
 - **Classes.** `Équipement`, et sa sous-classe `Machine` ; `Composant`.
 - **Relations.** `faitPartieDe` relie un composant à un ensemble plus grand.
 - **Règles.** `faitPartieDe` est **transitive** : si A fait partie de B et B fait partie de C, alors A fait partie de C.
+
+::: facile
+Une **ontologie** est comme un dictionnaire.
+Elle décrit les sortes d'objets.
+Elle décrit les liens entre ces objets.
+Elle donne aussi des règles.
+:::
 
 ## Le modèle RDF : des triplets
 
@@ -56,6 +77,13 @@ Les vocabulaires **RDFS** et **OWL** ajoutent le sens : sous-classe, relation tr
 - **Nœuds violets.** L'ontologie : les classes `Machine` et `Équipement`.
 - **Pointillés verts.** Deux faits que personne n'a écrits, déduits par les règles.
 - **Interprétation.** Le graphe en sait plus que ce qu'on lui a donné : c'est l'inférence.
+
+::: facile
+Chaque fait a 3 parties.
+Un sujet, un lien et un objet.
+Par exemple : la presse fait partie de la ligne 2.
+Avec des règles, l'ordinateur déduit des faits nouveaux.
+:::
 
 ## Le vocabulaire
 
