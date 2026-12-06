@@ -47,19 +47,19 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Zoom en x = 102</text>
 <line x1="700.0" y1="346.0" x2="700.0" y2="68.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="697.0" y1="316.4" x2="703.0" y2="316.4" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="320.3636363637127" font-size="11" fill="#374151" text-anchor="end">10,0993</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="320.3636363637127" font-size="12" fill="#374151" text-anchor="end">10,0993</text>
 <line x1="700.0" y1="316.4" x2="920.0" y2="316.4" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="697.0" y1="269.1" x2="703.0" y2="269.1" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="273.09090909071824" font-size="11" fill="#374151" text-anchor="end">10,0995</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="273.09090909071824" font-size="12" fill="#374151" text-anchor="end">10,0995</text>
 <line x1="700.0" y1="269.1" x2="920.0" y2="269.1" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="697.0" y1="221.8" x2="703.0" y2="221.8" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="225.81818181814364" font-size="11" fill="#374151" text-anchor="end">10,0997</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="225.81818181814364" font-size="12" fill="#374151" text-anchor="end">10,0997</text>
 <line x1="700.0" y1="221.8" x2="920.0" y2="221.8" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="697.0" y1="174.5" x2="703.0" y2="174.5" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="178.54545454556907" font-size="11" fill="#374151" text-anchor="end">10,0999</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="178.54545454556907" font-size="12" fill="#374151" text-anchor="end">10,0999</text>
 <line x1="700.0" y1="174.5" x2="920.0" y2="174.5" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="697.0" y1="127.3" x2="703.0" y2="127.3" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="131.27272727299447" font-size="11" fill="#374151" text-anchor="end">10,1001</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692" y="131.27272727299447" font-size="12" fill="#374151" text-anchor="end">10,1001</text>
 <line x1="700.0" y1="127.3" x2="920.0" y2="127.3" stroke="#e5e7eb" stroke-width="1"/>
 <circle cx="760" cy="150.9" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774" y="155.90909090928176" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">P₁ = 10,1</text>

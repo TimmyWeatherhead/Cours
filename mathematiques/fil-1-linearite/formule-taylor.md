@@ -120,7 +120,11 @@ Le cours [dérivées et différentielles](derivees-differentielles.md) s'arrêta
 
 Elle sert ensuite partout où une fonction gêne :
 
-- **Intégrer une fonction sans primitive.** $e^{-x^2}$, la courbe de la [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md), n'a pas de primitive usuelle. On remplace $e^{-x^2}$ par $1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \dots$ et on intègre terme à terme : $\int_0^1 e^{-x^2}\,\mathrm{d}x \approx 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} - \frac{1}{1320} + \frac{1}{9360} \approx 0{,}74684$, pour une valeur exacte de 0,74682 ([calcul intégral](calcul-integral.md)).
+- **Intégrer une fonction sans primitive.** $e^{-x^2}$, la courbe de la [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md), n'a pas de primitive usuelle. On remplace $e^{-x^2}$ par $1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \dots$ et on intègre terme à terme ([calcul intégral](calcul-integral.md)) :
+
+  $$\int_0^1 e^{-x^2}\,\mathrm{d}x \approx 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} - \frac{1}{1320} + \frac{1}{9360} \approx 0{,}74684$$
+
+  pour une valeur exacte de 0,74682.
 - **Linéariser une équation.** Dans les [équations différentielles](equations-differentielles.md), $\sin\theta \approx \theta$ rend linéaire l'équation d'un pendule ; Taylor dit jusqu'à quel angle c'est permis.
 - **Plusieurs variables.** La différentielle totale du cours [F311](fonctions-plusieurs-variables.md) est l'ordre 1 de Taylor pour une fonction de deux variables.
 - **Géométrie des parcours d'outil.** Remplacer un arc par des segments, c'est l'exercice pivot ; les [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) en sont la suite.
@@ -159,11 +163,9 @@ $$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
 
 > **Piège classique** : oublier la factorielle. Le terme d'ordre 3 de $e^x$ est $\frac{x^3}{3!} = \frac{x^3}{6}$, pas $\frac{x^3}{3}$. Pour vérifier, dériver le terme trois fois : il doit rester $f'''(a)$, ici 1.
 
-> **Piège n°2** : utiliser le développement loin du point. Taylor est **local** : les polynômes de $\sin x$ en 0 partent à l'infini dès qu'on s'éloigne (dessin de $\sin$). Toujours borner le reste sur l'intervalle **réellement utilisé**, et recentrer en un autre point $a$ si besoin ($\sqrt{x}$ près de 100 se développe en $a = 100$, pas en 0).
+> **Piège n°2** : utiliser le développement loin du point. Taylor est **local** : les polynômes de $\sin x$ en 0 partent à l'infini dès qu'on s'éloigne (dessin de $\sin$). Toujours borner le reste sur l'intervalle **réellement utilisé**, et recentrer en un autre point $a$ si besoin ($\sqrt{x}$ près de 100 se développe en $a = 100$, pas en 0). Pour la même raison, $M$ doit majorer $|f^{(n+1)}|$ sur **tout** l'intervalle entre $a$ et $x$, pas seulement en $a$. Pour $\sqrt{x}$ entre 100 et 102, la dérivée troisième est la plus grande en 100 ; pour $e^x$ entre 0 et 0,2, elle est la plus grande en 0,2.
 
 > **Piège n°3** : travailler en degrés. Les développements de $\sin$ et $\cos$ ne valent qu'en **radians** : $\sin 5° \approx 5$ est absurde, $\sin 0{,}0873 \approx 0{,}0873$ est juste.
-
-> **Piège n°4** : prendre un $M$ au hasard. $M$ doit majorer $|f^{(n+1)}|$ sur **tout** l'intervalle entre $a$ et $x$, pas seulement en $a$. Pour $\sqrt{x}$ entre 100 et 102, la dérivée troisième est la plus grande en 100 ; pour $e^x$ entre 0 et 0,2, elle est la plus grande en 0,2.
 
 # Exercices corrigés
 
@@ -183,7 +185,9 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
    $$f'(x) = \frac{1}{2\sqrt{x}} \qquad f''(x) = -\frac{1}{4\,x^{3/2}} \qquad f'''(x) = \frac{3}{8\,x^{5/2}}$$
 
-   En 100 : $f(100) = 10$, $f'(100) = \frac{1}{20} = 0{,}05$, $f''(100) = -\frac{1}{4000} = -0{,}000\,25$.
+   En 100, $f(100) = 10$ et :
+
+   $$f'(100) = \frac{1}{20} = 0{,}05 \qquad f''(100) = -\frac{1}{4000} = -0{,}000\,25$$
 
 2. **Les polynômes**, avec $x - a = 2$ :
 
@@ -191,7 +195,11 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
    $$P_2(102) = 10{,}1 + \frac{-0{,}000\,25}{2} \times 2^2 = 10{,}1 - 0{,}0005 = 10{,}0995$$
 
-3. **La borne.** $f'''$ décroît, donc entre 100 et 102 elle est au plus $f'''(100) = \frac{3}{8 \times 100\,000} = 0{,}000\,003\,75$ :
+3. **La borne.** $f'''$ décroît, donc entre 100 et 102 elle est au plus :
+
+   $$f'''(100) = \frac{3}{8 \times 100\,000} = 0{,}000\,003\,75$$
+
+   Donc :
 
    $$|R_2| \le 0{,}000\,003\,75 \times \frac{2^3}{3!} = 0{,}000\,005$$
 
@@ -218,7 +226,7 @@ On exige une erreur inférieure à $10^{-9}$.
 
    $$|R| \le 1 \times \frac{|x|^{2m+2}}{(2m+2)!} \le \frac{(\pi/4)^{2m+2}}{(2m+2)!}$$
 
-2. **Les bornes**, avec $\frac{\pi}{4} \approx 0{,}785$ :
+2. **Les bornes**, avec $\pi/4 \approx 0{,}785$ :
 
    | Dernier terme gardé | Borne de l'erreur | Tenu ? |
    |---|---|---|
@@ -277,11 +285,15 @@ for m in range(1, 6):
 
    $$\frac{L^2}{8R} \le 0{,}01 \quad\Longleftrightarrow\quad L \le \sqrt{8 \times 50 \times 0{,}01} = 2{,}00 \text{ mm}$$
 
-   Le quart de cercle mesure $\frac{\pi R}{2} \approx 78{,}54$ mm. Une corde de 2 mm couvre un arc à peine plus long ($2R \arcsin\frac{L}{2R} \approx 2{,}0001$ mm), donc
+   Le quart de cercle mesure $\pi R / 2 \approx 78{,}54$ mm. Une corde de 2 mm couvre un arc à peine plus long ($2R \arcsin(L/2R) \approx 2{,}0001$ mm), donc
 
    $$n = \frac{78{,}54}{2{,}0001} \approx 39{,}3 \quad\Rightarrow\quad 40 \text{ segments}$$
 
-   Pour $e \le 0{,}001$ mm : $L \le \sqrt{8 \times 50 \times 0{,}001} \approx 0{,}632$ mm, et $\frac{78{,}54}{0{,}632} \approx 124{,}2$, soit **125 segments**. Diviser la tolérance par 10 ne divise $L$ que par $\sqrt{10} \approx 3{,}16$ : le programme est 3 fois plus long, pas 10 fois.
+   Pour $e \le 0{,}001$ mm : $L \le \sqrt{8 \times 50 \times 0{,}001} \approx 0{,}632$ mm, et :
+
+   $$\frac{78{,}54}{0{,}632} \approx 124{,}2$$
+
+   soit **125 segments**. Diviser la tolérance par 10 ne divise $L$ que par $\sqrt{10} \approx 3{,}16$ : le programme est 3 fois plus long, pas 10 fois.
 
 ```python run
 from math import sqrt, pi, asin, ceil
