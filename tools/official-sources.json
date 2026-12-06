@@ -155,6 +155,18 @@
       "note": "À surveiller avec les programmes de terminale applicables en 2027. Lien : page Éduscol des programmes de mathématiques de la voie générale et technologique, qui renvoie au texte du BO."
     },
     {
+      "id": "terminale-nsi-2019",
+      "citation": "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
+      "authority": "france",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf",
+      "status": "en vigueur",
+      "applies_from": "2020-09-01",
+      "applies_until": null,
+      "replaced_by": null,
+      "verified": "2026-12-06",
+      "note": "Annexe du programme publiée par Éduscol (texte du BO spécial n° 8 du 25 juillet 2019). Aucun remplaçant annoncé au 6 décembre 2026 : la révision lancée en 2026 porte sur SNT en seconde (rentrée 2027)."
+    },
+    {
       "id": "but-gmp-2021",
       "citation": "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
       "authority": "france",

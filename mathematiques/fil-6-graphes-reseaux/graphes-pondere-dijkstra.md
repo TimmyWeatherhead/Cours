@@ -3,17 +3,21 @@ titre: Graphes pondérés et plus court chemin : l'algorithme de Dijkstra
 niveau: intermediaire
 classe: Terminale
 tags: [terminale, graphes, graphe pondéré, plus court chemin, Dijkstra, algorithme]
-ordre: 3
+ordre: 4
 resume: Quand chaque liaison a une longueur, un temps ou un coût, l'algorithme de Dijkstra trouve le trajet le moins cher en remplissant un tableau, tour après tour. Le plus court chemin n'est pas toujours le plus direct.
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [chaînes, cycles et connexité](graphes-chaines-cycles-euler.md) · [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT), [arbres couvrants et réseaux](graphes-applications-industrielles.md) (BUT)
 
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe orienté, graphe pondéré, chaîne et longueur d'une chaîne ; programme de spécialité (même BO) · algorithmique : boucle, liste · le plus court chemin et l'algorithme de Dijkstra n'y figurent pas : ce cours est un approfondissement, qui prépare le PERT du BUT
+
 # Ce que la notion représente
 
 ## Des arêtes qui ont un poids
 
-Dans les cours précédents, une arête existait ou n'existait pas. Dans un atelier, les allées n'ont pas toutes la même longueur : aller du magasin au poste A prend 3 m, au poste B 6 m. On écrit ce nombre sur l'arête : c'est son **poids**. Un graphe dont les arêtes portent un poids s'appelle un **graphe pondéré**. Le poids peut être une distance, un temps, un coût en euros ; il est toujours positif ou nul.
+Dans les cours précédents, une arête existait ou n'existait pas. Dans un atelier, les allées n'ont pas toutes la même longueur : du magasin au poste A, il y a 3 m ; au poste B, 6 m.
+
+On écrit ce nombre sur l'arête : c'est son **poids**. Un graphe dont les arêtes portent un poids s'appelle un **graphe pondéré**. Le poids peut être une distance, un temps ou un coût en euros ; ici, il est toujours positif ou nul.
 
 ![1. Plan de l'atelier : magasin M, postes A, B, C, D et contrôle K, reliés par des allées de 1 à 6 m. 2. Le graphe pondéré : M-A 3, M-B 6, A-B 2, A-C 5, B-C 1, B-D 4, C-K 2, D-K 3](img/dij-pondere.svg)
 
@@ -21,11 +25,15 @@ La **longueur d'une chaîne** devient la somme des poids de ses arêtes. La ques
 
 ## Le plus court n'est pas le plus direct
 
-Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que 3 + 2 = 5 m. Essayer tous les trajets à la main devient vite impossible : il en existe des dizaines dès qu'il y a quelques postes. Il faut une **méthode** qui trouve à coup sûr le meilleur, sans tout essayer.
+Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que 3 + 2 = 5 m.
+
+Essayer tous les trajets à la main devient vite impossible : il en existe des dizaines dès qu'il y a quelques postes. Il faut une **méthode** qui trouve à coup sûr le meilleur, sans tout essayer.
 
 ## La marée de certitude
 
-L'algorithme d'Edsger Dijkstra (1959) avance comme une marée qui monte depuis le départ. Au début, on connaît un seul coût sûr : celui du départ, 0. À chaque tour, on choisit le sommet non encore visité dont le coût provisoire est **le plus petit** ; on déclare ce coût **définitif**, puis on regarde si passer par ce sommet améliore ses voisins. La zone des coûts définitifs grandit d'un sommet à chaque tour.
+L'algorithme d'Edsger Dijkstra (1959) avance comme une marée qui monte depuis le départ. Au début, on connaît un seul coût sûr : celui du départ, 0.
+
+À chaque tour, on choisit le sommet non encore visité dont le coût provisoire est **le plus petit**. On déclare ce coût **définitif**, puis on regarde si passer par ce sommet améliore ses voisins. La zone des coûts définitifs grandit d'un sommet à chaque tour.
 
 ![Quatre tours de Dijkstra depuis M : après le tour 1, M est vert (0), A et B sont orange (3 et 6) ; au tour 2, A devient vert, B descend à 5 et C vaut 8 ; au tour 3, B devient vert, C descend à 6 et D vaut 9 ; au tour 4, C devient vert et K vaut 8](img/dij-maree.svg)
 
@@ -61,7 +69,12 @@ $$\text{coût}(V) \leftarrow \min\big(\text{coût}(V) \,;\, \text{coût}(S) + w(
 
 La flèche $\leftarrow$ veut dire « prend la valeur », comme une affectation en Python. Si le minimum a changé, le **prédécesseur** de $V$ devient $S$ : on note d'où vient le meilleur chemin.
 
-**Ce que cela représente.** Dans le dessin, S est visité avec le coût 5 et V avait le coût 8 par un autre chemin. L'arête S–V pèse 1 : passer par S coûte 6, c'est mieux. V prend le coût 6 et le prédécesseur S.
+**Ce que cela représente.**
+
+- **Données.** S est visité avec le coût 5 ; V a le coût provisoire 8 par un autre chemin ; l'arête S–V pèse 1.
+- **Méthode.** On compare l'ancien coût au passage par S : $\text{coût}(V) = \min(8 \,;\, 5 + 1)$.
+- **Résultat.** $\min(8 \,;\, 6) = 6$ : V prend le coût 6 et le prédécesseur S.
+- **Interprétation.** Un coût provisoire ne peut que baisser, jamais monter.
 
 ![1. S visité avec le coût 5, V au coût provisoire 8 par un ancien chemin, arête S-V de poids 1. 2. Le calcul min(8 ; 5 + 1) = 6 : V prend le coût 6 et le prédécesseur S](img/dij-maj.svg)
 
@@ -69,11 +82,38 @@ $$\min(8 \,;\, 5 + 1) = \min(8 \,;\, 6) = 6$$
 
 ## Pourquoi un sommet marqué est définitif
 
-Supposons que B soit, à un tour donné, le sommet non visité le moins cher, avec le coût 5. Tout autre chemin vers B doit sortir de la zone visitée par un sommet non visité, par exemple C. Or C coûte déjà au moins 5 (sinon on l'aurait choisi à la place de B), et les poids ajoutés ensuite sont positifs ou nuls. Ce chemin coûte donc au moins autant que 5 : il ne peut pas faire mieux. On l'écrit :
+Le sommet non visité le moins cher a un coût **définitif** : aucun autre chemin ne fera mieux. Cette propriété, vraie à chaque tour, s'appelle l'**invariant** de l'algorithme. C'est elle qui le rend juste.
 
-$$\text{coût}(B) = \min_{V \text{ non visité}} \text{coût}(V) \ \Longrightarrow\ \text{coût}(B) \text{ est définitif}$$
+::: demonstration Pourquoi le sommet le moins cher est définitif
 
-**Ce que cela représente.** Le dessin montre la zone visitée (verte) avec M et A. B (5) est le moins cher des non-visités ; C vaut 8. Le chemin en pointillé qui passerait par C pour atteindre B coûte au moins 8, donc plus que 5. Cette propriété, qui reste vraie à chaque tour, s'appelle l'**invariant** de l'algorithme : c'est elle qui le rend juste.
+**Données.** À un tour donné, B est le sommet non visité de plus petit coût provisoire $c_B$ ; tous les poids sont positifs ou nuls.
+
+**Raisonnement.** Démonstration directe : tout autre chemin sort de la zone visitée par un sommet de coût au moins $c_B$, et les poids positifs ne font qu'ajouter.
+
+Prenons un autre chemin de M à B. Il part de la zone visitée et doit en sortir par un premier sommet non visité, noté $C$.
+
+Le coût provisoire de $C$ est au moins celui de B, sinon on aurait choisi $C$ :
+
+$$c_C \geq c_B$$
+
+La suite du chemin, de $C$ à B, ajoute une somme de poids $r$ positive ou nulle :
+
+$$r \geq 0$$
+
+Le coût de ce chemin est donc :
+
+$$c_C + r \geq c_B + 0 = c_B$$
+
+**Conclusion.** Aucun chemin ne coûte moins que $c_B$ : le coût de B est définitif.
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** La zone visitée (verte) contient M (0) et A (3) ; B vaut 5 et C vaut 8.
+- **Méthode.** Un chemin vers B qui sort par C coûte $c_C + r$, avec $c_C = 8$ et $r \geq 0$.
+- **Résultat.** $c_C + r \geq 8 > 5 = c_B$ : le détour coûte plus, le coût 5 de B est définitif.
+- **Interprétation.** La marée ne redescend jamais : un sommet marqué ne change plus.
 
 ![Zone visitée en vert contenant M (0) et A (3) ; B, le moins cher des non-visités, vaut 5 ; C vaut 8 ; un autre chemin vers B passant par C coûterait au moins 8, plus que 5](img/dij-invariant.svg)
 
@@ -85,9 +125,27 @@ C'est aussi pourquoi un poids **négatif** casse tout : une arête négative pou
 
 $$V \leftarrow p(V) \leftarrow p\big(p(V)\big) \leftarrow \cdots \leftarrow M$$
 
-**Ce que cela représente.** Chaque sommet ne garde que l'arête qui le relie à son prédécesseur. Ces arêtes forment un **arbre** (un graphe connexe sans cycle) qui part de M : l'arbre des plus courts chemins. Dans l'exemple, les arêtes M–B, A–C et D–K ne servent à aucun plus court chemin.
+**Ce que cela représente.**
+
+- **Données.** Les prédécesseurs de l'exemple : $p(A) = M$, $p(B) = A$, $p(C) = B$, $p(D) = B$, $p(K) = C$.
+- **Méthode.** Chaque sommet $V$ autre que M garde l'arête $V$–$p(V)$ ; par exemple $p(K) = C$ donne l'arête C–K.
+- **Résultat.** $6 - 1 = 5$ arêtes relient les 6 sommets sans cycle : c'est un **arbre** issu de M, l'arbre des plus courts chemins.
+- **Interprétation.** Les arêtes M–B, A–C et D–K ne servent à aucun plus court chemin.
 
 ![Arbre des plus courts chemins depuis M en orange : M-A, A-B, B-C, B-D, C-K ; coûts définitifs M 0, A 3, B 5, C 6, D 9, K 8 ; les arêtes M-B, A-C, D-K restent grises](img/dij-arbre.svg)
+
+## Les cousins de Dijkstra
+
+Les logiciels de logistique cherchent chaque jour des plus courts chemins. Le poids d'un arc peut y être une distance, une durée ou un coût en euros. Deux variantes de Dijkstra y sont courantes.
+
+- **Bellman-Ford.** Il accepte les poids négatifs, comme une remise, tant qu'aucun circuit n'a un poids total négatif. Il applique la mise à jour à **tous** les arcs, et recommence $n - 1$ fois pour $n$ sommets. Il est plus lent, mais il ne déclare rien définitif trop tôt.
+- **A\*** (« A étoile »). Il ajoute à chaque coût une estimation $h(V)$ de ce qui reste à parcourir, par exemple la distance à vol d'oiseau jusqu'au but. Il explore d'abord les sommets qui vont dans la bonne direction : c'est l'idée des GPS.
+
+Le sommet choisi par A\* à chaque tour est celui qui rend le plus petit :
+
+$$\text{coût}(V) + h(V)$$
+
+Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra. Pour que A\* trouve bien le plus court chemin, l'estimation $h(V)$ ne doit jamais dépasser le coût réel du reste du trajet.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -180,15 +238,20 @@ Le programme affiche les coûts M 0, A 3, B 5, C 6, D 9, K 8 et le chemin `M -> 
 
 ![Le graphe de l'atelier avec les coûts définitifs (M 0, A 3, B 5, C 6, D 9, K 8) ; le chemin M, A, B, C, K en orange, 3 + 2 + 1 + 2 = 8 m ; l'allée directe M-B reste grise](img/dij-graphe-ex.svg)
 
-**Sur le graphe.** Les nombres verts sont les coûts de la dernière ligne du tableau. Le chemin orange suit les prédécesseurs de l'étape 3, et la somme des poids orange, 3 + 2 + 1 + 2, redonne 8. L'allée M–B (6) reste grise : elle semblait directe, mais le détour par A amène en B pour 5. C'est la leçon de l'exemple : le plus court n'est pas le plus direct.
+**Sur le graphe.**
+
+- **Nombres verts.** Ce sont les coûts de la dernière ligne du tableau.
+- **Chemin orange.** Il suit les prédécesseurs de l'étape 3 ; ses poids donnent $3 + 2 + 1 + 2 = 8$.
+- **Allée grise M–B.** Elle semblait directe, mais le détour par A amène en B pour 5.
+- **Interprétation.** Le plus court n'est pas le plus direct.
 
 # Pièges classiques
 
-> **Piège classique** : marquer les sommets dans l'ordre du dessin au lieu du plus petit coût. Si l'on marque M, puis A, puis C (parce qu'il est « sur la route »), C reste à 8 et K à 10 : on rate le passage par B qui donne 8. Le prochain sommet marqué est **toujours** le plus petit coût non visité, lu dans le tableau.
+> **Piège classique** : marquer les sommets dans l'ordre du dessin au lieu du plus petit coût. Si l'on marque M, puis A, puis C (« sur la route »), C reste à 8 et K à 10 : on rate le passage par B qui donne 8. Le sommet marqué est **toujours** le plus petit coût non visité.
 
-> **Piège n°2** : ne pas mettre à jour un voisin qui a déjà un coût. Au tour 2, B a déjà le coût 6 ; si l'on oublie de le comparer à 3 + 2 = 5, toute la suite est fausse (C à 7 au lieu de 6, K à 9 au lieu de 8). À chaque tour, on examine **tous** les voisins non visités, même ceux qui ont déjà un nombre.
+> **Piège n°2** : oublier un voisin qui a déjà un coût. Au tour 2, B vaut déjà 6 ; sans la comparaison à 3 + 2 = 5, B reste à 6, puis C passe à 7 au lieu de 6 et K à 9 au lieu de 8. On examine **tous** les voisins non visités.
 
-> **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 2). Dans un atelier, un temps ou une distance n'est jamais négatif ; mais un coût avec une remise ou une prime peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
+> **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 2). Un temps ou une distance n'est jamais négatif ; un coût avec une remise peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
 
 # Exercices corrigés
 
@@ -215,9 +278,56 @@ On reprend la dernière ligne du tableau de l'exemple : M 0, A 3 (M), B 5 (A), C
 
 2. Oui. Le tableau final donne le coût minimal de M vers **chaque** sommet, et les prédécesseurs donnent chaque chemin. Les chemins vers D et vers K partagent le même début M → A → B. Un seul passage de l'algorithme suffit pour tout le réseau au départ de M.
 
+::: demonstration
+
+**Données.** Dernière ligne du tableau : $p(A) = M$, $p(B) = A$, $p(C) = B$, $p(D) = B$, $p(K) = C$.
+
+**Raisonnement.** Démonstration directe : on remonte les prédécesseurs, puis la somme des poids retrouve le coût final.
+
+On remonte les prédécesseurs à partir de D :
+
+$$p(D) = B, \quad p(B) = A, \quad p(A) = M$$
+
+Le chemin, lu à l'endroit, est M → A → B → D. On additionne ses poids :
+
+$$w(M, A) + w(A, B) + w(B, D) = 3 + 2 + 4$$
+
+On calcule :
+
+$$3 + 2 + 4 = 9$$
+
+Cette somme est égale au coût final de D : $\text{coût}(D) = 9$.
+
+**Conclusion.** Le plus court chemin de M à D est M → A → B → D, de longueur 9 m ; le même tableau donne aussi tous les autres chemins.
+
+:::
+
+```python run
+pred = {"M": None, "A": "M", "B": "A", "C": "B", "D": "B", "K": "C"}
+poids = {("M", "A"): 3, ("A", "B"): 2, ("B", "D"): 4, ("B", "C"): 1, ("C", "K"): 2}
+
+
+def chemin(fin):
+    liste = []
+    while fin is not None:
+        liste.insert(0, fin)
+        fin = pred[fin]
+    return liste
+
+
+for but in ("D", "K"):
+    c = chemin(but)
+    longueur = sum(poids[(a, b)] for a, b in zip(c, c[1:]))
+    print(" -> ".join(c), ":", longueur, "m")
+```
+
 ![Le graphe de l'atelier : chemin vers D en bleu (M-A-B-D, 9 m) ; chemin vers K : tronc commun M-A-B puis B-C-K en orange (8 m)](img/dij-graphe-ex1.svg)
 
-**Sur le graphe.** Le chemin bleu M → A → B → D additionne 3 + 2 + 4 = 9, le coût écrit à côté de D. Vers K, on suit le même tronc M → A → B, puis les arêtes orange B → C → K : 5 + 1 + 2 = 8. Les deux chemins se séparent en B, comme le montrent les prédécesseurs (C et D ont tous deux B pour prédécesseur).
+**Sur le graphe.**
+
+- **Chemin bleu.** M → A → B → D : $3 + 2 + 4 = 9$, le coût écrit à côté de D.
+- **Chemin orange.** Même tronc M → A → B, puis B → C → K : $5 + 1 + 2 = 8$.
+- **Interprétation.** Les deux chemins se séparent en B : C et D ont tous deux B pour prédécesseur.
 
 ## Exercice 2 — Quand un poids est négatif
 
@@ -236,9 +346,55 @@ Un graphe **orienté** (chaque arête a un sens) a trois liaisons : S → A de c
 
    C'est moins que 2 : Dijkstra s'est trompé. L'invariant supposait qu'un chemin passant par B (coût 3) coûte au moins 3 ; avec un poids négatif après B, ce n'est plus vrai.
 
+::: demonstration
+
+**Données.** Arcs S → A (2), S → B (3), B → A (−2).
+
+**Raisonnement.** Démonstration directe : un contre-exemple : le chemin S → B → A coûte moins que le coût déclaré définitif, car l'hypothèse $r \geq 0$ tombe.
+
+Au tour 2, A est marqué avec le plus petit coût provisoire :
+
+$$\text{coût}(A) = \min(2 \,;\, 3) = 2$$
+
+Le chemin S → B → A additionne ses deux poids :
+
+$$w(S, B) + w(B, A) = 3 + (-2)$$
+
+On calcule :
+
+$$3 + (-2) = 1$$
+
+On compare au coût déclaré définitif :
+
+$$1 < 2$$
+
+La démonstration de l'invariant utilisait $r \geq 0$ ; ici, la suite du chemin après B vaut $r = -2 < 0$.
+
+**Conclusion.** Le vrai plus court chemin S → B → A coûte 1, et Dijkstra annonce 2 : avec un poids négatif, l'invariant tombe.
+
+:::
+
+```python run
+arcs = {"S": [("A", 2), ("B", 3)], "B": [("A", -2)], "A": []}
+cout = {"S": 0, "A": float("inf"), "B": float("inf")}
+visites = set()
+while len(visites) < len(cout):
+    s = min((v for v in cout if v not in visites), key=lambda v: cout[v])
+    visites.add(s)
+    for v, w in arcs[s]:
+        if v not in visites and cout[s] + w < cout[v]:
+            cout[v] = cout[s] + w
+print("Dijkstra : A =", cout["A"])
+print("chemin S -> B -> A :", 3 + (-2))
+```
+
 ![Graphe orienté S vers A (2), S vers B (3), B vers A (−2). 1. Dijkstra marque A au coût 2 au deuxième tour et ne le corrige plus. 2. Le vrai plus court chemin S, B, A coûte 3 − 2 = 1](img/dij-graphe-ex2.svg)
 
-**Sur le graphe.** Dans le dessin 1, l'arête orange S → A est le chemin retenu par Dijkstra, avec le coût 2. Dans le dessin 2, le chemin S → B → A en orange puis rouge coûte 3 − 2 = 1. L'arête rouge négative fait baisser un coût que l'algorithme croyait définitif : c'est le cas que le piège n°3 annonce.
+**Sur le graphe.**
+
+- **Dessin 1.** L'arête orange S → A est le chemin retenu par Dijkstra, avec le coût 2.
+- **Dessin 2.** Le chemin S → B → A, en orange puis rouge, coûte $3 - 2 = 1$.
+- **Interprétation.** L'arête rouge négative fait baisser un coût que l'algorithme croyait définitif.
 
 ## Exercice 3 — Le trajet le plus rapide d'une fraiseuse (exercice pivot : usinage)
 
@@ -263,17 +419,81 @@ Une fraiseuse à commande numérique doit aller de l'origine O au point de contr
    | 4 | 0 | 3 (B) | 2 (O) | 5 (A) | **6 (A)** | C |
    | 5 | 0 | 3 (B) | 2 (O) | 5 (A) | 6 (A) | P |
 
-   Au tour 2, on marque B (2) : A s'améliore, car $\min(4 \,;\, 2 + 1) = 3$, et P = 2 + 7 = 9. Au tour 3, on marque A (3) : P s'améliore, car $\min(9 \,;\, 3 + 3) = 6$, et C = 3 + 2 = 5. Au tour 4, on marque C (5) : passer par C donnerait 5 + 2 = 7 pour P, moins bien que 6.
+   - Tour 2 : on marque B (2). A s'améliore, car $\min(4 \,;\, 2 + 1) = 3$, et P = 2 + 7 = 9.
+   - Tour 3 : on marque A (3). P s'améliore, car $\min(9 \,;\, 3 + 3) = 6$, et C = 3 + 2 = 5.
+   - Tour 4 : on marque C (5). Passer par C donnerait 5 + 2 = 7 pour P, moins bien que 6.
 
 2. On remonte depuis P : P vient de A, A de B, B de O. Le trajet est O → B → A → P :
 
    $$2 + 1 + 3 = 6 \text{ s} \quad ✓$$
 
-3. Non. Le trajet direct O → A (4 s) est battu par O → B → A (3 s). Le passage par C donne O → B → A → C → P = 2 + 1 + 2 + 2 = 7 s, une seconde de plus. Sur une série de 500 pièces, choisir le bon trajet fait gagner au moins 500 s par rapport au passage par C.
+3. Non. Le trajet direct O → A (4 s) est battu par O → B → A (3 s). Le passage par C donne O → B → A → C → P = 2 + 1 + 2 + 2 = 7 s, une seconde de plus.
+
+   Sur 500 pièces, le bon trajet fait gagner 500 s par rapport au passage par C.
+
+::: demonstration
+
+**Données.** Durées en s : O–A 4, O–B 2, B–A 1, A–P 3, B–P 7, A–C 2, C–P 2.
+
+**Raisonnement.** Démonstration directe : on compare les coûts des chemins concurrents vers A puis vers P.
+
+On compare les deux façons d'atteindre A :
+
+$$\min(4 \,;\, 2 + 1) = 3$$
+
+On compare les deux façons d'atteindre P à partir de B et de A :
+
+$$\min(2 + 7 \,;\, 3 + 3) = 6$$
+
+Le passage par C, marqué avec le coût 5, donnerait pour P :
+
+$$5 + 2 = 7$$
+
+On compare au coût déjà trouvé :
+
+$$7 > 6$$
+
+Le gain sur une série de 500 pièces vaut :
+
+$$500 \times (7 - 6) = 500 \text{ s}$$
+
+**Conclusion.** Le trajet à programmer est O → B → A → P, en 6 s ; le direct O → A et le passage par C sont plus lents.
+
+:::
+
+```python run
+duree = {("O", "A"): 4, ("O", "B"): 2, ("B", "A"): 1, ("A", "P"): 3,
+         ("B", "P"): 7, ("A", "C"): 2, ("C", "P"): 2}
+voisins = {}
+for (a, b), w in duree.items():
+    voisins.setdefault(a, []).append((b, w))
+    voisins.setdefault(b, []).append((a, w))
+cout = {s: float("inf") for s in voisins}
+pred = {s: None for s in voisins}
+cout["O"] = 0
+visites = set()
+while len(visites) < len(voisins):
+    s = min((v for v in voisins if v not in visites), key=lambda v: cout[v])
+    visites.add(s)
+    for v, w in voisins[s]:
+        if v not in visites and cout[s] + w < cout[v]:
+            cout[v], pred[v] = cout[s] + w, s
+trajet, s = [], "P"
+while s is not None:
+    trajet.insert(0, s)
+    s = pred[s]
+print(cout)
+print(" -> ".join(trajet), ":", cout["P"], "s")
+```
 
 ![Graphe des trajets avec les coûts définitifs O 0, B 2, A 3, C 5, P 6 ; le trajet le plus rapide O, B, A, P en orange, 2 + 1 + 3 = 6 s](img/dij-graphe-ex3.svg)
 
-**Sur le graphe.** Les coûts verts sont ceux de la dernière ligne du tableau. Le trajet orange O → B → A → P additionne 2 + 1 + 3 = 6, le coût de P. Les arêtes grises sont des trajets possibles mais plus lents : O–A, que l'on croirait direct, et le détour A → C → P qui ajoute une seconde. Le dessin confirme la réponse à la question 3.
+**Sur le graphe.**
+
+- **Coûts verts.** Ce sont ceux de la dernière ligne du tableau.
+- **Trajet orange.** O → B → A → P : $2 + 1 + 3 = 6$, le coût de P.
+- **Arêtes grises.** O–A, que l'on croirait direct, et le détour A → C → P, plus lent d'une seconde.
+- **Interprétation.** Le dessin confirme la réponse à la question 3.
 
 # Ce qu'il faut retenir
 
@@ -295,6 +515,8 @@ Une fraiseuse à commande numérique doit aller de l'origine O au point de contr
 | Reconstruire le chemin | remonter les prédécesseurs | Exercice 1 |
 | Obtenir tous les trajets d'un départ | un seul tableau complet | Exercice 1 |
 | Savoir si Dijkstra s'applique | poids tous positifs ou nuls | Exercice 2 |
+| Traiter des poids négatifs | Bellman-Ford : mise à jour de tous les arcs, $n - 1$ fois | Les cousins de Dijkstra |
+| Aller plus vite vers un but connu | A\* : plus petit $\text{coût}(V) + h(V)$ | Les cousins de Dijkstra |
 
 # Ressources et liens
 
@@ -302,4 +524,5 @@ Une fraiseuse à commande numérique doit aller de l'origine O au point de contr
 - [Vidéos : graphe pondéré et plus court chemin, terminale (YouTube)](https://www.youtube.com/results?search_query=graphe+pond%C3%A9r%C3%A9+plus+court+chemin+terminale)
 - [Vidéos : pourquoi Dijkstra échoue avec des poids négatifs (YouTube)](https://www.youtube.com/results?search_query=dijkstra+poids+n%C3%A9gatifs+bellman+ford)
 - [Maths-cours, algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
+- [P. Leleux, Les technologies graphes : plus court chemin, Dijkstra, A*, Bellman-Ford (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
