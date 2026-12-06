@@ -15,6 +15,10 @@ contrôle et son test existent.
 - La CI (`.github/workflows/check-format.yml`) lance les deux à chaque PR et push sur main.
 - L'inventaire de tous les tests est dans [`tests/README.md`](tests/README.md).
 
+## Guide de rédaction
+
+Les cours sont réécrits pour parler comme un professeur de la classe visée, avec le vocabulaire, les notations et les définitions des programmes officiels (cycle 4, lycée, BUT GMP, Cnam). Le guide est dans [`guide-redaction/README.md`](guide-redaction/README.md) ; ses règles contrôlables sont dans la section `writing` de `tools/format-rules.json` et s'appliquent aux dossiers déjà réécrits.
+
 ## Niveaux de lecture
 
 Un visiteur peut lire un cours à une classe plus simple que la sienne (de la 3ème au BAC+3) :

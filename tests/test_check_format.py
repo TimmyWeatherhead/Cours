@@ -17,6 +17,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
@@ -907,6 +908,147 @@ class TestPhysics(BaseTest):
         """Chapitre de physique qui renvoie à l'annuaire de maths."""
         report = self.check_physics(self.with_demonstrations(MODEL_CHAPTER), directory=self.MATHS_DIRECTORY)
         self.assertReports(report, 'maths-ressources')
+
+
+# --- Courses rewritten to the official curricula (writing guide) --------------
+
+WRITTEN_FOLDER = 'mathematiques/fil-1-linearite'
+BUT_PROGRAMME = 'Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)'
+
+
+def demonstration(result: str) -> str:
+    """A step-by-step demonstration and its Python check, as in a rewritten course."""
+    return (
+        '::: demonstration\n\n'
+        '**Données.** La fonction et les bornes de l\'énoncé.\n\n'
+        f'$$I = {result}$$\n\n'
+        f'**Conclusion.** $I = {result}$.\n\n'
+        ':::\n\n'
+        '```python run\n'
+        'print(1 / 3)\n'
+        '```\n\n'
+    )
+
+
+def written_model() -> str:
+    """The model chapter rewritten: programme line, demonstrations and Python checks."""
+    chapter = MODEL_CHAPTER.replace(
+        '**Sert à** : [équations différentielles](equations.md)\n',
+        '**Sert à** : [équations différentielles](equations.md)\n\n'
+        f'> **Programme officiel** · {BUT_PROGRAMME} · ressource « Mathématiques appliquées et outils scientifiques »\n',
+        1,
+    )
+    chapter = chapter.replace('![Graphe exact de y = x, aire 1/2]', demonstration('\\frac{1}{2}') + '![Graphe exact de y = x, aire 1/2]', 1)
+    chapter = chapter.replace('![Graphe exact de y = x², aire 9]', demonstration('9') + '![Graphe exact de y = x², aire 9]', 1)
+    chapter = chapter.replace('![Graphe exact du bord de la tôle]', demonstration('9') + '![Graphe exact du bord de la tôle]', 1)
+    return chapter
+
+
+WRITTEN_CHAPTER = written_model()
+
+
+class TestWritingGuide(BaseTest):
+    """Rules of the writing guide, for the folders already rewritten."""
+
+    def setUp(self):
+        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER])):
+            patcher = mock.patch.object(cf, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def check(self, chapter: str = WRITTEN_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
+        repo = FakeRepo(chapter, svg, it, glossary, careers)
+        self.addCleanup(repo.close)
+        # The neighbour courses are rewritten too, unless the folder is not enrolled.
+        neighbour = WRITTEN_CHAPTER if cf.WRITING_FOLDERS else MODEL_CHAPTER
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(neighbour, encoding='utf-8')
+        return repo.check()
+
+    def replace_in_written(self, old: str, new: str) -> str:
+        self.assertIn(old, WRITTEN_CHAPTER, 'le modèle réécrit doit contenir le texte à remplacer')
+        return WRITTEN_CHAPTER.replace(old, new, 1)
+
+    def test_written_model_reports_nothing(self):
+        """Guide de rédaction : le chapitre modèle réécrit (programme, démonstrations, Python) ne déclenche rien."""
+        self.assertOnly(self.check(WRITTEN_CHAPTER))
+
+    def test_folder_not_yet_rewritten_is_not_checked(self):
+        """Guide de rédaction : un dossier pas encore réécrit n'est pas soumis aux règles du guide."""
+        with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
+            self.assertOnly(self.check(MODEL_CHAPTER))
+
+    def test_programme_line_missing(self):
+        """Guide de rédaction : ligne « Programme officiel » absente."""
+        line = next(l for l in WRITTEN_CHAPTER.split('\n') if l.startswith('> **Programme officiel**'))
+        self.assertOnly(self.check(self.replace_in_written(line + '\n', '')), 'programme')
+
+    def test_programme_of_another_grade(self):
+        """Guide de rédaction : programme cité qui n'est pas celui de la classe du cours."""
+        chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)')
+        self.assertOnly(self.check(chapter), 'programme')
+
+    def test_term_to_avoid(self):
+        """Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel."""
+        chapter = self.replace_in_written('On découpe l\'aire en rectangles fins.', 'On découpe l\'aire en rectangles fins, sans écart-type.')
+        self.assertOnly(self.check(chapter), 'vocabulaire')
+
+    def test_term_to_avoid_quoted_is_accepted(self):
+        """Guide de rédaction : terme à éviter cité entre guillemets (piège) accepté."""
+        chapter = self.replace_in_written('On découpe l\'aire en rectangles fins.', 'On ne dit pas « écart-type » mais écart type.')
+        self.assertOnly(self.check(chapter))
+
+    def test_term_to_avoid_only_for_some_grades(self):
+        """Guide de rédaction : notation P(A|B) acceptée au BUT, refusée au lycée (on écrit P_B(A))."""
+        sentence = 'On découpe l\'aire en rectangles fins.'
+        with_notation = 'On découpe l\'aire en rectangles fins, avec $P(A \\mid B)$.'
+        self.assertOnly(self.check(self.replace_in_written(sentence, with_notation)))
+        lycee = self.replace_in_written(sentence, with_notation).replace('classe: BAC+1', 'classe: Terminale', 1)
+        self.assertReports(self.check(lycee), 'vocabulaire')
+
+    def test_decimal_point_in_text(self):
+        """Guide de rédaction : nombre décimal écrit avec un point dans le texte."""
+        chapter = self.replace_in_written('**Sur le graphe.** L\'aire grise vaut 2,67.', '**Sur le graphe.** L\'aire grise vaut 2.67.')
+        self.assertOnly(self.check(chapter), 'virgule-decimale')
+
+    def test_decimal_point_in_formula(self):
+        """Guide de rédaction : nombre décimal écrit avec un point dans une formule d'un cours hors maths (on écrit 2{,}67)."""
+        it = IT_COURSE.replace('ordre: 1\n', 'ordre: 1\nclasse: BAC+1\n', 1).replace(
+            '# Introduction', f'> **Programme officiel** · {BUT_PROGRAMME} · ressource « Informatique »\n\n# Introduction', 1)
+        with mock.patch.object(cf, 'WRITING_FOLDERS', ['informatique/patterns']):
+            self.assertOnly(self.check(it=it))
+            self.assertOnly(self.check(it=it + '\nUn débit $q = 2.67$.\n'), 'virgule-decimale')
+
+    def test_decimal_point_in_link_target_is_accepted(self):
+        """Guide de rédaction : un point dans l'adresse d'un lien n'est pas un nombre décimal."""
+        chapter = self.replace_in_written('(https://www.youtube.com/results?search_query=integrale)', '(https://exemple.fr/v1.2/integrale)')
+        self.assertOnly(self.check(chapter))
+
+    def test_unit_glued_to_number(self):
+        """Guide de rédaction : unité collée au nombre (« 12kg » au lieu de « 12 kg »)."""
+        chapter = self.replace_in_written('Une tôle a un bord parabolique.', 'Une tôle de 12kg a un bord parabolique.')
+        self.assertOnly(self.check(chapter), 'unite-espace')
+
+    def test_exercise_without_demonstration(self):
+        """Guide de rédaction : solution d'exercice sans « ::: demonstration »."""
+        chapter = WRITTEN_CHAPTER.replace(demonstration('9'), '```python run\nprint(9)\n```\n\n', 1)
+        self.assertOnly(self.check(chapter), 'demonstration')
+
+    def test_exercise_without_python_check(self):
+        """Guide de rédaction : solution d'exercice sans vérification « ```python run »."""
+        chapter = WRITTEN_CHAPTER.replace('```python run\nprint(1 / 3)\n```\n\n', '', 1)
+        self.assertOnly(self.check(chapter), 'demonstration')
+
+    def test_demonstration_without_conclusion(self):
+        """Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** »."""
+        chapter = WRITTEN_CHAPTER.replace('**Conclusion.** $I = \\frac{1}{2}$.', 'Donc $I = \\frac{1}{2}$.', 1)
+        self.assertOnly(self.check(chapter), 'demonstration')
+
+    def test_demonstration_never_closed(self):
+        """Démonstration jamais refermée par « ::: » (règle commune à tous les cours)."""
+        it = IT_COURSE + '\n::: demonstration\n\nUne étape.\n'
+        with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
+            self.assertOnly(self.check(it=it), 'demonstration')
 
 
 class TestReport(BaseTest):

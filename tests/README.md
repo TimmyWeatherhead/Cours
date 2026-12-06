@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 916 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 931 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 108 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 123 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -211,6 +211,26 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Exercice de physique corrigé sans vérification en Python | `demonstration` |
 | Bloc « ::: demonstration » jamais refermé par « ::: » | `demonstration` |
 
+### Guide de rédaction : programme officiel, vocabulaire, nombres, démonstrations (15)
+
+| Test | Code vérifié |
+|---|---|
+| Guide de rédaction : le chapitre modèle réécrit (programme, démonstrations, Python) ne déclenche rien. | — |
+| Guide de rédaction : un dossier pas encore réécrit n'est pas soumis aux règles du guide. | — |
+| Guide de rédaction : ligne « Programme officiel » absente. | `programme` |
+| Guide de rédaction : programme cité qui n'est pas celui de la classe du cours. | `programme` |
+| Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel. | `vocabulaire` |
+| Guide de rédaction : terme à éviter cité entre guillemets (piège) accepté. | — |
+| Guide de rédaction : notation P(A|B) acceptée au BUT, refusée au lycée (on écrit P_B(A)). | `vocabulaire` |
+| Guide de rédaction : nombre décimal écrit avec un point dans le texte. | `virgule-decimale` |
+| Guide de rédaction : nombre décimal écrit avec un point dans une formule d'un cours hors maths (on écrit 2{,}67). | `virgule-decimale` |
+| Guide de rédaction : un point dans l'adresse d'un lien n'est pas un nombre décimal. | — |
+| Guide de rédaction : unité collée au nombre (« 12kg » au lieu de « 12 kg »). | `unite-espace` |
+| Guide de rédaction : solution d'exercice sans « ::: demonstration ». | `demonstration` |
+| Guide de rédaction : solution d'exercice sans vérification « ```python run ». | `demonstration` |
+| Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** ». | `demonstration` |
+| Démonstration jamais refermée par « ::: » (règle commune à tous les cours). | `demonstration` |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -225,6 +245,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **cours de maths** : classe en première étiquette et niveau cohérent avec elle ; fiche (F111…) en étiquette ; pas de KaTeX dans le titre et le résumé ; « Point de départ du fil » ; les 9 sections dans l'ordre ; « Ce que la notion représente » détaillé ; « À retenir » en citation ; dans « Les formules », chaque formule expliquée par « **Ce que cela représente.** » avec un dessin ; tableau des symboles (avertissement) ; schéma Mermaid du fil rouge ; exemple travaillé ; pièges ; trois exercices numérotés, le dernier « exercice pivot » avec un dessin de la pièce avant la solution, chaque correction finie par un graphe exact et « **Sur le graphe.** » ; « Ce qu'il faut retenir » une formule en gras par ligne ; antisèche ; ressources et vidéo ; calculs à fraction sur leur propre ligne ; espaces autour de `=` ; virgule décimale `{,}` ;
 - **Mermaid** : de haut en bas (TB/TD) ; pas de KaTeX dans un schéma ; lignes courtes (avertissement) ;
 - **niveaux de lecture** : `classe` d'un cours prise dans la liste `classes` de `index.md` ; pour les maths, classe cohérente avec la classe en étiquette (`but-gmp` → BAC+1 à BAC+3) ; glossaire `glossaire.md` : chaque mot a « apprise en », au moins une définition, des classes connues, aucune forme en double, des lignes « clé : valeur » ; sous-partie « ## Approfondissement : <titre> » ;
+- **guide de rédaction** (dossiers réécrits, `writing.folders`) : ligne « Programme officiel » avec un programme de la classe du cours ; termes officiels (`vocabulaire`) ; virgule décimale et espace avant l'unité ; chaque exercice avec sa démonstration `::: demonstration` finie par « **Conclusion.** » et sa vérification ` ```python run ` (voir `guide-redaction/README.md`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.
 
 
