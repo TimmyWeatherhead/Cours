@@ -6,7 +6,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 207 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 215 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
@@ -78,6 +78,19 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Lien de schéma posé sur une case qui n'existe pas | `mermaid-lien` |
 | Case de schéma cliquable vers un cours present | — |
 | Un bloc de code n'est pas lu comme du texte | — |
+
+### Détail des calculs (« :::: calcul ») (8)
+
+| Test | Code vérifié |
+|---|---|
+| Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier | — |
+| Bloc « :::: calcul » jamais refermé par « :::: » | `calcul` |
+| Ligne d'un calcul qui n'est pas une étape « - [niveau] … » | `calcul` |
+| Niveau de détail hors de la liste (1 à 4) | `calcul` |
+| La dernière étape d'un calcul n'est pas le résultat (niveau 1) | `calcul` |
+| Calcul sans aucune étape au niveau « Toutes les étapes » | `calcul` |
+| Étape sans texte ni formule | `calcul` |
+| Un calcul dans une démonstration ne referme pas la démonstration | — |
 
 ### En-tête des cours de maths (8)
 
