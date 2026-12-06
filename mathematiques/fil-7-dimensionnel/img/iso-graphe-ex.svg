@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple : le carter de réducteur en coupe ; deux alésages Ø 50 H7 ; l'alésage 1 porte le cadre perpendicularité Ø 0,05 par rapport à la face A ; son axe devient la référence B ; l'alésage 2 porte le cadre coaxialité Ø 0,08 par rapport à B</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="190" y="130" width="60" height="85" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="190" y="265" width="60" height="95" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="190.0" y1="215.0" x2="250.0" y2="215.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="190.0" y1="265.0" x2="250.0" y2="265.0" stroke="#ea580c" stroke-width="3"/>
+<rect x="630" y="130" width="60" height="85" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="630" y="265" width="60" height="95" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="630.0" y1="215.0" x2="690.0" y2="215.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="630.0" y1="265.0" x2="690.0" y2="265.0" stroke="#ea580c" stroke-width="3"/>
+<rect x="250" y="330" width="380" height="30" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="160.0" y1="240.0" x2="720.0" y2="240.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="382" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">alésage 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="382" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">alésage 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="220" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Ø 50 H7 (les deux)</text>
+<path d="M190,301 L190,319 L176,310 z" fill="#1f2937"/>
+<line x1="176.0" y1="310.0" x2="150.0" y2="310.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="122" y="296" width="28" height="28" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136" y="316" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="270" y="60" width="40" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">⊥</text>
+<rect x="310" y="60" width="74" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="347.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 0,05</text>
+<rect x="384" y="60" width="40" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<line x1="270.0" y1="77.0" x2="235.0" y2="77.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="235.0" y1="77.0" x2="235.0" y2="128.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<path d="M338.0,94 L356.0,94 L347.0,108 z" fill="#1f2937"/>
+<line x1="347.0" y1="108.0" x2="347.0" y2="134.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="333.0" y="134" width="28" height="28" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="347.0" y="154" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<rect x="470" y="60" width="40" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">◎</text>
+<rect x="510" y="60" width="74" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 0,08</text>
+<rect x="584" y="60" width="40" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="624.0" y1="77.0" x2="675.0" y2="77.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="675.0" y1="77.0" x2="675.0" y2="128.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="420" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">coupe du carter (hachures : matière) ; l’arbre traversera les deux alésages</text>
+</svg>
