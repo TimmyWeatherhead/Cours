@@ -1,12 +1,15 @@
 ---
 titre: PMBOK : la boîte à outils complète du chef de projet
 niveau: avance
+classe: BAC+2
 tags: [transversal, pmbok, referentiel]
 ordre: 6
 resume: Le PMBOK n'est pas une méthode mais le référentiel de connaissances du métier : 5 groupes de processus, 8 domaines de performance, réserves chiffrées et mesure EVM. Ce dernier maillon du fil prédictif assemble la boîte à outils complète et prépare le pilotage de portefeuille.
 ---
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK Guide (PMI)** · **Vient de** : [Cycle de vie](cycle-de-vie.md), [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md) · **Sert à** : le pilotage du portefeuille (fil 4), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » ; référentiel du métier : PMBOK Guide 7e édition (PMI) et ISO 21502:2020
 
 # Ce que la méthode représente
 

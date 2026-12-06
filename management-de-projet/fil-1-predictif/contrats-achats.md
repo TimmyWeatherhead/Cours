@@ -1,12 +1,15 @@
 ---
 titre: Contrats et achats : partager le risque avec le prestataire
 niveau: avance
+classe: BAC+2
 tags: [transversal, contrats, achats]
 ordre: 8
 resume: Forfait, régie ou forfait plafonné : le contrat décide qui paie l'imprévu, et chaque transfert de risque se paie en prime. Ce dernier maillon du fil 1 outille la négociation (clauses, jalons de paiement, avenants) et referme le fil prédictif sur la gouvernance des engagements.
 ---
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK Guide (PMI) — domaine « travail du projet », achats** · **Vient de** : [Parties prenantes](parties-prenantes.md), [PMBOK et domaines de pratique](pmbok.md), [Estimation](../fil-4-pilotage/estimation.md) · **Sert à** : dernier maillon du fil 1 — le fil se referme ici et ouvre sur le pilotage par la valeur (fil 4)
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (relations clients et fournisseurs) ; textes officiels : Code de la commande publique (2019) ; référentiel du métier : PMBOK Guide 7e édition (PMI)
 
 # Ce que la méthode représente
 
