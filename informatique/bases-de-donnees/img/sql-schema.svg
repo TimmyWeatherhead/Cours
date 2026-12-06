@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Schéma de la base de maintenance : table Machine (id, nom, atelier), table Technicien (id, nom), table Intervention (id, machine_id, technicien_id, duree_h) ; les clés étrangères machine_id et technicien_id renvoient aux clés primaires id des deux autres tables</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois tables reliées par des clés</text>
+<rect x="30.0" y="60.0" width="220.0" height="30.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Machine</text>
+<rect x="30.0" y="90.0" width="50.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="110.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">id (PK)</text>
+<rect x="30.0" y="120.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="140.0" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="30.0" y="150.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="170.0" font-size="12" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="30.0" y="180.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="200.0" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="80.0" y="90.0" width="80.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="110.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">nom</text>
+<rect x="80.0" y="120.0" width="80.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="140.0" font-size="12" fill="#1f2937" text-anchor="middle">Scie</text>
+<rect x="80.0" y="150.0" width="80.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="170.0" font-size="12" fill="#1f2937" text-anchor="middle">Tour</text>
+<rect x="80.0" y="180.0" width="80.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="200.0" font-size="12" fill="#1f2937" text-anchor="middle">Presse</text>
+<rect x="160.0" y="90.0" width="90.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="110.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">atelier</text>
+<rect x="160.0" y="120.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="140.0" font-size="12" fill="#1f2937" text-anchor="middle">débit</text>
+<rect x="160.0" y="150.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="170.0" font-size="12" fill="#1f2937" text-anchor="middle">usinage</text>
+<rect x="160.0" y="180.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="200.0" font-size="12" fill="#1f2937" text-anchor="middle">formage</text>
+<rect x="30.0" y="250.0" width="130.0" height="30.0" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="95.0" y="270.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Technicien</text>
+<rect x="30.0" y="280.0" width="50.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="300.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">id (PK)</text>
+<rect x="30.0" y="310.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="330.0" font-size="12" fill="#1f2937" text-anchor="middle">10</text>
+<rect x="30.0" y="340.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="55.0" y="360.0" font-size="12" fill="#1f2937" text-anchor="middle">11</text>
+<rect x="80.0" y="280.0" width="80.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="300.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">nom</text>
+<rect x="80.0" y="310.0" width="80.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="330.0" font-size="12" fill="#1f2937" text-anchor="middle">Alice</text>
+<rect x="80.0" y="340.0" width="80.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="360.0" font-size="12" fill="#1f2937" text-anchor="middle">Bilal</text>
+<rect x="450.0" y="150.0" width="370.0" height="30.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Intervention</text>
+<rect x="450.0" y="180.0" width="50.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="200.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">id (PK)</text>
+<rect x="450.0" y="210.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="230.0" font-size="12" fill="#1f2937" text-anchor="middle">100</text>
+<rect x="450.0" y="240.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="260.0" font-size="12" fill="#1f2937" text-anchor="middle">101</text>
+<rect x="450.0" y="270.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="290.0" font-size="12" fill="#1f2937" text-anchor="middle">102</text>
+<rect x="450.0" y="300.0" width="50.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">103</text>
+<rect x="500.0" y="180.0" width="110.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="200.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">machine_id (FK)</text>
+<rect x="500.0" y="210.0" width="110.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="230.0" font-size="12" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="500.0" y="240.0" width="110.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="260.0" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="500.0" y="270.0" width="110.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="290.0" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="500.0" y="300.0" width="110.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="610.0" y="180.0" width="120.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="200.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">technicien_id (FK)</text>
+<rect x="610.0" y="210.0" width="120.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="230.0" font-size="12" fill="#1f2937" text-anchor="middle">10</text>
+<rect x="610.0" y="240.0" width="120.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="260.0" font-size="12" fill="#1f2937" text-anchor="middle">11</text>
+<rect x="610.0" y="270.0" width="120.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="290.0" font-size="12" fill="#1f2937" text-anchor="middle">10</text>
+<rect x="610.0" y="300.0" width="120.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">11</text>
+<rect x="730.0" y="180.0" width="90.0" height="30.0" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="200.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">duree_h</text>
+<rect x="730.0" y="210.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="230.0" font-size="12" fill="#1f2937" text-anchor="middle">3,5</text>
+<rect x="730.0" y="240.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="260.0" font-size="12" fill="#1f2937" text-anchor="middle">2,0</text>
+<rect x="730.0" y="270.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="290.0" font-size="12" fill="#1f2937" text-anchor="middle">1,5</text>
+<rect x="730.0" y="300.0" width="90.0" height="30.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">0,5</text>
+<path d="M 555,150 C 555,95 400,75 255,75" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="72.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">machine_id → Machine.id</text>
+<path d="M 675,330 C 675,380 300,370 165,312" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="388.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">technicien_id → Technicien.id</text>
+</svg>
