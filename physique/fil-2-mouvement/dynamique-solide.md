@@ -343,7 +343,7 @@ $$C = J \, \ddot{\theta} = 0{,}112 \times 104{,}7 \approx 11{,}7 \text{ N·m}$$
 
 **Étape 4, puissance en fin de montée.**
 
-$$P = C \, \omega = 11{,}7 \times 209{,}4 \approx 2460 \text{ W}$$
+$$P = C \, \omega = 11{,}7 \times 209{,}4 \approx 2\,450 \text{ W}$$
 
 **Étape 5, pièce de diamètre 240 mm.** On remplace $R$ par $R' = 2 \, R$ :
 
