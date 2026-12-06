@@ -39,6 +39,17 @@ flowchart TB
     N4 --> N8
     N9 --> N10
     N11 -.-> N3
+    click N1 href "../fil-1-linearite/proportionnalite-fonctions.md"
+    click N2 href "../fil-5-algorithmique/equations-calcul-litteral.md"
+    click N3 href "../fil-1-linearite/proportionnalite-fonctions.md"
+    click N4 href "../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md"
+    click N5 href "../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md"
+    click N6 href "../fil-2-geometrie-vecteurs/reperes-vecteurs.md"
+    click N7 href "../fil-2-geometrie-vecteurs/reperes-vecteurs.md"
+    click N8 href "../fil-3-trigonometrie/trigonometrie-triangle.md"
+    click N9 href "../fil-4-statistiques/statistiques-descriptives.md"
+    click N10 href "../fil-4-statistiques/probabilites-simples.md"
+    click N11 href "../fil-5-algorithmique/algorithmique-boucles.md"
 ```
 
 ---
