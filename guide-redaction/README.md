@@ -59,11 +59,15 @@ Les formulations entre guillemets sont citées des textes officiels ; les autres
 
 ### 3.3 Première (programme 2026, spécialité et technologique)
 
+Parties du programme de spécialité : « Algèbre », « Analyse », « Géométrie », « Probabilités et statistiques », « Algorithmique et programmation », et les parties transversales « Vocabulaire ensembliste et logique » et « Automatismes ».
+
+
 - **Dérivation** : taux de variation, **nombre dérivé** $f'(a)$, tangente, approximation affine, fonction dérivée ; fonction exponentielle, dérivée de $t \mapsto e^{at}$.
 - **Second degré** : fonction polynôme du second degré, forme canonique, discriminant $\Delta$, racines, signe.
 - **Suites** : suites arithmétiques et géométriques, terme de rang $n$ ; cas des suites sans limite.
-- **Géométrie** : produit scalaire, coordonnées dans une base orthonormée, projection orthogonale ; cercle trigonométrique et radian.
-- **Probabilités** : probabilité conditionnelle notée $P_A(B)$ (« probabilité de B sachant A »), arbre pondéré, indépendance, formule des probabilités totales, variable aléatoire, espérance, variance, écart type, linéarité de l'espérance, formule de König-Huygens, répétition de $n$ épreuves de Bernoulli pour $n \leq 4$.
+- **Géométrie** : « Produit scalaire à partir de la projection orthogonale et de la formule avec le cosinus. Caractérisation de l'orthogonalité. » ; « Bilinéarité, symétrie. En base orthonormée, expression du produit scalaire et de la norme, critère d'orthogonalité. »
+- **Trigonométrie** : « Cercle trigonométrique. Longueur d'arc. Radian. » ; « Enroulement de la droite sur le cercle trigonométrique. Image d'un nombre réel. » ; « Cosinus et sinus d'un nombre réel. Lien avec le sinus et le cosinus dans un triangle rectangle. Valeurs remarquables. » ; « Fonctions cosinus et sinus. Parité, périodicité. Courbes représentatives. » Pas de formules d'addition en Première.
+- **Probabilités** : « Probabilité conditionnelle d'un événement B sachant un événement A de probabilité non nulle. Notation PA(B). », c'est-à-dire $P_A(B)$, arbre pondéré, indépendance, formule des probabilités totales, variable aléatoire, espérance, variance, écart type, linéarité de l'espérance, formule de König-Huygens, répétition de $n$ épreuves de Bernoulli pour $n \leq 4$.
 - **Première technologique** : polynômes de degré 3 (courbe, racines), statistique à deux variables (nuage de points, ajustement affine, point moyen).
 - **Première STI2D (physique-chimie et mathématiques, 2019)** : « Cercle trigonométrique, radian », angles orientés, fonctions $t \mapsto A\cos(\omega t + \varphi)$ ; nombres complexes : forme algébrique, conjugué, module, affixe, argument et forme trigonométrique ; dérivées et primitives, méthode d'Euler.
 
