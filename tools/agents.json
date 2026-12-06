@@ -1,0 +1,46 @@
+{
+  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py).",
+  "agents": [
+    {
+      "id": "prof",
+      "name": "Agent prof",
+      "function": "Réécrit chaque cours comme un professeur spécialiste de la classe visée : programme officiel cité, vocabulaire, notations et définitions officielles, démonstration pas à pas masquable et vérification en Python dans chaque exercice.",
+      "guide": "guide-redaction/README.md",
+      "passes": 3,
+      "focus": [
+        "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours."
+      ],
+      "folders_from": "writing",
+      "sources": [
+        "https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A",
+        "https://www.education.gouv.fr/bo/2026/Hebdo14",
+        "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt",
+        "https://www.snes.edu/IMG/pdf/sti2d_annexe-2_pc_et_maths_bo.pdf",
+        "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm",
+        "https://cache.media.education.gouv.fr/file/SPE4-MESRI-17-6-2021/34/1/Annexe_10_GMP_BUT_annee_1_1411341.pdf",
+        "https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf",
+        "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf",
+        "https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure",
+        "https://www.francecompetences.fr/recherche/rncp/39056/"
+      ]
+    },
+    {
+      "id": "redacteur",
+      "name": "Agent rédacteur des fils rouges",
+      "function": "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours.",
+      "guide": "mathematiques/parcours/prompt-redaction-cours.md",
+      "passes": 1,
+      "focus": [
+        "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md)."
+      ],
+      "folders_from": null,
+      "sources": [
+        "mathematiques/parcours/prompt-redaction-cours.md",
+        "mathematiques/parcours/modele-chapitre.md",
+        "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf"
+      ]
+    }
+  ]
+}

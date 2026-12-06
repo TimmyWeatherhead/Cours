@@ -332,5 +332,20 @@
         "why": "terme du programme BUT GMP (ressource Mécanique)"
       }
     ]
+  },
+  "agents": {
+    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
+    "registry": "agents.json",
+    "journal": "guide-redaction/journal-agents.json",
+    "fingerprint_length": 12,
+    "required_fields": [
+      "id",
+      "name",
+      "function",
+      "guide",
+      "passes",
+      "focus",
+      "sources"
+    ]
   }
 }
