@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Stratégie de palpage : 1. trois sections le long de l'alésage, 8 points chacune ; 2. vues de bout superposées : l'angle de départ tourne de 15° d'une section à l'autre, pour ne pas toucher toujours les mêmes lobes</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Plusieurs sections</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Points décalés (vue de bout)</text>
+<rect x="60" y="110" width="340" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="60" y="250" width="340" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<line x1="60.0" y1="150.0" x2="400.0" y2="150.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="60.0" y1="250.0" x2="400.0" y2="250.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="40.0" y1="200.0" x2="420.0" y2="200.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<line x1="110.0" y1="140.0" x2="110.0" y2="260.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="110" cy="150" r="6" fill="#7c3aed"/>
+<circle cx="110" cy="250" r="6" fill="#7c3aed"/>
+<line x1="230.0" y1="140.0" x2="230.0" y2="260.0" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="230" cy="150" r="6" fill="#059669"/>
+<circle cx="230" cy="250" r="6" fill="#059669"/>
+<line x1="350.0" y1="140.0" x2="350.0" y2="260.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="350" cy="150" r="6" fill="#2563eb"/>
+<circle cx="350" cy="250" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="320" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sections 1, 2, 3</text>
+<circle cx="690" cy="205" r="100" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="790.0" cy="205.0" r="6" fill="#7c3aed"/>
+<circle cx="760.7" cy="134.3" r="6" fill="#7c3aed"/>
+<circle cx="690.0" cy="105.0" r="6" fill="#7c3aed"/>
+<circle cx="619.3" cy="134.3" r="6" fill="#7c3aed"/>
+<circle cx="590.0" cy="205.0" r="6" fill="#7c3aed"/>
+<circle cx="619.3" cy="275.7" r="6" fill="#7c3aed"/>
+<circle cx="690.0" cy="305.0" r="6" fill="#7c3aed"/>
+<circle cx="760.7" cy="275.7" r="6" fill="#7c3aed"/>
+<circle cx="786.6" cy="179.1" r="6" fill="#059669"/>
+<circle cx="740.0" cy="118.4" r="6" fill="#059669"/>
+<circle cx="664.1" cy="108.4" r="6" fill="#059669"/>
+<circle cx="603.4" cy="155.0" r="6" fill="#059669"/>
+<circle cx="593.4" cy="230.9" r="6" fill="#059669"/>
+<circle cx="640.0" cy="291.6" r="6" fill="#059669"/>
+<circle cx="715.9" cy="301.6" r="6" fill="#059669"/>
+<circle cx="776.6" cy="255.0" r="6" fill="#059669"/>
+<circle cx="776.6" cy="155.0" r="6" fill="#2563eb"/>
+<circle cx="715.9" cy="108.4" r="6" fill="#2563eb"/>
+<circle cx="640.0" cy="118.4" r="6" fill="#2563eb"/>
+<circle cx="593.4" cy="179.1" r="6" fill="#2563eb"/>
+<circle cx="603.4" cy="255.0" r="6" fill="#2563eb"/>
+<circle cx="664.1" cy="301.6" r="6" fill="#2563eb"/>
+<circle cx="740.0" cy="291.6" r="6" fill="#2563eb"/>
+<circle cx="786.6" cy="230.9" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="210" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">8 points × 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">départ à 0°, 15°, 30°</text>
+</svg>
