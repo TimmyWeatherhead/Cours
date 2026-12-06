@@ -17,7 +17,7 @@ resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfa
 
 Une biscuiterie conditionne ses biscuits en cartons de 12 kg. En bout de ligne 3, deux opérateurs posent les cartons à la main sur des palettes. Le responsable de production écrit au service des achats : « Il nous faut un robot de palettisation. »
 
-Cette phrase contient déjà une solution, le robot. Or d'autres réponses existent : un palettiseur à couches, un manipulateur assisté, un changement de format de carton. Si l'on part du robot, on ne les compare jamais. On risque aussi d'oublier ce qui compte vraiment pour l'atelier : la cadence, la stabilité des palettes, la sécurité.
+Cette phrase contient déjà une solution, le robot. Or d'autres réponses existent : un palettiseur à couches, un manipulateur assisté, un changement de format de carton. Si l'on part du robot, on ne les compare jamais. On risque aussi d'oublier ce qui compte pour l'atelier : la cadence, la stabilité des palettes, la sécurité.
 
 L'**analyse fonctionnelle du besoin** répond à ce piège. Elle décrit ce que le produit doit faire pour son utilisateur, sans dire comment il le fera. Le comment viendra plus tard, avec l'[analyse technique](#le-lien-dans-le-fil-rouge), une fois la solution choisie.
 
@@ -39,7 +39,7 @@ La norme NF EN 1325 fixe le vocabulaire du management par la valeur. Le cours en
 - **Besoin.** Une nécessité ou un désir éprouvé par un utilisateur. Le besoin peut être exprimé (« palettiser plus vite ») ou implicite (« ne pas se blesser »).
 - **Fonction.** L'action d'un produit, exprimée seulement en termes de finalité, par un verbe à l'infinitif suivi d'un complément : « constituer des palettes de cartons ».
 
-L'analyse fonctionnelle relie ces trois mots. Le produit existe pour satisfaire un besoin, et il le satisfait par ses fonctions.
+L'analyse fonctionnelle relie ces trois mots. Le produit existe pour satisfaire un besoin. Il le satisfait par ses fonctions.
 
 ::: facile
 Le **produit** est ce que l'on fournit à quelqu'un.
@@ -50,7 +50,7 @@ On l'écrit avec un verbe, par exemple : constituer des palettes.
 
 ## La valeur : satisfaire le besoin au juste coût
 
-La norme NF EN 12973 définit le management par la valeur. La **valeur** d'un produit grandit quand il satisfait mieux le besoin, et elle baisse quand il consomme plus de ressources pour le faire. On l'écrit souvent comme un rapport :
+La norme NF EN 12973 définit le management par la valeur. La **valeur** d'un produit grandit quand il satisfait mieux le besoin. Elle baisse quand il consomme plus de ressources pour le faire. On l'écrit souvent comme un rapport :
 
 $$V = \frac{S}{C}$$
 
@@ -133,7 +133,7 @@ $$m_h = c_c \times 60 \times m_c$$
 
 ## Règle 4 — Valider le besoin : quatre questions avant d'investir
 
-Un besoin énoncé n'est pas encore un besoin validé. La validation vérifie qu'il est réel et qu'il durera assez longtemps pour amortir l'investissement. La **durée d'amortissement** est le nombre d'années sur lesquelles l'entreprise répartit le prix de la machine.
+Une fois énoncé, le besoin doit encore être validé. La validation vérifie qu'il est réel et qu'il durera assez longtemps pour amortir l'investissement. La **durée d'amortissement** est le nombre d'années sur lesquelles l'entreprise répartit le prix de la machine.
 
 La méthode APTE pose quatre questions.
 
@@ -150,7 +150,7 @@ La méthode APTE pose quatre questions.
 - **But, en vert.** Le même que celui de la bête à cornes : des palettes stables, sans port de charge.
 - **Évolution, en orange.** La cadence pourrait passer à 24 cartons par minute, avec un carton de 8 kg : le produit devra l'accepter.
 - **Disparition, en rouge.** Le client principal pourrait exiger des bacs roulants à la place des palettes ; on estime ce risque à 4 % par an.
-- **Interprétation.** Les deux cases du bas ne remettent pas le besoin en cause : elles ajoutent des exigences et un risque à chiffrer.
+- **Interprétation.** Les deux cases du bas laissent le besoin en place. Elles lui ajoutent des exigences et un risque à chiffrer.
 
 ## Règle 5 — Chiffrer la stabilité du besoin sur la durée d'amortissement
 
@@ -196,7 +196,7 @@ flowchart TB
     E --> F["Fil 2 : analyse technique<br/>de la solution choisie"]
 ```
 
-Ce cours ouvre le fil rouge. La suite du fil décrit l'environnement du produit tout au long de son cycle de vie, puis en déduit les fonctions de service. On caractérise ensuite chaque fonction par des critères chiffrés, et l'on rassemble le tout dans le cahier des charges fonctionnel de la norme NF EN 16271.
+Ce cours ouvre le fil rouge. La suite du fil décrit l'environnement du produit tout au long de son cycle de vie, puis en déduit les fonctions de service. On caractérise ensuite chaque fonction par des critères chiffrés. Le tout se rassemble enfin dans le cahier des charges fonctionnel de la norme NF EN 16271.
 
 Côté projet, le besoin validé est la première pièce du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md) : la réception finale prouvera qu'il est satisfait. Il prépare aussi la consultation des fournisseurs, traitée dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). Pour un logiciel, la même démarche prend la forme des [cas d'utilisation](../../informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md).
 
@@ -212,9 +212,9 @@ La biscuiterie prépare l'achat de son moyen de palettisation. Le responsable de
 
 $$m_{\text{poste}} = 14\,400 \times 7 = 100\,800\ \text{kg}$$
 
-Soit environ 101 t par poste, ou 50,4 t par opérateur.
+Cela fait environ 101 t par poste, soit 50,4 t par opérateur.
 
-**Étape 4 — Valider.** La cause est réelle (ports de charge), le but est celui de l'atelier, l'évolution vers 24 cartons/min est notée. Le risque de disparition est estimé à 4 % par an ; sur 7 ans d'amortissement :
+**Étape 4 — Valider.** La cause est réelle : les ports de charge. Le but est bien celui de l'atelier, et l'on note l'évolution vers 24 cartons/min. Le risque de disparition est estimé à 4 % par an ; sur 7 ans d'amortissement :
 
 $$P_7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
 
@@ -225,7 +225,7 @@ $$P_7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
 - **Résultat.** $P_7 \approx 0{,}75 > 0{,}70$ : le seuil est dépassé.
 - **Interprétation.** Le besoin est validé : on peut passer à l'étude du milieu extérieur.
 
-Le calcul se vérifie en quelques lignes :
+Quelques lignes de Python refont le calcul :
 
 ```python run
 CARTONS_PER_MINUTE = 20
@@ -250,7 +250,7 @@ print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 
 > **Piège classique** : écrire une solution dans la bête à cornes. « Saisir les cartons avec une pince » décrit un robot, pas un but.
 >
-> Le palettiseur à couches, qui pousse des rangées entières, est alors écarté sans avoir été étudié, alors qu'il atteint souvent la même cadence pour moins cher.
+> Le palettiseur à couches, qui pousse des rangées entières, est alors écarté sans avoir été étudié. Il atteint pourtant souvent la même cadence, pour moins cher.
 >
 > Moyen de détection : remplacer le produit par « une personne » ; si la phrase n'a plus de sens, elle contient une solution.
 
