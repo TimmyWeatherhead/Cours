@@ -61,8 +61,8 @@
   <text x="772.2" y="116.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="start">V = 2,51</text>
   <text x="718.7" y="94.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="end">V = 2,68</text>
   <text x="362.8" y="104.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="start">V = 6,37</text>
-  <line x1="704.6" y1="142.0" x2="800.0" y2="205.0" stroke="#ea580c" stroke-width="1.5"/>
-  <text x="800.0" y="222.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">A (0,358 ; 0,90)</text>
+  <line x1="705.6" y1="142.0" x2="774.0" y2="148.0" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="778.0" y="153.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="start">A (0,358 ; 0,90)</text>
   <circle cx="698.6" cy="140.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>
   <line x1="631.4" y1="153.0" x2="600.0" y2="146.0" stroke="#2563eb" stroke-width="1.5"/>
   <text x="540.0" y="150.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">B (0,322 ; 0,86)</text>

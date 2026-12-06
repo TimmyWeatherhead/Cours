@@ -96,7 +96,7 @@ Trois contrôles évitent qu'une solution s'y glisse.
 
 Appliquée à la biscuiterie, la bête à cornes donne l'énoncé suivant.
 
-![Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, dans le but de constituer des palettes de 40 cartons conformes à l'expédition](img/af-bete-palettisation.svg)
+![Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge](img/af-bete-palettisation.svg)
 
 **Sur le schéma.**
 
@@ -142,7 +142,7 @@ La méthode APTE pose quatre questions.
 - **Qu'est-ce qui peut le faire évoluer ?** On liste les changements prévisibles : cadence, format, réglementation.
 - **Qu'est-ce qui peut le faire disparaître ?** On liste ce qui rendrait le produit inutile, et l'on estime la probabilité de cette disparition.
 
-![Validation du besoin du moyen de palettisation : cause (ports de charge et cadence), but (palettes prêtes à expédier), évolution (cadence portée à 24 cartons par minute) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
+![Validation du besoin du moyen de palettisation : cause (14,4 t soulevées par heure au poste), but (palettes stables prêtes à expédier, sans port de charge), évolution (24 cartons par minute, carton de 8 kg) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
 
 **Sur le schéma.**
 

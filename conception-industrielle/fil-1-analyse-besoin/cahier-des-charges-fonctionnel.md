@@ -96,7 +96,7 @@ La norme organise le CdCF en grandes parties. Le cours en retient trois, qui ré
 - **Cadre bleu, partie 1.** Le contexte : qui demande, pour quelle ligne, quels cartons, quels enjeux, quelles limites d'étude. Le fournisseur y apprend pourquoi on le consulte.
 - **Cadre vert, partie 2.** L'expression fonctionnelle du besoin : les fonctions de service et les contraintes, chacune caractérisée par critère, niveau et flexibilité.
 - **Cadre orange, partie 3.** Le cadre de réponse : le tableau que chaque fournisseur remplit, le coût global demandé et l'appel à variantes.
-- **Flèches violette et brune.** Le demandeur écrit, les fournisseurs répondent : le document circule dans un seul sens avant la signature.
+- **Flèches violette et brune.** La flèche violette part du demandeur, qui écrit le document. La flèche brune le porte aux fournisseurs, qui y répondent par leurs offres.
 - **Interprétation.** Aucun cadre ne nomme une technologie : le palettiseur à couches et le manipulateur assisté peuvent répondre au même document.
 
 La partie 3 contient souvent un **appel à variantes**. Le demandeur y invite chaque fournisseur à proposer, en plus de son offre de base, une autre solution qui atteint les mêmes niveaux. Il découvre parfois ainsi une réponse qu'il n'aurait pas imaginée.
