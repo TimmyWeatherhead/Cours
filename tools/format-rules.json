@@ -98,7 +98,8 @@
   "skipped_files": [
     "index.md",
     "README.md",
-    "glossaire.md"
+    "glossaire.md",
+    "metiers.md"
   ],
   "skipped_folders": [
     "tools",
@@ -136,5 +137,49 @@
     },
     "deep_section_prefix": "Approfondissement",
     "deep_section_title": "^#{2,3} Approfondissement : \\S"
+  },
+  "careers": {
+    "$comment": "Profils métier (page Métiers du site) : une entrée « ## Genre : Nom » par secteur, fonction ou poste, puis des lignes « - clé : valeur ».",
+    "file": "metiers.md",
+    "kinds": {
+      "sector": "Secteur",
+      "function": "Fonction",
+      "post": "Poste"
+    },
+    "keys": {
+      "family": "famille",
+      "description": "description",
+      "target_grade": "classe visée",
+      "course": "cours",
+      "upcoming": "à venir"
+    },
+    "keys_by_kind": {
+      "sector": [
+        "description",
+        "course",
+        "upcoming"
+      ],
+      "function": [
+        "family",
+        "description",
+        "course",
+        "upcoming"
+      ],
+      "post": [
+        "description",
+        "target_grade",
+        "course",
+        "upcoming"
+      ]
+    },
+    "required_by_kind": {
+      "function": [
+        "family"
+      ]
+    },
+    "needs_course": [
+      "sector",
+      "function"
+    ]
   }
 }
