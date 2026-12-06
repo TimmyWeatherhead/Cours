@@ -303,6 +303,8 @@ On considère la courbe $x = t^2$, $y = \frac{2}{3}t^3$, pour $t$ de 0 à $\sqrt
 
 **Données.** $x = t^2$, $y = \frac{2}{3}t^3$, $t \in [0 \,; \sqrt{3}]$.
 
+**Raisonnement.** Démonstration directe : la norme de la vitesse, puis un changement de variable dans l'intégrale de longueur.
+
 On dérive chaque coordonnée :
 
 $$x'(t) = 2t \qquad y'(t) = 2t^2$$
@@ -378,6 +380,8 @@ Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ 
 ::: demonstration
 
 **Données.** $f(x) = \frac{x^2}{40}$ (mm), $x \in [-30 \,; 30]$ ; galet de rayon 15 mm.
+
+**Raisonnement.** Démonstration directe : la formule du rayon de courbure d'un graphe, puis son minimum comparé au rayon du galet.
 
 On dérive deux fois :
 
@@ -480,6 +484,8 @@ En FAO, ce calcul donne le temps de cycle ; la courbure, proche de $1/10$, dit q
 ::: demonstration
 
 **Données.** Rayon $a = 10$ mm, pas $p = 2$ mm, 3 tours, avance 400 mm/min.
+
+**Raisonnement.** Démonstration directe : la norme constante de la vitesse donne la longueur et la durée, puis les formules de l'hélice donnent courbure et torsion.
 
 Pour monter de $p$ en un tour de $2\pi$, la montée par radian vaut :
 

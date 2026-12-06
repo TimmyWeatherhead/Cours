@@ -187,6 +187,8 @@ Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, d'abord pas à pas, 
 
 **Données.** $\vec{v} = (3 \,; 1)$ ; $R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$.
 
+**Raisonnement.** Démonstration directe : on applique les deux rotations l'une après l'autre, puis leur produit, et on compare les deux résultats.
+
 Avec $\cos 90° = 0$ et $\sin 90° = 1$, on applique $R(90°)$ :
 
 $$R(90°)\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \times 3 - 1 \times 1 \\ 1 \times 3 + 0 \times 1 \end{pmatrix} = \begin{pmatrix} -1 \\ 3 \end{pmatrix}$$
@@ -238,6 +240,8 @@ $$A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \qquad B = \begin{pmatrix} 1
 ::: demonstration
 
 **Données.** $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, $B = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, $C = \begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix}$.
+
+**Raisonnement.** Raisonnement par disjonction de cas : pour chaque matrice, on calcule le déterminant et les longueurs des colonnes.
 
 On calcule les déterminants, $a\,d - b\,c$ :
 
@@ -307,6 +311,8 @@ for nom, M in {"A": [[0, -1], [1, 0]], "B": [[1, 0], [0, -1]], "C": [[2, 0], [0,
 ::: demonstration
 
 **Données.** $\vec{p} = (20 \,; 0 \,; 0)$ mm ; rotation $R_z(30°)$ puis translation $\vec{t} = (100 \,; 0 \,; 0)$ mm ; $\cos 30° \approx 0{,}866$, $\sin 30° = 0{,}5$.
+
+**Raisonnement.** Démonstration directe : on compose la rotation et la translation dans les deux ordres, puis on vérifie la transformation inverse.
 
 On tourne la pointe de 30° autour de Z :
 

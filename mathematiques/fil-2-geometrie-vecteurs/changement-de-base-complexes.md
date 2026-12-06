@@ -186,6 +186,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Données.** $z = 1 + i\sqrt{3}$.
 
+**Raisonnement.** Démonstration directe : le module et un argument donnent la forme exponentielle, puis la formule de Moivre donne $z^4$.
+
 On calcule le module :
 
 $$\lvert z \rvert = \sqrt{1^2 + \left(\sqrt{3}\right)^2} = \sqrt{4} = 2$$
@@ -241,6 +243,8 @@ Le point reste à 5 de l'origine et arrive à l'angle $-10°$, soit $(4{,}924 \,
 ::: demonstration
 
 **Données.** $z = 5\,e^{i\,20°}$ ; rotations de $45°$ puis de $-75°$.
+
+**Raisonnement.** Démonstration directe : chaque rotation multiplie par $e^{i\theta}$, et les arguments s'additionnent.
 
 Tourner, c'est multiplier par $e^{i\theta}$ ; on enchaîne les deux multiplications :
 
@@ -314,6 +318,8 @@ print(f"arrivée : {z2.real:.3f} {z2.imag:+.3f} i ; angle {math.degrees(cmath.ph
 ::: demonstration
 
 **Données.** $\theta = 30°$, $e^{i\pi/6} \approx 0{,}866 + 0{,}5\,i$ ; origine pièce $z_O = 120 + 80\,i$ ; perçage $z = 10 + 4{,}6\,i$ ; trou palpé $140 + 100\,i$.
+
+**Raisonnement.** Démonstration directe : une rotation puis une translation donnent les coordonnées machine ; les opérations inverses ramènent dans le repère de la pièce.
 
 On tourne le perçage de $\theta$ ; partie réelle et partie imaginaire du produit :
 

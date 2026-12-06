@@ -196,6 +196,8 @@ Trois trous ont pour centres $P(10 \,; 20)$, $Q(50 \,; 80)$ et $R(70 \,; 110)$ (
 
 **Données.** $P(10 \,; 20)$, $Q(50 \,; 80)$, $R(70 \,; 110)$, en mm.
 
+**Raisonnement.** Démonstration directe : les coordonnées des vecteurs donnent les longueurs, puis le déterminant nul prouve la colinéarité.
+
 On calcule les coordonnées des vecteurs, arrivée moins départ :
 
 $$\vec{PQ} = \begin{pmatrix} 50 - 10 \\ 80 - 20 \end{pmatrix} = \begin{pmatrix} 40 \\ 60 \end{pmatrix} \qquad \vec{PR} = \begin{pmatrix} 70 - 10 \\ 110 - 20 \end{pmatrix} = \begin{pmatrix} 60 \\ 90 \end{pmatrix}$$
@@ -255,6 +257,8 @@ Une plaque porte quatre trous $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$ et 
 ::: demonstration
 
 **Données.** $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$, $D(20 \,; 50)$, en mm.
+
+**Raisonnement.** Démonstration directe : l'égalité de deux vecteurs prouve le parallélogramme, puis le milieu commun des diagonales le confirme.
 
 On calcule les deux vecteurs, arrivée moins départ :
 
@@ -342,6 +346,8 @@ X-10 Y-25
 ::: demonstration
 
 **Données.** Départ $O(0 \,; 0)$ ; déplacements programmés $(40 \,; 0)$, $(0 \,; 30)$, $(-30 \,; 0)$, $(-10 \,; -25)$.
+
+**Raisonnement.** Démonstration directe : la relation de Chasles additionne les déplacements, puis Pythagore donne les longueurs.
 
 Par la relation de Chasles, la position finale est le départ plus la somme des déplacements :
 
