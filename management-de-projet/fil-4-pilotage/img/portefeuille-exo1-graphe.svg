@@ -23,7 +23,7 @@
   <rect x="260" y="160" width="100" height="96" fill="#059669"/>
   <rect x="260" y="80" width="100" height="80" fill="#7c3aed"/>
   <rect x="260" y="56" width="100" height="24" fill="#ea580c"/>
-  <text class="t h b" x="310" y="44" text-anchor="middle">3,55</text>
+  <text class="t h b" x="252" y="64" text-anchor="end">3,55</text>
   <text class="t h b" x="310" y="364" text-anchor="middle">poids du comité</text>
   <text class="s h" x="310" y="382" text-anchor="middle">urgence 0,20 · maîtrise 0,15</text>
 
@@ -44,7 +44,7 @@
   <text class="t h" x="632" y="302" text-anchor="end">1,05</text>
   <text class="t h" x="632" y="212" text-anchor="end">1,20</text>
   <text class="t h" x="632" y="144" text-anchor="end">0,50</text>
-  <text class="t h" x="632" y="104" text-anchor="end">0,50</text>
+  <text class="t h" x="632" y="116" text-anchor="end">0,50</text>
 
   <text class="t h" x="460" y="420" text-anchor="middle">Mêmes notes, poids différents : le score passe de 3,55 à 3,25. Les poids sont un choix de gouvernance, voté et figé.</text>
 </svg>

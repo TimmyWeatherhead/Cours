@@ -40,7 +40,7 @@ Cette règle prévient l'échec le plus banal : la « liste des risques » rédi
 
 $$\text{criticité} = P \times I$$
 
-![Grille probabilité × impact 3 × 3 : les 8 risques du chantier sont positionnés ; R1 fournisseur unique en zone rouge (criticité 45 k€), R2 autorisation et R5 équipe en orange, R6 acier, R7 livraison et R8 réseaux en vert](img/risques-grille.svg)
+![Grille probabilité × impact 3 × 3 : les 8 risques du chantier sont positionnés ; R1 fournisseur unique en rouge (criticité 45 k€), R2 autorisation, R3 sol, R4 météo et R5 équipe en orange (10 à 18 k€), R6 acier, R7 livraison et R8 réseaux en vert (moins de 10 k€)](img/risques-grille.svg)
 
 Ce que cela représente : la grille est une carte de chasse. En abscisse l'impact (mineur : moins de 25 k€ ou 5 jours ; moyen : 25 à 75 k€ ; majeur : plus de 75 k€), en ordonnée la probabilité (faible : 10 %, moyenne : 30 %, forte : 50 %). Le fond des cellules dégrade du vert au rouge quand la criticité monte, et la position d'un point dit la réponse attendue : en haut à droite, on répond obligatoirement ; en bas à gauche, on peut accepter. Sur les 8 risques du chantier d'exemple, R1 (fournisseur unique : 0,50 × 90 = 45 k€) est le seul en zone rouge ; R6, R7 et R8 (criticité sous 10 k€) se tolèrent en l'état — jusqu'à ce qu'ils bougent, ce que la règle 6 surveille.
 
@@ -189,7 +189,7 @@ POST = [("R1 franchise", 0.50, 8), ("R2 autorisation", 0.30, 60), ("R4 météo",
 def percentile(t, p):
     return t[int(p / 100 * (len(t) - 1))]
 
-def simule(risques, correlation=False, n=5000):
+def simule(risques, correlation=False, n=50000):
     totaux = []
     for _ in range(n):
         imp = {nom: (i if random.random() < p else 0.0) for nom, p, i in risques}
@@ -198,6 +198,7 @@ def simule(risques, correlation=False, n=5000):
                 imp["R6 acier"] = 50.0          # défaillance → marché tendu, acier +25 %
             if imp["R2 autorisation"] > 0 and imp["R4 météo"] > 0:
                 imp["R2 autorisation"] += 25.0  # autorisation repoussée → coulages en hiver
+            # Simplification : R4 garde P = 0,5 ; avec P(R4 | R2) = 0,70 (règle 4), le P90 monterait vers 127
         totaux.append(sum(imp.values()))
     totaux.sort()
     return (sum(totaux) / n, percentile(totaux, 50),
@@ -211,11 +212,11 @@ for nom, risques, corr in [("Registre brut          ", BRUT, False),
     print(f"{nom} EMV {m:6.1f} | P50 {p50:6.1f} | P90 {p90:6.1f} | P99 {p99:6.1f}")
 ```
 
-Les valeurs exactes varient de quelques k€ d'un tirage à l'autre ; l'ordre de grandeur est stable : registre brut — moyenne ≈ 119 k€, P50 ≈ 110, P90 ≈ 210, P99 ≈ 340 ; registre brut corrélé (R1 qui lâche entraîne l'acier) — P90 ≈ 240 ; après réponses — moyenne ≈ 53 k€ (l'EMV calculé à l'étape 3 ✓), P90 ≈ 108, P99 ≈ 150 ; après réponses avec corrélation R2 × R4 — P90 ≈ 120. Deux lectures : les 25 k€ d'actions font baisser le P90 de moitié (210 → 108) — c'est le prix de la sérénité, rentable en espérance ; et la corrélation épaissit la queue (108 → 120) sans changer la moyenne — c'est exactement ce que la règle 4 annonçait.
+Avec 50 000 tirages, les valeurs ne bougent que de quelques k€ d'une graine à l'autre ; l'ordre de grandeur est stable : registre brut — moyenne ≈ 119 k€, P50 ≈ 110, P90 ≈ 210, P99 ≈ 330 ; registre brut corrélé (R1 qui lâche entraîne l'acier) — P90 ≈ 245 ; après réponses — moyenne ≈ 53 k€ (l'EMV calculé à l'étape 3 ✓), P90 ≈ 108, P99 ≈ 150 ; après réponses avec corrélation R2 × R4 — P90 ≈ 120. Deux lectures : les 25 k€ d'actions font baisser le P90 de moitié (210 → 108) — c'est le prix de la sérénité, rentable en espérance ; et la corrélation épaissit la queue (108 → 120) sans changer la moyenne — c'est exactement ce que la règle 4 annonçait.
 
 **Étape 6 — Suivre sur dix mois.** Le registre vit avec le chantier : réponses contractées, un risque déclenché, un nouveau risque ouvert, un classement qui bouge.
 
-![Frise des dix mois du chantier : R3 évité au mois 2, R1 transféré au mois 3, R4 météo déclenché au mois 5 (12 k€ sur la réserve), R2 clos au mois 6, R6 qui monte au mois 7, surcoût acier au mois 9, réception au mois 10 avec 9 risques clos](img/risques-frise.svg)
+![Frise des dix mois du chantier : R3 évité au mois 2, R1 transféré au mois 3, un nouveau risque (transporteurs) au mois 4, R4 météo déclenché au mois 5 (12 k€ sur la réserve), R2 clos au mois 6, R6 qui monte au mois 7, surcoût acier de 18 k€ au mois 9, réception au mois 10 avec 9 risques clos](img/risques-frise.svg)
 
 Le pointage mensuel du registre donne la série exacte suivante (nombre de risques ouverts, nombre de risques clos depuis le lancement, EMV des risques ouverts) :
 
@@ -227,9 +228,9 @@ Le pointage mensuel du registre donne la série exacte suivante (nombre de risqu
 
 On vérifie deux étapes : au mois 2, R3 est évité et clos, l'EMV tombe de 119 à 104, puis les réductions de R4 (−4) et R5 (−6) le portent à 94 k€ ✓ ; au mois 7, la revue re-note R6 (P 0,30 → 0,50), l'EMV remonte de 34 à 40 k€ ✓. Au mois 4, un risque nouveau apparaît (tension sur les transporteurs, EMV 9 k€) : le registre doit s'ouvrir en cours de route, pas seulement au lancement. En fin de chantier, la réserve pour imprévus a été consommée de 12 k€ (météo, mois 5) et de 18 k€ (surcoût acier, mois 9) : 30 k€ sur 55, le reliquat de 25 k€ est restitué — une réserve n'est pas un budget à dépenser.
 
-![Graphe exact du suivi des risques sur 10 mois : barres bleues des risques ouverts (8 au mois 1, 0 au mois 10), ligne verte des risques clos cumulés (0 → 9) et ligne orange de l'EMV des risques ouverts (119 → 0 k€, avec la remontée du mois 7)](img/risques-suivi-10mois.svg)
+![Graphe exact du suivi des risques sur 10 mois : barres bleues des risques ouverts (8 au mois 1, 0 au mois 10), ligne verte des risques clos cumulés (0 → 9) et ligne orange de l'EMV des risques ouverts (119 → 0 k€, avec les remontées des mois 4 et 7)](img/risques-suivi-10mois.svg)
 
-**Sur le graphe.** La ligne orange part de 119 k€ et descend par paliers qui sont exactement les événements de la frise : −15 (R3 évité) et −10 (réductions R4 et R5) au mois 2, −45 (R1 transféré) au mois 3, +9 (nouveau risque transporteurs) au mois 4, −6 (R4 déclenché puis clos) au mois 5, −18 (R2 clos) au mois 6, +6 (R6 remonte) au mois 7 — la seule remontée du graphe, visible comme un accident sur une descente —, puis la pente finale jusqu'à 0. Les barres bleues et la ligne verte racontent la même histoire par les effectifs : 8 ouverts au départ, 9 clos à la réception.
+**Sur le graphe.** La ligne orange part de 119 k€ et descend par paliers qui sont exactement les événements de la frise : −15 (R3 évité) et −10 (réductions R4 et R5) au mois 2, −45 (R1 transféré) au mois 3, +9 (nouveau risque transporteurs) au mois 4, −6 (R4 déclenché puis clos) au mois 5, −18 (R2 clos) au mois 6, +6 (R6 remonte) au mois 7 — deux remontées, visibles comme des accidents sur une descente —, puis la pente finale jusqu'à 0. Les barres bleues et la ligne verte racontent la même histoire par les effectifs : 8 ouverts au départ, 9 clos à la réception.
 
 # Pièges classiques
 
@@ -299,7 +300,7 @@ Après réponses, le registre du chantier vaut 53 k€ d'EMV ; la ligne de base 
 
 ![Exercice 3 : le besoin de trésorerie simulé (P90 indépendant 108 k€, P90 corrélé 120 k€, P99 150 k€) face aux couvertures — réserve pour imprévus 55 k€ seule, puis 120 k€ avec la gestion ; la zone rouge marque le découvert au P99](img/risques-ex3-decision.svg)
 
-**Sur le graphe.** Les deux barres horizontales bleues mesurent les couvertures (55 k€ pour la réserve d'imprévus seule, 120 k€ avec la gestion) ; les trois repères verticaux sont les besoins simulés. Le P90 indépendant (108) tombe dans la zone verte de la couverture 120 ; le P90 corrélé (120) arrive exactement au bord — zéro marge ; le P99 (150) dépasse de 30 k€ et entre dans la zone rouge : aucun montage de réserves raisonnable ne le couvre, c'est un problème de décision. C'est la lecture à présenter au comité : « les réserves couvrent l'aléa identifié au P90 ; le scénario extrême se traite par le périmètre et par les déclencheurs, pas par de la trésorerie immobilisée ».
+**Sur le graphe.** Les deux barres horizontales bleues mesurent les couvertures (55 k€ pour la réserve d'imprévus seule, 120 k€ avec la gestion) ; les trois repères verticaux sont les besoins simulés. Le P90 indépendant (108) tombe sous la couverture de 120, avec 12 k€ de marge ; le P90 corrélé (120) arrive exactement au bord — zéro marge ; le P99 (150) dépasse de 30 k€ et entre dans la zone rouge : aucun montage de réserves raisonnable ne le couvre, c'est un problème de décision. C'est la lecture à présenter au comité : « les réserves couvrent l'aléa identifié au P90 ; le scénario extrême se traite par le périmètre et par les déclencheurs, pas par de la trésorerie immobilisée ».
 
 # Ce qu'il faut retenir
 

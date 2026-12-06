@@ -1,57 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430">
-  <title>Grandeurs pilotables du projet Valram : backlog initial 210 points, re-négocié 152, capacité 40 points par sprint, release imposée au sprint 12</title>
-  <rect x="5" y="5" width="910" height="420" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Deux courbes de backlog face à la capacité — Valram, sprints 7 à 13</text>
-
-  <!-- Axes -->
-  <line x1="110" y1="380" x2="860" y2="380" stroke="#374151" stroke-width="2"/>
-  <line x1="110" y1="380" x2="110" y2="60" stroke="#374151" stroke-width="2"/>
-  <!-- Graduation x : sprints 7 à 13 (125 px par sprint) -->
-  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
-    <text x="110" y="400">s7</text><text x="235" y="400">s8</text><text x="360" y="400">s9</text>
-    <text x="485" y="400">s10</text><text x="610" y="400">s11</text><text x="735" y="400">s12</text><text x="860" y="400">s13</text>
-  </g>
-  <g stroke="#9ca3af" stroke-width="1">
-    <line x1="235" y1="377" x2="235" y2="383"/><line x1="360" y1="377" x2="360" y2="383"/>
-    <line x1="485" y1="377" x2="485" y2="383"/><line x1="610" y1="377" x2="610" y2="383"/>
-    <line x1="735" y1="377" x2="735" y2="383"/><line x1="860" y1="377" x2="860" y2="383"/>
-  </g>
-  <!-- Graduation y : 0 à 240 points, y = 380 - 1.3333 v -->
-  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
-    <text x="100" y="384">0</text><text x="100" y="304">60</text><text x="100" y="224">120</text>
-    <text x="100" y="144">180</text><text x="100" y="64">240</text>
-  </g>
-  <g stroke="#9ca3af" stroke-width="1">
-    <line x1="107" y1="300" x2="113" y2="300"/><line x1="107" y1="220" x2="113" y2="220"/>
-    <line x1="107" y1="140" x2="113" y2="140"/><line x1="107" y1="60" x2="113" y2="60"/>
-  </g>
-  <text x="30" y="230" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 30 230)">points de backlog restant</text>
-
-  <!-- Grille légère -->
-  <g stroke="#e5e7eb" stroke-width="1">
-    <line x1="110" y1="300" x2="860" y2="300"/><line x1="110" y1="220" x2="860" y2="220"/>
-    <line x1="110" y1="140" x2="860" y2="140"/><line x1="110" y1="60" x2="860" y2="60"/>
-  </g>
-
-  <!-- Capacité : (s7, 0) → (s13, 240) : (110,380) → (860,60) -->
-  <line x1="110" y1="380" x2="860" y2="60" stroke="#059669" stroke-width="2.5"/>
-  <text x="560" y="170" font-family="Arial, sans-serif" font-size="13" fill="#059669" font-weight="bold" transform="rotate(-26 560 170)">capacité 40 pts/sprint</text>
-
-  <!-- Backlog initial 210 : (s7,210) → zéro à s12,25 : (110,100) → (766,380) -->
-  <line x1="110" y1="100" x2="766" y2="380" stroke="#2563eb" stroke-width="2.5"/>
-  <text x="255" y="140" font-family="Arial, sans-serif" font-size="13" fill="#2563eb" font-weight="bold">backlog initial : 210 pts</text>
-  <text x="255" y="158" font-family="Arial, sans-serif" font-size="12" fill="#2563eb">croisement s12,25 → après R3 ✗</text>
-
-  <!-- Backlog re-négocié 152 : (s7,152) → zéro à s10,8 : (110,177) → (585,380) -->
-  <line x1="110" y1="177" x2="585" y2="380" stroke="#ea580c" stroke-width="2.5"/>
-  <text x="150" y="330" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" font-weight="bold">backlog re-négocié : 152 pts</text>
-  <text x="150" y="348" font-family="Arial, sans-serif" font-size="12" fill="#ea580c">croisement s10,8 → avant R3 ✓</text>
-
-  <!-- Release imposée s12 -->
-  <line x1="735" y1="60" x2="735" y2="380" stroke="#7c3aed" stroke-width="2" stroke-dasharray="10 6"/>
-  <text x="735" y="52" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" font-weight="bold" text-anchor="middle">R3 imposée : sprint 12</text>
-
-  <!-- Croisements -->
-  <circle cx="766" cy="380" r="5" fill="#2563eb"/>
-  <circle cx="585" cy="380" r="5" fill="#ea580c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+  <title>Capacité cumulée de 40 points par sprint depuis le sprint 7 face aux backlogs de 210 et 152 points</title>
+  <rect x="5" y="5" width="910" height="430" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="32.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Capacité cumulée face au backlog restant — Valram, sprints 7 à 13</text>
+  <line x1="110.0" y1="380.0" x2="860.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="384.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">0</text>
+  <line x1="110.0" y1="305.0" x2="860.0" y2="305.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="309.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">60</text>
+  <line x1="110.0" y1="230.0" x2="860.0" y2="230.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="234.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">120</text>
+  <line x1="110.0" y1="155.0" x2="860.0" y2="155.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="159.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">180</text>
+  <line x1="110.0" y1="80.0" x2="860.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="84.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">240</text>
+  <line x1="110.0" y1="380.0" x2="110.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="110.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s7</text>
+  <line x1="235.0" y1="380.0" x2="235.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="235.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s8</text>
+  <line x1="360.0" y1="380.0" x2="360.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="360.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s9</text>
+  <line x1="485.0" y1="380.0" x2="485.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="485.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s10</text>
+  <line x1="610.0" y1="380.0" x2="610.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="610.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s11</text>
+  <line x1="735.0" y1="380.0" x2="735.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="735.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s12</text>
+  <line x1="860.0" y1="380.0" x2="860.0" y2="385.0" stroke="#374151" stroke-width="1"/>
+  <text x="860.0" y="400.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">s13</text>
+  <text x="35.0" y="220.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" transform="rotate(-90 35 220)">points</text>
+  <polygon points="110.0,380.0 122.5,373.0 135.0,367.2 147.5,361.6 160.0,356.0 172.5,350.6 185.0,345.2 197.5,339.8 210.0,334.4 222.5,329.1 235.0,323.8 247.5,318.4 260.0,313.2 272.5,307.9 285.0,302.6 297.5,297.3 310.0,292.1 322.5,286.9 335.0,281.6 347.5,276.4 360.0,271.2 372.5,265.9 385.0,260.7 397.5,255.5 410.0,250.3 422.5,245.1 435.0,239.9 447.5,234.7 460.0,229.5 472.5,224.4 485.0,219.2 497.5,214.0 510.0,208.8 522.5,203.6 535.0,198.5 547.5,193.3 560.0,188.1 572.5,183.0 585.0,177.8 597.5,172.7 610.0,167.5 622.5,162.3 635.0,157.2 647.5,152.0 660.0,146.9 672.5,141.7 685.0,136.6 697.5,131.5 710.0,126.3 722.5,121.2 735.0,116.0 747.5,110.9 760.0,105.7 772.5,100.6 785.0,95.5 797.5,90.3 810.0,85.2 822.5,80.1 835.0,74.9 847.5,69.8 860.0,64.7 860.0,95.3 847.5,100.2 835.0,105.1 822.5,109.9 810.0,114.8 797.5,119.7 785.0,124.5 772.5,129.4 760.0,134.3 747.5,139.1 735.0,144.0 722.5,148.8 710.0,153.7 697.5,158.5 685.0,163.4 672.5,168.3 660.0,173.1 647.5,178.0 635.0,182.8 622.5,187.7 610.0,192.5 597.5,197.3 585.0,202.2 572.5,207.0 560.0,211.9 547.5,216.7 535.0,221.5 522.5,226.4 510.0,231.2 497.5,236.0 485.0,240.8 472.5,245.6 460.0,250.5 447.5,255.3 435.0,260.1 422.5,264.9 410.0,269.7 397.5,274.5 385.0,279.3 372.5,284.1 360.0,288.8 347.5,293.6 335.0,298.4 322.5,303.1 310.0,307.9 297.5,312.7 285.0,317.4 272.5,322.1 260.0,326.8 247.5,331.6 235.0,336.2 222.5,340.9 210.0,345.6 197.5,350.2 185.0,354.8 172.5,359.4 160.0,364.0 147.5,368.4 135.0,372.8 122.5,377.0 110.0,380.0" fill="#9ca3af" opacity="0.25"/>
+  <line x1="110.0" y1="380.0" x2="860.0" y2="80.0" stroke="#374151" stroke-width="2.5"/>
+  <text x="397.5" y="287.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#374151" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">capacité cumulée : 40 pts/sprint</text>
+  <text x="397.5" y="303.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">bande grise : ± 1 écart-type</text>
+  <line x1="110.0" y1="117.5" x2="860.0" y2="117.5" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="118.0" y="109.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">backlog initial : 210 pts</text>
+  <line x1="110.0" y1="190.0" x2="860.0" y2="190.0" stroke="#059669" stroke-width="2.5"/>
+  <text x="118.0" y="182.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">backlog re-négocié : 152 pts</text>
+  <line x1="735.0" y1="67.5" x2="735.0" y2="380.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="729.0" y="84.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">R3 imposée : fin du sprint 12</text>
+  <line x1="766.2" y1="117.5" x2="766.2" y2="380.0" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="766.2" cy="117.5" r="6" fill="#2563eb"/>
+  <text x="774.2" y="139.5" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">s12,25 : trop tard</text>
+  <line x1="585.0" y1="190.0" x2="585.0" y2="380.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="585.0" cy="190.0" r="6" fill="#059669"/>
+  <text x="593.0" y="212.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">s10,8 : à temps</text>
+  <line x1="110.0" y1="380.0" x2="860.0" y2="380.0" stroke="#374151" stroke-width="2"/>
+  <text x="460.0" y="428.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">210 / 40 = 5,25 sprints → s12,25 ; 152 / 40 = 3,8 sprints → s10,8, soit plus d'un sprint d'avance sur la R3.</text>
 </svg>

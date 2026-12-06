@@ -43,13 +43,13 @@
   <rect x="60" y="386" width="840" height="44" fill="#eff6ff" stroke="#2563eb"/>
   <text x="72" y="413" font-size="12.5" fill="#1f2937" font-weight="bold">Somme des engagements</text>
   <text x="407" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">15,0</text>
-  <text x="602" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">14</text>
+  <text x="602" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">12</text>
   <text x="800" y="413" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">58</text>
   <rect x="60" y="430" width="840" height="44" fill="#fff7ed" stroke="#ea580c"/>
   <text x="72" y="457" font-size="12.5" fill="#1f2937" font-weight="bold">Couverture (÷ besoin)</text>
   <text x="407" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,88</text>
-  <text x="602" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,17</text>
+  <text x="602" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,00</text>
   <text x="800" y="457" text-anchor="middle" font-size="13" font-weight="bold" fill="#ea580c">1,18</text>
   <text x="460" y="500" text-anchor="middle" font-size="12" fill="#374151">Engagement dans l'unité du KR vedette : points de part de CA (O1), points de taux de service (O2), points de numérisation (O3).</text>
-  <text x="460" y="519" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Couverture &gt; 1 : les engagements dépassent le besoin — voulu, car tous les projets ne tiendront pas leur promesse.</text>
+  <text x="460" y="519" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Couverture voulue entre 1,3 et 2,0, car tous les projets ne tiendront pas leur promesse : O2 et O3 sont sous le plancher.</text>
 </svg>

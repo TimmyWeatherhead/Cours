@@ -67,6 +67,6 @@
   <text x="830" y="384" text-anchor="middle" font-size="12" fill="#6b7280">480 j-h</text>
   <text x="830" y="404" text-anchor="middle" font-size="12" fill="#ea580c" font-weight="bold">0 OKR</text>
   <text x="830" y="422" text-anchor="middle" font-size="12" fill="#ea580c" font-weight="bold">candidat à l'arrêt</text>
-  <text x="460" y="492" text-anchor="middle" font-size="12" fill="#374151">Couverture des KR vedettes : O1 (8+5+2)/8 = 1,88 · O2 (6+4+2)/12 = 1,17 · O3 (40+18)/49 = 1,18</text>
-  <text x="460" y="512" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Les engagements dépassent le besoin : voulu — à 65 % de rendement, 15 points engagés rendent 9,75 ≥ 8 attendus.</text>
+  <text x="460" y="492" text-anchor="middle" font-size="12" fill="#374151">Couverture des KR vedettes : O1 (8+5+2)/8 = 1,88 · O2 (6+4+2)/12 = 1,00 · O3 (40+18)/49 = 1,18</text>
+  <text x="460" y="512" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Sur O1, 15 points engagés rendent 9,75 ≥ 8 à 65 % de rendement ; O2 (1,00) et O3 (1,18) restent sous le plancher de 1,3.</text>
 </svg>

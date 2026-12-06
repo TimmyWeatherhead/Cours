@@ -12,35 +12,28 @@
   </defs>
   <rect x="4" y="4" width="912" height="512" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text class="tt h" x="40" y="36">Dessin 8 · Remplissage de la capacité par score décroissant (exemple travaillé)</text>
-
-  <!-- barres (échelle : 0,26 px par j-h, origine x = 240) -->
-  <rect x="240" y="90" width="161" height="30" fill="#2563eb"/>
-  <rect x="240" y="146" width="140" height="30" fill="#2563eb"/>
-  <rect x="240" y="202" width="125" height="30" fill="#2563eb"/>
-  <rect x="240" y="258" width="109" height="30" fill="#2563eb"/>
-  <rect x="240" y="314" width="78" height="30" fill="#2563eb"/>
-  <rect x="240" y="370" width="198" height="30" fill="#e5e7eb" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
-
-  <text class="t h" x="232" y="109" text-anchor="end">A (4,25) — 620 j-h</text>
-  <text class="t h" x="232" y="165" text-anchor="end">B (3,65) — 540 j-h</text>
-  <text class="t h" x="232" y="221" text-anchor="end">E (3,60) — 480 j-h</text>
-  <text class="t h" x="232" y="277" text-anchor="end">D (3,35) — 420 j-h</text>
-  <text class="t h" x="232" y="333" text-anchor="end">C (3,30) — 300 j-h</text>
-  <text class="t h" x="232" y="389" text-anchor="end">G (3,00) — 760 j-h</text>
-
-  <!-- cumuls -->
-  <text class="t h" x="409" y="109">cumul 620 j-h</text>
-  <text class="t h" x="388" y="165">cumul 1 160 j-h</text>
-  <text class="t h" x="373" y="221">cumul 1 640 j-h</text>
-  <text class="t h" x="357" y="277">cumul 2 060 j-h</text>
-  <text class="t h b" x="326" y="333" fill="#059669">cumul 2 360 j-h · marge 40 ✓</text>
-  <text class="t h b" x="446" y="389" fill="#dc2626">3 120 &gt; 2 400 : reportée (−720)</text>
-
-  <!-- ligne de capacité -->
-  <line x1="864" y1="70" x2="864" y2="430" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
-  <text class="t h b" x="864" y="60" text-anchor="middle" fill="#dc2626">capacité : 2 400 j-h</text>
-
-  <!-- notes -->
-  <text class="t h" x="60" y="472">On remplit par score décroissant jusqu'à C : 2 360 j-h, marge 40 j-h gardée pour les aléas.</text>
-  <text class="t h" x="60" y="492">G (760 j-h) ne tient pas dans la marge : premier au pipeline pour le prochain arbitrage.</text>
+  <text class="s h" x="40" y="58">Chaque barre commence où s'arrête la précédente : sa fin est le cumul des charges admises.</text>
+  <text class="t h" x="240" y="104" text-anchor="end">A (4,25) — 620 j-h</text>
+  <rect x="250.0" y="84" width="105.4" height="28" fill="#2563eb"/>
+  <text class="s h" x="355.4" y="128" text-anchor="end">cumul 620 j-h</text>
+  <text class="t h" x="240" y="156" text-anchor="end">B (3,65) — 540 j-h</text>
+  <rect x="355.4" y="136" width="91.8" height="28" fill="#2563eb"/>
+  <text class="s h" x="447.2" y="180" text-anchor="end">cumul 1 160 j-h</text>
+  <text class="t h" x="240" y="208" text-anchor="end">E (3,60) — 480 j-h</text>
+  <rect x="447.2" y="188" width="81.6" height="28" fill="#2563eb"/>
+  <text class="s h" x="528.8" y="232" text-anchor="end">cumul 1 640 j-h</text>
+  <text class="t h" x="240" y="260" text-anchor="end">D (3,35) — 420 j-h</text>
+  <rect x="528.8" y="240" width="71.4" height="28" fill="#2563eb"/>
+  <text class="s h" x="600.2" y="284" text-anchor="end">cumul 2 060 j-h</text>
+  <text class="t h" x="240" y="312" text-anchor="end">C (3,30) — 300 j-h</text>
+  <rect x="600.2" y="292" width="51.0" height="28" fill="#2563eb"/>
+  <text class="s h b" x="651.2" y="336" text-anchor="end">cumul 2 360 j-h · marge 40 ✓</text>
+  <text class="t h" x="240" y="364" text-anchor="end">G (3,00) — 760 j-h</text>
+  <rect x="651.2" y="344" width="129.2" height="28" fill="#e5e7eb" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="t h b" x="643.2" y="363" text-anchor="end">cumul 3 120 j-h &gt; 2 400 : reportée</text>
+  <line x1="658.0" y1="72" x2="658.0" y2="378" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text class="t h b" x="664.0" y="82" style="fill:#dc2626">capacité : 2 400 j-h</text>
+  <line x1="250" y1="378" x2="250" y2="78" stroke="#9ca3af"/>
+  <text class="t h" x="60" y="478">On remplit par score décroissant jusqu'à C : 2 360 j-h, marge 40 j-h gardée pour les aléas.</text>
+  <text class="t h" x="60" y="498">G (760 j-h) ne tient pas dans la marge : premier au pipeline pour le prochain arbitrage.</text>
 </svg>
