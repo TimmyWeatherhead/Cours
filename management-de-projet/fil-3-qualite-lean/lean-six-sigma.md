@@ -16,6 +16,14 @@ Une ligne d'usinage tourne, le client reçoit ses carters, et pourtant chaque se
 
 Six Sigma est né chez Motorola dans les années 1980 d'un constat simple : un processus « correct » à 99 % produit encore des milliers de pièces défectueuses par million. L'idée est de raisonner en dispersion (l'écart-type, noté σ, sigma) autour de la cible demandée par le client, et de se donner pour objectif que la tolérance contienne six fois cet écart-type de part et d'autre — d'où le nom. À ce niveau, le taux de défauts tombe à 3,4 par million d'opportunités.
 
+::: facile
+Une machine fait des pièces avec des défauts.
+On trie les pièces chaque semaine.
+Le problème revient toujours.
+Une méthode cherche la cause des défauts.
+Son nom vient de la lettre grecque **sigma**.
+:::
+
 ## Ce que le mot « sigma » veut dire ici
 
 Pour une cote usinée, le client fixe une tolérance : une limite de spécification inférieure (LSI) et une limite supérieure (LSS). Toute pièce entre les deux est bonne ; toute pièce dehors est un défaut. La production réelle forme une distribution : une moyenne μ (où le processus est centré) et un écart-type σ (sa dispersion). Le défaut n'est pas une fatalité morale, c'est le recouvrement de deux objets mesurables : la tolérance, qui vient du client, et la distribution, qui vient du processus.
@@ -23,6 +31,14 @@ Pour une cote usinée, le client fixe une tolérance : une limite de spécificat
 $$\text{Défaut} = \text{pièce hors de } [\text{LSI} ; \text{LSS}]$$
 
 Toute la mécanique Six Sigma consiste à jouer sur les deux leviers : **centrer** la moyenne sur la cible et **réduire** σ. On verra que le premier levier est presque gratuit et que le second coûte de l'ingénierie — les confondre est l'une des erreurs les plus chères du métier.
+
+::: facile
+Le client donne une tolérance : 2 limites.
+Les pièces sont un peu différentes les unes des autres.
+La lettre **sigma** mesure ces différences.
+On **centre** les pièces sur la cible.
+On **réduit** les différences.
+:::
 
 ## DMAIC : un projet structuré, pas une chasse aux idées
 
@@ -41,11 +57,25 @@ flowchart TB
 
 Ce que DMAIC apporte par rapport à un Kaizen event, c'est la **preuve**. Un Kaizen améliore souvent vite et bien, mais sans mesurer avant ni contrôler après ; on ne sait pas dire combien le gain vaut, ni s'il dure. DMAIC impose une ligne de base chiffrée (Measure) et un verrouillage instrumenté (Control).
 
+::: facile
+Chaque progrès est un projet de 3 à 6 mois.
+Le projet suit 5 étapes.
+On décrit le problème et on mesure.
+On cherche la cause et on la corrige.
+Puis on vérifie que le progrès tient.
+On mesure avant et après : on a une **preuve**.
+:::
+
 ## Ce que Six Sigma ne sait pas faire
 
 Six Sigma brille quand un processus **répétitif et mesurable** produit un défaut quantifiable : usinage, assemblage, câblage, facturation, logistique. Il échoue ou déraille dans trois cas. Quand le défaut vient de la **conception** du produit et non du processus de production : aucun réglage ne rattrapera un alésage impossible à usiner, il faut alors passer à la conception (DFSS, Design for Six Sigma). Quand le processus n'est **pas encore stabilisé** : réduire σ d'un flux chaotique n'a pas de sens, il faut d'abord standardiser avec les outils Lean. Quand les données n'existent pas ou mentent : un DMAIC sur des mesures non fiables produit des conclusions fausses avec une assurance parfaite. C'est pourquoi Lean et Six Sigma se combinent en Lean Six Sigma : le Lean fluidifie et stabilise, Six Sigma réduit la variabilité.
 
 > **À retenir** : Six Sigma transforme « il y a trop de défauts » en un projet chiffré : mesurer la dispersion (σ), la comparer à la tolérance (Cp, Cpk), compter les défauts (DPMO), prouver les causes, corriger, puis verrouiller avec une carte de contrôle.
+
+::: facile
+Cette méthode marche bien pour un travail répété et mesurable.
+Elle marche mal pour un travail unique.
+:::
 
 # Les règles et les indicateurs
 

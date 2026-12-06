@@ -16,9 +16,22 @@ Le cycle de vie d'un projet décrit des phases : on exprime le besoin, on conço
 
 Le cycle en V, né de l'ingénierie système pour les programmes de systèmes embarqués (défense, puis automobile et machine spéciale), répond à ce défaut par une règle simple : **chaque niveau de description a son niveau de preuve**. On ne descend dans le détail qu'à condition de savoir comment on remontra. Le V n'est donc pas une cascade redevenue à la mode : c'est un contrat de preuve entre deux descentes — celle des exigences à gauche, celle des essais à droite.
 
+::: facile
+Un projet a plusieurs phases.
+On exprime le besoin, on conçoit, on réalise, on teste.
+Si on teste seulement à la fin, on trouve les erreurs trop tard.
+Le **cycle en V** prévoit un test pour chaque étape.
+:::
+
 ## La descente : décomposer sans perdre le besoin
 
 La branche gauche du V décompose, du général au particulier. On part des besoins du client, on les traduit en exigences chiffrées (le dossier de spécification), on en déduit l'architecture du système (quels sous-ensembles, quelles interfaces), puis la conception détaillée (plans de pièces, programmes d'automatisme). La question posée à chaque niveau est toujours la même : *que faut-il pour satisfaire le niveau au-dessus ?* Si une exigence du haut ne se retrouve nulle part en bas, elle sera oubliée ; si un détail du bas ne remonte à rien en haut, il est une spéculation coûteuse.
+
+::: facile
+Le côté gauche du V descend.
+On part du besoin du client.
+On le découpe en parties de plus en plus petites.
+:::
 
 ## La remontée : prouver, pas expliquer
 
@@ -39,6 +52,13 @@ flowchart TB
 ![Le cycle en V : à gauche la descente des besoins vers la conception détaillée, à droite la remontée des essais unitaires vers l'acceptation, avec quatre flèches en miroir qui relient chaque document à l'essai qui le valide](img/cycle-en-v-schema.svg)
 
 > **À retenir** : le cycle en V n'est pas un planning, c'est un contrat de preuve. Chaque flèche horizontale dit « cet essai vérifie ce document » ; si la paire n'existe pas, le niveau n'est pas maîtrisé et la réception devient un examen de rattrapage.
+
+::: facile
+Le côté droit du V remonte.
+On teste chaque partie.
+Puis on teste l'ensemble.
+Chaque test **prouve** qu'une étape de gauche est bien faite.
+:::
 
 # Les règles et les indicateurs
 

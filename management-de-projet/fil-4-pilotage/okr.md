@@ -28,6 +28,13 @@ flowchart TB
     R -->|"réallocation<br/>de capacité"| P
 ```
 
+::: facile
+Chaque projet est bon tout seul.
+Pourtant, l'entreprise avance peu vers son but.
+Un **objectif** dit où aller.
+Des **résultats clés** chiffrés disent si on y arrive.
+:::
+
 ## La cascade : l'année fixe le cap, le trimestre fixe la cible, le projet porte le résultat
 
 Le dessin 1 montre la cascade complète du groupe. En haut, la stratégie. Au milieu, les trois OKR annuels : O1 « devenir la référence export » (engagement), O2 « rendre l'activité rentable et fiable » (engagement), O3 « faire du catalogue numérique l'outil de vente n° 1 » (aspiration). Chaque OKR porte deux KR chiffrés, cascadés en cibles trimestrielles — le KR1.1 (part du CA) passe par 24 %, 26 %, 28 % puis 30 %. En bas, les six projets du portefeuille : les cinq hérités de l'arbitrage du fil (A conditionnement, B soudure, C traçabilité, D stockage, E palettisation — 2 360 j-h) et G — produit export, 760 j-h — que l'alignement OKR fait sortir du pipeline : sa contribution de +8 points sur le KR1.1 décide le comité à l'admettre, avec démarrage différé jusqu'à ce qu'un gel libère la capacité. La capacité de l'année est portée à 7 chefs × 400 j = 2 800 j-h ; la vérification se fera au moment du démarrage de G.
@@ -38,9 +45,21 @@ Ce que cela représente : chaque flèche descendante porte un chiffre. La strat�
 
 > **À retenir** : l'OKR relie la stratégie aux projets par des contributions chiffrées — un objectif qualitatif, trois à quatre résultats chiffrés, et chaque projet qui engage des points sur les résultats qu'il porte.
 
+::: facile
+La stratégie donne des objectifs pour l'année.
+Chaque trimestre a des cibles chiffrées.
+Chaque projet aide à atteindre une cible.
+:::
+
 ## Ce que les OKR ne savent pas faire
 
 Un OKR ne pilote pas l'exécution : le planning, les jalons et l'[EVM](evm.md) restent les outils du « comment », l'OKR dit seulement le « pourquoi chiffré ». Il n'est pas non plus un instrument de notation individuelle : dès qu'un KR sert de bonus, il cesse d'être un instrument de vérité (piège n° 1). Enfin, l'aspiration se rate sans drame — c'est même son rôle — à condition de l'avoir déclarée comme telle ; et sans métriques fiables comme celles que l'EVM et le portefeuille ont installées dans ce fil, l'OKR se réduit à de la littérature annuelle.
+
+::: facile
+Les objectifs disent quoi atteindre.
+Le planning dit comment faire.
+Il faut les 2.
+:::
 
 # Les règles et les indicateurs
 

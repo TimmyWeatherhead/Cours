@@ -16,6 +16,14 @@ Une équipe de 8 personnes maintient un produit SaaS de gestion des congés, dé
 
 Le problème n'est pas le rythme ni le flux pris séparément : c'est leur cohabitation. Un engagement Scrum rempli à 100 % casse à la première urgence ; un flux Kanban pur ne donne aucun point de comparaison d'un mois sur l'autre. Scrumban part d'un constat simple : **garder le tempo de Scrum, mais ne jamais remplir le sprint à 100 %**.
 
+::: facile
+Une équipe crée de nouvelles fonctions.
+Elle reçoit aussi des urgences.
+Scrum aime le travail prévu.
+Kanban aime le flux continu.
+Il faut les 2 ensemble.
+:::
+
 ## Le sprint d'engagement et le buffer d'urgence
 
 Scrumban garde la boîte de temps de Scrum : 2 semaines, une Sprint Planning, une revue, une rétrospective. Mais l'engagement pris en Planning ne couvre qu'une partie de la capacité — ici 80 % — et le reste forme un **buffer d'urgence** : de la capacité délibérément laissée libre pour absorber les interruptions sans casser l'engagement (dessin 3).
@@ -33,6 +41,13 @@ flowchart TB
 
 Le schéma montre les deux réservoirs qui se remplissent en parallèle puis convergent vers la même revue : l'engagement est prévisible, le buffer est flexible. La rétrospective sert de vanne de réglage : si les urgences ont débordé du buffer deux sprints de suite, on le passe à 25 % de la capacité.
 
+::: facile
+La méthode **Scrumban** garde le sprint de 2 semaines.
+L'équipe s'engage sur une partie de son temps.
+Elle garde le reste pour les urgences.
+Cette réserve s'appelle le **tampon**.
+:::
+
 ## Quand choisir Scrumban — et quand ne pas le choisir
 
 La méthode n'est ni un Scrum amélioré ni un Kanban à horaires. Elle se justifie par deux conditions cumulées : l'équipe a besoin d'une **cadence** (release, démonstration, engagement) et subit des **interruptions** qui arrivent chaque semaine. Une seule des deux conditions → Scrum ou Kanban, pas l'hybride (dessin 2).
@@ -43,6 +58,13 @@ Le test du terrain est chiffré : si les urgences dépassent en moyenne 10 % de 
 
 > **À retenir** : Scrumban ne mélange pas tout et n'importe quoi ; il sépare la capacité en deux réservoirs aux règles distinctes — un engagement prévisible et un buffer qui absorbe le flux imprévisible.
 
+::: facile
+Scrumban sert quand on a 2 besoins.
+L'équipe a besoin d'un rythme régulier.
+Elle reçoit aussi beaucoup d'urgences.
+Avec peu d'urgences, Scrum suffit.
+:::
+
 ## Le board hybride : colonnes de flux et file d'urgences
 
 Le board combine le Kanban et le sprint. Les colonnes sont les mêmes qu'en Kanban, avec des limites de WIP ; une colonne **Urgences** sur la gauche reçoit les interruptions, avec sa propre limite (dessin 1). Une carte qui entre dans « Urgences » ne passe pas par le backlog produit : c'est la définition même d'une interruption, elle tire son travail du buffer, pas de l'engagement.
@@ -52,6 +74,14 @@ Le board combine le Kanban et le sprint. Les colonnes sont les mêmes qu'en Kanb
 Sur ce board, le débit mesuré du sprint 14 est de 3 cartes par jour et la limite de WIP totale (En cours + En revue + Urgences actives) est de 9 cartes. La loi de Little, vue dans le cours [Kanban](kanban.md), donne le temps de cycle :
 
 $$T = \frac{\text{WIP}}{D} = \frac{9}{3} = 3 \text{ jours}$$
+
+::: facile
+Le tableau a des colonnes, comme Kanban.
+Chaque colonne a un nombre maximum de tâches.
+Une colonne à gauche reçoit les **urgences**.
+On divise le nombre de tâches en cours par le débit.
+On obtient le temps moyen d'une tâche.
+:::
 
 # Les règles et les indicateurs
 

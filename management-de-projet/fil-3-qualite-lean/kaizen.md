@@ -16,6 +16,13 @@ Le cours [Lean](lean.md) a donné la carte : où sont les gaspillages, où passe
 
 La différence avec un projet d'amélioration classique n'est pas la taille du gain mais le moteur : un projet Six Sigma mobilise des experts sur des semaines pour un saut chiffré ; un kaizen mobilise l'équipe elle-même sur des heures pour un pas modeste — mais tous les jours, sur tous les postes. Les deux se complètent, ils ne se remplacent pas (le fil le montrera avec [Lean Six Sigma](lean-six-sigma.md)).
 
+::: facile
+Une carte montre les problèmes.
+Elle fait peu avancer à elle seule.
+Le **kaizen** fait de petits progrès chaque jour.
+Ce sont les opérateurs qui proposent ces progrès.
+:::
+
 ## Le PDCA : la boucle d'un pas d'amélioration
 
 Chaque pas de kaizen suit la même boucle : Planifier (observer, mesurer, émettre une hypothèse), Faire (essayer sur une machine, un jour), Vérifier (comparer les mesures avant/après), Agir (standardiser si c'est mieux, dérouler ailleurs, ou abandonner honnêtement).
@@ -34,6 +41,15 @@ La boucle n'a pas de fin par accident : c'est sa définition. Le standard d'aujo
 
 > **À retenir** : un pas de kaizen n'est terminé que lorsque le nouveau fonctionnement est écrit dans un standard et vérifié par des mesures — sinon il s'efface en trois semaines.
 
+::: facile
+Chaque progrès suit 4 étapes.
+1. On **prévoit** : on observe et on mesure.
+2. On **fait** : on essaie en petit.
+3. On **vérifie** : on mesure le résultat.
+4. On **agit** : on garde la bonne solution.
+Puis on recommence.
+:::
+
 ## Le chantier kaizen de 5 jours
 
 L'unité de travail du kaizen est le **chantier** : une semaine, une équipe mixte (2 opérateurs, 1 chef d'équipe, 1 méthodes, 1 maintenance), un objectif chiffré unique. Le déroulé type (dessin 2) :
@@ -48,6 +64,13 @@ flowchart TB
 
 Le jour 5 se termine par une présentation des opérateurs eux-mêmes à la direction : c'est le garde-fou contre le « kaizen de bureau », fait par les méthodes seuls dans un salon.
 
+::: facile
+Un **chantier kaizen** dure 1 semaine.
+Une petite équipe mixte y travaille.
+Elle observe, essaie et mesure.
+Le 5e jour, les opérateurs présentent le résultat à la direction.
+:::
+
 ## Le SMED : l'exemple emblématique
 
 Le changement de série se décompose en **opérations internes** (machine arrêtée obligatoirement : débrasage, montage du nouvel outillage) et **opérations externes** (réalisables machine en marche : préparer les pièces, apporter l'outillage). La règle SMED tient en deux mouvements : séparer puis convertir (dessin 3).
@@ -58,6 +81,14 @@ Le changement de série se décompose en **opérations internes** (machine arrê
 ![Décomposition SMED du changement de série : avant, 32 minutes internes en rouge et 13 minutes externes mal placées dans la zone machine arrêtée ; après, 12 minutes internes et la préparation déplacée en zone machine en marche, de 45 à 12 minutes](img/kaizen-smed.svg)
 
 Ce que cela représente : le temps de changement n'est pas une fatalité technique, c'est une somme d'habitudes. La mesure avant/après le prouve — et la carte de contrôle montre que le gain **tient** dans le temps, ce qui est la vraie difficulté (dessin 4).
+
+::: facile
+On change d'outil sur une machine.
+Pendant ce temps, la machine est arrêtée.
+On prépare le plus de choses possible avant l'arrêt.
+On rend le reste plus rapide.
+Le changement d'outil devient beaucoup plus court.
+:::
 
 # Les règles et les indicateurs
 

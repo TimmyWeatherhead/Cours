@@ -14,6 +14,13 @@ resume: Identifier exhaustivement les acteurs d'un projet, les classer par pouvo
 
 Les six maillons précédents ont outillé le « quoi » : le [cycle de vie](cycle-de-vie.md) découpe les phases, [Waterfall et le chemin critique](waterfall-chemin-critique.md) séquencent, [PRINCE2](prince2.md) et [Stage-Gate](stage-gate.md) encadrent les décisions, le [PMBOK](pmbok.md) range tout dans une boîte à outils. Mais sur le terrain, la première cause d'échec n'est jamais un planning mal fait : c'est un acteur oublié qui surgit au pire moment. La refonte d'un atelier de conditionnement peut être propre sur tous les indicateurs (CPI, SPI, jalons) et s'effondrer au jalon de mise en service parce qu'une personne qui n'a jamais été invitée à une réunion dispose du seul avis que la loi exige. Ce maillon traite le domaine n° 1 du PMBOK : **parties prenantes** — qui gagne, qui perd, qui décide, qui bloque, et à quel rythme on parle à chacun.
 
+::: facile
+Un bon planning suffit rarement.
+Beaucoup de projets échouent à cause des personnes.
+Il faut donc connaître toutes les **parties prenantes**.
+Ce sont les personnes que le projet touche.
+:::
+
 ## Le caste : énumérer sans en oublier, puis nommer le rôle
 
 Tout commence par une liste — le **caste** — construite avec une règle simple : on énumère jusqu'à ce que la question « qui peut, par la loi ou par le contrat, empêcher la mise en service ? » ne trouve plus de réponse nouvelle. Pour la refonte de l'atelier de conditionnement, la liste s'arrête à 11 acteurs, chacun porteur d'un rôle précis :
@@ -34,6 +41,13 @@ Tout commence par une liste — le **caste** — construite avec une règle simp
 
 La règle qui sauve les projets : **un rôle manque dans le caste, un blocage apparaît au jalon final**. Les valideurs (HSE, qualité) sont les plus dangereux à oublier, car leur accord conditionne légalement des jalons ; les « subis » (voisinage) le sont presque autant, car ils peuvent saisir des tiers dès le premier désagrément.
 
+::: facile
+On fait la liste de toutes les parties prenantes.
+Cette liste s'appelle le **caste**.
+On note le rôle de chaque personne.
+Une personne oubliée peut bloquer le projet à la fin.
+:::
+
 ## La matrice pouvoir / intérêt : hiérarchiser l'effort
 
 Onze acteurs, mais pas onze relations au même niveau : un chef de projet a environ un jour par semaine pour la communication, il faut donc choisir où le dépenser. La **matrice pouvoir / intérêt** croise deux axes : le pouvoir (décider, bloquer, financer) et l'intérêt (le poids du projet dans les préoccupations de l'acteur). Quatre quadrants, quatre stratégies :
@@ -52,6 +66,13 @@ flowchart TB
 Le dessin 1 place les 11 acteurs : 4 en « gérer de près » (direction, production, HSE, qualité), 2 en « satisfaire » (CSE, clients pilotes), 4 en « tenir informé » (maintenance, achats, RH, fournisseurs), 1 en « surveiller » (voisinage). Le point contre-intuitif : HSE a un intérêt modeste — il ne regarde que son domaine — mais un pouvoir de blocage maximal, donc il monte dans le quadrant supérieur droit. On classe sur le **produit des deux axes**, pas sur l'un seulement.
 
 > **À retenir** : le caste énumère sans oublier, la matrice hiérarchise l'effort — et un valideur oublié vaut plus qu'un décideur mal informé.
+
+::: facile
+On classe les personnes avec 2 questions.
+A-t-elle du **pouvoir** sur le projet ?
+A-t-elle de l'**intérêt** pour le projet ?
+On s'occupe surtout des personnes qui ont les 2.
+:::
 
 # Les règles et les indicateurs
 

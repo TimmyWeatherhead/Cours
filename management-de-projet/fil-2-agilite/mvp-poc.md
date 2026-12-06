@@ -16,6 +16,14 @@ Une équipe produit travaille sur une application métier de gestion des interve
 
 Le *test and learn*, popularisé par le Lean Startup d'Eric Ries, retourne le problème : chaque investissement devient une **hypothèse mesurable**, et on paie le prix le plus bas possible pour la tester. La PoC et le MVP sont les deux instruments de ce test : la PoC achète une réponse technique à petit prix, le MVP achète une réponse d'usage sur un vrai produit réduit.
 
+::: facile
+Une équipe a beaucoup d'idées.
+Elle ignore lesquelles plaisent aux utilisateurs.
+Chaque idée devient une **hypothèse** à tester.
+On teste vite et à petit prix.
+Puis on apprend du résultat.
+:::
+
 ## Quatre objets à ne pas confondre
 
 Quatre mots circulent et se confondent sans arrêt, alors qu'ils ne posent pas la même question et ne coûtent pas le même prix (dessin 1) :
@@ -41,6 +49,14 @@ flowchart TB
 ```
 
 > **À retenir** : une PoC achète une réponse technique, un MVP achète une réponse d'usage ; l'un et l'autre ne valent que par le seuil chiffré fixé **avant** le lancement, et chaque étage de l'entonnoir coûte plusieurs fois le précédent.
+
+::: facile
+Il existe 4 objets différents.
+La **preuve de concept** vérifie qu'une idée marche techniquement.
+Le **prototype** est une maquette pour voir si on comprend l'écran.
+Le **produit minimum viable** est un vrai produit, très simple, testé par de vrais utilisateurs.
+Le **produit** complet vient après.
+:::
 
 # Les règles et les indicateurs
 

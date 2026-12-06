@@ -18,6 +18,13 @@ Le problème commence entre les équipes. L'équipe B a besoin d'une API que l'�
 
 Ce problème-là n'est pas un problème d'équipe, c'est un problème d'échelle : il faut une cadence commune de synchronisation, un seul backlog partagé et des rôles dont le métier est de gérer les dépendances. C'est exactement l'objet de SAFe (Scaled Agile Framework) : un cadre qui assemble des équipes Scrum et Kanban dans un « train » qui avance ensemble.
 
+::: facile
+6 équipes travaillent sur le même produit.
+Une équipe attend le travail d'une autre.
+Les problèmes arrivent entre les équipes.
+Il faut un rythme commun pour toutes les équipes.
+:::
+
 ## Le train agile et le Planning Interval
 
 SAFe organise 5 à 12 équipes en **train agile** (ART, Agile Release Train). Le train livre sur un **Planning Interval (PI)**, anciennement Program Increment : une période fixe de 8 à 12 semaines — nous prendrons 10 semaines ici. Un PI contient des itérations de deux semaines identiques à celles de Scrum et de Kanban, plus une dernière itération spéciale, l'**IP increment** (Innovation and Planning).
@@ -35,6 +42,13 @@ flowchart TB
 
 ![Les trois niveaux de SAFe empilés : Portfolio (épopées, budgets Lean), Large Solution (plusieurs trains), Essential (un train, un PI, les rôles RTE, Product Management, System Architect)](img/safe-niveaux.svg)
 
+::: facile
+La méthode SAFe regroupe 5 à 12 équipes.
+Ce groupe s'appelle un **train agile**.
+Le train avance au même rythme.
+Au début de chaque période, toutes les équipes planifient ensemble.
+:::
+
 ## Trois niveaux, un seul obligatoire
 
 SAFe se décline en trois niveaux, activés au besoin :
@@ -44,6 +58,13 @@ SAFe se décline en trois niveaux, activés au besoin :
 - **Portfolio** : on décide là quels flux de valeur financer, avec des épopées et des budgets Lean. C'est la porte d'entrée vers la gouvernance de portefeuille, traitée dans le fil 4.
 
 > **À retenir** : SAFe ne remplace ni Scrum ni Kanban — il les met sur le même train, avec une cadence commune de synchronisation (le PI), un backlog partagé et des rôles dédiés aux dépendances inter-équipes.
+
+::: facile
+La méthode a 3 niveaux.
+Le 1er niveau est obligatoire : 1 train d'équipes.
+Le 2e niveau relie plusieurs trains.
+Le 3e niveau choisit où mettre l'argent.
+:::
 
 # Les règles et les indicateurs
 

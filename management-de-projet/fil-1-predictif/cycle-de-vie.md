@@ -21,11 +21,27 @@ Réapprovisionner l'entrepôt chaque lundi matin est un **fonctionnement récurr
 
 Sur le terrain, ces quatre propriétés servent d'abord à refuser les faux projets. « Améliorer la logistique » n'est pas un projet : c'est un souhait, sans date, sans budget, sans livrable. « Refondre la chaîne logistique de l'usine pour ramener le coût logistique de 14 % à 9 % du chiffre d'affaires, sur 11 mois, pour 480 k€ » en est un : unique, daté, budgété, avec un livrable nommé.
 
+::: facile
+Un **projet** a 4 caractères.
+Son résultat est **unique**.
+Il a une date de début et une date de fin.
+Il a un **budget** à lui.
+Il donne un **livrable** : un résultat qu'on remet à quelqu'un.
+Une tâche qui se répète chaque semaine est un travail courant.
+:::
+
 ## Projet, programme, portefeuille
 
 Trois niveaux d'assemblage coexistent, et les confondre conduit à de mauvais arbitrages. La refonte de la chaîne logistique est un **projet** : un effort unique et borné. Elle est l'une des briques du **programme** « excellence supply chain », qui coordonne aussi le renouvellement du parc de manutention et le plan de formation des magasiniers : chacun de ces trois projets, mené seul, ne donnerait pas le bénéfice promis (−3 points de coût logistique sur le chiffre d'affaires) ; c'est leur coordination qui le produit — un WMS sans formation ne sert à rien, une formation sans nouveau parc manutention non plus. Le **portefeuille**, enfin, est l'ensemble des projets et programmes que la direction finance et arbitre : ici le programme supply chain, la refonte du site web B2B et l'extension de l'atelier d'usinage. Quand les ressources manquent, c'est au niveau du portefeuille que l'on choisit ce qui démarre, ce qui attend et ce qui est arrêté.
 
 La règle de lecture : le **projet** produit un livrable, le **programme** produit un bénéfice coordonné, le **portefeuille** produit des décisions d'investissement alignées sur la stratégie.
+
+::: facile
+Un **projet** donne un livrable.
+Un **programme** regroupe plusieurs projets liés.
+Un **portefeuille** regroupe tous les projets et programmes d'une entreprise.
+La direction choisit dans le portefeuille où mettre l'argent.
+:::
 
 ## Les quatre phases universelles
 
@@ -46,6 +62,15 @@ flowchart TB
 ![Les quatre phases du projet Technoplast sur 11 mois : bandes bleues proportionnelles aux durées (M0→M3, M3→M5, M5→M10, M10→M11), jalons violets aux frontières (GO / NO-GO à M3, plan approuvé à M5, bascule à M10, bilan à M11), budget de chaque phase inscrit dedans (75, 60, 315 et 30 k€), soit un engagé cumulé de 75, 135, 450 puis 480 k€](img/cycle-de-vie-phases.svg)
 
 > **À retenir** : le cycle de vie n'est pas un planning, c'est une succession de décisions. Chaque phase existe pour produire l'information qui manque à la décision suivante ; un projet qui « avance » sans franchir de jalon avançait peut-être en ligne droite vers un mur.
+
+::: facile
+Tout projet a 4 phases.
+1. On prépare et on vérifie que c'est possible.
+2. On planifie.
+3. On réalise.
+4. On clôture.
+À la fin de chaque phase, on prend une **décision** à un **jalon**.
+:::
 
 # Les règles et les indicateurs
 
