@@ -19,6 +19,13 @@ On ne peut donc décrire un mouvement qu'après avoir choisi un **objet de réf�
 
 C'est ce qu'on appelle la **relativité du mouvement** : un même objet peut être immobile par rapport à un référentiel et en mouvement par rapport à un autre.
 
+::: facile
+Une pièce est sur un tapis roulant.
+Pour l'opérateur, elle bouge.
+Pour une autre pièce du tapis, elle reste immobile.
+On choisit donc un objet de référence : le **référentiel**.
+:::
+
 ## Trajectoire et évolution de la vitesse
 
 Une fois le référentiel choisi, on décrit le mouvement par deux caractéristiques.
@@ -29,6 +36,14 @@ Une fois le référentiel choisi, on décrit le mouvement par deux caractéristi
 Pour savoir lequel, on relève la position de l'objet à intervalles de temps réguliers, par exemple toutes les secondes. Si les écarts entre deux positions successives sont égaux, le mouvement est uniforme ; s'ils augmentent, il est accéléré ; s'ils diminuent, il est ralenti.
 
 ![Positions d'un chariot relevées chaque seconde : écarts égaux (uniforme), écarts qui grandissent (accéléré), écarts qui diminuent (ralenti)](img/mvt-chrono.svg)
+
+::: facile
+La **trajectoire** est le chemin suivi par l'objet.
+Elle peut être droite ou courbe.
+La vitesse peut rester la même : le mouvement est **uniforme**.
+Elle peut augmenter : le mouvement est **accéléré**.
+Elle peut baisser : le mouvement est **ralenti**.
+:::
 
 ## La vitesse moyenne
 
@@ -44,6 +59,12 @@ flowchart TB
 ```
 
 > **À retenir** : un mouvement se décrit toujours par rapport à un référentiel. On précise sa trajectoire (rectiligne, circulaire) et l'évolution de sa vitesse (uniforme, accéléré, ralenti). La vitesse moyenne est la distance totale divisée par la durée totale.
+
+::: facile
+On divise la distance totale par la durée totale.
+On obtient la **vitesse moyenne**.
+Elle oublie les changements de vitesse pendant le trajet.
+:::
 
 # Les formules
 

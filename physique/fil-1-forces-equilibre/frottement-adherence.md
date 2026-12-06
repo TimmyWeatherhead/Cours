@@ -24,6 +24,15 @@ On décompose ainsi la réaction totale $\vec{R}$ du support en deux composantes
 
 Deux régimes sont à distinguer. Tant que la pièce ne glisse pas sur son support, on parle d'**adhérence** : $T$ prend exactement la valeur qu'impose l'équilibre, comme une réaction inconnue. Mais $T$ ne peut pas dépasser une valeur limite, proportionnelle à $N$ ; si l'équilibre exige davantage, l'adhérence est rompue et la pièce **glisse**.
 
+::: facile
+Une pièce reste en place sur une table un peu penchée.
+La table la retient.
+La force de la table a 2 parties.
+La **composante normale** pousse la pièce hors de la table.
+La **force de frottement** s'oppose au glissement.
+Sans glissement, on parle d'**adhérence**.
+:::
+
 ## Le modèle de Coulomb
 
 Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe siècle, que cette valeur limite vaut $f \times N$. Le nombre $f$ est le **coefficient de frottement** : il est sans unité et dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses).
@@ -31,6 +40,14 @@ Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe si
 Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
 
 Contrairement à l'intuition, cette valeur limite ne dépend pas, en première approximation, de l'aire de contact : poser une pièce sur une grande face ou sur une petite face ne change pas la force qu'il faut pour la faire glisser.
+
+::: facile
+Le frottement a une valeur maximale.
+Cette valeur dépend du **coefficient de frottement** $f$.
+Acier sur acier huilé : $f$ vaut environ 0,1.
+Au-delà de cette valeur, la pièce glisse.
+La taille de la surface de contact compte peu.
+:::
 
 ## Le cône de frottement
 
@@ -47,6 +64,13 @@ flowchart TB
 ```
 
 > **À retenir** : la composante tangentielle de la réaction s'adapte à l'équilibre jusqu'à la valeur limite $f \times N$. La pièce adhère tant que l'équilibre exige moins que cette valeur, et glisse au-delà.
+
+::: facile
+La force du support peut pencher.
+Elle penche au plus d'un certain angle.
+Cet angle s'appelle l'**angle de frottement**.
+Toutes les directions possibles forment un **cône**.
+:::
 
 # Les formules
 
