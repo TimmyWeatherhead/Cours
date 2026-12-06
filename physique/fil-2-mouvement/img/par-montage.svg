@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan de chargement incliné à 15°, long de 0,5 m, coefficient de frottement 0,15 : la pièce part du repos en haut, glisse, quitte le bord du plan à 0,40 m au-dessus du fond d'un bac dont les bords sont à 0,20 m et 0,50 m du bord du plan</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Plan de chargement et bac de réception</text>
+<polygon points="206.8,98.2 400.0,150.0 206.8,150.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<rect x="206.81483474218635" y="150" width="193.18516525781365" height="160.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<polygon points="221.3,102.1 269.6,115.1 278.4,82.2 230.1,69.3" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="226.81483474218635" y="58.23619097949586" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">départ au repos</text>
+<path d="M340.0,150.0 A60,60 0 0 1 342.0,134.5" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318.70152136734754" y="143.97685223795577" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">15°</text>
+<rect x="60" y="310.0" width="800" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="310.0" x2="860.0" y2="310.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="480.0" y1="310.0" x2="480.0" y2="270.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="600.0" y1="310.0" x2="600.0" y2="270.0" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="294.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">bac</text>
+<line x1="420.0" y1="150.0" x2="420.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428" y="230.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,40 m</text>
+<line x1="400.0" y1="346.0" x2="480.0" y2="346.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="366.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,20 m</text>
+<line x1="400.0" y1="380.0" x2="600.0" y2="380.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)" marker-start="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,50 m</text>
+<line x1="400.0" y1="330.0" x2="400.0" y2="386.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="333.4074173710932" y="84.11809548974793" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,5 m, f = 0,15</text>
+</svg>
