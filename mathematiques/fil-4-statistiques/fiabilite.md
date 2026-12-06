@@ -414,6 +414,8 @@ print(f"optimum : T = {T} h, {C(T):.3f} €/h")
 
 $$F(4\,000) = 1 - e^{-0{,}8^3} = 1 - e^{-0{,}512} \approx 0{,}40$$
 
+De même à 2 000 h, avec $2\,000 / 5\,000 = 0{,}4$ :
+
 $$F(2\,000) = 1 - e^{-0{,}4^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
 
 **Étape 2.** Un cycle coûte 500 € avec la probabilité $R(T)$ et 8 000 € avec la probabilité $F(T)$ ; sa durée moyenne est $\int_0^T R(t)\,\mathrm{d}t$, calculée numériquement : 1 969 h pour $T = 2\,000$ h. D'où :

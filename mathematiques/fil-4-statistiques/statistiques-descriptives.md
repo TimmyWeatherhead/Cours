@@ -472,6 +472,8 @@ for nom, x in machines.items():
 
 $$\bar{x}_A = \frac{200{,}00}{5} = 40{,}00 \text{ mm}$$
 
+De même pour la machine B :
+
 $$\bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
 
 **Étape 2.** Séries rangées et rangs : le quart de 5, arrondi, donne le rang 2 pour $Q_1$ ; les trois quarts de 5, arrondis, donnent le rang 4 pour $Q_3$ ; la médiane est au rang 3. Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.

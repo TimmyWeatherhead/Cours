@@ -359,6 +359,8 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
    $$a = \frac{2505}{312\,500} = 0{,}008016 \text{ V/N}$$
 
+   La droite passe par le point moyen, donc $b = \bar{U} - a\,\bar{F}$ :
+
    $$b = 3{,}025 - 0{,}008016 \times 375 = 0{,}019 \text{ V}$$
 
 2. **Lecture.** On inverse la droite :
@@ -375,7 +377,7 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
    $$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
 
-   soit
+   On divise par l'étendue de mesure, 750 N, pour obtenir l'erreur de linéarité relative :
 
    $$\frac{2{,}12}{750} \approx 0{,}28\,\%$$
 
@@ -391,6 +393,8 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
 $$a = \frac{2505}{312\,500} = 0{,}008016 \text{ V/N}$$
 
+La droite passe par le point moyen, donc $b = \bar{U} - a\,\bar{F}$ :
+
 $$b = 3{,}025 - 0{,}008016 \times 375 = 0{,}019 \text{ V}$$
 
 **Étape 2.** Pour $U = 3{,}10$ V :
@@ -404,6 +408,8 @@ $$\frac{b}{a} = \frac{0{,}019}{0{,}008016} \approx 2{,}4 \text{ N}$$
 **Étape 4.** Le plus grand résidu, en valeur absolue, vaut 0,017 V (à 500 N), soit :
 
 $$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
+
+On divise par l'étendue de mesure, 750 N, pour obtenir l'erreur de linéarité relative :
 
 $$\frac{2{,}12}{750} \approx 0{,}0028$$
 

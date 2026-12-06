@@ -219,25 +219,41 @@ Résoudre :
 
 **On cherche.** La solution de chaque équation.
 
-**Étape 1, première équation.** On ajoute 7 aux deux membres, puis on divise les deux membres par 3 :
+**Étape 1, première équation.** On part de l'équation de l'énoncé :
 
 $$3x - 7 = 14$$
 
-$$3x = 21$$
+On ajoute 7 aux deux membres :
 
-$$x = 7$$
+$$3x = 14 + 7 = 21$$
 
-**Étape 2, deuxième équation.** On soustrait 2 aux deux membres, puis on multiplie les deux membres par 4 :
+On divise les deux membres par 3 :
 
-$$\frac{x}{4} = 7$$
+$$x = \frac{21}{3} = 7$$
 
-$$x = 28$$
+**Étape 2, deuxième équation.** On part de l'équation de l'énoncé :
 
-**Étape 3, troisième équation.** On divise les deux membres par 5, puis on soustrait 3 aux deux membres :
+$$\frac{x}{4} + 2 = 9$$
 
-$$x + 3 = 8$$
+On soustrait 2 aux deux membres :
 
-$$x = 5$$
+$$\frac{x}{4} = 9 - 2 = 7$$
+
+On multiplie les deux membres par 4 :
+
+$$x = 4 \times 7 = 28$$
+
+**Étape 3, troisième équation.** On part de l'équation de l'énoncé :
+
+$$5(x + 3) = 40$$
+
+On divise les deux membres par 5 :
+
+$$x + 3 = \frac{40}{5} = 8$$
+
+On soustrait 3 aux deux membres :
+
+$$x = 8 - 3 = 5$$
 
 **Conclusion.** Les solutions sont respectivement 7, 28 et 5.
 
@@ -290,11 +306,15 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
 
 $$x = \frac{F}{k}$$
 
+Application numérique, avec $F = 180$ N et $k = 25$ N/mm :
+
 $$x = \frac{180}{25} = 7{,}2 \text{ mm}$$
 
 **Étape 2, le débattement.** On multiplie les deux membres de $x = \frac{d}{4}$ par 4 :
 
 $$d = 4 \times x$$
+
+On remplace $x$ par la valeur trouvée à l'étape 1 :
 
 $$d = 4 \times 7{,}2 = 28{,}8 \text{ mm}$$
 
@@ -345,6 +365,8 @@ print(f"x = {x} mm ; d = {d:.1f} mm ; contrôle : F = {k * d / 4} N")
 
 3. **Diamètre minimal.** On inverse la formule pour $D$, avec la fréquence maximale :
 
+   Application numérique, avec $1000 \times V_c = 250\,000$ :
+
    $$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
 
    En dessous d'environ 10 mm, la broche ne tourne plus assez vite pour tenir 250 m/min. **Décision** : on peut réaffûter la fraise jusqu'à 10 mm ; plus petite, elle travaillera en dessous de la vitesse conseillée (moins bon état de surface en aluminium), ou elle ira sur une machine plus rapide.
@@ -370,6 +392,8 @@ $$N = \frac{250\,000}{\pi \times 11} \approx 7234 \text{ tr/min}$$
 **Étape 4, diamètre minimal.** On isole $D$ de la même façon et on prend $N = 8000$ :
 
 $$D = \frac{1000 \times V_c}{\pi \times N}$$
+
+Application numérique, avec $1000 \times V_c = 250\,000$ :
 
 $$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
 

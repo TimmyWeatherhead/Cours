@@ -225,6 +225,8 @@ Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucun
 
 $$P(T) = \frac{8}{250} = 0{,}032$$
 
+De même pour $L$ :
+
 $$P(L) = \frac{15}{250} = 0{,}06$$
 
 **Étape 2.** $T$ et $L$ sont incompatibles, donc $P(T \cap L) = 0$ et :
@@ -283,6 +285,8 @@ Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 
 **Étape 2.** D'après la relation $P(D \cup R) + P(D \cap R) = P(D) + P(R)$ :
 
 $$P(D \cup R) = \frac{9}{120} + \frac{6}{120} - \frac{3}{120}$$
+
+Les fractions ont le même dénominateur : on calcule $9 + 6 - 3 = 12$.
 
 $$P(D \cup R) = \frac{12}{120} = 0{,}1$$
 

@@ -214,6 +214,8 @@ $$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$
 
 $$UCL = 30{,}00 + 3 \times 0{,}0179 \approx 30{,}054 \text{ mm}$$
 
+La limite basse est symétrique :
+
 $$LCL = 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
 
 **Étape 3.** On compare chaque point : seul 30,08 dépasse $UCL$. Le point 5, 30,05, dépasse déjà la limite de surveillance $\mu + 2\frac{\sigma}{\sqrt{n}} \approx 30{,}036$ mm, après trois hausses de suite.

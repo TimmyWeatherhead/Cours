@@ -251,11 +251,15 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
 
 $$P(R) = P(T_1) \times P_{T_1}(R) + P(T_2) \times P_{T_2}(R)$$
 
+On calcule chaque produit : $0{,}6 \times 0{,}03 = 0{,}018$ et $0{,}4 \times 0{,}05 = 0{,}020$ ; on les additionne :
+
 $$P(R) = 0{,}018 + 0{,}020 = 0{,}038$$
 
 **Étape 2.** Par définition de la probabilité conditionnelle, avec $P(R) \neq 0$ :
 
 $$P_R(T_2) = \frac{P(T_2 \cap R)}{P(R)} = \frac{0{,}020}{0{,}038}$$
+
+On effectue la division et on arrondit au centième :
 
 $$P_R(T_2) \approx 0{,}53$$
 

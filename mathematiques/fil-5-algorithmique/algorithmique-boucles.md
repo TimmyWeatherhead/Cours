@@ -213,6 +213,8 @@ for i in range(5):
 
 $$s = 0 + 0 + 1 + 2 + 3 + 4$$
 
+On additionne de gauche à droite : $0 + 1 = 1$, $1 + 2 = 3$, $3 + 3 = 6$, $6 + 4 = 10$.
+
 $$s = 10$$
 
 **Conclusion.** En fin d'algorithme, $s = 10$.
@@ -270,6 +272,8 @@ while x**2 < 10:
 
 $$x = 3$$
 
+On calcule son carré et on le compare à 10 :
+
 $$x^2 = 9 < 10$$
 
 la boucle fait donc un tour de plus.
@@ -277,6 +281,8 @@ la boucle fait donc un tour de plus.
 **Étape 3.** Pour $k = 7$ :
 
 $$x = 3{,}5$$
+
+On calcule son carré et on le compare à 10 :
 
 $$x^2 = 12{,}25 \geq 10$$
 
