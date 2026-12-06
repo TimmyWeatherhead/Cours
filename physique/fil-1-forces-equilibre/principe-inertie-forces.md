@@ -204,11 +204,15 @@ Deux vecteurs opposés ont la même valeur ; on remplace $P$ par $m \, g$ :
 
 $$T = P = m \, g$$
 
+Application numérique :
+
 $$T = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
 
 **Étape 2, câble à 300 N.** Sur un axe vertical orienté vers le bas :
 
 $$\sum F = P - T'$$
+
+Application numérique :
 
 $$\sum F = 392{,}4 - 300 = 92{,}4 \text{ N}$$
 
@@ -273,6 +277,8 @@ Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 
 
 $$F_x = F \cos \alpha = 250 \times \cos 20° = 234{,}9 \text{ N}$$
 
+Pour la composante verticale, le signe moins vient du sens de la poussée, vers le bas :
+
 $$F_y = -F \sin \alpha = -250 \times \sin 20° = -85{,}5 \text{ N}$$
 
 **Étape 2, principe d'inertie sur $x$.**
@@ -294,6 +300,8 @@ $$R = P - F_y$$
 On remplace $P$ par $m \, g$ et $F_y$ par $-F \sin \alpha$ ; moins par moins donne plus :
 
 $$R = m \, g - (-F \sin \alpha) = m \, g + F \sin \alpha$$
+
+Application numérique :
 
 $$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
 
