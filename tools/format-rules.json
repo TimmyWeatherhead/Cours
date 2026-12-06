@@ -109,7 +109,8 @@
   ],
   "skipped_folders": [
     "tools",
-    "tests"
+    "tests",
+    "guide-redaction"
   ],
   "reading": {
     "$comment": "Niveaux de lecture : classe de chaque cours, glossaire commun, sections d'approfondissement repliées.",
@@ -199,5 +200,132 @@
     "opening": "::: demonstration",
     "closing": ":::",
     "python": "```python run"
+  },
+  "writing": {
+    "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders.",
+    "guide": "guide-redaction/README.md",
+    "folders": [],
+    "programme_marker": "> **Programme officiel**",
+    "programmes_by_grade": {
+      "3ème": [
+        "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)"
+      ],
+      "Seconde": [
+        "Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026)"
+      ],
+      "Première": [
+        "Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026)",
+        "Programme de mathématiques de première technologique (BO n° 14 du 2 avril 2026)",
+        "Programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019)"
+      ],
+      "Terminale": [
+        "Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
+        "Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
+        "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)"
+      ],
+      "BAC+1": [
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "PPN du DUT Génie mécanique et productique (2010)"
+      ],
+      "BAC+2": [
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "PPN du DUT Génie mécanique et productique (2010)"
+      ],
+      "BAC+3": [
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+      ]
+    },
+    "demonstration_conclusion": "**Conclusion.**",
+    "units": [
+      "kg",
+      "g",
+      "mm",
+      "cm",
+      "km",
+      "m",
+      "kN",
+      "N",
+      "MPa",
+      "GPa",
+      "Pa",
+      "kW",
+      "W",
+      "kJ",
+      "J",
+      "Wh",
+      "kWh",
+      "s",
+      "min",
+      "h",
+      "rad",
+      "tr/min",
+      "°C",
+      "%",
+      "€"
+    ],
+    "vocabulary": [
+      {
+        "avoid": "(?i)\\bécart-types?\\b",
+        "use": "écart type",
+        "why": "orthographe des programmes de seconde et du BUT"
+      },
+      {
+        "avoid": "(?i)\\bfonctions? carrée\\b",
+        "use": "fonction carré",
+        "why": "programme de 3e et de seconde"
+      },
+      {
+        "avoid": "(?i)\\bhypoth[ée]nuse",
+        "use": "hypoténuse",
+        "why": "orthographe (pas de h après le t)"
+      },
+      {
+        "avoid": "\\\\cos\\^\\{?-1\\}?|\\\\sin\\^\\{?-1\\}?|\\\\tan\\^\\{?-1\\}?",
+        "use": "\\arccos, \\arcsin, \\arctan (ou « la touche Arccos de la calculatrice »)",
+        "why": "cos⁻¹ se lit aussi 1/cos"
+      },
+      {
+        "avoid": "\\\\tg\\b|\\btg\\(",
+        "use": "tan",
+        "why": "notation des programmes et de la norme ISO 80000-2"
+      },
+      {
+        "avoid": "(?i)\\bloi de gauss\\b|\\bgaussienne\\b",
+        "use": "loi normale",
+        "why": "terme des programmes de lycée et du BUT"
+      },
+      {
+        "avoid": "(?i)\\bkilogrammes?-force\\b|\\bkgf\\b",
+        "use": "newton (N)",
+        "why": "unité SI de force"
+      },
+      {
+        "avoid": "\\b(?:en|de|des)\\s+(?:Newtons?|Joules?|Watts?|Pascals?)\\b",
+        "use": "newton, joule, watt, pascal (en minuscules)",
+        "why": "les noms d'unités SI s'écrivent en minuscules"
+      },
+      {
+        "avoid": "\\d\\s?(?:Kg|KN|Km|KW|Kw|KJ)\\b",
+        "use": "kg, kN, km, kW, kJ",
+        "why": "le préfixe kilo s'écrit k minuscule"
+      },
+      {
+        "avoid": "P\\(\\s*\\w+\\s*(?:\\\\mid|\\|)",
+        "use": "P_B(A) (probabilité de A sachant B)",
+        "grades": [
+          "3ème",
+          "Seconde",
+          "Première",
+          "Terminale"
+        ],
+        "why": "notation des programmes de lycée ; P(A | B) est celle du supérieur"
+      },
+      {
+        "avoid": "(?i)\\bisostat\\b",
+        "use": "PFS (principe fondamental de la statique)",
+        "why": "terme du programme BUT GMP (ressource Mécanique)"
+      }
+    ]
   }
 }

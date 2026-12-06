@@ -1,0 +1,173 @@
+# Guide de rédaction des cours
+
+Ce guide dit **comment écrire un cours pour qu'il parle comme un professeur spécialiste de la classe visée** : avec le vocabulaire, les notations et les définitions des programmes officiels, et avec des démonstrations rédigées comme sur une copie. Il sert à réécrire tous les cours du dépôt (mathématiques, management de projet, informatique, physique), fil par fil.
+
+Ce dossier n'est pas un cours : le site ne le publie pas (`readme.md` est ignoré) et le vérificateur le saute (`skipped_folders`).
+
+**Règle du projet.** Tout ce qui peut se contrôler automatiquement est contrôlé par `tools/check_format.py`, dans la section `writing` de `tools/format-rules.json`, avec ses tests dans `tests/test_check_format.py` (classe `TestWritingGuide`). Un dossier (une matière ou un fil) n'est soumis à ces contrôles qu'une fois réécrit : on l'ajoute alors à `writing.folders` et à `demonstrations.folders`.
+
+## 1. Les sources officielles
+
+On s'appuie sur les textes eux-mêmes, pas sur des résumés. Chaque cours réécrit cite son programme dans la ligne `> **Programme officiel** · …` (voir § 5).
+
+| Classe | Texte de référence | En vigueur en 2026-2027 | Où le lire |
+|---|---|---|---|
+| 3ème | Programme de mathématiques du cycle 4, **BO n° 10 du 5 mars 2026** | oui, depuis la rentrée 2026, sans année de transition au collège | [BO n° 10 du 5 mars 2026](https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A) ; [présentation académique](https://ent2d.ac-bordeaux.fr/disciplines/mathematiques/wp-content/uploads/sites/3/2026/07/Presentation-des_nouveaux_programmes_de_Cycle_4.pdf) |
+| Seconde | Programme de mathématiques de seconde générale et technologique, **BO n° 14 du 2 avril 2026** | oui, depuis la rentrée 2026 | [BO n° 14 du 2 avril 2026](https://www.education.gouv.fr/bo/2026/Hebdo14) |
+| Première | Spécialité mathématiques de première générale ; mathématiques de première technologique : **BO n° 14 du 2 avril 2026**. Physique-chimie et mathématiques de première STI2D : **BO spécial n° 1 du 22 janvier 2019** | oui, depuis la rentrée 2026 (STI2D : programme 2019) | [BO n° 14](https://www.education.gouv.fr/bo/2026/Hebdo14) ; [programme STI2D](https://www.snes.edu/IMG/pdf/sti2d_annexe-2_pc_et_maths_bo.pdf) |
+| Terminale | Spécialité mathématiques, mathématiques expertes, physique-chimie et mathématiques STI2D : **BO spécial n° 8 du 25 juillet 2019** | oui jusqu'en juin 2027 ; les nouveaux programmes de terminale (BO n° 14 du 2 avril 2026) entrent en vigueur à la **rentrée 2027** | [Éduscol, voie générale et technologique](https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt) |
+| BAC+1 à BAC+3 | Programme national du **BUT Génie mécanique et productique** : **BO spécial n° 4 du 17 juin 2021** (1re année), complété au **BO spécial n° 4 du 26 mai 2022** (2e et 3e années) | oui | [arrêté des programmes de BUT](https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm) ; [annexe 10, GMP 1re année](https://cache.media.education.gouv.fr/file/SPE4-MESRI-17-6-2021/34/1/Annexe_10_GMP_BUT_annee_1_1411341.pdf) ; [annexe 10, GMP 2e et 3e années](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf) |
+| BAC+1, BAC+2 | **PPN du DUT Génie mécanique et productique (2010)** : les fiches F111, F112… que citent nos cours | remplacé par le BUT depuis 2021, mais ses fiches restent la description la plus détaillée des contenus | [PPN GMP 2010](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf) |
+| Ingénieur (BAC+3 à BAC+5) | **Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure** (code CYC9403A), certification **RNCP 39056** (inactive), remplacée par **RNCP 42534** | oui | [fiche Cnam](https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure) ; [RNCP 39056](https://www.francecompetences.fr/recherche/rncp/39056/) |
+
+Pour le management de projet et l'informatique, il n'y a pas de programme scolaire : on cite la ressource du BUT GMP qui les enseigne, et la norme ou le référentiel du métier (§ 3.8 et § 3.9).
+
+## 2. Le ton : un professeur spécialiste de la classe
+
+Le lecteur doit avoir l'impression qu'un professeur de sa classe lui parle : il reconnaît les mots de son manuel, et chaque mot nouveau est défini avant d'être utilisé.
+
+1. **Les mots du programme, et seulement eux.** On emploie le terme officiel de la classe (§ 3) ; un synonyme courant peut être donné une fois, entre parenthèses, puis on s'y tient. Un terme d'une classe plus avancée va dans une sous-partie `## Approfondissement : …`, repliée pour les lecteurs plus jeunes.
+2. **Définir avant d'utiliser.** Une notion apparaît d'abord par une situation concrète (atelier, pièce, machine), puis par sa définition en gras, puis par la formule. On ne commence jamais par la formule.
+3. **Justifier chaque pas.** Dans les exemples et les démonstrations, chaque égalité dit d'où elle vient : « d'après le théorème de Pythagore », « par linéarité de l'intégrale », « le PFS appliqué à la pièce donne ».
+4. **Le vouvoiement dans les cours.** Les cours s'adressent au lecteur par « vous » (« Essayez chaque exercice avant de regarder la solution »), comme un manuel.
+5. **Écrire les nombres et les unités à la française.** Virgule décimale (9,81 ; en KaTeX `9{,}81`), espace entre le nombre et son unité (12 kg, 5 %, 20 °C ; mais 30° pour un angle), noms d'unités en minuscules (newton, joule, pascal), préfixe kilo en minuscule (kg, kN, km). Intervalles et coordonnées avec un point-virgule : $[0\,;\,2]$, $A(2\,;\,3)$.
+6. **Des phrases complètes.** Pas de liste de mots-clés à la place d'une explication ; une idée par phrase ; les étapes numérotées dans l'ordre où on les fait sur la copie.
+
+## 3. Vocabulaire, notations et attendus par classe
+
+Les formulations entre guillemets sont citées des textes officiels ; les autres résument leur contenu.
+
+### 3.1 Troisième (cycle 4, programme 2026)
+
+- **Organisation du programme** : cinq domaines, « Nombres et calculs », « Espace et géométrie », « Organisation et gestion de données », « Proportionnalité et fonctions », « Pensée informatique ». « Grandeurs et mesures » n'est plus un domaine à part.
+- **Nouveau en 3e** : théorème de Thalès et sa réciproque, lignes trigonométriques (cosinus, sinus, tangente) dans le triangle rectangle, vecteurs et relation de Chasles, fonctions linéaires, affines et carré (exemples, sans théorie générale), résolution graphique d'équations et d'inéquations, effectifs cumulés, médiane et quartiles, boîte à moustaches, probabilités avec la formule d'union, simulations, algorithmique avec boucles conditionnelles.
+- **Fonctions** : « Fonction, vocabulaire : image, antécédents ». On dit « l'image de 3 par la fonction f », « un antécédent de 7 ». La notation $x \mapsto 2x + 3$ et la notation $f(x)$ s'emploient progressivement (« Les notations fonctionnelles de type P(A), p(t) ainsi que la flèche → sont utilisées progressivement »).
+- **Fonction affine** : $x \mapsto ax + b$, avec $a$ le **coefficient directeur** et $b$ l'**ordonnée à l'origine** ; linéaire si $b = 0$ (situation de proportionnalité).
+- **Trigonométrie** : dans un triangle rectangle, $\cos \widehat{A} = \dfrac{\text{côté adjacent}}{\text{hypoténuse}}$, et de même pour sinus et tangente. L'angle se retrouve avec la calculatrice (touches Arccos, Arcsin, Arctan) : on écrit « la calculatrice donne », pas $\cos^{-1}$.
+- **Probabilités** : expérience aléatoire, issue, événement, événement contraire ; « Connaitre et appliquer la relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) ».
+- **Retirés du programme de 3e** (ne pas les présenter comme attendus) : rotations, homothéties, triangles égaux, triangles semblables.
+- **Pensée informatique** : variables, boucles, instructions conditionnelles, d'abord en programmation par blocs.
+
+### 3.2 Seconde (programme 2026)
+
+- **Ensembles et logique** : ensembles de nombres $\mathbb{N}, \mathbb{Z}, \mathbb{D}, \mathbb{Q}, \mathbb{R}$, intervalles $[a\,;\,b]$, ensemble vide, implication, réciproque, contraposée.
+- **Fonctions** : ensemble de définition, courbe représentative, fonction croissante ou décroissante sur un intervalle, tableau de variations, maximum, minimum. Fonctions de référence : carré, inverse, racine carrée, cube, valeur absolue (définition, variations, courbe).
+- **Vecteurs** : vecteur associé à une translation, coordonnées dans une base orthonormée, colinéarité, déterminant de deux vecteurs.
+- **Statistiques et probabilités** : moyenne, écart type, médiane, quartiles ; tableaux croisés d'effectifs (qui préparent les probabilités conditionnelles de première).
+- **Automatismes** : identités remarquables, inéquations du premier degré.
+- **Algorithmique (Python)** : variable, affectation, instruction conditionnelle, boucle bornée (`for`), boucle non bornée (`while`), fonction.
+
+### 3.3 Première (programme 2026, spécialité et technologique)
+
+- **Dérivation** : taux de variation, **nombre dérivé** $f'(a)$, tangente, approximation affine, fonction dérivée ; fonction exponentielle, dérivée de $t \mapsto e^{at}$.
+- **Second degré** : fonction polynôme du second degré, forme canonique, discriminant $\Delta$, racines, signe.
+- **Suites** : suites arithmétiques et géométriques, terme de rang $n$ ; cas des suites sans limite.
+- **Géométrie** : produit scalaire, coordonnées dans une base orthonormée, projection orthogonale ; cercle trigonométrique et radian.
+- **Probabilités** : probabilité conditionnelle notée $P_A(B)$ (« probabilité de B sachant A »), arbre pondéré, indépendance, formule des probabilités totales, variable aléatoire, espérance, variance, écart type, linéarité de l'espérance, formule de König-Huygens, répétition de $n$ épreuves de Bernoulli pour $n \leq 4$.
+- **Première technologique** : polynômes de degré 3 (courbe, racines), statistique à deux variables (nuage de points, ajustement affine, point moyen).
+- **Première STI2D (physique-chimie et mathématiques, 2019)** : « Cercle trigonométrique, radian », angles orientés, fonctions $t \mapsto A\cos(\omega t + \varphi)$ ; nombres complexes : forme algébrique, conjugué, module, affixe, argument et forme trigonométrique ; dérivées et primitives, méthode d'Euler.
+
+### 3.4 Terminale (programme 2019, en vigueur jusqu'en juin 2027)
+
+- **Spécialité** : limites de suites et de fonctions, continuité, théorème des valeurs intermédiaires, convexité, fonction logarithme népérien $\ln$, fonctions sinus et cosinus, primitives, équation différentielle $y' = ay + b$, calcul intégral, dénombrement, loi binomiale, sommes de variables aléatoires, inégalité de Bienaymé-Tchebychev, loi des grands nombres, géométrie dans l'espace.
+- **Mathématiques expertes** (option) : nombres complexes (point de vue algébrique, forme exponentielle $e^{i\theta}$), **formules d'addition et de duplication**, arithmétique, graphes et matrices.
+- **Terminale STI2D** : forme exponentielle des complexes et opérations sous forme trigonométrique (« La notation exponentielle et les opérations entre nombres complexes sous forme trigonométrique sont étudiées en classe terminale »).
+- **Attention** : la **loi normale** n'est plus au programme de la spécialité de terminale générale ; un cours qui la présente le fait au niveau BUT (fiche F115). Les formules d'addition et les nombres complexes ne sont pas dans la spécialité seule : le cours dit « mathématiques expertes ou STI2D ».
+
+### 3.5 BUT Génie mécanique et productique (BAC+1 à BAC+3)
+
+- **Compétences** (communes à tous les parcours) : **Spécifier**, **Développer**, **Réaliser**, **Exploiter** ; la cinquième dépend du parcours : Commercialiser, Développer durablement, Innover, Manager, Virtualiser.
+- **Niveaux** : Spécifier, « Déterminer le besoin d'un client dans un cas simple » (niveau 1), « … dans un cas industriel en collaboration » (2), « … dans un cas industriel » (3) ; Développer, « Proposer des solutions dans un cas simple / complexe / validées » ; Réaliser, « Concrétiser une solution simple / complexe en collaboration / complexe » ; Exploiter, « Déterminer les sources d'information en entreprise / Utiliser les outils permettant d'évaluer les performances / Mettre en oeuvre une amélioration suivant une démarche structurée ».
+- **Ressource R1.04, Mathématiques appliquées et outils scientifiques** (semestre 1), mots-clés : « Grandeurs physiques, équations aux dimensions, calcul algébrique et littéral, géométrie plane, probabilités, statistiques, vecteurs, trigonométrie, fonctions, dérivées ». Elle se poursuit à chaque semestre (R2.04, R3.04…).
+- **Ressource R1.01, Mécanique**, mots-clés : « Liaisons, modéliser, isoler, torseur, statique » ; contenus : moment d'une force, torseurs, modélisation des liaisons, frottement, principe fondamental de la statique (PFS), isostatisme et hyperstatisme.
+- **Autres ressources** : R1.03 Science des matériaux, R1.05 Ingénierie de construction mécanique, R1.08 et R2.08 Métrologie, R2.02 Dimensionnement des structures, R2.09 Organisation et pilotage industriel, R2.12 Informatique.
+- **Fiches du PPN 2010** citées dans nos titres : F111 Dérivées, différentielles ; F115 Probabilités / Statistiques ; F211 Calcul intégral (et équations différentielles d'ordre 1 et 2) ; F212 Algèbre linéaire ; F311 Fonctions de plusieurs variables, incertitudes ; F411 Courbes ; F112 et F213 RDM ; F113 Statique du solide ; F214 Cinématique ; F233 Conduite et gestion de projet ; F333 Gestion de production ; F334 Qualité – Maintenance ; F116 Informatique générale ; F317 Base de données.
+- **Notations du supérieur** : $P(A \mid B)$ est acceptée au BUT ; au lycée, on écrit $P_B(A)$.
+
+### 3.6 Ingénieur (Cnam, mécanique, parcours structure)
+
+- **Unités** de 1re année : UTC604 Mathématiques pour ingénieur, UTC402 Introduction à la mécanique des solides déformables, UTC403 Physique des vibrations et des ondes, MEC121 Mécanique des solides, MEC124 Analyse et modélisation des mécanismes, MEC125 Vibrations des structures ; 2e année : MEC101 Introduction aux éléments finis, MEC122 Mécanique des milieux continus ; 3e année : MEC242 Mécanique non linéaire des structures. Management au choix : GDN100 Management de projet, FAB121 Outils et méthodes du Lean, MTR107 Introduction au management qualité.
+- **Blocs de compétences RNCP 39056** : BC01 « Formuler et rédiger les éléments d'étude ou de prescription de produits ou systèmes mécaniques industriels complexes » ; BC02 « Concevoir, dimensionner et protyper [sic] des produits ou des systèmes mécaniques industriels complexes » ; BC03 « Industrialiser des produits ou systèmes mécaniques industriels complexes » ; BC04 « Installer, mettre en service, maintenir et faire évoluer techniquement les systèmes mécaniques industriels complexes ».
+- **Usage dans nos cours** : ces contenus vont dans les sous-parties `## Approfondissement : …` des cours BAC+3, avec le vocabulaire de l'unité citée.
+
+### 3.7 Termes à éviter (contrôlés)
+
+La liste exacte est dans `writing.vocabulary` de `tools/format-rules.json`. Un terme cité entre guillemets « … » (par exemple dans un piège) est accepté.
+
+| À éviter | Écrire | Pourquoi |
+|---|---|---|
+| écart-type | écart type | orthographe des programmes |
+| fonction carrée | fonction carré | programmes de 3e et de seconde |
+| hypothénuse | hypoténuse | orthographe |
+| $\cos^{-1}$, $\sin^{-1}$, $\tan^{-1}$ | $\arccos$… ou « la calculatrice donne » | $\cos^{-1}$ se lit aussi $1/\cos$ |
+| tg | tan | notation des programmes |
+| loi de Gauss, gaussienne | loi normale | programmes du lycée et du BUT |
+| kilogramme-force, kgf | newton (N) | unité SI |
+| en Newtons, des Joules… | newtons, joules (minuscules) | noms d'unités SI |
+| Kg, KN, Km | kg, kN, km | préfixe kilo |
+| $P(A \mid B)$ en lycée | $P_B(A)$ | notation des programmes de lycée |
+| IsoStat | PFS | ressource Mécanique du BUT |
+
+### 3.8 Management de projet
+
+- **Programme** : BUT GMP, ressource R2.09 « Organisation et pilotage industriel » (puis R3.08…), parcours Management de process industriel (compétence Manager) ; PPN 2010 F233 « Conduite et Gestion de Projet », F334 « Qualité – Maintenance » ; Cnam GDN100, FAB121, MTR107.
+- **Référentiels du métier** cités par leur nom exact : ISO 21502:2020 (management de projet), ISO 9001:2015 (management de la qualité), PMBOK Guide 7e édition (PMI), PRINCE2 7e édition, Guide Scrum (2020).
+
+### 3.9 Informatique
+
+- **Programme** : BUT GMP, ressource R2.12 « Informatique » ; PPN 2010 F116 « Informatique générale » (langage structuré, tableur) et F317 « Base de données » ; Python suit le vocabulaire du lycée (§ 3.2).
+- **Référentiels** : UML 2.5.1 (OMG) pour les diagrammes, documentation officielle de Python pour le langage.
+
+## 4. La démonstration pas à pas
+
+Chaque exercice corrigé a, après sa solution, une **démonstration rédigée comme sur une copie**, repliée sous « ✎ Démonstration pas à pas », puis sa **vérification en Python**.
+
+~~~markdown
+::: demonstration
+
+**Données.** Ce que donne l'énoncé, avec les unités.
+
+**On cherche.** La grandeur demandée.
+
+**Étape 1, nom de l'étape.** La propriété utilisée, puis le calcul :
+
+$$AC^2 = AB^2 + BC^2$$
+
+$$AC^2 = 3^2 + 4^2 = 25$$
+
+**Conclusion.** $AC = 5$ cm.
+
+:::
+
+```python run
+print((3**2 + 4**2) ** 0.5)
+```
+~~~
+
+- Une égalité par ligne, chaque formule `$$…$$` entourée de lignes vides, même dans la démonstration.
+- Chaque étape nomme la propriété ou le théorème utilisé, avec les mots de la classe.
+- La démonstration finit par une ligne `**Conclusion.**` qui répond à la question avec son unité.
+- La vérification Python n'utilise que la bibliothèque standard (pas de numpy dans le navigateur) et retrouve le résultat de la conclusion.
+
+## 5. Ce que contrôle le vérificateur
+
+Pour les dossiers de `writing.folders` :
+
+| Code | Règle |
+|---|---|
+| `programme` | une ligne `> **Programme officiel** · <programme> · <partie du programme>` sous la ligne du fil rouge ; le programme cité est l'un de ceux de la classe du cours (`writing.programmes_by_grade`) |
+| `vocabulaire` | aucun terme de `writing.vocabulary` (hors citation « … ») ; certains seulement pour certaines classes |
+| `virgule-decimale` | pas de point décimal dans le texte ni dans les formules (`maths-virgule` pour les chapitres de maths) |
+| `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
+| `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
+
+Pour tous les cours : un bloc `::: demonstration` est toujours refermé par `:::`.
+
+## 6. Réécrire un fil, pas à pas
+
+1. Relire chaque cours avec le § 3 de sa classe : termes, notations, notions hors programme (à mettre en approfondissement).
+2. Ajouter la ligne `> **Programme officiel**` ; vérifier que la partie citée existe bien dans le programme.
+3. Réécrire les explications dans le ton du § 2 ; refaire chaque calcul et chaque dessin.
+4. Ajouter à chaque exercice sa démonstration (§ 4) et sa vérification Python ; lancer chaque bloc Python.
+5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`, puis `python3 tools/check_format.py .` à 0 erreur.
+6. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.

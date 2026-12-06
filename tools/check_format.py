@@ -62,10 +62,25 @@ SHEET_IN_TITLE = re.compile(MARK['sheet_in_title'])
 TRAP_NAME = re.compile(r'> \*\*(' + re.escape(MARK['trap'][len('> **'):]) + r'[^*]*)\*\*')
 
 DEMONSTRATIONS = RULES['demonstrations']
-DEMONSTRATION_FOLDERS = set(DEMONSTRATIONS['folders'])
+DEMONSTRATION_FOLDERS = DEMONSTRATIONS['folders']
 DEMONSTRATION_OPENING = DEMONSTRATIONS['opening']
 DEMONSTRATION_CLOSING = DEMONSTRATIONS['closing']
 PYTHON_RUN = DEMONSTRATIONS['python']
+
+WRITING = RULES['writing']
+WRITING_FOLDERS = WRITING['folders']
+PROGRAMME_MARKER = WRITING['programme_marker']
+PROGRAMMES_BY_GRADE = WRITING['programmes_by_grade']
+CONCLUSION = WRITING['demonstration_conclusion']
+VOCABULARY = [
+    (re.compile(term['avoid']), term['use'], set(term.get('grades', [])))
+    for term in WRITING['vocabulary']
+]
+UNIT_GLUED = re.compile(r'(?<![\w,.])\d+(?:,\d+)?(' + '|'.join(map(re.escape, WRITING['units'])) + r')(?![\w/])')
+DECIMAL_POINT = re.compile(r'(?<![\w.,/-])\d+\.\d+(?!\w|\.\d)')
+LINK_TARGET = re.compile(r'\]\([^)]*\)')
+URL = re.compile(r'https?://\S+')
+QUOTED = re.compile(r'«[^»]*»')
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -490,7 +505,8 @@ class MathsChapter:
         every = quotes(self.course.text)
         key_points = [q for q in every if q[1].startswith(MARK['key_point'])]
         traps = [q for q in every if q[1].startswith(MARK['trap'])]
-        others = [q for q in every if q not in key_points and q not in traps and not q[1].startswith(MARK['chapter_line'])]
+        heads = (MARK['chapter_line'], PROGRAMME_MARKER)
+        others = [q for q in every if q not in key_points and q not in traps and not q[1].startswith(heads)]
         bounds = self.section_bounds('representation')
         if len(key_points) != 1:
             line = key_points[1][0] if len(key_points) > 1 else self.first_line_number
@@ -498,7 +514,7 @@ class MathsChapter:
         elif bounds and not bounds[0] < key_points[0][0] < bounds[1]:
             self.error('maths-a-retenir', key_points[0][0], '« À retenir » doit être dans « Ce que la notion représente »')
         for n, _ in others:
-            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, « À retenir » et les trois pièges sont des citations')
+            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, la ligne « Programme officiel », « À retenir » et les trois pièges sont des citations')
 
     def check_representation(self) -> None:
         """Section 1: sub-parts and a Mermaid diagram."""
@@ -590,7 +606,7 @@ class MathsChapter:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit finir par un graphe exact (dessin SVG)')
         if not reads_graph:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit avoir un paragraphe « **Sur le graphe.** »')
-        if Path(self.name).parts[0] in DEMONSTRATION_FOLDERS:
+        if in_folders(self.name, DEMONSTRATION_FOLDERS):
             self.check_demonstration(line_number, title, after)
         if MARK['pivot'] in title_line and not svg_lines([(m, t) for m, t in body if m < solution]):
             self.error('maths-pivot', line_number, 'l\'exercice pivot doit avoir un vrai dessin de la pièce ou du montage avant la solution')
@@ -962,6 +978,83 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
     close()
 
 
+# --- Writing guide (courses rewritten to the official curricula) ----------------
+
+
+def in_folders(name: str, folders: list[str]) -> bool:
+    """The course lies in one of the folders (a subject or a chapter: « physique », « mathematiques/fil-3-… »)."""
+    path = Path(name).as_posix()
+    return any(path == folder or path.startswith(folder.rstrip('/') + '/') for folder in folders)
+
+
+def without_targets(line: str) -> str:
+    """The line without inline code, link targets and web addresses."""
+    return URL.sub('', LINK_TARGET.sub(']', INLINE_CODE.sub('', line)))
+
+
+def without_formulas(line: str) -> str:
+    return re.sub(r'\$\$.+?\$\$|\$[^$]+\$', '', line.replace('\\$', ''))
+
+
+def check_writing(course: Course, report: Report, formulas: bool) -> None:
+    """Rules of guide-redaction/README.md: official programme, vocabulary, French number and unit writing.
+
+    formulas: also look for decimal points in the formulas (the maths chapters
+    already have their own rule, « maths-virgule »).
+    """
+    name = course.name
+    check_programme_line(course, report)
+    for number, line in course.text:
+        text = without_targets(line)
+        grade = course.header.get(GRADE_FIELD, '')
+        for pattern, official, grades in VOCABULARY:
+            if (not grades or grade in grades) and (m := pattern.search(QUOTED.sub('', text))):
+                report.error('vocabulaire', name, number, f'« {m.group(0)} » : écrire « {official} » (voir le guide de rédaction)')
+        prose = without_formulas(text)
+        if m := DECIMAL_POINT.search(prose):
+            report.error('virgule-decimale', name, number, f'« {m.group(0)} » : en français, la virgule sépare les décimales ({m.group(0).replace(".", ",")})')
+        for formula in maths_pieces(line) if formulas else []:
+            if m := DECIMAL_POINT.search(formula):
+                report.error('virgule-decimale', name, number, f'« {m.group(0)} » dans une formule : écrire {m.group(0).replace(".", "{,}")}')
+        if m := UNIT_GLUED.search(prose):
+            report.error('unite-espace', name, number, f'« {m.group(0)} » : une espace sépare le nombre de son unité')
+    check_demonstration_conclusions(course, report)
+
+
+def check_programme_line(course: Course, report: Report) -> None:
+    """Under the chapter line, « > **Programme officiel** · <programme of the course's grade> · <part of it> »."""
+    grade = course.header.get(GRADE_FIELD, '')
+    allowed = PROGRAMMES_BY_GRADE.get(grade, [])
+    head = []
+    for number, line in course.text:
+        if line.startswith('# '):
+            break
+        if line.startswith(PROGRAMME_MARKER):
+            head.append((number, line))
+    if not head:
+        report.error('programme', course.name, course.header_end, f'ligne « {PROGRAMME_MARKER} · … » absente sous la ligne du fil rouge')
+        return
+    number, line = head[0]
+    if not any(label in line for label in allowed):
+        choices = ' ; '.join(f'« {label} »' for label in allowed) or 'aucun programme connu pour cette classe'
+        report.error('programme', course.name, number, f'le programme cité n\'est pas celui de la classe « {grade} » : {choices}')
+
+
+def check_demonstration_conclusions(course: Course, report: Report) -> None:
+    """Each demonstration ends, like a written answer, with a « **Conclusion.** » line."""
+    opened, concluded = None, False
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            opened, concluded = number, False
+        elif opened is not None and stripped == DEMONSTRATION_CLOSING:
+            if not concluded:
+                report.error('demonstration', course.name, opened, f'la démonstration doit finir par une ligne « {CONCLUSION} … »')
+            opened = None
+        elif opened is not None and stripped.startswith(CONCLUSION):
+            concluded = True
+
+
 def is_maths_chapter(path: Path, root: Path) -> bool:
     parts = path.relative_to(root).parts
     return len(parts) == 3 and parts[0] in MODEL_FOLDERS and parts[1].startswith(CHAPTER_PREFIX)
@@ -990,6 +1083,8 @@ def check(root: Path) -> Report:
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
+        if in_folders(course.name, WRITING_FOLDERS):
+            check_writing(course, report, formulas=not is_maths_chapter(path, root))
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
