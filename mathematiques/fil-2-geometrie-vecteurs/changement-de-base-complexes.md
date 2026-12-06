@@ -1,6 +1,7 @@
 ---
 titre: Changement de base : multiplier par eⁱᶿ, c'est tourner
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, complexes, rotation, base, trigonométrie, matrices, repère pièce, fao]
 ordre: 7
 resume: Une base, c'est deux flèches ; changer de base, c'est tourner la boussole, pas le point. Multiplier par i fait un quart de tour, multiplier par eⁱᶿ tourne de θ, et les arguments s'additionnent. C'est le calcul qui relie les cotes de la pièce aux cotes de la machine quand la pièce est posée de travers.

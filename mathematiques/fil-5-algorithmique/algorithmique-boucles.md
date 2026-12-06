@@ -1,6 +1,7 @@
 ---
 titre: Algorithmique et boucles : faire répéter la machine
 niveau: debutant
+classe: Seconde
 tags: [seconde, algorithme, boucle, condition, organigramme, Python, contrôle qualité]
 ordre: 2
 resume: Quand une formule ne se remonte plus à la main, on fait essayer la machine. Séquence, condition et boucle suffisent pour compter des pièces conformes, cumuler un temps de cycle ou approcher une solution par essais.

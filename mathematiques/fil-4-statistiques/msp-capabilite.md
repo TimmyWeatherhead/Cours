@@ -1,6 +1,7 @@
 ---
 titre: MSP et capabilité : piloter la production par les statistiques
 niveau: avance
+classe: BAC+2
 tags: [but-gmp, MSP, capabilité, Cp, Cpk, carte de contrôle, tolérancement]
 ordre: 6
 resume: Capabilité (Cp, Cpk) et cartes de contrôle, la mise en production de tout le fil rouge 4 : décider en continu si le procédé est capable, centré et stable.

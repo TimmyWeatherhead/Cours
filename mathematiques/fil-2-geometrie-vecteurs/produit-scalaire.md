@@ -1,6 +1,7 @@
 ---
 titre: Produit scalaire : projeter, mesurer un angle, tester l'orthogonalité
 niveau: intermediaire
+classe: Première
 tags: [premiere, produit scalaire, projection, orthogonalité, Al-Kashi, travail, effort]
 ordre: 4
 resume: Le produit scalaire mesure combien d'un vecteur agit dans la direction d'un autre. Il donne la composante utile d'un effort, le travail d'une force, l'angle entre deux directions, le test de perpendicularité, et la loi d'Al-Kashi qui généralise Pythagore.

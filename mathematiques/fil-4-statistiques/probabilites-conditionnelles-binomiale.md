@@ -1,6 +1,7 @@
 ---
 titre: Probabilités conditionnelles et loi binomiale
 niveau: intermediaire
+classe: Première
 tags: [premiere, probabilités, arbres, conditionnelles, binomiale, échantillon]
 ordre: 3
 resume: Les arbres pondérés (probabilités conditionnelles, probabilités totales) et la loi binomiale (n tirages indépendants), l'outil du contrôle par échantillon et des règles d'acceptation d'un lot.

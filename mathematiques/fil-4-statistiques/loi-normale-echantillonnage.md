@@ -1,6 +1,7 @@
 ---
 titre: Loi normale et échantillonnage
 niveau: intermediaire
+classe: Terminale
 tags: [terminale, loi normale, gauss, échantillonnage, standardisation, tolérance]
 ordre: 4
 resume: La courbe en cloche de Gauss, modèle des cotes d'un processus stable ; la standardisation, qui ramène tout à la loi N(0 ; 1) ; et l'échantillonnage, où la moyenne de n pièces varie √n fois moins qu'une pièce.
@@ -81,7 +82,7 @@ L'aire bleue à gauche du trait est la même sur les deux dessins : $P(X \leq 25
 
 ![1. La cloche de X ~ N(25 ; 0,01²) en mm, aire à gauche de 25,015. 2. La cloche de Z ~ N(0 ; 1), aire à gauche de 1,5 ; les deux aires valent 0,9332](img/norm-standard.svg)
 
-## D'où vient la cloche : la binomiale quand n est grand
+## Approfondissement : d'où vient la cloche (la binomiale quand n est grand)
 
 Quand $n$ est grand, la loi binomiale $\mathcal{B}(n \,; p)$ est très proche de la loi normale de même moyenne et de même écart-type :
 

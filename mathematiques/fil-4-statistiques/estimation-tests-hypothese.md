@@ -1,6 +1,7 @@
 ---
 titre: Estimation et tests d'hypothèse (F115)
 niveau: avance
+classe: BAC+1
 tags: [but-gmp, F115, estimation, intervalle de confiance, tests, échantillonnage, qualité]
 ordre: 5
 resume: Passer d'un échantillon à une décision sur la machine : intervalle de confiance sur une moyenne, une variance ou une fréquence, puis test d'hypothèse ; la fiche F115 du PPN.
