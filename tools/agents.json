@@ -625,8 +625,8 @@
       ],
       "guide": "guide-redaction/README.md",
       "passes": 3,
-      "active": false,
-      "activation": "En service à la fin de la réécriture de tous les cours par l'agent prof (demande de Timmy du 2026-12-06) : passer « active » à true, puis 3 passes sur tous les cours, une PR par fil.",
+      "active": true,
+      "activation": "En service depuis le 2026-12-06 (ordre de Timmy) : 3 passes sur chaque cours des dossiers réécrits (section « writing »), après les agents de la chaîne ; un dossier qui entre dans la réécriture entre aussi dans ses passes.",
       "focus": [
         "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
         "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
@@ -727,8 +727,8 @@
       "guide": "guide-redaction/README.md",
       "tool": "tools/check_python.py",
       "passes": 3,
-      "active": false,
-      "activation": "Le contrôle automatique (tools/check_python.py, appelé par check_format.py) tourne dès maintenant sur tous les cours. Les 3 passes de l'agent commencent avec celles de l'agent vérificateur du calcul littéral, à la fin de la réécriture de tous les cours : passer « active » à true.",
+      "active": true,
+      "activation": "Le contrôle automatique (tools/check_python.py, appelé par check_format.py) tourne sur tous les cours. En service depuis le 2026-12-06 (ordre de Timmy) : 3 passes sur chaque cours des dossiers réécrits, après celles de l'agent vérificateur du calcul littéral.",
       "focus": [
         "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
         "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",

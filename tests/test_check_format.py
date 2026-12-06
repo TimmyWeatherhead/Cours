@@ -1063,7 +1063,7 @@ def written_model() -> str:
 
 
 def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the official sources agent's pass, the humanizer's passes (courses of its folders), then the French text agent's passes (courses of its folders), then the checking agent's passes."""
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the official sources agent's pass, the humanizer's passes (courses of its folders), then the French text agent's passes (courses of its folders), then the checking agent's passes and the Python checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
     checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
@@ -1089,6 +1089,10 @@ def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabu
             ] + [
                 {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, checks + 1)
+            ] + [
+                # The Python checking agent (blocks run twice, values compared with the text), after the checking agent.
+                {'agent': 'verificateur-python', 'pass': n, 'date': '2026-12-06', 'findings': 'Blocs Python lancés et comparés au texte.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, cf.agent('verificateur-python')['passes'] + 1)
             ]
     target = root / cf.JOURNAL_FILE
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1481,7 +1485,7 @@ class TestAgents(BaseTest):
             path = root / name
             path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
             for entry in journal['courses'][name]:
-                if entry['agent'] == 'verificateur':
+                if entry['agent'] in ('verificateur', 'verificateur-python'):
                     entry['fingerprint'] = cf.fingerprint(path)
         self.assertOnly(self.journal_check(correct))
 
@@ -1504,7 +1508,7 @@ class TestAgents(BaseTest):
             path = root / name
             path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
             for entry in journal['courses'][name]:
-                if entry['agent'] in ('humaniseur', 'verificateur'):
+                if entry['agent'] in ('humaniseur', 'verificateur', 'verificateur-python'):
                     entry['fingerprint'] = cf.fingerprint(path)
         self.assertOnly(self.journal_check(amend))
 
@@ -1646,7 +1650,7 @@ class TestHumanizer(BaseTest):
             for entry in self.entries(journal, 'humaniseur'):
                 entry['fingerprint'] = cf.fingerprint(path)
             path.write_text(path.read_text(encoding='utf-8').replace('Un mot de plus.', 'Un mot.', 1), encoding='utf-8')
-            for entry in self.entries(journal, 'verificateur'):
+            for entry in self.entries(journal, 'verificateur') + self.entries(journal, 'verificateur-python'):
                 entry['fingerprint'] = cf.fingerprint(path)
         self.assertOnly(self.journal_check(humanize))
 
@@ -1728,6 +1732,25 @@ class TestFrenchText(BaseTest):
             name = f'{WRITTEN_FOLDER}/integrales.md'
             journal['courses'][name] = [e for e in journal['courses'][name] if not (e['agent'] == 'texte-fr' and e['pass'] == 3)]
         self.assertOnly(self.journal_check(drop), 'agents')
+
+    def late_proofreading(self, journal: dict, new_series: bool) -> None:
+        """Adds a 4th French text pass after the checkers' passes, then, when asked, a new full series of each checker."""
+        name = f'{WRITTEN_FOLDER}/integrales.md'
+        entries = journal['courses'][name]
+        last = dict(self.entries(journal, 'texte-fr')[-1], **{'pass': 4})
+        entries.append(last)
+        if new_series:
+            for checker in ('verificateur', 'verificateur-python'):
+                done = self.entries(journal, checker)
+                entries.extend(dict(e, **{'pass': len(done) + i + 1}) for i, e in enumerate(done))
+
+    def test_checkers_new_series_after_a_late_proofreading(self):
+        """Agents IA : après une passe tardive du texte français, une nouvelle série complète des vérificateurs suffit ; leur ancienne série, plus ancienne, ne compte plus pour l'ordre."""
+        self.assertOnly(self.journal_check(lambda root, journal: self.late_proofreading(journal, new_series=True)))
+
+    def test_late_proofreading_without_new_checkers_series(self):
+        """Agents IA : une passe du texte français après la dernière série des vérificateurs, sans nouvelle série, est une erreur « agents »."""
+        self.assertOnly(self.journal_check(lambda root, journal: self.late_proofreading(journal, new_series=False)), 'agents')
 
     def test_french_text_before_the_humanizer(self):
         """Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »)."""
