@@ -3,7 +3,7 @@ titre: Programmation linéaire : le meilleur plan de production sous contraintes
 niveau: avance
 classe: BAC+2
 tags: [but-gmp, programmation linéaire, optimisation, contraintes, région des possibles, prix dual]
-ordre: 6
+ordre: 8
 resume: Combien produire de chaque pièce quand les heures machine et la matière sont limitées ? Chaque contrainte coupe le plan en deux, les plans possibles forment un polygone, et le meilleur plan est toujours sur un de ses sommets. La même méthode donne aussi ce que vaut une heure de machine en plus.
 ---
 

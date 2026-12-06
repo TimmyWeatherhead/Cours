@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple : l'atelier, chaque poste avec son degré et sa somme des distances ; C a la plus petite somme, 9, donc la plus grande proximité 6/9 ≈ 0,67 : on y place le magasin ; K, au bout, a la somme 15</title>
+<rect x="1" y="1" width="918" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Degré et somme des distances de chaque poste</text>
+<circle cx="130.0" cy="212.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="258.0" cy="128.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="133.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="258.0" cy="296.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="301.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="418.0" cy="212.0" r="22" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="418.0" cy="380.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.0" y="385.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="578.0" cy="296.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="578.0" y="301.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="722.0" cy="296.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.0" y="301.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">K</text>
+<line x1="148.4" y1="199.9" x2="239.6" y2="140.1" stroke="#6b7280" stroke-width="2"/>
+<line x1="148.4" y1="224.1" x2="239.6" y2="283.9" stroke="#6b7280" stroke-width="2"/>
+<line x1="277.5" y1="138.2" x2="398.5" y2="201.8" stroke="#6b7280" stroke-width="2"/>
+<line x1="277.5" y1="285.8" x2="398.5" y2="222.2" stroke="#6b7280" stroke-width="2"/>
+<line x1="277.5" y1="306.2" x2="398.5" y2="369.8" stroke="#6b7280" stroke-width="2"/>
+<line x1="437.5" y1="222.2" x2="558.5" y2="285.8" stroke="#6b7280" stroke-width="2"/>
+<line x1="437.5" y1="369.8" x2="558.5" y2="306.2" stroke="#6b7280" stroke-width="2"/>
+<line x1="600.0" y1="296.0" x2="700.0" y2="296.0" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="252.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 2 ; Σd = 13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="168.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 2 ; Σd = 12</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="336.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 3 ; Σd = 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.0" y="252.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">deg 3 ; Σd = 9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.0" y="420.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 2 ; Σd = 11</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="578.0" y="336.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 3 ; Σd = 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.0" y="336.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">deg 1 ; Σd = 15</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="450.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">C : Σd = 9, proximité 6/9 ≈ 0,67, la plus grande</text>
+</svg>

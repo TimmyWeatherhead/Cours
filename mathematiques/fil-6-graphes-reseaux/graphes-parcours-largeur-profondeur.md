@@ -140,6 +140,14 @@ Deux usages du parcours reviennent sans cesse :
 - **Connexité.** Le graphe est connexe quand le parcours lancé depuis un sommet en voit $n$.
 - **Cycle.** Dans un graphe non orienté, une liaison vers un sommet déjà vu, autre que celui d'où l'on vient, ferme un cycle.
 
+![1. Couches du parcours en largeur : un sommet u de la couche k fait entrer son voisin v jamais vu dans la couche k + 1, d(v) = d(u) + 1. 2. Détection d'un cycle : en B, venu de C, la liaison B-M mène à M déjà vu, autre que C : elle ferme le cycle M, A, C, B](img/par-formules.svg)
+
+**Sur le schéma.**
+
+- **Dessin 1.** La flèche orange fait passer de la couche $k$ à la couche $k + 1$ : $d(v) = d(u) + 1$.
+- **Dessin 2.** En B, on vient de C ; la liaison rouge B–M mène à M, déjà vu.
+- **Interprétation.** Le chemin orange et la liaison rouge forment la boucle M → A → C → B → M.
+
 Pour la connexité, on compare le nombre de sommets vus au nombre total :
 
 $$N_{\text{vus}} = n$$
@@ -404,6 +412,8 @@ print("depuis 6 :", vues_depuis(6, sans_47_56))
 Un chariot autonome se déplace dans un atelier découpé en cases de 2 m, 6 colonnes sur 4 rangées. Il passe d'une case à une case voisine, en ligne ou en colonne. Les machines occupent les 3 cases du bas de la colonne 3 et les 3 cases du haut de la colonne 5.
 
 Le chariot part de la case S, en bas à gauche, et doit livrer la case T, en haut à droite.
+
+![Plan de l'atelier pour l'exercice 3 : 6 colonnes sur 4 rangées de cases de 2 m (12 m sur 8 m) ; une machine occupe le bas de la colonne 3, une autre le haut de la colonne 5 ; le chariot part de S en bas à gauche et livre T en haut à droite](img/par-atelier.svg)
 
 1. Combien de déplacements au minimum ? Quelle distance parcourt-il ?
 2. Une palette est posée sur la seule case libre de la colonne 3. Que doit signaler le chariot ?

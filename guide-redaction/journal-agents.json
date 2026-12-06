@@ -4365,6 +4365,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "2faeca8f62cc",
         "invariants": "77f070f2cddd"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "534ab6c2b85c",
+        "invariants": "a898698a3b22"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "534ab6c2b85c",
+        "invariants": "a898698a3b22"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "534ab6c2b85c",
+        "invariants": "a898698a3b22"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur au registre",
+        "fingerprint": "534ab6c2b85c",
+        "invariants": "a898698a3b22"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; texte modifié par le vérificateur (lignes Raisonnement) et le rang : valeurs des dessins recomparées au texte, conformes",
+        "fingerprint": "534ab6c2b85c",
+        "invariants": "a898698a3b22",
+        "drawings": "320c4d9594ee"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
@@ -4477,6 +4523,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "eddb8fd95489",
         "invariants": "52cc4a5afd7d"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "0134e50ca90b",
+        "invariants": "4974213fe856"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "0134e50ca90b",
+        "invariants": "4974213fe856"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "0134e50ca90b",
+        "invariants": "4974213fe856"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur au registre",
+        "fingerprint": "0134e50ca90b",
+        "invariants": "4974213fe856"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; texte modifié par le vérificateur (lignes Raisonnement) et le rang : valeurs des dessins recomparées au texte, conformes",
+        "fingerprint": "0134e50ca90b",
+        "invariants": "4974213fe856",
+        "drawings": "2ccb097ed484"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
@@ -4589,6 +4681,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "3fc39ee27b06",
         "invariants": "3648ee65a399"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea7e788ae728",
+        "invariants": "45efd53f2a36"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea7e788ae728",
+        "invariants": "45efd53f2a36"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea7e788ae728",
+        "invariants": "45efd53f2a36"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur au registre",
+        "fingerprint": "ea7e788ae728",
+        "invariants": "45efd53f2a36"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; texte modifié par le vérificateur (lignes Raisonnement) et le rang : valeurs des dessins recomparées au texte, conformes",
+        "fingerprint": "ea7e788ae728",
+        "invariants": "45efd53f2a36",
+        "drawings": "6dc55bfd76ed"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
@@ -4737,6 +4875,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "9e937e91c483",
         "invariants": "f6c56a745776"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : cycle hamiltonien en approfondissement (cours CPGE SlideShare), différence Euler/Hamilton",
+        "fingerprint": "c9faf81da7ab",
+        "invariants": "cd0d3578181b"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : (n−1)! et 9! = 362 880 recalculés",
+        "fingerprint": "c9faf81da7ab",
+        "invariants": "cd0d3578181b"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : puces étiquetées, ligne programme mise à jour",
+        "fingerprint": "c9faf81da7ab",
+        "invariants": "cd0d3578181b"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de maths expertes en vigueur ; hamiltonien signalé hors programme",
+        "fingerprint": "c9faf81da7ab",
+        "invariants": "cd0d3578181b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus : degrés de Königsberg et du parc conformes",
+        "fingerprint": "c9faf81da7ab",
+        "invariants": "cd0d3578181b",
+        "drawings": "8348b3fb691a"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
@@ -4849,6 +5033,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "6d8386e54c46",
         "invariants": "0bf1632c90cf"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : section Orienter et pondérer (arc, graphe orienté, graphe pondéré, matrice creuse) d'après Smals partie 1, vocabulaire du programme",
+        "fingerprint": "6f68e7eae1de",
+        "invariants": "4644d5245d73"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : exemples relus (convoyeur, liens web, temps de trajet), aucun calcul ajouté",
+        "fingerprint": "6f68e7eae1de",
+        "invariants": "4644d5245d73"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : paragraphes courts, tableau de vocabulaire et antisèche complétés",
+        "fingerprint": "6f68e7eae1de",
+        "invariants": "4644d5245d73"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de maths expertes (graphe orienté, pondéré) en vigueur ; source Smals ajoutée en ressource (non officielle)",
+        "fingerprint": "6f68e7eae1de",
+        "invariants": "4644d5245d73"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus : liaisons et degrés conformes au texte",
+        "fingerprint": "6f68e7eae1de",
+        "invariants": "4644d5245d73",
+        "drawings": "dbe2495cd485"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
@@ -4961,6 +5191,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "442d0f490c86",
         "invariants": "40a8c62a76d2"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "b7e3d40bfe04",
+        "invariants": "0fb8a9cd5210"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "b7e3d40bfe04",
+        "invariants": "0fb8a9cd5210"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "b7e3d40bfe04",
+        "invariants": "0fb8a9cd5210"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur au registre",
+        "fingerprint": "b7e3d40bfe04",
+        "invariants": "0fb8a9cd5210"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; texte modifié par le vérificateur (lignes Raisonnement) et le rang : valeurs des dessins recomparées au texte, conformes",
+        "fingerprint": "b7e3d40bfe04",
+        "invariants": "0fb8a9cd5210",
+        "drawings": "9150993c4c6a"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
@@ -5165,6 +5441,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "5dfcbb407437",
         "invariants": "f57ae3377983"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : Les cousins de Dijkstra (Bellman-Ford, A*) d'après Smals partie 1, rang 4 dans le fil",
+        "fingerprint": "22edff3f5106",
+        "invariants": "a4ea1a89040e"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : Bellman-Ford n − 1 tours et A* coût + h relus ; h = 0 redonne Dijkstra",
+        "fingerprint": "22edff3f5106",
+        "invariants": "a4ea1a89040e"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : antisèche complétée, phrases courtes",
+        "fingerprint": "22edff3f5106",
+        "invariants": "a4ea1a89040e"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur",
+        "fingerprint": "22edff3f5106",
+        "invariants": "a4ea1a89040e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés, relus : coûts M 0, A 3, B 5, C 6, D 9, K 8 conformes",
+        "fingerprint": "22edff3f5106",
+        "invariants": "a4ea1a89040e",
+        "drawings": "f2fb0a1e57d5"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
@@ -5277,6 +5599,52 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "3da9d7c85c80",
         "invariants": "8a90ec7cc19e"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea2f18228969",
+        "invariants": "7fcd32398a08"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea2f18228969",
+        "invariants": "7fcd32398a08"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : seul le rang dans le fil change (parcours et centralités insérés), texte relu, inchangé",
+        "fingerprint": "ea2f18228969",
+        "invariants": "7fcd32398a08"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme cité inchangé, en vigueur au registre",
+        "fingerprint": "ea2f18228969",
+        "invariants": "7fcd32398a08"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessins inchangés ; texte modifié par le vérificateur (lignes Raisonnement) et le rang : valeurs des dessins recomparées au texte, conformes",
+        "fingerprint": "ea2f18228969",
+        "invariants": "7fcd32398a08",
+        "drawings": "cd350c56d309"
       }
     ],
     "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
@@ -5505,6 +5873,102 @@
         "fingerprint": "7d0309da2c8d",
         "invariants": "ae01f24d16c8",
         "drawings": "86d2229c19ce"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-parcours-largeur-profondeur.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : nouveau cours NSI Tle (parcours largeur/profondeur, cycle, chemin), file et pile, démonstration des distances",
+        "fingerprint": "31273baaf316",
+        "invariants": "c51813da1189"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : exemple (d(K) = 4), DFS (ordre M, A, C, B, D, E, K ; cycles B–M, E–C), câbles (8 puis 5 vues), chariot (14 déplacements, 28 m, détour 6) recalculés en Python",
+        "fingerprint": "31273baaf316",
+        "invariants": "c51813da1189"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : lecture de l'élève, puces étiquetées, pièges et antisèche",
+        "fingerprint": "31273baaf316",
+        "invariants": "c51813da1189"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de NSI de terminale (BO spécial n° 8 du 25 juillet 2019) ajouté au registre, vérifié sur Éduscol, en vigueur",
+        "fingerprint": "31273baaf316",
+        "invariants": "c51813da1189"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins lus : couches et distances, ordre en profondeur, croix des câbles, grille des distances (14 en T, colonne 3 bouchée) ; hors-cadre et texte petit corrigés",
+        "fingerprint": "31273baaf316",
+        "invariants": "c51813da1189",
+        "drawings": "118718f8baf5"
+      }
+    ],
+    "mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 : nouveau cours (degré, proximité, intermédiarité, PageRank) ; chaînes de Markov au programme de maths expertes, centralités en approfondissement",
+        "fingerprint": "6d5a0576209b",
+        "invariants": "6ef8356d53cb"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : proximités (C 6/9), intermédiarités (ligne 0,3,4,3,0 ; X 12 puis 5,17), π = (0,4 ; 0,2 ; 0,4) et amortissement recalculés en Python ; somme des B contrôlée (19, 10, 26)",
+        "fingerprint": "6d5a0576209b",
+        "invariants": "6ef8356d53cb"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : fractions sur leur ligne, Méthode en calcul littéral, pièges",
+        "fingerprint": "6d5a0576209b",
+        "invariants": "6ef8356d53cb"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de maths expertes en vigueur ; Smals cité en ressource",
+        "fingerprint": "6d5a0576209b",
+        "invariants": "6ef8356d53cb"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins lus : trois regards, marche au hasard, sommes de distances, ligne, convergence π_n, plan des îlots, intermédiarités ; titres et étiquettes déplacés pour ne plus chevaucher",
+        "fingerprint": "6d5a0576209b",
+        "invariants": "6ef8356d53cb",
+        "drawings": "ae3ddcece2da"
       }
     ]
   }

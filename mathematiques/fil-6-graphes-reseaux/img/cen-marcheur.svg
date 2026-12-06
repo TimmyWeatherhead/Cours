@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Trois fiches techniques liées : F1 renvoie vers F2 et F3 (probabilité 1/2 chacune), F2 vers F3 (1), F3 vers F1 (1). 2. Part du temps passé par le lecteur au hasard sur chaque fiche : F1 0,4 ; F2 0,2 ; F3 0,4</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le lecteur suit un lien au hasard</text>
+<circle cx="100.0" cy="130.0" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F1</text>
+<circle cx="360.0" cy="130.0" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F2</text>
+<circle cx="230.0" cy="300.0" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="305.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F3</text>
+<line x1="126.0" y1="130.0" x2="332.0" y2="130.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="149.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1/2</text>
+<line x1="115.8" y1="150.7" x2="213.0" y2="277.8" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.4" y="203.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1/2</text>
+<line x1="344.2" y1="150.7" x2="247.0" y2="277.8" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="283.9" y="211.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<path d="M 204,296 C 120,300 70,220 88,157" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="86.0" y="260.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Part du temps sur chaque fiche</text>
+<rect x="560.0" y="120.0" width="60.0" height="200.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="110.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="342.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F1</text>
+<rect x="660.0" y="220.0" width="60.0" height="100.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="210.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="342.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F2</text>
+<rect x="760.0" y="120.0" width="60.0" height="200.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="110.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="342.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F3</text>
+<line x1="540.0" y1="320.0" x2="860.0" y2="320.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="370.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">distribution invariante : π = πP</text>
+</svg>
