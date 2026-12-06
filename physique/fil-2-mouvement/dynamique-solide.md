@@ -175,21 +175,25 @@ La table d'une fraiseuse, de masse 200 kg, se déplace horizontalement à 1 m/s.
 
 ::: demonstration
 
-**Accélération** :
+**Données.** $m = 200$ kg ; $v_0 = 1$ m/s ; $v = 0$ ; $\Delta t = 0{,}1$ s ; $g = 9{,}81$ m/s².
 
-$$\Gamma = \frac{0 - 1}{0{,}1} = -10 \text{ m/s}^2$$
+**Étape 1, accélération**, constante :
 
-**Théorème de la résultante dynamique**, projeté sur l'axe du mouvement :
+$$\Gamma = \frac{v - v_0}{\Delta t} = \frac{0 - 1}{0{,}1} = -10 \text{ m/s}^2$$
+
+**Étape 2, théorème de la résultante dynamique**, projeté sur l'axe du mouvement :
 
 $$F_{\text{vis}} = m \, \Gamma = 200 \times (-10) = -2000 \text{ N}$$
 
-**Comparaison au poids** :
+**Étape 3, comparaison au poids.**
 
-$$P = 200 \times 9{,}81 = 1962 \text{ N} < 2000 \text{ N}$$
+$$P = m \, g = 200 \times 9{,}81 = 1962 \text{ N}$$
 
-**Distance de freinage** :
+**Étape 4, distance de freinage.** Relation sans le temps :
 
 $$d = \frac{v_0^2}{2 \, |\Gamma|} = \frac{1^2}{2 \times 10} = 0{,}05 \text{ m}$$
+
+**Conclusion.** La vis exerce 2000 N vers l'arrière, plus que le poids de 1962 N, et la table s'arrête en 5 cm.
 
 :::
 
@@ -230,21 +234,25 @@ Une broche tourne à 6000 tr/min. Un défaut d'équilibrage équivaut à une mas
 
 ::: demonstration
 
-**Vitesse angulaire** :
+**Données.** $N = 6000$ tr/min ; balourd $m = 0{,}020$ kg à $r = 0{,}100$ m ; effort admissible 10 N.
 
-$$\omega = \frac{2 \pi \times 6000}{60} \approx 628{,}3 \text{ rad/s}$$
+**Étape 1, vitesse angulaire.**
 
-**Théorème de la résultante dynamique** appliqué au balourd, en rotation uniforme :
+$$\omega = \frac{2 \pi N}{60} = \frac{2 \pi \times 6000}{60} \approx 628{,}3 \text{ rad/s}$$
+
+**Étape 2, théorème de la résultante dynamique** appliqué au balourd, en rotation uniforme : son accélération est normale, $\Gamma_n = r \, \omega^2$ :
 
 $$F = m \, r \, \omega^2 = 0{,}020 \times 0{,}100 \times 628{,}3^2 \approx 790 \text{ N}$$
 
-**À 3000 tr/min**, $\omega$ est divisée par 2 :
+**Étape 3, à 3000 tr/min.** $F$ est proportionnelle à $\omega^2$ ; $\omega$ est divisée par 2 :
 
-$$F' = \frac{790}{2^2} \approx 197 \text{ N}$$
+$$F' = F \, \left(\frac{\omega'}{\omega}\right)^2 = \frac{790}{2^2} \approx 197 \text{ N}$$
 
-**Balourd admissible** :
+**Étape 4, balourd admissible.**
 
-$$m \, r < \frac{10}{628{,}3^2} \approx 2{,}53 \times 10^{-5} \text{ kg·m} = 25{,}3 \text{ g·mm}$$
+$$m \, r \, \omega^2 < F_{\text{adm}} \quad \Longrightarrow \quad m \, r < \frac{F_{\text{adm}}}{\omega^2} = \frac{10}{628{,}3^2} \approx 25{,}3 \text{ g·mm}$$
+
+**Conclusion.** 790 N à 6000 tr/min, 197 N à 3000 tr/min ; il faut un balourd inférieur à 25,3 g·mm.
 
 :::
 
@@ -291,29 +299,33 @@ Le moteur fournit un couple maximal de 15 N·m. On souhaite atteindre 2000 tr/mi
 
 ::: demonstration
 
-**Pièce de diamètre 120 mm** :
+**Données.** $J_m = 0{,}08$ kg·m² ; $\rho = 7850$ kg/m³ ; $L = 0{,}2$ m ; $R = 0{,}06$ m puis $R' = 0{,}12$ m ; $N = 2000$ tr/min en $t = 2$ s ; $C_{\max} = 15$ N·m.
 
-$$m = 7850 \times \pi \times 0{,}06^2 \times 0{,}2 \approx 17{,}76 \text{ kg} \qquad J_p = \frac{1}{2} \times 17{,}76 \times 0{,}06^2 \approx 0{,}0320 \text{ kg·m}^2$$
+**Étape 1, pièce de diamètre 120 mm.** Cylindre plein :
 
-$$J = 0{,}08 + 0{,}0320 = 0{,}112 \text{ kg·m}^2$$
+$$m = \rho \, \pi \, R^2 \, L \qquad J_p = \frac{1}{2} \, m \, R^2 \qquad J = J_m + J_p$$
 
-**Accélération angulaire** :
+$$m = 7850 \times \pi \times 0{,}06^2 \times 0{,}2 \approx 17{,}76 \text{ kg} \qquad J_p \approx 0{,}0320 \text{ kg·m}^2 \qquad J \approx 0{,}112 \text{ kg·m}^2$$
 
-$$\omega = \frac{2 \pi \times 2000}{60} \approx 209{,}4 \text{ rad/s} \qquad \ddot{\theta} = \frac{209{,}4}{2} \approx 104{,}7 \text{ rad/s}^2$$
+**Étape 2, accélération angulaire**, constante :
 
-**Théorème du moment dynamique** autour de l'axe de la broche :
+$$\omega = \frac{2 \pi N}{60} \approx 209{,}4 \text{ rad/s} \qquad \ddot{\theta} = \frac{\omega}{t} = \frac{209{,}4}{2} \approx 104{,}7 \text{ rad/s}^2$$
 
-$$C = J \, \ddot{\theta} = 0{,}112 \times 104{,}7 \approx 11{,}7 \text{ N·m} < 15 \text{ N·m}$$
+**Étape 3, théorème du moment dynamique** autour de l'axe de la broche :
 
-**Puissance en fin de montée** :
+$$C = J \, \ddot{\theta} = 0{,}112 \times 104{,}7 \approx 11{,}7 \text{ N·m}$$
+
+**Étape 4, puissance en fin de montée.**
 
 $$P = C \, \omega = 11{,}7 \times 209{,}4 \approx 2460 \text{ W}$$
 
-**Pièce de diamètre 240 mm** :
+**Étape 5, pièce de diamètre 240 mm.** $m$ varie comme $R^2$ et $J_p$ comme $R^4$ :
 
-$$m' = 4 \, m \approx 71{,}0 \text{ kg} \qquad J_p' = \frac{1}{2} \times 71{,}0 \times 0{,}12^2 \approx 0{,}511 \text{ kg·m}^2 \qquad J' \approx 0{,}591 \text{ kg·m}^2$$
+$$m' = 4 \, m \approx 71{,}0 \text{ kg} \qquad J_p' = 16 \, J_p \approx 0{,}511 \text{ kg·m}^2 \qquad J' \approx 0{,}591 \text{ kg·m}^2$$
 
-$$C' = 0{,}591 \times 104{,}7 \approx 61{,}9 \text{ N·m} \qquad t_{\min} = \frac{J' \, \omega}{C_{\max}} = \frac{0{,}591 \times 209{,}4}{15} \approx 8{,}3 \text{ s}$$
+$$C' = J' \, \ddot{\theta} \approx 61{,}9 \text{ N·m} \qquad t_{\min} = \frac{J' \, \omega}{C_{\max}} = \frac{0{,}591 \times 209{,}4}{15} \approx 8{,}3 \text{ s}$$
+
+**Conclusion.** Avec la pièce de 120 mm, 11,7 N·m suffisent ($< 15$ N·m) ; avec celle de 240 mm, il faudrait 61,9 N·m, et le moteur met 8,3 s.
 
 :::
 

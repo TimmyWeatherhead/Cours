@@ -172,6 +172,8 @@ $$v = 5 \text{ mm/s} \times 60 \text{ s/min} = 300 \text{ mm/min}$$
 
 $$v = \frac{300}{1\,000} = 0{,}3 \text{ m/min}$$
 
+**Conclusion.** La vitesse d'avance vaut 5 mm/s, soit 300 mm/min ou 0,3 m/min.
+
 :::
 
 ```python run
@@ -211,13 +213,15 @@ La fiche technique du convoyeur A indique une vitesse de 0,4 m/s. Celle du convo
 
 **Données.** $v_A = 0{,}4$ m/s ; $v_B = 24$ m/min.
 
-**Conversion de $v_B$ en m/s.** 1 min = 60 s :
+**Conversion de $v_B$ en m/s.** On divise la distance parcourue en une minute par 60 s :
 
-$$v_B = \frac{24 \text{ m}}{60 \text{ s}} = 0{,}4 \text{ m/s}$$
+$$v_B = \frac{d}{t} = \frac{24 \text{ m}}{60 \text{ s}} = 0{,}4 \text{ m/s}$$
 
 **Comparaison.**
 
 $$v_A = v_B = 0{,}4 \text{ m/s}$$
+
+**Conclusion.** Les deux convoyeurs ont la même vitesse : seules les unités diffèrent.
 
 :::
 
@@ -287,7 +291,7 @@ $$t_{\text{cycle}} = t_{\text{aller}} + t_{\text{retour}} = 0{,}8 + 2{,}0 = 2{,}
 
 $$v_{\text{moy}} = \frac{d_{\text{totale}}}{t_{\text{totale}}} = \frac{2 \times 1{,}2}{2{,}8} = \frac{2{,}4}{2{,}8} \approx 0{,}857 \text{ m/s}$$
 
-**Comparaison.** $0{,}86 \neq 1{,}05$ : la vitesse moyenne n'est pas la moyenne des vitesses.
+**Conclusion.** $v_{\text{moy}} \approx 0{,}86$ m/s, différent de 1,05 m/s, la moyenne des deux vitesses : la vitesse moyenne n'est pas la moyenne des vitesses.
 
 :::
 

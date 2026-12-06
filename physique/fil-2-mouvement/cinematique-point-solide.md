@@ -177,21 +177,27 @@ On chariote un arbre en acier de diamètre 80 mm avec une vitesse de coupe conse
 
 ::: demonstration
 
-**Vitesse d'un point de la surface**, $V = R \, \omega$ avec $R = D/2$ et $\omega = 2 \pi N / 60$ :
+**Données.** $V_c = 200$ m/min ; diamètre usiné $D = 80$ mm, puis $D' = 20$ mm.
+
+**Étape 1, vitesse d'un point de la surface.** $V = R \, \omega$ avec $R = D / 2$ et $\omega = 2 \pi N / 60$ :
 
 $$V = \frac{D}{2} \times \frac{2 \pi N}{60} = \frac{\pi D N}{60} \quad \text{(D en m, V en m/s)}$$
 
-**En unités d'atelier**, D en mm et $V_c$ en m/min, on multiplie par 60 et on divise par 1000 :
+**Étape 2, unités d'atelier.** Avec $D$ en mm et $V_c$ en m/min, on multiplie par 60 et on divise par 1000 :
 
-$$V_c = \frac{\pi D N}{1000} \quad \Longrightarrow \quad N = \frac{1000 \times 200}{\pi \times 80} \approx 795{,}8 \text{ tr/min}$$
+$$V_c = \frac{\pi D N}{1000} \quad \Longrightarrow \quad N = \frac{1000 \, V_c}{\pi \, D}$$
 
-**Au diamètre 20 mm**, avec $N = 796$ tr/min :
+$$N = \frac{1000 \times 200}{\pi \times 80} \approx 796 \text{ tr/min}$$
 
-$$V_c = \frac{\pi \times 20 \times 796}{1000} \approx 50{,}0 \text{ m/min}$$
+**Étape 3, au diamètre $D'$**, avec la même fréquence $N$ :
 
-**Fréquence nécessaire au diamètre 20 mm** :
+$$V_c' = \frac{\pi D' N}{1000} = \frac{\pi \times 20 \times 796}{1000} \approx 50{,}0 \text{ m/min}$$
 
-$$N = \frac{1000 \times 200}{\pi \times 20} \approx 3183 \text{ tr/min}$$
+**Étape 4, fréquence nécessaire au diamètre $D'$.**
+
+$$N' = \frac{1000 \, V_c}{\pi \, D'} = \frac{1000 \times 200}{\pi \times 20} \approx 3183 \text{ tr/min}$$
+
+**Conclusion.** $N \approx 796$ tr/min ; au diamètre 20 mm, la coupe tombe à 50 m/min, et il faudrait 3183 tr/min.
 
 :::
 
@@ -230,19 +236,25 @@ Une roue de diamètre 200 mm roule sans glisser sur un rail horizontal ; son cen
 
 ::: demonstration
 
-**Vitesse angulaire**, avec $\vec{V}(C) = \vec{V}(I) + \overrightarrow{CI} \wedge \vec{\Omega}$ et $\overrightarrow{CI} = -0{,}1 \, \vec{y}$ :
+**Données.** Rayon $r = 0{,}1$ m ; $\vec{V}(C) = v \, \vec{x}$ avec $v = 1{,}2$ m/s ; roulement sans glissement en $I$, donc $\vec{V}(I) = \vec{0}$.
 
-$$1{,}2 \, \vec{x} = (-0{,}1 \, \vec{y}) \wedge (\Omega_z \, \vec{z}) = -0{,}1 \, \Omega_z \, \vec{x} \quad \Longrightarrow \quad \Omega_z = -12 \text{ rad/s}$$
+**Étape 1, vitesse angulaire.** Formule de Varignon avec $\overrightarrow{CI} = -r \, \vec{y}$ et $\vec{\Omega} = \Omega_z \, \vec{z}$ :
 
-**Point haut**, $\overrightarrow{HI} = -0{,}2 \, \vec{y}$ :
+$$\vec{V}(C) = \vec{V}(I) + \overrightarrow{CI} \wedge \vec{\Omega} = (-r \, \vec{y}) \wedge (\Omega_z \, \vec{z}) = -r \, \Omega_z \, \vec{x}$$
 
-$$\vec{V}(H) = \vec{0} + (-0{,}2 \, \vec{y}) \wedge (-12 \, \vec{z}) = 2{,}4 \, \vec{x}$$
+$$\Omega_z = -\frac{v}{r} = -\frac{1{,}2}{0{,}1} = -12 \text{ rad/s}$$
 
-**Point avant**, $\overrightarrow{MI} = -0{,}1 \, \vec{x} - 0{,}1 \, \vec{y}$ :
+**Étape 2, point haut**, avec $\overrightarrow{HI} = -2 \, r \, \vec{y}$ :
 
-$$\vec{V}(M) = (-0{,}1 \, \vec{x} - 0{,}1 \, \vec{y}) \wedge (-12 \, \vec{z}) = -1{,}2 \, \vec{y} + 1{,}2 \, \vec{x}$$
+$$\vec{V}(H) = \overrightarrow{HI} \wedge \vec{\Omega} = -2 \, r \, \Omega_z \, \vec{x} = 2 \, v \, \vec{x} = 2{,}4 \, \vec{x}$$
 
-$$\|\vec{V}(M)\| = \sqrt{1{,}2^2 + 1{,}2^2} = 1{,}2 \sqrt{2} \approx 1{,}70 \text{ m/s}$$
+**Étape 3, point avant**, avec $\overrightarrow{MI} = -r \, \vec{x} - r \, \vec{y}$ :
+
+$$\vec{V}(M) = \overrightarrow{MI} \wedge \vec{\Omega} = -r \, \Omega_z \, \vec{x} + r \, \Omega_z \, \vec{y} = v \, \vec{x} - v \, \vec{y}$$
+
+$$\|\vec{V}(M)\| = v \sqrt{2} = 1{,}2 \sqrt{2} \approx 1{,}70 \text{ m/s}$$
+
+**Conclusion.** $\Omega_z = -12$ rad/s ; $V(H) = 2{,}4$ m/s ; $V(M) \approx 1{,}70$ m/s, perpendiculaire à $IM$.
 
 :::
 
@@ -291,27 +303,31 @@ Une presse mécanique transforme la rotation d'une manivelle $OA$ en translation
 
 ::: demonstration
 
-**Vitesse angulaire et vitesse de A** :
+**Données.** $R = 50$ mm ; $L = 200$ mm ; $N = 600$ tr/min ; $\theta = 60°$.
 
-$$\omega = \frac{2 \pi \times 600}{60} \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = R \, \omega \, (-\sin \theta \, \vec{x} + \cos \theta \, \vec{y})$$
+**Étape 1, vitesse de $A$.** Rotation autour de $O$ :
 
-$$\vec{V}(A) = 3{,}142 \times (-0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}) = -2{,}721 \, \vec{x} + 1{,}571 \, \vec{y} \text{ m/s}$$
+$$\omega = \frac{2 \pi N}{60} \qquad \vec{V}(A) = R \, \omega \, (-\sin \theta \, \vec{x} + \cos \theta \, \vec{y})$$
 
-**Position de B** :
+$$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = 3{,}142 \times (-0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}) = -2{,}721 \, \vec{x} + 1{,}571 \, \vec{y} \text{ m/s}$$
 
-$$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta} = 25 + \sqrt{40\,000 - 1875} \approx 25 + 195{,}3 = 220{,}3 \text{ mm}$$
+**Étape 2, position de $B$.** $AB = L$ et $B$ reste sur l'axe $(O, \vec{x})$ :
 
-**Direction de la bielle** :
+$$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta} = 25 + \sqrt{40\,000 - 1875} \approx 220{,}3 \text{ mm}$$
+
+**Étape 3, direction de la bielle.**
 
 $$\vec{u} = \frac{\overrightarrow{AB}}{L} = \frac{195{,}3 \, \vec{x} - 43{,}3 \, \vec{y}}{200} = 0{,}976 \, \vec{x} - 0{,}217 \, \vec{y}$$
 
-**Équiprojectivité** :
+**Étape 4, équiprojectivité**, avec $\vec{V}(B) = V_{Bx} \, \vec{x}$ :
 
-$$\vec{V}(A) \cdot \vec{u} = -2{,}721 \times 0{,}976 + 1{,}571 \times (-0{,}217) \approx -2{,}996 \text{ m/s}$$
+$$\vec{V}(B) \cdot \vec{u} = \vec{V}(A) \cdot \vec{u} \quad \Longrightarrow \quad V_{Bx} = \frac{\vec{V}(A) \cdot \vec{u}}{u_x}$$
 
-$$V_{Bx} \times 0{,}976 = -2{,}996 \quad \Longrightarrow \quad V_{Bx} \approx -3{,}07 \text{ m/s}$$
+$$V_{Bx} = \frac{-2{,}721 \times 0{,}976 + 1{,}571 \times (-0{,}217)}{0{,}976} \approx \frac{-2{,}996}{0{,}976} \approx -3{,}07 \text{ m/s}$$
 
-**Cas θ = 90°** : $\vec{V}(A) = -3{,}142 \, \vec{x}$ et $\vec{V}(B) = V_{Bx} \, \vec{x}$ ont la même projection sur $\vec{u}$, dont la composante sur $\vec{x}$ n'est pas nulle, donc $V_{Bx} = -3{,}142$ m/s.
+**Étape 5, cas $\theta = 90°$.** $\vec{V}(A) = -R \, \omega \, \vec{x}$ est parallèle à $\vec{V}(B)$ ; leurs projections sur $\vec{u}$ sont égales et $u_x \neq 0$, donc $V_{Bx} = -R \, \omega \approx -3{,}142$ m/s.
+
+**Conclusion.** $V_B \approx 3{,}07$ m/s à 60° et 3,14 m/s à 90°.
 
 :::
 

@@ -188,29 +188,31 @@ Un copeau quitte la fraise à 1,0 m du sol avec une vitesse horizontale de 3 m/s
 
 ::: demonstration
 
-**Accélération**, deuxième loi de Newton avec le poids seul :
+**Données.** $v_0 = 3$ m/s, horizontale ; $h = 1{,}0$ m ; $g = 9{,}81$ m/s² ; carter en $x_c = 1{,}2$ m, haut de 0,5 m.
 
-$$m \, \vec{a} = m \, \vec{g} \quad \Longrightarrow \quad a_x = 0 \qquad a_y = -9{,}81 \text{ m/s}^2$$
+**Étape 1, accélération.** Deuxième loi de Newton avec le poids seul :
 
-**Vitesse**, première primitive avec $v_x(0) = 3$ et $v_y(0) = 0$ :
+$$m \, \vec{a} = m \, \vec{g} \quad \Longrightarrow \quad a_x = 0 \qquad a_y = -g$$
 
-$$v_x(t) = 3 \qquad v_y(t) = -9{,}81 \, t$$
+**Étape 2, vitesse et position.** Primitives avec $v_x(0) = v_0$, $v_y(0) = 0$, $x(0) = 0$, $y(0) = h$ :
 
-**Position**, seconde primitive avec $x(0) = 0$ et $y(0) = 1{,}0$ :
+$$v_x = v_0 \qquad v_y = -g \, t \qquad x = v_0 \, t \qquad y = h - \frac{1}{2} \, g \, t^2$$
 
-$$x(t) = 3 \, t \qquad y(t) = 1{,}0 - 4{,}905 \, t^2$$
+**Étape 3, trajectoire.** On élimine $t = x / v_0$ :
 
-**Trajectoire**, avec $t = x / 3$ :
+$$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
-$$y = 1{,}0 - 4{,}905 \times \frac{x^2}{9} = 1{,}0 - 0{,}545 \, x^2$$
+$$\frac{g}{2 \, v_0^2} = \frac{9{,}81}{2 \times 3^2} \approx 0{,}545 \text{ m}^{-1} \qquad y = 1{,}0 - 0{,}545 \, x^2$$
 
-**Portée** :
+**Étape 4, portée.** On résout $y = 0$ :
 
-$$0{,}545 \, x^2 = 1{,}0 \quad \Longrightarrow \quad x = \sqrt{\frac{1{,}0}{0{,}545}} \approx 1{,}35 \text{ m}$$
+$$x_P = v_0 \, \sqrt{\frac{2 \, h}{g}} = 3 \times \sqrt{\frac{2 \times 1{,}0}{9{,}81}} \approx 1{,}35 \text{ m}$$
 
-**Hauteur au droit du carter** :
+**Étape 5, hauteur au droit du carter.**
 
-$$y(1{,}2) = 1{,}0 - 0{,}545 \times 1{,}44 \approx 0{,}22 \text{ m} < 0{,}5 \text{ m}$$
+$$y(x_c) = 1{,}0 - 0{,}545 \times 1{,}2^2 \approx 0{,}22 \text{ m} < 0{,}5 \text{ m}$$
+
+**Conclusion.** Le copeau touche le carter à 0,22 m du sol : il est arrêté.
 
 :::
 
@@ -256,25 +258,31 @@ Une pièce de 2 kg est lâchée sans vitesse initiale sur un plan incliné à 15
 
 ::: demonstration
 
-**Projection sur $(Ox)$**, le long du plan :
+**Données.** $m = 2$ kg ; $\alpha = 15°$ ; $L = 0{,}5$ m ; $v_0 = 0$ ; pas de frottement.
 
-$$m \, g \sin \alpha = m \, a \quad \Longrightarrow \quad a = 9{,}81 \times 0{,}2588 \approx 2{,}54 \text{ m/s}^2$$
+**Étape 1, projection sur $(Ox)$**, le long du plan :
 
-**Projection sur $(Oy)$**, perpendiculaire au plan :
+$$m \, g \sin \alpha = m \, a \quad \Longrightarrow \quad a = g \sin \alpha$$
 
-$$R_N = m \, g \cos \alpha = 2 \times 9{,}81 \times 0{,}9659 \approx 18{,}95 \text{ N}$$
+$$a = 9{,}81 \times \sin 15° \approx 2{,}54 \text{ m/s}^2$$
 
-**Vitesse après 0,5 m**, avec $v_0 = 0$ :
+**Étape 2, projection sur $(Oy)$**, perpendiculaire au plan :
 
-$$v^2 = 2 \times 2{,}54 \times 0{,}5 = 2{,}54 \quad \Longrightarrow \quad v \approx 1{,}59 \text{ m/s}$$
+$$R_N - m \, g \cos \alpha = 0 \quad \Longrightarrow \quad R_N = m \, g \cos \alpha$$
 
-**Durée** :
+$$R_N = 2 \times 9{,}81 \times \cos 15° \approx 18{,}95 \text{ N}$$
 
-$$t = \frac{1{,}59}{2{,}54} \approx 0{,}63 \text{ s}$$
+**Étape 3, vitesse et durée.** Relation sans le temps, puis $v = a \, t$ :
 
-**Contrôle par la hauteur** :
+$$v = \sqrt{2 \, a \, L} \qquad t = \frac{v}{a}$$
 
-$$h = 0{,}5 \sin 15° \approx 0{,}129 \text{ m} \qquad \sqrt{2 \times 9{,}81 \times 0{,}129} \approx 1{,}59 \text{ m/s}$$
+$$v = \sqrt{2 \times 2{,}54 \times 0{,}5} \approx 1{,}59 \text{ m/s} \qquad t = \frac{1{,}59}{2{,}54} \approx 0{,}63 \text{ s}$$
+
+**Contrôle par la hauteur.** Avec $h = L \sin \alpha$ :
+
+$$v = \sqrt{2 \, g \, L \sin \alpha} = \sqrt{2 \times 9{,}81 \times 0{,}129} \approx 1{,}59 \text{ m/s}$$
+
+**Conclusion.** $a \approx 2{,}54$ m/s², $R_N \approx 18{,}95$ N, $v \approx 1{,}59$ m/s au bas du plan, atteint en 0,63 s.
 
 :::
 
@@ -323,31 +331,39 @@ Au bas du plan, la pièce quitte le bord à 0,40 m au-dessus du fond d'un bac do
 
 ::: demonstration
 
-**Condition de glissement** (modèle de Coulomb) :
+**Données.** $\alpha = 15°$ ; $f = 0{,}15$ ; $L = 0{,}5$ m ; $v_0 = 0$ ; chute de $h = 0{,}40$ m ; bac entre 0,20 m et 0,50 m.
+
+**Étape 1, condition de glissement** (modèle de Coulomb) :
 
 $$m \, g \sin \alpha > f \, m \, g \cos \alpha \quad \Longleftrightarrow \quad \tan \alpha > f \qquad \tan 15° \approx 0{,}268 > 0{,}15$$
 
-**Accélération sur le plan** :
+**Étape 2, accélération sur le plan.** Projection sur $(Ox)$ avec $R_T = f \, R_N$ :
 
-$$a = 9{,}81 \times (\sin 15° - 0{,}15 \cos 15°) = 9{,}81 \times (0{,}2588 - 0{,}1449) \approx 1{,}12 \text{ m/s}^2$$
+$$a = g \, (\sin \alpha - f \cos \alpha)$$
 
-**Vitesse au bord** :
+$$a = 9{,}81 \times (0{,}2588 - 0{,}15 \times 0{,}9659) \approx 1{,}118 \text{ m/s}^2$$
 
-$$v^2 = 2 \times 1{,}118 \times 0{,}5 = 1{,}118 \quad \Longrightarrow \quad v \approx 1{,}057 \text{ m/s}$$
+**Étape 3, vitesse au bord.**
 
-**Coordonnées de la vitesse initiale de chute** :
+$$v_B = \sqrt{2 \, a \, L} = \sqrt{2 \times 1{,}118 \times 0{,}5} \approx 1{,}057 \text{ m/s}$$
 
-$$v_{0x} = 1{,}057 \times 0{,}9659 \approx 1{,}021 \text{ m/s} \qquad v_{0y} = -1{,}057 \times 0{,}2588 \approx -0{,}274 \text{ m/s}$$
+**Étape 4, vitesse initiale de chute**, dirigée selon le plan :
 
-**Instant de l'impact**, racine positive de :
+$$v_{0x} = v_B \cos \alpha \approx 1{,}021 \text{ m/s} \qquad v_{0y} = -v_B \sin \alpha \approx -0{,}274 \text{ m/s}$$
 
-$$4{,}905 \, t^2 + 0{,}274 \, t - 0{,}40 = 0$$
+**Étape 5, instant de l'impact.** On cherche la racine positive de :
 
-$$t = \frac{-0{,}274 + \sqrt{0{,}274^2 + 4 \times 4{,}905 \times 0{,}40}}{2 \times 4{,}905} \approx 0{,}259 \text{ s}$$
+$$y(t) = h + v_{0y} \, t - \frac{1}{2} \, g \, t^2 = 0$$
 
-**Point d'impact** :
+$$t = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2 \, g \, h}}{g}$$
 
-$$x = 1{,}021 \times 0{,}259 \approx 0{,}26 \text{ m}$$
+$$t = \frac{-0{,}274 + \sqrt{0{,}274^2 + 2 \times 9{,}81 \times 0{,}40}}{9{,}81} \approx 0{,}259 \text{ s}$$
+
+**Étape 6, point d'impact.**
+
+$$x = v_{0x} \, t = 1{,}021 \times 0{,}259 \approx 0{,}26 \text{ m}$$
+
+**Conclusion.** $0{,}20 < 0{,}26 < 0{,}50$ : la pièce tombe dans le bac.
 
 :::
 
