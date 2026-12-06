@@ -40,6 +40,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import humanizer
+from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
@@ -120,6 +121,10 @@ MCP_FIELDS = AGENTS['mcp_fields']
 
 HUMANIZER = RULES['humanizer']
 HUMANIZER_FOLDERS = HUMANIZER['folders']
+
+FRENCH_TEXT = RULES['french_text']
+FRENCH_TEXT_FOLDERS = FRENCH_TEXT['folders']
+FRENCH_TEXT_PROFILE = 'standard'
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -1337,7 +1342,7 @@ def agent_folders(entry: dict) -> list[str]:
     """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
     if not entry.get('active', True):
         return []
-    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS}
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS, 'french_text': FRENCH_TEXT_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
 
@@ -1447,6 +1452,15 @@ def check_humanized(course: Course, report: Report) -> None:
             report.warning(finding.code, course.name, finding.line, finding.message)
 
 
+def check_french_text(course: Course, report: Report) -> None:
+    """The French text agent's rules (tools/french_text/): French typography, spelling and usage, register, acronyms explained."""
+    for finding in french_review.review(course.path.read_text(encoding='utf-8'), FRENCH_TEXT_PROFILE):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
 def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
     """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »).
 
@@ -1504,6 +1518,8 @@ def check(root: Path) -> Report:
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)
             check_justified_steps(course, report)
+        if in_folders(course.name, FRENCH_TEXT_FOLDERS):
+            check_french_text(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:

@@ -1,5 +1,5 @@
 {
-  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, sources, humaniseur, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente.",
+  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, sources, humaniseur, texte français, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente.",
   "agents": [
     {
       "id": "prof",
@@ -283,6 +283,130 @@
       ]
     },
     {
+      "id": "texte-fr",
+      "name": "Agent texte français",
+      "function": "Relit chaque cours comme un correcteur professionnel de français : orthographe d'usage et tournures vérifiées dans le TLFi (CNRTL), Le Robert et Larousse, typographie française (espaces, guillemets « », capitales accentuées, ligatures), sigles développés à leur première apparition, registre soutenu sans anglicisme inutile. Pour les lecteurs reconnus par la MDPH (handicap intellectuel, troubles dys, illettrisme), contrôle aussi le texte facile à lire (profil « accessible » : niveau A2 du CECRL, degré 3 de l'ANLCI, règles du facile à lire et à comprendre). Ne change jamais le sens : formules, nombres, code, liens et titres restent identiques (empreinte des invariants contrôlée).",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Créer l'agent texte français accessible »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (dictionnaires et guides de lisibilité)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3 (tools/check_french.py : typographie, orthographe d'usage, sigles, profil accessible)",
+        "Playwright + Chromium (captures avant/après)"
+      ],
+      "guide": "guide-redaction/texte-fr/README.md",
+      "languages": [
+        "fr"
+      ],
+      "profiles": [
+        "standard",
+        "accessible"
+      ],
+      "profiles_note": "« standard » : texte de cours professionnel (lecteur B2 du CECRL) ; « accessible » : texte facile à lire pour les lecteurs reconnus par la MDPH (A2 du CECRL, degré 3 de l'ANLCI). Réglages : format-rules.json, section french_text.profiles.",
+      "passes": 3,
+      "focus": [
+        "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare)."
+      ],
+      "folders_from": "french_text",
+      "after": [
+        "prof",
+        "sources",
+        "humaniseur"
+      ],
+      "amends": [
+        "prof",
+        "sources",
+        "humaniseur"
+      ],
+      "keeps_invariants": true,
+      "sources": [
+        "https://www.cnrtl.fr/",
+        "https://dictionnaire.lerobert.com/",
+        "https://www.larousse.fr/",
+        "https://www.ortolang.fr/fr/accueil/ortolang/",
+        "https://www.dlf-suisse.ch/Liens/Liens-utiles/Langue-francaise-ressources-linguistiques",
+        "https://www.quebec.ca/culture/ressources-linguistiques",
+        "https://languedutravail.org/organismes-langue-francaise-fr",
+        "https://www.culture.gouv.fr/thematiques/langue-francaise-et-langues-de-france/agir-pour-les-langues/innover-dans-le-domaine-des-langues-et-du-numerique",
+        "https://rm.coe.int/cadre-europeen-commun-de-reference-pour-les-langues-apprendre-enseigne/16802fc3a8",
+        "https://www.illettrisme.org/",
+        "https://parlera.fr/wp/ressources/publics-francophones/les-4-degres-dillettrisme/",
+        "https://www.akto.fr/content/uploads/2021/01/Les-differents-degres-de-maitrise-des-competences-cles.pdf",
+        "https://reseau-cria.fr/reseau-national/",
+        "https://www.ebgb.admin.ch/dam/fr/sd-web/ZHKNDzIYahOc/Guide%20langue%20facile%20%C3%A0%20lire.pdf",
+        "https://www.info.gouv.fr/accessibilite/accessibilite-des-documents-cap-sur-l-information-pour-tous",
+        "https://www.education.gouv.fr/le-diplome-de-competence-en-langue-dcl-2978",
+        "https://lampea.cnrs.fr/spip.php?article543",
+        "https://shs.hal.science/halshs-00141265",
+        "https://www.documentation-sociale.org/base-site-web/278/",
+        "https://univ-cotedazur.fr/formation/reussir-ses-etudes/scl/crl",
+        "https://french.stackexchange.com/questions/46593/les-sigles-tlfi-et-cnrtl-sont-ils-interchangeables-pour-d%C3%A9signer-le-dict",
+        "https://guides.uflib.ufl.edu/frenchlinguistics/corpora",
+        "https://cvchercheurs.ulb.ac.be/Site/unite/ULB719.php",
+        "guide-redaction/README.md",
+        "guide-redaction/humaniseur/README.md"
+      ]
+    },
+    {
       "id": "redacteur",
       "name": "Agent rédacteur des fils rouges",
       "function": "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours.",
@@ -425,7 +549,8 @@
       "amends": [
         "prof",
         "sources",
-        "humaniseur"
+        "humaniseur",
+        "texte-fr"
       ],
       "sources": [
         "https://www.acadomia.fr/ressources/matieres-scientifiques/comment-bien-rediger-une-demonstration-de-maths-exemples/",
@@ -439,7 +564,8 @@
       "after": [
         "prof",
         "sources",
-        "humaniseur"
+        "humaniseur",
+        "texte-fr"
       ]
     },
     {
@@ -525,7 +651,8 @@
       "amends": [
         "prof",
         "sources",
-        "humaniseur"
+        "humaniseur",
+        "texte-fr"
       ],
       "sources": [
         "https://docs.python.org/fr/3/",
@@ -539,7 +666,8 @@
       "after": [
         "prof",
         "sources",
-        "humaniseur"
+        "humaniseur",
+        "texte-fr"
       ]
     }
   ]
