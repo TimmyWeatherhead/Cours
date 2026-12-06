@@ -2063,6 +2063,16 @@
         "fingerprint": "97be90be2003",
         "invariants": "36034900e098",
         "drawings": "e542fdfdeabc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Remarque de Timmy : la flèche « arête qui s'use » s'arrêtait sur le flanc de l'outil ; elle pointe maintenant la pointe de l'outil, au contact de la génératrice de la pièce",
+        "fingerprint": "97be90be2003",
+        "invariants": "36034900e098",
+        "drawings": "cb846de0aced"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
