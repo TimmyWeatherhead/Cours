@@ -15,7 +15,7 @@ resume: La forme algébrique a + ib, le module et l'argument, la forme exponenti
 
 ## Un nombre qui est aussi un point
 
-Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe se place dans un **plan** : le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$, dessiné comme une flèche.
+Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se place dans un **plan**. Le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$, dessiné comme une flèche.
 
 - **Affixe.** $z$ est l'affixe du point $M$ et du vecteur $\overrightarrow{OM}$ ; $M$ est le **point image** de $z$.
 - **Partie réelle.** $\mathrm{Re}(z) = a$, lue sur l'axe horizontal.
@@ -32,7 +32,7 @@ Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1
 
 $$i^2 = -1$$
 
-Ce n'est pas une bizarrerie : c'est exactement ce que fait un demi-tour. Aucun nombre réel n'a un carré négatif, mais un nombre qui **tourne** le peut.
+Un demi-tour fait exactement cela. Aucun nombre réel n'a un carré négatif. Un nombre qui **tourne**, si.
 
 ## Le vecteur : une longueur et un angle
 
@@ -69,7 +69,9 @@ Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de
 
 ## Calculer en forme algébrique
 
-On calcule comme avec des expressions littérales, en remplaçant $i^2$ par $-1$ dès qu'il apparaît. Pour l'addition, on ajoute les parties réelles entre elles et les parties imaginaires entre elles, comme on additionne deux vecteurs :
+On calcule comme avec des expressions littérales. Une seule différence : dès que $i^2$ apparaît, on le remplace par $-1$.
+
+Pour l'addition, on ajoute les parties réelles entre elles, puis les parties imaginaires entre elles. C'est l'addition de deux vecteurs :
 
 $$(a + ib) + (c + id) = (a + c) + i(b + d)$$
 
@@ -172,7 +174,7 @@ flowchart TB
 
 Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$.
 
-Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Ce n'est pas un jeu : en BUT, l'équation d'un système masse-ressort-amortisseur est un second degré, et des racines complexes y signifient que la pièce **vibre** (la partie imaginaire donne la fréquence des oscillations).
+Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Cela sert dès le BUT. L'équation d'un système masse-ressort-amortisseur est un second degré. Des racines complexes y signifient que la pièce **vibre**, et leur partie imaginaire donne la fréquence des oscillations.
 
 Dans le fil 2, multiplier par $e^{i\theta}$ servira à [changer de repère](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) : tourner les axes revient à tourner les points dans l'autre sens.
 
@@ -351,7 +353,7 @@ Soit $z = -2 + 2i$.
 
    $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
 
-   La forme exponentielle demande moins de calculs, et la différence grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
+   La forme exponentielle demande moins de calculs. L'écart grandit avec la puissance : pour $z^{10}$, le calcul direct serait très long.
 
 ::: demonstration
 
@@ -445,7 +447,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 3. **Ce qu'on gagne.**
 
    - **Méthode.** Le même résultat, avec une simple addition de deux flèches au lieu d'une formule à développer ; avec trois, quatre ou dix sources, on additionne encore les flèches.
-   - **Usage.** **C'est pour cela qu'en électricité et en vibrations on travaille en complexes** : une somme de sinusoïdes de même fréquence devient une somme de points du plan, et la phase se lit comme un angle.
+   - **Usage.** **C'est pour cela qu'en électricité et en vibrations on travaille en complexes.** Une somme de sinusoïdes de même fréquence devient une somme de points du plan. La phase se lit directement : c'est un angle.
 
 ::: demonstration
 

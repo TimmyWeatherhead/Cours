@@ -6,17 +6,24 @@ Usage:
 
 The pass gets the next number, today's date, the focus of that pass (from
 tools/agents.json) and the fingerprint of the course as it is now: the
-checker then knows whether the course changed after its last pass.
+checker then knows whether the course changed after its last pass. It also
+gets the fingerprint of the course's invariants (formulas, numbers, code,
+links, titles: tools/humanizer.py); an older pass without it gets it back
+when its text is the current one or the one git last recorded, so that the
+checker can tell whether an agent that must keep the meaning changed it.
 """
 
 from __future__ import annotations
 
 import datetime
+import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 import check_format as cf
+import humanizer
 
 
 def record(root: Path, agent_id: str, course: str, findings: str, date: str | None = None) -> dict:
@@ -27,6 +34,7 @@ def record(root: Path, agent_id: str, course: str, findings: str, date: str | No
     path = root / cf.JOURNAL_FILE
     journal = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {'courses': {}}
     passes = journal.setdefault('courses', {}).setdefault(course, [])
+    backfill_invariants(root, course, passes)
     number = 1 + sum(1 for p in passes if p.get('agent') == agent_id)
     new = {
         'agent': agent_id,
@@ -35,11 +43,24 @@ def record(root: Path, agent_id: str, course: str, findings: str, date: str | No
         'focus': entry['focus'][(number - 1) % len(entry['focus'])],
         'findings': findings.strip(),
         'fingerprint': cf.fingerprint(root / course),
+        'invariants': humanizer.invariants_fingerprint((root / course).read_text(encoding='utf-8')),
     }
     passes.append(new)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(journal, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return new
+
+
+def backfill_invariants(root: Path, course: str, passes: list[dict]) -> None:
+    """Give the invariants' fingerprint to the older passes made on the current text or on the text of the last commit."""
+    texts = [(root / course).read_bytes()]
+    shown = subprocess.run(['git', 'show', f'HEAD:{course}'], cwd=root, capture_output=True, check=False)
+    if shown.returncode == 0:
+        texts.append(shown.stdout)
+    known = {hashlib.sha256(text).hexdigest()[: cf.FINGERPRINT_LENGTH]: text.decode('utf-8') for text in texts}
+    for p in passes:
+        if 'invariants' not in p and p.get('fingerprint') in known:
+            p['invariants'] = humanizer.invariants_fingerprint(known[p['fingerprint']])
 
 
 def main(arguments: list[str]) -> int:

@@ -1,5 +1,5 @@
 {
-  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils.",
+  "$comment": "Registre des agents IA qui travaillent sur les cours : nom, fonction et sources de leur fonction. « passes » est le réglage global du nombre de passes par cours ; « folders_from » nomme la liste de dossiers de format-rules.json où l'agent doit être passé (null : passes facultatives). Le journal des passes est dans guide-redaction/journal-agents.json (outil : tools/agent_pass.py). Distribution, pile MCP, origine et nationalité : relevées le 2026-12-06 sur la fiche de chaque session Claude Code (modèle configuré et servi, origine claude-in-hearth, environnement anthropic_cloud) et sur les serveurs MCP réellement branchés ; à remettre à jour si un agent change de modèle ou d'outils. « amends » : agents dont cet agent peut corriger les cours après leurs passes, sans qu'ils aient à repasser (sa propre passe sur le texte corrigé suffit). « active » (true si absent) : un agent à false n'est pas encore en service, le vérificateur ne demande pas encore ses passes. « tool » : outil automatique de l'agent, lancé par check_format.py sur tous les cours. « after » : agents dont toutes les passes sur un cours doivent précéder la première passe de cet agent (ordre de passage : prof, sources, humaniseur, vérificateurs). « keeps_invariants » : l'agent ne change pas le sens ; chaque passe garde l'empreinte des invariants (formules, nombres, code, liens, titres) de la passe précédente.",
   "agents": [
     {
       "id": "prof",
@@ -182,6 +182,107 @@
       ]
     },
     {
+      "id": "humaniseur",
+      "name": "Agent humaniseur",
+      "function": "Rend naturels et vivants à lire les cours écrits par IA, comme ceux d'un vrai professeur : rythme varié (phrases courtes et longues alternées, une idée par phrase), transitions naturelles, mots concrets ; retire les tics d'IA (formules creuses, emphase, antithèses dramatiques, récapitulatifs, listes artificielles, répétitions). Ne change jamais le sens : formules, valeurs, nombres, code, liens, titres, étiquettes de structure et vocabulaire officiel restent identiques (empreinte des invariants contrôlée).",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Créer l'agent qui humanise les textes des cours »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (guides de style)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3 (tools/humanizer.py : tics, phrases, rythme, lisibilité, invariants)",
+        "Playwright + Chromium (captures avant/après)"
+      ],
+      "guide": "guide-redaction/humaniseur/README.md",
+      "languages": [
+        "fr"
+      ],
+      "languages_note": "français d'abord ; l'anglais et d'autres langues viendront plus tard (un guide et une liste de tics par langue, format-rules.json humanizer.languages).",
+      "passes": 3,
+      "focus": [
+        "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare)."
+      ],
+      "folders_from": "humanizer",
+      "after": [
+        "prof",
+        "sources"
+      ],
+      "amends": [
+        "prof",
+        "sources"
+      ],
+      "keeps_invariants": true,
+      "sources": [
+        "https://believemy.com/fr/r/humaniser-un-texte-ia-la-methode-complete",
+        "https://justdone.com/blog/ai/best-ai-humanizer",
+        "https://www.pangram.com/fr/blog/comprehensive-guide-to-spotting-ai-writing-patterns",
+        "https://pasqualepillitteri.it/fr/news/11196/nouveau-em-dash-9-signes-ecriture-ia",
+        "https://gpt-watermark-remover.com/fr/blog/mots-typiques-ia-eviter",
+        "https://www.modernisation.gouv.fr/files/2024-04/support_presentation_webinaire_langageclair.pdf",
+        "https://arxiv.org/pdf/2208.12924",
+        "guide-redaction/README.md"
+      ]
+    },
+    {
       "id": "redacteur",
       "name": "Agent rédacteur des fils rouges",
       "function": "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours.",
@@ -236,7 +337,209 @@
       "sources": [
         "mathematiques/parcours/prompt-redaction-cours.md",
         "mathematiques/parcours/modele-chapitre.md",
-        "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf"
+        "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf",
+        "https://www.bibmath.net/index.php",
+        "https://www.demonstrations-mathematiques.com/",
+        "https://www.acadomia.fr/ressources/matieres-scientifiques/comment-bien-rediger-une-demonstration-de-maths-exemples/"
+      ]
+    },
+    {
+      "id": "verificateur",
+      "name": "Agent vérificateur (calcul littéral)",
+      "function": "Relit chaque calcul littéral et chaque démonstration en notation symbolique (KaTeX) : la formule écrite avec ses symboles avant toute valeur numérique, chaque transformation justifiée, puis l'application numérique ; recalcule chaque valeur, contrôle le type de raisonnement, les hypothèses, les connecteurs et la conclusion, relie les formules du cours à leur démonstration en ligne, et corrige les erreurs.",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Vérifier les calculs et démonstrations des cours »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (sources de démonstrations)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3 (calculs refaits, SymPy)",
+        "Playwright + Chromium (captures)"
+      ],
+      "guide": "guide-redaction/README.md",
+      "passes": 3,
+      "active": false,
+      "activation": "En service à la fin de la réécriture de tous les cours par l'agent prof (demande de Timmy du 2026-12-06) : passer « active » à true, puis 3 passes sur tous les cours, une PR par fil.",
+      "focus": [
+        "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur."
+      ],
+      "folders_from": "writing",
+      "amends": [
+        "prof",
+        "sources",
+        "humaniseur"
+      ],
+      "sources": [
+        "https://www.acadomia.fr/ressources/matieres-scientifiques/comment-bien-rediger-une-demonstration-de-maths-exemples/",
+        "https://www.demonstrations-mathematiques.com/",
+        "https://www.bibmath.net/index.php",
+        "https://mathformulas.in/index.html",
+        "https://www.mathreference.org/",
+        "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt",
+        "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm"
+      ],
+      "after": [
+        "prof",
+        "sources",
+        "humaniseur"
+      ]
+    },
+    {
+      "id": "verificateur-python",
+      "name": "Agent vérificateur de Python",
+      "function": "Contrôle chaque bloc ```python run des cours, qui tourne dans le navigateur du visiteur (Pyodide) : exécution réelle et isolée, modules disponibles, appels interdits, durée, mémoire, sortie lisible et arrondie, résultat identique d'une exécution à l'autre, valeurs identiques à celles du texte et de la démonstration littérale ; puis relit le code comme un professeur d'informatique (noms clairs, PEP 8, une étape par ligne, pas de valeur magique).",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Vérifier les calculs et démonstrations des cours »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (documentation Python et Pyodide)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3 (exécution isolée des blocs)",
+        "Playwright + Chromium (blocs exécutés sur le site)"
+      ],
+      "guide": "guide-redaction/README.md",
+      "tool": "tools/check_python.py",
+      "passes": 3,
+      "active": false,
+      "activation": "Le contrôle automatique (tools/check_python.py, appelé par check_format.py) tourne dès maintenant sur tous les cours. Les 3 passes de l'agent commencent avec celles de l'agent vérificateur du calcul littéral, à la fin de la réécriture de tous les cours : passer « active » à true.",
+      "focus": [
+        "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas)."
+      ],
+      "folders_from": "writing",
+      "amends": [
+        "prof",
+        "sources",
+        "humaniseur"
+      ],
+      "sources": [
+        "https://docs.python.org/fr/3/",
+        "https://docs.python.org/fr/3/library/index.html",
+        "https://peps.python.org/pep-0008/",
+        "https://pyodide.org/en/stable/usage/wasm-constraints.html",
+        "https://pyodide.org/en/stable/usage/packages-in-pyodide.html",
+        "https://docs.python.org/fr/3/library/statistics.html",
+        "https://docs.python.org/fr/3/library/random.html"
+      ],
+      "after": [
+        "prof",
+        "sources",
+        "humaniseur"
       ]
     }
   ]

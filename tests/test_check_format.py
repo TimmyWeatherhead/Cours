@@ -23,6 +23,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
+import humanizer as hz  # noqa: E402
 
 #: The checker reads today's date for the official sources (registry freshness,
 #: texts that stop applying). The tests freeze it on the day the registry was
@@ -945,11 +946,12 @@ def demonstration(result: str) -> str:
     return (
         '::: demonstration\n\n'
         '**Données.** La fonction et les bornes de l\'énoncé.\n\n'
+        '**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n'
         f'$$I = {result}$$\n\n'
         f'**Conclusion.** $I = {result}$.\n\n'
         ':::\n\n'
         '```python run\n'
-        'print(1 / 3)\n'
+        f'print("I =", {result.replace(chr(92) + "frac{1}{2}", "1 / 2")})\n'
         '```\n\n'
     )
 
@@ -968,21 +970,29 @@ def written_model() -> str:
     return chapter
 
 
-def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.') -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes."""
+def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the official sources agent's pass, the humanizer's passes (courses of its folders), then the checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
+    checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
     for path in sorted(root.rglob('*.md')):
         name = path.relative_to(root).as_posix()
         if cf.in_folders(name, cf.WRITING_FOLDERS) and path.name != 'index.md':
+            kept = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
+            humanized = cf.agent('humaniseur')['passes'] if cf.in_folders(name, cf.HUMANIZER_FOLDERS) else 0
             journal['courses'][name] = [
-                {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
+                {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, passes + 1)
             ] + [
-                # The other agents that every rewritten course needs (official sources), with all their passes.
-                {'agent': entry['id'], 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
-                for entry in cf.REGISTRY['agents'] if entry['id'] != 'prof' and entry.get('folders_from')
-                for n in range(1, entry['passes'] + 1)
+                # The official sources agent (every rewritten course), with all its passes.
+                {'agent': 'sources', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, cf.agent('sources')['passes'] + 1)
+            ] + [
+                {'agent': 'humaniseur', 'pass': n, 'date': '2026-12-06', 'findings': 'Tics retirés, rythme varié.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, humanized + 1)
+            ] + [
+                {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, checks + 1)
             ]
     target = root / cf.JOURNAL_FILE
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1090,7 +1100,7 @@ class TestWritingGuide(BaseTest):
 
     def test_exercise_without_python_check(self):
         """Guide de rédaction : solution d'exercice sans vérification « ```python run »."""
-        chapter = WRITTEN_CHAPTER.replace('```python run\nprint(1 / 3)\n```\n\n', '', 1)
+        chapter = WRITTEN_CHAPTER.replace('```python run\nprint("I =", 1 / 2)\n```\n\n', '', 1)
         self.assertOnly(self.check(chapter), 'demonstration')
 
     def test_demonstration_without_conclusion(self):
@@ -1104,6 +1114,51 @@ class TestWritingGuide(BaseTest):
         with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
             self.assertOnly(self.check(it=it), 'demonstration')
 
+
+class TestReasoning(BaseTest):
+    """Each demonstration of a rewritten course names its kind of reasoning (page Acadomia)."""
+
+    def setUp(self):
+        TestWritingGuide.setUp(self)
+        patcher = mock.patch.object(cf, 'REASONING_FOLDERS', [WRITTEN_FOLDER])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def check(self, chapter: str) -> cf.Report:
+        repo = FakeRepo(chapter)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+        write_journal(repo.root)
+        return repo.check()
+
+    def test_named_reasoning_reports_nothing(self):
+        """Raisonnement : démonstrations qui nomment leur raisonnement (démonstration directe) : rien à signaler."""
+        self.assertOnly(self.check(WRITTEN_CHAPTER))
+
+    def test_every_kind_of_the_acadomia_page_is_accepted(self):
+        """Raisonnement : les cinq types de la page Acadomia sont acceptés (directe, contraposée, récurrence, absurde, disjonction de cas)."""
+        for kind in cf.REASONING_KINDS:
+            chapter = WRITTEN_CHAPTER.replace('Démonstration directe', kind, 1)
+            self.assertOnly(self.check(chapter))
+        self.assertEqual(len(cf.REASONING_KINDS), 5)
+
+    def test_demonstration_without_reasoning(self):
+        """Raisonnement : démonstration sans ligne « **Raisonnement.** »."""
+        chapter = WRITTEN_CHAPTER.replace('**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n', '', 1)
+        self.assertOnly(self.check(chapter), 'raisonnement')
+
+    def test_unknown_reasoning(self):
+        """Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »)."""
+        chapter = WRITTEN_CHAPTER.replace('Démonstration directe', 'Démonstration par intuition', 1)
+        self.assertOnly(self.check(chapter), 'raisonnement')
+
+    def test_folder_not_rewritten_needs_no_reasoning(self):
+        """Raisonnement : la règle ne vaut que pour les dossiers réécrits."""
+        with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
+            repo = FakeRepo()
+            self.addCleanup(repo.close)
+            self.assertOnly(repo.check())
 
 
 class TestOfficialSources(BaseTest):
@@ -1159,7 +1214,11 @@ class TestOfficialSources(BaseTest):
 class TestAgents(BaseTest):
     """The AI agents: their registry (tools/agents.json) and the passes recorded in their journal."""
 
-    setUp = TestWritingGuide.setUp
+    def setUp(self):
+        TestWritingGuide.setUp(self)
+        patcher = mock.patch.dict(cf.agent('verificateur'), active=True)
+        patcher.start()
+        self.addCleanup(patcher.stop)
 
     def repo(self) -> FakeRepo:
         repo = FakeRepo(WRITTEN_CHAPTER)
@@ -1280,6 +1339,94 @@ class TestAgents(BaseTest):
             self.addCleanup(repo.close)
             self.assertOnly(repo.check())
 
+    def test_registry_lists_the_checking_agent(self):
+        """Agents IA : le registre nomme l'agent vérificateur (calcul littéral), ses 3 passes sur chaque calcul et les sources données par Timmy."""
+        checker = cf.agent('verificateur')
+        self.assertEqual(checker['passes'], 3)
+        self.assertEqual(checker['folders_from'], 'writing')
+        self.assertIn('prof', checker['amends'])
+        for site in ('bibmath.net', 'mathformulas.in', 'mathreference.org', 'demonstrations-mathematiques.com', 'acadomia.fr'):
+            self.assertTrue(any(site in source for source in checker['sources']), site)
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_writer_sources_asked_by_timmy(self):
+        """Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia."""
+        writer = cf.agent('redacteur')
+        for site in ('bibmath.net', 'demonstrations-mathematiques.com', 'acadomia.fr'):
+            self.assertTrue(any(site in source for source in writer['sources']), site)
+
+    def test_missing_checking_pass(self):
+        """Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = journal['courses'][name][:-1]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_inactive_agent_needs_no_pass(self):
+        """Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée."""
+        def drop(root, journal):
+            for name, entries in journal['courses'].items():
+                journal['courses'][name] = [e for e in entries if e['agent'] != 'verificateur']
+        with mock.patch.dict(cf.agent('verificateur'), active=False):
+            self.assertOnly(self.journal_check(drop))
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_correction_by_the_checking_agent(self):
+        """Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler."""
+        def correct(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'verificateur':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(correct))
+
+    def test_change_by_an_agent_that_does_not_amend(self):
+        """Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser."""
+        def change(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'verificateur':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        with mock.patch.dict(cf.agent('verificateur'), amends=[]):
+            self.assertOnly(self.journal_check(change), 'agents')
+
+    def test_reading_pass_between_agents(self):
+        """Agents IA : une passe qui laisse le texte inchangé (l'agent des sources entre le prof et le humaniseur) ne demande pas au prof de repasser."""
+        def amend(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] in ('humaniseur', 'verificateur'):
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(amend))
+
+    def test_change_by_the_sources_agent(self):
+        """Agents IA : cours changé par l'agent des sources, qui n'a pas le droit de corriger les cours du prof : le prof doit repasser."""
+        def change(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] != 'prof':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(change), 'agents')
+
+    def test_course_changed_after_the_checking_agent(self):
+        """Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe."""
+        def edit(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'prof':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(edit), 'agents')
+
     def test_record_a_pass(self):
         """Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours."""
         import agent_pass
@@ -1294,6 +1441,132 @@ class TestAgents(BaseTest):
         self.assertEqual(entry['focus'], cf.agent('prof')['focus'][2])
         with self.assertRaises(ValueError):
             agent_pass.record(repo.root, 'inconnu', name, 'x')
+
+
+class TestHumanizer(BaseTest):
+    """The humanizer agent: AI tics and long sentences in its folders, its passes after the professor's, meaning kept."""
+
+    def setUp(self):
+        TestAgents.setUp(self)
+        patcher = mock.patch.object(cf, 'HUMANIZER_FOLDERS', [WRITTEN_FOLDER])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def repo(self, chapter: str = WRITTEN_CHAPTER) -> FakeRepo:
+        repo = FakeRepo(chapter)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+        return repo
+
+    def journal_check(self, change=None, chapter: str = WRITTEN_CHAPTER) -> cf.Report:
+        repo = self.repo(chapter)
+        journal = write_journal(repo.root)
+        if change:
+            change(repo.root, journal)
+            (repo.root / cf.JOURNAL_FILE).write_text(json.dumps(journal, ensure_ascii=False), encoding='utf-8')
+        return repo.check()
+
+    def entries(self, journal: dict, agent: str) -> list[dict]:
+        return [e for e in journal['courses'][f'{WRITTEN_FOLDER}/integrales.md'] if e['agent'] == agent]
+
+    def test_humanized_model_reports_nothing(self):
+        """Humaniseur : le chapitre modèle réécrit, humanisé avec ses 3 passes après celles du prof, ne déclenche rien."""
+        self.assertOnly(self.journal_check())
+
+    def test_registry_lists_the_humanizer(self):
+        """Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après les agents prof et sources ; les vérificateurs peuvent corriger ses cours."""
+        agent = cf.agent('humaniseur')
+        self.assertEqual(agent['passes'], 3)
+        self.assertTrue(any('believemy.com' in source for source in agent['sources']))
+        self.assertTrue(any('justdone.com' in source for source in agent['sources']))
+        self.assertEqual(agent['after'], ['prof', 'sources'])
+        self.assertEqual(agent['amends'], ['prof', 'sources'])
+        self.assertTrue(agent['keeps_invariants'])
+        self.assertEqual(agent['languages'], ['fr'])
+        self.assertEqual((agent['distribution']['model'], agent['nationality']), ('Claude Opus 5.5', 'États-Unis'))
+        for checker in ('verificateur', 'verificateur-python'):
+            self.assertIn('humaniseur', cf.agent(checker)['amends'])
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_tic_in_a_humanized_folder(self):
+        """Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia »."""
+        chapter = WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', 'Il est important de noter que l\'on découpe l\'aire en rectangles fins.', 1)
+        self.assertOnly(self.journal_check(chapter=chapter), 'tic-ia')
+
+    def test_tic_outside_the_humanized_folders(self):
+        """Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics."""
+        chapter = WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', 'Il est important de noter que l\'on découpe l\'aire en rectangles fins.', 1)
+        with mock.patch.object(cf, 'HUMANIZER_FOLDERS', []):
+            self.assertOnly(self.journal_check(chapter=chapter))
+
+    def test_long_sentence_in_a_humanized_folder(self):
+        """Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue »."""
+        sentence = 'On ' + ' '.join(['calcule'] * 31) + '.\n\n'
+        self.assertOnly(self.journal_check(chapter=WRITTEN_CHAPTER.replace('On découpe l\'aire en rectangles fins.', sentence + 'On découpe l\'aire en rectangles fins.', 1)), 'phrase-longue')
+
+    def test_missing_humanizer_passes(self):
+        """Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents »."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = [e for e in journal['courses'][name] if not (e['agent'] == 'humaniseur' and e['pass'] == 3)]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_humanizer_before_the_professor(self):
+        """Humaniseur : ses passes doivent venir après toutes celles de l'agent prof (ordre du registre, « after »)."""
+        def swap(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            entries = journal['courses'][name]
+            journal['courses'][name] = entries[:1] + [e for e in entries if e['agent'] == 'humaniseur'] + [e for e in entries[1:] if e['agent'] != 'humaniseur']
+        self.assertOnly(self.journal_check(swap), 'agents')
+
+    def test_humanizer_changed_the_meaning(self):
+        """Humaniseur : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie »."""
+        def alter(root, journal):
+            self.entries(journal, 'humaniseur')[0]['invariants'] = 'a' * cf.FINGERPRINT_LENGTH
+            for entry in self.entries(journal, 'humaniseur')[1:] + self.entries(journal, 'verificateur'):
+                entry['invariants'] = 'a' * cf.FINGERPRINT_LENGTH
+        self.assertOnly(self.journal_check(alter), 'sens-modifie')
+
+    def test_humanizer_pass_without_invariants(self):
+        """Humaniseur : une passe sans empreinte des invariants, ou sans passe précédente qui en ait une, est une erreur « sens-modifie »."""
+        def strip(root, journal):
+            for entry in journal['courses'][f'{WRITTEN_FOLDER}/integrales.md']:
+                entry.pop('invariants')
+        self.assertOnly(self.journal_check(strip), 'sens-modifie')
+
+    def test_humanizer_amends_the_professor(self):
+        """Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse."""
+        def humanize(root, journal):
+            path = root / WRITTEN_FOLDER / 'integrales.md'
+            path.write_text(path.read_text(encoding='utf-8').replace('On découpe l\'aire', 'Un mot de plus. On découpe l\'aire', 1), encoding='utf-8')
+            for entry in self.entries(journal, 'humaniseur'):
+                entry['fingerprint'] = cf.fingerprint(path)
+            path.write_text(path.read_text(encoding='utf-8').replace('Un mot de plus.', 'Un mot.', 1), encoding='utf-8')
+            for entry in self.entries(journal, 'verificateur'):
+                entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(humanize))
+
+    def test_record_keeps_invariants(self):
+        """Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git."""
+        import subprocess
+
+        import agent_pass
+        repo = self.repo()
+        name = f'{WRITTEN_FOLDER}/integrales.md'
+        path = repo.root / name
+        old = [{'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': 'Relu.', 'fingerprint': cf.fingerprint(path)} for n in (1, 2, 3)]
+        (repo.root / cf.JOURNAL_FILE).parent.mkdir(parents=True, exist_ok=True)
+        (repo.root / cf.JOURNAL_FILE).write_text(json.dumps({'courses': {name: old}}), encoding='utf-8')
+        for command in (['init', '-q'], ['add', '-A'], ['-c', 'user.name=T', '-c', 'user.email=t@t', 'commit', '-qm', 'docs: cours']):
+            subprocess.run(['git', *command], cwd=repo.root, check=True)
+        before = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
+        path.write_text(path.read_text(encoding='utf-8').replace('On découpe l\'aire', 'Un mot. On découpe l\'aire', 1), encoding='utf-8')
+        entry = agent_pass.record(repo.root, 'humaniseur', name, 'Tics retirés.', date='2026-12-07')
+        journal = json.loads((repo.root / cf.JOURNAL_FILE).read_text(encoding='utf-8'))
+        self.assertEqual(entry['invariants'], before)
+        self.assertEqual(journal['courses'][name][2]['invariants'], before)
+        self.assertEqual(entry['focus'], cf.agent('humaniseur')['focus'][0])
 
 
 class TestReport(BaseTest):
@@ -1467,21 +1740,21 @@ class TestJustifiedSteps(BaseTest):
     setUp = TestWritingGuide.setUp
     check = TestExplanations.check
     replace = TestExplanations.replace
-    STEP = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = 9$$"
+    STEP = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = 9$$"
 
     def test_justified_steps_pass(self):
         """Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien."""
-        steps = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = \\int_0^3 x^2 \\,\\mathrm{d}x$$\n\nUne primitive de $x^2$ est $x^3/3$, donc :\n\n$$I = 9$$"
+        steps = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = \\int_0^3 x^2 \\,\\mathrm{d}x$$\n\nUne primitive de $x^2$ est $x^3/3$, donc :\n\n$$I = 9$$"
         self.assertOnly(self.check(self.replace(self.STEP, steps)))
 
     def test_implication_skips_steps(self):
         """Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul."""
-        jump = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$3I = 27 \\Longrightarrow I = 9$$"
+        jump = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$3I = 27 \\Longrightarrow I = 9$$"
         self.assertOnly(self.check(self.replace(self.STEP, jump)), 'etape-justifiee')
 
     def test_stacked_formulas_without_sentence(self):
         """Étapes justifiées : deux formules empilées sans phrase entre elles."""
-        stacked = "**Données.** La fonction et les bornes de l'énoncé.\n\n$$I = \\frac{27}{3}$$\n\n$$I = 9$$"
+        stacked = "**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n$$I = \\frac{27}{3}$$\n\n$$I = 9$$"
         self.assertOnly(self.check(self.replace(self.STEP, stacked)), 'etape-justifiee')
 
     def test_outside_demonstration_is_free(self):

@@ -27,6 +27,7 @@ Only the Python standard library is used.
 from __future__ import annotations
 
 import hashlib
+import textwrap
 import json
 import os
 import re
@@ -38,6 +39,9 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote
 
+import humanizer
+
+import check_python
 from official_sources import CitationCheck, load_registry
 
 # --- Rules ---------------------------------------------------------------------
@@ -76,6 +80,9 @@ WRITING_FOLDERS = WRITING['folders']
 PROGRAMME_MARKER = WRITING['programme_marker']
 PROGRAMMES_BY_GRADE = WRITING['programmes_by_grade']
 CONCLUSION = WRITING['demonstration_conclusion']
+REASONING_MARKER = WRITING['reasoning_marker']
+REASONING_KINDS = WRITING['reasoning_kinds']
+REASONING_FOLDERS = WRITING['reasoning_folders']
 EXPLANATION = WRITING['explanation']
 EXPLANATION_FOLDERS = EXPLANATION['folders']
 EXPLANATION_MARKERS = EXPLANATION['markers']
@@ -110,6 +117,9 @@ AGENT_FIELDS = AGENTS['required_fields']
 DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
 ORIGIN_FIELDS = AGENTS['origin_fields']
 MCP_FIELDS = AGENTS['mcp_fields']
+
+HUMANIZER = RULES['humanizer']
+HUMANIZER_FOLDERS = HUMANIZER['folders']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -1048,6 +1058,8 @@ def check_writing(course: Course, report: Report, formulas: bool) -> None:
         if m := UNIT_GLUED.search(prose):
             report.error('unite-espace', name, number, f'« {m.group(0)} » : une espace sépare le nombre de son unité')
     check_demonstration_conclusions(course, report)
+    if in_folders(course.name, REASONING_FOLDERS):
+        check_demonstration_reasoning(course, report)
 
 
 def word_count(text: str) -> int:
@@ -1212,6 +1224,62 @@ def check_demonstration_conclusions(course: Course, report: Report) -> None:
             concluded = True
 
 
+def check_demonstration_reasoning(course: Course, report: Report) -> None:
+    """Each demonstration names its kind of reasoning: « **Raisonnement.** <kind> … » (kinds of the Acadomia page)."""
+    opened, kind = None, None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            opened, kind = number, None
+        elif opened is not None and stripped == DEMONSTRATION_CLOSING:
+            if kind is None:
+                report.error('raisonnement', course.name, opened, f'la démonstration doit nommer son raisonnement : « {REASONING_MARKER} {REASONING_KINDS[0]} … »')
+            opened = None
+        elif opened is not None and stripped.startswith(REASONING_MARKER):
+            kind = stripped[len(REASONING_MARKER):].strip()
+            if not any(kind.lower().startswith(known.lower()) for known in REASONING_KINDS):
+                choices = ' ; '.join(f'« {known} »' for known in REASONING_KINDS)
+                report.error('raisonnement', course.name, number, f'raisonnement inconnu « {kind} » : {choices}')
+
+
+# --- Python blocks (tools/check_python.py) ------------------------------------
+
+
+def check_python_blocks(course: Course, report: Report) -> None:
+    """Every ```python run block runs in the visitor's browser: run it, and compare it with the conclusion above it."""
+    marker = check_python.RULES['marker']
+    previous_end = 0
+    for block in course.blocks:
+        if course.lines[block.start - 1].strip() != marker:
+            continue
+        code = textwrap.dedent('\n'.join(block.lines)) + '\n'
+        findings = check_python.check_code(code)
+        for f in findings:
+            add = report.error if f.severity == ERROR else report.warning
+            add(f.code, course.name, block.start + f.line, f.message)
+        conclusion = last_conclusion(course, previous_end, block.start)
+        if conclusion and not findings:
+            output = check_python.run(code, check_python.RULES['hash_seeds'][0]).output
+            if not check_python.agrees(conclusion, output):
+                report.warning('python-concordance', course.name, block.start, 'aucune valeur de la conclusion ci-dessus n\'est retrouvée dans la sortie du bloc')
+        previous_end = block.start + len(block.lines) + 1
+
+
+def last_conclusion(course: Course, start: int, end: int) -> str:
+    """The text of the last « **Conclusion.** » between two lines, up to the end of its demonstration."""
+    marker = check_python.RULES['conclusion']
+    found: list[str] = []
+    for number, line in course.text:
+        if not start < number < end:
+            continue
+        stripped = line.strip()
+        if stripped.startswith(marker):
+            found = [stripped]
+        elif found and stripped == DEMONSTRATION_CLOSING:
+            break
+        elif found:
+            found.append(stripped)
+    return '\n'.join(found)
 # --- Official sources: cited programmes, links to official texts, fresh registry --
 
 
@@ -1245,8 +1313,10 @@ def agent(agent_id: str) -> dict:
 
 
 def agent_folders(entry: dict) -> list[str]:
-    """The folders where every course must have had all the passes of the agent."""
-    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS}
+    """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
+    if not entry.get('active', True):
+        return []
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
 
@@ -1303,10 +1373,10 @@ def check_agents(root: Path, courses: set[str], report: Report) -> None:
                 report.error('agents', JOURNAL_FILE, 1, f'{name} : agent absent du registre « {entry.get("agent")} »')
     for agent_id, entry in known.items():
         for name in sorted(c for c in courses if in_folders(c, agent_folders(entry))):
-            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report)
+            check_agent_passes(root, name, entry, [e for e in entries_by_course.get(name, []) if e.get('agent') == agent_id], report, entries_by_course.get(name, []))
 
 
-def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report) -> None:
+def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], report: Report, journal_entries: list[dict]) -> None:
     label = entry['name']
     expected = entry['passes']
     if len(passes) < expected:
@@ -1318,8 +1388,60 @@ def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], r
     for p in passes:
         if not str(p.get('findings', '')).strip():
             report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
-    if passes[-1].get('fingerprint') != fingerprint(root / name):
+    if not vouched(root, name, entry['id'], journal_entries):
         report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+    check_agent_order(name, entry, journal_entries, report)
+    if entry.get('keeps_invariants'):
+        check_kept_meaning(name, entry, journal_entries, report)
+
+
+def check_agent_order(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """The agent's passes come after every pass of the agents it follows (« after »), when those passed on the course."""
+    first = min(i for i, e in enumerate(entries) if e.get('agent') == entry['id'])
+    for previous in entry.get('after', []):
+        last = max((i for i, e in enumerate(entries) if e.get('agent') == previous), default=-1)
+        if last > first:
+            report.error('agents', name, 1, f'les passes de l\'{entry["name"]} doivent venir après celles de l\'{agent(previous)["name"]}')
+
+
+def check_kept_meaning(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """Each pass of an agent that must keep the meaning (« keeps_invariants ») left the invariants of the course as the pass before it found them."""
+    for index, current in enumerate(entries):
+        if current.get('agent') != entry['id']:
+            continue
+        before = next((e['invariants'] for e in reversed(entries[:index]) if e.get('invariants')), None)
+        if not current.get('invariants') or before is None:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : empreinte des invariants absente, avant ou après la passe (tools/agent_pass.py)')
+        elif current['invariants'] != before:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : formules, nombres, code, liens ou titres changés (python3 tools/humanizer.py --compare)')
+
+
+def check_humanized(course: Course, report: Report) -> None:
+    """The humanizer's rules (tools/humanizer.py): no AI tic, no sentence too long, a varied rhythm."""
+    language = course.header.get(HUMANIZER['language_field'], HUMANIZER['default_language'])
+    for finding in humanizer.review(course.path.read_text(encoding='utf-8'), language):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
+def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
+    """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »).
+
+    A later pass that leaves the text as it found it (same fingerprint as the pass before) only read the course: any agent may make it.
+    """
+    current = fingerprint(root / name)
+    last = max(i for i, e in enumerate(entries) if e.get('agent') == agent_id)
+    if entries[last].get('fingerprint') == current:
+        return True
+    later = entries[last + 1:]
+    amending = {e['id'] for e in REGISTRY['agents'] if agent_id in e.get('amends', [])}
+    changes = [
+        entry for before, entry in zip(entries[last:], later)
+        if entry.get('fingerprint') != before.get('fingerprint')
+    ]
+    return bool(later) and all(e.get('agent') in amending for e in changes) and later[-1].get('fingerprint') == current
 
 
 def is_maths_chapter(path: Path, root: Path) -> bool:
@@ -1352,9 +1474,12 @@ def check(root: Path) -> Report:
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
-        check_official_sources(course, report)
+        check_python_blocks(course, report)
         if in_folders(course.name, WRITING_FOLDERS):
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
+        if in_folders(course.name, HUMANIZER_FOLDERS):
+            check_humanized(course, report)
+        check_official_sources(course, report)
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)
             check_justified_steps(course, report)
