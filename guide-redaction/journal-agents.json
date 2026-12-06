@@ -2503,6 +2503,52 @@
         "fingerprint": "7d6e0842a674",
         "invariants": "25dd1a97b6d4",
         "drawings": "e4b75a95b34b"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel (BUT GMP R2.09, outils de R1.04) ; démonstration de la formule de Wilson (dérivée, une transformation par ligne, minimum justifié par le signe de C', égalité des deux coûts) à la place de l'équivalence en une ligne ; explications en puces étiquetées ; démonstrations et Python dans les 3 exercices.",
+        "fingerprint": "3dbaa7a3e95f",
+        "invariants": "92b7d70af9a5"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : Q* = 300, C = 720 €, C(250) = 732, C(350) ≈ 729, 2 925 € en une commande ; visserie 1 697 / 212 € ; remise 29 520 → 29 028 € ; C_L 15 € → 173 / 416 € ; pistons 596 (simple 462), 360, 960 + 972 € recalculés ; 3 blocs Python exécutés, identiques au texte.",
+        "fingerprint": "3dbaa7a3e95f",
+        "invariants": "92b7d70af9a5"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : paragraphes coupés (coût de stockage, lien dans le fil, énoncé de l'exercice 3) ; chaque symbole (D, Q, C_L, p_u, t) dans le tableau avant les formules.",
+        "fingerprint": "3dbaa7a3e95f",
+        "invariants": "92b7d70af9a5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme national du BUT GMP (BO spécial n° 4 du 17-6-2021) en vigueur, ressources R2.09 et R1.04 ; conforme au registre.",
+        "fingerprint": "3dbaa7a3e95f",
+        "invariants": "92b7d70af9a5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche lue (8 dessins) : dents de scie (8 cycles, moyen 150), coûts (360 + 360 = 720 à Q* = 300), fond plat (732 et 729 €), exemple (2 925 €, moyen 1 200), visserie (212 €, 106 €), remise (29 520/29 028 €), C_L 15 € (416 € à 173), pistons (360, 180, 12 + 18 j) recalculés ; étiquette « semaines » cachée par l'encadré et « 360 € = 360 € » barrée par la droite de possession : déplacées.",
+        "fingerprint": "3dbaa7a3e95f",
+        "invariants": "92b7d70af9a5",
+        "drawings": "97324c689cb8"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
