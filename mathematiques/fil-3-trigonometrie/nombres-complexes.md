@@ -160,7 +160,7 @@ $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 | $\arg z = \theta$ | angle de la flèche | phase d'une vibration, angle d'un bras |
 | $e^{i\theta}$ | rotation de $\theta$ | changement de repère, rotation d'une pièce |
 
-En classe : les complexes sont au programme de l'option **maths expertes** de Terminale, puis du BUT (électricité, vibrations, repères).
+En classe : les complexes sont au programme de l'enseignement optionnel **mathématiques expertes** de terminale, puis du BUT (électricité, vibrations, repères).
 
 # Le lien dans le fil rouge
 
