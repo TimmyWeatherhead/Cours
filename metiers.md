@@ -6,7 +6,7 @@ Une entrée par choix possible, sous un titre qui dit son genre :
 
 - `## Secteur : Nom`, `## Fonction : Nom` ou `## Poste : Nom` ;
 - `famille` (fonctions seulement) : le grand domaine qui regroupe les fonctions dans le menu, par exemple Industrie ou Numérique ;
-- `sous-famille` (fonctions seulement, facultatif) : le sous-domaine dans la famille, par exemple Acquisition ou Production dans Industrie ;
+- `sous-famille` (fonctions seulement, facultatif) : le sous-domaine dans la famille, par exemple Besoin, Acquisition ou Production dans Industrie ;
 - `description` : une phrase qui présente le choix ;
 - `classe visée` (postes seulement, facultatif) : la classe la plus haute attendue pour ce poste, une des `classes` de `index.md` ; un cours essentiel plus difficile est remplacé par ses prérequis ;
 - `cours` : un lien vers un cours essentiel, un par ligne ; le site ajoute lui-même les cours à lire avant (« Vient de ») ;
@@ -46,6 +46,31 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 - description : Prestations chez des clients, au forfait ou en régie.
 - cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
+
+## Fonction : Acquisition de moyens industriels
+
+- famille : Industrie
+- sous-famille : Besoin
+- description : Traduit le besoin de la production en cahier des charges, consulte les fournisseurs, suit la fabrication et réceptionne les machines, robots et lignes neufs ou rénovés, sûrs et conformes.
+- cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
+- cours : [Parties prenantes](management-de-projet/fil-1-predictif/parties-prenantes.md)
+- cours : [Contrats et achats](management-de-projet/fil-1-predictif/contrats-achats.md)
+- cours : [Cycle en V](management-de-projet/fil-1-predictif/cycle-en-v.md)
+- cours : [Stage-Gate](management-de-projet/fil-1-predictif/stage-gate.md)
+- cours : [Chemin critique](management-de-projet/fil-1-predictif/waterfall-chemin-critique.md)
+- cours : [Estimation](management-de-projet/fil-4-pilotage/estimation.md)
+- cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
+- cours : [Portefeuille de projets](management-de-projet/fil-4-pilotage/portefeuille.md)
+- cours : [Lean Six Sigma](management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)
+- cours : [Files d'attente](mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md)
+- cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
+- cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
+- cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
+- à venir : Analyse fonctionnelle et cahier des charges fonctionnel
+- à venir : Sécurité des machines et marquage CE
+- à venir : AMDEC procédé et machine
+- à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
+- à venir : Réception d'un équipement (FAT, SAT, qualification)
 
 ## Fonction : Achats industriels
 
