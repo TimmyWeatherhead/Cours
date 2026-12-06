@@ -9,11 +9,17 @@ resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gr
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F311 (S3)** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md) · [calcul intégral (F211)](calcul-integral.md) · [repères et vecteurs](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) (fil 2) · **Sert à** : métrologie (budget d'incertitude), RDM (moments quadratiques), thermique, [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques R3.04 et métrologie (budget d'incertitude) ; repère : fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
 # Ce que la notion représente
 
 ## Une grandeur qui dépend de plusieurs autres
 
-Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait de la vitesse, la température de la pièce dépendait du temps. En mécanique, c'est rarement si simple. Le volume d'un arbre dépend de son diamètre **et** de sa longueur. La masse volumique mesurée dépend de la masse, du diamètre **et** de la longueur. La température d'une plaque chauffée dépend de la position du point, donc de **deux** coordonnées $x$ et $y$.
+Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait de la vitesse, la température de la pièce dépendait du temps. En mécanique, c'est rarement si simple :
+
+- le volume d'un arbre dépend de son diamètre **et** de sa longueur ;
+- la masse volumique mesurée dépend de la masse, du diamètre **et** de la longueur ;
+- la température d'une plaque chauffée dépend de la position du point, donc de **deux** coordonnées $x$ et $y$.
 
 On écrit $f(x, y)$, ou $f(x, y, z)$ : une fonction de **plusieurs variables**. Elle associe un nombre à chaque combinaison des entrées.
 
@@ -46,7 +52,9 @@ Ce vecteur a un sens physique fort : il pointe dans la direction où $f$ **augme
 
 ## Petites variations : la différentielle totale
 
-Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**. C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
+Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**.
+
+C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
 
 C'est l'outil de base de la **métrologie** : chaque mesure a son incertitude, et la différentielle totale dit combien chacune pèse dans le résultat final.
 
@@ -75,7 +83,12 @@ $$\frac{\partial f}{\partial x} = 2xy \qquad \frac{\partial f}{\partial y} = x^2
 
 Dans la première, $3y^2$ ne dépend pas de $x$ : c'est une constante, sa dérivée est nulle. Dans la seconde, $x^2$ est une constante qui multiplie $y$.
 
-**Ce que cela représente.** La fonction $f(x, y)$ se dessine comme une **surface** au-dessus du plan : au-dessus de chaque point $(x \,; y)$, on monte à la hauteur $z = f(x, y)$. Geler $y = y_0$, c'est **couper** cette surface par un plan vertical : la coupe est une courbe ordinaire, celle de la fonction $x \mapsto f(x, y_0)$. La dérivée partielle $\partial f / \partial x$ au point M est la **pente de la tangente** à cette courbe, exactement comme au lycée. Couper dans l'autre sens ($x = x_0$) donne une autre courbe, et sa pente est $\partial f / \partial y$.
+**Ce que cela représente.**
+
+- **Données.** La surface $z = f(x, y)$ au-dessus du plan, et un point M de coordonnées $(x_0 \,; y_0)$.
+- **Méthode.** On coupe la surface par le plan vertical $y = y_0$ : la coupe est la courbe ordinaire de $x \mapsto f(x, y_0)$.
+- **Résultat.** La pente de la tangente à cette coupe en M est $\partial f / \partial x\,(x_0, y_0)$ ; la coupe $x = x_0$ donne de même $\partial f / \partial y\,(x_0, y_0)$.
+- **Interprétation.** Une dérivée partielle est une pente de tangente, exactement comme au lycée, lue sur une coupe de la surface.
 
 ![1. Une surface z = f(x, y) au-dessus du plan, coupée en M par le plan y = y₀ (courbe orange) et par le plan x = x₀ (courbe violette). 2. La coupe y = y₀ vue de face : une courbe ordinaire, sa tangente en M, et le triangle de pente qui donne ∂f/∂x](img/plusieurs-variables-partielles.svg)
 
@@ -105,15 +118,23 @@ $$\frac{u_f}{f} = \sqrt{\left(a\,\frac{u_x}{x}\right)^2 + \left(b\,\frac{u_y}{y}
 
 C'est pour cela qu'une cote au carré, comme un diamètre dans une section $\pi D^2 / 4$, **compte double**.
 
-**Ce que cela représente.** Chaque mesure apporte une contribution, un segment de longueur $\left|\frac{\partial f}{\partial x}\right| u_x$ ou $\left|\frac{\partial f}{\partial y}\right| u_y$. Au pire des cas, les deux erreurs poussent dans le même sens : on met les segments **bout à bout**. Si elles sont indépendantes, l'une ne sait rien de l'autre : elles se combinent comme deux côtés **perpendiculaires**, et l'incertitude type est l'**hypoténuse** du triangle rectangle. Elle est toujours plus courte que la somme, mais jamais plus courte que la plus grande contribution.
+**Ce que cela représente.**
+
+- **Données.** Deux contributions, des segments de longueurs $a = |\partial f / \partial x|\,u_x$ et $b = |\partial f / \partial y|\,u_y$.
+- **Méthode.** Au pire des cas, on met les segments **bout à bout** ; si les erreurs sont indépendantes, on les place comme deux côtés **perpendiculaires**, et Pythagore donne $u_f^2 = a^2 + b^2$.
+- **Résultat.** $\Delta f = a + b$, et l'incertitude type est l'hypoténuse : $u_f = \sqrt{a^2 + b^2}$, avec $\max(a, b) \le u_f \le a + b$.
+- **Interprétation.** L'incertitude type est toujours plus courte que la somme, mais jamais plus courte que la plus grande contribution.
 
 ![1. Au pire des cas, les contributions a et b sont mises bout à bout : Δf = a + b. 2. En quadratique, a et b sont les côtés d'un triangle rectangle et l'incertitude type u_f est l'hypoténuse, √(a² + b²), plus courte que a + b](img/plusieurs-variables-incertitudes.svg)
 
 ## Intégrale double sur un rectangle
 
-**Ce que cela représente.** Une intégrale simple $\int_a^b f(x)\,\mathrm{d}x$ est l'**aire** sous une courbe : la somme de rectangles de hauteur $f(x)$ et de largeur $\mathrm{d}x$. Une intégrale double $\iint_R f(x, y)\,\mathrm{d}A$ est le **volume** sous une surface : la somme de **colonnes** de hauteur $f(x, y)$ posées sur des petits carrés $\mathrm{d}A = \mathrm{d}x\,\mathrm{d}y$ de la zone $R$ (dessins 1 et 2).
+**Ce que cela représente.**
 
-Pour calculer ce volume, on le coupe en **tranches**, comme un pain. À $y$ fixé, la tranche a pour face une coupe de la surface ; son aire est une intégrale simple en $x$. On empile ensuite les tranches d'épaisseur $\mathrm{d}y$ : c'est une deuxième intégrale simple, en $y$ (dessin 3).
+- **Données.** Une courbe $f(x)$ sur $[a \,; b]$, et une surface $f(x, y)$ au-dessus d'une zone $R$ (dessins 1 et 2).
+- **Méthode.** On somme des rectangles $f(x)\,\mathrm{d}x$, puis des **colonnes** $f(x, y)\,\mathrm{d}A$ posées sur des petits carrés $\mathrm{d}A = \mathrm{d}x\,\mathrm{d}y$.
+- **Résultat.** $\int_a^b f(x)\,\mathrm{d}x$ est une **aire** ; $\iint_R f(x, y)\,\mathrm{d}A$ est un **volume**.
+- **Interprétation.** Pour calculer ce volume, on le coupe en **tranches** comme un pain : à $y$ fixé, l'aire de la tranche est une intégrale simple en $x$, puis on empile les tranches d'épaisseur $\mathrm{d}y$ (dessin 3).
 
 ![1. L'intégrale simple est l'aire sous la courbe f(x), faite de rectangles f(x)·dx entre a et b. 2. L'intégrale double est le volume sous la surface f(x, y) au-dessus de la zone R, fait de colonnes f(x, y)·dA. 3. Le calcul par tranches : à y fixé, l'intégrale intérieure ∫ f(x, y) dx donne l'aire de la coupe ; on empile les tranches d'épaisseur dy](img/plusieurs-variables-integrales.svg)
 
@@ -135,7 +156,12 @@ $$I = \iint_S y^2\,\mathrm{d}A$$
 
 $y_G$ est la hauteur du centre de gravité : la moyenne des hauteurs, chaque morceau comptant pour son aire. $I$ est le **moment quadratique** par rapport à l'axe : chaque morceau compte avec le **carré** de sa distance, donc la matière loin de l'axe pèse beaucoup plus.
 
-**Ce que cela représente.** Les trois formules font la **même somme** sur la section découpée en petits morceaux $\mathrm{d}A$ ; seul le **poids** donné à chaque morceau change. Pour l'aire, chaque morceau compte pour 1. Pour le centre de gravité, il compte avec sa hauteur $y$, puis on divise par l'aire : c'est une moyenne, et le point G descend là où il y a le plus de matière. Pour le moment quadratique, il compte avec $y^2$ : un morceau deux fois plus loin de l'axe pèse **quatre** fois plus.
+**Ce que cela représente.**
+
+- **Données.** Une section découpée en petits morceaux $\mathrm{d}A$, chacun à la hauteur $y$ de l'axe.
+- **Méthode.** On fait la même somme $\iint p(y)\,\mathrm{d}A$ en changeant le poids de chaque morceau : $p = 1$, puis $p = y$, puis $p = y^2$.
+- **Résultat.** $A = \iint \mathrm{d}A$, $y_G = \frac{1}{A}\iint y\,\mathrm{d}A$ et $I = \iint y^2\,\mathrm{d}A$ ; à distance double, le poids $y^2$ est multiplié par $2^2 = 4$.
+- **Interprétation.** G descend là où il y a le plus de matière ; pour $I$, un morceau deux fois plus loin de l'axe pèse **quatre** fois plus.
 
 ![1. L'aire : on compte les petits morceaux dA d'un triangle. 2. Le centre de gravité : le triangle est découpé en bandes, chacune compte pour son aire et sa hauteur y ; G est au tiers de la hauteur. 3. Le moment quadratique : un rectangle découpé en bandes, plus foncées loin de l'axe, avec à côté le poids y² de chaque bande, nul au centre et maximal aux bords](img/plusieurs-variables-trois-integrales.svg)
 
@@ -193,11 +219,22 @@ $$I_{\text{chant}} = \frac{20 \times 40^3}{12} \approx 106\,667 \text{ mm}^4$$
 
 $$I_{\text{plat}} = \frac{40 \times 20^3}{12} \approx 26\,667 \text{ mm}^4$$
 
-**Sur le graphe.** Après l'intégrale selon $x$, il restait à intégrer $b\,y^2$ selon $y$ : une parabole. Le moment quadratique est l'**aire sous cette parabole**. Sur chant, on intègre $20\,y^2$ de $-20$ à $20$ ; à plat, $40\,y^2$ de $-10$ à $10$. La parabole à plat monte deux fois plus vite, mais elle s'arrête deux fois plus tôt, là où $y^2$ est encore petit : son aire est quatre fois plus faible.
+**Sur le graphe.**
+
+- **Parabole.** Après l'intégrale selon $x$, il reste à intégrer $b\,y^2$ selon $y$ : le moment quadratique est l'**aire sous cette parabole**.
+- **Sur chant.** On intègre $20\,y^2$ de $-20$ à $20$ : $I \approx 106\,667$ mm⁴.
+- **À plat.** On intègre $40\,y^2$ de $-10$ à $10$ : $I \approx 26\,667$ mm⁴.
+- **Interprétation.** La parabole à plat monte deux fois plus vite, mais s'arrête deux fois plus tôt, là où $y^2$ est encore petit : son aire est quatre fois plus faible.
 
 ![Graphes exacts de b·y² : en vert, 20·y² pour y de −20 à 20 mm, d'aire I ≈ 106 667 mm⁴ ; en violet, 40·y² pour y de −10 à 10 mm, d'aire I ≈ 26 667 mm⁴](img/plusieurs-variables-graphe-poutre.svg)
 
-**Étape 6, interpréter.** Même poutre, même quantité d'acier, et pourtant un moment quadratique **quatre fois plus grand** sur chant. La flèche d'une poutre est inversement proportionnelle à $I$ : posée sur chant, elle fléchit quatre fois moins. La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la largeur seulement à la puissance 1. Éloigner la matière de l'axe neutre est le moyen le plus efficace de raidir une poutre ; c'est tout le principe des profilés en I.
+**Étape 6, interpréter.** Même poutre, même quantité d'acier, et pourtant un moment quadratique **quatre fois plus grand** sur chant :
+
+$$\frac{I_{\text{chant}}}{I_{\text{plat}}} = \frac{106\,667}{26\,667} = 4$$
+
+La flèche d'une poutre est inversement proportionnelle à $I$ : posée sur chant, elle fléchit quatre fois moins.
+
+La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la largeur seulement à la puissance 1. Éloigner la matière de l'axe neutre est le moyen le plus efficace de raidir une poutre ; c'est tout le principe des profilés en I.
 
 # Pièges classiques
 
@@ -230,7 +267,12 @@ Soit $f(x, y) = x^2 y + 3y^2$.
 
    Le gradient est le vecteur $(4 \,; 13)$ : depuis ce point, $f$ monte beaucoup plus vite selon $y$ que selon $x$.
 
-   **Sur le graphe.** La surface $z = x^2 y + 3y^2$ est tracée ci-dessous avec ses deux coupes en M. À $y = 2$, la coupe est la parabole $z = 2x^2 + 12$, dont la tangente en $x = 1$ monte de 2 quand on avance de 0,5 : pente 4. À $x = 1$, la coupe est $z = y + 3y^2$, dont la tangente en $y = 2$ monte de 6,5 pour 0,5 : pente 13.
+   **Sur le graphe.**
+
+   - **Surface.** $z = x^2 y + 3y^2$, tracée ci-dessous avec ses deux coupes en M(1 ; 2 ; 14).
+   - **Coupe $y = 2$.** La parabole $z = 2x^2 + 12$ ; sa tangente en $x = 1$ monte de 2 quand on avance de 0,5 : pente $2 / 0{,}5 = 4$.
+   - **Coupe $x = 1$.** La courbe $z = y + 3y^2$ ; sa tangente en $y = 2$ monte de 6,5 pour 0,5 : pente $6{,}5 / 0{,}5 = 13$.
+   - **Interprétation.** Les deux pentes lues sont les dérivées partielles calculées.
 
    ![1. La surface exacte z = x²y + 3y² pour x de 0 à 2 et y de 1 à 3, avec le point M(1 ; 2 ; 14), la coupe y = 2 en orange et la coupe x = 1 en violet. 2. La coupe y = 2 : z = 2x² + 12 et sa tangente de pente 4 en M. 3. La coupe x = 1 : z = y + 3y² et sa tangente de pente 13 en M](img/plusieurs-variables-graphe-ex1.svg)
 
@@ -245,6 +287,36 @@ Soit $f(x, y) = x^2 y + 3y^2$.
    $$f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 1{,}95^2 \approx 2{,}360 + 11{,}408 = 13{,}767$$
 
    La variation exacte vaut $13{,}767 - 14 \approx -0{,}233$, très proche de l'estimation $-0{,}25$. L'écart vient des termes du second ordre, négligés par la différentielle : il diminue quand les variations sont plus petites.
+
+::: demonstration
+
+**Données.** $f(x, y) = x^2y + 3y^2$, point $(1 \,; 2)$, déplacement $\mathrm{d}x = 0{,}1$, $\mathrm{d}y = -0{,}05$.
+
+**On cherche.** Les dérivées partielles, le gradient, la variation estimée et la variation exacte.
+
+**Étape 1.** En dérivant par rapport à une variable, l'autre étant fixée :
+
+$$\frac{\partial f}{\partial x}(x, y) = 2xy \qquad \frac{\partial f}{\partial y}(x, y) = x^2 + 6y$$
+
+d'où $\overrightarrow{\mathrm{grad}}\,f(1, 2) = (4 \,; 13)$.
+
+**Étape 2.** La différentielle totale donne :
+
+$$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y = 4 \times 0{,}1 + 13 \times (-0{,}05) = -0{,}25$$
+
+**Étape 3.** Exactement : $f(1, 2) = 14$ et $f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 3{,}8025 = 13{,}767$, soit une variation de $-0{,}233$.
+
+**Conclusion.** Le gradient en $(1 \,; 2)$ est $(4 \,; 13)$ ; la différentielle estime la variation à $-0{,}25$, pour une variation exacte de $-0{,}233$, l'écart venant des termes du second ordre.
+
+:::
+
+```python run
+f = lambda x, y: x**2 * y + 3 * y**2
+e = 1e-6
+print("∂f/∂x ≈", round((f(1 + e, 2) - f(1 - e, 2)) / (2 * e), 4), " ∂f/∂y ≈", round((f(1, 2 + e) - f(1, 2 - e)) / (2 * e), 4))
+print("df =", 4 * 0.1 + 13 * (-0.05), " exact :", round(f(1.1, 1.95) - f(1, 2), 4))
+```
+
 
 ## Exercice 2 — Centre de gravité d'une plaque triangulaire
 
@@ -276,9 +348,44 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
 
    C'est le tiers de la hauteur, le résultat connu pour tout triangle : le centre de gravité est plus près de la base, là où il y a le plus de matière.
 
-   **Sur les graphes.** L'aire de la plaque est l'aire sous la droite $\ell(y)$ ; le moment statique est l'aire sous la parabole $y\,\ell(y)$, qui vaut 0 en bas (car $y = 0$) et en haut (car la largeur est nulle), et culmine à mi-hauteur.
+   **Sur les graphes.**
+
+   - **Droite.** L'aire de la plaque est l'aire sous la droite $\ell(y)$ : $A = 2\,700$ mm².
+   - **Parabole.** Le moment statique est l'aire sous $y\,\ell(y)$, nulle en bas ($y = 0$) et en haut ($\ell = 0$), maximale en $y = 45$ : $45 \times 30 = 1\,350$.
+   - **Interprétation.** $y_G = 81\,000 / 2\,700 = 30$ mm : le centre de gravité est près de la base, là où il y a le plus de matière.
 
    ![1. La plaque triangulaire de base 60 mm et de hauteur 90 mm, une bande de largeur ℓ(y) à la hauteur y, et G à y = 30. 2. La droite ℓ(y) = 60(1 − y/90), d'aire 2 700 dessous. 3. La parabole y·ℓ(y), maximale (1 350) en y = 45, d'aire 81 000 dessous](img/plusieurs-variables-graphe-ex2.svg)
+
+::: demonstration
+
+**Données.** Triangle isocèle de base 60 mm sur l'axe $y = 0$ et de hauteur 90 mm.
+
+**On cherche.** L'ordonnée $y_G = \dfrac{1}{A}\displaystyle\iint_D y\,\mathrm{d}A$ du centre de gravité.
+
+**Étape 1.** Par le théorème de Thalès, la largeur à la hauteur $y$ est $\ell(y) = 60\left(1 - \dfrac{y}{90}\right)$ ; par le théorème de Fubini, on intègre d'abord en $x$ (ce qui donne $\ell(y)$), puis en $y$.
+
+**Étape 2.** L'aire vaut :
+
+$$A = \int_0^{90} 60\left(1 - \frac{y}{90}\right)\mathrm{d}y = 60\left[y - \frac{y^2}{180}\right]_0^{90} = 60 \times 45 = 2\,700$$
+
+**Étape 3.** Le moment statique vaut :
+
+$$\iint_D y\,\mathrm{d}A = \int_0^{90} 60\left(y - \frac{y^2}{90}\right)\mathrm{d}y = 60\left[\frac{y^2}{2} - \frac{y^3}{270}\right]_0^{90} = 60 \times 1\,350 = 81\,000$$
+
+**Étape 4.** Le quotient donne $y_G = 81\,000 \div 2\,700 = 30$.
+
+**Conclusion.** Le centre de gravité est à $y_G = 30$ mm de la base, au tiers de la hauteur.
+
+:::
+
+```python run
+n = 200_000; dy = 90 / n
+ys = [(i + 0.5) * dy for i in range(n)]
+l = lambda y: 60 * (1 - y / 90)
+A = sum(l(y) * dy for y in ys); M = sum(y * l(y) * dy for y in ys)
+print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
+```
+
 
 ## Exercice 3 — Budget d'incertitude d'une masse volumique (exercice pivot : métrologie)
 
@@ -329,7 +436,12 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
 
    La surprise est là : le diamètre compte **double** à cause du carré, mais c'est la **longueur** qui domine, parce qu'elle est mesurée au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
 
-   **Sur les graphes.** Chaque graphe trace $\rho$ en fonction d'une seule mesure, les deux autres gardant leur valeur. Les trois ont la **même échelle verticale**. La bande verticale est l'incertitude de l'instrument ; la courbe la transforme en une bande horizontale (orange) sur $\rho$, d'autant plus haute que la courbe est pentue et que la bande verticale est large. Celle de la longueur est la plus haute.
+   **Sur les graphes.**
+
+   - **Lecture.** Chaque graphe trace $\rho$ en fonction d'une seule mesure, les deux autres gardant leur valeur, à la **même échelle verticale**.
+   - **Bandes.** La bande verticale est l'incertitude de l'instrument ; la courbe la transforme en bande horizontale (orange) sur $\rho$, de demi-hauteur $|\partial \rho / \partial x|\,u_x$.
+   - **Valeurs.** Masse $\pm 0{,}0033$, diamètre $\pm 0{,}0039$, longueur $\pm 0{,}0065$ g/cm³.
+   - **Interprétation.** La bande de la longueur est la plus haute : c'est elle qu'il faut réduire.
 
    ![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ±0,0033, ±0,0039 et ±0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
 
@@ -338,6 +450,51 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0013^2} \approx 0{,}005 \text{ g/cm}^3$$
 
    L'incertitude baisse d'un tiers. À l'inverse, une balance dix fois plus précise n'aurait presque rien changé : sa part n'était que de 16 %. **Le budget d'incertitude dit où investir** : c'est la démarche de tout plan de contrôle en métrologie.
+
+::: demonstration
+
+**Données.** $\rho = \dfrac{4m}{\pi D^2 L}$ ; $m = 1\,185{,}0 \pm 0{,}5$ g, $D = 4{,}000 \pm 0{,}001$ cm, $L = 12{,}00 \pm 0{,}01$ cm.
+
+**On cherche.** $\rho$, les contributions des trois mesures, les incertitudes au pire des cas et quadratique, l'effet d'une meilleure mesure de $L$.
+
+**Étape 1.** Le volume et la masse volumique valent :
+
+$$V = \frac{\pi \times 16 \times 12}{4} \approx 150{,}80 \qquad \rho = \frac{1\,185}{150{,}80} \approx 7{,}858$$
+
+**Étape 2.** En dérivant $\ln\rho = \ln 4 + \ln m - \ln\pi - 2\ln D - \ln L$ :
+
+$$\frac{\partial \rho}{\partial m} = \frac{\rho}{m} \qquad \frac{\partial \rho}{\partial D} = -\frac{2\rho}{D} \qquad \frac{\partial \rho}{\partial L} = -\frac{\rho}{L}$$
+
+d'où les contributions, en g/cm³ :
+
+$$\frac{\rho}{m}\,u_m \approx 0{,}0033 \qquad \frac{2\rho}{D}\,u_D \approx 0{,}0039 \qquad \frac{\rho}{L}\,u_L \approx 0{,}0065$$
+
+**Étape 3.** Au pire des cas, $\Delta\rho = 0{,}0033 + 0{,}0039 + 0{,}0065 \approx 0{,}014$. Les mesures étant indépendantes, l'incertitude type composée est :
+
+$$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0065^2} \approx 0{,}008$$
+
+et la longueur en pèse la plus grande part :
+
+$$\frac{0{,}0065^2}{u_\rho^2} \approx 62\,\%$$
+
+**Étape 4.** Avec $u_L = 0{,}002$ cm, la contribution de $L$ tombe à $0{,}0013$ et $u_\rho \approx 0{,}005$.
+
+**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type) ; la longueur domine le budget (62 %), et la mesurer à ±0,02 mm abaisse l'incertitude à 0,005 g/cm³.
+
+:::
+
+```python run
+from math import pi, sqrt
+m, D, L = 1185.0, 4.0, 12.0
+rho = 4 * m / (pi * D**2 * L)
+c = [rho / m * 0.5, 2 * rho / D * 0.001, rho / L * 0.01]
+u = sqrt(sum(x * x for x in c))
+print(f"ρ = {rho:.4f} g/cm³ ; contributions {[round(x, 4) for x in c]}")
+print(f"pire des cas {sum(c):.4f} ; quadratique {u:.4f} ; parts {[round(100 * x * x / u**2) for x in c]} %")
+c[2] = rho / L * 0.002
+print(f"avec uL = 0,02 mm : uρ = {sqrt(sum(x * x for x in c)):.4f}")
+```
+
 
 # Ce qu'il faut retenir
 
