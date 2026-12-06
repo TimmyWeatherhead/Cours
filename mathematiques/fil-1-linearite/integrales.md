@@ -17,11 +17,17 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 
 Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur la courbe représentative de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
 
-Mais à l'atelier, la vitesse et la puissance changent sans cesse. On ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale : **découper** la durée en tranches si fines que, dans chacune, la vitesse est presque constante ; dans chaque tranche, multiplier vitesse × durée (un petit rectangle) ; puis **additionner** toutes les tranches. Le total est l'**aire sous la courbe**.
+Mais à l'atelier, la vitesse et la puissance changent sans cesse : on ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale tient en trois gestes :
+
+- **Découper.** On partage la durée en tranches si fines que, dans chacune, la vitesse est presque constante.
+- **Multiplier.** Dans chaque tranche, vitesse × durée donne un petit rectangle.
+- **Additionner.** La somme de toutes les tranches est l'**aire sous la courbe**.
 
 ## Plus les tranches sont fines, plus c'est exact
 
-Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini. En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
+Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini.
+
+En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
 
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
@@ -51,7 +57,12 @@ $$S_n = h \times \big(f(m_1) + f(m_2) + \dots + f(m_n)\big)$$
 
 $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
-**Ce que cela représente.** Le dessin découpe la vitesse $v(t) = 6t - 0{,}3t^2$ sur $[0 \,; 10]$. Avec 2 rectangles de 5 min, de hauteurs $v(2{,}5) = 13{,}125$ et $v(7{,}5) = 28{,}125$, la somme vaut $5 \times 41{,}25 = 206{,}25$. Avec 5 rectangles de 2 min, $S_5 = 201$. Avec 20 rectangles, $S_{20} \approx 200{,}06$. Les sommes se rapprochent de **200**, l'aire exacte.
+**Ce que cela représente.**
+
+- **Données.** La vitesse $v(t) = 6t - 0{,}3t^2$ sur $[0 \,; 10]$, découpée en 2, 5 puis 20 rectangles.
+- **Méthode.** Avec 2 rectangles de largeur 5, on prend les hauteurs au milieu : $v(2{,}5) = 13{,}125$ et $v(7{,}5) = 28{,}125$.
+- **Résultat.** $S_2 = 5 \times (13{,}125 + 28{,}125) = 206{,}25$, puis $S_5 = 201$ et $S_{20} \approx 200{,}06$.
+- **Interprétation.** Les sommes se rapprochent de **200**, l'aire exacte sous la courbe.
 
 ![La vitesse v(t) = 6t − 0,3t² sur [0 ; 10] découpée en 2, 5 et 20 rectangles : les sommes valent 206,25, puis 201, puis 200,06, et se rapprochent de l'aire exacte 200](img/integ-rectangles.svg)
 
@@ -63,11 +74,15 @@ $$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
 
 On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
-**Ce que cela représente.** Appelons $A(x)$ l'aire sous la courbe de $a$ jusqu'à $x$. Si on avance $x$ d'une petite quantité $h$, l'aire gagne une bande presque rectangulaire de hauteur $f(x)$ et de largeur $h$ (dessin) :
+**Ce que cela représente.**
 
-$$A(x + h) - A(x) \approx f(x) \times h$$
+- **Données.** $A(x)$ est l'aire sous la courbe de $a$ jusqu'à $x$.
+- **Méthode.** Quand $x$ avance de $h$, l'aire gagne une bande presque rectangulaire de hauteur $f(x)$ et de largeur $h$ (dessin) :
 
-Le taux de variation de l'aire est donc $f(x)$ : **la dérivée de l'aire est la courbe elle-même**. L'aire est une primitive de $f$, d'où la formule.
+  $$A(x + h) - A(x) \approx f(x) \times h$$
+
+- **Résultat.** Le taux de variation de l'aire tend vers la hauteur : $A'(x) = f(x)$.
+- **Interprétation.** **La dérivée de l'aire est la courbe elle-même** : l'aire est une primitive de $f$, d'où la formule.
 
 ![L'aire A(x) sous la courbe f de a à x ; quand x avance de h, l'aire gagne une bande de hauteur f(x) et de largeur h : A(x + h) − A(x) ≈ f(x) × h, donc A′(x) = f(x)](img/integ-fondamental.svg)
 
@@ -96,11 +111,12 @@ La valeur moyenne de $f$ sur $[a \,; b]$ est la hauteur du rectangle qui a la m�
 
 $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 
-**Ce que cela représente.** Pour le plateau,
+**Ce que cela représente.**
 
-$$\mu = \frac{200}{10} = 20\text{ m/min}$$
-
-le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
+- **Données.** Le plateau parcourt 200 m en 10 min.
+- **Méthode.** On divise l'aire par la largeur de l'intervalle : $\mu = 200 / 10$.
+- **Résultat.** $\mu = 20$ m/min.
+- **Interprétation.** Le rectangle de hauteur 20 a la même aire que la zone sous la courbe : ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
 
 ## Aire au-dessus et en dessous de l'axe
 
@@ -162,7 +178,12 @@ for n in [2, 5, 20, 100]:
 
 ![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la zone bleue sous la courbe vaut 200 m. Le rectangle orange de hauteur 20 m/min a la même aire : la courbe dépasse le rectangle de 4,2 à 10 min, et passe en dessous au début, et les deux écarts se compensent. Panneau 2 : la position $X(t)$ monte de 0 à 200 m ; sa pente à chaque instant est la vitesse du panneau 1 (en $t = 5$ : $v(5) = 30 - 7{,}5 = 22{,}5$ m/min). Dériver la courbe de droite donne celle de gauche ; intégrer celle de gauche donne celle de droite.
+**Sur le graphe.**
+
+- **Panneau 1.** La zone bleue sous la courbe vaut 200 m ; le rectangle orange de hauteur 20 m/min a la même aire.
+- **Compensation.** La courbe passe sous le rectangle avant 4,2 min et au-dessus ensuite : les deux écarts se compensent.
+- **Panneau 2.** La position $X(t)$ monte de 0 à 200 m ; sa pente en $t = 5$ est la vitesse : $v(5) = 30 - 7{,}5 = 22{,}5$ m/min.
+- **Interprétation.** Dériver la courbe de droite donne celle de gauche ; intégrer celle de gauche donne celle de droite.
 
 # Pièges classiques
 
@@ -209,11 +230,15 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Étape 1.** Par lecture inverse du tableau des dérivées : $F(x) = \dfrac{x^4}{4}$, $G(t) = -2\,e^{-0{,}5t}$, $H(t) = 4\sin t$. On vérifie en dérivant : $F'(x) = x^3$, $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$, $H'(t) = 4\cos t$.
 
-**Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$ :
+**Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. Pour la première, on évalue $F$ en 2 puis en 0 :
 
-$$\int_0^2 x^3\,\mathrm{d}x = 4 - 0 = 4$$
+$$\int_0^2 x^3\,\mathrm{d}x = \frac{2^4}{4} - \frac{0^4}{4} = 4$$
+
+**Étape 3.** Pour la deuxième, on évalue $G$ en 2 puis en 0, avec $e^0 = 1$ :
 
 $$\int_0^2 e^{-0{,}5t}\,\mathrm{d}t = -2\,e^{-1} - (-2) = 2(1 - e^{-1})$$
+
+**Étape 4.** Pour la troisième, on évalue $H$ en $\pi/2$ puis en 0, avec $\sin(\pi/2) = 1$ et $\sin 0 = 0$ :
 
 $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
 
@@ -233,9 +258,12 @@ print("∫4cos t ≈", round(rect(lambda t: 4 * cos(t), 0, pi / 2), 4))
 
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle
+**Sur le graphe.**
 
-$$\frac{\pi}{2} \times 4 \approx 6{,}28$$
+- **Panneau 1.** Sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite : $4 = 16 / 4$, le quart du rectangle $2 \times 8$.
+- **Panneau 2.** Sous $e^{-0{,}5t}$, l'aire vaut $1{,}264 \approx 0{,}63 \times 2$, un peu plus de la moitié du rectangle $2 \times 1$.
+- **Panneau 3.** Sous l'arche de $4\cos t$, l'aire vaut exactement 4, soit environ 64 % du rectangle $(\pi/2) \times 4 \approx 6{,}28$.
+- **Interprétation.** Chaque aire se compare au rectangle qui encadre la courbe : elle en est une fraction.
 
 ## Exercice 2 — Navette qui dépasse puis recule
 
@@ -291,7 +319,11 @@ print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
 
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
 
-**Sur le graphe.** Panneau 1 : le triangle bleu au-dessus de l'axe (aire 45) est l'aller ; le triangle orange en dessous (aire 20) est le retour, compté négativement par l'intégrale : $45 - 20 = 25$. Panneau 2 : la position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m. La distance parcourue se lit en additionnant la montée (45) et la descente (20).
+**Sur le graphe.**
+
+- **Panneau 1.** Le triangle bleu au-dessus de l'axe (aire 45) est l'aller ; le triangle orange en dessous (aire 20) est le retour, compté négativement : $45 - 20 = 25$.
+- **Panneau 2.** La position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m.
+- **Interprétation.** La distance parcourue additionne la montée et la descente : $45 + 20 = 65$ m.
 
 ## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
 
@@ -372,7 +404,11 @@ print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
 
 ![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)
 
-**Sur le graphe.** Le rectangle pointillé (120 kJ) est l'estimation du fournisseur : il couvre bien plus que l'aire sous la courbe bleue (29,45 kJ). La courbe orange de la servo-presse part plus haut, mais retombe beaucoup plus vite : son aire (19,99 kJ) est plus petite. **C'est l'aire qui se paie, pas le pic.**
+**Sur le graphe.**
+
+- **Rectangle pointillé.** L'estimation du fournisseur : $15 \times 8 = 120$ kJ, bien plus que l'aire sous la courbe bleue (29,45 kJ).
+- **Courbe orange.** La servo-presse part plus haut, mais retombe beaucoup plus vite : son aire vaut 19,99 kJ.
+- **Interprétation.** **C'est l'aire qui se paie, pas le pic.**
 
 **Décision : on choisit la servo-presse, qui économise environ 2 600 kWh et 394 € par an malgré son pic de puissance plus élevé (à vérifier : l'abonnement électrique doit accepter le pic de 20 kW).**
 
