@@ -1099,6 +1099,32 @@ class TestAgents(BaseTest):
         self.assertEqual(prof['passes'], 3)
         self.assertEqual(cf.check_registry(cf.REGISTRY), [])
 
+    def test_registry_names_distribution_stack_origin_nationality(self):
+        """Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité."""
+        prof = cf.agent('prof')
+        self.assertEqual((prof['distribution']['model'], prof['distribution']['publisher']), ('Claude Opus 5.5', 'Anthropic'))
+        self.assertTrue(all(server['server'] and server['role'] for server in prof['mcp_stack']))
+        self.assertIn('hearthbot', [server['server'] for server in prof['mcp_stack']])
+        self.assertTrue(prof['origin']['platform'] and prof['origin']['publisher'])
+        self.assertEqual(prof['nationality'], 'États-Unis')
+
+    def test_registry_agent_without_distribution(self):
+        """Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé."""
+        broken = {'agents': [dict(cf.agent('prof'), distribution={'model': 'Claude Opus 5.5'})]}
+        self.assertTrue(cf.check_registry(broken))
+
+    def test_registry_agent_without_mcp_stack(self):
+        """Agents IA : un agent du registre sans pile MCP est refusé."""
+        broken = {'agents': [dict(cf.agent('prof'), mcp_stack=[])]}
+        self.assertTrue(cf.check_registry(broken))
+
+    def test_registry_agent_without_nationality(self):
+        """Agents IA : un agent du registre sans nationalité ni origine est refusé."""
+        entry = dict(cf.agent('prof'))
+        del entry['nationality']
+        self.assertTrue(cf.check_registry({'agents': [entry]}))
+        self.assertTrue(cf.check_registry({'agents': [dict(cf.agent('prof'), origin={'platform': ''})]}))
+
     def test_registry_agent_without_sources(self):
         """Agents IA : un agent du registre sans sources pour sa fonction est refusé."""
         broken = {'agents': [dict(cf.agent('prof'), sources=[])]}
