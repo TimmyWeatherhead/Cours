@@ -4,7 +4,7 @@ niveau: avance
 classe: BAC+2
 tags: [transversal, pmbok, referentiel]
 ordre: 6
-resume: Le PMBOK n'est pas une méthode mais le référentiel de connaissances du métier : 5 groupes de processus, 8 domaines de performance, réserves chiffrées et mesure EVM. Ce dernier maillon du fil prédictif assemble la boîte à outils complète et prépare le pilotage de portefeuille.
+resume: Le PMBOK n'est pas une méthode mais le référentiel de connaissances du métier : 5 domaines de focalisation, 7 domaines de performance, réserves chiffrées et mesure EVM. Ce dernier maillon du fil prédictif assemble la boîte à outils complète et prépare le pilotage de portefeuille.
 ---
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK Guide (PMI)** · **Vient de** : [Cycle de vie](cycle-de-vie.md), [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md) · **Sert à** : le pilotage du portefeuille (fil 4), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
@@ -74,11 +74,11 @@ flowchart TB
     PH["Chaque phase du cycle de vie<br/>études, travaux, mise en service…"] -.->|déroule les 5 domaines| D
 ```
 
-![Dessin 1 — Matrice des 5 groupes de processus (démarrage, planification, exécution, contrôle, clôture) croisés avec les 4 phases du projet d'usine : chaque colonne contient les cinq, de la charte du projet à la levée des réserves](img/pmbok-matrice.svg)
+![Dessin 1 — Matrice des 5 domaines de focalisation (démarrage, planification, exécution, surveillance et maîtrise, clôture) croisés avec les 4 phases du projet d'usine : chaque colonne contient les cinq, de la charte du projet à la levée des réserves](img/pmbok-matrice.svg)
 
 **Sur le schéma.**
 
-- **Lignes.** Les cinq domaines de focalisation, encore appelés groupes de processus sur le dessin.
+- **Lignes.** Les cinq domaines de focalisation, les anciens groupes de processus.
 - **Colonnes.** Les quatre phases du projet d'usine, de l'initialisation à la mise en service.
 - **Interprétation.** La ligne « démarrage » est remplie dans chaque colonne : chaque phase reçoit sa propre **charte**, qui nomme le responsable, lui donne son autorité et fixe ses objectifs.
 
@@ -610,7 +610,7 @@ print(f"C : dépense attendue {tests[0] * tests[1]:.0f} k€, capacité {46600 /
 # Ressources et liens
 
 - [Rechercher : PMBOK 8e édition, domaines de performance](https://www.youtube.com/results?search_query=pmbok+8th+edition+performance+domains+explained)
-- [Rechercher : PMBOK groupes de processus et charte de projet](https://www.youtube.com/results?search_query=pmbok+groupes+de+processus+charte+projet)
+- [Rechercher : PMBOK 8e édition, domaines de performance et charte de projet](https://www.youtube.com/results?search_query=pmbok+8+domaines+de+performance+charte+projet)
 - [Rechercher : réserve pour imprévus et réserve de gestion](https://www.youtube.com/results?search_query=contingency+reserve+management+reserve+PMP)
 - [Rechercher : certification PMP préparation domaines](https://www.youtube.com/results?search_query=PMP+certification+preparation+performance+domains)
 
