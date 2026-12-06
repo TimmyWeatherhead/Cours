@@ -2,11 +2,12 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 988 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1020 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 153 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 164 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
@@ -273,6 +274,22 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe. | `agents` |
 | Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
 
+### Agent humaniseur : tics d'IA, phrases longues, passes après le prof, sens intact (11)
+
+| Test | Code vérifié |
+|---|---|
+| Humaniseur : le chapitre modèle réécrit, humanisé avec ses 3 passes après celles du prof, ne déclenche rien. | — |
+| Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse. | — |
+| Humaniseur : ses passes doivent venir après toutes celles de l'agent prof (ordre du registre, « after »). | `agents` |
+| Humaniseur : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
+| Humaniseur : une passe sans empreinte des invariants, ou sans passe précédente qui en ait une, est une erreur « sens-modifie ». | `sens-modifie` |
+| Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue ». | `phrase-longue` |
+| Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
+| Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git. | — |
+| Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après l'agent prof ; les vérificateurs peuvent corriger ses cours. | — |
+| Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia ». | `tic-ia` |
+| Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics. | — |
+
 
 ### Le rapport affiché et le fichier JSON (1)
 
@@ -290,6 +307,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **niveaux de lecture** : `classe` d'un cours prise dans la liste `classes` de `index.md` ; pour les maths, classe cohérente avec la classe en étiquette (`but-gmp` → BAC+1 à BAC+3) ; glossaire `glossaire.md` : chaque mot a « apprise en », au moins une définition, des classes connues, aucune forme en double, des lignes « clé : valeur » ; sous-partie « ## Approfondissement : <titre> » ;
 - **guide de rédaction** (dossiers réécrits, `writing.folders`) : ligne « Programme officiel » avec un programme de la classe du cours ; termes officiels (`vocabulaire`) ; virgule décimale et espace avant l'unité ; chaque exercice avec sa démonstration `::: demonstration` finie par « **Conclusion.** » et sa vérification ` ```python run ` (voir `guide-redaction/README.md`) ;
 - **blocs Python** (`tools/check_python.py`, tous les cours) : chaque bloc ```python run compile (avertissements refusés), n'importe que des modules de `python_check.allowed_modules`, n'appelle ni input, open, eval… ; s'exécute sans erreur en moins de `timeout_seconds`, affiche quelque chose et au plus `max_output_lines` lignes, la même sortie deux fois (graine fixée) ; avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée ;
+- **humaniseur** (dossiers humanisés, `humanizer.folders`) : aucun tic d'IA de la langue du cours (`tic-ia`) ; mots surveillés au plus N fois par cours (`tic-ia-frequent`, avertissement) ; phrase de 30 mots au plus (`phrase-longue`) ; pas de paragraphe aux phrases de même longueur (`rythme`, avertissement) ; 3 passes du humaniseur après celles du prof ; chaque passe garde l'empreinte des invariants (`sens-modifie`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées.
 
 
@@ -389,6 +407,35 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Test | Code vérifié |
 |---|---|
 | Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | — |
+
+
+# 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (21)
+
+`tools/humanizer.py` sert à l'agent humaniseur (guide : `guide-redaction/humaniseur/`). Il liste les tics d'IA de la langue du cours (`format-rules.json`, section `humanizer.languages`), les phrases de plus de 30 mots, les paragraphes au rythme plat, donne l'indice de lisibilité de Kandel et Moles, et l'empreinte des invariants (en-tête, titres, formules, nombres, code, liens, étiquettes) que l'agent ne doit jamais changer. Tests unitaires : du texte écrit dans le test, sans simulation (sauf deux fichiers temporaires pour `--compare`).
+
+| Test | Code vérifié |
+|---|---|
+| Humaniseur : changer une formule, un nombre, du code, l'adresse d'un lien, un titre ou l'en-tête change l'empreinte. | — |
+| Humaniseur : `humanizer.py --compare avant.md après.md` liste les invariants changés et sort en erreur. | — |
+| Humaniseur : les étiquettes de structure (« **Données.** », « **Conclusion.** ») sont des invariants, l'emphase ordinaire non. | — |
+| Humaniseur : reformuler la prose garde la même empreinte des invariants. | — |
+| Humaniseur : la formule 207 − 1,015 × mots par phrase − 73,6 × syllabes par mot ; un texte court et simple est plus lisible qu'un texte long et savant. | — |
+| Humaniseur : syllabes écrites comptées par groupes de voyelles, e muet final retiré. | — |
+| Humaniseur : les lignes de repère du chapitre (« > **Fil rouge** · … », « > **Programme officiel** · … ») ne sont pas mesurées comme des phrases. | — |
+| Humaniseur : une formule compte pour un seul mot dans la longueur d'une phrase. | — |
+| Humaniseur : titres, tableaux et formules centrées $$…$$ ne sont pas mesurés comme des phrases. | — |
+| Humaniseur : une phrase de plus de 30 mots (impossible à lire d'un souffle) est refusée. | `phrase-longue` |
+| Humaniseur : un paragraphe dont toutes les phrases ont la même longueur donne un avertissement « rythme ». | `rythme` |
+| Humaniseur : un cours dans une langue sans guide (anglais pour l'instant) est signalé, rien d'autre n'est inventé. | `langue` |
+| Humaniseur : chaque tic a une famille et un conseil de réécriture. | — |
+| Humaniseur : le français a ses règles (tics, connecteurs surveillés, phrase de 30 mots au plus) et son guide ; la structure accueille d'autres langues. | — |
+| Humaniseur : l'antithèse dramatique « ce n'est pas X : c'est Y » est refusée, pas la négation simple (« ce n'est pas l'hypoténuse »). | `tic-ia` |
+| Humaniseur : les formules creuses (« il est important de noter que », « force est de constater », « joue un rôle clé ») sont refusées. | `tic-ia` |
+| Humaniseur : un connecteur de remplissage (« en effet », « par ailleurs ») au-delà de son nombre permis par cours donne un avertissement. | `tic-ia-frequent` |
+| Humaniseur : « de plus en plus », « en somme de deux termes » ne sont pas des connecteurs creux. | — |
+| Humaniseur : un texte de professeur, rythmé et concret, ne déclenche rien. | — |
+| Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté. | — |
+| Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés. | `tic-ia` |
 
 
 # 2. Dépôt site-cours : les tests du site (787)
