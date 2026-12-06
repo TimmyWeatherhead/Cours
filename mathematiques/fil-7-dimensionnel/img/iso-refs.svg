@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Système de références : la pièce posée sur la face A touche trois points (appui), contre la face B deux points (orientation), contre la face C un point (blocage en translation) ; les six points fixent la pièce comme au montage réel</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Vue de face</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vue de dessus</text>
+<rect x="110" y="130" width="230" height="150" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="70.0" y1="290.0" x2="380.0" y2="290.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="100.0" y1="330.0" x2="100.0" y2="100.0" stroke="#1f2937" stroke-width="3"/>
+<path d="M142,298 L158,298 L150,282 z" fill="#dc2626"/>
+<path d="M217,298 L233,298 L225,282 z" fill="#dc2626"/>
+<path d="M292,298 L308,298 L300,282 z" fill="#dc2626"/>
+<path d="M92,162 L92,178 L108,170 z" fill="#dc2626"/>
+<path d="M92,232 L92,248 L108,240 z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="322" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">A : 3 points (appui)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84" y="210" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="210" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pièce</text>
+<rect x="570" y="140" width="230" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="560.0" y1="340.0" x2="560.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="540.0" y1="130.0" x2="830.0" y2="130.0" stroke="#1f2937" stroke-width="3"/>
+<path d="M552,167 L552,183 L568,175 z" fill="#dc2626"/>
+<path d="M552,222 L552,238 L568,230 z" fill="#dc2626"/>
+<path d="M677,122 L693,122 L685,138 z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="546" y="300" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">B : 2 points</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="546" y="320" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">(orientation)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="110" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">C : 1 point (blocage)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="205" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pièce</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="375" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3 + 2 + 1 = 6 points : la pièce ne peut plus bouger</text>
+</svg>
