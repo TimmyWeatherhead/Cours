@@ -9,17 +9,25 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [dérivées et différentielles (F111)](derivees-differentielles.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [équations différentielles](equations-differentielles.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · primitives, équations différentielles y′ = f ; calcul intégral : intégrale d'une fonction continue positive comme aire sous la courbe, théorème fondamental, linéarité, positivité, relation de Chasles, valeur moyenne, intégration par parties ; méthode des rectangles (algorithmique)
+
 # Ce que la notion représente
 
 ## Additionner ce qui varie
 
-Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur le graphe de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
+Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur la courbe représentative de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
 
-Mais à l'atelier, la vitesse et la puissance changent sans cesse. On ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale : **découper** la durée en tranches si fines que, dans chacune, la vitesse est presque constante ; dans chaque tranche, multiplier vitesse × durée (un petit rectangle) ; puis **additionner** toutes les tranches. Le total est l'**aire sous la courbe**.
+Mais à l'atelier, la vitesse et la puissance changent sans cesse : on ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale tient en trois gestes :
+
+- **Découper.** On partage la durée en tranches si fines que, dans chacune, la vitesse est presque constante.
+- **Multiplier.** Dans chaque tranche, vitesse × durée donne un petit rectangle.
+- **Additionner.** La somme de toutes les tranches est l'**aire sous la courbe**.
 
 ## Plus les tranches sont fines, plus c'est exact
 
-Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini : c'est l'aire exacte sous la courbe. On la note
+Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini.
+
+En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
 
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
@@ -49,23 +57,32 @@ $$S_n = h \times \big(f(m_1) + f(m_2) + \dots + f(m_n)\big)$$
 
 $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
-**Ce que cela représente.** Le dessin découpe la vitesse $v(t) = 6t - 0{,}3t^2$ sur $[0 \,; 10]$. Avec 2 rectangles de 5 min, de hauteurs $v(2{,}5) = 13{,}125$ et $v(7{,}5) = 28{,}125$, la somme vaut $5 \times 41{,}25 = 206{,}25$. Avec 5 rectangles de 2 min, $S_5 = 201$. Avec 20 rectangles, $S_{20} \approx 200{,}06$. Les sommes se rapprochent de **200**, l'aire exacte.
+**Ce que cela représente.**
+
+- **Données.** La vitesse $v(t) = 6t - 0{,}3t^2$ sur $[0 \,; 10]$, découpée en 2, 5 puis 20 rectangles.
+- **Méthode.** Avec 2 rectangles de largeur 5, on prend les hauteurs au milieu : $v(2{,}5) = 13{,}125$ et $v(7{,}5) = 28{,}125$.
+- **Résultat.** $S_2 = 5 \times (13{,}125 + 28{,}125) = 206{,}25$, puis $S_5 = 201$ et $S_{20} \approx 200{,}06$.
+- **Interprétation.** Les sommes se rapprochent de **200**, l'aire exacte sous la courbe.
 
 ![La vitesse v(t) = 6t − 0,3t² sur [0 ; 10] découpée en 2, 5 et 20 rectangles : les sommes valent 206,25, puis 201, puis 200,06, et se rapprochent de l'aire exacte 200](img/integ-rectangles.svg)
 
 ## Le théorème fondamental
 
-Si $F$ est une primitive de $f$, c'est-à-dire $F' = f$ :
+Si $f$ est continue sur $[a \,; b]$ et si $F$ est une primitive de $f$ sur cet intervalle, c'est-à-dire $F' = f$ :
 
 $$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
 
 On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
-**Ce que cela représente.** Appelons $A(x)$ l'aire sous la courbe de $a$ jusqu'à $x$. Si on avance $x$ d'une petite quantité $h$, l'aire gagne une bande presque rectangulaire de hauteur $f(x)$ et de largeur $h$ (dessin) :
+**Ce que cela représente.**
 
-$$A(x + h) - A(x) \approx f(x) \times h$$
+- **Données.** $A(x)$ est l'aire sous la courbe de $a$ jusqu'à $x$.
+- **Méthode.** Quand $x$ avance de $h$, l'aire gagne une bande presque rectangulaire de hauteur $f(x)$ et de largeur $h$ (dessin) :
 
-Le taux de variation de l'aire est donc $f(x)$ : **la dérivée de l'aire est la courbe elle-même**. L'aire est une primitive de $f$, d'où la formule.
+  $$A(x + h) - A(x) \approx f(x) \times h$$
+
+- **Résultat.** Le taux de variation de l'aire tend vers la hauteur : $A'(x) = f(x)$.
+- **Interprétation.** **La dérivée de l'aire est la courbe elle-même** : l'aire est une primitive de $f$, d'où la formule.
 
 ![L'aire A(x) sous la courbe f de a à x ; quand x avance de h, l'aire gagne une bande de hauteur f(x) et de largeur h : A(x + h) − A(x) ≈ f(x) × h, donc A′(x) = f(x)](img/integ-fondamental.svg)
 
@@ -94,11 +111,12 @@ La valeur moyenne de $f$ sur $[a \,; b]$ est la hauteur du rectangle qui a la m�
 
 $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 
-**Ce que cela représente.** Pour le plateau,
+**Ce que cela représente.**
 
-$$\mu = \frac{200}{10} = 20\text{ m/min}$$
-
-le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
+- **Données.** Le plateau parcourt 200 m en 10 min.
+- **Méthode.** On divise l'aire par la largeur de l'intervalle : $\mu = 200 / 10$.
+- **Résultat.** $\mu = 20$ m/min.
+- **Interprétation.** Le rectangle de hauteur 20 a la même aire que la zone sous la courbe : ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
 
 ## Aire au-dessus et en dessous de l'axe
 
@@ -160,7 +178,12 @@ for n in [2, 5, 20, 100]:
 
 ![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la zone bleue sous la courbe vaut 200 m. Le rectangle orange de hauteur 20 m/min a la même aire : la courbe dépasse le rectangle de 4,2 à 10 min, et passe en dessous au début, et les deux écarts se compensent. Panneau 2 : la position $X(t)$ monte de 0 à 200 m ; sa pente à chaque instant est la vitesse du panneau 1 (en $t = 5$ : $v(5) = 30 - 7{,}5 = 22{,}5$ m/min). Dériver la courbe de droite donne celle de gauche ; intégrer celle de gauche donne celle de droite.
+**Sur le graphe.**
+
+- **Panneau 1.** La zone bleue sous la courbe vaut 200 m ; le rectangle orange de hauteur 20 m/min a la même aire.
+- **Compensation.** La courbe passe sous le rectangle avant 4,2 min et au-dessus ensuite : les deux écarts se compensent.
+- **Panneau 2.** La position $X(t)$ monte de 0 à 200 m ; sa pente en $t = 5$ est la vitesse : $v(5) = 30 - 7{,}5 = 22{,}5$ m/min.
+- **Interprétation.** Dériver la courbe de droite donne celle de gauche ; intégrer celle de gauche donne celle de droite.
 
 # Pièges classiques
 
@@ -199,11 +222,48 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
    $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4\sin\frac{\pi}{2} - 4\sin 0 = 4$$
 
+::: demonstration
+
+**Données.** $f(x) = x^3$, $g(t) = e^{-0{,}5t}$, $h(t) = 4\cos t$.
+
+**On cherche.** Une primitive de chacune, puis les trois intégrales.
+
+**Étape 1.** Par lecture inverse du tableau des dérivées : $F(x) = \dfrac{x^4}{4}$, $G(t) = -2\,e^{-0{,}5t}$, $H(t) = 4\sin t$. On vérifie en dérivant : $F'(x) = x^3$, $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$, $H'(t) = 4\cos t$.
+
+**Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. Pour la première, on évalue $F$ en 2 puis en 0 :
+
+$$\int_0^2 x^3\,\mathrm{d}x = \frac{2^4}{4} - \frac{0^4}{4} = 4$$
+
+**Étape 3.** Pour la deuxième, on évalue $G$ en 2 puis en 0, avec $e^0 = 1$ :
+
+$$\int_0^2 e^{-0{,}5t}\,\mathrm{d}t = -2\,e^{-1} - (-2) = 2(1 - e^{-1})$$
+
+**Étape 4.** Pour la troisième, on évalue $H$ en $\pi/2$ puis en 0, avec $\sin(\pi/2) = 1$ et $\sin 0 = 0$ :
+
+$$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
+
+**Conclusion.** Les trois intégrales valent 4, $2(1 - e^{-1}) \approx 1{,}264$ et 4.
+
+:::
+
+```python run
+from math import exp, cos, pi
+def rect(f, a, b, n=10_000):
+    h = (b - a) / n
+    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
+print("∫x³ ≈", round(rect(lambda x: x**3, 0, 2), 4))
+print("∫e^(-0,5t) ≈", round(rect(lambda t: exp(-0.5 * t), 0, 2), 4), " formule :", round(2 * (1 - exp(-1)), 4))
+print("∫4cos t ≈", round(rect(lambda t: 4 * cos(t), 0, pi / 2), 4))
+```
+
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
 
-**Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle
+**Sur le graphe.**
 
-$$\frac{\pi}{2} \times 4 \approx 6{,}28$$
+- **Panneau 1.** Sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite : $4 = 16 / 4$, le quart du rectangle $2 \times 8$.
+- **Panneau 2.** Sous $e^{-0{,}5t}$, l'aire vaut $1{,}264 \approx 0{,}63 \times 2$, un peu plus de la moitié du rectangle $2 \times 1$.
+- **Panneau 3.** Sous l'arche de $4\cos t$, l'aire vaut exactement 4, soit environ 64 % du rectangle $(\pi/2) \times 4 \approx 6{,}28$.
+- **Interprétation.** Chaque aire se compare au rectangle qui encadre la courbe : elle en est une fraction.
 
 ## Exercice 2 — Navette qui dépasse puis recule
 
@@ -229,9 +289,41 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 
    La navette fait 45 m à l'aller et 20 m au retour : **distance 65 m**, pour un déplacement de 25 m.
 
+::: demonstration
+
+**Données.** $v(t) = 30 - 10t$ (m/min) pour $t \in [0 \,; 5]$.
+
+**On cherche.** L'instant d'arrêt, le déplacement $\int_0^5 v$ et la distance $\int_0^5 |v|$.
+
+**Étape 1.** $v(t) = 0 \iff t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
+
+**Étape 2.** $X(t) = 30t - 5t^2$ est une primitive de $v$, donc :
+
+$$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25$$
+
+**Étape 3.** Par la relation de Chasles, en découpant en 3 où $v$ change de signe :
+
+$$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\mathrm{d}t = (X(3) - X(0)) - (X(5) - X(3)) = 45 - (-20) = 65$$
+
+**Conclusion.** La navette s'arrête à $t = 3$ min ; son déplacement final est 25 m et la distance parcourue est 65 m (45 m aller, 20 m retour).
+
+:::
+
+```python run
+v = lambda t: 30 - 10 * t
+n = 100_000; h = 5 / n
+ts = [(i + 0.5) * h for i in range(n)]
+print("déplacement ≈", round(h * sum(v(t) for t in ts), 3), "m")
+print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
+```
+
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
 
-**Sur le graphe.** Panneau 1 : le triangle bleu au-dessus de l'axe (aire 45) est l'aller ; le triangle orange en dessous (aire 20) est le retour, compté négativement par l'intégrale : $45 - 20 = 25$. Panneau 2 : la position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m. La distance parcourue se lit en additionnant la montée (45) et la descente (20).
+**Sur le graphe.**
+
+- **Panneau 1.** Le triangle bleu au-dessus de l'axe (aire 45) est l'aller ; le triangle orange en dessous (aire 20) est le retour, compté négativement : $45 - 20 = 25$.
+- **Panneau 2.** La position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m.
+- **Interprétation.** La distance parcourue additionne la montée et la descente : $45 + 20 = 65$ m.
 
 ## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
 
@@ -279,9 +371,44 @@ print(f"W1 = {W1:.2f} kJ, W2 = {W2:.2f} kJ")
 print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
 ```
 
+::: demonstration
+
+**Données.** $P(t) = 15\,e^{-t/2}$ et $P_2(t) = 20\,e^{-t}$ (kW) sur $[0 \,; 8]$ ; 1 kWh = 3 600 kJ ; 0,15 €/kWh.
+
+**On cherche.** Les énergies par cycle, le coût de 10 000 cycles et le gain annuel sur un million de cycles.
+
+**Étape 1.** $-30\,e^{-t/2}$ est une primitive de $P$, donc :
+
+$$W = \Big[-30\,e^{-t/2}\Big]_0^8 = -30\,e^{-4} + 30 = 30(1 - e^{-4}) \approx 29{,}45$$
+
+**Étape 2.** Pour 10 000 cycles : $29{,}45 \times 10^4 \div 3\,600 \approx 81{,}8$ kWh, soit environ 12,3 €.
+
+**Étape 3.** La fonction $P$ est positive et majorée par $P(0) = 15$ sur $[0 \,; 8]$ ; par positivité de l'intégrale, $W \le 15 \times 8 = 120$, et l'écart est grand car $P$ décroît vite. La valeur moyenne vaut $29{,}45 \div 8 \approx 3{,}7$ kW.
+
+**Étape 4.** $-20\,e^{-t}$ est une primitive de $P_2$, donc $W_2 = 20(1 - e^{-8}) \approx 19{,}99$. Le gain vaut $W - W_2 \approx 9{,}46$ kJ par cycle, soit sur un million de cycles :
+
+$$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+
+**Conclusion.** La presse consomme environ 29,45 kJ par cycle (12,3 € pour 10 000 cycles), quatre fois moins que l'estimation de 120 kJ ; la servo-presse consomme 19,99 kJ et fait gagner environ 2 627 kWh, soit 394 € par an.
+
+:::
+
+```python run
+from math import exp
+W1, W2 = 30 * (1 - exp(-4)), 20 * (1 - exp(-8))
+print(f"W1 = {W1:.2f} kJ ; 10 000 cycles : {W1 * 1e4 / 3600:.1f} kWh, {W1 * 1e4 / 3600 * 0.15:.1f} €")
+print(f"puissance moyenne : {W1 / 8:.2f} kW ; W2 = {W2:.2f} kJ")
+g = (W1 - W2) * 1e6 / 3600
+print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
+```
+
 ![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)
 
-**Sur le graphe.** Le rectangle pointillé (120 kJ) est l'estimation du fournisseur : il couvre bien plus que l'aire sous la courbe bleue (29,45 kJ). La courbe orange de la servo-presse part plus haut, mais retombe beaucoup plus vite : son aire (19,99 kJ) est plus petite. **C'est l'aire qui se paie, pas le pic.**
+**Sur le graphe.**
+
+- **Rectangle pointillé.** L'estimation du fournisseur : $15 \times 8 = 120$ kJ, bien plus que l'aire sous la courbe bleue (29,45 kJ).
+- **Courbe orange.** La servo-presse part plus haut, mais retombe beaucoup plus vite : son aire vaut 19,99 kJ.
+- **Interprétation.** **C'est l'aire qui se paie, pas le pic.**
 
 **Décision : on choisit la servo-presse, qui économise environ 2 600 kWh et 394 € par an malgré son pic de puissance plus élevé (à vérifier : l'abonnement électrique doit accepter le pic de 20 kW).**
 
