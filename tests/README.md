@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 948 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 949 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 140 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 141 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
@@ -211,7 +211,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Exercice de physique corrigé sans vérification en Python | `demonstration` |
 | Bloc « ::: demonstration » jamais refermé par « ::: » | `demonstration` |
 
-### Guide de rédaction : programme officiel, vocabulaire, nombres, démonstrations (15)
+### Guide de rédaction : programme officiel, vocabulaire, nombres, démonstrations (16)
 
 | Test | Code vérifié |
 |---|---|
@@ -222,6 +222,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel. | `vocabulaire` |
 | Guide de rédaction : terme à éviter cité entre guillemets (piège) accepté. | — |
 | Guide de rédaction : notation P(A|B) acceptée au BUT, refusée au lycée (on écrit P_B(A)). | `vocabulaire` |
+| Guide de rédaction : nom d'unité avec une majuscule (« 12 Newtons ») ; le triangle de Pascal et les lois de Newton sont acceptés. | `vocabulaire` |
 | Guide de rédaction : nombre décimal écrit avec un point dans le texte. | `virgule-decimale` |
 | Guide de rédaction : nombre décimal écrit avec un point dans une formule d'un cours hors maths (on écrit 2{,}67). | `virgule-decimale` |
 | Guide de rédaction : un point dans l'adresse d'un lien n'est pas un nombre décimal. | — |
