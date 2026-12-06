@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chronophotographie d'un chariot qui accélère en ligne droite, une position toutes les 0,5 s : en chaque point, le vecteur vitesse est tangent à la trajectoire et sa longueur grandit ; la différence entre deux vecteurs vitesse successifs est le vecteur variation de vitesse, dirigé vers l'avant</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Vecteurs vitesse le long de la trajectoire</text>
+<line x1="60.0" y1="160.0" x2="880.0" y2="160.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="89.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="89.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M1</text>
+<circle cx="116.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M2</text>
+<circle cx="161.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="161.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M3</text>
+<circle cx="224.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="224.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M4</text>
+<circle cx="305.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M5</text>
+<circle cx="404.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.00000000000006" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M6</text>
+<circle cx="521.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M7</text>
+<circle cx="656.0" cy="160" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656.0" y="186" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">M8</text>
+<line x1="161.0" y1="160.0" x2="227.0" y2="160.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="194.0" y="146" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,6 m/s</text>
+<line x1="305.0" y1="160.0" x2="415.0" y2="160.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="146" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">1 m/s</text>
+<line x1="521.0" y1="160.0" x2="675.0" y2="160.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598.0" y="146" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">1,4 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="290" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">de 1,5 s à 2,5 s :</text>
+<line x1="220.0" y1="285.0" x2="286.0" y2="285.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253" y="273" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v(1,5 s)</text>
+<line x1="220.0" y1="325.0" x2="330.0" y2="325.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="313" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v(2,5 s)</text>
+<line x1="286.0" y1="305.0" x2="330.0" y2="305.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="310" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Δv : 0,4 m/s vers l'avant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="290" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Δv ≠ 0 : d'après le principe d'inertie,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="312" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">les forces ne se compensent pas</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Disque qui tourne autour d'un axe fixe O à la vitesse angulaire ω : tous ses points ont la même ω, mais la vitesse de chacun est perpendiculaire au rayon et proportionnelle à sa distance à l'axe ; les extrémités des vecteurs vitesse d'un même rayon sont alignées avec O</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Rotation autour d'un axe fixe</text>
+<circle cx="250.0" cy="220.0" r="150.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="250.0" cy="220.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="250.0" cy="220.0" r="3" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236" y="244" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<path d="M212.4,233.7 A40,40 0 0 0 270.0,254.6" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196" y="266" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
+<circle cx="300" cy="220" r="5" fill="#1f2937"/>
+<line x1="300.0" y1="220.0" x2="300.0" y2="182.5" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<circle cx="350" cy="220" r="5" fill="#1f2937"/>
+<line x1="350.0" y1="220.0" x2="350.0" y2="145.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<circle cx="400" cy="220" r="5" fill="#1f2937"/>
+<line x1="400.0" y1="220.0" x2="400.0" y2="107.5" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="250.0" y1="220.0" x2="400.0" y2="220.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="250.0" y1="220.0" x2="400.0" y2="107.5" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="242" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="242" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="242" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">3r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="101.5" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">v = 3 r ω</text>
+<circle cx="143.9" cy="113.9" r="5" fill="#1f2937"/>
+<line x1="143.9" y1="113.9" x2="64.4" y2="193.5" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.93398282201787" y="109.93398282201787" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">M</text>
+<rect x="540" y="80" width="360" height="280" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Même ω, vitesses différentes</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="150" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">v(M) perpendiculaire à OM</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="178" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">v(M) = OM × ω</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="222" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">le long d'un rayon, les</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="244" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">extrémités des vitesses</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="266" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sont alignées avec O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="314" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">O : vitesse nulle</text>
+</svg>
