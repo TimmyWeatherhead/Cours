@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
   <title>Diagramme de Gantt du chantier de conditionnement : barres critiques en rouge, marges en hachuré gris, 70 jours</title>
   <rect x="2" y="2" width="916" height="556" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <defs><pattern id="hachure" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f3f4f6"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9ca3af" stroke-width="2"/></pattern></defs>
   <text x="30" y="30" font-size="16" font-weight="bold" fill="#1f2937">3. Gantt du chantier — 70 jours, marges visibles</text>
 
   <line x1="215" y1="50" x2="215" y2="480" stroke="#f3f4f6" stroke-width="1"/>
@@ -14,8 +15,8 @@
 
   <text x="105" y="75" font-size="12" fill="#374151" text-anchor="end">A Préparation</text>
   <rect x="110" y="62" width="105" height="22" fill="#2563eb"/>
-  <rect x="215" y="62" width="105" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="110" y="75" font-size="12" fill="#ffffff" text-anchor="middle">A</text>
+  <rect x="215" y="62" width="105" height="22" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="162.5" y="75" font-size="12" fill="#ffffff" text-anchor="middle">A</text>
 
   <text x="105" y="109" font-size="12" fill="#374151" text-anchor="end">B Commande ⚑</text>
   <rect x="110" y="96" width="315" height="22" fill="#dc2626"/>
@@ -27,7 +28,7 @@
 
   <text x="105" y="177" font-size="12" fill="#374151" text-anchor="end">D Génie civil</text>
   <rect x="215" y="164" width="157" height="22" fill="#2563eb"/>
-  <rect x="372" y="164" width="105" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="372" y="164" width="105" height="22" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
   <text x="293" y="180" font-size="12" fill="#ffffff" text-anchor="middle">D</text>
 
   <text x="105" y="211" font-size="12" fill="#374151" text-anchor="end">E Montage ⚑</text>
@@ -36,7 +37,7 @@
 
   <text x="105" y="245" font-size="12" fill="#374151" text-anchor="end">F Câblage</text>
   <rect x="582" y="232" width="84" height="22" fill="#2563eb"/>
-  <rect x="666" y="232" width="42" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="666" y="232" width="42" height="22" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
   <text x="624" y="248" font-size="12" fill="#ffffff" text-anchor="middle">F</text>
 
   <text x="105" y="279" font-size="12" fill="#374151" text-anchor="end">G Automatisme ⚑</text>
@@ -57,7 +58,7 @@
 
   <text x="105" y="415" font-size="12" fill="#374151" text-anchor="end">K Formation</text>
   <rect x="750" y="402" width="42" height="22" fill="#2563eb"/>
-  <rect x="792" y="402" width="42" height="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="792" y="402" width="42" height="22" fill="url(#hachure)" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3"/>
   <text x="771" y="418" font-size="12" fill="#ffffff" text-anchor="middle">K</text>
 
   <text x="105" y="449" font-size="12" fill="#374151" text-anchor="end">L Lancement ⚑</text>

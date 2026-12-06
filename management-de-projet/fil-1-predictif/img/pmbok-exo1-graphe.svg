@@ -15,10 +15,17 @@
   <text x="30" y="226" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Surcoût énergie · 25 % × 260</text>
   <rect x="240" y="210" width="143" height="28" fill="#ffedd5" stroke="#ea580c"/>
   <text x="391" y="229" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">65</text>
-  <line x1="240" y1="256" x2="680" y2="256" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
-  <text x="30" y="281" text-anchor="start" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve pour imprévus = 30 + 45 + 60 + 65</text>
-  <rect x="240" y="264" width="440" height="28" fill="#ea580c"/>
-  <text x="688" y="283" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">200 k€</text>
+  <line x1="30" y1="248" x2="560" y2="248" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="30" y="268" text-anchor="start" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Réserve pour imprévus = 30 + 45 + 60 + 65 (même échelle)</text>
+  <rect x="30" y="278" width="66" height="28" fill="#ea580c" stroke="#fff"/>
+  <rect x="96" y="278" width="99" height="28" fill="#ea580c" stroke="#fff"/>
+  <rect x="195" y="278" width="132" height="28" fill="#ea580c" stroke="#fff"/>
+  <rect x="327" y="278" width="143" height="28" fill="#ea580c" stroke="#fff"/>
+  <text x="63" y="297" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">30</text>
+  <text x="145.5" y="297" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">45</text>
+  <text x="261" y="297" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">60</text>
+  <text x="398.5" y="297" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">65</text>
+  <text x="478" y="297" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">200 k€</text>
   <line x1="600" y1="320" x2="890" y2="320" stroke="#374151" stroke-width="2"/>
   <line x1="600" y1="60" x2="600" y2="320" stroke="#374151" stroke-width="2"/>
   <line x1="600" y1="122" x2="890" y2="122" stroke="#e5e7eb" stroke-width="1"/>

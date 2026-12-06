@@ -1,32 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : escalier de la durée du chemin critique, 70 à 58 jours, cible de 60 jours franchie au troisième levier</title>
+  <title>Exercice 3 : escalier de la durée du chemin critique, de 70 à 60 jours, cible de 60 jours atteinte au troisième levier, option à 58 jours en pointillés</title>
   <rect x="2" y="2" width="916" height="416" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
   <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 3 — la durée critique descend au fil des leviers</text>
 
-  <line x1="100" y1="240" x2="860" y2="240" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>
-  <text x="856" y="232" font-size="13" fill="#dc2626" font-weight="bold" text-anchor="end">cible : 60 jours</text>
+  <!-- échelle : 20 px par jour, 70 j à y = 100 -->
+  <line x1="100" y1="300" x2="860" y2="300" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="110" y="292" font-size="13" fill="#dc2626" font-weight="bold">cible : 60 jours</text>
 
-  <polyline points="100,120 270,120 270,192 490,192 490,228 710,228 710,264 860,264" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="100,100 270,100 270,220 490,220 490,280 710,280 710,300 860,300" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="760,300 760,340 860,340" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4"/>
 
-  <circle cx="100" cy="120" r="6" fill="#2563eb"/>
-  <text x="110" y="112" font-size="13" fill="#1f2937" font-weight="bold">départ : 70 j</text>
-  <circle cx="270" cy="192" r="6" fill="#2563eb"/>
-  <text x="280" y="184" font-size="13" fill="#1f2937" font-weight="bold">après B : 64 j</text>
-  <circle cx="490" cy="228" r="6" fill="#2563eb"/>
-  <text x="500" y="220" font-size="13" fill="#1f2937" font-weight="bold">après B + G : 61 j</text>
-  <circle cx="710" cy="264" r="6" fill="#2563eb"/>
-  <text x="720" y="256" font-size="13" fill="#1f2937" font-weight="bold">après B + G + E : 58 j</text>
+  <circle cx="100" cy="100" r="6" fill="#2563eb"/>
+  <text x="110" y="92" font-size="13" fill="#1f2937" font-weight="bold">départ : 70 j</text>
+  <circle cx="270" cy="220" r="6" fill="#2563eb"/>
+  <text x="280" y="212" font-size="13" fill="#1f2937" font-weight="bold">après B : 64 j</text>
+  <circle cx="490" cy="280" r="6" fill="#2563eb"/>
+  <text x="500" y="272" font-size="13" fill="#1f2937" font-weight="bold">après B + G : 61 j</text>
+  <circle cx="710" cy="300" r="6" fill="#2563eb"/>
+  <text x="700" y="322" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="end">après B + G + 1 j de E : 60 j</text>
+  <text x="752" y="344" font-size="12" fill="#2563eb" text-anchor="end">option : E à fond → 58 j pour 7 000 € de plus</text>
 
   <line x1="100" y1="360" x2="860" y2="360" stroke="#1f2937" stroke-width="2"/>
   <line x1="100" y1="360" x2="100" y2="60" stroke="#1f2937" stroke-width="2"/>
-  <text x="90" y="124" font-size="12" fill="#6b7280" text-anchor="end">70</text>
-  <text x="90" y="196" font-size="12" fill="#6b7280" text-anchor="end">64</text>
-  <text x="90" y="232" font-size="12" fill="#6b7280" text-anchor="end">61</text>
-  <text x="90" y="268" font-size="12" fill="#6b7280" text-anchor="end">58</text>
-  <text x="90" y="244" font-size="12" fill="#dc2626" text-anchor="end">60</text>
+  <text x="90" y="104" font-size="12" fill="#6b7280" text-anchor="end">70</text>
+  <text x="90" y="224" font-size="12" fill="#6b7280" text-anchor="end">64</text>
+  <text x="90" y="284" font-size="12" fill="#6b7280" text-anchor="end">61</text>
+  <text x="90" y="304" font-size="12" fill="#dc2626" text-anchor="end">60</text>
+  <text x="90" y="344" font-size="12" fill="#6b7280" text-anchor="end">58</text>
   <text x="185" y="382" font-size="12" fill="#6b7280" text-anchor="middle">sans levier</text>
   <text x="380" y="382" font-size="12" fill="#6b7280" text-anchor="middle">levier 1 : B</text>
   <text x="600" y="382" font-size="12" fill="#6b7280" text-anchor="middle">levier 2 : B + G</text>
-  <text x="785" y="382" font-size="12" fill="#6b7280" text-anchor="middle">levier 3 : B + G + E</text>
-  <text x="480" y="406" font-size="12" fill="#374151" text-anchor="middle">Chaque cran est un levier payé ; la cible est franchie avec 2 jours d'avance qui servent de réserve.</text>
+  <text x="785" y="382" font-size="12" fill="#6b7280" text-anchor="middle">levier 3 : 1 jour de E</text>
+  <text x="480" y="406" font-size="12" fill="#374151" text-anchor="middle">Chaque cran est un levier payé ; le troisième s'arrête au premier jour, celui qui atteint la cible au coût minimal.</text>
 </svg>

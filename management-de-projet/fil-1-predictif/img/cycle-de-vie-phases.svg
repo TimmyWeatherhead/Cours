@@ -72,5 +72,5 @@
   <text x="778" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M10</text>
   <text x="850" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">M11</text>
 
-  <text x="460" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">◆ violet = jalon (point de décision, sans durée) · bande bleue = phase (avec durée) · montant = budget engagé cumulé en fin de phase</text>
+  <text x="460" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">◆ violet = jalon (point de décision, sans durée) · bande bleue = phase (avec durée) · montant = budget de la phase (engagé cumulé : 75, 135, 450, 480 k€)</text>
 </svg>
