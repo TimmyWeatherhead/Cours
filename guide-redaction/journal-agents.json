@@ -415,6 +415,292 @@
         "findings": "Lecture de l'élève : notions et notations relues au niveau de la classe, étapes des démonstrations vérifiées une à une, liens valides ; rien à changer.",
         "fingerprint": "c768e829cb39"
       }
+    ],
+    "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme cycle 4 (3e) cité ; vocabulaire du programme : représentation graphique, fonction linéaire, coefficient directeur, ordonnée à l'origine, image, antécédent, coefficient multiplicateur ; exercice 3 : l'inéquation est remplacée par l'équation C_A(n) = C_B(n) et une résolution graphique (niveau 3e) ; 3 démonstrations + Python.",
+        "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "3ef391c4daac"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "3ef391c4daac"
+      }
+    ],
+    "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de seconde cité ; valeur absolue ajoutée (fonction de référence de seconde) ; forme canonique, discriminant et signe du second degré passés en approfondissement de première ; démonstrations par développement et signe d'un produit (méthodes de seconde) ; 3 démonstrations + Python.",
+        "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "e7a0ca87a006"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "e7a0ca87a006"
+      }
+    ],
+    "mathematiques/fil-1-linearite/derivation-vitesse.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de spécialité de première cité ; taux de variation, sécante, coefficient directeur ; dérivée seconde signalée comme notion de terminale utilisée en physique ; 3 démonstrations + Python.",
+        "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "13fd3da4ab20"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "13fd3da4ab20"
+      }
+    ],
+    "mathematiques/fil-1-linearite/suites-limites.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité (suites de première rappelées) ; définition de la convergence par les intervalles ouverts ; suite arithmético-géométrique et suite auxiliaire ; seuils par ln ; 3 démonstrations + Python.",
+        "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$ ; arrondi 36,03 corrigé en 36,02 dans les suites).",
+        "fingerprint": "ca3d0d0e2b79"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ca3d0d0e2b79"
+      }
+    ],
+    "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité (exponentielle de première rappelée) ; définition de exp comme unique solution de f' = f, f(0) = 1 ; ln comme fonction réciproque ; 3 démonstrations + Python.",
+        "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "e69409fce43c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "e69409fce43c"
+      }
+    ],
+    "mathematiques/fil-1-linearite/integrales.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "Programme de terminale cité ; intégrale d'une fonction continue positive comme aire en unités d'aire ; hypothèse de continuité du théorème fondamental ; 3 démonstrations + Python.",
+        "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "3d17925f8971"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "3d17925f8971"
+      }
+    ],
+    "mathematiques/fil-1-linearite/derivees-differentielles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F111 et R1.04 cités ; dérivée d'une composée, développement limité avec o(θ³), forme logarithmique des incertitudes ; 3 démonstrations + Python.",
+        "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "ac235278286b"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ac235278286b"
+      }
+    ],
+    "mathematiques/fil-1-linearite/formule-taylor.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F111 et R1.04 cités ; inégalité de Taylor-Lagrange justifiée (sens de variation de f''') ; parité du cosinus pour passer à l'ordre 2m + 1 ; 3 démonstrations + Python.",
+        "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "c867b3cd66a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "c867b3cd66a0"
+      }
+    ],
+    "mathematiques/fil-1-linearite/calcul-integral.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F211 cité ; hypothèses de l'intégration par parties (classe C1) et du changement de variable ; intégrales impropres traitées par limite en N ; 3 démonstrations + Python.",
+        "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "548bbf69fad6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "548bbf69fad6"
+      }
+    ],
+    "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F311 cité ; différentielle totale, théorème de Fubini pour les bandes, dérivée logarithmique de ρ, incertitude type composée (mesures indépendantes) ; 3 démonstrations + Python.",
+        "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "9b56a5beae42"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "9b56a5beae42"
+      }
+    ],
+    "mathematiques/fil-1-linearite/equations-differentielles.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas et vérifications Python.",
+        "findings": "PPN F211 cité (y' = ay + b rappelée en terminale) ; changement d'inconnue u = θ − 20, équation caractéristique et régimes ; 3 démonstrations + Python (dont méthode d'Euler).",
+        "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : chaque Conclusion comparée à la sortie de son bloc Python et aux valeurs du texte et des dessins ; aucun écart (arrondis vérifiés, fractions passées en blocs $$).",
+        "fingerprint": "ac6a866f0c03"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : progression Données, On cherche, étapes justifiées, Conclusion ; renvois aux définitions du cours ; vocabulaire de la classe vérifié ; check_format à 0 erreur.",
+        "fingerprint": "ac6a866f0c03"
+      }
     ]
   }
 }
