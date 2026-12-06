@@ -215,6 +215,8 @@ $$T = \frac{P}{2\cos\theta}$$
 
 $$T = \frac{12 \times 9{,}81}{2 \times \cos 30°} = \frac{117{,}72}{1{,}732} = 67{,}97 \text{ N} \approx 68{,}0 \text{ N}$$
 
+Avec $\theta = 60°$, $\cos 60° = 0{,}5$ :
+
 $$\theta = 60° \;:\; T = \frac{117{,}72}{2 \times 0{,}5} = 117{,}7 \text{ N}$$
 
 **Conclusion.** $T \approx 68{,}0$ N à 30° et 117,7 N à 60° : plus les élingues s'écartent, plus chacune est tendue.
@@ -363,6 +365,8 @@ $$R - m \, g - S - F_y = 0$$
 On ajoute $m \, g$, $S$ et $F_y$ aux deux membres :
 
 $$R = m \, g + S + F_y$$
+
+Application numérique :
 
 $$R = 8 \times 9{,}81 + 400 + 200 = 678{,}48 \text{ N} \approx 678{,}5 \text{ N}$$
 
