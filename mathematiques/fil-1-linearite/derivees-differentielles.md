@@ -223,6 +223,8 @@ Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donn
 
 **On cherche.** $f'$, $g'$, $h'$ et la tangente à la courbe de $h$ au point d'abscisse 1.
 
+**Raisonnement.** Démonstration directe : la dérivée d'une composée donne chaque dérivée, puis la formule de la tangente.
+
 **Étape 1.** Par la dérivée d'une composée $(v \circ u)' = u' \times (v' \circ u)$ et $\arcsin'(u) = \dfrac{1}{\sqrt{1 - u^2}}$, avec $u = 2x$ et $|2x| < 1$ :
 
 $$f'(x) = \frac{2}{\sqrt{1 - 4x^2}}$$
@@ -289,6 +291,8 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 **Données.** $L = 100$ mm, $H = L\sin\theta$, $\theta = 5°$ ; tolérance d'erreur 0,01 mm.
 
 **On cherche.** L'erreur de l'approximation $\sin\theta \approx \theta$, son estimation par le développement limité et l'angle limite.
+
+**Raisonnement.** Démonstration directe : le calcul direct de l'erreur, son estimation par le développement limité, puis une inéquation en $\theta$.
 
 **Étape 1.** En radians :
 
@@ -397,6 +401,8 @@ for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005
 **Données.** $V = \dfrac{\pi D^2}{4}\,L$ ; $D = 40{,}0 \pm 0{,}05$ mm, $L = 120{,}0 \pm 0{,}2$ mm ; exigence $\dfrac{\Delta V}{V} \le 0{,}25\,\%$.
 
 **On cherche.** $\mathrm{d}V$, l'incertitude relative et la mesure à améliorer.
+
+**Raisonnement.** Raisonnement par disjonction de cas : après la différentielle, on compare l'amélioration du diamètre et celle de la longueur.
 
 **Étape 1.** On différencie par rapport à chaque variable, l'autre étant fixée :
 
