@@ -9,11 +9,15 @@ resume: Dans l'espace, chaque point a trois cotes (x ; y ; z), comme sur une mac
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [produit scalaire](produit-scalaire.md) · [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · **Sert à** : [matrices et rotations](matrices-rotations.md), [changement de base](changement-de-base-complexes.md), [torseurs et statique](torseurs-statique.md), [algèbre linéaire](algebre-lineaire.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · géométrie dans l'espace : vecteurs, droites et plans ; produit scalaire dans l'espace et orthogonalité ; vecteur normal à un plan, équation cartésienne d'un plan, projeté orthogonal d'un point sur un plan et distance
+
 # Ce que la notion représente
 
 ## Une troisième cote
 
-Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est donc repérée par **trois** nombres $(x \,; y \,; z)$. Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
+Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est donc repérée par **trois** nombres $(x \,; y \,; z)$.
+
+Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
 
 ## La distance : Pythagore deux fois
 
@@ -21,7 +25,9 @@ Pour aller d'un coin d'une boîte au coin opposé, on fait d'abord Pythagore sur
 
 ## Un plan : un point et une flèche perpendiculaire
 
-Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**. Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire perpendiculaire à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
+Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**.
+
+Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire orthogonal à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
 
 ## La distance d'un point à un plan
 
@@ -45,11 +51,12 @@ flowchart TB
 
 $$AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$$
 
-**Ce que cela représente.** Sur le dessin, une boîte de 3 × 4 × 12. La diagonale du fond se calcule avec Pythagore, puis la grande diagonale avec la hauteur :
+**Ce que cela représente.**
 
-$$\sqrt{3^2 + 4^2} = 5 \qquad \sqrt{5^2 + 12^2} = 13$$
-
-C'est la même chose que $\sqrt{3^2 + 4^2 + 12^2} = \sqrt{169} = 13$.
+- **Données.** Sur le dessin, une boîte de 3 × 4 × 12.
+- **Méthode.** Pythagore sur le fond, puis Pythagore avec la hauteur : $\sqrt{3^2 + 4^2} = 5$, puis $\sqrt{5^2 + 12^2} = 13$.
+- **Résultat.** En une formule : $\sqrt{3^2 + 4^2 + 12^2} = \sqrt{169} = 13$.
+- **Interprétation.** La distance dans l'espace, c'est Pythagore appliqué deux fois.
 
 ![Une boîte de 3 × 4 × 12 : la diagonale du fond mesure 5, la grande diagonale de la boîte mesure 13](img/esp-distance.svg)
 
@@ -65,7 +72,12 @@ $$a\,x + b\,y + c\,z + d = 0$$
 
 où $d$ se calcule en écrivant que $A$ vérifie l'équation.
 
-**Ce que cela représente.** Sur le dessin, le plan est une plaque, $\vec{n}$ est planté dedans à angle droit, et le vecteur $\vec{AM}$ reste couché dans la plaque : il fait un angle droit avec $\vec{n}$, donc leur produit scalaire est nul. Un point $B$ au-dessus de la plaque donne $\vec{n} \cdot \vec{AB} > 0$.
+**Ce que cela représente.**
+
+- **Données.** Sur le dessin, le plan est une plaque ; $\vec{n}$ est planté dedans à angle droit, en $A$.
+- **Méthode.** Le vecteur $\vec{AM}$ reste couché dans la plaque, donc orthogonal à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$.
+- **Résultat.** Un point $B$ au-dessus de la plaque donne $\vec{n} \cdot \vec{AB} > 0$.
+- **Interprétation.** Le signe de $\vec{n} \cdot \vec{AM}$ dit de quel côté du plan se trouve $M$.
 
 ![Un plan, son vecteur normal n en A, un vecteur AM couché dans le plan (angle droit avec n) et un point B hors du plan](img/esp-plan.svg)
 
@@ -73,9 +85,12 @@ où $d$ se calcule en écrivant que $A$ vérifie l'équation.
 
 $$d(M, P) = \frac{\lvert \vec{n} \cdot \vec{AM} \rvert}{\lVert \vec{n} \rVert} = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
 
-**Ce que cela représente.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, où $H$ est le pied de la perpendiculaire. Sur le dessin, c'est le cas de l'exemple travaillé :
+**Ce que cela représente.**
 
-$$d = \frac{3}{\sqrt{6}} \approx 1{,}22$$
+- **Données.** Un point $M$ hors du plan ; $H$ est son **projeté orthogonal** sur le plan.
+- **Méthode.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, et $MH = \lvert \vec{n} \cdot \vec{AM} \rvert / \lVert \vec{n} \rVert$.
+- **Résultat.** Pour l'exemple travaillé, $d = 3/\sqrt{6} \approx 1{,}22$.
+- **Interprétation.** La distance au plan est la longueur $MH$, celle que mesure un comparateur.
 
 ![Le point M au-dessus du plan, le pied H de la perpendiculaire, et la distance MH, ombre de AM sur la direction de n](img/esp-distance-plan.svg)
 
@@ -96,7 +111,9 @@ flowchart TB
     M --> T["Torseurs, statique 3D,<br/>FAO 5 axes (BUT)"]
 ```
 
-Le [produit scalaire](produit-scalaire.md) savait dire « perpendiculaire » dans le plan ; l'espace en fait **l'outil qui décrit les surfaces**. Toute face plane d'une pièce est un plan de la géométrie : surface d'appui, plan d'usinage, plan de joint. La distance à un plan est la cote que mesure un comparateur, et la décomposition d'un effort sur un appui est le premier calcul de mise en position. Les [matrices](matrices-rotations.md) apprendront ensuite à **tourner** ces plans, et les [torseurs](torseurs-statique.md) à écrire l'équilibre d'une pièce en 3D.
+Le [produit scalaire](produit-scalaire.md) savait dire « perpendiculaire » dans le plan ; l'espace en fait **l'outil qui décrit les surfaces**. Toute face plane d'une pièce est un plan de la géométrie : surface d'appui, plan d'usinage, plan de joint.
+
+La distance à un plan est la cote que mesure un comparateur, et la décomposition d'un effort sur un appui est le premier calcul de mise en position. Les [matrices](matrices-rotations.md) apprendront ensuite à **tourner** ces plans, et les [torseurs](torseurs-statique.md) à écrire l'équilibre d'une pièce en 3D.
 
 # Exemple travaillé
 
@@ -130,7 +147,11 @@ Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
 
 ![Le plan 2x − y + z − 5 = 0 dessiné en perspective, le point A(1 ; 0 ; 3) sur le plan, le point B(3 ; 0 ; 2) au-dessus, son projeté H(2 ; 0,5 ; 1,5) et la distance BH ≈ 1,22](img/esp-graphe-ex.svg)
 
-**Sur le graphe.** Le plan est tracé à partir de son équation ($z = 5 - 2x + y$). Le vecteur normal en $A$ et le segment $[BH]$ sont parallèles : la distance se mesure dans la direction de $\vec{n}$. Le point $H$ est sur la plaque, à 1,22 cm de $B$.
+**Sur le graphe.**
+
+- **Plan.** Il est tracé à partir de son équation : $z = 5 - 2x + y$.
+- **Parallèles.** Le vecteur normal en $A$ et le segment $[BH]$ ont la même direction.
+- **Interprétation.** La distance se mesure dans la direction de $\vec{n}$ : $H$ est sur la plaque, à 1,22 cm de $B$.
 
 # Pièges classiques
 
@@ -167,11 +188,53 @@ Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}
 
    $$d = \frac{6}{\sqrt{1 + 0 + 9}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
 
-   Le nombre 6 est positif : $B$ est du côté vers lequel pointe $\vec{n}$. Son projeté est $H = B - \frac{6}{10}\,\vec{n} = (3{,}4 \,; 5 \,; -0{,}8)$.
+   Le nombre 6 est positif : $B$ est du côté vers lequel pointe $\vec{n}$. Son projeté est $H = B - 0{,}6\,\vec{n} = (3{,}4 \,; 5 \,; -0{,}8)$.
+
+::: demonstration
+
+**Données.** $A(1 \,; 2 \,; 0)$, $\vec{n}(1 \,; 0 \,; 3)$, $B(4 \,; 5 \,; 1)$.
+
+Un point $M(x \,; y \,; z)$ est dans le plan si $\vec{n} \cdot \vec{AM} = 0$, avec $\vec{AM} = (x - 1 \,; y - 2 \,; z)$ :
+
+$$1 \times (x - 1) + 0 \times (y - 2) + 3 \times z = 0$$
+
+On développe :
+
+$$x + 3z - 1 = 0$$
+
+On remplace les coordonnées de $B$ dans le membre de gauche :
+
+$$4 + 3 \times 1 - 1 = 6$$
+
+Le résultat n'est pas nul : $B$ n'est pas dans le plan. On divise sa valeur absolue par la norme de $\vec{n}$ :
+
+$$d = \frac{6}{\sqrt{1^2 + 0^2 + 3^2}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
+
+Le projeté s'obtient en reculant de $B$ de $\frac{6}{10}$ fois $\vec{n}$ :
+
+$$H = (4 - 0{,}6 \,; 5 \,; 1 - 1{,}8) = (3{,}4 \,; 5 \,; -0{,}8)$$
+
+**Conclusion.** Le plan a pour équation $x + 3z - 1 = 0$ ; $B$ n'y est pas, il est à environ 1,90 du plan, de projeté $H(3{,}4 \,; 5 \,; -0{,}8)$.
+
+:::
+
+```python run
+from math import sqrt
+n, A, B = (1, 0, 3), (1, 2, 0), (4, 5, 1)
+d = -sum(a * b for a, b in zip(n, A))
+valeur = sum(a * b for a, b in zip(n, B)) + d
+nn2 = sum(a * a for a in n)
+H = tuple(round(b - valeur / nn2 * a, 2) for a, b in zip(n, B))
+print(f"d = {d} ; B donne {valeur} ; distance = {abs(valeur) / sqrt(nn2):.2f} ; H = {H}")
+```
 
 ![Le plan x + 3z − 1 = 0 en perspective (parallèle à l'axe des y), le point A, le point B(4 ; 5 ; 1) et son projeté H(3,4 ; 5 ; −0,8) ; BH ≈ 1,90](img/esp-graphe-ex1.svg)
 
-**Sur le graphe.** L'équation ne contient pas $y$ : le plan est « debout » le long de l'axe des $y$, comme une tôle inclinée. Le segment $[BH]$ est parallèle au vecteur normal et mesure 1,90.
+**Sur le graphe.**
+
+- **Plan.** L'équation ne contient pas $y$ : le plan est « debout » le long de l'axe des $y$, comme une tôle inclinée.
+- **Segment.** $[BH]$ est parallèle au vecteur normal et mesure 1,90.
+- **Interprétation.** $B$ est à 1,90 du plan, du côté où pointe $\vec{n}$.
 
 ## Exercice 2 — Quatre points palpés sont-ils dans un même plan ?
 
@@ -189,7 +252,7 @@ Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \
 
    On choisit $c = 2\,000$ : alors $a = -1$ et $b = -1$, soit $\vec{n}(-1 \,; -1 \,; 2\,000)$.
 
-2. **Équation.** $-x - y + 2\,000\,z + d = 0$ ; avec $A$ : $20\,000 + d = 0$, donc $d = -20\,000$.
+2. **Équation.** On écrit $-x - y + 2\,000\,z + d = 0$, et $A$ vérifie l'équation : $20\,000 + d = 0$, donc $d = -20\,000$.
 
    $$-x - y + 2\,000\,z - 20\,000 = 0$$
 
@@ -199,11 +262,59 @@ Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \
 
    $D$ est dans le plan : les quatre points sont **coplanaires**, la face est plane (aux erreurs de mesure près).
 
-3. **Parallélisme.** Le plan n'est pas horizontal (sa normale n'est pas verticale : $a$ et $b$ ne sont pas nuls). Il monte de 0,05 mm sur 100 mm en X et de 0,04 mm sur 80 mm en Y. L'écart maximal avec $z = 10$ est au coin $D$ : **0,09 mm**.
+3. **Parallélisme.** Le plan n'est pas horizontal : sa normale n'est pas verticale, car $a$ et $b$ ne sont pas nuls.
+
+   Il monte de 0,05 mm sur 100 mm en X et de 0,04 mm sur 80 mm en Y. L'écart maximal avec $z = 10$ est au coin $D$ : **0,09 mm**.
+
+::: demonstration
+
+**Données.** $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$, $D(100 \,; 80 \,; 10{,}09)$, en mm.
+
+On calcule deux vecteurs du plan :
+
+$$\vec{AB} = (100 \,; 0 \,; 0{,}05) \qquad \vec{AC} = (0 \,; 80 \,; 0{,}04)$$
+
+Le vecteur normal est orthogonal à chacun ; on écrit les deux produits scalaires nuls :
+
+$$100\,a + 0{,}05\,c = 0 \qquad 80\,b + 0{,}04\,c = 0$$
+
+On choisit $c = 2\,000$ ; la première équation donne $a$ :
+
+$$a = -\frac{0{,}05 \times 2\,000}{100} = -1$$
+
+La seconde donne $b$ :
+
+$$b = -\frac{0{,}04 \times 2\,000}{80} = -1$$
+
+Le plan a pour équation $-x - y + 2\,000\,z + d = 0$ ; $A$ le vérifie, donc :
+
+$$d = -2\,000 \times 10 = -20\,000$$
+
+On remplace les coordonnées de $D$ :
+
+$$-100 - 80 + 2\,000 \times 10{,}09 - 20\,000 = 0$$
+
+**Conclusion.** $\vec{n}(-1 \,; -1 \,; 2\,000)$ ; $D$ vérifie l'équation, donc $A$, $B$, $C$, $D$ sont coplanaires.
+
+:::
+
+```python run
+A, B, C, D = (0, 0, 10), (100, 0, 10.05), (0, 80, 10.04), (100, 80, 10.09)
+c = 2000
+a = -(B[2] - A[2]) * c / (B[0] - A[0])
+b = -(C[2] - A[2]) * c / (C[1] - A[1])
+d = -(a * A[0] + b * A[1] + c * A[2])
+print(f"n = ({a:.0f} ; {b:.0f} ; {c}) ; d = {d:.0f}")
+print(f"D donne {a * D[0] + b * D[1] + c * D[2] + d:.6f} ; écart maxi : {D[2] - A[2]:.2f} mm")
+```
 
 ![Les quatre points palpés et le plan qui les contient, avec les hauteurs exagérées 1 000 fois : le plan monte de 0,05 mm en X et de 0,04 mm en Y ; écart de 0,09 mm au coin D](img/esp-graphe-ex2.svg)
 
-**Sur le graphe.** Les hauteurs sont exagérées 1 000 fois pour rendre l'inclinaison visible. Les quatre points tombent exactement sur la même plaque inclinée : la face est plane mais pas parallèle à la table, et le plus grand écart (0,09 mm) est au coin $D$.
+**Sur le graphe.**
+
+- **Échelle.** Les hauteurs sont exagérées 1 000 fois pour rendre l'inclinaison visible.
+- **Points.** Les quatre points tombent exactement sur la même plaque inclinée.
+- **Interprétation.** La face est plane mais pas parallèle à la table ; le plus grand écart, 0,09 mm, est au coin $D$.
 
 ## Exercice 3 — Effort d'usinage sur un appui plan incliné (exercice pivot : mise en position)
 
@@ -239,6 +350,34 @@ Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \
 
    $$447 \leq 0{,}15 \times (500 + F_b) \quad \text{donc} \quad F_b \geq \frac{447}{0{,}15} - 500 \approx 2\,481 \text{ N}$$
 
+::: demonstration
+
+**Données.** Appui $x + 2y + 2z - 6 = 0$, $\vec{n}(1 \,; 2 \,; 2)$ ; $\vec{F}(300 \,; 600 \,; 0)$ N ; $f = 0{,}15$.
+
+On calcule les normes :
+
+$$\lVert \vec{n} \rVert = \sqrt{1 + 4 + 4} = 3 \qquad \lVert \vec{F} \rVert^2 = 300^2 + 600^2 = 450\,000$$
+
+La composante normale est le produit scalaire divisé par la norme de $\vec{n}$ :
+
+$$F_\perp = \frac{300 \times 1 + 600 \times 2 + 0 \times 2}{3} = \frac{1\,500}{3} = 500$$
+
+La composante tangentielle complète le triangle rectangle :
+
+$$F_\parallel = \sqrt{450\,000 - 500^2} = \sqrt{200\,000} \approx 447$$
+
+La pièce ne glisse pas si le frottement retient l'effort tangentiel :
+
+$$447 \leq 0{,}15 \times (500 + F_b)$$
+
+On divise par 0,15, puis on retire 500 :
+
+$$F_b \geq \frac{447}{0{,}15} - 500 \approx 2\,481$$
+
+**Conclusion.** Composante normale 500 N, tangentielle environ 447 N ; il faut un bridage normal d'au moins 2 481 N, environ 2,5 kN.
+
+:::
+
 ```python run
 from math import sqrt
 n, F = (1, 2, 2), (300, 600, 0)
@@ -251,7 +390,11 @@ print(f"bridage mini (f = 0,15) : {Ft / 0.15 - Fn:.0f} N")
 
 ![L'effort F = (300 ; 600 ; 0) décomposé en perspective au point (2 ; 1 ; 1) de l'appui : composante normale de 500 N le long de n, composante tangentielle de 447 N couchée dans le plan](img/esp-graphe-ex3.svg)
 
-**Sur le graphe.** L'effort (bleu) est la diagonale d'un rectangle : un côté le long de $\vec{n}$ (vert, 500 N, repris par l'appui), l'autre couché dans le plan de l'appui (orange, 447 N, qui fait glisser). On vérifie Pythagore : $500^2 + 447^2 \approx 450\,000 = \lVert \vec{F} \rVert^2$.
+**Sur le graphe.**
+
+- **Rectangle.** L'effort (bleu) en est la diagonale : un côté le long de $\vec{n}$ (vert, 500 N, repris par l'appui), l'autre couché dans l'appui (orange, 447 N, qui fait glisser).
+- **Pythagore.** $500^2 + 447^2 \approx 450\,000 = \lVert \vec{F} \rVert^2$.
+- **Interprétation.** La composante qui fait glisser est presque aussi grande que celle qui plaque la pièce.
 
 **Décision : l'appui seul ne tient pas la pièce (447 N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
 
