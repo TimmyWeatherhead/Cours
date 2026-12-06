@@ -9,6 +9,8 @@ resume: Une action mécanique pousse (résultante) et fait tourner (moment) ; le
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **BUT, mécanique (statique du solide)** · **Vient de** : [produit scalaire](produit-scalaire.md) · [géométrie dans l'espace](geometrie-espace.md) · [matrices et rotations](matrices-rotations.md) · [changement de base](changement-de-base-complexes.md) · **Sert à** : [algèbre linéaire](algebre-lineaire.md) (résolution du PFS), dynamique du solide, RDM, dimensionnement des outillages
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources « Mécanique » (statique du solide : modélisation des actions mécaniques par des torseurs, principe fondamental de la statique) et « Mathématiques appliquées et outils scientifiques » (calcul vectoriel, produit vectoriel)
+
 # Ce que la notion représente
 
 ## Pousser et tourner
@@ -17,11 +19,15 @@ Une clé sur un écrou, une bride sur une pièce, un outil qui coupe : chaque ac
 
 ## Le moment : force × bras de levier
 
-Plus on tient une clé loin de l'écrou, plus on serre facilement. Le moment d'une force mesure cet effet : c'est la force multipliée par le **bras de levier**, la distance entre le point de calcul et la droite d'action de la force. Une force dont la droite passe par le point ne fait pas tourner autour de lui. En 3D, le moment est un vecteur, porté par l'axe de rotation : c'est le **produit vectoriel** $\vec{r} \wedge \vec{F}$.
+Plus on tient une clé loin de l'écrou, plus on serre facilement. Le moment d'une force mesure cet effet : c'est la force multipliée par le **bras de levier**, la distance entre le point de calcul et la droite d'action de la force.
+
+Une force dont la droite d'action passe par le point ne fait pas tourner autour de lui. En 3D, le moment est un vecteur, porté par l'axe de rotation : c'est le **produit vectoriel** $\vec{r} \wedge \vec{F}$.
 
 ## Le torseur, et pourquoi le point compte
 
-Le **torseur** réunit la résultante et le moment calculé en un point $O$. La résultante ne dépend pas du point, mais le moment, si : la même force fait tourner fort autour d'un point éloigné de sa droite d'action, et pas du tout autour d'un point situé sur elle. On précise donc toujours le point de calcul, et une formule permet de **transporter** le moment d'un point à un autre.
+Le **torseur** réunit la résultante et le moment calculé en un point $O$. La résultante ne dépend pas du point, mais le moment, si : la même force fait tourner fort autour d'un point éloigné de sa droite d'action, et pas du tout autour d'un point situé sur elle.
+
+On précise donc toujours le point de calcul, et une formule permet de **transporter** le moment d'un point à un autre.
 
 ## Le principe fondamental de la statique
 
@@ -52,7 +58,12 @@ Son intensité vaut la force fois le bras de levier $d$ (distance de $O$ à la d
 
 $$\lVert \vec{M}(O) \rVert = d \times \lVert \vec{F} \rVert = \lVert \vec{OA} \rVert \, \lVert \vec{F} \rVert \sin\alpha$$
 
-**Ce que cela représente.** Sur le dessin, une clé de 0,25 m reçoit 80 N à son extrémité. Perpendiculaire au manche, la force a un bras de levier de 0,25 m : moment $0{,}25 \times 80 = 20$ N·m. Inclinée à 60° du manche, la force ne garde qu'un bras de levier de $0{,}25 \times \sin 60° \approx 0{,}217$ m : moment $\approx 17{,}3$ N·m.
+**Ce que cela représente.**
+
+- **Données.** Sur le dessin, une clé de 0,25 m reçoit 80 N à son extrémité.
+- **Méthode.** On multiplie la force par le bras de levier : $M = d \times F$.
+- **Résultat.** Force perpendiculaire au manche : $M = 0{,}25 \times 80 = 20$ N·m. Inclinée à 60° : $d = 0{,}25 \times \sin 60° \approx 0{,}217$ m et $M \approx 17{,}3$ N·m.
+- **Interprétation.** Seule la partie de la force perpendiculaire au manche fait tourner.
 
 ![Une clé de 0,25 m : force de 80 N perpendiculaire au manche, bras de levier 0,25 m, moment 20 N·m ; la même force inclinée de 60°, bras de levier 0,217 m, moment 17,3 N·m](img/tor-levier.svg)
 
@@ -64,11 +75,12 @@ $$\vec{a} \wedge \vec{b} = \begin{pmatrix} a_y b_z - a_z b_y \\ a_z b_x - a_x b_
 
 Le résultat est perpendiculaire à $\vec{a}$ et à $\vec{b}$, orienté par la règle de la main droite, et nul si $\vec{a}$ et $\vec{b}$ sont colinéaires.
 
-**Ce que cela représente.** Sur le dessin, $\vec{r} = (0{,}25 \,; 0 \,; 0)$ (le manche, selon $x$) et $\vec{F} = (0 \,; -80 \,; 0)$ (la force, selon $-y$). Leur produit vectoriel ne garde que la troisième ligne :
+**Ce que cela représente.**
 
-$$a_x b_y - a_y b_x = 0{,}25 \times (-80) - 0 = -20$$
-
-$\vec{M} = (0 \,; 0 \,; -20)$ N·m est vertical : c'est l'axe autour duquel l'écrou tourne.
+- **Données.** Sur le dessin, $\vec{r} = (0{,}25 \,; 0 \,; 0)$ (le manche, selon $x$) et $\vec{F} = (0 \,; -80 \,; 0)$ (la force, selon $-y$).
+- **Méthode.** Seule la troisième ligne du produit vectoriel est non nulle : $a_x b_y - a_y b_x = 0{,}25 \times (-80) - 0 = -20$.
+- **Résultat.** $\vec{M} = (0 \,; 0 \,; -20)$ N·m.
+- **Interprétation.** Le moment est vertical : c'est l'axe autour duquel l'écrou tourne.
 
 ![En perspective : le manche r selon x, la force F selon −y, et le moment r ∧ F = (0 ; 0 ; −20) porté par l'axe vertical de l'écrou, perpendiculaire aux deux](img/tor-vectoriel.svg)
 
@@ -76,9 +88,15 @@ $\vec{M} = (0 \,; 0 \,; -20)$ N·m est vertical : c'est l'axe autour duquel l'é
 
 $$\mathcal{T} = \begin{Bmatrix} \vec{R} \\ \vec{M}(O) \end{Bmatrix}_O \qquad \vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{R}$$
 
-**Ce que cela représente.** Le moment en $P$ est le moment en $O$, plus l'effet du déplacement de $P$ vers $O$. Sur le dessin, une force $\vec{R} = (0 \,; -500 \,; 0)$ N agit au bout d'une potence, en $A(0{,}4 \,; 0 \,; 0)$ m. En $O$, le bras de levier est 0,4 m : $M_z(O) = -200$ N·m. En $P(0{,}1 \,; 0 \,; 0)$, il n'est plus que de 0,3 m : $M_z(P) = -150$ N·m. Et la formule donne bien
+**Ce que cela représente.**
 
-$$\vec{PO} \wedge \vec{R} = (-0{,}1 \,; 0 \,; 0) \wedge (0 \,; -500 \,; 0) = (0 \,; 0 \,; 50) \qquad -200 + 50 = -150$$
+- **Données.** Sur le dessin, $\vec{R} = (0 \,; -500 \,; 0)$ N agit au bout d'une potence, en $A(0{,}4 \,; 0 \,; 0)$ m.
+- **Méthode.** En $O$, le bras de levier est 0,4 m : $M_z(O) = -200$ N·m. On transporte en $P(0{,}1 \,; 0 \,; 0)$ :
+
+  $$\vec{PO} \wedge \vec{R} = (-0{,}1 \,; 0 \,; 0) \wedge (0 \,; -500 \,; 0) = (0 \,; 0 \,; 50)$$
+
+- **Résultat.** $M_z(P) = -200 + 50 = -150$ N·m.
+- **Interprétation.** En $P$, le bras de levier n'est plus que de 0,3 m : $0{,}3 \times 500 = 150$ N·m, comme la formule.
 
 ![Une potence encastrée en O, la force de 500 N au bout en A (x = 0,4 m) ; le moment vaut 200 N·m en O (bras de levier 0,4 m) et 150 N·m en P (x = 0,1 m, bras de levier 0,3 m)](img/tor-transport.svg)
 
@@ -88,7 +106,12 @@ Pour un solide en équilibre, avec toutes les actions extérieures :
 
 $$\sum \vec{R} = \vec{0} \qquad \sum \vec{M}(O) = \vec{0}$$
 
-**Ce que cela représente.** Sur le dessin, une plaque de 0,8 m repose sur deux appuis et porte 900 N à 0,3 m de $A$. Les forces s'équilibrent : $562{,}5 + 337{,}5 = 900$. Les moments en $A$ aussi : la charge fait tourner dans un sens ($0{,}3 \times 900 = 270$ N·m), l'appui $B$ dans l'autre ($0{,}8 \times 337{,}5 = 270$ N·m).
+**Ce que cela représente.**
+
+- **Données.** Sur le dessin, une plaque de 0,8 m repose sur deux appuis et porte 900 N à 0,3 m de $A$.
+- **Méthode.** On vérifie les deux équations du PFS en $A$ : $\sum F_z = 0$ et $\sum M(A) = 0$.
+- **Résultat.** $562{,}5 + 337{,}5 = 900$ N ; en $A$, $0{,}3 \times 900 = 270$ N·m et $0{,}8 \times 337{,}5 = 270$ N·m.
+- **Interprétation.** La charge fait tourner dans un sens, l'appui $B$ dans l'autre, avec le même moment.
 
 ![Une plaque sur deux appuis A et B distants de 0,8 m, une charge de 900 N à 0,3 m de A ; réactions 562,5 N en A et 337,5 N en B ; moments en A : 270 N·m dans chaque sens](img/tor-pfs.svg)
 
@@ -111,7 +134,13 @@ flowchart TB
     T --> D["RDM, dynamique,<br/>outillages (BUT)"]
 ```
 
-C'est **l'aboutissement du fil rouge 2**. Les vecteurs de [seconde](reperes-vecteurs.md) portent maintenant des efforts. Le [produit scalaire](produit-scalaire.md) sépare l'effort qui travaille de l'effort qui écarte ; l'[équation d'un plan](geometrie-espace.md) décrit les surfaces d'appui ; les [matrices](matrices-rotations.md) et le [changement de base](changement-de-base-complexes.md) écrivent un même torseur dans plusieurs repères. Le produit vectoriel est le nouvel outil : il fabrique un vecteur perpendiculaire à deux autres, comme le vecteur normal d'un plan. Et le PFS donne un système linéaire que l'[algèbre linéaire](algebre-lineaire.md) résout.
+C'est **l'aboutissement du fil rouge 2**. Les vecteurs de [seconde](reperes-vecteurs.md) portent maintenant des efforts :
+
+- le [produit scalaire](produit-scalaire.md) sépare l'effort qui travaille de l'effort qui écarte ;
+- l'[équation d'un plan](geometrie-espace.md) décrit les surfaces d'appui ;
+- les [matrices](matrices-rotations.md) et le [changement de base](changement-de-base-complexes.md) écrivent un même torseur dans plusieurs repères.
+
+Le produit vectoriel est le nouvel outil : il fabrique un vecteur perpendiculaire à deux autres, comme le vecteur normal d'un plan. Le PFS donne un système linéaire que l'[algèbre linéaire](algebre-lineaire.md) résout.
 
 # Exemple travaillé
 
@@ -135,7 +164,11 @@ $$R_B = \frac{270}{0{,}8} = 337{,}5 \text{ N} \qquad R_A = 900 - 337{,}5 = 562{,
 
 ![Les réactions R_A et R_B en fonction de la position c de la charge sur la plaque, de 0 à 0,8 m : R_B = 1 125 c monte, R_A = 900 − 1 125 c descend ; à c = 0,3 m, 562,5 N et 337,5 N](img/tor-graphe-ex.svg)
 
-**Sur le graphe.** Quand la charge se déplace de $A$ vers $B$, la réaction en $B$ monte en ligne droite ($R_B = \frac{900\,c}{0{,}8} = 1\,125\,c$) et celle en $A$ descend d'autant : leur somme reste 900 N. Au milieu ($c = 0{,}4$), chacune porte 450 N ; à $c = 0{,}3$, on lit 562,5 et 337,5 N.
+**Sur le graphe.**
+
+- **Droites.** Quand la charge va de $A$ vers $B$, $R_B = 1\,125\,c$ monte en ligne droite et $R_A$ descend d'autant : leur somme reste 900 N.
+- **Lectures.** Au milieu ($c = 0{,}4$), chacune porte 450 N ; à $c = 0{,}3$, on lit 562,5 et 337,5 N.
+- **Interprétation.** L'appui le plus proche de la charge en porte le plus.
 
 # Pièges classiques
 
@@ -177,9 +210,49 @@ Une clé de 0,25 m, de centre $O$ (l'axe de la vis est $z$), reçoit une force �
 
    Seule la composante perpendiculaire au manche (69,28 N) serre : $0{,}25 \times 80 \times \sin 120° = 17{,}32$ N·m.
 
+::: demonstration
+
+**Données.** $\vec{r} = (0{,}25 \,; 0 \,; 0)$ m ; $\vec{F}_1 = (0 \,; -80 \,; 0)$, $\vec{F}_2 = (0 \,; 0 \,; -80)$, $\vec{F}_3 = (-40 \,; -69{,}28 \,; 0)$ N.
+
+On écrit le produit vectoriel avec $r_y = r_z = 0$ ; il ne reste que deux composantes :
+
+$$\vec{r} \wedge \vec{F} = (0 \,;\, -r_x F_z \,;\, r_x F_y)$$
+
+Pour $\vec{F}_1$, $F_z = 0$ et $F_y = -80$ :
+
+$$\vec{r} \wedge \vec{F}_1 = (0 \,; 0 \,; 0{,}25 \times (-80)) = (0 \,; 0 \,; -20)$$
+
+Pour $\vec{F}_2$, $F_z = -80$ et $F_y = 0$ :
+
+$$\vec{r} \wedge \vec{F}_2 = (0 \,; -0{,}25 \times (-80) \,; 0) = (0 \,; 20 \,; 0)$$
+
+Pour $\vec{F}_3$, $F_z = 0$ et $F_y = -69{,}28$ :
+
+$$\vec{r} \wedge \vec{F}_3 = (0 \,; 0 \,; 0{,}25 \times (-69{,}28)) = (0 \,; 0 \,; -17{,}32)$$
+
+On contrôle avec le bras de levier et l'angle :
+
+$$0{,}25 \times 80 \times \sin 120° \approx 17{,}32$$
+
+**Conclusion.** $\vec{F}_1$ serre avec 20 N·m autour de $z$ ; $\vec{F}_2$ donne 20 N·m autour de $y$ et plie la vis ; $\vec{F}_3$ serre avec 17,32 N·m.
+
+:::
+
+```python run
+def cross(a, b):
+    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+r = (0.25, 0, 0)
+for nom, F in {"F1": (0, -80, 0), "F2": (0, 0, -80), "F3": (-40, -69.28, 0)}.items():
+    print(nom, ":", tuple(round(m, 2) for m in cross(r, F)), "N·m")
+```
+
 ![Le moment de serrage 0,25 × 80 × sin α en fonction de l'angle α entre la force et le manche, de 0° à 180° : maximum 20 N·m à 90°, 17,32 N·m à 60° et à 120°, nul à 0° et 180°](img/tor-graphe-ex1.svg)
 
-**Sur le graphe.** Le moment de serrage suit une demi-arche de sinus. Il est maximal (20 N·m) quand on pousse à angle droit du manche, et nul quand on tire ou pousse dans l'axe du manche. À 120°, on garde 87 % du maximum.
+**Sur le graphe.**
+
+- **Courbe.** Le moment de serrage suit une demi-arche de sinus.
+- **Extrêmes.** Il vaut 20 N·m à angle droit du manche, et 0 quand on pousse dans l'axe du manche.
+- **Interprétation.** À 120°, on garde $\sin 120° \approx 87$ % du maximum.
 
 ## Exercice 2 — Le moment tout le long d'une potence
 
@@ -199,17 +272,58 @@ Une potence horizontale est encastrée en $O$ et porte au bout, en $A(0{,}4 \,; 
 
    $$\vec{PO} \wedge \vec{R} = (0 \,; 0 \,; 500\,x) \qquad M_z(P) = -200 + 500\,x$$
 
-   Pour $x = 0{,}1$ : $M_z = -150$ N·m, ce qui correspond bien au bras de levier de 0,3 m ($0{,}3 \times 500 = 150$).
+   Pour $x = 0{,}1$ : $M_z = -150$ N·m. C'est bien le bras de levier de 0,3 m : $0{,}3 \times 500 = 150$.
 
-3. **Le plus sollicité.** L'intensité $200 - 500\,x$ décroît de 200 N·m (à l'encastrement) à 0 (au bout). C'est **l'encastrement** qui porte le moment maximal : c'est là que la potence casserait, et là qu'on la renforce.
+3. **Le plus sollicité.** L'intensité $200 - 500\,x$ décroît de 200 N·m (à l'encastrement) à 0 (au bout).
+
+   C'est **l'encastrement** qui porte le moment maximal : c'est là que la potence casserait, et là qu'on la renforce.
+
+::: demonstration
+
+**Données.** $A(0{,}4 \,; 0 \,; 0)$ m ; $\vec{R} = (0 \,; -500 \,; 0)$ N ; $P(x \,; 0 \,; 0)$.
+
+On calcule le moment en $O$ ; seule la composante selon $z$ est non nulle :
+
+$$M_z(O) = 0{,}4 \times (-500) - 0 \times 0 = -200$$
+
+On écrit le vecteur du nouveau point vers l'ancien :
+
+$$\vec{PO} = (0 - x \,; 0 \,; 0) = (-x \,; 0 \,; 0)$$
+
+Son produit vectoriel avec $\vec{R}$ n'a qu'une composante selon $z$ :
+
+$$(\vec{PO} \wedge \vec{R})_z = (-x) \times (-500) - 0 \times 0 = 500\,x$$
+
+On l'ajoute au moment en $O$ :
+
+$$M_z(P) = -200 + 500\,x$$
+
+Pour $x = 0{,}1$, on remplace :
+
+$$M_z(P) = -200 + 500 \times 0{,}1 = -150$$
+
+**Conclusion.** $M_z(O) = -200$ N·m et $M_z(P) = -200 + 500\,x$, soit $-150$ N·m en $x = 0{,}1$ ; le maximum est à l'encastrement.
+
+:::
+
+```python run
+for x in (0, 0.1, 0.2, 0.4):
+    print(f"x = {x:.1f} m : M_z = {-200 + 500 * x:.0f} N·m")
+```
 
 ![Le moment M_z(x) = −200 + 500 x le long de la potence, de x = 0 à 0,4 m : −200 N·m à l'encastrement, −150 N·m en x = 0,1, nul au bout](img/tor-graphe-ex2.svg)
 
-**Sur le graphe.** Le moment varie en ligne droite le long de la potence : la formule de transport ajoute $500\,x$ à chaque pas. On lit $-200$ N·m à l'encastrement, $-150$ N·m à 0,1 m et 0 au point d'application de la charge, où le bras de levier est nul.
+**Sur le graphe.**
+
+- **Droite.** Le moment varie en ligne droite : la formule de transport ajoute $500\,x$.
+- **Lectures.** $-200$ N·m à l'encastrement, $-150$ N·m à 0,1 m, 0 au point d'application de la charge.
+- **Interprétation.** Au bout, le bras de levier est nul ; à l'encastrement, il est maximal.
 
 ## Exercice 3 — Bridage d'une pièce en usinage (exercice pivot : mise en position)
 
-**Énoncé.** Une pièce de 200 mm de long et 100 mm de haut repose sur la table (plan $z = 0$), entre $x = 0$ et $x = 0{,}2$ m. Une butée basse (quelques millimètres de haut) en $x = 0{,}2$ m l'empêche de glisser. L'outil exerce $\vec{F}_u = (600 \,; 0 \,; -200)$ N au point $C(0{,}15 \,; 0 \,; 0{,}10)$ m. Une bride appuie verticalement, avec un effort $S$ vers le bas, en $A(0{,}02 \,; 0 \,; 0{,}10)$. On néglige le poids de la pièce.
+**Énoncé.** Une pièce de 200 mm de long et 100 mm de haut repose sur la table (plan $z = 0$), entre $x = 0$ et $x = 0{,}2$ m. Une butée basse (quelques millimètres de haut) en $x = 0{,}2$ m l'empêche de glisser.
+
+L'outil exerce $\vec{F}_u = (600 \,; 0 \,; -200)$ N au point $C(0{,}15 \,; 0 \,; 0{,}10)$ m. Une bride appuie verticalement, avec un effort $S$ vers le bas, en $A(0{,}02 \,; 0 \,; 0{,}10)$. On néglige le poids de la pièce.
 
 ![Vue de face de la pièce posée sur la table contre une butée basse ; l'effort de coupe F en C, 10 cm au-dessus de la table ; la bride en A, à 2 cm du bord gauche ; l'arête de basculement E au pied de la butée](img/tor-bridage.svg)
 
@@ -220,7 +334,9 @@ Une potence horizontale est encastrée en $O$ et porte au bout, en $A(0{,}4 \,; 
 
 **Solution**
 
-1. **Le risque.** La composante horizontale (600 N) pousse la pièce contre la butée ; appliquée 10 cm au-dessus de la table, elle tend à la faire **basculer** autour de l'arête $E$, au pied de la butée. La butée étant basse, elle n'empêche pas ce basculement. Au début du basculement, table et butée ne touchent plus la pièce qu'en $E$ : leurs actions ont un moment nul en $E$.
+1. **Le risque.** La composante horizontale (600 N) pousse la pièce contre la butée. Appliquée 10 cm au-dessus de la table, elle tend à la faire **basculer** autour de l'arête $E$, au pied de la butée, que la butée basse n'empêche pas.
+
+   Au début du basculement, table et butée ne touchent plus la pièce qu'en $E$ : leurs actions ont un moment nul en $E$.
 
 2. **Moments en $E$**, avec $M_y = r_z F_x - r_x F_z$.
 
@@ -248,6 +364,38 @@ Une potence horizontale est encastrée en $O$ et porte au bout, en $A(0{,}4 \,; 
 
    18 fois plus : un serrage fort ne compense pas une bride mal placée.
 
+::: demonstration
+
+**Données.** $\vec{F}_u = (600 \,; 0 \,; -200)$ N en $C(0{,}15 \,; 0 \,; 0{,}10)$ ; bride $(0 \,; 0 \,; -S)$ en $A(0{,}02 \,; 0 \,; 0{,}10)$ ; arête $E(0{,}2 \,; 0 \,; 0)$ ; sécurité 2.
+
+On calcule le vecteur de $E$ au point d'application de la coupe :
+
+$$\vec{EC} = (0{,}15 - 0{,}2 \,; 0 \,; 0{,}10) = (-0{,}05 \,; 0 \,; 0{,}10)$$
+
+La composante selon $y$ du moment de la coupe est $r_z F_x - r_x F_z$ :
+
+$$M_y = 0{,}10 \times 600 - (-0{,}05) \times (-200) = 60 - 10 = 50$$
+
+On fait de même pour la bride, avec $\vec{EA} = (-0{,}18 \,; 0 \,; 0{,}10)$ :
+
+$$M_y = 0{,}10 \times 0 - (-0{,}18) \times (-S) = -0{,}18\,S$$
+
+La pièce ne bascule pas si la somme des moments en $E$ ne la fait pas tourner :
+
+$$50 - 0{,}18\,S \leq 0$$
+
+On isole $S$ :
+
+$$S \geq \frac{50}{0{,}18} \approx 278$$
+
+Avec la bride en $x = 0{,}19$, le bras de levier devient $0{,}2 - 0{,}19 = 0{,}01$ m :
+
+$$S \geq \frac{50}{0{,}01} = 5\,000$$
+
+**Conclusion.** Moment de basculement 50 N·m ; bride en $x = 0{,}02$ : au moins 278 N, réglée à environ 560 N ; en $x = 0{,}19$ : 5 000 N.
+
+:::
+
 ```python run
 Fu, C = (600, 0, -200), (0.15, 0, 0.10)
 E = (0.2, 0, 0)
@@ -261,7 +409,11 @@ for xA in (0.02, 0.10, 0.19):
 
 ![L'effort de bridage minimal S = 50 / (0,2 − x) en fonction de la position x de la bride, de 0 à 0,19 m : 278 N en x = 0,02, 500 N en x = 0,1, 5 000 N en x = 0,19 ; la courbe s'envole près de l'arête](img/tor-graphe-ex3.svg)
 
-**Sur le graphe.** L'effort minimal est une hyperbole : il reste modéré tant que la bride est loin de l'arête (278 N à 2 cm du bord gauche, 500 N au milieu), puis s'envole quand on s'approche de $E$ (5 000 N à 1 cm). Le bras de levier, pas le serrage, fait l'efficacité d'une bride.
+**Sur le graphe.**
+
+- **Hyperbole.** L'effort minimal $S = 50 / (0{,}2 - x)$ reste modéré loin de l'arête : 278 N à 2 cm du bord gauche, 500 N au milieu.
+- **Près de $E$.** Il s'envole : 5 000 N à 1 cm de l'arête.
+- **Interprétation.** Le bras de levier, pas le serrage, fait l'efficacité d'une bride.
 
 **Décision : on place la bride au plus loin de l'arête de basculement, en $x = 0{,}02$ m, et on la règle à 560 N (278 N minimum × 2) ; une bride posée près de la butée demanderait 5 000 N pour le même effet.**
 
