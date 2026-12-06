@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Une force se dessine comme une flèche : point d'application, direction, sens et longueur proportionnelle à l'intensité en newtons. 2. Une pièce posée sur une table : le poids P part du centre vers le bas, la réaction R de la table part du contact vers le haut, les deux flèches ont la même longueur</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Les 4 caractéristiques</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Pièce posée : P et R</text>
+<line x1="90.0" y1="300.0" x2="350.0" y2="150.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="90.0" cy="300.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84" y="324" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">point d'application</text>
+<line x1="60.0" y1="317.0" x2="420.0" y2="109.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395" y="98" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">direction</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="165" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">sens</text>
+<line x1="104.0" y1="330.0" x2="364.0" y2="180.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="290" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">longueur = intensité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275" y="310" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">(1 cm pour 20 N, par exemple)</text>
+<rect x="540" y="270" width="320" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="540.0" y1="270.0" x2="860.0" y2="270.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="630" y="190" width="140" height="80" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655" y="236" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
+<line x1="688.0" y1="230.0" x2="688.0" y2="350.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="688.0" cy="230.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674" y="346" font-size="17" fill="#7c3aed" text-anchor="end" font-weight="bold">P</text>
+<line x1="712.0" y1="270.0" x2="712.0" y2="150.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="712.0" cy="270.0" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726" y="156" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="386" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">même longueur, sens opposés</text>
+</svg>

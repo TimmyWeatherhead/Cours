@@ -1,0 +1,363 @@
+---
+titre: Principe d'inertie et schéma des forces
+niveau: debutant
+classe: Seconde
+tags: [seconde, principe d'inertie, schéma des forces, frottement, décomposition, vitesse constante]
+ordre: 2
+resume: Dans le référentiel terrestre, un système soumis à des forces qui se compensent est immobile ou en mouvement rectiligne uniforme, et réciproquement. On l'exploite avec le schéma des forces, en projetant chaque force inclinée sur deux axes.
+---
+
+> **Fil rouge 1 (forces & équilibre)** · **Vient de** : [forces, poids et équilibre](forces-poids-equilibre.md) (3ème) · outil maths : [repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md), [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [lois de Newton et équilibre d'un solide](lois-newton-equilibre.md) (1ère)
+
+# Ce que la notion représente
+
+## Système, référentiel et vecteur vitesse
+
+Décrire un mouvement suppose d'abord de préciser **ce que l'on étudie** et **par rapport à quoi**. On appelle **système** l'objet étudié ; en Seconde, on le modélise par un **point matériel**, un point unique auquel on attribue toute la masse. On appelle **référentiel** l'objet de référence par rapport auquel on décrit le mouvement. Pour les machines d'un atelier, on choisit le **référentiel terrestre** : le sol, les bâtis, les murs.
+
+À chaque instant, la vitesse du système est décrite par un **vecteur vitesse** $\vec{v}$, tangent à la trajectoire, orienté dans le sens du mouvement, de valeur $v$ en m/s. Un mouvement dont la trajectoire est une droite et la valeur de la vitesse constante est dit **rectiligne uniforme** : le vecteur vitesse ne change ni de direction ni de valeur.
+
+## Le principe d'inertie
+
+On croit spontanément qu'un objet qui avance a besoin d'une force pour continuer d'avancer. C'est une idée fausse, que Galilée puis Newton ont corrigée. Une pièce lancée sur une glace parfaite continuerait tout droit, à la même vitesse, sans que rien ne la pousse ; si un chariot finit par s'arrêter, c'est que des frottements le freinent.
+
+Le **principe d'inertie** s'énonce ainsi : dans le référentiel terrestre, si les forces qui s'exercent sur un système **se compensent**, alors ce système est **immobile** ou en **mouvement rectiligne uniforme**, et réciproquement. L'objet immobile étudié en 3ème n'est donc qu'un cas particulier, celui d'une vitesse nulle.
+
+On utilise très souvent la **contraposée** de ce principe : si le vecteur vitesse d'un système varie (le système accélère, ralentit ou change de direction), alors les forces qui s'exercent sur lui **ne se compensent pas**.
+
+## Voir la vitesse sur une chronophotographie
+
+Une **chronophotographie** enregistre les positions successives du système à intervalles de temps réguliers, par exemple toutes les 0,2 s. Si les points sont alignés et **régulièrement espacés**, le système parcourt la même distance pendant chaque intervalle : le mouvement est rectiligne uniforme, et l'on en déduit que les forces se compensent. Si les écarts augmentent, la valeur de la vitesse augmente : d'après la contraposée du principe d'inertie, les forces ne se compensent pas.
+
+![Chronophotographie toutes les 0,2 s : 1. points également espacés, vitesse constante, forces qui se compensent. 2. écarts qui grandissent, l'objet accélère, les forces ne se compensent pas](img/ine-chrono.svg)
+
+## Le schéma des forces en quatre gestes
+
+Pour exploiter le principe d'inertie, on procède toujours dans le même ordre :
+
+1. **définir le système** et le référentiel (on entoure le système d'un pointillé : seules comptent les forces qu'il **subit**) ;
+2. faire l'**inventaire des forces** à l'aide du diagramme objet-interaction vu au collège : le poids, puis une force pour chaque objet en contact ;
+3. choisir **deux axes** orthogonaux, en général horizontal et vertical ;
+4. écrire que, sur chaque axe, les forces se compensent.
+
+```mermaid
+flowchart TB
+    I["1. Isoler<br/>l'objet"] --> L["2. Liste<br/>des forces"]
+    L --> A["3. Choisir<br/>deux axes"]
+    A --> E["4. Chaque axe<br/>se compense"]
+    E --> R["Force inconnue<br/>trouvée"]
+```
+
+> **À retenir** : dans le référentiel terrestre, un système est immobile ou en mouvement rectiligne uniforme si et seulement si les forces qu'il subit se compensent. Un vecteur vitesse qui varie signale des forces qui ne se compensent pas.
+
+# Les formules
+
+## Le principe d'inertie
+
+On l'écrit avec la somme vectorielle des forces, notée $\sum \vec{F}$ :
+
+$$\vec{v} \text{ constant} \iff \sum \vec{F} = \vec{0}$$
+
+Le symbole $\iff$ se lit « équivaut à » : l'implication est vraie dans les deux sens. Le vecteur vitesse est constant lorsque le système est immobile ($\vec{v} = \vec{0}$) ou en mouvement rectiligne uniforme.
+
+**Ce que cela représente.** Sur la chronophotographie, les points également espacés de la ligne 1 correspondent à $\sum \vec{F} = \vec{0}$ ; les écarts qui grandissent de la ligne 2 correspondent à $\sum \vec{F} \neq \vec{0}$. On peut donc lire l'équilibre des forces sur un simple relevé de positions.
+
+## Décomposer une force inclinée
+
+Une force inclinée agit à la fois horizontalement et verticalement. Dans un repère orthonormé, on la remplace par ses deux **coordonnées**, ou composantes, obtenues par projection orthogonale sur les axes ; elles forment avec elle un triangle rectangle. Si $\alpha$ est l'angle entre la force et l'axe horizontal :
+
+$$F_x = F \cos \alpha$$
+
+$$F_y = F \sin \alpha$$
+
+**Ce que cela représente.** La force inclinée $F$ est l'hypoténuse du triangle rectangle. Sa composante horizontale $F_x$ est le côté adjacent à l'angle, sa composante verticale $F_y$ le côté opposé : c'est la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) vue en 3ème. Pour une poussée de 250 N inclinée de 20° :
+
+$$F_x = 250 \times \cos 20° = 250 \times 0{,}940 = 234{,}9 \text{ N}$$
+
+$$F_y = 250 \times \sin 20° = 250 \times 0{,}342 = 85{,}5 \text{ N}$$
+
+![La poussée F = 250 N inclinée de 20° remplacée par Fx = 234,9 N horizontale et Fy = 85,5 N verticale ; le triangle rectangle de côtés adjacent et opposé](img/ine-decomp.svg)
+
+## L'équilibre sur deux axes
+
+Une fois chaque force inclinée décomposée, l'équilibre s'écrit axe par axe : la somme des forces vers la droite égale la somme des forces vers la gauche, et la somme des forces vers le haut égale la somme des forces vers le bas.
+
+$$\sum F_x = 0 \qquad \sum F_y = 0$$
+
+| Symbole | Signification | Exemple à l'atelier |
+|---|---|---|
+| $\vec{v}$ | vitesse (vecteur : valeur et direction) | pièce emportée par un convoyeur |
+| $\sum \vec{F}$ | somme vectorielle des forces | bilan de toutes les forces sur la pièce |
+| $\alpha$ | angle entre la force et l'axe horizontal | inclinaison d'une poussée ou d'une sangle |
+| $F_x$, $F_y$ | composantes horizontale et verticale | ce qui avance, ce qui appuie |
+| $f$ | force de frottement, opposée au glissement | pièce qui glisse sur un plan |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    F3["Forces, poids,<br/>équilibre (3ème)"] --> I["Principe d'inertie<br/>(2nde)"]
+    T["Trigonométrie<br/>(maths, 3ème)"] --> I
+    I --> N["Lois de Newton<br/>(1ère)"]
+    N --> F["Frottement,<br/>adhérence (Tle)"]
+```
+
+En 3ème, l'équilibre concernait les objets immobiles. Ce cours l'étend aux objets qui avancent **à vitesse constante** : un convoyeur, un palan qui monte régulièrement, un chariot poussé sans à-coups. Il ajoute aussi un outil décisif : la décomposition d'une force inclinée, qui vient de la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md).
+
+En Première, les [lois de Newton](lois-newton-equilibre.md) diront ce qui se passe quand les forces ne se compensent pas : la force qui reste fixe l'accélération. En Terminale, le [frottement](frottement-adherence.md) cessera d'être une force inconnue quelconque : il aura une limite, qui décide si une pièce glisse ou non.
+
+# Exemple travaillé
+
+**Un vérin pousse une pièce de 25 kg sur un plan de glissement, à vitesse constante.** Le vérin exerce une poussée horizontale de 30 N. On cherche la force de frottement et la réaction du plan.
+
+**Étape 1, définir le système.** Le système est la pièce, étudiée dans le référentiel terrestre. Son mouvement est rectiligne uniforme.
+
+**Étape 2, faire l'inventaire des forces.** Le poids $P$ (vertical, vers le bas), la réaction $R$ du plan (verticale, vers le haut), la poussée $F$ du vérin (horizontale, vers l'avant) et le frottement $f$ du plan (horizontal, vers l'arrière, opposé au glissement). Le plan exerce deux actions : il porte la pièce ($R$) et la freine ($f$).
+
+**Étape 3, calculer le poids.**
+
+$$P = 25 \times 9{,}81 = 245{,}25 \approx 245{,}3 \text{ N}$$
+
+**Étape 4, appliquer le principe d'inertie sur chaque axe.** Le mouvement est rectiligne uniforme, donc les forces se compensent. Sur l'axe horizontal :
+
+$$F - f = 0 \quad \Rightarrow \quad f = F = 30 \text{ N}$$
+
+Sur l'axe vertical :
+
+$$R - P = 0 \quad \Rightarrow \quad R = P = 245{,}3 \text{ N}$$
+
+![La pièce de 25 kg et ses quatre forces : F = 30 N du vérin vers l'avant, f = 30 N de frottement vers l'arrière, P = 245,3 N vers le bas, R = 245,3 N vers le haut](img/ine-graphe-ex.svg)
+
+**Sur le schéma.** Les quatre flèches forment deux paires qui se compensent : $F$ et $f$ sur l'horizontale, $P$ et $R$ sur la verticale. La poussée du vérin ne sert pas à « faire avancer » la pièce : elle compense seulement le frottement. Si le vérin poussait plus fort que 30 N, la pièce accélérerait ; s'il poussait moins, elle ralentirait jusqu'à s'arrêter.
+
+# Pièges classiques
+
+> **Piège classique** : croire qu'un objet qui avance subit une force nette dans le sens du mouvement. À vitesse constante, la somme des forces est **nulle**. La force qui pousse ne fait que compenser les frottements ; elle ne « porte » pas le mouvement.
+
+> **Piège n°2** : penser qu'un objet immobile ne subit aucune force. Une pièce posée subit son poids et la réaction de la table : deux forces qui se compensent. « Immobile » veut dire « forces qui se compensent », pas « aucune force ».
+
+> **Piège n°3** : additionner les intensités sans tenir compte du sens. Une force de 30 N vers la droite et une force de 30 N vers la gauche donnent une somme **nulle**, pas 60 N. On additionne les forces axe par axe, en comptant positivement un sens et négativement l'autre.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Le palan qui descend une caisse
+
+Un palan descend une caisse de 40 kg **à vitesse constante**.
+
+1. Quelle force le câble exerce-t-il sur la caisse ?
+2. Le câble ne tire plus que 300 N. Que se passe-t-il ?
+
+**Solution**
+
+1. Le poids de la caisse vaut :
+
+   $$P = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
+
+   La caisse descend à vitesse constante : les forces se compensent, même si elle descend. La tension vaut donc :
+
+   $$T = P = 392{,}4 \text{ N, vers le haut}$$
+
+2. Il reste une force non compensée, vers le bas :
+
+   $$P - T = 392{,}4 - 300 = 92{,}4 \text{ N}$$
+
+   D'après le principe d'inertie, la vitesse ne peut plus rester constante : la descente **accélère**. C'est exactement ce qui se passe quand le frein d'un palan patine.
+
+::: demonstration
+
+**Système.** La caisse, dans le référentiel terrestre. **Forces.** Le poids $\vec{P}$ et la tension $\vec{T}$ du câble, toutes deux verticales.
+
+**1. Descente à vitesse constante.** Le mouvement est rectiligne uniforme ; d'après le principe d'inertie :
+
+$$\vec{T} + \vec{P} = \vec{0} \quad \Longrightarrow \quad T = P = m\,g$$
+
+$$T = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
+
+**2. Câble à 300 N.** Sur un axe vertical orienté vers le bas :
+
+$$\sum F = P - T = 392{,}4 - 300 = 92{,}4 \text{ N} \neq 0$$
+
+Les forces ne se compensent pas ; par contraposée du principe d'inertie, le vecteur vitesse varie. La force restante est dirigée vers le bas, dans le sens du mouvement : la descente accélère.
+
+:::
+
+```python run
+m, g = 40, 9.81
+P = m * g
+print(f"descente régulière : T = P = {P:.1f} N")
+T = 300
+print(f"câble à {T} N : il reste {P - T:.1f} N vers le bas, la caisse accélère")
+```
+
+![1. Descente régulière : T = P = 392,4 N, flèches de même longueur. 2. Câble à 300 N : il reste 92,4 N vers le bas, la descente accélère](img/ine-graphe-ex1.svg)
+
+**Sur le schéma.** Dans le dessin 1, la flèche du câble et celle du poids ont la même longueur. Dans le dessin 2, la flèche du câble est plus courte : la différence, 92,4 N, est la flèche rouge qui reste. Le sens du mouvement (ici vers le bas) ne dit rien sur les forces ; seul un **changement** de vitesse révèle une force non compensée.
+
+## Exercice 2 — Pousser un chariot vers le bas
+
+Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 20° **sous** l'horizontale. Le chariot avance à vitesse constante.
+
+1. Décomposer la poussée en composantes horizontale et verticale.
+2. Calculer la force de frottement.
+3. Calculer la réaction du sol.
+4. Pourquoi est-il plus facile de tirer un chariot que de le pousser vers le bas ?
+
+**Solution**
+
+1. Avec la décomposition :
+
+   $$F_x = 250 \times \cos 20° = 234{,}9 \text{ N}$$
+
+   $$F_y = 250 \times \sin 20° = 85{,}5 \text{ N, vers le bas}$$
+
+2. Sur l'axe horizontal, à vitesse constante, le frottement compense la composante horizontale :
+
+   $$f = F_x = 234{,}9 \text{ N}$$
+
+3. Sur l'axe vertical, le sol porte le poids **et** la composante verticale de la poussée :
+
+   $$P = 150 \times 9{,}81 = 1\,471{,}5 \text{ N}$$
+
+   $$R = P + F_y = 1\,471{,}5 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+
+4. En poussant vers le bas, on appuie le chariot contre le sol : la réaction augmente, et avec elle les frottements des roues. En tirant vers le haut, on soulage au contraire le sol. Le cours de Terminale chiffrera cet effet avec la [loi du frottement](frottement-adherence.md).
+
+::: demonstration
+
+**Système.** Le chariot, dans le référentiel terrestre, en mouvement rectiligne uniforme. **Forces.** $\vec{P}$, $\vec{R}$, $\vec{f}$ et la poussée $\vec{F}$.
+
+**Repère.** Axe $x$ horizontal dans le sens du mouvement, axe $y$ vertical vers le haut.
+
+**Coordonnées de la poussée** (inclinée de 20° sous l'horizontale) :
+
+$$F_x = F\cos 20° = 250 \times 0{,}9397 = 234{,}9 \text{ N}$$
+
+$$F_y = -F\sin 20° = -250 \times 0{,}3420 = -85{,}5 \text{ N}$$
+
+**Principe d'inertie sur $x$.**
+
+$$F_x - f = 0 \quad \Longrightarrow \quad f = 234{,}9 \text{ N}$$
+
+**Principe d'inertie sur $y$.**
+
+$$R - P + F_y = 0 \quad \Longrightarrow \quad R = P - F_y = 1\,471{,}5 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+
+:::
+
+```python run
+from math import cos, sin, radians
+m, g, F, a = 150, 9.81, 250, radians(20)
+P = m * g
+Fx, Fy = F * cos(a), -F * sin(a)   # poussée vers l'avant et vers le bas
+f = Fx                              # équilibre sur x
+R = P - Fy                          # équilibre sur y
+print(f"Fx = {Fx:.1f} N ; Fy = {Fy:.1f} N")
+print(f"f = {f:.1f} N ; P = {P:.1f} N ; R = {R:.1f} N")
+```
+
+![Chariot de 150 kg, toutes les flèches à l'échelle 1 cm pour 125 N : F = 250 N inclinée de 20°, f = 234,9 N, P = 1 471,5 N, R = 1 557,0 N](img/ine-graphe-ex2.svg)
+
+**Sur le schéma.** Toutes les flèches sont à la même échelle. La réaction $R$ est un peu plus longue que le poids $P$ : la différence, 85,5 N, est la composante verticale de la poussée. Le frottement $f$, très court à côté du poids, a la même longueur que la composante horizontale de $F$ : c'est la paire qui se compense sur l'axe horizontal.
+
+## Exercice 3 — La glissière d'alimentation (exercice pivot : manutention)
+
+Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par une glissière inclinée de 10°. On constate qu'elles glissent **à vitesse constante**.
+
+![Glissière inclinée de 10° entre la presse et le poste de contrôle ; une pièce de 2 kg glisse vers le bas à vitesse constante](img/ine-glissiere.svg)
+
+1. Faire la liste des forces qui s'exercent sur une pièce.
+2. Choisir des axes adaptés et décomposer le poids.
+3. Calculer la force de frottement et la réaction de la glissière.
+4. Quelle part du poids le frottement représente-t-il ?
+
+**Solution**
+
+1. Trois forces : le poids $P$ (vertical), la réaction $R$ de la glissière (perpendiculaire à la glissière) et le frottement $f$ (le long de la glissière, opposé au glissement, donc vers le haut de la pente).
+
+2. On choisit un axe **le long** de la pente et un axe **perpendiculaire** à la pente : ainsi, seule une force est inclinée, le poids. L'angle entre le poids et la perpendiculaire à la pente vaut 10°, comme l'angle de la pente. On décompose :
+
+   $$P = 2 \times 9{,}81 = 19{,}62 \text{ N}$$
+
+   $$P_{\text{le long}} = P \sin 10° = 19{,}62 \times 0{,}174 = 3{,}41 \text{ N, vers le bas de la pente}$$
+
+   $$P_{\text{perpendiculaire}} = P \cos 10° = 19{,}62 \times 0{,}985 = 19{,}32 \text{ N, contre la glissière}$$
+
+3. La pièce glisse à vitesse constante : les forces se compensent sur chaque axe. Le long de la pente :
+
+   $$f = P \sin 10° \approx 3{,}4 \text{ N, vers le haut de la pente}$$
+
+   Perpendiculairement à la pente :
+
+   $$R = P \cos 10° \approx 19{,}3 \text{ N}$$
+
+4. Le rapport vaut :
+
+   $$\frac{f}{P} = \sin 10° \approx 0{,}17$$
+
+   Le frottement ne vaut que 17 % du poids. Si la glissière était plus lisse, la pièce accélérerait et arriverait trop vite au poste de contrôle ; plus rugueuse, elle s'arrêterait en route.
+
+::: demonstration
+
+**Système.** La pièce, dans le référentiel terrestre, en mouvement rectiligne uniforme. **Forces.** $\vec{P}$, $\vec{R}$ et $\vec{f}$.
+
+**Repère lié à la pente.** Axe $x$ le long de la glissière, vers le bas de la pente ; axe $y$ perpendiculaire, vers l'extérieur.
+
+**Coordonnées des forces.**
+
+$$\vec{P} \begin{pmatrix} P\sin 10° \\ -P\cos 10° \end{pmatrix} \qquad \vec{R} \begin{pmatrix} 0 \\ R \end{pmatrix} \qquad \vec{f} \begin{pmatrix} -f \\ 0 \end{pmatrix}$$
+
+**Principe d'inertie.** $\vec{P} + \vec{R} + \vec{f} = \vec{0}$, soit sur chaque axe :
+
+$$P\sin 10° - f = 0 \quad \Longrightarrow \quad f = 19{,}62 \times 0{,}1736 = 3{,}41 \text{ N}$$
+
+$$-P\cos 10° + R = 0 \quad \Longrightarrow \quad R = 19{,}62 \times 0{,}9848 = 19{,}32 \text{ N}$$
+
+**Rapport.**
+
+$$\frac{f}{P} = \frac{P\sin 10°}{P} = \sin 10° \approx 0{,}17$$
+
+:::
+
+```python run
+from math import cos, sin, radians
+m, g, a = 2, 9.81, radians(10)
+P = m * g
+f = P * sin(a)   # équilibre le long de la pente
+R = P * cos(a)   # équilibre perpendiculairement à la pente
+print(f"P = {P:.2f} N ; f = {f:.2f} N ; R = {R:.2f} N ; f/P = {f / P:.2f}")
+```
+
+![Les forces sur la pièce dans la glissière : P = 19,6 N vertical, décomposé en 3,4 N le long de la pente et 19,3 N perpendiculairement ; f = 3,4 N vers le haut de la pente ; R = 19,3 N perpendiculaire à la glissière](img/ine-graphe-ex3.svg)
+
+**Sur le schéma.** Les composantes du poids sont en pointillé violet : 3,4 N le long de la pente, 19,3 N contre la glissière. Le frottement rouge a la même longueur que la petite composante et le sens opposé ; la réaction orange a la même longueur que la grande. Avec des axes collés à la pente, l'équilibre se lit en deux paires, comme dans l'exemple du plan horizontal.
+
+# Ce qu'il faut retenir
+
+- Principe d'inertie : dans le référentiel terrestre, un système est immobile ou en mouvement rectiligne uniforme si et seulement si les forces qu'il subit se compensent.
+  - $\boldsymbol{\vec{v} \text{ constant} \iff \sum \vec{F} = \vec{0}}$
+- Contraposée : un vecteur vitesse qui varie (accélération, freinage, virage) signale des forces qui ne se compensent pas.
+- Méthode : définir le système et le référentiel, faire l'inventaire des forces, choisir deux axes, appliquer le principe d'inertie sur chaque axe.
+- Une force inclinée se remplace par ses deux composantes.
+  - $\boldsymbol{F_x = F \cos \alpha}$
+  - $\boldsymbol{F_y = F \sin \alpha}$
+- Sur un plan incliné, on choisit un axe le long de la pente et un axe perpendiculaire.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Savoir si les forces se compensent | vitesse constante (points également espacés) | Ce que la notion représente |
+| Décomposer une force inclinée | $F_x = F\cos\alpha$, $F_y = F\sin\alpha$ | Les formules |
+| Trouver un frottement à vitesse constante | il compense la force motrice : $f = F$ | Exemple travaillé |
+| Prévoir l'effet d'une force non compensée | la vitesse change | Exercice 1 |
+| Calculer la réaction sous une poussée inclinée | $R = P + F_y$ | Exercice 2 |
+| Étudier un plan incliné | axes le long et perpendiculaire à la pente | Exercice 3 |
+
+# Ressources et liens
+
+- [Vidéos : le principe d'inertie en Seconde (YouTube)](https://www.youtube.com/results?search_query=principe+d%27inertie+seconde+physique)
+- [Vidéos : faire le bilan des forces, schéma des forces (YouTube)](https://www.youtube.com/results?search_query=bilan+des+forces+seconde)
+- [Vidéos : décomposer une force sur deux axes (YouTube)](https://www.youtube.com/results?search_query=d%C3%A9composer+une+force+cos+sin+projection)
+- [Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)

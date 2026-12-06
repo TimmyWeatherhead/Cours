@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le cône de frottement : au point de contact, la réaction totale R se décompose en N perpendiculaire au contact et T le long du contact. Tant que R reste dans le cône de demi-angle φ, avec tan φ = f, la pièce ne glisse pas ; pour f = 0,3, φ = 16,7°</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Réaction totale R = N + T</text>
+<rect x="60" y="330" width="500" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="330.0" x2="560.0" y2="330.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="200" y="250" width="200" height="80" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="300,330 231.0,100 369.0,100" fill="#d1fae5" fill-opacity="0.6" stroke="#059669" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="116" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">cône</text>
+<line x1="300.0" y1="330.0" x2="300.0" y2="90.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="300.0" y1="330.0" x2="270.5" y2="162.6" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.2399048983109" y="246.2913409939623" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">R</text>
+<line x1="300.0" y1="330.0" x2="300.0" y2="162.6" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308" y="192.58268198792464" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">N</text>
+<line x1="300.0" y1="162.6" x2="270.5" y2="162.6" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285.2399048983109" y="152.58268198792464" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">T</text>
+<path d="M300.0,210.0 A120,120 0 0 0 265.5,215.1" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="202" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">φ</text>
+<circle cx="300" cy="330" r="4.5" fill="#ea580c"/>
+<rect x="600" y="80" width="290" height="280" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Loi de Coulomb</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="148" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">T ≤ f × N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="185" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">tan φ = f</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="222" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">f = 0,3 → φ = 16,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="262" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">R dans le cône :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="282" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">la pièce adhère</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="312" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">R sur le bord :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="332" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">limite du glissement</text>
+</svg>
