@@ -36,17 +36,39 @@ Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes emp
 - **Dessin 2.** Le trajet P1 → P2 → P3 → P1 revient au départ : c'est une chaîne fermée de longueur 3.
 - **Interprétation.** La longueur compte les arêtes, pas les sommets.
 
+::: facile
+On part d'un sommet.
+On suit des arêtes l'une après l'autre.
+Ce trajet s'appelle une **chaîne**.
+Sa **longueur** est le nombre d'arêtes.
+Si on revient au départ, la chaîne est **fermée**.
+:::
+
 ## Pouvoir aller partout : la connexité
 
 Un graphe est **connexe** quand deux sommets quelconques sont toujours reliés par une chaîne.
 
 Dans le dessin 3, l'arête P3–P4 a disparu. Le graphe est coupé en deux morceaux, et aucune chaîne ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
 
+::: facile
+On peut aller de chaque sommet à chaque autre sommet.
+Alors le graphe est **connexe**.
+Si une arête manque, le graphe peut être coupé en 2 morceaux.
+:::
+
 ## Ranger un graphe dans un tableau : la matrice d'adjacence
 
 Pour qu'un ordinateur travaille sur un graphe, on le range dans un tableau carré. On numérote les $n$ sommets. La **matrice d'adjacence** $M$ a $n$ lignes et $n$ colonnes, et son coefficient $m_{ij}$ dit si les sommets $i$ et $j$ sont adjacents.
 
 Les matrices du [fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) servaient à tourner des repères. Ici, le même produit de matrices va **compter des trajets**.
+
+::: facile
+Un ordinateur range le graphe dans un tableau.
+Ce tableau s'appelle la **matrice d'adjacence**.
+On écrit 1 quand 2 sommets sont reliés.
+On écrit 0 sinon.
+Avec ce tableau, on compte les trajets.
+:::
 
 ## Le vocabulaire
 

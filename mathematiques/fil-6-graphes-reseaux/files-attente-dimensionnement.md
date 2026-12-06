@@ -23,6 +23,14 @@ Quand une rafale d'arrivées tombe sur un contrôle long, une file se forme. Le 
 
 ![Le poste de contrôle : à gauche, les pièces arrivent au hasard, 8 par heure en moyenne ; au milieu, elles attendent dans la file ; à droite, le contrôleur en traite 10 par heure en moyenne ; son occupation vaut ρ = 8 / 10 = 0,8](img/fa-poste.svg)
 
+::: facile
+8 pièces arrivent par heure au contrôle.
+Le contrôleur peut en contrôler 10 par heure.
+Pourtant, une **file d'attente** se forme parfois.
+La raison est le **hasard**.
+Parfois, plusieurs pièces arrivent en même temps.
+:::
+
 ## Un tirage de quatre heures
 
 Le dessin suivant montre quatre heures tirées au hasard avec ces cadences moyennes. Le nombre de pièces au poste monte et descend sans cesse : il atteint 7 pièces vers la deuxième heure, puis le poste se vide plusieurs fois.
@@ -30,6 +38,12 @@ Le dessin suivant montre quatre heures tirées au hasard avec ces cadences moyen
 Sur ce tirage, 33 pièces sont arrivées et le contrôleur a été occupé 79 % du temps, très près des 80 % prévus.
 
 ![Quatre heures tirées au hasard, 8 arrivées et 10 contrôles par heure en moyenne : le nombre de pièces au poste monte jusqu'à 7 puis redescend ; la bande du bas montre le contrôleur occupé (violet) 79 % du temps ; 33 pièces sont arrivées](img/fa-simulation.svg)
+
+::: facile
+Le dessin montre 4 heures tirées au hasard.
+Le nombre de pièces monte et descend.
+Le contrôleur travaille environ 80 % du temps.
+:::
 
 ## Le modèle M/M/1
 
@@ -48,6 +62,13 @@ flowchart TB
     S --> R
     R --> W["Attente :<br/>Lq et Wq"]
 ```
+
+::: facile
+On utilise un modèle simple.
+Les pièces arrivent au hasard.
+La durée du contrôle change au hasard.
+Il y a 1 seul contrôleur.
+:::
 
 ## Le vocabulaire
 

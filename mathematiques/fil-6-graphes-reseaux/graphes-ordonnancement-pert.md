@@ -25,6 +25,13 @@ Un graphe dont les arêtes ont un sens s'appelle un **graphe orienté** ; ses ar
 
 Ce réseau est la méthode **PERT** (Program Evaluation and Review Technique), créée en 1958 pour planifier le programme de sous-marins Polaris. On le dessine ici avec les tâches dans les cases (on dit aussi méthode des potentiels) ; certains manuels mettent les tâches sur les flèches, le calcul est le même.
 
+::: facile
+Un projet a plusieurs tâches.
+Certaines tâches doivent finir avant d'autres.
+On dessine une flèche entre ces tâches.
+On obtient un **réseau** de tâches.
+:::
+
 ## Ce que le réseau calcule
 
 Le réseau répond à trois questions :
@@ -42,11 +49,25 @@ flowchart TB
     M --> C["Chemin critique :<br/>marges nulles"]
 ```
 
+::: facile
+Le réseau donne la date de fin la plus tôt.
+Il montre les tâches qui ont de la **marge**.
+Il montre aussi les tâches sans marge.
+Ces tâches forment le **chemin critique**.
+Un retard sur ce chemin retarde tout le projet.
+:::
+
 ## Le chemin le plus long
 
 Avec Dijkstra, on cherchait le chemin **le plus court**. Ici, la date de fin est fixée par la chaîne de tâches dont la durée totale est **la plus longue** : tant qu'elle n'est pas finie, le projet ne l'est pas.
 
 Le chemin critique est donc le plus long chemin du début à la fin. Pour qu'il ait un sens, le graphe ne doit pas avoir de cycle : une tâche ne peut pas attendre sa propre fin.
+
+::: facile
+Le projet finit avec la chaîne de tâches la plus longue.
+Le chemin critique est donc le **chemin le plus long**.
+Le réseau doit être sans boucle.
+:::
 
 ## Le vocabulaire
 
