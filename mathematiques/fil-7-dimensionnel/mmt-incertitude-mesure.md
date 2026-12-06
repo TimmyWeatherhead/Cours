@@ -241,7 +241,7 @@ L'incertitude passe de 3,2 à 4,1 µm, soit 30 % de plus. La bonne réponse n'es
 | Voir un défaut de forme | plus de points, bien répartis | Les formules |
 | Vérifier la machine | écart sur étalon ≤ $E$ (ISO 10360) | Exercice 1 |
 | Chiffrer l'incertitude d'un programme | $U = k\sqrt{u_{\text{cal}}^2 + u_p^2 + u_b^2 + u_w^2}$ | Exemple travaillé |
-| Choisir un programme | comparer $u_p$ dans le budget complet | Exercice 2 |
+| Choisir un programme | comparer $U$ des deux programmes | Exercice 2 |
 | Traiter la température | stabiliser ou corriger ; sinon $u_w = \Delta / \sqrt{3}$ | Exercice 3 |
 
 # Ressources et liens

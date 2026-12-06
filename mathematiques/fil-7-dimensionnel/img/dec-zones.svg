@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Règle de décision ISO 14253-1 pour l'arbre Ø 50 g6 (49,975 à 49,991 mm) mesuré avec U = 3,2 µm : conformité prouvée entre 49,9782 et 49,9878 ; zones d'incertitude de 6,4 µm autour de chaque limite, où l'on ne peut rien prouver ; non-conformité prouvée sous 49,9718 et au-dessus de 49,9942</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Cinq zones autour de la tolérance (U = 3,2 µm)</text>
+<line x1="60.0" y1="250.0" x2="866.0" y2="250.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="161.8" y1="246.0" x2="161.8" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="161.764705882305" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,970</text>
+<line x1="276.5" y1="246.0" x2="276.5" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.47058823530847" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,975</text>
+<line x1="391.2" y1="246.0" x2="391.2" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="391.17647058814896" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,980</text>
+<line x1="505.9" y1="246.0" x2="505.9" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="505.8823529411525" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,985</text>
+<line x1="620.6" y1="246.0" x2="620.6" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.588235294156" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,990</text>
+<line x1="735.3" y1="246.0" x2="735.3" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.2941176469965" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">49,995</text>
+<line x1="850.0" y1="246.0" x2="850.0" y2="254.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850.0" y="272" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">50,000</text>
+<rect x="70.0" y="120" width="133.1" height="120" fill="#fee2e2" stroke="none"/>
+<rect x="203.1" y="120" width="146.8" height="120" fill="#fef3c7" stroke="none"/>
+<rect x="349.9" y="120" width="220.2" height="120" fill="#d1fae5" stroke="none"/>
+<rect x="570.1" y="120" width="146.8" height="120" fill="#fef3c7" stroke="none"/>
+<rect x="716.9" y="120" width="133.1" height="120" fill="#fee2e2" stroke="none"/>
+<line x1="276.5" y1="114.0" x2="276.5" y2="246.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="643.5" y1="114.0" x2="643.5" y2="246.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="175" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">conformité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="195" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">prouvée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.47058823530847" y="166" font-size="22" fill="#ea580c" text-anchor="middle" font-weight="bold">?</text>
+<line x1="203.1" y1="205.0" x2="349.9" y2="205.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.47058823530847" y="197.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.47058823530847" y="228" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2U</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.5294117646914" y="166" font-size="22" fill="#ea580c" text-anchor="middle" font-weight="bold">?</text>
+<line x1="570.1" y1="205.0" x2="716.9" y2="205.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.5294117646915" y="197.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.5294117646914" y="228" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2U</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.52941176471595" y="175" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">NC</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.52941176471595" y="195" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">prouvée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="783.470588235284" y="175" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">NC</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="783.470588235284" y="195" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">prouvée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276.47058823530847" y="106" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">L min 49,975</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.5294117646914" y="106" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">L max 49,991</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="306" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">NC = non-conformité ; ? = zone d’incertitude : ni conforme ni non conforme prouvé</text>
+</svg>
