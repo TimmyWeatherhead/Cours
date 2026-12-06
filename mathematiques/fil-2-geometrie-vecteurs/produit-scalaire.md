@@ -439,6 +439,8 @@ print(f"puissance d'avance : {(Fa + 120) * 0.2:.0f} W ; bridage : {2 * Fp:.0f} N
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Produit scalaire et longueurs : AB·AC = ½(AB² + AC² − BC²)](https://youtu.be/GHPvfaHnysg)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Produit scalaire dans un repère orthonormé](https://youtu.be/aOLRbG0IibY)
 - [YouTube — produit scalaire, première](https://www.youtube.com/results?search_query=produit+scalaire+premi%C3%A8re+cours)
 - [YouTube — loi d'Al-Kashi](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+al+kashi+cours)
 - [YouTube — travail d'une force et produit scalaire](https://www.youtube.com/results?search_query=travail+d%27une+force+produit+scalaire)

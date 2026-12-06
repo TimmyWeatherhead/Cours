@@ -576,6 +576,9 @@ print(f"diamètres possibles : {100_000 / (pi * N_b):.1f} à {140_000 / (pi * N_
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Cercle trigonométrique : tout le cours en vidéo](https://youtu.be/wJjb3CSS3cg)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Passer des degrés aux radians et réciproquement](https://youtu.be/-fu9bSBKM00)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Lire une valeur sur le cercle trigonométrique](https://youtu.be/NGZKQf9eLyg)
 - [YouTube — radians et cercle trigonométrique, cours et exemples](https://www.youtube.com/results?search_query=radians+cercle+trigonom%C3%A9trique+premi%C3%A8re)
 - [YouTube — vitesse de coupe et fréquence de rotation en usinage](https://www.youtube.com/results?search_query=vitesse+de+coupe+fr%C3%A9quence+de+rotation+usinage)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
