@@ -232,6 +232,8 @@ $$M_O = (0{,}2 - 0) \times 0 - (0{,}1 - 0) \times 600 = -60 \text{ N·m}$$
 
 $$\overrightarrow{QO} \wedge \vec{R} = (x_O - x_Q)\,R_y - (y_O - y_Q)\,R_x = (-0{,}2) \times 0 - 0 \times 600 = 0$$
 
+On reporte dans la formule de transport des moments :
+
 $$M_Q = M_O + 0 = -60 \text{ N·m}$$
 
 **En $P(0{,}5 ; 0{,}1)$.**
@@ -314,11 +316,15 @@ On divise les deux membres par $L$ :
 
 $$Y_B = \frac{a \, F}{L}$$
 
+Application numérique :
+
 $$Y_B = \frac{0{,}3 \times 1200}{1} = 360 \text{ N}$$
 
 **PFS, résultante.**
 
 $$\sum X = 0 \;:\; X_A = 0$$
+
+Sur la verticale :
 
 $$\sum Y = 0 \;:\; Y_A + Y_B - F = 0$$
 

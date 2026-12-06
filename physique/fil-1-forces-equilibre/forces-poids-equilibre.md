@@ -205,7 +205,11 @@ Un palan soulève verticalement une caisse de masse 8 kg, **à vitesse constante
 
 $$P = m \times g$$
 
+Application numérique :
+
 $$P = 8 \times 9{,}81$$
+
+On effectue la multiplication :
 
 $$P = 78{,}48 \text{ N} \approx 78{,}5 \text{ N}$$
 
