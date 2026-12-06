@@ -259,6 +259,8 @@ donc $P(X \leq 108) = P(Z \leq 2) = \Phi(2) \approx 0{,}977$, où $\Phi$ est la 
 
 $$P(-1 \leq Z \leq 1) = 2\,\Phi(1) - 1$$
 
+La table (ou la calculatrice) donne $\Phi(1) \approx 0{,}8413$ :
+
 $$P(-1 \leq Z \leq 1) \approx 2 \times 0{,}8413 - 1 \approx 0{,}683$$
 
 **Conclusion.** $P(X \leq 108) \approx 0{,}977$ et $P(96 \leq X \leq 104) \approx 0{,}683$.

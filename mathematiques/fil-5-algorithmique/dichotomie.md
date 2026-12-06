@@ -221,6 +221,8 @@ On part d'un intervalle de largeur 1.
 
 $$n \geq \frac{\ln 1000}{\ln 2}$$
 
+La calculatrice donne la valeur approchée du quotient :
+
 $$n \geq 9{,}97 \text{ (valeur arrondie)}$$
 
 Le plus petit entier qui convient est $n = 10$.
@@ -228,6 +230,8 @@ Le plus petit entier qui convient est $n = 10$.
 **Étape 2.** De même, $2^n \geq 10^6$ équivaut à :
 
 $$n \geq \frac{\ln 10^6}{\ln 2}$$
+
+La calculatrice donne la valeur approchée du quotient :
 
 $$n \geq 19{,}93 \text{ (valeur arrondie)}$$
 
