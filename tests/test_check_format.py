@@ -315,6 +315,10 @@ class BaseTest(unittest.TestCase):
             patcher = mock.patch.object(cf, name, kept)
             patcher.start()
             self.addCleanup(patcher.stop)
+        # The drawings agent reads the drawings only in the tests that enrol it (TestFigureAgent).
+        patcher = mock.patch.object(cf, 'FIGURE_FOLDERS', [])
+        patcher.start()
+        self.addCleanup(patcher.stop)
 
     def check(self, chapter: str = MODEL_CHAPTER, svg: str = MODEL_SVG, it: str = IT_COURSE, glossary: str = GLOSSARY, careers: str = CAREERS) -> cf.Report:
         repo = FakeRepo(chapter, svg, it, glossary, careers)
@@ -1026,7 +1030,8 @@ class TestWritingGuide(BaseTest):
     """Rules of the writing guide, for the folders already rewritten."""
 
     def setUp(self):
-        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER]), ('EXPLANATION_FOLDERS', [])):
+        # The drawings agent reads the drawings only in the tests that enrol it (TestFigureAgent).
+        for name, value in (('WRITING_FOLDERS', [WRITTEN_FOLDER]), ('DEMONSTRATION_FOLDERS', [WRITTEN_FOLDER]), ('EXPLANATION_FOLDERS', []), ('FIGURE_FOLDERS', [])):
             patcher = mock.patch.object(cf, name, value)
             patcher.start()
             self.addCleanup(patcher.stop)
@@ -1861,3 +1866,103 @@ class TestJustifiedSteps(BaseTest):
         """Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre."""
         stacked = "$$m = 7{,}85 \\times 9 = 70{,}65$$\n\n$$m \\approx 70{,}7$$"
         self.assertOnly(self.check(self.replace("$$m = 7{,}85 \\times 9 = 70{,}65$$", stacked)))
+
+
+# --- Drawings agent (lecture des schémas par image) ------------------------------
+
+
+class TestFigureAgent(BaseTest):
+    """Agent schémas : chaque dessin des cours de maths (statistiques comprises) et de physique lu comme une image."""
+
+    def setUp(self):
+        super().setUp()
+        patcher = mock.patch.object(cf, 'FIGURE_FOLDERS', ['mathematiques'])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def repo(self, svg: str = MODEL_SVG) -> FakeRepo:
+        repo = FakeRepo(svg=svg)
+        self.addCleanup(repo.close)
+        return repo
+
+    def record_all(self, repo: FakeRepo) -> None:
+        import agent_pass
+        for name in ('integrales.md', 'derivation.md', 'equations.md'):
+            agent_pass.record(repo.root, 'schemas', f'mathematiques/fil-1-linearite/{name}', 'Dessins rendus et lus : étiquettes, valeurs et cadres conformes au texte.')
+
+    def without_agent(self):
+        patcher = mock.patch.dict(cf.agent('schemas'), active=False)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_registry_lists_the_drawings_agent(self):
+        """Agent schémas : le registre nomme l'agent, sa fonction de lecture par image, sa passe par cours et les dossiers qu'il lit."""
+        entry = cf.agent('schemas')
+        self.assertIn('image', entry['function'])
+        self.assertEqual(entry['folders_from'], 'figures')
+        self.assertEqual(entry['watches'], 'drawings')
+        self.assertGreaterEqual(entry['passes'], 1)
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_course_with_drawings_needs_its_pass(self):
+        """Agent schémas : un cours qui a des dessins sans passe de l'agent schémas est une erreur."""
+        report = self.repo().check()
+        self.assertOnly(report, 'agents')
+        self.assertTrue(all('schémas' in p.message for p in report.problems), cf.render(report))
+
+    def test_course_without_drawings_needs_no_pass(self):
+        """Agent schémas : un cours sans dessin n'attend pas de passe de l'agent schémas."""
+        report = self.repo().check()
+        self.assertNotIn('mathematiques/parcours/ressources.md', [p.file for p in report.problems])
+
+    def test_passes_accepted(self):
+        """Agent schémas : une passe enregistrée sur chaque cours à dessins suffit."""
+        repo = self.repo()
+        self.record_all(repo)
+        self.assertOnly(repo.check())
+
+    def test_drawing_changed_after_the_pass(self):
+        """Agent schémas : un dessin modifié après la passe demande une nouvelle passe, même si le texte du cours n'a pas changé."""
+        repo = self.repo()
+        self.record_all(repo)
+        drawing = repo.root / 'mathematiques/fil-1-linearite/img/integ-tole.svg'
+        drawing.write_text(MODEL_SVG.replace('courbe bleue', 'courbe verte'), encoding='utf-8')
+        report = repo.check()
+        self.assertOnly(report, 'agents')
+        self.assertIn('dessins', cf.render(report))
+
+    def test_pass_records_the_drawings_fingerprint(self):
+        """Agent schémas : la passe garde l'empreinte du cours et de ses dessins."""
+        import agent_pass
+        repo = self.repo()
+        name = 'mathematiques/fil-1-linearite/integrales.md'
+        entry = agent_pass.record(repo.root, 'schemas', name, 'Dessins lus.')
+        self.assertEqual(entry['drawings'], cf.drawings_fingerprint(repo.root, name))
+
+    def test_alternative_text_with_brackets(self):
+        """Agent schémas : un dessin dont le texte contient des crochets (« sur [0 ; 5] ») est bien lu avec ce texte."""
+        repo = self.repo()
+        name = 'mathematiques/fil-1-linearite/integrales.md'
+        path = repo.root / name
+        path.write_text(path.read_text(encoding='utf-8').replace('![Graphe exact de y = x, aire 1/2]', '![Graphe exact de y = x sur [0 ; 1], aire 1/2]', 1), encoding='utf-8')
+        texts = [alt for alt, _ in cf.course_drawings(repo.root, name)]
+        self.assertIn('Graphe exact de y = x sur [0 ; 1], aire 1/2', texts)
+
+    def test_label_outside_the_frame(self):
+        """Agent schémas : une étiquette de dessin hors du cadre est signalée (schema-hors-cadre)."""
+        self.without_agent()
+        report = self.check(svg=MODEL_SVG.replace('<text x="20" y="80"', '<text x="990" y="80"'))
+        self.assertOnly(report, 'schema-hors-cadre')
+
+    def test_typo_in_a_drawing(self):
+        """Agent schémas : une coquille dans un dessin (point décimal, vocabulaire) est signalée (schema-coquille)."""
+        self.without_agent()
+        report = self.check(svg=MODEL_SVG.replace('courbe bleue', 'pente 2.5'))
+        self.assertOnly(report, 'schema-coquille')
+
+    def test_folders_outside_the_agent_not_read(self):
+        """Agent schémas : les dessins des dossiers hors de la liste « figures » ne sont pas relus."""
+        self.without_agent()
+        with mock.patch.object(cf, 'FIGURE_FOLDERS', ['physique']):
+            report = self.check(svg=MODEL_SVG.replace('<text x="20" y="80"', '<text x="990" y="80"'))
+        self.assertOnly(report)
