@@ -192,19 +192,49 @@ Un copeau quitte la fraise à 1,0 m du sol avec une vitesse horizontale de 3 m/s
 
 **Étape 1, accélération.** Deuxième loi de Newton avec le poids seul :
 
-$$m \, \vec{a} = m \, \vec{g} \quad \Longrightarrow \quad a_x = 0 \qquad a_y = -g$$
+$$m \, \vec{a} = m \, \vec{g}$$
+
+On divise les deux membres par $m$ :
+
+$$\vec{a} = \vec{g}$$
+
+$\vec{g}$ est vertical, vers le bas, et l'axe $(Oy)$ est orienté vers le haut :
+
+$$a_x = 0 \qquad a_y = -g$$
 
 **Étape 2, vitesse et position.** Primitives avec $v_x(0) = v_0$, $v_y(0) = 0$, $x(0) = 0$, $y(0) = h$ :
 
 $$v_x = v_0 \qquad v_y = -g \, t \qquad x = v_0 \, t \qquad y = h - \frac{1}{2} \, g \, t^2$$
 
-**Étape 3, trajectoire.** On élimine $t = x / v_0$ :
+**Étape 3, trajectoire.** On isole $t$ dans $x = v_0 \, t$ en divisant par $v_0$ :
+
+$$t = \frac{x}{v_0}$$
+
+On remplace $t$ dans $y$ :
+
+$$y = h - \frac{1}{2} \, g \left( \frac{x}{v_0} \right)^2 = h - \frac{1}{2} \, g \, \frac{x^2}{v_0^2}$$
+
+On regroupe les constantes :
 
 $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
+Application numérique :
+
 $$\frac{g}{2 \, v_0^2} = \frac{9{,}81}{2 \times 3^2} \approx 0{,}545 \text{ m}^{-1} \qquad y = 1{,}0 - 0{,}545 \, x^2$$
 
-**Étape 4, portée.** On résout $y = 0$ :
+**Étape 4, portée.** Le copeau touche le sol quand $y = 0$ :
+
+$$h - \frac{g}{2 \, v_0^2} \, x_P^2 = 0$$
+
+On ajoute le terme en $x_P^2$ aux deux membres :
+
+$$\frac{g}{2 \, v_0^2} \, x_P^2 = h$$
+
+On multiplie les deux membres par $2 \, v_0^2$, puis on divise par $g$ :
+
+$$x_P^2 = \frac{2 \, h \, v_0^2}{g}$$
+
+On prend la racine carrée, $x_P$ étant positif :
 
 $$x_P = v_0 \, \sqrt{\frac{2 \, h}{g}} = 3 \times \sqrt{\frac{2 \times 1{,}0}{9{,}81}} \approx 1{,}35 \text{ m}$$
 
@@ -262,25 +292,47 @@ Une pièce de 2 kg est lâchée sans vitesse initiale sur un plan incliné à 15
 
 **Étape 1, projection sur $(Ox)$**, le long du plan :
 
-$$m \, g \sin \alpha = m \, a \quad \Longrightarrow \quad a = g \sin \alpha$$
+$$m \, g \sin \alpha = m \, a$$
+
+On divise les deux membres par $m$ :
+
+$$a = g \sin \alpha$$
+
+Application numérique :
 
 $$a = 9{,}81 \times \sin 15° \approx 2{,}54 \text{ m/s}^2$$
 
 **Étape 2, projection sur $(Oy)$**, perpendiculaire au plan :
 
-$$R_N - m \, g \cos \alpha = 0 \quad \Longrightarrow \quad R_N = m \, g \cos \alpha$$
+$$R_N - m \, g \cos \alpha = 0$$
+
+On ajoute $m \, g \cos \alpha$ aux deux membres :
+
+$$R_N = m \, g \cos \alpha$$
+
+Application numérique :
 
 $$R_N = 2 \times 9{,}81 \times \cos 15° \approx 18{,}95 \text{ N}$$
 
-**Étape 3, vitesse et durée.** Relation sans le temps, puis $v = a \, t$ :
+**Étape 3, vitesse et durée.** Relation sans le temps avec $v_0 = 0$, puis racine carrée :
 
-$$v = \sqrt{2 \, a \, L} \qquad t = \frac{v}{a}$$
+$$v^2 = 2 \, a \, L \quad \text{donc} \quad v = \sqrt{2 \, a \, L}$$
+
+On divise $v = a \, t$ par $a$ :
+
+$$t = \frac{v}{a}$$
+
+Application numérique :
 
 $$v = \sqrt{2 \times 2{,}54 \times 0{,}5} \approx 1{,}59 \text{ m/s} \qquad t = \frac{1{,}59}{2{,}54} \approx 0{,}63 \text{ s}$$
 
-**Contrôle par la hauteur.** Avec $h = L \sin \alpha$ :
+**Contrôle par la hauteur.** On remplace $a$ par $g \sin \alpha$, et $L \sin \alpha$ est la hauteur descendue $h$ :
 
-$$v = \sqrt{2 \, g \, L \sin \alpha} = \sqrt{2 \times 9{,}81 \times 0{,}129} \approx 1{,}59 \text{ m/s}$$
+$$v = \sqrt{2 \, g \sin \alpha \, L} = \sqrt{2 \, g \, h}$$
+
+Application numérique :
+
+$$v = \sqrt{2 \times 9{,}81 \times 0{,}5 \times \sin 15°} \approx 1{,}59 \text{ m/s}$$
 
 **Conclusion.** $a \approx 2{,}54$ m/s², $R_N \approx 18{,}95$ N, $v \approx 1{,}59$ m/s au bas du plan, atteint en 0,63 s.
 
@@ -335,11 +387,31 @@ Au bas du plan, la pièce quitte le bord à 0,40 m au-dessus du fond d'un bac do
 
 **Étape 1, condition de glissement** (modèle de Coulomb) :
 
-$$m \, g \sin \alpha > f \, m \, g \cos \alpha \quad \Longleftrightarrow \quad \tan \alpha > f \qquad \tan 15° \approx 0{,}268 > 0{,}15$$
+La pièce glisse si la composante du poids le long du plan dépasse le frottement maximal $f \, R_N$, avec $R_N = m \, g \cos \alpha$ :
 
-**Étape 2, accélération sur le plan.** Projection sur $(Ox)$ avec $R_T = f \, R_N$ :
+$$m \, g \sin \alpha > f \, m \, g \cos \alpha$$
+
+On divise les deux membres par $m \, g \cos \alpha$, strictement positif :
+
+$$\frac{\sin \alpha}{\cos \alpha} > f \quad \text{soit} \quad \tan \alpha > f$$
+
+Application numérique :
+
+$$\tan 15° \approx 0{,}268 > 0{,}15$$
+
+**Étape 2, accélération sur le plan.** Projection sur $(Ox)$ avec $R_T = f \, R_N = f \, m \, g \cos \alpha$ :
+
+$$m \, a = m \, g \sin \alpha - f \, m \, g \cos \alpha$$
+
+On factorise le membre de droite par $m \, g$ :
+
+$$m \, a = m \, g \, (\sin \alpha - f \cos \alpha)$$
+
+On divise les deux membres par $m$ :
 
 $$a = g \, (\sin \alpha - f \cos \alpha)$$
+
+Application numérique :
 
 $$a = 9{,}81 \times (0{,}2588 - 0{,}15 \times 0{,}9659) \approx 1{,}118 \text{ m/s}^2$$
 
@@ -355,7 +427,19 @@ $$v_{0x} = v_B \cos \alpha \approx 1{,}021 \text{ m/s} \qquad v_{0y} = -v_B \sin
 
 $$y(t) = h + v_{0y} \, t - \frac{1}{2} \, g \, t^2 = 0$$
 
-$$t = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2 \, g \, h}}{g}$$
+On multiplie par $-1$ et on ordonne en puissances de $t$ :
+
+$$\frac{1}{2} \, g \, t^2 - v_{0y} \, t - h = 0$$
+
+C'est une équation du second degré $A \, t^2 + B \, t + C = 0$ avec $A = \frac{g}{2}$, $B = -v_{0y}$ et $C = -h$. Son discriminant vaut :
+
+$$\Delta = B^2 - 4 \, A \, C = v_{0y}^2 + 2 \, g \, h > 0$$
+
+$A > 0$ et $C < 0$ : les racines sont de signes contraires. On garde la racine positive :
+
+$$t = \frac{-B + \sqrt{\Delta}}{2 \, A} = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2 \, g \, h}}{g}$$
+
+Application numérique :
 
 $$t = \frac{-0{,}274 + \sqrt{0{,}274^2 + 2 \times 9{,}81 \times 0{,}40}}{9{,}81} \approx 0{,}259 \text{ s}$$
 

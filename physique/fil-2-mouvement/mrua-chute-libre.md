@@ -178,15 +178,33 @@ Une pièce compacte de 200 g glisse du bord d'un établi haut de 0,80 m et tombe
 
 **Étape 1, accélération.** Seul le poids agit ; la deuxième loi de Newton donne :
 
-$$m \, \vec{a} = m \, \vec{g} \quad \Longrightarrow \quad a = g$$
+$$m \, \vec{a} = m \, \vec{g}$$
+
+On divise les deux membres par la masse $m$, non nulle :
+
+$$\vec{a} = \vec{g} \quad \text{donc} \quad a = g$$
 
 **Étape 2, vitesse au sol.** Relation sans le temps, avec $v_0 = 0$ :
 
-$$v^2 - v_0^2 = 2 \, g \, \Delta x \quad \Longrightarrow \quad v = \sqrt{2 \, g \, \Delta x}$$
+$$v^2 - v_0^2 = 2 \, g \, \Delta x$$
+
+On remplace $v_0$ par 0 :
+
+$$v^2 = 2 \, g \, \Delta x$$
+
+La vitesse est positive : on prend la racine carrée des deux membres.
+
+$$v = \sqrt{2 \, g \, \Delta x}$$
+
+Application numérique :
 
 $$v = \sqrt{2 \times 9{,}81 \times 0{,}80} \approx 3{,}96 \text{ m/s}$$
 
-**Étape 3, durée.** Avec $v = v_0 + g \, t$ et $v_0 = 0$ :
+**Étape 3, durée.** On part de l'expression de la vitesse, avec $v_0 = 0$ :
+
+$$v = v_0 + g \, t = g \, t$$
+
+On divise les deux membres par $g$ :
 
 $$t = \frac{v}{g} = \frac{3{,}96}{9{,}81} \approx 0{,}404 \text{ s}$$
 
@@ -246,7 +264,17 @@ Un axe doit parcourir 90 mm. Son accélération et sa décélération sont limit
 
 **Étape 1, distance d'accélération.** Relation sans le temps :
 
-$$v^2 - v_0^2 = 2 \, a \, \Delta x \quad \Longrightarrow \quad \Delta x = \frac{v^2}{2 \, a}$$
+$$v^2 - v_0^2 = 2 \, a \, \Delta x$$
+
+On remplace $v_0$ par 0 :
+
+$$v^2 = 2 \, a \, \Delta x$$
+
+On divise les deux membres par $2 \, a$ :
+
+$$\Delta x = \frac{v^2}{2 \, a}$$
+
+Application numérique :
 
 $$\Delta x = \frac{0{,}6^2}{2 \times 3} = 0{,}06 \text{ m}$$
 
@@ -254,13 +282,27 @@ $$\Delta x = \frac{0{,}6^2}{2 \times 3} = 0{,}06 \text{ m}$$
 
 **Étape 3, vitesse maximale.** L'axe accélère sur $L / 2$ :
 
-$$v_{\max}^2 = 2 \, a \, \frac{L}{2} = a \, L \quad \Longrightarrow \quad v_{\max} = \sqrt{a \, L}$$
+$$v_{\max}^2 - 0 = 2 \, a \, \frac{L}{2}$$
+
+Le 2 du numérateur et le 2 du dénominateur se simplifient :
+
+$$v_{\max}^2 = a \, L$$
+
+On prend la racine carrée des deux membres, la vitesse étant positive :
+
+$$v_{\max} = \sqrt{a \, L}$$
+
+Application numérique :
 
 $$v_{\max} = \sqrt{3 \times 0{,}090} \approx 0{,}520 \text{ m/s}$$
 
-**Étape 4, durée.** Deux phases identiques :
+**Étape 4, durée.** Pendant l'accélération, $v_{\max} = a \, t_1$ ; on divise par $a$ :
 
-$$t = 2 \, \frac{v_{\max}}{a} = 2 \times \frac{0{,}520}{3} \approx 0{,}35 \text{ s}$$
+$$t_1 = \frac{v_{\max}}{a}$$
+
+Le freinage dure autant que l'accélération :
+
+$$t = 2 \, t_1 = 2 \times \frac{0{,}520}{3} \approx 0{,}35 \text{ s}$$
 
 **Contrôle par l'aire du triangle.**
 
@@ -317,15 +359,31 @@ L'axe X d'une machine à commande numérique déplace un chariot qui, avec sa pi
 
 **Données.** $m = 40$ kg ; $L = 0{,}3$ m ; $a = 5$ m/s² ; $v = 1$ m/s ; frottements négligés.
 
-**Étape 1, phase d'accélération.** Avec $v_0 = 0$ :
+**Étape 1, phase d'accélération.** Avec $v_0 = 0$, la vitesse vaut $v = a \, t_1$ en fin de phase ; on divise par $a$ :
 
-$$t_1 = \frac{v}{a} \qquad d_1 = \frac{1}{2} \, a \, t_1^2 = \frac{v^2}{2 \, a}$$
+$$t_1 = \frac{v}{a}$$
+
+On reporte dans l'expression de la position :
+
+$$d_1 = \frac{1}{2} \, a \, t_1^2 = \frac{1}{2} \, a \, \frac{v^2}{a^2}$$
+
+On simplifie par $a$ :
+
+$$d_1 = \frac{v^2}{2 \, a}$$
+
+Application numérique :
 
 $$t_1 = \frac{1}{5} = 0{,}2 \text{ s} \qquad d_1 = \frac{1^2}{2 \times 5} = 0{,}1 \text{ m}$$
 
 **Étape 2, palier.** La décélération est symétrique de l'accélération :
 
-$$d_2 = L - 2 \, d_1 \qquad t_2 = \frac{d_2}{v}$$
+$$d_2 = L - 2 \, d_1$$
+
+Le palier est parcouru à vitesse constante, $d_2 = v \, t_2$ ; on divise par $v$ :
+
+$$t_2 = \frac{d_2}{v}$$
+
+Application numérique :
 
 $$d_2 = 0{,}3 - 2 \times 0{,}1 = 0{,}1 \text{ m} \qquad t_2 = \frac{0{,}1}{1} = 0{,}1 \text{ s}$$
 

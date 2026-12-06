@@ -181,11 +181,21 @@ On chariote un arbre en acier de diamètre 80 mm avec une vitesse de coupe conse
 
 **Étape 1, vitesse d'un point de la surface.** $V = R \, \omega$ avec $R = D / 2$ et $\omega = 2 \pi N / 60$ :
 
-$$V = \frac{D}{2} \times \frac{2 \pi N}{60} = \frac{\pi D N}{60} \quad \text{(D en m, V en m/s)}$$
+$$V = \frac{D}{2} \times \frac{2 \pi N}{60}$$
+
+Le 2 du numérateur et le 2 du dénominateur se simplifient :
+
+$$V = \frac{\pi D N}{60} \quad \text{(D en m, V en m/s)}$$
 
 **Étape 2, unités d'atelier.** Avec $D$ en mm et $V_c$ en m/min, on multiplie par 60 et on divise par 1000 :
 
-$$V_c = \frac{\pi D N}{1000} \quad \Longrightarrow \quad N = \frac{1000 \, V_c}{\pi \, D}$$
+$$V_c = \frac{\pi D N}{1000}$$
+
+On multiplie les deux membres par 1000, puis on les divise par $\pi \, D$ :
+
+$$N = \frac{1000 \, V_c}{\pi \, D}$$
+
+Application numérique :
 
 $$N = \frac{1000 \times 200}{\pi \times 80} \approx 796 \text{ tr/min}$$
 
@@ -240,19 +250,43 @@ Une roue de diamètre 200 mm roule sans glisser sur un rail horizontal ; son cen
 
 **Étape 1, vitesse angulaire.** Formule de Varignon avec $\overrightarrow{CI} = -r \, \vec{y}$ et $\vec{\Omega} = \Omega_z \, \vec{z}$ :
 
-$$\vec{V}(C) = \vec{V}(I) + \overrightarrow{CI} \wedge \vec{\Omega} = (-r \, \vec{y}) \wedge (\Omega_z \, \vec{z}) = -r \, \Omega_z \, \vec{x}$$
+$$\vec{V}(C) = \vec{V}(I) + \overrightarrow{CI} \wedge \vec{\Omega}$$
 
-$$\Omega_z = -\frac{v}{r} = -\frac{1{,}2}{0{,}1} = -12 \text{ rad/s}$$
+On remplace $\vec{V}(I)$ par $\vec{0}$, puis on sort les nombres du produit vectoriel :
+
+$$\vec{V}(C) = (-r \, \vec{y}) \wedge (\Omega_z \, \vec{z}) = -r \, \Omega_z \, (\vec{y} \wedge \vec{z})$$
+
+La base est directe, donc $\vec{y} \wedge \vec{z} = \vec{x}$ :
+
+$$v \, \vec{x} = -r \, \Omega_z \, \vec{x}$$
+
+On identifie les coordonnées sur $\vec{x}$, puis on divise par $-r$ :
+
+$$v = -r \, \Omega_z \quad \text{donc} \quad \Omega_z = -\frac{v}{r} = -\frac{1{,}2}{0{,}1} = -12 \text{ rad/s}$$
 
 **Étape 2, point haut**, avec $\overrightarrow{HI} = -2 \, r \, \vec{y}$ :
 
-$$\vec{V}(H) = \overrightarrow{HI} \wedge \vec{\Omega} = -2 \, r \, \Omega_z \, \vec{x} = 2 \, v \, \vec{x} = 2{,}4 \, \vec{x}$$
+$$\vec{V}(H) = \vec{V}(I) + \overrightarrow{HI} \wedge \vec{\Omega} = (-2 \, r \, \vec{y}) \wedge (\Omega_z \, \vec{z}) = -2 \, r \, \Omega_z \, \vec{x}$$
+
+On remplace $-r \, \Omega_z$ par $v$ :
+
+$$\vec{V}(H) = 2 \, v \, \vec{x} = 2{,}4 \, \vec{x}$$
 
 **Étape 3, point avant**, avec $\overrightarrow{MI} = -r \, \vec{x} - r \, \vec{y}$ :
 
-$$\vec{V}(M) = \overrightarrow{MI} \wedge \vec{\Omega} = -r \, \Omega_z \, \vec{x} + r \, \Omega_z \, \vec{y} = v \, \vec{x} - v \, \vec{y}$$
+$$\vec{V}(M) = (-r \, \vec{x} - r \, \vec{y}) \wedge (\Omega_z \, \vec{z})$$
 
-$$\|\vec{V}(M)\| = v \sqrt{2} = 1{,}2 \sqrt{2} \approx 1{,}70 \text{ m/s}$$
+On distribue le produit vectoriel, avec $\vec{x} \wedge \vec{z} = -\vec{y}$ et $\vec{y} \wedge \vec{z} = \vec{x}$ :
+
+$$\vec{V}(M) = -r \, \Omega_z \, (-\vec{y}) - r \, \Omega_z \, \vec{x} = -r \, \Omega_z \, \vec{x} + r \, \Omega_z \, \vec{y}$$
+
+On remplace $-r \, \Omega_z$ par $v$ :
+
+$$\vec{V}(M) = v \, \vec{x} - v \, \vec{y}$$
+
+La norme vient du théorème de Pythagore :
+
+$$\|\vec{V}(M)\| = \sqrt{v^2 + v^2} = \sqrt{2 \, v^2} = v \sqrt{2} = 1{,}2 \sqrt{2} \approx 1{,}70 \text{ m/s}$$
 
 **Conclusion.** $\Omega_z = -12$ rad/s ; $V(H) = 2{,}4$ m/s ; $V(M) \approx 1{,}70$ m/s, perpendiculaire à $IM$.
 
@@ -309,11 +343,25 @@ Une presse mécanique transforme la rotation d'une manivelle $OA$ en translation
 
 $$\omega = \frac{2 \pi N}{60} \qquad \vec{V}(A) = R \, \omega \, (-\sin \theta \, \vec{x} + \cos \theta \, \vec{y})$$
 
+Application numérique :
+
 $$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = 3{,}142 \times (-0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}) = -2{,}721 \, \vec{x} + 1{,}571 \, \vec{y} \text{ m/s}$$
 
-**Étape 2, position de $B$.** $AB = L$ et $B$ reste sur l'axe $(O, \vec{x})$ :
+**Étape 2, position de $B$.** $A$ a pour coordonnées $(R \cos \theta \,;\, R \sin \theta)$ et $B$ a pour coordonnées $(x_B \,;\, 0)$. La longueur de la bielle vaut $L$ :
 
-$$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta} = 25 + \sqrt{40\,000 - 1875} \approx 220{,}3 \text{ mm}$$
+$$(x_B - R \cos \theta)^2 + (0 - R \sin \theta)^2 = L^2$$
+
+On retranche $R^2 \sin^2 \theta$ aux deux membres :
+
+$$(x_B - R \cos \theta)^2 = L^2 - R^2 \sin^2 \theta$$
+
+$B$ est à droite de $A$ : on prend la racine positive, puis on ajoute $R \cos \theta$ :
+
+$$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta}$$
+
+Application numérique :
+
+$$x_B = 50 \times 0{,}5 + \sqrt{200^2 - 50^2 \times 0{,}75} = 25 + \sqrt{40\,000 - 1875} \approx 220{,}3 \text{ mm}$$
 
 **Étape 3, direction de la bielle.**
 
@@ -321,7 +369,17 @@ $$\vec{u} = \frac{\overrightarrow{AB}}{L} = \frac{195{,}3 \, \vec{x} - 43{,}3 \,
 
 **Étape 4, équiprojectivité**, avec $\vec{V}(B) = V_{Bx} \, \vec{x}$ :
 
-$$\vec{V}(B) \cdot \vec{u} = \vec{V}(A) \cdot \vec{u} \quad \Longrightarrow \quad V_{Bx} = \frac{\vec{V}(A) \cdot \vec{u}}{u_x}$$
+$$\vec{V}(B) \cdot \vec{u} = \vec{V}(A) \cdot \vec{u}$$
+
+$\vec{V}(B)$ n'a qu'une coordonnée sur $\vec{x}$, donc son produit scalaire avec $\vec{u}$ vaut $V_{Bx} \, u_x$ :
+
+$$V_{Bx} \, u_x = \vec{V}(A) \cdot \vec{u}$$
+
+On divise les deux membres par $u_x$, non nul :
+
+$$V_{Bx} = \frac{\vec{V}(A) \cdot \vec{u}}{u_x}$$
+
+Application numérique :
 
 $$V_{Bx} = \frac{-2{,}721 \times 0{,}976 + 1{,}571 \times (-0{,}217)}{0{,}976} \approx \frac{-2{,}996}{0{,}976} \approx -3{,}07 \text{ m/s}$$
 
