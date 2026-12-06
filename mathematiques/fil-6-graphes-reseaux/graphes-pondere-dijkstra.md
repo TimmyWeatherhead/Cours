@@ -23,11 +23,25 @@ On écrit ce nombre sur l'arête : c'est son **poids**. Un graphe dont les arêt
 
 La **longueur d'une chaîne** devient la somme des poids de ses arêtes. La question naturelle est : quel est le trajet le moins long de M à K ?
 
+::: facile
+Les allées d'un atelier ont des longueurs différentes.
+On écrit la longueur sur chaque arête.
+Ce nombre s'appelle le **poids**.
+On cherche le trajet le plus court.
+:::
+
 ## Le plus court n'est pas le plus direct
 
 Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que 3 + 2 = 5 m.
 
 Essayer tous les trajets à la main devient vite impossible : il en existe des dizaines dès qu'il y a quelques postes. Il faut une **méthode** qui trouve à coup sûr le meilleur, sans tout essayer.
+
+::: facile
+Le chemin direct peut être plus long.
+Un détour peut être plus court.
+Essayer tous les chemins prend trop de temps.
+Il faut une **méthode**.
+:::
 
 ## La marée de certitude
 
@@ -46,6 +60,13 @@ flowchart TB
     W -->|"oui"| T
     W -->|"non"| F["Tableau final :<br/>tous les plus courts"]
 ```
+
+::: facile
+La méthode de **Dijkstra** part du départ.
+À chaque tour, elle prend le sommet le plus proche.
+Sa distance devient sûre.
+Elle avance comme la mer qui monte.
+:::
 
 ## Le vocabulaire
 
