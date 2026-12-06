@@ -1054,5 +1054,32 @@
       "overlap_margin": 2,
       "value_pattern": "\\d+,\\d+"
     }
+  },
+  "katex": {
+    "$comment": "Commandes LaTeX à accolade. Écrites sans barre oblique inverse, ou avec deux (\\\\boldsymbol), KaTeX affiche leur nom en texte (« boldsymboltext… ») : contrôle katex-commande.",
+    "brace_commands": [
+      "boldsymbol",
+      "text",
+      "textbf",
+      "mathrm",
+      "mathbf",
+      "mathit",
+      "operatorname",
+      "frac",
+      "dfrac",
+      "tfrac",
+      "sqrt",
+      "overline",
+      "underline",
+      "overrightarrow",
+      "vec",
+      "hat",
+      "bar",
+      "widehat",
+      "left",
+      "right",
+      "begin",
+      "end"
+    ]
   }
 }
