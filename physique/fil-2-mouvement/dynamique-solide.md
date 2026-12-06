@@ -13,7 +13,11 @@ resume: Le principe fondamental de la dynamique relie les actions mécaniques au
 
 ## Du mouvement à ses causes
 
-La cinématique décrit le mouvement ; la dynamique l'**explique** par les actions mécaniques qui s'exercent sur le solide. Le **principe fondamental de la dynamique** (PFD) affirme qu'il existe des repères, dits **galiléens**, dans lesquels le torseur des actions mécaniques extérieures appliquées à un solide est égal à son torseur dynamique. Pour les mécanismes de l'atelier, le repère lié au bâti de la machine est considéré comme galiléen. La [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md) en est le cas particulier où le torseur dynamique est nul.
+La cinématique décrit le mouvement ; la dynamique l'**explique** par les actions mécaniques qui s'exercent sur le solide.
+
+Le **principe fondamental de la dynamique** (PFD) affirme qu'il existe des repères, dits **galiléens**, dans lesquels le torseur des actions mécaniques extérieures appliquées à un solide est égal à son torseur dynamique.
+
+Pour les mécanismes de l'atelier, le repère lié au bâti de la machine est considéré comme galiléen. La [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md) en est le cas particulier où le torseur dynamique est nul.
 
 ## Le théorème de la résultante dynamique
 
@@ -21,13 +25,17 @@ La résultante du PFD donne le **théorème de la résultante dynamique** : la s
 
 ## Le théorème du moment dynamique autour d'un axe fixe
 
-Pour un solide en rotation autour d'un axe fixe $\Delta$, la projection du moment du PFD sur l'axe donne le **théorème du moment dynamique** : la somme des moments des actions extérieures par rapport à l'axe est égale au produit du **moment d'inertie** $J_\Delta$ par l'**accélération angulaire** $\ddot{\theta}$. Le couple joue le rôle de la force, le moment d'inertie celui de la masse.
+Pour un solide en rotation autour d'un axe fixe $\Delta$, la projection du moment du PFD sur l'axe donne le **théorème du moment dynamique**.
+
+La somme des moments des actions extérieures par rapport à l'axe est égale au produit du **moment d'inertie** $J_\Delta$ par l'**accélération angulaire** $\ddot{\theta}$. Le couple joue le rôle de la force, le moment d'inertie celui de la masse.
 
 ![Translation et rotation : la somme des forces fait accélérer la masse, Σ F = m a ; la somme des moments fait accélérer le moment d'inertie, Σ M = J θ''](img/dyn-analogie.svg)
 
 ## Le moment d'inertie
 
-Le moment d'inertie mesure la résistance d'un solide à la variation de sa vitesse angulaire. Il dépend de la masse **et de sa répartition** autour de l'axe : chaque élément de masse compte avec le carré de sa distance à l'axe. Une couronne résiste deux fois plus qu'un disque plein de même masse et de même rayon ; c'est pourquoi la masse d'un volant d'inertie est concentrée à sa périphérie.
+Le moment d'inertie mesure la résistance d'un solide à la variation de sa vitesse angulaire. Il dépend de la masse **et de sa répartition** autour de l'axe : chaque élément de masse compte avec le carré de sa distance à l'axe.
+
+Une couronne résiste deux fois plus qu'un disque plein de même masse et de même rayon ; c'est pourquoi la masse d'un volant d'inertie est concentrée à sa périphérie.
 
 ```mermaid
 flowchart TB
@@ -49,7 +57,12 @@ $$\sum \vec{F}_{\text{ext}} = m \, \vec{\Gamma}(G / R)$$
 
 $$\sum M_\Delta(\vec{F}_{\text{ext}}) = J_\Delta \, \ddot{\theta}$$
 
-**Ce que cela représente.** La première relation est vectorielle : on la projette sur les axes, comme en statique, avec en plus le terme $m \, \vec{\Gamma}$. La seconde n'est valable que pour une **rotation autour d'un axe fixe** ; elle relie directement le couple moteur, les couples résistants et l'accélération angulaire.
+**Ce que cela représente.**
+
+- **Données.** Les actions mécaniques extérieures, la masse $m$ et, pour une rotation autour d'un axe fixe, le moment d'inertie $J_\Delta$.
+- **Méthode.** On projette la relation vectorielle sur les axes, comme en statique, avec en plus le terme $m \, \vec{\Gamma}$.
+- **Résultat.** La seconde relation relie directement le couple moteur, les couples résistants et l'accélération angulaire.
+- **Interprétation.** Elle n'est valable que pour une **rotation autour d'un axe fixe**.
 
 ## Moments d'inertie usuels et théorème de Huygens
 
@@ -57,7 +70,12 @@ $$J_\Delta = \int r^2 \, \mathrm{d}m \qquad J_{\text{cylindre plein}} = \frac{1}
 
 $$J_\Delta = J_G + m \, d^2$$
 
-**Ce que cela représente.** L'intégrale additionne la contribution de chaque élément de masse, pondérée par le carré de sa distance $r$ à l'axe. Le théorème de Huygens donne le moment d'inertie par rapport à un axe parallèle à l'axe passant par $G$, à la distance $d$ : il est toujours plus grand.
+**Ce que cela représente.**
+
+- **Données.** La masse du solide, sa répartition autour de l'axe et, pour Huygens, la distance $d$ entre les deux axes parallèles.
+- **Méthode.** L'intégrale additionne chaque élément de masse, pondéré par le carré de sa distance $r$ à l'axe.
+- **Résultat.** Le théorème de Huygens donne le moment d'inertie par rapport à un axe parallèle à l'axe passant par $G$.
+- **Interprétation.** Ce moment d'inertie est toujours plus grand que celui calculé par rapport à l'axe passant par $G$.
 
 ![Même masse de 10 kg et même rayon 0,2 m : disque plein J = ½ m R² = 0,2 kg·m², couronne mince J = m R² = 0,4 kg·m²](img/dyn-inertie.svg)
 
@@ -65,7 +83,11 @@ $$J_\Delta = J_G + m \, d^2$$
 
 $$E_c = \frac{1}{2} \, J_\Delta \, \omega^2 \qquad P = C \, \omega$$
 
-**Ce que cela représente.** Ce sont les jumelles de $\frac{1}{2} m v^2$ et de $P = F \, v$. Elles permettent de contrôler un calcul de dynamique par un bilan d'énergie : le travail du couple moteur se retrouve sous forme d'énergie cinétique.
+**Ce que cela représente.**
+
+- **Données.** Le moment d'inertie $J_\Delta$, la vitesse angulaire $\omega$ et le couple $C$.
+- **Résultat.** Ce sont les jumelles de $\frac{1}{2} m v^2$ et de $P = F \, v$.
+- **Interprétation.** Elles permettent de contrôler un calcul de dynamique par un bilan d'énergie : le travail du couple moteur se retrouve sous forme d'énergie cinétique.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -113,7 +135,11 @@ $$\theta = \frac{1}{2} \times 31{,}4 \times 1{,}57 \approx 24{,}7 \text{ rad} \q
 
 ![Démarrage du volant sous 10 N·m : la vitesse angulaire croît de 20 rad/s² jusqu'à 31,4 rad/s en 1,57 s ; l'aire sous la droite, 24,7 rad, est l'angle parcouru ; le travail du couple, 247 J, égale l'énergie stockée](img/dyn-graphe-ex.svg)
 
-**Sur le graphe.** La vitesse angulaire croît en ligne droite : un couple constant donne une accélération angulaire constante, comme une force constante donnait un mouvement uniformément accéléré. L'aire orange est l'angle parcouru ; multipliée par le couple, elle redonne l'énergie stockée dans le volant.
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse angulaire croît en ligne droite : un couple constant donne une accélération angulaire constante.
+- **Aire orange.** Elle est égale à l'angle parcouru ; multipliée par le couple, elle redonne l'énergie stockée dans le volant.
+- **Interprétation.** C'est l'analogue en rotation du mouvement uniformément accéléré produit par une force constante.
 
 # Pièges classiques
 
@@ -177,7 +203,11 @@ print(f"rapport effort / poids : {abs(F) / (m * g):.2f} ; distance de freinage :
 
 ![Freinage de la table de 200 kg : la vitesse passe de 1 m/s à 0 en 0,1 s, distance 5 cm ; l'effort de freinage, 2000 N, dépasse le poids, 1962 N](img/dyn-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, la vitesse décroît en ligne droite et l'aire du triangle donne la distance de freinage, 5 cm. À droite, l'effort de freinage dépasse le poids de la table : les glissières et la vis à billes se dimensionnent sur ce cas dynamique, et non sur le seul poids.
+**Sur le graphe.**
+
+- **À gauche.** La vitesse décroît en ligne droite ; l'aire du triangle donne la distance de freinage, 5 cm.
+- **À droite.** L'effort de freinage dépasse le poids de la table.
+- **Interprétation.** Les glissières et la vis à billes se dimensionnent sur ce cas dynamique, et non sur le seul poids.
 
 ## Exercice 2 — Le balourd d'une broche
 
@@ -231,11 +261,16 @@ print(f"balourd admissible pour 10 N à 6000 tr/min : m r < {10 / w**2 * 1e6:.1f
 
 ![Effort dû à un balourd de 20 g à 100 mm en fonction de la fréquence de rotation : parabole, 197 N à 3000 tr/min, 790 N à 6000 tr/min ; pour rester sous 10 N à 6000 tr/min, m r doit rester sous 25 g·mm](img/dyn-graphe-ex2.svg)
 
-**Sur le graphe.** L'effort croît comme le carré de la fréquence de rotation : entre 3000 et 6000 tr/min, il est multiplié par 4. C'est pourquoi les broches rapides sont équilibrées avec une précision de quelques grammes-millimètres.
+**Sur le graphe.**
+
+- **Courbe.** L'effort croît comme le carré de la fréquence de rotation : entre 3000 et 6000 tr/min, il est multiplié par 4.
+- **Interprétation.** C'est pourquoi les broches rapides sont équilibrées avec une précision de quelques grammes-millimètres.
 
 ## Exercice 3 — Le démarrage d'une broche de tour (exercice pivot : choix d'une motorisation)
 
-Une broche de tour porte un mandrin de moment d'inertie $J_m = 0{,}08$ kg·m² et une pièce cylindrique pleine en acier ($\rho = 7850$ kg/m³) de longueur 200 mm, montée sur l'axe de la broche. Le moteur fournit un couple maximal de 15 N·m. On souhaite atteindre 2000 tr/min en 2 s, à accélération angulaire constante ; on néglige l'inertie du rotor du moteur et les frottements.
+Une broche de tour porte un mandrin de moment d'inertie $J_m = 0{,}08$ kg·m² et une pièce cylindrique pleine en acier ($\rho = 7850$ kg/m³) de longueur 200 mm, montée sur l'axe de la broche.
+
+Le moteur fournit un couple maximal de 15 N·m. On souhaite atteindre 2000 tr/min en 2 s, à accélération angulaire constante ; on néglige l'inertie du rotor du moteur et les frottements.
 
 ![Broche de tour : moteur de couple maximal 15 N·m, broche, mandrin de 0,08 kg·m² et pièce en acier de 200 mm de long, de diamètre 120 mm ou 240 mm en variante ; objectif 2000 tr/min en 2 s](img/dyn-montage.svg)
 
@@ -299,7 +334,11 @@ print(f"puissance en fin de montée (Ø 120) : {J * w / 2 * w:.0f} W ; énergie 
 
 ![Montée à 209 rad/s : 2 s avec la pièce de diamètre 120 mm (J = 0,112 kg·m², 11,7 N·m) ; avec la pièce de diamètre 240 mm (J = 0,591 kg·m²), il faudrait 61,9 N·m, et 15 N·m donnent une montée de 8,3 s](img/dyn-graphe-ex3.svg)
 
-**Sur le graphe.** Sous un couple constant, la vitesse angulaire croît en ligne droite, avec une pente $C / J$. La droite orange, cinq fois moins pentue que la bleue, traduit l'effet du diamètre : doubler le diamètre de la pièce multiplie son moment d'inertie par 16, et le temps de montée de la broche passe de 2 s à plus de 8 s.
+**Sur le graphe.**
+
+- **Droites.** Sous un couple constant, la vitesse angulaire croît en ligne droite, avec une pente $C / J$.
+- **Droite orange.** Elle est cinq fois moins pentue que la bleue : doubler le diamètre de la pièce multiplie son moment d'inertie par 16.
+- **Interprétation.** Le temps de montée de la broche passe de 2 s à plus de 8 s ; il faudrait 61,9 N·m pour tenir les 2 s.
 
 # Ce qu'il faut retenir
 

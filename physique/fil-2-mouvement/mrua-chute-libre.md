@@ -19,7 +19,9 @@ On appelle **accélération** la variation de vitesse par unité de temps :
 
 $$a = \frac{\Delta v}{\Delta t}$$
 
-Elle s'exprime en mètres par seconde par seconde, notés m/s². Une accélération de 5 m/s² signifie que la vitesse gagne 5 m/s à chaque seconde. Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue. En Terminale, l'accélération sera définie comme la dérivée de la vitesse par rapport au temps.
+Elle s'exprime en mètres par seconde par seconde, notés m/s². Une accélération de 5 m/s² signifie que la vitesse gagne 5 m/s à chaque seconde.
+
+Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue. En Terminale, l'accélération sera définie comme la dérivée de la vitesse par rapport au temps.
 
 ## Pourquoi l'accélération reste constante : la deuxième loi de Newton
 
@@ -66,7 +68,12 @@ $$x(t) = x_0 + v_0 \, t + \frac{1}{2} \, a \, t^2$$
 
 $$v^2 - v_0^2 = 2 \, a \, (x - x_0)$$
 
-**Ce que cela représente.** La première relation traduit la définition de l'accélération : la vitesse gagne $a$ à chaque seconde, donc $a \, t$ en $t$ secondes. La deuxième se lit sur le graphe de la vitesse : la distance parcourue est l'**aire sous la droite** $v(t)$, qui se découpe en un rectangle de hauteur $v_0$, d'aire $v_0 \, t$, et un triangle de base $t$ et de hauteur $a \, t$, d'aire $\frac{1}{2} a t^2$. La troisième s'obtient en éliminant $t$ entre les deux premières ; elle sert quand l'énoncé donne une distance sans donner de durée. On la retrouvera avec le théorème de l'énergie cinétique.
+**Ce que cela représente.**
+
+- **Données.** Une vitesse initiale $v_0$ et une accélération $a$ constante pendant une durée $t$.
+- **Méthode.** La vitesse gagne $a$ à chaque seconde, donc $a \, t$ en $t$ secondes. La distance est l'**aire sous la droite** $v(t)$ : un rectangle d'aire $v_0 \, t$ plus un triangle de base $t$ et de hauteur $a \, t$.
+- **Résultat.** On obtient $v(t)$ et $x(t)$ ; en éliminant $t$ entre les deux, on obtient la troisième relation.
+- **Interprétation.** La troisième relation sert quand l'énoncé donne une distance sans durée. On la retrouvera avec le théorème de l'énergie cinétique.
 
 ![Vitesse v(t) = 0,4 + 2 t pendant 1 s : l'aire sous la droite vaut 1,4 m, somme d'un rectangle de 0,4 m (terme v0 t) et d'un triangle de 1,0 m (terme a t² / 2)](img/mru-aire.svg)
 
@@ -124,7 +131,11 @@ L'axe s'arrête en 10 cm et en 0,2 s.
 
 ![Arrêt d'urgence : la vitesse passe de 1 m/s à 0 en 0,2 s, avec une pente de −5 m/s² ; l'aire du triangle sous la droite vaut 0,1 m, la distance d'arrêt](img/mru-graphe-ex.svg)
 
-**Sur le graphe.** La vitesse décroît en ligne droite, de 1 m/s à 0, avec une pente de −5 m/s² : c'est la décélération constante. L'aire orange du triangle sous la droite vaut 0,1 m ; elle confirme le résultat obtenu par la relation sans le temps, par une méthode indépendante.
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse décroît en ligne droite, de 1 m/s à 0, avec une pente de −5 m/s² : c'est la décélération constante.
+- **Aire orange.** Le triangle sous la droite a une aire de 0,1 m.
+- **Interprétation.** L'aire confirme, par une méthode indépendante, la distance d'arrêt obtenue avec la relation sans le temps.
 
 # Pièges classiques
 
@@ -195,7 +206,11 @@ for k in range(5):
 
 ![Chute de la pièce : positions toutes les 0,1 s de plus en plus espacées ; la vitesse est une droite de pente 9,81 m/s² qui atteint 3,96 m/s à 0,40 s ; l'aire sous la droite vaut 0,8 m](img/mru-graphe-ex1.svg)
 
-**Sur le graphe.** À gauche, les positions relevées toutes les 0,1 s sont de plus en plus espacées : la pièce parcourt chaque intervalle plus vite que le précédent. À droite, la vitesse croît en ligne droite, de pente $g$ ; l'aire orange sous la droite, entre 0 et 0,40 s, vaut 0,8 m, la hauteur de l'établi.
+**Sur le graphe.**
+
+- **À gauche.** Les positions relevées toutes les 0,1 s sont de plus en plus espacées : la pièce parcourt chaque intervalle plus vite que le précédent.
+- **À droite.** La vitesse croît en ligne droite, avec une pente $g$ ; l'aire orange entre 0 et 0,40 s vaut 0,8 m.
+- **Interprétation.** L'aire sous la courbe de vitesse redonne la hauteur de l'établi : le calcul est cohérent.
 
 ## Exercice 2 — Une course trop courte pour un palier
 
@@ -255,7 +270,11 @@ if 2 * d_acc > course:
 
 ![Course de 90 mm : le trapèze prévu exigerait 120 mm ; le profil réel est un triangle qui culmine à 0,52 m/s à 0,17 s et s'arrête à 0,35 s, d'aire 90 mm](img/mru-graphe-ex2.svg)
 
-**Sur le graphe.** Le trapèze gris en pointillés est le profil prévu : il monterait jusqu'à la vitesse maximale en rouge, mais son aire dépasserait la course. Le profil réel, en bleu, est un triangle qui culmine à 0,52 m/s ; son aire orange vaut exactement les 90 mm à parcourir.
+**Sur le graphe.**
+
+- **Trapèze gris.** C'est le profil prévu : il monterait jusqu'à la vitesse maximale, en rouge, mais son aire dépasserait la course.
+- **Triangle bleu.** C'est le profil réel : il culmine à 0,52 m/s, et son aire orange vaut exactement 90 mm.
+- **Interprétation.** Sur une course trop courte, l'axe n'atteint jamais sa vitesse maximale : il accélère puis freine aussitôt.
 
 ## Exercice 3 — Le déplacement d'un axe de machine (exercice pivot : usinage)
 
@@ -314,7 +333,12 @@ print(f"force motrice : {m * a:.0f} N à l'accélération, 0 N au palier, {-m * 
 
 ![Profil de la course de 300 mm : 0,2 s d'accélération sur 100 mm avec une force de 200 N, 0,1 s de palier sur 100 mm sans force, 0,2 s de décélération sur 100 mm avec −200 N ; la position atteint 0,3 m à 0,5 s](img/mru-graphe-ex3.svg)
 
-**Sur le graphe.** En haut, les trois aires colorées sous le trapèze de vitesse valent chacune 100 mm : l'accélération et la décélération consomment à elles deux les deux tiers de la course. En bas, la position décrit un arc de parabole, une droite au palier, puis un arc qui s'aplatit jusqu'à 0,3 m. Les forces inscrites en haut rappellent que le moteur ne travaille à effort constant que pendant les phases où la vitesse varie.
+**Sur le graphe.**
+
+- **En haut.** Les trois aires colorées sous le trapèze de vitesse valent chacune 100 mm.
+- **En bas.** La position décrit un arc de parabole, une droite au palier, puis un arc qui s'aplatit jusqu'à 0,3 m.
+- **Forces.** Le moteur ne pousse ou ne retient le chariot que pendant les phases où la vitesse varie.
+- **Interprétation.** L'accélération et la décélération consomment à elles deux les deux tiers de la course.
 
 # Ce qu'il faut retenir
 
