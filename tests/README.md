@@ -2,12 +2,13 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1020 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1055 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 164 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 172 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
+| Cours | outils de l'agent texte français `tests/test_french_text.py` | 27 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
@@ -291,6 +292,19 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics. | — |
 
 
+### Agent texte français : français professionnel, passes après le humaniseur, sens intact (8)
+
+| Test | Code vérifié |
+|---|---|
+| Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets ». | `typo-guillemets` |
+| Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien. | — |
+| Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof et le humaniseur ; les vérificateurs peuvent corriger ses cours. | — |
+| Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »). | `agents` |
+| Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
+| Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé. | — |
+| Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe ». | `orthographe` |
+| Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -437,6 +451,40 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté. | — |
 | Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés. | `tic-ia` |
 
+
+# 1 sexies. Dépôt Cours : les outils de l'agent texte français (27)
+
+`tests/test_french_text.py` : profils standard et accessible (MDPH), typographie, usage, sigles, texte facile à lire, outil `tools/check_french.py`. Tests unitaires, sans simulation (un dossier temporaire pour l'outil en ligne de commande).
+
+| Test |
+|---|
+| Texte français : un texte professionnel (typographie, sigle expliqué, titre d'œuvre en italique, code, lien) ne déclenche rien. |
+| Texte français : deux profils, « standard » (lecteur B2 du CECRL) et « accessible » (A2 du CECRL, degré 3 de l'ANLCI), chacun avec ses sources. |
+| Texte français : un profil inconnu est refusé avec un message clair. |
+| Texte français : chaque règle d'orthographe, d'usage ou de registre cite le dictionnaire ou l'ouvrage qui la fonde. |
+| Texte français : une espace avant « : ; ! ? », sauf dans le code, les formules, les adresses et les titres d'œuvres en italique. |
+| Texte français : les guillemets droits sont refusés dans le texte, les chevrons « » sont attendus avec leurs espaces. |
+| Texte français : les capitales gardent leur accent (« État », « À partir », « Équation »), sans toucher aux mots anglais. |
+| Texte français : « œ » est écrit en ligature (cœur, œuvre, nœud, œil, manœuvre). |
+| Texte français : trois points sont un signe unique, les points de suspension « … » (avertissement). |
+| Texte français : les fautes courantes (« quelque soit », « malgré que », « pallier à », « parmis », « language », « au jour d'aujourd'hui ») sont des erreurs. |
+| Texte français : anglicismes (« impacter », « deadline ») et mots familiers (« truc », « super », « maths ») sont signalés (avertissement). |
+| Texte français : les formes correctes voisines (« quel que soit », « pallier ce défaut », « langage ») ne sont pas signalées. |
+| Texte français : les lignes imposées par une autre règle du vérificateur (lien de fin vers l'annuaire de ressources) ne sont pas relues. |
+| Texte français : un sigle employé sans être développé à sa première apparition est signalé (avertissement). |
+| Texte français : « bureau des méthodes (BM) » et « BM (bureau des méthodes) » expliquent le sigle pour tout le cours. |
+| Texte français : les sigles d'usage courant de la liste (PDF, ISO…) et les chiffres romains (XIX, IV) passent sans explication. |
+| Texte accessible : des phrases courtes, actives et affirmatives ne déclenchent rien. |
+| Texte accessible : une phrase de plus de 15 mots est une erreur (une idée par phrase). |
+| Texte accessible : négation, voix passive et subjonctif sont signalés (avertissement), avec la tournure à préférer. |
+| Texte accessible : l'italique est refusé (lecteurs dyslexiques) ; le gras reste permis pour l'important. |
+| Texte accessible : tout sigle, même courant, est expliqué dans le texte facile lui-même (erreur sinon). |
+| Texte accessible : les nombres s'écrivent en chiffres (« 3 flèches », pas « trois flèches ») ; « un » et « une » restent des mots. |
+| Texte accessible : point-virgule et parenthèses longues sont signalés : une phrase par idée. |
+| Texte accessible : un passage d'au moins 20 mots à la lisibilité de Kandel et Moles sous 70 est signalé (avertissement). |
+| Texte français : l'outil liste les remarques d'un cours avec leur ligne et rend 1 s'il y a une erreur. |
+| Texte français : un cours sans faute rend 0 et le dit. |
+| Texte français : sans argument, l'outil affiche son mode d'emploi et rend 2. |
 
 # 2. Dépôt site-cours : les tests du site (787)
 
