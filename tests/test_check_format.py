@@ -390,6 +390,21 @@ class TestCommon(BaseTest):
         """Lien externe non verifie ici."""
         self.assertOnly(self.check(self.replace_in_model('(derivation.md)', '(https://exemple.fr/derivation)')))
 
+    def test_diagram_box_to_missing_course(self):
+        """Case de schéma cliquable vers un cours introuvable."""
+        it = IT_COURSE + '\n```mermaid\nflowchart TB\n    A["Suite"]\n    click A href "absent.md"\n```\n'
+        self.assertOnly(self.check(it=it), 'mermaid-lien')
+
+    def test_diagram_box_to_unknown_box(self):
+        """Lien de schéma posé sur une case qui n'existe pas."""
+        it = IT_COURSE + '\n```mermaid\nflowchart TB\n    A["Suite"]\n    click B href "https://exemple.fr"\n```\n'
+        self.assertOnly(self.check(it=it), 'mermaid-lien')
+
+    def test_diagram_box_to_existing_course(self):
+        """Case de schéma cliquable vers un cours present."""
+        report = self.check(self.replace_in_model('flowchart TB\n', 'flowchart TB\n    click A href "derivation.md#les-formules"\n'))
+        self.assertOnly(report)
+
     def test_code_block_not_read_as_text(self):
         """Un bloc de code n'est pas lu comme du texte."""
         it = IT_COURSE + '\n```python\n# Les design patterns\n### commentaire\n```\n'
