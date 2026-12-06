@@ -948,7 +948,7 @@ def written_model() -> str:
 
 
 def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the humanizer's passes (courses of its folders), then the checking agent's passes."""
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the humanizer's passes (courses of its folders), then the French text agent's passes (courses of its folders), then the checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
     checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
@@ -957,12 +957,16 @@ def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabu
         if cf.in_folders(name, cf.WRITING_FOLDERS) and path.name != 'index.md':
             kept = hz.invariants_fingerprint(path.read_text(encoding='utf-8'))
             humanized = cf.agent('humaniseur')['passes'] if cf.in_folders(name, cf.HUMANIZER_FOLDERS) else 0
+            proofread = cf.agent('texte-fr')['passes'] if cf.in_folders(name, cf.FRENCH_TEXT_FOLDERS) else 0
             journal['courses'][name] = [
                 {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, passes + 1)
             ] + [
                 {'agent': 'humaniseur', 'pass': n, 'date': '2026-12-06', 'findings': 'Tics retirés, rythme varié.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, humanized + 1)
+            ] + [
+                {'agent': 'texte-fr', 'pass': n, 'date': '2026-12-06', 'findings': 'Typographie et orthographe relues.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
+                for n in range(1, proofread + 1)
             ] + [
                 {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path), 'invariants': kept}
                 for n in range(1, checks + 1)
@@ -1468,6 +1472,81 @@ class TestHumanizer(BaseTest):
         self.assertEqual(entry['invariants'], before)
         self.assertEqual(journal['courses'][name][2]['invariants'], before)
         self.assertEqual(entry['focus'], cf.agent('humaniseur')['focus'][0])
+
+
+class TestFrenchText(BaseTest):
+    """The French text agent: professional French in its folders, its passes after the humanizer's, meaning kept."""
+
+    def setUp(self):
+        TestAgents.setUp(self)
+        for name in ('HUMANIZER_FOLDERS', 'FRENCH_TEXT_FOLDERS'):
+            patcher = mock.patch.object(cf, name, [WRITTEN_FOLDER])
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    journal_check = TestHumanizer.journal_check
+    repo = TestHumanizer.repo
+    entries = TestHumanizer.entries
+
+    def test_proofread_model_reports_nothing(self):
+        """Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien."""
+        self.assertOnly(self.journal_check())
+
+    def test_registry_lists_the_french_text_agent(self):
+        """Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof et le humaniseur ; les vérificateurs peuvent corriger ses cours."""
+        agent = cf.agent('texte-fr')
+        self.assertEqual(agent['passes'], 3)
+        for site in ('cnrtl.fr', 'lerobert.com', 'larousse.fr', 'rm.coe.int', 'illettrisme.org'):
+            with self.subTest(source=site):
+                self.assertTrue(any(site in source for source in agent['sources']))
+        self.assertEqual(agent['after'], ['prof', 'humaniseur'])
+        self.assertEqual(agent['amends'], ['prof', 'humaniseur'])
+        self.assertTrue(agent['keeps_invariants'])
+        self.assertEqual(agent['profiles'], ['standard', 'accessible'])
+        for checker in ('verificateur', 'verificateur-python'):
+            self.assertIn('texte-fr', cf.agent(checker)['amends'])
+            self.assertIn('texte-fr', cf.agent(checker)['after'])
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_spelling_mistake_in_a_proofread_folder(self):
+        """Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe »."""
+        chapter = WRITTEN_CHAPTER.replace("On découpe l'aire en rectangles fins.", "Quelque soit la fonction, on découpe l'aire en rectangles fins.", 1)
+        self.assertOnly(self.journal_check(chapter=chapter), 'orthographe')
+
+    def test_typography_in_a_proofread_folder(self):
+        """Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets »."""
+        chapter = WRITTEN_CHAPTER.replace("On découpe l'aire en rectangles fins.", 'On découpe l\'aire en "rectangles" fins.', 1)
+        self.assertOnly(self.journal_check(chapter=chapter), 'typo-guillemets')
+
+    def test_mistake_outside_the_proofread_folders(self):
+        """Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé."""
+        chapter = WRITTEN_CHAPTER.replace("On découpe l'aire en rectangles fins.", "Quelque soit la fonction, on découpe l'aire en rectangles fins.", 1)
+        with mock.patch.object(cf, 'FRENCH_TEXT_FOLDERS', []):
+            self.assertOnly(self.journal_check(chapter=chapter))
+
+    def test_missing_french_text_passes(self):
+        """Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents »."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = [e for e in journal['courses'][name] if not (e['agent'] == 'texte-fr' and e['pass'] == 3)]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_french_text_before_the_humanizer(self):
+        """Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »)."""
+        def swap(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            entries = journal['courses'][name]
+            mine = [e for e in entries if e['agent'] == 'texte-fr']
+            others = [e for e in entries if e['agent'] != 'texte-fr']
+            journal['courses'][name] = others[:3] + mine + others[3:]
+        self.assertOnly(self.journal_check(swap), 'agents')
+
+    def test_french_text_changed_the_meaning(self):
+        """Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie »."""
+        def alter(root, journal):
+            for entry in self.entries(journal, 'texte-fr') + self.entries(journal, 'verificateur'):
+                entry['invariants'] = 'a' * cf.FINGERPRINT_LENGTH
+        self.assertOnly(self.journal_check(alter), 'sens-modifie')
 
 
 class TestReport(BaseTest):
