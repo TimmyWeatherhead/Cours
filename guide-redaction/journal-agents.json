@@ -6697,6 +6697,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "5ca7d027e6dd",
         "invariants": "d62aca22c18c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la relecture du vérificateur : conditions de Bellman-Ford et de A* ajoutées au texte, aucune valeur des dessins touchée. Dessins inchangés.",
+        "fingerprint": "5ca7d027e6dd",
+        "invariants": "d62aca22c18c",
+        "drawings": "dfb37e5a1ff2"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
@@ -7185,6 +7195,16 @@
         "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
         "fingerprint": "d31af1fff0e9",
         "invariants": "c51813da1189"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite après la relecture du vérificateur : seul le piège n°2 change (B atteint en quatrième position, conforme à l'ordre M, A, C, B, D, E, K du dessin de l'exercice 1). Dessins inchangés.",
+        "fingerprint": "d31af1fff0e9",
+        "invariants": "c51813da1189",
+        "drawings": "67df6c1693d3"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md": [
