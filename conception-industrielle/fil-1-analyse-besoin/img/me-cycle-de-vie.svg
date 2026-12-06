@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <title>Cycle de vie du moyen de palettisation : six situations de vie, livraison et installation, puis production normale reliée au changement de format, au nettoyage et à la maintenance, puis arrêt et démantèlement ; la production normale et la maintenance sont encadrées en bleu</title>
+  <rect x="5" y="5" width="990" height="460" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="500.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Le cycle de vie du moyen de palettisation : six situations de vie</text>
+  <rect x="30" y="200" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="30" y="200" width="190" height="80" rx="8" fill="#6b7280" opacity="0.12"/>
+  <rect x="30" y="200" width="190" height="80" rx="8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="125.0" y="222.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S1 Livraison</text>
+  <text x="125.0" y="239.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">et installation</text>
+  <text x="125.0" y="270.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">cariste, sol, énergies</text>
+  <rect x="405" y="200" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="405" y="200" width="190" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="405" y="200" width="190" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <rect x="401" y="196" width="198" height="88" rx="10" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="500.0" y="222.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S2 Production</text>
+  <text x="500.0" y="239.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">normale</text>
+  <text x="500.0" y="270.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">cartons, palettes, opérateur</text>
+  <rect x="780" y="200" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="780" y="200" width="190" height="80" rx="8" fill="#6b7280" opacity="0.12"/>
+  <rect x="780" y="200" width="190" height="80" rx="8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="875.0" y="222.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S6 Arrêt</text>
+  <text x="875.0" y="239.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">et démantèlement</text>
+  <text x="875.0" y="270.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">cariste, déchets, sol</text>
+  <rect x="405" y="60" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="405" y="60" width="190" height="80" rx="8" fill="#6b7280" opacity="0.12"/>
+  <rect x="405" y="60" width="190" height="80" rx="8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="500.0" y="82.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S3 Changement</text>
+  <text x="500.0" y="99.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">de format</text>
+  <text x="500.0" y="130.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">opérateur, cartons de 8 kg</text>
+  <rect x="160" y="350" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="160" y="350" width="190" height="80" rx="8" fill="#6b7280" opacity="0.12"/>
+  <rect x="160" y="350" width="190" height="80" rx="8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="255.0" y="376.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S4 Nettoyage</text>
+  <text x="255.0" y="420.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">poussière de farine, opérateur</text>
+  <rect x="650" y="350" width="190" height="80" rx="8" fill="#ffffff"/>
+  <rect x="650" y="350" width="190" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="650" y="350" width="190" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <rect x="646" y="346" width="198" height="88" rx="10" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="745.0" y="376.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">S5 Maintenance</text>
+  <text x="745.0" y="420.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">technicien, pièces de rechange</text>
+  <line x1="220.0" y1="240.0" x2="403.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+  <polygon points="403.0,240.0 391.9,244.7 391.9,235.3" fill="#1f2937"/>
+  <line x1="595.0" y1="240.0" x2="778.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+  <polygon points="778.0,240.0 766.9,244.7 766.9,235.3" fill="#1f2937"/>
+  <line x1="480.0" y1="198.0" x2="480.0" y2="142.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="480.0,142.0 483.9,151.2 476.1,151.2" fill="#6b7280"/>
+  <line x1="520.0" y1="142.0" x2="520.0" y2="198.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="520.0,198.0 516.1,188.8 523.9,188.8" fill="#6b7280"/>
+  <line x1="420.0" y1="282.0" x2="320.0" y2="348.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="320.0,348.0 325.5,339.7 329.8,346.2" fill="#6b7280"/>
+  <line x1="300.0" y1="348.0" x2="400.0" y2="282.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="400.0,282.0 394.5,290.3 390.2,283.8" fill="#6b7280"/>
+  <line x1="580.0" y1="282.0" x2="680.0" y2="348.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="680.0,348.0 670.2,346.2 674.5,339.7" fill="#6b7280"/>
+  <line x1="700.0" y1="348.0" x2="600.0" y2="282.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="600.0,282.0 609.8,283.8 605.5,290.3" fill="#6b7280"/>
+  <text x="500.0" y="455.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Le produit revient à la production normale après chaque situation grise du centre.</text>
+  <text x="125.0" y="185.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">début de vie</text>
+  <text x="875.0" y="185.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">fin de vie</text>
+</svg>

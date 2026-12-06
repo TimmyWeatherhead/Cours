@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500">
+  <title>Grille de dépouillement des trois offres, notes de 0 à 4 du cours précédent : le critère C1 de flexibilité F0, cadence au nouveau format d'au moins 24 palettes par heure, élimine le manipulateur assisté (18 palettes par heure). Palettiseur à couches : notes 4, 4, 2, 4, 2, N = 3,60, S = 0,90, coût global 0,358 M€, valeur 2,51 par M€ ; robot polyarticulé : notes 4, 3, 4, 2, 4, N = 3,45, S = 0,86, coût global 0,322 M€, valeur 2,68 par M€, retenu.</title>
+  <rect x="5" y="5" width="970" height="490" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="490.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Grille de dépouillement du moyen de palettisation</text>
+  <rect x="30" y="62" width="920" height="34" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+  <text x="225.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Critère (fonction, classe, niveau, limite)</text>
+  <text x="460.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Poids</text>
+  <text x="580.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">A : couches</text>
+  <text x="740.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">B : robot</text>
+  <text x="885.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">C : manipulateur</text>
+  <rect x="30" y="96" width="920" height="34" rx="0" fill="#dc2626" opacity="0.08"/>
+  <rect x="30" y="96" width="920" height="34" rx="0" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <line x1="30.0" y1="96.0" x2="950.0" y2="96.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="40.0" y="118.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="start">C1 cadence, FP1 (F0) : ≥ 24 palettes/h</text>
+  <text x="460.0" y="118.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">0,35</text>
+  <text x="580.0" y="118.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">30 → 4</text>
+  <text x="740.0" y="118.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">28 → 4</text>
+  <text x="885.0" y="118.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">18 : éliminée</text>
+  <line x1="30.0" y1="130.0" x2="950.0" y2="130.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="40.0" y="152.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">C2 bruit, FC6 (F1) : ≤ 75 dB(A), limite 78</text>
+  <text x="460.0" y="152.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">0,35</text>
+  <text x="580.0" y="152.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">74 dB(A) → 4</text>
+  <text x="740.0" y="152.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">75,5 dB(A) → 3</text>
+  <text x="885.0" y="152.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">—</text>
+  <line x1="30.0" y1="164.0" x2="950.0" y2="164.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="40.0" y="186.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">C3 changement de format, FC8 (F2) : ≤ 15 min, limite 20</text>
+  <text x="460.0" y="186.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">0,15</text>
+  <text x="580.0" y="186.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">18 min → 2</text>
+  <text x="740.0" y="186.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">12 min → 4</text>
+  <text x="885.0" y="186.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">—</text>
+  <line x1="30.0" y1="198.0" x2="950.0" y2="198.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="40.0" y="220.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">C4 formation, FC1 (F3) : ≤ 2 jours, limite 4</text>
+  <text x="460.0" y="220.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">0,10</text>
+  <text x="580.0" y="220.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">2 j → 4</text>
+  <text x="740.0" y="220.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">3 j → 2</text>
+  <text x="885.0" y="220.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">—</text>
+  <line x1="30.0" y1="232.0" x2="950.0" y2="232.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="40.0" y="254.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">C5 maintenance, FC2 (F2) : ≤ 2 h/sem., limite 3</text>
+  <text x="460.0" y="254.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">0,05</text>
+  <text x="580.0" y="254.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">2,5 h → 2</text>
+  <text x="740.0" y="254.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">2 h → 4</text>
+  <text x="885.0" y="254.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">—</text>
+  <line x1="30.0" y1="266.0" x2="950.0" y2="266.0" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="40.0" y="288.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">note globale N = Σ wᵢnᵢ (sur 4)</text>
+  <text x="580.0" y="288.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">3,60</text>
+  <text x="740.0" y="288.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">3,45</text>
+  <text x="885.0" y="288.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">éliminée</text>
+  <line x1="30.0" y1="300.0" x2="950.0" y2="300.0" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="40.0" y="322.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">satisfaction S = N / 4</text>
+  <text x="580.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">0,90</text>
+  <text x="740.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">0,86</text>
+  <text x="885.0" y="322.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">éliminée</text>
+  <line x1="30.0" y1="334.0" x2="950.0" y2="334.0" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="40.0" y="356.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">coût global C sur 7 ans (M€)</text>
+  <text x="580.0" y="356.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">0,358</text>
+  <text x="740.0" y="356.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">0,322</text>
+  <text x="885.0" y="356.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">éliminée</text>
+  <line x1="30.0" y1="368.0" x2="950.0" y2="368.0" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="40.0" y="390.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">valeur V = S / C (par M€)</text>
+  <text x="580.0" y="390.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">2,51</text>
+  <text x="740.0" y="390.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">2,68</text>
+  <text x="885.0" y="390.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">éliminée</text>
+  <rect x="30" y="62" width="920" height="340" rx="0" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="420.0" y1="62.0" x2="420.0" y2="402.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="500.0" y1="62.0" x2="500.0" y2="402.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="660.0" y1="62.0" x2="660.0" y2="402.0" stroke="#6b7280" stroke-width="1"/>
+  <line x1="820.0" y1="62.0" x2="820.0" y2="402.0" stroke="#6b7280" stroke-width="1"/>
+  <rect x="660" y="368" width="160" height="34" rx="0" fill="#2563eb" opacity="0.15"/>
+  <rect x="660" y="368" width="160" height="34" rx="0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="490.0" y="442.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">C sort au premier critère : on ne calcule pas sa note. Entre A et B, la valeur départage.</text>
+  <text x="490.0" y="466.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">B l'emporte : 2,68 contre 2,51 par million d'euros.</text>
+</svg>

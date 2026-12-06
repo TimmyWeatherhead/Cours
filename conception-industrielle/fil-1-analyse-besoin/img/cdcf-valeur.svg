@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580">
+  <title>Satisfaction S en fonction du coût global C, en millions d'euros, avec les droites d'iso-valeur S = V × C pour V = 1, 2 et 4 par M€ (en gris), V = 2,51 (orange, passe par l'offre A à 0,358 M€ et 0,90) et V = 2,68 (bleu, passe par l'offre B à 0,322 M€ et 0,86). L'offre C (0,102 M€ et 0,65, valeur 6,37) est barrée en rouge sur sa droite d'iso-valeur : éliminée sur le critère F0 de cadence.</title>
+  <rect x="5" y="5" width="890" height="570" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Valeur des offres : satisfaction S en fonction du coût global C</text>
+  <line x1="90.0" y1="500.0" x2="90.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="90.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,00</text>
+  <line x1="175.0" y1="500.0" x2="175.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="175.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,05</text>
+  <line x1="175.0" y1="500.0" x2="175.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="260.0" y1="500.0" x2="260.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="260.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,10</text>
+  <line x1="260.0" y1="500.0" x2="260.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="345.0" y1="500.0" x2="345.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="345.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,15</text>
+  <line x1="345.0" y1="500.0" x2="345.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="430.0" y1="500.0" x2="430.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="430.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,20</text>
+  <line x1="430.0" y1="500.0" x2="430.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="515.0" y1="500.0" x2="515.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="515.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,25</text>
+  <line x1="515.0" y1="500.0" x2="515.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="600.0" y1="500.0" x2="600.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="600.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,30</text>
+  <line x1="600.0" y1="500.0" x2="600.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="685.0" y1="500.0" x2="685.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="685.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,35</text>
+  <line x1="685.0" y1="500.0" x2="685.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="770.0" y1="500.0" x2="770.0" y2="506.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="770.0" y="524.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,40</text>
+  <line x1="770.0" y1="500.0" x2="770.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="84.0" y1="500.0" x2="90.0" y2="500.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="504.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,0</text>
+  <line x1="84.0" y1="420.0" x2="90.0" y2="420.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="424.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+  <line x1="90.0" y1="420.0" x2="770.0" y2="420.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="84.0" y1="340.0" x2="90.0" y2="340.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="344.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+  <line x1="90.0" y1="340.0" x2="770.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="84.0" y1="260.0" x2="90.0" y2="260.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="264.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,6</text>
+  <line x1="90.0" y1="260.0" x2="770.0" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="84.0" y1="180.0" x2="90.0" y2="180.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="184.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,8</text>
+  <line x1="90.0" y1="180.0" x2="770.0" y2="180.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="84.0" y1="100.0" x2="90.0" y2="100.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="78.0" y="104.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">1,0</text>
+  <line x1="90.0" y1="100.0" x2="770.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="90.0" y1="500.0" x2="770.0" y2="500.0" stroke="#374151" stroke-width="2"/>
+  <line x1="90.0" y1="500.0" x2="90.0" y2="100.0" stroke="#374151" stroke-width="2"/>
+  <text x="770.0" y="546.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">coût global C (M€)</text>
+  <text x="80.0" y="86.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">satisfaction S</text>
+  <line x1="90.0" y1="500.0" x2="770.0" y2="340.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="776.0" y="345.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">V = 1</text>
+  <line x1="90.0" y1="500.0" x2="770.0" y2="180.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="776.0" y="185.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">V = 2</text>
+  <line x1="90.0" y1="500.0" x2="515.0" y2="100.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="521.0" y="114.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#6b7280" text-anchor="start">V = 4</text>
+  <line x1="90.0" y1="500.0" x2="766.2" y2="100.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="90.0" y1="500.0" x2="724.7" y2="100.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="90.0" y1="500.0" x2="356.8" y2="100.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <text x="772.2" y="116.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="start">V = 2,51</text>
+  <text x="718.7" y="94.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="end">V = 2,68</text>
+  <text x="362.8" y="104.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="start">V = 6,37</text>
+  <line x1="704.6" y1="142.0" x2="800.0" y2="205.0" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="800.0" y="222.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">A (0,358 ; 0,90)</text>
+  <circle cx="698.6" cy="140.0" r="6" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>
+  <line x1="631.4" y1="153.0" x2="600.0" y2="146.0" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="540.0" y="150.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">B (0,322 ; 0,86)</text>
+  <circle cx="637.4" cy="155.0" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="263.4" cy="240.0" r="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+  <line x1="254.4" y1="231.0" x2="272.4" y2="249.0" stroke="#dc2626" stroke-width="3"/>
+  <line x1="254.4" y1="249.0" x2="272.4" y2="231.0" stroke="#dc2626" stroke-width="3"/>
+  <text x="277.4" y="245.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="start">C (0,102 ; 0,65) : éliminée (F0)</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <title>Structure du cahier des charges fonctionnel en trois parties : 1, présentation du problème et du contexte (biscuiterie, ligne 3, enjeux, limites) ; 2, expression fonctionnelle du besoin (fonctions de service et contraintes, chacune avec critère, niveau et flexibilité de F0 à F3) ; 3, cadre de réponse demandé aux fournisseurs (tableau de réponse, coût global sur 7 ans, appel à variantes). Le demandeur écrit le document, les fournisseurs y répondent.</title>
+  <rect x="5" y="5" width="890" height="550" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Le cahier des charges fonctionnel : trois parties, aucune solution</text>
+  <rect x="30" y="230" width="130" height="90" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="30" y="230" width="130" height="90" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="95.0" y="265.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">Demandeur</text>
+  <text x="95.0" y="283.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">(biscuiterie)</text>
+  <rect x="740" y="230" width="130" height="90" rx="8" fill="#b45309" opacity="0.12"/>
+  <rect x="740" y="230" width="130" height="90" rx="8" fill="none" stroke="#b45309" stroke-width="2"/>
+  <text x="805.0" y="265.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">Fournisseurs</text>
+  <text x="805.0" y="283.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">(offres)</text>
+  <line x1="160.0" y1="275.0" x2="195.0" y2="275.0" stroke="#7c3aed" stroke-width="2.5"/>
+  <polygon points="195.0,275.0 185.8,278.9 185.8,271.1" fill="#7c3aed"/>
+  <line x1="705.0" y1="275.0" x2="738.0" y2="275.0" stroke="#b45309" stroke-width="2.5"/>
+  <polygon points="738.0,275.0 728.8,278.9 728.8,271.1" fill="#b45309"/>
+  <rect x="200" y="70" width="500" height="125" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="200" y="70" width="500" height="125" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="450.0" y="100.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">1. Présentation du problème et du contexte</text>
+  <text x="450.0" y="132.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">biscuiterie, ligne 3 : cartons de 12 kg puis 8 kg, 20 puis 24 cartons/min</text>
+  <text x="450.0" y="149.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">enjeux, limites de l'étude, environnement, énergies disponibles</text>
+  <rect x="200" y="215" width="500" height="125" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="200" y="215" width="500" height="125" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="450.0" y="245.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">2. Expression fonctionnelle du besoin</text>
+  <text x="450.0" y="277.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">fonctions de service et contraintes, sans solution</text>
+  <text x="450.0" y="294.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">pour chacune : critère, niveau et flexibilité de F0 à F3</text>
+  <rect x="200" y="360" width="500" height="125" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="200" y="360" width="500" height="125" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="450.0" y="390.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ea580c" text-anchor="middle">3. Cadre de réponse demandé aux fournisseurs</text>
+  <text x="450.0" y="422.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">tableau de réponse critère par critère, coût global sur 7 ans</text>
+  <text x="450.0" y="439.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">appel à variantes : toute solution qui atteint les niveaux</text>
+  <text x="450.0" y="520.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Le texte dit ce que le produit doit faire, chiffré et vérifiable ; le fournisseur propose comment.</text>
+</svg>

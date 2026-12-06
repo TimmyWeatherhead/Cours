@@ -203,7 +203,7 @@
       "mathematiques/fil-1-linearite",
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"
+      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "conception-industrielle"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -226,7 +226,7 @@
   },
   "function_demonstrations": {
     "$comment": "Règle de Timmy (2026-12-06 21:59) : « toute la démonstration des fonctions doivent être détaillées pas à pas dans les cours et les exercices ». Une démonstration « ::: demonstration » qui parle d'une fonction (un motif de « patterns ») contient un bloc « :::: calcul » avec des étapes aux niveaux de « required_levels ». Contrôle bloquant (code demo-fonction) dans les dossiers de « folders » : un fil y entre quand il a été repris ; `python3 tools/function_demonstrations.py` liste les cours qui restent à reprendre dans les dossiers des démonstrations.",
-    "folders": [],
+    "folders": ["conception-industrielle"],
     "required_levels": [
       3,
       4
@@ -255,7 +255,7 @@
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
       "mathematiques/fil-7-dimensionnel",
-      "management-de-projet/fil-4-pilotage"
+      "management-de-projet/fil-4-pilotage", "conception-industrielle"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -386,7 +386,7 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"],
+    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "conception-industrielle"],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
@@ -395,7 +395,7 @@
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique",
         "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"
+      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "conception-industrielle"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -536,7 +536,8 @@
     "$comment": "Agent humaniseur (guide-redaction/humaniseur/) : rend naturels les cours écrits par IA sans changer leur sens. « folders » : dossiers (matière ou fil) déjà humanisés ; leurs cours doivent avoir toutes les passes du humaniseur et ne contenir aucun tic de « tics » (erreur), ni plus de « max_per_course » fois un mot de « watch » (avertissement), ni phrase de plus de « sentence_max_words » mots (erreur). « not_sentences » : lignes de repère (fil rouge, programme officiel) qui ne sont pas mesurées comme des phrases. « uniform_rhythm » : avertissement quand un paragraphe d'au moins min_sentences phrases a des longueurs presque égales (écart type / moyenne < max_variation). Une langue par clé de « languages », avec son guide ; la langue d'un cours est le champ « langue » de son en-tête, « fr » sinon. Les motifs sont des expressions régulières lues sans tenir compte des majuscules, sur la prose seule (formules, code, adresses et citations « … » retirés). Sources : guide-redaction/humaniseur/README.md.",
     "guide": "guide-redaction/humaniseur/README.md",
     "folders": [
-      "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
+      "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
+      "conception-industrielle"
     ],
     "language_field": "langue",
     "default_language": "fr",
@@ -760,7 +761,8 @@
     "$comment": "Agent texte français (guide-redaction/texte-fr/) : relit chaque cours comme un correcteur professionnel (profil « standard ») et contrôle le texte facile à lire destiné aux lecteurs reconnus par la MDPH (profil « accessible »). « folders » : dossiers (matière, fil ou cours) déjà relus par l'agent ; leurs cours doivent avoir toutes ses passes et aucune erreur du profil standard. « severities » : gravité de chaque code. « usage » : fautes d'orthographe d'usage, tournures fautives, anglicismes et registre familier ; chaque règle cite l'ouvrage qui la fonde. Les motifs sont des expressions régulières lues sans tenir compte des majuscules (sauf « typography.accented_capitals » et « acronym »), sur la prose seule : formules, code, adresses, citations « … » et titres d'œuvres en italique retirés. Sources : guide-redaction/texte-fr/README.md.",
     "guide": "guide-redaction/texte-fr/README.md",
     "folders": [
-      "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
+      "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
+      "conception-industrielle"
     ],
     "easy_read_block": {
       "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",
@@ -1066,7 +1068,7 @@
     "folders": [
       "mathematiques",
       "physique"
-    ],
+    , "conception-industrielle"],
     "reading": {
       "metrics": "figure_reading/font-metrics.json",
       "char_width": 0.55,

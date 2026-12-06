@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <title>Traçabilité du cahier des charges : chaque fonction (en bleu) porte un critère avec son niveau et sa flexibilité (en vert), et chaque critère a son essai de réception, chez le fournisseur (en violet) ou sur le site (en orange). Exemples : FP1, cadence au nouveau format d'au moins 24 palettes par heure, F0, essai d'une heure ; FC8, changement de format en 15 min au plus, F2, essai chronométré ; FP1, disponibilité d'au moins 95 %, F1, 10 jours de production.</title>
+  <rect x="5" y="5" width="890" height="490" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Traçabilité : fonction, critère, essai de réception</text>
+  <text x="160.0" y="78.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">Fonction</text>
+  <text x="450.0" y="78.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">Critère, niveau, flexibilité</text>
+  <text x="740.0" y="78.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">Essai de réception</text>
+  <rect x="40" y="95" width="240" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="40" y="95" width="240" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="130.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">FP1 : constituer</text>
+  <text x="160.0" y="148.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">des palettes EUR</text>
+  <rect x="330" y="95" width="240" height="80" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="330" y="95" width="240" height="80" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="450.0" y="130.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">cadence au nouveau format</text>
+  <text x="450.0" y="148.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">≥ 24 palettes/h, F0</text>
+  <rect x="620" y="95" width="240" height="80" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="620" y="95" width="240" height="80" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="740.0" y="130.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">chez le fournisseur :</text>
+  <text x="740.0" y="148.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">1 h de production d'essai</text>
+  <line x1="282.0" y1="135.0" x2="327.0" y2="135.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="327.0,135.0 318.7,138.5 318.7,131.5" fill="#6b7280"/>
+  <line x1="572.0" y1="135.0" x2="617.0" y2="135.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="617.0,135.0 608.7,138.5 608.7,131.5" fill="#6b7280"/>
+  <rect x="40" y="215" width="240" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="40" y="215" width="240" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="250.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">FC8 : accepter les deux</text>
+  <text x="160.0" y="268.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">formats de carton</text>
+  <rect x="330" y="215" width="240" height="80" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="330" y="215" width="240" height="80" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="450.0" y="250.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">changement de format</text>
+  <text x="450.0" y="268.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">≤ 15 min, flexibilité F2</text>
+  <rect x="620" y="215" width="240" height="80" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="620" y="215" width="240" height="80" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="740.0" y="250.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">chez le fournisseur :</text>
+  <text x="740.0" y="268.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">changement chronométré</text>
+  <line x1="282.0" y1="255.0" x2="327.0" y2="255.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="327.0,255.0 318.7,258.5 318.7,251.5" fill="#6b7280"/>
+  <line x1="572.0" y1="255.0" x2="617.0" y2="255.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="617.0,255.0 608.7,258.5 608.7,251.5" fill="#6b7280"/>
+  <rect x="40" y="335" width="240" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="40" y="335" width="240" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="370.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">FP1 : constituer</text>
+  <text x="160.0" y="388.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">des palettes EUR</text>
+  <rect x="330" y="335" width="240" height="80" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="330" y="335" width="240" height="80" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="450.0" y="370.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">disponibilité ≥ 95 %</text>
+  <text x="450.0" y="388.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">sur 10 jours, flexibilité F1</text>
+  <rect x="620" y="335" width="240" height="80" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="620" y="335" width="240" height="80" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="740.0" y="370.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">sur le site :</text>
+  <text x="740.0" y="388.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">10 jours de production</text>
+  <line x1="282.0" y1="375.0" x2="327.0" y2="375.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="327.0,375.0 318.7,378.5 318.7,371.5" fill="#6b7280"/>
+  <line x1="572.0" y1="375.0" x2="617.0" y2="375.0" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="617.0,375.0 608.7,378.5 608.7,371.5" fill="#6b7280"/>
+  <text x="450.0" y="455.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Un critère sans essai ne se prouve pas : la réception devient une discussion.</text>
+</svg>

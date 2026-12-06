@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+  <title>Liste des fonctions de service du moyen de palettisation, réunie à partir des pieuvres de toutes les situations de vie : trois fonctions principales en bleu, FP1 des cartons de la ligne 3 aux palettes EUR, FP2 du cariste aux palettes, FP3 de la filmeuse aux palettes ; dix fonctions contraintes FC1 à FC10 relient le produit à l'opérateur, au technicien de maintenance, au convoyeur amont, à l'énergie 400 V, à l'ambiance, aux personnes, au sol, aux deux formats de carton, au nettoyage et à l'air comprimé 6 bar</title>
+  <rect x="5" y="5" width="1090" height="750" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="550.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Les 13 fonctions de service du moyen de palettisation</text>
+  <rect x="890" y="315" width="180" height="120" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="890" y="315" width="180" height="120" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="980.0" y="368.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">palettes EUR</text>
+  <text x="980.0" y="386.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">1 200 × 800 mm</text>
+  <rect x="30" y="345" width="180" height="60" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="30" y="345" width="180" height="60" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="120.0" y="375.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">cartons de</text>
+  <text x="120.0" y="393.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">la ligne 3</text>
+  <line x1="210.0" y1="375.0" x2="425.0" y2="375.0" stroke="#2563eb" stroke-width="3"/>
+  <text x="317.5" y="380.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP1</text>
+  <line x1="675.0" y1="375.0" x2="890.0" y2="375.0" stroke="#2563eb" stroke-width="3"/>
+  <text x="804.0" y="368.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP1</text>
+  <rect x="30" y="235" width="180" height="60" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="30" y="235" width="180" height="60" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="120.0" y="265.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">cariste et</text>
+  <text x="120.0" y="283.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">transpalette</text>
+  <line x1="210.0" y1="265.0" x2="432.5" y2="359.3" stroke="#2563eb" stroke-width="3"/>
+  <text x="321.3" y="317.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP2</text>
+  <line x1="670.7" y1="363.1" x2="890.0" y2="340.0" stroke="#2563eb" stroke-width="3"/>
+  <text x="747.5" y="348.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP2</text>
+  <rect x="30" y="455" width="180" height="60" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="30" y="455" width="180" height="60" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="120.0" y="489.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">filmeuse</text>
+  <line x1="210.0" y1="485.0" x2="432.5" y2="390.7" stroke="#2563eb" stroke-width="3"/>
+  <text x="321.3" y="442.9" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP3</text>
+  <line x1="670.7" y1="386.9" x2="890.0" y2="410.0" stroke="#2563eb" stroke-width="3"/>
+  <text x="857.1" y="399.5" font-family="Arial, sans-serif" font-size="14" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">FP3</text>
+  <ellipse cx="550" cy="375" rx="125" ry="46" fill="#7c3aed" opacity="0.12"/>
+  <ellipse cx="550" cy="375" rx="125" ry="46" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="550.0" y="371.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">Moyen de</text>
+  <text x="550.0" y="390.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">palettisation</text>
+  <rect x="40" y="70" width="180" height="62" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="40" y="70" width="180" height="62" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="130.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">opérateur de</text>
+  <text x="130.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">conditionnement</text>
+  <line x1="130.0" y1="132.0" x2="478.3" y2="337.3" stroke="#ea580c" stroke-width="2.5"/>
+  <rect x="244.32117818244774" y="203.12760238508258" width="50" height="22" rx="5" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="269.3" y="219.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">FC1</text>
+  <rect x="250" y="70" width="180" height="62" rx="8" fill="#b45309" opacity="0.12"/>
+  <rect x="250" y="70" width="180" height="62" rx="8" fill="none" stroke="#b45309" stroke-width="2"/>
+  <text x="340.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">technicien de</text>
+  <text x="340.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">maintenance</text>
+  <line x1="340.0" y1="132.0" x2="517.6" y2="330.6" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="386.05904774487396" y="200.42696479628114" width="50" height="22" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <text x="411.1" y="216.4" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">FC2</text>
+  <rect x="460" y="70" width="180" height="62" rx="8" fill="#db2777" opacity="0.12"/>
+  <rect x="460" y="70" width="180" height="62" rx="8" fill="none" stroke="#db2777" stroke-width="2"/>
+  <text x="550.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">convoyeur amont</text>
+  <text x="550.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">de la ligne 3</text>
+  <line x1="550.0" y1="132.0" x2="550.0" y2="329.0" stroke="#db2777" stroke-width="2.5"/>
+  <rect x="525.0" y="199.8" width="50" height="22" rx="5" fill="#ffffff" stroke="#db2777" stroke-width="1.5"/>
+  <text x="550.0" y="215.8" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#db2777" text-anchor="middle">FC3</text>
+  <rect x="670" y="70" width="180" height="62" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="670" y="70" width="180" height="62" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="760.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">énergie électrique</text>
+  <text x="760.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">400 V triphasé</text>
+  <line x1="760.0" y1="132.0" x2="582.4" y2="330.6" stroke="#059669" stroke-width="2.5"/>
+  <rect x="663.940952255126" y="200.42696479628114" width="50" height="22" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+  <text x="688.9" y="216.4" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">FC4</text>
+  <rect x="880" y="70" width="180" height="62" rx="8" fill="#0891b2" opacity="0.12"/>
+  <rect x="880" y="70" width="180" height="62" rx="8" fill="none" stroke="#0891b2" stroke-width="2"/>
+  <text x="970.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">ambiance :</text>
+  <text x="970.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">farine, 5 à 30 °C</text>
+  <line x1="970.0" y1="132.0" x2="621.7" y2="337.3" stroke="#0891b2" stroke-width="2.5"/>
+  <rect x="805.6788218175523" y="203.12760238508258" width="50" height="22" rx="5" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="830.7" y="219.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="middle">FC5</text>
+  <rect x="40" y="620" width="180" height="62" rx="8" fill="#dc2626" opacity="0.12"/>
+  <rect x="40" y="620" width="180" height="62" rx="8" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="130.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">personnes autour</text>
+  <text x="130.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">du poste</text>
+  <line x1="130.0" y1="620.0" x2="478.3" y2="412.7" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="244.32117818244774" y="526.0723976149175" width="50" height="22" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="269.3" y="542.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6</text>
+  <rect x="250" y="620" width="180" height="62" rx="8" fill="#6b7280" opacity="0.12"/>
+  <rect x="250" y="620" width="180" height="62" rx="8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="340.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">sol de</text>
+  <text x="340.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">l'atelier</text>
+  <line x1="340.0" y1="620.0" x2="517.6" y2="419.4" stroke="#6b7280" stroke-width="2.5"/>
+  <rect x="386.05904774487396" y="528.7730352037188" width="50" height="22" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="411.1" y="544.8" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6b7280" text-anchor="middle">FC7</text>
+  <rect x="460" y="620" width="180" height="62" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="460" y="620" width="180" height="62" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="550.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">deux formats</text>
+  <text x="550.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">de carton</text>
+  <line x1="550.0" y1="620.0" x2="550.0" y2="421.0" stroke="#7c3aed" stroke-width="2.5"/>
+  <rect x="525.0" y="529.4" width="50" height="22" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="550.0" y="545.4" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">FC8</text>
+  <rect x="670" y="620" width="180" height="62" rx="8" fill="#1f2937" opacity="0.12"/>
+  <rect x="670" y="620" width="180" height="62" rx="8" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="760.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">nettoyage</text>
+  <text x="760.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">du poste</text>
+  <line x1="760.0" y1="620.0" x2="582.4" y2="419.4" stroke="#1f2937" stroke-width="2.5"/>
+  <rect x="663.940952255126" y="528.7730352037188" width="50" height="22" rx="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="688.9" y="544.8" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">FC9</text>
+  <rect x="880" y="620" width="180" height="62" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="880" y="620" width="180" height="62" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="970.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">air comprimé</text>
+  <text x="970.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">6 bar</text>
+  <line x1="970.0" y1="620.0" x2="621.7" y2="412.7" stroke="#059669" stroke-width="2.5"/>
+  <rect x="805.6788218175523" y="526.0723976149175" width="50" height="22" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+  <text x="830.7" y="542.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">FC10</text>
+  <text x="550.0" y="730.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">production normale : FP1 à FP3, FC1, FC3 à FC8, FC10  ·  maintenance : FC2  ·  nettoyage : FC9</text>
+</svg>

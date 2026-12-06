@@ -11231,6 +11231,39 @@
         "fingerprint": "a0e6b8860cd9",
         "invariants": "df28292253ac"
       }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/fonctions-de-service.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction complète au modèle du chapitre (structure de besoin-bete-a-cornes.md) : fonctions de service, FP/FC, usage/estime, six contrôles de formulation, codes FP1 à FC9, tri croisé noté de 0 à 3, C = n(n-1)/2, poids w = N/S x 100 ; exemple 4 fonctions (S = 8, 37,5/37,5/25/0 %), exercices 1 (45 comparaisons, 90 min), 2 (S = 11, arrondis au dixième annoncés, somme 100,0 %), pivot 6 fonctions (S = 20, 35/35/15/10/5/0 %, 85 % sur FP1, FC6, FC8). Cinq SVG fs-* relus en PNG. Python des 4 blocs exécuté, sorties conformes aux conclusions. Corrigé : phrases longues, tirets d'incise, négations et nombres en lettres des blocs faciles, sigles EUR, APTE, FP1, FC1, FC2.",
+        "fingerprint": "5fd91e43d4ef",
+        "invariants": "c2c2f9b3fa3d"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction complète au modèle du cours 1 du fil : 3 sections de sens avec blocs faciles, 5 règles (situations de vie, EME sans solution, FP/FC, paires n(n-1)/2, exhaustivité et décompte, t_p = 3600/c_p), exemple maintenance (5 EME, 10 paires, 4 fonctions), 3 exercices dont pivot production normale (13 candidats, 11 gardés, 55 paires, 3 FP + 8 FC, contrôle 14 = 14). 5 SVG relus en PNG. Python vérifié : sorties égales aux conclusions. Sigles FP/FC/EUR développés.",
+        "fingerprint": "9be9f9613066",
+        "invariants": "7b83b52cc195"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction au modèle de besoin-bete-a-cornes.md : 5 règles (critère mesurable, niveau et limite, classes F0 à F3 avec tableau de caractérisation FP1 et FC1 à FC9 aligné sur fonctions-de-service.md, écart relatif e et part de tolérance r, notation 0 à 4 et note pondérée N, satisfaction S). Poids repris de l'exercice pivot du cours 3 (35, 35, 15, 10, 5 %). Exemple offre P : N = 2,80, S = 0,70. Exercices : tolérance (notes 3, 1, 1), hauteur avec intercalaires 1 156 mm hors F0, pivot A éliminée F0 (N 2,60) et B retenue (N 2,45, S 0,61 ; 2,65 après négociation). Quatre dessins cr- rendus en PNG et relus ; quatre blocs Python exécutés et conformes aux conclusions.",
+        "fingerprint": "a4cb0c37ee8b",
+        "invariants": "cd0ed55273a7"
+      }
     ]
   }
 }
