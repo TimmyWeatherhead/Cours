@@ -9,6 +9,8 @@ resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gr
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F311 (S3)** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md) · [calcul intégral (F211)](calcul-integral.md) · [repères et vecteurs](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) (fil 2) · **Sert à** : métrologie (budget d'incertitude), RDM (moments quadratiques), thermique, [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) ; au BUT GMP, ressources de mathématiques R3.04 et métrologie (budget d'incertitude)
+
 # Ce que la notion représente
 
 ## Une grandeur qui dépend de plusieurs autres
@@ -246,6 +248,36 @@ Soit $f(x, y) = x^2 y + 3y^2$.
 
    La variation exacte vaut $13{,}767 - 14 \approx -0{,}233$, très proche de l'estimation $-0{,}25$. L'écart vient des termes du second ordre, négligés par la différentielle : il diminue quand les variations sont plus petites.
 
+::: demonstration
+
+**Données.** $f(x, y) = x^2y + 3y^2$, point $(1 \,; 2)$, déplacement $\mathrm{d}x = 0{,}1$, $\mathrm{d}y = -0{,}05$.
+
+**On cherche.** Les dérivées partielles, le gradient, la variation estimée et la variation exacte.
+
+**Étape 1.** En dérivant par rapport à une variable, l'autre étant fixée :
+
+$$\frac{\partial f}{\partial x}(x, y) = 2xy \qquad \frac{\partial f}{\partial y}(x, y) = x^2 + 6y$$
+
+d'où $\overrightarrow{\mathrm{grad}}\,f(1, 2) = (4 \,; 13)$.
+
+**Étape 2.** La différentielle totale donne :
+
+$$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y = 4 \times 0{,}1 + 13 \times (-0{,}05) = -0{,}25$$
+
+**Étape 3.** Exactement : $f(1, 2) = 14$ et $f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 3{,}8025 = 13{,}767$, soit une variation de $-0{,}233$.
+
+**Conclusion.** Le gradient en $(1 \,; 2)$ est $(4 \,; 13)$ ; la différentielle estime la variation à $-0{,}25$, pour une variation exacte de $-0{,}233$, l'écart venant des termes du second ordre.
+
+:::
+
+```python run
+f = lambda x, y: x**2 * y + 3 * y**2
+e = 1e-6
+print("∂f/∂x ≈", round((f(1 + e, 2) - f(1 - e, 2)) / (2 * e), 4), " ∂f/∂y ≈", round((f(1, 2 + e) - f(1, 2 - e)) / (2 * e), 4))
+print("df =", 4 * 0.1 + 13 * (-0.05), " exact :", round(f(1.1, 1.95) - f(1, 2), 4))
+```
+
+
 ## Exercice 2 — Centre de gravité d'une plaque triangulaire
 
 Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) et une hauteur de 90 mm. Trouver la hauteur $y_G$ de son centre de gravité par une intégrale double.
@@ -279,6 +311,37 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    **Sur les graphes.** L'aire de la plaque est l'aire sous la droite $\ell(y)$ ; le moment statique est l'aire sous la parabole $y\,\ell(y)$, qui vaut 0 en bas (car $y = 0$) et en haut (car la largeur est nulle), et culmine à mi-hauteur.
 
    ![1. La plaque triangulaire de base 60 mm et de hauteur 90 mm, une bande de largeur ℓ(y) à la hauteur y, et G à y = 30. 2. La droite ℓ(y) = 60(1 − y/90), d'aire 2 700 dessous. 3. La parabole y·ℓ(y), maximale (1 350) en y = 45, d'aire 81 000 dessous](img/plusieurs-variables-graphe-ex2.svg)
+
+::: demonstration
+
+**Données.** Triangle isocèle de base 60 mm sur l'axe $y = 0$ et de hauteur 90 mm.
+
+**On cherche.** L'ordonnée $y_G = \dfrac{1}{A}\displaystyle\iint_D y\,\mathrm{d}A$ du centre de gravité.
+
+**Étape 1.** Par le théorème de Thalès, la largeur à la hauteur $y$ est $\ell(y) = 60\left(1 - \dfrac{y}{90}\right)$ ; par le théorème de Fubini, on intègre d'abord en $x$ (ce qui donne $\ell(y)$), puis en $y$.
+
+**Étape 2.** L'aire vaut :
+
+$$A = \int_0^{90} 60\left(1 - \frac{y}{90}\right)\mathrm{d}y = 60\left[y - \frac{y^2}{180}\right]_0^{90} = 60 \times 45 = 2\,700$$
+
+**Étape 3.** Le moment statique vaut :
+
+$$\iint_D y\,\mathrm{d}A = \int_0^{90} 60\left(y - \frac{y^2}{90}\right)\mathrm{d}y = 60\left[\frac{y^2}{2} - \frac{y^3}{270}\right]_0^{90} = 60 \times 1\,350 = 81\,000$$
+
+**Étape 4.** Le quotient donne $y_G = 81\,000 \div 2\,700 = 30$.
+
+**Conclusion.** Le centre de gravité est à $y_G = 30$ mm de la base, au tiers de la hauteur.
+
+:::
+
+```python run
+n = 200_000; dy = 90 / n
+ys = [(i + 0.5) * dy for i in range(n)]
+l = lambda y: 60 * (1 - y / 90)
+A = sum(l(y) * dy for y in ys); M = sum(y * l(y) * dy for y in ys)
+print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
+```
+
 
 ## Exercice 3 — Budget d'incertitude d'une masse volumique (exercice pivot : métrologie)
 
@@ -338,6 +401,51 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0013^2} \approx 0{,}005 \text{ g/cm}^3$$
 
    L'incertitude baisse d'un tiers. À l'inverse, une balance dix fois plus précise n'aurait presque rien changé : sa part n'était que de 16 %. **Le budget d'incertitude dit où investir** : c'est la démarche de tout plan de contrôle en métrologie.
+
+::: demonstration
+
+**Données.** $\rho = \dfrac{4m}{\pi D^2 L}$ ; $m = 1\,185{,}0 \pm 0{,}5$ g, $D = 4{,}000 \pm 0{,}001$ cm, $L = 12{,}00 \pm 0{,}01$ cm.
+
+**On cherche.** $\rho$, les contributions des trois mesures, les incertitudes au pire des cas et quadratique, l'effet d'une meilleure mesure de $L$.
+
+**Étape 1.** Le volume et la masse volumique valent :
+
+$$V = \frac{\pi \times 16 \times 12}{4} \approx 150{,}80 \qquad \rho = \frac{1\,185}{150{,}80} \approx 7{,}858$$
+
+**Étape 2.** En dérivant $\ln\rho = \ln 4 + \ln m - \ln\pi - 2\ln D - \ln L$ :
+
+$$\frac{\partial \rho}{\partial m} = \frac{\rho}{m} \qquad \frac{\partial \rho}{\partial D} = -\frac{2\rho}{D} \qquad \frac{\partial \rho}{\partial L} = -\frac{\rho}{L}$$
+
+d'où les contributions, en g/cm³ :
+
+$$\frac{\rho}{m}\,u_m \approx 0{,}0033 \qquad \frac{2\rho}{D}\,u_D \approx 0{,}0039 \qquad \frac{\rho}{L}\,u_L \approx 0{,}0065$$
+
+**Étape 3.** Au pire des cas, $\Delta\rho = 0{,}0033 + 0{,}0039 + 0{,}0065 \approx 0{,}014$. Les mesures étant indépendantes, l'incertitude type composée est :
+
+$$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0065^2} \approx 0{,}008$$
+
+et la longueur en pèse la plus grande part :
+
+$$\frac{0{,}0065^2}{u_\rho^2} \approx 62\,\%$$
+
+**Étape 4.** Avec $u_L = 0{,}002$ cm, la contribution de $L$ tombe à $0{,}0013$ et $u_\rho \approx 0{,}005$.
+
+**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type) ; la longueur domine le budget (62 %), et la mesurer à ±0,02 mm abaisse l'incertitude à 0,005 g/cm³.
+
+:::
+
+```python run
+from math import pi, sqrt
+m, D, L = 1185.0, 4.0, 12.0
+rho = 4 * m / (pi * D**2 * L)
+c = [rho / m * 0.5, 2 * rho / D * 0.001, rho / L * 0.01]
+u = sqrt(sum(x * x for x in c))
+print(f"ρ = {rho:.4f} g/cm³ ; contributions {[round(x, 4) for x in c]}")
+print(f"pire des cas {sum(c):.4f} ; quadratique {u:.4f} ; parts {[round(100 * x * x / u**2) for x in c]} %")
+c[2] = rho / L * 0.002
+print(f"avec uL = 0,02 mm : uρ = {sqrt(sum(x * x for x in c)):.4f}")
+```
+
 
 # Ce qu'il faut retenir
 
