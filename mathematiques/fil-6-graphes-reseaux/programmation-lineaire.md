@@ -3,17 +3,24 @@ titre: Programmation linéaire : le meilleur plan de production sous contraintes
 niveau: avance
 classe: BAC+2
 tags: [but-gmp, programmation linéaire, optimisation, contraintes, région des possibles, prix dual]
-ordre: 6
+ordre: 8
 resume: Combien produire de chaque pièce quand les heures machine et la matière sont limitées ? Chaque contrainte coupe le plan en deux, les plans possibles forment un polygone, et le meilleur plan est toujours sur un de ses sommets. La même méthode donne aussi ce que vaut une heure de machine en plus.
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md) · [algèbre linéaire, systèmes (F212)](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2) · [second degré, sommet d'une parabole](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [gestion des stocks, quantité de Wilson](gestion-stocks-wilson.md), plan de production, chargement des machines, affectation des ressources
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques (systèmes linéaires, inéquations) au service de la ressource R2.09 « Organisation et pilotage industriel » (plan de production, charge des machines) · les inéquations du premier degré et les systèmes de deux équations sont vus en seconde (BO n° 14 du 2 avril 2026) ; l'optimisation linéaire est un approfondissement
+
 # Ce que la notion représente
 
 ## Deux pièces, deux ressources limitées
 
-Un atelier fabrique deux pièces sur le même tour. La pièce A, un axe épaulé, demande 2 heures de tour et 1 kg de matière ; elle rapporte 30 €. La pièce B, une bague, demande 1 heure de tour et 1 kg de matière ; elle rapporte 20 €. Chaque semaine, le tour est disponible 100 heures et le magasin fournit 60 kg de matière.
+Un atelier fabrique deux pièces sur le même tour :
+
+- la pièce A, un axe épaulé, demande 2 heures de tour et 1 kg de matière ; elle rapporte 30 € ;
+- la pièce B, une bague, demande 1 heure de tour et 1 kg de matière ; elle rapporte 20 €.
+
+Chaque semaine, le tour est disponible 100 heures et le magasin fournit 60 kg de matière.
 
 ![L'atelier : la pièce A demande 2 h de tour et 1 kg de matière et rapporte 30 € ; la pièce B demande 1 h de tour et 1 kg et rapporte 20 € ; on dispose de 100 h de tour et de 60 kg de matière par semaine](img/lp-atelier.svg)
 
@@ -37,7 +44,9 @@ flowchart TB
 
 ## Le meilleur plan est sur un sommet
 
-Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rapportent la même somme, par exemple 1 200 €, sont sur une droite $30x + 20y = 1\,200$. Quand on demande plus, la droite se déplace parallèlement à elle-même, vers le haut et la droite. Le meilleur plan est le **dernier point** de la région que la droite touche encore avant de la quitter : c'est toujours un **sommet** du polygone (ou toute une arête, si la droite est parallèle à cette arête).
+Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rapportent la même somme, par exemple 1 200 €, sont sur une droite $30x + 20y = 1\,200$. Quand on demande plus, la droite se déplace parallèlement à elle-même, vers le haut et la droite.
+
+Le meilleur plan est le **dernier point** de la région que la droite touche encore avant de la quitter. C'est toujours un **sommet** du polygone, ou toute une arête si la droite est parallèle à cette arête.
 
 Il suffit donc de calculer le profit aux sommets, quelques points seulement, au lieu de tester tous les plans possibles.
 
@@ -70,7 +79,12 @@ $$\max \; Z = 30x + 20y \quad \text{sous} \quad 2x + y \leq 100 \,;\; x + y \leq
 
 Pour tracer une contrainte, on trace sa **frontière**, la droite où l'inéquation devient une égalité, puis on cherche le bon côté. Le test le plus simple est l'origine $O(0 \,;\, 0)$ : si elle vérifie l'inéquation, son côté est autorisé.
 
-**Ce que cela représente.** La droite bleue $2x + y = 100$ passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$. L'origine donne $2 \times 0 + 0 = 0 \leq 100$ : le côté de l'origine, en bleu clair, est autorisé ; l'autre côté est hachuré.
+**Ce que cela représente.**
+
+- **Données.** La frontière bleue $2x + y = 100$ passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$.
+- **Méthode.** On teste l'origine : $2 \times 0 + 0 = 0$.
+- **Résultat.** $0 \leq 100$ : le côté de l'origine, en bleu clair, est autorisé ; l'autre est hachuré.
+- **Interprétation.** Une inéquation garde un demi-plan ; le test d'un seul point suffit à savoir lequel.
 
 ![La contrainte 2x + y ≤ 100 : la droite 2x + y = 100 coupe le plan en deux ; l'origine vérifie 0 ≤ 100, donc le côté de l'origine est autorisé, l'autre est hachuré](img/lp-demiplan.svg)
 
@@ -88,7 +102,12 @@ $$y = 60 - 40 = 20$$
 
 Les autres sommets sont sur les axes : $O(0 \,;\, 0)$, $P(0 \,;\, 60)$ où la frontière de la matière coupe l'axe des $y$, et $Q(50 \,;\, 0)$ où la frontière du tour coupe l'axe des $x$. Il faut vérifier chaque sommet dans **toutes** les contraintes : $(0 \,;\, 100)$, croisement du tour avec l'axe des $y$, demande 100 kg de matière, il est hors de la région.
 
-**Ce que cela représente.** La région verte est le quadrilatère $OPSQ$. Au sommet $S(40 \,;\, 20)$, les deux ressources sont épuisées à la fois : $2 \times 40 + 20 = 100$ heures et $40 + 20 = 60$ kg.
+**Ce que cela représente.**
+
+- **Données.** La région verte est le quadrilatère $OPSQ$.
+- **Méthode.** On remplace $S(40 \,;\, 20)$ dans les deux frontières : $2 \times 40 + 20 = 100$ et $40 + 20 = 60$.
+- **Résultat.** Au sommet $S$, tour $= 100$ h et matière $= 60$ kg : les deux ressources sont épuisées à la fois.
+- **Interprétation.** Un sommet est un plan qui sature deux limites en même temps.
 
 ![Région des possibles de l'atelier : le quadrilatère de sommets O (0 ; 0), P (0 ; 60), S (40 ; 20) et Q (50 ; 0), sous la droite du tour et sous celle de la matière](img/lp-region.svg)
 
@@ -104,7 +123,12 @@ $$-\frac{30}{20} = -1{,}5$$
 
 Toutes ces droites sont parallèles ; quand $k$ augmente, la droite s'éloigne de l'origine. Le maximum est atteint au dernier point de la région touché. Comme la pente de la droite de profit ($-1{,}5$) est entre celle de la matière ($-1$) et celle du tour ($-2$), ce dernier point est le sommet où ces deux frontières se croisent, $S$.
 
-**Ce que cela représente.** Les droites grises $Z = 600$ et $Z = 1\,200$ traversent la région : ces profits sont atteignables. La droite orange $Z = 1\,600$ ne touche plus la région qu'au point $S$ : en allant plus loin, elle sortirait de la région.
+**Ce que cela représente.**
+
+- **Données.** Les droites grises $Z = 600$ et $Z = 1\,200$ traversent la région : ces profits sont atteignables.
+- **Méthode.** La droite $30x + 20y = k$, de pente $-30/20 = -1{,}5$, glisse quand $k$ augmente.
+- **Résultat.** La droite orange $Z = 30 \times 40 + 20 \times 20 = 1\,600$ ne touche plus la région qu'en $S$.
+- **Interprétation.** Plus loin, la droite sortirait de la région : 1 600 € est le maximum.
 
 ![Droites de profit 30x + 20y = 600, 1 200 et 1 600 : parallèles, elles glissent vers le haut à droite ; la dernière qui touche encore la région passe par le sommet S (40 ; 20)](img/lp-isoprofit.svg)
 
@@ -124,7 +148,12 @@ $$Z = 30 \times 50 + 20 \times 10 = 1\,700 \text{ €}$$
 
 $$\text{prix dual du tour} = \frac{1\,700 - 1\,600}{110 - 100} = 10 \text{ € par heure}$$
 
-**Ce que cela représente.** La droite du tour recule (pointillés bleus) et le sommet glisse le long de la frontière de la matière, de $S$ à $S'$. Chaque heure de tour en plus rapporte 10 € : payer une heure de sous-traitance plus de 10 € ferait perdre de l'argent.
+**Ce que cela représente.**
+
+- **Données.** La droite du tour recule de 100 h à 110 h (pointillés bleus).
+- **Méthode.** Le sommet glisse le long de la frontière de la matière, de $S$ à $S'$ : $\Delta Z = 1\,700 - 1\,600 = 100$ pour $\Delta b = 10$.
+- **Résultat.** Prix dual du tour : $100 / 10 = 10$ € par heure.
+- **Interprétation.** Payer une heure de sous-traitance plus de 10 € ferait perdre de l'argent.
 
 ![Prix d'une heure de tour : avec 110 h au lieu de 100, la droite du tour recule et le sommet passe de S (40 ; 20), Z = 1 600 €, à S' (50 ; 10), Z = 1 700 € ; 10 heures rapportent 100 €, soit 10 € par heure](img/lp-dual.svg)
 
@@ -148,9 +177,13 @@ flowchart TB
     N --> W["Gestion des stocks,<br/>Wilson (BUT)"]
 ```
 
-Le cours précédent, [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md), affectait des opérateurs à des machines. Avec des coûts sur chaque affectation, ce problème s'écrit exactement comme un programme linéaire : une variable par affectation possible, un objectif à minimiser, une contrainte par opérateur et par machine. Les sommets du polygone sont des solutions de systèmes, ceux de l'[algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md) : on passe de $A\vec{x} = \vec{b}$ à $A\vec{x} \leq \vec{b}$, et on cherche la meilleure solution au lieu de la seule solution.
+Le cours précédent, [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md), affectait des opérateurs à des machines. Avec des coûts sur chaque affectation, ce problème s'écrit comme un programme linéaire : une variable par affectation, un objectif à minimiser, une contrainte par opérateur et par machine.
 
-Chercher un maximum rappelle le sommet d'une parabole, vu avec le [second degré](../fil-1-linearite/fonctions-reference-second-degre.md). Ici, la fonction est linéaire et n'a pas de sommet propre : ce sont les contraintes qui arrêtent sa croissance. Le maillon suivant, la [gestion des stocks](gestion-stocks-wilson.md), optimise une autre décision d'atelier, la quantité à commander à chaque fois, avec une fonction de coût qui, elle, a un vrai minimum.
+Les sommets du polygone sont des solutions de systèmes, ceux de l'[algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md). On passe de $A\vec{x} = \vec{b}$ à $A\vec{x} \leq \vec{b}$, et on cherche la meilleure solution au lieu de la seule solution.
+
+Chercher un maximum rappelle le sommet d'une parabole, vu avec le [second degré](../fil-1-linearite/fonctions-reference-second-degre.md). Ici, la fonction est linéaire et n'a pas de sommet propre : ce sont les contraintes qui arrêtent sa croissance.
+
+Le maillon suivant, la [gestion des stocks](gestion-stocks-wilson.md), optimise la quantité à commander à chaque fois, avec une fonction de coût qui, elle, a un vrai minimum.
 
 # Exemple travaillé
 
@@ -176,7 +209,9 @@ $$Z(S) = 30 \times 40 + 20 \times 20 = 1\,600 \text{ €}$$
 
 $$Z(Q) = 30 \times 50 = 1\,500 \text{ €}$$
 
-**Étape 5, conclure.** Le meilleur plan est 40 pièces A et 20 pièces B, pour 1 600 € par semaine. Les deux ressources sont épuisées : le tour tourne 100 heures, toute la matière est utilisée. Produire uniquement des pièces A (plan $Q$) rapporterait 100 € de moins et laisserait 10 kg de matière au magasin ; uniquement des pièces B (plan $P$), 400 € de moins avec 40 heures de tour inutilisées.
+**Étape 5, conclure.** Le meilleur plan est 40 pièces A et 20 pièces B, pour 1 600 € par semaine. Les deux ressources sont épuisées : le tour tourne 100 heures, toute la matière est utilisée.
+
+Produire uniquement des pièces A (plan $Q$) rapporterait 100 € de moins et laisserait 10 kg de matière au magasin. Uniquement des pièces B (plan $P$) rapporterait 400 € de moins, avec 40 heures de tour inutilisées.
 
 Le calcul peut se vérifier en Python : on énumère les croisements de frontières deux à deux, on garde ceux qui respectent toutes les contraintes, et on calcule $Z$.
 
@@ -208,7 +243,12 @@ print(f"meilleur plan : {meilleur[0]:g} pièces A et {meilleur[1]:g} pièces B")
 
 ![Exemple : les quatre sommets et leur profit, O 0 €, P 1 200 €, S 1 600 €, Q 1 500 € ; la droite Z = 1 600 passe par S, 40 pièces A et 20 pièces B](img/lp-graphe-ex.svg)
 
-**Sur le graphe.** La région verte est sous la droite bleue du tour et sous la droite violette de la matière. Les quatre sommets portent leur profit, comme dans le tableau de droite. La droite orange $Z = 1\,600$ ne touche la région qu'en $S$ : c'est le dernier point atteint quand la droite de profit glisse, donc le meilleur plan.
+**Sur le graphe.**
+
+- **Région verte.** Elle est sous la droite bleue du tour et sous la droite violette de la matière.
+- **Sommets.** Ils portent leur profit, comme dans le tableau de droite : 0, 1 200, 1 600 et 1 500 €.
+- **Droite orange.** $Z = 1\,600$ ne touche la région qu'en $S$.
+- **Interprétation.** $S$ est le dernier point atteint quand la droite de profit glisse : c'est le meilleur plan.
 
 # Pièges classiques
 
@@ -216,7 +256,7 @@ print(f"meilleur plan : {meilleur[0]:g} pièces A et {meilleur[1]:g} pièces B")
 
 > **Piège n°2** : oublier $x \geq 0$ et $y \geq 0$. Ce sont des contraintes à part entière : on ne fabrique pas $-10$ pièces. Sans elles, la « région » s'étend dans les quantités négatives, et le sommet $Q(50 \,;\, 0)$, qui est sur l'axe des $x$, n'existerait pas.
 
-> **Piège n°3** : choisir la pièce la plus rentable sur une seule ressource. Par heure de tour, B rapporte 20 € et A seulement 15 € ; on serait tenté de ne faire que des B. Mais avec 60 kg de matière, on ne fait que 60 pièces B, pour 1 200 €, et 40 heures de tour restent vides. Quand plusieurs ressources limitent la production, seul le calcul aux sommets donne le bon plan : ici, un mélange de 40 A et 20 B.
+> **Piège n°3** : choisir la pièce la plus rentable sur une seule ressource. Par heure de tour, B rapporte 20 € et A 15 €. Mais 60 kg de matière ne donnent que 60 pièces B, pour 1 200 €, avec 40 heures de tour vides. Seul le calcul aux sommets donne le bon plan.
 
 # Exercices corrigés
 
@@ -249,9 +289,77 @@ $$x + 2y \leq 80 \qquad 3x + y \leq 90 \qquad x \geq 0 \,;\; y \geq 0$$
 
    Le maximum est 130, au sommet $(20 \,;\, 30)$.
 
+::: demonstration
+
+**Données.** Contraintes $x + 2y \leq 80$, $3x + y \leq 90$, $x \geq 0$, $y \geq 0$ ; objectif $Z = 2x + 3y$.
+
+**Raisonnement.** Démonstration directe : l'intersection des deux frontières donne un sommet, puis on compare l'objectif aux sommets du polygone.
+
+On tire $y$ de la seconde frontière :
+
+$$y = 90 - 3x$$
+
+On remplace $y$ dans la première frontière :
+
+$$x + 2(90 - 3x) = 80$$
+
+On développe :
+
+$$x + 180 - 6x = 80$$
+
+On regroupe les termes en $x$ :
+
+$$-5x = -100$$
+
+On divise par $-5$ :
+
+$$x = 20$$
+
+On en déduit $y$ :
+
+$$y = 90 - 3 \times 20 = 30$$
+
+On calcule l'objectif au sommet trouvé et aux sommets des axes :
+
+$$Z(20 \,;\, 30) = 2 \times 20 + 3 \times 30 = 130$$
+
+Les autres sommets donnent $Z(0 \,;\, 40) = 120$ et $Z(30 \,;\, 0) = 60$, plus petits :
+
+$$130 > 120 > 60$$
+
+**Conclusion.** Les sommets sont $(0 \,;\, 0)$, $(0 \,;\, 40)$, $(20 \,;\, 30)$ et $(30 \,;\, 0)$ ; le maximum de $Z$ vaut 130, en $(20 \,;\, 30)$.
+
+:::
+
+```python run
+from fractions import Fraction
+from itertools import combinations
+
+contraintes = [(1, 2, 80), (3, 1, 90), (-1, 0, 0), (0, -1, 0)]
+
+
+def croisement(c1, c2):
+    (a1, b1, d1), (a2, b2, d2) = c1, c2
+    det = a1 * b2 - a2 * b1
+    if det == 0:
+        return None
+    return (Fraction(d1 * b2 - d2 * b1, det), Fraction(a1 * d2 - a2 * d1, det))
+
+
+sommets = {p for c1, c2 in combinations(contraintes, 2)
+           if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d for a, b, d in contraintes)}
+for x, y in sorted(sommets):
+    print(f"({x} ; {y}) : Z = {2 * x + 3 * y}")
+```
+
 ![Exercice 1 : région x + 2y ≤ 80, 3x + y ≤ 90 ; sommets (0 ; 0), (0 ; 40), (20 ; 30), (30 ; 0) ; Z = 2x + 3y vaut 0, 120, 130 et 60 ; maximum 130 en (20 ; 30)](img/lp-graphe-ex1.svg)
 
-**Sur le graphe.** La région verte est sous la droite bleue $x + 2y = 80$, peu pentue, et sous la droite violette $3x + y = 90$, très pentue. Les deux se croisent en $(20 \,;\, 30)$. La droite orange pointillée $Z = 130$ ne touche la région qu'en ce point : elle passe juste au-dessus de $(0 \,;\, 40)$, où $Z$ ne vaut que 120.
+**Sur le graphe.**
+
+- **Droite bleue.** $x + 2y = 80$, peu pentue.
+- **Droite violette.** $3x + y = 90$, très pentue ; elle croise la bleue en $(20 \,;\, 30)$.
+- **Droite orange pointillée.** $Z = 130$ ne touche la région qu'en ce point.
+- **Interprétation.** Elle passe juste au-dessus de $(0 \,;\, 40)$, où $Z$ ne vaut que 120.
 
 ## Exercice 2 — Acheter des heures de tour ?
 
@@ -270,7 +378,9 @@ Dans l'atelier de l'exemple, le plan optimal est 40 A et 20 B, pour 1 600 €. U
 
    $$Z = 30(40 + h) + 20(20 - h) = 1\,600 + 10h$$
 
-   Chaque heure rapporte 10 € : c'est le prix dual du tour. Cela tient tant que $y = 20 - h$ reste positif, donc jusqu'à $h = 20$ heures : le plan devient alors 60 pièces A et aucune B, pour 1 800 €. Au-delà, la matière est entièrement prise par les pièces A, et une heure de plus ne sert plus à rien.
+   Chaque heure rapporte 10 € : c'est le prix dual du tour. Cela tient tant que $y = 20 - h$ reste positif, donc jusqu'à $h = 20$ heures : le plan devient alors 60 pièces A et aucune B, pour 1 800 €.
+
+   Au-delà, la matière est entièrement prise par les pièces A, et une heure de plus ne sert plus à rien.
 
 2. Une heure achetée 12 € rapporte 10 € : chaque heure fait perdre 2 €. Pour 10 heures, par exemple :
 
@@ -278,13 +388,65 @@ Dans l'atelier de l'exemple, le plan optimal est 40 A et 20 B, pour 1 600 €. U
 
    L'offre n'est intéressante qu'à moins de 10 € l'heure.
 
+::: demonstration
+
+**Données.** Frontières $2x + y = 100 + h$ et $x + y = 60$ ; profit $Z = 30x + 20y$ ; heure achetée 12 €.
+
+**Raisonnement.** Démonstration directe : on résout le système des deux frontières en fonction de $h$, puis on reporte dans le profit.
+
+On soustrait la seconde frontière à la première :
+
+$$x = 100 + h - 60 = 40 + h$$
+
+On en déduit $y$ :
+
+$$y = 60 - (40 + h) = 20 - h$$
+
+On remplace dans le profit :
+
+$$Z = 30(40 + h) + 20(20 - h)$$
+
+On développe et on regroupe :
+
+$$Z = 1\,600 + 10h$$
+
+Le plan reste possible tant que $y \geq 0$ :
+
+$$20 - h \geq 0, \quad \text{soit} \quad h \leq 20$$
+
+Le bilan d'une heure achetée vaut :
+
+$$10 - 12 = -2$$
+
+**Conclusion.** Une heure de tour rapporte 10 € jusqu'à 20 heures (profit plafonné à 1 800 €) ; achetée 12 €, elle fait perdre 2 €.
+
+:::
+
+```python run
+for h in (0, 10, 20, 30):
+    h_utile = min(h, 20)              # au-delà de 20 h, y deviendrait négatif
+    x, y = 40 + h_utile, 20 - h_utile
+    z = 30 * x + 20 * y
+    print(f"h = {h:2} : plan ({x} ; {y}), Z = {z} €, bilan à 12 €/h = {z - 1600 - 12 * h} €")
+```
+
 ![Exercice 2 : chaque heure de tour achetée rapporte 10 € tant qu'il y en a au plus 20 ; le profit passe de 1 600 € à 1 800 € puis plafonne ; au prix de 12 € l'heure, le coût dépasse le gain dès la première heure](img/lp-graphe-ex2.svg)
 
-**Sur le graphe.** Dans le dessin 1, la droite du tour recule de 100 h à 120 h, et le sommet optimal glisse sur la droite violette de la matière, de $S(40 \,;\, 20)$ à $(60 \,;\, 0)$. Dans le dessin 2, le gain en vert monte de 10 € par heure jusqu'à 20 heures, puis reste plat à 200 €. Le coût en rouge, 12 € par heure, est toujours au-dessus : à 10 heures, on paie 120 € pour gagner 100 €.
+**Sur le graphe.**
+
+- **Dessin 1.** La droite du tour recule de 100 h à 120 h ; le sommet glisse sur la droite violette, de $S(40 \,;\, 20)$ à $(60 \,;\, 0)$.
+- **Gain en vert.** Il monte de 10 € par heure jusqu'à 20 heures, puis reste plat à 200 €.
+- **Coût en rouge.** 12 € par heure, toujours au-dessus : à 10 heures, on paie 120 € pour gagner 100 €.
+- **Interprétation.** Le prix dual fixe le prix maximal à payer pour une ressource.
 
 ## Exercice 3 — La meilleure journée de tôlerie (exercice pivot : gestion de production)
 
-Une tôlerie découpe au laser puis plie deux pièces. Un support demande 3 min de laser et 2 min de pliage, et rapporte 4 €. Une équerre demande 2 min de laser et 4 min de pliage, et rapporte 5 €. Chaque jour, le laser et la presse plieuse sont disponibles 240 minutes chacun, et le client n'achète pas plus de 50 équerres par jour.
+Une tôlerie découpe au laser puis plie deux pièces :
+
+- un support demande 3 min de laser et 2 min de pliage, et rapporte 4 € ;
+- une équerre demande 2 min de laser et 4 min de pliage, et rapporte 5 €.
+
+Chaque jour, le laser et la presse plieuse sont disponibles 240 minutes chacun, et le client n'achète pas plus de 50 équerres par jour.
 
 ![Atelier de tôlerie : la découpe laser (240 minutes) puis la presse plieuse (240 minutes) ; le support demande 3 min de laser et 2 min de pliage, rapporte 4 € ; l'équerre 2 min de laser et 4 min de pliage, rapporte 5 € ; au plus 50 équerres vendues](img/lp-tolerie.svg)
 
@@ -319,13 +481,82 @@ Une tôlerie découpe au laser puis plie deux pièces. Un support demande 3 min 
 
    $$Z(60 \,;\, 30) = 240 + 150 = 390 \qquad Z(80 \,;\, 0) = 320$$
 
-   Le meilleur plan est 60 supports et 30 équerres, pour 390 € par jour. Le laser ($180 + 60 = 240$ min) et la presse plieuse ($120 + 120 = 240$ min) sont saturés ; le marché ne l'est pas : 30 équerres pour 50 possibles.
+   Le meilleur plan est 60 supports et 30 équerres, pour 390 € par jour. Le laser ($180 + 60 = 240$ min) et la presse plieuse ($120 + 120 = 240$ min) sont saturés.
 
-4. Non. La contrainte du marché n'est pas active : on ne vend déjà que 30 équerres sur 50. Son prix dual est nul, et lever cette limite ne change ni le sommet optimal ni le profit. Pour gagner plus, il faudrait des minutes de laser ou de pliage, les deux ressources saturées.
+   Le marché ne l'est pas : 30 équerres pour 50 possibles.
+
+4. Non. La contrainte du marché n'est pas active : on ne vend déjà que 30 équerres sur 50. Son prix dual est nul, et lever cette limite ne change ni le sommet optimal ni le profit. Pour gagner plus, il faudrait des minutes de laser ou de pliage.
+
+::: demonstration
+
+**Données.** $\max Z = 4x + 5y$ ; laser $3x + 2y \leq 240$ ; pliage $2x + 4y \leq 240$ ; marché $y \leq 50$ ; $x, y \geq 0$.
+
+**Raisonnement.** Démonstration directe : l'intersection des frontières du laser et du pliage, puis on compare le profit aux autres sommets.
+
+On multiplie la frontière du laser par 2 :
+
+$$6x + 4y = 480$$
+
+On lui soustrait la frontière du pliage :
+
+$$(6x + 4y) - (2x + 4y) = 480 - 240$$
+
+On simplifie :
+
+$$4x = 240$$
+
+On divise par 4 :
+
+$$x = 60$$
+
+On remplace dans la frontière du laser :
+
+$$y = \frac{240 - 3 \times 60}{2} = 30$$
+
+On calcule le profit en ce sommet :
+
+$$Z(60 \,;\, 30) = 4 \times 60 + 5 \times 30 = 390$$
+
+Les autres sommets donnent 0, 250, 330 et 320, tous plus petits que 390. Au plan optimal, le marché garde du jeu :
+
+$$30 < 50$$
+
+**Conclusion.** Le meilleur plan est 60 supports et 30 équerres, pour 390 € ; le marché n'est pas actif, son prix dual est nul.
+
+:::
+
+```python run
+from itertools import combinations
+
+contraintes = [(3, 2, 240), (2, 4, 240), (0, 1, 50), (-1, 0, 0), (0, -1, 0)]
+
+
+def croisement(c1, c2):
+    (a1, b1, d1), (a2, b2, d2) = c1, c2
+    det = a1 * b2 - a2 * b1
+    if det == 0:
+        return None
+    return ((d1 * b2 - d2 * b1) / det + 0.0, (a1 * d2 - a2 * d1) / det + 0.0)
+
+
+sommets = sorted({p for c1, c2 in combinations(contraintes, 2)
+                  if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d + 1e-9 for a, b, d in contraintes)})
+for x, y in sommets:
+    print(f"({x:g} ; {y:g}) : Z = {4 * x + 5 * y:g} €")
+for nom, marche in (("marché 50", 50), ("marché 70", 70)):
+    contraintes[2] = (0, 1, marche)
+    s = [p for c1, c2 in combinations(contraintes, 2)
+         if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d + 1e-9 for a, b, d in contraintes)]
+    print(nom, ": Z max =", max(4 * x + 5 * y for x, y in s), "€")
+```
 
 ![Exercice 3 : région de la tôlerie, sommets (0 ; 0), (0 ; 50), (20 ; 50), (60 ; 30), (80 ; 0) ; Z = 4x + 5y vaut 0, 250, 330, 390, 320 ; maximum 390 € en (60 ; 30), 60 supports et 30 équerres](img/lp-graphe-ex3.svg)
 
-**Sur le graphe.** La région verte a cinq sommets : elle est limitée par la droite bleue du laser, la droite violette du pliage et la droite rouge pointillée du marché, $y = 50$. La droite orange $Z = 390$ touche la région seulement en $(60 \,;\, 30)$, croisement du laser et du pliage, bien en dessous de la limite du marché : déplacer la droite rouge vers le haut ne changerait rien au meilleur plan.
+**Sur le graphe.**
+
+- **Région verte.** Cinq sommets, limités par la droite bleue du laser, la violette du pliage et la rouge pointillée du marché, $y = 50$.
+- **Droite orange.** $Z = 390$ touche la région seulement en $(60 \,;\, 30)$, croisement du laser et du pliage.
+- **Interprétation.** Ce point est bien en dessous de la limite du marché : monter la droite rouge ne changerait rien au meilleur plan.
 
 # Ce qu'il faut retenir
 

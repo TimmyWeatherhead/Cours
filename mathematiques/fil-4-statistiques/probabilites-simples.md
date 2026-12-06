@@ -25,9 +25,24 @@ Un lot de 200 pièces contient 4 pièces défectueuses. On prend une pièce au h
 
 Une probabilité est donc une proportion, mais annoncée **avant** le tirage. Elle est toujours comprise entre 0 (l'événement est impossible) et 1 (il est certain).
 
+::: facile
+Un lot a 200 pièces.
+4 pièces ont un défaut.
+On prend 1 pièce au hasard.
+La chance d'avoir une pièce avec un défaut est 4 sur 200.
+Cette chance s'appelle une **probabilité**.
+Une probabilité est toujours entre 0 et 1.
+:::
+
 ## L'événement contraire
 
 Tirer une pièce conforme, c'est exactement « ne pas tirer une défectueuse » : c'est l'**événement contraire**, noté $\bar{A}$ quand l'événement est noté $A$. Ces deux événements se partagent tout le lot : leurs probabilités s'additionnent pour faire 1. Quand un événement est compliqué à compter, on compte souvent son contraire.
+
+::: facile
+Avoir une pièce bonne est le **contraire** d'avoir une pièce avec un défaut.
+Les 2 probabilités font 1 ensemble.
+On calcule l'une avec l'autre : 1 moins l'autre.
+:::
 
 ## Deux défauts qui peuvent se cumuler
 
@@ -36,6 +51,13 @@ Une pièce peut avoir un défaut de diamètre ($A$), un défaut de rugosité ($B
 - **Réunion.** « Au moins un des deux défauts » est l'événement $A \cup B$, qui se lit « $A$ ou $B$ ».
 - **Intersection.** « Les deux défauts » est l'événement $A \cap B$, qui se lit « $A$ et $B$ ».
 - **Attention.** Pour « au moins un défaut », on ne peut pas simplement additionner : les pièces qui ont les deux défauts seraient comptées deux fois. On les retire une fois.
+
+::: facile
+Une pièce peut avoir 2 défauts.
+« Au moins 1 défaut » s'écrit $A \cup B$.
+« Les 2 défauts » s'écrit $A \cap B$.
+Attention : on compte 1 seule fois les pièces avec les 2 défauts.
+:::
 
 ## Fréquence observée et probabilité
 
@@ -56,6 +78,13 @@ flowchart TB
 ```
 
 > **À retenir** : une probabilité est une proportion de cas favorables, toujours entre 0 et 1. Un événement et son contraire totalisent 1.
+
+::: facile
+On contrôle beaucoup de pièces.
+On compte la part de pièces avec un défaut : c'est la **fréquence**.
+Avec beaucoup de pièces, la fréquence devient proche de la probabilité.
+On peut le voir avec un programme.
+:::
 
 # Les formules
 

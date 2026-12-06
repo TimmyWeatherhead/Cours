@@ -3,11 +3,13 @@ titre: Arbres couvrants, coloration, couplages : les graphes au service de l'usi
 niveau: avance
 classe: BAC+2
 tags: [but-gmp, graphes, arbre couvrant, Kruskal, coloration, couplage, affectation]
-ordre: 5
+ordre: 7
 resume: Trois questions d'usine, trois outils de graphes. Relier tous les postes au moindre coût (arbre couvrant, Kruskal), placer des essais incompatibles dans le moins de créneaux possible (coloration), affecter chaque opérateur à une machine qu'il sait conduire (couplage).
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [ordonnancement, PERT](graphes-ordonnancement-pert.md) · [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · **Sert à** : [programmation linéaire](programmation-lineaire.md) (BUT), conception de réseaux d'atelier, planification des ressources, affectation
+
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (implantation d'atelier, planification et affectation des ressources) · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
 
 # Ce que la notion représente
 
@@ -30,11 +32,15 @@ flowchart TB
 
 ## Un arbre : relier sans rien payer deux fois
 
-Un **arbre** est un graphe connexe sans cycle. Connexe, parce que tous les postes doivent être reliés ; sans cycle, parce qu'un cycle veut dire que deux postes sont reliés par deux chemins : une des liaisons est en trop. Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Parmi tous les arbres couvrants, on cherche celui dont la somme des poids est la plus petite : l'**arbre couvrant minimal**.
+Un **arbre** est un graphe connexe sans cycle. Connexe, parce que tous les postes doivent être reliés ; sans cycle, parce qu'un cycle relie deux postes par deux chemins : une des liaisons est en trop.
+
+Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Parmi tous les arbres couvrants, on cherche celui dont la somme des poids est la plus petite : l'**arbre couvrant minimal**.
 
 ## Colorer : séparer ce qui ne va pas ensemble
 
-On dessine un sommet par essai et une arête entre deux essais incompatibles. **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur. Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi »).
+On dessine un sommet par essai et une arête entre deux essais incompatibles. **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur.
+
+Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi »).
 
 ## Coupler : chacun sa machine
 
@@ -54,13 +60,42 @@ On dessine les opérateurs d'un côté, les machines de l'autre, et une arête q
 
 ## Un arbre à n sommets a n − 1 arêtes
 
-Partons de $n$ postes isolés : il y a $n$ morceaux. Chaque arête qui ne crée pas de cycle relie deux morceaux différents et diminue leur nombre de 1. Pour arriver à un seul morceau, il faut donc exactement :
+Un arbre à $n$ sommets a exactement $n - 1$ arêtes :
 
 $$\text{arêtes d'un arbre} = n - 1$$
 
-Une arête de plus relierait deux sommets déjà reliés : elle créerait un cycle. Une arête de moins laisserait deux morceaux.
+::: demonstration Pourquoi un arbre à n sommets a n − 1 arêtes
 
-**Ce que cela représente.** Le dessin 1 montre un arbre à 6 sommets et 5 arêtes. Dans le dessin 2, l'arête 4–6 ajoutée relie deux sommets déjà reliés par 4–3–5–6 : elle ferme le cycle orange. Dans le dessin 3, l'arête 3–5 retirée coupe l'arbre : {5, 6} n'est plus relié au reste.
+**Données.** $n$ postes, que l'on relie un à un par des arêtes qui ne créent pas de cycle.
+
+**Raisonnement.** Démonstration directe : chaque arête sans cycle réunit deux morceaux, jusqu'à n'en laisser qu'un.
+
+Au départ, les $n$ postes sont isolés. Le nombre de morceaux vaut :
+
+$$N_0 = n$$
+
+Une arête qui ne crée pas de cycle relie deux morceaux différents. Chaque arête retire donc 1 morceau :
+
+$$N_a = n - a$$
+
+Un arbre est connexe : il forme un seul morceau. On cherche $a$ tel que :
+
+$$n - a = 1$$
+
+On isole $a$ :
+
+$$a = n - 1$$
+
+**Conclusion.** Un arbre à $n$ sommets a $n - 1$ arêtes ; une arête de plus fermerait un cycle, une de moins laisserait deux morceaux.
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : un arbre à 6 sommets.
+- **Méthode.** On compte les arêtes : $6 - 1 = 5$.
+- **Résultat.** Dessin 2 : avec $5 + 1 = 6$ arêtes, 4–6 ferme le cycle 3, 4, 6, 5 ; dessin 3 : avec $5 - 1 = 4$ arêtes, {5, 6} est coupé du reste.
+- **Interprétation.** $n - 1$ est le seul nombre d'arêtes qui relie tout sans rien payer deux fois.
 
 ![1. Un arbre à 6 sommets et 5 arêtes. 2. L'arête 4-6 ajoutée crée le cycle 3, 4, 6, 5 en orange. 3. L'arête 3-5 retirée isole les sommets 5 et 6](img/arb-arbre.svg)
 
@@ -74,31 +109,76 @@ Pour trouver l'arbre couvrant minimal, Joseph Kruskal (1956) propose une règle 
 
 On peut montrer que l'arbre obtenu a le plus petit coût total possible : prendre à chaque étape la liaison la moins chère qui reste utile ne conduit jamais à une impasse.
 
-**Ce que cela représente.** Le dessin déroule Kruskal sur 5 postes. À chaque étape, l'arête ajoutée est violette. À l'étape 3, l'arête A–B (4) relierait A et B, déjà reliés par A–C–B : elle est refusée (rouge). À l'étape 4, on a 4 arêtes pour 5 sommets : c'est fini.
+**Ce que cela représente.**
+
+- **Données.** 5 postes ; à chaque étape, l'arête ajoutée est violette.
+- **Méthode.** Arêtes triées $2 \le 3 = 3 \le 4$ ; à l'étape 3, A–B (4) relierait A et B, déjà reliés par A–C–B : elle est refusée (rouge).
+- **Résultat.** Étape 4 : $5 - 1 = 4$ arêtes, c'est fini.
+- **Interprétation.** Le tri par poids croissant fait passer les liaisons bon marché en premier.
 
 ![Kruskal en 4 étapes : 1. B-C (2) ajoutée ; 2. A-C et D-E (3) ajoutées ; 3. A-B (4) refusée car elle fermerait le cycle A, B, C ; 4. C-E (4) ajoutée, 4 arêtes, fin](img/arb-kruskal.svg)
 
 ## Les bornes du nombre chromatique
 
-Deux encadrements permettent de savoir si une coloration est bonne. Si le graphe contient $k$ sommets tous reliés deux à deux (une **clique** de taille $k$), ils doivent avoir $k$ couleurs différentes. Et un sommet a au plus $\Delta$ voisins, où $\Delta$ est le plus grand degré du graphe : ses voisins utilisent au plus $\Delta$ couleurs, il en reste toujours une pour lui si on en a $\Delta + 1$. D'où :
+Deux bornes permettent de savoir si une coloration est bonne. On note $k_{\text{clique}}$ la taille du plus grand groupe de sommets reliés deux à deux (une **clique**) et $\Delta$ le plus grand degré du graphe :
 
 $$k_{\text{clique}} \le \chi(G) \le \Delta + 1$$
 
-**Ce que cela représente.** Dans le dessin 1, les trois essais E1, E2, E3 sont deux à deux incompatibles (un triangle, clique de taille 3) : il faut au moins 3 créneaux. Dans le dessin 2, le sommet V a 3 voisins : même s'ils prennent 3 couleurs différentes, une quatrième reste libre pour V.
+::: demonstration Les deux bornes du nombre chromatique
+
+**Données.** Un graphe $G$ ; une clique de $k$ sommets ; le plus grand degré $\Delta$.
+
+**Raisonnement.** Démonstration directe : une clique impose une couleur par sommet, et une coloration gloutonne n'utilise jamais plus de $\Delta + 1$ couleurs.
+
+Dans une clique, deux sommets quelconques sont reliés : ils ont des couleurs différentes. Les $k$ sommets demandent donc $k$ couleurs :
+
+$$\chi(G) \ge k$$
+
+On colore ensuite les sommets un par un avec $\Delta + 1$ couleurs. Un sommet a au plus $\Delta$ voisins, qui bloquent au plus $\Delta$ couleurs. Le nombre de couleurs libres pour lui vaut au moins :
+
+$$(\Delta + 1) - \Delta = 1$$
+
+Il reste toujours une couleur, donc $\Delta + 1$ couleurs suffisent :
+
+$$\chi(G) \le \Delta + 1$$
+
+**Conclusion.** $k_{\text{clique}} \le \chi(G) \le \Delta + 1$ : si une coloration utilise autant de couleurs que la plus grande clique, elle est minimale.
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : un triangle E1, E2, E3 ; dessin 2 : un sommet V de degré 3.
+- **Méthode.** Le triangle est une clique : $k_{\text{clique}} = 3$ ; les voisins de V bloquent au plus $\Delta = 3$ couleurs.
+- **Résultat.** Il faut au moins 3 créneaux ; avec $\Delta + 1 = 4$ couleurs, une reste libre pour V.
+- **Interprétation.** La clique donne le plancher, le plus grand degré le plafond.
 
 ![1. Triangle E1, E2, E3 : trois couleurs obligatoires. 2. Un sommet V de degré 3 : ses trois voisins prennent au plus trois couleurs, une quatrième reste libre](img/arb-coloration.svg)
 
-La méthode de **Welsh et Powell** (1967) colore vite : on trie les sommets par degré décroissant ; on donne la couleur 1 au premier, puis à chaque sommet suivant qui n'est relié à aucun sommet déjà de couleur 1 ; on recommence avec la couleur 2 sur ceux qui restent, et ainsi de suite. Elle donne une bonne coloration, mais pas toujours la meilleure.
+La méthode de **Welsh et Powell** (1967) colore vite :
+
+1. trier les sommets par degré décroissant ;
+2. donner la couleur 1 au premier, puis à chaque sommet suivant qui n'est relié à aucun sommet déjà de couleur 1 ;
+3. recommencer avec la couleur 2 sur ceux qui restent, et ainsi de suite.
+
+Elle donne une bonne coloration, mais pas toujours la meilleure.
 
 ## Agrandir un couplage : la chaîne alternée
 
-Un couplage semble parfois bloqué : un opérateur reste sans machine alors que toutes les machines qu'il sait conduire sont prises. On cherche alors une **chaîne alternée** : elle part d'un sommet libre, alterne arêtes hors couplage et arêtes du couplage, et finit sur un autre sommet libre. En **inversant** toutes ses arêtes (celles du couplage en sortent, les autres y entrent), on gagne une affectation :
+Un couplage semble parfois bloqué : un opérateur reste sans machine alors que toutes les machines qu'il sait conduire sont prises.
+
+On cherche alors une **chaîne alternée** : elle part d'un sommet libre, alterne arêtes hors couplage et arêtes du couplage, et finit sur un autre sommet libre. En **inversant** ses arêtes (celles du couplage en sortent, les autres y entrent), on gagne une affectation :
 
 $$|C'| = |C| + 1$$
 
 où $|C|$ est le nombre d'arêtes du couplage. Le mathématicien Claude Berge a montré en 1957 qu'un couplage est maximum exactement quand il n'existe plus de chaîne alternée.
 
-**Ce que cela représente.** Dans le dessin 1, seule l'arête y1–x1 est dans le couplage ; x0 et y2 sont libres. La chaîne x0 → y1 → x1 → y2 alterne hors couplage, dans le couplage, hors couplage. Dans le dessin 2, on l'a inversée : x0–y1 et x1–y2 entrent, y1–x1 sort. On passe de 1 à 2 arêtes.
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : seule l'arête y1–x1 est dans le couplage ; x0 et y2 sont libres.
+- **Méthode.** La chaîne x0 → y1 → x1 → y2 a 2 arêtes hors couplage et 1 dedans ; on l'inverse : $|C'| = |C| - 1 + 2$.
+- **Résultat.** x0–y1 et x1–y2 entrent, y1–x1 sort : $|C'| = 1 + 1 = 2$.
+- **Interprétation.** Une chaîne alternée a une arête de plus hors du couplage que dedans : l'inverser en gagne une.
 
 ![1. Chaîne x0, y1, x1, y2 : seule l'arête y1-x1 est dans le couplage, x0 et y2 sont libres. 2. Après inversion, x0-y1 et x1-y2 sont dans le couplage : 2 arêtes au lieu de 1](img/arb-couplage.svg)
 
@@ -121,7 +201,11 @@ flowchart TB
     N --> L["Programmation<br/>linéaire (BUT)"]
 ```
 
-Kruskal ressemble à [Dijkstra](graphes-pondere-dijkstra.md) : il prend à chaque tour l'arête la moins chère qui reste utile. On appelle ces méthodes **gloutonnes** : elles font à chaque étape le meilleur choix du moment. Elle marche pour Kruskal ; pour la coloration et le couplage, un choix glouton peut bloquer, d'où les vérifications par les bornes et les chaînes alternées. Toutes reposent sur le tri et la boucle du [fil 5](../fil-5-algorithmique/algorithmique-boucles.md). L'[ordonnancement PERT](graphes-ordonnancement-pert.md) disait quand faire les tâches ; la coloration dit lesquelles peuvent être faites ensemble.
+Kruskal ressemble à [Dijkstra](graphes-pondere-dijkstra.md) : il prend à chaque tour l'arête la moins chère qui reste utile. On appelle ces méthodes **gloutonnes** : elles font à chaque étape le meilleur choix du moment.
+
+Le choix glouton marche pour Kruskal. Pour la coloration et le couplage, il peut bloquer : on vérifie alors avec les bornes et les chaînes alternées. Toutes ces méthodes reposent sur le tri et la boucle du [fil 5](../fil-5-algorithmique/algorithmique-boucles.md).
+
+L'[ordonnancement PERT](graphes-ordonnancement-pert.md) disait quand faire les tâches ; la coloration dit lesquelles peuvent être faites ensemble.
 
 L'affectation des opérateurs mène à une question plus générale : répartir des ressources limitées (heures machine, matière, personnel) pour gagner le plus ou dépenser le moins. C'est la [programmation linéaire](programmation-lineaire.md), le maillon suivant, qui résout aussi les problèmes d'affectation avec des coûts.
 
@@ -149,13 +233,18 @@ $$2 + 3 + 3 + 4 = 12 \text{ k€}$$
 
 ![1. Le réseau retenu en vert : B-C 2, A-C 3, D-E 3, C-E 4 ; A-B refusée en rouge pointillé ; B-D et C-D en gris. 2. Le tri des liaisons avec leur sort, total 2 + 3 + 3 + 4 = 12 k€](img/arb-graphe-ex.svg)
 
-**Sur le graphe.** Les arêtes vertes sont les 4 liaisons gardées à l'étape 2, et leurs poids 2, 3, 3, 4 donnent les 12 k€ de l'étape 3. L'arête rouge en pointillé est A–B, refusée parce qu'elle fermerait le triangle A, B, C. Les arêtes grises B–D et C–D n'ont pas servi. On voit que tous les sommets sont touchés par une arête verte et qu'aucun cycle vert n'existe.
+**Sur le graphe.**
+
+- **Arêtes vertes.** Les 4 liaisons gardées à l'étape 2 : $2 + 3 + 3 + 4 = 12$ k€.
+- **Arête rouge en pointillé.** A–B, refusée parce qu'elle fermerait le triangle A, B, C.
+- **Arêtes grises.** B–D et C–D n'ont pas servi.
+- **Interprétation.** Tous les sommets touchent une arête verte et aucun cycle vert n'existe : c'est un arbre couvrant.
 
 # Pièges classiques
 
 > **Piège classique** : garder une arête qui crée un cycle. Dans l'exemple, garder A–B (4) en plus donnerait 5 arêtes et un coût de 16 k€ : on paie deux fois la liaison entre A, B et C. Avant de garder une arête, on vérifie que ses deux bouts ne sont pas déjà dans le même morceau.
 
-> **Piège n°2** : croire que Welsh-Powell donne toujours le minimum. C'est une méthode rapide, pas une garantie. Sur un graphe en forme de « couronne » (deux rangées de sommets reliés en zigzag), un ordre malheureux peut donner 3 couleurs alors que 2 suffisent. On contrôle avec la borne de la clique : si l'on a trouvé autant de couleurs que la plus grande clique, on ne peut pas faire mieux.
+> **Piège n°2** : croire que Welsh-Powell donne toujours le minimum. C'est une méthode rapide, pas une garantie : sur un graphe en « couronne » (deux rangées reliées en zigzag), un ordre malheureux donne 3 couleurs alors que 2 suffisent. Si l'on a autant de couleurs que la plus grande clique, on ne peut pas faire mieux.
 
 > **Piège n°3** : s'arrêter quand l'affectation gloutonne bloque. Donner F à O1 et T à O2 laisse O3 sans machine, mais ce n'est pas le maximum. Une chaîne alternée (exercice 3) réaffecte O1 sur une autre machine et libère F pour O3. Un couplage n'est maximum que lorsqu'il n'y a plus de chaîne alternée.
 
@@ -184,9 +273,56 @@ Cinq essais E1 à E5 doivent passer sur des bancs. Certains ne peuvent pas avoir
 
    et on a trouvé 3 couleurs : on ne peut pas faire mieux.
 
+::: demonstration
+
+**Données.** Incompatibilités E1–E2, E1–E3, E2–E3, E3–E4, E4–E5.
+
+**Raisonnement.** Démonstration directe : l'encadrement par la clique et le degré maximal, puis une coloration qui atteint la borne basse.
+
+On compte les arêtes qui touchent chaque essai :
+
+$$\deg(E1) = 2, \quad \deg(E2) = 2, \quad \deg(E3) = 3, \quad \deg(E4) = 2, \quad \deg(E5) = 1$$
+
+Le plus grand degré vaut donc :
+
+$$\Delta = 3$$
+
+E1, E2 et E3 sont reliés deux à deux : c'est une clique de taille 3. L'encadrement s'écrit :
+
+$$3 \le \chi(G) \le 3 + 1 = 4$$
+
+Welsh-Powell donne les classes {E3, E5}, {E1, E4} et {E2}. Aucune classe ne contient deux essais reliés, et il y a 3 classes :
+
+$$\chi(G) = 3$$
+
+**Conclusion.** Il faut 3 créneaux, et c'est le minimum fixé par le triangle E1, E2, E3.
+
+:::
+
+```python run
+aretes = [("E1", "E2"), ("E1", "E3"), ("E2", "E3"), ("E3", "E4"), ("E4", "E5")]
+essais = ["E1", "E2", "E3", "E4", "E5"]
+degre = {e: sum(e in a for a in aretes) for e in essais}
+ordre = sorted(essais, key=lambda e: -degre[e])
+couleur = {}
+c = 0
+while len(couleur) < len(essais):
+    c += 1
+    for e in ordre:
+        voisins = {x for a in aretes if e in a for x in a if x != e}
+        if e not in couleur and all(couleur.get(v) != c for v in voisins):
+            couleur[e] = c
+print("ordre :", ordre)
+print("créneaux :", {k: [e for e in essais if couleur[e] == k] for k in range(1, c + 1)})
+```
+
 ![1. Graphe des incompatibilités : E1, E2, E3 en triangle, E3-E4, E4-E5 ; E3 et E5 en bleu, E1 et E4 en orange, E2 en vert. 2. Les créneaux : créneau 1 E3 et E5, créneau 2 E1 et E4, créneau 3 E2](img/arb-graphe-ex1.svg)
 
-**Sur le graphe.** Chaque arête relie deux sommets de couleurs différentes : la coloration est correcte. Les trois couleurs du triangle E1, E2, E3 sont forcées, ce qui confirme le minimum de la question 2. E5 partage le créneau de E3, et E4 celui de E1, parce qu'ils ne sont pas reliés.
+**Sur le graphe.**
+
+- **Arêtes.** Chacune relie deux sommets de couleurs différentes : la coloration est correcte.
+- **Triangle E1, E2, E3.** Ses trois couleurs sont forcées, ce qui confirme le minimum.
+- **Interprétation.** E5 partage le créneau de E3, et E4 celui de E1, parce qu'ils ne sont pas reliés.
 
 ## Exercice 2 — Le prix d'une zone interdite
 
@@ -207,9 +343,55 @@ On reprend l'exemple, mais la liaison C–E est interdite : elle traverserait un
 
    B–D (5) remplace C–E (4). Le graphe chiffre le prix d'une contrainte d'implantation en quelques minutes.
 
+::: demonstration
+
+**Données.** Liaisons sans C–E : B–C 2, A–C 3, D–E 3, A–B 4, B–D 5, C–D 6 ; 5 postes.
+
+**Raisonnement.** Démonstration directe : l'algorithme de Kruskal sans l'arête interdite, puis on compare au réseau sans contrainte.
+
+Un arbre couvrant a $5 - 1 = 4$ arêtes. Kruskal garde B–C, A–C, D–E, refuse A–B qui ferme le cycle A, B, C, puis garde B–D. Le coût vaut :
+
+$$2 + 3 + 3 + 5 = 13$$
+
+Sans contrainte, le réseau coûtait 12 k€. L'écart vaut :
+
+$$13 - 12 = 1$$
+
+**Conclusion.** Sans C–E, le réseau le moins cher coûte 13 k€ : la zone interdite coûte 1 k€.
+
+:::
+
+```python run
+def kruskal(sommets, liaisons):
+    morceau = {s: s for s in sommets}
+
+    def chef(s):
+        while morceau[s] != s:
+            s = morceau[s]
+        return s
+
+    gardees = []
+    for cout, a, b in sorted(liaisons):
+        if chef(a) != chef(b):
+            morceau[chef(a)] = chef(b)
+            gardees.append((a, b, cout))
+    return gardees
+
+
+liaisons = [(4, "A", "B"), (3, "A", "C"), (2, "B", "C"), (5, "B", "D"),
+            (6, "C", "D"), (4, "C", "E"), (3, "D", "E")]
+for nom, liste in (("avec C–E", liaisons), ("sans C–E", [l for l in liaisons if l[1:] != ("C", "E")])):
+    arbre = kruskal("ABCDE", liste)
+    print(nom, ":", arbre, "->", sum(c for _, _, c in arbre), "k€")
+```
+
 ![1. Réseau sans C-E (rouge pointillé, interdite) : B-C 2, A-C 3, D-E 3, B-D 5 en vert ; A-B refusée. 2. 12 k€ sans contrainte, 13 k€ avec : la zone coûte 1 k€](img/arb-graphe-ex2.svg)
 
-**Sur le graphe.** La liaison C–E est en pointillé rouge : elle n'existe plus. Le réseau vert passe maintenant par B–D pour atteindre D et E, et la somme des poids verts, 2 + 3 + 3 + 5, fait 13. On compare avec le dessin de l'exemple : seule une arête a changé, celle qui reliait les deux morceaux.
+**Sur le graphe.**
+
+- **Pointillé rouge.** La liaison C–E n'existe plus.
+- **Réseau vert.** Il passe par B–D pour atteindre D et E : $2 + 3 + 3 + 5 = 13$ k€.
+- **Interprétation.** Seule l'arête qui reliait les deux morceaux a changé.
 
 ## Exercice 3 — Affecter les opérateurs d'un îlot (exercice pivot : organisation de production)
 
@@ -227,15 +409,67 @@ Un îlot d'usinage a trois machines : une fraiseuse F, un tour T et un centre mu
 
 2. F et T sont prises, et O3 ne sait conduire que F et T : il reste sans machine. Le couplage a 2 arêtes, alors que M est libre.
 
-3. On part de O3 (libre). Il est relié à F (hors couplage) ; F est affectée à O1 (dans le couplage) ; O1 est relié à M (hors couplage), et M est libre. La chaîne O3 → F → O1 → M est alternée. On l'inverse : O1–F sort, O3–F et O1–M entrent. Le nouveau couplage est O1 → M, O2 → T, O3 → F :
+3. On part de O3 (libre). Il est relié à F (hors couplage) ; F est affectée à O1 (dans le couplage) ; O1 est relié à M (hors couplage), et M est libre.
+
+   La chaîne O3 → F → O1 → M est alternée. On l'inverse : O1–F sort, O3–F et O1–M entrent. Le nouveau couplage est O1 → M, O2 → T, O3 → F :
 
    $$|C'| = 2 + 1 = 3$$
 
    Les trois opérateurs travaillent, aucune machine n'en a deux. C'est le maximum, car il n'y a que 3 machines.
 
+::: demonstration
+
+**Données.** Arêtes O1–F, O1–M, O2–T, O2–M, O3–F, O3–T ; couplage de départ $C = \{O1–F, O2–T\}$.
+
+**Raisonnement.** Démonstration directe : une chaîne alternée augmente le couplage d'une arête, et le nombre de machines borne sa taille.
+
+Le couplage de départ a 2 arêtes :
+
+$$|C| = 2$$
+
+La chaîne O3 → F → O1 → M part de O3 (libre) et finit en M (libre). Elle a 2 arêtes hors de $C$ (O3–F, O1–M) et 1 arête de $C$ (F–O1).
+
+L'inversion retire 1 arête et en ajoute 2 :
+
+$$|C'| = 2 - 1 + 2 = 3$$
+
+Un couplage ne peut pas avoir plus d'arêtes qu'il n'y a de machines :
+
+$$|C'| \le 3$$
+
+**Conclusion.** Le couplage O1 → M, O2 → T, O3 → F a 3 arêtes : il est maximum.
+
+:::
+
+```python run
+sait = {"O1": ["F", "M"], "O2": ["T", "M"], "O3": ["F", "T"]}
+affecte = {}
+
+
+def placer(op, vues):
+    for m in sait[op]:
+        if m not in vues:
+            vues.add(m)
+            if m not in affecte or placer(affecte[m], vues):
+                affecte[m] = op
+                return True
+    return False
+
+
+for op in ("O1", "O2", "O3"):
+    placer(op, set())
+print({op: m for m, op in sorted(affecte.items(), key=lambda x: x[1])})
+print("affectations :", len(affecte))
+```
+
 ![1. Couplage glouton : O1-F et O2-T en orange, O3 bloqué en rouge ; chaîne alternée O3, F, O1, M en bleu pointillé. 2. Après inversion : O1-M, O2-T, O3-F en orange, trois affectations](img/arb-graphe-ex3.svg)
 
-**Sur le graphe.** Dans le dessin 1, les arêtes orange sont l'affectation de la question 2, et O3 est en rouge : aucune de ses arêtes ne mène à une machine libre. La chaîne bleue en pointillé part de O3, passe par F et O1, et arrive à M. Dans le dessin 2, on a inversé cette chaîne : trois arêtes orange sans sommet commun. C'est la polyvalence de O1 (il sait conduire M) qui débloque l'îlot : le graphe montre où une formation rapporte le plus.
+**Sur le graphe.**
+
+- **Dessin 1.** Les arêtes orange sont l'affectation de la question 2 ; O3, en rouge, n'a aucune arête vers une machine libre.
+- **Chaîne bleue en pointillé.** Elle part de O3, passe par F et O1, et arrive à M.
+- **Dessin 2.** La chaîne inversée : trois arêtes orange sans sommet commun.
+- **Interprétation.** La polyvalence de O1 (il sait conduire M) débloque l'îlot : le graphe montre où une formation rapporte le plus.
 
 # Ce qu'il faut retenir
 
