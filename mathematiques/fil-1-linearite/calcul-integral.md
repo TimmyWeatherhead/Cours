@@ -9,6 +9,8 @@ resume: Trois outils pour intégrer les vraies courbes de l'atelier : par partie
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F211 (S2)** · **Vient de** : [intégrales (Tle)](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [formule de Taylor](formule-taylor.md) · **Sert à** : [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4)
 
+> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F211 (calcul intégral : primitives, intégration par parties, changement de variable, intégrales impropres, applications aux moments et aux grandeurs moyennes) ; au BUT GMP, ressources de mathématiques R1.04 puis R2.04 « Mathématiques appliquées et outils scientifiques »
+
 # Ce que la notion représente
 
 ## Des courbes industrielles plus coriaces
@@ -179,6 +181,33 @@ Calculer $\displaystyle\int_0^1 x\,e^{2x}\,\mathrm{d}x$ et $\displaystyle\int_0^
 
    $$\int_0^2 x\,e^{x^2}\,\mathrm{d}x = \frac{1}{2}\int_0^4 e^{u}\,\mathrm{d}u = \frac{e^4 - 1}{2} \approx 26{,}8$$
 
+::: demonstration
+
+**Données.** $I = \displaystyle\int_0^1 x\,e^{2x}\,\mathrm{d}x$ et $J = \displaystyle\int_0^2 x\,e^{x^2}\,\mathrm{d}x$.
+
+**On cherche.** Les valeurs exactes de $I$ et $J$.
+
+**Étape 1.** On intègre $I$ par parties avec $u(x) = x$ et $v(x) = \frac{e^{2x}}{2}$, de classe $C^1$ sur $[0 \,; 1]$ :
+
+$$I = \left[\frac{x\,e^{2x}}{2}\right]_0^1 - \int_0^1 \frac{e^{2x}}{2}\,\mathrm{d}x = \frac{e^2}{2} - \left[\frac{e^{2x}}{4}\right]_0^1 = \frac{e^2}{2} - \frac{e^2 - 1}{4} = \frac{e^2 + 1}{4}$$
+
+**Étape 2.** Pour $J$, on pose $u = x^2$, bijection $C^1$ de $[0 \,; 2]$ sur $[0 \,; 4]$, avec $\mathrm{d}u = 2x\,\mathrm{d}x$ :
+
+$$J = \frac{1}{2}\int_0^4 e^u\,\mathrm{d}u = \frac{e^4 - 1}{2}$$
+
+**Conclusion.** $I = \frac{e^2 + 1}{4}$, environ 2,10, et $J = \frac{e^4 - 1}{2}$, environ 26,8.
+
+:::
+
+```python run
+from math import exp
+def rect(f, a, b, n=200_000):
+    h = (b - a) / n
+    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
+print("I ≈", round(rect(lambda x: x * exp(2 * x), 0, 1), 4), " formule", round((exp(2) + 1) / 4, 4))
+print("J ≈", round(rect(lambda x: x * exp(x * x), 0, 2), 4), " formule", round((exp(4) - 1) / 2, 4))
+```
+
 ![1. L'aire sous x e^(2x) de 0 à 1, qui vaut (e² + 1)/4 ≈ 2,10. 2. L'aire sous x e^(x²) de 0 à 2, qui vaut (e⁴ − 1)/2 ≈ 26,8 ; la courbe atteint 2e⁴ ≈ 109 en x = 2](img/calc-graphe-ex1.svg)
 
 **Sur le graphe.** Panneau 1 : la courbe $x\,e^{2x}$ part de 0 et monte jusqu'à $e^2 \approx 7{,}4$ ; l'aire, 2,10, est surtout concentrée à droite. Panneau 2 : $x\,e^{x^2}$ explose (109 en $x = 2$) ; presque toute l'aire de 26,8 est dans le dernier demi-intervalle. Un calcul par rectangles grossiers y serait très imprécis, le calcul exact ne l'est pas.
@@ -207,6 +236,35 @@ pour une section rectangulaire de largeur $b$ et de hauteur $h$.
    $$I_{\text{plat}} = \frac{60 \times 20^3}{12} = 40\,000 \text{ mm}^4$$
 
    Même matière, même section, mais la barre sur chant est **9 fois plus rigide** : la hauteur est au cube, car elle place la matière loin de l'axe, là où $y^2$ est grand.
+
+::: demonstration
+
+**Données.** Section rectangulaire $b \times h$, $I = \displaystyle\int_{-h/2}^{h/2} b\,y^2\,\mathrm{d}y$ ; barre 20 × 60 mm.
+
+**On cherche.** $I$ en fonction de $b$ et $h$, puis les moments sur chant et à plat.
+
+**Étape 1.** $\frac{y^3}{3}$ est une primitive de $y^2$, et par linéarité :
+
+$$I = b\left[\frac{y^3}{3}\right]_{-h/2}^{h/2} = \frac{b}{3}\left(\frac{h^3}{8} - \left(-\frac{h^3}{8}\right)\right) = \frac{b\,h^3}{12}$$
+
+**Étape 2.** Sur chant ($b = 20$, $h = 60$) et à plat ($b = 60$, $h = 20$) :
+
+$$I_{\text{chant}} = \frac{20 \times 216\,000}{12} = 360\,000 \qquad I_{\text{plat}} = \frac{60 \times 8\,000}{12} = 40\,000$$
+
+**Étape 3.** Le rapport vaut :
+
+$$\frac{I_{\text{chant}}}{I_{\text{plat}}} = \frac{20 \times 60^3}{60 \times 20^3} = \left(\frac{60}{20}\right)^2 = 9$$
+
+**Conclusion.** $I = \dfrac{b\,h^3}{12}$ ; la barre sur chant ($360\,000$ mm⁴) est 9 fois plus rigide que posée à plat ($40\,000$ mm⁴).
+
+:::
+
+```python run
+def I(b, h, n=100_000):
+    dy = h / n
+    return sum(b * (-h / 2 + (i + 0.5) * dy)**2 * dy for i in range(n))
+print("sur chant ≈", round(I(20, 60)), "mm⁴ ; à plat ≈", round(I(60, 20)), "mm⁴ ; rapport", round(I(20, 60) / I(60, 20), 3))
+```
 
 ![1. La section 20 × 60 sur chant, découpée en bandes horizontales de largeur b ; les bandes éloignées de l'axe comptent plus (poids y²). 2. La fonction b y² sur [−30 ; 30] pour la barre sur chant : l'aire sous la courbe vaut 360 000 mm⁴ ; à plat, sur [−10 ; 10] avec b = 60 : 40 000 mm⁴](img/calc-graphe-ex2.svg)
 
@@ -255,6 +313,38 @@ for N in [1e4, 1e5, 1e6, 1e7, 1e8]:
     A2 = 1000 * log(1 + N / 1000)
     A3 = 1000 * (1 - 1 / (1 + N / 1000))
     print(f"N = {N:>11,.0f} h : aire R1 = {A1:6.0f}   R2 = {A2:6.0f}   R3 = {A3:5.0f}")
+```
+
+::: demonstration
+
+**Données.** $R_1(t) = e^{-t/8000}$, $R_2(t) = \dfrac{1}{1 + t/1000}$, $R_3(t) = \dfrac{1}{(1 + t/1000)^2}$ ; $\text{MTBF} = \displaystyle\int_0^{+\infty} R(t)\,\mathrm{d}t$.
+
+**On cherche.** La nature et la valeur des trois intégrales impropres, puis les survies à 8 000 h.
+
+**Étape 1.** Pour $N > 0$, $\displaystyle\int_0^N e^{-t/8000}\,\mathrm{d}t = 8000\,(1 - e^{-N/8000})$, qui tend vers 8 000 quand $N \to +\infty$ : l'intégrale converge.
+
+**Étape 2.** Avec $u = 1 + \frac{t}{1000}$, $\mathrm{d}t = 1000\,\mathrm{d}u$ :
+
+$$\int_0^N R_2(t)\,\mathrm{d}t = 1000\,\ln\left(1 + \frac{N}{1000}\right) \xrightarrow[N \to +\infty]{} +\infty$$
+
+l'intégrale diverge. De même :
+
+$$\int_0^N R_3(t)\,\mathrm{d}t = 1000\left(1 - \frac{1}{1 + N/1000}\right) \xrightarrow[N \to +\infty]{} 1000$$
+
+**Étape 3.** Les survies à 8 000 h valent :
+
+$$R_1(8000) = e^{-1} \approx 0{,}37 \qquad R_2(8000) = \frac{1}{9} \approx 0{,}11 \qquad R_3(8000) = \frac{1}{81} \approx 0{,}012$$
+
+**Conclusion.** MTBF = 8 000 h pour le fournisseur 1 et 1 000 h pour le fournisseur 3 ; l'intégrale du fournisseur 2 diverge (pas de MTBF) ; le fournisseur 1 garde aussi le plus de capteurs en service à 8 000 h (37 %), c'est lui qu'on retient.
+
+:::
+
+```python run
+from math import exp
+R = {1: lambda t: exp(-t / 8000), 2: lambda t: 1 / (1 + t / 1000), 3: lambda t: 1 / (1 + t / 1000)**2}
+for k, f in R.items():
+    print(f"R{k}(8000) = {f(8000):.4f}")
+print("primitive 2 en N = 1e6 et 1e9 :", round(1000 * __import__('math').log(1 + 1e3)), round(1000 * __import__('math').log(1 + 1e6)), "(croît sans borne)")
 ```
 
 ![1. Les trois courbes de survie R₁, R₂, R₃ de 0 à 20 000 h ; à 8 000 h : 37 %, 11 %, 1,2 %. 2. L'aire sous chaque courbe de 0 à N, avec N de 10² à 10⁸ h en échelle logarithmique : R₁ se stabilise à 8 000 h, R₃ à 1 000 h, R₂ grandit sans fin et dépasse 8 000 vers N ≈ 3 millions d'heures](img/calc-graphe-ex3.svg)
