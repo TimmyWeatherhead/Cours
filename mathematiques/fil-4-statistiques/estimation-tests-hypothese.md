@@ -59,7 +59,7 @@ Le nombre 1,96 vient de la loi $\mathcal{N}(0 \,; 1)$ : $P(-1{,}96 \leq Z \leq 1
 
   $$1{,}96 \times \frac{0{,}012}{\sqrt{36}} = 1{,}96 \times 0{,}002 \approx 0{,}0039 \text{ mm}$$
 
-- **Résultat.** Dix-neuf intervalles sur vingt contiennent le vrai réglage (trait vert) ; le n° 9, de moyenne 25,0049 mm, le rate.
+- **Résultat.** $19$ intervalles sur $20$ contiennent $\mu$ (trait vert), soit $19/20 = 0{,}95$ ; le n° 9, où $\bar{x}_9 = 25{,}0049$ mm, le rate.
 - **Interprétation.** Les intervalles bougent, le vrai réglage reste fixe. Rater une fois sur vingt, c'est le risque de 5 % qu'on accepte.
 
 ![Vingt intervalles de confiance horizontaux, un par échantillon de 36 pièces, autour du vrai réglage μ = 25,000 en trait vert ; dix-neuf le traversent, le n° 9 (x̄ = 25,0049, en rouge) est entièrement à droite](img/est-ic.svg)
@@ -102,8 +102,8 @@ Si $|Z| \leq 1{,}96$, on garde $H_0$. Si $|Z| > 1{,}96$, on rejette $H_0$ au seu
 **Ce que cela représente.**
 
 - **Données.** Si $H_0$ est vraie, $Z$ suit la loi $\mathcal{N}(0 \,; 1)$ du dessin.
-- **Méthode.** On partage l'aire : une zone verte entre −1,96 et 1,96, deux queues rouges au-delà.
-- **Résultat.** La zone verte contient 95 % de l'aire ; chaque queue rouge, zone de rejet, en contient 2,5 %.
+- **Méthode.** On partage l'aire : la zone verte $-1{,}96 \leq Z \leq 1{,}96$, les deux queues rouges $|Z| > 1{,}96$.
+- **Résultat.** $P(-1{,}96 \leq Z \leq 1{,}96) \approx 0{,}95$ ; chaque queue rouge, zone de rejet, vaut $P(Z > 1{,}96) \approx 0{,}025$.
 - **Interprétation.** On ne rejette à tort une machine correcte que dans 5 % des cas : c'est le **seuil** du test.
 
 ![Courbe N(0 ; 1) : zone d'acceptation verte de 95 % entre −1,96 et 1,96, deux zones de rejet rouges de 2,5 % chacune au-delà](img/est-test.svg)

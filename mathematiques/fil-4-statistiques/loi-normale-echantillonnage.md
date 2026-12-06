@@ -73,8 +73,15 @@ $$P(\mu - 3\sigma \leq X \leq \mu + 3\sigma) \approx 0{,}997$$
 **Ce que cela représente.**
 
 - **Données.** La cloche et trois bandes emboîtées, de largeurs $\pm\sigma$, $\pm 2\sigma$ et $\pm 3\sigma$.
-- **Méthode.** On lit l'aire de chaque bande, l'aire totale valant 1.
-- **Résultat.** 68,27 % de l'aire entre $\mu - \sigma$ et $\mu + \sigma$ ; 95,45 % à $\pm 2\sigma$ ; 99,73 % à $\pm 3\sigma$.
+- **Méthode.** L'aire de chaque bande est une probabilité, et l'aire totale vaut $P(X \in \mathbb{R}) = 1$.
+- **Résultat.** On lit les trois aires :
+
+  $$P(\mu - \sigma \leq X \leq \mu + \sigma) \approx 0{,}6827$$
+
+  $$P(\mu - 2\sigma \leq X \leq \mu + 2\sigma) \approx 0{,}9545$$
+
+  $$P(\mu - 3\sigma \leq X \leq \mu + 3\sigma) \approx 0{,}9973$$
+
 - **Interprétation.** Il ne reste que 0,27 % des pièces au-delà de $\pm 3\sigma$, partagé entre les deux queues.
 
 ![La courbe en cloche avec trois bandes emboîtées autour de μ : de μ − σ à μ + σ, 68,27 % de l'aire ; de μ − 2σ à μ + 2σ, 95,45 % ; de μ − 3σ à μ + 3σ, 99,73 %](img/norm-cloche.svg)
@@ -133,7 +140,7 @@ $$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
 
   $$\frac{0{,}02}{\sqrt{4}} = 0{,}01 \text{ mm} \qquad \frac{0{,}02}{\sqrt{16}} = 0{,}005 \text{ mm}$$
 
-- **Résultat.** Chaque courbe a une aire égale à 1 : deux fois plus étroite, elle est deux fois plus haute (20, 40 puis 80).
+- **Résultat.** Chaque aire vaut $1$ : si l'écart type est divisé par $2$, la hauteur est multipliée par $2$, soit $20 \to 40 \to 80$.
 - **Interprétation.** Une moyenne de plusieurs pièces varie beaucoup moins qu'une pièce seule.
 
 ![Trois cloches centrées en 20,00 mm : une pièce (σ = 0,02, hauteur 20), moyenne de 4 pièces (σ = 0,01, hauteur 40), moyenne de 16 pièces (σ = 0,005, hauteur 80)](img/norm-moyennes.svg)

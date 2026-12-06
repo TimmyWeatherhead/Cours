@@ -70,7 +70,7 @@ $$P(\bar{A}) = 1 - P(A)$$
 **Ce que cela représente.**
 
 - **Données.** Le dessin montre le lot de 200 pièces, une case par pièce ; 4 cases rouges sont défectueuses.
-- **Méthode.** Les 4 cases rouges sont les issues favorables à « défectueuse » ; les 196 cases blanches forment l'événement contraire.
+- **Méthode.** Les cases rouges sont les issues favorables, les blanches l'événement contraire : $4 + 196 = 200$.
 - **Résultat.** On compte les cases :
 
   $$P(\text{défectueuse}) = \frac{4}{200} = 0{,}02$$
@@ -96,8 +96,8 @@ Si $A$ et $B$ ne peuvent pas être réalisés en même temps (événements **inc
 **Ce que cela représente.**
 
 - **Données.** Lot de 100 pièces : 5 ont un défaut de diamètre, 3 un défaut de rugosité, une seule a les deux.
-- **Méthode.** Sur la grille : 4 cases orange (diamètre seul), 2 bleues (rugosité seule), 1 violette (les deux).
-- **Résultat.** La case violette est comptée à la fois dans les 5 et dans les 3 : on la retire une fois, il reste 7 pièces à défaut.
+- **Méthode.** On note $A$ : « défaut de diamètre », $B$ : « défaut de rugosité ». Sur la grille, $1$ case violette ($A \cap B$), $5 - 1 = 4$ orange ($A$ seul), $3 - 1 = 2$ bleues ($B$ seul).
+- **Résultat.** La case violette est comptée dans $A$ et dans $B$, on la retire une fois : $5 + 3 - 1 = 7$ pièces à défaut.
 - **Interprétation.** C'est exactement ce que fait la formule : $P(A) + P(B) - P(A \cap B)$.
 
 $$P(\text{au moins un défaut}) = \frac{5}{100} + \frac{3}{100} - \frac{1}{100} = \frac{7}{100}$$
@@ -113,8 +113,8 @@ Si l'on répète $n$ fois la même expérience et que $A$ se produit $k$ fois, l
 **Ce que cela représente.**
 
 - **Données.** Une **simulation** : chaque pièce est défectueuse avec la probabilité 0,024.
-- **Méthode.** On trace la fréquence des défectueuses après 1, 2, … 5 000 pièces.
-- **Résultat.** Après 10 pièces, une seule défectueuse donne 0,1, quatre fois trop. On lit 0,020 après 50 pièces, 0,024 après 500, 0,0224 après 5 000.
+- **Méthode.** Après $n$ pièces dont $k$ défectueuses, on trace la fréquence $f_n = k/n$, pour $n = 1, 2, \ldots, 5\,000$.
+- **Résultat.** $f_{10} = 1/10 = 0{,}1$, quatre fois trop ; puis $f_{50} = 0{,}020$, $f_{500} = 0{,}024$ et $f_{5\,000} = 0{,}0224$.
 - **Interprétation.** Les écarts à 0,024 se resserrent. Sur un petit lot, la fréquence observée peut être très loin de la probabilité.
 
 ![Fréquence des pièces défectueuses en fonction du nombre de pièces (échelle logarithmique de 1 à 5 000) : la courbe monte à 0,14 au début, passe par 0,1 à 10 pièces, 0,02 à 50, 0,024 à 500 et 0,0224 à 5 000, de plus en plus près de la droite 0,024](img/prob-frequence.svg)
