@@ -19,6 +19,13 @@ Dans le cours sur les [tolérances](tolerances-cotes-limites.md), l'arbre A mesu
 
 Mais la [MMT](mmt-incertitude-mesure.md) annonce $U = 3{,}2$ µm. La vraie valeur peut donc aller de 49,9858 à 49,9922 mm, et 49,9922 dépasse la limite. On ne peut plus dire que l'arbre est bon, ni qu'il est mauvais.
 
+::: facile
+Une pièce mesure presque la limite permise.
+La mesure a un petit flou.
+La pièce est peut-être bonne, peut-être mauvaise.
+Il faut une **règle** pour décider.
+:::
+
 ## La règle de la norme ISO 14253-1
 
 La norme ISO 14253-1 tranche : une conformité doit être **prouvée**, en tenant compte de l'incertitude. La preuve revient à celui qui affirme. Le fournisseur qui livre doit prouver que ses pièces sont conformes ; le client qui refuse doit prouver qu'elles ne le sont pas. Autour de chaque limite apparaît une **zone d'incertitude** où personne ne peut rien prouver.
@@ -32,6 +39,13 @@ flowchart TB
     I --> R["Mesurer mieux,<br/>ou appliquer<br/>une règle du contrat"]
 ```
 
+::: facile
+Une norme donne la règle.
+Il faut **prouver** que la pièce est bonne.
+On tient compte du flou de la mesure.
+Celui qui affirme doit apporter la preuve.
+:::
+
 ## Qualifier le moyen de mesure
 
 Avant de décider, il faut un moyen de mesure assez fin. Trois outils répondent à cette question :
@@ -39,6 +53,13 @@ Avant de décider, il faut un moyen de mesure assez fin. Trois outils répondent
 - la **règle du 4:1** compare la tolérance $T$ à l'incertitude $U$ ;
 - l'indice $C_g$ vérifie que le moyen **répète** bien ses mesures ;
 - l'indice $C_{gk}$ vérifie en plus que son **biais** reste petit.
+
+::: facile
+On vérifie d'abord l'appareil de mesure.
+Son flou doit être petit à côté de la tolérance.
+Il doit donner presque la même mesure à chaque fois.
+Il doit aussi être juste.
+:::
 
 ## Le vocabulaire
 
