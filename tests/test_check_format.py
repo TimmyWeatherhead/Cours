@@ -922,6 +922,7 @@ def demonstration(result: str) -> str:
     return (
         '::: demonstration\n\n'
         '**Données.** La fonction et les bornes de l\'énoncé.\n\n'
+        '**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n'
         f'$$I = {result}$$\n\n'
         f'**Conclusion.** $I = {result}$.\n\n'
         ':::\n\n'
@@ -945,9 +946,10 @@ def written_model() -> str:
     return chapter
 
 
-def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.') -> dict:
-    """The agents' journal: every course of the folders the professor agent must treat, with all its passes."""
+def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabulaire et calculs relus.', checks: int | None = None) -> dict:
+    """The agents' journal: every course of the folders the professor agent must treat, with all its passes, then the checking agent's passes."""
     passes = cf.agent('prof')['passes'] if passes is None else passes
+    checks = cf.agent('verificateur')['passes'] if checks is None else checks
     journal: dict = {'courses': {}}
     for path in sorted(root.rglob('*.md')):
         name = path.relative_to(root).as_posix()
@@ -955,6 +957,9 @@ def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabu
             journal['courses'][name] = [
                 {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
                 for n in range(1, passes + 1)
+            ] + [
+                {'agent': 'verificateur', 'pass': n, 'date': '2026-12-06', 'findings': 'Calculs refaits.', 'fingerprint': cf.fingerprint(path)}
+                for n in range(1, checks + 1)
             ]
     target = root / cf.JOURNAL_FILE
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1075,6 +1080,48 @@ class TestWritingGuide(BaseTest):
         it = IT_COURSE + '\n::: demonstration\n\nUne étape.\n'
         with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
             self.assertOnly(self.check(it=it), 'demonstration')
+
+
+class TestReasoning(BaseTest):
+    """Each demonstration of a rewritten course names its kind of reasoning (page Acadomia)."""
+
+    setUp = TestWritingGuide.setUp
+
+    def check(self, chapter: str) -> cf.Report:
+        repo = FakeRepo(chapter)
+        self.addCleanup(repo.close)
+        for name in ('derivation.md', 'equations.md'):
+            (repo.root / WRITTEN_FOLDER / name).write_text(WRITTEN_CHAPTER, encoding='utf-8')
+        write_journal(repo.root)
+        return repo.check()
+
+    def test_named_reasoning_reports_nothing(self):
+        """Raisonnement : démonstrations qui nomment leur raisonnement (démonstration directe) : rien à signaler."""
+        self.assertOnly(self.check(WRITTEN_CHAPTER))
+
+    def test_every_kind_of_the_acadomia_page_is_accepted(self):
+        """Raisonnement : les cinq types de la page Acadomia sont acceptés (directe, contraposée, récurrence, absurde, disjonction de cas)."""
+        for kind in cf.REASONING_KINDS:
+            chapter = WRITTEN_CHAPTER.replace('Démonstration directe', kind, 1)
+            self.assertOnly(self.check(chapter))
+        self.assertEqual(len(cf.REASONING_KINDS), 5)
+
+    def test_demonstration_without_reasoning(self):
+        """Raisonnement : démonstration sans ligne « **Raisonnement.** »."""
+        chapter = WRITTEN_CHAPTER.replace('**Raisonnement.** Démonstration directe : des données à la valeur cherchée.\n\n', '', 1)
+        self.assertOnly(self.check(chapter), 'raisonnement', 'agents')
+
+    def test_unknown_reasoning(self):
+        """Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »)."""
+        chapter = WRITTEN_CHAPTER.replace('Démonstration directe', 'Démonstration par intuition', 1)
+        self.assertOnly(self.check(chapter), 'raisonnement', 'agents')
+
+    def test_folder_not_rewritten_needs_no_reasoning(self):
+        """Raisonnement : la règle ne vaut que pour les dossiers réécrits."""
+        with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
+            repo = FakeRepo()
+            self.addCleanup(repo.close)
+            self.assertOnly(repo.check())
 
 
 class TestAgents(BaseTest):
@@ -1200,6 +1247,63 @@ class TestAgents(BaseTest):
             repo = FakeRepo()
             self.addCleanup(repo.close)
             self.assertOnly(repo.check())
+
+    def test_registry_lists_the_checking_agent(self):
+        """Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 2 passes et les sources données par Timmy."""
+        checker = cf.agent('verificateur')
+        self.assertEqual(checker['passes'], 2)
+        self.assertEqual(checker['folders_from'], 'writing')
+        self.assertIn('prof', checker['amends'])
+        for site in ('bibmath.net', 'mathformulas.in', 'mathreference.org', 'demonstrations-mathematiques.com', 'acadomia.fr'):
+            self.assertTrue(any(site in source for source in checker['sources']), site)
+        self.assertEqual(cf.check_registry(cf.REGISTRY), [])
+
+    def test_writer_sources_asked_by_timmy(self):
+        """Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia."""
+        writer = cf.agent('redacteur')
+        for site in ('bibmath.net', 'demonstrations-mathematiques.com', 'acadomia.fr'):
+            self.assertTrue(any(site in source for source in writer['sources']), site)
+
+    def test_missing_checking_pass(self):
+        """Agents IA : cours qui n'a eu qu'une passe de l'agent vérificateur sur les 2 demandées."""
+        def drop(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            journal['courses'][name] = journal['courses'][name][:-1]
+        self.assertOnly(self.journal_check(drop), 'agents')
+
+    def test_correction_by_the_checking_agent(self):
+        """Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler."""
+        def correct(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'verificateur':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(correct))
+
+    def test_change_by_an_agent_that_does_not_amend(self):
+        """Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser."""
+        def change(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'verificateur':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        with mock.patch.dict(cf.agent('verificateur'), amends=[]):
+            self.assertOnly(self.journal_check(change), 'agents')
+
+    def test_course_changed_after_the_checking_agent(self):
+        """Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe."""
+        def edit(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            path = root / name
+            path.write_text(path.read_text(encoding='utf-8') + '\n', encoding='utf-8')
+            for entry in journal['courses'][name]:
+                if entry['agent'] == 'prof':
+                    entry['fingerprint'] = cf.fingerprint(path)
+        self.assertOnly(self.journal_check(edit), 'agents')
 
     def test_record_a_pass(self):
         """Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours."""
