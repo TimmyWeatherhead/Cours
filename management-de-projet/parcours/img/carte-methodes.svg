@@ -6,8 +6,8 @@
 
   <!-- En-têtes de colonnes -->
   <text x="40" y="68" font-size="12" font-weight="bold" fill="#6b7280">DOMAINE</text>
-  <text x="350" y="68" font-size="12" font-weight="bold" fill="#6b7280">MÉTHODE PRINCIPALE</text>
-  <text x="660" y="68" font-size="12" font-weight="bold" fill="#6b7280">COMPLÉMENTS</text>
+  <text x="330" y="68" font-size="12" font-weight="bold" fill="#6b7280">MÉTHODE PRINCIPALE</text>
+  <text x="620" y="68" font-size="12" font-weight="bold" fill="#6b7280">COMPLÉMENTS</text>
 
   <!-- Famille 1 : Exploration -->
   <rect x="20" y="82" width="880" height="30" rx="6" fill="#eff6ff"/>
@@ -16,26 +16,26 @@
   <rect x="20" y="112" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="132" font-size="13" font-weight="bold" fill="#1f2937">R&amp;D fondamentale</text>
   <text x="40" y="148" font-size="12" fill="#6b7280">laboratoire, recherche amont</text>
-  <text x="350" y="140" font-size="12" fill="#2563eb" font-weight="bold">Lean Startup, test and learn</text>
-  <text x="660" y="140" font-size="12" fill="#374151">PoC · portefeuille allégé</text>
+  <text x="330" y="140" font-size="12" fill="#2563eb" font-weight="bold">Lean Startup, test and learn</text>
+  <text x="620" y="140" font-size="12" fill="#374151">PoC · portefeuille allégé</text>
 
   <rect x="20" y="158" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="178" font-size="13" font-weight="bold" fill="#1f2937">IA / data science</text>
   <text x="40" y="194" font-size="12" fill="#6b7280">modèles, entraînement, MLOps</text>
-  <text x="350" y="186" font-size="12" fill="#2563eb" font-weight="bold">Kanban + expérimentation continue</text>
-  <text x="660" y="186" font-size="12" fill="#374151">MVP · A/B tests chiffrés</text>
+  <text x="330" y="186" font-size="12" fill="#2563eb" font-weight="bold">Kanban + expérimentation continue</text>
+  <text x="620" y="186" font-size="12" fill="#374151">MVP · A/B tests chiffrés</text>
 
   <rect x="20" y="204" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="224" font-size="13" font-weight="bold" fill="#1f2937">R&amp;D finance</text>
   <text x="40" y="240" font-size="12" fill="#6b7280">modèles quantitatifs, pricing</text>
-  <text x="350" y="232" font-size="12" fill="#2563eb" font-weight="bold">MVP + sprints analytiques</text>
-  <text x="660" y="232" font-size="12" fill="#374151">Design Thinking · cadrage réglementaire</text>
+  <text x="330" y="232" font-size="12" fill="#2563eb" font-weight="bold">MVP + sprints analytiques</text>
+  <text x="620" y="232" font-size="12" fill="#374151">Design Thinking · cadrage réglementaire</text>
 
   <rect x="20" y="250" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="270" font-size="13" font-weight="bold" fill="#1f2937">Biotech — recherche</text>
   <text x="40" y="286" font-size="12" fill="#6b7280">candidats, essais amont</text>
-  <text x="350" y="278" font-size="12" fill="#2563eb" font-weight="bold">Stage-Gate réglementaire (gates d'essais)</text>
-  <text x="660" y="278" font-size="12" fill="#374151">plans d'expériences (DOE)</text>
+  <text x="330" y="278" font-size="12" fill="#2563eb" font-weight="bold">Stage-Gate réglementaire (gates d'essais)</text>
+  <text x="620" y="278" font-size="12" fill="#374151">plans d'expériences (DOE)</text>
 
   <!-- Famille 2 : Produit -->
   <rect x="20" y="306" width="880" height="30" rx="6" fill="#f5f3ff"/>
@@ -44,32 +44,32 @@
   <rect x="20" y="336" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="356" font-size="13" font-weight="bold" fill="#1f2937">Conception industrielle</text>
   <text x="40" y="372" font-size="12" fill="#6b7280">produit mécanique, systèmes</text>
-  <text x="350" y="364" font-size="12" fill="#7c3aed" font-weight="bold">Cycle en V + Stage-Gate</text>
-  <text x="660" y="364" font-size="12" fill="#374151">ingénierie système · prototypes itératifs</text>
+  <text x="330" y="364" font-size="12" fill="#7c3aed" font-weight="bold">Cycle en V + Stage-Gate</text>
+  <text x="620" y="364" font-size="12" fill="#374151">ingénierie système · prototypes itératifs</text>
 
   <rect x="20" y="382" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="402" font-size="13" font-weight="bold" fill="#1f2937">R&amp;D industrielle</text>
   <text x="40" y="418" font-size="12" fill="#6b7280">matériaux, mécanique appliquée, chimie</text>
-  <text x="350" y="410" font-size="12" fill="#7c3aed" font-weight="bold">Stage-Gate + plans d'expériences</text>
-  <text x="660" y="410" font-size="12" fill="#374151">DMAIC sur les essais · bancs de mesure</text>
+  <text x="330" y="410" font-size="12" fill="#7c3aed" font-weight="bold">Stage-Gate + plans d'expériences</text>
+  <text x="620" y="410" font-size="12" fill="#374151">DMAIC sur les essais · bancs de mesure</text>
 
   <rect x="20" y="428" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="448" font-size="13" font-weight="bold" fill="#1f2937">Produit connecté (hard + soft)</text>
   <text x="40" y="464" font-size="12" fill="#6b7280">électronique + embarqué + cloud</text>
-  <text x="350" y="456" font-size="12" fill="#7c3aed" font-weight="bold">Approche hybride</text>
-  <text x="660" y="456" font-size="12" fill="#374151">cycle en V pour le hard · Scrum pour le soft</text>
+  <text x="330" y="456" font-size="12" fill="#7c3aed" font-weight="bold">Approche hybride</text>
+  <text x="620" y="456" font-size="12" fill="#374151">cycle en V pour le hard · Scrum pour le soft</text>
 
   <rect x="20" y="474" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="494" font-size="13" font-weight="bold" fill="#1f2937">Biotech — développement</text>
   <text x="40" y="510" font-size="12" fill="#6b7280">GxP, validation, dossiers</text>
-  <text x="350" y="502" font-size="12" fill="#7c3aed" font-weight="bold">Stage-Gate + validation documentaire</text>
-  <text x="660" y="502" font-size="12" fill="#374151">cycle en V des exigences réglementaires</text>
+  <text x="330" y="502" font-size="12" fill="#7c3aed" font-weight="bold">Stage-Gate + validation documentaire</text>
+  <text x="620" y="502" font-size="12" fill="#374151">cycle en V des exigences réglementaires</text>
 
   <rect x="20" y="520" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="540" font-size="13" font-weight="bold" fill="#1f2937">Développement produit logiciel</text>
   <text x="40" y="556" font-size="12" fill="#6b7280">application, service en ligne</text>
-  <text x="350" y="548" font-size="12" fill="#7c3aed" font-weight="bold">Scrum → Scrumban</text>
-  <text x="660" y="548" font-size="12" fill="#374151">MVP · Kanban pour l'évolution</text>
+  <text x="330" y="548" font-size="12" fill="#7c3aed" font-weight="bold">Scrum → Scrumban</text>
+  <text x="620" y="548" font-size="12" fill="#374151">MVP · Kanban pour l'évolution</text>
 
   <!-- Famille 3 : Flux -->
   <rect x="20" y="576" width="880" height="30" rx="6" fill="#ecfdf5"/>
@@ -78,26 +78,26 @@
   <rect x="20" y="606" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="626" font-size="13" font-weight="bold" fill="#1f2937">Production — amélioration</text>
   <text x="40" y="642" font-size="12" fill="#6b7280">rendement, qualité, délais</text>
-  <text x="350" y="634" font-size="12" fill="#059669" font-weight="bold">Lean · Kaizen (chantiers)</text>
-  <text x="660" y="634" font-size="12" fill="#374151">Six Sigma (DMAIC) · TPM</text>
+  <text x="330" y="634" font-size="12" fill="#059669" font-weight="bold">Lean · Kaizen (chantiers)</text>
+  <text x="620" y="634" font-size="12" fill="#374151">Six Sigma (DMAIC) · TPM</text>
 
   <rect x="20" y="652" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="672" font-size="13" font-weight="bold" fill="#1f2937">Maintenance industrielle</text>
   <text x="40" y="688" font-size="12" fill="#6b7280">ordres de travail, arrêts</text>
-  <text x="350" y="680" font-size="12" fill="#059669" font-weight="bold">TPM + Kanban des ordres</text>
-  <text x="660" y="680" font-size="12" fill="#374151">CCPM pour les grands arrêts · prédictif</text>
+  <text x="330" y="680" font-size="12" fill="#059669" font-weight="bold">TPM + Kanban des ordres</text>
+  <text x="620" y="680" font-size="12" fill="#374151">CCPM pour les grands arrêts · prédictif</text>
 
   <rect x="20" y="698" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="718" font-size="13" font-weight="bold" fill="#1f2937">Métrologie</text>
   <text x="40" y="734" font-size="12" fill="#6b7280">étalonnage, incertitudes, ISO 17025</text>
-  <text x="350" y="726" font-size="12" fill="#059669" font-weight="bold">Prédictif documentaire + DMAIC</text>
-  <text x="660" y="726" font-size="12" fill="#374151">cartes de contrôle des étalons</text>
+  <text x="330" y="726" font-size="12" fill="#059669" font-weight="bold">Prédictif documentaire + DMAIC</text>
+  <text x="620" y="726" font-size="12" fill="#374151">cartes de contrôle des étalons</text>
 
   <rect x="20" y="744" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="764" font-size="13" font-weight="bold" fill="#1f2937">Développement d'outillage</text>
   <text x="40" y="780" font-size="12" fill="#6b7280">gabarits, montages, moules</text>
-  <text x="350" y="772" font-size="12" fill="#059669" font-weight="bold">Waterfall court (4-8 semaines)</text>
-  <text x="660" y="772" font-size="12" fill="#374151">Kanban atelier · standard SMED</text>
+  <text x="330" y="772" font-size="12" fill="#059669" font-weight="bold">Waterfall court (4-8 semaines)</text>
+  <text x="620" y="772" font-size="12" fill="#374151">Kanban atelier · standard SMED</text>
 
   <!-- Famille 4 : Infrastructure -->
   <rect x="20" y="800" width="880" height="30" rx="6" fill="#fff7ed"/>
@@ -106,25 +106,25 @@
   <rect x="20" y="830" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="850" font-size="13" font-weight="bold" fill="#1f2937">Développement informatique — SI</text>
   <text x="40" y="866" font-size="12" fill="#6b7280">projets métier, intégration</text>
-  <text x="350" y="858" font-size="12" fill="#ea580c" font-weight="bold">Scrum / Kanban · SAFe à l'échelle</text>
-  <text x="660" y="858" font-size="12" fill="#374151">PRINCE2 pour la gouvernance</text>
+  <text x="330" y="858" font-size="12" fill="#ea580c" font-weight="bold">Scrum / Kanban · SAFe à l'échelle</text>
+  <text x="620" y="858" font-size="12" fill="#374151">PRINCE2 pour la gouvernance</text>
 
   <rect x="20" y="876" width="880" height="46" fill="#ffffff"/>
   <text x="40" y="896" font-size="13" font-weight="bold" fill="#1f2937">Acquisition de moyens industriels</text>
   <text x="40" y="912" font-size="12" fill="#6b7280">CAPEX, ligne neuve, usine</text>
-  <text x="350" y="904" font-size="12" fill="#ea580c" font-weight="bold">Waterfall + chemin critique</text>
-  <text x="660" y="904" font-size="12" fill="#374151">EVM · PRINCE2 · Stage-Gate d'investissement</text>
+  <text x="330" y="904" font-size="12" fill="#ea580c" font-weight="bold">Waterfall + chemin critique</text>
+  <text x="620" y="904" font-size="12" fill="#374151">EVM · PRINCE2 · Stage-Gate d'investissement</text>
 
   <rect x="20" y="922" width="880" height="46" fill="#f8fafc"/>
   <text x="40" y="942" font-size="13" font-weight="bold" fill="#1f2937">Chantiers / génie civil</text>
   <text x="40" y="958" font-size="12" fill="#6b7280">construction, extensions</text>
-  <text x="350" y="950" font-size="12" fill="#ea580c" font-weight="bold">Waterfall + EVM</text>
-  <text x="660" y="950" font-size="12" fill="#374151">PRINCE2 · plans d'assurance qualité</text>
+  <text x="330" y="950" font-size="12" fill="#ea580c" font-weight="bold">Waterfall + EVM</text>
+  <text x="620" y="950" font-size="12" fill="#374151">PRINCE2 · plans d'assurance qualité</text>
 
   <!-- Transversal -->
   <rect x="20" y="978" width="880" height="52" rx="8" fill="#1f2937"/>
   <text x="40" y="1000" font-size="13" font-weight="bold" fill="#ffffff">TRANSVERSAL — au-dessus de toutes les familles</text>
-  <text x="40" y="1020" font-size="12" fill="#6b7280">Portefeuille de projets (choisir et arrêter) · EVM (piloter chaque lot chiffré) · cycle de vie (le socle commun)</text>
+  <text x="40" y="1020" font-size="12" fill="#ffffff">Portefeuille de projets (choisir et arrêter) · EVM (piloter chaque lot chiffré) · cycle de vie (le socle commun)</text>
 
   <text x="460" y="1056" font-size="12" fill="#6b7280" text-anchor="middle">Lecture : une ligne = un domaine. La méthode principale est celle qui gère le risque dominant du domaine, pas la plus à la mode.</text>
 </svg>

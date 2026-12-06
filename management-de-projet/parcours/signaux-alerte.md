@@ -16,7 +16,7 @@ Un projet ne dérive pas d'un coup : il glisse. La dérive devient visible quand
 
 Les deux indicateurs de base (voir [EVM](../fil-4-pilotage/evm.md)) : CPI = EV/AC pour l'argent, SPI = EV/PV pour le calendrier. On fixe un seuil de tolérance — souvent 0,95 — et on obtient une carte en quatre zones.
 
-![Seuils d'alerte CPI/SPI avec l'action par zone](img/signaux-alerte.svg)
+![Seuils d'alerte CPI/SPI à 0,95 : coût en dérive en haut à gauche, surveillance normale en haut à droite, alerte comité en bas à gauche, planning en dérive en bas à droite ; le point d'exemple CPI 0,92 et SPI 0,97 tombe dans la zone coût en dérive](img/signaux-alerte.svg)
 
 **Ce que cela représente.** Chaque zone du plan CPI/SPI est une décision déjà prise. Zone verte : rapport mensuel. CPI seul en dérive : recalculer l'EAC = BAC/CPI et rouvrir le budget. SPI seul : accélérer (crash, fast-track) ou renégocier la date. Les deux en même temps : le projet va mal sur les deux axes, c'est l'ordre du jour du comité de pilotage — plan de rattrapage chiffré, ou kill si la porte Stage-Gate l'exige.
 
@@ -29,7 +29,7 @@ Les chiffres arrivent avec un mois de retard ; ces signaux arrivent avant :
 - **Le planning glisse sans être renégocié** : des jalons internes bougent « de deux semaines » trois fois de suite. Trois glissements de deux semaines = six semaines perdues, mais aucun signal rouge tant que le jalon contractuel n'est pas touché.
 - **Les livrables deviennent flous** : le compte rendu parle d'avancement, plus de contenu. Un projet qui ne montre plus rien (pas de démo, pas d'essai) accumule de l'incertitude.
 - **Le même risque revient trois revues de suite** au registre sans action ni sortie (voir [Risques](../fil-4-pilotage/risques.md)) : la gestion des risques est devenue un document, pas un outil.
-- **La rotation de l'équipe** : plus de 20 % de départ en un trimestre sur une équipe de 8, c'est environ 3 personnes × 1 mois de courbe d'apprentissage = 3 mois-homme perdus.
+- **La rotation de l'équipe** : plus de 20 % de départs en un trimestre, c'est déjà 2 personnes sur une équipe de 8 (25 %) ; 2 personnes × 1 mois de courbe d'apprentissage = 2 mois-homme perdus.
 - **Les décisions attendues s'empilent** : plus de 10 décisions en attente au comité, c'est le signe que la gouvernance ne décide plus (voir [Parties prenantes](../fil-1-predictif/parties-prenantes.md)).
 
 # Ce qu'il faut retenir
