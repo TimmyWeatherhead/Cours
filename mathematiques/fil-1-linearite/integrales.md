@@ -9,17 +9,19 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [dérivées et différentielles (F111)](derivees-differentielles.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2), [équations différentielles](equations-differentielles.md)
 
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · primitives, équations différentielles y′ = f ; calcul intégral : intégrale d'une fonction continue positive comme aire sous la courbe, théorème fondamental, linéarité, positivité, relation de Chasles, valeur moyenne, intégration par parties ; méthode des rectangles (algorithmique)
+
 # Ce que la notion représente
 
 ## Additionner ce qui varie
 
-Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur le graphe de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
+Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur la courbe représentative de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
 
 Mais à l'atelier, la vitesse et la puissance changent sans cesse. On ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale : **découper** la durée en tranches si fines que, dans chacune, la vitesse est presque constante ; dans chaque tranche, multiplier vitesse × durée (un petit rectangle) ; puis **additionner** toutes les tranches. Le total est l'**aire sous la courbe**.
 
 ## Plus les tranches sont fines, plus c'est exact
 
-Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini : c'est l'aire exacte sous la courbe. On la note
+Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini. En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
 
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
@@ -55,7 +57,7 @@ $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
 ## Le théorème fondamental
 
-Si $F$ est une primitive de $f$, c'est-à-dire $F' = f$ :
+Si $f$ est continue sur $[a \,; b]$ et si $F$ est une primitive de $f$ sur cet intervalle, c'est-à-dire $F' = f$ :
 
 $$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
 
@@ -199,6 +201,36 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
    $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4\sin\frac{\pi}{2} - 4\sin 0 = 4$$
 
+::: demonstration
+
+**Données.** $f(x) = x^3$, $g(t) = e^{-0{,}5t}$, $h(t) = 4\cos t$.
+
+**On cherche.** Une primitive de chacune, puis les trois intégrales.
+
+**Étape 1.** Par lecture inverse du tableau des dérivées : $F(x) = \dfrac{x^4}{4}$, $G(t) = -2\,e^{-0{,}5t}$, $H(t) = 4\sin t$. On vérifie en dérivant : $F'(x) = x^3$, $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$, $H'(t) = 4\cos t$.
+
+**Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$ :
+
+$$\int_0^2 x^3\,\mathrm{d}x = 4 - 0 = 4$$
+
+$$\int_0^2 e^{-0{,}5t}\,\mathrm{d}t = -2\,e^{-1} - (-2) = 2(1 - e^{-1})$$
+
+$$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
+
+**Conclusion.** Les trois intégrales valent 4, $2(1 - e^{-1}) \approx 1{,}264$ et 4.
+
+:::
+
+```python run
+from math import exp, cos, pi
+def rect(f, a, b, n=10_000):
+    h = (b - a) / n
+    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
+print("∫x³ ≈", round(rect(lambda x: x**3, 0, 2), 4))
+print("∫e^(-0,5t) ≈", round(rect(lambda t: exp(-0.5 * t), 0, 2), 4), " formule :", round(2 * (1 - exp(-1)), 4))
+print("∫4cos t ≈", round(rect(lambda t: 4 * cos(t), 0, pi / 2), 4))
+```
+
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
 
 **Sur le graphe.** Panneau 1 : sous $x^3$, l'aire est presque toute à droite, là où la courbe monte vite ; elle vaut 4, le quart du rectangle $2 \times 8$. Panneau 2 : sous $e^{-0{,}5t}$, l'aire vaut 1,264, un peu plus de la moitié du rectangle $2 \times 1$. Panneau 3 : sous l'arche de $4\cos t$, l'aire vaut exactement 4, environ 64 % du rectangle
@@ -228,6 +260,34 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
    $$\int_3^5 v(t)\,\mathrm{d}t = X(5) - X(3) = 25 - 45 = -20 \text{ m}$$
 
    La navette fait 45 m à l'aller et 20 m au retour : **distance 65 m**, pour un déplacement de 25 m.
+
+::: demonstration
+
+**Données.** $v(t) = 30 - 10t$ (m/min) pour $t \in [0 \,; 5]$.
+
+**On cherche.** L'instant d'arrêt, le déplacement $\int_0^5 v$ et la distance $\int_0^5 |v|$.
+
+**Étape 1.** $v(t) = 0 \iff t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
+
+**Étape 2.** $X(t) = 30t - 5t^2$ est une primitive de $v$, donc :
+
+$$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25$$
+
+**Étape 3.** Par la relation de Chasles, en découpant en 3 où $v$ change de signe :
+
+$$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\mathrm{d}t = (X(3) - X(0)) - (X(5) - X(3)) = 45 - (-20) = 65$$
+
+**Conclusion.** La navette s'arrête à $t = 3$ min ; son déplacement final est 25 m et la distance parcourue est 65 m (45 m aller, 20 m retour).
+
+:::
+
+```python run
+v = lambda t: 30 - 10 * t
+n = 100_000; h = 5 / n
+ts = [(i + 0.5) * h for i in range(n)]
+print("déplacement ≈", round(h * sum(v(t) for t in ts), 3), "m")
+print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
+```
 
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
 
@@ -277,6 +337,37 @@ W2 = 20 * (1 - exp(-8))      # kJ, servo-presse
 gain_kWh = (W1 - W2) * 1e6 / 3600
 print(f"W1 = {W1:.2f} kJ, W2 = {W2:.2f} kJ")
 print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
+```
+
+::: demonstration
+
+**Données.** $P(t) = 15\,e^{-t/2}$ et $P_2(t) = 20\,e^{-t}$ (kW) sur $[0 \,; 8]$ ; 1 kWh = 3 600 kJ ; 0,15 €/kWh.
+
+**On cherche.** Les énergies par cycle, le coût de 10 000 cycles et le gain annuel sur un million de cycles.
+
+**Étape 1.** $-30\,e^{-t/2}$ est une primitive de $P$, donc :
+
+$$W = \Big[-30\,e^{-t/2}\Big]_0^8 = -30\,e^{-4} + 30 = 30(1 - e^{-4}) \approx 29{,}45$$
+
+**Étape 2.** Pour 10 000 cycles : $29{,}45 \times 10^4 \div 3\,600 \approx 81{,}8$ kWh, soit environ 12,3 €.
+
+**Étape 3.** La fonction $P$ est positive et majorée par $P(0) = 15$ sur $[0 \,; 8]$ ; par positivité de l'intégrale, $W \le 15 \times 8 = 120$, et l'écart est grand car $P$ décroît vite. La valeur moyenne vaut $29{,}45 \div 8 \approx 3{,}7$ kW.
+
+**Étape 4.** $-20\,e^{-t}$ est une primitive de $P_2$, donc $W_2 = 20(1 - e^{-8}) \approx 19{,}99$. Le gain vaut $W - W_2 \approx 9{,}46$ kJ par cycle, soit sur un million de cycles :
+
+$$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+
+**Conclusion.** La presse consomme environ 29,45 kJ par cycle (12,3 € pour 10 000 cycles), quatre fois moins que l'estimation de 120 kJ ; la servo-presse consomme 19,99 kJ et fait gagner environ 2 627 kWh, soit 394 € par an.
+
+:::
+
+```python run
+from math import exp
+W1, W2 = 30 * (1 - exp(-4)), 20 * (1 - exp(-8))
+print(f"W1 = {W1:.2f} kJ ; 10 000 cycles : {W1 * 1e4 / 3600:.1f} kWh, {W1 * 1e4 / 3600 * 0.15:.1f} €")
+print(f"puissance moyenne : {W1 / 8:.2f} kW ; W2 = {W2:.2f} kJ")
+g = (W1 - W2) * 1e6 / 3600
+print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
 ```
 
 ![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)
