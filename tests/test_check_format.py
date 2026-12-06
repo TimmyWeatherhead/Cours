@@ -1257,7 +1257,7 @@ class TestAgents(BaseTest):
             self.assertOnly(repo.check())
 
     def test_registry_lists_the_checking_agent(self):
-        """Agents IA : le registre nomme l'agent vérificateur (mathématiques manuscrites), ses 3 passes sur chaque calcul et les sources données par Timmy."""
+        """Agents IA : le registre nomme l'agent vérificateur (calcul littéral), ses 3 passes sur chaque calcul et les sources données par Timmy."""
         checker = cf.agent('verificateur')
         self.assertEqual(checker['passes'], 3)
         self.assertEqual(checker['folders_from'], 'writing')
