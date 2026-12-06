@@ -23,11 +23,29 @@ On retrouve exactement la loi des poulies, mais on compte les **dents** au lieu 
 
 ![Un pignon de 20 dents (diamètre primitif 40 mm) entraîne une roue de 60 dents (120 mm), module 2 mm. Au point de contact, les deux cercles primitifs ont la même vitesse ; le pignon à 960 tr/min fait tourner la roue à 320 tr/min](img/transmissions-engrenage.svg)
 
+::: facile
+Un **engrenage** est fait de roues avec des **dents**.
+Les dents s'emboîtent : rien ne glisse.
+La petite roue tourne vite.
+La grande roue tourne lentement.
+On compte les dents de chaque roue.
+La roue avec le plus de dents tourne le plus lentement.
+:::
+
 ## Les étages d'un réducteur se multiplient
 
 Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà, la roue devient énorme. On enchaîne donc plusieurs étages. Chaque étage **divise** la vitesse qu'il reçoit : deux étages qui divisent chacun par 3 divisent au total par $3 \times 3 = 9$, pas par 6.
 
 ![Schéma cinématique d'un réducteur à deux étages : arbre d'entrée à 960 tr/min, pignon 20 dents et roue 60 dents, arbre intermédiaire à 320 tr/min, pignon 25 dents et roue 75 dents, arbre de sortie à 106,7 tr/min](img/transmissions-train.svg)
+
+::: facile
+Un **réducteur** baisse la vitesse de rotation.
+Il a souvent plusieurs **étages**.
+Chaque étage divise la vitesse.
+2 étages divisent par 3 chacun.
+Au total, le réducteur divise la vitesse par $3 \times 3 = 9$.
+Attention : on **multiplie** les 2 nombres.
+:::
 
 ## Ce qui tourne vibre
 
@@ -37,9 +55,26 @@ Le signal le plus simple est l'**ombre d'un point qui tourne** : la hauteur d'un
 
 ![1. Un point tourne sur un cercle de rayon A = 1 à 100 tours par seconde. 2. Sa hauteur en fonction du temps : la sinusoïde x(t) = A sin(2π × 100 t), de période T = 10 ms et d'amplitude A](img/transmissions-vibration.svg)
 
+::: facile
+Une pièce qui tourne fait **vibrer** la machine.
+Un capteur mesure ces vibrations.
+On regarde la hauteur d'un point qui tourne.
+Cette hauteur dessine une **vague** dans le temps.
+La vague va au même rythme que la pièce.
+:::
+
 ## Dessiner une forme avec des points de contrôle
 
 En CAO, les profils et les surfaces de forme libre (poignée, carénage, profil de came) sont des **courbes de Bézier**. On ne donne pas l'équation de la courbe : on place quelques **points de contrôle** qui la tirent vers eux, comme des aimants. La courbe part du premier point et arrive au dernier, sans passer par ceux du milieu.
+
+::: facile
+Un logiciel de dessin de pièces trace des **courbes de Bézier**.
+On place quelques **points de contrôle**.
+Ces points attirent la courbe, comme des aimants.
+La courbe part du 1er point.
+Elle arrive au dernier point.
+Elle passe à côté des points du milieu.
+:::
 
 ```mermaid
 flowchart TB
