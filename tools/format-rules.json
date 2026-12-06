@@ -203,7 +203,7 @@
       "mathematiques/fil-1-linearite",
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"
+      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -235,7 +235,7 @@
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
       "mathematiques/fil-7-dimensionnel",
-      "management-de-projet/fil-4-pilotage"
+      "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -366,7 +366,7 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"],
+    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif"],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
@@ -375,7 +375,7 @@
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique",
         "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage"
+      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,

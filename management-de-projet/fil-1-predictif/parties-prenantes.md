@@ -1,12 +1,15 @@
 ---
 titre: Parties prenantes : qui décide, qui bloque, qui aide
 niveau: intermediaire
+classe: BAC+2
 tags: [transversal, parties-prenantes, communication]
 ordre: 7
 resume: Identifier exhaustivement les acteurs d'un projet, les classer par pouvoir et intérêt, communiquer au bon rythme et verrouiller qui décide avec un RACI. Ce dernier maillon du fil prédictif traite la première cause d'échec des projets : les gens, pas le planning.
 ---
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK, domaine « parties prenantes »** · **Vient de** : [PMBOK et domaines de pratique](pmbok.md), [Cycle de vie](cycle-de-vie.md) · **Sert à** : refermer le fil prédictif — le [portefeuille de projets](../fil-4-pilotage/portefeuille.md) et les [approches hybrides](../fil-4-pilotage/hybrides.md) gouvernent à leur tour des parties prenantes
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (communication et organisation du projet) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « parties prenantes »
 
 # Ce que la méthode représente
 
