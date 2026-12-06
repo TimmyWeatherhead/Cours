@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Table de la machine vue de dessus : origine O, points de passage A, B, C et point de contrôle P ; les trajets possibles contournent deux brides (hachurées) ; temps de déplacement en secondes sur chaque trajet</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La table de la fraiseuse vue de dessus</text>
+<rect x="40" y="56" width="840" height="320" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="150" y="90" width="560" height="260" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="340" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">pièce brute</text>
+<rect x="170" y="140" width="60" height="50" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<rect x="420" y="285" width="90" height="55" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="132" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">bride</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465" y="358" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">bride</text>
+<line x1="110.0" y1="310.0" x2="290.0" y2="190.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.0" y="242.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">4 s</text>
+<line x1="110.0" y1="310.0" x2="290.0" y2="310.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="330.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">2 s</text>
+<line x1="290.0" y1="190.0" x2="620.0" y2="200.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="185.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">3 s</text>
+<line x1="290.0" y1="310.0" x2="620.0" y2="200.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="471.0" y="275.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">7 s</text>
+<line x1="290.0" y1="310.0" x2="290.0" y2="190.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="254.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">1 s</text>
+<line x1="290.0" y1="190.0" x2="470.0" y2="120.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="147.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">2 s</text>
+<line x1="470.0" y1="120.0" x2="620.0" y2="200.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="559.0" y="154.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">2 s</text>
+<circle cx="110" cy="310" r="7" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96" y="300" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">O</text>
+<circle cx="290" cy="310" r="7" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276" y="300" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<circle cx="290" cy="190" r="7" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="276" y="180" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<circle cx="470" cy="120" r="7" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="456" y="110" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">C</text>
+<circle cx="620" cy="200" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="634" y="190" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="340" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">origine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="225" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">contrôle</text>
+</svg>

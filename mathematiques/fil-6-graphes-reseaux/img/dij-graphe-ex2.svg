@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphe orienté S vers A (2), S vers B (3), B vers A (−2). 1. Dijkstra marque A à 2 trop tôt. 2. Le vrai plus court chemin S, B, A coûte 3 − 2 = 1</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Ce que donne Dijkstra</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le vrai plus court chemin</text>
+<circle cx="90" cy="200" r="26" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="330" cy="110" r="26" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="330" cy="290" r="26" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="114.3" y1="190.9" x2="302.8" y2="120.2" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.67977805140896" y="147.09807667641599" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="114.3" y1="209.1" x2="302.8" y2="279.8" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.67977805140896" y="262.261923323584" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">3</text>
+<line x1="330.0" y1="264.0" x2="330.0" y2="139.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.0" y="206.18" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">−2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="76" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">A : 2 (définitif ?)</text>
+<circle cx="550" cy="200" r="26" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="790" cy="110" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="790" cy="290" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="574.3" y1="190.9" x2="762.8" y2="120.2" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="663.679778051409" y="147.09807667641599" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">2</text>
+<line x1="574.3" y1="209.1" x2="762.8" y2="279.8" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="663.679778051409" y="262.261923323584" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">3</text>
+<line x1="790.0" y1="264.0" x2="790.0" y2="139.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="772.0" y="206.18" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">−2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="76" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">A : 3 − 2 = 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="340" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">A marqué au 2e tour, jamais corrigé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="340" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">1 &lt; 2 : Dijkstra s'est trompé</text>
+</svg>
