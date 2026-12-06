@@ -449,6 +449,8 @@ print(f"longueur corrigée : {sum(hypot(dx, dy) for dx, dy in programme):.1f} mm
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Vecteurs : tout le cours en vidéo](https://youtu.be/aSSDBNn_rRI)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Démontrer que des vecteurs sont colinéaires](https://youtu.be/FjUbd9Pbhmg)
 - [YouTube — vecteurs et coordonnées, seconde](https://www.youtube.com/results?search_query=vecteurs+coordonn%C3%A9es+seconde+cours)
 - [YouTube — relation de Chasles](https://www.youtube.com/results?search_query=relation+de+chasles+vecteurs+seconde)
 - [YouTube — colinéarité de deux vecteurs](https://www.youtube.com/results?search_query=colin%C3%A9arit%C3%A9+deux+vecteurs+seconde)
