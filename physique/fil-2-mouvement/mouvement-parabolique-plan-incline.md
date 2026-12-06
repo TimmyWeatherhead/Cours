@@ -253,7 +253,7 @@ k = g / (2 * v0**2)
 print(f"trajectoire : y = {h} - {k:.3f} x²")
 print(f"portée sans obstacle : {sqrt(h / k):.3f} m ; durée : {sqrt(2 * h / g):.3f} s")
 y_carter = h - k * 1.2**2
-print(f"hauteur du copeau en x = 1,2 m : {y_carter:.3f} m ->", "arrêté" if y_carter < 0.5 else "passe au-dessus")
+print(f"hauteur du copeau en x = 1,2 m : {y_carter:.2f} m ->", "arrêté" if y_carter < 0.5 else "passe au-dessus")
 ```
 
 ![Trajectoire du copeau y = 1 − 0,545 x² : sans obstacle, impact à 1,35 m ; le carter de 0,5 m placé à 1,2 m est touché à 0,22 m de hauteur](img/par-graphe-ex1.svg)
