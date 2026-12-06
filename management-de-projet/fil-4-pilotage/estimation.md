@@ -9,7 +9,7 @@ resume: Toute estimation d'un projet se trompe dans le même sens — par défau
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), estimation des coûts** · **Vient de** : [EVM — valeur acquise](evm.md) · **Sert à** : [Risques et incertitudes](risques.md), [Portefeuille de projets](portefeuille.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (planification, estimation des charges et des délais) ; référentiel du métier : PMBOK Guide 7e édition (PMI), domaine « planification »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (planification, estimation des charges et des délais) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « planification »
 
 # Ce que la méthode représente
 
