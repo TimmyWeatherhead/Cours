@@ -38,6 +38,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import unquote
 
+import humanizer
+
 import check_python
 
 # --- Rules ---------------------------------------------------------------------
@@ -97,6 +99,9 @@ AGENT_FIELDS = AGENTS['required_fields']
 DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
 ORIGIN_FIELDS = AGENTS['origin_fields']
 MCP_FIELDS = AGENTS['mcp_fields']
+
+HUMANIZER = RULES['humanizer']
+HUMANIZER_FOLDERS = HUMANIZER['folders']
 
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
@@ -1146,7 +1151,7 @@ def agent_folders(entry: dict) -> list[str]:
     """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
     if not entry.get('active', True):
         return []
-    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS}
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
 
@@ -1220,6 +1225,40 @@ def check_agent_passes(root: Path, name: str, entry: dict, passes: list[dict], r
             report.error('agents', name, 1, f'passe {p.get("pass")} de l\'{label} sans constats')
     if not vouched(root, name, entry['id'], journal_entries):
         report.error('agents', name, 1, f'cours modifié depuis la dernière passe de l\'{label} : faire une nouvelle passe')
+    check_agent_order(name, entry, journal_entries, report)
+    if entry.get('keeps_invariants'):
+        check_kept_meaning(name, entry, journal_entries, report)
+
+
+def check_agent_order(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """The agent's passes come after every pass of the agents it follows (« after »), when those passed on the course."""
+    first = min(i for i, e in enumerate(entries) if e.get('agent') == entry['id'])
+    for previous in entry.get('after', []):
+        last = max((i for i, e in enumerate(entries) if e.get('agent') == previous), default=-1)
+        if last > first:
+            report.error('agents', name, 1, f'les passes de l\'{entry["name"]} doivent venir après celles de l\'{agent(previous)["name"]}')
+
+
+def check_kept_meaning(name: str, entry: dict, entries: list[dict], report: Report) -> None:
+    """Each pass of an agent that must keep the meaning (« keeps_invariants ») left the invariants of the course as the pass before it found them."""
+    for index, current in enumerate(entries):
+        if current.get('agent') != entry['id']:
+            continue
+        before = next((e['invariants'] for e in reversed(entries[:index]) if e.get('invariants')), None)
+        if not current.get('invariants') or before is None:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : empreinte des invariants absente, avant ou après la passe (tools/agent_pass.py)')
+        elif current['invariants'] != before:
+            report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : formules, nombres, code, liens ou titres changés (python3 tools/humanizer.py --compare)')
+
+
+def check_humanized(course: Course, report: Report) -> None:
+    """The humanizer's rules (tools/humanizer.py): no AI tic, no sentence too long, a varied rhythm."""
+    language = course.header.get(HUMANIZER['language_field'], HUMANIZER['default_language'])
+    for finding in humanizer.review(course.path.read_text(encoding='utf-8'), language):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
 
 
 def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
@@ -1266,6 +1305,8 @@ def check(root: Path) -> Report:
         check_python_blocks(course, report)
         if in_folders(course.name, WRITING_FOLDERS):
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
+        if in_folders(course.name, HUMANIZER_FOLDERS):
+            check_humanized(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
