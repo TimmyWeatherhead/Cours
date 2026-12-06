@@ -40,6 +40,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import humanizer
+from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
@@ -121,6 +122,10 @@ MCP_FIELDS = AGENTS['mcp_fields']
 HUMANIZER = RULES['humanizer']
 HUMANIZER_FOLDERS = HUMANIZER['folders']
 
+FRENCH_TEXT = RULES['french_text']
+FRENCH_TEXT_FOLDERS = FRENCH_TEXT['folders']
+FRENCH_TEXT_PROFILE = 'standard'
+
 MERMAID_MAX_WORDS_PER_LINE = RULES['mermaid']['max_words_per_line']
 
 DRAWINGS = RULES['drawings']
@@ -166,6 +171,8 @@ SVG_IMAGE = re.compile(r'!\[.*\]\(([^)\s]+\.svg)\)')
 #: A formula ending with a numeric result ("= 12{,}5", "≈ 34{,}7 mm").
 FINAL_RESULT = re.compile(r'(=|\\approx)\s*[-−]?\s*[\d{},.\\ ]+(\\[,;! ]*\\?(text|mathrm)\{[^}]*\}|\s*\\%|\s*°)?\s*$')
 INLINE_CODE = re.compile(r'`[^`]*`')
+# `click N11 href "../x.md"` or `click N11 "../x.md"`: a box of a diagram that opens a course.
+DIAGRAM_CLICK = re.compile(r'^\s*click\s+(\S+)\s+(?:href\s+)?"([^"]+)"')
 EXTERNAL_TARGET = re.compile(r'^(?:[a-z][a-z0-9+.-]*:|#|/)', re.I)
 
 
@@ -363,6 +370,25 @@ def check_images_and_links(course: Course, report: Report) -> None:
             target_path = unquote(target.split('#', 1)[0])
             if target_path and not (course.path.parent / target_path).exists():
                 report.error('lien-cours', course.name, n, f'lien « {link_text} » vers {target} : fichier introuvable')
+    for block in (b for b in course.blocks if b.language == 'mermaid'):
+        check_diagram_links(block, course, report)
+
+
+def check_diagram_links(block: Block, course: Course, report: Report) -> None:
+    """A clickable box (`click <box> href "<link>"`) names a box of the diagram
+    and leads to a course that exists, like a link of the text."""
+    drawn = '\n'.join(line for line in block.lines if not DIAGRAM_CLICK.match(line))
+    for i, line in enumerate(block.lines, start=block.start + 1):
+        m = DIAGRAM_CLICK.match(line)
+        if not m:
+            continue
+        box, target = m.groups()
+        if not re.search(rf'(?<![\w-]){re.escape(box)}(?![\w-])', drawn):
+            report.error('mermaid-lien', course.name, i, f'lien de schéma sur la case « {box} », absente du schéma')
+        elif not EXTERNAL_TARGET.match(target):
+            target_path = unquote(target.split('#', 1)[0])
+            if target_path and not (course.path.parent / target_path).exists():
+                report.error('mermaid-lien', course.name, i, f'case « {box} » du schéma vers {target} : fichier introuvable')
 
 
 # --- Maths chapter rules ------------------------------------------------------
@@ -1316,7 +1342,7 @@ def agent_folders(entry: dict) -> list[str]:
     """The folders where every course must have had all the passes of the agent (none while the agent is not in service)."""
     if not entry.get('active', True):
         return []
-    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS}
+    lists = {'writing': WRITING_FOLDERS, 'demonstrations': DEMONSTRATION_FOLDERS, 'humanizer': HUMANIZER_FOLDERS, 'french_text': FRENCH_TEXT_FOLDERS}
     return lists.get(entry.get('folders_from') or '', [])
 
 
@@ -1426,6 +1452,24 @@ def check_humanized(course: Course, report: Report) -> None:
             report.warning(finding.code, course.name, finding.line, finding.message)
 
 
+def check_french_text(course: Course, report: Report) -> None:
+    """The French text agent's rules (tools/french_text/): French typography, spelling and usage, register, acronyms explained."""
+    for finding in french_review.review(course.path.read_text(encoding='utf-8'), FRENCH_TEXT_PROFILE):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
+def check_easy_read(course: Course, report: Report) -> None:
+    """Easy-to-read blocks (« ::: facile »), in every course: closed, and written for readers recognised by the MDPH (accessible profile)."""
+    for finding in french_review.review_easy_read(course.path.read_text(encoding='utf-8')):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
 def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
     """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »).
 
@@ -1483,6 +1527,9 @@ def check(root: Path) -> Report:
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)
             check_justified_steps(course, report)
+        if in_folders(course.name, FRENCH_TEXT_FOLDERS):
+            check_french_text(course, report)
+        check_easy_read(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:

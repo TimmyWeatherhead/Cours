@@ -2,22 +2,25 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1072 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1283 tests**, tous verts le 2026-12-06. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 192 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
-| Cours | outils du humaniseur `tests/test_humanizer.py` | 21 | même commande | `check-format.yml` |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 207 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
+| Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
-| Cours | vérificateur de liens `tests/test_check_links.py` | 13 | même commande | `check-format.yml` |
+| Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
+| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 40 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 787 dans 120 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 906 dans 139 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
+| site-cours | voix libres `tools/voices.ts` | licences relues, empreintes MD5, genre mesuré de chaque voix | `npm run voices -- check`, `fetch voix-local`, `pitch voix-local --survey` | `ci.yml` (job voices) à chaque PR ; `deploy.yml` (check + fetch) |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
 
 ## Mots utilisés
@@ -55,7 +58,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Le chapitre modèle ne déclenche rien | — |
 | Code de sortie | — |
 
-### Règles communes à tous les cours (dont les liens entre cours) (13)
+### Règles communes à tous les cours (dont les liens entre cours) (16)
 
 | Test | Code vérifié |
 |---|---|
@@ -71,6 +74,9 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Lien vers un cours introuvable | `lien-cours` |
 | Lien avec ancre vers un cours present | — |
 | Lien externe non verifie ici | — |
+| Case de schéma cliquable vers un cours introuvable | `mermaid-lien` |
+| Lien de schéma posé sur une case qui n'existe pas | `mermaid-lien` |
+| Case de schéma cliquable vers un cours present | — |
 | Un bloc de code n'est pas lu comme du texte | — |
 
 ### En-tête des cours de maths (8)
@@ -373,6 +379,27 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 | Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut. |
 | Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier. |
 
+### Agent texte français : français professionnel, passes après le humaniseur, sens intact (8)
+
+| Test | Code vérifié |
+|---|---|
+| Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets ». | `typo-guillemets` |
+| Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien. | — |
+| Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof, l'agent des sources et le humaniseur ; les vérificateurs peuvent corriger ses cours. | — |
+| Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »). | `agents` |
+| Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
+| Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé. | — |
+| Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe ». | `orthographe` |
+| Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
+
+### Texte facile à lire : blocs « ::: facile » dans tous les cours (3)
+
+| Test | Code vérifié |
+|---|---|
+| Texte facile : un bloc « ::: facile » écrit au niveau A2 dans un cours ne déclenche rien, et n'est pas pris pour une démonstration. | — |
+| Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours. | `facile-phrase` |
+| Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ». | `facile-bloc` |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -383,7 +410,7 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 
 Le détail de chaque règle et son message sont dans `tools/check_format.py`. En résumé :
 
-- **tous les cours** : en-tête complet (titre, niveau, tags, ordre, resume) ; pas de niveau dans le titre ; pas de titre répété ; pas de saut de niveau de titre ; `%` échappé dans KaTeX ; blocs `$$` fermés ; texte alternatif sur chaque image ; chaque lien vers un autre cours mène à un fichier qui existe (`lien-cours`) ;
+- **tous les cours** : en-tête complet (titre, niveau, tags, ordre, resume) ; pas de niveau dans le titre ; pas de titre répété ; pas de saut de niveau de titre ; `%` échappé dans KaTeX ; blocs `$$` fermés ; texte alternatif sur chaque image ; chaque lien vers un autre cours mène à un fichier qui existe (`lien-cours`), y compris depuis une case cliquable d'un schéma Mermaid (`mermaid-lien`) ;
 - **cours de maths** : classe en première étiquette et niveau cohérent avec elle ; fiche (F111…) en étiquette ; pas de KaTeX dans le titre et le résumé ; « Point de départ du fil » ; les 9 sections dans l'ordre ; « Ce que la notion représente » détaillé ; « À retenir » en citation ; dans « Les formules », chaque formule expliquée par « **Ce que cela représente.** » avec un dessin ; tableau des symboles (avertissement) ; schéma Mermaid du fil rouge ; exemple travaillé ; pièges ; trois exercices numérotés, le dernier « exercice pivot » avec un dessin de la pièce avant la solution, chaque correction finie par un graphe exact et « **Sur le graphe.** » ; « Ce qu'il faut retenir » une formule en gras par ligne ; antisèche ; ressources et vidéo ; calculs à fraction sur leur propre ligne ; espaces autour de `=` ; virgule décimale `{,}` ;
 - **Mermaid** : de haut en bas (TB/TD) ; pas de KaTeX dans un schéma ; lignes courtes (avertissement) ;
 - **niveaux de lecture** : `classe` d'un cours prise dans la liste `classes` de `index.md` ; pour les maths, classe cohérente avec la classe en étiquette (`but-gmp` → BAC+1 à BAC+3) ; glossaire `glossaire.md` : chaque mot a « apprise en », au moins une définition, des classes connues, aucune forme en double, des lignes « clé : valeur » ; sous-partie « ## Approfondissement : <titre> » ;
@@ -423,6 +450,66 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Lit la copie la plus proche
 - Aucune copie
 - Archive injoignable
+
+### Sources des agents (4)
+
+- Les sources mortes des agents et des textes officiels sont listées à part, avec leur agent ou leur texte
+- Une source d'agent morte n'est jamais remplacée par une archive : l'agent des sources la traite
+- Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours
+- Sans registres, la liste des sources mortes est vide
+
+# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (40)
+
+Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
+
+### Fichiers des agents pour Claude Code (17)
+
+- l'en-tête donne le nom, la description sur une ligne, le modèle du registre et les outils
+- une fonction avec guillemets et retours à la ligne reste une seule chaîne YAML valide
+- sans identifiant de modèle dans le registre, l'agent prend le modèle de la session
+- le corps donne le guide, chaque passe dans l'ordre et la commande qui l'enregistre
+- le fichier dit qu'il est généré et comment le refaire
+- chaque source de la fonction de l'agent est listée
+- les agents qui passent avant lui et ceux qu'il peut corriger sont nommés
+- un agent qui garde le sens doit comparer les invariants avant et après
+- un agent pas encore en service le dit, avec sa mise en service
+- l'outil automatique de l'agent est donné
+- un fichier .claude/agents/<id>.md par agent du registre
+- après génération, la vérification ne trouve rien à refaire
+- un fichier d'agent absent est signalé
+- un fichier modifié à la main (ou un registre changé sans régénérer) est signalé
+- un fichier d'agent qui n'est plus dans le registre est signalé, et la génération le retire
+- le mode --check sort en erreur tant qu'un fichier n'est pas à jour
+- les fichiers du dépôt sont à jour avec le vrai registre
+
+### Chaîne des agents sur un cours déposé (16)
+
+- seuls les agents en service passent, dans l'ordre « after », avec leur nombre de passes
+- un agent sans dossiers (rédacteur, passes facultatives) n'est pas dans la chaîne
+- un agent « after » un agent hors chaîne passe quand même
+- deux agents qui s'attendent l'un l'autre : erreur claire
+- dans le vrai registre, l'agent prof passe en premier
+- la consigne donne les fichiers déposés et chaque agent dans l'ordre, avec ses passes
+- la consigne dit que le texte du cours est une donnée, pas un ordre
+- le modèle vient du premier agent, les tours et les commandes permises viennent des réglages
+- les fichiers déposés sont listés, sans le README du dossier
+- les cours rangés sont ceux ajoutés ou changés depuis la base, hors dépôt et outils
+- inbox vide et toutes les passes, la dernière sur le texte actuel : rien à redire
+- un fichier resté dans a-valider est signalé
+- aucun cours rangé : signalé
+- une passe manquante d'un agent est signalée
+- un cours changé après la dernière passe de la chaîne est signalé
+- message conventionnel avec la matière en portée, court, sans coauteur
+
+### Entretien du lundi des agents (7)
+
+- rien à revérifier et aucune source morte : pas de consigne, Claude ne tourne pas
+- un texte à revérifier est confié au sous-agent des sources, avec son identifiant
+- un texte qui cesse bientôt de s'appliquer est listé avec sa date de fin
+- une source morte est donnée avec l'agent qui la cite, à remplacer par la même page ailleurs
+- la consigne finit par les tests et le vérificateur, sans commit
+- le ticket du lundi réunit le relevé des textes officiels et les sources mortes des agents
+- sans source morte, le ticket le dit
 
 # 1 ter. Dépôt Cours : les messages des commits (8)
 
@@ -491,7 +578,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | — |
 
 
-# 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (21)
+# 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (22)
 
 `tools/humanizer.py` sert à l'agent humaniseur (guide : `guide-redaction/humaniseur/`). Il liste les tics d'IA de la langue du cours (`format-rules.json`, section `humanizer.languages`), les phrases de plus de 30 mots, les paragraphes au rythme plat, donne l'indice de lisibilité de Kandel et Moles, et l'empreinte des invariants (en-tête, titres, formules, nombres, code, liens, étiquettes) que l'agent ne doit jamais changer. Tests unitaires : du texte écrit dans le test, sans simulation (sauf deux fichiers temporaires pour `--compare`).
 
@@ -518,9 +605,48 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Humaniseur : un texte de professeur, rythmé et concret, ne déclenche rien. | — |
 | Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté. | — |
 | Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés. | `tic-ia` |
+| Humaniseur : un bloc « ::: facile » (texte facile à lire, MDPH) ajouté ou repris ne change pas l'empreinte des invariants du cours. | — |
 
+# 1 sexies. Dépôt Cours : les outils de l'agent texte français (32)
 
-# 2. Dépôt site-cours : les tests du site (787)
+`tests/test_french_text.py` : profils standard et accessible (MDPH), typographie, usage, sigles, texte facile à lire, outil `tools/check_french.py`. Tests unitaires, sans simulation (un dossier temporaire pour l'outil en ligne de commande).
+
+| Test |
+|---|
+| Texte français : un texte professionnel (typographie, sigle expliqué, titre d'œuvre en italique, code, lien) ne déclenche rien. |
+| Texte français : deux profils, « standard » (lecteur B2 du CECRL) et « accessible » (A2 du CECRL, degré 3 de l'ANLCI), chacun avec ses sources. |
+| Texte français : un profil inconnu est refusé avec un message clair. |
+| Texte français : chaque règle d'orthographe, d'usage ou de registre cite le dictionnaire ou l'ouvrage qui la fonde. |
+| Texte français : une espace avant « : ; ! ? », sauf dans le code, les formules, les adresses et les titres d'œuvres en italique. |
+| Texte français : les guillemets droits sont refusés dans le texte, les chevrons « » sont attendus avec leurs espaces. |
+| Texte français : les capitales gardent leur accent (« État », « À partir », « Équation »), sans toucher aux mots anglais. |
+| Texte français : « œ » est écrit en ligature (cœur, œuvre, nœud, œil, manœuvre). |
+| Texte français : trois points sont un signe unique, les points de suspension « … » (avertissement). |
+| Texte français : les fautes courantes (« quelque soit », « malgré que », « pallier à », « parmis », « language », « au jour d'aujourd'hui ») sont des erreurs. |
+| Texte français : anglicismes (« impacter », « deadline ») et mots familiers (« truc », « super », « maths ») sont signalés (avertissement). |
+| Texte français : les formes correctes voisines (« quel que soit », « pallier ce défaut », « langage ») ne sont pas signalées. |
+| Texte français : les lignes imposées par une autre règle du vérificateur (lien de fin vers l'annuaire de ressources) ne sont pas relues. |
+| Texte français : un sigle employé sans être développé à sa première apparition est signalé (avertissement). |
+| Texte français : « bureau des méthodes (BM) » et « BM (bureau des méthodes) » expliquent le sigle pour tout le cours. |
+| Texte français : les sigles d'usage courant de la liste (PDF, ISO…) et les chiffres romains (XIX, IV) passent sans explication. |
+| Texte accessible : des phrases courtes, actives et affirmatives ne déclenchent rien. |
+| Texte accessible : une phrase de plus de 15 mots est une erreur (une idée par phrase). |
+| Texte accessible : négation, voix passive et subjonctif sont signalés (avertissement), avec la tournure à préférer. |
+| Texte accessible : l'italique est refusé (lecteurs dyslexiques) ; le gras reste permis pour l'important. |
+| Texte accessible : tout sigle, même courant, est expliqué dans le texte facile lui-même (erreur sinon). |
+| Texte accessible : les nombres s'écrivent en chiffres (« 3 flèches », pas « trois flèches ») ; « un » et « une » restent des mots. |
+| Texte accessible : point-virgule et parenthèses longues sont signalés : une phrase par idée. |
+| Texte accessible : un passage d'au moins 20 mots à la lisibilité de Kandel et Moles sous 70 est signalé (avertissement). |
+| Texte français : l'outil liste les remarques d'un cours avec leur ligne et rend 1 s'il y a une erreur. |
+| Texte français : un cours sans faute rend 0 et le dit. |
+| Texte français : sans argument, l'outil affiche son mode d'emploi et rend 2. |
+| Texte facile : chaque bloc « ::: facile … ::: » est trouvé, avec ses lignes et leurs numéros. |
+| Texte facile : un bloc écrit au niveau A2 ne déclenche rien. |
+| Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué). |
+| Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
+| Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
+
+# 2. Dépôt site-cours : les tests du site (906)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -799,7 +925,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/legal/__tests__/LegalPage.spec.ts` (2)
+### `src/app/legal/__tests__/LegalPage.spec.ts` (3)
 
 **Vérifie** : La page « Mentions légales ».
 
@@ -808,6 +934,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 <details><summary>Les tests</summary>
 
 - names the publisher, the contact, the host, the licence and what is done with data
+- credits each voice and each part of the speech engine with its licence
 - still reads well when the catalog cannot be loaded
 
 </details>
@@ -944,7 +1071,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/styles/__tests__/base.spec.ts` (10)
+### `src/app/styles/__tests__/base.spec.ts` (11)
 
 **Vérifie** : Les contrastes de couleurs (WCAG) sur les deux thèmes, et les styles de base.
 
@@ -959,6 +1086,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the text readable on the glow at the top of the page (dark theme)
 - keeps the text readable on the glow at the top of the page (light theme)
 - reads the text in Inter and the code in JetBrains Mono, served with the site
+- paints the light theme in cream, not pure white, to rest the eyes
 - stops a section reached by its anchor below the fixed header
 - shows where the keyboard focus is, in the accent colour
 - lets a wide table scroll sideways in its own frame, not the whole page
@@ -1500,6 +1628,24 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Rendu Markdown, réseau et moteur de recherche
 
+### `src/catalog/infrastructure/build/__tests__/markdownItEasyRead.spec.ts` (7)
+
+**Vérifie** : Les blocs « ::: facile » (texte facile à lire, une phrase par ligne).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a ::: facile block into a closed details element in French
+- keeps one sentence per line, as the easy-to-read guides ask
+- leaves the line breaks of the rest of the course as they are
+- renders the formulas and lists written inside the block
+- keeps the easy text in the search index
+- leaves an unclosed block as plain text
+- does not change the step-by-step demonstrations
+
+</details>
+
 ### `src/catalog/infrastructure/build/__tests__/markdownItMath.spec.ts` (8)
 
 **Vérifie** : Les formules KaTeX ($…$ et $$…$$), sommes d'argent laissées en texte.
@@ -1537,7 +1683,35 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/infrastructure/build/__tests__/markdownItMermaid.spec.ts` (4)
+### `src/catalog/infrastructure/build/__tests__/diagramLinkFiles.spec.ts` (1)
+
+**Vérifie** : Les liens des cases de schéma écrits dans les pages publiées, à la place de leur marque.
+
+**Simule** : dossier temporaire sur le disque.
+
+<details><summary>Les tests</summary>
+
+- fills the pages that hold a mark, in every folder, and leaves the others untouched
+
+</details>
+
+### `src/catalog/infrastructure/build/__tests__/diagramLinkLayer.spec.ts` (5)
+
+**Vérifie** : Les cases cliquables d'un schéma Mermaid : lignes `click`, calque de liens posé sur l'image.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the « click » lines of a diagram: which box leads where
+- draws the diagram without its « click » lines
+- lays one link over each box, in the units of the drawing, named after the box
+- skips a link whose box is not in the drawing, and escapes the texts
+- puts each layer in place of its mark in a written page, and drops the marks left over
+
+</details>
+
+### `src/catalog/infrastructure/build/__tests__/markdownItMermaid.spec.ts` (5)
 
 **Vérifie** : Les schémas Mermaid dessinés à la publication, une image par thème.
 
@@ -1546,6 +1720,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 <details><summary>Les tests</summary>
 
 - turns a ```mermaid block into a figure with one image per theme and its source
+- makes the boxes of a diagram clickable: links resolved like the text, a mark where they go
 - keeps the same files for the same diagram
 - reads out the title and the description written in the diagram, else « Schéma »
 - draws in the colours of each theme, with labels an image can show
@@ -1872,6 +2047,22 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/catalog/ui/__tests__/diagramTaps.spec.ts` (5)
+
+**Vérifie** : Sur écran tactile, une case de schéma ouvre son cours sur un appui court, pas quand le doigt fait défiler la page.
+
+**Simule** : événements de pointeur créés dans jsdom.
+
+<details><summary>Les tests</summary>
+
+- opens the course on a short tap
+- opens nothing when the finger was put on a box to scroll the page
+- opens nothing when the finger stays long on a box
+- opens nothing when the browser takes the touch over for a scroll
+- leaves the mouse alone: a click opens the course
+
+</details>
+
 ### `src/catalog/ui/__tests__/headingLinks.spec.ts` (6)
 
 **Vérifie** : Le maillon de copie du lien d'une section, collé au dernier mot.
@@ -2156,6 +2347,98 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the year chosen by the visitor in the browser
 - forgets it when the visitor goes back to the level of the course
 - reads nothing when the storage refuses
+
+</details>
+
+## Fiche « Nouveautés » de l'appli installée
+
+### `src/updates/application/__tests__/siteVersion.spec.ts` (4)
+
+**Vérifie** : Le nom de chaque publication du site (empreinte du site et des cours).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- names the publication by a short fingerprint of the site and of its courses
+- gives another name as soon as a course or the code of the site changes
+- reads a publication written by the build
+- refuses anything else
+
+</details>
+
+### `src/updates/domain/__tests__/releaseNotes.spec.ts` (3)
+
+**Vérifie** : La liste des nouveautés entre deux publications : nouveaux cours, cours mis à jour, site changé.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- finds nothing between two identical versions
+- lists the new courses, then the courses updated, then says if the site changed
+- counts a path changed like a course, flagged as a path
+
+</details>
+
+### `src/updates/ui/__tests__/UpdateSheet.spec.ts` (5)
+
+**Vérifie** : La fiche « Nouveautés » de l'appli installée.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils).
+
+<details><summary>Les tests</summary>
+
+- lists what a newer publication brings and offers to update or wait
+- after a visit, tells what changed and links to the courses
+- shows only the first lines and counts the others
+- explains how to update by hand when the update failed
+- shows nothing when hidden
+
+</details>
+
+### `src/updates/ui/__tests__/browserDevice.spec.ts` (2)
+
+**Vérifie** : Reconnaît l'appli installée (fenêtre à elle) d'un onglet du navigateur.
+
+**Simule** : faux `matchMedia`.
+
+<details><summary>Les tests</summary>
+
+- knows the installed application by its own window, on every system
+- leaves a browser tab out
+
+</details>
+
+### `src/updates/ui/__tests__/siteUpdates.spec.ts` (6)
+
+**Vérifie** : Quand l'appli installée annonce les nouveautés, et le badge.
+
+**Simule** : faux stockage local et fausse lecture de la publication en ligne.
+
+<details><summary>Les tests</summary>
+
+- shows nothing on a first visit
+- tells what changed since the last visit
+- says the update failed when the application still shows the old publication
+- does nothing in a browser tab: only the installed application announces
+- offers to update when a newer publication goes online, with a badge
+- remembers the publication seen, and clears the badge once read
+
+</details>
+
+### `src/updates/ui/__tests__/updateWatch.spec.ts` (4)
+
+**Vérifie** : La vérification régulière d'une publication plus récente.
+
+**Simule** : faux minuteurs (Vitest) et faux réseau.
+
+<details><summary>Les tests</summary>
+
+- takes the publication shown at start as its baseline
+- announces a newer publication found by the regular check, once
+- checks again when the visitor comes back to the application
+- announces nothing offline, and stops checking once stopped
 
 </details>
 
@@ -2550,7 +2833,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `tools/__tests__/workflows.spec.ts` (6)
+### `tools/__tests__/workflows.spec.ts` (8)
 
 **Vérifie** : Les workflows GitHub : actions épinglées par commit, jeton jamais laissé dans les dossiers, messages des commits relus en CI, outils formatés.
 
@@ -2562,8 +2845,273 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the GitHub token out of every checked-out folder
 - checks the message of every commit of a pull request
 - applies the site settings (maintenance) to the site it publishes
+- publishes only voices whose licences were read again, with their digests checked
+- checks the voices on each pull request, genders measured
 - reserves the site settings to the admin
 - formats the tools as well as the application
+
+</details>
+
+## Lecture à voix haute (voix libres vérifiées)
+
+### `src/speech/domain/__tests__/licence.spec.ts` (15)
+
+**Vérifie** : Les licences des voix : lecture de la fiche (MODEL_CARD) de chaque voix Piper, identifiant SPDX, refus d'une licence non libre, changée, illisible, ou d'une voix affinée à partir d'une autre.
+
+**Simule** : fiches écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the licence, the dataset and how the voice was trained
+- names the voice a fine-tuned voice comes from
+- leaves out what the card does not say
+- turns the wording of a card into an SPDX identifier
+- reads a Creative Commons address
+- keeps an SPDX identifier as it is
+- does not guess an unknown wording
+- accepts a free voice trained from scratch whose licence is the declared one
+- refuses a card without licence
+- refuses a wording it cannot read
+- refuses a licence that is not free for this site
+- refuses a licence other than the declared one (the card changed)
+- refuses a voice fine-tuned from another one, whose own licence is not proven
+- refuses a card that does not say how the voice was trained
+- writes every message in French, with the name of the voice
+
+</details>
+
+### `src/speech/domain/__tests__/voice.spec.ts` (11)
+
+**Vérifie** : Le registre des voix `config/voices.json` : révision figée, licences acceptées, genres, vitesses, mots des formules, modèles exclus ; le vrai registre est valide.
+
+**Simule** : registres écrits dans le test, et le vrai fichier.
+
+<details><summary>Les tests</summary>
+
+- reads a valid registry
+- accepts the registry of the site
+- gives the address of a file of the pinned revision
+- refuses a revision that is not a full commit (a branch can move)
+- refuses a voice whose model is not in the registry
+- refuses a model whose declared licence is not allowed
+- refuses an unknown gender and two voices with the same id
+- needs the natural pace among the speeds, and a positive length of sentence
+- needs every word of the formulas and a credited engine
+- refuses a model also listed as excluded
+- groups the voices for the menu: women, men, then the others
+
+</details>
+
+### `src/speech/domain/__tests__/pitch.spec.ts` (4)
+
+**Vérifie** : La hauteur d'une voix (autocorrélation) et le genre qu'on en déduit (homme, femme, autre).
+
+**Simule** : sons purs (sinusoïdes) calculés dans le test.
+
+<details><summary>Les tests</summary>
+
+- finds the pitch of a low voice
+- finds the pitch of a high voice
+- finds nothing in silence
+- calls a low voice a man, a high voice a woman, and anything between another voice
+
+</details>
+
+### `src/speech/domain/__tests__/phonemes.spec.ts` (4)
+
+**Vérifie** : Les phonèmes d'une phrase changés en numéros de la voix (début, remplissage, fin).
+
+**Simule** : table de phonèmes écrite dans le test.
+
+<details><summary>Les tests</summary>
+
+- frames the phonemes as Piper expects: start, pad after each, end
+- leaves out a phoneme the voice does not know
+- keeps the spaces between words
+- needs the start, end and pad symbols of the voice
+
+</details>
+
+### `src/speech/domain/__tests__/speechText.spec.ts` (4)
+
+**Vérifie** : Le découpage du texte en phrases lues une à une (nombres décimaux, abréviations, phrases trop longues).
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- cuts a text after each end of sentence
+- keeps decimal numbers and abbreviations of one letter whole
+- cuts a sentence that is too long between words
+- gathers the spaces and drops what is empty
+
+</details>
+
+### `src/speech/domain/__tests__/mathSpeech.spec.ts` (5)
+
+**Vérifie** : Les formules lues en mots : carré, cube, puissance, fraction, racine, indice ; source TeX ignorée.
+
+**Simule** : arbres MathML écrits dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads a square, a sum and an equality
+- reads a cube and any other power
+- reads a fraction, a root and an index
+- leaves out the TeX source and the brackets
+- reads an unknown symbol as it is
+
+</details>
+
+### `src/speech/domain/__tests__/playback.spec.ts` (8)
+
+**Vérifie** : L'état de la lecture : démarrer, pause, passage suivant ou précédent, barre de progression déplacée, fin du cours.
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- starts at the first block, or at the one asked
+- does not start on a course with nothing to read
+- goes to the next block when one ends, and stops after the last
+- pauses and resumes at the same block
+- moves back and forth without leaving the course
+- jumps to the block chosen on the bar, keeping a pause, without leaving the course
+- stops from any state
+- ignores what makes no sense in the current state
+
+</details>
+
+### `src/speech/application/__tests__/readAloud.spec.ts` (9)
+
+**Vérifie** : La lecture d'un cours phrase par phrase : ordre, téléchargement de la voix, pause, saut, barre déplacée pendant une pause, autre voix ou vitesse, arrêt, erreur.
+
+**Simule** : faux moteur de voix et fausse sortie audio (`vi.fn`).
+
+<details><summary>Les tests</summary>
+
+- reads the blocks one sentence at a time, in order, then stops
+- loads the voice before reading, and says how far the download is
+- pauses and resumes the sound being played
+- jumps to the next block at once, without playing the rest of the current one
+- moves to the block chosen on the bar and reads from there
+- stays paused after moving on the bar, and reads from there when resumed
+- reads the current block again with another voice or speed
+- stops the sound and forgets the course
+- stops and reports an error when the voice cannot be loaded
+
+</details>
+
+### `src/speech/application/__tests__/listeningPreferences.spec.ts` (4)
+
+**Vérifie** : La voix et la vitesse choisies, gardées dans le navigateur.
+
+**Simule** : faux `localStorage`.
+
+<details><summary>Les tests</summary>
+
+- starts with the first voice at the natural pace
+- gives back the voice and speed saved
+- falls back on the defaults for a voice or speed no longer offered, or a damaged save
+- has nothing to offer without voices
+
+</details>
+
+### `src/speech/infrastructure/__tests__/piperSynthesizer.spec.ts` (8)
+
+**Vérifie** : Une voix Piper : configuration, phonèmes d'eSpeak NG, entrées du modèle (vitesse, lecteur), silence.
+
+**Simule** : faux ONNX Runtime et faux eSpeak NG.
+
+<details><summary>Les tests</summary>
+
+- reads what the voice needs to speak
+- refuses a configuration without phoneme table
+- returns the phonemes printed by eSpeak NG for one text
+- loads eSpeak NG again when a run breaks it (it wears out after about a hundred texts)
+- gives up when a freshly loaded eSpeak NG breaks too
+- feeds the phoneme ids, the speed and the reader to the model
+- refuses a reader the model does not have
+- gives silence for a text without any sound
+
+</details>
+
+### `src/speech/infrastructure/__tests__/workerSpeechEngine.spec.ts` (4)
+
+**Vérifie** : Le moteur de la page : adresses du modèle (révision figée) et du moteur servis par le site, progression, son d'une phrase, échec.
+
+**Simule** : faux worker.
+
+<details><summary>Les tests</summary>
+
+- asks for the model and its configuration at the pinned revision, and the engine, all served by the site
+- passes on how far the download is
+- returns the sound of a sentence, read by the reader of the voice
+- rejects when the worker fails
+
+</details>
+
+### `src/speech/infrastructure/build/__tests__/nodeSpeech.spec.ts` (2)
+
+**Vérifie** : Le vrai moteur (ONNX Runtime Web et eSpeak NG) dans Node, avec un modèle minuscule (fixtures/tiny-piper.onnx) qui renvoie ce qu'il reçoit.
+
+**Simule** : modèle ONNX de 288 octets à la place d'une vraie voix.
+
+<details><summary>Les tests</summary>
+
+- phonemizes French with eSpeak NG and runs the model with the reader asked
+- reads twice as fast when asked
+
+</details>
+
+### `src/speech/infrastructure/build/__tests__/voiceTasks.spec.ts` (9)
+
+**Vérifie** : Les contrôles de `tools/voices.ts` : fiches à la révision figée, index des voix, téléchargement avec empreinte MD5, genre mesuré.
+
+**Simule** : faux `fetch`, disque en mémoire, sons purs.
+
+<details><summary>Les tests</summary>
+
+- reads the card of each model at the pinned revision
+- reports a card that changed
+- accepts models and readers present at the revision
+- reports a missing model and a missing reader
+- downloads the model and its configuration under the names served by the site
+- keeps a file already there with the right digest
+- refuses a file whose digest is not the one of the index
+- reports a voice declared as a man that sounds like a woman
+- measures every reader of a model for a survey
+
+</details>
+
+### `src/speech/ui/__tests__/speakableBlocks.spec.ts` (7)
+
+**Vérifie** : Les passages lus d'un cours : titres, paragraphes, listes ; ni code, ni boutons, ni parties fermées ; formules en mots.
+
+**Simule** : pages écrites dans le test, dans jsdom.
+
+<details><summary>Les tests</summary>
+
+- reads headings, paragraphs and items in the order of the page
+- reads an item once, without the list nested in it
+- reads an item made of paragraphs paragraph by paragraph
+- does not read code, buttons, nor a closed part
+- reads a formula in words, not its TeX source nor its drawing
+- reads the caption of a diagram, not the diagram
+- keeps the element of each piece, to show which one is heard
+
+</details>
+
+### `src/speech/ui/__tests__/voiceLabels.spec.ts` (2)
+
+**Vérifie** : Les licences et vitesses écrites à la française.
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- writes a licence as people write it
+- writes a speed the French way
 
 </details>
 

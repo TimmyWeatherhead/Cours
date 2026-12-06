@@ -271,6 +271,8 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
 **On cherche.** La moyenne, la médiane et l'étendue, avec puis sans 12,5.
 
+**Raisonnement.** Démonstration directe : on calcule les trois indicateurs avec puis sans la valeur aberrante, et on compare.
+
 **Étape 1.** Avec les cinq valeurs :
 
 $$\bar{x} = \frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
@@ -359,6 +361,8 @@ print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%
 **Données.** Vingt diamètres : 24,97 (effectif 1) ; 24,98 (2) ; 24,99 (4) ; 25,00 (6) ; 25,01 (4) ; 25,02 (2) ; 25,03 (1).
 
 **On cherche.** La moyenne, la médiane, les quartiles, puis l'écart type.
+
+**Raisonnement.** Démonstration directe : les écarts à 25,00 simplifient la moyenne, les effectifs cumulés donnent la médiane et les quartiles.
 
 **Étape 1.** En écarts à 25,00, en centièmes, la somme pondérée vaut :
 
@@ -468,6 +472,8 @@ for nom, x in machines.items():
 
 **On cherche.** Les indicateurs de chaque machine et la machine à choisir.
 
+**Raisonnement.** Démonstration directe : on calcule les mêmes indicateurs pour les deux machines, puis on compare leur dispersion à la tolérance.
+
 **Étape 1.** Moyennes :
 
 $$\bar{x}_A = \frac{200{,}00}{5} = 40{,}00 \text{ mm}$$
@@ -476,7 +482,7 @@ De même pour la machine B :
 
 $$\bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
 
-**Étape 2.** Séries rangées et rangs : le quart de 5, arrondi, donne le rang 2 pour $Q_1$ ; les trois quarts de 5, arrondis, donnent le rang 4 pour $Q_3$ ; la médiane est au rang 3. Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
+**Étape 2.** Séries rangées et rangs : le quart de 5 vaut 1,25, arrondi à l'entier supérieur : rang 2 pour $Q_1$ ; les trois quarts de 5 valent 3,75, arrondis à l'entier supérieur : rang 4 pour $Q_3$ ; la médiane est au rang 3. Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
 
 **Étape 3.** Étendues : $40{,}02 - 39{,}97 = 0{,}05$ mm pour A et $40{,}09 - 39{,}92 = 0{,}17$ mm pour B. Écarts interquartiles : 0,02 mm pour A et 0,08 mm pour B.
 

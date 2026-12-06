@@ -207,6 +207,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **On cherche.** Les longueurs sur le plan, puis le diamètre réel du trou.
 
+**Raisonnement.** Démonstration directe : l'échelle donne le coefficient de proportionnalité, puis on multiplie ou on divise par ce coefficient.
+
 **Étape 1.** À l'échelle $1:e$, la longueur sur le plan est proportionnelle à la longueur réelle, de coefficient $k = \dfrac{1}{e}$ :
 
 $$k_{2{,}5} = \frac{1}{2{,}5} = 0{,}4 \qquad k_5 = \frac{1}{5} = 0{,}2 \qquad k_{10} = \frac{1}{10} = 0{,}1$$
@@ -265,6 +267,8 @@ L'acier d'un atelier coûte 1,20 €/kg. Il augmente de 8 % une première année
 **Données.** Prix de départ 1,20 €/kg ; évolutions +8 %, +8 %, −10 %.
 
 **On cherche.** Le prix après chaque année et l'évolution totale.
+
+**Raisonnement.** Démonstration directe : chaque évolution donne un coefficient multiplicateur, et le coefficient global est leur produit.
 
 **Étape 1.** Une évolution de $t\,\%$ correspond au coefficient multiplicateur $1 + \dfrac{t}{100}$ :
 
@@ -346,6 +350,8 @@ print(f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %")
 **Données.** A : 12 000 € fixes et 2,40 € par pièce ; B : 4 000 € fixes et 3,10 € par pièce.
 
 **On cherche.** Les deux fonctions de coût, le choix pour 5000 pièces, la quantité d'égalité et le choix pour 20 000 pièces.
+
+**Raisonnement.** Démonstration directe : on écrit les deux fonctions affines, puis on résout l'équation d'égalité et on compare les coefficients directeurs.
 
 **Étape 1.** Chaque coût est une part fixe plus une part proportionnelle au nombre $n$ de pièces :
 
