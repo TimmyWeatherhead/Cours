@@ -810,6 +810,8 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
             report.error('glossaire-apprise', name, line, f'« {term} » : ligne « {GLOSSARY_KEYS["learned_at"]} : <classe> » absente')
         if not entry['definitions']:
             report.error('glossaire-definition', name, line, f'« {term} » : aucune définition « - <classe> : <texte> »')
+        if not entry['source']:
+            report.error('glossaire-source', name, line, f'« {term} » : ligne « {GLOSSARY_KEYS["source"]} : <norme> » absente')
         for form in entry['forms'] or [term]:
             key = strip_accents(form)
             if key in owner_of_form:
@@ -821,7 +823,7 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
         title = GLOSSARY_TITLE.match(raw)
         if title:
             close()
-            entry = {'term': title.group(1), 'line': number, 'forms': [], 'learned': False, 'learned_unknown': False, 'definitions': 0}
+            entry = {'term': title.group(1), 'line': number, 'forms': [], 'learned': False, 'learned_unknown': False, 'definitions': 0, 'source': False}
             continue
         if entry is None or not raw.strip():
             continue
@@ -834,7 +836,7 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
         if strip_accents(key) == strip_accents(GLOSSARY_KEYS['forms']):
             entry['forms'] = [f.strip() for f in value.split(',') if f.strip()]
         elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['source']):
-            continue
+            entry['source'] = True
         elif strip_accents(key) == strip_accents(GLOSSARY_KEYS['learned_at']):
             if grade_key(value) in grades:
                 entry['learned'] = True
