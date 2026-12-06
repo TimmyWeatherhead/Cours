@@ -1525,6 +1525,15 @@ def check_french_text(course: Course, report: Report) -> None:
             report.warning(finding.code, course.name, finding.line, finding.message)
 
 
+def check_easy_read(course: Course, report: Report) -> None:
+    """Easy-to-read blocks (« ::: facile »), in every course: closed, and written for readers recognised by the MDPH (accessible profile)."""
+    for finding in french_review.review_easy_read(course.path.read_text(encoding='utf-8')):
+        if finding.severity == ERROR:
+            report.error(finding.code, course.name, finding.line, finding.message)
+        else:
+            report.warning(finding.code, course.name, finding.line, finding.message)
+
+
 def vouched(root: Path, name: str, agent_id: str, entries: list[dict]) -> bool:
     """The current text of the course was read by the agent, or corrected after its last pass by agents allowed to amend its courses (« amends »).
 
@@ -1587,6 +1596,7 @@ def check(root: Path) -> Report:
             check_french_text(course, report)
         if in_folders(course.name, FIGURE_FOLDERS):
             check_figures(root, course.name, report, figures_read)
+        check_easy_read(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:

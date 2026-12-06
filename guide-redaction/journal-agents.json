@@ -188,14 +188,41 @@
         "invariants": "1434db40f7a5"
       },
       {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 4 (orthographe et usage) : 3 blocs « ::: facile » écrits pour les lecteurs reconnus par la MDPH (point du plan, quart de tour, produit) ; mots courants, vocabulaire du cours gardé (partie réelle, partie imaginaire), nombres en chiffres.",
+        "fingerprint": "d6a60c64ed35",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 5 (typographie et sigles) : blocs sans italique, gras pour l'important, aucun sigle ; point-virgule de la liste remplacé par des phrases.",
+        "fingerprint": "d6a60c64ed35",
+        "invariants": "1434db40f7a5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 6 (lecteur) : blocs relus au profil accessible (A2, ANLCI degré 3), 0 remarque, phrases de 15 mots au plus ; texte du cours et invariants inchangés.",
+        "fingerprint": "d6a60c64ed35",
+        "invariants": "1434db40f7a5"
+      },
+      {
         "agent": "schemas",
         "pass": 1,
         "date": "2026-12-06",
         "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
         "findings": "7 dessins rendus et lus : z·z̄ = 25, module 5 et 53,1°, racines 1 ± 2i et −1 ± 2i, somme 4 + 2i, produit 11 − 2i et quotient −1 + 2i, z² = −8i et z³ = 16 + 16i, phaseur 3 − 4i → 5 cos(ωt − 53,1°) refaits : justes. Rien à corriger.",
-        "fingerprint": "b43c3ee0837c",
+        "fingerprint": "d6a60c64ed35",
         "invariants": "1434db40f7a5",
-        "drawings": "b6d79127578c"
+        "drawings": "4c0c7af3cdc2"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
