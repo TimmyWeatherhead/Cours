@@ -22,13 +22,34 @@ Un atelier a deux machines :
 
 Si l'on sait qu'une pièce vient de B, sa probabilité d'être un rebut n'est plus la probabilité globale : c'est 5 %. On s'est placé dans une **sous-population**, les pièces de B. C'est une **probabilité conditionnelle** : la probabilité d'un événement **sachant** qu'un autre est réalisé.
 
+::: facile
+Un atelier a 2 machines : A et B.
+On sait qu'une pièce vient de la machine B.
+On regarde seulement les pièces de B.
+La probabilité change : c'est une **probabilité conditionnelle**.
+:::
+
 ## L'arbre pondéré
 
 On représente les étapes successives par un arbre : d'abord la machine, puis le résultat du contrôle. Chaque branche porte une probabilité. Pour suivre un chemin (machine A **puis** rebut), on **multiplie** les probabilités des branches. Pour un événement atteint par plusieurs chemins (rebut, par A ou par B), on **additionne** les chemins : c'est la formule des **probabilités totales**.
 
+::: facile
+On dessine un **arbre**.
+1re étape : la machine.
+2e étape : la pièce est bonne ou mauvaise.
+On **multiplie** les probabilités le long d'un chemin.
+:::
+
 ## Remonter à la cause
 
 L'arbre se lit aussi à l'envers. On trouve un rebut : de quelle machine vient-il le plus probablement ? Parmi tous les rebuts, on cherche la part qui vient de B. Cette question de diagnostic est très fréquente en atelier.
+
+::: facile
+On trouve une pièce mauvaise.
+On cherche de quelle machine elle vient.
+On lit l'arbre à l'envers.
+Cela aide à trouver la cause d'un problème.
+:::
 
 ## Répéter un tirage : vers la loi binomiale
 
@@ -53,6 +74,14 @@ flowchart TB
 ```
 
 > **À retenir** : sur un arbre, on **multiplie** le long d'une branche et on **additionne** entre les branches qui mènent au même résultat. Pour des épreuves indépendantes, la probabilité d'un chemin est le produit des probabilités de ses branches.
+
+::: facile
+On prend 10 pièces.
+Chaque pièce est bonne ou mauvaise.
+Chaque pièce est indépendante des autres pièces.
+On compte les pièces mauvaises.
+La **loi binomiale** donne la probabilité de chaque nombre.
+:::
 
 # Les formules
 
