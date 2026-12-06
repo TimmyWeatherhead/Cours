@@ -274,7 +274,7 @@ Soit $f(x, y) = x^2 y + 3y^2$.
    - **Coupe $x = 1$.** La courbe $z = y + 3y^2$ ; sa tangente en $y = 2$ monte de 6,5 pour 0,5 : pente $6{,}5 / 0{,}5 = 13$.
    - **Interprétation.** Les deux pentes lues sont les dérivées partielles calculées.
 
-![1. La surface exacte z = x²y + 3y² pour x de 0 à 2 et y de 1 à 3, avec le point M(1 ; 2 ; 14), la coupe y = 2 en orange et la coupe x = 1 en violet. 2. La coupe y = 2 : z = 2x² + 12 et sa tangente de pente 4 en M. 3. La coupe x = 1 : z = y + 3y² et sa tangente de pente 13 en M](img/plusieurs-variables-graphe-ex1.svg)
+   ![1. La surface exacte z = x²y + 3y² pour x de 0 à 2 et y de 1 à 3, avec le point M(1 ; 2 ; 14), la coupe y = 2 en orange et la coupe x = 1 en violet. 2. La coupe y = 2 : z = 2x² + 12 et sa tangente de pente 4 en M. 3. La coupe x = 1 : z = y + 3y² et sa tangente de pente 13 en M](img/plusieurs-variables-graphe-ex1.svg)
 
 2. **Différentielle.** Les variations sont $\mathrm{d}x = 0{,}1$ et $\mathrm{d}y = -0{,}05$. Chaque variable apporte sa contribution :
 
@@ -354,7 +354,7 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
    - **Parabole.** Le moment statique est l'aire sous $y\,\ell(y)$, nulle en bas ($y = 0$) et en haut ($\ell = 0$), maximale en $y = 45$ : $45 \times 30 = 1\,350$.
    - **Interprétation.** $y_G = 81\,000 / 2\,700 = 30$ mm : le centre de gravité est près de la base, là où il y a le plus de matière.
 
-![1. La plaque triangulaire de base 60 mm et de hauteur 90 mm, une bande de largeur ℓ(y) à la hauteur y, et G à y = 30. 2. La droite ℓ(y) = 60(1 − y/90), d'aire 2 700 dessous. 3. La parabole y·ℓ(y), maximale (1 350) en y = 45, d'aire 81 000 dessous](img/plusieurs-variables-graphe-ex2.svg)
+   ![1. La plaque triangulaire de base 60 mm et de hauteur 90 mm, une bande de largeur ℓ(y) à la hauteur y, et G à y = 30. 2. La droite ℓ(y) = 60(1 − y/90), d'aire 2 700 dessous. 3. La parabole y·ℓ(y), maximale (1 350) en y = 45, d'aire 81 000 dessous](img/plusieurs-variables-graphe-ex2.svg)
 
 ::: demonstration
 
@@ -443,7 +443,7 @@ print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
    - **Valeurs.** Masse $\pm 0{,}0033$, diamètre $\pm 0{,}0039$, longueur $\pm 0{,}0065$ g/cm³.
    - **Interprétation.** La bande de la longueur est la plus haute : c'est elle qu'il faut réduire.
 
-![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ±0,0033, ±0,0039 et ±0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
+   ![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ±0,0033, ±0,0039 et ±0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
 
 4. **Améliorer le bon instrument.** C'est la longueur qu'il faut mesurer mieux, par exemple au micromètre ou sur une colonne de mesure. Avec $u_L = 0{,}02$ mm, sa contribution tombe à $7{,}858 \times 0{,}02 / 120 \approx 0{,}0013$ g/cm³ :
 
