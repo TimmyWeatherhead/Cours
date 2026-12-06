@@ -218,6 +218,8 @@ Une force $\vec{R} = (600 ; 0)$ N est appliquée au point $A(0{,}2 ; 0{,}1)$, le
 
 ::: demonstration
 
+**Données.** $\vec{R} = (600 \,;\, 0)$ N appliquée en $A(0{,}2 \,;\, 0{,}1)$, en mètres ; points $O(0 \,;\, 0)$, $Q(0{,}2 \,;\, 0)$ et $P(0{,}5 \,;\, 0{,}1)$.
+
 **Formule utilisée.** Pour une force $\vec{R} = (R_x ; R_y)$ appliquée en $A$, le moment en un point $B$ vaut :
 
 $$M_B = (x_A - x_B)\,R_y - (y_A - y_B)\,R_x$$
@@ -288,7 +290,9 @@ Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui sim
 
 ::: demonstration
 
-**Système isolé.** La poutre $AB$, $AB = 1$ m.
+**Données.** $L = AB = 1$ m ; charge $F = 1200$ N en $C$, avec $a = AC = 0{,}3$ m.
+
+**Système isolé.** La poutre $AB$.
 
 **Bilan des actions extérieures.**
 
@@ -298,21 +302,23 @@ Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui sim
 
 **PFS, moments en $A$.**
 
-$$\sum M_A = 0 \;:\; 1 \times Y_B + 0{,}3 \times (-1200) = 0$$
+$$\sum M_A = 0 \;:\; L \, Y_B - a \, F = 0 \quad \Longrightarrow \quad Y_B = \frac{a \, F}{L}$$
 
-$$Y_B = \frac{360}{1} = 360 \text{ N}$$
+$$Y_B = \frac{0{,}3 \times 1200}{1} = 360 \text{ N}$$
 
 **PFS, résultante.**
 
 $$\sum X = 0 \;:\; X_A = 0$$
 
-$$\sum Y = 0 \;:\; Y_A + 360 - 1200 = 0 \quad \Longrightarrow \quad Y_A = 840 \text{ N}$$
+$$\sum Y = 0 \;:\; Y_A + Y_B - F = 0 \quad \Longrightarrow \quad Y_A = F - Y_B = 1200 - 360 = 840 \text{ N}$$
 
 **Contrôle par les moments en $B$.**
 
 $$-1 \times Y_A + 0{,}7 \times 1200 = -840 + 840 = 0 \;✓$$
 
 **Hyperstatisme.** $h = r - 3p + m$ : deux appuis, $h = 3 - 3 = 0$ ; trois appuis, $h = 4 - 3 = 1$.
+
+**Conclusion.** $Y_A = 840$ N et $Y_B = 360$ N ; avec un troisième appui, le montage devient hyperstatique d'ordre 1.
 
 :::
 
@@ -363,7 +369,9 @@ Une plaque de 300 × 200 mm, de poids 520 N, est posée sur trois appuis ponctue
 
 **Système isolé.** La plaque. **Repère.** $x$ et $y$ dans le plan des appuis, en mm ; forces selon $\vec{z}$.
 
-**Bilan.** $P = 520$ N en $G(150 ; 100)$ vers le bas ; $R_1$, $R_2$, $R_3$ vers le haut en $A_1$, $A_2$, $A_3$.
+**Données.** $P = 520$ N ; $G(150 \,;\, 100)$, $A_1(30 \,;\, 30)$, $A_2(270 \,;\, 30)$, $A_3(150 \,;\, 170)$, en mm.
+
+**Bilan.** $P$ en $G$ vers le bas ; $R_1$, $R_2$, $R_3$ vers le haut en $A_1$, $A_2$, $A_3$.
 
 **Résultante sur $\vec{z}$.**
 
@@ -388,6 +396,8 @@ $$240\,R_2 + 120\,R_3 = 78\,000 - 15\,600 = 62\,400 \quad \Longrightarrow \quad 
 $$R_1 = 520 - 130 - 260 = 130 \text{ N}$$
 
 **Contrôle.** $130 + 130 + 260 = 520$ ✓
+
+**Conclusion.** $R_1 = R_2 = 130$ N et $R_3 = 260$ N : l'appui $A_3$ porte la moitié du poids.
 
 :::
 

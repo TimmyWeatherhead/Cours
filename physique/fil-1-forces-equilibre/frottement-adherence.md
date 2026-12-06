@@ -173,6 +173,8 @@ Une pièce de 20 kg repose sur une table horizontale. Le coefficient de frotteme
 
 ::: demonstration
 
+**Données.** $m = 20$ kg ; $g = 9{,}81$ N/kg ; $f = 0{,}3$ ; traction $F = 40$ N.
+
 **Système.** La pièce, dans le référentiel terrestre. **Forces.** Poids $\vec{P}$, traction $\vec{F}$ horizontale, réaction de la table $\vec{R} = \vec{N} + \vec{T}$.
 
 **Équilibre vertical.**
@@ -187,9 +189,9 @@ $$T \leq f\,N = 0{,}3 \times 196{,}2 = 58{,}86 \text{ N}$$
 
 $$F - T = 0 \quad \Longrightarrow \quad T = F$$
 
-La pièce adhère si et seulement si $F \leq 58{,}86$ N.
+La pièce adhère si et seulement si $F \leq f \, m \, g = 58{,}86$ N.
 
-**Cas $F = 40$ N.** $40 \leq 58{,}86$ : adhérence, et $T = 40$ N.
+**Conclusion.** $40 \leq 58{,}86$ : la pièce adhère, et le frottement vaut $T = F = 40$ N.
 
 :::
 
@@ -245,6 +247,8 @@ Un opérateur tire une caisse de 20 kg avec une sangle qui fait un angle $\theta
 
 ::: demonstration
 
+**Données.** $P = 196{,}2$ N ; $f = 0{,}3$ ; $\theta = 30°$ ; traction disponible 100 N.
+
 **Système.** La caisse. **Forces.** $\vec{P}$, $\vec{F}$ inclinée de $\theta$ au-dessus de l'horizontale, $\vec{N}$, $\vec{T}$.
 
 **Équilibre vertical.**
@@ -264,6 +268,8 @@ $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}
 **Angle optimal.** On pose $g(\theta) = \cos\theta + f\sin\theta$ ; $g'(\theta) = -\sin\theta + f\cos\theta$ s'annule pour $\tan\theta = f$, soit $\theta = \varphi = 16{,}7°$. Alors $g(\varphi) = \sqrt{1 + f^2}$ et :
 
 $$F_{\min} = \frac{f\,P}{\sqrt{1 + f^2}} = \frac{58{,}86}{1{,}044} = 56{,}38 \text{ N}$$
+
+**Conclusion.** 57,9 N à 30°, 56,4 N au mieux : les 100 N font glisser la caisse quel que soit l'angle.
 
 :::
 
@@ -331,6 +337,8 @@ Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau 
 
 ::: demonstration
 
+**Données.** $m = 4$ kg ; $S = 500$ N ; $f = 0{,}25$ sous la bride et sur la table ; $F_c = 120$ N puis 200 N ; marge exigée $k = 2$.
+
 **Système.** La pièce. **Forces verticales.** Poids $P = 39{,}24$ N, serrage $S = 500$ N, réaction normale de la table $N_{\text{t}}$. **Forces horizontales.** Effort de coupe $F_c$, frottements $T_{\text{t}}$ (table) et $T_{\text{b}}$ (bride).
 
 **Équilibre vertical.**
@@ -351,7 +359,11 @@ $$k_{120} = \frac{259{,}81}{120} = 2{,}17 \qquad k_{200} = \frac{259{,}81}{200} 
 
 **Serrage nécessaire pour $k = 2$ sous 200 N.**
 
-$$f\,(P + S) + f\,S \geq 400 \quad \Longrightarrow \quad S \geq \frac{400 / 0{,}25 - 39{,}24}{2} = 780{,}4 \text{ N}$$
+$$f \, (P + S) + f \, S \geq k \, F_c \quad \Longrightarrow \quad S \geq \frac{1}{2} \left( \frac{k \, F_c}{f} - P \right)$$
+
+$$S \geq \frac{1}{2} \left( \frac{2 \times 200}{0{,}25} - 39{,}24 \right) = 780{,}4 \text{ N}$$
+
+**Conclusion.** La marge vaut 2,17 sous 120 N mais 1,30 sous 200 N ; il faudrait serrer à 780 N au moins.
 
 :::
 

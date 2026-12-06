@@ -188,19 +188,23 @@ Un palan descend une caisse de 40 kg **à vitesse constante**.
 
 ::: demonstration
 
+**Données.** $m = 40$ kg ; $g = 9{,}81$ N/kg ; tension réduite à $T' = 300$ N dans la question 2.
+
 **Système.** La caisse, dans le référentiel terrestre. **Forces.** Le poids $\vec{P}$ et la tension $\vec{T}$ du câble, toutes deux verticales.
 
-**1. Descente à vitesse constante.** Le mouvement est rectiligne uniforme ; d'après le principe d'inertie :
+**Étape 1, descente à vitesse constante.** Le mouvement est rectiligne uniforme ; d'après le principe d'inertie :
 
-$$\vec{T} + \vec{P} = \vec{0} \quad \Longrightarrow \quad T = P = m\,g$$
+$$\vec{T} + \vec{P} = \vec{0} \quad \Longrightarrow \quad T = P = m \, g$$
 
 $$T = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
 
-**2. Câble à 300 N.** Sur un axe vertical orienté vers le bas :
+**Étape 2, câble à 300 N.** Sur un axe vertical orienté vers le bas :
 
-$$\sum F = P - T = 392{,}4 - 300 = 92{,}4 \text{ N} \neq 0$$
+$$\sum F = P - T'$$
 
-Les forces ne se compensent pas ; par contraposée du principe d'inertie, le vecteur vitesse varie. La force restante est dirigée vers le bas, dans le sens du mouvement : la descente accélère.
+$$\sum F = 392{,}4 - 300 = 92{,}4 \text{ N}$$
+
+**Conclusion.** $\sum F \neq 0$ : par contraposée du principe d'inertie, le vecteur vitesse varie. La force restante est dirigée vers le bas, dans le sens du mouvement : la descente accélère.
 
 :::
 
@@ -251,23 +255,29 @@ Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 
 
 ::: demonstration
 
-**Système.** Le chariot, dans le référentiel terrestre, en mouvement rectiligne uniforme. **Forces.** $\vec{P}$, $\vec{R}$, $\vec{f}$ et la poussée $\vec{F}$.
+**Données.** $m = 150$ kg ; $g = 9{,}81$ N/kg ; $F = 250$ N ; $\alpha = 20°$ sous l'horizontale ; vitesse constante.
+
+**Système.** Le chariot, dans le référentiel terrestre. **Forces.** $\vec{P}$, $\vec{R}$, $\vec{f}$ et la poussée $\vec{F}$.
 
 **Repère.** Axe $x$ horizontal dans le sens du mouvement, axe $y$ vertical vers le haut.
 
-**Coordonnées de la poussée** (inclinée de 20° sous l'horizontale) :
+**Étape 1, coordonnées de la poussée.**
 
-$$F_x = F\cos 20° = 250 \times 0{,}9397 = 234{,}9 \text{ N}$$
+$$F_x = F \cos \alpha = 250 \times \cos 20° = 234{,}9 \text{ N}$$
 
-$$F_y = -F\sin 20° = -250 \times 0{,}3420 = -85{,}5 \text{ N}$$
+$$F_y = -F \sin \alpha = -250 \times \sin 20° = -85{,}5 \text{ N}$$
 
-**Principe d'inertie sur $x$.**
+**Étape 2, principe d'inertie sur $x$.**
 
-$$F_x - f = 0 \quad \Longrightarrow \quad f = 234{,}9 \text{ N}$$
+$$F_x - f = 0 \quad \Longrightarrow \quad f = F \cos \alpha = 234{,}9 \text{ N}$$
 
-**Principe d'inertie sur $y$.**
+**Étape 3, principe d'inertie sur $y$.**
 
-$$R - P + F_y = 0 \quad \Longrightarrow \quad R = P - F_y = 1\,471{,}5 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+$$R - P + F_y = 0 \quad \Longrightarrow \quad R = m \, g + F \sin \alpha$$
+
+$$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+
+**Conclusion.** $f = 234{,}9$ N et $R = 1\,557{,}0$ N : en poussant vers le bas, l'opérateur appuie le chariot sur le sol.
 
 :::
 
@@ -330,23 +340,27 @@ Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par un
 
 ::: demonstration
 
+**Données.** $m = 2$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 10°$ ; vitesse constante.
+
 **Système.** La pièce, dans le référentiel terrestre, en mouvement rectiligne uniforme. **Forces.** $\vec{P}$, $\vec{R}$ et $\vec{f}$.
 
 **Repère lié à la pente.** Axe $x$ le long de la glissière, vers le bas de la pente ; axe $y$ perpendiculaire, vers l'extérieur.
 
-**Coordonnées des forces.**
+**Étape 1, coordonnées des forces.**
 
-$$\vec{P} \begin{pmatrix} P\sin 10° \\ -P\cos 10° \end{pmatrix} \qquad \vec{R} \begin{pmatrix} 0 \\ R \end{pmatrix} \qquad \vec{f} \begin{pmatrix} -f \\ 0 \end{pmatrix}$$
+$$\vec{P} \begin{pmatrix} P \sin \alpha \\ -P \cos \alpha \end{pmatrix} \qquad \vec{R} \begin{pmatrix} 0 \\ R \end{pmatrix} \qquad \vec{f} \begin{pmatrix} -f \\ 0 \end{pmatrix}$$
 
-**Principe d'inertie.** $\vec{P} + \vec{R} + \vec{f} = \vec{0}$, soit sur chaque axe :
+**Étape 2, principe d'inertie.** $\vec{P} + \vec{R} + \vec{f} = \vec{0}$, soit sur chaque axe :
 
-$$P\sin 10° - f = 0 \quad \Longrightarrow \quad f = 19{,}62 \times 0{,}1736 = 3{,}41 \text{ N}$$
+$$f = P \sin \alpha = m \, g \sin \alpha \qquad R = P \cos \alpha = m \, g \cos \alpha$$
 
-$$-P\cos 10° + R = 0 \quad \Longrightarrow \quad R = 19{,}62 \times 0{,}9848 = 19{,}32 \text{ N}$$
+$$f = 2 \times 9{,}81 \times \sin 10° = 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° = 19{,}32 \text{ N}$$
 
-**Rapport.**
+**Étape 3, rapport.**
 
-$$\frac{f}{P} = \frac{P\sin 10°}{P} = \sin 10° \approx 0{,}17$$
+$$\frac{f}{P} = \frac{P \sin \alpha}{P} = \sin \alpha = \sin 10° \approx 0{,}17$$
+
+**Conclusion.** $f \approx 3{,}4$ N et $R \approx 19{,}3$ N ; le frottement vaut 17 % du poids, quelle que soit la masse.
 
 :::
 
