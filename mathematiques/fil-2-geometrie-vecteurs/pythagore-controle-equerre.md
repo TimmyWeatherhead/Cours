@@ -66,7 +66,7 @@ $$BC = \sqrt{AB^2 + AC^2} \qquad AB = \sqrt{BC^2 - AC^2}$$
 **Ce que cela représente.**
 
 - **Données.** Premier dessin : un triangle 3-4-5 et un carré quadrillé sur chaque côté. Deuxième dessin : un grand carré de côté $a + b = 7$ et quatre triangles.
-- **Méthode.** On compte les carreaux, puis on compare la place libre des deux rangements du grand carré.
+- **Méthode.** On compte les carreaux, puis la place libre des deux rangements : $(a + b)^2 - 4 \times \dfrac{ab}{2} = c^2$ et $(a + b)^2 - 4 \times \dfrac{ab}{2} = a^2 + b^2$.
 - **Résultat.** $3^2 + 4^2 = 9 + 16 = 25 = 5^2$, et la place libre vaut $c^2 = a^2 + b^2$.
 - **Interprétation.** Les deux rangements laissent la même place libre : un carré incliné de 25, ou deux carrés de 9 et de 16.
 

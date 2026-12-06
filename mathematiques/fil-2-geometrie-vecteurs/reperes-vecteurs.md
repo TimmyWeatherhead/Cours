@@ -9,15 +9,21 @@ resume: Un repère donne une adresse à chaque point, un vecteur décrit un dép
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [Pythagore](pythagore-controle-equerre.md) · [Thalès](thales-mise-a-lechelle.md) · **Sert à** : [produit scalaire](produit-scalaire.md), [géométrie dans l'espace](geometrie-espace.md), [matrices et rotations](matrices-rotations.md), [torseurs et statique](torseurs-statique.md)
 
+> **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · géométrie : vecteurs du plan, coordonnées dans un repère orthonormé, norme, somme et relation de Chasles, produit par un réel, colinéarité et déterminant de deux vecteurs, milieu et distance
+
 # Ce que la notion représente
 
 ## Un repère donne une adresse à chaque point
 
-Sur une fraiseuse à commande numérique, la table se déplace selon deux axes perpendiculaires, X et Y. On choisit un point zéro, l'**origine** $O$, et chaque position de l'outil se repère par deux nombres : la cote en X et la cote en Y. Le point $M(120 \,; 45)$ est à 120 mm de l'origine selon X et à 45 mm selon Y. Un **repère**, c'est cela : une origine, deux axes gradués, et chaque point reçoit une adresse.
+Sur une fraiseuse à commande numérique, la table se déplace selon deux axes perpendiculaires, X et Y. On choisit un point zéro, l'**origine** $O$. Chaque position de l'outil se repère alors par deux nombres : la cote en X et la cote en Y.
+
+Le point $M(120 \,; 45)$ est à 120 mm de l'origine selon X et à 45 mm selon Y. Un **repère**, c'est cela : une origine, deux axes gradués, et chaque point reçoit une adresse.
 
 ## Un vecteur est un déplacement
 
-Aller de $A$ à $B$, c'est avancer d'une certaine quantité en X et d'une certaine quantité en Y. Ce déplacement est le **vecteur** $\vec{AB}$. Ses coordonnées sont les **différences** de coordonnées : arrivée moins départ. Un vecteur ne dépend pas du point de départ : « avancer de 70 en X et monter de 60 en Y » est le même déplacement, qu'on parte de $A$ ou d'ailleurs. On le dessine comme une flèche.
+Aller de $A$ à $B$, c'est avancer d'une certaine quantité en X et d'une certaine quantité en Y. Ce déplacement est le **vecteur** $\vec{AB}$ ; on le dessine comme une flèche. Ses coordonnées sont les **différences** de coordonnées : arrivée moins départ.
+
+Un vecteur ne dépend pas du point de départ : « avancer de 70 en X et monter de 60 en Y » est le même déplacement, qu'on parte de $A$ ou d'ailleurs.
 
 La **longueur** de ce déplacement (sa **norme**) se calcule avec Pythagore : les deux écarts $\Delta x$ et $\Delta y$ sont les côtés d'un triangle rectangle dont le déplacement est l'hypoténuse.
 
@@ -50,9 +56,12 @@ $$\vec{AB} = \begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix}$$
 
 $$AB = \lVert \vec{AB} \rVert = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$$
 
-**Ce que cela représente.** Sur le dessin, $A(20 \,; 15)$ et $B(90 \,; 75)$. Le déplacement vaut $\Delta x = 90 - 20 = 70$ et $\Delta y = 75 - 15 = 60$ : ce sont les deux côtés du triangle rectangle en pointillés. La longueur est l'hypoténuse :
+**Ce que cela représente.**
 
-$$AB = \sqrt{70^2 + 60^2} = \sqrt{8\,500} \approx 92{,}2 \text{ mm}$$
+- **Données.** Sur le dessin, $A(20 \,; 15)$ et $B(90 \,; 75)$.
+- **Méthode.** Arrivée moins départ : $\Delta x = 90 - 20 = 70$ et $\Delta y = 75 - 15 = 60$, les deux côtés du triangle rectangle en pointillés.
+- **Résultat.** L'hypoténuse : $AB = \sqrt{70^2 + 60^2} = \sqrt{8\,500} \approx 92{,}2$ mm.
+- **Interprétation.** La longueur d'un vecteur, c'est Pythagore appliqué aux écarts de coordonnées.
 
 ![Les points A(20 ; 15) et B(90 ; 75) dans un repère ; le vecteur AB et le triangle rectangle de côtés Δx = 70 et Δy = 60 ; la longueur AB vaut environ 92,2](img/vec-coord.svg)
 
@@ -62,9 +71,15 @@ $$\vec{AB} + \vec{BC} = \vec{AC}$$
 
 En coordonnées, on additionne composante par composante.
 
-**Ce que cela représente.** Sur le dessin, $\vec{AB} = (30 \,; 40)$ puis $\vec{BC} = (-10 \,; 25)$. Mis bout à bout, ils mènent de $A$ à $C$ :
+**Ce que cela représente.**
 
-$$\vec{AC} = \begin{pmatrix} 30 + (-10) \\ 40 + 25 \end{pmatrix} = \begin{pmatrix} 20 \\ 65 \end{pmatrix}$$
+- **Données.** Sur le dessin, $\vec{AB} = (30 \,; 40)$ puis $\vec{BC} = (-10 \,; 25)$.
+- **Méthode.** On met les flèches bout à bout et on additionne composante par composante :
+
+  $$\vec{AC} = \begin{pmatrix} 30 + (-10) \\ 40 + 25 \end{pmatrix}$$
+
+- **Résultat.** $\vec{AC} = (20 \,; 65)$.
+- **Interprétation.** Les deux déplacements enchaînés mènent de $A$ à $C$, comme la flèche directe.
 
 ![Les vecteurs AB = (30 ; 40) et BC = (−10 ; 25) mis bout à bout ; le vecteur AC = (20 ; 65) va directement de A à C](img/vec-chasles.svg)
 
@@ -72,11 +87,16 @@ $$\vec{AC} = \begin{pmatrix} 30 + (-10) \\ 40 + 25 \end{pmatrix} = \begin{pmatri
 
 $$\vec{u} \text{ et } \vec{v} \text{ colinéaires} \iff \vec{v} = k\,\vec{u}$$
 
-Sans calculer $k$, on teste l'égalité des produits en croix : pour $\vec{u}(x \,; y)$ et $\vec{v}(x' \,; y')$,
+Sans calculer $k$, on teste que le **déterminant** des deux vecteurs est nul : pour $\vec{u}(x \,; y)$ et $\vec{v}(x' \,; y')$,
 
-$$x\,y' - y\,x' = 0$$
+$$\det(\vec{u}, \vec{v}) = x\,y' - y\,x' = 0$$
 
-**Ce que cela représente.** Sur le dessin, $\vec{u} = (2 \,; 3)$. Le vecteur $1{,}5\,\vec{u} = (3 \,; 4{,}5)$ a la même direction et le même sens ; $-\vec{u} = (-2 \,; -3)$ a la même direction et le sens contraire. Le vecteur $\vec{w} = (3 \,; 4)$ n'est pas colinéaire à $\vec{u}$ : $2 \times 4 - 3 \times 3 = -1 \neq 0$.
+**Ce que cela représente.**
+
+- **Données.** Sur le dessin, $\vec{u} = (2 \,; 3)$, $1{,}5\,\vec{u} = (3 \,; 4{,}5)$, $-\vec{u} = (-2 \,; -3)$ et $\vec{w} = (3 \,; 4)$.
+- **Méthode.** On calcule le déterminant avec $\vec{u}$ : $\det(\vec{u}, \vec{w}) = 2 \times 4 - 3 \times 3 = -1$.
+- **Résultat.** $1{,}5\,\vec{u}$ et $-\vec{u}$ sont colinéaires à $\vec{u}$ ; $\det(\vec{u}, \vec{w}) \neq 0$, donc $\vec{w}$ ne l'est pas.
+- **Interprétation.** $1{,}5\,\vec{u}$ garde le sens de $\vec{u}$, $-\vec{u}$ le retourne, $\vec{w}$ change de direction.
 
 ![Le vecteur u = (2 ; 3), le vecteur 1,5u = (3 ; 4,5) dans le même sens, le vecteur −u en sens contraire, et le vecteur w = (3 ; 4) qui n'a pas la même direction](img/vec-colineaire.svg)
 
@@ -98,7 +118,14 @@ flowchart TB
     E --> T["Torseurs : forces<br/>et moments (BUT)"]
 ```
 
-Jusqu'ici, la géométrie décrivait des **figures**. Avec les repères, elle décrit des **positions et des mouvements**, le langage exact des machines à commande numérique. La distance entre deux points est [Pythagore](pythagore-controle-equerre.md) appliqué aux écarts de coordonnées, et la colinéarité est [Thalès](thales-mise-a-lechelle.md). La suite du fil rend les vecteurs plus puissants : le [produit scalaire](produit-scalaire.md) mesure les angles et projette, la [géométrie dans l'espace](geometrie-espace.md) ajoute la coordonnée Z, les [matrices](matrices-rotations.md) tournent les vecteurs, et les [torseurs](torseurs-statique.md) leur font porter des forces.
+Jusqu'ici, la géométrie décrivait des **figures**. Avec les repères, elle décrit des **positions et des mouvements**, le langage exact des machines à commande numérique. La distance entre deux points est [Pythagore](pythagore-controle-equerre.md) appliqué aux écarts de coordonnées, et la colinéarité est [Thalès](thales-mise-a-lechelle.md).
+
+La suite du fil rend les vecteurs plus puissants :
+
+- le [produit scalaire](produit-scalaire.md) mesure les angles et projette ;
+- la [géométrie dans l'espace](geometrie-espace.md) ajoute la coordonnée Z ;
+- les [matrices](matrices-rotations.md) tournent les vecteurs ;
+- les [torseurs](torseurs-statique.md) leur font porter des forces.
 
 # Exemple travaillé
 
@@ -122,11 +149,17 @@ C'est un déplacement horizontal pur, de longueur 60 mm.
 
 $$\vec{AC} = \vec{AB} + \vec{BC} = \begin{pmatrix} 130 \\ 60 \end{pmatrix}$$
 
-On retrouve bien $C$ : $20 + 130 = 150$ et $15 + 60 = 75$. Le chemin $A \to B \to C$ mesure $92{,}2 + 60 = 152{,}2$ mm, alors que la ligne droite $A \to C$ ne mesure que $\sqrt{130^2 + 60^2} \approx 143{,}2$ mm.
+On retrouve bien $C$ : $20 + 130 = 150$ et $15 + 60 = 75$.
+
+Le chemin $A \to B \to C$ mesure $92{,}2 + 60 = 152{,}2$ mm, alors que la ligne droite $A \to C$ ne mesure que $\sqrt{130^2 + 60^2} \approx 143{,}2$ mm.
 
 ![Le repère de la pièce avec les trous A(20 ; 15), B(90 ; 75), C(150 ; 75) ; les vecteurs AB = (70 ; 60) et BC = (60 ; 0) ; le vecteur AC = (130 ; 60) en pointillés](img/vec-graphe-ex.svg)
 
-**Sur le graphe.** Les trois trous sont placés à leurs cotes exactes. Les flèches bleue et orange sont les deux déplacements de l'outil ; la flèche violette en pointillés est leur somme $\vec{AC}$, qui ferme le triangle. Le chemin par $B$ est plus long que la flèche directe : on additionne les vecteurs, pas les longueurs.
+**Sur le graphe.**
+
+- **Trous.** Ils sont placés à leurs cotes exactes.
+- **Flèches.** La bleue et l'orange sont les deux déplacements de l'outil ; la violette en pointillés est leur somme $\vec{AC}$, qui ferme le triangle.
+- **Interprétation.** Le chemin par $B$ est plus long que la flèche directe : on additionne les vecteurs, pas les longueurs.
 
 # Pièges classiques
 
@@ -155,11 +188,48 @@ Trois trous ont pour centres $P(10 \,; 20)$, $Q(50 \,; 80)$ et $R(70 \,; 110)$ (
 
    $$\vec{PR} = \begin{pmatrix} 60 \\ 90 \end{pmatrix} \qquad PR = \sqrt{3\,600 + 8\,100} = \sqrt{11\,700} \approx 108{,}2 \text{ mm}$$
 
-2. **Colinéarité.** $\vec{PR} = 1{,}5\,\vec{PQ}$ (car $60 = 1{,}5 \times 40$ et $90 = 1{,}5 \times 60$). Produit en croix : $40 \times 90 - 60 \times 60 = 0$. Les vecteurs sont colinéaires et partent du même point $P$ : les trois centres sont **alignés**, et $PR$ vaut bien $1{,}5 \times PQ$ ($1{,}5 \times 72{,}1 \approx 108{,}2$).
+2. **Colinéarité.** $\vec{PR} = 1{,}5\,\vec{PQ}$, car $60 = 1{,}5 \times 40$ et $90 = 1{,}5 \times 60$. Le déterminant est nul : $40 \times 90 - 60 \times 60 = 0$.
+
+   Les vecteurs sont colinéaires et partent du même point $P$ : les trois centres sont **alignés**. $PR$ vaut bien $1{,}5 \times PQ$ ($1{,}5 \times 72{,}1 \approx 108{,}2$).
+
+::: demonstration
+
+**Données.** $P(10 \,; 20)$, $Q(50 \,; 80)$, $R(70 \,; 110)$, en mm.
+
+On calcule les coordonnées des vecteurs, arrivée moins départ :
+
+$$\vec{PQ} = \begin{pmatrix} 50 - 10 \\ 80 - 20 \end{pmatrix} = \begin{pmatrix} 40 \\ 60 \end{pmatrix} \qquad \vec{PR} = \begin{pmatrix} 70 - 10 \\ 110 - 20 \end{pmatrix} = \begin{pmatrix} 60 \\ 90 \end{pmatrix}$$
+
+La norme de chaque vecteur s'obtient avec Pythagore :
+
+$$PQ = \sqrt{40^2 + 60^2} = \sqrt{5\,200} \approx 72{,}1 \qquad PR = \sqrt{60^2 + 90^2} = \sqrt{11\,700} \approx 108{,}2$$
+
+On calcule le déterminant des deux vecteurs :
+
+$$\det(\vec{PQ}, \vec{PR}) = 40 \times 90 - 60 \times 60 = 3\,600 - 3\,600 = 0$$
+
+Le déterminant est nul : les vecteurs sont colinéaires. Ils ont le point $P$ en commun, donc les points sont sur une même droite.
+
+**Conclusion.** $PQ \approx 72{,}1$ mm, $PR \approx 108{,}2$ mm, et $P$, $Q$, $R$ sont alignés.
+
+:::
+
+```python run
+from math import hypot
+P, Q, R = (10, 20), (50, 80), (70, 110)
+PQ = (Q[0] - P[0], Q[1] - P[1])
+PR = (R[0] - P[0], R[1] - P[1])
+print(f"PQ = {hypot(*PQ):.1f} mm ; PR = {hypot(*PR):.1f} mm")
+print("déterminant :", PQ[0] * PR[1] - PQ[1] * PR[0])
+```
 
 ![Les trous P(10 ; 20), Q(50 ; 80) et R(70 ; 110) sur une même droite ; le vecteur PR est 1,5 fois le vecteur PQ](img/vec-graphe-ex1.svg)
 
-**Sur le graphe.** Les trois centres sont sur la même droite (en pointillés). La flèche $\vec{PR}$ prolonge exactement $\vec{PQ}$, une fois et demie plus longue : c'est la colinéarité vue sur le plan.
+**Sur le graphe.**
+
+- **Droite.** Les trois centres sont sur la même droite, en pointillés.
+- **Flèches.** $\vec{PR}$ prolonge exactement $\vec{PQ}$ et est une fois et demie plus longue.
+- **Interprétation.** C'est la colinéarité, vue sur le plan.
 
 ## Exercice 2 — Quatre trous en parallélogramme
 
@@ -174,7 +244,7 @@ Une plaque porte quatre trous $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$ et 
 
    $$\vec{AB} = \begin{pmatrix} 60 \\ 10 \end{pmatrix} \qquad \vec{DC} = \begin{pmatrix} 80 - 20 \\ 60 - 50 \end{pmatrix} = \begin{pmatrix} 60 \\ 10 \end{pmatrix}$$
 
-   Les deux vecteurs sont **égaux** : les côtés $[AB]$ et $[DC]$ sont parallèles et de même longueur, donc $ABCD$ est un **parallélogramme**.
+   Les deux vecteurs sont **égaux** : les côtés $[AB]$ et $[DC]$ sont parallèles et de même longueur. Donc $ABCD$ est un **parallélogramme**.
 
 2. **Milieux.** Le milieu d'un segment a pour coordonnées la moyenne des coordonnées des extrémités :
 
@@ -182,9 +252,44 @@ Une plaque porte quatre trous $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$ et 
 
    Les diagonales ont le même milieu : c'est une autre preuve que $ABCD$ est un parallélogramme. Le point $(45 \,; 35)$ est le centre du motif, utile pour centrer la pièce sur la machine.
 
+::: demonstration
+
+**Données.** $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$, $D(20 \,; 50)$, en mm.
+
+On calcule les deux vecteurs, arrivée moins départ :
+
+$$\vec{AB} = \begin{pmatrix} 70 - 10 \\ 20 - 10 \end{pmatrix} = \begin{pmatrix} 60 \\ 10 \end{pmatrix} \qquad \vec{DC} = \begin{pmatrix} 80 - 20 \\ 60 - 50 \end{pmatrix} = \begin{pmatrix} 60 \\ 10 \end{pmatrix}$$
+
+Ils ont les mêmes coordonnées, donc $\vec{AB} = \vec{DC}$ : $ABCD$ est un parallélogramme.
+
+Le milieu d'un segment a pour coordonnées la moyenne de celles des extrémités :
+
+$$I_{AC} = \left(\frac{10 + 80}{2} \,; \frac{10 + 60}{2}\right) = (45 \,; 35)$$
+
+On fait de même pour l'autre diagonale :
+
+$$I_{BD} = \left(\frac{70 + 20}{2} \,; \frac{20 + 50}{2}\right) = (45 \,; 35)$$
+
+**Conclusion.** $\vec{AB} = \vec{DC}$ et les diagonales ont le même milieu $(45 \,; 35)$ : $ABCD$ est un parallélogramme.
+
+:::
+
+```python run
+A, B, C, D = (10, 10), (70, 20), (80, 60), (20, 50)
+AB = (B[0] - A[0], B[1] - A[1])
+DC = (C[0] - D[0], C[1] - D[1])
+milieu = lambda P, Q: ((P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2)
+print("AB =", AB, "; DC =", DC, "; égaux :", AB == DC)
+print("milieu de [AC] :", milieu(A, C), "; milieu de [BD] :", milieu(B, D))
+```
+
 ![Les quatre trous A, B, C, D formant un parallélogramme ; les vecteurs égaux AB et DC ; les deux diagonales se coupent en leur milieu commun (45 ; 35)](img/vec-graphe-ex2.svg)
 
-**Sur le graphe.** Les flèches $\vec{AB}$ et $\vec{DC}$ (orange) sont identiques : même longueur, même direction, même sens. Les deux diagonales se croisent exactement en $(45 \,; 35)$, le centre du motif.
+**Sur le graphe.**
+
+- **Flèches orange.** $\vec{AB}$ et $\vec{DC}$ sont identiques : même longueur, même direction, même sens.
+- **Diagonales.** Elles se croisent exactement en $(45 \,; 35)$.
+- **Interprétation.** Ce point est le centre du motif.
 
 ## Exercice 3 — Vérifier un programme de détourage en relatif (exercice pivot : commande numérique)
 
@@ -220,7 +325,9 @@ X-10 Y-25
 
    $$\begin{pmatrix} 40 + 0 - 30 - 10 \\ 0 + 30 + 0 - 25 \end{pmatrix} = \begin{pmatrix} 0 \\ 5 \end{pmatrix} \neq \vec{0}$$
 
-   Le contour **n'est pas fermé** : l'outil s'arrête en $(0 \,; 5)$, à 5 mm au-dessus de $O$. La dernière ligne devait ramener de $C$ à $O$, soit $\vec{CO} = (0 - 10 \,; 0 - 30) = (-10 \,; -30)$, et non $(-10 \,; -25)$.
+   Le contour **n'est pas fermé** : l'outil s'arrête en $(0 \,; 5)$, à 5 mm au-dessus de $O$.
+
+   La dernière ligne devait ramener de $C$ à $O$, soit $\vec{CO} = (0 - 10 \,; 0 - 30) = (-10 \,; -30)$, et non $(-10 \,; -25)$.
 
 3. **Correction et longueur.** La dernière ligne devient `X-10 Y-30`. Longueur du contour :
 
@@ -231,6 +338,30 @@ X-10 Y-25
    $$\vec{OB} = \begin{pmatrix} 40 \\ 30 \end{pmatrix} \qquad OB = \sqrt{1\,600 + 900} = 50 \text{ mm}$$
 
    au lieu de $40 + 30 = 70$ mm par $A$ : **20 mm de gagnés** à chaque pièce (Pythagore dans le triangle rectangle $OAB$).
+
+::: demonstration
+
+**Données.** Départ $O(0 \,; 0)$ ; déplacements programmés $(40 \,; 0)$, $(0 \,; 30)$, $(-30 \,; 0)$, $(-10 \,; -25)$.
+
+Par la relation de Chasles, la position finale est le départ plus la somme des déplacements :
+
+$$\vec{OM} = \begin{pmatrix} 40 + 0 - 30 - 10 \\ 0 + 30 + 0 - 25 \end{pmatrix} = \begin{pmatrix} 0 \\ 5 \end{pmatrix}$$
+
+Un contour fermé revient au départ, donc la somme devrait être le vecteur nul. Il manque :
+
+$$\vec{CO} = \begin{pmatrix} 0 - 10 \\ 0 - 30 \end{pmatrix} = \begin{pmatrix} -10 \\ -30 \end{pmatrix}$$
+
+La longueur du contour corrigé est la somme des normes des quatre déplacements :
+
+$$L = 40 + 30 + 30 + \sqrt{10^2 + 30^2} = 100 + \sqrt{1\,000} \approx 131{,}6$$
+
+Le retour rapide a pour norme :
+
+$$OB = \sqrt{40^2 + 30^2} = \sqrt{2\,500} = 50$$
+
+**Conclusion.** L'outil s'arrête en $(0 \,; 5)$ ; la dernière ligne corrigée est `X-10 Y-30`, le contour mesure environ 131,6 mm, et le retour $O \to B$ fait 50 mm au lieu de 70.
+
+:::
 
 ```python run
 from math import hypot
@@ -246,7 +377,12 @@ print(f"longueur corrigée : {sum(hypot(dx, dy) for dx, dy in programme):.1f} mm
 
 ![Le trajet programmé, à l'échelle : O, A, B, C, puis la dernière flèche qui s'arrête en (0 ; 5) au lieu de O ; un zoom montre l'écart de 5 mm ; la ligne corrigée CO = (−10 ; −30) en vert ; le retour rapide OB de 50 mm en pointillés](img/vec-graphe-ex3.svg)
 
-**Sur le graphe.** Les trois premières flèches suivent bien le contour. La quatrième (rouge) part de $C$ mais s'arrête en $(0 \,; 5)$ : le zoom montre l'écart de 5 mm avec $O$, invisible à l'échelle de la pièce mais bien réel sur la machine. La flèche verte est la ligne corrigée, qui revient exactement en $O$. Le trait gris en pointillés est le retour rapide $O \to B$, de 50 mm.
+**Sur le graphe.**
+
+- **Trois premières flèches.** Elles suivent bien le contour.
+- **Quatrième flèche (rouge).** Elle part de $C$ mais s'arrête en $(0 \,; 5)$ ; le zoom montre l'écart de 5 mm avec $O$, invisible à l'échelle de la pièce.
+- **Flèche verte.** La ligne corrigée revient exactement en $O$ ; le trait gris en pointillés est le retour rapide $O \to B$, de 50 mm.
+- **Interprétation.** Sur la machine, cet écart de 5 mm laisse une vraie marche sur la pièce.
 
 **Décision : on ne lance pas le programme tel quel ; on corrige la dernière ligne en `X-10 Y-30` (somme des vecteurs nulle, contour fermé de 131,6 mm), sinon le détourage laisse une marche de 5 mm, et on programme le retour rapide en ligne droite O → B (50 mm au lieu de 70).**
 
