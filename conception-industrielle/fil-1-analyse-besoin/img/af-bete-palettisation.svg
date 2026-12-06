@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
-  <title>Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, dans le but de constituer des palettes de 40 cartons conformes à l'expédition</title>
+  <title>Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge</title>
   <rect x="5" y="5" width="890" height="510" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bête à cornes du moyen de palettisation de la biscuiterie</text>
   <rect x="60" y="90" width="300" height="90" rx="8" fill="#2563eb" opacity="0.12"/>
@@ -16,8 +16,8 @@
   <ellipse cx="450" cy="290" rx="150" ry="48" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
   <text x="450.0" y="286.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">Moyen de</text>
   <text x="450.0" y="305.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7c3aed" text-anchor="middle">palettisation</text>
-  <path d="M 210 180 C 230 300, 300 300, 330 300" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-  <path d="M 690 180 C 670 300, 600 300, 570 300" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <path d="M 210 180 C 230 300, 280 300, 304 300" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M 690 180 C 670 300, 620 300, 596 300" fill="none" stroke="#ea580c" stroke-width="2.5"/>
   <line x1="450.0" y1="338.0" x2="450.0" y2="400.0" stroke="#7c3aed" stroke-width="2.5"/>
   <polygon points="450.0,400.0 445.3,388.9 454.7,388.9" fill="#7c3aed"/>
   <text x="470.0" y="375.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">Dans quel but ?</text>

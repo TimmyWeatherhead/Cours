@@ -11331,6 +11331,16 @@
         "findings": "Passe 3, lecteur : solution 1 d précisée pour l'élève (« le sujet est écrit alors qu'il doit rester sous-entendu, et il nomme une solution, le robot »), en lien avec le contrôle de la règle 1. Les quatre blocs ::: facile ont été relus au profil accessible : 0 remarque. humanizer.py --compare entre la version d'avant les passes et la version finale : invariants identiques (13 fonctions, 6, 15 et 78 comparaisons, 156 min, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, 85 %, code, liens et titres).",
         "fingerprint": "c1c53f8a414b",
         "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 5 dessins fs-* rendue avec Playwright/Chromium et lue dessin par dessin. Pieuvre des 13 fonctions : FP1 à FP3 et FC1 à FC10 conformes au tableau, couleurs conformes aux puces « Sur le schéma ». Tris croisés : totaux recalculés à partir des cases (3/0/3/2, somme 8 ; 7/2/1/0/7/3, somme 20), conformes aux tableaux de comparaison et aux poids 37,5/37,5/25/0 % et 35/10/5/0/35/15 %. Histogrammes à l'échelle exacte (8 px pour 1 %), accolade verte des 85 % sur FP1, FC6 et FC8. Aucun débordement, aucun chevauchement, aucune coquille : rien à corriger.",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7",
+        "drawings": "9d4986a8b57f"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -11432,6 +11442,16 @@
         "findings": "Passe 3, lecteur : les 3 blocs « ::: facile » sont contrôlés au profil accessible, sans remarque. Dans le 3e bloc, « des traits entre eux » était ambigu : il devient « entre la machine et son entourage », puis « Ces traits sont les fonctions ». À l'étape 1 de l'exercice 2, « Pour les deux listes » ne montrait qu'une liste : la phrase devient « On part de la liste de l'élève ». humanizer.py --compare contre la version d'avant les passes : invariants identiques. check_format sans erreur pour ce cours hors [agents], function_demonstrations sans remarque.",
         "fingerprint": "f4f2d78ec07b",
         "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 5 dessins me-* rendue en PNG (playwright) et lue dessin par dessin : valeurs du graphe des paires à l'échelle exacte (1 à 78, 55 en orange pour n = 11, 78 en gris pour n = 13), 11 éléments, 3 FP et 8 FC (FC1, FC3 à FC8, FC10) de la pieuvre de production conformes au tableau, M1 à M4 et d_i de la pieuvre maintenance conformes à l'exemple, couleurs citées dans « Sur le schéma » justes, aucune étiquette hors cadre ni chevauchement. Correction : légende « bleu : exemples du cours » de me-paires.svg remplacée par « bleu : autres valeurs de n » (les barres bleues ne sont pas toutes des exemples du cours), script /tmp/af/gen/c2.py modifié et dessin régénéré, les 4 autres inchangés.",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6",
+        "drawings": "5e29ffa6eccb"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md": [
@@ -11542,6 +11562,16 @@
         "findings": "Passe 3, lecteur : texte relu pour un lecteur de BAC+2 (vouvoiement, une idée par phrase) et 3 blocs facile contrôlés au profil accessible. « Il lui manque combien… » devient « Il lui manque 2 réponses : combien et à quelle vitesse » (nombre écrit en chiffres). La négation « Un mot comme fiable ne se mesure pas » devient « Le mot fiable reste trop vague pour une mesure » (forme affirmative, mot clé en gras). Profil accessible : 0 remarque. humanizer --compare : invariants identiques.",
         "fingerprint": "aab40dfbdace",
         "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins cr-* rendue en PNG (playwright) et lue dessin par dessin ; échelles vérifiées au pixel (fenêtre F2 : 50 px/min, bornes 16,7 et 18,3 min, offre P à 17 min en note 2 car r = 0,4 ; offres A et B à leur abscisse exacte sur les cinq axes ; barres empilées 1,40 + 0,70 + 0,15 + 0,20 = 2,45 et 1,40 + 0,60 + 0,40 + 0,20 = 2,60 à 170 px par point), couleurs des puces « Sur le schéma/graphe » et textes alternatifs conformes. Corrigé cr-pivot-notes.svg : les lignes de grille se voyaient à travers les barres pâles de l'offre A (fond blanc opaque ajouté sous chaque segment, script /tmp/af/gen/c4.py).",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d",
+        "drawings": "eebc2dbfc69f"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
@@ -11634,6 +11664,16 @@
         "findings": "Passe 3, lecteur : texte relu pour un élève de BAC+1 (niveau B2). Les 3 blocs ::: facile ont été contrôlés au profil accessible (check_french.py --profil accessible : 0 remarque, phrases de 15 mots au plus, aucun sigle, forme affirmative). Invariants identiques à l'état d'avant les passes (humanizer.py --compare : sens gardé). Les données du fil n'ont pas changé : 30 et 24 palettes/h, 14 400 et 11 520 kg/h, P7 ≈ 0,75, seuil 0,70, P6 ≈ 0,53, p ≤ 8,2 %. check_format.py ne signale rien pour ce cours hors [agents].",
         "fingerprint": "56c45064d816",
         "invariants": "acadb15df917"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins rendue en PNG (playwright) et lue dessin par dessin ; valeurs du graphe de stabilité justes (0,96^7 ≈ 0,75, 0,85^7 ≈ 0,32, croisements du seuil 0,70 à 8,7 et 2,2 ans, horizon 7 ans) et couleurs conformes au texte. Corrigé : cornes bleue et orange qui entraient dans l'ellipse du produit (af-bete-a-cornes, af-bete-palettisation) arrêtées à son bord ; traits pointillés de af-validation qui traversaient l'ellipse « Besoin » repartis depuis son bord ; case « Dans quel but ? » alignée sur la bête à cornes (« constituer des palettes stables, prêtes à expédier, sans port de charge ») ; textes alternatifs et titres de af-bete-palettisation et af-validation remis d'accord avec les dessins (20 cartons par minute, prêtes à expédier, 14,4 t soulevées par heure, carton de 8 kg).",
+        "fingerprint": "891093c27dc8",
+        "invariants": "c1a2f82d839e",
+        "drawings": "059ef2dc2883"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
@@ -11726,6 +11766,16 @@
         "findings": "Passe 3, lecteur : les 4 blocs ::: facile relus au profil accessible (0 remarque) ; « dit le but à tenir … Il tient les nombres du but » réécrit en « dit le **but** à atteindre … Il s'engage à atteindre les nombres du but » ; humanizer.py --compare avant/après : invariants identiques (formules, nombres, code, liens, titres) ; check_format.py : aucune erreur sur ce cours hors [agents].",
         "fingerprint": "27a35ebca6cf",
         "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins cdcf-* rendue en PNG et lue dessin par dessin ; notes de la grille (A 4, 4, 2, 4, 2 ; B 4, 3, 4, 2, 4), N, S, C, V et coordonnées des points A (0,358 ; 0,90), B (0,322 ; 0,86), C (0,102 ; 0,65) conformes au texte et aux calculs, droites d'iso-valeur à l'échelle. Corrigé : la ligne de rappel de l'étiquette A croisait la droite V = 2 près de son étiquette (étiquette déplacée à droite du point, dans le vide) ; la puce des flèches de cdcf-structure disait que les fournisseurs répondent par la flèche brune, qui va en fait du document vers eux (texte réécrit).",
+        "fingerprint": "2a48dfb38fdd",
+        "invariants": "d277c6625d8c",
+        "drawings": "ce6ca1608092"
       }
     ]
   }
