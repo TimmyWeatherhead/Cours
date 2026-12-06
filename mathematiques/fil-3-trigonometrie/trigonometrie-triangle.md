@@ -221,17 +221,23 @@ Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle
 
 $$\tan\alpha = \frac{e}{p}$$
 
+On multiplie les deux membres par $p$, qui n'est pas nul :
+
 $$e = p \times \tan\alpha$$
 
 **Étape 2, demi-angle de 45°.**
 
 $$e = 3 \times \tan 45°$$
 
+On remplace $\tan 45°$ par sa valeur, 1 :
+
 $$e = 3 \times 1 = 3 \text{ mm}$$
 
 **Étape 3, demi-angle de 30°.**
 
 $$e = 3 \times \tan 30°$$
+
+La calculatrice, en mode degrés, donne $\tan 30° \approx 0{,}577$ :
 
 $$e \approx 3 \times 0{,}577 \approx 1{,}73 \text{ mm}$$
 
@@ -268,6 +274,8 @@ Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle commenc
 
 1. **Angle.** On connaît le côté opposé à l'angle (la hauteur, 1,2 m) et le côté adjacent (l'avancée, 4 m) : on utilise la tangente.
 
+   On remplace par les longueurs de l'énoncé, en mètres :
+
    $$\tan\alpha = \frac{1{,}2}{4} = 0{,}3$$
 
    À la calculatrice, $\alpha \approx 16{,}7°$.
@@ -292,6 +300,8 @@ Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle commenc
 
 $$\tan\alpha = \frac{h}{d}$$
 
+On remplace par les longueurs de l'énoncé, en mètres :
+
 $$\tan\alpha = \frac{1{,}2}{4} = 0{,}3$$
 
 À la calculatrice (touche Arctan, en degrés) : $\alpha \approx 16{,}7°$.
@@ -300,7 +310,11 @@ $$\tan\alpha = \frac{1{,}2}{4} = 0{,}3$$
 
 $$L^2 = d^2 + h^2$$
 
+On remplace par les longueurs de l'énoncé :
+
 $$L^2 = 4^2 + 1{,}2^2 = 16 + 1{,}44 = 17{,}44$$
+
+$L$ est une longueur, donc positive : on prend la racine carrée.
 
 $$L = \sqrt{17{,}44} \approx 4{,}18 \text{ m}$$
 
@@ -376,11 +390,15 @@ $$90° - 70° = 20°$$
 
 $$F_{\text{vérin}} = P \times \sin 20°$$
 
+Application numérique, avec $\sin 20° \approx 0{,}342$ :
+
 $$F_{\text{vérin}} \approx 200 \times 0{,}342 \approx 68{,}4 \text{ N}$$
 
 **Étape 3, la part perpendiculaire au plan.** C'est le côté adjacent :
 
 $$F_{\text{roulements}} = P \times \cos 20°$$
+
+Application numérique, avec $\cos 20° \approx 0{,}940$ :
 
 $$F_{\text{roulements}} \approx 200 \times 0{,}940 \approx 187{,}9 \text{ N}$$
 

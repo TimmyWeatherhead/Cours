@@ -228,6 +228,8 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
    $$\cos 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
+   On multiplie les fractions, puis on met au même dénominateur :
+
    $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
 
 ::: demonstration
@@ -242,7 +244,11 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
 $$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30°$$
 
+On remplace par les valeurs remarquables $\sin 45° = \cos 45° = \dfrac{\sqrt{2}}{2}$, $\cos 30° = \dfrac{\sqrt{3}}{2}$ et $\sin 30° = \dfrac{1}{2}$ :
+
 $$\sin 75° = \frac{\sqrt{2}}{2} \times \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \times \frac{1}{2}$$
+
+On multiplie les fractions : $\sqrt{2} \times \sqrt{3} = \sqrt{6}$ et $2 \times 2 = 4$ ; puis on met au même dénominateur.
 
 $$\sin 75° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
 
@@ -250,11 +256,15 @@ $$\sin 75° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2
 
 $$\cos 75° = \cos 45° \cos 30° - \sin 45° \sin 30°$$
 
+On remplace par les mêmes valeurs remarquables, puis on multiplie les fractions :
+
 $$\cos 75° = \frac{\sqrt{6}}{4} - \frac{\sqrt{2}}{4} = \frac{\sqrt{6} - \sqrt{2}}{4}$$
 
 **Conclusion.** Les valeurs exactes sont :
 
 $$\sin 75° = \frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}966$$
+
+et
 
 $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
 
@@ -314,6 +324,8 @@ On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le 
 
 $$\sin^2 a = 1 - \cos^2 a$$
 
+On remplace $\cos^2 a$ par $0{,}8^2 = 0{,}64$ :
+
 $$\sin^2 a = 1 - 0{,}64 = 0{,}36$$
 
 L'angle $a$ est aigu, donc $\sin a > 0$ et :
@@ -324,11 +336,15 @@ $$\sin a = \sqrt{0{,}36} = 0{,}6$$
 
 $$\sin 2a = 2 \sin a \cos a$$
 
+On remplace $\sin a$ et $\cos a$ par leurs valeurs :
+
 $$\sin 2a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$$
 
 **Étape 3, le cosinus double.** D'après la formule de duplication :
 
 $$\cos 2a = \cos^2 a - \sin^2 a$$
+
+On remplace $\cos^2 a$ et $\sin^2 a$ par leurs valeurs :
 
 $$\cos 2a = 0{,}64 - 0{,}36 = 0{,}28$$
 
@@ -412,6 +428,8 @@ $$R\cos\varphi = 3 \qquad R\sin\varphi = 4$$
 **Étape 3, l'amplitude.** On élève au carré et on additionne, puis on utilise $\cos^2\varphi + \sin^2\varphi = 1$ :
 
 $$R^2 = 3^2 + 4^2 = 25$$
+
+$R$ est une amplitude, donc positive : on prend la racine carrée, $\sqrt{25} = 5$.
 
 $$R = 5$$
 
