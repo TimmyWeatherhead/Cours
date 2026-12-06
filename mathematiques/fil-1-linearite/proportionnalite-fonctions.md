@@ -21,7 +21,9 @@ Le nombre par lequel on multiplie, ici 0,4, est le **coefficient de proportionna
 
 ## Une situation de proportionnalité se représente par une droite qui passe par l'origine
 
-Si on place les points (longueur réelle ; longueur sur le plan) dans un repère, tous les points sont **alignés sur une droite qui passe par l'origine du repère** : une pièce de longueur nulle a une longueur nulle sur le plan. On reconnaît la **représentation graphique d'une fonction linéaire** $f : x \mapsto 0{,}4\,x$. Le coefficient $k$ se lit sur la droite : quand on avance de 1 mm réel, on monte de 0,4 mm sur le plan.
+Si on place les points (longueur réelle ; longueur sur le plan) dans un repère, tous les points sont **alignés sur une droite qui passe par l'origine du repère** : une pièce de longueur nulle a une longueur nulle sur le plan.
+
+On reconnaît la **représentation graphique d'une fonction linéaire** $f : x \mapsto 0{,}4\,x$. Le coefficient $k$ se lit sur la droite : quand on avance de 1 mm réel, on monte de 0,4 mm sur le plan.
 
 ![1. Le tableau de proportionnalité à l'échelle 1:2,5 : 100, 200, 240 mm réels donnent 40, 80, 96 mm sur le plan. 2. Les points sont alignés sur la droite y = 0,4 x qui passe par l'origine ; la pente se lit sur un triangle : avancer de 100, monter de 40](img/prop-droite.svg)
 
@@ -31,7 +33,9 @@ Tout n'est pas proportionnel. Produire un lot de pièces coûte une somme **fixe
 
 $$C(n) = 8n + 1500$$
 
-Doubler le nombre de pièces ne double pas le coût, à cause des 1500 € fixes. Ce n'est plus une situation de proportionnalité, mais c'est encore un procédé qui, à chaque nombre $n$, associe **un seul** nombre, le coût : c'est une **fonction**. On dit que $C(n)$ est l'**image** de $n$. Cette fonction est **affine** : sa représentation graphique est encore une droite, mais elle ne passe plus par l'origine.
+Doubler le nombre de pièces ne double pas le coût, à cause des 1500 € fixes : ce n'est plus une situation de proportionnalité.
+
+C'est encore un procédé qui, à chaque nombre $n$, associe **un seul** nombre, le coût : c'est une **fonction**, et $C(n)$ est l'**image** de $n$. Cette fonction est **affine** : sa représentation graphique est encore une droite, mais elle ne passe plus par l'origine.
 
 ![1. La droite C(n) = 8n + 1500 coupe l'axe vertical à 1500 € (le coût fixe) ; sa pente se lit sur un triangle : 100 pièces de plus coûtent 800 € de plus. 2. La droite 8n, parallèle, passe par l'origine : c'est la partie proportionnelle](img/prop-affine.svg)
 
@@ -52,7 +56,11 @@ flowchart TB
     K --> P["Pourcentages,<br/>échelles"]
 ```
 
-> **À retenir** : une situation de proportionnalité multiplie toujours par le même nombre $k$ ; elle se représente par une droite **qui passe par l'origine**. Une fonction affine ajoute un terme fixe $b$ ; sa représentation graphique est une droite **qui coupe l'axe des ordonnées en $b$**. Dans les deux cas, le coefficient directeur dit ce que coûte une unité de plus.
+> **À retenir** :
+>
+> - **Proportionnalité.** On multiplie toujours par le même nombre $k$ : droite **qui passe par l'origine**.
+> - **Fonction affine.** On ajoute un terme fixe $b$ : droite **qui coupe l'axe des ordonnées en $b$**.
+> - **Dans les deux cas.** Le coefficient directeur dit ce que coûte une unité de plus.
 
 # Les formules
 
@@ -62,11 +70,15 @@ $$y = k\,x$$
 
 On trouve $k$ en divisant une valeur de $y$ par la valeur de $x$ correspondante : $k = \frac{y}{x}$. Ce quotient est le même pour toutes les colonnes d'un tableau de proportionnalité.
 
-**Ce que cela représente.** Panneau 1 du premier dessin : dans le tableau, chaque longueur sur le plan est 0,4 fois la longueur réelle
+**Ce que cela représente.**
 
-$$\frac{40}{100} = \frac{80}{200} = \frac{96}{240} = 0{,}4$$
+- **Données.** Panneau 1 du premier dessin : le tableau des longueurs réelles et des longueurs sur le plan.
+- **Méthode.** On calcule le quotient $k = \dfrac{y}{x}$ dans chaque colonne.
+- **Résultat.** Le quotient est le même partout :
 
-Panneau 2 : les points sont alignés sur une droite issue de l'origine, et le triangle de pente montre qu'avancer de 100 mm fait monter de 40 mm.
+  $$\frac{40}{100} = \frac{80}{200} = \frac{96}{240} = 0{,}4$$
+
+- **Interprétation.** Panneau 2 : les points sont alignés sur une droite issue de l'origine ; le triangle de pente montre qu'avancer de 100 mm fait monter de $0{,}4 \times 100 = 40$ mm.
 
 ## La fonction affine
 
@@ -76,7 +88,12 @@ $a$ est le **coefficient directeur** de la droite, $b$ son **ordonnée à l'orig
 
 $$a = \frac{f(x_2) - f(x_1)}{x_2 - x_1}$$
 
-**Ce que cela représente.** Sur le dessin du coût, la droite coupe l'axe des ordonnées à 1500 € : c'est $b$, ce qu'on paie avant de produire la première pièce. Le triangle montre que 100 pièces de plus coûtent $8 \times 100 = 800$ € de plus : c'est $a = 8$ €/pièce. La droite $8n$ du panneau 2 est parallèle (même pente), mais passe par l'origine : c'est la seule partie proportionnelle du coût.
+**Ce que cela représente.**
+
+- **Données.** Le dessin du coût $C(n) = 8n + 1500$.
+- **Méthode.** On lit $b = C(0)$ sur l'axe des ordonnées et $a = \dfrac{\Delta C}{\Delta n}$ sur le triangle de pente.
+- **Résultat.** $b = C(0) = 1500$ €, ce qu'on paie avant la première pièce ; 100 pièces de plus coûtent $8 \times 100 = 800$ € de plus, donc $a = 800 / 100 = 8$ €/pièce.
+- **Interprétation.** La droite $8n$ du panneau 2 a la même pente mais passe par l'origine : c'est la seule partie proportionnelle du coût.
 
 ## Pourcentages et coefficients multiplicateurs
 
@@ -88,7 +105,12 @@ avec $t$ négatif pour une baisse. Des évolutions successives se composent en *
 
 $$c_{\text{total}} = c_1 \times c_2 \times c_3$$
 
-**Ce que cela représente.** On part de 100. Une hausse de 8 % mène à 108, une deuxième à $108 \times 1{,}08 = 116{,}64$ : la deuxième hausse s'applique sur un prix **déjà augmenté**, d'où les 0,64 de plus que les 116 qu'on obtiendrait en additionnant (dessin). Chaque marche est proportionnelle à la hauteur où l'on est déjà.
+**Ce que cela représente.**
+
+- **Données.** Un prix de 100 et deux hausses successives de 8 %, de coefficient $c = 1{,}08$.
+- **Méthode.** On multiplie deux fois par $c = 1{,}08$, soit par $c^2 = 1{,}1664$ ; en additionnant les pourcentages, on ferait $100 \times 1{,}16$.
+- **Résultat.** $100 \times 1{,}08 = 108$, puis $108 \times 1{,}08 = 116{,}64$, soit $116{,}64 - 116 = 0{,}64$ de plus que l'addition (dessin).
+- **Interprétation.** La deuxième hausse s'applique sur un prix **déjà augmenté** : chaque marche est proportionnelle à la hauteur où l'on est déjà.
 
 ![Deux hausses de 8 % à partir de 100 : 108 puis 116,64, comparées à l'addition fautive 108 puis 116 ; l'écart de 0,64 vient de ce que la deuxième hausse porte sur 108](img/prop-pourcentages.svg)
 
@@ -138,7 +160,11 @@ Pour 100 pièces, $p(100) = 8 + 15 = 23$ € ; pour 800 pièces, $p(800) = 8 + 1
 
 ![1. La droite C(n) = 8n + 1500 pour n de 0 à 1000, avec les points (100 ; 2300) et (800 ; 7900). 2. Le coût moyen p(n) = 8 + 1500/n, qui descend de 23 € (n = 100) à 9,875 € (n = 800) et se rapproche de 8 €](img/prop-graphe-ex.svg)
 
-**Sur le graphe.** Panneau 1 : la représentation graphique du coût total est une droite qui monte régulièrement, de 8 € par pièce. On y lit les deux calculs : 2300 € pour 100 pièces, et 800 pièces pour 7900 €. Panneau 2 : le coût moyen n'est **pas** une droite. Il descend vite, puis de plus en plus lentement, vers 8 € : les 1500 € fixes sont partagés entre de plus en plus de pièces. C'est l'**effet de série**.
+**Sur le graphe.**
+
+- **Panneau 1.** Le coût total $C(n) = 8n + 1500$ est une droite qui monte de 8 € par pièce : $C(100) = 2300$ €, et $C(n) = 7900$ pour $n = 800$.
+- **Panneau 2.** Le coût moyen $C(n)/n$ n'est **pas** une droite : il descend vite, puis de plus en plus lentement, vers 8 €.
+- **Interprétation.** Les 1500 € fixes sont partagés entre de plus en plus de pièces : c'est l'**effet de série**.
 
 **Étape 5, interpréter.** Produire par petits lots coûte cher à la pièce. Au-delà de quelques centaines de pièces, le coût moyen est presque le coût de la matière : c'est là qu'il faut chercher à gagner.
 
@@ -208,7 +234,12 @@ print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm, vérification {6 / k10 * 
 
 ![Les droites plan = k × réel pour les échelles 1:2,5 (k = 0,4), 1:5 (k = 0,2) et 1:10 (k = 0,1), avec les points (240 ; 96), (240 ; 48) et (60 ; 6)](img/prop-graphe-ex1.svg)
 
-**Sur le graphe.** Les trois échelles sont trois droites issues de l'origine, de pentes 0,4, 0,2 et 0,1. Plus l'échelle « réduit », plus la droite est couchée. On lit 96 mm et 48 mm pour la pièce de 240 mm, et on remonte la droite 1:10 depuis 6 mm sur le plan pour trouver 60 mm réels.
+**Sur le graphe.**
+
+- **Droites.** Les trois échelles sont trois droites issues de l'origine, de coefficients 0,4, 0,2 et 0,1 : plus l'échelle « réduit », plus la droite est couchée.
+- **Lectures.** $0{,}4 \times 240 = 96$ mm et $0{,}2 \times 240 = 48$ mm pour la pièce de 240 mm.
+- **Lecture à l'envers.** Sur la droite 1:10, 6 mm sur le plan donnent $6 / 0{,}1 = 60$ mm réels.
+- **Interprétation.** Une échelle est une fonction linéaire : on la lit dans les deux sens.
 
 ## Exercice 2 — Évolution du prix de l'acier
 
@@ -264,7 +295,12 @@ print(f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %")
 
 ![Le prix de l'acier année par année : 1,20 ; 1,296 ; 1,400 ; 1,260 €/kg, comparé au calcul fautif par addition des pourcentages qui donnerait 1,272 €/kg](img/prop-graphe-ex2.svg)
 
-**Sur le graphe.** Les barres bleues sont les vrais prix. Les deux hausses font des marches de plus en plus hautes (+0,096 puis +0,104), car chaque hausse porte sur un prix déjà augmenté ; la baisse de 10 % porte sur 1,400, ce qui la rend plus forte (−0,140). Le trait gris est le prix qu'on obtiendrait en additionnant les pourcentages, 1,272 €/kg : il est au-dessus du vrai prix final.
+**Sur le graphe.**
+
+- **Barres bleues.** Les vrais prix : $1{,}200 \to 1{,}296 \to 1{,}400 \to 1{,}260$ €/kg.
+- **Marches.** Les hausses font $+0{,}096$ puis $+0{,}104$, car chacune porte sur un prix déjà augmenté ; la baisse de 10 % porte sur 1,400, d'où $-0{,}140$.
+- **Trait gris.** L'addition des pourcentages donnerait $1{,}200 \times 1{,}06 = 1{,}272$ €/kg, au-dessus du vrai prix final.
+- **Interprétation.** Des pourcentages successifs se multiplient, ils ne s'additionnent pas.
 
 ## Exercice 3 — Choisir un fournisseur pour une série (exercice pivot : industrialisation)
 
@@ -346,7 +382,12 @@ print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
 
 ![Les deux droites de coût CA(n) = 2,4 n + 12 000 et CB(n) = 3,1 n + 4 000 pour n de 0 à 22 000 : elles se croisent en n ≈ 11 429 ; à 5000 pièces, B est en dessous (19 500 contre 24 000 €) ; à 20 000, A est en dessous (60 000 contre 66 000 €)](img/prop-graphe-ex3.svg)
 
-**Sur le graphe.** La droite de A part plus haut (12 000 € de moule) mais monte moins vite (pente 2,40) ; celle de B part plus bas mais monte plus vite (pente 3,10). Elles se coupent au point d'abscisse $n \approx 11\,429$ : c'est la **résolution graphique** de l'équation $C_A(n) = C_B(n)$. À gauche de ce point, B est en dessous : c'est le bon choix pour les petites séries. À droite, A passe en dessous et l'écart grandit de 0,70 € à chaque pièce.
+**Sur le graphe.**
+
+- **Droite de A.** Elle part plus haut (12 000 € de moule) mais monte moins vite, de coefficient directeur 2,40.
+- **Droite de B.** Elle part plus bas mais monte plus vite, de coefficient directeur 3,10.
+- **Intersection.** Au point d'abscisse $n \approx 11\,429$ : c'est la **résolution graphique** de $C_A(n) = C_B(n)$.
+- **Interprétation.** À gauche, B est en dessous : bon choix pour les petites séries. À droite, A passe en dessous et l'écart grandit de $3{,}10 - 2{,}40 = 0{,}70$ € par pièce.
 
 **Choisir un procédé, c'est comparer deux droites : la part fixe pèse sur les petites séries, le coût unitaire sur les grandes.**
 
