@@ -33,14 +33,15 @@
   <text x="840" y="60" font-size="12.5" font-weight="bold" fill="#dc2626" text-anchor="middle">échéance : J+12</text>
 
   <!-- T1 -->
-  <text x="110" y="108" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T1 · incident prod.</text>
+  <text x="110" y="100" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T1 · incident</text>
+  <text x="110" y="116" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">prod.</text>
   <rect x="120" y="92" width="60" height="26" rx="4" fill="#ea580c" fill-opacity="0.85"/>
   <text x="192" y="109" font-size="12" fill="#6b7280">accéléré : fini en 1 jour</text>
 
   <!-- T2 scenario A -->
   <text x="110" y="168" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">T2 · scénario A</text>
   <rect x="120" y="152" width="360" height="26" rx="4" fill="#7c3aed" fill-opacity="0.85"/>
-  <text x="492" y="169" font-size="12" fill="#374151">démarrage immédiat : fini à J+6</text>
+  <text x="300" y="169" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">démarrage immédiat : fini à J+6</text>
   <line x1="480" y1="165" x2="840" y2="165" stroke="#059669" stroke-width="1.5" marker-start="url(#tb)" marker-end="url(#ta)"/>
   <text x="660" y="158" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">marge : 6 jours</text>
 
