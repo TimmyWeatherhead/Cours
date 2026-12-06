@@ -7,11 +7,12 @@ Il est inscrit au registre des agents, `tools/agents.json`, sous l'identifiant `
 ## Sa place parmi les agents
 
 1. **Agent prof** (3 passes) : programme officiel, ton, vocabulaire, démonstrations.
-2. **Agent humaniseur** (3 passes) : rythme, transitions, tics d'IA retirés.
-3. **Agent texte français** (3 passes) : orthographe, typographie, sigles, lecteur.
-4. **Vérificateurs** (calcul littéral, puis Python).
+2. **Agent des sources officielles** (1 passe) : textes officiels cités, à jour.
+3. **Agent humaniseur** (3 passes) : rythme, transitions, tics d'IA retirés.
+4. **Agent texte français** (3 passes) : orthographe, typographie, sigles, lecteur.
+5. **Vérificateurs** (calcul littéral, puis Python).
 
-Il corrige après le prof et le humaniseur sans qu'ils repassent (`amends`). Les vérificateurs corrigent après lui sans qu'il repasse. Il ne change jamais le sens : formules, nombres, code, liens et titres restent identiques (`keeps_invariants`).
+Il corrige après le prof, l'agent des sources et le humaniseur sans qu'ils repassent (`amends`). Les vérificateurs corrigent après lui sans qu'il repasse. Il ne change jamais le sens : formules, nombres, code, liens et titres restent identiques (`keeps_invariants`).
 
 ## Les deux profils
 
@@ -53,7 +54,7 @@ Pour les dossiers de `french_text.folders`, au profil `standard` :
 | `anglicisme` | avertissement | impacter, deadline, feedback, réaliser que… | Larousse, FranceTerme |
 | `registre` | avertissement | mots familiers (truc, super, maths…) | Robert, Larousse |
 | `sigle` | avertissement | sigle développé à sa première apparition | usage éditorial |
-| `agents` | erreur | les 3 passes de l'agent, après celles du prof et du humaniseur | registre |
+| `agents` | erreur | les 3 passes de l'agent, après celles du prof, des sources et du humaniseur | registre |
 | `sens-modifie` | erreur | invariants identiques d'une passe à l'autre | registre |
 
 Au profil `accessible` (texte facile) :

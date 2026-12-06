@@ -30,7 +30,16 @@ On range les mesures dans l'ordre, et on prend celle du milieu. La médiane ne r
 
 ## La dispersion : même moyenne ne veut pas dire même qualité
 
-Deux lots peuvent avoir la même moyenne et des qualités très différentes. Le lot 24,98 · 25,00 · 25,02 et le lot 24,80 · 25,00 · 25,20 ont tous deux une moyenne de 25,00 mm ; le second est dix fois plus dispersé. L'**étendue** (plus grande valeur moins plus petite) donne une idée rapide de cette dispersion ; les **quartiles** disent où se trouve la moitié centrale des mesures ; en seconde, l'**écart type** la mesurera en tenant compte de toutes les valeurs.
+Deux lots peuvent avoir la même moyenne et des qualités très différentes :
+
+- **Lot A.** 24,98 · 25,00 · 25,02 mm, de moyenne 25,00 mm.
+- **Lot B.** 24,80 · 25,00 · 25,20 mm, de moyenne 25,00 mm aussi, mais dix fois plus dispersé.
+
+Trois outils mesurent cette dispersion :
+
+- **Étendue.** La plus grande valeur moins la plus petite : une idée rapide.
+- **Quartiles.** Ils disent où se trouve la moitié centrale des mesures.
+- **Écart type.** En seconde, il tiendra compte de toutes les valeurs.
 
 ```mermaid
 flowchart TB
@@ -54,7 +63,15 @@ $$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n}$$
 
 On additionne toutes les valeurs, puis on divise par l'**effectif total** $n$. Quand une valeur apparaît plusieurs fois, on la multiplie par son **effectif** : c'est une **moyenne pondérée**.
 
-**Ce que cela représente.** Sur le dessin, les cinq diamètres sont posés sur une règle. Les écarts à 25,00 valent −0,03 et −0,01 à gauche, +0,02, +0,01 et +0,01 à droite. À gauche, ils totalisent −0,04 ; à droite, +0,04. La somme des écarts est nulle : la règle tient en équilibre sur 25,00, la moyenne.
+**Ce que cela représente.**
+
+- **Données.** Les cinq diamètres de l'exemple, posés sur une règle graduée.
+- **Méthode.** On calcule l'écart $x_i - \bar{x}$ de chacun à $\bar{x} = 25{,}00$ : $-0{,}03$ et $-0{,}01$ à gauche ; $+0{,}02$, $+0{,}01$ et $+0{,}01$ à droite.
+- **Résultat.** La somme des écarts est nulle :
+
+  $$\sum_{i=1}^{5} (x_i - \bar{x}) = (-0{,}03 - 0{,}01) + (0{,}02 + 0{,}01 + 0{,}01) = -0{,}04 + 0{,}04 = 0$$
+
+- **Interprétation.** La règle tient en équilibre sur 25,00 : la moyenne est le point d'équilibre des mesures.
 
 ![Cinq diamètres posés sur une règle en équilibre sur un triangle placé en 25,00 ; les écarts −0,03 et −0,01 à gauche compensent +0,02, +0,01 et +0,01 à droite](img/desc-equilibre.svg)
 
@@ -65,7 +82,15 @@ On **range** les $n$ valeurs dans l'ordre croissant :
 - si $n$ est impair, la médiane est la valeur du rang $\frac{n+1}{2}$ ;
 - si $n$ est pair, c'est la moyenne des deux valeurs du milieu, de rangs $\frac{n}{2}$ et $\frac{n}{2} + 1$.
 
-**Ce que cela représente.** Les cinq couples de serrage 8,2 · 7,9 · 8,1 · 12,5 · 8,0 N·m, une fois rangés, laissent deux valeurs de chaque côté de 8,1 : c'est la médiane. La valeur 12,5, très éloignée, tire la moyenne jusqu'à 8,94, alors que quatre mesures sur cinq sont inférieures à 8,3.
+**Ce que cela représente.**
+
+- **Données.** Cinq couples de serrage : 8,2 · 7,9 · 8,1 · 12,5 · 8,0 N·m.
+- **Méthode.** On les range : $x_1 = 7{,}9$, $x_2 = 8{,}0$, $x_3 = 8{,}1$, $x_4 = 8{,}2$, $x_5 = 12{,}5$. Comme $n = 5$ est impair, la médiane est la valeur de rang $(n + 1)/2 = 3$.
+- **Résultat.** On obtient :
+
+  $$\text{Me} = x_3 = 8{,}1 \text{ N·m} \qquad \bar{x} = \frac{7{,}9 + 8{,}0 + 8{,}1 + 8{,}2 + 12{,}5}{5} = \frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
+
+- **Interprétation.** La valeur 12,5, très éloignée, tire la moyenne vers le haut ; la médiane, elle, reste au milieu du paquet.
 
 ![Les cinq couples rangés dans des cases, de 7,9 à 12,5, la case du rang 3 (8,1) en évidence ; sur une droite graduée, la médiane 8,1 reste au milieu du paquet, la moyenne 8,94 est tirée vers la valeur aberrante 12,5](img/desc-mediane.svg)
 
@@ -80,7 +105,18 @@ Les valeurs étant **rangées dans l'ordre croissant** :
 
 L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié centrale des valeurs. Pour trouver les rangs, on calcule le quart et les trois quarts de l'effectif total $n$, que l'on arrondit à l'entier supérieur s'ils ne sont pas entiers ; avec un tableau d'effectifs, on s'aide des **effectifs cumulés croissants**.
 
-**Ce que cela représente.** Une opératrice chronomètre 12 cycles d'un poste d'assemblage, en secondes, rangés : 41 · 42 · 42 · 43 · 44 · 44 · 45 · 45 · 46 · 47 · 49 · 52. Le quart de 12 est 3 : $Q_1$ est la 3e valeur, 42 s. Les trois quarts de 12 font 9 : $Q_3$ est la 9e valeur, 46 s. La médiane est la moyenne des 6e et 7e valeurs, 44 et 45, soit 44,5 s. La **boîte à moustaches** résume tout : la boîte va de $Q_1$ à $Q_3$, coupée par la médiane, et les moustaches vont jusqu'au minimum et au maximum (dessin). La boîte est étroite (4 s) : la moitié des cycles sont réguliers ; la moustache de droite est longue : quelques cycles lents (49 et 52 s) méritent une explication.
+**Ce que cela représente.**
+
+- **Données.** Une opératrice chronomètre 12 cycles d'un poste d'assemblage. Rangés, en secondes : 41 · 42 · 42 · 43 · 44 · 44 · 45 · 45 · 46 · 47 · 49 · 52.
+- **Méthode.** Avec $n = 12$ valeurs rangées $x_1 \leq x_2 \leq \ldots \leq x_{12}$, on calcule les rangs :
+
+  $$\frac{n}{4} = \frac{12}{4} = 3 \qquad \frac{3n}{4} = \frac{3 \times 12}{4} = 9$$
+
+- **Résultat.** On lit les valeurs de ces rangs ; $n$ est pair, la médiane est la moyenne de $x_6$ et $x_7$ :
+
+  $$Q_1 = x_3 = 42 \text{ s} \qquad Q_3 = x_9 = 46 \text{ s} \qquad \text{Me} = \frac{x_6 + x_7}{2} = \frac{44 + 45}{2} = 44{,}5 \text{ s}$$
+
+- **Interprétation.** La boîte à moustaches résume ces nombres (dessin). La boîte est étroite (4 s) : la moitié des cycles sont réguliers. La moustache de droite est longue : deux cycles lents, 49 et 52 s, sont à expliquer.
 
 ![Les 12 temps de cycle en points au-dessus d'une droite graduée de 40 à 54 s, et leur boîte à moustaches : minimum 41, Q1 = 42, médiane 44,5, Q3 = 46, maximum 52 ; écart interquartile 4 s et étendue 11 s](img/desc-boite.svg)
 
@@ -94,21 +130,30 @@ $$\sigma = \sqrt{V}$$
 
 On calcule l'écart de chaque mesure à la moyenne, on l'élève au carré (pour que les écarts négatifs ne compensent plus les positifs), on fait la moyenne de ces carrés (c'est la variance), puis on prend la racine carrée pour revenir à l'unité des mesures.
 
-**Ce que cela représente.** Le dessin construit l'écart type de l'exemple travaillé. Les écarts à la moyenne valent +2, −3, +1, −1 et +1 centièmes de mm. Sur chacun on construit un carré : aires 4, 9, 1, 1 et 1, soit 16 en tout. Le **carré moyen** a pour aire
+**Ce que cela représente.**
 
-$$V = \frac{16}{5} = 3{,}2$$
+- **Données.** Les écarts à la moyenne de l'exemple travaillé : +2, −3, +1, −1 et +1 centièmes de mm.
+- **Méthode.** Sur chaque écart, on construit un carré : aires 4, 9, 1, 1 et 1, soit 16 en tout. Le **carré moyen** a pour aire :
 
-et l'écart type est son côté :
+  $$V = \frac{16}{5} = 3{,}2$$
 
-$$\sigma = \sqrt{3{,}2} \approx 1{,}79 \text{ centième de mm} \approx 0{,}018 \text{ mm}$$
+- **Résultat.** L'écart type est le côté de ce carré moyen :
+
+  $$\sigma = \sqrt{3{,}2} \approx 1{,}79 \text{ centième de mm} \approx 0{,}018 \text{ mm}$$
+
+- **Interprétation.** L'écart type est l'écart « typique » d'une mesure à la moyenne.
 
 ![Cinq carrés construits sur les écarts +2, −3, +1, −1, +1 centièmes, d'aires 4, 9, 1, 1, 1 ; à droite, le carré moyen d'aire 16/5 = 3,2, de côté √3,2 ≈ 1,79 : c'est l'écart type](img/desc-carres.svg)
 
-**Ce que cela représente aussi.** Le deuxième dessin reprend les deux lots de même moyenne. Le cadre pointillé va de $\bar{x} - \sigma$ à $\bar{x} + \sigma$. Pour le lot A, les écarts sont −0,02, 0 et +0,02 :
+**Ce que cela représente.**
 
-$$\sigma_A = \sqrt{\frac{0{,}02^2 + 0 + 0{,}02^2}{3}} \approx 0{,}016 \text{ mm}$$
+- **Données.** Les deux lots de même moyenne, A et B (deuxième dessin).
+- **Méthode.** Pour le lot A, les écarts sont −0,02, 0 et +0,02 :
 
-Pour le lot B, ils sont dix fois plus grands, donc $\sigma_B \approx 0{,}163$ mm : le cadre est dix fois plus large.
+  $$\sigma_A = \sqrt{\frac{0{,}02^2 + 0 + 0{,}02^2}{3}} \approx 0{,}016 \text{ mm}$$
+
+- **Résultat.** Les écarts de B sont dix fois plus grands, donc $\sigma_B \approx 0{,}163$ mm.
+- **Interprétation.** Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ est dix fois plus large pour B.
 
 ![Lot A (24,98 ; 25,00 ; 25,02) et lot B (24,80 ; 25,00 ; 25,20) sur la même droite graduée : même moyenne 25,00, cadre de x̄ − σ à x̄ + σ dix fois plus large pour B (σ ≈ 0,163 mm contre 0,016 mm)](img/desc-lots.svg)
 
@@ -136,7 +181,12 @@ flowchart TB
     L --> C["MSP, capabilité<br/>(BUT)"]
 ```
 
-C'est le **premier maillon du fil rouge 4**, celui qui mène au cœur du métier : contrôler une production, décider si une machine est bien réglée, choisir une tolérance. Les [probabilités](probabilites-simples.md) transforment ensuite les fréquences observées en chances de tirer une pièce défectueuse. La [loi normale](loi-normale-echantillonnage.md) reprend la moyenne et l'écart type comme ses deux paramètres, et explique pourquoi environ 68 % des pièces tombent entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$. Au BUT, [l'estimation](estimation-tests-hypothese.md) dira ce qu'on peut affirmer de toute la production à partir de quelques pièces, et la [capabilité](msp-capabilite.md) comparera directement $6\sigma$ à l'intervalle de tolérance.
+C'est le **premier maillon du fil rouge 4**, celui qui mène au cœur du métier : contrôler une production, décider si une machine est bien réglée, choisir une tolérance.
+
+- **Probabilités.** Les [probabilités](probabilites-simples.md) transforment les fréquences observées en chances de tirer une pièce défectueuse.
+- **Loi normale.** La [loi normale](loi-normale-echantillonnage.md) reprend la moyenne et l'écart type comme paramètres : environ 68 % des pièces tombent entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$.
+- **Estimation.** Au BUT, [l'estimation](estimation-tests-hypothese.md) dira ce qu'on peut affirmer de toute la production à partir de quelques pièces.
+- **Capabilité.** La [capabilité](msp-capabilite.md) comparera directement $6\sigma$ à l'intervalle de tolérance.
 
 # Exemple travaillé
 
@@ -166,7 +216,13 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 
 ![Les cinq diamètres sur une droite graduée de 24,96 à 25,03 : moyenne 25,00 (trait plein), médiane 25,01 (pointillé), cadre de x̄ − σ = 24,982 à x̄ + σ = 25,018, étendue de 24,97 à 25,02](img/desc-graphe-ex.svg)
 
-**Sur le graphe.** Chaque point est une pièce (25,01 apparaît deux fois, les points sont empilés). La moyenne, 25,00, est au centre de gravité des points ; la médiane, 25,01, est un peu à droite parce que trois pièces sur cinq sont au-dessus de 25,00. Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ (24,982 à 25,018) contient trois pièces sur cinq ; la flèche du bas mesure l'étendue, 0,05 mm.
+**Sur le graphe.**
+
+- **Points.** Chaque point est une pièce ; 25,01 apparaît deux fois, les points sont empilés.
+- **Moyenne.** 25,00, au centre de gravité des points.
+- **Médiane.** 25,01, un peu à droite : trois pièces sur cinq sont au-dessus de 25,00.
+- **Cadre.** De $\bar{x} - \sigma$ à $\bar{x} + \sigma$ (24,982 à 25,018), il contient trois pièces sur cinq.
+- **Interprétation.** La flèche du bas mesure l'étendue, 0,05 mm : toute la série tient dans 5 centièmes.
 
 **Diviser par n ou par n − 1.** Ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
 
@@ -176,7 +232,9 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 
 > **Piège n°2** : croire qu'une même moyenne signifie une même qualité. Deux machines peuvent produire à 25,00 mm de moyenne, l'une avec σ = 0,01 mm, l'autre avec σ = 0,10 mm : la seconde produira des rebuts que la première ne produira jamais.
 
-> **Piège n°3** : prendre les quartiles pour les « quarts » de l'étendue. $Q_1$ n'est pas le milieu entre le minimum et la médiane : c'est une **valeur de la série**, celle dont le rang est le quart de $n$ arrondi à l'entier supérieur, une fois les valeurs rangées. Pour les 12 temps de cycle, $Q_1 = 42$ s, alors que le milieu entre 41 et 44,5 serait 42,75 s.
+> **Piège n°3** : prendre les quartiles pour les « quarts » de l'étendue. $Q_1$ n'est pas le milieu entre le minimum et la médiane.
+>
+> C'est une **valeur de la série** : celle dont le rang est le quart de $n$, arrondi à l'entier supérieur, une fois les valeurs rangées. Pour les 12 temps de cycle, $Q_1 = 42$ s, et non 42,75 s (milieu de 41 et 44,5).
 
 # Exercices corrigés
 
@@ -243,7 +301,12 @@ for nom, x in (("avec 12,5", avec), ("sans 12,5", sans)):
 
 ![1. Les cinq couples sur une droite de 7,5 à 13 N·m : médiane 8,1, moyenne 8,94 tirée vers 12,5, étendue 4,6. 2. Les quatre couples restants, à l'échelle agrandie dix fois : moyenne et médiane confondues en 8,05, étendue 0,3](img/desc-graphe-ex1.svg)
 
-**Sur le graphe.** En haut, les quatre bonnes mesures forment un paquet serré autour de 8 N·m, et la valeur 12,5 est isolée à droite : la moyenne (pointillé violet) quitte le paquet, la médiane (trait orange) y reste. En bas, sans l'erreur, on agrandit l'échelle dix fois pour séparer les points : moyenne et médiane tombent toutes deux en 8,05, au milieu des quatre mesures.
+**Sur le graphe.**
+
+- **En haut.** Les quatre bonnes mesures forment un paquet serré autour de 8 N·m ; la valeur 12,5 est isolée à droite.
+- **Moyenne et médiane.** La moyenne (pointillé violet) quitte le paquet ; la médiane (trait orange) y reste.
+- **En bas.** Sans l'erreur, l'échelle est agrandie dix fois : moyenne et médiane tombent toutes deux en 8,05.
+- **Interprétation.** Une seule valeur aberrante suffit à fausser la moyenne, pas la médiane.
 
 ## Exercice 2 — Vingt pièces regroupées en tableau
 
@@ -265,7 +328,11 @@ On a mesuré 20 diamètres et regroupé les résultats :
 
    La somme des écarts est nulle, donc $\bar{x} = 25{,}00$ mm. **Médiane** : avec 20 valeurs, c'est la moyenne des valeurs de rangs 10 et 11. Les effectifs cumulés valent 1, 3, 7, 13… : les rangs 8 à 13 valent 25,00, donc la médiane est 25,00 mm.
 
-2. **Quartiles.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20. Le quart de 20 est 5 : $Q_1$ est la 5e valeur ; les rangs 4 à 7 valent 24,99, donc $Q_1 = 24{,}99$ mm. Les trois quarts de 20 font 15 : $Q_3$ est la 15e valeur ; les rangs 14 à 17 valent 25,01, donc $Q_3 = 25{,}01$ mm. L'écart interquartile vaut $25{,}01 - 24{,}99 = 0{,}02$ mm : la moitié centrale des pièces tient dans 2 centièmes.
+2. **Quartiles.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20.
+
+   - **Premier quartile.** Le quart de 20 est 5 : $Q_1$ est la 5e valeur. Les rangs 4 à 7 valent 24,99, donc $Q_1 = 24{,}99$ mm.
+   - **Troisième quartile.** Les trois quarts de 20 font 15 : $Q_3$ est la 15e valeur. Les rangs 14 à 17 valent 25,01, donc $Q_3 = 25{,}01$ mm.
+   - **Interprétation.** L'écart interquartile vaut $25{,}01 - 24{,}99 = 0{,}02$ mm : la moitié centrale des pièces tient dans 2 centièmes.
 
 3. **Écart type (approfondissement).** Somme des carrés des écarts, pondérés par les effectifs :
 
@@ -326,7 +393,12 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 
 ![Histogramme des 20 diamètres de 24,97 à 25,03 mm, effectifs 1, 2, 4, 6, 4, 2, 1 ; moyenne = médiane = 25,00 ; bande de x̄ − σ = 24,9855 à x̄ + σ = 25,0145 contenant les trois barres vertes (14 pièces)](img/desc-graphe-ex2.svg)
 
-**Sur le graphe.** L'histogramme est symétrique autour de 25,00 : c'est pour cela que moyenne et médiane sont confondues. Les quartiles tombent dans les barres voisines : la 5e pièce est dans la barre 24,99 ($Q_1$), la 15e dans la barre 25,01 ($Q_3$). La bande orange va de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ ; les trois barres vertes qu'elle contient totalisent 14 pièces sur 20, soit 70 %. Cette forme en cloche, et cette proportion proche de 68 %, annoncent la [loi normale](loi-normale-echantillonnage.md).
+**Sur le graphe.**
+
+- **Forme.** L'histogramme est symétrique autour de 25,00 : moyenne et médiane sont confondues.
+- **Quartiles.** La 5e pièce est dans la barre 24,99 ($Q_1$), la 15e dans la barre 25,01 ($Q_3$).
+- **Bande orange.** De $\bar{x} - \sigma$ à $\bar{x} + \sigma$, elle contient trois barres vertes : 14 pièces sur 20, soit 70 %.
+- **Interprétation.** Cette forme en cloche et cette proportion proche de 68 % annoncent la [loi normale](loi-normale-echantillonnage.md).
 
 ## Exercice 3 — Quelle machine pour une cote serrée ? (exercice pivot : contrôle qualité)
 
@@ -365,7 +437,11 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 
    $$\sigma_B = \sqrt{\frac{0{,}0190}{5}} = \sqrt{0{,}0038} \approx 0{,}062 \text{ mm}$$
 
-2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 : toutes conformes. Mais cela ne suffit pas : les pièces de B frôlent les deux limites (39,92 et 40,09). Les moyennes sont presque égales ; c'est la **dispersion** qui fait la différence : étendue 0,17 mm contre 0,05 mm, écart interquartile 0,08 mm contre 0,02 mm (et σ 3,5 fois plus grand pour B).
+2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 : toutes conformes. Mais les pièces de B frôlent les deux limites (39,92 et 40,09).
+
+   - **Centre.** Les moyennes sont presque égales.
+   - **Dispersion.** Étendue 0,17 mm pour B contre 0,05 mm pour A ; écart interquartile 0,08 mm contre 0,02 mm ; σ 3,5 fois plus grand pour B.
+   - **Interprétation.** C'est la dispersion qui fait la différence entre les deux machines.
 
 3. **Zone à ±3σ (approfondissement).**
 
@@ -396,6 +472,8 @@ for nom, x in machines.items():
 
 $$\bar{x}_A = \frac{200{,}00}{5} = 40{,}00 \text{ mm}$$
 
+De même pour la machine B :
+
 $$\bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
 
 **Étape 2.** Séries rangées et rangs : le quart de 5, arrondi, donne le rang 2 pour $Q_1$ ; les trois quarts de 5, arrondis, donnent le rang 4 pour $Q_3$ ; la médiane est au rang 3. Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
@@ -421,7 +499,12 @@ for nom, x in machines.items():
 
 ![Les mesures des machines A et B sur une droite de 39,80 à 40,22 mm, avec les limites de tolérance 39,90 et 40,10 en rouge : la zone x̄ ± 3σ de A (39,946 à 40,054) est dans la tolérance, celle de B (39,835 à 40,205) déborde des deux côtés](img/desc-graphe-ex3.svg)
 
-**Sur le graphe.** Les deux traits rouges sont les limites de tolérance. Les points de A sont groupés autour de 40,00, et leur cadre à ±3σ reste loin des limites. Les points de B sont étalés de 39,92 à 40,09 ; leur cadre à ±3σ traverse les deux traits rouges : c'est là que tomberont les futurs rebuts.
+**Sur le graphe.**
+
+- **Traits rouges.** Ce sont les limites de tolérance.
+- **Machine A.** Ses points sont groupés autour de 40,00 ; leur cadre à ±3σ reste loin des limites.
+- **Machine B.** Ses points sont étalés de 39,92 à 40,09 ; leur cadre à ±3σ traverse les deux traits rouges.
+- **Interprétation.** C'est là, hors des limites, que tomberont les futurs rebuts de B.
 
 **Décision : on usine la cote 40,00 ± 0,10 sur la machine A (zone à ±3σ de 39,946 à 40,054 mm, dans la tolérance) ; la machine B (σ ≈ 0,062 mm, zone de 39,835 à 40,205 mm) est réservée aux cotes larges et part en contrôle (jeux, usure de broche) avant toute cote serrée.**
 

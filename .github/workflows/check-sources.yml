@@ -1,0 +1,37 @@
+# Weekly review of the official sources registry (tools/check_sources.py),
+# asked by Timmy on 2026-12-06: the official sources agent must always be up
+# to date. Every Monday morning (and on demand), the issue « Sources
+# officielles à revérifier » lists the texts whose verification falls due
+# soon and those that stop applying within the year. Nothing is blocked
+# here: the checker (check-format.yml) blocks once a text is overdue.
+name: Check the official sources
+
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  weekly:
+    name: Review the registry and update the issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Review the official sources
+        run: python3 tools/check_sources.py .
+      - name: Update the issue « Sources officielles à revérifier »
+        run: |
+          numero=$(gh issue list --state open --search 'in:title "Sources officielles à revérifier"' --json number --jq '.[0].number')
+          if [ -n "$numero" ]; then gh issue edit "$numero" --body-file verif-sources.md
+          else gh issue create --title "Sources officielles à revérifier" --body-file verif-sources.md; fi
