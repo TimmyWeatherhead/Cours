@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 2 : projection du coût du contrat de maintenance jusqu'à l'EAC de 302,6 k€, au-dessus du BAC de 260 k€</title>
+  <title>Exercice 2 : projection du coût du contrat de maintenance jusqu'à l'EAC de 302,5 k€, au-dessus du BAC de 260 k€</title>
   <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">Exercice 2 — La projection de coût jusqu'à l'EAC (k€)</text>
   <!-- grille -->
@@ -26,13 +26,13 @@
   <!-- projection -->
   <line x1="480" y1="246" x2="870" y2="77" stroke="#ea580c" stroke-width="3" stroke-dasharray="8 5"/>
   <circle cx="870" cy="77" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="866" y="68" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EAC ≈ 302,6 k€</text>
+  <text x="866" y="68" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EAC ≈ 302,5 k€</text>
   <!-- pointage -->
   <line x1="480" y1="70" x2="480" y2="370" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
   <text x="486" y="82" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">pointage : mi-parcours</text>
   <circle cx="480" cy="246" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
   <text x="480" y="276" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">AC = 128 (aujourd'hui)</text>
   <!-- dépassement -->
-  <text x="600" y="92" font-size="12.5" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">+42,6 k€ au-dessus du BAC</text>
-  <text x="30" y="420" font-size="12" fill="#374151">Si le CPI constaté (0,86) se maintient, l'arrivée se fait à 302,6 k€ : la réserve de 13 k€ ne suffit pas (il manque 29,6 k€).</text>
+  <text x="600" y="92" font-size="12.5" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">+42,5 k€ au-dessus du BAC</text>
+  <text x="30" y="420" font-size="12" fill="#374151">Si le CPI constaté (0,86) se maintient, l'arrivée se fait à 302,5 k€ : la réserve de 13 k€ ne suffit pas (il manque 29,5 k€).</text>
 </svg>
