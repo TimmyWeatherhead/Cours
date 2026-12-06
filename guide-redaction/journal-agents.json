@@ -1041,6 +1041,60 @@
         "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "366963f039d5",
         "invariants": "fa99aca467c4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : IC = f ± 1,96 √(f(1 − f)/n) écrit avant l'application ; 0,025, 1 600,6, Z = 2,5, p ≈ 0,0124, IC des machines et Z ≈ 1,41 et 14,1 recalculés justes.",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; conclusions complétées par les valeurs qui fondent la décision (Z = 2,5 > 1,96 ; 6s des deux machines).",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : aucun écart ; les blocs Python affichent désormais des valeurs de la conclusion.",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "1e66eaf23d04",
+        "invariants": "7c3663fa67e9"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -1127,6 +1181,60 @@
         "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "56e1234803d4",
         "invariants": "a03f89475804"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : R(t) = e^(−λt) écrit avant chaque calcul ; 0,905, 0,095, MTBF 20 000 et 10 000 h, 0,5 recalculés justes.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; limite de l'intégrale justifiée pour la MTBF.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : Weibull F(4 000) ≈ 0,40, F(2 000) ≈ 0,062, durée moyenne 1 969 h et 4 465 h, coûts 0,49 et 1,79 €/h, optimum vers 1 600 h (0,47 €/h) recalculés numériquement, aucun écart.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "4a86420b42b6",
+        "invariants": "170894f809b7"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -1213,6 +1321,60 @@
         "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "8edaba90670e",
         "invariants": "728ec2852f5c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : centrage-réduction écrit avant chaque calcul ; Φ(2) ≈ 0,977, 0,683, 0,00135, 0,841, 0,9973, 13,5 et 793 rebuts recalculés justes.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; coquille « tel que que » corrigée.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : quantile 2,326 et δ ≈ 0,013 mm recalculés, aucun écart.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "961f4d0c5a98",
+        "invariants": "1e50f0eeb1c3"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -1299,6 +1461,60 @@
         "findings": "Programme cité : « Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) », en vigueur, vérifié le 2026-12-06 sur https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm ; le PPN du DUT 2010, remplacé par le BUT depuis la rentrée 2021, n'est plus cité qu'en repère. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "3d8a26c971e1",
         "invariants": "1bfe318cd1ff"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : limites de contrôle, ppm et capabilités recalculés justes (0,0179 ; 30,054 ; 29,946 ; 429, 0,3 et 31 ppm ; Cp = 2).",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; zone de réglage 39,99-40,01 déduite de Cpk ≥ 4/3.",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : 500 et 1 000 pièces, limite de surveillance 30,036 mm recalculées, aucun écart.",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "e978db9433e1",
+        "invariants": "0a93c43b1f43"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -1361,6 +1577,60 @@
         "findings": "Programme cité : « Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo14. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "1cf1ad18d621",
         "invariants": "14cf5bf34a64"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : probabilités totales et conditionnelles recalculées justes (0,038 ; 0,53 ; 0,096 ; 0,497 et 0,507 ; 0,665 ; 0,277 ; 0,376).",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations (dont une disjonction de cas lot normal / lot dégradé) ; monotonie de 1 − 0,98^n justifiée.",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : refus 33,5 %, 5,8 % et 62,4 % recalculés, aucun écart.",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "35dd8b2a08d7",
+        "invariants": "f38220a29ab8"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-simples.md": [
@@ -1423,6 +1693,60 @@
         "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "9631c92dd6f1",
         "invariants": "08a71cf49535"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : probabilités recalculées justes (0,032 ; 0,06 ; 0,092 ; 0,1 ; 0,985 ; 2 758 ; 2 842,6).",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; durée écrite exactement : 2 843 / 400 = 7,1075 h, 6,45 min (et non 6,4), 7 h 06 min 27 s arrondi à 7 h 07, comme dans l'énoncé.",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : bloc Python arrondi comme le texte (N = 2842,6), aucun autre écart.",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "066ea4048789",
+        "invariants": "78157fb951f2"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -1485,6 +1809,60 @@
         "findings": "Programme cité : « Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) », en vigueur, vérifié le 2026-12-06 sur https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A. Aucun lien vers un texte officiel hors des sites officiels.",
         "fingerprint": "9bc5777fbfea",
         "invariants": "587e21ddf207"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral : moyennes, médianes, quartiles et écarts types recalculés justes (8,94 et 8,05 N·m ; σ ≈ 1,45 centième ; σA ≈ 0,018, σB ≈ 0,062 mm).",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations : ligne Raisonnement ajoutée aux 3 démonstrations ; rang des quartiles précisé : 1,25 et 3,75 arrondis à l'entier supérieur (et non « arrondis »).",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : 14 pièces dans [x̄ − σ ; x̄ + σ], zones ± 3σ, rapport de dispersion 3,4 recalculés, aucun écart.",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : blocs Python lancés deux fois, isolés (tools/check_python.py) : aucune erreur, sortie identique, modules permis.",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : les valeurs affichées par chaque bloc sont celles de la conclusion au-dessus ; arrondis comme dans le texte.",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms clairs, formule écrite comme dans le calcul littéral, pas de valeur cachée.",
+        "fingerprint": "a90210befa6f",
+        "invariants": "7c9b9e5c6ab2"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
