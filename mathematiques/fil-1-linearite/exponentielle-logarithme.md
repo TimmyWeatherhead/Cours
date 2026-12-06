@@ -503,6 +503,10 @@ for k in (0.03, 0.025):
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (maths-et-tiques) : Dériver une fonction exponentielle](https://youtu.be/XcMePHk6Ilk)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Étudier une fonction x ↦ eᵏˣ dans une situation concrète](https://youtu.be/lsLQwiB9Nrg)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Logarithme népérien : tout le cours en vidéo](https://youtu.be/VJns0RfVWGg)
+- [Vidéo — Yvan Monka (maths-et-tiques) : Déterminer un seuil pour une suite géométrique](https://youtu.be/fm1YBGcix0E)
 - [YouTube — fonction exponentielle, terminale](https://www.youtube.com/results?search_query=fonction+exponentielle+terminale+cours)
 - [YouTube — logarithme népérien, terminale](https://www.youtube.com/results?search_query=logarithme+n%C3%A9p%C3%A9rien+terminale+cours)
 - [YouTube — loi de refroidissement de Newton](https://www.youtube.com/results?search_query=loi+de+refroidissement+de+newton+exponentielle)
