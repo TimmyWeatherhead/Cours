@@ -162,7 +162,9 @@ $$\frac{117{,}7}{20} \approx 5{,}9 \text{ cm}$$
 
 > **Piège classique** : confondre masse et poids. Dans la vie courante, on dit « la pièce pèse 5 kg » ; en physique, on dit que sa **masse** vaut 5 kg et que son **poids** vaut $5 \times 9{,}81 = 49{,}1$ N. Une force s'exprime toujours en newtons : on convertit la masse en poids avant tout calcul de force.
 
-> **Piège n°2** : oublier une force, ou en inventer une. Sur une pièce posée, il y a au moins deux forces : le poids et la réaction de l'appui. Si un câble, une main ou un vérin touche la pièce, il faut l'ajouter. En revanche, « l'élan » ou « la vitesse » ne sont pas des forces. La méthode sûre est le diagramme objet-interaction : un trait par objet qui agit, une force par trait, et rien d'autre.
+> **Piège n°2** : oublier une force, ou en inventer une. Sur une pièce posée, il y a au moins deux forces : le poids et la réaction de l'appui. Si un câble, une main ou un vérin touche la pièce, il faut l'ajouter.
+>
+> En revanche, « l'élan » ou « la vitesse » ne sont pas des forces. La méthode sûre est le diagramme objet-interaction : un trait par objet qui agit, une force par trait, et rien d'autre.
 
 > **Piège n°3** : représenter deux forces qui se compensent par des flèches de longueurs différentes. Si l'objet est immobile, les flèches opposées doivent avoir **la même longueur** à l'échelle choisie. Une flèche de 5,9 cm face à une flèche de 4 cm signale une erreur de calcul ou d'échelle.
 
