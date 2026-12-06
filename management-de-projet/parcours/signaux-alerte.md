@@ -36,9 +36,9 @@ Les chiffres arrivent avec un mois de retard ; ces signaux arrivent avant :
 
 - Un seuil sans action associée ne sert à rien : la règle est « en dessous de X, on fait Y ».
 
-  - $\\boldsymbol{\\text{CPI} = \\dfrac{\\text{EV}}{\\text{AC}}} \\qquad \\text{seuil} : 0{,}95$
+  - $\boldsymbol{\text{CPI} = \dfrac{\text{EV}}{\text{AC}}} \qquad \text{seuil} : 0{,}95$
 
-- L'EAC donne la dérive en euros : $\\boldsymbol{\\text{EAC} = \\text{BAC} / \\text{CPI}}$ — c'est le chiffre qui déclenche la revue budget.
+- L'EAC donne la dérive en euros : $\boldsymbol{\text{EAC} = \text{BAC} / \text{CPI}}$ — c'est le chiffre qui déclenche la revue budget.
 
 - Les signaux comportementaux (jalons qui glissent, livrables flous, risques récurrents) devancent les chiffres d'un mois environ.
 
