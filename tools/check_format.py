@@ -76,6 +76,15 @@ DEMONSTRATION_OPENING = DEMONSTRATIONS['opening']
 DEMONSTRATION_CLOSING = DEMONSTRATIONS['closing']
 PYTHON_RUN = DEMONSTRATIONS['python']
 
+CALCULATIONS = RULES['calculation_steps']
+CALCULATION_OPENING = CALCULATIONS['opening']
+CALCULATION_CLOSING = CALCULATIONS['closing']
+CALCULATION_STEP = re.compile(CALCULATIONS['step'])
+CALCULATION_INDENT = ' ' * CALCULATIONS['continuation_indent']
+DETAIL_LEVELS = {level['rank']: level['name'] for level in CALCULATIONS['levels']}
+RESULT_LEVEL = CALCULATIONS['result_level']
+REQUIRED_DETAIL_LEVELS = CALCULATIONS['required_levels']
+
 WRITING = RULES['writing']
 WRITING_FOLDERS = WRITING['folders']
 PROGRAMME_MARKER = WRITING['programme_marker']
@@ -309,6 +318,7 @@ def check_common(course: Course, report: Report) -> None:
 
     check_heading_levels(course, report)
     check_demonstration_blocks(course, report)
+    check_calculation_blocks(course, report)
     check_katex(course, report)
     check_images_and_links(course, report)
 
@@ -326,6 +336,56 @@ def check_demonstration_blocks(course: Course, report: Report) -> None:
             opened = None
     if opened is not None:
         report.error('demonstration', course.name, opened, f'bloc « {DEMONSTRATION_OPENING} » jamais refermé par « {DEMONSTRATION_CLOSING} »')
+
+
+@dataclass
+class CalculationStep:
+    """One step of a « :::: calcul » block: its line, its detail level, whether it says something."""
+
+    line: int
+    level: int
+    filled: bool
+
+
+def check_calculation_blocks(course: Course, report: Report) -> None:
+    """Every « :::: calcul » block is closed and made of steps « - [level] … », the result last."""
+    opened: int | None = None
+    steps: list[CalculationStep] = []
+    for n, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(CALCULATION_OPENING):
+            if opened is not None:
+                report.error('calcul', course.name, opened, f'bloc « {CALCULATION_OPENING} » non refermé avant le suivant')
+            opened, steps = n, []
+        elif opened is None:
+            continue
+        elif stripped == CALCULATION_CLOSING:
+            check_calculation_steps(course, report, opened, steps)
+            opened = None
+        elif m := CALCULATION_STEP.match(line):
+            steps.append(CalculationStep(n, int(m.group(1)), bool((m.group(2) or '').strip())))
+        elif line.startswith(CALCULATION_INDENT) and stripped and steps:
+            steps[-1].filled = True
+        elif stripped:
+            report.error('calcul', course.name, n, f'ligne hors étape dans un calcul : chaque étape est une puce « - [niveau] … » (niveaux {", ".join(map(str, DETAIL_LEVELS))}), une suite de ligne est décalée de {len(CALCULATION_INDENT)} espaces')
+    if opened is not None:
+        report.error('calcul', course.name, opened, f'bloc « {CALCULATION_OPENING} » jamais refermé par « {CALCULATION_CLOSING} »')
+
+
+def check_calculation_steps(course: Course, report: Report, opened: int, steps: list[CalculationStep]) -> None:
+    """The levels are known, each step says something, the result comes last, the required levels are all there."""
+    choices = ' ; '.join(f'[{rank}] {name}' for rank, name in DETAIL_LEVELS.items())
+    for step in steps:
+        if step.level not in DETAIL_LEVELS:
+            report.error('calcul', course.name, step.line, f'niveau de détail [{step.level}] inconnu : {choices}')
+        if not step.filled:
+            report.error('calcul', course.name, step.line, 'étape vide : écrire la phrase ou la formule de cette étape')
+    if not steps or steps[-1].level != RESULT_LEVEL:
+        report.error('calcul', course.name, opened, f'la dernière étape d\'un calcul est le résultat, au niveau [{RESULT_LEVEL}] {DETAIL_LEVELS[RESULT_LEVEL]}')
+    levels = {step.level for step in steps}
+    for rank in REQUIRED_DETAIL_LEVELS:
+        if rank not in levels:
+            report.error('calcul', course.name, opened, f'aucune étape au niveau [{rank}] {DETAIL_LEVELS[rank]} : le lecteur qui le choisit ne verrait rien de plus')
 
 
 def check_heading_levels(course: Course, report: Report) -> None:
