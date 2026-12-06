@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Parc machines : M-A, M-B, A-B, A-C, B-C, C-D ; A, B, C, D impairs en orange ; en doublant A-B et C-D (pointillé), la tournée M, A, B, A, C, D, C, B, M passe partout</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Quatre sommets impairs</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Deux travées repassées</text>
+<circle cx="70" cy="200" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="170" cy="100" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="105.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="170" cy="300" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="290" cy="200" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="390" cy="200" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<line x1="87.0" y1="183.0" x2="153.0" y2="117.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="87.0" y1="217.0" x2="153.0" y2="283.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="170.0" y1="124.0" x2="170.0" y2="276.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="188.4" y1="115.4" x2="271.6" y2="184.6" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="188.4" y1="284.6" x2="271.6" y2="215.4" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="314.0" y1="200.0" x2="366.0" y2="200.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="244" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">degré 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="66" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="344" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="244" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="244" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 1</text>
+<circle cx="510" cy="200" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="610" cy="100" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="105.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="610" cy="300" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="305.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="730" cy="200" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="830" cy="200" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="205.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<line x1="527.0" y1="183.0" x2="593.0" y2="117.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="527.0" y1="217.0" x2="593.0" y2="283.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="610.0" y1="124.0" x2="610.0" y2="276.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="628.4" y1="115.4" x2="711.6" y2="184.6" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="628.4" y1="284.6" x2="711.6" y2="215.4" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="754.0" y1="200.0" x2="806.0" y2="200.0" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M610.0,124.0 Q580.0,200.0 610.0,276.0" fill="none" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M806.0,200.0 Q780.0,170.0 754.0,200.0" fill="none" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="560.0" cy="150.0" r="11" fill="#ea580c"/>
+<text
+x="560.0" y="154.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="626.0" cy="200.0" r="11" fill="#ea580c"/>
+<text
+x="626.0" y="204.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="583.0" cy="200.0" r="11" fill="#ea580c"/>
+<text
+x="583.0" y="204.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="670.0" cy="150.0" r="11" fill="#ea580c"/>
+<text
+x="670.0" y="154.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="780.0" cy="216.0" r="11" fill="#ea580c"/>
+<text
+x="780.0" y="220.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="780.0" cy="173.0" r="11" fill="#ea580c"/>
+<text
+x="780.0" y="177.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="670.0" cy="250.0" r="11" fill="#ea580c"/>
+<text
+x="670.0" y="254.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="560.0" cy="250.0" r="11" fill="#ea580c"/>
+<text
+x="560.0" y="254.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="370" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">M → A → B → A → C → D → C → B → M</text>
+</svg>
