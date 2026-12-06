@@ -15,11 +15,17 @@ resume: Passer d'un échantillon à une décision sur la machine : intervalle de
 
 ## Décider pour toute la machine avec quelques pièces
 
-On ne mesure jamais toute la production. On prélève un **échantillon** de quelques dizaines de pièces, et on doit pourtant dire quelque chose de **la machine** : où est son vrai réglage $\mu$, quelle est sa vraie dispersion $\sigma$, quel est son vrai taux de rebut $p$. Ces vraies valeurs restent inconnues ; l'échantillon n'en donne que des **estimations** $\bar{x}$, $s$, $f$, qui changeraient avec un autre échantillon.
+On ne mesure jamais toute la production. On prélève un **échantillon** de quelques dizaines de pièces, et l'on doit pourtant dire quelque chose de **la machine** :
+
+- **Les vraies valeurs.** Son réglage $\mu$, sa dispersion $\sigma$, son taux de rebut $p$ : elles restent inconnues.
+- **Les estimations.** L'échantillon donne $\bar{x}$, $s$ et $f$, qui changeraient avec un autre échantillon.
 
 ## Un intervalle plutôt qu'un nombre
 
-Dire « le réglage est 25,03 mm » est trop précis pour être honnête : un autre lot de 36 pièces aurait donné 25,028 ou 25,032. L'**intervalle de confiance** donne une fourchette de valeurs plausibles pour $\mu$, construite pour contenir le vrai réglage dans 95 % des échantillons. Sa largeur vient de la loi normale de la moyenne, vue au [chapitre précédent](loi-normale-echantillonnage.md) : la moyenne de $n$ pièces varie avec l'écart type $\sigma/\sqrt{n}$.
+Dire « le réglage est 25,03 mm » est trop précis pour être honnête : un autre lot de 36 pièces aurait donné 25,028 ou 25,032.
+
+- **Intervalle de confiance.** C'est une fourchette de valeurs plausibles pour $\mu$, construite pour contenir le vrai réglage dans 95 % des échantillons.
+- **Sa largeur.** Elle vient de la loi normale de la moyenne ([chapitre précédent](loi-normale-echantillonnage.md)) : la moyenne de $n$ pièces varie avec l'écart type $\sigma/\sqrt{n}$.
 
 ## Un test pour trancher
 
@@ -46,11 +52,15 @@ $$IC_{95} = \left[\bar{x} - 1{,}96\,\frac{\sigma}{\sqrt{n}} \ ;\ \bar{x} + 1{,}9
 
 Le nombre 1,96 vient de la loi $\mathcal{N}(0 \,; 1)$ : $P(-1{,}96 \leq Z \leq 1{,}96) = 0{,}95$. À 99 %, on prend 2,58.
 
-**Ce que cela représente.** Le dessin montre vingt échantillons de 36 pièces tirés d'une machine réglée exactement sur $\mu = 25{,}000$ mm, avec $\sigma = 0{,}012$ mm. Pour chacun, on calcule $\bar{x}$ (le point) et l'intervalle de demi-largeur
+**Ce que cela représente.**
 
-$$1{,}96 \times \frac{0{,}012}{\sqrt{36}} = 1{,}96 \times 0{,}002 \approx 0{,}0039 \text{ mm}$$
+- **Données.** Vingt échantillons de 36 pièces, tirés d'une machine réglée exactement sur $\mu = 25{,}000$ mm, avec $\sigma = 0{,}012$ mm.
+- **Méthode.** Pour chacun, on calcule $\bar{x}$ (le point) et l'intervalle de demi-largeur :
 
-Les intervalles bougent d'un échantillon à l'autre ; le vrai réglage, lui, reste fixe (trait vert). Dix-neuf intervalles sur vingt le contiennent. Le n° 9, de moyenne 25,0049 mm, le rate : c'est le risque de 5 % qu'on accepte.
+  $$1{,}96 \times \frac{0{,}012}{\sqrt{36}} = 1{,}96 \times 0{,}002 \approx 0{,}0039 \text{ mm}$$
+
+- **Résultat.** Dix-neuf intervalles sur vingt contiennent le vrai réglage (trait vert) ; le n° 9, de moyenne 25,0049 mm, le rate.
+- **Interprétation.** Les intervalles bougent, le vrai réglage reste fixe. Rater une fois sur vingt, c'est le risque de 5 % qu'on accepte.
 
 ![Vingt intervalles de confiance horizontaux, un par échantillon de 36 pièces, autour du vrai réglage μ = 25,000 en trait vert ; dix-neuf le traversent, le n° 9 (x̄ = 25,0049, en rouge) est entièrement à droite](img/est-ic.svg)
 
@@ -60,11 +70,12 @@ $$s^2 = \frac{1}{n-1}\sum_{i=1}^{n}\left(x_i - \bar{x}\right)^2$$
 
 Les écarts sont mesurés par rapport à $\bar{x}$, qui est calculée sur les mêmes pièces et colle donc à elles : ces écarts sont un peu trop petits. En moyenne, diviser par $n$ donne $\frac{n-1}{n}\sigma^2$ au lieu de $\sigma^2$ ; diviser par $n - 1$ corrige exactement ce défaut.
 
-**Ce que cela représente.** On a tiré 20 000 échantillons de 5 valeurs d'une loi de variance $\sigma^2 = 1$, et fait la moyenne des estimations. En divisant par $n = 5$, on trouve 0,795 en moyenne, proche de la théorie
+**Ce que cela représente.**
 
-$$\frac{n-1}{n} = \frac{4}{5} = 0{,}8$$
-
-En divisant par $n - 1 = 4$, on trouve 0,994, qui tombe sur la vraie variance (trait vert).
+- **Données.** 20 000 échantillons de 5 valeurs, tirés d'une loi de variance $\sigma^2 = 1$.
+- **Méthode.** On fait la moyenne des estimations, en divisant par $n = 5$ puis par $n - 1 = 4$.
+- **Résultat.** Diviser par $n$ donne 0,795 en moyenne, proche de la théorie $\frac{n-1}{n} = 0{,}8$ ; diviser par $n - 1$ donne 0,994.
+- **Interprétation.** Seule la division par $n - 1$ tombe sur la vraie variance (trait vert).
 
 ![Deux barres : diviser par n donne en moyenne 0,795, sous la vraie variance 1 ; diviser par n − 1 donne 0,994, au niveau de la vraie variance](img/est-variance.svg)
 
@@ -84,7 +95,12 @@ $$Z = \frac{\bar{x} - \mu_0}{\sigma / \sqrt{n}}$$
 
 Si $|Z| \leq 1{,}96$, on garde $H_0$. Si $|Z| > 1{,}96$, on rejette $H_0$ au seuil de 5 %.
 
-**Ce que cela représente.** Si $H_0$ est vraie, $Z$ suit la loi $\mathcal{N}(0 \,; 1)$ du dessin. La zone verte, entre −1,96 et 1,96, contient 95 % de l'aire : c'est là que tombe $Z$ pour une machine bien réglée. Les deux queues rouges, 2,5 % chacune, sont les zones de rejet. Rejeter à tort une machine correcte n'arrive donc que dans 5 % des cas : c'est le **seuil** du test.
+**Ce que cela représente.**
+
+- **Données.** Si $H_0$ est vraie, $Z$ suit la loi $\mathcal{N}(0 \,; 1)$ du dessin.
+- **Méthode.** On partage l'aire : une zone verte entre −1,96 et 1,96, deux queues rouges au-delà.
+- **Résultat.** La zone verte contient 95 % de l'aire ; chaque queue rouge, zone de rejet, en contient 2,5 %.
+- **Interprétation.** On ne rejette à tort une machine correcte que dans 5 % des cas : c'est le **seuil** du test.
 
 ![Courbe N(0 ; 1) : zone d'acceptation verte de 95 % entre −1,96 et 1,96, deux zones de rejet rouges de 2,5 % chacune au-delà](img/est-test.svg)
 
@@ -110,7 +126,13 @@ flowchart TB
     E --> F["Fiabilité : MTBF<br/>estimé sur échantillon"]
 ```
 
-Au lycée, on **calculait** des probabilités avec une loi dont on connaissait $\mu$ et $\sigma$. Ici, ces paramètres sont **inconnus** : on les estime sur l'échantillon, on chiffre l'incertitude de l'estimation, puis on **décide**. C'est le maillon qui transforme les maths en outil de décision qualité, l'objectif même de la fiche F115 : *« utiliser les outils de probabilités et statistiques pour les applications, en particulier en contrôle qualité »*. La [MSP](msp-capabilite.md) refait ce test à chaque prélèvement, sous forme de carte de contrôle.
+Au lycée, on **calculait** des probabilités avec une loi dont on connaissait $\mu$ et $\sigma$. Ici, ces paramètres sont **inconnus** :
+
+- **Estimer.** On les estime sur l'échantillon.
+- **Chiffrer.** On chiffre l'incertitude de l'estimation.
+- **Décider.** On décide, ce qui est l'objectif de la fiche F115 : *« utiliser les outils de probabilités et statistiques pour les applications, en particulier en contrôle qualité »*.
+
+La [MSP](msp-capabilite.md) refait ce test à chaque prélèvement, sous forme de carte de contrôle.
 
 # Exemple travaillé
 
@@ -145,7 +167,11 @@ print(f"Z = {(xbar - cible) / e:.1f}")
 
 ![Densités en mm : en gris la cloche des pièces (s = 0,012, centrée en 25,03), en bleu la cloche étroite de la moyenne de 36 pièces (σ/√n = 0,002), avec l'intervalle [25,026 ; 25,034] ; la cible 25,00 en rouge est loin à gauche](img/est-graphe-ex.svg)
 
-**Sur le graphe.** La cloche grise représente les pièces : elle est large (écart type 0,012) et déborde jusqu'à la cible. La cloche bleue représente la moyenne de 36 pièces : six fois plus étroite, elle ne s'étend que de 25,024 à 25,036 environ, et l'intervalle de confiance en est le segment central. La cible, à 25,00, est à 15 écarts types de la moyenne : aucune moyenne plausible ne s'en approche.
+**Sur le graphe.**
+
+- **Cloche grise.** Ce sont les pièces : elle est large (écart type 0,012) et déborde jusqu'à la cible.
+- **Cloche bleue.** C'est la moyenne de 36 pièces : six fois plus étroite, elle va de 25,024 à 25,036 environ. L'intervalle de confiance en est le segment central.
+- **Interprétation.** La cible, 25,00, est à 15 écarts types de la moyenne : aucune moyenne plausible ne s'en approche.
 
 # Pièges classiques
 
@@ -153,7 +179,9 @@ print(f"Z = {(xbar - cible) / e:.1f}")
 
 > **Piège n°2** : croire qu'un IC à 95 % signifie « $\mu$ a 95 % de chances d'être dedans ». Le vrai réglage est fixe ; c'est l'intervalle qui change d'un échantillon à l'autre. Sens exact : 95 % des intervalles ainsi calculés contiennent $\mu$, comme sur le dessin des vingt intervalles.
 
-> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'IC normal suppose $\sigma$ connu ou $n$ assez grand ($n \geq 30$). Pour un petit échantillon avec $\sigma$ estimé, il faut la loi de Student : le coefficient est plus grand (2,78 pour $n = 5$). Et « garder $H_0$ » ne prouve pas que la machine est centrée : cela dit seulement que l'échantillon ne permet pas d'affirmer le contraire.
+> **Piège n°3** : utiliser 1,96 sans vérifier les conditions. L'intervalle normal suppose $\sigma$ connu ou $n$ assez grand ($n \geq 30$). Pour un petit échantillon avec $\sigma$ estimé, il faut la loi de Student, au coefficient plus grand (2,78 pour $n = 5$).
+>
+> Et « garder $H_0$ » ne prouve pas que la machine est centrée : l'échantillon ne permet seulement pas d'affirmer le contraire.
 
 # Exercices corrigés
 
@@ -222,7 +250,11 @@ print("n mini :", math.ceil(1.96 ** 2 * f * (1 - f) / 0.0125 ** 2))
 
 ![Demi-largeur de l'intervalle d'une fréquence f = 0,07 en fonction de n : ±0,0500 pour n = 100, ±0,0250 pour n = 400, ±0,0125 pour n = 1600](img/est-graphe-ex1.svg)
 
-**Sur le graphe.** La courbe est $1{,}96\sqrt{0{,}07 \times 0{,}93/n}$, une fonction en $1/\sqrt{n}$. Le point de l'énoncé, $n = 400$, donne ±0,025. Pour passer à ±0,0125, il faut aller jusqu'à $n = 1600$ : la courbe s'aplatit, chaque gain de précision coûte de plus en plus de pièces.
+**Sur le graphe.**
+
+- **Courbe.** C'est $1{,}96\sqrt{0{,}07 \times 0{,}93/n}$, une fonction en $1/\sqrt{n}$.
+- **Points.** $n = 400$ donne ±0,025 ; pour ±0,0125, il faut $n = 1600$.
+- **Interprétation.** La courbe s'aplatit : chaque gain de précision coûte de plus en plus de pièces.
 
 ## Exercice 2 — Le réglage a-t-il bougé ?
 
@@ -280,7 +312,11 @@ print("Z =", round(Z, 2), " rejet :", abs(Z) > 1.96, " probabilité critique :",
 
 ![Courbe N(0 ; 1) avec les zones de rejet rouges au-delà de ±1,96 et un trait violet en Z = 2,5, dans la zone de rejet ; la queue au-delà de 2,5 vaut 0,0062](img/est-graphe-ex2.svg)
 
-**Sur le graphe.** Le trait violet, à $Z = 2{,}5$, tombe dans la zone de rejet de droite, au-delà de 1,96. L'aire violette à sa droite, 0,62 %, est la probabilité d'un écart aussi grand vers le haut si le réglage était resté sur 12,000 : trop faible pour croire au hasard.
+**Sur le graphe.**
+
+- **Trait violet.** À $Z = 2{,}5$, il tombe dans la zone de rejet de droite, au-delà de 1,96.
+- **Aire violette.** 0,62 % : la probabilité d'un écart aussi grand vers le haut si le réglage était resté sur 12,000.
+- **Interprétation.** C'est trop faible pour croire au hasard : on rejette $H_0$.
 
 ## Exercice 3 — Choisir entre deux machines (exercice pivot : réception d'un investissement)
 
@@ -357,7 +393,11 @@ for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 ![1. Intervalles de confiance des moyennes : X [17,9992 ; 18,0048] contient la cible 18,000, Y [18,0103 ; 18,0137] est loin à droite. 2. Cloches des pièces avec la tolérance 17,97 à 18,03 : X (6 × s = 0,060) remplit toute la tolérance, Y recentrée de −0,012 mm (6 × s = 0,036) tient largement dedans](img/est-graphe-ex3.svg)
 
-**Sur le graphe.** À gauche, l'intervalle bleu de X traverse le trait de la cible ; l'intervalle orange de Y est entièrement à droite, à 0,012 mm. À droite, on a recentré Y de −0,012 mm : sa cloche orange, étroite, s'éteint bien avant les limites de tolérance, alors que la cloche bleue de X touche les deux limites rouges.
+**Sur le graphe.**
+
+- **À gauche.** L'intervalle bleu de X traverse le trait de la cible ; l'intervalle orange de Y est entièrement à droite, à 0,012 mm.
+- **À droite.** Y recentré de −0,012 mm : sa cloche orange, étroite, s'éteint bien avant les limites. La cloche bleue de X touche les deux limites rouges.
+- **Interprétation.** Y, une fois recentré, est le meilleur fournisseur.
 
 **Décision : on choisit la machine Y et on décale son origine programme de −0,012 mm à la réception, parce que son décentrage se corrige par un simple réglage alors que la dispersion de X ($6s = 0{,}060$ mm) remplit déjà toute la tolérance et ne se corrige pas.**
 
