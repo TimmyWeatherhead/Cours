@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L'atelier : un tour disponible 100 heures par semaine et 60 kg de matière ; la pièce A demande 2 h de tour et 1 kg, rapporte 30 € ; la pièce B demande 1 h et 1 kg, rapporte 20 €</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux pièces, deux ressources limitées</text>
+<rect x="40" y="60" width="260" height="270" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="90" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Pièce A : axe épaulé</text>
+<rect x="80" y="125" width="70" height="56" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="150" y="137" width="90" height="32" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="70.0" y1="153.0" x2="252.0" y2="153.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="220" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">2 h de tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="246" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">1 kg de matière</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="280" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">profit 30 €</text>
+<rect x="330" y="60" width="260" height="270" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="90" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Pièce B : bague</text>
+<rect x="410" y="125" width="100" height="56" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="410" y="141" width="100" height="24" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="400.0" y1="153.0" x2="520.0" y2="153.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="220" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">1 h de tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="246" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">1 kg de matière</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="280" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">profit 20 €</text>
+<rect x="620" y="60" width="260" height="270" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="90" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Disponible par semaine</text>
+<rect x="660" y="115" width="180" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="138" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">tour : 100 h</text>
+<rect x="660" y="170" width="180" height="34" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="193" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">matière : 60 kg</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="250" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Combien de A (x)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="274" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">et de B (y) produire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="298" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pour gagner le plus ?</text>
+</svg>
