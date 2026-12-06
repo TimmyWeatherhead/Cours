@@ -7,7 +7,9 @@ ordre: 7
 resume: Vue de très près, une surface usinée est un relief de sillons et de creux. Le rugosimètre en relève le profil, que l'on résume par Ra, la hauteur moyenne des écarts, et Rz, la hauteur des pics et des creux. Ces paramètres décident du frottement, de l'étanchéité et de la durée de vie, et ils imposent le procédé de finition.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart-type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
+
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (état de surface, rugosimètre) et R2.04 « Mathématiques appliquées et outils scientifiques » (intégrale, valeur moyenne d'une fonction) ; la valeur moyenne d'une fonction est au programme de spécialité de terminale
 
 # Ce que la notion représente
 
@@ -24,7 +26,9 @@ L'**état de surface** décrit ce relief.
 
 ## Du relief au profil, puis à deux nombres
 
-Le **rugosimètre** promène un palpeur à pointe fine le long d'une ligne de la surface. Il enregistre la hauteur $y$ du relief en fonction de la position $x$ : c'est le **profil**. On ne garde pas toute la courbe : on la résume par des paramètres, surtout **Ra** et **Rz**, que le plan impose avec un symbole en forme de racine carrée.
+Le **rugosimètre** promène un palpeur à pointe fine le long d'une ligne de la surface. Il enregistre la hauteur $y$ du relief en fonction de la position $x$ : c'est le **profil**.
+
+On ne garde pas toute la courbe : on la résume par des paramètres, surtout **Ra** et **Rz**, que le plan impose avec un symbole en forme de racine carrée.
 
 ```mermaid
 flowchart TB
@@ -51,7 +55,7 @@ On résume ce profil avec 2 nombres.
 | longueur d'évaluation | longueur totale exploitée, 5 sections en général | 4 mm |
 | Ra | hauteur moyenne des écarts à la ligne moyenne | 0,74 µm |
 | Rz | moyenne, sur les 5 sections, de la hauteur pic + creux | 4,1 µm |
-| Rq | moyenne quadratique des écarts, l'écart-type du profil | 0,91 µm |
+| Rq | moyenne quadratique des écarts, l'écart type du profil | 0,91 µm |
 
 > **À retenir** : Ra est une moyenne, il lisse les extrêmes ; Rz mesure les pics et les creux. Deux profils de même Ra peuvent avoir des Rz très différents : Ra seul ne suffit pas à décrire une surface.
 
@@ -65,15 +69,25 @@ On place la ligne moyenne en $y = 0$. Sur la longueur d'évaluation $L$, Ra est 
 
 $$R_a = \frac{1}{L} \int_0^{L} |y(x)| \, \mathrm{d}x$$
 
-**Ce que cela représente.** Les aires coloriées entre le profil et la ligne moyenne, au-dessus comme en dessous, sont mises bout à bout. Ra est la hauteur du rectangle de longueur $L$ qui aurait la même aire. Sans la valeur absolue, les aires au-dessus et en dessous s'annuleraient, et l'on trouverait toujours 0 : c'est la définition même de la ligne moyenne.
+**Ce que cela représente.**
 
-## Rq, l'écart-type du profil
+- **Données.** Le profil $y(x)$ sur la longueur $L$, ligne moyenne en $y = 0$.
+- **Méthode.** On met bout à bout les aires coloriées, au-dessus comme en dessous : $A = \int_0^L |y(x)| \, \mathrm{d}x$.
+- **Résultat.** $R_a = A / L$ : la hauteur du rectangle de longueur $L$ qui a la même aire.
+- **Interprétation.** Sans la valeur absolue, les aires au-dessus et en dessous s'annuleraient, et l'on trouverait toujours 0 : c'est la définition même de la ligne moyenne.
 
-Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) des hauteurs du profil :
+## Rq, l'écart type du profil
+
+Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) des hauteurs du profil :
 
 $$R_q = \sqrt{\frac{1}{L} \int_0^{L} y(x)^2 \, \mathrm{d}x}$$
 
-**Ce que cela représente.** Les carrés donnent plus de poids aux grands écarts : un pic de 10 µm pèse 100 fois plus qu'un écart de 1 µm dans Rq, mais seulement 10 fois plus dans Ra. Rq est toujours au moins égal à Ra ; pour un profil d'usinage courant, il vaut environ 1,25 Ra.
+**Ce que cela représente.**
+
+- **Données.** Un pic de 10 µm et un écart de 1 µm.
+- **Méthode.** On compare leurs poids : $10 / 1 = 10$ dans Ra, $10^2 / 1^2 = 100$ dans Rq.
+- **Résultat.** $R_q \geq R_a$ toujours ; pour un profil d'usinage courant, $R_q \approx 1{,}25\,R_a$.
+- **Interprétation.** Les carrés donnent plus de poids aux grands écarts : Rq voit les pics que Ra écrase.
 
 ## Rz, la hauteur pic + creux
 
@@ -81,13 +95,22 @@ On découpe la longueur d'évaluation en 5 sections. Dans chaque section $i$, on
 
 $$R_z = \frac{1}{5} \sum_{i=1}^{5} \left( Z_{p,i} + Z_{v,i} \right)$$
 
-**Ce que cela représente.** Sur le profil de l'exemple, les 5 hauteurs valent 3,8 ; 4,8 ; 3,5 ; 4,6 et 3,9 µm. Leur moyenne donne $R_z \approx 4{,}1$ µm. Pour des surfaces usinées courantes, Rz vaut de 4 à 7 fois Ra ; un rapport bien plus grand signale des pics ou des rayures isolés.
+**Ce que cela représente.**
+
+- **Données.** Les 5 hauteurs de l'exemple : 3,8 ; 4,8 ; 3,5 ; 4,6 et 3,9 µm.
+- **Méthode.** On fait leur moyenne : $R_z = (3{,}8 + 4{,}8 + 3{,}5 + 4{,}6 + 3{,}9) / 5$.
+- **Résultat.** $R_z = 20{,}6 / 5 \approx 4{,}1$ µm.
+- **Interprétation.** Pour des surfaces usinées courantes, Rz vaut de 4 à 7 fois Ra ; un rapport bien plus grand signale des pics ou des rayures isolés.
 
 ![Rz sur 5 sections de 0,8 mm : dans chaque section, on additionne le plus haut pic et le plus profond creux, mesurés depuis la ligne moyenne ; Rz est la moyenne des 5 hauteurs, ici 4,1 µm, pour un Ra de 0,74 µm](img/rug-rz.svg)
 
 ## Chaque procédé a sa plage de Ra
 
-**Ce que cela représente.** L'échelle est logarithmique : chaque graduation double la précédente, comme les valeurs normalisées de Ra (0,1 ; 0,2 ; 0,4 ; 0,8 ; 1,6 ; 3,2 ; 6,3 µm). Le tournage courant donne de 1,6 à 6,3 µm ; la rectification de 0,2 à 0,8 µm ; le rodage et le polissage descendent sous 0,2 µm. Exiger un Ra, c'est donc choisir le procédé de finition.
+**Sur le schéma.**
+
+- **Échelle.** Elle est logarithmique : chaque graduation double la précédente, comme les valeurs normalisées de Ra (0,1 ; 0,2 ; 0,4 ; 0,8 ; 1,6 ; 3,2 ; 6,3 µm).
+- **Procédés.** Le tournage courant donne de 1,6 à 6,3 µm ; la rectification de 0,2 à 0,8 µm ; le rodage et le polissage descendent sous 0,2 µm.
+- **Interprétation.** Exiger un Ra, c'est donc choisir le procédé de finition.
 
 ![Ordres de grandeur de Ra selon le procédé, sur une échelle logarithmique : rodage et polissage 0,05 à 0,2 µm ; rectification 0,2 à 0,8 µm ; tournage et fraisage fins 0,8 à 1,6 µm ; électroérosion 1,6 à 4 µm ; tournage et fraisage 1,6 à 6,3 µm](img/rug-procedes.svg)
 
@@ -97,7 +120,7 @@ $$R_z = \frac{1}{5} \sum_{i=1}^{5} \left( Z_{p,i} + Z_{v,i} \right)$$
 | $L$ | longueur d'évaluation | 4 mm, soit 5 × 0,8 mm |
 | $\lambda_c$ | longueur de base (filtre) | 0,8 mm |
 | $R_a$ | moyenne des $\lvert y \rvert$ | 0,74 µm |
-| $R_q$ | moyenne quadratique, écart-type du profil | 0,91 µm |
+| $R_q$ | moyenne quadratique, écart type du profil | 0,91 µm |
 | $Z_{p,i}$, $Z_{v,i}$ | plus haut pic, plus profond creux de la section $i$ | 2,1 et 1,7 µm (section 1) |
 | $R_z$ | moyenne des 5 hauteurs pic + creux | 4,1 µm |
 
@@ -107,11 +130,11 @@ $$R_z = \frac{1}{5} \sum_{i=1}^{5} \left( Z_{p,i} + Z_{v,i} \right)$$
 flowchart TB
     T["Tolérancement<br/>ISO 1101 (Tle)"] --> R["État de surface :<br/>Ra, Rz (BUT)"]
     I["Intégrale,<br/>valeur moyenne (fil 1)"] --> R
-    E["Moyenne,<br/>écart-type (fil 4)"] --> R
+    E["Moyenne,<br/>écart type (fil 4)"] --> R
     R --> M["Contrôle géométrique<br/>sur MMT (BUT)"]
 ```
 
-Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart-type](../fil-4-statistiques/statistiques-descriptives.md) du profil, exactement comme pour une série de mesures.
+Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) du profil, exactement comme pour une série de mesures.
 
 La rugosité gêne aussi la mesure : une bille de palpeur de MMT de quelques millimètres « survole » les creux et ne voit que les sommets. Le [contrôle géométrique sur MMT](controle-geometrique-mmt.md) en tiendra compte dans le choix du palpeur et du nombre de points.
 
@@ -119,7 +142,9 @@ La rugosité gêne aussi la mesure : une bille de palpeur de MMT de quelques mil
 
 **La portée de roulement de l'arbre.** Sur l'arbre Ø 50 g6 du fil rouge, la portée qui reçoit la bague intérieure du roulement porte le symbole √ Ra 0,8 sur le plan. On la contrôle au rugosimètre.
 
-**Étape 1, pourquoi 0,8 µm.** Une portée tournée à Ra 3,2 µm garde des pics qui s'écrasent au montage et pendant le rodage : sur un arbre tourné, le diamètre utile peut perdre 2 à 4 µm, soit un quart de la tolérance g6 de 16 µm. Une portée polie à Ra 0,1 coûterait beaucoup plus cher sans gain pour un roulement. Ra 0,8 est le compromis, obtenu par **rectification**.
+**Étape 1, pourquoi 0,8 µm.** Une portée tournée à Ra 3,2 µm garde des pics qui s'écrasent au montage et pendant le rodage. Sur un arbre tourné, le diamètre utile peut perdre 2 à 4 µm, soit un quart de la tolérance g6 de 16 µm.
+
+Une portée polie à Ra 0,1 coûterait beaucoup plus cher sans gain pour un roulement. Ra 0,8 est le compromis, obtenu par **rectification**.
 
 **Étape 2, les conditions de mesure.** Pour un Ra attendu entre 0,1 et 2 µm, la norme fixe la longueur de base $\lambda_c = 0{,}8$ mm, et la longueur d'évaluation :
 
@@ -129,13 +154,33 @@ $$L = 5 \times 0{,}8 = 4 \text{ mm}$$
 
 **Étape 4, Rz pour vérifier.** Il affiche aussi $R_z = 4{,}1$ µm :
 
-$$\frac{R_z}{R_a} = \frac{4{,}1}{0{,}74} \approx 5{,}6$$
+:::: calcul Rapport Rz / Ra de la portée
+- [3] On compare les deux paramètres par leur quotient :
+
+  $$\frac{R_z}{R_a}$$
+
+- [4] On garde Rz avant arrondi : $R_z = 20{,}6 / 5 = 4{,}12$ µm.
+- [2] On remplace par les valeurs :
+
+  $$\frac{R_z}{R_a} = \frac{4{,}12}{0{,}74}$$
+
+- [4] La division donne 5,56…, que l'on arrondit au dixième.
+- [1] Résultat :
+
+  $$\frac{R_z}{R_a} \approx 5{,}6$$
+
+::::
 
 Le rapport est dans la plage habituelle de 4 à 7 : pas de pic isolé. Si l'on avait trouvé $R_z = 20$ µm avec le même Ra, une rayure ou une bavure aurait échappé à Ra.
 
 ![Exemple : profil relevé sur la portée de roulement, 4 mm en 5 sections de 0,8 mm ; Ra = 0,74 µm, sous la limite 0,8 µm ; Rz = 4,1 µm, soit 5,6 fois Ra : pas de pic isolé](img/rug-graphe-ex.svg)
 
-**Sur le graphe.** Le profil bleu oscille autour de la ligne moyenne, entre −2,8 et +2,4 µm. Les tirets gris marquent les 5 sections de 0,8 mm. Les aires coloriées entre le profil et la ligne moyenne donnent Ra ; aucune pointe ne sort nettement des autres.
+**Sur le graphe.**
+
+- **Profil bleu.** Il oscille autour de la ligne moyenne, entre −2,8 et +2,4 µm.
+- **Tirets gris.** Ils marquent les 5 sections de 0,8 mm.
+- **Aires coloriées.** Entre le profil et la ligne moyenne, elles donnent Ra.
+- **Interprétation.** Aucune pointe ne sort nettement des autres : le rapport Rz / Ra le confirme.
 
 # Pièges classiques
 
@@ -155,11 +200,19 @@ Un profil a la forme d'une dent de scie régulière : crêtes à +6 µm, creux �
 
 **Solution**
 
-La ligne moyenne est $y = 0$, par symétrie. Sur un quart de période, de 0 à 0,05 mm, $|y|$ monte en ligne droite de 0 à 6 µm. L'aire sous ce segment est celle d'un triangle :
+$R_a = 3$ µm et $R_z = 12$ µm, soit $R_z = 4 R_a$, dans la plage habituelle.
+
+::: demonstration
+
+**Données.** Profil triangulaire de crêtes à +6 µm et de creux à −6 µm, période 0,2 mm.
+
+**Raisonnement.** Démonstration directe : on calcule l'intégrale de $|y|$ sur un motif qui se répète, puis on lit Rz.
+
+Par symétrie, la ligne moyenne est $y = 0$. Sur un quart de période, de 0 à 0,05 mm, $|y|$ monte en ligne droite de 0 à 6 µm. L'intégrale est l'aire d'un triangle :
 
 $$\int_0^{0{,}05} |y| \, \mathrm{d}x = \frac{0{,}05 \times 6}{2} = 0{,}15$$
 
-Le profil répète ce même triangle sur chaque quart de période, donc la moyenne sur tout le profil est la moyenne sur un quart :
+Le profil répète ce triangle sur chaque quart de période, donc la moyenne sur tout le profil est la moyenne sur un quart :
 
 $$R_a = \frac{0{,}15}{0{,}05} = 3 \text{ µm}$$
 
@@ -167,20 +220,82 @@ Chaque section contient une crête à +6 et un creux à −6 :
 
 $$R_z = 6 + 6 = 12 \text{ µm}$$
 
-Ici $R_z = 4 R_a$, dans la plage habituelle.
+**Conclusion.** $R_a = 3$ µm, la moitié de la crête, et $R_z = 12$ µm.
+
+:::
+
+```python run
+N = 100_000
+periode, crete = 0.2, 6.0
+y = []
+for i in range(N):
+    x = (i / N) % periode / periode          # position dans la période, de 0 à 1
+    y.append(crete * (1 - 4 * abs(x - 0.5)))  # dent de scie de −6 à +6
+ra = sum(abs(v) for v in y) / N
+print(f"Ra = {ra:.2f} µm")
+print(f"Rz = {max(y) - min(y):.1f} µm")
+```
 
 ![Exercice 1 : profil triangulaire de crêtes à +6 µm et de creux à −6 µm ; les écarts au profil moyen forment des triangles ; leur hauteur moyenne vaut la moitié de la crête : Ra = 3 µm ; Rz = 6 + 6 = 12 µm](img/rug-graphe-ex1.svg)
 
-**Sur le graphe.** Les triangles coloriés entre la dent de scie et la ligne moyenne ont une hauteur moyenne de 3 µm, la moitié de la crête : ce sont les tirets violets à ± 3. La flèche orange couvre toute la hauteur, de −6 à +6 µm.
+**Sur le graphe.**
+
+- **Triangles coloriés.** Entre la dent de scie et la ligne moyenne, leur hauteur moyenne vaut 3 µm, la moitié de la crête.
+- **Tirets violets.** Ils sont à ± 3 µm : c'est Ra.
+- **Flèche orange.** Elle couvre toute la hauteur, de −6 à +6 µm : c'est Rz.
+- **Interprétation.** Pour un profil triangulaire, Ra vaut exactement la moitié de la crête.
 
 ## Exercice 2 — Même Ra, surfaces différentes
 
-Deux profils ont le même Ra de 1 µm. Le profil A est une sinusoïde d'amplitude $\pi/2 \approx 1{,}57$ µm et de période 1 mm. Le profil B est lisse sur 95 % de sa longueur, avec une pointe triangulaire de 21 µm de haut, large de 0,05 mm, chaque millimètre. Calculer Rq et Rz pour chacun. Quel profil est le plus dangereux pour un joint ?
+Deux profils ont le même Ra de 1 µm. Le profil A est une sinusoïde d'amplitude $\pi/2 \approx 1{,}57$ µm et de période 1 mm. Le profil B est lisse sur 95 % de sa longueur, avec une pointe triangulaire de 21 µm de haut, large de 0,05 mm, chaque millimètre.
+
+Calculer Rq et Rz pour chacun. Quel profil est le plus dangereux pour un joint ?
+
+**Solution**
+
+Pour A, $R_q \approx 1{,}11$ µm et $R_z \approx 3{,}1$ µm ; pour B, $R_q \approx 2{,}66$ µm et $R_z = 21$ µm, sept fois plus. Les carrés de Rq donnent tout leur poids aux pointes, comme l'écart type voit les valeurs extrêmes qu'une moyenne écrase.
+
+Le profil B est le plus dangereux : ses pointes usent la lèvre d'un joint et amorcent des fissures de fatigue. Ra seul ne les aurait pas montrées.
+
+::: demonstration Le profil sinusoïdal A
+
+**Données.** $y(x) = a \sin\left(\dfrac{2\pi x}{p}\right)$ avec $a = \pi / 2$ µm et $p = 1$ mm.
+
+**Raisonnement.** Démonstration directe par le calcul intégral sur une demi-période, où $y \geq 0$.
+
+Sur une demi-période, la valeur moyenne de $|y|$ est l'intégrale divisée par $p / 2$ :
+
+$$R_a = \frac{2}{p} \int_0^{p/2} a \sin\left(\frac{2\pi x}{p}\right) \mathrm{d}x$$
+
+Une primitive de $\sin\left(\frac{2\pi x}{p}\right)$ est $-\frac{p}{2\pi} \cos\left(\frac{2\pi x}{p}\right)$ :
+
+$$R_a = \frac{2a}{p} \times \frac{p}{2\pi} \left[ -\cos\left(\frac{2\pi x}{p}\right) \right]_0^{p/2}$$
+
+Le crochet vaut $-\cos \pi + \cos 0 = 2$ :
+
+$$R_a = \frac{2a}{p} \times \frac{p}{2\pi} \times 2 = \frac{2a}{\pi}$$
+
+Avec $a = \pi / 2$, on retrouve le Ra annoncé :
+
+$$R_a = \frac{2}{\pi} \times \frac{\pi}{2} = 1 \text{ µm}$$
+
+La moyenne de $\sin^2$ sur une période vaut $\frac{1}{2}$, donc :
+
+$$R_q = \frac{a}{\sqrt{2}} = \frac{\pi / 2}{\sqrt{2}} \approx 1{,}11 \text{ µm}$$
+
+La crête est à $+a$ et le creux à $-a$ :
+
+$$R_z = 2a = \pi \approx 3{,}1 \text{ µm}$$
+
+**Conclusion.** Pour le profil A, $R_a = 1$ µm, $R_q \approx 1{,}11$ µm et $R_z = \pi \approx 3{,}1$ µm ; le programme confirme ces valeurs et donne $R_q \approx 2{,}66$ µm et $R_z = 21$ µm pour B.
+
+:::
 
 ```python run
 import math
 
 N = 200_000
+
 
 def parametres(y):
     m = sum(y) / len(y)                 # ligne moyenne
@@ -189,6 +304,7 @@ def parametres(y):
     rq = math.sqrt(sum(v * v for v in e) / len(e))
     rz = max(e) - min(e)                # même hauteur dans chaque section
     return round(ra, 2), round(rq, 2), round(rz, 1)
+
 
 A = [math.pi / 2 * math.sin(2 * math.pi * i / N) for i in range(N)]
 B = []
@@ -200,21 +316,14 @@ print("A : Ra, Rq, Rz =", parametres(A))
 print("B : Ra, Rq, Rz =", parametres(B))
 ```
 
-**Solution**
-
-Le programme affiche $(1{,}0 \,; 1{,}11 \,; 3{,}1)$ pour A et $(1{,}0 \,; 2{,}66 \,; 21{,}0)$ pour B. Pour A, le calcul exact le confirme : une sinusoïde d'amplitude $a$ a pour valeur moyenne de $|y|$ le nombre $2a / \pi$, et pour écart-type $a / \sqrt{2}$ :
-
-$$R_a = \frac{2}{\pi} \times \frac{\pi}{2} = 1 \text{ µm}$$
-
-$$R_q = \frac{\pi / 2}{\sqrt{2}} \approx 1{,}11 \text{ µm}$$
-
-$$R_z = 2 \times \frac{\pi}{2} = \pi \approx 3{,}1 \text{ µm}$$
-
-Pour B, Rq vaut 2,66 µm : les carrés donnent tout leur poids aux pointes, comme l'écart-type voit les valeurs extrêmes qu'une moyenne écrase. Rz vaut 21 µm, sept fois plus que pour A. Le profil B est le plus dangereux : ses pointes usent la lèvre d'un joint et amorcent des fissures de fatigue. Ra seul ne les aurait pas montrées.
-
 ![Exercice 2 : deux profils de même Ra = 1 µm ; A, une sinusoïde d'amplitude 1,57 µm : Rq = 1,11 µm, Rz = 3,1 µm ; B, une surface lisse à 95 % avec une pointe de 21 µm par millimètre : Rq = 2,66 µm, Rz = 21 µm](img/rug-graphe-ex2.svg)
 
-**Sur le graphe.** Les deux profils sont dessinés à la même échelle. La sinusoïde bleue reste sous 2 µm ; le profil rouge est presque plat mais monte à 21 µm à chaque pointe. Les trois paramètres sous chaque profil montrent que seul Ra est identique.
+**Sur le graphe.**
+
+- **Échelle.** Les deux profils sont dessinés à la même échelle.
+- **Sinusoïde bleue.** Elle reste sous 2 µm.
+- **Profil rouge.** Presque plat, il monte à 21 µm à chaque pointe.
+- **Interprétation.** Des trois paramètres affichés sous chaque profil, seul Ra est identique.
 
 ## Exercice 3 — Choisir la finition (exercice pivot : gamme d'usinage de l'arbre)
 
@@ -227,17 +336,54 @@ L'arbre du carter porte trois zones : la portée de roulement, Ra 0,8 exigé ; l
 
 **Solution**
 
-1. On cherche, pour chaque zone, le procédé le moins fin qui passe sous la limite :
+1. On rectifie la portée de roulement ; on rectifie puis on superfinit la portée du joint ; le tournage suffit pour le corps.
+2. Non : le tournage fin donne un Ra trois fois trop grand. Le contrôle ne « rattrape » pas un état de surface : c'est la gamme d'usinage qui doit prévoir le bon procédé. La portée du joint est la plus chère de l'arbre, car elle demande deux opérations de finition.
 
-- portée de roulement : la rectification donne $0{,}6 \leq 0{,}8$ ; le tournage fin donne $1{,}2 > 0{,}8$. On rectifie.
-- portée du joint : la rectification donne $0{,}6 > 0{,}4$ ; seule la superfinition donne $0{,}15 \leq 0{,}4$. On rectifie puis on superfinit.
-- corps : le tournage suffit, avec Ra 2,5.
+::: demonstration
 
-2. Non : $1{,}2 > 0{,}4$, trois fois trop. Le contrôle ne « rattrape » pas un état de surface : c'est la gamme d'usinage qui doit prévoir le bon procédé. La portée du joint est la plus chère de l'arbre, car elle demande deux opérations de finition.
+**Données.** Limites : 0,8 µm (roulement), 0,4 µm (joint), 3,2 µm par défaut (corps). Procédés, du moins fin au plus fin : 2,5 ; 1,2 ; 0,6 ; 0,15 µm.
+
+**Raisonnement.** Raisonnement par disjonction de cas : pour chaque zone, on cherche le procédé le moins fin dont le Ra passe sous la limite.
+
+Cas de la portée de roulement. Le tournage fin ne passe pas, la rectification passe :
+
+$$1{,}2 > 0{,}8 \qquad 0{,}6 \leq 0{,}8$$
+
+Cas de la portée du joint. La rectification ne passe pas, seule la superfinition passe :
+
+$$0{,}6 > 0{,}4 \qquad 0{,}15 \leq 0{,}4$$
+
+Cas du corps. Le tournage passe déjà :
+
+$$2{,}5 \leq 3{,}2$$
+
+Pour la question 2, on compare le tournage fin à la limite du joint :
+
+$$\frac{1{,}2}{0{,}4} = 3$$
+
+**Conclusion.** Rectification pour le roulement, superfinition pour le joint, tournage pour le corps ; le tournage fin donne un Ra trois fois trop grand pour le joint.
+
+:::
+
+```python run
+procedes = [("tournage", 2.5), ("tournage fin", 1.2),
+            ("rectification", 0.6), ("superfinition", 0.15)]
+zones = {"portée de roulement": 0.8, "portée du joint": 0.4, "corps": 3.2}
+for zone, limite in zones.items():
+    choix = next(nom for nom, ra in procedes if ra <= limite)
+    print(f"{zone} (Ra ≤ {limite}) : {choix}")
+print(f"tournage fin / limite du joint = {1.2 / 0.4:.0f}")
+```
 
 ![Exercice 3 : Ra obtenu par chaque procédé de l'atelier (tournage 2,5 ; tournage fin 1,2 ; rectification 0,6 ; superfinition 0,15 µm) face aux exigences : la portée de roulement (Ra ≤ 0,8) accepte la rectification et la superfinition ; la portée de joint (Ra ≤ 0,4) n'accepte que la superfinition](img/rug-graphe-ex3.svg)
 
-**Sur le graphe.** Les deux tirets verticaux sont les limites des portées. Le point vert de la superfinition est à gauche des deux limites ; le point orange de la rectification passe sous 0,8 mais pas sous 0,4 ; les points rouges du tournage restent à droite des deux.
+**Sur le graphe.**
+
+- **Tirets verticaux.** Ce sont les limites des deux portées, 0,4 et 0,8 µm.
+- **Point vert.** La superfinition est à gauche des deux limites.
+- **Point orange.** La rectification passe sous 0,8 mais pas sous 0,4.
+- **Points rouges.** Les deux tournages restent à droite des deux limites.
+- **Interprétation.** Chaque limite élimine des procédés : la plus sévère impose le plus coûteux.
 
 # Ce qu'il faut retenir
 
@@ -246,7 +392,7 @@ L'arbre du carter porte trois zones : la portée de roulement, Ra 0,8 exigé ; l
   - $\boldsymbol{R_a = \dfrac{1}{L} \displaystyle\int_0^{L} |y(x)| \, \mathrm{d}x}$
 - Rz moyenne les hauteurs pic + creux de 5 sections ; il vaut en général de 4 à 7 fois Ra.
   - $\boldsymbol{R_z = \dfrac{1}{5} \displaystyle\sum_{i=1}^{5} (Z_{p,i} + Z_{v,i})}$
-- Un même Ra peut cacher des pointes : on vérifie Rz, ou Rq, l'écart-type du profil.
+- Un même Ra peut cacher des pointes : on vérifie Rz, ou Rq, l'écart type du profil.
 - Le Ra exigé choisit le procédé de finition ; il se fixe pour la fonction, avec ses conditions de mesure.
 
 # Récapitulatif / antisèche
