@@ -132,6 +132,19 @@ $$V \leftarrow p(V) \leftarrow p\big(p(V)\big) \leftarrow \cdots \leftarrow M$$
 
 ![Arbre des plus courts chemins depuis M en orange : M-A, A-B, B-C, B-D, C-K ; coûts définitifs M 0, A 3, B 5, C 6, D 9, K 8 ; les arêtes M-B, A-C, D-K restent grises](img/dij-arbre.svg)
 
+## Les cousins de Dijkstra
+
+Les logiciels de logistique cherchent chaque jour des plus courts chemins. Le poids d'un arc peut y être une distance, une durée ou un coût en euros. Deux variantes de Dijkstra y sont courantes.
+
+- **Bellman-Ford.** Il accepte les poids négatifs, comme une remise. Il applique la mise à jour à **tous** les arcs, et recommence $n - 1$ fois pour $n$ sommets. Il est plus lent, mais il ne déclare rien définitif trop tôt.
+- **A\*** (« A étoile »). Il ajoute à chaque coût une estimation $h(V)$ de ce qui reste à parcourir, par exemple la distance à vol d'oiseau jusqu'au but. Il explore d'abord les sommets qui vont dans la bonne direction : c'est l'idée des GPS.
+
+Le sommet choisi par A\* à chaque tour est celui qui rend le plus petit :
+
+$$\text{coût}(V) + h(V)$$
+
+Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra.
+
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $w(S, V)$ | poids de l'arête $S$–$V$ | 1 m entre B et C |
@@ -494,6 +507,8 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 | Reconstruire le chemin | remonter les prédécesseurs | Exercice 1 |
 | Obtenir tous les trajets d'un départ | un seul tableau complet | Exercice 1 |
 | Savoir si Dijkstra s'applique | poids tous positifs ou nuls | Exercice 2 |
+| Traiter des poids négatifs | Bellman-Ford : mise à jour de tous les arcs, $n - 1$ fois | Les cousins de Dijkstra |
+| Aller plus vite vers un but connu | A\* : plus petit $\text{coût}(V) + h(V)$ | Les cousins de Dijkstra |
 
 # Ressources et liens
 
@@ -501,4 +516,5 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 - [Vidéos : graphe pondéré et plus court chemin, terminale (YouTube)](https://www.youtube.com/results?search_query=graphe+pond%C3%A9r%C3%A9+plus+court+chemin+terminale)
 - [Vidéos : pourquoi Dijkstra échoue avec des poids négatifs (YouTube)](https://www.youtube.com/results?search_query=dijkstra+poids+n%C3%A9gatifs+bellman+ford)
 - [Maths-cours, algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
+- [P. Leleux, Les technologies graphes : plus court chemin, Dijkstra, A*, Bellman-Ford (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

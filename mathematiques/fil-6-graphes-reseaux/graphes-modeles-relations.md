@@ -9,7 +9,7 @@ resume: Un graphe remplace de longues phrases par des points et des traits. En c
 
 > **Fil rouge 6 (graphes & réseaux)** · **Point de départ du fil** · voisin de [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [chaînes, cycles et parcours eulériens](graphes-chaines-cycles-euler.md) (Tle), [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) (Tle), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe non orienté, sommet, arête, sommets adjacents, degré, ordre d'un graphe, graphe complet ; modéliser une situation par un graphe · les graphes ne figurent pas au programme de seconde (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe non orienté, sommet, arête, sommets adjacents, degré, ordre d'un graphe, graphe complet, graphe orienté, graphe pondéré ; modéliser une situation par un graphe · les graphes ne figurent pas au programme de seconde (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
 
 # Ce que la notion représente
 
@@ -42,6 +42,16 @@ Le **degré** d'un sommet est le nombre d'arêtes qui le touchent. Dans le dessi
 
 Le degré mesure l'importance d'un sommet dans le système. Un poste de degré élevé échange avec beaucoup d'autres : s'il s'arrête, beaucoup de flux s'arrêtent avec lui. Un sommet de degré 1 ne tient au reste que par un seul lien : ce lien est fragile.
 
+## Orienter et pondérer les arêtes
+
+Dans un atelier, deux postes voisins échangent souvent dans les deux sens. Ailleurs, une relation a un sens. Un site web peut renvoyer vers un autre sans que l'autre le cite en retour. Un convoyeur ne transporte les pièces que du poste 1 vers le poste 2.
+
+On dessine alors une flèche, qu'on appelle un **arc**. Un graphe dont les liaisons sont des arcs est un **graphe orienté**. Un graphe dont les liaisons portent un nombre est un **graphe pondéré** : ce nombre, le **poids**, peut être une distance, une durée, un coût ou un débit.
+
+Les réseaux qu'étudient les entreprises sont souvent les deux à la fois. Dans un réseau de transport, chaque arc a un sens et une durée. Dans un réseau social, un abonnement a un sens et un nombre de messages échangés. Le [cours sur Dijkstra](graphes-pondere-dijkstra.md) cherche le plus court chemin dans un graphe pondéré.
+
+Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Son tableau d'adjacence est donc presque entièrement rempli de zéros. Les logiciels ne gardent alors que la liste des liaisons qui existent : on parle de **matrice creuse**.
+
 ## Le vocabulaire
 
 | Terme | Définition | Exemple à l'atelier |
@@ -51,6 +61,9 @@ Le degré mesure l'importance d'un sommet dans le système. Un poste de degré �
 | degré d'un sommet | nombre d'arêtes qui le touchent | nombre de postes voisins |
 | sommet isolé | sommet de degré 0 | le poste 5, relié à personne |
 | graphe complet | tous les sommets reliés deux à deux | chaque poste communique avec chaque autre |
+| arc | liaison qui a un sens, dessinée par une flèche | un convoyeur du poste 1 vers le poste 2 |
+| graphe orienté | graphe dont les liaisons sont des arcs | le circuit des pièces dans l'atelier |
+| graphe pondéré | graphe dont chaque liaison porte un nombre, son poids | les temps de trajet entre les postes |
 
 > **À retenir** : un graphe, ce sont des sommets et des arêtes, rien d'autre. La position des points sur la feuille n'a aucun sens ; seule la liste des liaisons définit le graphe.
 
@@ -413,6 +426,7 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 | Compter les liaisons d'un groupe complet | $\frac{n(n-1)}{2}$ | Exercice 2 |
 | Repérer l'élément central | degré maximal, seul passage vers d'autres | Exemple travaillé |
 | Modéliser un montage | une arête par contact entre pièces | Exercice 3 |
+| Représenter une relation à sens unique ou chiffrée | arc (flèche), poids sur la liaison | Orienter et pondérer |
 
 # Ressources et liens
 
@@ -420,4 +434,5 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 - [Vidéos : la formule des degrés, lemme des poignées de main (YouTube)](https://www.youtube.com/results?search_query=lemme+des+poign%C3%A9es+de+main+graphe)
 - [Vidéos : graphe complet et nombre d'arêtes (YouTube)](https://www.youtube.com/results?search_query=graphe+complet+nombre+d%27ar%C3%AAtes)
 - [D. Müller, Introduction à la théorie des graphes (PDF)](https://www.apprendre-en-ligne.net/graphes/graphes.pdf)
+- [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 1 (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

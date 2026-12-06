@@ -9,7 +9,7 @@ resume: Suivre les arêtes sans lever le crayon. Une règle sur les degrés impa
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [sommets, arêtes, degrés](graphes-modeles-relations.md) · [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) (fil 2) · **Sert à** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, chaîne fermée, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chaînes de longueur $n$ lu dans $M^n$ · la condition d'Euler sur les chaînes eulériennes n'y figure pas : elle est donnée en approfondissement
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, chaîne fermée, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chaînes de longueur $n$ lu dans $M^n$ · la condition d'Euler sur les chaînes eulériennes et le cycle hamiltonien n'y figurent pas : ils sont donnés en approfondissement
 
 # Ce que la notion représente
 
@@ -194,6 +194,21 @@ Pour Königsberg, les degrés sont 3, 3, 5 et 3. Quatre sommets sont impairs :
 $$N_{\text{impairs}} = 4$$
 
 La promenade est impossible, quel que soit l'itinéraire essayé.
+
+### Passer par chaque sommet : le cycle hamiltonien
+
+Un technicien de maintenance ne cherche pas toujours à parcourir chaque travée. Souvent, il doit seulement **visiter chaque machine une fois** puis revenir à son point de départ. Les travées qu'il n'emprunte pas ne comptent pas.
+
+Une chaîne fermée qui passe **une seule fois par chaque sommet** s'appelle un **cycle hamiltonien**. La question ressemble à celle d'Euler, mais elle est bien plus difficile :
+
+- **Euler.** On regarde les degrés, et la réponse tombe en une ligne.
+- **Hamilton.** Aucune règle simple n'est connue. Il faut essayer les ordres de visite, et leur nombre explose avec le nombre de sommets.
+
+Pour $n$ sommets, un cycle fixé au départ laisse ranger les $n - 1$ autres sommets :
+
+$$N_{	ext{ordres}} = (n-1)!$$
+
+Avec 10 machines, cela fait déjà $9! = 362\,880$ ordres à essayer. C'est pourquoi les logiciels de tournées utilisent des méthodes approchées.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -505,6 +520,8 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 - Approfondissement : une chaîne eulérienne prend chaque arête une fois ; elle existe si le graphe est connexe avec 0 ou 2 sommets impairs.
   - $\boldsymbol{N_{\text{impairs}} \in \{0 \,;\, 2\}}$
 - Pour une tournée impossible, on double des arêtes entre sommets impairs voisins, deux par deux.
+- Approfondissement : un cycle hamiltonien passe une fois par chaque sommet ; aucune règle simple ne dit s'il existe.
+  - $\boldsymbol{N_{\text{ordres}} = (n-1)!}$
 
 # Récapitulatif / antisèche
 
@@ -516,6 +533,7 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 | Savoir si un parcours complet existe | connexe et 0 ou 2 sommets impairs | Approfondissement |
 | Choisir le départ et l'arrivée | les 2 sommets impairs | Exercice 3 |
 | Rendre une tournée possible | doubler une arête entre deux sommets impairs | Exemple travaillé |
+| Visiter chaque machine une fois | cycle hamiltonien, essais d'ordres de visite | Approfondissement |
 
 # Ressources et liens
 
@@ -523,4 +541,5 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 - [Vidéos : chaîne eulérienne, théorème d'Euler, terminale maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+eul%C3%A9rienne+th%C3%A9or%C3%A8me+euler+maths+expertes)
 - [Vidéos : matrice d'adjacence et nombre de chemins (YouTube)](https://www.youtube.com/results?search_query=matrice+d%27adjacence+nombre+de+chemins+puissance)
 - [Yvan Monka, les graphes (PDF)](https://www.maths-et-tiques.fr/telech/GraphesTESL1.pdf)
+- [Cours de graphes de CPGE : Euler, Hamilton, parcours et Dijkstra (SlideShare)](https://fr.slideshare.net/slideshow/cours-graphes1/94678181)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
