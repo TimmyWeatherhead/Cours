@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : plaque de largeur L = 100 ± 0,2 ; un trou à a = 25 ± 0,1 du bord gauche, un autre à b = 40 ± 0,1 du bord droit ; la distance entre trous vaut d = L − a − b = 35 mm</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la distance entre deux trous</text>
+<rect x="135" y="90" width="650.0" height="140" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="297.5" cy="160" r="16" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="297.5" y1="130.0" x2="297.5" y2="190.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<circle cx="525.0" cy="160" r="16" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="525.0" y1="130.0" x2="525.0" y2="190.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<line x1="135.0" y1="230.0" x2="135.0" y2="322.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="297.5" y1="176.0" x2="297.5" y2="322.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="525.0" y1="176.0" x2="525.0" y2="322.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="785.0" y1="230.0" x2="785.0" y2="322.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="135.0" y1="260.0" x2="297.5" y2="260.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.25" y="252.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">a = 25 ± 0,1</text>
+<line x1="525.0" y1="260.0" x2="785.0" y2="260.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="252.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">b = 40 ± 0,1</text>
+<line x1="297.5" y1="260.0" x2="525.0" y2="260.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="411.25" y="252.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">d = ?</text>
+<line x1="135.0" y1="310.0" x2="785.0" y2="310.0" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="332.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">L = 100 ± 0,2</text>
+</svg>
