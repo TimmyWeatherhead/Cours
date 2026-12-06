@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphes complets : 3 sommets, 3 arêtes ; 4 sommets, 6 arêtes ; 5 sommets, 10 arêtes ; 6 sommets, 15 arêtes, soit n(n − 1)/2</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Tous les sommets reliés deux à deux : n(n − 1)/2 arêtes</text>
+<circle cx="120.0" cy="92.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="97.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="187.54998149518622" cy="209.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="187.54998149518622" y="214.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="52.4500185048138" cy="209.00000000000003" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52.4500185048138" y="214.04000000000002" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<line x1="125.0" y1="100.7" x2="182.5" y2="200.3" stroke="#7c3aed" stroke-width="2"/>
+<line x1="115.0" y1="100.7" x2="57.5" y2="200.3" stroke="#7c3aed" stroke-width="2"/>
+<line x1="177.5" y1="209.0" x2="62.5" y2="209.0" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3 sommets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="308" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">3 × 2 / 2 = 3 arêtes</text>
+<circle cx="345.0" cy="92.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345.0" y="97.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="423.0" cy="170.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="423.0" y="175.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="345.0" cy="248.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345.0" y="253.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="267.0" cy="170.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="267.0" y="175.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<line x1="352.1" y1="99.1" x2="415.9" y2="162.9" stroke="#7c3aed" stroke-width="2"/>
+<line x1="345.0" y1="102.0" x2="345.0" y2="238.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="337.9" y1="99.1" x2="274.1" y2="162.9" stroke="#7c3aed" stroke-width="2"/>
+<line x1="415.9" y1="177.1" x2="352.1" y2="240.9" stroke="#7c3aed" stroke-width="2"/>
+<line x1="413.0" y1="170.0" x2="277.0" y2="170.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="337.9" y1="240.9" x2="274.1" y2="177.1" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4 sommets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="345" y="308" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">4 × 3 / 2 = 6 arêtes</text>
+<circle cx="570.0" cy="92.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="97.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="644.1824082710219" cy="145.8966744387541" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="644.1824082710219" y="150.9366744387541" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="615.8472496788129" cy="233.1033255612459" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615.8472496788129" y="238.1433255612459" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="524.1527503211871" cy="233.1033255612459" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.1527503211871" y="238.1433255612459" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="495.817591728978" cy="145.8966744387541" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.817591728978" y="150.9366744387541" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<line x1="578.1" y1="97.9" x2="636.1" y2="140.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="573.1" y1="101.5" x2="612.8" y2="223.6" stroke="#7c3aed" stroke-width="2"/>
+<line x1="566.9" y1="101.5" x2="527.2" y2="223.6" stroke="#7c3aed" stroke-width="2"/>
+<line x1="561.9" y1="97.9" x2="503.9" y2="140.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="641.1" y1="155.4" x2="618.9" y2="223.6" stroke="#7c3aed" stroke-width="2"/>
+<line x1="636.1" y1="151.8" x2="532.2" y2="227.2" stroke="#7c3aed" stroke-width="2"/>
+<line x1="634.2" y1="145.9" x2="505.8" y2="145.9" stroke="#7c3aed" stroke-width="2"/>
+<line x1="605.8" y1="233.1" x2="534.2" y2="233.1" stroke="#7c3aed" stroke-width="2"/>
+<line x1="607.8" y1="227.2" x2="503.9" y2="151.8" stroke="#7c3aed" stroke-width="2"/>
+<line x1="521.1" y1="223.6" x2="498.9" y2="155.4" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5 sommets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="308" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">5 × 4 / 2 = 10 arêtes</text>
+<circle cx="795.0" cy="92.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795.0" y="97.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="862.5499814951862" cy="131.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="862.5499814951862" y="136.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="862.5499814951862" cy="209.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="862.5499814951862" y="214.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="795.0" cy="248.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795.0" y="253.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="727.4500185048138" cy="209.00000000000003" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="727.4500185048138" y="214.04000000000002" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<circle cx="727.4500185048138" cy="131.0" r="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="727.4500185048138" y="136.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<line x1="803.7" y1="97.0" x2="853.9" y2="126.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="800.0" y1="100.7" x2="857.5" y2="200.3" stroke="#7c3aed" stroke-width="2"/>
+<line x1="795.0" y1="102.0" x2="795.0" y2="238.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="790.0" y1="100.7" x2="732.5" y2="200.3" stroke="#7c3aed" stroke-width="2"/>
+<line x1="786.3" y1="97.0" x2="736.1" y2="126.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="862.5" y1="141.0" x2="862.5" y2="199.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="857.5" y1="139.7" x2="800.0" y2="239.3" stroke="#7c3aed" stroke-width="2"/>
+<line x1="853.9" y1="136.0" x2="736.1" y2="204.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="852.5" y1="131.0" x2="737.5" y2="131.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="853.9" y1="214.0" x2="803.7" y2="243.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="852.5" y1="209.0" x2="737.5" y2="209.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="853.9" y1="204.0" x2="736.1" y2="136.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="786.3" y1="243.0" x2="736.1" y2="214.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="790.0" y1="239.3" x2="732.5" y2="139.7" stroke="#7c3aed" stroke-width="2"/>
+<line x1="727.5" y1="199.0" x2="727.5" y2="141.0" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6 sommets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="308" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">6 × 5 / 2 = 15 arêtes</text>
+</svg>

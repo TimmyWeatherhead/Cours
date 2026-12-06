@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pourquoi un sommet marqué est définitif : B est le moins cher des non-visités (5) ; tout autre chemin vers B sort de la zone verte par un sommet au moins aussi cher, C à 8, et finit donc à 8 ou plus</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le moins cher des non-visités ne peut plus baisser</text>
+<ellipse cx="220" cy="190" rx="170" ry="120" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="300" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">zone visitée (coûts définitifs)</text>
+<circle cx="130" cy="190" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="156" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="290" cy="120" r="24" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="125.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="86" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="520" cy="260" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="265.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="306" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">5 : le plus petit</text>
+<circle cx="560" cy="110" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="115.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="76" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">8</text>
+<line x1="152.0" y1="180.4" x2="268.0" y2="129.6" stroke="#059669" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.19017399176352" y="148.68611198117372" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<line x1="310.5" y1="132.5" x2="499.5" y2="247.5" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="411.2393633627489" y="184.42961733262675" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2</text>
+<line x1="314.0" y1="119.1" x2="536.0" y2="110.9" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.55586007388143" y="107.6882219947988" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
+<line x1="553.8" y1="133.2" x2="527.0" y2="233.9" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="507.53450602939813" y="179.47011747154687" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">poids ≥ 0</text>
+<rect x="640" y="150" width="260" height="150" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="180" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">autre chemin vers B :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="210" font-size="14" fill="#1f2937" text-anchor="middle">passe par C (8)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="240" font-size="14" fill="#1f2937" text-anchor="middle">coûte au moins 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="275" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">8 > 5 : B reste à 5 ✓</text>
+</svg>

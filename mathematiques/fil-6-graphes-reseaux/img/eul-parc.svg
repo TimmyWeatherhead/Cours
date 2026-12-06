@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan du parc vu de dessus : magasin M à gauche, zones A et B, zone C, zone D à droite, travées M-A, M-B, A-B, A-C, B-C, C-D et la nouvelle travée D-M qui fait le tour par le bas</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le parc machines vu de dessus</text>
+<rect x="30" y="54" width="860" height="326" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="90.0" y1="200.0" x2="300.0" y2="110.0" stroke="#9ca3af" stroke-width="16"/>
+<line x1="90.0" y1="200.0" x2="300.0" y2="260.0" stroke="#9ca3af" stroke-width="16"/>
+<line x1="300.0" y1="110.0" x2="300.0" y2="260.0" stroke="#9ca3af" stroke-width="16"/>
+<line x1="300.0" y1="110.0" x2="520.0" y2="185.0" stroke="#9ca3af" stroke-width="16"/>
+<line x1="300.0" y1="260.0" x2="520.0" y2="185.0" stroke="#9ca3af" stroke-width="16"/>
+<line x1="520.0" y1="185.0" x2="760.0" y2="185.0" stroke="#9ca3af" stroke-width="16"/>
+<path d="M90,250 V350 H760 V235" fill="none" stroke="#7c3aed" stroke-width="16"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425" y="340" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">nouvelle travée D–M</text>
+<rect x="30" y="174" width="120" height="52" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="205" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Magasin M</text>
+<rect x="240" y="84" width="120" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="115" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Zone A</text>
+<rect x="256" y="122" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="286" y="122" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="316" y="122" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="240" y="234" width="120" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="265" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Zone B</text>
+<rect x="256" y="272" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="286" y="272" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="316" y="272" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="460" y="159" width="120" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="190" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Zone C</text>
+<rect x="476" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="506" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="536" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="700" y="159" width="120" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="190" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Zone D</text>
+<rect x="716" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="746" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<rect x="776" y="197" width="20" height="8" fill="#2563eb" opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="74" font-size="12" fill="#374151" text-anchor="middle">gris = travée existante ; violet = travée ajoutée</text>
+</svg>

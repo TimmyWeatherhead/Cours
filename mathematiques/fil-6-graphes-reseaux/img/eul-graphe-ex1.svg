@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Königsberg : quatre sommets impairs, A 3, B 3, C 5, D 3. 2. Un huitième pont B-D : B et D deviennent pairs, il reste A et C impairs, départ et arrivée de la promenade</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Sept ponts : 4 sommets impairs</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Un 8e pont B–D : 2 impairs</text>
+<circle cx="230" cy="90" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="95.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="230" cy="290" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="120" cy="190" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="340" cy="190" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="72" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="318" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="194" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">degré 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="194" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">degré 3</text>
+<path d="M212.2,106.1 Q162.9,126.7 137.8,173.9" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M212.2,106.1 Q187.1,153.3 137.8,173.9" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M212.2,273.9 Q187.1,226.7 137.8,206.1" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M212.2,273.9 Q162.9,253.3 137.8,206.1" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="247.8" y1="106.1" x2="322.2" y2="173.9" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="247.8" y1="273.9" x2="322.2" y2="206.1" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="144.0" y1="190.0" x2="316.0" y2="190.0" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="690" cy="90" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="95.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="690" cy="290" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="295.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="580" cy="190" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="800" cy="190" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="195.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="72" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">degré 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="318" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">degré 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530" y="194" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">degré 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="194" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">degré 4</text>
+<path d="M672.2,106.1 Q622.9,126.7 597.8,173.9" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M672.2,106.1 Q647.1,153.3 597.8,173.9" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M672.2,273.9 Q647.1,226.7 597.8,206.1" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M672.2,273.9 Q622.9,253.3 597.8,206.1" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="707.8" y1="106.1" x2="782.2" y2="173.9" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="707.8" y1="273.9" x2="782.2" y2="206.1" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="604.0" y1="190.0" x2="776.0" y2="190.0" stroke="#6b7280" stroke-width="2.5"/>
+<path d="M707.8,273.9 Q724.8,217.8 782.2,206.1" fill="none" stroke="#7c3aed" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="734.9099080900553" y="233.58089889906083" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">8e pont</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="345" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">promenade impossible</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="345" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">promenade possible de A à C</text>
+</svg>

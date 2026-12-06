@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Réseau des tâches du réducteur : A réception 1 j, B usinage carter 6 j, C usinage arbre 4 j démarrent au début ; D traitement 2 j après B ; E assemblage 3 j après A, C et D ; F essais 1 j après E</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Chaque case est une tâche ; chaque flèche : « finir avant de commencer »</text>
+<path d="M106,200 C146,200 135.0,80 175.0,80" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="106.0" y1="200.0" x2="175.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M106,200 C146,200 135.0,320 175.0,320" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="282.0" y1="200.0" x2="345.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M282.0,80 C342.0,80 455.0,200 515.0,200" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M282.0,320 C342.0,320 455.0,200 515.0,200" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="452.0" y1="200.0" x2="515.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="622.0" y1="200.0" x2="675.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="782.0" y1="200.0" x2="821.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<rect x="34" y="180" width="72" height="40" rx="20" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="205" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Début</text>
+<rect x="178.0" y="48.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="86" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A · 1 j</text>
+<rect x="178.0" y="168.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="206" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">B · 6 j</text>
+<rect x="178.0" y="288.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="326" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">C · 4 j</text>
+<rect x="348.0" y="168.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="206" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">D · 2 j</text>
+<rect x="518.0" y="168.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="206" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">E · 3 j</text>
+<rect x="678.0" y="168.0" width="104" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="206" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">F · 1 j</text>
+<rect x="824" y="180" width="72" height="40" rx="20" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="205" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Fin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="128.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">réception</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="248.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">usinage carter</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="368.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">usinage arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="248.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">traitement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="248.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">assemblage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="248.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">essais</text>
+</svg>

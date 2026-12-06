@@ -1,0 +1,286 @@
+---
+titre: Graphes orientés et ordonnancement : PERT et chemin critique
+niveau: avance
+classe: BAC+2
+tags: [but-gmp, graphe orienté, ordonnancement, PERT, chemin critique, marge, planification]
+ordre: 4
+resume: Quand certaines tâches doivent finir avant que d'autres commencent, le graphe des tâches donne la date de fin du projet, la marge de chaque tâche et le chemin critique, la chaîne de tâches où le moindre retard décale la livraison.
+---
+
+> **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · [chaînes et cycles](graphes-chaines-cycles-euler.md) · **Sert à** : [arbres couvrants, coloration, affectation](graphes-applications-industrielles.md), [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) (management de projet), planification d'atelier
+
+# Ce que la notion représente
+
+## Des flèches qui imposent un ordre
+
+Pour livrer un réducteur, il faut usiner le carter, le traiter thermiquement, usiner l'arbre, recevoir les roulements, assembler, puis faire les essais. On ne peut pas assembler avant d'avoir le carter traité ; on ne peut pas traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » ont un **sens** : on les dessine par des flèches.
+
+Un graphe dont les arêtes ont un sens s'appelle un **graphe orienté** ; ses arêtes s'appellent des **arcs**. Ici, chaque case est une tâche avec sa durée, et chaque arc dit « la tâche de départ doit être finie pour que celle d'arrivée commence ».
+
+![Réseau des tâches du réducteur : A réception 1 j, B usinage carter 6 j, C usinage arbre 4 j partent du début ; D traitement 2 j après B ; E assemblage 3 j après A, C et D ; F essais 1 j après E ; puis la fin](img/pert-reseau.svg)
+
+Ce réseau est la méthode **PERT** (Program Evaluation and Review Technique), créée en 1958 pour planifier le programme de sous-marins Polaris. On le dessine ici avec les tâches dans les cases (on dit aussi méthode des potentiels) ; certains manuels mettent les tâches sur les flèches, le calcul est le même.
+
+## Ce que le réseau calcule
+
+Le réseau répond à trois questions :
+
+- **Quand le projet peut-il finir au plus tôt ?** L'assemblage E attend trois tâches ; il ne commence qu'à la fin de la plus tardive. En propageant ces attentes de gauche à droite, on obtient la date de fin.
+- **Quelle tâche peut prendre du retard ?** Certaines tâches finissent bien avant que la suite en ait besoin : elles ont du **jeu**, une **marge**.
+- **Où faut-il surveiller ?** Les tâches sans marge forment une chaîne du début à la fin : le **chemin critique**. Le moindre retard sur une de ces tâches retarde la livraison.
+
+```mermaid
+flowchart TB
+    R["Réseau des tâches<br/>et durées"] --> T["Dates au plus tôt<br/>(on avance : max)"]
+    T --> F["Date de fin<br/>du projet"]
+    F --> L["Dates au plus tard<br/>(on recule : min)"]
+    L --> M["Marges =<br/>tard − tôt"]
+    M --> C["Chemin critique :<br/>marges nulles"]
+```
+
+## Le chemin le plus long
+
+Avec Dijkstra, on cherchait le chemin **le plus court**. Ici, la date de fin est fixée par la chaîne de tâches dont la durée totale est **la plus longue** : tant qu'elle n'est pas finie, le projet ne l'est pas. Le chemin critique est donc le plus long chemin du début à la fin. Pour qu'il ait un sens, le graphe ne doit pas avoir de cycle : une tâche ne peut pas attendre sa propre fin.
+
+## Le vocabulaire
+
+| Terme | Signification | À l'atelier |
+|---|---|---|
+| tâche | une opération avec une durée | usinage, traitement, contrôle |
+| arc | contrainte « finir avant de commencer » | ordre de la gamme |
+| date au plus tôt | début le plus tôt possible d'une tâche | planning serré |
+| date au plus tard | début le plus tard sans retarder la fin | dernier moment pour lancer |
+| marge | retard possible sans décaler la fin | souplesse du planning |
+| chemin critique | chaîne de tâches à marge nulle | là où agir en priorité |
+
+> **À retenir** : le chemin critique est le chemin le plus long du début à la fin du réseau ; sa durée est la durée du projet. Il passe par les tâches à marge nulle, où le moindre retard décale la livraison ; les autres tâches ont du jeu.
+
+# Les formules
+
+## Les dates au plus tôt : le max en avançant
+
+Une tâche $Y$ ne peut commencer que lorsque **toutes** les tâches $X$ qui la précèdent (les arcs $X \to Y$) sont finies. La tâche $X$ finit à sa date de début plus sa durée $d(X)$. On prend donc la plus grande de ces fins :
+
+$$t_{\text{tôt}}(Y) = \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)$$
+
+Les tâches sans prédécesseur commencent à 0. On calcule de gauche à droite, dans l'ordre des flèches. La date de fin du projet est la plus grande fin de tâche.
+
+**Ce que cela représente.** L'assemblage E attend A (qui finit à 1), C (qui finit à 4) et D (qui finit à 8). Il commence au plus tôt à 8, la plus grande des trois fins : les flèches vertes convergent vers E et c'est la plus tardive qui décide.
+
+![Dates au plus tôt en vert : A, B, C à 0 ; D à 6 ; E à max(0 + 1 ; 0 + 4 ; 6 + 2) = 8 ; F à 11 ; fin du projet à 12 jours](img/pert-tot.svg)
+
+$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2) = 8$$
+
+## Les dates au plus tard : le min en reculant
+
+On part maintenant de la date de fin et on recule. Une tâche $X$ doit être finie avant que **chacune** de ses tâches suivantes $Y$ ne doive commencer. Elle doit donc finir au plus tard à la plus petite de leurs dates au plus tard, et commencer $d(X)$ plus tôt :
+
+$$t_{\text{tard}}(X) = \min_{X \to Y} \big( t_{\text{tard}}(Y) \big) - d(X)$$
+
+Les tâches sans suivante doivent finir à la date de fin du projet.
+
+**Ce que cela représente.** Les nombres violets se remplissent de droite à gauche. F doit finir à 12, donc commencer au plus tard à 11 ; E doit être finie à 11, donc commencer à 8 ; A, C et D doivent toutes être finies à 8.
+
+![Dates au plus tard en violet, calculées en reculant depuis 12 : F 11, E 8, D 6, C 4, A 7, B 0 ; les marges s'écrivent en bas de chaque case](img/pert-tard.svg)
+
+$$t_{\text{tard}}(C) = 8 - 4 = 4$$
+
+## La marge et le chemin critique
+
+La **marge** d'une tâche est l'écart entre son début au plus tard et son début au plus tôt :
+
+$$m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)$$
+
+C'est le nombre de jours dont la tâche peut glisser sans retarder la fin du projet (si les autres tâches restent à l'heure). Le chemin critique est formé des tâches de marge nulle :
+
+$$\text{chemin critique} = \{X : m(X) = 0\}$$
+
+**Ce que cela représente.** Le diagramme de Gantt place chaque tâche sur un axe des jours. Les tâches orange B, D, E, F s'enchaînent sans trou de 0 à 12 : c'est le chemin critique. A et C ont une barre hachurée après elles : leur marge, le jeu dont elles disposent.
+
+![Diagramme de Gantt : B usinage carter de 0 à 6, D traitement de 6 à 8, E assemblage de 8 à 11, F essais de 11 à 12 en orange ; A réception de 0 à 1 suivie de 7 jours de marge hachurée ; C usinage arbre de 0 à 4 suivi de 4 jours de marge](img/pert-gantt.svg)
+
+$$m(A) = 7 - 0 = 7 \qquad m(B) = 0 - 0 = 0$$
+
+| Symbole | Signification | Exemple à l'atelier |
+|---|---|---|
+| $X \to Y$ | $X$ doit finir avant que $Y$ commence | usinage carter → traitement |
+| $d(X)$ | durée de la tâche $X$ | 6 jours d'usinage |
+| $t_{\text{tôt}}(X)$ | début au plus tôt | l'assemblage au jour 8 |
+| $t_{\text{tard}}(X)$ | début au plus tard | l'arbre au plus tard au jour 4 |
+| $m(X)$ | marge de la tâche | 4 jours pour l'arbre |
+| $\max$, $\min$ | plus grand, plus petit | on avance avec max, on recule avec min |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    D["Dijkstra :<br/>plus court (Tle)"] --> N["PERT : chemin<br/>le plus long (BUT)"]
+    C["Chaînes,<br/>sans cycle (Tle)"] --> N
+    N --> A["Arbres couvrants,<br/>affectation (BUT)"]
+    N --> M["Management de projet :<br/>chemin critique"]
+```
+
+PERT reprend la mécanique de [Dijkstra](graphes-pondere-dijkstra.md) : on propage des dates sommet par sommet, dans un tableau ou sur le dessin. Mais on prend le **max** au lieu du min, parce qu'une tâche attend toutes celles qui la précèdent. La remontée des dates au plus tard ressemble à la remontée des prédécesseurs. Il faut un graphe sans cycle, comme on l'a vu avec les [chaînes et cycles](graphes-chaines-cycles-euler.md) : un cycle de tâches serait une attente sans fin.
+
+Le cours [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) applique ce calcul à un projet entier, avec le coût de chaque jour gagné. Le maillon suivant, les [applications industrielles des graphes](graphes-applications-industrielles.md), cherche d'autres optimums sur des graphes : relier tous les postes au moindre coût, planifier sans conflit, affecter les opérateurs.
+
+# Exemple travaillé
+
+**Le réducteur à livrer.** Les tâches et leurs durées (en jours) sont : A réception des roulements et de la roue (1), B usinage du carter (6), C usinage de l'arbre (4), D traitement thermique du carter (2, après B), E assemblage (3, après A, C et D), F essais au banc (1, après E). Quand peut-on livrer, et quelles tâches surveiller ?
+
+**Étape 1, les dates au plus tôt.** A, B et C n'ont pas de prédécesseur : elles commencent à 0. Puis, dans l'ordre des flèches :
+
+$$t_{\text{tôt}}(D) = 0 + 6 = 6$$
+
+$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2) = 8$$
+
+$$t_{\text{tôt}}(F) = 8 + 3 = 11$$
+
+Le projet finit au plus tôt à :
+
+$$11 + 1 = 12 \text{ jours}$$
+
+**Étape 2, les dates au plus tard.** On recule depuis 12. F n'a pas de suivante : $t_{\text{tard}}(F) = 12 - 1 = 11$. Puis :
+
+$$t_{\text{tard}}(E) = 11 - 3 = 8$$
+
+$$t_{\text{tard}}(D) = 8 - 2 = 6 \qquad t_{\text{tard}}(C) = 8 - 4 = 4 \qquad t_{\text{tard}}(A) = 8 - 1 = 7$$
+
+$$t_{\text{tard}}(B) = 6 - 6 = 0$$
+
+**Étape 3, les marges.** On soustrait les deux dates de chaque tâche :
+
+| Tâche | tôt | tard | marge |
+|---|---|---|---|
+| A réception | 0 | 7 | 7 |
+| B usinage carter | 0 | 0 | **0** |
+| C usinage arbre | 0 | 4 | 4 |
+| D traitement | 6 | 6 | **0** |
+| E assemblage | 8 | 8 | **0** |
+| F essais | 11 | 11 | **0** |
+
+**Étape 4, le chemin critique.** Les tâches de marge nulle sont B, D, E et F. Elles forment la chaîne B → D → E → F, dont la durée est bien celle du projet :
+
+$$6 + 2 + 3 + 1 = 12 \text{ jours} \quad ✓$$
+
+On vérifie que c'est le plus long chemin : A → E → F dure 1 + 3 + 1 = 5 jours et C → E → F dure 4 + 3 + 1 = 8 jours, moins que 12.
+
+**Étape 5, conclure pour l'atelier.** Tout retard sur l'usinage du carter, le traitement, l'assemblage ou les essais décale la livraison. La réception peut glisser d'une semaine (7 jours de marge), l'usinage de l'arbre de 4 jours.
+
+![Réseau complet : chaque case porte la date au plus tôt en vert, au plus tard en violet et la marge ; B, D, E, F en orange avec marge 0 forment le chemin critique de 12 jours ; A a 7 jours de marge, C en a 4](img/pert-graphe-ex.svg)
+
+**Sur le graphe.** Chaque case reprend le tableau de l'étape 3 : vert à gauche pour la date au plus tôt, violet à droite pour la date au plus tard, marge en dessous. Les cases orange B, D, E, F sont celles où les deux nombres sont égaux, et les flèches orange les relient du début à la fin. Les cases A et C ont deux nombres différents : 0 et 7 pour A, 0 et 4 pour C, d'où leurs marges.
+
+# Pièges classiques
+
+> **Piège classique** : prendre le min en avançant. Une tâche ne commence pas quand la **première** de ses tâches précédentes est finie, mais quand **toutes** le sont. Avec le min, l'assemblage commencerait au jour 1, à la fin de la réception, alors que le carter ne sort du traitement qu'au jour 8 : on assemblerait sans carter. On avance avec le **max**, on recule avec le **min**.
+
+> **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Si l'on ajoutait trois contrôles d'un jour chacun avant l'assemblage en parallèle de B et D, cette chaîne de 3 tâches durerait 3 jours, moins que les 8 jours de B → D : elle ne serait pas critique malgré son nombre de tâches.
+
+> **Piège n°3** : croire que deux tâches qui se suivent ont chacune leur marge. Si une branche non critique contient X puis Y, et que le calcul donne 4 jours de marge à X et 4 jours à Y, ce sont **les mêmes** 4 jours : si X prend 4 jours de retard, Y n'a plus aucune marge, et le moindre retard de Y décale la livraison. Après chaque retard consommé, on refait le calcul des dates.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Qui fixe le début de l'assemblage ?
+
+Deux tâches arrivent à l'assemblage : M dure 10 jours et commence au jour 0 ; N dure 3 jours et ne peut commencer qu'au jour 6.
+
+1. Quand l'assemblage peut-il commencer ?
+2. Quelle tâche est critique ? Quelle est la marge de l'autre ?
+
+**Solution**
+
+1. M finit à 10 et N finit à 6 + 3 = 9. L'assemblage attend les deux :
+
+   $$t_{\text{tôt}}(\text{assemblage}) = \max(0 + 10 \,;\, 6 + 3) = \max(10 \,;\, 9) = 10$$
+
+2. M fixe la date : elle est critique. N pourrait finir au jour 10 au lieu de 9 sans rien changer : sa marge est de 1 jour.
+
+   $$m(N) = (10 - 3) - 6 = 1$$
+
+![Gantt : M de 0 à 10 en orange, N de 6 à 9 en bleu suivie d'un jour de marge hachuré, l'assemblage démarre à 10 ; trait rouge à max(10 ; 9) = 10](img/pert-graphe-ex1.svg)
+
+**Sur le graphe.** La barre M finit au jour 10, la barre N au jour 9 : le trait rouge tombe au bout de M, et l'assemblage commence là. La hachure qui suit N mesure 1 jour, la marge calculée à la question 2. Si N prenait 2 jours de retard, sa barre dépasserait le trait rouge et l'assemblage reculerait.
+
+## Exercice 2 — Un retard sur le carter ou sur l'arbre ?
+
+Dans le réducteur de l'exemple, deux incidents sont possibles.
+
+1. L'usinage du carter B prend 7 jours au lieu de 6. Quand livre-t-on ?
+2. L'usinage de l'arbre C prend 7 jours au lieu de 4. Quand livre-t-on ?
+
+**Solution**
+
+1. B est critique. On refait les dates au plus tôt : D commence à 7 et finit à 9 ; E commence à $\max(1 \,;\, 4 \,;\, 9) = 9$ ; F commence à 12 ; la fin passe à :
+
+   $$9 + 3 + 1 = 13 \text{ jours}$$
+
+   La livraison glisse d'un jour : un jour de retard sur une tâche critique est un jour de retard sur le projet.
+
+2. C a une marge de 4 jours. Avec 7 jours, C finit au jour 7, avant D qui finit au jour 8 : E commence toujours à $\max(1 \,;\, 7 \,;\, 8) = 8$ et la fin reste à 12 jours. Les 3 jours de retard sont absorbés par la marge, et il reste 1 jour de marge à C.
+
+![1. Gantt avec B à 7 jours : B, D, E, F décalés, fin à 13 jours. 2. Gantt avec C à 7 jours : C finit à 7, avant D (8), la fin reste à 12 jours, il reste un jour de marge hachuré après C](img/pert-graphe-ex2.svg)
+
+**Sur le graphe.** Dans le dessin 1, la barre B s'allonge d'un jour et pousse D, E et F : le trait rouge de fin passe de 12 à 13. Dans le dessin 2, la barre C s'allonge jusqu'au jour 7, mais l'assemblage E attend toujours D qui finit à 8 : le trait rouge reste à 12, et la hachure après C est réduite à 1 jour. Le chemin critique dicte les priorités de l'atelier.
+
+## Exercice 3 — Livrer en 10 jours au lieu de 12 (exercice pivot : gestion de production)
+
+Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-traiter le traitement thermique (D passe de 2 à 1 jour, pour 400 €) et faire des heures supplémentaires sur l'usinage du carter (B gagne 1 jour pour 800 €, au plus 2 jours).
+
+![Coupe du réducteur : le carter (tâches B et D), l'arbre (tâche C), les roulements et la roue reçus (tâche A) ; encadré : E assemblage 3 j, F essais au banc 1 j, délai demandé 10 jours au lieu de 12](img/pert-reducteur.svg)
+
+1. Pourquoi ne servirait-il à rien d'accélérer l'usinage de l'arbre C ?
+2. Quelle est la façon la moins chère de gagner 2 jours ?
+3. Peut-on descendre à 9 jours ? À quel prix, et quelle tâche devient alors presque critique ?
+
+**Solution**
+
+1. C n'est pas sur le chemin critique (marge 4). La raccourcir libère du jeu, mais l'assemblage attend toujours le carter : la fin reste à 12 jours.
+
+2. On ne gagne qu'en raccourcissant le chemin critique B → D → E → F. Le jour le moins cher est D (400 €) : B + D passe de 8 à 7 jours, la fin à 11 jours. Il reste à gagner un jour sur B (800 €) : B + D passe à 6 jours, toujours plus que C (4 jours), et la fin passe à :
+
+   $$5 + 1 + 3 + 1 = 10 \text{ jours}$$
+
+   Coût total :
+
+   $$400 + 800 = 1\,200 \text{ €}$$
+
+   L'autre façon, 2 jours sur B, coûterait 1 600 €.
+
+3. Un second jour sur B (800 €) donne B + D = 5 jours et une fin à 9 jours, pour 2 000 € au total. C dure 4 jours : sa marge n'est plus que de 1 jour. Gagner un jour de plus demanderait aussi d'accélérer C : le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
+
+![1. Courbe de la durée du projet en fonction de la dépense : 12 jours pour 0 €, 11 jours pour 400 €, 10 jours pour 1 200 €, 9 jours pour 2 000 €. 2. Gantt à 10 jours : B 5 j puis D 1 j, C 4 j avec 2 jours de marge, E et F jusqu'au jour 10](img/pert-graphe-ex3.svg)
+
+**Sur le graphe.** Le dessin 1 relie les plans calculés : le premier jour coûte 400 €, chacun des suivants 800 €. Le point vert est l'objectif de 10 jours pour 1 200 € (question 2). Dans le dessin 2, le Gantt à 10 jours montre B (5 j) puis D (1 j) en orange jusqu'au jour 6, et C (4 j) suivi de 2 jours de marge : la branche du carter reste critique, mais l'arbre n'est plus loin derrière.
+
+# Ce qu'il faut retenir
+
+- Un graphe orienté de tâches porte les contraintes « finir avant de commencer » ; il ne doit pas avoir de cycle.
+- Les dates au plus tôt se calculent en avançant avec le max.
+  - $\boldsymbol{t_{\text{tôt}}(Y) = \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)}$
+- Les dates au plus tard se calculent en reculant avec le min.
+  - $\boldsymbol{t_{\text{tard}}(X) = \min_{X \to Y} t_{\text{tard}}(Y) - d(X)}$
+- La marge est le retard possible d'une tâche sans décaler la fin.
+  - $\boldsymbol{m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)}$
+- Le chemin critique, plus long chemin du réseau, relie les tâches de marge nulle ; pour finir plus tôt, on raccourcit ses tâches, en commençant par la moins chère, puis on recalcule.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Savoir quand une tâche peut commencer | max des fins des tâches précédentes | Les formules |
+| Connaître la durée du projet | plus grande fin de tâche | Exemple travaillé |
+| Savoir le dernier moment pour lancer une tâche | min des dates au plus tard suivantes, moins la durée | Les formules |
+| Savoir ce qui peut attendre | marge = tard − tôt | Exercice 2 |
+| Trouver les tâches à surveiller | marge nulle : chemin critique | Exemple travaillé |
+| Raccourcir le projet | comprimer les tâches critiques, la moins chère d'abord | Exercice 3 |
+
+# Ressources et liens
+
+- [Vidéos : méthode PERT, dates au plus tôt et au plus tard (YouTube)](https://www.youtube.com/results?search_query=m%C3%A9thode+PERT+date+au+plus+t%C3%B4t+au+plus+tard)
+- [Vidéos : chemin critique et marges, exercice corrigé (YouTube)](https://www.youtube.com/results?search_query=chemin+critique+marge+totale+exercice+corrig%C3%A9)
+- [Vidéos : diagramme de Gantt et ordonnancement d'atelier (YouTube)](https://www.youtube.com/results?search_query=diagramme+de+gantt+ordonnancement+atelier)
+- [Wikipédia, chemin critique](https://fr.wikipedia.org/wiki/Chemin_critique)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

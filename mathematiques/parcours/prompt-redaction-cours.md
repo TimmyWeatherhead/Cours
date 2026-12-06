@@ -33,7 +33,7 @@ Chaque chapitre répond à trois questions :
 2. **À quoi ça sert ?** Vers quelles notions elle mène, et **où elle sert dans le métier** (usinage, contrôle, mécanique, métrologie, fiabilité…).
 3. **Qu'est-ce que ça représente ?** La notion est d'abord **expliquée et dessinée**, puis formulée.
 
-Les 5 fils rouges :
+Les 6 fils rouges :
 
 | # | Fil rouge | Dossier | Idée directrice | Aboutissement GMP |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Les 5 fils rouges :
 | 3 | Trigonométrie & angles | `fil-3-trigonometrie` | Tourner, projeter, décomposer | Transmissions, vibrations, complexes |
 | 4 | Incertitude & statistiques | `fil-4-statistiques` | Mesurer et décider avec des données imparfaites | Métrologie, MSP, fiabilité |
 | 5 | Logique & algorithmique | `fil-5-algorithmique` | Rendre un calcul exécutable | Programmation, dichotomie, moindres carrés |
+| 6 | Graphes & réseaux | `fil-6-graphes-reseaux` | Dessiner les relations d'un système pour l'optimiser | PERT, programmation linéaire, stocks, files d'attente |
 
 Maillons de chaque fil :
 

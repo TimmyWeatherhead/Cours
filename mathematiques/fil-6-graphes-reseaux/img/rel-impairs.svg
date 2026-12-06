@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Ajouter une arête change la parité de deux degrés à la fois. 2. Degrés 1, 2, 2, 2 : somme 7 impaire, aucun graphe possible</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Une arête de plus : deux degrés bougent</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Degrés 1, 2, 2, 2 : impossible</text>
+<circle cx="100" cy="160" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="165.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">U</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="199" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">2 → 3</text>
+<circle cx="360" cy="160" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="165.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="199" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1 → 2</text>
+<circle cx="230" cy="90" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="95.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">W</text>
+<circle cx="230" cy="250" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="255.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
+<line x1="119.4" y1="149.6" x2="210.6" y2="100.4" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="118.1" y1="172.5" x2="211.9" y2="237.5" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="340.6" y1="149.6" x2="249.4" y2="100.4" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="122.0" y1="160.0" x2="338.0" y2="160.0" stroke="#ea580c" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="150.68" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">nouvelle arête</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="320" font-size="13" fill="#374151" text-anchor="middle">U devient impair, V devient pair :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">le nombre de sommets impairs reste pair</text>
+<rect x="520" y="70" width="340" height="260" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="110" font-size="14" fill="#1f2937" text-anchor="start">deg(P) = 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="140" font-size="14" fill="#1f2937" text-anchor="start">deg(Q) = 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="170" font-size="14" fill="#1f2937" text-anchor="start">deg(R) = 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="200" font-size="14" fill="#1f2937" text-anchor="start">deg(S) = 2</text>
+<line x1="550.0" y1="222.0" x2="830.0" y2="222.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="250" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">somme = 7, nombre impair</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="280" font-size="13" fill="#374151" text-anchor="start">or la somme vaut 2 × arêtes, toujours paire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="312" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">→ aucun graphe n'a ces degrés</text>
+</svg>
