@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+<title>Water-Scrum-Fall : cahier des charges gelé, sprints, recette séparée, une production par an ; délai de 8 mois contre 0,5 mois</title>
+<defs>
+<marker id="fl9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round;}
+.t{font-size:16px;font-weight:bold;}
+.b{font-size:13px;}
+.n{font-size:13px;fill:#374151;}
+.v{font-size:14px;font-weight:bold;}
+</style>
+<rect x="4" y="4" width="912" height="472" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="42" class="t">1. Ce que « nous faisons Scrum » veut dire ici en réalité (Water-Scrum-Fall)</text>
+
+<rect x="30" y="70" width="180" height="96" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="120" y="98" class="b" text-anchor="middle" font-weight="bold">Cahier des charges</text>
+<text x="120" y="118" class="b" text-anchor="middle">gelé avant le sprint 1</text>
+<text x="120" y="140" class="b" text-anchor="middle" fill="#6b7280">214 points signés</text>
+
+<rect x="250" y="70" width="180" height="96" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="340" y="98" class="b" text-anchor="middle" font-weight="bold">6 sprints « Scrum »</text>
+<text x="340" y="118" class="b" text-anchor="middle">190 points Terminés</text>
+<text x="340" y="140" class="b" text-anchor="middle" fill="#6b7280">avril → juin</text>
+
+<rect x="470" y="70" width="180" height="96" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="560" y="98" class="b" text-anchor="middle" font-weight="bold">Recette séparée</text>
+<text x="560" y="118" class="b" text-anchor="middle">équipe test externe</text>
+<text x="560" y="140" class="b" text-anchor="middle" fill="#6b7280">juillet → novembre</text>
+
+<rect x="690" y="70" width="180" height="96" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="780" y="98" class="b" text-anchor="middle" font-weight="bold">1 mise en production</text>
+<text x="780" y="118" class="b" text-anchor="middle">mi-décembre</text>
+<text x="780" y="140" class="b" text-anchor="middle" fill="#6b7280">45 points refaits</text>
+
+<line x1="210" y1="118" x2="246" y2="118" stroke="#6b7280" stroke-width="2" marker-end="url(#fl9)"/>
+<line x1="430" y1="118" x2="466" y2="118" stroke="#6b7280" stroke-width="2" marker-end="url(#fl9)"/>
+<line x1="650" y1="118" x2="686" y2="118" stroke="#6b7280" stroke-width="2" marker-end="url(#fl9)"/>
+
+<text x="30" y="196" class="n">La Product Owner de la DRH ne voit l'application qu'en recette : la review de sprint est une démo interne, sans client, sans décision.</text>
+<text x="30" y="220" class="n" font-weight="bold">Délai entre « Terminé » (sprint 1, 12 avril) et « en production » (15 décembre) : environ 8 mois.</text>
+
+<text x="30" y="272" class="t">2. Le délai « terminé → production », avant et après la décision</text>
+
+<line x1="90" y1="440" x2="570" y2="440" stroke="#6b7280" stroke-width="2"/>
+<rect x="150" y="200" width="120" height="240" fill="#ea580c"/>
+<rect x="450" y="425" width="120" height="15" fill="#059669"/>
+<text x="210" y="190" class="v" text-anchor="middle" fill="#ea580c">8 mois</text>
+<text x="510" y="415" class="v" text-anchor="middle" fill="#059669">0,5 mois</text>
+<text x="210" y="462" class="n" text-anchor="middle">Aujourd'hui</text>
+<text x="510" y="462" class="n" text-anchor="middle">Cible : 1 production / sprint</text>
+
+<rect x="620" y="320" width="270" height="106" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="636" y="346" class="n" font-weight="bold" fill="#059669">Décision (les 3 premières actions) :</text>
+<text x="636" y="370" class="n">• une mise en production par sprint</text>
+<text x="636" y="392" class="n">• la DRH à chaque Sprint Review</text>
+<text x="636" y="414" class="n">• backlog réordonné par la valeur</text>
+</svg>

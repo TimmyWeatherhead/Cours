@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
+  <title>Cône d'incertitude : plage d'erreur de −50 % à +300 % au cadrage, resserrée à ±25 % au cahier des charges final</title>
+  <rect x="5" y="5" width="910" height="370" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Le cône d'incertitude : la plage se resserre en apprenant</text>
+
+  <!-- Axes : x = temps, y = facteur d'erreur -->
+  <line x1="110" y1="330" x2="860" y2="330" stroke="#374151" stroke-width="2"/>
+  <line x1="110" y1="330" x2="110" y2="60" stroke="#374151" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="110" y="352">cadrage</text><text x="360" y="352">cahier des charges</text><text x="620" y="352">contrat</text><text x="840" y="352">réalisation</text>
+  </g>
+  <text x="42" y="200" font-family="Arial, sans-serif" font-size="13" fill="#374151" transform="rotate(-90 42 200)">facteur d'erreur sur l'estimation</text>
+
+  <!-- Echelle y : log, 4x -> y=90 ; 2x -> y=163 ; 1x -> y=236 ; 0,5x -> y=309 ; 0,25x -> y=382 -->
+  <!-- Cone haut : (110,90) (360,155) (620,183) (860,190) ; bas : (110,382)->clip a 372 ; (360,317) (620,289) (860,282) -->
+  <polygon points="110,90 360,155 620,183 860,190 860,282 620,289 360,317 110,372" fill="#2563eb" opacity="0.10"/>
+  <polyline points="110,90 360,155 620,183 860,190" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="110,372 360,317 620,289 860,282" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+
+  <!-- Ligne 1x -->
+  <line x1="110" y1="236" x2="860" y2="236" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="856" y="228" font-family="Arial, sans-serif" font-size="12" fill="#059669" text-anchor="end">estimation exacte (×1)</text>
+
+  <!-- Repères de facteur -->
+  <g font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="100" y="94">×4</text><text x="100" y="167">×2</text><text x="100" y="240">×1</text><text x="100" y="313">×0,5</text>
+  </g>
+
+  <!-- Étiquettes -->
+  <text x="150" y="80" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" font-weight="bold">plage au cadrage : −50 % à +300 % (facteur 4)</text>
+  <text x="840" y="176" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="end">±25 % (facteur 1,25) au CDC final</text>
+  <text x="840" y="300" font-family="Arial, sans-serif" font-size="12" fill="#ea580c" text-anchor="end">±10 % (facteur 1,1) au contrat</text>
+
+  <!-- Annotations -->
+  <text x="360" y="120" font-family="Arial, sans-serif" font-size="12" fill="#374151">on découvre le besoin :</text>
+  <text x="360" y="136" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">chaque jalon resserre la plage</text>
+  <text x="680" y="140" font-family="Arial, sans-serif" font-size="12" fill="#374151">s'engager à ±5 % au cadrage</text>
+  <text x="680" y="156" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="bold">= promettre de sortir du cône</text>
+</svg>

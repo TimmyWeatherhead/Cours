@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
+  <title>Dessin 3 — Tolérance de coût d'étape : budget 1 400 k€, plafond 1 470 k€, prévision 1 490 k€, circuit d'escalade vers le comité</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 3 — Tolérance et déclenchement d'exception (Étape 2)</text>
+  <text x="80" y="62" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">1. La barre de tolérance du coût d'étape (échelle 0 → 1 600 k€)</text>
+  <rect x="110" y="90" width="630" height="40" fill="#dcfce7" stroke="#059669"/>
+  <rect x="740" y="90" width="31.5" height="40" fill="#fed7aa" stroke="#ea580c"/>
+  <rect x="771.5" y="90" width="58.5" height="40" fill="#fecaca" stroke="#dc2626"/>
+  <text x="425" y="115" text-anchor="middle" font-size="12" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">dans le budget : 0 → 1 400</text>
+  <line x1="740" y1="90" x2="740" y2="80" stroke="#059669" stroke-width="2"/>
+  <line x1="780.5" y1="90" x2="780.5" y2="76" stroke="#dc2626" stroke-width="2"/>
+  <text x="775" y="58" text-anchor="end" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">prévision 1 490</text>
+  <text x="775" y="72" text-anchor="end" font-size="12" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">→ exception</text>
+  <line x1="740" y1="130" x2="740" y2="150" stroke="#059669" stroke-width="1.5"/>
+  <text x="740" y="164" text-anchor="middle" font-size="12" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">1 400</text>
+  <text x="740" y="180" text-anchor="middle" font-size="12" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">budget</text>
+  <line x1="771.5" y1="130" x2="771.5" y2="172" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="800" y="186" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">plafond 1 470</text>
+  <path d="M 756 132 Q 740 160 705 180" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="698" y="184" text-anchor="end" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">tolérance +70 k€ (+5 %)</text>
+  <text x="115" y="164" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <text x="80" y="232" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">2. Le circuit d'escalade : personne d'autre que le comité ne franchit la tolérance</text>
+  <rect x="280" y="250" width="360" height="52" rx="8" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="460" y="271" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">La prévision sort du plafond</text>
+  <text x="460" y="289" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">S8 : prévision 1 490 &gt; plafond 1 470</text>
+  <line x1="460" y1="302" x2="460" y2="322" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="460,327 455,318 465,318" fill="#6b7280"/>
+  <rect x="280" y="329" width="360" height="52" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="460" y="350" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Rapport d'exception au comité de pilotage</text>
+  <text x="460" y="368" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">situation, causes, options chiffrées</text>
+  <line x1="460" y1="381" x2="460" y2="401" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="460,406 455,397 465,397" fill="#6b7280"/>
+  <rect x="280" y="408" width="360" height="52" rx="8" fill="#dcfce7" stroke="#059669"/>
+  <text x="460" y="429" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Décision du comité</text>
+  <text x="460" y="447" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">dérogation, réduire le périmètre, ou arrêter</text>
+</svg>

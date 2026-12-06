@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 2 : droite du temps de cycle T égale WIP divisé par 4, point mesuré à 8 cartes, cible de 2,5 jours coupant la droite à 10 cartes</title>
+  <rect x="2" y="2" width="916" height="466" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">7. Exercice 2 — régler le WIP pour tenir 2,5 jours (débit 4 cartes/jour)</text>
+
+  <line x1="208" y1="400" x2="208" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="317" y1="400" x2="317" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="426" y1="400" x2="426" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="534" y1="400" x2="534" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="643" y1="400" x2="643" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="751" y1="400" x2="751" y2="102" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="315" x2="860" y2="315" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="230" x2="860" y2="230" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="145" x2="860" y2="145" stroke="#e5e7eb" stroke-width="1"/>
+
+  <line x1="100" y1="400" x2="860" y2="103" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="100" y1="188" x2="860" y2="188" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="856" y="180" font-size="12" fill="#6b7280" text-anchor="end">cible : 2,5 jours</text>
+
+  <circle cx="534" cy="230" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <text x="546" y="222" font-size="13" fill="#2563eb" font-weight="bold">actuel : WIP 8 ; T = 8 / 4 = 2,0 j</text>
+  <circle cx="643" cy="188" r="7" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+  <text x="655" y="212" font-size="13" fill="#7c3aed" font-weight="bold">marge : WIP = 4 × 2,5 = 10 cartes</text>
+
+  <line x1="100" y1="400" x2="860" y2="400" stroke="#1f2937" stroke-width="2"/>
+  <line x1="100" y1="400" x2="100" y2="102" stroke="#1f2937" stroke-width="2"/>
+  <text x="480" y="440" font-size="13" fill="#374151" text-anchor="middle">WIP (cartes en cours)</text>
+  <text x="104" y="94" font-size="13" fill="#374151">Temps de cycle (jours)</text>
+  <text x="100" y="420" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="317" y="420" font-size="12" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="534" y="420" font-size="12" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="751" y="420" font-size="12" fill="#6b7280" text-anchor="middle">12</text>
+  <text x="90" y="404" font-size="12" fill="#6b7280" text-anchor="end">0</text>
+  <text x="90" y="319" font-size="12" fill="#6b7280" text-anchor="end">1</text>
+  <text x="90" y="234" font-size="12" fill="#6b7280" text-anchor="end">2</text>
+  <text x="90" y="149" font-size="12" fill="#6b7280" text-anchor="end">3</text>
+
+  <text x="460" y="458" font-size="12" fill="#374151" text-anchor="middle">Toute limite au-dessus de 10 cartes ferait sortir le temps de cycle au-dessus de la cible.</text>
+</svg>

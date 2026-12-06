@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" font-family="Arial, Helvetica, sans-serif">
+  <title>SMED : décomposition interne externe avant et après chantier, le temps d'arrêt passe de 45,7 à 12 minutes</title>
+  <rect x="2" y="2" width="916" height="356" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">3. SMED — séparer, puis convertir</text>
+
+  <text x="460" y="60" font-size="12" fill="#6b7280" text-anchor="middle">Zone grise = machine arrêtée ; zone verte = machine en marche</text>
+
+  <text x="50" y="112" font-size="12" fill="#374151" text-anchor="end">Avant</text>
+  <rect x="60" y="96" width="574" height="36" fill="#dc2626"/>
+  <rect x="634" y="96" width="233" height="36" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+  <text x="347" y="120" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">interne : 32 min</text>
+  <text x="750" y="120" font-size="12" fill="#374151" text-anchor="middle">externe mal placée : 13</text>
+
+  <text x="50" y="212" font-size="12" fill="#374151" text-anchor="end">Après</text>
+  <rect x="60" y="196" width="215" height="36" fill="#dc2626"/>
+  <rect x="275" y="196" width="592" height="36" fill="#059669"/>
+  <text x="167" y="220" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">interne : 12 min</text>
+  <text x="571" y="220" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">préparation déplacée machine en marche</text>
+
+  <line x1="866" y1="90" x2="866" y2="240" stroke="#1f2937" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="874" y="120" font-size="12" fill="#374151">45,7 min</text>
+  <text x="874" y="220" font-size="12" fill="#374151">12 min</text>
+
+  <text x="460" y="286" font-size="13" fill="#374151" text-anchor="middle">Décomposition du gain : − 13 min externes déplacées ; − 5 attachées rapides ; − 6 préréglage hors machine ; − 3 gabarit d'essais.</text>
+  <text x="460" y="310" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">45,7 − 13 − 5 − 6 − 3 ≈ 12 min : chaque minute est attribuée à une contre-mesure.</text>
+  <text x="460" y="338" font-size="12" fill="#6b7280" text-anchor="middle">Aucun investissement machine : le premier mouvement du SMED est un déplacement, pas un achat.</text>
+</svg>

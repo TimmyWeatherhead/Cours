@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
+  <title>Dessin 4 — Actifs de processus organisationnels et facteurs d'environnement autour du projet</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 4 — Ce que l'entreprise apporte (APO) et ce qu'elle impose (FEP)</text>
+  <rect x="40" y="70" width="280" height="220" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="180" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Actifs de processus (APO)</text>
+  <text x="180" y="115" text-anchor="middle" font-size="12" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">ce que l'entreprise possède</text>
+  <text x="56" y="146" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">✓ Gabarits : charte, WBS, rapports</text>
+  <text x="56" y="172" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">✓ Base des leçons apprises</text>
+  <text x="56" y="198" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">✓ Procédures achats et qualité</text>
+  <text x="56" y="224" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">✓ Référentiel d'estimation :</text>
+  <text x="56" y="244" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">   58 €/h interne, 640 h d'étude</text>
+  <text x="56" y="272" text-anchor="start" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">→ on les choisit et on les améliore</text>
+  <rect x="600" y="70" width="280" height="220" rx="8" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="740" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Facteurs d'environnement (FEP)</text>
+  <text x="740" y="115" text-anchor="middle" font-size="12" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">ce que l'entreprise subit</text>
+  <text x="616" y="146" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">• Culture et structure internes</text>
+  <text x="616" y="172" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">• Réglementation, normes, marchés</text>
+  <text x="616" y="198" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">• Taux externes : 96 €/h fournisseur</text>
+  <text x="616" y="224" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">• Systèmes d'information imposés</text>
+  <text x="616" y="250" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">• Réseau énergétique, sous-traitants</text>
+  <text x="616" y="278" text-anchor="start" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">→ on les encadre, on ne les change pas</text>
+  <path d="M 330 180 Q 380 165 402 178" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="407,181 396,183 400,174" fill="#2563eb"/>
+  <text x="330" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="5" paint-order="stroke">outillage</text>
+  <rect x="410" y="150" width="180" height="56" rx="8" fill="#f9fafb" stroke="#6b7280"/>
+  <text x="500" y="173" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Le projet</text>
+  <text x="500" y="193" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">modernisation d'usine</text>
+  <path d="M 590 180 Q 612 165 600 178" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="595,181 590,172 586,182" fill="#ea580c"/>
+  <text x="660" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">contraintes</text>
+  <text x="60" y="330" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Exemple chiffré : le référentiel d'estimation (APO) chiffre l'étude d'implantation à</text>
+  <text x="60" y="350" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">640 h × 58 € = 37 120 € ; chaque semaine de retard du robot à 40 h d'assistance externe</text>
+  <text x="60" y="370" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">coûte 40 × 96 − 40 × 58 = 1 520 € de plus (FEP) — on ne négocie pas le taux, on évite le retard.</text>
+</svg>

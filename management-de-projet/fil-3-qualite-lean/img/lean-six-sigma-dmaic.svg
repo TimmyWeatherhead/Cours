@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">
+  <title>Le cycle DMAIC : cinq phases, un livrable chacune, et une boucle de retour</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="38" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">Le cycle DMAIC : cinq phases, chacune avec son livrable</text>
+
+  <!-- Phase D -->
+  <rect x="35" y="70" width="150" height="120" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="60" cy="95" r="13" fill="#2563eb"/>
+  <text x="60" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+  <text x="80" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Define</text>
+  <text x="47" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Problème, CTQ client,</text>
+  <text x="47" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">périmètre, objectif chiffré</text>
+  <text x="47" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb">Livrable : charte</text>
+
+  <!-- Phase M -->
+  <rect x="210" y="70" width="150" height="120" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <circle cx="235" cy="95" r="13" fill="#ea580c"/>
+  <text x="235" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">M</text>
+  <text x="255" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Measure</text>
+  <text x="222" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Mesure fiable, DPMO,</text>
+  <text x="222" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">capabilité de départ</text>
+  <text x="222" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Livrable : ligne de base</text>
+
+  <!-- Phase A -->
+  <rect x="385" y="70" width="150" height="120" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="410" cy="95" r="13" fill="#7c3aed"/>
+  <text x="410" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+  <text x="430" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Analyze</text>
+  <text x="397" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Causes racines prouvées</text>
+  <text x="397" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">par les données</text>
+  <text x="397" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">Livrable : causes chiffrées</text>
+
+  <!-- Phase I -->
+  <rect x="560" y="70" width="150" height="120" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <circle cx="585" cy="95" r="13" fill="#059669"/>
+  <text x="585" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">I</text>
+  <text x="605" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Improve</text>
+  <text x="572" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Actions testées,</text>
+  <text x="572" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">gains vérifiés</text>
+  <text x="572" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669">Livrable : nouveau σ</text>
+
+  <!-- Phase C -->
+  <rect x="735" y="70" width="150" height="120" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="760" cy="95" r="13" fill="#6b7280"/>
+  <text x="760" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+  <text x="780" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Control</text>
+  <text x="747" y="125" font-family="Arial, sans-serif" font-size="12" fill="#374151">Standard, carte de</text>
+  <text x="747" y="142" font-family="Arial, sans-serif" font-size="12" fill="#374151">contrôle, plan de réaction</text>
+  <text x="747" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280">Livrable : capabilité tenue</text>
+
+  <!-- arrows between phases -->
+  <line x1="185" y1="130" x2="205" y2="130" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="205,125 213,130 205,135" fill="#6b7280"/>
+  <line x1="360" y1="130" x2="380" y2="130" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="380,125 388,130 380,135" fill="#6b7280"/>
+  <line x1="535" y1="130" x2="555" y2="130" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="555,125 563,130 555,135" fill="#6b7280"/>
+  <line x1="710" y1="130" x2="730" y2="130" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="730,125 738,130 730,135" fill="#6b7280"/>
+
+  <!-- feedback loop -->
+  <path d="M 810 190 C 810 245, 110 245, 110 195" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
+  <polygon points="105,196 112,190 114,200" fill="#6b7280"/>
+  <text x="460" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">nouvelle dérive détectée : on relance un DMAIC</text>
+
+  <text x="460" y="292" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Un projet DMAIC dure typiquement 3 à 6 mois, piloté par un Black Belt avec une équipe de terrain.</text>
+</svg>

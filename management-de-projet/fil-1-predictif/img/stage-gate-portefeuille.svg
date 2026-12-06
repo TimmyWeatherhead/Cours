@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img">
+  <title>Exercice pivot : trois projets A, B et C devant la porte G2, budget de 500 k€, coûts 180, 180 et 240 k€, valeurs 950, 400 et 1 400 k€</title>
+  <rect x="4" y="4" width="912" height="462" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">5. Arbitrage de portefeuille à la porte G2 : trois dossiers, un budget</text>
+
+  <rect x="250" y="58" width="420" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" stroke="#fff" stroke-width="4" paint-order="stroke">Budget du stage Développement : 500 k€</text>
+
+  <!-- Carte A -->
+  <rect x="60" y="130" width="260" height="250" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="60" y="130" width="260" height="36" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="190" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">A · Étanchéité nouvelle génération</text>
+  <text x="78" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Coût du stage : 180 k€</text>
+  <text x="78" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Valeur attendue : 950 k€</text>
+  <text x="78" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Score pondéré : 4,1 / 5</text>
+  <text x="78" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Ratio R = 950 / 180 = 5,28</text>
+
+  <!-- Carte B -->
+  <rect x="330" y="130" width="260" height="250" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="330" y="130" width="260" height="36" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="460" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">B · Variante export</text>
+  <text x="348" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Coût du stage : 180 k€</text>
+  <text x="348" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Valeur attendue : 400 k€</text>
+  <text x="348" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Score pondéré : 3,2 / 5</text>
+  <text x="348" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Ratio R = 400 / 180 = 2,22</text>
+
+  <!-- Carte C -->
+  <rect x="600" y="130" width="260" height="250" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="600" y="130" width="260" height="36" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="730" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">C · Plateforme modulaire</text>
+  <text x="618" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Coût du stage : 240 k€</text>
+  <text x="618" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Valeur attendue : 1 400 k€</text>
+  <text x="618" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Score pondéré : 4,6 / 5</text>
+  <text x="618" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="4" paint-order="stroke">Ratio R = 1 400 / 240 = 5,83</text>
+  <text x="618" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="4" paint-order="stroke">Risque technique élevé</text>
+
+  <text x="460" y="424" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151" stroke="#fff" stroke-width="4" paint-order="stroke">Trois issues par projet : go (vert) · recycle (orange) · kill (gris) — une seule décision à la porte G2</text>
+</svg>

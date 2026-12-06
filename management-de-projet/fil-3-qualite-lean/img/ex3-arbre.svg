@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510">
+  <title>Arbre de décision de l'exercice 3 : faire l'appraisal, répondre sans niveau 3, ou renoncer</title>
+  <rect x="5" y="5" width="910" height="500" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">7. Arbre de décision : tenter l'appel d'offres (montants en k€)</text>
+
+  <!-- nœud racine -->
+  <rect x="40" y="215" width="150" height="60" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="115" y="240" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Tenter</text>
+  <text x="115" y="258" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">l'AO ?</text>
+
+  <!-- branche A vers nœud chance -->
+  <line x1="190" y1="235" x2="326" y2="126" stroke="#6b7280" stroke-width="2"/>
+  <text x="262" y="150" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">appraisal + offre : −115</text>
+  <circle cx="350" cy="120" r="22" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="350" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="middle">?</text>
+  <text x="350" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">EMV = 605</text>
+
+  <!-- issues du nœud chance -->
+  <line x1="372" y1="110" x2="556" y2="70" stroke="#6b7280" stroke-width="2"/>
+  <line x1="372" y1="130" x2="556" y2="176" stroke="#6b7280" stroke-width="2"/>
+  <text x="500" y="52" font-family="Arial, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">p = 0,60</text>
+  <text x="500" y="174" font-family="Arial, sans-serif" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">p = 0,40</text>
+
+  <rect x="560" y="45" width="230" height="50" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="675" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Gagné : +1 200</text>
+
+  <rect x="560" y="150" width="230" height="50" rx="6" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="675" y="180" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">Perdu : 0</text>
+
+  <!-- branche B -->
+  <line x1="190" y1="245" x2="556" y2="320" stroke="#6b7280" stroke-width="2"/>
+  <text x="420" y="308" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">répondre sans niveau 3</text>
+  <rect x="560" y="295" width="230" height="50" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="675" y="315" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">Disqualifié : −30</text>
+  <text x="675" y="333" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">coût d'offre perdu</text>
+
+  <!-- branche C -->
+  <line x1="190" y1="262" x2="556" y2="435" stroke="#6b7280" stroke-width="2"/>
+  <text x="360" y="356" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">renoncer</text>
+  <rect x="560" y="410" width="230" height="50" rx="6" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="675" y="440" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">Ne pas répondre : 0</text>
+
+  <!-- conclusion -->
+  <text x="460" y="487" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Décision : faire l'appraisal — gain espéré 605 k€ ; seuil de rentabilité p* = 9,6 %</text>
+</svg>

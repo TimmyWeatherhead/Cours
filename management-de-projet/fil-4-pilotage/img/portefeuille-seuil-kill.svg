@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+  <title>Kill du projet S : 380 k€ déjà dépensés et 860 k€ de reste à dépenser pour 500 k€ de valeur ; soldes futurs −360 k€ contre +50 k€</title>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
+      .tt{font-size:17px;font-weight:bold;fill:#1f2937}
+      .t{font-size:13px}
+      .s{font-size:12px;fill:#6b7280}
+      .b{font-weight:bold;fill:#1f2937}
+      .h{stroke:#fff;stroke-width:5px;paint-order:stroke}
+    </style>
+    <marker id="fl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="912" height="472" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text class="tt h" x="40" y="36">Dessin 6 · Le kill du projet S : les 380 k€ passés ne décident pas</text>
+
+  <!-- barre du projet S (échelle 0,37 px par k€) -->
+  <text class="t h b" x="320" y="90" text-anchor="middle">Projet S — rénovation ligne de vernis (BAC 620 k€)</text>
+  <rect x="90" y="130" width="141" height="40" fill="#6b7280"/>
+  <rect x="231" y="130" width="318" height="40" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2"/>
+  <text class="t h" x="160" y="192" text-anchor="middle">déjà dépensé</text>
+  <text class="t h b" x="160" y="210" text-anchor="middle">AC = 380 k€ (sunk cost)</text>
+  <text class="t h" x="390" y="192" text-anchor="middle">reste à dépenser</text>
+  <text class="t h b" x="390" y="210" text-anchor="middle">ETC = 860 k€</text>
+
+  <!-- valeur réestimée -->
+  <line x1="275" y1="115" x2="275" y2="185" stroke="#059669" stroke-width="3"/>
+  <text class="t h b" x="275" y="110" text-anchor="middle" fill="#059669">valeur réestimée : 500 k€</text>
+
+  <!-- EAC -->
+  <line x1="549" y1="172" x2="549" y2="182" stroke="#ea580c" stroke-width="2"/>
+  <text class="t h b" x="549" y="200" text-anchor="middle" fill="#b45309">EAC = 1 240 k€</text>
+
+  <!-- soldes futurs -->
+  <path d="M560,140 Q600,120 594,128" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+  <path d="M560,160 Q600,230 594,222" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
+
+  <rect x="600" y="90" width="290" height="80" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text class="t h b" x="615" y="114">Continuer</text>
+  <text class="t h" x="615" y="136">− 860 (ETC) + 500 (valeur)</text>
+  <text class="t h b" x="615" y="158" fill="#dc2626">solde futur = − 360 k€</text>
+
+  <rect x="600" y="190" width="290" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text class="t h b" x="615" y="214">Arrêter (kill)</text>
+  <text class="t h" x="615" y="236">− 40 (fermeture) + 90 (revente)</text>
+  <text class="t h b" x="615" y="258" fill="#059669">solde futur = + 50 k€</text>
+
+  <rect x="600" y="290" width="290" height="76" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.2"/>
+  <text class="t h b" x="615" y="314">Écart : 50 − (−360) = 410 k€</text>
+  <text class="t h" x="615" y="334">en faveur de l'arrêt</text>
+  <text class="s h" x="615" y="354">+ capacité libérée : 480 j-h</text>
+
+  <text class="s h" x="615" y="396">Vue globale : − 740 (continuer) contre − 330</text>
+  <text class="s h" x="615" y="414">(arrêter) : même écart de 410 k€, car les</text>
+  <text class="s h" x="615" y="432">380 k€ passés s'annulent dans la comparaison.</text>
+
+  <text class="t h b" x="290" y="452" text-anchor="middle" fill="#1f2937">Décision : arrêter S. Les 380 k€ sont perdus dans les deux scénarios : seuls les flux futurs comptent.</text>
+</svg>

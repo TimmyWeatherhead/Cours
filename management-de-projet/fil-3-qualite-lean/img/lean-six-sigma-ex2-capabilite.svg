@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450">
+  <title>Exercice 2 : distribution de la cote rectifiée (μ = 25,004 ; σ = 0,006) dans la tolérance 25,000 ± 0,020 mm</title>
+  <rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 2 : rectification d'arbre, cote 25,000 ± 0,020 mm</text>
+  <text x="30" y="56" font-family="Arial, sans-serif" font-size="13" fill="#374151">Mesuré : μ = 25,004 mm ; σ = 0,006 mm → Cp = 1,11 ; Cpk = 0,89</text>
+
+  <!-- tolerance band -->
+  <rect x="285" y="75" width="390" height="285" fill="#ecfdf5" opacity="0.7"/>
+  <line x1="285" y1="75" x2="285" y2="360" stroke="#059669" stroke-width="2.5"/>
+  <line x1="675" y1="75" x2="675" y2="360" stroke="#059669" stroke-width="2.5"/>
+  <line x1="480" y1="75" x2="480" y2="360" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- curve -->
+  <path d="M90.0,360.0 L94.9,360.0 L99.7,360.0 L104.6,360.0 L109.5,360.0 L114.4,360.0 L119.2,360.0 L124.1,360.0 L129.0,360.0 L133.9,360.0 L138.7,360.0 L143.6,360.0 L148.5,360.0 L153.4,360.0 L158.2,360.0 L163.1,360.0 L168.0,360.0 L172.9,360.0 L177.7,360.0 L182.6,360.0 L187.5,360.0 L192.4,360.0 L197.2,360.0 L202.1,360.0 L207.0,360.0 L211.9,360.0 L216.7,360.0 L221.6,360.0 L226.5,360.0 L231.4,360.0 L236.2,360.0 L241.1,360.0 L246.0,360.0 L250.9,360.0 L255.7,360.0 L260.6,360.0 L265.5,360.0 L270.4,360.0 L275.2,360.0 L280.1,359.9 L285.0,359.9 L289.9,359.9 L294.7,359.8 L299.6,359.8 L304.5,359.7 L309.4,359.6 L314.2,359.4 L319.1,359.2 L324.0,359.0 L328.9,358.7 L333.7,358.3 L338.6,357.8 L343.5,357.1 L348.4,356.3 L353.2,355.3 L358.1,354.1 L363.0,352.6 L367.9,350.8 L372.7,348.6 L377.6,346.0 L382.5,342.9 L387.4,339.3 L392.2,335.1 L397.1,330.3 L402.0,324.8 L406.9,318.6 L411.7,311.6 L416.6,303.8 L421.5,295.2 L426.4,285.8 L431.2,275.6 L436.1,264.7 L441.0,253.1 L445.9,241.0 L450.7,228.4 L455.6,215.4 L460.5,202.3 L465.4,189.2 L470.2,176.3 L475.1,163.7 L480.0,151.8 L484.9,140.7 L489.7,130.6 L494.6,121.6 L499.5,114.1 L504.4,108.0 L509.2,103.6 L514.1,100.9 L519.0,100.0 L523.9,100.9 L528.7,103.6 L533.6,108.0 L538.5,114.1 L543.4,121.6 L548.2,130.6 L553.1,140.7 L558.0,151.8 L562.9,163.7 L567.7,176.3 L572.6,189.2 L577.5,202.3 L582.4,215.4 L587.2,228.4 L592.1,241.0 L597.0,253.1 L601.9,264.7 L606.7,275.6 L611.6,285.8 L616.5,295.2 L621.4,303.8 L626.2,311.6 L631.1,318.6 L636.0,324.8 L640.9,330.3 L645.7,335.1 L650.6,339.3 L655.5,342.9 L660.4,346.0 L665.2,348.6 L670.1,350.8 L675.0,352.6 L679.9,354.1 L684.7,355.3 L689.6,356.3 L694.5,357.1 L699.4,357.8 L704.2,358.3 L709.1,358.7 L714.0,359.0 L718.9,359.2 L723.7,359.4 L728.6,359.6 L733.5,359.7 L738.4,359.8 L743.2,359.8 L748.1,359.9 L753.0,359.9 L757.9,359.9 L762.7,360.0 L767.6,360.0 L772.5,360.0 L777.4,360.0 L782.2,360.0 L787.1,360.0 L792.0,360.0 L796.9,360.0 L801.7,360.0 L806.6,360.0 L811.5,360.0 L816.4,360.0 L821.2,360.0 L826.1,360.0 L831.0,360.0 L835.9,360.0 L840.7,360.0 L845.6,360.0 L850.5,360.0 L855.4,360.0 L860.2,360.0 L865.1,360.0 L870.0,360.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+
+  <!-- mu line -->
+  <line x1="519" y1="100" x2="519" y2="360" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- decentering arrow -->
+  <line x1="482" y1="330" x2="517" y2="330" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="482,325 474,330 482,335" fill="#ea580c"/>
+  <polygon points="517,325 525,330 517,335" fill="#ea580c"/>
+  <text x="500" y="315" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">décentrage 4 µm</text>
+
+  <!-- defect annotation -->
+  <text x="880" y="300" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">≈ 0,39 % hors tolérance</text>
+  <text x="880" y="318" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">(≈ 3 900 DPMO)</text>
+  <path d="M 800 322 C 760 335, 720 348, 692 354" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <polygon points="695,347 687,356 698,359" fill="#b91c1c"/>
+
+  <!-- axis -->
+  <line x1="80" y1="360" x2="890" y2="360" stroke="#374151" stroke-width="2"/>
+  <text x="285" y="382" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">LSI = 24,980</text>
+  <text x="480" y="382" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">nominale</text>
+  <text x="675" y="382" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">LSS = 25,020</text>
+  <text x="519" y="404" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle">μ = 25,004</text>
+  <text x="133" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,97</text>
+  <text x="307" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">24,99</text>
+  <text x="480" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,00</text>
+  <text x="653" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,01</text>
+  <text x="827" y="430" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">25,03</text>
+  <text x="895" y="384" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">cote (mm)</text>
+</svg>

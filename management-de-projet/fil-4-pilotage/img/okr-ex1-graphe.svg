@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Segoe UI, Arial, sans-serif">
+  <title>Exercice 1 : score de l'OKR O2 trimestre par trimestre contre la cible linéaire</title>
+  <defs>
+    <marker id="fl9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="900" height="410" rx="12" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="460" y="40" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 1 · Score de l'OKR O2 trimestre par trimestre, contre la cible linéaire</text>
+  <line x1="120" y1="60" x2="120" y2="370" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="120" y1="370" x2="860" y2="370" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="120" y1="295" x2="860" y2="295" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="120" y1="220" x2="860" y2="220" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="120" y1="145" x2="860" y2="145" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="120" y1="70" x2="860" y2="70" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="112" y="74" text-anchor="end" font-size="12" fill="#6b7280">1,00</text>
+  <text x="112" y="149" text-anchor="end" font-size="12" fill="#6b7280">0,75</text>
+  <text x="112" y="224" text-anchor="end" font-size="12" fill="#6b7280">0,50</text>
+  <text x="112" y="299" text-anchor="end" font-size="12" fill="#6b7280">0,25</text>
+  <text x="112" y="374" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <text x="112" y="52" text-anchor="end" font-size="12" fill="#374151">score s</text>
+  <rect x="135" y="329" width="110" height="41" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="335" y="241" width="110" height="129" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="535" y="160" width="110" height="210" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="735" y="102" width="110" height="268" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <polyline points="190,295 390,220 590,145 790,70" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <path d="M 190 289 L 196 295 L 190 301 L 184 295 Z" fill="#6b7280"/>
+  <path d="M 390 214 L 396 220 L 390 226 L 384 220 Z" fill="#6b7280"/>
+  <path d="M 590 139 L 596 145 L 590 151 L 584 145 Z" fill="#6b7280"/>
+  <path d="M 790 64 L 796 70 L 790 76 L 784 70 Z" fill="#6b7280"/>
+  <text x="190" y="320" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,14</text>
+  <text x="390" y="232" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,43</text>
+  <text x="590" y="188" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">0,70</text>
+  <text x="790" y="94" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#374151">0,89</text>
+  <path d="M 585 148 Q 500 88 452 96" fill="none" stroke="#ea580c" stroke-width="1.5" marker-end="url(#fl9)"/>
+  <text x="140" y="92" font-size="12" font-weight="bold" fill="#ea580c">T3 : 0,70 sous la cible 0,75 → trimestre orange</text>
+  <text x="190" y="394" text-anchor="middle" font-size="12" fill="#374151">T1</text>
+  <text x="390" y="394" text-anchor="middle" font-size="12" fill="#374151">T2</text>
+  <text x="590" y="394" text-anchor="middle" font-size="12" fill="#374151">T3</text>
+  <text x="790" y="394" text-anchor="middle" font-size="12" fill="#374151">T4</text>
+</svg>

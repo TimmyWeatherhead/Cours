@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
+  <title>Exercice 3 : arbitrage entre deux investissements pour atteindre Cpk ≥ 1,33 sur la ligne d'usinage</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3 : quel investissement pour atteindre Cpk ≥ 1,33 ?</text>
+
+  <!-- situation node -->
+  <rect x="40" y="120" width="230" height="120" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="155" y="152" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Ligne d'usinage</text>
+  <text x="155" y="176" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Cpk actuel = 0,56</text>
+  <text x="155" y="198" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">cible client : Cpk = 1,33</text>
+  <text x="155" y="222" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">48 000 DPMO</text>
+
+  <!-- arrows -->
+  <path d="M 270 160 C 320 130, 350 115, 385 110" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="378,104 390,108 382,118" fill="#6b7280"/>
+  <path d="M 270 200 C 320 230, 350 245, 385 250" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="378,244 390,252 382,262" fill="#6b7280"/>
+
+  <!-- Option A -->
+  <rect x="390" y="70" width="490" height="100" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text x="410" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669">✓ Option A — réglage systématique + maintenance préventive de l'outil</text>
+  <text x="410" y="126" font-family="Arial, sans-serif" font-size="13" fill="#374151">Coût : 12 k€ · dispersion réduite à σ = 0,007 mm → Cpk = 1,33</text>
+  <text x="410" y="150" font-family="Arial, sans-serif" font-size="13" fill="#374151">Payback : 12 000 ÷ 4 912 ≈ 2,4 semaines</text>
+
+  <!-- Option B -->
+  <rect x="390" y="210" width="490" height="100" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="410" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c">Option B — machine neuve à plus forte précision</text>
+  <text x="410" y="266" font-family="Arial, sans-serif" font-size="13" fill="#374151">Coût : 180 k€ · dispersion réduite à σ = 0,005 mm → Cpk = 1,80</text>
+  <text x="410" y="290" font-family="Arial, sans-serif" font-size="13" fill="#374151">Payback : 180 000 ÷ 4 912 ≈ 37 semaines</text>
+
+  <text x="460" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Décision : A atteint la cible pour 7 % du coût de B ; B ne se justifie que si le carnet double.</text>
+</svg>

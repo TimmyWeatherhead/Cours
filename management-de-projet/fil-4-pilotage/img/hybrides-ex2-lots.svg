@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+  <title>Exercice 2 : les 6 lots du projet Valram positionnés sur l'axe prédictif-agile</title>
+  <rect x="5" y="5" width="910" height="350" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 2 — chaque lot sur l'axe prédictif ↔ agile</text>
+
+  <!-- Zones -->
+  <rect x="70" y="130" width="290" height="90" rx="8" fill="#2563eb" opacity="0.08"/>
+  <rect x="560" y="130" width="290" height="90" rx="8" fill="#059669" opacity="0.08"/>
+
+  <!-- Axe principal -->
+  <line x1="70" y1="175" x2="850" y2="175" stroke="#374151" stroke-width="2"/>
+  <polygon points="850,175 838,169 838,181" fill="#374151"/>
+  <polygon points="70,175 82,169 82,181" fill="#374151"/>
+  <text x="78" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb">prédictif</text>
+  <text x="842" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669" text-anchor="end">agile</text>
+  <text x="460" y="150" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">ce qui est connu → ce qui s'apprend</text>
+
+  <!-- Lots (x calculés dans le texte) -->
+  <!-- a moule : très prédictif -->
+  <circle cx="120" cy="145" r="11" fill="#2563eb"/>
+  <text x="120" y="150" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">a</text>
+  <text x="120" y="122" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moule d'injection</text>
+  <text x="110" y="105" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">cahier des charges fixe</text>
+
+  <!-- d réglementaire : très prédictif -->
+  <circle cx="150" cy="210" r="11" fill="#2563eb"/>
+  <text x="150" y="215" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">d</text>
+  <text x="150" y="245" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">dossier réglementaire</text>
+  <text x="150" y="262" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">exigences normées</text>
+
+  <!-- f ERP : prédictif -->
+  <circle cx="240" cy="145" r="11" fill="#2563eb"/>
+  <text x="240" y="150" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">f</text>
+  <text x="240" y="122" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">intégration ERP</text>
+  <text x="258" y="105" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">flux standards connus</text>
+
+  <!-- b firmware : centre -->
+  <circle cx="460" cy="175" r="11" fill="#6b7280"/>
+  <text x="460" y="180" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">b</text>
+  <text x="460" y="255" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">firmware capteur</text>
+  <text x="460" y="272" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">spécification partielle, essais requis</text>
+
+  <!-- c mobile : agile -->
+  <circle cx="690" cy="145" r="11" fill="#059669"/>
+  <text x="690" y="150" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">c</text>
+  <text x="690" y="122" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">app mobile</text>
+  <text x="690" y="105" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">usages à explorer</text>
+
+  <!-- e connecteur : très agile -->
+  <circle cx="790" cy="210" r="11" fill="#059669"/>
+  <text x="790" y="215" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">e</text>
+  <text x="790" y="245" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">connecteur tiers</text>
+  <text x="790" y="262" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">API partenaire instable</text>
+
+  <!-- Légende -->
+  <text x="100" y="330" font-family="Arial, sans-serif" font-size="12" fill="#374151">Lecture : un lot prédictif se planifie et se contracte à l'avance (forfait possible) ; un lot agile se pilote par le backlog et la démonstration.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" font-family="Arial, Helvetica, sans-serif">
+  <title>Barre de capacité du sprint 14 : 27 points d'engagement et 7 points de buffer d'urgence</title>
+  <rect x="2" y="2" width="916" height="246" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">3. La capacité en deux réservoirs — sprint 14</text>
+
+  <rect x="60" y="110" width="635" height="48" fill="#2563eb"/>
+  <rect x="695" y="110" width="165" height="48" fill="#ea580c"/>
+  <line x1="695" y1="90" x2="695" y2="180" stroke="#1f2937" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="377" y="140" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Engagement : 27 points</text>
+  <text x="777" y="140" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Buffer : 7</text>
+  <text x="60" y="196" font-size="12" fill="#374151" text-anchor="middle">0</text>
+  <text x="695" y="196" font-size="12" fill="#374151" text-anchor="middle">27</text>
+  <text x="860" y="196" font-size="12" fill="#374151" text-anchor="middle">34</text>
+  <text x="695" y="82" font-size="12" fill="#374151" text-anchor="middle">ligne de partage (80 % / 20 %)</text>
+
+  <text x="460" y="228" font-size="12" fill="#374151" text-anchor="middle">La ligne de partage est décidée en Planning : le buffer n'est pas du temps libre, c'est de l'assurance.</text>
+</svg>
