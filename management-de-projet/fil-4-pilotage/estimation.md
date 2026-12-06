@@ -242,22 +242,26 @@ Vérification : l'estimation paramétrique (130 points × 1,0 j-h/point = 130 j-
 # Monte Carlo sur les 12 lots du module de paie (5000 tirages)
 import random
 random.seed(42)
-lots = [(8,12,20),(12,18,30),(6,10,16),(10,16,28),(5,8,12),
-        (8,12,18),(10,15,24),(6,9,15),(4,6,9),(5,7,11),
-        (8,12,20),(3,5,8)]
-def tirage_lot(a, m, b):
+lots = [(8, 12, 20), (12, 18, 30), (6, 10, 16), (10, 16, 28), (5, 8, 12),
+        (8, 12, 18), (10, 15, 24), (6, 9, 15), (4, 6, 9), (5, 7, 11),
+        (8, 12, 20), (3, 5, 8)]
+
+
+def draw_lot(a, m, b):
     # loi bêta PERT : même espérance (a + 4m + b) / 6 que le calcul à la main
     alpha = 1 + 4 * (m - a) / (b - a)
     beta = 1 + 4 * (b - m) / (b - a)
     return a + (b - a) * random.betavariate(alpha, beta)
-sim = [sum(tirage_lot(a, m, b) for a, m, b in lots) for _ in range(5000)]
-sim.sort()
-p50 = sim[2500]
-p90 = sim[4500]
-moy = sum(sim) / len(sim)
+
+
+simulated = [sum(draw_lot(a, m, b) for a, m, b in lots) for _ in range(5000)]
+simulated.sort()
+p50 = simulated[2500]
+p90 = simulated[4500]
+mean = sum(simulated) / len(simulated)
 print(f"P50 Monte Carlo : {p50:.0f} j-h")
 print(f"P90 Monte Carlo : {p90:.0f} j-h")
-print(f"Moyenne         : {moy:.0f} j-h  (PERT : 136 j-h)")
+print(f"Moyenne         : {mean:.0f} j-h  (PERT : 136 j-h)")
 ```
 
 Le tirage donne P50 ≈ 136 j-h et P90 ≈ 146 j-h. La simulation indépendante retombe sur les valeurs du calcul (136 et 144) à 1 % près. Le P90 simulé est un peu plus haut, parce que chaque lot a une queue étirée vers la droite. ✓
@@ -338,14 +342,14 @@ $$\frac{4{,}29}{3{,}00} \approx 1{,}43$$
 from math import sqrt
 
 lots = {"L1": (8, 12, 20), "L4": (10, 16, 28), "L7": (10, 15, 24)}
-somme_te, somme_var = 0, 0
-for nom, (a, m, b) in lots.items():
+sum_te, sum_var = 0, 0
+for name, (a, m, b) in lots.items():
     te, sigma = (a + 4 * m + b) / 6, (b - a) / 6
-    somme_te += te
-    somme_var += sigma ** 2
-    print(f"{nom} : te = {te:.2f} j-h ; sigma = {sigma:.2f}")
-sigma_groupe = sqrt(somme_var)
-print(f"groupe : te = {somme_te:.2f} j-h ; sigma = {sigma_groupe:.2f} ; facteur = {sigma_groupe / 3:.2f}")
+    sum_te += te
+    sum_var += sigma ** 2
+    print(f"{name} : te = {te:.2f} j-h ; sigma = {sigma:.2f}")
+group_sigma = sqrt(sum_var)
+print(f"groupe : te = {sum_te:.2f} j-h ; sigma = {group_sigma:.2f} ; facteur = {group_sigma / 3:.2f}")
 ```
 
 ![Rangs a-m-b des trois lots avec les marqueurs t_e : compensation des fourchettes à la somme](img/estimation-ex1-graphe.svg)
@@ -402,7 +406,7 @@ $$P(X > 130) = 1 - \Phi(-0{,}91) = \Phi(0{,}91) \approx 0{,}82$$
 ```python run
 from math import erf, sqrt
 
-somme_b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8
+sum_b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8
 mu, sigma, p90 = 136.0, 6.56, 144
 
 
@@ -410,7 +414,7 @@ def phi(z):
     return 0.5 * (1 + erf(z / sqrt(2)))
 
 
-print(f"somme des b = {somme_b} j-h ; surcoût = {somme_b - p90} j-h ({(somme_b - p90) / p90:.0%})")
+print(f"somme des b = {sum_b} j-h ; surcoût = {sum_b - p90} j-h ({(sum_b - p90) / p90:.0%})")
 print(f"P(X > 130) = {1 - phi((130 - mu) / sigma):.2f}")
 ```
 
@@ -479,13 +483,13 @@ $$\text{P90} = 128{,}17 + 1{,}28 \times 6{,}38 \approx 136{,}3 < 140$$
 ```python run
 from math import sqrt
 
-lots = [(8,12,20),(12,18,30),(6,10,16),(10,16,28),(5,8,12),
-        (8,12,18),(10,15,24),(4,7,9),(4,6,9),(5,7,11),
-        (8,12,20)]
-somme_te = sum((a + 4 * m + b) / 6 for a, m, b in lots)
-somme_var = sum(((b - a) / 6) ** 2 for a, m, b in lots)
-p90 = somme_te + 1.28 * sqrt(somme_var)
-print(f"te = {somme_te:.2f} j-h ; variance = {somme_var:.2f} ; sigma = {sqrt(somme_var):.2f}")
+lots = [(8, 12, 20), (12, 18, 30), (6, 10, 16), (10, 16, 28), (5, 8, 12),
+        (8, 12, 18), (10, 15, 24), (4, 7, 9), (4, 6, 9), (5, 7, 11),
+        (8, 12, 20)]
+sum_te = sum((a + 4 * m + b) / 6 for a, m, b in lots)
+sum_var = sum(((b - a) / 6) ** 2 for a, m, b in lots)
+p90 = sum_te + 1.28 * sqrt(sum_var)
+print(f"te = {sum_te:.2f} j-h ; variance = {sum_var:.2f} ; sigma = {sqrt(sum_var):.2f}")
 print(f"P90 = {p90:.1f} j-h ; marge = {140 - p90:.1f} j-h")
 ```
 

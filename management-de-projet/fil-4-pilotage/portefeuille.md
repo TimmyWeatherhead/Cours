@@ -309,12 +309,12 @@ Le classement complet : A 4,25 ; B 3,65 ; E 3,60 ; D 3,35 ; C 3,30 ; G 3,00 ; F 
 
 ```python run
 # Comité d'investissement : notation pondérée, classement, capacité
-poids = {"strat": 0.35, "roi": 0.30, "urg": 0.20, "risque": 0.15}
-seuil = 3.00
-capacite = 2400
+criterion_weights = {"strat": 0.35, "roi": 0.30, "urg": 0.20, "risque": 0.15}
+cutoff = 3.00
+capacity = 2400
 
 # (nom, stratégique, ROI, urgence, risque maîtrisé, charge j-h, valeur k€)
-projets = [
+candidate_projects = [
     ("A — conditionnement", 5, 4, 5, 2, 620, 1400),
     ("B — soudure",         4, 4, 3, 3, 540,  900),
     ("C — traçabilité",     4, 3, 2, 4, 300,  750),
@@ -325,28 +325,28 @@ projets = [
     ("H — bureaux",         1, 1, 2, 5,  90,  120),
 ]
 
-candidats = []
-for nom, s, r, u, k, charge, valeur in projets:
-    score = s*poids["strat"] + r*poids["roi"] + u*poids["urg"] + k*poids["risque"]
-    candidats.append((nom, round(score, 2), charge, valeur))
+candidates = []
+for name, s, r, u, k, load, project_value in candidate_projects:
+    score = s*criterion_weights["strat"] + r*criterion_weights["roi"] + u*criterion_weights["urg"] + k*criterion_weights["risque"]
+    candidates.append((name, round(score, 2), load, project_value))
 
-candidats.sort(key=lambda c: -c[1])
+candidates.sort(key=lambda c: -c[1])
 print(f"{'Projet':<22}{'Score':>6}   {'Charge':>7}{'Valeur':>8}")
-for nom, score, charge, valeur in candidats:
-    verdict = "passe le seuil" if score >= seuil else "SOUS LE SEUIL"
-    print(f"{nom:<22}{score:>6.2f}   {charge:>5} j-h {valeur:>5} k€  {verdict}")
+for name, score, load, project_value in candidates:
+    verdict = "passe le seuil" if score >= cutoff else "SOUS LE SEUIL"
+    print(f"{name:<22}{score:>6.2f}   {load:>5} j-h {project_value:>5} k€  {verdict}")
 
 print("\nRemplissage de la capacité (2 400 j-h) par score décroissant :")
-cum = 0
-for nom, score, charge, valeur in candidats:
-    if score < seuil:
+cumulative = 0
+for name, score, load, project_value in candidates:
+    if score < cutoff:
         continue
-    if cum + charge <= capacite:
-        cum += charge
-        print(f"  admis   {nom:<22} +{charge:>3} j-h  cumul {cum:>4} j-h")
+    if cumulative + load <= capacity:
+        cumulative += load
+        print(f"  admis   {name:<22} +{load:>3} j-h  cumul {cumulative:>4} j-h")
     else:
-        print(f"  reporte {nom:<22} +{charge:>3} j-h  cumul {cum+charge:>4} j-h > {capacite}")
-print(f"\nCharge retenue : {cum} j-h / 2 400, marge {capacite-cum} j-h")
+        print(f"  reporte {name:<22} +{load:>3} j-h  cumul {cumulative+load:>4} j-h > {capacity}")
+print(f"\nCharge retenue : {cumulative} j-h / 2 400, marge {capacity-cumulative} j-h")
 ```
 
 Le programme affiche le classement de l'étape 2 et écarte F et H. Il admet ensuite A (620 j-h), B (540), E (480), D (420) et C (300) : cumul 2 360 j-h, marge 40 j-h. G (760 j-h) ferait passer le cumul à 3 120 : elle est reportée en tête du pipeline.
@@ -445,13 +445,15 @@ $$S'_T = 1{,}05 + 1{,}20 + 0{,}50 + 0{,}50 = 3{,}25$$
 :::
 
 ```python run
-notes = (3, 4, 5, 2)
+marks = (3, 4, 5, 2)
 committee_weights = (0.35, 0.30, 0.20, 0.15)
 rebalanced_weights = (0.35, 0.30, 0.10, 0.25)
 THRESHOLD = 3.00
 
+
 def score(weights):
-    return sum(p * n for p, n in zip(weights, notes))
+    return sum(p * n for p, n in zip(weights, marks))
+
 
 for label, weights in (("poids du comité", committee_weights),
                        ("poids rééquilibrés", rebalanced_weights)):

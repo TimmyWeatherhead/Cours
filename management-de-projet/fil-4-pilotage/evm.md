@@ -283,13 +283,13 @@ Le tableau d'avancement mensuel permet de recalculer tous les indicateurs et leu
 ```python run
 # Indicateurs EVM du chantier — pointages mensuels (k€)
 bac = 480
-mois = [1, 2, 3, 4]
+month = [1, 2, 3, 4]
 pv = [40, 95, 165, 240]   # prévu cumulé
 ev = [32, 82, 140, 204]   # acquis cumulé (jalons validés)
 ac = [36, 90, 152, 222]   # dépensé cumulé (factures + engagements)
 
 print(f"{'Mois':>4} {'PV':>5} {'EV':>5} {'AC':>5} {'CV':>6} {'SV':>6} {'CPI':>6} {'SPI':>6}")
-for m, p, e, a in zip(mois, pv, ev, ac):
+for m, p, e, a in zip(month, pv, ev, ac):
     print(f"{m:>4} {p:>5} {e:>5} {a:>5} {e-a:>6} {e-p:>6} {e/a:>6.2f} {e/p:>6.2f}")
 
 cpi = ev[-1] / ac[-1]
