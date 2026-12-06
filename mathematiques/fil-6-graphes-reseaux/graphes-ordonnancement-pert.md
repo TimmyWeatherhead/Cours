@@ -9,11 +9,15 @@ resume: Quand certaines tâches doivent finir avant que d'autres commencent, le 
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · [chaînes et cycles](graphes-chaines-cycles-euler.md) · **Sert à** : [arbres couvrants, coloration, affectation](graphes-applications-industrielles.md), [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) (management de projet), planification d'atelier
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · 2e et 3e années au BO spécial n° 4 du 26 mai 2022 ; ressource R2.09 « Organisation et pilotage industriel » (planification, ordonnancement, diagramme de Gantt) ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
+
 # Ce que la notion représente
 
 ## Des flèches qui imposent un ordre
 
-Pour livrer un réducteur, il faut usiner le carter, le traiter thermiquement, usiner l'arbre, recevoir les roulements, assembler, puis faire les essais. On ne peut pas assembler avant d'avoir le carter traité ; on ne peut pas traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » ont un **sens** : on les dessine par des flèches.
+Pour livrer un réducteur, il faut usiner le carter, le traiter thermiquement, usiner l'arbre, recevoir les roulements, assembler, puis faire les essais.
+
+On ne peut pas assembler avant d'avoir le carter traité, ni traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » ont un **sens** : on les dessine par des flèches.
 
 Un graphe dont les arêtes ont un sens s'appelle un **graphe orienté** ; ses arêtes s'appellent des **arcs**. Ici, chaque case est une tâche avec sa durée, et chaque arc dit « la tâche de départ doit être finie pour que celle d'arrivée commence ».
 
@@ -40,7 +44,9 @@ flowchart TB
 
 ## Le chemin le plus long
 
-Avec Dijkstra, on cherchait le chemin **le plus court**. Ici, la date de fin est fixée par la chaîne de tâches dont la durée totale est **la plus longue** : tant qu'elle n'est pas finie, le projet ne l'est pas. Le chemin critique est donc le plus long chemin du début à la fin. Pour qu'il ait un sens, le graphe ne doit pas avoir de cycle : une tâche ne peut pas attendre sa propre fin.
+Avec Dijkstra, on cherchait le chemin **le plus court**. Ici, la date de fin est fixée par la chaîne de tâches dont la durée totale est **la plus longue** : tant qu'elle n'est pas finie, le projet ne l'est pas.
+
+Le chemin critique est donc le plus long chemin du début à la fin. Pour qu'il ait un sens, le graphe ne doit pas avoir de cycle : une tâche ne peut pas attendre sa propre fin.
 
 ## Le vocabulaire
 
@@ -65,11 +71,14 @@ $$t_{\text{tôt}}(Y) = \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)$$
 
 Les tâches sans prédécesseur commencent à 0. On calcule de gauche à droite, dans l'ordre des flèches. La date de fin du projet est la plus grande fin de tâche.
 
-**Ce que cela représente.** L'assemblage E attend A (qui finit à 1), C (qui finit à 4) et D (qui finit à 8). Il commence au plus tôt à 8, la plus grande des trois fins : les flèches vertes convergent vers E et c'est la plus tardive qui décide.
+**Ce que cela représente.**
+
+- **Données.** L'assemblage E attend A (fin à 1), C (fin à 4) et D (fin à 8).
+- **Méthode.** On prend la plus grande des trois fins : $t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2)$.
+- **Résultat.** $t_{\text{tôt}}(E) = 8$.
+- **Interprétation.** Les flèches vertes convergent vers E : c'est la plus tardive qui décide.
 
 ![Dates au plus tôt en vert : A, B, C à 0 ; D à 6 ; E à max(0 + 1 ; 0 + 4 ; 6 + 2) = 8 ; F à 11 ; fin du projet à 12 jours](img/pert-tot.svg)
-
-$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2) = 8$$
 
 ## Les dates au plus tard : le min en reculant
 
@@ -79,11 +88,14 @@ $$t_{\text{tard}}(X) = \min_{X \to Y} \big( t_{\text{tard}}(Y) \big) - d(X)$$
 
 Les tâches sans suivante doivent finir à la date de fin du projet.
 
-**Ce que cela représente.** Les nombres violets se remplissent de droite à gauche. F doit finir à 12, donc commencer au plus tard à 11 ; E doit être finie à 11, donc commencer à 8 ; A, C et D doivent toutes être finies à 8.
+**Ce que cela représente.**
+
+- **Données.** La fin du projet est à 12 ; les nombres violets se remplissent de droite à gauche.
+- **Méthode.** F doit finir à 12 : $t_{\text{tard}}(F) = 12 - 1 = 11$ ; puis $t_{\text{tard}}(E) = 11 - 3 = 8$.
+- **Résultat.** A, C et D doivent être finies à 8 : $t_{\text{tard}}(C) = 8 - 4 = 4$.
+- **Interprétation.** On recule depuis la fin : chaque tâche hérite de l'échéance de sa suivante la plus pressée.
 
 ![Dates au plus tard en violet, calculées en reculant depuis 12 : F 11, E 8, D 6, C 4, A 7, B 0 ; les marges s'écrivent en bas de chaque case](img/pert-tard.svg)
-
-$$t_{\text{tard}}(C) = 8 - 4 = 4$$
 
 ## La marge et le chemin critique
 
@@ -95,11 +107,14 @@ C'est le nombre de jours dont la tâche peut glisser sans retarder la fin du pro
 
 $$\text{chemin critique} = \{X : m(X) = 0\}$$
 
-**Ce que cela représente.** Le diagramme de Gantt place chaque tâche sur un axe des jours. Les tâches orange B, D, E, F s'enchaînent sans trou de 0 à 12 : c'est le chemin critique. A et C ont une barre hachurée après elles : leur marge, le jeu dont elles disposent.
+**Ce que cela représente.**
+
+- **Données.** Le diagramme de Gantt place chaque tâche sur un axe des jours.
+- **Méthode.** Les marges se lisent comme des écarts : $m(A) = 7 - 0 = 7$ et $m(B) = 0 - 0 = 0$.
+- **Résultat.** Les tâches orange B, D, E, F, de marge nulle, s'enchaînent sans trou de 0 à 12 : $6 + 2 + 3 + 1 = 12$.
+- **Interprétation.** La barre hachurée après A et C est leur marge, le jeu dont elles disposent.
 
 ![Diagramme de Gantt : B usinage carter de 0 à 6, D traitement de 6 à 8, E assemblage de 8 à 11, F essais de 11 à 12 en orange ; A réception de 0 à 1 suivie de 7 jours de marge hachurée ; C usinage arbre de 0 à 4 suivi de 4 jours de marge](img/pert-gantt.svg)
-
-$$m(A) = 7 - 0 = 7 \qquad m(B) = 0 - 0 = 0$$
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -120,13 +135,26 @@ flowchart TB
     N --> M["Management de projet :<br/>chemin critique"]
 ```
 
-PERT reprend la mécanique de [Dijkstra](graphes-pondere-dijkstra.md) : on propage des dates sommet par sommet, dans un tableau ou sur le dessin. Mais on prend le **max** au lieu du min, parce qu'une tâche attend toutes celles qui la précèdent. La remontée des dates au plus tard ressemble à la remontée des prédécesseurs. Il faut un graphe sans cycle, comme on l'a vu avec les [chaînes et cycles](graphes-chaines-cycles-euler.md) : un cycle de tâches serait une attente sans fin.
+PERT reprend la mécanique de [Dijkstra](graphes-pondere-dijkstra.md) : on propage des dates sommet par sommet. Mais on prend le **max** au lieu du min, parce qu'une tâche attend toutes celles qui la précèdent. La remontée des dates au plus tard ressemble à la remontée des prédécesseurs.
 
-Le cours [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) applique ce calcul à un projet entier, avec le coût de chaque jour gagné. Le maillon suivant, les [applications industrielles des graphes](graphes-applications-industrielles.md), cherche d'autres optimums sur des graphes : relier tous les postes au moindre coût, planifier sans conflit, affecter les opérateurs.
+Il faut un graphe sans cycle, comme on l'a vu avec les [chaînes et cycles](graphes-chaines-cycles-euler.md) : un cycle de tâches serait une attente sans fin.
+
+Le cours [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) applique ce calcul à un projet entier, avec le coût de chaque jour gagné.
+
+Le maillon suivant, les [applications industrielles des graphes](graphes-applications-industrielles.md), cherche d'autres optimums : relier tous les postes au moindre coût, planifier sans conflit, affecter les opérateurs.
 
 # Exemple travaillé
 
-**Le réducteur à livrer.** Les tâches et leurs durées (en jours) sont : A réception des roulements et de la roue (1), B usinage du carter (6), C usinage de l'arbre (4), D traitement thermique du carter (2, après B), E assemblage (3, après A, C et D), F essais au banc (1, après E). Quand peut-on livrer, et quelles tâches surveiller ?
+**Le réducteur à livrer.** Les tâches et leurs durées (en jours) sont :
+
+- A réception des roulements et de la roue (1) ;
+- B usinage du carter (6) ;
+- C usinage de l'arbre (4) ;
+- D traitement thermique du carter (2, après B) ;
+- E assemblage (3, après A, C et D) ;
+- F essais au banc (1, après E).
+
+Quand peut-on livrer, et quelles tâches surveiller ?
 
 **Étape 1, les dates au plus tôt.** A, B et C n'ont pas de prédécesseur : elles commencent à 0. Puis, dans l'ordre des flèches :
 
@@ -169,15 +197,20 @@ On vérifie que c'est le plus long chemin : A → E → F dure 1 + 3 + 1 = 5 jou
 
 ![Réseau complet : chaque case porte la date au plus tôt en vert, au plus tard en violet et la marge ; B, D, E, F en orange avec marge 0 forment le chemin critique de 12 jours ; A a 7 jours de marge, C en a 4](img/pert-graphe-ex.svg)
 
-**Sur le graphe.** Chaque case reprend le tableau de l'étape 3 : vert à gauche pour la date au plus tôt, violet à droite pour la date au plus tard, marge en dessous. Les cases orange B, D, E, F sont celles où les deux nombres sont égaux, et les flèches orange les relient du début à la fin. Les cases A et C ont deux nombres différents : 0 et 7 pour A, 0 et 4 pour C, d'où leurs marges.
+**Sur le graphe.**
+
+- **Cases.** Chacune reprend le tableau de l'étape 3 : date au plus tôt en vert, au plus tard en violet, marge en dessous.
+- **Cases orange.** B, D, E, F ont deux nombres égaux ; les flèches orange les relient du début à la fin.
+- **Cases A et C.** 0 et 7 pour A, 0 et 4 pour C : leurs marges sont 7 et 4.
+- **Interprétation.** Le chemin critique se voit d'un coup d'œil : là où tôt = tard.
 
 # Pièges classiques
 
-> **Piège classique** : prendre le min en avançant. Une tâche ne commence pas quand la **première** de ses tâches précédentes est finie, mais quand **toutes** le sont. Avec le min, l'assemblage commencerait au jour 1, à la fin de la réception, alors que le carter ne sort du traitement qu'au jour 8 : on assemblerait sans carter. On avance avec le **max**, on recule avec le **min**.
+> **Piège classique** : prendre le min en avançant. Une tâche commence quand **toutes** ses tâches précédentes sont finies, pas la première. Avec le min, l'assemblage commencerait au jour 1, alors que le carter ne sort du traitement qu'au jour 8 : on assemblerait sans carter. On avance avec le **max**, on recule avec le **min**.
 
-> **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Si l'on ajoutait trois contrôles d'un jour chacun avant l'assemblage en parallèle de B et D, cette chaîne de 3 tâches durerait 3 jours, moins que les 8 jours de B → D : elle ne serait pas critique malgré son nombre de tâches.
+> **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Trois contrôles d'un jour, en parallèle de B et D, dureraient 3 jours, moins que les 8 jours de B → D : cette chaîne ne serait pas critique malgré ses 3 tâches.
 
-> **Piège n°3** : croire que deux tâches qui se suivent ont chacune leur marge. Si une branche non critique contient X puis Y, et que le calcul donne 4 jours de marge à X et 4 jours à Y, ce sont **les mêmes** 4 jours : si X prend 4 jours de retard, Y n'a plus aucune marge, et le moindre retard de Y décale la livraison. Après chaque retard consommé, on refait le calcul des dates.
+> **Piège n°3** : croire que deux tâches qui se suivent ont chacune leur marge. Si X puis Y, sur une branche non critique, ont chacune 4 jours de marge, ce sont **les mêmes** 4 jours. Si X prend 4 jours de retard, Y n'a plus aucune marge. Après chaque retard, on refait le calcul des dates.
 
 # Exercices corrigés
 
@@ -200,9 +233,46 @@ Deux tâches arrivent à l'assemblage : M dure 10 jours et commence au jour 0 ; 
 
    $$m(N) = (10 - 3) - 6 = 1$$
 
+::: demonstration
+
+**Données.** M : début 0, durée 10 ; N : début au plus tôt 6, durée 3.
+
+L'assemblage attend la fin des deux tâches :
+
+$$t_{\text{tôt}}(\text{assemblage}) = \max(0 + 10 \,;\, 6 + 3)$$
+
+On calcule les deux fins :
+
+$$\max(10 \,;\, 9) = 10$$
+
+N doit finir au plus tard à 10, donc commencer au plus tard à :
+
+$$t_{\text{tard}}(N) = 10 - 3 = 7$$
+
+On en déduit la marge de N :
+
+$$m(N) = t_{\text{tard}}(N) - t_{\text{tôt}}(N) = 7 - 6 = 1$$
+
+**Conclusion.** L'assemblage commence au jour 10, fixé par M, qui est critique ; N a 1 jour de marge.
+
+:::
+
+```python run
+fin_m = 0 + 10
+fin_n = 6 + 3
+debut_assemblage = max(fin_m, fin_n)
+marge_n = (debut_assemblage - 3) - 6
+print("début de l'assemblage :", debut_assemblage)
+print("marge de N :", marge_n, "jour")
+```
+
 ![Gantt : M de 0 à 10 en orange, N de 6 à 9 en bleu suivie d'un jour de marge hachuré, l'assemblage démarre à 10 ; trait rouge à max(10 ; 9) = 10](img/pert-graphe-ex1.svg)
 
-**Sur le graphe.** La barre M finit au jour 10, la barre N au jour 9 : le trait rouge tombe au bout de M, et l'assemblage commence là. La hachure qui suit N mesure 1 jour, la marge calculée à la question 2. Si N prenait 2 jours de retard, sa barre dépasserait le trait rouge et l'assemblage reculerait.
+**Sur le graphe.**
+
+- **Barre M.** Elle finit au jour 10 : le trait rouge tombe à son bout, et l'assemblage commence là.
+- **Barre N.** Elle finit au jour 9 ; la hachure qui la suit mesure 1 jour, la marge de la question 2.
+- **Interprétation.** Avec 2 jours de retard, N dépasserait le trait rouge et l'assemblage reculerait.
 
 ## Exercice 2 — Un retard sur le carter ou sur l'arbre ?
 
@@ -221,9 +291,53 @@ Dans le réducteur de l'exemple, deux incidents sont possibles.
 
 2. C a une marge de 4 jours. Avec 7 jours, C finit au jour 7, avant D qui finit au jour 8 : E commence toujours à $\max(1 \,;\, 7 \,;\, 8) = 8$ et la fin reste à 12 jours. Les 3 jours de retard sont absorbés par la marge, et il reste 1 jour de marge à C.
 
+::: demonstration
+
+**Données.** A 1 j, B 6 j, C 4 j, D 2 j (après B), E 3 j (après A, C, D), F 1 j (après E) ; marge de C égale à 4.
+
+Avec B à 7 jours, D commence à 7. E attend A, C et D :
+
+$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 7 + 2) = 9$$
+
+On ajoute les durées de E et de F :
+
+$$9 + 3 + 1 = 13$$
+
+Avec C à 7 jours, B garde 6 jours. E attend toujours la plus tardive des trois fins :
+
+$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 7 \,;\, 6 + 2) = 8$$
+
+On ajoute les durées de E et de F :
+
+$$8 + 3 + 1 = 12$$
+
+Le retard de C consomme une partie de sa marge :
+
+$$4 - (7 - 4) = 1$$
+
+**Conclusion.** Un jour de retard sur B, critique, retarde la livraison à 13 jours ; trois jours de retard sur C sont absorbés et la livraison reste à 12 jours.
+
+:::
+
+```python run
+def fin_projet(a, b, c, d, e, f):
+    debut_e = max(a, c, b + d)
+    return debut_e + e + f
+
+
+print("référence :", fin_projet(1, 6, 4, 2, 3, 1), "jours")
+print("B à 7 jours :", fin_projet(1, 7, 4, 2, 3, 1), "jours")
+print("C à 7 jours :", fin_projet(1, 6, 7, 2, 3, 1), "jours")
+```
+
 ![1. Gantt avec B à 7 jours : B, D, E, F décalés, fin à 13 jours. 2. Gantt avec C à 7 jours : C finit à 7, avant D (8), la fin reste à 12 jours, il reste un jour de marge hachuré après C](img/pert-graphe-ex2.svg)
 
-**Sur le graphe.** Dans le dessin 1, la barre B s'allonge d'un jour et pousse D, E et F : le trait rouge de fin passe de 12 à 13. Dans le dessin 2, la barre C s'allonge jusqu'au jour 7, mais l'assemblage E attend toujours D qui finit à 8 : le trait rouge reste à 12, et la hachure après C est réduite à 1 jour. Le chemin critique dicte les priorités de l'atelier.
+**Sur le graphe.**
+
+- **Dessin 1.** La barre B s'allonge d'un jour et pousse D, E et F : le trait rouge de fin passe de 12 à 13.
+- **Dessin 2.** La barre C va jusqu'au jour 7, mais E attend D qui finit à 8 : le trait rouge reste à 12.
+- **Hachure après C.** Elle est réduite à 1 jour.
+- **Interprétation.** Le chemin critique dicte les priorités de l'atelier.
 
 ## Exercice 3 — Livrer en 10 jours au lieu de 12 (exercice pivot : gestion de production)
 
@@ -239,7 +353,9 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 
 1. C n'est pas sur le chemin critique (marge 4). La raccourcir libère du jeu, mais l'assemblage attend toujours le carter : la fin reste à 12 jours.
 
-2. On ne gagne qu'en raccourcissant le chemin critique B → D → E → F. Le jour le moins cher est D (400 €) : B + D passe de 8 à 7 jours, la fin à 11 jours. Il reste à gagner un jour sur B (800 €) : B + D passe à 6 jours, toujours plus que C (4 jours), et la fin passe à :
+2. On ne gagne qu'en raccourcissant le chemin critique B → D → E → F. Le jour le moins cher est D (400 €) : B + D passe de 8 à 7 jours, la fin à 11 jours.
+
+   Il reste à gagner un jour sur B (800 €) : B + D passe à 6 jours, toujours plus que C (4 jours), et la fin passe à :
 
    $$5 + 1 + 3 + 1 = 10 \text{ jours}$$
 
@@ -249,11 +365,61 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 
    L'autre façon, 2 jours sur B, coûterait 1 600 €.
 
-3. Un second jour sur B (800 €) donne B + D = 5 jours et une fin à 9 jours, pour 2 000 € au total. C dure 4 jours : sa marge n'est plus que de 1 jour. Gagner un jour de plus demanderait aussi d'accélérer C : le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
+3. Un second jour sur B (800 €) donne B + D = 5 jours et une fin à 9 jours, pour 2 000 € au total. C dure 4 jours : sa marge n'est plus que de 1 jour.
+
+   Gagner un jour de plus demanderait aussi d'accélérer C : le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
+
+::: demonstration
+
+**Données.** B 6 j (gain au plus 2 j, 800 € par jour), D 2 j (gain 1 j, 400 €), C 4 j, A 1 j, E 3 j, F 1 j.
+
+La durée du projet est celle de la plus longue branche avant E, plus E et F :
+
+$$T = \max(A \,;\, C \,;\, B + D) + E + F$$
+
+Avec D réduit à 1 jour et B réduit à 5 jours :
+
+$$T = \max(1 \,;\, 4 \,;\, 5 + 1) + 3 + 1 = 10$$
+
+Le coût de ce plan est :
+
+$$400 + 800 = 1\,200 \text{ €}$$
+
+Avec B réduit à 4 jours, le maximum vaut toujours la branche du carter :
+
+$$T = \max(1 \,;\, 4 \,;\, 4 + 1) + 3 + 1 = 9$$
+
+Le coût passe à :
+
+$$400 + 2 \times 800 = 2\,000 \text{ €}$$
+
+La marge de C devient l'écart entre les deux branches :
+
+$$(4 + 1) - 4 = 1$$
+
+**Conclusion.** Le plan le moins cher pour 10 jours coûte 1 200 € (D puis un jour sur B) ; 9 jours coûtent 2 000 €, et C n'a plus qu'1 jour de marge.
+
+:::
+
+```python run
+def duree(a, b, c, d, e, f):
+    return max(a, c, b + d) + e + f
+
+
+plans = [("rien", 6, 2, 0), ("D", 6, 1, 400), ("D + 1 j sur B", 5, 1, 1200),
+         ("D + 2 j sur B", 4, 1, 2000)]
+for nom, b, d, cout in plans:
+    print(f"{nom:15} : {duree(1, b, 4, d, 3, 1)} jours pour {cout} €")
+```
 
 ![1. Courbe de la durée du projet en fonction de la dépense : 12 jours pour 0 €, 11 jours pour 400 €, 10 jours pour 1 200 €, 9 jours pour 2 000 €. 2. Gantt à 10 jours : B 5 j puis D 1 j, C 4 j avec 2 jours de marge, E et F jusqu'au jour 10](img/pert-graphe-ex3.svg)
 
-**Sur le graphe.** Le dessin 1 relie les plans calculés : le premier jour coûte 400 €, chacun des suivants 800 €. Le point vert est l'objectif de 10 jours pour 1 200 € (question 2). Dans le dessin 2, le Gantt à 10 jours montre B (5 j) puis D (1 j) en orange jusqu'au jour 6, et C (4 j) suivi de 2 jours de marge : la branche du carter reste critique, mais l'arbre n'est plus loin derrière.
+**Sur le graphe.**
+
+- **Dessin 1.** Il relie les plans calculés : le premier jour coûte 400 €, chacun des suivants 800 €.
+- **Point vert.** L'objectif de 10 jours pour 1 200 € (question 2).
+- **Dessin 2.** Le Gantt à 10 jours : B (5 j) puis D (1 j) en orange jusqu'au jour 6, C (4 j) suivi de 2 jours de marge.
+- **Interprétation.** La branche du carter reste critique, mais l'arbre n'est plus loin derrière.
 
 # Ce qu'il faut retenir
 
