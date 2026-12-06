@@ -34,8 +34,11 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote
+
+from official_sources import CitationCheck, load_registry
 
 # --- Rules ---------------------------------------------------------------------
 
@@ -93,6 +96,11 @@ DECIMAL_POINT = re.compile(r'(?<![\w.,/-])\d+\.\d+(?!\w|\.\d)')
 LINK_TARGET = re.compile(r'\]\([^)]*\)')
 URL = re.compile(r'https?://\S+')
 QUOTED = re.compile(r'«[^»]*»')
+
+OFFICIAL_SOURCES = RULES['official_sources']
+SOURCES_FILE = OFFICIAL_SOURCES['registry']
+SOURCES = load_registry(Path(__file__).with_name(SOURCES_FILE))
+OFFICIAL_MARKERS = tuple(OFFICIAL_SOURCES['official_markers'])
 
 AGENTS = RULES['agents']
 REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(encoding='utf-8'))
@@ -1204,6 +1212,27 @@ def check_demonstration_conclusions(course: Course, report: Report) -> None:
             concluded = True
 
 
+# --- Official sources: cited programmes, links to official texts, fresh registry --
+
+
+def today() -> date:
+    """Today's date, for the official sources (frozen by the tests)."""
+    return date.today()
+
+
+def check_official_sources(course: Course, report: Report) -> None:
+    """The programme cited must be a registered official text that applies today; links to official texts go to official sites."""
+    check = CitationCheck(SOURCES, PROGRAMME_MARKER, OFFICIAL_MARKERS)
+    for finding in check.findings(course.text, today()):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
+def check_sources_registry(report: Report) -> None:
+    """The registry of official sources keeps its invariants and is re-verified in time."""
+    for message in SOURCES.problems(today()):
+        report.error('source-registre', f'tools/{SOURCES_FILE}', 1, message)
+
+
 # --- AI agents: registry and journal of passes ----------------------------------
 
 
@@ -1323,6 +1352,7 @@ def check(root: Path) -> Report:
         check_common(course, report)
         check_grade(course, grades, report)
         check_deep_sections(course, report)
+        check_official_sources(course, report)
         if in_folders(course.name, WRITING_FOLDERS):
             check_writing(course, report, formulas=not is_maths_chapter(path, root))
         if in_folders(course.name, EXPLANATION_FOLDERS):
@@ -1341,6 +1371,7 @@ def check(root: Path) -> Report:
                     drawings.add(drawing)
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
+    check_sources_registry(report)
     check_agents(root, courses, report)
     return report
 

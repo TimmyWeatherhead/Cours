@@ -9,7 +9,7 @@ resume: Capabilité (Cp, Cpk) et cartes de contrôle, la mise en production de t
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [estimation et tests (F115)](estimation-tests-hypothese.md), [loi normale et échantillonnage](loi-normale-echantillonnage.md) · **Sert à** : [fiabilité](fiabilite.md), [tolérancement statistique](../fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md), [capabilité du moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) (fil 7), plans de surveillance (BUT) · (MSP = Maîtrise Statistique des Procédés, SPC en anglais)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiches F115 (probabilités et statistiques) et F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) ; au BUT GMP, compétence « Exploiter », niveau 3 : « Mettre en oeuvre une amélioration suivant une démarche structurée »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Exploiter », niveau 3 : « Mettre en oeuvre une amélioration suivant une démarche structurée » ; repère : fiches F115 (probabilités et statistiques) et F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

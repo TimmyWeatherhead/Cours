@@ -9,7 +9,7 @@ resume: Près d'un point, toute courbe ressemble à sa tangente. La différentie
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1)** · **Vient de** : [dérivation](derivation-vitesse.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [formule de Taylor](formule-taylor.md), [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4, incertitudes)
 
-> **Programme officiel** · PPN du DUT Génie mécanique et productique (2010) · fiche F111 (dérivées et différentielles : dérivée d'une composée, fonctions réciproques arcsin, arccos, arctan, fonctions hyperboliques, différentielle, développements limités, calcul d'incertitudes) ; au BUT GMP, ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) ; repère : fiche F111 (dérivées et différentielles : dérivée d'une composée, fonctions réciproques arcsin, arccos, arctan, fonctions hyperboliques, différentielle, développements limités, calcul d'incertitudes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

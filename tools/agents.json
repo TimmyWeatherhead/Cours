@@ -92,6 +92,96 @@
       ]
     },
     {
+      "id": "sources",
+      "name": "Agent des sources officielles",
+      "function": "Vérifie, pour chaque cours, que les textes officiels et réglementaires cités (programmes, arrêtés, lois, règlements) viennent des sources officielles de l'État français, de l'Union européenne et de la zone euro, ou de l'ONU, qu'ils s'appliquent aujourd'hui, et tient à jour le registre tools/official-sources.json (état, dates d'application, remplacement, date de vérification).",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-06",
+        "session": "fil « Réécrire les cours selon les programmes officiels »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        },
+        {
+          "server": "claude-artifacts",
+          "role": "publication de pages (artifacts claude.ai)"
+        },
+        {
+          "server": "Claude_Docs",
+          "role": "documents Claude Docs"
+        },
+        {
+          "server": "remote-devices",
+          "role": "ordinateur Windows de Timmy relié (dossiers, captures)"
+        },
+        {
+          "server": "claude-in-chrome",
+          "role": "navigateur Chrome (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Figma",
+          "role": "connecteur Figma (branché, non utilisé pour les cours)"
+        },
+        {
+          "server": "Lucid",
+          "role": "connecteur Lucidchart (branché, non utilisé pour les cours)"
+        }
+      ],
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (textes officiels)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3"
+      ],
+      "guide": "guide-redaction/README.md#8-lagent-des-sources-officielles",
+      "passes": 1,
+      "focus": [
+        "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement."
+      ],
+      "folders_from": "writing",
+      "registry": "tools/official-sources.json",
+      "sources": [
+        "https://www.legifrance.gouv.fr/",
+        "https://www.journal-officiel.gouv.fr/",
+        "https://www.education.gouv.fr/bulletin-officiel",
+        "https://www.enseignementsup-recherche.gouv.fr/fr/bulletin-officiel",
+        "https://eduscol.education.gouv.fr/",
+        "https://www.francecompetences.fr/recherche_certificationprofessionnelle/",
+        "https://www.service-public.fr/",
+        "https://eur-lex.europa.eu/",
+        "https://www.ecb.europa.eu/euro/",
+        "https://www.un.org/fr/our-work/uphold-international-law",
+        "https://treaties.un.org/",
+        "https://www.unesco.org/fr"
+      ]
+    },
+    {
       "id": "redacteur",
       "name": "Agent rédacteur des fils rouges",
       "function": "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours.",

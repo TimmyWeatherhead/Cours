@@ -24,6 +24,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
 
+#: The checker reads today's date for the official sources (registry freshness,
+#: texts that stop applying). The tests freeze it on the day the registry was
+#: last verified, so that they do not change with the calendar.
+SOURCES_DAY = max(entry.verified for entry in cf.SOURCES.texts)
+_today = mock.patch.object(cf, 'today', return_value=SOURCES_DAY)
+
+
+def setUpModule() -> None:
+    _today.start()
+
+
+def tearDownModule() -> None:
+    _today.stop()
+
 # --- Fake contents -----------------------------------------------------------
 
 MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
@@ -964,6 +978,11 @@ def write_journal(root: Path, passes: int | None = None, findings: str = 'Vocabu
             journal['courses'][name] = [
                 {'agent': 'prof', 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
                 for n in range(1, passes + 1)
+            ] + [
+                # The other agents that every rewritten course needs (official sources), with all their passes.
+                {'agent': entry['id'], 'pass': n, 'date': '2026-12-06', 'findings': findings, 'fingerprint': cf.fingerprint(path)}
+                for entry in cf.REGISTRY['agents'] if entry['id'] != 'prof' and entry.get('folders_from')
+                for n in range(1, entry['passes'] + 1)
             ]
     target = root / cf.JOURNAL_FILE
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1085,6 +1104,57 @@ class TestWritingGuide(BaseTest):
         with mock.patch.object(cf, 'WRITING_FOLDERS', []), mock.patch.object(cf, 'DEMONSTRATION_FOLDERS', []):
             self.assertOnly(self.check(it=it), 'demonstration')
 
+
+
+class TestOfficialSources(BaseTest):
+    """The official sources agent in the checker: cited programmes, links to official texts, fresh registry."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestWritingGuide.check
+    replace_in_written = TestWritingGuide.replace_in_written
+
+    def test_replaced_programme_is_refused(self):
+        """Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé."""
+        chapter = self.replace_in_written(BUT_PROGRAMME, 'PPN du DUT Génie mécanique et productique (2010)')
+        report = self.check(chapter)
+        self.assertIn('source-officielle', codes(report))
+        message = next(p.message for p in report.problems if p.code == 'source-officielle')
+        self.assertIn(BUT_PROGRAMME, message)
+
+    def test_programme_outside_the_registry(self):
+        """Sources officielles : un programme absent du registre des sources officielles est refusé."""
+        with mock.patch.dict(cf.PROGRAMMES_BY_GRADE, {'BAC+1': [BUT_PROGRAMME, 'Programme inventé (BO n° 99)']}):
+            chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme inventé (BO n° 99)')
+            self.assertOnly(self.check(chapter), 'source-officielle')
+
+    def test_official_text_linked_to_a_copy(self):
+        """Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé."""
+        copy = '[texte du BO](https://www.snes.edu/but-gmp.pdf) ; ressource « Mathématiques'
+        chapter = self.replace_in_written('ressource « Mathématiques', copy)
+        self.assertOnly(self.check(chapter), 'source-lien')
+
+    def test_stale_registry(self):
+        """Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle."""
+        later = SOURCES_DAY + cf.timedelta(days=cf.SOURCES.policy.max_age_days + 1)
+        with mock.patch.object(cf, 'today', return_value=later):
+            self.assertOnly(self.check(), 'source-registre')
+
+    def test_every_programme_is_registered_and_applies(self):
+        """Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification."""
+        for grade, labels in cf.PROGRAMMES_BY_GRADE.items():
+            for label in labels:
+                entry = cf.SOURCES.by_citation(label)
+                self.assertIsNotNone(entry, f'{grade} : {label}')
+                self.assertTrue(entry.applies_on(SOURCES_DAY), f'{grade} : {label}')
+
+    def test_registry_lists_the_sources_agent(self):
+        """Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours."""
+        sources = cf.agent('sources')
+        self.assertTrue(sources['name'] and sources['function'])
+        self.assertTrue(any('legifrance.gouv.fr' in source for source in sources['sources']))
+        self.assertTrue(any('europa.eu' in source for source in sources['sources']))
+        self.assertTrue(any('un.org' in source for source in sources['sources']))
+        self.assertEqual(sources['passes'], 1)
 
 class TestAgents(BaseTest):
     """The AI agents: their registry (tools/agents.json) and the passes recorded in their journal."""
