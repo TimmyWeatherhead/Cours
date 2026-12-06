@@ -45,6 +45,7 @@ from french_text import review as french_review
 import check_python
 from official_sources import CitationCheck, load_registry
 import figure_reading
+import function_demonstrations
 from french_text import usage as french_usage
 
 # --- Rules ---------------------------------------------------------------------
@@ -89,6 +90,7 @@ CALCULATION_INDENT = ' ' * CALCULATIONS['continuation_indent']
 DETAIL_LEVELS = {level['rank']: level['name'] for level in CALCULATIONS['levels']}
 RESULT_LEVEL = CALCULATIONS['result_level']
 REQUIRED_DETAIL_LEVELS = CALCULATIONS['required_levels']
+FUNCTION_DEMONSTRATION_FOLDERS = RULES['function_demonstrations']['folders']
 
 WRITING = RULES['writing']
 WRITING_FOLDERS = WRITING['folders']
@@ -1162,6 +1164,15 @@ def check_writing(course: Course, report: Report, formulas: bool) -> None:
     check_demonstration_conclusions(course, report)
     if in_folders(course.name, REASONING_FOLDERS):
         check_demonstration_reasoning(course, report)
+    if in_folders(course.name, FUNCTION_DEMONSTRATION_FOLDERS):
+        check_function_demonstrations(course, report)
+
+
+def check_function_demonstrations(course: Course, report: Report) -> None:
+    """A demonstration on a function is detailed step by step: a « :::: calcul » block with steps [3] and [4]."""
+    levels = ' et '.join(f'[{rank}] {DETAIL_LEVELS[rank]}' for rank in sorted(function_demonstrations.REQUIRED_LEVELS))
+    for line in function_demonstrations.undetailed('\n'.join(course.lines)):
+        report.error('demo-fonction', course.name, line, f'démonstration sur une fonction sans détail pas à pas : y écrire chaque transformation dans un bloc « {CALCULATION_OPENING} » avec des étapes {levels} (guide § 4 ter)')
 
 
 def word_count(text: str) -> int:
