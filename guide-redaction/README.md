@@ -201,6 +201,45 @@ Demande de Timmy (6 décembre 2026) : **aucun bloc de texte**. Toute explication
 - **Calcul littéral** (Timmy, 6 décembre 2026 : « manuscrit » veut dire **littéral, avec les symboles**) : les puces **Méthode.** et **Résultat.** écrivent le calcul avec les symboles, dans une formule `$…$` ou un bloc `$$…$$` placé sous la puce, qui contient une relation (=, ≈, <, ≤…). « Le quart de 12 est 3 » s'écrit $\frac{n}{4} = \frac{12}{4} = 3$ ; « $Q_1$ est la 3e valeur, 42 s » s'écrit $Q_1 = x_3 = 42$ s. Il en va de même dans les démonstrations : chaque étape est une égalité ou une inégalité écrite avec les symboles.
 - Une puce fait au plus **40 mots** ; un paragraphe de prose au plus **60 mots** (une formule compte pour un mot). Un calcul long va dans un bloc `$$…$$` sur sa propre ligne.
 
+## 4 ter. Le détail des calculs : `:::: calcul`
+
+Demande de Timmy (6 décembre 2026) : détailler davantage la résolution littérale, et laisser le lecteur choisir le détail dans une liste, du résultat seul jusqu'à toutes les étapes. Ce n'est **pas** le niveau scolaire (« Lire au niveau ») : c'est la profondeur des calculs. Sur le site, la liste « Détail des calculs » règle tous les calculs de la page, et les boutons « − détail » / « + détail » d'un calcul le règlent seul.
+
+Chaque résolution littérale (dérivée, équation, simplification, application numérique) s'écrit dans un bloc `:::: calcul` (quatre deux-points, pour qu'il puisse aller dans une `::: demonstration`). Une puce par étape, qui commence par son niveau :
+
+| Niveau | Nom affiché | Ce que l'étape apporte |
+|---|---|---|
+| `[1]` | Résultat seul | le résultat, toujours la **dernière** étape |
+| `[2]` | Étapes clés | les étapes qu'un cours montrait jusqu'ici |
+| `[3]` | Détaillé | les objets intermédiaires ($u$, $u'$…) et la règle appliquée |
+| `[4]` | Toutes les étapes | chaque règle citée, chaque simplification, chaque condition ($X > 0$…) |
+
+~~~markdown
+:::: calcul Dérivée de √(1 + x²)
+- [3] On repère une fonction composée : l'intérieur est $u(x) = 1 + x^2$.
+- [4] La racine se dérive ainsi pour $X > 0$, et ici $1 + x^2 \ge 1 > 0$ :
+
+  $$\left(\sqrt{X}\right)' = \frac{1}{2\sqrt{X}}$$
+
+- [3] Dérivée de l'intérieur : $u'(x) = 2x$.
+- [3] La règle de la composée donne $\left(\sqrt{u}\right)' = \dfrac{u'}{2\sqrt{u}}$.
+- [2] On remplace $u$ et $u'$ :
+
+  $$\left(\sqrt{1 + x^2}\right)' = \frac{2x}{2\sqrt{1 + x^2}}$$
+
+- [4] Le facteur 2 est en haut et en bas : on simplifie par 2.
+- [1] Résultat :
+
+  $$\left(\sqrt{1 + x^2}\right)' = \frac{x}{\sqrt{1 + x^2}}$$
+
+::::
+~~~
+
+- Une étape s'affiche quand son niveau est inférieur ou égal au niveau choisi : chaque niveau doit se lire seul, sans phrase qui renvoie à une étape cachée.
+- Une suite d'étape (un bloc `$$…$$`) est décalée de 2 espaces sous sa puce, entourée de lignes vides.
+- Tout calcul a au moins une étape `[4]` : le lecteur qui demande toutes les étapes doit voir plus que les autres.
+- Contrôlé par le vérificateur (code `calcul`, section `calculation_steps` de `tools/format-rules.json`) dans tous les cours.
+
 ## 5. Ce que contrôle le vérificateur
 
 Pour les dossiers de `writing.folders` :
