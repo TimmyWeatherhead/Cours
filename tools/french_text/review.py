@@ -2,13 +2,30 @@
 
 from __future__ import annotations
 
-from . import acronyms, easy_read, rules, text, typography, usage
+from . import acronyms, blocks, easy_read, rules, text, typography, usage
 from .findings import Finding
+
+ACCESSIBLE = 'accessible'
 
 
 def review(course_text: str, profile_name: str) -> list[Finding]:
-    """The findings of the prose of a course (header, code and display formulas left out) for that profile."""
-    return review_lines(text.prose_lines(course_text), profile_name)
+    """The findings of the prose of a course (header, code, display formulas and easy-to-read blocks left out) for that profile."""
+    inside = blocks.block_line_numbers(course_text)
+    return review_lines([(n, line) for n, line in text.prose_lines(course_text) if n not in inside], profile_name)
+
+
+def review_easy_read(course_text: str) -> list[Finding]:
+    """The findings of each easy-to-read block of a course, read with the accessible profile; an unclosed or empty block is an error."""
+    found: list[Finding] = []
+    opening = rules.section()['easy_read_block']['opening']
+    for block in blocks.easy_read_blocks(course_text):
+        if not block.closed:
+            found.append(Finding('facile-bloc', rules.severity('facile-bloc'), block.start, f'bloc « {opening} » jamais refermé par « ::: »'))
+        elif not block.lines:
+            found.append(Finding('facile-bloc', rules.severity('facile-bloc'), block.start, f'bloc « {opening} » vide : écrire le texte facile à lire de la section'))
+        else:
+            found += review_lines(block.lines, ACCESSIBLE)
+    return sorted(found, key=lambda f: (f.line, f.code))
 
 
 def review_lines(lines: list[tuple[int, str]], profile_name: str) -> list[Finding]:

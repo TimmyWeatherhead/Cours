@@ -496,6 +496,9 @@
     "language_field": "langue",
     "default_language": "fr",
     "fingerprint_length": 12,
+    "invariants_skip_blocks": [
+      "::: facile"
+    ],
     "languages": {
       "fr": {
         "guide": "guide-redaction/humaniseur/fr.md",
@@ -714,6 +717,11 @@
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md"
     ],
+    "easy_read_block": {
+      "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",
+      "opening": "::: facile",
+      "closing": ":::"
+    },
     "imposed_from": [
       [
         "maths",
@@ -747,7 +755,8 @@
       "facile-subjonctif": "warning",
       "facile-nombre": "warning",
       "facile-ponctuation": "warning",
-      "facile-lisibilite": "warning"
+      "facile-lisibilite": "warning",
+      "facile-bloc": "error"
     },
     "profiles": {
       "standard": {
