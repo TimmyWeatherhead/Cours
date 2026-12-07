@@ -36755,6 +36755,16 @@
         "fingerprint": "095de14f6b8a",
         "invariants": "c6d866c92bc6",
         "drawings": "d35dd8ed1238"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Bandeau seul modifié (lien vers le cours de quantité de mouvement) ; dessins inchangés",
+        "fingerprint": "80efd2444605",
+        "invariants": "d239045d63c4",
+        "drawings": "0422bd295ee9"
       }
     ],
     "informatique/python/boucles-python.md": [
@@ -36983,6 +36993,18 @@
         "findings": "Relecture après les modifications de verificateur-python (git diff). Exercice 1 : le libellé construit depuis LAST affiche « somme de 1 à 10 : 55 », identique au texte ; s = 5 × 11 = 55, n(n+1)/2 = 10 × 11 / 2 = 55 et range(1, 10) donne 45, recalculés en Python. Exercice 3 : bloc exécuté, sorties 12 h / 80 vis et 11 h / 60 vis, 400/35 = 80/7 ≈ 11,43 (Fraction exacte), encadrement 7 × 11 = 77 < 80 < 84 = 7 × 12 donc 11 < 80/7 < 12, plus petit entier strictement supérieur = partie entière + 1 = 12, valable même si la borne était entière ; S11 = 115, S12 = 80, 500 − 40 × 10 = 100, 500 − 40 × 11 = 60. Le bloc suit maintenant les étapes du calcul littéral (fraction exacte, encadrement, entier) et la ligne [2] raisonne sur 80/7 et non sur la valeur approchée. Aucune correction nécessaire.",
         "fingerprint": "0108cd34b601",
         "invariants": "d95f9d2de6f7"
+      }
+    ],
+    "physique/fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins lus sur la planche rendue : volume de contrôle (R sur le fluide vers l'intérieur de la courbure, corrigé), jets (flèches rouges avec pointe, formules hors du cadre corrigées), coude (F_x vers l'entrée, F_y opposée à la sortie, résultante 559,8 N vers l'extérieur), courbes et similitude (paraboles exactes, points 75,1/14,36 et 60,1/9,19, H₀ 12,8 m), graphes ex (392,7/3,14/395,8/559,8 N, 0,8 %), ex1 (ρ S v², 1,81 et 3,62 N), ex2 (2 p S, 23,1 N à 150 bar), montage, ex3 (A, B, B′ à 2 809 tr/min, étiquettes déplacées hors des courbes) ; valeurs recalculées en Python",
+        "fingerprint": "f2fe37d5bdd0",
+        "invariants": "3483b3d0ac15",
+        "drawings": "22e01468a9a6"
       }
     ]
   }

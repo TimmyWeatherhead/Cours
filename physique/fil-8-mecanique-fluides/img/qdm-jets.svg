@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Force d'un jet sur un obstacle fixe : sur une plaque plane perpendiculaire, le jet est dévié à 90° et perd toute sa quantité de mouvement dans l'axe : F = ρ Q v ; sur un auget en demi-sphère, le jet est renvoyé vers l'arrière, sa vitesse change de v à − v : F = 2 ρ Q v, deux fois plus ; c'est le principe de la turbine Pelton</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">plaque plane</text>
+<rect x="30" y="182" width="140" height="16" fill="#2563eb" fill-opacity="0.45"/>
+<line x1="30.0" y1="190.0" x2="120.0" y2="190.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="174" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">jet, v</text>
+<rect x="190" y="80" width="18" height="220" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<path d="M170,182 Q186,182 186,160 L186,100" fill="none" stroke="#2563eb" stroke-width="6"/>
+<path d="M170,198 Q186,198 186,220 L186,280" fill="none" stroke="#2563eb" stroke-width="6"/>
+<line x1="182.0" y1="130.0" x2="182.0" y2="90.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="182.0" y1="250.0" x2="182.0" y2="290.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="208.0" y1="190.0" x2="298.0" y2="190.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="208.0" cy="190.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253" y="220" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ Q v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="40" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">auget en demi-sphère</text>
+<rect x="450" y="182" width="140" height="16" fill="#2563eb" fill-opacity="0.45"/>
+<line x1="450.0" y1="190.0" x2="540.0" y2="190.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="174" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">jet, v</text>
+<path d="M620,100 A90,90 0 0 1 620,280 L636,280 A106,106 0 0 0 636,100 Z" fill="none" stroke="#1f2937" stroke-width="2"/>
+<path d="M620,100 A90,90 0 0 1 620,280 L636,286 A96,96 0 0 0 636,94 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<path d="M590,182 L610,182 A82,82 0 0 0 610,110 L500,110" fill="none" stroke="#2563eb" stroke-width="5"/>
+<path d="M590,198 L610,198 A82,82 0 0 1 610,270 L500,270" fill="none" stroke="#2563eb" stroke-width="5"/>
+<line x1="530.0" y1="110.0" x2="480.0" y2="110.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="530.0" y1="270.0" x2="480.0" y2="270.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="478" y="98" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">− v</text>
+<line x1="730.0" y1="190.0" x2="820.0" y2="190.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="730.0" cy="190.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="220" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 2 ρ Q v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="350" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">même jet, même débit Q : renvoyer le jet double la force</text>
+</svg>
