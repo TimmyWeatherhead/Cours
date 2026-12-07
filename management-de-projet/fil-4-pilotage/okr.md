@@ -2,6 +2,7 @@
 titre: OKR : relier les projets à la stratégie
 niveau: avance
 classe: BAC+3
+filiere: [BUT]
 tags: [transversal, okr, strategie]
 ordre: 6
 resume: Le dernier maillon du fil 4 : les OKR traduisent la stratégie en 3 objectifs et 6 résultats chiffrés, les 6 projets du portefeuille s'engagent sur les KR par des contributions chiffrées, et le scoring trimestriel (0,0 → 1,0) arbitre gel, réallocation et arrêt. La boucle stratégie → portefeuille → projets → chiffres → stratégie est fermée.

@@ -30,13 +30,17 @@ import humanizer as hz  # noqa: E402
 #: last verified, so that they do not change with the calendar.
 SOURCES_DAY = max(entry.verified for entry in cf.SOURCES.texts)
 _today = mock.patch.object(cf, 'today', return_value=SOURCES_DAY)
+#: The track field is required only in the tests that enrol a folder themselves (TestTracks).
+_tracks = mock.patch.object(cf, 'TRACK_FOLDERS', [])
 
 
 def setUpModule() -> None:
     _today.start()
+    _tracks.start()
 
 
 def tearDownModule() -> None:
+    _tracks.stop()
     _today.stop()
 
 # --- Fake contents -----------------------------------------------------------
@@ -1057,6 +1061,7 @@ def written_model() -> str:
         f'> **Programme officiel** · {BUT_PROGRAMME} · ressource « Mathématiques appliquées et outils scientifiques »\n',
         1,
     )
+    chapter = chapter.replace('ordre: 3\n', 'ordre: 3\nfiliere: [BUT]\n', 1)
     chapter = chapter.replace('![Graphe exact de y = x, aire 1/2]', demonstration('\\frac{1}{2}') + '![Graphe exact de y = x, aire 1/2]', 1)
     chapter = chapter.replace('![Graphe exact de y = x², aire 9]', demonstration('9') + '![Graphe exact de y = x², aire 9]', 1)
     chapter = chapter.replace('![Graphe exact du bord de la tôle]', demonstration('9') + '![Graphe exact du bord de la tôle]', 1)
@@ -1140,12 +1145,12 @@ class TestWritingGuide(BaseTest):
     def test_programme_line_missing(self):
         """Guide de rédaction : ligne « Programme officiel » absente."""
         line = next(l for l in WRITTEN_CHAPTER.split('\n') if l.startswith('> **Programme officiel**'))
-        self.assertOnly(self.check(self.replace_in_written(line + '\n', '')), 'programme')
+        self.assertOnly(self.check(self.replace_in_written(line + '\n', '')), 'programme', 'filiere-programme')
 
     def test_programme_of_another_grade(self):
         """Guide de rédaction : programme cité qui n'est pas celui de la classe du cours."""
         chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)')
-        self.assertOnly(self.check(chapter), 'programme')
+        self.assertOnly(self.check(chapter), 'programme', 'filiere-programme')
 
     def test_term_to_avoid(self):
         """Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel."""
@@ -1225,7 +1230,7 @@ class TestTracks(BaseTest):
     replace_in_written = TestWritingGuide.replace_in_written
 
     def with_tracks(self, tracks: str, chapter: str = WRITTEN_CHAPTER) -> str:
-        return chapter.replace('classe: BAC+1\n', f'classe: BAC+1\nfiliere: [{tracks}]\n', 1)
+        return chapter.replace('filiere: [BUT]\n', f'filiere: [{tracks}]\n', 1)
 
     def test_course_of_one_track(self):
         """Filières : cours du BUT qui cite le programme du BUT, rien à signaler."""
@@ -1251,13 +1256,13 @@ class TestTracks(BaseTest):
     def test_track_required_in_folder(self):
         """Filières : champ « filiere » absent dans un dossier où il est obligatoire."""
         with mock.patch.object(cf, 'TRACK_FOLDERS', [f'{WRITTEN_FOLDER}/integrales.md']):
-            self.assertOnly(self.check(), 'filiere-absente')
-            self.assertOnly(self.check(self.with_tracks('BUT')))
+            self.assertOnly(self.check(self.replace_in_written('filiere: [BUT]\n', '')), 'filiere-absente')
+            self.assertOnly(self.check())
 
     def test_track_not_required_elsewhere(self):
         """Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire."""
         with mock.patch.object(cf, 'TRACK_FOLDERS', []):
-            self.assertOnly(self.check())
+            self.assertOnly(self.check(self.replace_in_written('filiere: [BUT]\n', '')))
 
 
 class TestReasoning(BaseTest):
@@ -1330,19 +1335,19 @@ class TestOfficialSources(BaseTest):
     def test_master_course_at_bac5_accepted(self):
         """Classes BAC+4 et BAC+5 : un cours de master (étiquette master, niveau expert, classe BAC+5) qui cite la fiche nationale du master Mécanique ne déclenche rien."""
         chapter = WRITTEN_CHAPTER.replace('niveau: avance\nclasse: BAC+1\ntags: [but-gmp,', 'niveau: expert\nclasse: BAC+5\ntags: [master,', 1)
-        chapter = chapter.replace(BUT_PROGRAMME, MASTER_PROGRAMME, 1)
+        chapter = chapter.replace(BUT_PROGRAMME, MASTER_PROGRAMME, 1).replace('filiere: [BUT]', 'filiere: [master]', 1)
         self.assertOnly(self.check(chapter))
 
     def test_bac4_course_citing_the_but_refused(self):
         """Classes BAC+4 et BAC+5 : un cours de BAC+4 qui cite le programme du BUT (BAC+1 à BAC+3) est refusé."""
         chapter = WRITTEN_CHAPTER.replace('niveau: avance\nclasse: BAC+1\ntags: [but-gmp,', 'niveau: expert\nclasse: BAC+4\ntags: [master,', 1)
-        self.assertOnly(self.check(chapter), 'programme')
+        self.assertOnly(self.check(chapter), 'programme', 'filiere-classe')
 
     def test_programme_outside_the_registry(self):
         """Sources officielles : un programme absent du registre des sources officielles est refusé."""
         with mock.patch.dict(cf.PROGRAMMES_BY_GRADE, {'BAC+1': [BUT_PROGRAMME, 'Programme inventé (BO n° 99)']}):
             chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme inventé (BO n° 99)')
-            self.assertOnly(self.check(chapter), 'source-officielle')
+            self.assertOnly(self.check(chapter), 'source-officielle', 'filiere-programme')
 
     def test_official_text_linked_to_a_copy(self):
         """Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé."""
@@ -1397,6 +1402,17 @@ class TestAgents(BaseTest):
             change(repo.root, journal)
             (repo.root / cf.JOURNAL_FILE).write_text(json.dumps(journal, ensure_ascii=False), encoding='utf-8')
         return repo.check()
+
+    def test_fingerprint_ignores_track_field(self):
+        """Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change."""
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'cours.md'
+            path.write_text(WRITTEN_CHAPTER, encoding='utf-8')
+            before = cf.fingerprint(path)
+            path.write_text(WRITTEN_CHAPTER.replace('filiere: [BUT]\n', '', 1), encoding='utf-8')
+            self.assertEqual(cf.fingerprint(path), before)
+            path.write_text(WRITTEN_CHAPTER.replace('classe: BAC+1\n', 'classe: BAC+2\n', 1), encoding='utf-8')
+            self.assertNotEqual(cf.fingerprint(path), before)
 
     def test_registry_lists_the_professor_agent(self):
         """Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours."""

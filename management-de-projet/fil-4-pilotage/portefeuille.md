@@ -2,6 +2,7 @@
 titre: Portefeuille de projets : choisir et arrêter avec des chiffres
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, portefeuille, gouvernance]
 ordre: 4
 resume: Au niveau du portefeuille, la ressource rare n'est plus le budget mais la capacité (chefs de projet, jours-homme). On note les candidats (valeur stratégique, ROI, urgence, risque), on fixe un seuil d'entrée, on remplit la capacité, on arrête à chiffres ce qui dérape, et on agrège CPI et SPI de tous les projets en un tableau de bord.

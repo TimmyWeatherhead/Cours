@@ -2,6 +2,7 @@
 titre: Équations différentielles : prévoir comment un système évolue
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, équations différentielles, constante de temps, amortissement, vibrations, mécanique]
 ordre: 11
 resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier ordre (démarrage d'un moteur, refroidissement, constante de temps τ), puis second ordre (masse, ressort, amortisseur) et ses trois régimes.
