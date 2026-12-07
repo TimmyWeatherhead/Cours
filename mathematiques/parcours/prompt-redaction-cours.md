@@ -2,7 +2,7 @@
 titre: Prompt de rédaction des cours de maths
 niveau: debutant-avance
 tags: [parcours, prompt, rédaction, IA]
-ordre: 7
+ordre: 8
 resume: Le prompt à donner à une IA pour écrire un nouveau cours de maths dans les fils rouges, avec toutes les règles de mise en page, de dessin et de graphes exacts.
 ---
 

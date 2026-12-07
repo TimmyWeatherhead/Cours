@@ -2,6 +2,7 @@
 titre: Loi normale et échantillonnage
 niveau: avance
 classe: BAC+1
+filiere: [BUT]
 tags: [but-gmp, F115, loi normale, échantillonnage, standardisation, tolérance]
 ordre: 4
 resume: La courbe en cloche de la loi normale, modèle des cotes d'un processus stable ; la standardisation, qui ramène tout à la loi N(0 ; 1) ; et l'échantillonnage, où la moyenne de n pièces varie √n fois moins qu'une pièce.

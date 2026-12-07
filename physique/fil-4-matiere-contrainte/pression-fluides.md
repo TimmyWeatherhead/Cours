@@ -1,0 +1,485 @@
+---
+titre: Pression d'un gaz et force d'un vérin
+niveau: debutant
+classe: Seconde
+tags: [seconde, pression, gaz, air comprimé, vérin, force pressante, bar, pression relative]
+ordre: 2
+resume: Un gaz sous pression pousse sur toutes les parois qu'il touche, perpendiculairement à chacune. Un vérin transforme cette pression en force, F = p × S, sur la face pleine du piston en sortie et sur la face annulaire, plus petite, en rentrée. Le manomètre lit une pression relative, au-dessus de l'atmosphère.
+---
+
+> **Fil rouge 4 (matière sous contrainte)** · **Vient de** : [pression, appuis et écrasement](pression-appuis.md) (3ème) · outil maths : [proportionnalité et racine carrée](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [loi de Hooke et traction](hooke-traction.md) et la [statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), puis la [traction et la compression en résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) (BUT)
+
+# Ce que la notion représente
+
+## Un gaz pousse sur toutes les parois
+
+En 3ème, la pression décrivait un appui entre deux solides. Un gaz enfermé exerce lui aussi des forces pressantes : l'air comprimé d'un réservoir pousse sur le fond, sur les côtés et sur le couvercle. Ces forces existent **partout** où le gaz touche une paroi, et chacune est **perpendiculaire** à la paroi.
+
+À l'échelle microscopique, ce sont les chocs incessants des molécules du gaz contre la paroi qui produisent cette poussée. Plus on comprime l'air dans le même volume, plus les chocs sont nombreux, et plus la pression est grande.
+
+![Réservoir d'air comprimé à 6 bar : des flèches perpendiculaires à chaque paroi, sur le fond, les côtés et le dessus](img/vrn-fluide.svg)
+
+::: facile
+L'air comprimé pousse sur toutes les parois du réservoir.
+Il pousse sur le fond, sur les côtés et sur le dessus.
+Chaque poussée est **perpendiculaire** à la paroi.
+Plus l'air est serré, plus il pousse fort.
+:::
+
+## Le vérin, convertisseur de pression en force
+
+Un **vérin pneumatique** est un tube fermé dans lequel glisse un **piston** relié à une **tige**. L'air comprimé entre d'un côté du piston et pousse sur sa face : la tige sort ou rentre avec une force qui déplace une pièce, serre une bride ou pousse un chariot.
+
+Un vérin **double effet** a deux orifices. En **sortie**, l'air entre derrière le piston et pousse sur la **face pleine**, un disque entier. En **rentrée**, l'air entre devant le piston et pousse sur la **face annulaire** : c'est la face pleine moins la section de la tige, qui la cache en partie.
+
+![Vérin double effet en coupe : en sortie, l'air pousse sur la face pleine ; en rentrée, il pousse sur la face annulaire, autour de la tige](img/vrn-verin.svg)
+
+La même pression agit donc sur deux surfaces différentes. Le schéma suivant en tire la conséquence.
+
+```mermaid
+flowchart TB
+    A["Réseau d'air<br/>6 bar"] --> B["Sortie : face pleine<br/>grande surface"]
+    A --> C["Rentrée : face annulaire<br/>surface réduite par la tige"]
+    B --> D["Force de sortie<br/>la plus grande"]
+    C --> E["Force de rentrée<br/>plus petite"]
+```
+
+> **À retenir** : un vérin transforme une pression en force en la multipliant par la surface du piston. En rentrée, la tige réduit la surface, et la force est plus petite.
+
+::: facile
+Un vérin est un tube avec un piston et une tige.
+L'air pousse sur le piston.
+La tige sort ou rentre.
+Pour sortir, l'air pousse sur tout le disque du piston.
+Pour rentrer, l'air pousse autour de la tige.
+La surface est plus petite pour rentrer.
+La force est plus petite pour rentrer.
+:::
+
+## Pression relative et pression absolue
+
+Le **manomètre** du réseau d'atelier affiche 6 bar. Il mesure l'écart entre la pression de l'air du réseau et la pression atmosphérique, qui vaut environ 1 bar : c'est la **pression relative**. La **pression absolue**, comptée à partir du vide, vaut $6 + 1 = 7$ bar.
+
+Pour la force d'un vérin, c'est la pression relative qui compte : l'air du réseau pousse d'un côté du piston, mais l'atmosphère pousse de l'autre côté. Les deux poussées se retranchent, et il reste la pression relative.
+
+![Échelle des pressions : le vide à 0, l'atmosphère à 1 bar, le réseau d'atelier à 7 bar absolus, soit 6 bar relatifs lus au manomètre](img/vrn-mano.svg)
+
+::: facile
+Le manomètre affiche 6 bar.
+C'est la pression **en plus** de l'air autour de nous.
+L'air autour de nous est à 1 bar.
+Au total, l'air du réseau est à 7 bar.
+Pour la force d'un vérin, on prend les 6 bar du manomètre.
+:::
+
+# Les formules
+
+## La force pressante sur un piston
+
+La force pressante exercée par un gaz à la pression $p$ sur une surface d'aire $S$ vaut :
+
+$$F = p \times S$$
+
+C'est la relation de la pression vue en 3ème, écrite pour la force. À l'atelier, on convertit la pression en N/mm² et on garde la surface en mm² : la force sort en newtons.
+
+$$1 \text{ bar} = 100\,000 \text{ Pa} = 0{,}1 \text{ N/mm}^2$$
+
+**Ce que cela représente.**
+
+- **Données.** Un vérin de diamètre 50 mm, dont la face pleine mesure 1 963,5 mm².
+- **Méthode.** On multiplie la pression, en N/mm², par la surface, en mm².
+- **Résultat.** Chaque bar de plus ajoute $0{,}1 \times 1\,963{,}5 \approx 196$ N : la force est **proportionnelle** à la pression. À 6 bar, le vérin pousse avec 1 178 N.
+- **Interprétation.** Pour doubler la force d'un vérin, on peut doubler la pression ou doubler la surface du piston.
+
+![Droite F = 196,35 × p pour un vérin de diamètre 50 mm : à 6 bar, la force vaut 1 178 N](img/vrn-droite.svg)
+
+## La surface des deux faces
+
+La face pleine est un disque de diamètre $d$ ; la face annulaire est ce disque moins la section de la tige, de diamètre $d_t$ :
+
+$$S_{\text{pleine}} = \frac{\pi \times d^2}{4}$$
+
+$$S_{\text{annulaire}} = \frac{\pi \times (d^2 - d_t^2)}{4}$$
+
+**Ce que cela représente.**
+
+- **Données.** Un vérin de diamètre 50 mm, avec une tige de diamètre 20 mm.
+- **Méthode.** On calcule le grand disque, puis on retire le disque de la tige.
+- **Résultat.** La face pleine mesure 1 963,5 mm² ; la tige en cache 314,2 mm² ; la face annulaire mesure 1 649,3 mm².
+- **Interprétation.** Ici, la face annulaire vaut 84 % de la face pleine : la force de rentrée est 16 % plus faible que la force de sortie.
+
+![Face pleine d'un piston de diamètre 50 mm (1 963,5 mm²) et face annulaire avec une tige de 20 mm (1 649,3 mm²)](img/vrn-faces.svg)
+
+| Symbole | Signification | Exemple à l'atelier |
+|---|---|---|
+| $p$ | pression relative de l'air, en bar ou en N/mm² | 6 bar, soit 0,6 N/mm² |
+| $F$ | force pressante sur le piston, en N | force de sortie d'un vérin de bridage |
+| $S$ | surface du piston qui reçoit l'air, en mm² | 1 963,5 mm² pour un diamètre de 50 mm |
+| $d$ | diamètre du piston, en mm | diamètres normalisés : 32, 40, 50, 63, 80 mm |
+| $d_t$ | diamètre de la tige, en mm | 20 mm pour un vérin de diamètre 50 ou 63 mm |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    P["Pression d'un appui<br/>p = F / S (3ème)"] --> N["Pression d'un gaz<br/>F = p × S (2nde)"]
+    M["Proportionnalité<br/>(maths, 3ème)"] --> N
+    N --> H["Loi de Hooke<br/>et traction (1ère)"]
+    H --> R["Traction et<br/>compression (BUT)"]
+    click P href "pression-appuis.md"
+    click M href "../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md"
+    click H href "hooke-traction.md"
+    click R href "../../resistance-des-materiaux/fil-1-bases/traction-compression.md"
+```
+
+En 3ème, la [pression d'un appui](pression-appuis.md) disait si un contact marque la matière. Ici, la même relation sert dans l'autre sens : on part de la pression d'un circuit et on obtient une force. La force est [proportionnelle](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) à la pression, et aussi à la surface du piston.
+
+En Première, la force du vérin tire ou pousse sur une tige : la [loi de Hooke](hooke-traction.md) dit de combien cette tige s'allonge. Au BUT, la [traction et la compression](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) vérifient que la tige et les fixations résistent à cette force.
+
+# Exemple travaillé
+
+**Un vérin pneumatique de diamètre 50 mm est alimenté à 6 bar sur sa face pleine.** On cherche la force de sortie de la tige.
+
+**Étape 1, convertir la pression.** 1 bar vaut 0,1 N/mm², donc :
+
+$$p = 6 \times 0{,}1 = 0{,}6 \text{ N/mm}^2$$
+
+**Étape 2, calculer la surface de la face pleine.** Le rayon vaut 25 mm :
+
+$$S = \pi \times 25^2 \approx 1\,963{,}5 \text{ mm}^2$$
+
+**Étape 3, calculer la force.**
+
+$$F = p \times S = 0{,}6 \times 1\,963{,}5 \approx 1\,178 \text{ N}$$
+
+**Étape 4, vérifier avec les unités du système international.** $p = 6 \times 10^5$ Pa et $S = 1{,}9635 \times 10^{-3}$ m², donc $F = 6 \times 10^5 \times 1{,}9635 \times 10^{-3} \approx 1\,178$ N ✓. Les deux routes donnent le même résultat. Cette force équivaut au poids d'une masse d'environ 120 kg.
+
+![Vérin de diamètre 50 mm à 6 bar : la pression de 0,6 N/mm² agit sur 1 963,5 mm², la tige sort avec 1 178 N](img/vrn-graphe-ex.svg)
+
+**Sur le schéma.**
+
+- **Les flèches bleues.** Elles représentent la poussée de l'air, perpendiculaire à la face pleine du piston.
+- **La flèche violette.** C'est la force de sortie de la tige, 1 178 N.
+- **Interprétation.** Le vérin multiplie une pression modeste, 0,6 N sur chaque mm², par près de 2 000 mm² : c'est ce qui lui donne sa force.
+
+# Pièges classiques
+
+> **Piège classique** : se tromper de facteur 10 entre bar et N/mm². 1 bar vaut 0,1 N/mm², pas 1 N/mm². À 6 bar, on multiplie la surface en mm² par 0,6, pas par 6 : sinon on trouve 11 781 N au lieu de 1 178 N, et on choisit un vérin bien trop petit.
+
+> **Piège n°2** : ajouter la pression atmosphérique dans la force d'un vérin. L'atmosphère pousse aussi de l'autre côté du piston. Pour la force, on prend la pression relative, celle du manomètre.
+
+> **Piège n°3** : oublier la tige en rentrée. La face avant est annulaire, plus petite que la face pleine : la force de rentrée est plus faible. Si l'effort utile se fait en rentrée, on calcule avec la face annulaire.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Le couvercle du réservoir
+
+Un réservoir d'air comprimé est fermé par un couvercle circulaire de diamètre 200 mm. Le manomètre du réservoir affiche 6 bar.
+
+1. Quelle est la pression absolue de l'air dans le réservoir ?
+2. Calculer la surface du couvercle.
+3. Calculer la force nette que l'air exerce sur le couvercle. À quelle masse ce poids correspond-il, avec $g = 9{,}81$ N/kg ?
+
+**Solution**
+
+1. La pression absolue vaut $6 + 1 = 7$ bar : 6 bar lus au manomètre, plus 1 bar d'atmosphère.
+
+2. Le couvercle est un disque de rayon 100 mm :
+
+   $$S = \pi \times 100^2 \approx 31\,415{,}9 \text{ mm}^2$$
+
+3. L'air intérieur pousse avec 7 bar, l'atmosphère retient avec 1 bar : la force nette correspond à 6 bar, soit 0,6 N/mm² :
+
+   $$F = 0{,}6 \times 31\,415{,}9 \approx 18\,850 \text{ N}$$
+
+   C'est le poids d'une masse d'environ $18\,850 \div 9{,}81 \approx 1\,921$ kg : près de 2 tonnes. C'est pourquoi un couvercle de réservoir est fixé par de nombreuses vis.
+
+::: demonstration
+
+**Données.** Pression relative $p = 6$ bar ; diamètre du couvercle $d = 200$ mm ; $g = 9{,}81$ N/kg.
+
+**Pression absolue.** $p_{\text{abs}} = p + p_{\text{atm}} = 6 + 1 = 7$ bar.
+
+**Surface du couvercle.**
+
+:::: calcul Aire du couvercle
+- [3] L'aire d'un disque de rayon $r$ vaut :
+
+  $$S = \pi \times r^2$$
+
+- [4] Le rayon vaut $200 \div 2 = 100$ mm, et $r^2 = 10\,000$ mm².
+- [1] L'aire du couvercle vaut :
+
+  $$S = \pi \times 10\,000 \approx 31\,415{,}9 \text{ mm}^2$$
+
+::::
+
+**Force nette.**
+
+:::: calcul Force nette sur le couvercle
+- [3] La force nette vient de l'écart de pression entre l'intérieur et l'extérieur :
+
+  $$F = (p_{\text{abs}} - p_{\text{atm}}) \times S = p \times S$$
+
+- [4] On convertit : 6 bar = $6 \times 0{,}1 = 0{,}6$ N/mm².
+- [1] Application numérique :
+
+  $$F = 0{,}6 \times 31\,415{,}9 \approx 18\,850 \text{ N}$$
+
+::::
+
+**Masse équivalente.** $m = F \div g = 18\,850 \div 9{,}81 \approx 1\,921$ kg.
+
+**Conclusion.** L'air du réservoir est à 7 bar absolus ; il pousse le couvercle avec une force nette d'environ 18 850 N, le poids de près de 2 tonnes.
+
+:::
+
+```python run
+import math
+
+p_relative = 6          # pression lue au manomètre, en bar
+p_atm = 1               # pression atmosphérique, en bar
+diametre = 200          # diamètre du couvercle, en mm
+g = 9.81                # intensité de la pesanteur, en N/kg
+BAR_EN_N_PAR_MM2 = 0.1
+surface = math.pi * (diametre / 2) ** 2
+force = p_relative * BAR_EN_N_PAR_MM2 * surface
+print(f"pression absolue : {p_relative + p_atm} bar")
+print(f"surface : {surface:.1f} mm²")
+print(f"force nette : {force:.0f} N, soit le poids de {force / g:.0f} kg")
+```
+
+![Couvercle de diamètre 200 mm : l'air intérieur à 7 bar absolus pousse vers le haut, l'atmosphère à 1 bar retient ; la force nette vaut 0,6 × 31 415,9 ≈ 18 850 N](img/vrn-graphe-ex1.svg)
+
+**Sur le schéma.**
+
+- **Les flèches bleues.** C'est la poussée de l'air intérieur, à 7 bar absolus.
+- **Les flèches grises.** C'est la poussée de l'atmosphère sur le dessus du couvercle, à 1 bar.
+- **La flèche violette.** C'est la force nette, due aux 6 bar d'écart : environ 18 850 N vers le haut.
+- **Interprétation.** Une pression qui paraît faible, 6 bar, produit une force énorme sur une grande surface.
+
+## Exercice 2 — Choisir le diamètre d'un vérin
+
+Un vérin de bridage doit sortir avec une force d'au moins 1 500 N. Le réseau d'atelier fournit 6 bar. Les diamètres normalisés des vérins sont 32, 40, 50, 63 et 80 mm.
+
+1. Calculer la surface de piston minimale.
+2. En déduire le diamètre minimal.
+3. Choisir un diamètre normalisé et calculer sa force de sortie.
+
+**Solution**
+
+1. On isole la surface dans $F = p \times S$, avec 6 bar = 0,6 N/mm² :
+
+   $$S = \frac{F}{p} = \frac{1\,500}{0{,}6} = 2\,500 \text{ mm}^2$$
+
+2. On isole le diamètre dans $S = \pi \times d^2 / 4$ :
+
+   $$d = \sqrt{\frac{4 \times S}{\pi}} = \sqrt{\frac{4 \times 2\,500}{\pi}} \approx 56{,}4 \text{ mm}$$
+
+3. Le diamètre de 50 mm est trop petit. On choisit le diamètre normalisé juste au-dessus, 63 mm :
+
+   $$S = \pi \times 31{,}5^2 \approx 3\,117{,}2 \text{ mm}^2$$
+
+   $$F = 0{,}6 \times 3\,117{,}2 \approx 1\,870 \text{ N}$$
+
+   Le vérin de 63 mm donne 1 870 N, au-dessus des 1 500 N demandés.
+
+::: demonstration
+
+**Données.** $F = 1\,500$ N ; $p = 6$ bar = 0,6 N/mm² ; diamètres normalisés : 32, 40, 50, 63, 80 mm.
+
+**Surface minimale.**
+
+:::: calcul Surface de piston minimale
+- [3] On part de la relation de la force pressante :
+
+  $$F = p \times S$$
+
+- [4] On divise les deux membres par $p$ : $S = F / p$.
+- [1] Application numérique :
+
+  $$S_{\text{min}} = \frac{1\,500}{0{,}6} = 2\,500 \text{ mm}^2$$
+
+::::
+
+**Diamètre minimal.**
+
+:::: calcul Diamètre minimal du piston
+- [3] On part de l'aire du disque :
+
+  $$S = \frac{\pi \times d^2}{4}$$
+
+- [4] On multiplie par 4 et on divise par $\pi$ : $d^2 = 4 \times S / \pi$.
+- [4] Le diamètre est positif, on prend la racine carrée :
+
+  $$d = \sqrt{\frac{4 \times S}{\pi}}$$
+
+- [1] Application numérique :
+
+  $$d_{\text{min}} = \sqrt{\frac{10\,000}{\pi}} \approx \sqrt{3\,183{,}1} \approx 56{,}4 \text{ mm}$$
+
+::::
+
+**Diamètre normalisé.** 50 mm < 56,4 mm < 63 mm : on retient 63 mm.
+
+$$F = 0{,}6 \times \pi \times 31{,}5^2 \approx 0{,}6 \times 3\,117{,}2 \approx 1\,870 \text{ N}$$
+
+**Conclusion.** Il faut un piston d'au moins 56,4 mm de diamètre ; le vérin normalisé de 63 mm sort avec environ 1 870 N.
+
+:::
+
+```python run
+import math
+
+force_voulue = 1500        # force de sortie demandée, en N
+p = 6 * 0.1                # 6 bar convertis en N/mm²
+diametres = [32, 40, 50, 63, 80]
+surface_min = force_voulue / p
+d_min = math.sqrt(4 * surface_min / math.pi)
+d_choisi = min(d for d in diametres if d >= d_min)
+force = p * math.pi * d_choisi ** 2 / 4
+print(f"surface minimale : {surface_min:.0f} mm², diamètre minimal : {d_min:.1f} mm")
+print(f"diamètre choisi : {d_choisi} mm, force de sortie : {force:.0f} N")
+```
+
+![Force de sortie à 6 bar selon le diamètre : la courbe dépasse 1 500 N à partir de 56,4 mm ; le diamètre normalisé de 63 mm donne 1 870 N](img/vrn-graphe-ex2.svg)
+
+**Sur le graphe.**
+
+- **La courbe violette.** Elle donne la force de sortie à 6 bar pour chaque diamètre : elle monte comme le carré du diamètre.
+- **La ligne rouge.** C'est le besoin, 1 500 N ; la courbe la croise à 56,4 mm.
+- **Les points.** Les points gris sont les autres diamètres normalisés ; le point vert est le vérin choisi, 63 mm, à 1 870 N.
+- **Interprétation.** La force dépend du carré du diamètre : passer de 50 à 63 mm fait gagner près de 60 % de force.
+
+## Exercice 3 — Ramener le chariot (exercice pivot : force de rentrée d'un vérin)
+
+Sur un poste de transfert, un vérin horizontal fixé au bâti ramène un chariot en **rentrant** sa tige. Pour déplacer le chariot, il faut vaincre un effort de 981 N. Le réseau fournit 6 bar. On dispose d'un vérin de diamètre 50 mm, à tige de 20 mm.
+
+![Poste de transfert : un vérin horizontal fixé au bâti tire le chariot en rentrant sa tige ; l'effort à vaincre vaut 981 N](img/vrn-montage.svg)
+
+1. Calculer la force de sortie de ce vérin.
+2. Calculer la surface annulaire, puis la force de rentrée.
+3. Le vérin peut-il ramener le chariot ? Calculer la marge, en pourcentage de l'effort à vaincre.
+4. On essaie un vérin de 63 mm, avec la même tige de 20 mm. Calculer sa force de rentrée et sa marge.
+
+**Solution**
+
+1. La face pleine mesure 1 963,5 mm², donc $F_{\text{sortie}} = 0{,}6 \times 1\,963{,}5 \approx 1\,178$ N.
+
+2. La tige cache $\pi \times 10^2 \approx 314{,}2$ mm². La face annulaire mesure $1\,963{,}5 - 314{,}2 = 1\,649{,}3$ mm² :
+
+   $$F_{\text{rentrée}} = 0{,}6 \times 1\,649{,}3 \approx 990 \text{ N}$$
+
+3. 990 N dépasse 981 N, mais de très peu. La marge vaut :
+
+   $$\frac{990 - 981}{981} \times 100 \approx 0{,}9 \text{ \%}$$
+
+   C'est beaucoup trop juste : la moindre baisse de pression du réseau ou le moindre frottement en plus, et le chariot ne revient pas.
+
+4. La face annulaire du vérin de 63 mm mesure $3\,117{,}2 - 314{,}2 = 2\,803$ mm² :
+
+   $$F_{\text{rentrée}} = 0{,}6 \times 2\,803 \approx 1\,682 \text{ N}$$
+
+   La marge vaut $(1\,682 - 981) \div 981 \times 100 \approx 71$ % : le vérin de 63 mm ramène le chariot sans difficulté.
+
+::: demonstration
+
+**Données.** $p = 0{,}6$ N/mm² ; effort à vaincre : 981 N ; tige $d_t = 20$ mm ; pistons de 50 mm puis 63 mm.
+
+**Vérin de 50 mm.**
+
+:::: calcul Force de rentrée du vérin de 50 mm
+- [3] On écrit la surface annulaire, puis la force :
+
+  $$S_{\text{annulaire}} = \frac{\pi \times (d^2 - d_t^2)}{4} \qquad F = p \times S_{\text{annulaire}}$$
+
+- [4] On calcule $d^2 - d_t^2 = 2\,500 - 400 = 2\,100$ mm², puis $2\,100 \div 4 = 525$ mm².
+- [4] La surface annulaire vaut $\pi \times 525 \approx 1\,649{,}3$ mm².
+- [1] Application numérique :
+
+  $$F_{\text{rentrée}} = 0{,}6 \times 1\,649{,}3 \approx 990 \text{ N}$$
+
+::::
+
+**Marge du vérin de 50 mm.**
+
+$$\frac{989{,}6 - 981}{981} \times 100 \approx 0{,}9 \text{ \%}$$
+
+**Vérin de 63 mm.**
+
+:::: calcul Force de rentrée du vérin de 63 mm
+- [3] On reprend les mêmes relations avec $d = 63$ mm.
+- [4] On calcule $d^2 - d_t^2 = 3\,969 - 400 = 3\,569$ mm², puis $3\,569 \div 4 = 892{,}25$ mm².
+- [4] La surface annulaire vaut $\pi \times 892{,}25 \approx 2\,803$ mm².
+- [1] Application numérique :
+
+  $$F_{\text{rentrée}} = 0{,}6 \times 2\,803 \approx 1\,682 \text{ N}$$
+
+::::
+
+**Marge du vérin de 63 mm.**
+
+$$\frac{1\,682 - 981}{981} \times 100 \approx 71 \text{ \%}$$
+
+**Conclusion.** Le vérin de 50 mm rentre avec 990 N, soit 0,9 % de marge seulement ; le vérin de 63 mm rentre avec 1 682 N, soit 71 % de marge : c'est lui qu'il faut monter.
+
+:::
+
+```python run
+import math
+
+p = 6 * 0.1            # 6 bar convertis en N/mm²
+effort = 981           # effort à vaincre pour ramener le chariot, en N
+d_tige = 20            # diamètre de la tige, en mm
+for d in (50, 63):
+    s_pleine = math.pi * d ** 2 / 4
+    s_annulaire = math.pi * (d ** 2 - d_tige ** 2) / 4
+    sortie = p * s_pleine
+    rentree = p * s_annulaire
+    marge = (rentree - effort) / effort * 100
+    print(f"Ø {d} : sortie {sortie:.0f} N, rentrée {rentree:.0f} N, marge {marge:.1f} %")
+```
+
+![Forces à 6 bar : vérin de 50 mm, sortie 1 178 N et rentrée 990 N, à peine au-dessus des 981 N ; vérin de 63 mm, sortie 1 870 N et rentrée 1 682 N, marge de 71 %](img/vrn-graphe-ex3.svg)
+
+**Sur le schéma.**
+
+- **La ligne orange.** C'est l'effort à vaincre, 981 N.
+- **La barre rouge.** La rentrée du vérin de 50 mm, 990 N, touche presque la ligne : la marge n'est que de 0,9 %.
+- **La barre verte.** La rentrée du vérin de 63 mm, 1 682 N, dépasse largement la ligne.
+- **Interprétation.** Chaque vérin rentre moins fort qu'il ne sort. Quand l'effort utile se fait en rentrée, c'est la face annulaire qui décide du choix.
+
+# Ce qu'il faut retenir
+
+- Un gaz sous pression pousse sur toutes les parois qu'il touche, perpendiculairement à chacune.
+- Un vérin transforme une pression en force.
+  - $\boldsymbol{F = p \times S}$
+  - $\boldsymbol{1 \text{ bar} = 0{,}1 \text{ N/mm}^2}$
+- En sortie, l'air pousse sur la face pleine ; en rentrée, sur la face annulaire, plus petite.
+  - $\boldsymbol{S_{\text{pleine}} = \dfrac{\pi \times d^2}{4}}$
+  - $\boldsymbol{S_{\text{annulaire}} = \dfrac{\pi \times (d^2 - d_t^2)}{4}}$
+- Le manomètre lit la pression relative ; la pression absolue vaut la pression relative plus 1 bar. La force d'un vérin se calcule avec la pression relative.
+- Pour choisir un vérin, on calcule le diamètre minimal, puis on prend le diamètre normalisé au-dessus.
+  - $\boldsymbol{d = \sqrt{\dfrac{4 \times S}{\pi}}}$
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Convertir une pression | 1 bar = 100 000 Pa = 0,1 N/mm² | Les formules |
+| Calculer la force de sortie | $F = p \times \pi \times d^2 / 4$ | Exemple travaillé |
+| Passer du manomètre à la pression absolue | ajouter 1 bar | Exercice 1 |
+| Calculer la force sur une paroi | $F = p \times S$, avec $p$ relative | Exercice 1 |
+| Choisir un diamètre de vérin | $S = F / p$, puis $d = \sqrt{4 \times S / \pi}$ | Exercice 2 |
+| Calculer la force de rentrée | face annulaire : $\pi \times (d^2 - d_t^2) / 4$ | Exercice 3 |
+| Juger un choix | marge = (force − effort) ÷ effort × 100 | Exercice 3 |
+
+# Ressources et liens
+
+- [Vidéos : la pression d'un gaz et la force pressante, Seconde (YouTube)](https://www.youtube.com/results?search_query=pression+d%27un+gaz+force+pressante+seconde)
+- [Vidéos : le fonctionnement d'un vérin pneumatique double effet (YouTube)](https://www.youtube.com/results?search_query=v%C3%A9rin+pneumatique+double+effet+fonctionnement)
+- [Vidéos : calculer la force d'un vérin (YouTube)](https://www.youtube.com/results?search_query=calcul+force+v%C3%A9rin+pneumatique)
+- [Vidéos : pression absolue et pression relative (YouTube)](https://www.youtube.com/results?search_query=pression+absolue+pression+relative)
+- [Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)

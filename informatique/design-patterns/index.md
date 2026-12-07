@@ -1,5 +1,5 @@
 ---
 nom: Design patterns
 ordre: 2
-description: Patterns du Gang of Four, principes SOLID et patterns d'architecture.
+description: Les patrons de conception du Gang of Four en trois cours (création, structure, comportement) et les principes SOLID.
 ---

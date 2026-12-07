@@ -2,14 +2,15 @@
 titre: Équations différentielles : prévoir comment un système évolue
 niveau: avance
 classe: BAC+2
+filiere: [BUT, prépa, licence]
 tags: [but-gmp, équations différentielles, constante de temps, amortissement, vibrations, mécanique]
-ordre: 11
+ordre: 12
 resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier ordre (démarrage d'un moteur, refroidissement, constante de temps τ), puis second ordre (masse, ressort, amortisseur) et ses trois régimes.
 ---
 
 > **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · second degré (fil 1) · nombres complexes (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes ; repère : fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 · l'équation y′ = ay + b est au programme de spécialité de terminale
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes ; repère : fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 · l'équation y′ = ay + b est au programme de spécialité de terminale ; Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021) · chapitre « Équations différentielles linéaires » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
 # Ce que la notion représente
 

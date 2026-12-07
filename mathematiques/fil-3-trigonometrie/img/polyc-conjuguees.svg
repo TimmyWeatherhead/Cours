@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. P(z) = z⁴ − 2z³ + 6z² − 2z + 5, à coefficients réels : ses racines i, −i, 1 + 2i, 1 − 2i sont symétriques par rapport à l&#x27;axe réel. 2. z² − 3iz − 2, à coefficients non réels : ses racines i et 2i n&#x27;ont pas leurs conjugués −i et −2i pour racines</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9ca3af" stroke-width="1.5"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="20.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">1. Coefficients réels : z⁴ − 2z³ + 6z² − 2z + 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="20.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="start">= (z² + 1)(z² − 2z + 5)</text>
+<line x1="125.0" y1="80.0" x2="125.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="175.0" y1="80.0" x2="175.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="275.0" y1="80.0" x2="275.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="80.0" x2="325.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="330.0" x2="390.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="280.0" x2="390.0" y2="280.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="180.0" x2="390.0" y2="180.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="130.0" x2="390.0" y2="130.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="230.0" x2="398.0" y2="230.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="225.0" y1="380.0" x2="225.0" y2="72.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="125.0" y1="227.0" x2="125.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">−2</text>
+<line x1="175.0" y1="227.0" x2="175.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
+<line x1="275.0" y1="227.0" x2="275.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="325.0" y1="227.0" x2="325.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="222.0" y1="330.0" x2="228.0" y2="330.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">−2</text>
+<line x1="222.0" y1="280.0" x2="228.0" y2="280.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="284.0" font-size="12" fill="#374151" text-anchor="end">−1</text>
+<line x1="222.0" y1="180.0" x2="228.0" y2="180.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="184.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="222.0" y1="130.0" x2="228.0" y2="130.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="134.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="246.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="end" font-style="italic">Re</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="233.0" y="78.0" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">Im</text>
+<line x1="95.0" y1="230.0" x2="385.0" y2="230.0" stroke="#059669" stroke-width="3"/>
+<line x1="225.0" y1="180.0" x2="225.0" y2="280.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="225.0" cy="180.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.0" y="174.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">i</text>
+<circle cx="225.0" cy="280.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.0" y="296.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">−i</text>
+<line x1="275.0" y1="130.0" x2="275.0" y2="330.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="275.0" cy="130.0" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="124.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">1 + 2i</text>
+<circle cx="275.0" cy="330.0" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="346.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">1 − 2i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="145.0" y="220.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">axe de symétrie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">2. Coefficients non réels : z² − 3iz − 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="start">= (z − i)(z − 2i)</text>
+<line x1="610.0" y1="80.0" x2="610.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="660.0" y1="80.0" x2="660.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="760.0" y1="80.0" x2="760.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="810.0" y1="80.0" x2="810.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="330.0" x2="860.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="280.0" x2="860.0" y2="280.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="180.0" x2="860.0" y2="180.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="130.0" x2="860.0" y2="130.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="230.0" x2="868.0" y2="230.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="710.0" y1="380.0" x2="710.0" y2="72.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="610.0" y1="227.0" x2="610.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">−2</text>
+<line x1="660.0" y1="227.0" x2="660.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
+<line x1="760.0" y1="227.0" x2="760.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="810.0" y1="227.0" x2="810.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="707.0" y1="330.0" x2="713.0" y2="330.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">−2</text>
+<line x1="707.0" y1="280.0" x2="713.0" y2="280.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="284.0" font-size="12" fill="#374151" text-anchor="end">−1</text>
+<line x1="707.0" y1="180.0" x2="713.0" y2="180.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="184.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="707.0" y1="130.0" x2="713.0" y2="130.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="134.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.0" y="246.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="864.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="end" font-style="italic">Re</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="718.0" y="78.0" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">Im</text>
+<circle cx="710.0" cy="180.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="185.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">i : racine</text>
+<circle cx="710.0" cy="280.0" r="5.5" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="285.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">−i : pas racine</text>
+<circle cx="710.0" cy="130.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="135.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">2i : racine</text>
+<circle cx="710.0" cy="330.0" r="5.5" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="335.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">−2i : pas racine</text>
+</svg>

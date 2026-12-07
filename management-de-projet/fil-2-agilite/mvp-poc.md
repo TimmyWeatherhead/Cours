@@ -2,6 +2,7 @@
 titre: MVP et PoC : prouver la valeur avant d'investir
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [informatique, mvp, poc]
 ordre: 1
 resume: Distinguer PoC, prototype, MVP et produit, chiffrer le coût d'un apprentissage en jours-homme et fixer un seuil de valeur avant d'investir : le premier maillon du fil agilité, qui prépare Scrum.

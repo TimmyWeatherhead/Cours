@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Courbe de traction d'un acier S235 : une droite presque verticale jusqu'à Re = 235 MPa (zone élastique), puis la plasticité, le maximum Rm = 360 MPa, la striction et la rupture vers 26 % d'allongement</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="96.0" y1="330.0" x2="634.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="334.0" x2="100.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">ε (%)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="44" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">σ (MPa)</text>
+<line x1="100.0" y1="327.0" x2="100.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="186.7" y1="327.0" x2="186.7" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.66666666666666" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="273.3" y1="327.0" x2="273.3" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="273.3333333333333" y="348.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="360.0" y1="327.0" x2="360.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="446.7" y1="327.0" x2="446.7" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="446.66666666666663" y="348.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="533.3" y1="327.0" x2="533.3" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="533.3333333333334" y="348.0" font-size="12" fill="#374151" text-anchor="middle">25</text>
+<line x1="620.0" y1="327.0" x2="620.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="97.0" y1="330.0" x2="103.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="260.0" x2="103.0" y2="260.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="264.0" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="97.0" y1="190.0" x2="103.0" y2="190.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="194.0" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="97.0" y1="120.0" x2="103.0" y2="120.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="124.0" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="97.0" y1="50.0" x2="103.0" y2="50.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">400</text>
+<path d="M100.0,330.0 L101.9,165.5 L134.7,162.0 L141.6,158.7 L148.5,155.4 L155.5,152.1 L162.4,148.9 L169.3,145.6 L176.3,142.4 L183.2,139.2 L190.1,136.0 L197.1,132.9 L204.0,129.9 L210.9,126.8 L217.9,123.9 L224.8,121.0 L231.7,118.1 L238.7,115.3 L245.6,112.6 L252.5,110.0 L259.5,107.4 L266.4,105.0 L273.3,102.6 L280.3,100.3 L287.2,98.1 L294.1,96.0 L301.1,94.0 L308.0,92.2 L314.9,90.4 L321.9,88.7 L328.8,87.2 L335.7,85.7 L342.7,84.4 L349.6,83.2 L356.5,82.1 L363.5,81.2 L370.4,80.3 L377.3,79.6 L384.3,79.0 L391.2,78.6 L398.1,78.3 L405.1,78.1 L412.0,78.0 L418.9,78.1 L425.9,78.6 L432.8,79.3 L439.7,80.2 L446.7,81.5 L453.6,83.0 L460.5,84.9 L467.5,87.0 L474.4,89.3 L481.3,92.0 L488.3,94.9 L495.2,98.2 L502.1,101.7 L509.1,105.4 L516.0,109.5 L522.9,113.8 L529.9,118.5 L536.8,123.4 L543.7,128.5 L550.7,134.0" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="550.7" cy="134.0" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.6666666666667" y="138.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">rupture</text>
+<line x1="100.0" y1="165.5" x2="620.0" y2="165.5" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="183.5" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">Re = 235 MPa</text>
+<line x1="100.0" y1="78.0" x2="412.0" y2="78.0" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="68.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Rm = 360 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.93333333333334" y="246.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">zone</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.93333333333334" y="264.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">élastique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.0" y="124.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">plasticité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="498.6666666666667" y="99.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">striction</text>
+<rect x="680" y="90" width="220" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Acier S235</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="160" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">E = 210 000 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="190" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Re = 235 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="220" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">Rm = 360 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="250" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">A = 26 %</text>
+</svg>

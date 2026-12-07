@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage en série : un seul chemin, le même courant I traverse les deux lampes et la tension de 12 V se partage en 6 V + 6 V ; montage en dérivation : deux chemins, chaque lampe reçoit les 12 V et le courant se partage, I = I1 + I2</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="30" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">En série : un seul chemin</text>
+<line x1="80.0" y1="180.0" x2="80.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="80.0" y1="216.0" x2="80.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="60.0" y1="204.0" x2="100.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="70.0" y1="216.0" x2="90.0" y2="216.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106" y="202" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<path d="M80.0,180.0 L80.0,90.0 L200.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="200.0" y1="90.0" x2="214.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="246.0" y1="90.0" x2="260.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="230" cy="90" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="218.7" y1="78.7" x2="241.3" y2="101.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="218.7" y1="101.3" x2="241.3" y2="78.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M260.0,90.0 L380.0,90.0 L380.0,180.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="380.0" y1="180.0" x2="380.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="380.0" y1="226.0" x2="380.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="380" cy="210" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="368.7" y1="198.7" x2="391.3" y2="221.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="368.7" y1="221.3" x2="391.3" y2="198.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M380.0,240.0 L380.0,320.0 L80.0,320.0 L80.0,240.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="214" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">12 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="62" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">U1 = 6 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404" y="214" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">U2 = 6 V</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="130.0" y1="90.0" x2="150.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="240.0" y1="320.0" x2="220.0" y2="320.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="342" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="370" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">même courant I partout</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="30" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">En dérivation : deux chemins</text>
+<line x1="540.0" y1="180.0" x2="540.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="540.0" y1="216.0" x2="540.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="520.0" y1="204.0" x2="560.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="530.0" y1="216.0" x2="550.0" y2="216.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566" y="202" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<path d="M540.0,180.0 L540.0,90.0 L840.0,90.0 L840.0,180.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M540.0,240.0 L540.0,320.0 L840.0,320.0 L840.0,240.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="700.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="700.0" cy="320.0" r="4.5" fill="#1f2937"/>
+<path d="M700.0,90.0 L700.0,180.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M700.0,240.0 L700.0,320.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="700.0" y1="180.0" x2="700.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="700.0" y1="226.0" x2="700.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="700" cy="210" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="688.7" y1="198.7" x2="711.3" y2="221.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="688.7" y1="221.3" x2="711.3" y2="198.7" stroke="#1f2937" stroke-width="2"/>
+<line x1="840.0" y1="180.0" x2="840.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="840.0" y1="226.0" x2="840.0" y2="240.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="840" cy="210" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="828.7" y1="198.7" x2="851.3" y2="221.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="828.7" y1="221.3" x2="851.3" y2="198.7" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="214" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">12 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722" y="200" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">12 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="862" y="200" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">12 V</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="600.0" y1="90.0" x2="620.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="700.0" y1="130.0" x2="700.0" y2="150.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="682" y="144" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I1</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="840.0" y1="130.0" x2="840.0" y2="150.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="822" y="144" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="370" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">même tension, I = I1 + I2</text>
+</svg>

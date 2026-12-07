@@ -2,12 +2,13 @@
 titre: Fonctions de référence et second degré : carré, inverse, racine, parabole
 niveau: debutant-intermediaire
 classe: Seconde
+filiere: [lycée]
 tags: [seconde, premiere, fonctions de référence, second degré, parabole, discriminant, optimisation]
 ordre: 2
 resume: Les quatre courbes à reconnaître (x², 1/x, √x, x³), puis la parabole du second degré : sommet, racines et discriminant, appliqués au meilleur pliage d'une tôle.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md) (3ème) · **Sert à** : [dérivation (1ère)](derivation-vitesse.md) → [exponentielle et logarithme](exponentielle-logarithme.md) → équations différentielles (BUT) · et, quand une équation ne se résout plus à la main, la [dichotomie](../fil-5-algorithmique/dichotomie.md) (fil 5)
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md) (3ème) · **Sert à** : [polynômes du second degré (1ère)](polynomes-second-degre.md) → [dérivation (1ère)](derivation-vitesse.md) → [exponentielle et logarithme](exponentielle-logarithme.md) → équations différentielles (BUT) · et, quand une équation ne se résout plus à la main, la [dichotomie](../fil-5-algorithmique/dichotomie.md) (fil 5)
 
 > **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · fonctions : courbe représentative, variations, tableau de variations, extremums ; fonctions de référence carré, inverse, racine carrée, cube, valeur absolue · la forme canonique, le discriminant et le signe du second degré sont au programme de spécialité de première (approfondissement)
 

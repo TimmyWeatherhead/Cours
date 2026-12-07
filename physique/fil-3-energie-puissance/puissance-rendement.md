@@ -7,7 +7,7 @@ ordre: 4
 resume: La puissance P = W / Δt mesure le rythme du transfert d'énergie, en watts. En translation P = F × v, en rotation P = C × ω avec ω en rad/s. Le rendement η = P utile / P absorbée est inférieur à 1, et les rendements d'une chaîne se multiplient. L'énergie consommée E = P × Δt se facture en kWh.
 ---
 
-> **Fil rouge 3 (énergie & puissance)** · **Vient de** : [énergie cinétique et énergie mécanique](energie-cinetique-potentielle.md) (1ère), [travail d'une force](travail-energie.md) (1ère) · outil maths : [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [bilans de puissance et choix d'un moteur](energetique-bilans-puissance.md) (BUT)
+> **Fil rouge 3 (énergie & puissance)** · **Vient de** : [énergie cinétique et énergie mécanique](energie-cinetique-potentielle.md) (1ère), [travail d'une force](travail-energie.md) (1ère) · outil maths : [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [poulies, palans et courroies](poulies-palans-courroies.md) (BUT), [bilans de puissance et choix d'un moteur](energetique-bilans-puissance.md) (BUT)
 
 # Ce que la notion représente
 

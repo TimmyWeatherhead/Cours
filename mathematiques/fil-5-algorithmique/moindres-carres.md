@@ -2,12 +2,13 @@
 titre: Moindres carrés (F115) : ajuster une droite à des mesures
 niveau: avance
 classe: BAC+1
+filiere: [BUT]
 tags: [but-gmp, F115, moindres carrés, régression linéaire, étalonnage, résidus, capteur]
 ordre: 4
 resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à résoudre ; on cherche la droite qui passe au plus près de tous les points, celle qui rend minimale la somme des carrés des écarts. À l'atelier, c'est l'étalonnage d'un capteur.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
+> **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [polynômes d'interpolation et d'ajustement](polynomes-interpolation-ajustement.md) · [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.07 « Métrologie » ; repère : fiche F115 (statistiques : ajustement affine par la méthode des moindres carrés, coefficient de détermination) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ligne de 20 L/min partagée en deux branches : la branche A, de diamètre 10 mm, où l'huile va à 2,5 m/s, reçoit 11,78 L/min ; la branche B, de diamètre 8 mm, reçoit le reste, 8,22 L/min, à 2,73 m/s</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<path d="M60,190 L330,190" stroke="#fde68a" stroke-width="28" fill="none"/>
+<path d="M330,190 C400,190 400,120 470,120 L840,120" stroke="#fde68a" stroke-width="20" fill="none"/>
+<path d="M330,190 C400,190 400,260 470,260 L840,260" stroke="#fde68a" stroke-width="16" fill="none"/>
+<circle cx="330" cy="190" r="10" fill="#1f2937"/>
+<line x1="110.0" y1="190.0" x2="200.0" y2="190.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="560.0" y1="120.0" x2="660.0" y2="120.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="560.0" y1="260.0" x2="660.0" y2="260.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="160" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">pompe : 20 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="84" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">A : Ø 10, v = 2,5 m/s mesurée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="152" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Q A = 11,78 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="228" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">B : Ø 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="296" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Q B = 8,22 L/min ; v = 2,73 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="350" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">Q B = 20 − 11,78 = 8,22 L/min</text>
+</svg>

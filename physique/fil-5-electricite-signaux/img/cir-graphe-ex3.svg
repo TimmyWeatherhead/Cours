@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Tensions dans le circuit de la presse : porte fermée, les contacts ont 0 V et la bobine 24 V ; porte ouverte, plus aucun courant ne passe, la bobine a 0 V et le contact de porte ouvert a les 24 V ; le voyant en dérivation garde 24 V dans les deux cas</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="30" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Tension aux bornes de chaque élément (V)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="350" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">porte fermée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112" y="292" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">porte</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174" y="292" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">AU</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236" y="292" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">marche</text>
+<rect x="276" y="108" width="44" height="192" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298" y="100" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">24 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">KA</text>
+<rect x="338" y="108" width="44" height="192" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="100" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">24 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">voyant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="350" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">porte ouverte</text>
+<rect x="470" y="108" width="44" height="192" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="492" y="100" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">24 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="492" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">porte</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554" y="292" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">AU</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616" y="292" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">marche</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678" y="292" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">KA</text>
+<rect x="718" y="108" width="44" height="192" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="100" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">24 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="320" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">voyant</text>
+<line x1="70.0" y1="300.0" x2="830.0" y2="300.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

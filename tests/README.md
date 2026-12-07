@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1452 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1627 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 247 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 257 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
@@ -16,13 +16,16 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 51 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
-| Cours | filières des cours `tests/test_tracks.py` | 12 | même commande | `check-format.yml` |
+| Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
+| Cours | texte adapté au niveau de lecture `tests/test_level_text.py` | 7 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 995 dans 150 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 1149 dans 171 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | affichage sur chaque écran `tools/check-screens.ts` | toutes les pages, aux 6 tailles de `tools/screens.json` (360 à 1920 px), au chargement, après rechargement et en changeant la taille de la fenêtre sans recharger : en-tête, menu et contenu bien placés, rien ne dépasse le bord de l'écran | `npm run screens -- http://localhost:4173/` (après `npm run build-only` et `npx vite preview`) | `ci.yml`, à chaque PR et push |
+| site-cours | réglages et secrets `tools/check-config.ts` | chaque fichier de `config/` validé, aucun jeton ni clé dans le dépôt | `npm run check:config` | `ci.yml` et le crochet de commit (dans `npm run check`) |
+| site-cours | fichiers réservés à l'admin `tools/check-owners.ts` | une PR qui touche `config/` ou `.github/` vient du propriétaire (CODEOWNERS lu sur la branche de base) | `node tools/check-owners.ts origin/main <compte>` | `ci.yml`, à chaque PR |
 | site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
 | site-cours | voix libres `tools/voices.ts` | licences relues, empreintes MD5, genre mesuré de chaque voix | `npm run voices -- check`, `fetch voix-local`, `pitch voix-local --survey` | `ci.yml` (job voices) à chaque PR ; `deploy.yml` (check + fetch) |
 | site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
@@ -273,10 +276,11 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
 | Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
 
-### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (28)
+### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (29)
 
 | Test | Code vérifié |
 |---|---|
+| Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change. | — |
 | Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours. | — |
 | Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité. | — |
 | Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé. | `agents` |
@@ -397,9 +401,20 @@ Champ `filiere` d'un cours (une liste) : chaque filière est connue du catalogue
 | Filières : champ « filiere » absent dans un dossier où il est obligatoire. | `filiere-absente` |
 | Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire. | aucun |
 
-### Filières : domaine et vrai catalogue (`tests/test_tracks.py`) (12)
+### Filières : page de progression générée (4)
 
-Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogue fabriqué dans le test, puis le vrai catalogue confronté au registre des sources officielles.
+La partie « # Les cours par filière » des pages de `tracks.progression.pages` est générée par `python3 tools/track_progression.py` ; le vérificateur la compare à ce qu'il génère lui-même.
+
+| Test | Code vérifié |
+|---|---|
+| Progression par filière : page dont la partie générée liste le cours dans sa filière, rien à signaler. | aucun |
+| Progression par filière : page dont la partie générée ne suit plus les filières des cours. | `filiere-progression` |
+| Progression par filière : page absente. | `filiere-progression` |
+| Progression par filière : page sans la partie « Les cours par filière ». | `filiere-progression` |
+
+### Filières : domaine, page de progression et vrai catalogue (`tests/test_tracks.py`) (16)
+
+Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogue fabriqué dans le test, page de progression rendue à partir de cours fabriqués, puis le vrai catalogue confronté au registre des sources officielles.
 
 | Test |
 |---|
@@ -412,6 +427,10 @@ Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogu
 | Catalogue : filière déclarée sans ligne « Programme officiel ». |
 | Catalogue : la même filière écrite deux fois. |
 | Catalogue : un programme d'une filière absent du registre des sources officielles est signalé. |
+| Progression : un cours commun BUT et prépa apparaît dans les deux filières. |
+| Progression : dans une filière, les cours sont rangés par classe, puis par fil. |
+| Progression : une filière sans cours n'a pas de partie. |
+| Progression : le tableau donne la classe, le lien relatif vers le cours et les autres filières du cours. |
 | Vrai catalogue : chaque programme de filière est une citation exacte du registre des sources officielles. |
 | Vrai catalogue : collège, lycée, BUT, prépa, licence, master et ingénieur. |
 | Vrai catalogue : le programme d'une filière est accepté pour chaque classe de la filière (programmes_by_grade). |
@@ -509,6 +528,30 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 | Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours. | `facile-phrase` |
 | Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ». | `facile-bloc` |
 
+### Texte adapté au niveau de lecture : blocs « ::: niveau » dans tous les cours (5)
+
+| Test | Code vérifié |
+|---|---|
+| Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien. | — |
+| Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul ». | `niveau-seul` |
+| Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe ». | `niveau-classe` |
+| Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours ». | `niveau-cours` |
+| Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc ». | `niveau-bloc` |
+
+### Texte adapté au niveau de lecture : domaine (`tests/test_level_text.py`) (7)
+
+Tests unitaires du paquet `tools/level_text/` (conception par le domaine) : passages lus dans des lignes écrites dans le test, échelle de classes fabriquée.
+
+| Test |
+|---|
+| Niveau de lecture : un passage écrit pour la 3e et pour la terminale, dans un cours de terminale, rien à signaler. |
+| Niveau de lecture : deux blocs séparés par du texte sont deux passages (chacun seul : erreur « niveau-seul »). |
+| Niveau de lecture : classe absente de l'échelle de index.md (« niveau-classe »). |
+| Niveau de lecture : variantes d'un passage rangées de la plus jeune classe à la plus avancée (« niveau-ordre »). |
+| Niveau de lecture : un lecteur de la classe du cours doit avoir une variante écrite pour sa classe ou avant (« niveau-cours »). |
+| Niveau de lecture : bloc « ::: niveau » jamais refermé (« niveau-bloc »). |
+| Niveau de lecture : la classe s'écrit comme on veut (« bac+1 » = « BAC+1 »). |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -526,7 +569,8 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **guide de rédaction** (dossiers réécrits, `writing.folders`) : ligne « Programme officiel » avec un programme de la classe du cours ; termes officiels (`vocabulaire`) ; virgule décimale et espace avant l'unité ; chaque exercice avec sa démonstration `::: demonstration` finie par « **Conclusion.** » et sa vérification ` ```python run ` (voir `guide-redaction/README.md`) ;
 - **blocs Python** (`tools/check_python.py`, tous les cours) : chaque bloc ```python run compile (avertissements refusés), n'importe que des modules de `python_check.allowed_modules`, n'appelle ni input, open, eval… ; s'exécute sans erreur en moins de `timeout_seconds`, affiche quelque chose et au plus `max_output_lines` lignes, la même sortie deux fois (graine fixée) ; avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée ;
 - **humaniseur** (dossiers humanisés, `humanizer.folders`) : aucun tic d'IA de la langue du cours (`tic-ia`) ; mots surveillés au plus N fois par cours (`tic-ia-frequent`, avertissement) ; phrase de 30 mots au plus (`phrase-longue`) ; pas de paragraphe aux phrases de même longueur (`rythme`, avertissement) ; 3 passes du humaniseur après celles du prof ; chaque passe garde l'empreinte des invariants (`sens-modifie`) ;
-- **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
+- **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; page de progression par filière à jour (`filiere-progression`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
+- **texte adapté au niveau de lecture** (tous les cours, section `level_text`) : blocs « ::: niveau <classe> » refermés (`niveau-bloc`), classe de l'échelle `classes` (`niveau-classe`), variantes d'un passage rangées de la plus jeune classe à la plus avancée (`niveau-ordre`), au moins deux (`niveau-seul`), une pour la classe du cours ou avant (`niveau-cours`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées ;
 - **agent schémas** (dossiers `figures.folders` : mathématiques, statistiques comprises, et physique) : aucune étiquette hors du cadre, largeur mesurée caractère par caractère sur la police Arial (`schema-hors-cadre`) ; pas de coquille dans le titre ou une étiquette : vocabulaire du guide, virgule décimale, usage du français (`schema-coquille`) ; étiquettes qui se recouvrent (`schema-chevauchement`, avertissement) ; valeur décimale annoncée par le texte de l'image et absente du dessin (`schema-valeur`, avertissement) ; une passe de l'agent sur chaque cours à dessins, enregistrée avec l'empreinte du cours ET de ses dessins (`agents`).
 
@@ -768,7 +812,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
 | Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
 
-# 2. Dépôt site-cours : les tests du site (937)
+# 2. Dépôt site-cours : les tests du site (1136)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -1331,7 +1375,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/domain/__tests__/course.spec.ts` (11)
+### `src/catalog/domain/__tests__/course.spec.ts` (13)
 
 **Vérifie** : La lecture de l'en-tête d'un cours (titre, niveau, tags, ordre, résumé…).
 
@@ -1341,6 +1385,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - reads every field of the contract
 - keeps the school year of the course as written, for the reading levels
+- keeps the tracks of a course shared by several tracks (filiere), in order
+- has no tracks when the field is absent
 - is a course with only a title
 - is not a course without a title, and says so for the report
 - marks a draft
@@ -2562,6 +2608,52 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/reading/domain/__tests__/levelText.spec.ts` (5)
+
+**Vérifie** : Le choix de la variante d'un passage écrit pour plusieurs classes (« ::: niveau »), selon la classe du lecteur.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- shows the variant written for the reader year when there is one
+- shows the latest variant written for a year up to the reader one
+- shows the easiest variant to a reader younger than every variant
+- never shows a variant written for an unknown year while another fits
+- shows the first variant when no year is known
+
+</details>
+
+### `src/reading/ui/__tests__/levelText.spec.ts` (4)
+
+**Vérifie** : Le texte de la page qui change dès que le lecteur choisit sa classe : une variante par passage, les passages adaptés marqués.
+
+**Simule** : un article construit dans **jsdom**.
+
+<details><summary>Les tests</summary>
+
+- shows one variant of each passage, the one of the reader year
+- changes the text as soon as the reader picks another year
+- marks the passages that have several variants
+- leaves a page without variants untouched
+
+</details>
+
+### `src/catalog/infrastructure/build/__tests__/markdownItLevelText.spec.ts` (4)
+
+**Vérifie** : Les blocs « ::: niveau <classe> » rendus en divisions qui nomment leur classe.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a ::: niveau block into a division that names its year
+- keeps the variants of a passage next to each other
+- escapes the year written in the course
+- renders the formulas written inside a variant
+
+</details>
+
 ### `src/reading/ui/__tests__/calculationDetail.spec.ts` (10)
 
 **Vérifie** : La liste « Détail des calculs » gardée dans le navigateur, et les boutons « − détail » / « + détail » de chaque calcul.
@@ -2689,6 +2781,85 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+## Favoris (cours mis en favori)
+
+### `src/favorites/domain/__tests__/favoriteCourses.spec.ts` (12)
+
+**Vérifie** : Les favoris du visiteur : ajouter, retirer, ordre (dernier ajouté en premier), cours retirés du site, lecture d'une sauvegarde abîmée.
+
+**Simule** : aucune : fonctions pures, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- starts with no favorite
+- adds a course, then takes it back on the second toggle
+- lists the last course added first
+- leaves out a favorite course that is no longer published, without forgetting it
+- never changes the favorites it was given
+- reads back what it wrote
+- writes the version of its format
+- reads nothing saved, damaged text, another version or no list as no favorite (4 cas)
+- drops damaged entries and repeated courses, keeps the others
+
+</details>
+
+### `src/favorites/infrastructure/__tests__/browserFavoriteStore.spec.ts` (2)
+
+**Vérifie** : Les favoris gardés dans le navigateur, sous leur propre clé, et un navigateur qui refuse le stockage.
+
+**Simule** : `localStorage` remplacé par un objet en mémoire, ou par un stockage qui refuse tout.
+
+<details><summary>Les tests</summary>
+
+- keeps them under their own key, apart from the reading progress
+- gives no favorite and keeps working when the browser refuses its storage
+
+</details>
+
+### `src/favorites/application/__tests__/favoriteCourseList.spec.ts` (2)
+
+**Vérifie** : La liste des favoris affichée : titre et matière de chaque cours, parmi les cours publiés.
+
+**Simule** : aucune : catalogue écrit dans le test.
+
+<details><summary>Les tests</summary>
+
+- gives the title and subject of each favorite, in the order of the favorites
+- asks for the favorites among the published courses only
+
+</details>
+
+### `src/favorites/ui/__tests__/FavoriteButton.spec.ts` (4)
+
+**Vérifie** : Le bouton étoile d'un cours : « ☆ Favori » / « ★ En favori » dans la barre `$ réviser`, étoile seule et nommée sur une carte, même état partout.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils) ; stockage des favoris en mémoire.
+
+<details><summary>Les tests</summary>
+
+- stars the course in the bar of the course, and says so
+- on a card, shows only the star and names the course for screen readers
+- takes the star back on a second click
+- every button of the same course shows the same state
+
+</details>
+
+### `src/favorites/ui/__tests__/FavoriteList.spec.ts` (5)
+
+**Vérifie** : La carte « Favoris » de la page « Réviser » et la liste des favoris en tête du menu.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils) ; RouterLink simulé ; stockage des favoris en mémoire.
+
+<details><summary>Les tests</summary>
+
+- tells how to star a course while there is none
+- lists the favorites, last starred first, with a link and their subject
+- takes a course out of the favorites from its star
+- shows nothing while there is no favorite
+- lists the favorites above the subjects
+
+</details>
+
 ## Profils métier (onglet Métiers)
 
 ### `src/careers/application/__tests__/careerGuide.spec.ts` (5)
@@ -2802,6 +2973,22 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/decor/domain/__tests__/decorConfig.spec.ts` (5)
+
+**Vérifie** : Le fichier config/decor.json : nombres positifs, dents de la suite de Fibonacci, course dans les spirales, réglage inconnu signalé.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the settings of the margin decoration
+- asks for a number of teeth taken from the Fibonacci sequence
+- refuses sizes that are not positive numbers
+- keeps the travel inside the spirals: 0 < start < end < 1
+- names an unknown or missing setting
+
+</details>
+
 ### `src/decor/domain/__tests__/fibonacciGears.spec.ts` (10)
 
 **Vérifie** : Les engrenages en spirale de Fibonacci : courbes primitives, entraxe, roulement sans glissement, dents.
@@ -2875,9 +3062,9 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Réglages globaux du site
 
-### `src/config/__tests__/siteConfig.spec.ts` (8)
+### `src/config/__tests__/siteConfig.spec.ts` (12)
 
-**Vérifie** : Le fichier des réglages globaux config/site.json (maintenance, vitesses de lecture, marge de réflexion) : valeurs lues, erreurs signalées.
+**Vérifie** : Le fichier des réglages globaux config/site.json (maintenance, impression, vitesses de lecture, identité et dépôts GitHub, « Nouveautés ») : valeurs lues, erreurs signalées, liens construits.
 
 **Simule** : aucune : fonction pure, données écrites dans le test.
 
@@ -2891,6 +3078,98 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - reads the paces of reading by school year and the time to think
 - refuses a pace that is not a number of words, or a margin out of bounds
 - tells when the file is not JSON or not an object
+- reads who made the site and where its repositories are
+- refuses a name that GitHub would not accept, or an empty maker
+- reads the settings of « Nouveautés », whole numbers from 1
+- builds the links of the footer and the contact from the identity
+
+</details>
+
+### `src/config/application/__tests__/siteSettings.spec.ts` (2)
+
+**Vérifie** : Les réglages lus par le navigateur sont ceux de config/site.json, qui est valide.
+
+**Simule** : lit le vrai fichier config/site.json.
+
+<details><summary>Les tests</summary>
+
+- are the settings of config/site.json, which is valid
+- name Marklhor as the maker of the site, as asked by Timmy
+
+</details>
+
+### `src/config/application/__tests__/configFolder.spec.ts` (7)
+
+**Vérifie** : Le dossier config/ : chaque fichier a sa vérification, un fichier inconnu est refusé, un secret écrit dans un réglage est refusé.
+
+**Simule** : lit les vrais fichiers de config/ ; faux jetons construits dans le test.
+
+<details><summary>Les tests</summary>
+
+- accepts the settings of the repository
+- knows every file of the folder: none is left without a check
+- refuses a file of the folder that has no check
+- names the file of each problem
+- tells when a JSON file cannot be read
+- refuses a secret written in a settings file
+- cannot work without the rules of the secrets
+
+</details>
+
+### `src/config/domain/__tests__/secretScan.spec.ts` (11)
+
+**Vérifie** : Le contrôle des secrets : jetons connus refusés partout, réglages nommés comme un secret refusés dans config/, empreintes et révisions acceptées ; lecture des règles.
+
+**Simule** : aucune : faux jetons coupés en deux pour que le fichier de test n'en contienne pas.
+
+<details><summary>Les tests</summary>
+
+- finds a known token anywhere in a file, with its line
+- finds every kind of token of the rules
+- lets a workflow name a secret of GitHub, which holds no value
+- refuses, in a settings file, a key named like a secret that has a value
+- does not judge key names outside the settings folder
+- accepts an empty value: there is nothing secret in it
+- keeps hashes and commit numbers, which are not secrets
+- reads the rules of the file
+- refuses a rule whose pattern is not a valid regular expression
+- refuses a file without any pattern: the check would find nothing
+- names an unknown setting
+
+</details>
+
+### `src/config/domain/__tests__/codeOwners.spec.ts` (8)
+
+**Vérifie** : Les fichiers réservés à l'admin (CODEOWNERS) : propriétaires d'un fichier, refus d'une modification par un autre compte.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads each rule, without comments and blank lines
+- gives the owners of a file inside a reserved folder
+- gives no owner to a free file, nor to a folder of the same start
+- lets the last matching rule win, like GitHub
+- accepts a pull request of the owner that changes the settings
+- accepts anybody when no reserved file changes
+- names each reserved file changed by someone else
+- compares the accounts without case, like GitHub
+
+</details>
+
+### `tools/__tests__/check-config.spec.ts` (5)
+
+**Vérifie** : Les outils check-config.ts et check-owners.ts : réglages valides, secret trouvé dans un fichier suivi par Git, réglage invalide, modification réservée refusée, propriétaires lus sur la branche de base.
+
+**Simule** : un dépôt Git temporaire avec une copie de config/.
+
+<details><summary>Les tests</summary>
+
+- accepts valid settings and a repository without secret
+- refuses a token in any file of the repository, and says where
+- refuses an invalid setting
+- refuses a change of the settings by another account than the owner
+- reads the owners on the base branch, so that a pull request cannot change them
 
 </details>
 
@@ -3167,9 +3446,9 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `tools/__tests__/workflows.spec.ts` (8)
+### `tools/__tests__/workflows.spec.ts` (10)
 
-**Vérifie** : Les workflows GitHub : actions épinglées par commit, jeton jamais laissé dans les dossiers, messages des commits relus en CI, outils formatés.
+**Vérifie** : Les workflows GitHub : actions épinglées par commit, jeton jamais laissé dans les dossiers, messages des commits relus en CI, fichiers réservés à l'admin, dépôt des cours lu dans config/site.json, outils formatés.
 
 **Simule** : lit les vrais fichiers sources ou CSS.
 
@@ -3177,6 +3456,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - pins every action to the exact commit of a release, named in a comment
 - keeps the GitHub token out of every checked-out folder
+- lets only the admin change the reserved files in a pull request
+- reads the course repository in config/site.json, never by hand
 - checks the message of every commit of a pull request
 - applies the site settings (maintenance) to the site it publishes
 - publishes only voices whose licences were read again, with their digests checked
@@ -3214,7 +3495,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/speech/domain/__tests__/voice.spec.ts` (11)
+### `src/speech/domain/__tests__/voice.spec.ts` (12)
 
 **Vérifie** : Le registre des voix `config/voices.json` : révision figée, licences acceptées, genres, vitesses, mots des formules, modèles exclus ; le vrai registre est valide.
 
@@ -3230,13 +3511,14 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - refuses a model whose declared licence is not allowed
 - refuses an unknown gender and two voices with the same id
 - needs the natural pace among the speeds, and a positive length of sentence
-- needs every word of the formulas and a credited engine
+- needs a credited engine
+- reads the timbre of a deeper voice, within what still sounds natural
 - refuses a model also listed as excluded
 - groups the voices for the menu: women, men, then the others
 
 </details>
 
-### `src/speech/domain/__tests__/pitch.spec.ts` (4)
+### `src/speech/domain/__tests__/pitch.spec.ts` (6)
 
 **Vérifie** : La hauteur d'une voix (autocorrélation) et le genre qu'on en déduit (homme, femme, autre).
 
@@ -3248,6 +3530,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - finds the pitch of a high voice
 - finds nothing in silence
 - calls a low voice a man, a high voice a woman, and anything between another voice
+- finds a pure tone clearer than the same tone with breath in it
+- finds nothing in silence
 
 </details>
 
@@ -3266,7 +3550,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/speech/domain/__tests__/speechText.spec.ts` (4)
+### `src/speech/domain/__tests__/speechText.spec.ts` (6)
 
 **Vérifie** : Le découpage du texte en phrases lues une à une (nombres décimaux, abréviations, phrases trop longues).
 
@@ -3278,21 +3562,67 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps decimal numbers and abbreviations of one letter whole
 - cuts a sentence that is too long between words
 - gathers the spaces and drops what is empty
+- says where each piece sits in the flattened text
+- keeps the places of the parts of a sentence cut between words
 
 </details>
 
-### `src/speech/domain/__tests__/mathSpeech.spec.ts` (5)
+### `src/speech/domain/__tests__/codeSpeech.spec.ts` (3)
 
-**Vérifie** : Les formules lues en mots : carré, cube, puissance, fraction, racine, indice ; source TeX ignorée.
+**Vérifie** : Le code écrit dans le texte dit comme par un professeur : « chat point se déplacer », méthodes spéciales sans leurs underscores, nom privé avec « underscore » ou « double underscore ».
 
-**Simule** : arbres MathML écrits dans le test.
+**Simule** : aucune (vrais mots de config/reading-aloud.json).
 
 <details><summary>Les tests</summary>
 
-- reads a square, a sum and an equality
-- reads a cube and any other power
-- reads a fraction, a root and an index
-- leaves out the TeX source and the brackets
+- says a call on an object as a teacher says it
+- says a special method without its underscores, a private name with its underscore
+- says an assignment, a call with its arguments and starred parameters
+
+</details>
+
+### `src/speech/domain/__tests__/plainSpeech.spec.ts` (10)
+
+**Vérifie** : Le texte courant dit comme par une personne : unités en mots (au singulier sous 2), grands nombres d'un seul tenant, indices et exposants écrits (M_t, 10⁸, R₁), lettres grecques et signes collés nommés, étoiles et icônes tues.
+
+**Simule** : aucune (vrais mots de config/reading-aloud.json).
+
+<details><summary>Les tests</summary>
+
+- says a unit after a number in full words, singular below 2
+- says a unit standing alone after « en » or in brackets
+- says a unit standing alone after « de », « à » or « par »
+- says an index written with an underscore as people say it (M_t is « M t »)
+- says a Greek letter or an integral sign stuck to other signs by its name
+- says the small raised and lowered figures written in a drawing (10⁸, e⁴, R₁)
+- leaves out the stars written before a word (*args, **kwargs)
+- keeps a big number whole, and a decimal one as it is
+- says the symbols standing alone and leaves out the icons
+- leaves a letter that is not a unit alone
+
+</details>
+
+### `src/speech/domain/__tests__/mathSpeech.spec.ts` (14)
+
+**Vérifie** : Les formules lues comme par un professeur, écrites avec KaTeX comme dans les cours : puissances, « le tout », fonctions, fractions, racines, sommes, intégrales, limites, vecteurs, matrices.
+
+**Simule** : aucune (vrai KaTeX).
+
+<details><summary>Les tests</summary>
+
+- reads powers, sums and equalities
+- reads a group in brackets raised to a power with « le tout »
+- reads a function applied to a value: f(x), f′(x), cos(2x), ln x
+- reads a short fraction « a sur b », a long one with its pauses
+- reads roots
+- reads sums, integrals and limits as a teacher says them
+- reads vectors, bars, hats, Greek letters, and indices as people say them (« M t », « tau max »)
+- reads an absolute value and a matrix
+- reads a decimal number as it is written, and leaves out the TeX source
+- reads degrees after a number, singular below 2 as French wants
+- pauses between two formulas written side by side
+- reads a bracket taken between two bounds, and the functions u, v of a course
+- reads the coordinates of a point with a pause, not « point-virgule »
 - reads an unknown symbol as it is
 
 </details>
@@ -3316,9 +3646,9 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/speech/application/__tests__/readAloud.spec.ts` (9)
+### `src/speech/application/__tests__/readAloud.spec.ts` (16)
 
-**Vérifie** : La lecture d'un cours phrase par phrase : ordre, téléchargement de la voix, pause, saut, barre déplacée pendant une pause, autre voix ou vitesse, arrêt, erreur.
+**Vérifie** : La lecture d'un cours phrase par phrase : ordre, téléchargement de la voix, pause, saut, barre déplacée pendant une pause, autre voix ou vitesse, arrêt, erreur, phrase entendue, aparté « Facile à lire » puis reprise, timbre d'une voix.
 
 **Simule** : faux moteur de voix et fausse sortie audio (`vi.fn`).
 
@@ -3333,6 +3663,13 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - reads the current block again with another voice or speed
 - stops the sound and forgets the course
 - stops and reports an error when the voice cannot be loaded
+- says which sentence of which block is heard, by its place in the text
+- reads an aside (an easy-to-read box), then takes the course back at the sentence it left
+- leaves a paused course paused after an aside, ready to go on from the same sentence
+- reads an aside alone when no course is being read, then stops
+- gives a voice its timbre: computed faster, played lower, so it lasts as long
+- stops everything, the course left for an aside included
+- leaves a silence between two sentences and a longer one after a block
 
 </details>
 
@@ -3351,7 +3688,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/speech/infrastructure/__tests__/piperSynthesizer.spec.ts` (8)
+### `src/speech/infrastructure/__tests__/piperSynthesizer.spec.ts` (9)
 
 **Vérifie** : Une voix Piper : configuration, phonèmes d'eSpeak NG, entrées du modèle (vitesse, lecteur), silence.
 
@@ -3363,6 +3700,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - refuses a configuration without phoneme table
 - returns the phonemes printed by eSpeak NG for one text
 - loads eSpeak NG again when a run breaks it (it wears out after about a hundred texts)
+- loads eSpeak NG again after the number of texts asked, before it wears out
 - gives up when a freshly loaded eSpeak NG breaks too
 - feeds the phoneme ids, the speed and the reader to the model
 - refuses a reader the model does not have
@@ -3398,7 +3736,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/speech/infrastructure/build/__tests__/voiceTasks.spec.ts` (9)
+### `src/speech/infrastructure/build/__tests__/voiceTasks.spec.ts` (10)
 
 **Vérifie** : Les contrôles de `tools/voices.ts` : fiches à la révision figée, index des voix, téléchargement avec empreinte MD5, genre mesuré.
 
@@ -3414,24 +3752,34 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps a file already there with the right digest
 - refuses a file whose digest is not the one of the index
 - reports a voice declared as a man that sounds like a woman
-- measures every reader of a model for a survey
+- measures a voice with its timbre, as the visitor hears it
+- measures every reader of a model for a survey, after the voices of the site
 
 </details>
 
-### `src/speech/ui/__tests__/speakableBlocks.spec.ts` (7)
+### `src/speech/ui/__tests__/speakableBlocks.spec.ts` (16)
 
-**Vérifie** : Les passages lus d'un cours : titres, paragraphes, listes ; ni code, ni boutons, ni parties fermées ; formules en mots.
+**Vérifie** : Les morceaux d'un cours lus à voix haute : ordre, formules en mots, dessins, schémas et tableaux décrits, mots du glossaire, blocs « Facile à lire » à part, place de la phrase lue dans la page.
 
-**Simule** : pages écrites dans le test, dans jsdom.
+**Simule** : page en jsdom.
 
 <details><summary>Les tests</summary>
 
-- reads headings, paragraphs and items in the order of the page
+- reads headings, paragraphs and items in the order of the page, each ending with a stop
 - reads an item once, without the list nested in it
 - reads an item made of paragraphs paragraph by paragraph
 - does not read code, buttons, nor a closed part
 - reads a formula in words, not its TeX source nor its drawing
-- reads the caption of a diagram, not the diagram
+- describes a diagram by its boxes and arrows, from its source
+- describes a drawing by its text
+- explains a table line by line, with the words of its columns
+- reads a formula on its own line
+- leaves out the parts asked, such as the boxes « Facile à lire »
+- reads a word of the glossary, not its definition
+- leaves out the headers of a course and the numbers of the sections
+- says units, code and symbols of the running text as a person does
+- waits longer after a heading than after a paragraph or an item
+- finds in the page the sentence heard, formulas included
 - keeps the element of each piece, to show which one is heard
 
 </details>
@@ -3446,6 +3794,81 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - writes a licence as people write it
 - writes a speed the French way
+
+</details>
+
+### `src/speech/domain/__tests__/diagramSpeech.spec.ts` (7)
+
+**Vérifie** : Un schéma Mermaid décrit à partir de sa source : cases, sens, flèches et leurs étiquettes, classes, messages.
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- describes a flowchart: its boxes, its direction and where each arrow goes
+- says the label of an arrow, the dotted links, and joins boxes written with &
+- does not say the title a diagram gets when its author wrote none
+- starts with the title written for the diagram
+- says who inherits from whom in a class diagram
+- says who sends what to whom in a sequence diagram
+- describes any other diagram by the text of its image
+
+</details>
+
+### `src/speech/domain/__tests__/spokenWords.spec.ts` (3)
+
+**Vérifie** : Les mots dits à la place de ce qui se voit (config/reading-aloud.json) : formules, tableaux, dessins, hauteur de la phrase lue.
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- accepts the words of the site
+- reports each missing word, and a height outside the screen
+- puts the values in the template
+
+</details>
+
+### `src/speech/domain/__tests__/tableSpeech.spec.ts` (3)
+
+**Vérifie** : Un tableau expliqué, pas lu case par case : taille, légende, colonnes, puis chaque ligne en phrase.
+
+**Simule** : aucune.
+
+<details><summary>Les tests</summary>
+
+- says the size, the caption and the columns before the lines
+- says an empty cell, and a table of one line
+- lists the values of a table without heading line
+
+</details>
+
+### `src/speech/ui/__tests__/easyReadButtons.spec.ts` (2)
+
+**Vérifie** : Le petit bouton de lecture de chaque bloc « Facile à lire ».
+
+**Simule** : page en jsdom.
+
+<details><summary>Les tests</summary>
+
+- puts a play button in the title of each box « Facile à lire », and only there
+- opens the box and reads it, without the press closing it again
+
+</details>
+
+### `src/speech/ui/__tests__/followReading.spec.ts` (5)
+
+**Vérifie** : La phrase lue gardée aux trois quarts de la hauteur de l'écran, et la pause quand on fait défiler la page à la main.
+
+**Simule** : événements de la souris, du doigt et du clavier (jsdom).
+
+<details><summary>Les tests</summary>
+
+- brings the sentence heard to three quarters of the screen, counted from the bottom
+- leaves the page still while the sentence is close to its place
+- knows the keys that scroll the page
+- leaves out typing in a field, and space on a button
+- pauses on the wheel, a finger or a scrolling key, and stops listening when asked
 
 </details>
 

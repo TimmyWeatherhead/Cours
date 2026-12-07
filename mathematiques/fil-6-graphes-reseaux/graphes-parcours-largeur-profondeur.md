@@ -2,6 +2,7 @@
 titre: Parcourir un graphe en largeur et en profondeur
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, NSI, graphes, parcours en largeur, parcours en profondeur, file, pile, connexité, distance]
 ordre: 3
 resume: Pour explorer un réseau sans rien oublier, on suit une règle simple. En largeur, on avance couche par couche et on obtient les distances ; en profondeur, on va au bout d'un chemin avant de revenir, et on repère les cycles.

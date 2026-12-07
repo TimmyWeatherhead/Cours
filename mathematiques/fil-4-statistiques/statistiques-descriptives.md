@@ -2,6 +2,7 @@
 titre: Statistiques descriptives : moyenne, médiane, quartiles
 niveau: debutant
 classe: 3ème
+filiere: [collège]
 tags: [3eme, statistiques, moyenne, médiane, quartiles, boîte à moustaches, contrôle qualité]
 ordre: 1
 resume: Décrire une série de mesures par quelques nombres : le centre (moyenne, médiane) et la dispersion (étendue, quartiles, boîte à moustaches ; l'écart type en approfondissement). C'est le premier outil du contrôle qualité, celui qui permet de comparer deux machines.

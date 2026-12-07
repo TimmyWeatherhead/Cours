@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux voyants de 12 V sur une armoire : en série sous 24 V, chacun reçoit 12 V et fonctionne ; en dérivation sous 24 V, chacun reçoit 24 V, le double de sa tension, et grille ; en dérivation sous 12 V, chacun reçoit 12 V et fonctionne seul</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Série sous 24 V</text>
+<line x1="75.0" y1="145.0" x2="75.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="75.0" y1="181.0" x2="75.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="55.0" y1="169.0" x2="95.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="65.0" y1="181.0" x2="85.0" y2="181.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="101" y="167" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="49" y="179" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">24 V</text>
+<path d="M75.0,145.0 L75.0,80.0 L145.0,80.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="145.0" y1="80.0" x2="159.0" y2="80.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="191.0" y1="80.0" x2="205.0" y2="80.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="175" cy="80" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="163.7" y1="68.7" x2="186.3" y2="91.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="163.7" y1="91.3" x2="186.3" y2="68.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M205.0,80.0 L275.0,80.0 L275.0,145.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="275.0" y1="145.0" x2="275.0" y2="159.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="275.0" y1="191.0" x2="275.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="275" cy="175" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="263.7" y1="163.7" x2="286.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="263.7" y1="186.3" x2="286.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M275.0,205.0 L275.0,270.0 L75.0,270.0 L75.0,205.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 V + 12 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Dérivation sous 24 V</text>
+<line x1="380.0" y1="145.0" x2="380.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="380.0" y1="181.0" x2="380.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="360.0" y1="169.0" x2="400.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="370.0" y1="181.0" x2="390.0" y2="181.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406" y="167" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354" y="179" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">24 V</text>
+<path d="M380.0,145.0 L380.0,80.0 L580.0,80.0 L580.0,145.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M380.0,205.0 L380.0,270.0 L580.0,270.0 L580.0,205.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="500.0" cy="80.0" r="4.5" fill="#1f2937"/>
+<circle cx="500.0" cy="270.0" r="4.5" fill="#1f2937"/>
+<path d="M500.0,80.0 L500.0,145.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M500.0,205.0 L500.0,270.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="500.0" y1="145.0" x2="500.0" y2="159.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="500.0" y1="191.0" x2="500.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="500" cy="175" r="16" fill="#fecaca" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="488.7" y1="163.7" x2="511.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="488.7" y1="186.3" x2="511.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
+<line x1="580.0" y1="145.0" x2="580.0" y2="159.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="580.0" y1="191.0" x2="580.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="580" cy="175" r="16" fill="#fecaca" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="568.7" y1="163.7" x2="591.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="568.7" y1="186.3" x2="591.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">24 V chacun</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="340" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">grillent</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Dérivation sous 12 V</text>
+<line x1="680.0" y1="145.0" x2="680.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="680.0" y1="181.0" x2="680.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="660.0" y1="169.0" x2="700.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="670.0" y1="181.0" x2="690.0" y2="181.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706" y="167" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="654" y="179" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">12 V</text>
+<path d="M680.0,145.0 L680.0,80.0 L880.0,80.0 L880.0,145.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M680.0,205.0 L680.0,270.0 L880.0,270.0 L880.0,205.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="800.0" cy="80.0" r="4.5" fill="#1f2937"/>
+<circle cx="800.0" cy="270.0" r="4.5" fill="#1f2937"/>
+<path d="M800.0,80.0 L800.0,145.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M800.0,205.0 L800.0,270.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="145.0" x2="800.0" y2="159.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="191.0" x2="800.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="800" cy="175" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="788.7" y1="163.7" x2="811.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="788.7" y1="186.3" x2="811.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
+<line x1="880.0" y1="145.0" x2="880.0" y2="159.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="880.0" y1="191.0" x2="880.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="880" cy="175" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="868.7" y1="163.7" x2="891.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="868.7" y1="186.3" x2="891.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 V chacun</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionne</text>
+</svg>

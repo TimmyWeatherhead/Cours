@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Contrainte dans le tirant sous 10 kN selon son diamètre : Ø 8 mm, 198,9 MPa, sous Re = 235 MPa mais au-dessus de la limite de calcul Re / 2 = 117,5 MPa ; Ø 10 mm, 127,3 MPa, encore trop ; Ø 12 mm, 88,4 MPa, accepté</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Contrainte dans le tirant (F = 10 kN)</text>
+<rect x="180" y="111.2" width="100" height="218.8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="101.20999999999998" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">198,9 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="352" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 8</text>
+<rect x="350" y="190.0" width="100" height="140.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="179.97" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">127,3 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="352" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 10</text>
+<rect x="520" y="232.8" width="100" height="97.2" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="222.76" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">88,4 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="352" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 12</text>
+<line x1="140.0" y1="71.5" x2="700.0" y2="71.5" stroke="#1f2937" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132" y="76.5" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">Re = 235</text>
+<line x1="140.0" y1="200.8" x2="700.0" y2="200.8" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132" y="196.75" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">Re / 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132" y="212.75" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">= 117,5</text>
+<line x1="140.0" y1="330.0" x2="700.0" y2="330.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="720" y="90" width="180" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="122" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">d min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="150" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 10,4 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="190" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Ø 12 retenu :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="214" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">ΔL ≈ 0,51 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="238" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Re / σ ≈ 2,66</text>
+</svg>

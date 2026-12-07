@@ -44,7 +44,8 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
-from tracks import load_catalog
+from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import level_text
 import figure_reading
 import function_demonstrations
 from french_text import usage as french_usage
@@ -127,6 +128,8 @@ TRACKS_RULES = RULES['tracks']
 TRACK_FIELD = TRACKS_RULES['field']
 TRACK_FOLDERS = TRACKS_RULES['required_folders']
 TRACKS = load_catalog(TRACKS_RULES)
+TRACK_PROGRESSION = TRACKS_RULES['progression']
+TRACK_PAGES = TRACK_PROGRESSION['pages']
 SOURCES_FILE = OFFICIAL_SOURCES['registry']
 SOURCES = load_registry(Path(__file__).with_name(SOURCES_FILE))
 OFFICIAL_MARKERS = tuple(OFFICIAL_SOURCES['official_markers'])
@@ -135,6 +138,7 @@ AGENTS = RULES['agents']
 REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(encoding='utf-8'))
 JOURNAL_FILE = AGENTS['journal']
 FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
+FINGERPRINT_IGNORED_FIELDS = tuple(AGENTS['fingerprint_ignored_fields'])
 AGENT_FIELDS = AGENTS['required_fields']
 DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
 ORIGIN_FIELDS = AGENTS['origin_fields']
@@ -161,6 +165,7 @@ MIN_TEXT_SIZE = float(DRAWINGS['min_text_size'])
 MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
 READING = RULES['reading']
+LEVEL_TEXT = RULES['level_text']
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
 GRADE_FIELD = READING['grade_field']
@@ -987,6 +992,20 @@ def declared_grades(root: Path) -> set[str]:
     return {grade_key(g) for g in yaml_list(course.header.get(GRADES_FIELD, ''))} if course else set()
 
 
+def grade_scale(root: Path) -> level_text.GradeScale:
+    """The school years of the root index.md, youngest first (text adapted to the reading level)."""
+    index = root / ROOT_INDEX
+    course = read_course(index, root) if index.is_file() else None
+    return level_text.GradeScale(tuple(yaml_list(course.header.get(GRADES_FIELD, ''))) if course else ())
+
+
+def check_level_text(course: Course, scale: level_text.GradeScale, report: Report) -> None:
+    """Passages written once per school year (« ::: niveau <classe> »), in every course: the site shows the one of the reader's year."""
+    found, problems = level_text.passages(course.text, LEVEL_TEXT['opening'], LEVEL_TEXT['closing'])
+    for finding in problems + level_text.review(found, scale, course.header.get(GRADE_FIELD)):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
 def check_grade(course: Course, grades: set[str], report: Report) -> None:
     grade = course.header.get(GRADE_FIELD)
     if grade and grade_key(grade) not in grades:
@@ -1425,6 +1444,48 @@ def check_tracks(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, 2, finding.message)
 
 
+def track_progression_section(root: Path, page: dict) -> str:
+    """The generated section of a progression page: the courses of its folders, listed in each of their tracks."""
+    cards = []
+    for path in sorted(p for folder in page['folders'] for p in (root / folder).rglob('*.md')):
+        relative = path.relative_to(root)
+        course = read_course(path, root) if is_course_file(relative) else None
+        if course is None or TRACK_FIELD not in course.header:
+            continue
+        tracks = tuple(dict.fromkeys(yaml_list(course.header[TRACK_FIELD])))
+        cards.append(CourseCard(relative.as_posix(), course.header.get('titre', ''), course.header.get(GRADE_FIELD, ''), tracks))
+    groups = progression_by_track(TRACKS, cards)
+    body = render_progression(TRACKS, groups, page['page'], tuple(TRACK_PROGRESSION['columns']))
+    return f"{TRACK_PROGRESSION['section']}\n\n{body}"
+
+
+def replace_progression_section(text: str, section: str) -> str | None:
+    """The page with its generated section replaced (up to the next « # » heading); None when the page has no such section."""
+    heading = TRACK_PROGRESSION['section']
+    lines = text.split('\n')
+    if heading not in lines:
+        return None
+    start = lines.index(heading)
+    end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('# ')), len(lines))
+    tail = '\n'.join(lines[end:])
+    return '\n'.join(lines[:start]) + '\n' + section + ('\n' + tail if tail else '')
+
+
+def check_track_progressions(root: Path, report: Report) -> None:
+    """Each progression page by track lists, in its generated section, every course of its folders in each of its tracks."""
+    for page in TRACK_PAGES:
+        path = root / page['page']
+        if not path.exists():
+            report.error('filiere-progression', page['page'], 1, 'page de progression par filière absente : la créer, puis python3 tools/track_progression.py')
+            continue
+        text = path.read_text(encoding='utf-8')
+        expected = replace_progression_section(text, track_progression_section(root, page))
+        if expected is None:
+            report.error('filiere-progression', page['page'], 1, f'partie « {TRACK_PROGRESSION["section"]} » absente')
+        elif expected != text:
+            report.error('filiere-progression', page['page'], 1, 'page pas à jour avec les filières des cours : lancer python3 tools/track_progression.py')
+
+
 def check_sources_registry(report: Report) -> None:
     """The registry of official sources keeps its invariants and is re-verified in time."""
     for message in SOURCES.problems(today()):
@@ -1453,8 +1514,24 @@ def agent_folders(entry: dict) -> list[str]:
 
 
 def fingerprint(path: Path) -> str:
-    """A short fingerprint of a course's text: it changes as soon as the course changes."""
-    return hashlib.sha256(path.read_bytes()).hexdigest()[:FINGERPRINT_LENGTH]
+    """A short fingerprint of a course's text: it changes as soon as the course changes (classification fields of the header excepted)."""
+    return content_fingerprint(path.read_bytes())
+
+
+def content_fingerprint(content: bytes) -> str:
+    """The short fingerprint of a course's content (classification fields of the header excepted)."""
+    return hashlib.sha256(without_ignored_fields(content)).hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def without_ignored_fields(content: bytes) -> bytes:
+    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS (a course without them is unchanged)."""
+    lines = content.split(b'\n')
+    if not lines or lines[0].strip() != b'---':
+        return content
+    end = next((i for i, line in enumerate(lines[1:], 1) if line.strip() == b'---'), 0)
+    prefixes = tuple(f'{field}:'.encode() for field in FINGERPRINT_IGNORED_FIELDS)
+    kept = [line for i, line in enumerate(lines) if not (0 < i < end and line.startswith(prefixes))]
+    return b'\n'.join(kept)
 
 
 def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
@@ -1470,7 +1547,7 @@ def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
 
 def drawings_fingerprint(root: Path, name: str) -> str:
     """A short fingerprint of a course and of its drawings: it changes as soon as the text or one drawing changes."""
-    digest = hashlib.sha256((root / name).read_bytes())
+    digest = hashlib.sha256(without_ignored_fields((root / name).read_bytes()))
     for drawing in sorted({path for _, path in course_drawings(root, name)}):
         digest.update(drawing.read_bytes())
     return digest.hexdigest()[:FINGERPRINT_LENGTH]
@@ -1678,6 +1755,7 @@ def check(root: Path) -> Report:
     report = Report()
     drawings: set[Path] = set()
     grades = declared_grades(root)
+    scale = grade_scale(root)
     courses: set[str] = set()
     figures_read: set[Path] = set()
     check_glossary(root, grades, report)
@@ -1710,6 +1788,7 @@ def check(root: Path) -> Report:
         if in_folders(course.name, FIGURE_FOLDERS):
             check_figures(root, course.name, report, figures_read)
         check_easy_read(course, report)
+        check_level_text(course, scale, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
@@ -1724,6 +1803,7 @@ def check(root: Path) -> Report:
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
     check_sources_registry(report)
+    check_track_progressions(root, report)
     check_agents(root, courses, report)
     return report
 

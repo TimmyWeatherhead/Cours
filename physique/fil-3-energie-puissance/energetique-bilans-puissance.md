@@ -3,11 +3,11 @@ titre: Énergétique (F314) : bilans de puissance et choix d'un moteur
 niveau: avance
 classe: BAC+2
 tags: [but-gmp, F314, énergétique, bilan de puissance, puissance de coupe, rendement, intégrale, choix d'un moteur]
-ordre: 5
+ordre: 6
 resume: Le bilan de puissance part du besoin de l'outil et remonte la chaîne en divisant par chaque rendement, pour choisir le moteur ; dans l'autre sens, il chiffre les pertes. La puissance de coupe Pc = ap × ae × vf × kc / 60 000 donne le besoin en fraisage. Sur un cycle variable, le travail est l'intégrale de la puissance, W = ∫ P(t) dt, et l'énergie annuelle se facture en kWh.
 ---
 
-> **Fil rouge 3 (énergie & puissance)** · **Vient de** : [puissance et rendement](puissance-rendement.md) (Tle), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : choix des motorisations, audit énergétique d'un atelier, coût de revient d'une pièce
+> **Fil rouge 3 (énergie & puissance)** · **Vient de** : [puissance et rendement](puissance-rendement.md) (Tle), [poulies, palans et courroies](poulies-palans-courroies.md) (BUT), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : choix des motorisations, audit énergétique d'un atelier, coût de revient d'une pièce
 
 # Ce que la notion représente
 

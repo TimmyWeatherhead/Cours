@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Circuit de commande d'une presse sous 24 V : le contact de porte, le bouton d'arrêt d'urgence et le bouton de marche sont en série avec la bobine KA ; le voyant « sous tension » est branché en dérivation, directement sur l'alimentation</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="80.0" y1="190.0" x2="80.0" y2="214.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="80.0" y1="226.0" x2="80.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="60.0" y1="214.0" x2="100.0" y2="214.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="70.0" y1="226.0" x2="90.0" y2="226.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106" y="212" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="62" y="224" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">24 V</text>
+<path d="M80.0,190.0 L80.0,90.0 L170.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="170.0" y1="90.0" x2="184.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="216.0" y1="90.0" x2="230.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="184.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="216.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<line x1="184.0" y1="90.0" x2="216.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="62" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">contact de porte</text>
+<path d="M230.0,90.0 L310.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="310.0" y1="90.0" x2="324.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="356.0" y1="90.0" x2="370.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="324.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="356.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<line x1="324.0" y1="90.0" x2="356.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="62" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">arrêt d'urgence</text>
+<path d="M370.0,90.0 L450.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="450.0" y1="90.0" x2="464.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="496.0" y1="90.0" x2="510.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="464.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="496.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<line x1="464.0" y1="90.0" x2="496.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="62" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">bouton marche</text>
+<path d="M510.0,90.0 L600.0,90.0 L600.0,190.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="600.0" y1="190.0" x2="600.0" y2="202.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="600.0" y1="238.0" x2="600.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="588" y="202" width="24" height="36" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="624" y="224" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">bobine KA</text>
+<path d="M600.0,250.0 L600.0,330.0 L80.0,330.0 L80.0,250.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="80.0" cy="120.0" r="4.5" fill="#1f2937"/>
+<circle cx="80.0" cy="330.0" r="4.5" fill="#1f2937"/>
+<path d="M80.0,120.0 L780.0,120.0 L780.0,190.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="780.0" y1="190.0" x2="780.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="780.0" y1="236.0" x2="780.0" y2="250.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="780" cy="220" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="768.7" y1="208.7" x2="791.3" y2="231.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="768.7" y1="231.3" x2="791.3" y2="208.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M780.0,250.0 L780.0,360.0 L80.0,360.0 L80.0,330.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="224" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">voyant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="244" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">« sous tension »</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="384" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">boucle de sécurité : tout en série</text>
+</svg>
