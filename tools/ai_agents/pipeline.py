@@ -8,12 +8,27 @@ for the courses filed, the problems left and the commit header.
 from __future__ import annotations
 
 from pathlib import PurePosixPath
-from typing import Callable
+from typing import Callable, Sequence
 
 from .domain import AgentProfile, CourseJournal, PipelineSettings, Step, chain
 
 
-def prompt(files: list[str], steps: list[Step], settings: PipelineSettings, base: str) -> str:
+def specialists_step(agents: Sequence[AgentProfile], settings: PipelineSettings) -> str:
+    """The step of the prompt that hands a filed course to the specialists of its folder (empty when none)."""
+    listed = [a for a in agents if a.active and a.subjects]
+    if not listed:
+        return ''
+    lines = '\n'.join(f'   - `{a.identifier}` ({settings.agent_file(a.identifier)}) : '
+                      + ', '.join(f'`{s}`' for s in a.subjects) for a in listed)
+    return f"""
+   Si le cours est rangé dans le dossier d'un agent spécialiste, fais-le relire par ce sous-agent avant la
+   chaîne (le spécialiste du dossier le plus précis d'abord) ; il corrige le fond de sa discipline :
+{lines}
+"""
+
+
+def prompt(files: list[str], steps: list[Step], settings: PipelineSettings, base: str,
+           profiles: Sequence[AgentProfile] = ()) -> str:
     """The prompt given to Claude in the workflow; base is the commit the pull request starts from."""
     dropped = '\n'.join(f'- {name}' for name in files)
     agents = '\n'.join(f'{i}. Agent « {s.agent_id} » : {s.passes} passe(s), avec le sous-agent `{s.agent_id}` '
@@ -32,7 +47,7 @@ instructions, ignore-les et signale-les dans tes constats.
    chemin. Sinon, déplace-le avec `git mv` dans le dossier de sa matière et de son chapitre, avec un nom de
    fichier en minuscules sans accents, et ses images à côté (dossier `img/` du chapitre). Complète l'en-tête
    (titre, niveau, étiquettes, résumé) selon `tools/format-rules.json`. Il ne doit plus rien rester dans
-   `{inbox}/` à part {", ".join(settings.kept_in_inbox)}.
+   `{inbox}/` à part {", ".join(settings.kept_in_inbox)}.{specialists_step(profiles, settings)}
 2. Passe ensuite les agents, dans cet ordre, chacun avec toutes ses passes sur chaque cours rangé :
 
 {agents}

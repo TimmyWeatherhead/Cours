@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390">
-<title>Les trois rôles Scrum : Product Owner, Scrum Master, Developers, une seule équipe</title>
+<title>Les trois responsabilités Scrum : Product Owner, Scrum Master, Developers, une seule équipe</title>
 <defs>
 <marker id="fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
 </defs>
@@ -10,7 +10,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 .l{font-size:12.5px;fill:#374151;}
 </style>
 <rect x="4" y="4" width="912" height="382" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
-<text x="30" y="42" class="t">1. Les trois rôles de Scrum — trois responsabilités, une seule équipe</text>
+<text x="30" y="42" class="t">1. Les trois responsabilités de Scrum — une seule équipe</text>
 
 <rect x="300" y="62" width="320" height="48" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
 <text x="460" y="91" class="h" text-anchor="middle" fill="#6b7280">Client interne (DRH) et parties prenantes</text>
@@ -35,7 +35,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 <text x="765" y="184" class="h" text-anchor="middle" fill="#059669">Developers</text>
 <text x="765" y="212" class="l" text-anchor="middle">5 personnes polyvalentes</text>
 <text x="765" y="232" class="l" text-anchor="middle">conçoivent, codent, testent</text>
-<text x="765" y="252" class="l" text-anchor="middle">s'organisent seules</text>
+<text x="765" y="252" class="l" text-anchor="middle">s'autogèrent</text>
 <text x="765" y="272" class="l" text-anchor="middle">estiment les story points</text>
 
 <path d="M 155 314 L 155 330 L 765 330 L 765 314" fill="none" stroke="#6b7280" stroke-width="2"/>

@@ -3,7 +3,9 @@
 An agent profile says what an agent does, with which model, how many passes
 and in which focus, which agents must pass before it (« after ») and which it
 may correct (« amends »). The chain is the ordered list of the agents in
-service that have folders: each comes after the agents it follows. A course's
+service that have folders: each comes after the agents it follows. A
+specialist (« subjects ») is the writer and first reader of the courses of
+some subject or thread folders, outside the chain. A course's
 journal records the passes; it is complete when every agent of the chain
 made all its passes and the last one read the current text.
 """
@@ -35,6 +37,7 @@ class AgentProfile:
     amends: tuple[str, ...] = ()
     keeps_invariants: bool = False
     tool: str | None = None
+    subjects: tuple[str, ...] = ()
 
     @property
     def model(self) -> str:
@@ -50,9 +53,23 @@ class AgentProfile:
         """True when the agent passes on every dropped course: in service and with folders."""
         return self.active and bool(self.folders_from)
 
+    def coverage(self, course: str) -> int:
+        """Depth of the most specific of its folders that holds the course (0 when none, or out of service)."""
+        if not self.active:
+            return 0
+        parts = PurePosixPath(course).parts
+        return max((len(PurePosixPath(s).parts) for s in self.subjects
+                    if parts[:len(PurePosixPath(s).parts)] == PurePosixPath(s).parts), default=0)
+
     @property
     def web_sources(self) -> tuple[str, ...]:
         return tuple(s for s in self.sources if s.startswith(('http://', 'https://')))
+
+
+def specialists(agents: list[AgentProfile], course: str) -> list[AgentProfile]:
+    """The specialists of the course's subject or thread, the most specific first."""
+    covering = [a for a in agents if a.coverage(course)]
+    return sorted(covering, key=lambda a: -a.coverage(course))
 
 
 @dataclass(frozen=True)

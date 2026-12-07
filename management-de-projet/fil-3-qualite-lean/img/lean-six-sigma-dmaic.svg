@@ -68,5 +68,5 @@
   <polygon points="105,196 112,190 114,200" fill="#6b7280"/>
   <text x="460" y="256" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">nouvelle dérive détectée : on relance un DMAIC</text>
 
-  <text x="460" y="292" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Un projet DMAIC dure typiquement 3 à 6 mois, piloté par un Black Belt avec une équipe de terrain.</text>
+  <text x="460" y="292" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Un projet DMAIC dure typiquement 3 à 6 mois, piloté par un Green Belt ou un Black Belt, avec une équipe de terrain.</text>
 </svg>
