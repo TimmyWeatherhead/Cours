@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470">
-  <title>MAE d'estimation d'AéroParts sur huit trimestres, cible à 15 pour cent, marqueur niveau 3 opérationnel</title>
+  <title>MAPE d'estimation d'AéroParts sur huit trimestres, cible à 15 pour cent, marqueur niveau 3 opérationnel</title>
   <rect x="5" y="5" width="910" height="460" rx="12" fill="#ffffff" stroke="#d1d5db"/>
-  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">4. Erreur moyenne d'estimation (MAE) par trimestre — AéroParts</text>
-  <text x="890" y="60" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">MAE en % du délai prévu</text>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">4. Erreur absolue moyenne d'estimation (MAPE) par trimestre — AéroParts</text>
+  <text x="890" y="60" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">MAPE en % du délai prévu</text>
 
   <!-- grille -->
   <line x1="90" y1="90" x2="890" y2="90" stroke="#e5e7eb" stroke-width="1"/>
@@ -58,5 +58,5 @@
   <text x="740" y="412" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">T7</text>
   <text x="840" y="412" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">T8</text>
 
-  <text x="490" y="448" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">La MAE est divisée par 2,8 ; la cible de 15 % est franchie au premier tiers de T7.</text>
+  <text x="490" y="448" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">La MAPE est divisée par 2,8 ; la cible de 15 % est franchie au tiers de l'intervalle T6–T7.</text>
 </svg>

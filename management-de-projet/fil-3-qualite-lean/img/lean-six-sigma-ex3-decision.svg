@@ -20,13 +20,13 @@
   <rect x="390" y="70" width="490" height="100" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
   <text x="410" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669">✓ Option A — réglage systématique + maintenance de l'outil</text>
   <text x="410" y="126" font-family="Arial, sans-serif" font-size="13" fill="#374151">Coût : 12 k€ · dispersion réduite à σ = 0,007 mm → Cpk = 1,33</text>
-  <text x="410" y="150" font-family="Arial, sans-serif" font-size="13" fill="#374151">Payback : 12 000 ÷ 4 912 ≈ 2,4 semaines</text>
+  <text x="410" y="150" font-family="Arial, sans-serif" font-size="13" fill="#374151">Remboursement : 12 000 ÷ 1 228 ≈ 9,8 semaines</text>
 
   <!-- Option B -->
   <rect x="390" y="210" width="490" height="100" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
   <text x="410" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c">Option B — machine neuve à plus forte précision</text>
   <text x="410" y="266" font-family="Arial, sans-serif" font-size="13" fill="#374151">Coût : 180 k€ · dispersion réduite à σ = 0,005 mm → Cpk = 1,80</text>
-  <text x="410" y="290" font-family="Arial, sans-serif" font-size="13" fill="#374151">Payback : 180 000 ÷ 4 912 ≈ 37 semaines</text>
+  <text x="410" y="290" font-family="Arial, sans-serif" font-size="13" fill="#374151">Remboursement : 180 000 ÷ 1 228 ≈ 147 semaines</text>
 
   <text x="460" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Décision : A atteint la cible pour 7 % du coût de B ; B ne se justifie que si le carnet double.</text>
 </svg>

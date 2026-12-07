@@ -1,22 +1,35 @@
 ---
 titre: CMMI : l'échelle de maturité qui rend une organisation crédible
 niveau: avance
+classe: BAC+3
 tags: [industrie, cmmi, maturite]
 ordre: 4
-resume: Les cinq niveaux de maturité du CMMI et ce qui change concrètement à chacun (estimation, revues, mesures), la différence capabilité/maturité, l'évaluation SCAMPI et ses critiques : ce qu'un équipementier y gagne pour répondre à des appels d'offres.
+resume: Les niveaux de maturité du CMMI V3.0 et ce qui change concrètement à chacun (estimation, revues, mesures), la différence entre niveau de capacité et niveau de maturité, l'évaluation (benchmark appraisal) et ses critiques : ce qu'un équipementier y gagne pour répondre à des appels d'offres.
 ---
 
-> **Fil rouge 3 (qualité & Lean)** · **Référentiel : CMMI V3 (ISACA / CMMI Institute)** · **Vient de** : [Lean Six Sigma](lean-six-sigma.md) · **Sert à** : la gouvernance de portefeuille et les appels d'offres, où un niveau de maturité exigé décide de la qualification d'un fournisseur
+> **Fil rouge 3 (qualité & Lean)** · **Référentiel : CMMI V3.0 (ISACA / CMMI Institute, 2023)** · **Vient de** : [Lean Six Sigma](lean-six-sigma.md) · **Sert à** : [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) et les appels d'offres, où un niveau de maturité exigé décide de la qualification d'un fournisseur
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiel du métier : CMMI V3.0 (ISACA / CMMI Institute, avril 2023), vocabulaire officiel en anglais : *practice areas* (aires de pratique), *maturity levels* 0 à 5, *capability levels* 0 à 3, *benchmark appraisal*
 
 # Ce que la méthode représente
 
 ## Pourquoi le CMMI existe
 
-Dans les années 1980, le ministère de la défense américain sous-traite des programmes logiciels qui dérapent : retards, dépassements, qualité aléatoire. Le problème de l'acheteur n'est pas seulement le retard : c'est qu'il ne sait pas distinguer un fournisseur fiable d'un fournisseur chanceux. Le Software Engineering Institute de Carnegie Mellon construit alors une échelle (le CMM, 1991), devenue CMMI en 2002, réécrite en V2 (2018) puis V3 (2023) et aujourd'hui portée par ISACA.
+Dans les années 1980, le ministère de la Défense américain sous-traite des programmes logiciels qui dérapent : retards, dépassements, qualité aléatoire.
 
-La transposition industrielle est directe. Un équipementier aéronautique qui vend des petites séries ne peut pas faire inspecter chaque pièce par son client, ni l'inviter à suivre chaque programme. Le client veut juger **le système qui produit**, pas un produit isolé. Une référence client, un bilan technique flatteur ne disent rien de la capacité à répéter le succès l'année suivante, avec une autre équipe.
+Le problème de l'acheteur n'est pas seulement le retard. Il ne sait pas distinguer un fournisseur fiable d'un fournisseur chanceux.
 
-Le CMMI répond à ce problème par une promesse chiffrable : « voici comment nos processus produisent, et voici les preuves que c'est vrai partout, depuis assez longtemps ». C'est exactement ce qu'un appel d'offres aéronautique ou ferroviaire achète quand il écrit « niveau 3 exigé ».
+Le Software Engineering Institute (SEI) de l'université Carnegie Mellon construit alors une échelle, le CMM, publié en 1991. Les étapes suivantes :
+
+- **2000.** Le CMM devient le CMMI (*Capability Maturity Model Integration*), révisé en 2002, 2006 et 2010.
+- **2016.** ISACA rachète le CMMI Institute, qui porte le modèle.
+- **2018 et 2023.** Le modèle est réécrit en V2.0, puis en **V3.0** (avril 2023), la version en vigueur.
+
+La transposition industrielle est directe. Un équipementier aéronautique qui vend des petites séries ne peut pas faire inspecter chaque pièce par son client.
+
+Le client veut donc juger **le système qui produit**, pas un produit isolé. Une référence flatteuse ne dit rien de la capacité à répéter le succès l'année suivante, avec une autre équipe.
+
+Le CMMI répond par une promesse vérifiable : « voici comment nos processus produisent, et voici les preuves que c'est vrai partout, depuis assez longtemps ». C'est ce qu'achète un appel d'offres (AO) qui écrit « niveau 3 exigé ».
 
 ::: facile
 Un client achète un travail difficile à vérifier.
@@ -27,9 +40,16 @@ Il montre comment l'entreprise organise son travail.
 
 ## Une échelle de maturité, pas une certification
 
-Le CMMI est un modèle de pratiques, pas une certification : une évaluation note une organisation à une date donnée, elle ne délivre pas un diplôme permanent. Le modèle décrit des comportements observables, pas des documents à produire.
+Le CMMI est un **modèle de pratiques**, pas une certification. Une évaluation note une organisation à une date donnée ; elle ne délivre pas de diplôme permanent. Le modèle décrit des comportements observables, pas des documents à produire.
 
-Le même modèle se lit de deux façons. La représentation par **niveaux de maturité** (1 à 5) note l'organisation entière ; c'est celle que les appels d'offres utilisent. La représentation par **niveaux de capabilité** (0 à 3) note une aire de pratique isolée ; c'est celle dont un PMO se sert pour bâtir une feuille de route. Un niveau de maturité ne se « passe » pas comme un examen : il se démontre par des preuves datées et des entretiens, sur l'ensemble des projets du périmètre évalué.
+Le même modèle se lit de deux façons :
+
+- **Niveaux de maturité** (*maturity levels*), de 0 à 5. Ils notent l'organisation entière ; ce sont eux que citent les appels d'offres, en pratique les niveaux 2 à 5.
+- **Niveaux de capacité** (*capability levels*), de 0 à 3. Ils notent une seule aire de pratique ; un bureau des projets (PMO) s'en sert pour bâtir sa feuille de route.
+
+Le niveau de capacité du CMMI n'a rien à voir avec la capabilité $C_p$ ou $C_{pk}$ de [Lean Six Sigma](lean-six-sigma.md) : le premier note des pratiques, la seconde la dispersion d'une caractéristique.
+
+Un niveau de maturité ne se « passe » pas comme un examen. Il se démontre par des preuves datées et des entretiens, sur tous les projets du périmètre évalué.
 
 ::: facile
 Le modèle donne une note de 1 à 5.
@@ -40,7 +60,9 @@ Il faut la vérifier de nouveau plus tard.
 
 ## De l'artisanat au processus mesuré
 
-L'échelle se lit comme une histoire de prévisibilité croissante : à chaque niveau, ce qui change pour le client, c'est ce qu'il peut exiger de l'organisation avant même de signer.
+L'échelle se lit comme une histoire de prévisibilité croissante. À chaque niveau, le client peut exiger un peu plus de l'organisation, avant même de signer.
+
+Le modèle V3.0 compte aussi un niveau 0, « Incomplet » : des pratiques absentes ou partielles. Le schéma commence au niveau 1, le premier qui décrit une organisation qui livre.
 
 ```mermaid
 flowchart TB
@@ -50,9 +72,14 @@ flowchart TB
     D --> E["Niveau 5<br/>Optimisé : améliorer<br/>le processus lui-même"]
 ```
 
-![Échelle de maturité CMMI : cinq marches montent du niveau 1 Initial (gris) au niveau 5 Optimisé (vert) ; au-dessus de chaque marche, ce que le client obtient : rien n'est garanti au niveau 1, des projets pilotés au niveau 2, des pratiques communes au niveau 3, des chiffres fiables au niveau 4, des défauts qui baissent chaque année au niveau 5.](img/maturite-echelle.svg)
+![Dessin 1 : échelle de maturité CMMI, cinq marches montent du niveau 1 Initial (gris) au niveau 5 Optimisé (vert) ; au-dessus de chaque marche, ce que le client obtient : rien n'est garanti au niveau 1, des projets pilotés au niveau 2, des pratiques communes au niveau 3, des chiffres fiables au niveau 4, des défauts qui baissent chaque année au niveau 5.](img/maturite-echelle.svg)
 
-Sur le dessin 1, chaque marche porte ce que le client peut mettre dans son contrat. Au niveau 1, il ne peut rien exiger : chaque projet est un pari sur des personnes. Au niveau 2, il peut demander des points d'avancement sérieux. Au niveau 3, il peut exiger que le fournisseur prouve des pratiques communes. Au niveau 4, il obtient des prévisions assorties d'intervalles calculés. Au niveau 5, il obtient une tendance : les défauts baissent d'une année sur l'autre de façon mesurée.
+**Sur le schéma.**
+
+- **Marche 1.** Le client ne peut rien exiger : chaque projet est un pari sur des personnes.
+- **Marches 2 et 3.** Il obtient d'abord des points d'avancement sérieux, puis la preuve de pratiques communes à tous les projets.
+- **Marches 4 et 5.** Il obtient des prévisions avec un intervalle calculé, puis une tendance : les défauts baissent d'une année sur l'autre.
+- **Interprétation.** Chaque marche ajoute une clause que le client peut écrire dans son contrat.
 
 > **À retenir** : le CMMI ne note pas des documents, il note la manière stable dont une organisation produit ; à chaque niveau, ce qui change est la prévisibilité que le client peut contractuellement attendre.
 
@@ -65,75 +92,126 @@ Le client peut alors exiger plus dans son contrat.
 
 # Les règles et les indicateurs
 
+Pour chaque niveau, on regarde trois pratiques : l'estimation, les revues, les mesures. Les erreurs d'estimation citées (±40 %, ±25 %, ±15 %, ±10 %) sont des **ordres de grandeur de ce cours**, pas des seuils du modèle : le CMMI ne fixe aucun chiffre.
+
 ## Niveau 1 — Initial : le succès dépend des héros
 
-Le niveau 1 décrit une absence, pas des pratiques. L'estimation se fait au doigt mouillé, avec des erreurs qui dépassent couramment ±40 % du délai annoncé. Les revues ont lieu quand un problème explose ; personne ne sait qui décide ni sur quel critère. Les mesures n'existent pas avec une définition stable : le planning est une intention, et l'OTD (taux de livraisons à l'heure) n'est même pas calculable, car « à l'heure » change de sens selon qui répond.
+Le niveau 1 décrit une absence de pratiques stables :
 
-**Ce que cela représente.** Une organisation niveau 1 livre un programme parfaitement et le suivant en retard de quatre mois, avec les mêmes personnes. Le client qui signe au niveau 1 achète un ticket de loterie : le dessin 1 le montre en première marche, sans rien de contractuel au-dessus.
+- **Estimation.** Au jugé, avec des erreurs qui dépassent couramment ±40 % du délai annoncé.
+- **Revues.** Elles ont lieu quand un problème explose ; personne ne sait qui décide, ni sur quel critère.
+- **Mesures.** Aucune définition stable : l'OTD (*on-time delivery*, taux de livraisons à l'heure) ne se calcule pas, car « à l'heure » change de sens.
+
+Une organisation de niveau 1 peut livrer un programme parfaitement et le suivant avec quatre mois de retard, avec les mêmes personnes. Le client qui signe au niveau 1 achète un ticket de loterie.
 
 ## Niveau 2 — Géré : chaque projet est piloté
 
-Le premier saut crée des pratiques de gestion projet par projet. L'estimation se fait par analogie avec des projets passés, avec des erreurs qui descendent vers ±25 %. Les revues de jalons ont des critères d'entrée et de sortie écrits, et des relevés de décisions. Les mesures de base existent : OTD, coût final contre budget. L'échec prévenu est la **dérive silencieuse** : on s'aperçoit en cours de route qu'on est en retard, pas à la livraison.
+Le premier saut crée des pratiques de gestion, projet par projet :
 
-**Ce que cela représente.** Le niveau 2 rend chaque projet lisible individuellement, mais deux projets de la même organisation appliquent deux processus différents : leurs mesures ne se comparent pas, et ce qui a marché sur l'un ne se reproduit pas sur l'autre. La connaissance reste dans les têtes, elle part avec les partants.
+- **Estimation.** Par analogie avec des projets passés : l'erreur descend vers ±25 %.
+- **Revues.** Les revues de jalon ont des critères d'entrée et de sortie écrits, et des relevés de décisions.
+- **Mesures.** Les mesures de base existent : OTD, coût final contre budget.
+- **Échec prévenu.** La **dérive silencieuse** : on voit le retard en cours de route, pas à la livraison.
+
+Chaque projet devient lisible, mais deux projets de la même organisation suivent deux processus différents. Leurs mesures ne se comparent pas, et la connaissance part avec les personnes qui partent.
 
 ## Niveau 3 — Défini : l'organisation a un socle commun
 
-Au niveau 3, les processus cessent d'être l'affaire de chaque chef de projet : l'organisation a un standard, que chaque projet adapte de façon documentée (le *tailoring*). L'estimation devient paramétrique — taille, complexité, historique — et l'erreur descend vers ±15 %. Les revues sont les mêmes partout (exigences, conception, préparation des essais), avec des checklists communes. Les mesures ont des définitions uniques : l'OTD du projet A se compare à celle du projet B. L'échec prévenu est la **dépendance aux personnes** : quand un référent processus part, le processus reste.
+Au niveau 3, l'organisation a un **processus standard**, que chaque projet adapte de façon documentée (le *tailoring*) :
 
-**Ce que cela représente.** C'est le niveau qu'exigent la plupart des appels d'offres aéronautiques : il prouve que la performance n'est plus le fruit de héros mais d'un système qui survit aux départs. La preuve attendue n'est pas le manuel de processus, c'est l'application du standard sur tous les projets du périmètre.
+- **Estimation.** Paramétrique (taille, complexité, historique) : l'erreur descend vers ±15 %.
+- **Revues.** Les mêmes partout (exigences, conception, préparation des essais), avec des listes de contrôle communes.
+- **Mesures.** Des définitions uniques : l'OTD du projet A se compare à celle du projet B.
+- **Échec prévenu.** La **dépendance aux personnes** : quand un référent part, le processus reste.
+
+C'est le niveau qu'exigent la plupart des appels d'offres aéronautiques. La preuve attendue n'est pas le manuel de processus : c'est l'application du standard sur tous les projets du périmètre.
 
 ## Niveau 4 — Quantitativement géré : le processus parle en chiffres
 
-Les mesures du niveau 3 deviennent un pilotage statistique : cartes de contrôle, capabilité Cp et Cpk — les outils de Six Sigma du chapitre précédent, appliqués aux processus de gestion eux-mêmes et non plus seulement aux caractéristiques produit. L'estimation produit des intervalles calculés à partir de la dispersion observée : « ±10 %, et voici la donnée qui le justifie ». Les revues se déclenchent sur seuil : un écart de planning qui sort de la « voix du processus » convoque la revue, sans attendre le jalon.
+Les mesures du niveau 3 deviennent un **pilotage statistique** :
 
-**Ce que cela représente.** Le changement décisif : on **prévoit** le résultat d'un projet en cours au lieu de le constater. Un client niveau 4 peut demander « où serez-vous dans dix semaines, avec quel intervalle de confiance ? » et obtenir une réponse qui a déjà fait ses preuves.
+- **Outils.** Cartes de contrôle et indicateurs de capabilité, ceux de [Lean Six Sigma](lean-six-sigma.md), appliqués aux processus de gestion eux-mêmes.
+- **Estimation.** Des intervalles calculés à partir de la dispersion observée : « ±10 %, et voici la donnée qui le justifie ».
+- **Revues.** Elles se déclenchent sur seuil : un écart qui sort des limites de contrôle convoque la revue, sans attendre le jalon.
+
+Le changement décisif : on **prévoit** le résultat d'un projet en cours au lieu de le constater. Le client peut demander « où serez-vous dans dix semaines, et avec quel intervalle ? ».
 
 ## Niveau 5 — Optimisé : améliorer le processus lui-même
 
-Le niveau 5 attaque les causes communes : chaque défaut significatif déclenche une analyse causale (aire CAR), la correction modifie le standard de l'organisation, et l'effet est mesuré grâce au niveau 4. Les modèles d'estimation se recalibrent en continu ; une partie des revues est remplacée par des contrôles automatisés ; l'objectif « −20 % de défauts de conception par an » est tenu parce qu'il s'appuie sur la mesure statistique du niveau 4.
+Le niveau 5 s'attaque aux causes communes des défauts :
 
-**Ce que cela représente.** Un niveau 4 améliore des projets ; un niveau 5 améliore l'organisation qui fait les projets. La différence se voit dans les chiffres annuels : au niveau 4, la dispersion se maintient ; au niveau 5, la moyenne et la dispersion baissent ensemble, année après année.
+- **Analyse causale.** Chaque défaut significatif déclenche une analyse (aire CAR, *Causal Analysis and Resolution*, dans ses pratiques de niveaux 4 et 5).
+- **Standard.** La correction modifie le processus standard de l'organisation, et l'effet est mesuré grâce au niveau 4.
+- **Objectif.** « −20 % de défauts de conception par an » est tenu parce qu'il s'appuie sur la mesure statistique.
+
+Un niveau 4 améliore des projets ; un niveau 5 améliore l'organisation qui fait les projets. Au niveau 4, la dispersion se maintient ; au niveau 5, la moyenne et la dispersion baissent ensemble, année après année.
 
 ## Les aires de pratique : ce que l'évaluation regarde
 
-CMMI V3 organise le modèle en aires de pratique regroupées en quatre catégories : **Faire** (construire le produit), **Gérer** (piloter), **Permettre** (outiller l'organisation) et **Améliorer** (progresser). Pour un niveau 3, les aires qu'un équipementier doit démontrer en pratique incluent : EST (estimer), RDM (développer et gérer les exigences), TS (solution technique), VER et VAL (vérifier et valider), IPM (intégrer la gestion de projet), RSK (gérer les risques), MPM (mesurer la performance), CAR (analyser les causes), GOV (gouverner) et PII (infrastructure d'implémentation).
+CMMI V3.0 compte **31 aires de pratique** (*practice areas*), regroupées en quatre catégories :
 
-Le point-clé pour l'évaluation : chaque aire se démontre par des pratiques réellement mises en œuvre, datées, sur l'ensemble du périmètre. Un registre de mesures tenu par une seule personne motivée ne prouve pas MPM ; un registre tenu par chaque chef de projet, oui.
+- **Faire** (*Doing*). Construire le produit : RDM (exigences), TS (solution technique), VV (vérification et validation).
+- **Gérer** (*Managing*). Piloter le travail : EST (estimation), PLAN (planification), MC (suivi et maîtrise), RSK (risques et opportunités).
+- **Permettre** (*Enabling*). Outiller les décisions et les produits : CAR (analyse causale), DAR (analyse de décision), CM (gestion de configuration).
+- **Améliorer** (*Improving*). Ancrer et progresser : GOV (gouvernance), II (infrastructure de mise en œuvre), MPM (performance et mesure).
 
-## Capabilité ou maturité : deux mesures différentes
+Chaque aire se démontre par des pratiques réellement mises en œuvre, datées, sur tout le périmètre. Un registre de mesures tenu par une seule personne motivée ne prouve pas MPM ; un registre tenu par chaque chef de projet, oui.
 
-La **capabilité** note une aire de pratique isolée, de 0 (incomplète) à 3 (définie, adaptée et mesurée). La **maturité** note l'organisation entière : atteindre le niveau de maturité 3 suppose que toutes les aires attendues à ce niveau sont démontrées. La confusion coûte cher en appel d'offres : une équipe brillante en estimation (capabilité 3 sur EST) ne rend pas l'organisation mature, car ses exigences (RDM) et ses revues (VER) ne suivent pas — et le programme dérape quand même.
+## Capacité ou maturité : deux mesures différentes
 
-![Deux panneaux. À gauche, la capabilité : une échelle verticale de 0 Incomplet à 3 Défini porte trois aires de pratique, CAR au niveau 3, EST au niveau 2, RDM au niveau 1. À droite, la maturité : une rangée de cinq cercles numérotés 1 à 5, Initial à Optimisé, avec le niveau 1 en surbrillance : RDM, resté au niveau 1, maintient toute l'organisation au niveau 1.](img/maturite-capabilite.svg)
+Le **niveau de capacité** note une aire isolée, de 0 (Incomplet) à 3 (Défini). Le **niveau de maturité** note l'organisation entière.
 
-**Ce que cela représente.** Le dessin 2 sépare les deux lectures du modèle. À gauche, chaque aire de pratique a son propre niveau : c'est l'outil de diagnostic du PMO, qui montre où investir. À droite, la maturité est une note unique : c'est l'outil du client, qui veut une promesse d'ensemble. On progresse aire par aire, on se fait évaluer organisation par organisation.
+Atteindre le niveau de maturité 3 suppose que **chaque** aire attendue à ce niveau atteigne le niveau de capacité 3. Une seule aire en retard suffit à bloquer l'organisation.
 
-## L'évaluation : SCAMPI, devenu benchmark appraisal
+![Dessin 2 : deux panneaux. À gauche, la capacité : une échelle verticale de 0 Incomplet à 3 Défini porte trois aires de pratique, CAR au niveau 3, EST au niveau 2, RDM au niveau 1. À droite, la maturité : une rangée de cinq cercles numérotés 1 à 5, Initial à Optimisé, avec le niveau 1 en surbrillance : RDM, resté au niveau 1, maintient toute l'organisation au niveau 1.](img/maturite-capabilite.svg)
 
-L'évaluation officielle qui donne un niveau de maturité s'appelait SCAMPI A ; depuis CMMI V2, elle s'appelle **benchmark appraisal**. Les évaluations plus légères (classes B et C, aujourd'hui *evaluation* et *sustainment*) servent à se préparer ou à maintenir, mais seul le benchmark donne un niveau opposable à un client. La démarche : choix du périmètre (unités organisationnelles et projets évalués), plan d'évaluation, collecte des preuves (artefacts plannings, relevés de décisions, registres de mesures — et entretiens des équipes), consolidation des constats, notation par un *lead appraiser* accrédité, rapport. Le niveau obtenu vaut trois ans, avec un point de suivi annuel.
+**Sur le schéma.**
 
-![Déroulement d'une évaluation en cinq boîtes enchaînées : choix du périmètre (2 semaines), plan d'évaluation (1 semaine), collecte des preuves, artefacts et entretiens (4 à 6 semaines), consolidation (2 semaines), notation et rapport (1 semaine) ; une flèche courbe rappelle que le niveau vaut 3 ans avant réévaluation.](img/appraisal-deroulement.svg)
+- **Panneau de gauche.** Chaque aire a son propre niveau : CAR 3, EST 2, RDM 1. C'est l'outil de diagnostic du PMO, qui montre où investir.
+- **Panneau de droite.** La maturité est une note unique : RDM au niveau 1 interdit le niveau 2, qui exige le niveau de capacité 2 partout.
+- **Interprétation.** On progresse aire par aire, on se fait évaluer organisation par organisation.
 
-**Ce que cela représente.** Le dessin 3 montre que l'essentiel du travail est la collecte de preuves, pas la préparation d'un dossier de synthèse. L'évaluateur cherche la mise en œuvre réelle : il croise un planning, un relevé de décisions et un entretien du chef de projet ; si les trois ne racontent pas la même histoire, l'aire n'est pas crédité. Sur l'exemple du chapitre, l'évaluation mobilise 25 entretiens et six semaines de preuves.
+## L'évaluation : de SCAMPI au benchmark appraisal
 
-## Les critiques : certification-mania et « niveau 5 papier »
+L'évaluation officielle qui donne un niveau s'appelait SCAMPI A ; depuis CMMI V2.0, c'est le **benchmark appraisal**. Les autres types d'évaluation :
 
-Trois reproches reviennent sur le terrain. D'abord la **certification-mania** : le niveau est devenu un sésame commercial, certains cabinets vendent « un niveau 3 en six mois », et l'investissement sert l'argument de vente plus que la performance. Ensuite le **niveau papier** : des processus documentés, audités, mais non appliqués — l'évaluation a regardé des projets vitrine préparés pour l'occasion. Enfin le **modèle incomplet** : le CMMI ne dit rien du talent produit ni du prix ; un fournisseur niveau 5 peut perdre un marché contre un niveau 2 qui conçoit mieux et moins cher.
+- **Evaluation appraisal** (ex-SCAMPI B et C). Évaluation légère pour se préparer : elle ne donne aucun niveau.
+- **Sustainment appraisal.** Contrôle sur un périmètre réduit, après un benchmark : il maintient le niveau deux ans de plus, au plus trois fois de suite.
+- **Action plan reappraisal.** Seconde chance, dans les quatre mois, quand le niveau visé a été manqué de peu.
 
-Contre-exemple chiffré : un fournisseur affiche « niveau 3 » avec 100 % de ses processus documentés, mais son OTD de l'année reste à 58 % et sa MAE (erreur moyenne d'estimation) à 31 %. Un client aéronautique sérieux ne lit pas le certificat : il demande l'OTD et la MAE sur trois ans, et l'écart entre le niveau affiché et les mesures de terrain se voit en dix minutes. La parade au niveau papier est là : ne jamais séparer le niveau de maturité des indicateurs de prévisibilité qu'il est censé garantir.
+Le niveau donné par un benchmark vaut **trois ans**. La notation est signée par un évaluateur certifié par ISACA, le *CMMI Certified Lead Appraiser*, à la tête d'une équipe d'au moins quatre personnes.
+
+![Dessin 3 : déroulement d'un benchmark appraisal en cinq boîtes enchaînées : choix du périmètre (2 semaines), plan d'évaluation (1 semaine), collecte des preuves, artefacts et entretiens (4 à 6 semaines), consolidation (2 semaines), notation et rapport (1 semaine) ; une flèche courbe rappelle que le niveau vaut 3 ans, puis un nouveau benchmark ou un sustainment appraisal.](img/appraisal-deroulement.svg)
+
+**Sur le schéma.**
+
+- **Les cinq phases.** Elles durent $2 + 1 + 4 + 2 + 1 = 10$ semaines au plus court, $2 + 1 + 6 + 2 + 1 = 12$ semaines au plus long.
+- **La collecte.** Elle pèse $6 / 12 = 50\ \%$ de la durée longue : l'évaluateur cherche la mise en œuvre réelle.
+- **La flèche de retour.** Le niveau vaut 3 ans ; il faut ensuite un nouveau benchmark ou un sustainment appraisal.
+- **Interprétation.** L'évaluateur croise un planning, un relevé de décisions et un entretien ; s'ils divergent, l'aire n'est pas validée.
+
+## Les critiques : la course au certificat et le « niveau papier »
+
+Trois reproches reviennent sur le terrain :
+
+- **La course au certificat.** Le niveau devient un argument commercial ; certains cabinets vendent « un niveau 3 en six mois ».
+- **Le niveau papier.** Des processus documentés, audités, mais non appliqués : l'évaluation a regardé des projets vitrines.
+- **Le modèle incomplet.** Le CMMI ne dit rien du talent ni du prix : un niveau 5 peut perdre contre un niveau 2 qui conçoit mieux et moins cher.
+
+Contre-exemple chiffré : un fournisseur affiche « niveau 3 », mais son OTD de l'année reste à 58 % et son erreur d'estimation à 31 %. Un client sérieux demande ces deux mesures sur trois ans : l'écart avec le niveau affiché se voit en dix minutes.
 
 | Terme | Signification | Exemple de terrain |
 |---|---|---|
-| Maturité (1 à 5) | Niveau de l'organisation entière | « L'AO exige le niveau 3 » |
-| Capabilité (0 à 3) | Niveau d'une aire de pratique isolée | « Notre estimation vaut 2 » |
-| Aire de pratique | Domaine de pratiques attendues (EST, RDM, MPM…) | RDM couvre les exigences développées et gérées |
+| Niveau de maturité (0 à 5) | Niveau de l'organisation entière (*maturity level*) | « L'AO exige le niveau 3 » |
+| Niveau de capacité (0 à 3) | Niveau d'une aire de pratique isolée (*capability level*) | « Notre estimation est au niveau 2 » |
+| Aire de pratique | Domaine de pratiques attendues (*practice area*) : EST, RDM, MPM… | RDM couvre le développement et la gestion des exigences |
 | Tailoring | Adaptation documentée du standard à un projet | Le projet « petites séries » adapte les revues |
-| Benchmark appraisal | Évaluation officielle qui donne un niveau (ex-SCAMPI A) | Validité de 3 ans, point de suivi annuel |
-| Lead appraiser | Évaluateur accrédité qui signe la notation | Dirige l'équipe d'évaluation |
+| Benchmark appraisal | Évaluation officielle qui donne un niveau (ex-SCAMPI A) | Validité de 3 ans |
+| Sustainment appraisal | Évaluation réduite qui maintient le niveau | Prolonge le niveau de 2 ans |
+| Lead appraiser | Évaluateur certifié par ISACA qui signe la notation | Dirige une équipe d'au moins 4 personnes |
 | OTD | Taux de livraisons à l'heure | 62 % avant le programme, 85 % après |
-| MAE | Erreur moyenne absolue d'estimation | 34 % au départ, 12 % après |
-| CAR | Analyse causale des défauts (aire du niveau 5) | Chaque défaut majeur déclenche une analyse |
+| MAPE | Erreur absolue moyenne d'estimation, en % du délai prévu | 34 % au départ, 12 % après |
+| CAR | Analyse causale des défauts (*Causal Analysis and Resolution*) | Chaque défaut majeur déclenche une analyse |
 
 # Le lien dans le fil rouge
 
@@ -145,25 +223,72 @@ flowchart TB
     C --> G["Gouvernance de portefeuille<br/>et appels d'offres"]
 ```
 
-Le CMMI est l'extension organisationnelle de Lean Six Sigma. Le DMAIC du chapitre précédent améliore **un processus à la fois**, avec des données ; la question que pose le CMMI est différente : « ces améliorations sont-elles installées **partout et pour toujours** ? ». Un chantier Six Sigma qui fait chuter les défauts d'une ligne ne vaut un niveau de maturité que si la méthode est devenue le standard de toutes les lignes, avec des mesures définies pareil et tenues dans le temps. Les outils, eux, sont les mêmes : les cartes de contrôle et le Cp/Cpk de Six Sigma sont exactement ce que le niveau 4 du CMMI attend sur les processus de gestion.
+Le CMMI est l'extension organisationnelle de [Lean Six Sigma](lean-six-sigma.md). Le DMAIC améliore **un processus à la fois**, avec des données. Le CMMI pose une autre question : « ces améliorations sont-elles installées **partout et dans la durée** ? ».
 
-Pour la suite, le CMMI sert en texte à deux usages. En **gouvernance**, un PMO utilise les niveaux de capabilité pour bâtir sa feuille de route d'amélioration et justifier ses budgets de progression. Dans les **appels d'offres** des secteurs régulés (aéronautique, ferroviaire, défense), le niveau exigé est une condition de qualification : sans lui, la candidature n'est même pas ouverte. Le maillon suivant de la progression, la gouvernance de portefeuille, suppose précisément cette capacité à décrire et mesurer ses processus pour arbitrer entre eux.
+Un chantier Six Sigma qui fait chuter les défauts d'une ligne ne vaut un niveau de maturité que si la méthode devient le standard de toutes les lignes. Les outils restent les mêmes : cartes de contrôle et capabilité sont ce que le niveau 4 attend.
+
+Pour la suite, le CMMI sert à deux usages :
+
+- **Gouvernance.** Un PMO s'appuie sur les niveaux de capacité pour bâtir sa feuille de route et justifier ses budgets ; c'est l'objet du cours [Portefeuille de projets](../fil-4-pilotage/portefeuille.md).
+- **Appels d'offres.** Dans les secteurs régulés (aéronautique, ferroviaire, défense), le niveau exigé conditionne la qualification : sans lui, la candidature n'est pas ouverte.
 
 # Exemple travaillé
 
 AéroParts, équipementier aéronautique de 400 personnes, veut répondre à un appel d'offres de petites séries qui exige le niveau de maturité 3. Voici les deux années de la transformation, chiffrées.
 
-**Étape 1 — Établir la situation de départ.** Sur les 100 livraisons des douze derniers mois, 62 sont à l'heure. Sur les quatre derniers programmes, l'écart entre délai prévu et délai réel donne une erreur moyenne de 34 % : un client qui signe pour 30 semaines doit prévoir 40. Ces deux chiffres sont la ligne de base du programme.
+**Étape 1 — Établir la situation de départ.** Sur les 100 livraisons des douze derniers mois, 62 sont à l'heure.
 
-$$\text{OTD} = \frac{62}{100} \times 100 \ \%= 62 \ \%$$
+$$\text{OTD} = \frac{62}{100} \times 100\ \% = 62\ \%$$
 
-**Étape 2 — Définir le socle commun.** Trois référents processus (*process owners*) écrivent le standard : estimation paramétrique (taille, complexité, historique des programmes), revues de jalons avec checklists communes, définitions de mesures uniques (OTD, écart d'estimation, taux de défauts). Chaque projet en cours applique le standard avec un tailoring d'une page. Six mois.
+Sur les quatre derniers programmes, l'erreur absolue moyenne d'estimation vaut 34 %. On la note MAPE (*mean absolute percentage error*), avec $\hat{d}_i$ le délai prévu et $d_i$ le délai réel du programme $i$ :
 
-**Étape 3 — Mesurer la prévisibilité.** Chaque trimestre, on calcule la MAE sur les programmes clôturés du trimestre. Le calcul exécutable ci-dessous reprend les écarts d'estimation de chaque programme, en pourcentage du délai prévu.
+$$\text{MAPE} = \frac{1}{n}\sum_{i=1}^{n}\left|\frac{d_i - \hat{d}_i}{\hat{d}_i}\right| \times 100\ \%$$
+
+**Ce que cela représente.**
+
+- **Données.** Un programme vendu pour $\hat{d} = 30$ semaines, une erreur typique de 34 %.
+- **Méthode.** $d \approx \hat{d} \times (1 + 0{,}34)$, si l'erreur joue dans le sens du retard.
+- **Résultat.** $d \approx 30 \times 1{,}34 = 40{,}2 \approx 40$ semaines.
+- **Interprétation.** Le client qui signe pour 30 semaines doit en prévoir 40 : c'est la ligne de base.
+
+**Étape 2 — Définir le socle commun.** Trois référents processus (*process owners*) écrivent le standard, en six mois :
+
+- **Estimation.** Paramétrique : taille, complexité, historique des programmes.
+- **Revues.** Revues de jalon avec des listes de contrôle communes.
+- **Mesures.** Définitions uniques de l'OTD, de l'erreur d'estimation et du taux de défauts.
+- **Projets en cours.** Chacun applique le standard avec un tailoring d'une page.
+
+**Étape 3 — Mesurer la prévisibilité.** Chaque trimestre, on calcule la MAPE sur les quatre programmes clôturés du trimestre.
+
+:::: calcul La MAPE du premier et du dernier trimestre
+
+- [3] La MAPE d'un trimestre est la moyenne des quatre erreurs absolues, en % du délai prévu :
+
+  $$\text{MAPE} = \frac{e_1 + e_2 + e_3 + e_4}{4}$$
+
+- [4] Au trimestre T1, les erreurs valent 40, 28, 33 et 35 % ; leur somme vaut $40 + 28 + 33 + 35 = 136$.
+
+- [2] On divise par 4 :
+
+  $$\text{MAPE}_{T1} = \frac{136}{4} = 34\ \%$$
+
+- [4] Au trimestre T8, les erreurs valent 12, 13, 11 et 12 % ; leur somme vaut $12 + 13 + 11 + 12 = 48$.
+
+- [2] On divise par 4 :
+
+  $$\text{MAPE}_{T8} = \frac{48}{4} = 12\ \%$$
+
+- [4] Le rapport des deux compare le départ à l'arrivée : $\dfrac{34}{12} = 2{,}83\ldots$
+
+- [1] Résultat : la MAPE passe de 34 % à 12 %, soit une division par environ 2,8.
+
+::::
+
+Le programme ci-dessous refait le calcul pour les huit trimestres.
 
 ```python run
-# Erreur d'estimation par trimestre (AéroParts), en % du délai prévu
-erreurs = {
+# Erreurs d'estimation des programmes clôturés (AéroParts), en % du délai prévu
+ERRORS_BY_QUARTER = {
     "T1": [40, 28, 33, 35],
     "T2": [36, 27, 31, 30],
     "T3": [31, 24, 28, 25],
@@ -173,25 +298,46 @@ erreurs = {
     "T7": [14, 12, 13, 13],
     "T8": [12, 13, 11, 12],
 }
-for t, e in erreurs.items():
-    print(t, "MAE =", round(sum(e) / len(e), 1), "%")
+mape_by_quarter = {}
+for quarter, errors in ERRORS_BY_QUARTER.items():
+    mape_by_quarter[quarter] = sum(errors) / len(errors)
+    print(f"{quarter} : MAPE = {mape_by_quarter[quarter]:.0f} %")
+ratio = mape_by_quarter["T1"] / mape_by_quarter["T8"]
+print(f"division par {ratio:.1f}")
 ```
 
-La MAE du premier trimestre vaut 34 %, celle du dernier 12 % : l'erreur d'estimation est divisée par près de trois. ✓ L'ordre de grandeur se vérifie : 12 % d'incertitude sur un programme de 30 semaines, cela fait 3,6 semaines de réserve, qu'un client aéronautique absorbe dans ses fenêtres d'assemblage.
+![Dessin 4 : courbe de la MAPE d'AéroParts sur huit trimestres : 34 %, 31 %, 27 %, 22 %, 19 %, 16 %, 13 %, 12 %, avec la cible à 15 % (ligne verte pointillée) franchie au tiers de l'intervalle entre T6 et T7, et le marqueur vertical « niveau 3 opérationnel » entre T4 et T5.](img/exemple-mae.svg)
 
-![Courbe de la MAE d'estimation d'AéroParts sur huit trimestres : 34 %, 31 %, 27 %, 22 %, 19 %, 16 %, 13 %, 12 %, avec la cible à 15 % (ligne verte pointillée) franchie au premier tiers du septième trimestre, et le marqueur vertical « niveau 3 opérationnel » entre T4 et T5.](img/exemple-mae.svg)
+**Sur le graphe.**
 
-**Sur le graphe.** la MAE passe de 34 % à 12 %, soit une division par $34/12 \approx 2{,}8$. La cible de 15 % est franchie entre T6 (16 %) et T7 (13 %) : $\frac{16 - 15}{16 - 13} = 0{,}33$, donc au premier tiers du T7. Le marqueur « niveau 3 opérationnel » (entre T4 et T5) situe le moment où le socle commun est appliqué à tous les programmes en cours ; la baisse régulière dès T2 correspond aux programmes déjà lancés sous le nouveau standard d'estimation.
+- **Courbe bleue.** La MAPE descend de 34 % à 12 %, soit une division par $34 / 12 \approx 2{,}8$.
+- **Ligne verte.** La cible de 15 % est franchie entre T6 (16 %) et T7 (13 %), au tiers de l'intervalle : $\dfrac{16 - 15}{16 - 13} = \dfrac{1}{3}$.
+- **Marqueur gris.** Entre T4 et T5, le socle commun s'applique à tous les programmes en cours.
+- **Interprétation.** La baisse commence dès T2 : les premiers programmes lancés sous le nouveau standard tirent la moyenne vers le bas.
 
-**Étape 4 — Passer l'évaluation.** Six semaines de préparation des preuves, 25 entretiens, notation par le lead appraiser : niveau de maturité 3 obtenu sur l'ensemble des unités qui répondent à l'AO, pas seulement sur les deux projets vitrine. L'OTD de l'année suivante monte de 62 % à 85 % : c'est cette valeur, plus que le certificat, qui crédibilise l'offre.
+**Étape 4 — Passer l'évaluation.** Six semaines de collecte des preuves, 25 entretiens, notation par le lead appraiser : le niveau de maturité 3 est obtenu sur toutes les unités qui répondent à l'AO.
+
+L'OTD de l'année suivante monte de 62 % à 85 %. Douze pour cent d'erreur sur 30 semaines, c'est $0{,}12 \times 30 = 3{,}6$ semaines de réserve : une marge qu'un client aéronautique absorbe dans ses fenêtres d'assemblage. C'est cette mesure, plus que le certificat, qui rend l'offre crédible.
 
 # Pièges classiques
 
-> **Piège classique** : viser le niveau, pas les pratiques. Un équipementier obtient son « niveau 3 » en cinq mois avec un dossier de processus impeccable ; au premier programme suivant, l'OTD reste à 58 % et la MAE à 31 %. Le client, qui a acheté une promesse de prévisibilité, découvre l'écart au premier jalon. Détection : comparez le niveau affiché aux mesures de terrain (OTD, MAE sur trois ans) ; si les mesures n'ont pas bougé, le niveau est du papier.
+> **Piège classique** : viser le niveau, pas les pratiques. Un équipementier obtient son « niveau 3 » en cinq mois avec un dossier de processus impeccable.
+>
+> Au programme suivant, l'OTD reste à 58 % et la MAPE à 31 %. Le client, qui a acheté de la prévisibilité, découvre l'écart au premier jalon.
+>
+> Détection : comparez le niveau affiché à l'OTD et à la MAPE sur trois ans ; si les mesures n'ont pas bougé, le niveau est du papier.
 
-> **Piège n°2** : confondre capabilité et maturité. Une équipe estime à ±8 % (capabilité 3 sur EST) dans une organisation niveau 1 : son programme est prévu pour 20 semaines et en prend 34, parce que les exigences (RDM) et les revues (VER) ne suivent pas. Détection : si la prévision ne tient qu'à l'échelle d'une équipe, l'écart entre sa note d'aire et le niveau de l'organisation mesure le risque que le client supporte.
+> **Piège n°2** : confondre capacité et maturité. Une équipe estime à ±8 % près (niveau de capacité 3 sur EST) dans une organisation de niveau 1.
+>
+> Son programme est prévu pour 20 semaines et en prend 34, soit $\dfrac{34 - 20}{20} = 70\ \%$ de retard, parce que les exigences (RDM) et les vérifications (VV) ne suivent pas.
+>
+> Détection : une bonne note sur une aire ne dit rien des aires voisines ; seul le niveau de maturité les couvre toutes.
 
-> **Piège n°3** : gonfler les mesures avant l'évaluation. Trois semaines avant l'appraisal, la définition de « à l'heure » devient « à cinq jours près » : l'OTD passe de 64 % à 81 % sans une seule livraison plus rapide. L'évaluateur croise le registre de livraisons avec les plannings de projet et les entretiens : l'incohérence se voit en une heure, et c'est la crédibilité de toutes les aires qui tombe avec elle. Détection : toute mesure dont la définition change juste avant une évaluation est suspecte.
+> **Piège n°3** : gonfler les mesures avant l'évaluation. Trois semaines avant le benchmark, « à l'heure » devient « à cinq jours près » : l'OTD passe de 64 % à 81 % sans une livraison plus rapide.
+>
+> L'évaluateur croise le registre des livraisons avec les plannings et les entretiens : l'incohérence se voit en une heure, et la crédibilité de toutes les aires tombe avec elle.
+>
+> Détection : toute mesure dont la définition change juste avant une évaluation est suspecte.
 
 # Exercices corrigés
 
@@ -199,7 +345,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Mesurer la prévisibilité d'un fournisseur « niveau 2 »
 
-Un fournisseur déclare être au niveau 2. Sur huit programmes clos, vous relevez le délai prévu et le délai réel, en semaines :
+Un fournisseur déclare être au niveau de maturité 2. Sur huit programmes clos, vous relevez le délai prévu et le délai réel, en semaines :
 
 | Programme | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
 |---|---|---|---|---|---|---|---|---|
@@ -207,87 +353,291 @@ Un fournisseur déclare être au niveau 2. Sur huit programmes clos, vous releve
 | Réel | 25 | 26 | 20 | 23 | 24 | 48 | 19 | 34 |
 
 1. Calculez l'écart signé de chaque programme, en pourcentage du délai prévu.
-2. Calculez la MAE du fournisseur.
-3. Combien d'erreurs tiennent dans ±25 % ? Et dans ±10 %, l'ordre de grandeur attendu d'un niveau 4 ?
+2. Calculez la MAPE du fournisseur, puis son biais (la moyenne des écarts signés).
+3. Combien d'erreurs tiennent dans ±25 % ? Et dans ±10 %, l'ordre de grandeur de ce cours pour un niveau 4 ?
 4. La déclaration « niveau 2 » est-elle cohérente avec ces données ?
 
 **Solution.**
 
-1. Chaque écart vaut $\frac{d_i - \hat{d}_i}{\hat{d}_i}$ : P1 $\frac{25 - 20}{20} = +25{,}0\ \%$ ; P2 $-18{,}8\ \%$ ; P3 $+42{,}9\ \%$ ; P4 $-11{,}5\ \%$ ; P5 $+33{,}3\ \%$ ; P6 $+20{,}0\ \%$ ; P7 $-20{,}8\ \%$ ; P8 $+13{,}3\ \%$.
+1. L'écart signé vaut $e_i = \dfrac{d_i - \hat{d}_i}{\hat{d}_i}$. P1 : $\dfrac{25 - 20}{20} = +25{,}0\ \%$ ; P2 : $-18{,}8\ \%$ ; P3 : $+42{,}9\ \%$ ; P4 : $-11{,}5\ \%$ ; P5 : $+33{,}3\ \%$ ; P6 : $+20{,}0\ \%$ ; P7 : $-20{,}8\ \%$ ; P8 : $+13{,}3\ \%$.
 
-2. La MAE est la moyenne des valeurs absolues :
+2. La MAPE vaut 23,2 %. Le biais vaut $+10{,}4\ \%$ : cinq retards pour trois avances, et des retards plus forts, donc le fournisseur estime trop court, en moyenne.
 
-$$\text{MAE} = \frac{25{,}0 + 18{,}8 + 42{,}9 + 11{,}5 + 33{,}3 + 20{,}0 + 20{,}8 + 13{,}3}{8} = \frac{185{,}6}{8} = 23{,}2 \ \%$$
+3. Dans ±25 % : P1 (à la limite), P2, P4, P6, P7 et P8, soit 6 programmes sur 8, ou 75 %. Dans ±10 % : aucun.
 
-3. Dans ±25 % : P1, P2, P4, P6, P7, P8, soit 6 programmes sur 8, c'est-à-dire 75 %. Dans ±10 % : aucun. ✓ Cohérence : les erreurs signées se compensent en partie (le fournisseur n'est pas systématiquement optimiste), mais leur amplitude est forte.
+4. Oui. Une MAPE de 23,2 % se situe vers les ±25 % d'un niveau 2, loin des ±15 % d'un niveau 3. Un fournisseur qui déclarerait le niveau 4 avec ces chiffres serait un « niveau papier ».
 
-4. Oui : une MAE de 23 %, entre les ±25 % attendus du niveau 2 et les ±10 % du niveau 4, et des mesures par projet (pas de définition commune nécessaire pour ce calcul) décrivent bien un niveau 2 honnête. Un fournisseur qui déclarait le niveau 4 avec ces chiffres serait en « niveau papier ».
+::: demonstration
 
-![Histogramme des écarts d'estimation signés des huit programmes de l'exercice 1 : +25,0 %, −18,8 %, +42,9 %, −11,5 %, +33,3 %, +20,0 %, −20,8 %, +13,3 %, avec les lignes de repère ±25 % pointillées ; la MAE vaut 23,2 % et aucune erreur ne tient dans ±10 %.](img/ex1-ecarts.svg)
+**Données.** Délais prévus $\hat{d} = (20\,;\,32\,;\,14\,;\,26\,;\,18\,;\,40\,;\,24\,;\,30)$ et réels $d = (25\,;\,26\,;\,20\,;\,23\,;\,24\,;\,48\,;\,19\,;\,34)$, en semaines.
 
-**Sur le graphe.** les barres bleues (retards) et oranges (avances) s'équilibrent à peu près autour de zéro : 4 retards pour 4 avances, donc pas de biais systématique. Mais trois barres dépassent la ligne des ±25 % (P1 à la limite, P3 et P5), et aucune ne reste dans ±10 % : c'est l'image d'un processus piloté projet par projet, sans dispersion maîtrisée.
+**On cherche.** La MAPE, le biais moyen, et le nombre d'écarts dans ±25 % et dans ±10 %.
+
+**Raisonnement.** Démonstration directe : on calcule chaque écart signé, puis les deux moyennes, puis on compare chaque écart aux seuils.
+
+**Étape 1, un écart signé.** On applique la définition au programme P3 :
+
+$$e_3 = \frac{20 - 14}{14} = \frac{6}{14} \approx 0{,}429$$
+
+Les sept autres se calculent de la même façon, au millième près.
+
+**Étape 2, la MAPE.** On ajoute les valeurs absolues des huit écarts, en % :
+
+$$25{,}0 + 18{,}8 + 42{,}9 + 11{,}5 + 33{,}3 + 20{,}0 + 20{,}8 + 13{,}3 = 185{,}6$$
+
+On divise par le nombre de programmes :
+
+$$\text{MAPE} = \frac{185{,}6}{8} = 23{,}2\ \%$$
+
+**Étape 3, le biais.** On garde cette fois les signes :
+
+:::: calcul Le biais moyen des huit écarts
+
+- [3] Le biais est la moyenne des écarts signés : $b = \dfrac{1}{8}\sum_{i=1}^{8} e_i$.
+- [4] Les cinq retards s'ajoutent : $25{,}0 + 42{,}9 + 33{,}3 + 20{,}0 + 13{,}3 = 134{,}5$.
+- [4] Les trois avances s'ajoutent : $18{,}8 + 11{,}5 + 20{,}8 = 51{,}1$.
+- [2] La somme signée vaut :
+
+  $$134{,}5 - 51{,}1 = 83{,}4$$
+
+- [4] On divise par 8 : $\dfrac{83{,}4}{8} = 10{,}425$.
+- [1] Résultat :
+
+  $$b \approx +10{,}4\ \%$$
+
+::::
+
+**Étape 4, les seuils.** Seuls P3 et P5 dépassent 25 % en valeur absolue :
+
+$$42{,}9 > 25 \qquad 33{,}3 > 25$$
+
+Le plus petit écart en valeur absolue reste au-dessus de 10 % :
+
+$$11{,}5 > 10$$
+
+**Conclusion.** La MAPE vaut 23,2 %, le biais $+10{,}4\ \%$ ; 6 programmes sur 8 tiennent dans ±25 %, aucun dans ±10 % : le profil d'un niveau 2.
+
+:::
+
+```python run
+PLANNED_WEEKS = [20, 32, 14, 26, 18, 40, 24, 30]
+ACTUAL_WEEKS = [25, 26, 20, 23, 24, 48, 19, 34]
+WIDE_LIMIT = 25
+NARROW_LIMIT = 10
+
+errors = [100 * (actual - planned) / planned for planned, actual in zip(PLANNED_WEEKS, ACTUAL_WEEKS)]
+for index, error in enumerate(errors, start=1):
+    print(f"P{index} : {error:+.1f} %")
+mape = sum(abs(error) for error in errors) / len(errors)
+bias = sum(errors) / len(errors)
+within_wide = sum(1 for error in errors if abs(error) <= WIDE_LIMIT)
+within_narrow = sum(1 for error in errors if abs(error) <= NARROW_LIMIT)
+print(f"MAPE = {mape:.1f} %, biais = {bias:+.1f} %")
+print(f"dans ±25 % : {within_wide} sur 8 ; dans ±10 % : {within_narrow}")
+```
+
+![Dessin 5 : histogramme des écarts d'estimation signés des huit programmes de l'exercice 1 : +25,0 %, −18,8 %, +42,9 %, −11,5 %, +33,3 %, +20,0 %, −20,8 %, +13,3 %, avec les lignes de repère ±25 % pointillées ; la MAPE vaut 23,2 %, le biais +10,4 %, et aucune erreur ne tient dans ±10 %.](img/ex1-ecarts.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Cinq retards, P1, P3, P5, P6 et P8, dont les deux plus grands : $+42{,}9$ et $+33{,}3\ \%$.
+- **Barres orange.** Trois avances, P2, P4 et P7, toutes inférieures à 21 % en valeur absolue.
+- **Lignes pointillées.** P3 et P5 dépassent $+25\ \%$ ; P1 la touche exactement.
+- **Interprétation.** Les barres penchent vers le retard ($b \approx +10{,}4\ \%$) et aucune ne reste dans ±10 % : un pilotage projet par projet, sans dispersion maîtrisée.
 
 ## Exercice 2 — Choisir les aires à renforcer avant le niveau 3
 
-Avant de lancer l'évaluation, un diagnostic interne note la capabilité constatée de six aires de pratique, de 0 à 3. Pour viser le niveau de maturité 3, chaque aire doit atteindre la capabilité 2. Le diagnostic donne : EST 1, RDM 0, MPM 1, VER 1, CAR 2, IPM 0. Le coût d'effort est estimé à 15 jours-homme par point d'écart.
+Avant l'évaluation, un diagnostic interne note le niveau de capacité constaté de six aires de pratique, de 0 à 3. Pour le niveau de maturité 3, chaque aire doit atteindre le niveau de capacité 3.
 
-1. Calculez l'écart de chaque aire (capabilité requise moins capabilité constatée).
+Le diagnostic donne : EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1. L'effort est estimé à 15 jours-homme par point d'écart.
+
+1. Calculez l'écart de chaque aire (capacité requise moins capacité constatée).
 2. Calculez l'effort total en jours-homme.
-3. Quelles aires traiter en premier, et avec quel effort ?
+3. Quelles aires traiter en premier, et quelle part de l'effort représentent-elles ?
 
 **Solution.**
 
-1. L'écart vaut $\text{écart} = \text{requis} - \text{constaté}$ : EST $2 - 1 = 1$ ; RDM $2 - 0 = 2$ ; MPM $2 - 1 = 1$ ; VER $2 - 1 = 1$ ; CAR $2 - 2 = 0$ ; IPM $2 - 0 = 2$.
+1. L'écart vaut $\text{écart} = 3 - \text{constaté}$ : EST 1 ; RDM 2 ; MPM 1 ; VV 1 ; CAR 0 ; PLAN 2.
 
-2. L'écart total vaut $1 + 2 + 1 + 1 + 0 + 2 = 7$ points, donc :
+2. L'écart total vaut 7 points, donc l'effort vaut $7 \times 15 = 105$ jours-homme.
 
-$$\text{effort} = 7 \times 15 = 105 \ \text{jours-homme}$$
+3. RDM et PLAN portent chacune un écart de 2, soit 30 jours-homme chacune, 60 au total : environ 57 % de l'effort. Elles décident de la date de l'évaluation. CAR, déjà au niveau 3, ne coûte rien.
 
-3. RDM et IPM portent chacune un écart de 2, soit 30 jours-homme : ce sont elles qui décident de la date d'évaluation. ✓ Vérification par somme : $30 + 30 + 15 + 15 + 0 + 15 = 105$ jours-homme, on retrouve le total. CAR, déjà à 2, ne coûte rien : c'est le seul point où l'organisation a déjà institutionnalisé une pratique.
+::: demonstration
 
-![Barres horizontales des écarts de capabilité pour six aires de pratique : EST 1, RDM 2, MPM 1, VER 1, CAR 0, IPM 2 ; les barres d'écart 2 (RDM, IPM) sont en orange et marquent la priorité, les autres en bleu ; l'effort total vaut 105 jours-homme.](img/ex2-gaps.svg)
+**Données.** Capacité requise 3 ; capacités constatées EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1 ; 15 jours-homme par point d'écart.
 
-**Sur le graphe.** les deux barres oranges (RDM et IPM) représentent à elles seules 60 des 105 jours-homme, soit 57 % de l'effort : le chemin critique de la mise à niveau passe par les exigences et l'intégration de projet, pas par l'analyse des causes, déjà au niveau requis.
+**On cherche.** L'écart de chaque aire, l'effort total, et la part des aires prioritaires.
+
+**Raisonnement.** Démonstration directe : on soustrait, on additionne, puis on multiplie par le coût d'un point.
+
+**Étape 1, les écarts.** Pour RDM, on soustrait la capacité constatée de la capacité requise :
+
+$$3 - 1 = 2$$
+
+De même, EST, MPM et VV donnent $3 - 2 = 1$, PLAN donne $3 - 1 = 2$ et CAR donne $3 - 3 = 0$.
+
+**Étape 2, l'effort.**
+
+:::: calcul L'effort total et la part prioritaire
+
+- [3] L'effort est proportionnel à l'écart total : $E = 15 \times \sum \text{écarts}$.
+- [4] On additionne les six écarts : $1 + 2 + 1 + 1 + 0 + 2 = 7$.
+- [2] On multiplie par le coût d'un point :
+
+  $$E = 15 \times 7 = 105 \text{ jours-homme}$$
+
+- [4] RDM et PLAN portent $2 + 2 = 4$ points, soit $15 \times 4 = 60$ jours-homme.
+- [4] Leur part vaut $\dfrac{60}{105} = 0{,}571\ldots$
+- [1] Résultat : 105 jours-homme, dont 60 (environ 57 %) pour RDM et PLAN.
+
+::::
+
+**Étape 3, la vérification par somme.** On additionne les efforts aire par aire :
+
+$$15 + 30 + 15 + 15 + 0 + 30 = 105$$
+
+**Conclusion.** L'effort total vaut 105 jours-homme ; RDM et PLAN, avec 60 jours-homme (57 %), sont à traiter en premier.
+
+:::
+
+```python run
+REQUIRED_LEVEL = 3
+DAYS_PER_POINT = 15
+observed_levels = {"EST": 2, "RDM": 1, "MPM": 2, "VV": 2, "CAR": 3, "PLAN": 1}
+
+gaps = {area: REQUIRED_LEVEL - level for area, level in observed_levels.items()}
+for area, gap in gaps.items():
+    print(f"{area} : écart {gap}, effort {gap * DAYS_PER_POINT} jours-homme")
+total_effort = DAYS_PER_POINT * sum(gaps.values())
+largest_gap = max(gaps.values())
+priority_effort = sum(DAYS_PER_POINT * gap for gap in gaps.values() if gap == largest_gap)
+print(f"effort total : {total_effort} jours-homme")
+priority_share = 100 * priority_effort / total_effort
+print(f"aires prioritaires : {priority_effort} jours-homme, soit {priority_share:.0f} %")
+```
+
+![Dessin 6 : barres horizontales des écarts de capacité pour six aires de pratique : EST 1, RDM 2, MPM 1, VV 1, CAR 0, PLAN 2 ; les barres d'écart 2 (RDM, PLAN) sont en orange et marquent la priorité, les autres en bleu ; l'effort total vaut 105 jours-homme.](img/ex2-gaps.svg)
+
+**Sur le graphe.**
+
+- **Barres orange.** RDM et PLAN, écart 2 : $2 \times 2 \times 15 = 60$ jours-homme.
+- **Barres bleues.** EST, MPM et VV, écart 1 : $3 \times 15 = 45$ jours-homme.
+- **Pas de barre.** CAR est déjà au niveau 3.
+- **Interprétation.** $60 / 105 \approx 57\ \%$ : la mise à niveau passe par les exigences et la planification, pas par l'analyse causale.
 
 ## Exercice 3 — Faut-il investir dans l'évaluation ? (exercice pivot : décision)
 
-AéroParts est au niveau 2, prêt à tenter le benchmark appraisal (coût 85 k€, trois mois de délai). L'appel d'offres aéronautique exige le niveau 3 pour qualifier la candidature ; la marge espérée du programme est de 1 200 k€, la probabilité de gain avec un niveau 3 démontré est estimée à 0,60, le coût de préparation de l'offre est de 30 k€. Sans niveau 3, la candidature est disqualifiée (les 30 k€ sont perdus). Une troisième option consiste à ne pas répondre.
+AéroParts est au niveau 2 et peut tenter le benchmark appraisal : coût 85 k€, trois mois de délai. On suppose que l'évaluation réussit.
 
-1. Calculez l'espérance de gain (EMV) de chaque option.
-2. Calculez la probabilité de gain en dessous de laquelle l'appraisal n'est plus rentable.
+L'appel d'offres exige le niveau 3. La marge espérée est de 1 200 k€, la probabilité de gain avec le niveau 3 est estimée à 0,60, et préparer l'offre coûte 30 k€. Sans niveau 3, la candidature est disqualifiée et les 30 k€ sont perdus. Troisième option : ne pas répondre.
+
+1. Calculez l'espérance de gain (EMV, *expected monetary value*) de chaque option.
+2. Calculez la probabilité de gain en dessous de laquelle l'évaluation n'est plus rentable.
 3. Décidez, et testez la robustesse de la décision.
 
 **Solution.**
 
-1. Option A, faire l'appraisal puis l'offre : le coût total vaut $85 + 30 = 115$ k€, porté par la branche.
+1. Option A, évaluation puis offre : $\text{EMV}_A = 605$ k€. Option B, offre sans niveau 3 : $\text{EMV}_B = -30$ k€. Option C, ne pas répondre : $\text{EMV}_C = 0$ k€.
 
-$$\text{EMV}_{A} = 0{,}60 \times 1\,200 - 115 = 720 - 115 = 605 \ \text{k€}$$
+2. Le seuil vaut $p^{*} \approx 9{,}6\ \%$.
 
-Option B, répondre sans niveau 3 : candidature disqualifiée, $\text{EMV}_{B} = -30$ k€. Option C, ne pas répondre : $\text{EMV}_{C} = 0$ k€.
+3. **Décision : option A.** Même avec une probabilité de gain trois fois plus prudente, 0,20, l'EMV reste positive : 125 k€. La décision ne se retourne que sous 9,6 %, très loin de l'estimation de 0,60.
 
-2. Le seuil de rentabilité de l'option A est la probabilité qui annule son EMV :
+::: demonstration
 
-$$p^{*} = \frac{115}{1\,200} = 0{,}096 \approx 9{,}6 \ \%$$
+**Données.** Coût de l'évaluation 85 k€, coût de l'offre 30 k€, marge 1 200 k€, probabilité de gain $p = 0{,}60$.
 
-3. **Décision : option A**, faire l'appraisal et répondre, avec un gain espéré de 605 k€ contre −30 k€ et 0 k€ pour les deux autres options. Robustesse : même avec une probabilité de gain trois fois plus prudente, $0{,}20 \times 1\,200 - 115 = 125$ k€, l'option A reste la meilleure ; la décision ne se retourne que si la probabilité de gain tombe sous 9,6 %, très loin de l'estimation de 0,60. ✓
+**On cherche.** Les trois EMV, le seuil $p^{*}$ qui annule $\text{EMV}_A$, et l'EMV de A pour $p = 0{,}20$.
 
-![Arbre de décision de l'exercice 3 : le nœud « Tenter l'AO ? » porte trois branches. Faire l'appraisal (coût 115 k€) mène à un nœud chance d'espérance 605 k€ avec Gagné p = 0,60 : +1 200 k€ et Perdu p = 0,40 : 0 k€ ; répondre sans niveau 3 mène à −30 k€ ; renoncer à 0 k€.](img/ex3-arbre.svg)
+**Raisonnement.** Raisonnement par disjonction de cas : on calcule l'espérance de chacune des trois options, qui couvrent tous les choix possibles.
 
-**Sur le graphe.** le nœud chance concentre le calcul : l'espérance de 605 k€ compare 720 k€ de marge pondérée à 115 k€ de coûts certains. La branche du milieu montre le piège de la « réponse quand même » : sans le niveau exigé, les 30 k€ d'offre sont une dépense sans espérance. C'est le cas d'école de l'équipementier : l'appraisal n'est pas un coût de conformité, c'est le prix d'entrée d'une loterie dont la marge fait le reste.
+**Cas A, évaluation puis offre.** Les coûts sont certains, la marge est pondérée par sa probabilité :
+
+:::: calcul L'EMV de l'option A
+
+- [3] L'EMV d'une branche vaut la marge pondérée moins les coûts certains : $\text{EMV} = p \times M - C$.
+- [4] Les coûts certains s'ajoutent : $C = 85 + 30 = 115$ k€.
+- [4] La branche « perdu » rapporte 0 k€ : elle n'ajoute rien à la marge pondérée.
+- [2] On remplace :
+
+  $$\text{EMV}_A = 0{,}60 \times 1\,200 - 115$$
+
+- [4] On effectue le produit : $0{,}60 \times 1\,200 = 720$.
+- [1] Résultat :
+
+  $$\text{EMV}_A = 720 - 115 = 605 \text{ k€}$$
+
+::::
+
+**Cas B, offre sans niveau 3.** La candidature est disqualifiée, seul le coût de l'offre reste :
+
+$$\text{EMV}_B = -30 \text{ k€}$$
+
+**Cas C, ne pas répondre.** Rien n'est dépensé ni gagné :
+
+$$\text{EMV}_C = 0 \text{ k€}$$
+
+**Le seuil de rentabilité.** On cherche $p^{*}$ tel que $p^{*} \times 1\,200 - 115 = 0$. On ajoute 115 aux deux membres :
+
+$$p^{*} \times 1\,200 = 115$$
+
+On divise les deux membres par 1 200, qui est positif :
+
+$$p^{*} = \frac{115}{1\,200} \approx 0{,}096$$
+
+**La robustesse.** Avec $p = 0{,}20$, l'EMV de A reste positive :
+
+$$0{,}20 \times 1\,200 - 115 = 240 - 115 = 125$$
+
+**Conclusion.** L'option A, avec 605 k€, domine B (−30 k€) et C (0 k€) ; elle reste la meilleure tant que la probabilité de gain dépasse 9,6 %.
+
+:::
+
+```python run
+APPRAISAL_COST = 85
+BID_COST = 30
+MARGIN = 1200
+WIN_PROBABILITY = 0.60
+PRUDENT_PROBABILITY = 0.20
+
+total_cost = APPRAISAL_COST + BID_COST
+emv_appraisal = WIN_PROBABILITY * MARGIN - total_cost
+emv_without_level = -BID_COST
+emv_no_bid = 0
+print(f"EMV A (évaluation + offre) : {emv_appraisal:.0f} k€")
+print(f"EMV B (offre sans niveau 3) : {emv_without_level} k€")
+print(f"EMV C (ne pas répondre) : {emv_no_bid} k€")
+break_even = total_cost / MARGIN
+print(f"seuil p* = {break_even:.3f}, soit {100 * break_even:.1f} %")
+print(f"EMV A avec p = 0,20 : {PRUDENT_PROBABILITY * MARGIN - total_cost:.0f} k€")
+```
+
+![Dessin 7 : arbre de décision de l'exercice 3, le nœud « Tenter l'AO ? » porte trois branches. Faire l'appraisal (coût 115 k€) mène à un nœud chance d'espérance 605 k€ avec Gagné p = 0,60 : +1 200 k€ et Perdu p = 0,40 : 0 k€ ; répondre sans niveau 3 mène à −30 k€ ; renoncer à 0 k€.](img/ex3-arbre.svg)
+
+**Sur le graphe.**
+
+- **Nœud chance.** Il porte le calcul : $0{,}60 \times 1\,200 - 115 = 605$ k€.
+- **Branche du milieu.** Sans le niveau exigé, les 30 k€ d'offre sont une dépense sans espérance : $\text{EMV}_B = -30$ k€.
+- **Branche du bas.** Renoncer ne coûte rien, mais ne rapporte rien : $\text{EMV}_C = 0$.
+- **Interprétation.** L'évaluation n'est pas un coût de conformité : c'est le prix d'entrée d'un marché dont la marge fait le reste.
 
 # Ce qu'il faut retenir
 
-- La maturité note l'organisation, la capabilité note une aire de pratique ; confondre les deux fait payer des niveaux qui ne protègent rien.
+- La maturité note l'organisation, la capacité note une aire de pratique ; une seule aire en retard bloque le niveau de maturité.
 
-  - **Maturité 3 = chaque aire attendue est démontrée au niveau de capabilité requis**
-- La prévisibilité se mesure, elle ne se déclare pas : OTD et MAE sont les indicateurs qui trahissent un « niveau papier ».
+  - $\boldsymbol{\text{maturité } 3 \iff \text{capacité } 3 \text{ dans chaque aire du niveau } 3}$
 
-  - $\boldsymbol{\text{MAE} = \frac{1}{n}\sum_{i=1}^{n}\left|\frac{d_i - \hat{d}_i}{\hat{d}_i}\right|}$
+- La prévisibilité se mesure, elle ne se déclare pas : OTD et MAPE trahissent un « niveau papier ».
 
-  - $\boldsymbol{\text{OTD} = \frac{\text{livraisons à l'heure}}{\text{livraisons totales}} \times 100 \ \%}$
-- L'écart de capabilité convertit une ambition de maturité en effort chiffré et hiérarchisé.
+  - $\boldsymbol{\text{MAPE} = \frac{1}{n}\sum_{i=1}^{n}\left|\frac{d_i - \hat{d}_i}{\hat{d}_i}\right| \times 100\ \%}$
 
-  - $\boldsymbol{\text{écart} = \text{capabilité requise} - \text{capabilité constatée}}$
+  - $\boldsymbol{\text{OTD} = \frac{\text{livraisons à l'heure}}{\text{livraisons totales}} \times 100\ \%}$
+
+- L'écart de capacité convertit une ambition de maturité en effort chiffré et hiérarchisé.
+
+  - $\boldsymbol{\text{écart} = \text{capacité requise} - \text{capacité constatée}}$
+
 - Investir dans un niveau est une décision économique comme une autre : elle se chiffre avant de se lancer.
 
   - $\boldsymbol{\text{EMV} = p \times \text{marge} - \text{coût total}}$
@@ -298,19 +648,21 @@ $$p^{*} = \frac{115}{1\,200} = 0{,}096 \approx 9{,}6 \ \%$$
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Situer une organisation sur l'échelle | Les 5 niveaux et ce que le client obtient (dessin 1) | Ce que la méthode représente |
+| Situer une organisation sur l'échelle | Les niveaux de maturité et ce que le client obtient (dessin 1) | Ce que la méthode représente |
 | Savoir ce qui change à chaque niveau | Estimation, revues, mesures, niveau par niveau | Les règles et les indicateurs |
-| Distinguer capabilité et maturité | Capabilité 0-3 par aire ; maturité 1-5 pour l'organisation | Capabilité ou maturité |
-| Préparer une évaluation opposable | Benchmark appraisal (ex-SCAMPI A) : preuves + entretiens, validité 3 ans | L'évaluation |
-| Détecter un niveau papier | Croiser OTD et MAE de terrain avec le niveau affiché | Les critiques |
-| Mesurer la prévisibilité d'un fournisseur | MAE des écarts d'estimation | Exercice 1 |
-| Prioriser l'effort d'avant-évaluation | Écart = requis − constaté, effort = écart × coût unitaire | Exercice 2 |
+| Distinguer capacité et maturité | Capacité 0 à 3 par aire ; maturité 0 à 5 pour l'organisation | Capacité ou maturité |
+| Préparer une évaluation opposable | Benchmark appraisal (ex-SCAMPI A) : preuves et entretiens, validité 3 ans | L'évaluation |
+| Détecter un niveau papier | Croiser l'OTD et la MAPE de terrain avec le niveau affiché | Les critiques |
+| Mesurer la prévisibilité d'un fournisseur | MAPE et biais des écarts d'estimation | Exercice 1 |
+| Prioriser l'effort d'avant-évaluation | Écart = requis − constaté, effort = écart × coût d'un point | Exercice 2 |
 | Chiffrer la décision de se qualifier | EMV = p × marge − coût ; seuil p* = coût / marge | Exercice 3 |
 
 # Ressources et liens
 
+- [Niveaux de maturité et de capacité, CMMI Institute (ISACA)](https://cmmiinstitute.com/learning/appraisals/levels)
+- [Types d'évaluation CMMI : benchmark, sustainment, evaluation, CMMI Institute (ISACA)](https://cmmiinstitute.com/learning/appraisals/types)
 - [CMMI maturity levels explained (YouTube)](https://www.youtube.com/results?search_query=CMMI+maturity+levels+explained)
-- [CMMI benchmark appraisal SCAMPI (YouTube)](https://www.youtube.com/results?search_query=CMMI+benchmark+appraisal+SCAMPI+explained)
+- [CMMI benchmark appraisal (YouTube)](https://www.youtube.com/results?search_query=CMMI+benchmark+appraisal+explained)
 - [CMMI et appels d'offres aéronautiques (YouTube)](https://www.youtube.com/results?search_query=CMMI+niveau+3+a%C3%A9ronautique+appels+d%27offres)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)
