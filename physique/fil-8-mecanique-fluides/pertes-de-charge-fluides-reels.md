@@ -7,7 +7,7 @@ ordre: 3
 resume: Un fluide réel frotte sur les parois et sur lui-même ; le nombre de Reynolds, Re = v D / ν, dit si l'écoulement est laminaire, Re < 2 000, ou turbulent, Re > 4 000. Le long d'une conduite, la charge baisse : pertes régulières Δh = λ (L / D) v² / (2 g), avec λ = 64 / Re en laminaire et λ lu sur le diagramme de Moody en turbulent ; pertes singulières Δh = K v² / (2 g) aux coudes, vannes et entrées. La pompe doit fournir la hauteur géométrique, la vitesse et toutes les pertes.
 ---
 
-> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [Bernoulli pour un fluide parfait](bernoulli-fluide-parfait.md) (BUT), [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT) · outil maths : [logarithme décimal](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) · **Sert à** : le choix d'une pompe sur un réseau réel, les efforts sur les coudes et les jets (BAC+3)
+> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [Bernoulli pour un fluide parfait](bernoulli-fluide-parfait.md) (BUT), [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT) · outil maths : [logarithme décimal](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) · **Sert à** : le choix d'une pompe sur un réseau réel, [les efforts sur les coudes et les jets](quantite-mouvement-pompes-reseau.md) (BAC+3)
 
 # Ce que la notion représente
 

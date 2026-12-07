@@ -215,11 +215,14 @@ flowchart TB
     N0["Forces de pression<br/>sur les parois<br/>BUT 1"]
     N1["Écoulement d'un fluide parfait<br/>BUT 2"]
     N2["Écoulement d'un fluide réel<br/>BUT 2"]
+    N3["Quantité de mouvement d'un<br/>fluide, efforts sur les<br/>coudes et les jets,<br/>pompe sur son réseau<br/>Bac+3"]
     N0 --> N1
     N1 --> N2
+    N2 --> N3
     click N0 href "../fil-8-mecanique-fluides/forces-pression-parois.md"
     click N1 href "../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md"
     click N2 href "../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md"
+    click N3 href "../fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md"
 ```
 
 | Maillon | Classe | Formule clé | Exercice pivot |
@@ -227,3 +230,4 @@ flowchart TB
 | [Forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) | BAC+1 | $F = \rho \, g \, h_G \, S$ | La trappe de vidange de la cuve de trempe |
 | [Écoulement d'un fluide parfait : théorème de Bernoulli](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md) | BAC+2 | $p + \rho v^2 / 2 + \rho g z = \text{cste}$ | L'arrosage centralisé de l'atelier |
 | [Écoulement d'un fluide réel : nombre de Reynolds et pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md) | BAC+2 | $\Delta h = \lambda \frac{L}{D} \frac{v^2}{2 g}$ | L'arrosage centralisé, en fluide réel |
+| [Quantité de mouvement d'un fluide, efforts sur les coudes et les jets, pompe sur son réseau](../fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md) | BAC+3 | $\sum F = \rho Q (v_2 - v_1)$ | Choisir et régler la pompe d'arrosage |

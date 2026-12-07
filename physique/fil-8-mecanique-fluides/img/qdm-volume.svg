@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Théorème de la quantité de mouvement sur un volume de contrôle : le fluide entre par la section 1 à la vitesse v₁ et sort par la section 2 à la vitesse v₂, avec le débit massique ρ Q ; la somme des forces extérieures sur le fluide, pression en 1, pression en 2, action de la paroi R et poids, est égale au débit de quantité de mouvement qui sort moins celui qui entre : ΣF = ρ Q (v₂ − v₁)</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<path d="M80,280 L300.0,280 A130,130 0 0 0 430.0,150.0 L430.0,60 L370.0,60 L370.0,150.0 A70,70 0 0 1 300.0,220 L80,220 Z" fill="#bfdbfe" fill-opacity="0.6"/>
+<path d="M80,280 L300.0,280 A130,130 0 0 0 430.0,150.0 L430.0,60" fill="none" stroke="#1f2937" stroke-width="3"/>
+<path d="M80,220 L300.0,220 A70,70 0 0 0 370.0,150.0 L370.0,60" fill="none" stroke="#1f2937" stroke-width="3"/>
+<rect x="130" y="70" width="340" height="230" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6" rx="6"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="92" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">volume de contrôle</text>
+<line x1="130.0" y1="220.0" x2="130.0" y2="280.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="370.0" y1="70.0" x2="430.0" y2="70.0" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="304" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">section 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="76" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">section 2</text>
+<line x1="60.0" y1="250.0" x2="112.0" y2="250.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64" y="238" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">v₁</text>
+<line x1="400.0" y1="110.0" x2="400.0" y2="50.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="118" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">v₂</text>
+<line x1="150.0" y1="250.0" x2="200.0" y2="250.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="150.0" cy="250.0" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="236" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">p₁ S₁</text>
+<line x1="400.0" y1="70.0" x2="400.0" y2="120.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="400.0" cy="70.0" r="4.5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0" y="120" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">p₂ S₂</text>
+<line x1="391.9" y1="241.9" x2="336.9" y2="186.9" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="391.9" cy="241.9" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="329.90999999999997" y="179.91" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="330" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">R : action de la paroi sur le fluide</text>
+<rect x="590" y="120" width="300" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="156" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">régime permanent</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="196" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">ΣF = ρ Q (v₂ − v₁)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="236" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">forces : pression en 1 et 2,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="258" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">paroi R, poids</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="294" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">ρ Q : débit massique (kg/s)</text>
+</svg>
