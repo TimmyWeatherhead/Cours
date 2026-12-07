@@ -209,7 +209,7 @@ IMAGES = ['integ-aire', 'integ-graphe-ex', 'integ-graphe-ex1', 'integ-graphe-ex2
 
 ROOT_INDEX = """---
 nom: Cours
-classes: [3ème, Seconde, Première, Terminale, BAC+1, BAC+2, BAC+3]
+classes: [3ème, Seconde, Première, Terminale, BAC+1, BAC+2, BAC+3, BAC+4, BAC+5]
 ---
 """
 
@@ -1030,6 +1030,7 @@ class TestPhysics(BaseTest):
 # --- Courses rewritten to the official curricula (writing guide) --------------
 
 WRITTEN_FOLDER = 'mathematiques/fil-1-linearite'
+MASTER_PROGRAMME = 'Master Mécanique, fiche nationale RNCP38682 (France compétences)'
 BUT_PROGRAMME = 'Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)'
 
 
@@ -1282,6 +1283,17 @@ class TestOfficialSources(BaseTest):
         self.assertIn('source-officielle', codes(report))
         message = next(p.message for p in report.problems if p.code == 'source-officielle')
         self.assertIn(BUT_PROGRAMME, message)
+
+    def test_master_course_at_bac5_accepted(self):
+        """Classes BAC+4 et BAC+5 : un cours de master (étiquette master, niveau expert, classe BAC+5) qui cite la fiche nationale du master Mécanique ne déclenche rien."""
+        chapter = WRITTEN_CHAPTER.replace('niveau: avance\nclasse: BAC+1\ntags: [but-gmp,', 'niveau: expert\nclasse: BAC+5\ntags: [master,', 1)
+        chapter = chapter.replace(BUT_PROGRAMME, MASTER_PROGRAMME, 1)
+        self.assertOnly(self.check(chapter))
+
+    def test_bac4_course_citing_the_but_refused(self):
+        """Classes BAC+4 et BAC+5 : un cours de BAC+4 qui cite le programme du BUT (BAC+1 à BAC+3) est refusé."""
+        chapter = WRITTEN_CHAPTER.replace('niveau: avance\nclasse: BAC+1\ntags: [but-gmp,', 'niveau: expert\nclasse: BAC+4\ntags: [master,', 1)
+        self.assertOnly(self.check(chapter), 'programme')
 
     def test_programme_outside_the_registry(self):
         """Sources officielles : un programme absent du registre des sources officielles est refusé."""

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La potence d'atelier : au bout de la flèche, une tige de suspension verticale de 400 mm porte le palan et la charge de 500 kg ; la tige est tendue par F = 4 905 N ; zoom : tige de section S inconnue, effort normal N = 4 905 N</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="40.0" y="400.0" width="100.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="40.0" y1="400.0" x2="140.0" y2="400.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="78.0" y="90.0" width="24.0" height="310.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66.0" y="250.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">poteau</text>
+<rect x="102.0" y="90.0" width="330.0" height="22.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="80.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">flèche</text>
+<rect x="410.0" y="112.0" width="12.0" height="120.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="176.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">tige</text>
+<rect x="396.0" y="232.0" width="40.0" height="32.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0" y="254.0" font-size="14" fill="#1f2937" text-anchor="end">palan</text>
+<line x1="416.0" y1="264.0" x2="416.0" y2="296.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="376.0" y="296.0" width="80.0" height="56.0" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.0" y="330.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">500 kg</text>
+<rect x="150.0" y="400.0" width="330.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="150.0" y1="400.0" x2="480.0" y2="400.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="436.0" y1="120.0" x2="530.0" y2="70.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="436.0" y1="230.0" x2="530.0" y2="410.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="530.0" y="40.0" width="270.0" height="380.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">zoom : la tige</text>
+<rect x="660.0" y="110.0" width="40.0" height="250.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="680.0" y1="110.0" x2="680.0" y2="76.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="680.0" y1="360.0" x2="680.0" y2="398.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692.0" y="92.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692.0" y="396.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="645.0" y1="111.0" x2="645.0" y2="359.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="637.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="end">L = 400 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.0" y="230.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">section S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.0" y="250.0" font-size="13" fill="#dc2626" text-anchor="start">(à trouver)</text>
+</svg>

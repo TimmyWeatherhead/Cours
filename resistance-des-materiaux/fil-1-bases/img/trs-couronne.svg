@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Calcul du moment quadratique polaire : à gauche, section pleine de rayon R découpée en couronnes ; la couronne de rayon ρ et d'épaisseur dρ a pour aire dS = 2π ρ dρ ; à droite, section creuse de diamètre extérieur D et de diamètre intérieur d : on n'intègre que de d/2 à D/2</title>
+<rect x="1" y="1" width="758" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="42.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">section pleine</text>
+<circle cx="190.0" cy="195.0" r="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="190" cy="195" r="80.0" fill="none" stroke="#ea580c" stroke-width="16" stroke-opacity="0.55"/>
+<circle cx="190.0" cy="195.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.0" y="187.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">G</text>
+<line x1="190.0" y1="195.0" x2="249.0" y2="236.3" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="237.0" font-size="16" fill="#1f2937" text-anchor="middle" font-style="italic">ρ</text>
+<line x1="190.0" y1="195.0" x2="70.0" y2="195.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.0" y="187.0" font-size="15" fill="#1f2937" text-anchor="middle">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="129.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">dρ</text>
+<line x1="236.0" y1="129.0" x2="247.6" y2="139.0" stroke="#ea580c" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="347.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">couronne : dS = 2π ρ dρ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="42.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">section creuse</text>
+<circle cx="560.0" cy="200.0" r="110" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="560.0" cy="200.0" r="66" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="560.0" cy="200.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="450.0" y1="194.0" x2="450.0" y2="78.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="670.0" y1="194.0" x2="670.0" y2="78.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="451.0" y1="72.0" x2="669.0" y2="72.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="65.0" font-size="16" fill="#1f2937" text-anchor="middle">D</text>
+<line x1="495.0" y1="200.0" x2="625.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="192.0" font-size="16" fill="#1f2937" text-anchor="middle" font-style="italic">d</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="342.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">matière entre d/2 et D/2</text>
+</svg>

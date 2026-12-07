@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La potence de levage d'atelier : un poteau de 3 m encastré dans le sol, une flèche horizontale de 2 m encastrée en haut du poteau, un palan qui porte une charge de 500 kg au bout de la flèche, soit F = 4 905 N</title>
+<rect x="1" y="1" width="758" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="90.0" y="380.0" width="100.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="90.0" y1="380.0" x2="190.0" y2="380.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="126.0" y="90.0" width="28.0" height="290.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="240.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">poteau</text>
+<rect x="154.0" y="90.0" width="460.0" height="24.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.0" y="80.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">flèche (poutre console)</text>
+<line x1="600.0" y1="114.0" x2="600.0" y2="170.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="580.0" y="170.0" width="40.0" height="34.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="start">palan</text>
+<line x1="600.0" y1="204.0" x2="600.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="560.0" y="250.0" width="80.0" height="60.0" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="286.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">500 kg</text>
+<line x1="670.0" y1="250.0" x2="670.0" y2="330.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="300.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="140.0" y1="88.0" x2="140.0" y2="46.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="600.0" y1="88.0" x2="600.0" y2="46.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="141.0" y1="40.0" x2="599.0" y2="40.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="33.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 2 m</text>
+<line x1="60.0" y1="103.0" x2="60.0" y2="379.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52.0" y="246.0" font-size="14" fill="#1f2937" text-anchor="end">3 m</text>
+<rect x="200.0" y="380.0" width="540.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="200.0" y1="380.0" x2="740.0" y2="380.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="410.0" font-size="14" fill="#1f2937" text-anchor="middle">sol (encastrement)</text>
+</svg>

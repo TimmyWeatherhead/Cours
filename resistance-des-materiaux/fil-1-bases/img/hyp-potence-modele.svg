@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Modèle poutre de la potence : à gauche, poteau OB (3 m) et flèche BC (2 m) réduits à leurs lignes moyennes, encastrement en O, F = 4 905 N en C ; à droite, la potence isolée avec l'action du sol en O : X = 0, Y = 4 905 N, M = 9 810 N·m</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">modèle poutre</text>
+<line x1="110.0" y1="340.0" x2="110.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="110.0" y1="100.0" x2="270.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<circle cx="110.0" cy="340.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="110.0" cy="100.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="270.0" cy="100.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="90.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="270.0" y1="108.0" x2="270.0" y2="178.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="160.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<rect x="70.0" y="340.0" width="80.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="70.0" y1="340.0" x2="150.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<line x1="60.0" y1="101.0" x2="60.0" y2="339.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="end">3 m</text>
+<line x1="110.0" y1="90.0" x2="110.0" y2="72.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="270.0" y1="90.0" x2="270.0" y2="72.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="111.0" y1="66.0" x2="269.0" y2="66.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="59.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="170.0" y1="390.0" x2="210.0" y2="390.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="170.0" y1="390.0" x2="170.0" y2="350.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="395.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="342.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">potence isolée</text>
+<line x1="480.0" y1="340.0" x2="480.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="480.0" y1="100.0" x2="640.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<circle cx="480.0" cy="340.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="480.0" cy="100.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="640.0" cy="100.0" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="90.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="640.0" y1="108.0" x2="640.0" y2="178.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="160.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<line x1="480.0" y1="412.0" x2="480.0" y2="348.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="406.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">Y = 4 905 N</text>
+<line x1="410.0" y1="340.0" x2="470.0" y2="340.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="362.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">X = 0</text>
+<path d="M 502.9 372.8 A 40 40 0 0 0 502.9 307.2" fill="none" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="332.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">M = 9 810 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="352.0" font-size="12" fill="#059669" text-anchor="start">sens trigonométrique</text>
+<line x1="670.0" y1="402.0" x2="706.0" y2="402.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="670.0" y1="402.0" x2="670.0" y2="366.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="407.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="358.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<line x1="400.0" y1="60.0" x2="400.0" y2="410.0" stroke="#e5e7eb" stroke-width="1.5"/>
+</svg>
