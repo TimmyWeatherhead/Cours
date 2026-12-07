@@ -231,7 +231,8 @@
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -282,7 +283,8 @@
       "conception-industrielle",
       "physique/fil-1-forces-equilibre",
       "physique/fil-2-mouvement",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "required_levels": [
       3,
@@ -322,7 +324,8 @@
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -483,7 +486,8 @@
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
@@ -505,7 +509,8 @@
         "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -650,7 +655,10 @@
       "operator",
       "dataclasses",
       "typing",
-      "textwrap"
+      "textwrap",
+      "json",
+      "html",
+      "re"
     ],
     "forbidden_calls": [
       "input",
@@ -694,7 +702,8 @@
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "language_field": "langue",
     "default_language": "fr",
@@ -920,7 +929,8 @@
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/developpement-web"
     ],
     "easy_read_block": {
       "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",

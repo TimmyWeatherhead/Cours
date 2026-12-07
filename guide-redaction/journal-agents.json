@@ -30042,6 +30042,662 @@
         "fingerprint": "c7214facdbf2",
         "invariants": "6059387f776f"
       }
+    ],
+    "informatique/developpement-web/html-semantique.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme (BUT Informatique 2023, Réaliser niveau 1, AC11.04, R1.02) et ton relus ; règle 2 alignée sur la norme WHATWG (saut de niveau interdit par la norme, h1 unique présenté comme bonne pratique) ; puce Résultat de l'exemple travaillé reformulée ; total et reste attribués à la vue et non au domaine (cohérence DDD) ; formulaire de l'exercice 3 complété (name, min, required) comme à la règle 4 ; étape [4] ajoutée au calcul de l'exercice 2 ; étiquette « Durée (minutes) » harmonisée.",
+        "fingerprint": "cd2f9801cfc9",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 6 blocs Python exécutés (plan h1, h2, h2 sans saut ; échappement sans chevron ; total 360 min, reste 120 min, 3 lignes, 2 champs et 2 étiquettes ; écarts 2, -1, 2, -2 soit 2 sauts sur 4, plan corrigé sans saut ; longueur 28 + 22 = 50 ; 3 tests réussis), lignes < 80 caractères ; règle des titres confrontée à la norme WHATWG (sections) ; nuance sur l'annonce des en-têtes de tableau ; schéma Mermaid conforme au texte.",
+        "fingerprint": "cd2f9801cfc9",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notions de BAC+2 et BAC+3 (domaine, agrégat, service d'application, objet-valeur, cas d'utilisation) définies en mots simples à la règle 6 avec renvoi aux années suivantes ; lien vers le cours de programmation orientée objet pour les classes et vers HTTP et API REST pour la requête envoyée sans la page ; liens relatifs vérifiés ; check_format sans erreur ni avertissement hors agents.",
+        "fingerprint": "cd2f9801cfc9",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme officiel confronté au registre (but-informatique-2023, en vigueur) et au programme publié par le ministère de l'Enseignement supérieur : intitulés « Réaliser » niveau 1, AC11.04 et R1.02 (semestre 1) exacts ; aucun texte réglementaire cité, liens vers W3C, WHATWG, MDN, OWASP et Python (référentiels du métier) ; intitulés ajoutés à la note du registre, rien à corriger.",
+        "fingerprint": "cd2f9801cfc9",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1 : humanizer.py ne signalait aucun tic, mais la relecture en a trouvé 5. Retirés : l'échauffement « Mettez en pratique. », la formule creuse « Chaque ligne a une raison d'être » et deux antithèses (« un confort, pas une garantie » ; « un détail du HTML, pas une règle de l'atelier »). Le « permet de » devient « fait sauter ».",
+        "fingerprint": "71c0bf1bbdda",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2 : 5 phrases coupées au connecteur (page de l'atelier, `<div>`, script XSS, placeholder, DOM). Une phrase est réordonnée (« D'un coup d'œil… »). L'avertissement rythme apparu à la ligne 223 est corrigé. Indice de Kandel et Moles : 83 → 84.",
+        "fingerprint": "71c0bf1bbdda",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3 : cours relu à voix haute. Phrase du formulaire coupée en deux (action, method), accord corrigé (« la remplit », pour « une place vide »). humanizer.py --compare : invariants identiques (empreinte 4daf48330ebc). check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "71c0bf1bbdda",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py : 0 remarque) ; « ne tournent que dans le navigateur » remplacé par « ne s'exécutent que » (registre), « On le passe » par « On le lance », « Le contraire, c'est » par « Son contraire est ».",
+        "fingerprint": "16f244572d2a",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : sigles développés à leur première apparition (PME, CSS « feuilles de style en cascade », DOM « Document Object Model », WHATWG) ; phrase de 33 mots sur le W3C et le WHATWG coupée en deux ; guillemets, espaces et capitales accentuées conformes.",
+        "fingerprint": "16f244572d2a",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BUT 1 ; 4 blocs « facile à lire » ajoutés (page web, sémantique, formulaire, échappement), sigles HTML et CSS expliqués dans les blocs, profil accessible : 0 remarque ; humanizer.py --compare : invariants identiques ; check_format.py : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "16f244572d2a",
+        "invariants": "4daf48330ebc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 6 blocs python run tournent isolés, deux fois, avertissements traités en erreurs (python3 -I -W error, puis check_format) ; aucun module hors bibliothèque standard (dataclasses, html, html.parser), aucun appel interdit, sortie identique d'une exécution à l'autre ; aucune erreur à corriger.",
+        "fingerprint": "fbdf42619160",
+        "invariants": "c85c7a2972c4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : chaque valeur affichée correspond au texte et aux démonstrations — plan h1, h2, h2 sans saut ; écarts 2, -1, 2, -2 et 2 sauts sur 4, plan corrigé sans saut ; texte échappé de 28 à 50 caractères (allongement 22), 0 chevron ; total 360 min, reste 120 min, 1 h1, 2 h2, 3 lignes, 2 champs et 2 étiquettes ; unités en minutes ; texte inchangé.",
+        "fingerprint": "fbdf42619160",
+        "invariants": "c85c7a2972c4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : affectations doubles séparées (ORDER_ID, BUDGET_MIN, compteurs de PageReader) ; noms a, b, m, c remplacés par previous, current, minutes, comment ; read renommé render_and_read, count_jumps rend désormais un entier et gaps_between factorise les écarts ; MAX_STEP ajouté à la règle 2, plan corrigé nommé FIXED_LEVELS ; allongements 3 et 5 déduits des entités (len(entity) - 1) au lieu de valeurs magiques ; reste calculé par la propriété rest de l'objet-valeur WorkOrderView au lieu d'être recalculé par l'adaptateur ; incrément booléen remplacé par des if ; guillemets HTML homogènes ; test des étiquettes renforcé (autant d'étiquettes que de champs) ; docstrings ajoutées ; lignes de 79 caractères au plus.",
+        "fingerprint": "fbdf42619160",
+        "invariants": "c85c7a2972c4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : formules écrites avec leurs symboles avant l'application numérique (T = d1 + d2 + d3 dans l'exemple travaillé et l'exercice 3, L' = L + 3c + 5g dans l'exercice 2) ; toutes les valeurs recalculées en Python (360 et 120 min, 28 et 50 caractères, 2 sauts sur 4, 2 champs pour 2 étiquettes), cohérentes avec les 6 blocs Python, tous justes.",
+        "fingerprint": "07d445b8cb88",
+        "invariants": "e89cb343aba3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : disjonction de cas (exercice 1), démonstration directe (exercice 2) et raisonnement par l'absurde (exercice 3) nommés, hypothèses posées, conclusions qui répondent à la question ; ajout à l'exercice 3 de la justification manquante : le texte variable passe par html.escape, donc aucun champ ne peut venir des données, ce qui fonde « quel que soit le bon ».",
+        "fingerprint": "07d445b8cb88",
+        "invariants": "e89cb343aba3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : longueur échappée recomptée par découpage (8 + 11 + 9 = 28, puis 50 avec html.escape), écarts du plan corrigé (1, 0, 1, -1) refaits, reste vérifié par 90 + 150 + 120 + 120 = 480 ; règle n' ≤ n + 1 conforme au WHATWG (section Headings and outlines) ; paragraphe trop long découpé ; aucun bloc Python faux.",
+        "fingerprint": "07d445b8cb88",
+        "invariants": "e89cb343aba3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 6 blocs python run tournent sans erreur ni avertissement (check_python.py, bloc par bloc) ; toutes les valeurs concordent avec le texte et les démonstrations actuels : plan h1, h2, h2 sans saut ; total 360 min et reste 120 min ; 1 h1, 2 h2, 3 lignes, 2 champs pour 2 étiquettes ; écarts [2, -1, 2, -2], soit 2 sauts sur 4, et plan corrigé [1, 2, 2, 3, 2] sans saut ; longueurs 28 + 22 = 50 et 0 chevron. Rien n'a été modifié.",
+        "fingerprint": "07d445b8cb88",
+        "invariants": "e89cb343aba3"
+      }
+    ],
+    "informatique/developpement-web/css-mise-en-page.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme du BUT Informatique vérifié (Réaliser niveau 1, AC11.04, R1.02) ; ton et vouvoiement conformes ; ajout de la balise <link> qui relie la feuille de style à la page ; définitions de pseudo-classe, pseudo-élément et combinateur avant la règle de spécificité ; démonstrations et blocs calcul [3]/[4] relus, code Python en DDD (objets-valeurs figés).",
+        "fingerprint": "98e1b77409e2",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : chaque calcul refait et les 5 blocs Python exécutés : spécificités (1;0;1), (0;0;1), (0;2;0), (0;1;2) ; bouton 180/144 px ; commentaire 156/192 px ; 1 fr = 744/3 = 248 px, colonnes 496 et 248 px ; seuil 37,5 rem = 600 px ; jauge 0,75 × 216 = 162 px ; schéma du modèle de boîte conforme ; critère WCAG 2.5.5 précisé au niveau le plus exigeant ; formule fr de l'antisèche signalée sans colonne fixe.",
+        "fingerprint": "98e1b77409e2",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : niveau BAC+1 respecté ; pixel CSS distingué du point de l'écran ; flex-wrap et align-items expliqués dans la règle 4 ; paragraphe et phrase trop longs découpés ; liens vers html-semantique, architecture hexagonale, agrégats, proportionnalité et accessibilité vérifiés ; check_format sans erreur ni avertissement hors agents.",
+        "fingerprint": "98e1b77409e2",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme officiel confronté au registre (but-informatique-2023, en vigueur) et au programme publié par le ministère : intitulés « Réaliser » niveau 1, AC11.04 et R1.02 (semestre 1) exacts ; référentiels du métier W3C (Selectors Level 4, CSS Grid Level 1) liés sur w3.org ; aucun texte réglementaire cité ; intitulés ajoutés à la note du registre, rien à corriger.",
+        "fingerprint": "98e1b77409e2",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne relève aucune remarque ; « c'est exactement l'ordre du dictionnaire » réduit à « celui du dictionnaire », « Le domaine, lui, » simplifié, « Le sens inverse compte aussi » remplacé par une transition directe.",
+        "fingerprint": "e22c2db54b4d",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : phrases à point-virgule coupées (pseudo-classe/pseudo-élément, conteneur Flexbox, critère WCAG 2.1, exercice 1 de la règle 1), mobile d'abord reformulé en deux phrases, pièges 2 et 3 scindés en phrases courtes, contexte de l'atelier (gants, éclairage) en deux phrases.",
+        "fingerprint": "e22c2db54b4d",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture et fidélité : texte relu à voix haute au niveau BAC+1, « on » conservé partout ; humanizer.py --compare : invariants identiques (empreinte 18cf323a868d), formules, nombres, code, liens et titres inchangés ; check_format sans erreur ni avertissement sur ce cours.",
+        "fingerprint": "e22c2db54b4d",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, accords et usage vérifiés (TLFi, Robert, Larousse) ; « pas forcément » remplacé par « pas nécessairement », « et pas seulement » par « et non seulement », phrase elliptique « Et dans l'autre sens, pas de règle métier dans le CSS » reformulée en « En sens inverse, le CSS ne contient aucune règle métier » ; check_french.py : 0 remarque.",
+        "fingerprint": "c9101a473299",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (Étape, Écart, À) et ligature œ (coup d'œil) conformes ; sigles W3C (World Wide Web Consortium) et PME (petite et moyenne entreprise) développés à leur première apparition dans le texte ; CSS, HTML, RGAA, HTTP, API, REST, MDN et WCAG déjà développés.",
+        "fingerprint": "c9101a473299",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BAC+1 (niveau B2), phrases courtes et vocabulaire défini avant usage ; aucun bloc « ::: facile » dans ce cours, donc rien à contrôler au profil accessible ; humanizer.py --compare : invariants identiques (formules, nombres, code, liens, titres).",
+        "fingerprint": "c9101a473299",
+        "invariants": "18cf323a868d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 5 blocs python run exécutés isolément deux fois (avertissements = erreurs) par check_python.py ; aucune erreur, module limité à la bibliothèque standard (dataclasses, fractions, re), sortie stable et identique d'une exécution à l'autre.",
+        "fingerprint": "1998d04570db",
+        "invariants": "f5463ba80dcd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : 768, 496, 248, 192, 162, 75 %, 216, 120 min, triplets (1;0;1) (0;0;1) (0;2;0) (0;1;2), #1F2937 puis #2563EB, 180/156 et 144/192 px, 328 px : tout concorde avec le texte, les démonstrations et les unités ; aucun texte à corriger.",
+        "fingerprint": "1998d04570db",
+        "invariants": "f5463ba80dcd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : constantes nommées (MAIN_ASIDE_SHARES, BUDGET_MINUTES, INTERVENTION_MINUTES, FLEX_ITEM_COUNT, FLEX_GAP_REM), noms explicites (main_width, selector au lieu de sel), annotations tuple[int, ...] et list[Fraction], une étape par ligne (free_px, flex_gaps), garde-fous __post_init__ contre la division par zéro (budget nul, grille sans fraction), largeur de colonne d'affichage calculée au lieu de 27 ; objets-valeurs figés, domaine sans pixel (DDD respecté).",
+        "fingerprint": "1998d04570db",
+        "invariants": "f5463ba80dcd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : formules L = w + 2p + 2e, x_px = x_rem × f_r, L_flex et 1 fr relues avec leurs symboles avant l'application numérique ; valeurs recalculées en Python exact (180, 144, 44, 55, 192, 156, 248, 496, 328, 600, 216, 162 px) ; les cinq blocs Python donnent les mêmes valeurs que le texte. Ajout des hypothèses : w ≥ 2p + 2e pour border-box, un seul élément flex: 1 sans retour à la ligne pour L_flex.",
+        "fingerprint": "9f542e66f616",
+        "invariants": "15e04a8488b9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : exercice 1 en démonstration directe, exercices 2 et 3 en disjonction de cas exhaustive, chaque étape justifiée par une règle du cours (1 à 5) ; dans l'exercice 1, la chaîne « 2 > 1 ≥ 1 > 0 » est remplacée par les valeurs de b nommées pour chaque sélecteur, puis 2 > 1 > 0 ; phrase sur le modèle de boîte mise en accord avec le sens du schéma (extérieur vers intérieur).",
+        "fingerprint": "9f542e66f616",
+        "invariants": "15e04a8488b9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : 496 + 24 + 248 = 768 ; écart 192 − 156 = 36 = 2p + 2e ; 0,75 × 216 = 162 ; 37,5 × 16 = 600 ; triplets de spécificité recomptés à la main ; piège n°3 corrigé : sans requête média de repli, le téléphone garde 2fr 1fr et un encadré de (328 − 24)/3 ≈ 101 px, au lieu de « colonnes de 100 px ».",
+        "fingerprint": "9f542e66f616",
+        "invariants": "15e04a8488b9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 5 blocs python run tournent sans erreur ni avertissement ; toutes les valeurs concordent avec le texte et les démonstrations actuels : largeur utile 768 px, colonnes de 496 et 248 px ; commentaire de 192 px (156 px en content-box, bouton de 180 ou 144 px) ; jauge à 75 % de 216 px, soit 162 px ; reste 120 min ; spécificités (1;0;1), (0;0;1), (0;2;0) et (0;1;2), couleurs #1F2937 puis #2563EB ; téléphone 328 px. Rien n'a été modifié.",
+        "fingerprint": "9f542e66f616",
+        "invariants": "15e04a8488b9"
+      }
+    ],
+    "informatique/developpement-web/accessibilite-rgaa.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme BUT Informatique (Réaliser niveau 2, AC21.02, R3.01) vérifié ; exemple travaillé réécrit en deux blocs « :::: calcul » (luminance de #1F2937 avec ses trois canaux, rapport 14,68) ; exercice 1 : calcul du rapport réordonné (valeur avant comparaison) et calcul séparé pour #6B7280 (étape 4) ; exercice 2 : étape [2] de la moyenne ajoutée ; exercice 3 : phrase du contraste du focus complétée (C ≈ 5,17 ≥ 3, seuil des composants).",
+        "fingerprint": "ca6e5cf7d427",
+        "invariants": "0255258c40bb"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : luminances et rapports refaits en Python (#1F2937 : 0,0215 et 14,68 ; #9CA3AF : 0,3636 et 2,54 ; #6B7280 : 0,1672 et 4,83 ; #2563EB : 5,17 ; #DC2626 : 4,83), taux 46/50 = 92 % et taux moyen 97,2 % justes ; somme arrondie des termes pondérés signalée (0,0216 contre 0,0215) ; liste des 13 thématiques corrigée (« navigation, consultation » comptait 12) ; article 47 (version du 8 septembre 2023), décret 2019-768 modifié par le décret 2026-816 et règles de mise à jour de la déclaration confrontés à Légifrance et à la DINUM ; trois blocs Python exécutés sans erreur.",
+        "fingerprint": "ca6e5cf7d427",
+        "invariants": "0255258c40bb"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : définitions ajoutées pour l'audit, le port et le contacteur ; liens ajoutés vers le cours HTTP et API REST (code 422), l'architecture hexagonale et les objets-valeurs ; classe Page marquée objet-valeur du domaine ; aucune notion hors programme de BAC+2, les puissances à exposant réel renvoient au cours de mathématiques.",
+        "fingerprint": "ca6e5cf7d427",
+        "invariants": "0255258c40bb"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme officiel vérifié (« Réaliser » niveau 2, AC21.02, R3.01 exacts). Textes vérifiés : loi n° 2005-102 art. 47 sur Légifrance (version en vigueur depuis le 8 septembre 2023, ordonnance n° 2023-859, schéma pluriannuel d'au plus trois ans) ; décret n° 2019-768 art. 1 modifié par le décret n° 2026-816 du 24 août 2026 art. 2 (existe, confirmé sur Légifrance) ; directive (UE) 2019/882 du 17 avril 2019, application au 28 juin 2025, exemption des microentreprises de services (synthèse EUR-Lex) ; RGAA 4.1.2, 106 critères, 13 thématiques, critère 1.1 (accessibilite.numerique.gouv.fr) ; RGAA 5 annoncé le 3 novembre 2026, 40 nouveaux critères, décret courant 2027 (design.numerique.gouv.fr). Corrigé : la citation « gardent toute leur pertinence » attribuée à la DINUM n'existe pas, remplacée par ce que dit le site de la DINUM (pas de suspension des travaux, note de version RGAA 4 vers 5). Domaine numerique.gouv.fr (DINUM) ajouté à l'autorité « france ».",
+        "fingerprint": "09846a774f5d",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1 : humanizer.py sans remarque au départ ; tics retirés à la main sans remplacement : « Retenez surtout le réflexe » (passage du vous au on rétabli), « La règle est simple : » devant le tabindex.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2 : phrases longues coupées (situation de handicap, focus et gants, intitulé et lecteur d'écran, adaptateur primaire et role=\"alert\", taux moyen avec une question) ; deux avertissements rythme (lignes 118 et 137) corrigés en alternant phrases courtes et longues.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3 : relu à voix haute au niveau BUT ; humanizer.py --compare : invariants identiques (bfd03acdbe15) ; lisibilité 78 → 79 ; check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de relecture après les retouches des sources et de l'humaniseur : cours relu en entier au niveau BAC+2 (BUT Informatique, AC21.02, R3.01). Section RGAA 5 corrigée par les sources (présentation DINUM du 3 novembre 2026, publication prévue en décembre 2026, officialisation « par décret courant 2027 », le RGAA 4.1.2 restant la référence et le calendrier ne justifiant ni suspension ni report des travaux) : cohérente avec le récapitulatif et la ressource DesignGouv. Style de l'humaniseur relu : phrases courtes au niveau de la classe, vocabulaire officiel conservé (luminance relative, rapport de contraste, critères 1.1, 3.2, 10.7, 11.1, 12.8, WCAG 1.4.3, 1.4.11, 2.5.5, états de conformité). Les quatre blocs Python ont été réexécutés : 14,68:1, 5,17:1, 4,83:1, 2,54:1, taux de 92 % et 97,2 %, 3 tests réussis ; ces valeurs concordent avec les blocs de calcul et les démonstrations. Aucune erreur trouvée, aucune modification apportée.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1 : tics relus après la relecture du prof : humanizer.py donne 0 remarque ; aucune formule creuse, antithèse ni récapitulatif ; la phrase « Mettez en pratique… » est imposée par format-rules.json et reste ; aucune retouche.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2 : rythme relu section par section : aucune phrase de plus de 30 mots, longueurs déjà alternées, listes de 2 à 4 puces selon le contenu ; exemples concrets (gants, soleil, PRESSE-03, WO-2026-014) déjà en place ; aucune retouche utile.",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3 : lecture à voix haute au niveau BAC+2, ton « on »/« vous » cohérent ; --compare : aucune différence, invariants bfd03acdbe15, indice 79 stable ; check_format : aucune erreur de contenu sur ce cours (seules restent les erreurs [agents] du journal, à combler par les passes).",
+        "fingerprint": "0f5bef2223ef",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py, 0 remarque) ; accords, « quels que soient », « microentreprise » (Larousse) vérifiés ; deux phrases sans verbe principal (« Puis comment l'obtenir… », « Et on vise… ») rattachées à la phrase précédente pour le registre soutenu.",
+        "fingerprint": "6163818dcb09",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces, guillemets « », capitales accentuées et ligature œ conformes ; W3C développé à sa première apparition (« consortium du web (W3C) ») et DDD développé dans l'exercice 3 (« conception pilotée par le domaine ») ; titres des pièges imposés laissés tels quels.",
+        "fingerprint": "6163818dcb09",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BUT ; paragraphe de l'exercice 3 resserré à 60 mots (« Finding (constat) », définition du port raccourcie) ; aucun bloc « ::: facile » dans ce cours ; humanizer.py --compare : invariants identiques ; check_format.py : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "6163818dcb09",
+        "invariants": "bfd03acdbe15"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 4 blocs python run passent tools/check_python.py et python -I -W error, deux fois, sorties identiques ; modules de la bibliothèque standard chargés par Pyodide (dataclasses, fractions, html.parser, typing) ; aucun appel interdit, aucune erreur à corriger. Pas de navigateur disponible ici : le contrôle sur le site (Pyodide) reste à faire.",
+        "fingerprint": "04c47481944f",
+        "invariants": "ed49ecb32875"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : L = 0,0215 et C = 14,68 (#1F2937), C = 5,17 (#2563EB, contour du focus), L = 0,3636 et C = 2,54 (#9CA3AF), L = 0,1672 et C = 4,83 (#6B7280), 56 non applicables, 46 validés sur 50, 92 %, 97,2 %, 92 % puis 100 % : tout concorde avec le texte et les démonstrations, avec les mêmes arrondis ; texte inchangé.",
+        "fingerprint": "04c47481944f",
+        "invariants": "ed49ecb32875"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : variables d'une lettre renommées (w, c, p, a, t, i → weight, channel, page, attrs, tag, start), constantes HEX_BASE et HEX_CHANNEL_STARTS ajoutées, verdict() remplace les conditions dans les f-strings ; exercice 3 : AuditResult.status() ajouté (le texte dit que le domaine donne le taux et l'état), adaptateur HtmlInspector séparé de HTMLParser (TagCollector, plus d'attribut créé hors de __init__), sections domaine / infrastructure / service / tests, frozenset[str], manual_failures ; lignes de 79 caractères au plus, sorties inchangées.",
+        "fingerprint": "04c47481944f",
+        "invariants": "ed49ecb32875"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : formules de linéarisation, de luminance relative, de contraste et de taux de conformité posées avant l'application numérique ; toutes les valeurs recalculées en Python (#1F2937 L = 0,02153 et C = 14,68 ; #2563EB C = 5,17 ; #DC2626 C = 4,83 ; #9CA3AF L = 0,3636 et C = 2,54 ; #6B7280 C = 4,83 ; 46/50 = 92 % ; taux moyen 35/36 ≈ 97,2 %). Correction : 1,05/0,0715 vaut 14,69, pas 14,68 ; le dénominateur est repris avec L2 ≈ 0,02153 (0,07153) dans le calcul et dans « Ce que cela représente ».",
+        "fingerprint": "8a0294710e57",
+        "invariants": "81fd6d8463b9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : raisonnements nommés (démonstration directe pour les exercices 1 et 3, disjonction de cas exhaustive pour l'exercice 2, avec contrôle 56 + 4 + 46 = 106), hypothèses données, étapes justifiées par les règles 1 et 5, conclusions qui répondent aux questions. Correction de l'exercice 3 : « ni couleur nouvelle » était faux (le gris change, un contour est ajouté) ; l'étape dit maintenant que seuls les quatre éléments sont touchés et que le bleu #2563EB vient de la charte.",
+        "fingerprint": "8a0294710e57",
+        "invariants": "81fd6d8463b9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ratios contrôlés dans l'intervalle [1 ; 21] et par l'ordre de grandeur, taux refaits en fractions exactes (23/25, 35/36), seuils stricts 4,5 et 3 vérifiés sans arrondi, cohérence entre l'énoncé, les démonstrations et les sorties attendues des trois blocs Python (non modifiés, aucun bloc faux) ; seuils du grand texte (24 px, 18,5 px en gras) conformes au RGAA.",
+        "fingerprint": "8a0294710e57",
+        "invariants": "81fd6d8463b9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 4 blocs python run de informatique/developpement-web/accessibilite-rgaa.md tournent sans erreur ni avertissement avec tools/check_python.py (exécution isolée, deux fois). Toutes les valeurs concordent avec le texte et les démonstrations actuels : luminance de #1F2937 0,0215 (0,02153 au cent-millième), C = 1,05/0,07153 ≈ 14,68 (14,69 avec 0,0715, comme le dit le texte) ; accent #2563EB 5,17:1 et alerte #DC2626 4,83:1 ; exercice 1 : #9CA3AF L ≈ 0,3636, C ≈ 2,54, #6B7280 L ≈ 0,1672, C ≈ 4,83, intermédiaires recalculés (0,6320, 0,3325, 0,3663, 0,4287) ; exercice 2 : 56 non applicables, 46/50 = 92 %, taux moyen 97,2 % ; exercice 3 : 92 % avant, 100 % après, 3 tests réussis, contour de focus à 5,17 ≥ 3. Aucune modification.",
+        "fingerprint": "8a0294710e57",
+        "invariants": "81fd6d8463b9"
+      }
+    ],
+    "informatique/developpement-web/http-api-rest.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme (Réaliser niveau 2, AC21.01, R3.01) conservé ; la propriété « sûre donc idempotente » passe en bloc calcul [3]/[4] avec la réciproque fausse (PUT) ; « sans état » précisé (pas de session, état des bons dans le dépôt) ; sens de POST aligné sur la RFC 9110 ; classes 1 et 3 citées ; exemple travaillé découpé ; démonstration de l'exercice 3 complétée (T' = T + d, étape 3 ajoutée).",
+        "fingerprint": "f72df715677f",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 5 blocs Python exécutés (420/480 min, codes 200-201-422-404-400-404, 52 caractères et 54 octets, 62 sans ensure_ascii, 3 tests réussis) ; extrait de la règle 5 corrigé (remaining.minutes sur un entier, annotations) ; GET de l'exercice 3 aligné sur le JSON du cours (machine, budget_minutes) et affiché ; niveaux du calcul de l'exercice 1 rendus lisibles seuls (cas en [3], détails en [4]).",
+        "fingerprint": "f72df715677f",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : formulaire HTML (urlencoded) distingué du JSON envoyé par script ; partie entière définie avec un exemple (422 donne 4) ; expression régulière du routeur et re.fullmatch expliquées ; 405 signalé comme simplification ; lien vers Tests d'abord ; sigle API, paragraphes et phrases trop longs corrigés. check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "f72df715677f",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme officiel confronté au registre (but-informatique-2023, en vigueur) et au programme publié par le ministère : intitulés « Réaliser » niveau 2, AC21.01 et R3.01 (semestre 3) exacts ; aucun texte réglementaire cité, références techniques sur rfc-editor.org, MDN et Python ; intitulés ajoutés à la note du registre, rien à corriger.",
+        "fingerprint": "f72df715677f",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1 : tics retirés sans remplacement : antithèse « n'est pas une coquetterie » (règle 4) changée en raison directe, « simplement » remplacé par « seulement » (piège n°3), « Ainsi » remplacé par « Donc » (exercice 2), incise « c'est-à-dire » allégée (RFC 9110) ; phrase imposée « Mettez en pratique » gardée ; humanizer.py : 0 tic.",
+        "fingerprint": "4486f60c4b07",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2 : rythme : phrases à deux idées coupées (HTTPS et TLS, sans état, tuple d'en-têtes, routeur et 404, lien vers l'architecture hexagonale) ; paragraphe REST de 65 mots scindé, la phrase « sans état » rejoint la tablette qui redonne WO-2026-014 ; 2 avertissements rythme supprimés ; lisibilité Kandel-Moles 85 -> 86.",
+        "fingerprint": "4486f60c4b07",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3 : relu à voix haute au niveau BAC+2, le « vous » des exercices et le « on » du cours gardés ; humanizer.py --compare : invariants identiques (empreinte 49ddc724bf4c), formules, nombres, code, liens, titres et étiquettes inchangés ; check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "4486f60c4b07",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, mots douteux vérifiés (TLFi, Robert, Larousse) ; check_french.py au profil standard : 0 remarque ; « a une raison » remplacé par « a sa raison d'être » ; aucun anglicisme ni registre familier hors code et titres.",
+        "fingerprint": "df206c7e86a1",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « » et points de suspension contrôlés ; URL développé en français (localisateur uniforme de ressource) et API (interface de programmation d'application) ; titres, liens et intitulés imposés laissés tels quels.",
+        "fingerprint": "df206c7e86a1",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BUT ; 3 blocs « ::: facile » ajoutés (client et serveur HTTP, classes de codes d'état, API adaptateur), contrôlés au profil accessible (phrases courtes, sigles expliqués, forme affirmative) ; humanizer.py --compare : invariants identiques ; check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "df206c7e86a1",
+        "invariants": "49ddc724bf4c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 5 blocs python run tournent isolés (-I, -W error), deux fois, sans erreur ni avertissement, sortie identique ; seuls json, re, dataclasses, collections, typing sont importés, tous présents dans Pyodide ; sorties inchangées après les corrections.",
+        "fingerprint": "9c01ebe2a868",
+        "invariants": "5453876e442f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties conformes au texte et aux démonstrations (420 puis 480 min pour POST non idempotent ; 200, 422 (540 > 480 min), 201 avec reste 0 min ; codes a 200, b 201, c 422, d 404, e 400, f 404, 2 de classe 2 et 4 de classe 4 ; 52 caractères et 54 octets, Content-Length 54 ; tests 201, 422 avec bon à 360 min, 404, GET à 120 min restantes) ; aucune correction du texte nécessaire.",
+        "fingerprint": "9c01ebe2a868",
+        "invariants": "5453876e442f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture : constantes déclarées une par ligne ; codes HTTP et classes nommés (HTTP_BAD_REQUEST…, SUCCESS_CLASS) au lieu de 400, 404, 2, 4 ; exemple travaillé : règle du budget sortie de la boucle dans une fonction de domaine add_minutes qui lève DomainError, traduite en 422 (piège n°2 évité) ; exercice 1 : test bool ajouté comme dans read_minutes et minutes initialisé ; exercice 3 : Request et Response portent leurs en-têtes en tuple figé comme à la règle 1, Callable importé de collections.abc, d renommé duration, PRESS renommé MACHINE, une étape par ligne dans arrange et post ; domaine sans dépendance à l'infrastructure vérifié.",
+        "fingerprint": "9c01ebe2a868",
+        "invariants": "5453876e442f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (360 = 90 + 150 + 120 ; 420 puis 480 min pour deux POST ; 540 > 480 ; floor(422/100) = 4 ; corps de 52 caractères et 54 octets ; restes 0 et 120 min), concordantes avec les 5 blocs python run, tous justes. Formule littérale posée avant l'application numérique : T1 = T + d et T2 = T + 2d (règle 2), reste B - (T + d) (exemple travaillé et exercice 3), L = (N - e) x 1 + e x 2 = N + e (exercice 2).",
+        "fingerprint": "300debcc4962",
+        "invariants": "07dc21df2ffa"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : types de raisonnement nommés et corrects (démonstration directe pour « sûre implique idempotente », disjonction de cas à l'exercice 1, directe à l'exercice 2, contraposée à l'exercice 3) ; hypothèses posées, chaque étape justifiée par une règle du cours ; « pour tout état s » remplacé par « l'état s étant quelconque » pour justifier la généralisation ; la réciproque fausse est illustrée par PUT ; les conclusions répondent aux questions posées.",
+        "fingerprint": "300debcc4962",
+        "invariants": "07dc21df2ffa"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : L = N + e = 52 + 2 = 54 retrouvé par encode('utf-8') ; la variante échappée donne 52 + 5 x 2 = 62 caractères (\\u00e9 au lieu de é), comme le bloc Python ; classes vérifiées par 2 + 4 = 6 échanges ; cas limite T + d = B (480 <= 480) accepté par l'inégalité stricte du domaine, comme dans le code ; homogénéité des unités en minutes et en octets ; aucune erreur dans les blocs python run.",
+        "fingerprint": "300debcc4962",
+        "invariants": "07dc21df2ffa"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 5 blocs python run tournent sans erreur ni avertissement ; toutes les valeurs concordent avec le texte et les démonstrations actuels : 420 puis 480 min, donc POST non idempotente ; codes 200, 422 (540 > 480) et 201 avec reste 0 ; codes a à f 200, 201, 422, 404, 400, 404, soit 2 en classe 2 et 4 en classe 4 ; corps de 52 caractères pour 54 octets, relecture identique ; tests 201, 422, 404. Rien n'a été modifié.",
+        "fingerprint": "300debcc4962",
+        "invariants": "07dc21df2ffa"
+      }
     ]
   }
 }
