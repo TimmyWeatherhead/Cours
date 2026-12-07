@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot, arbre dessiné à l'échelle (1,2 px/mm) : arbre du tambour en 42CrMo4 entre les paliers O et B distants de 300 mm, diamètre d = 45 mm puis épaulement à D = 55 mm avec un congé de 3 mm au point A, juste à gauche du tambour ; câble F ; tambour à 30 tr/min pendant 20 000 h ; à droite, le spectre de charges du palan : 25 % de 500 kg pendant 50 % du temps, 50 % pendant 30 %, 100 % pendant 20 %</title>
+<rect x="1" y="1" width="758" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">arbre du tambour (échelle 1,2 px/mm)</text>
+<rect x="30.0" y="173.0" width="162.0" height="54.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="288.0" y="173.0" width="162.0" height="54.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="192.0" y="80.0" width="96.0" height="240.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="192.0" y="167.0" width="96.0" height="66.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="20.0" y1="200.0" x2="460.0" y2="200.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="10 4 2 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="70.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<rect x="45.0" y="227.0" width="30.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="35.0" y="253.0" width="50.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="35.0" y1="253.0" x2="85.0" y2="253.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="38.0" y="247.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<rect x="405.0" y="227.0" width="30.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="395.0" y="253.0" width="50.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="395.0" y1="253.0" x2="445.0" y2="253.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.0" y="247.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<circle cx="192.0" cy="227.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.0" y="249.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">A</text>
+<line x1="240.0" y1="320.0" x2="240.0" y2="385.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="264.0" y1="330.0" x2="264.0" y2="392.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="278.0" y="384.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="163.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 45</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="163.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 45</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="157.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">D = 55</text>
+<line x1="60.0" y1="326.0" x2="60.0" y2="436.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="240.0" y1="326.0" x2="240.0" y2="436.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="61.0" y1="430.0" x2="239.0" y2="430.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="423.0" font-size="14" fill="#1f2937" text-anchor="middle">150 mm</text>
+<line x1="240.0" y1="326.0" x2="240.0" y2="436.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="420.0" y1="326.0" x2="420.0" y2="436.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="241.0" y1="430.0" x2="419.0" y2="430.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="423.0" font-size="14" fill="#1f2937" text-anchor="middle">150 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="470.0" font-size="14" fill="#1f2937" text-anchor="middle">congé r = 3 mm en A ; 30 tr/min ; 20 000 h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="64.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">spectre de charges</text>
+<line x1="490.0" y1="400.0" x2="730.0" y2="400.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="500.0" y="150.0" width="60.0" height="250.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="142.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">50 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="420.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">25 %</text>
+<rect x="578.0" y="250.0" width="60.0" height="150.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="608.0" y="242.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">30 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="608.0" y="420.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">50 %</text>
+<rect x="656.0" y="300.0" width="60.0" height="100.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="686.0" y="292.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">20 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="686.0" y="420.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">100 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="442.0" font-size="13" fill="#1f2937" text-anchor="middle">charge (part de 500 kg)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="462.0" font-size="13" fill="#ea580c" text-anchor="middle">barre : part du temps</text>
+</svg>
