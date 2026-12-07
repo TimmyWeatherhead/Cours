@@ -36733,6 +36733,28 @@
         "fingerprint": "16bb058777fd",
         "invariants": "f6e9903498fc",
         "drawings": "3b8ccc8bfd51"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Bandeau seul modifié (lien vers le cours des pertes de charge) ; dessins inchangés et relus",
+        "fingerprint": "7c9386934141",
+        "invariants": "45995d13bc71",
+        "drawings": "3ebd731e1fda"
+      }
+    ],
+    "physique/fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins lus sur la planche rendue : régimes (symboles < échappés, SVG invalide corrigé), profils (flèches jusqu'au profil), Moody (valeurs 0,0309, 0,0116, 0,038, point Re 63 200 λ 0,0233 recalculés par Colebrook, étiquette 0,0222 retirée), ligne de charge (lignes restées au-dessus de la conduite, légende déplacée), singularités, montage, graphes ex (1,00 et 8,7 bar), ex1 (étiquettes décalées des traits), ex2 (3 coudes, K = 5,2, cohérent avec le texte), ex3 (H_m 13,52 m) ; valeurs recalculées en Python",
+        "fingerprint": "095de14f6b8a",
+        "invariants": "c6d866c92bc6",
+        "drawings": "d35dd8ed1238"
       }
     ]
   }
