@@ -38,7 +38,7 @@ def main(arguments: list[str]) -> int:
     elif command == 'inbox':
         print('\n'.join(repository.inbox_files(root, settings)))
     elif command == 'prompt' and len(arguments) == 2:
-        print(pipeline.prompt(repository.inbox_files(root, settings), chain(agents), settings, arguments[1]))
+        print(pipeline.prompt(repository.inbox_files(root, settings), chain(agents), settings, arguments[1], agents))
     elif command == 'claude-args':
         print(pipeline.claude_arguments(agents, settings))
     elif command == 'verify' and len(arguments) == 2:

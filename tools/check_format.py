@@ -1509,6 +1509,20 @@ def check_registry(registry: dict) -> list[str]:
             problems.append(f'agent « {label} » : nombre de passes invalide ({entry["passes"]})')
         if len(entry['focus']) < entry['passes']:
             problems.append(f'agent « {label} » : chaque passe doit avoir son objet (« focus »)')
+        if 'subjects' in entry:
+            problems += specialist_problems(label, entry)
+    return problems
+
+
+def specialist_problems(label: str, entry: dict) -> list[str]:
+    """A specialist names its folders as a list of paths, and stays out of the chain of passes (no « folders_from »)."""
+    subjects = entry['subjects']
+    if not isinstance(subjects, list) or not subjects:
+        return [f'agent « {label} » : « subjects » doit être une liste de dossiers']
+    problems = [f'agent « {label} » : dossier de spécialité invalide « {s} »'
+                for s in subjects if not isinstance(s, str) or not s.strip() or s.endswith('/')]
+    if entry.get('folders_from'):
+        problems.append(f'agent « {label} » : un spécialiste n\'a pas de passes obligatoires (« folders_from » vide)')
     return problems
 
 
