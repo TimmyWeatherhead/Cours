@@ -1,43 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : courbes cumulées du sprint 15, engagement 27 points, urgences 7 points, total 34 points au jour 10, option tout-accepter repoussée au jour 11</title>
+  <title>Exercice 3 : courbes cumulées du sprint 15, engagement 27 points, urgences 7 points, total 34 points au jour 10 ; en pointillé, l'option tout accepter où l'engagement s'arrête à 25 points</title>
   <rect x="2" y="2" width="916" height="476" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
   <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">9. Sprint 15 — points livrés, avec et sans fractionnement</text>
 
-  <line x1="238" y1="420" x2="238" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="376" y1="420" x2="376" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="514" y1="420" x2="514" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="653" y1="420" x2="653" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="791" y1="420" x2="791" y2="70" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="100" y1="317" x2="860" y2="317" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="100" y1="214" x2="860" y2="214" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="100" y1="111" x2="860" y2="111" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="238.2" y1="420" x2="238.2" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="376.4" y1="420" x2="376.4" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="514.5" y1="420" x2="514.5" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="652.7" y1="420" x2="652.7" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="790.9" y1="420" x2="790.9" y2="60" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="317.0" x2="860" y2="317.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="214.0" x2="860" y2="214.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="100" y1="111.0" x2="860" y2="111.0" stroke="#e5e7eb" stroke-width="1"/>
 
-  <polyline points="100,420 445,286 791,142 860,142" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-  <polyline points="100,420 445,369 584,348 791,348" fill="none" stroke="#ea580c" stroke-width="2.5"/>
-  <polyline points="100,420 445,235 584,156.3 791,70" fill="none" stroke="#059669" stroke-width="2.5"/>
-  <polyline points="445,235 860,70" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="7,5"/>
+  <polyline points="100.0,420.0 445.5,286.1 790.9,141.9" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="445.5,286.1 790.9,162.5" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="7,5"/>
+  <polyline points="100.0,420.0 445.5,399.4 583.6,378.8 721.8,347.9 790.9,347.9" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="100.0,420.0 445.5,265.5 583.6,187.2 721.8,98.6 790.9,69.8" fill="none" stroke="#059669" stroke-width="2.5"/>
 
-  <circle cx="791" cy="70" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"/>
-  <text x="780" y="60" font-size="13" fill="#059669" font-weight="bold" text-anchor="end">total livré : 27 + 7 = 34 pts au jour 10</text>
-  <text x="700" y="112" font-size="12" fill="#374151" text-anchor="middle"></text>
-  <circle cx="860" cy="70" r="6" fill="#6b7280" stroke="#ffffff" stroke-width="2"/>
-  <text x="852" y="170" font-size="13" fill="#6b7280" font-weight="bold" text-anchor="end">pointillé : tout accepter d'un bloc</text>
-  <text x="852" y="188" font-size="13" fill="#6b7280" font-weight="bold" text-anchor="end">34 pts au jour 11, hors sprint</text>
-  <text x="460" y="272" font-size="13" fill="#2563eb" font-weight="bold">engagement : 27 pts</text>
-  <text x="610" y="372" font-size="13" fill="#ea580c" font-weight="bold">urgences (buffer) : 7 pts</text>
+  <circle cx="790.9" cy="69.8" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="790.9" cy="141.9" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="790.9" cy="162.5" r="5" fill="#6b7280" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="583.6" cy="378.8" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+  <text x="802.9" y="73.8" font-size="13" fill="#059669" font-weight="bold">34</text>
+  <text x="802.9" y="145.9" font-size="13" fill="#2563eb" font-weight="bold">27</text>
+  <text x="802.9" y="172.5" font-size="13" fill="#6b7280" font-weight="bold">25</text>
+  <text x="583.6" y="366.8" font-size="12" fill="#ea580c" text-anchor="middle">correctif (jour 7)</text>
+
+  <line x1="120" y1="80" x2="150" y2="80" stroke="#059669" stroke-width="2.5"/>
+  <text x="158" y="84" font-size="13" fill="#059669" font-weight="bold">total livré : 27 + 7 = 34 pts au jour 10</text>
+  <line x1="120" y1="100" x2="150" y2="100" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="158" y="104" font-size="13" fill="#2563eb" font-weight="bold">engagement (fractionner) : 27 pts</text>
+  <line x1="120" y1="120" x2="150" y2="120" stroke="#6b7280" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="158" y="124" font-size="13" fill="#6b7280" font-weight="bold">engagement (tout accepter) : 27 − 2 = 25 pts</text>
+  <line x1="120" y1="140" x2="150" y2="140" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="158" y="144" font-size="13" fill="#ea580c" font-weight="bold">urgences (buffer) : 2 + 2 + 3 = 7 pts</text>
 
   <line x1="100" y1="420" x2="860" y2="420" stroke="#1f2937" stroke-width="2"/>
   <line x1="100" y1="420" x2="100" y2="60" stroke="#1f2937" stroke-width="2"/>
-  <text x="515" y="448" font-size="13" fill="#374151" text-anchor="middle">Jours du sprint 15 (10 jours ouvrés)</text>
+  <text x="515" y="456" font-size="13" fill="#374151" text-anchor="middle">Jours du sprint 15 (10 jours ouvrés)</text>
   <text x="104" y="52" font-size="13" fill="#374151">Points livrés</text>
-  <text x="100" y="438" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
-  <text x="376" y="438" font-size="12" fill="#6b7280" text-anchor="middle">4</text>
-  <text x="653" y="438" font-size="12" fill="#6b7280" text-anchor="middle">8</text>
-  <text x="860" y="438" font-size="12" fill="#6b7280" text-anchor="middle">11</text>
-  <text x="90" y="424" font-size="12" fill="#6b7280" text-anchor="end">0</text>
-  <text x="90" y="321" font-size="12" fill="#6b7280" text-anchor="end">10</text>
-  <text x="90" y="218" font-size="12" fill="#6b7280" text-anchor="end">20</text>
-  <text x="90" y="115" font-size="12" fill="#6b7280" text-anchor="end">30</text>
+  <text x="100.0" y="438" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="238.2" y="438" font-size="12" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="376.4" y="438" font-size="12" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="514.5" y="438" font-size="12" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="652.7" y="438" font-size="12" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="790.9" y="438" font-size="12" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="90" y="424.0" font-size="12" fill="#6b7280" text-anchor="end">0</text>
+  <text x="90" y="321.0" font-size="12" fill="#6b7280" text-anchor="end">10</text>
+  <text x="90" y="218.0" font-size="12" fill="#6b7280" text-anchor="end">20</text>
+  <text x="90" y="115.0" font-size="12" fill="#6b7280" text-anchor="end">30</text>
 
-  <text x="460" y="470" font-size="12" fill="#374151" text-anchor="middle">Le fractionnement du correctif garde la sortie finale dans le sprint : la version non fractionnée déborde d'un jour.</text>
+  <text x="460" y="472" font-size="12" fill="#374151" text-anchor="middle">Les deux options livrent 34 points ; seul le fractionnement tient les 27 points d'engagement.</text>
 </svg>
