@@ -32,14 +32,18 @@ SOURCES_DAY = max(entry.verified for entry in cf.SOURCES.texts)
 _today = mock.patch.object(cf, 'today', return_value=SOURCES_DAY)
 #: The track field is required only in the tests that enrol a folder themselves (TestTracks).
 _tracks = mock.patch.object(cf, 'TRACK_FOLDERS', [])
+#: The progression pages by track are checked only in the tests that create one (TestTrackProgression).
+_track_pages = mock.patch.object(cf, 'TRACK_PAGES', [])
 
 
 def setUpModule() -> None:
     _today.start()
     _tracks.start()
+    _track_pages.start()
 
 
 def tearDownModule() -> None:
+    _track_pages.stop()
     _tracks.stop()
     _today.stop()
 
@@ -1263,6 +1267,48 @@ class TestTracks(BaseTest):
         """Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire."""
         with mock.patch.object(cf, 'TRACK_FOLDERS', []):
             self.assertOnly(self.check(self.replace_in_written('filiere: [BUT]\n', '')))
+
+
+class TestTrackProgression(BaseTest):
+    """Page de progression par filière : partie générée à partir du champ « filiere » des cours."""
+
+    PAGE = {'page': 'mathematiques/parcours/progression-filieres.md', 'folders': ['mathematiques']}
+    INTRO = '---\ntitre: Progression par filière\nniveau: debutant\ntags: [parcours]\nordre: 9\nresume: Les cours rangés par filière.\n---\n\nIntroduction écrite à la main.\n\n'
+
+    def check_page(self, page: str | None) -> cf.Report:
+        repo = FakeRepo(WRITTEN_CHAPTER)
+        self.addCleanup(repo.close)
+        target = repo.root / self.PAGE['page']
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if page is not None:
+            target.write_text(page, encoding='utf-8')
+        with mock.patch.object(cf, 'TRACK_PAGES', [self.PAGE]):
+            generated = cf.track_progression_section(repo.root, self.PAGE)
+            self.generated = generated
+            return repo.check()
+
+    def up_to_date(self) -> str:
+        repo = FakeRepo(WRITTEN_CHAPTER)
+        self.addCleanup(repo.close)
+        return self.INTRO + cf.track_progression_section(repo.root, self.PAGE)
+
+    def test_page_up_to_date(self):
+        """Progression par filière : page dont la partie générée liste le cours dans sa filière, rien à signaler."""
+        page = self.up_to_date()
+        self.assertIn('[Intégrales (F211) : calculer une aire](../fil-1-linearite/integrales.md)', page)
+        self.assertOnly(self.check_page(page))
+
+    def test_page_out_of_date(self):
+        """Progression par filière : page dont la partie générée ne suit plus les filières des cours."""
+        self.assertOnly(self.check_page(self.INTRO + '# Les cours par filière\n\n## Lycée\n'), 'filiere-progression')
+
+    def test_page_missing(self):
+        """Progression par filière : page absente."""
+        self.assertOnly(self.check_page(None), 'filiere-progression')
+
+    def test_page_without_section(self):
+        """Progression par filière : page sans la partie « Les cours par filière »."""
+        self.assertOnly(self.check_page(self.INTRO), 'filiere-progression')
 
 
 class TestReasoning(BaseTest):

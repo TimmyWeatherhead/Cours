@@ -2,7 +2,7 @@
 titre: Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions
 niveau: avance
 classe: BAC+1
-filiere: [BUT]
+filiere: [BUT, prépa, licence]
 tags: [but-gmp, F212, matrices, systèmes linéaires, déterminant, inverse, diagonalisation, RDM]
 ordre: 9
 resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque sur trois appuis, savoir quand un système a une seule solution (déterminant), puis diagonaliser pour trouver les contraintes principales dans un arbre en flexion et torsion.
@@ -10,7 +10,7 @@ resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F212 (S2)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [changement de base](changement-de-base-complexes.md) · [géométrie de l'espace](geometrie-espace.md) · second degré (fil 1) · **Sert à** : [torseurs et statique](torseurs-statique.md), fonctions de plusieurs variables (F311), courbes (F411), RDM
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.04 « Mathématiques appliquées et outils scientifiques » (calcul matriciel, systèmes linéaires) ; repère : fiche F212 (algèbre linéaire : matrices, déterminants, systèmes linéaires, valeurs et vecteurs propres, diagonalisation) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.04 « Mathématiques appliquées et outils scientifiques » (calcul matriciel, systèmes linéaires) ; repère : fiche F212 (algèbre linéaire : matrices, déterminants, systèmes linéaires, valeurs et vecteurs propres, diagonalisation) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitres « Calcul matriciel et systèmes linéaires », « Espaces vectoriels et applications linéaires », « Matrices » et « Groupe symétrique et déterminants » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
 # Ce que la notion représente
 
