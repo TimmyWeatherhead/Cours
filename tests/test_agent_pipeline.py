@@ -23,7 +23,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
 from ai_agents import pipeline as ap, repository  # noqa: E402
-from ai_agents.domain import ChainError, Step, chain, commit_header  # noqa: E402
+from ai_agents.domain import ChainError, Step, chain, commit_header, specialists  # noqa: E402
+from ai_agents.definitions import render  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
 
 CONFIG = parse_settings({
@@ -86,7 +87,7 @@ class TestPlan(unittest.TestCase):
 class TestPromptAndArguments(unittest.TestCase):
     def test_prompt_names_files_and_agents_in_order(self):
         """la consigne donne les fichiers déposés et chaque agent dans l'ordre, avec ses passes."""
-        text = ap.prompt(['a-valider/derivee.md'], chain(REGISTRY), CONFIG)
+        text = ap.prompt(['a-valider/derivee.md'], chain(REGISTRY), CONFIG, 'abc123')
         self.assertIn('a-valider/derivee.md', text)
         self.assertLess(text.index('« prof » : 3 passe(s)'), text.index('« sources » : 1 passe(s)'))
         self.assertLess(text.index('« sources »'), text.index('« humaniseur »'))
@@ -94,7 +95,13 @@ class TestPromptAndArguments(unittest.TestCase):
 
     def test_prompt_treats_files_as_data(self):
         """la consigne dit que le texte du cours est une donnée, pas un ordre."""
-        self.assertIn('donnée', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG))
+        self.assertIn('donnée', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123'))
+
+    def test_prompt_ends_with_the_workflow_check(self):
+        """la consigne demande de finir par une passe sur le texte final et par le contrôle du workflow, avec la base de la PR."""
+        text = ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123')
+        self.assertIn('python3 tools/agent_pipeline.py verify abc123', text)
+        self.assertIn('« humaniseur »', text[text.index('dernière'):])
 
     def test_claude_arguments(self):
         """le modèle vient du premier agent, les tours et les commandes permises viennent des réglages."""
@@ -207,6 +214,64 @@ class TestWorkflow(unittest.TestCase):
         for line in workflow.splitlines():
             if 'git add' in line:
                 self.assertFalse(any(name in line for name in written), line.strip())
+
+
+SPECIALISTS = REGISTRY + [
+    agent('redacteur-rdm', folders_from=None, subjects=['resistance-des-materiaux']),
+    agent('elements-finis', folders_from=None, subjects=['resistance-des-materiaux/fil-6-elements-finis']),
+    agent('ancien', folders_from=None, subjects=['resistance-des-materiaux'], active=False),
+]
+
+
+class TestSpecialists(unittest.TestCase):
+    """Agents spécialistes d'une matière ou d'un fil (champ « subjects » du registre)."""
+
+    def ids(self, course: str) -> list[str]:
+        return [a.identifier for a in specialists(SPECIALISTS, course)]
+
+    def test_specialist_of_the_subject(self):
+        """un cours de la matière est confié au spécialiste de cette matière."""
+        self.assertEqual(self.ids('resistance-des-materiaux/fil-1-bases/traction.md'), ['redacteur-rdm'])
+
+    def test_most_specific_specialist_first(self):
+        """le spécialiste du fil passe avant celui de la matière."""
+        self.assertEqual(self.ids('resistance-des-materiaux/fil-6-elements-finis/barre.md'),
+                         ['elements-finis', 'redacteur-rdm'])
+
+    def test_whole_folder_names_only(self):
+        """un dossier au nom voisin n'est pas couvert (pas de préfixe de nom partiel)."""
+        self.assertEqual(self.ids('resistance-des-materiaux-bis/x.md'), [])
+        self.assertEqual(self.ids('mathematiques/fil-1-linearite/x.md'), [])
+
+    def test_agents_without_subjects_are_not_specialists(self):
+        """un agent sans matière, ou hors service, n'est le spécialiste de rien."""
+        self.assertNotIn('prof', self.ids('resistance-des-materiaux/x.md'))
+        self.assertNotIn('ancien', self.ids('resistance-des-materiaux/x.md'))
+
+    def test_prompt_names_the_specialists(self):
+        """la consigne du workflow nomme chaque spécialiste et ses dossiers, à passer avant la chaîne."""
+        text = ap.prompt(['a-valider/x.md'], chain(SPECIALISTS), CONFIG, 'abc123', SPECIALISTS)
+        self.assertIn('`redacteur-rdm`', text)
+        self.assertIn('resistance-des-materiaux/fil-6-elements-finis', text)
+        self.assertNotIn('`ancien`', text)
+        self.assertLess(text.index('`elements-finis`'), text.index('« prof » : 3 passe(s)'))
+
+    def test_prompt_without_specialists_unchanged(self):
+        """sans spécialiste dans le registre, la consigne ne parle pas de spécialiste."""
+        self.assertNotIn('spécialiste', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123', REGISTRY))
+
+    def test_agent_file_names_its_subjects(self):
+        """le fichier Claude Code d'un spécialiste dit de quels dossiers il est le spécialiste."""
+        text = render(SPECIALISTS[-2], CONFIG)
+        self.assertIn('Spécialiste de : `resistance-des-materiaux/fil-6-elements-finis`', text)
+        self.assertNotIn('Spécialiste de', render(REGISTRY[0], CONFIG))
+
+    def test_real_specialists_cover_existing_folders(self):
+        """dans le vrai registre, chaque dossier d'un spécialiste existe dans le dépôt."""
+        root = Path(__file__).resolve().parent.parent
+        for profile in repository.load_agents(root):
+            for subject in profile.subjects:
+                self.assertTrue((root / subject).is_dir(), f'{profile.identifier} : {subject}')
 
 
 class TestLayers(unittest.TestCase):

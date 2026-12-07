@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
-  <title>Carte de contrôle : la voix du processus, limites à ± 3σ, et les deux signaux d'alerte</title>
+  <title>Carte de contrôle : la voix du processus, limites à ± 3σ/√n, et les deux signaux d'alerte</title>
   <rect x="4" y="4" width="912" height="432" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. La voix du processus : limites calculées à ± 3σ autour de μ</text>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. La voix du processus : limites calculées à ± 3σ/√n autour de μ</text>
   <text x="30" y="56" font-family="Arial, sans-serif" font-size="13" fill="#374151">2. Un point hors limite ou une série anormale = un signal : le processus a changé, on arrête et on cherche pourquoi</text>
 
   <!-- control band -->
@@ -14,9 +14,9 @@
   <line x1="80" y1="110" x2="890" y2="110" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
   <line x1="80" y1="215" x2="890" y2="215" stroke="#059669" stroke-width="2"/>
   <line x1="80" y1="320" x2="890" y2="320" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
-  <text x="888" y="126" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">UCL = μ + 3σ (limite haute)</text>
+  <text x="888" y="126" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">UCL = μ + 3σ/√n (limite haute)</text>
   <text x="888" y="208" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">CL = μ (moyenne)</text>
-  <text x="888" y="337" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">LCL = μ − 3σ (limite basse)</text>
+  <text x="888" y="337" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">LCL = μ − 3σ/√n (limite basse)</text>
 
   <!-- points: stable wander -->
   <polyline points="100,225 140,208 180,230 220,198 260,212 300,225 340,205 380,195 420,210 460,200 500,190 540,195 580,180 620,172 660,145 700,138" fill="none" stroke="#2563eb" stroke-width="2"/>
