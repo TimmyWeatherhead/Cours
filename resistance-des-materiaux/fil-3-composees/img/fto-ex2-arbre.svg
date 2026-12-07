@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre intermédiaire de réducteur, vue de face (z vers le lecteur) : paliers O (x = 0) et B (x = 200 mm) ; en C (x = 60 mm), la roue reçoit F1 = 3 000 N vers le bas (suivant −y) ; en D (x = 140 mm), le pignon reçoit F2 = 5 000 N vers le lecteur (suivant +z) ; le couple M_t = 150 N·m passe de C à D</title>
+<rect x="1" y="1" width="758" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="100.0" y="160.0" width="560.0" height="20.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="105.0" y="180.0" width="30.0" height="28.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="95.0" y="208.0" width="50.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="95.0" y1="208.0" x2="145.0" y2="208.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="200.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<rect x="625.0" y="180.0" width="30.0" height="28.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="615.0" y="208.0" width="50.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="615.0" y1="208.0" x2="665.0" y2="208.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="618.0" y="200.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<rect x="264.0" y="100.0" width="24.0" height="140.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="114.0" font-size="14" fill="#b45309" text-anchor="end" font-weight="bold">roue</text>
+<rect x="474.0" y="130.0" width="20.0" height="80.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="124.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">pignon</text>
+<line x1="276.0" y1="40.0" x2="276.0" y2="96.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.0" y="58.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F1 = 3 000 N</text>
+<circle cx="484.0" cy="170.0" r="11" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="484.0" cy="170.0" r="3.5" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="200.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F2 = 5 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="218.0" font-size="13" fill="#ea580c" text-anchor="start">(vers le lecteur)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.0" y="200.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468.0" y="200.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">D</text>
+<line x1="120.0" y1="220.0" x2="120.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="276.0" y1="220.0" x2="276.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="121.0" y1="270.0" x2="275.0" y2="270.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="198.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle">60 mm</text>
+<line x1="276.0" y1="242.0" x2="276.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="484.0" y1="242.0" x2="484.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="277.0" y1="270.0" x2="483.0" y2="270.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle">80 mm</text>
+<line x1="484.0" y1="242.0" x2="484.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="640.0" y1="242.0" x2="640.0" y2="276.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="485.0" y1="270.0" x2="639.0" y2="270.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="562.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle">60 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="148.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">M<tspan font-size="10" baseline-shift="sub">t</tspan><tspan font-size="14"> = 150 N·m</tspan></text>
+<line x1="40.0" y1="300.0" x2="76.0" y2="300.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="40.0" y1="300.0" x2="40.0" y2="264.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="86.0" y="305.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="256.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="318.0" font-size="12" fill="#1f2937" text-anchor="start">z : vers le lecteur</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 550" width="760" height="550" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2, plan (σI ; σII) en MPa, même échelle, critères tracés pour Rpe = 117,5 MPa : le point B (131,1 ; 38,9) est hors de l'hexagone de Tresca (σéq = 131,1 MPa) mais dans l'ellipse de von Mises (σéq = 116,6 MPa) ; l'écart σ1 − σ2 = 92,2 MPa n'est pas la contrainte de Tresca, car σ3 = 0</title>
+<rect x="1" y="1" width="758" height="548" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="83.8" y1="60.0" x2="83.8" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="486.2" x2="510.0" y2="486.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="152.5" y1="60.0" x2="152.5" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="417.5" x2="510.0" y2="417.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="221.2" y1="60.0" x2="221.2" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="348.8" x2="510.0" y2="348.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="290.0" y1="60.0" x2="290.0" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="280.0" x2="510.0" y2="280.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="358.8" y1="60.0" x2="358.8" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="211.2" x2="510.0" y2="211.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="427.5" y1="60.0" x2="427.5" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="142.5" x2="510.0" y2="142.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="496.2" y1="60.0" x2="496.2" y2="500.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="70.0" y1="73.8" x2="510.0" y2="73.8" stroke="#e5e7eb" stroke-width="1"/>
+<polygon points="451.6,280.0 451.6,118.4 290.0,118.4 128.4,280.0 128.4,441.6 290.0,441.6 451.6,280.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" fill-opacity="0.45"/>
+<polyline points="451.6,118.4 453.9,120.9 456.2,123.5 458.4,126.3 460.4,129.1 462.4,132.0 464.2,135.0 465.9,138.1 467.4,141.4 468.9,144.7 470.2,148.1 471.4,151.6 472.5,155.2 473.4,158.8 474.3,162.6 475.0,166.4 475.5,170.3 476.0,174.3 476.3,178.4 476.5,182.5 476.6,186.7 476.5,191.0 476.3,195.3 476.0,199.7 475.5,204.1 475.0,208.6 474.3,213.1 473.4,217.7 472.5,222.4 471.4,227.0 470.2,231.7 468.9,236.4 467.4,241.2 465.9,246.0 464.2,250.8 462.4,255.6 460.4,260.5 458.4,265.4 456.2,270.2 453.9,275.1 451.6,280.0 449.1,284.9 446.5,289.8 443.7,294.6 440.9,299.5 438.0,304.4 435.0,309.2 431.9,314.0 428.6,318.8 425.3,323.6 421.9,328.3 418.4,333.0 414.8,337.6 411.2,342.3 407.4,346.9 403.6,351.4 399.7,355.9 395.7,360.3 391.6,364.7 387.5,369.0 383.3,373.3 379.0,377.5 374.7,381.6 370.3,385.7 365.9,389.7 361.4,393.6 356.9,397.4 352.3,401.2 347.6,404.8 343.0,408.4 338.3,411.9 333.6,415.3 328.8,418.6 324.0,421.9 319.2,425.0 314.4,428.0 309.5,430.9 304.6,433.7 299.8,436.5 294.9,439.1 290.0,441.6 285.1,443.9 280.2,446.2 275.4,448.4 270.5,450.4 265.6,452.4 260.8,454.2 256.0,455.9 251.2,457.4 246.4,458.9 241.7,460.2 237.0,461.4 232.4,462.5 227.7,463.4 223.1,464.3 218.6,465.0 214.1,465.5 209.7,466.0 205.3,466.3 201.0,466.5 196.7,466.6 192.5,466.5 188.4,466.3 184.3,466.0 180.3,465.5 176.4,465.0 172.6,464.3 168.8,463.4 165.2,462.5 161.6,461.4 158.1,460.2 154.7,458.9 151.4,457.4 148.1,455.9 145.0,454.2 142.0,452.4 139.1,450.4 136.3,448.4 133.5,446.2 130.9,443.9 128.4,441.6 126.1,439.1 123.8,436.5 121.6,433.7 119.6,430.9 117.6,428.0 115.8,425.0 114.1,421.9 112.6,418.6 111.1,415.3 109.8,411.9 108.6,408.4 107.5,404.8 106.6,401.2 105.7,397.4 105.0,393.6 104.5,389.7 104.0,385.7 103.7,381.6 103.5,377.5 103.4,373.3 103.5,369.0 103.7,364.7 104.0,360.3 104.5,355.9 105.0,351.4 105.7,346.9 106.6,342.3 107.5,337.6 108.6,333.0 109.8,328.3 111.1,323.6 112.6,318.8 114.1,314.0 115.8,309.2 117.6,304.4 119.6,299.5 121.6,294.6 123.8,289.8 126.1,284.9 128.4,280.0 130.9,275.1 133.5,270.2 136.3,265.4 139.1,260.5 142.0,255.6 145.0,250.8 148.1,246.0 151.4,241.2 154.7,236.4 158.1,231.7 161.6,227.0 165.2,222.4 168.8,217.7 172.6,213.1 176.4,208.6 180.3,204.1 184.3,199.7 188.4,195.3 192.5,191.0 196.7,186.7 201.0,182.5 205.3,178.4 209.7,174.3 214.1,170.3 218.6,166.4 223.1,162.6 227.7,158.8 232.4,155.2 237.0,151.6 241.7,148.1 246.4,144.7 251.2,141.4 256.0,138.1 260.8,135.0 265.6,132.0 270.5,129.1 275.4,126.3 280.2,123.5 285.1,120.9 290.0,118.4 294.9,116.1 299.8,113.8 304.6,111.6 309.5,109.6 314.4,107.6 319.2,105.8 324.0,104.1 328.8,102.6 333.6,101.1 338.3,99.8 343.0,98.6 347.6,97.5 352.3,96.6 356.9,95.7 361.4,95.0 365.9,94.5 370.3,94.0 374.7,93.7 379.0,93.5 383.3,93.4 387.5,93.5 391.6,93.7 395.7,94.0 399.7,94.5 403.6,95.0 407.4,95.7 411.2,96.6 414.8,97.5 418.4,98.6 421.9,99.8 425.3,101.1 428.6,102.6 431.9,104.1 435.0,105.8 438.0,107.6 440.9,109.6 443.7,111.6 446.5,113.8 449.1,116.1 451.6,118.4" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="70.0" y1="280.0" x2="522.0" y2="280.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="290.0" y1="500.0" x2="290.0" y2="48.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="83.8" y1="276.0" x2="83.8" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="83.8" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">−150</text>
+<line x1="286.0" y1="486.2" x2="294.0" y2="486.2" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="490.2" font-size="12" fill="#1f2937" text-anchor="end">−150</text>
+<line x1="152.5" y1="276.0" x2="152.5" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152.5" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">−100</text>
+<line x1="286.0" y1="417.5" x2="294.0" y2="417.5" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="421.5" font-size="12" fill="#1f2937" text-anchor="end">−100</text>
+<line x1="221.2" y1="276.0" x2="221.2" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="221.2" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">−50</text>
+<line x1="286.0" y1="348.8" x2="294.0" y2="348.8" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="352.8" font-size="12" fill="#1f2937" text-anchor="end">−50</text>
+<line x1="358.8" y1="276.0" x2="358.8" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="358.8" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">50</text>
+<line x1="286.0" y1="211.2" x2="294.0" y2="211.2" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="215.2" font-size="12" fill="#1f2937" text-anchor="end">50</text>
+<line x1="427.5" y1="276.0" x2="427.5" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.5" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">100</text>
+<line x1="286.0" y1="142.5" x2="294.0" y2="142.5" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="146.5" font-size="12" fill="#1f2937" text-anchor="end">100</text>
+<line x1="496.2" y1="276.0" x2="496.2" y2="284.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.2" y="299.0" font-size="12" fill="#1f2937" text-anchor="middle">150</text>
+<line x1="286.0" y1="73.8" x2="294.0" y2="73.8" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="77.8" font-size="12" fill="#1f2937" text-anchor="end">150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.0" y="318.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">σI (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">σII (MPa)</text>
+<circle cx="470.3" cy="226.5" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="478.3" y="216.5" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">B</text>
+<rect x="540.0" y="80.0" width="26.0" height="16.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574.0" y="94.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Tresca</text>
+<line x1="540.0" y1="122.0" x2="566.0" y2="122.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574.0" y="127.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">von Mises</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Rpe = 117,5 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="200.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">Point B : σ1 = 131,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="start">σ2 = 38,9 ; σ3 = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="250.0" font-size="13" fill="#2563eb" text-anchor="start">Tresca : σ1 − σ3 = 131,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="272.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">&gt; 117,5 : dehors</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="300.0" font-size="13" fill="#7c3aed" text-anchor="start">von Mises : 116,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="322.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">&lt; 117,5 : dedans</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="356.0" font-size="13" fill="#6b7280" text-anchor="start">Faux : σ1 − σ2 = 92,2</text>
+<line x1="451.6" y1="486.2" x2="451.6" y2="73.8" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.6" y="472.5" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">117,5</text>
+</svg>

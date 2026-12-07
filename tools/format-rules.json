@@ -225,6 +225,7 @@
       "management-de-projet/fil-1-predictif",
       "resistance-des-materiaux/fil-1-bases",
       "resistance-des-materiaux/fil-2-flexion",
+      "resistance-des-materiaux/fil-3-composees",
       "conception-industrielle"
     ],
     "opening": "::: demonstration",
@@ -268,6 +269,7 @@
       "management-de-projet/fil-4-pilotage",
       "resistance-des-materiaux/fil-1-bases",
       "resistance-des-materiaux/fil-2-flexion",
+      "resistance-des-materiaux/fil-3-composees",
       "conception-industrielle"
     ],
     "required_levels": [
@@ -302,6 +304,7 @@
       "management-de-projet/fil-1-predictif",
       "resistance-des-materiaux/fil-1-bases",
       "resistance-des-materiaux/fil-2-flexion",
+      "resistance-des-materiaux/fil-3-composees",
       "conception-industrielle"
     ],
     "programme_marker": "> **Programme officiel**",
@@ -454,6 +457,7 @@
       "management-de-projet/fil-1-predictif",
       "resistance-des-materiaux/fil-1-bases",
       "resistance-des-materiaux/fil-2-flexion",
+      "resistance-des-materiaux/fil-3-composees",
       "conception-industrielle"
     ],
     "explanation": {
@@ -470,6 +474,7 @@
         "management-de-projet/fil-1-predictif",
         "resistance-des-materiaux/fil-1-bases",
         "resistance-des-materiaux/fil-2-flexion",
+        "resistance-des-materiaux/fil-3-composees",
       "conception-industrielle"
       ],
       "paragraph_max_words": 60,

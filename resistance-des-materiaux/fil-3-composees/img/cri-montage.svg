@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice pivot : 1. la potence d'atelier, poteau de 3 m et bras de 2 m, palan à treuil qui lève F = 4 905 N ; 2. l'arbre du tambour du treuil, deux paliers distants de 300 mm, tambour de rayon 100 mm au milieu ; 3. la section du poteau, tube carré 150 × 150 × 8 (EN 10210), S = 4 480 mm² et IGz = 1 490 cm⁴ (catalogue) ; Wel = IGz/75 ≈ 198 667 mm³, calculé (le catalogue arrondit à 199 cm³)</title>
+<rect x="1" y="1" width="818" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Potence</text>
+<rect x="40.0" y="420.0" width="70.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="40.0" y1="420.0" x2="110.0" y2="420.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="62.0" y="120.0" width="22.0" height="300.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="84.0" y="120.0" width="170.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="240.0" y1="138.0" x2="240.0" y2="168.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="222.0" y="168.0" width="36.0" height="30.0" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="214.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">treuil</text>
+<line x1="240.0" y1="198.0" x2="240.0" y2="300.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="220.0" y="300.0" width="40.0" height="30.0" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<line x1="240.0" y1="334.0" x2="240.0" y2="380.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="400.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">F = 4 905 N</text>
+<line x1="84.0" y1="118.0" x2="84.0" y2="102.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="240.0" y1="118.0" x2="240.0" y2="102.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="85.0" y1="96.0" x2="239.0" y2="96.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="50.0" y1="121.0" x2="50.0" y2="419.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="42.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="end">3 m</text>
+<circle cx="73.0" cy="412.0" r="5" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="95.0" y="445.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">pied du poteau</text>
+<line x1="290.0" y1="50.0" x2="290.0" y2="450.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Arbre du treuil</text>
+<rect x="347.0" y="178.0" width="26.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="338.0" y="204.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="338.0" y1="204.0" x2="382.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="547.0" y="178.0" width="26.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="538.0" y="204.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="538.0" y1="204.0" x2="582.0" y2="204.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="415.0" y="115.0" width="90.0" height="110.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="330.0" y="162.0" width="260.0" height="16.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="108.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<line x1="490.0" y1="228.0" x2="490.0" y2="290.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="278.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="360.0" y1="210.0" x2="360.0" y2="256.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="460.0" y1="210.0" x2="460.0" y2="256.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="361.0" y1="250.0" x2="459.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="243.0" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<line x1="460.0" y1="210.0" x2="460.0" y2="256.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="210.0" x2="560.0" y2="256.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="461.0" y1="250.0" x2="559.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="243.0" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.0" y="275.0" font-size="13" fill="#1f2937" text-anchor="start">ℓ = 300 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="330.0" font-size="13" fill="#1f2937" text-anchor="middle">r = 100 mm ; d à choisir</text>
+<line x1="620.0" y1="50.0" x2="620.0" y2="450.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Poteau</text>
+<rect x="652.5" y="132.5" width="135.0" height="135.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="659.7" y="139.7" width="120.6" height="120.6" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<line x1="653.5" y1="289.5" x2="786.5" y2="289.5" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="282.5" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="204.0" font-size="13" fill="#1f2937" text-anchor="middle">e = 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="322.0" font-size="13" fill="#1f2937" text-anchor="middle">S = 4 480 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="342.0" font-size="13" fill="#1f2937" text-anchor="middle">IGz = 1 490 cm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="362.0" font-size="12" fill="#6b7280" text-anchor="middle">(catalogue EN 10210)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="392.0" font-size="13" fill="#1f2937" text-anchor="middle">Wel = IGz/75</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">≈ 198 667 mm³</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="432.0" font-size="12" fill="#6b7280" text-anchor="middle">(calculé)</text>
+</svg>
