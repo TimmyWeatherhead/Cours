@@ -377,19 +377,26 @@ $$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = 3{,}142 \times (-0{,}
 
 **Étape 2, position de $B$.** $A$ a pour coordonnées $(R \cos \theta \,;\, R \sin \theta)$ et $B$ a pour coordonnées $(x_B \,;\, 0)$. La longueur de la bielle vaut $L$ :
 
-$$(x_B - R \cos \theta)^2 + (0 - R \sin \theta)^2 = L^2$$
+:::: calcul Position du pied de bielle
+- [2] Le carré de la distance $AB$ vaut $L^2$ :
 
-On retranche $R^2 \sin^2 \theta$ aux deux membres :
+  $$(x_B - R \cos \theta)^2 + (0 - R \sin \theta)^2 = L^2$$
 
-$$(x_B - R \cos \theta)^2 = L^2 - R^2 \sin^2 \theta$$
+- [4] Le carré d'un opposé est le même : $(0 - R \sin \theta)^2 = R^2 \sin^2 \theta$.
+- [3] On retranche $R^2 \sin^2 \theta$ aux deux membres :
 
-$B$ est à droite de $A$ : on prend la racine positive, puis on ajoute $R \cos \theta$ :
+  $$(x_B - R \cos \theta)^2 = L^2 - R^2 \sin^2 \theta$$
 
-$$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta}$$
+- [4] $B$ est à droite de $A$ : on prend la racine carrée positive, puis on ajoute $R \cos \theta$ aux deux membres.
+- [2] La position du pied de bielle est :
 
-Application numérique :
+  $$x_B = R \cos \theta + \sqrt{L^2 - R^2 \sin^2 \theta}$$
 
-$$x_B = 50 \times 0{,}5 + \sqrt{200^2 - 50^2 \times 0{,}75} = 25 + \sqrt{40\,000 - 1875} \approx 220{,}3 \text{ mm}$$
+- [1] Application numérique :
+
+  $$x_B = 50 \times 0{,}5 + \sqrt{200^2 - 50^2 \times 0{,}75} = 25 + \sqrt{40\,000 - 1875} \approx 220{,}3 \text{ mm}$$
+
+::::
 
 **Étape 3, direction de la bielle.**
 
