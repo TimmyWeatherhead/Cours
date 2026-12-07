@@ -9,7 +9,7 @@ resume: Un produit vit dans un atelier, au contact de personnes, de matières, d
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : NF EN 16271, norme française (NF) reprenant la norme européenne (EN) d'expression fonctionnelle du besoin, et NF EN 17952 (analyse fonctionnelle)** · **Vient de** : [Le besoin et sa validation : la bête à cornes](besoin-bete-a-cornes.md) · **Sert à** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.04 « Ingénierie de construction mécanique » ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
 
 # Ce que la méthode représente
 

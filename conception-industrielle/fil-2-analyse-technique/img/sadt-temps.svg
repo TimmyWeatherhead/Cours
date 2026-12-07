@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+  <title>Temps de cycle du robot par carton comparé au temps disponible : A2 1,85 s et A3 0,35 s, soit 2,2 s ; aujourd'hui 2,2 s pour 3 s ; demain 2,2 s pour 2,5 s (marge 0,3 s) ; si le robot pose aussi les palettes vides (20 s par palette), 2,7 s pour 3 s aujourd'hui et 2,53 s pour 2,5 s demain : la boîte A2 est alors trop chargée</title>
+  <rect x="5" y="5" width="1090" height="490" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="550.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Temps alloué aux boîtes du robot, par carton : A2 + A3 (+ pose des palettes vides)</text>
+  <line x1="330.0" y1="80.0" x2="330.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="330.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,0</text>
+  <line x1="430.0" y1="80.0" x2="430.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="430.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+  <line x1="530.0" y1="80.0" x2="530.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="530.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">1,0</text>
+  <line x1="630.0" y1="80.0" x2="630.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="630.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
+  <line x1="730.0" y1="80.0" x2="730.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="730.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2,0</text>
+  <line x1="830.0" y1="80.0" x2="830.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="830.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2,5</text>
+  <line x1="930.0" y1="80.0" x2="930.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="930.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">3,0</text>
+  <line x1="1030.0" y1="80.0" x2="1030.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="1030.0" y="422.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">3,5</text>
+  <line x1="330.0" y1="400.0" x2="1030.0" y2="400.0" stroke="#374151" stroke-width="2"/>
+  <text x="1030.0" y="446.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">temps par carton (s)</text>
+  <text x="318.0" y="124.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Aujourd'hui, robot seul</text>
+  <rect x="330" y="100" width="370.0" height="36" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1" opacity="0.85"/>
+  <rect x="700.0" y="100" width="70.0" height="36" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1" opacity="0.85"/>
+  <line x1="930.0" y1="90.0" x2="930.0" y2="146.0" stroke="#059669" stroke-width="3"/>
+  <text x="1028.0" y="124.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="end">2,2 s / 3 s</text>
+  <text x="318.0" y="199.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Demain, robot seul</text>
+  <rect x="330" y="175" width="370.0" height="36" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1" opacity="0.85"/>
+  <rect x="700.0" y="175" width="70.0" height="36" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1" opacity="0.85"/>
+  <line x1="830.0" y1="165.0" x2="830.0" y2="221.0" stroke="#059669" stroke-width="3"/>
+  <text x="1028.0" y="199.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="end">2,2 s / 2,5 s</text>
+  <text x="840.0" y="199.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start">marge 0,3 s</text>
+  <text x="318.0" y="274.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Aujourd'hui, robot + palettes</text>
+  <rect x="330" y="250" width="370.0" height="36" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1" opacity="0.85"/>
+  <rect x="700.0" y="250" width="70.0" height="36" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1" opacity="0.85"/>
+  <rect x="770.0" y="250" width="100.0" height="36" rx="0" fill="#dc2626" stroke="#dc2626" stroke-width="1" opacity="0.85"/>
+  <line x1="930.0" y1="240.0" x2="930.0" y2="296.0" stroke="#059669" stroke-width="3"/>
+  <text x="1028.0" y="274.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="end">2,7 s / 3 s</text>
+  <text x="318.0" y="349.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Demain, robot + palettes</text>
+  <rect x="330" y="325" width="370.0" height="36" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1" opacity="0.85"/>
+  <rect x="700.0" y="325" width="70.0" height="36" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="1" opacity="0.85"/>
+  <rect x="770.0" y="325" width="66.66666666666666" height="36" rx="0" fill="#dc2626" stroke="#dc2626" stroke-width="1" opacity="0.85"/>
+  <line x1="830.0" y1="315.0" x2="830.0" y2="371.0" stroke="#059669" stroke-width="3"/>
+  <text x="1028.0" y="349.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="end">2,53 s / 2,5 s</text>
+  <text x="515.0" y="124.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">A2 : 1,85 s</text>
+  <text x="735.0" y="92.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">A3 : 0,35 s</text>
+  <text x="60.0" y="455.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">Bleu : A2 saisir et déplacer · orange : A3 constituer la couche · rouge : pose d'une palette vide par le robot,</text>
+  <text x="60.0" y="473.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="start">20 s réparties sur les cartons de la palette · trait vert : temps disponible par carton (3 s puis 2,5 s)</text>
+</svg>

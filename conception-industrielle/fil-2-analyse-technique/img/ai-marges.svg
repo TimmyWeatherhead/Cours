@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <title>Vérification de deux niveaux du cahier des charges par la solution, à l'échelle. En haut, le temps : le cycle du robot, 2,2 s (violet), face au temps disponible par carton, 3 s aujourd'hui (bleu, marge 0,8 s soit 26,7 %) et 2,5 s demain (orange, marge 0,3 s soit 12 %). En bas, la masse : 40 kg de charge utile (trait rouge) face au carton plus le préhenseur de 15 kg, 27 kg aujourd'hui (marge 13 kg soit 32,5 %) et 23 kg demain (marge 17 kg soit 42,5 %).</title>
+  <rect x="5" y="5" width="990" height="550" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="500.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">La solution tient-elle les niveaux ? Temps de cycle et charge utile</text>
+  <text x="40.0" y="80.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="start">Temps par carton (s)</text>
+  <line x1="260.0" y1="100.0" x2="260.0" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="260.0" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,0</text>
+  <line x1="351.4" y1="100.0" x2="351.4" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="351.4" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+  <line x1="442.9" y1="100.0" x2="442.9" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="442.9" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">1,0</text>
+  <line x1="534.3" y1="100.0" x2="534.3" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="534.3" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
+  <line x1="625.7" y1="100.0" x2="625.7" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="625.7" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2,0</text>
+  <line x1="717.1" y1="100.0" x2="717.1" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="717.1" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2,5</text>
+  <line x1="808.6" y1="100.0" x2="808.6" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="808.6" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">3,0</text>
+  <line x1="900.0" y1="100.0" x2="900.0" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="900.0" y="275.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">3,5</text>
+  <rect x="260" y="110" width="548.5714285714286" height="32" rx="3" fill="#2563eb" opacity="0.25"/>
+  <rect x="260" y="110" width="548.5714285714286" height="32" rx="3" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="250.0" y="131.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">temps disponible aujourd'hui</text>
+  <text x="816.6" y="131.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">3,0 s</text>
+  <rect x="260" y="160" width="457.1428571428571" height="32" rx="3" fill="#ea580c" opacity="0.25"/>
+  <rect x="260" y="160" width="457.1428571428571" height="32" rx="3" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="250.0" y="181.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end">temps disponible demain</text>
+  <text x="725.1" y="181.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">2,5 s</text>
+  <rect x="260" y="210" width="402.28571428571433" height="32" rx="3" fill="#7c3aed" opacity="0.25"/>
+  <rect x="260" y="210" width="402.28571428571433" height="32" rx="3" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="250.0" y="231.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="end">cycle du robot</text>
+  <text x="670.3" y="231.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">2,2 s</text>
+  <line x1="662.3" y1="100.0" x2="662.3" y2="255.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="735.4" y="100.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">marge 0,8 s</text>
+  <text x="701.7" y="155.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="start">marge 0,3 s</text>
+  <text x="40.0" y="330.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="start">Masse portée par le robot (kg)</text>
+  <line x1="260.0" y1="350.0" x2="260.0" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="260.0" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0</text>
+  <line x1="331.1" y1="350.0" x2="331.1" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="331.1" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">5</text>
+  <line x1="402.2" y1="350.0" x2="402.2" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="402.2" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">10</text>
+  <line x1="473.3" y1="350.0" x2="473.3" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="473.3" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">15</text>
+  <line x1="544.4" y1="350.0" x2="544.4" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="544.4" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">20</text>
+  <line x1="615.6" y1="350.0" x2="615.6" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="615.6" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">25</text>
+  <line x1="686.7" y1="350.0" x2="686.7" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="686.7" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">30</text>
+  <line x1="757.8" y1="350.0" x2="757.8" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="757.8" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">35</text>
+  <line x1="828.9" y1="350.0" x2="828.9" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="828.9" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">40</text>
+  <line x1="900.0" y1="350.0" x2="900.0" y2="455.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="900.0" y="475.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">45</text>
+  <rect x="260" y="360" width="213.33333333333331" height="32" rx="3" fill="#6b7280" opacity="0.25"/>
+  <rect x="260" y="360" width="213.33333333333331" height="32" rx="3" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="473.3333333333333" y="360" width="170.66666666666669" height="32" rx="3" fill="#2563eb" opacity="0.25"/>
+  <rect x="473.3333333333333" y="360" width="170.66666666666669" height="32" rx="3" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="250.0" y="381.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">carton 12 kg + préhenseur</text>
+  <text x="366.7" y="381.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280" text-anchor="middle">15 kg</text>
+  <text x="652.0" y="381.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">27 kg</text>
+  <rect x="260" y="410" width="213.33333333333331" height="32" rx="3" fill="#6b7280" opacity="0.25"/>
+  <rect x="260" y="410" width="213.33333333333331" height="32" rx="3" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="473.3333333333333" y="410" width="113.77777777777777" height="32" rx="3" fill="#ea580c" opacity="0.25"/>
+  <rect x="473.3333333333333" y="410" width="113.77777777777777" height="32" rx="3" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="250.0" y="431.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end">carton 8 kg + préhenseur</text>
+  <text x="366.7" y="431.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6b7280" text-anchor="middle">15 kg</text>
+  <text x="595.1" y="431.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">23 kg</text>
+  <line x1="828.9" y1="345.0" x2="828.9" y2="455.0" stroke="#dc2626" stroke-width="3"/>
+  <text x="828.9" y="340.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">charge utile 40 kg</text>
+  <text x="500.0" y="515.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">Marges : 26,7 % et 12 % sur le temps, 32,5 % et 42,5 % sur la masse. La plus faible, 12 %, borne le choix.</text>
+</svg>
