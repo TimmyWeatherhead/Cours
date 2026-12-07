@@ -460,8 +460,8 @@ for nom, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Estimer une proportion par un intervalle de confiance](https://youtu.be/cU5cJlCVAM8)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Taille d'échantillon suffisante pour estimer une proportion](https://youtu.be/ogmMVpkBVgs)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Estimer une proportion par un intervalle de confiance](https://youtu.be/cU5cJlCVAM8)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Taille d'échantillon suffisante pour estimer une proportion](https://youtu.be/ogmMVpkBVgs)
 - [YouTube — intervalle de confiance et estimation](https://www.youtube.com/results?search_query=intervalle+de+confiance+estimation+cours)
 - [YouTube — test d'hypothèse sur une moyenne](https://www.youtube.com/results?search_query=test+d%27hypoth%C3%A8se+moyenne+loi+normale)
 - [YouTube — pourquoi diviser par n − 1](https://www.youtube.com/results?search_query=variance+%C3%A9chantillon+n-1+pourquoi)

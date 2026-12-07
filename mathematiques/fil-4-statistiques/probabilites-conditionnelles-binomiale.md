@@ -499,9 +499,9 @@ for p in (0.04, 0.2):
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Probabilités conditionnelles : tout le cours en vidéo](https://youtu.be/5oBnmZVrOXE)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer une probabilité conditionnelle avec la formule](https://youtu.be/SWmkdKxXf_I)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer les probabilités d'une loi binomiale](https://youtu.be/1gMq2TJwSh0)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Probabilités conditionnelles : tout le cours en vidéo](https://youtu.be/5oBnmZVrOXE)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une probabilité conditionnelle avec la formule](https://youtu.be/SWmkdKxXf_I)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer les probabilités d'une loi binomiale](https://youtu.be/1gMq2TJwSh0)
 - [YouTube — probabilités conditionnelles et arbres pondérés](https://www.youtube.com/results?search_query=probabilit%C3%A9s+conditionnelles+arbre+pond%C3%A9r%C3%A9+premi%C3%A8re)
 - [YouTube — loi binomiale, première](https://www.youtube.com/results?search_query=loi+binomiale+premi%C3%A8re+cours)
 - [YouTube — coefficients binomiaux et triangle de Pascal](https://www.youtube.com/results?search_query=coefficient+binomial+triangle+de+pascal)

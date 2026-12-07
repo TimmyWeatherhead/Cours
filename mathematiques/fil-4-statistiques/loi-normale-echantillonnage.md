@@ -507,8 +507,8 @@ print("δ =", round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 4), "mm")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Intervalle de fluctuation asymptotique](https://youtu.be/k_Q2FN07jQ0)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Prendre une décision avec un intervalle de fluctuation](https://youtu.be/QZ0YFthGI0Y)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Intervalle de fluctuation asymptotique](https://youtu.be/k_Q2FN07jQ0)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Prendre une décision avec un intervalle de fluctuation](https://youtu.be/QZ0YFthGI0Y)
 - [YouTube — loi normale, cours](https://www.youtube.com/results?search_query=loi+normale+cours+BUT+statistiques)
 - [YouTube — loi normale centrée réduite et standardisation](https://www.youtube.com/results?search_query=loi+normale+centr%C3%A9e+r%C3%A9duite+standardisation)
 - [YouTube — échantillonnage et moyenne d'un échantillon](https://www.youtube.com/results?search_query=%C3%A9chantillonnage+moyenne+%C3%A9chantillon+sigma+racine+n)

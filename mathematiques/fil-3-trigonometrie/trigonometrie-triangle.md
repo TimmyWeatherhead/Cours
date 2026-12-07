@@ -494,9 +494,9 @@ print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Trigonométrie : tout le cours en vidéo](https://youtu.be/DfgUYXB5_jg)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer un angle avec cosinus, sinus ou tangente](https://youtu.be/md7hgVVKVI0)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer une longueur avec cosinus, sinus ou tangente](https://youtu.be/BscM5Iti3zI)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Trigonométrie : tout le cours en vidéo](https://youtu.be/DfgUYXB5_jg)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer un angle avec cosinus, sinus ou tangente](https://youtu.be/md7hgVVKVI0)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une longueur avec cosinus, sinus ou tangente](https://youtu.be/BscM5Iti3zI)
 - [Yvan Monka — Cosinus, sinus, tangente (3ème)](https://www.youtube.com/results?search_query=yvan+monka+cosinus+sinus+tangente+3%C3%A8me)
 - [YouTube — décomposer une force sur un plan incliné](https://www.youtube.com/results?search_query=d%C3%A9composer+une+force+plan+inclin%C3%A9)
 - [Ilemaths — exercices de trigonométrie](https://www.ilemaths.net/)

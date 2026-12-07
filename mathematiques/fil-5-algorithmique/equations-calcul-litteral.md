@@ -475,8 +475,8 @@ print(f"diamètre minimal : {1000 * Vc / (pi * N_max):.2f} mm")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Utiliser une expression littérale](https://youtu.be/FOSVfFdDi7w)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Réduire une expression](https://youtu.be/qEUb4IU-HiY)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Utiliser une expression littérale](https://youtu.be/FOSVfFdDi7w)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Réduire une expression](https://youtu.be/qEUb4IU-HiY)
 - [YouTube — équations du premier degré, 3ème, cours et exemples](https://www.youtube.com/results?search_query=%C3%A9quations+premier+degr%C3%A9+3%C3%A8me+cours)
 - [YouTube — vitesse de coupe et fréquence de rotation](https://www.youtube.com/results?search_query=vitesse+de+coupe+fr%C3%A9quence+de+rotation+usinage)
 - [Mathovore — Équations](https://www.mathovore.fr/equations-3eme.php)
