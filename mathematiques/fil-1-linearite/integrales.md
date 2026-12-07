@@ -470,9 +470,9 @@ print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calcul intégral : tout le cours en vidéo](https://youtu.be/pFKzXZrMVxs)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Déterminer une intégrale par calcul d'aire](https://youtu.be/jkxNKkmEXZA)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer une intégrale à partir d'une primitive](https://youtu.be/Z3vKJJE57Uw)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calcul intégral : tout le cours en vidéo](https://youtu.be/pFKzXZrMVxs)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer une intégrale par calcul d'aire](https://youtu.be/jkxNKkmEXZA)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une intégrale à partir d'une primitive](https://youtu.be/Z3vKJJE57Uw)
 - [YouTube — intégrale et aire sous la courbe, terminale](https://www.youtube.com/results?search_query=int%C3%A9grale+aire+sous+la+courbe+terminale)
 - [YouTube — primitives, terminale](https://www.youtube.com/results?search_query=primitives+terminale+cours)
 - [YouTube — valeur moyenne d'une fonction](https://www.youtube.com/results?search_query=valeur+moyenne+fonction+int%C3%A9grale+terminale)

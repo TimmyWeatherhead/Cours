@@ -422,7 +422,7 @@ print(f"trou palpé, repère pièce : ({piece.real:.2f} ; {piece.imag:.2f})")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Passer de la forme trigonométrique à la forme algébrique](https://youtu.be/kmb3-hNiBq8)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Passer de la forme trigonométrique à la forme algébrique](https://youtu.be/kmb3-hNiBq8)
 - [YouTube — forme exponentielle d'un nombre complexe](https://www.youtube.com/results?search_query=forme+exponentielle+nombre+complexe+terminale)
 - [YouTube — rotation et nombres complexes](https://www.youtube.com/results?search_query=rotation+nombres+complexes+terminale)
 - [YouTube — changement de repère en mécanique](https://www.youtube.com/results?search_query=changement+de+rep%C3%A8re+m%C3%A9canique+rotation)

@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1644 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1649 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 257 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 262 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
@@ -149,7 +149,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Texte alternatif avec crochets et graphes au pluriel | — |
 | Exercice sans solution | `maths-solution` |
 
-### « Ce qu'il faut retenir », antisèche, ressources (7)
+### « Ce qu'il faut retenir », antisèche, ressources (11)
 
 | Test | Code vérifié |
 |---|---|
@@ -160,6 +160,10 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Annuaire pas en dernière ligne | `maths-ressources` |
 | Vidéo dans le corps du cours | `maths-video` |
 | Vidéo intégrée | `maths-video` |
+| Ressources sans vidéo choisie (seulement des recherches YouTube) : avertissement. | `maths-video-choisie` |
+| Vidéo choisie sans « Vidéo — Auteur » : non reconnue. | `maths-video-choisie` |
+| Vidéo choisie hébergée par l'Université de Lille (Exo7, Lille.Pod) : reconnue. | — |
+| Vidéo choisie hébergée ailleurs que sur YouTube ou Lille.Pod : non reconnue. | `maths-video-choisie` |
 
 ### Mise en forme des formules (7)
 
@@ -277,11 +281,12 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
 | Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
 
-### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (29)
+### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (30)
 
 | Test | Code vérifié |
 |---|---|
 | Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change. | — |
+| Agents IA : ajouter une vidéo choisie dans « Ressources et liens » (lien externe que les agents ne relisent pas) ne change pas l'empreinte ; changer une recherche YouTube la change. | — |
 | Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours. | — |
 | Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité. | — |
 | Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé. | `agents` |

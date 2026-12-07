@@ -142,6 +142,8 @@ REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(enc
 JOURNAL_FILE = AGENTS['journal']
 FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
 FINGERPRINT_IGNORED_FIELDS = tuple(AGENTS['fingerprint_ignored_fields'])
+#: Lines that do not count in a course's fingerprint (chosen videos: external links no agent reviews).
+FINGERPRINT_IGNORED_LINES = re.compile(AGENTS['fingerprint_ignored_lines'].encode())
 AGENT_FIELDS = AGENTS['required_fields']
 DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
 ORIGIN_FIELDS = AGENTS['origin_fields']
@@ -822,7 +824,7 @@ class MathsChapter:
         if not filled or filled[-1][1].strip() != '- ' + directory:
             self.error('maths-ressources', filled[-1][0] if filled else n, f'la dernière ligne doit être le lien vers l\'annuaire : « - {directory} »')
         if not any(CHOSEN_VIDEO.match(l.strip()) for _k, l in filled):
-            self.warning('maths-video-choisie', n, 'ajouter au moins une vidéo choisie : « - [Vidéo — Auteur : sujet](https://youtu.be/…) », en plus des recherches YouTube')
+            self.warning('maths-video-choisie', n, 'ajouter au moins une vidéo choisie : « - [Vidéo — Auteur : sujet](https://youtu.be/…) » (YouTube ou Exo7 sur Lille.Pod), en plus des recherches YouTube')
 
     def check_videos(self) -> None:
         """Videos only as links, at the end of the course."""
@@ -1547,13 +1549,15 @@ def content_fingerprint(content: bytes) -> str:
 
 
 def without_ignored_fields(content: bytes) -> bytes:
-    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS (a course without them is unchanged)."""
+    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS and the lines of FINGERPRINT_IGNORED_LINES (a course without them is unchanged)."""
     lines = content.split(b'\n')
-    if not lines or lines[0].strip() != b'---':
-        return content
-    end = next((i for i, line in enumerate(lines[1:], 1) if line.strip() == b'---'), 0)
+    has_header = bool(lines) and lines[0].strip() == b'---'
+    end = next((i for i, line in enumerate(lines[1:], 1) if line.strip() == b'---'), 0) if has_header else 0
     prefixes = tuple(f'{field}:'.encode() for field in FINGERPRINT_IGNORED_FIELDS)
-    kept = [line for i, line in enumerate(lines) if not (0 < i < end and line.startswith(prefixes))]
+    kept = [
+        line for i, line in enumerate(lines)
+        if not (0 < i < end and line.startswith(prefixes)) and not FINGERPRINT_IGNORED_LINES.match(line.strip())
+    ]
     return b'\n'.join(kept)
 
 
