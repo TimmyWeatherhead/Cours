@@ -20,31 +20,34 @@ flowchart TB
         N2["Dynamique du solide<br/>BUT 1"]
     end
     subgraph F3["Fil 3"]
-        N3["Énergétique<br/>BUT 2"]
+        N3["Poulies, palans et<br/>transmissions par courroie<br/>BUT 1"]
+        N4["Énergétique<br/>BUT 2"]
     end
     subgraph F5["Fil 5"]
-        N4["Moteurs électriques et<br/>chaîne d'énergie<br/>BUT 1"]
-        N5["Asservissements et régulation<br/>BUT 2"]
+        N5["Moteurs électriques et<br/>chaîne d'énergie<br/>BUT 1"]
+        N6["Asservissements et régulation<br/>BUT 2"]
     end
     subgraph F6["Fil 6"]
-        N6["Chaleur et transferts thermiques<br/>BUT 1"]
-        N7["Incertitude thermique de mesure<br/>BUT 2"]
+        N7["Chaleur et transferts thermiques<br/>BUT 1"]
+        N8["Incertitude thermique de mesure<br/>BUT 2"]
     end
     subgraph F7["Fil 7"]
-        N8["Puissance hydraulique et vérins<br/>BUT 1"]
+        N9["Puissance hydraulique et vérins<br/>BUT 1"]
     end
     N1 --> N2
-    N4 --> N5
-    N6 --> N7
+    N3 --> N4
+    N5 --> N6
+    N7 --> N8
     click N0 href "../fil-1-forces-equilibre/statique-solide-liaisons.md"
     click N1 href "../fil-2-mouvement/cinematique-point-solide.md"
     click N2 href "../fil-2-mouvement/dynamique-solide.md"
-    click N3 href "../fil-3-energie-puissance/energetique-bilans-puissance.md"
-    click N4 href "../fil-5-electricite-signaux/electromecanique-moteurs.md"
-    click N5 href "../fil-5-electricite-signaux/asservissements.md"
-    click N6 href "../fil-6-thermique/chaleur-transferts.md"
-    click N7 href "../fil-6-thermique/incertitude-thermique-mesure.md"
-    click N8 href "../fil-7-fluides/puissance-hydraulique-verins.md"
+    click N3 href "../fil-3-energie-puissance/poulies-palans-courroies.md"
+    click N4 href "../fil-3-energie-puissance/energetique-bilans-puissance.md"
+    click N5 href "../fil-5-electricite-signaux/electromecanique-moteurs.md"
+    click N6 href "../fil-5-electricite-signaux/asservissements.md"
+    click N7 href "../fil-6-thermique/chaleur-transferts.md"
+    click N8 href "../fil-6-thermique/incertitude-thermique-mesure.md"
+    click N9 href "../fil-7-fluides/puissance-hydraulique-verins.md"
 ```
 
 # Statique du solide (F113) : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
@@ -82,6 +85,18 @@ $$V = R \, \omega$$
 $$\sum M_\Delta = J_\Delta \, \ddot{\theta}$$
 
 - **Exercice pivot, le démarrage d'une broche de tour** : Avec la pièce de 120 mm, 11,7 N·m suffisent ($< 15$ N·m) ; avec celle de 240 mm, il faudrait 61,9 N·m, et le moteur met 8,3 s.
+
+# Poulies, palans et transmissions par courroie *(fil 3, BAC+1)*
+
+- **Cours** : [Poulies, palans et transmissions par courroie](../fil-3-energie-puissance/poulies-palans-courroies.md)
+- **Vient de** : [puissance et rendement](../fil-3-energie-puissance/puissance-rendement.md) (Tle), [travail d'une force](../fil-3-energie-puissance/travail-energie.md) (1ère), [cinématique du point et du solide](../fil-2-mouvement/cinematique-point-solide.md) (BUT)
+- **Outil maths** : [suites](../../mathematiques/fil-1-linearite/suites-limites.md) (somme géométrique), [exponentielle](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md)
+- **Sert à** : [bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) (BUT)
+- **Formule clé** :
+
+$$F = P / n \qquad N_2 / N_1 = d_1 / d_2$$
+
+- **Exercice pivot, le palan électrique de l'atelier** : Le câble tire 2 607 N ; une poulie menée de 315 mm donne 5,98 m/min ; le moteur doit fournir 602 W, donc on installe le moteur de 0,75 kW.
 
 # Moteurs électriques et chaîne d'énergie *(fil 5, BAC+1)*
 
@@ -122,7 +137,7 @@ $$P = p \times Q$$
 # Énergétique (F314) : bilans de puissance et choix d'un moteur *(fil 3, BAC+2)*
 
 - **Cours** : [Énergétique (F314) : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md)
-- **Vient de** : [puissance et rendement](../fil-3-energie-puissance/puissance-rendement.md) (Tle), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT)
+- **Vient de** : [puissance et rendement](../fil-3-energie-puissance/puissance-rendement.md) (Tle), [poulies, palans et courroies](../fil-3-energie-puissance/poulies-palans-courroies.md) (BUT), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT)
 - **Outil maths** : [intégrales](../../mathematiques/fil-1-linearite/integrales.md)
 - **Sert à** : choix des motorisations, audit énergétique d'un atelier, coût de revient d'une pièce
 - **Formule clé** :
