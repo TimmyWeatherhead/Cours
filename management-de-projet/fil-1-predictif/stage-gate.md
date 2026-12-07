@@ -2,6 +2,7 @@
 titre: Stage-Gate : décider go, kill ou recycle aux portes du développement produit
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, stage-gate, innovation, portefeuille]
 ordre: 5
 resume: Le processus Stage-Gate découpe le développement d'un nouveau produit en stages séparés par des portes de décision. On apprend à chiffrer les critères de passage, à lire l'entonnoir du portefeuille et à arbitrer entre projets concurrents à budget fixé.

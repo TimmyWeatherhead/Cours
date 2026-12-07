@@ -2,6 +2,7 @@
 titre: Risques et incertitudes : payer l'imprévu avant qu'il n'arrive
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, risques, incertitude]
 ordre: 3
 resume: Le registre des risques chiffre chaque menace identifiée (probabilité × impact), l'espérance monétaire (EMV) dimensionne la réserve pour imprévus et les quatre réponses (éviter, réduire, transférer, accepter) font baisser l'exposition. Le cours distingue aussi les deux réserves du PMBOK et le suivi mensuel du registre.

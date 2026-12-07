@@ -2,6 +2,7 @@
 titre: Trigonométrie dans le triangle rectangle : cosinus, sinus, tangente
 niveau: debutant
 classe: 3ème
+filiere: [collège]
 tags: [3eme, cosinus, sinus, tangente, angle, triangle rectangle, force inclinée]
 ordre: 1
 resume: Dans un triangle rectangle, le cosinus, le sinus et la tangente d'un angle aigu relient cet angle aux longueurs des côtés. On s'en sert pour calculer une longueur, retrouver un angle à la calculatrice et partager une force inclinée en deux parts.

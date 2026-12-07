@@ -2,6 +2,7 @@
 titre: Cycle de vie d'un projet : les phases avant les méthodes
 niveau: debutant
 classe: BAC+1
+filiere: [BUT]
 tags: [transversal, cycle-de-vie, fondamentaux]
 ordre: 1
 resume: Les quatre phases universelles d'un projet, de la première idée au bilan de fin : ce qui s'y fait, ce qui s'y décide, qui entre et qui sort de l'équipe. Ce chapitre pose le vocabulaire (projet, programme, portefeuille, phase, jalon, livrable) sur lequel tout le fil prédictif se construit.

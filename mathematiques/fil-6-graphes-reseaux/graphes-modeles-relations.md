@@ -2,6 +2,7 @@
 titre: Modéliser des relations avec des graphes : sommets, arêtes, degrés
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, maths expertes, graphes, sommets, arêtes, degrés, modélisation]
 ordre: 1
 resume: Un graphe remplace de longues phrases par des points et des traits. En comptant les traits qui touchent chaque point, on repère l'élément central d'un atelier ou d'un montage, et on vérifie un comptage en deux secondes.
