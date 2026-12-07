@@ -7,7 +7,7 @@ ordre: 2
 resume: Pour un fluide parfait et incompressible en écoulement permanent, la quantité p + ρ v² / 2 + ρ g z se conserve le long d'une ligne de courant ; divisée par ρ g, c'est la charge H, en mètres. Une section étroite accélère le fluide et fait baisser sa pression. Le théorème donne la vitesse d'un jet, v = √(2 g h), le débit d'un Venturi, la vitesse mesurée par un tube de Pitot, et la hauteur qu'une pompe doit fournir, P = ρ g Q H_m.
 ---
 
-> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [forces de pression sur les parois](forces-pression-parois.md) (BUT), [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), [énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère) · outil maths : [racine carrée et fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) · **Sert à** : les fluides réels et les pertes de charge (BUT), le choix d'une pompe
+> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [forces de pression sur les parois](forces-pression-parois.md) (BUT), [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), [énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère) · outil maths : [racine carrée et fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) · **Sert à** : [les fluides réels et les pertes de charge](pertes-de-charge-fluides-reels.md) (BUT), le choix d'une pompe
 
 # Ce que la notion représente
 

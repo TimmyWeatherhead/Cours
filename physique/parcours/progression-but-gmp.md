@@ -37,12 +37,14 @@ flowchart TB
     subgraph F8["Fil 8"]
         N10["Forces de pression<br/>sur les parois<br/>BUT 1"]
         N11["Écoulement d'un fluide parfait<br/>BUT 2"]
+        N12["Écoulement d'un fluide réel<br/>BUT 2"]
     end
     N1 --> N2
     N3 --> N4
     N5 --> N6
     N7 --> N8
     N10 --> N11
+    N11 --> N12
     click N0 href "../fil-1-forces-equilibre/statique-solide-liaisons.md"
     click N1 href "../fil-2-mouvement/cinematique-point-solide.md"
     click N2 href "../fil-2-mouvement/dynamique-solide.md"
@@ -55,6 +57,7 @@ flowchart TB
     click N9 href "../fil-7-fluides/puissance-hydraulique-verins.md"
     click N10 href "../fil-8-mecanique-fluides/forces-pression-parois.md"
     click N11 href "../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md"
+    click N12 href "../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md"
 ```
 
 # Statique du solide (F113) : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
@@ -194,9 +197,21 @@ $$u = a / \sqrt{3}$$
 - **Cours** : [Écoulement d'un fluide parfait : théorème de Bernoulli](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md)
 - **Vient de** : [forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) (BUT), [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), [énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère)
 - **Outil maths** : [racine carrée et fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md)
-- **Sert à** : les fluides réels et les pertes de charge (BUT), le choix d'une pompe
+- **Sert à** : [les fluides réels et les pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md) (BUT), le choix d'une pompe
 - **Formule clé** :
 
 $$p + \rho v^2 / 2 + \rho g z = \text{cste}$$
 
 - **Exercice pivot, l'arrosage centralisé de l'atelier** : La pompe débite 72,4 L/min sous 9,84 m de hauteur manométrique ; elle absorbe 212 W, donc on installe le moteur de 0,25 kW. Les pertes de charge du cours suivant augmenteront encore ce besoin.
+
+# Écoulement d'un fluide réel : nombre de Reynolds et pertes de charge *(fil 8, BAC+2)*
+
+- **Cours** : [Écoulement d'un fluide réel : nombre de Reynolds et pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md)
+- **Vient de** : [Bernoulli pour un fluide parfait](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md) (BUT), [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT)
+- **Outil maths** : [logarithme décimal](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md)
+- **Sert à** : le choix d'une pompe sur un réseau réel, les efforts sur les coudes et les jets (BAC+3)
+- **Formule clé** :
+
+$$\Delta h = \lambda \frac{L}{D} \frac{v^2}{2 g}$$
+
+- **Exercice pivot, l'arrosage centralisé, en fluide réel** : Les pertes de charge portent la hauteur manométrique de 9,84 m à 13,52 m ; la pompe absorbe 291 W, plus que les 0,25 kW choisis en fluide parfait : on installe le moteur de 0,37 kW.
