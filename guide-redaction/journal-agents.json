@@ -36481,6 +36481,16 @@
         "fingerprint": "7fc9c2406a14",
         "invariants": "74993fdd1420",
         "drawings": "8fa3d3f20247"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche relue à l'écran après l'ajout du lien vers la statique des fluides (fil 7) dans le bandeau : 10 dessins inchangés, valeurs conformes au texte (1 963,5 mm², 1 178 N, 18 850 N, 56,4 mm, 990 et 1 682 N)",
+        "fingerprint": "9a59f537c97d",
+        "invariants": "ebe04e135fde",
+        "drawings": "e107cf2650d3"
       }
     ],
     "physique/fil-4-matiere-contrainte/hooke-traction.md": [
@@ -36625,6 +36635,18 @@
         "fingerprint": "b1443bfb208f",
         "invariants": "bf1c30a23be2",
         "drawings": "698023b6ed41"
+      }
+    ],
+    "physique/fil-7-fluides/puissance-hydraulique-verins.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins relus à l'écran : analogie effort × flux (1 kW), diagramme p-Q 3 kW, flux de puissance 962 → 533 W (144, 105, 180 W), droites P = pQ/600 (1,67 ; 8,33 ; 20 kW), étrangleur et limiteur (4,17 + 0,83 + 3 = 8 kW), centrale, flux 1 674 → 800 W (251, 353, 270 W) ; perte de charge 4,5 bar ajoutée au dessin ; étiquettes 1,67 kW et pompe déplacées ; erreurs de la source corrigées (contre-pression, pertes, force × 4 pour Ø 200, piège du petit vérin)",
+        "fingerprint": "21d01eb6107f",
+        "invariants": "a8b7f15a0b94",
+        "drawings": "8f59d23ffba7"
       }
     ]
   }
