@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple travaillé, à l'échelle : plat de 200 mm × 50 mm, épaisseur 10 mm, maillé par deux triangles (éléments 1 et 2, nœuds 1 à 4) ; nœud 1 articulé (u = v = 0), nœud 4 sur un appui qui bloque seulement u ; F/2 = 2 452,5 N aux nœuds 2 et 3, dans le sens réel ; en tirets, la déformée amplifiée 3 000 fois : u = 0,00934 mm aux nœuds 2 et 3, σxx = 9,81 MPa dans les deux éléments</title>
+<rect x="1" y="1" width="938" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="130.0,300.0 650.0,300.0 650.0,170.0 130.0,170.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="130.0" y1="300.0" x2="650.0" y2="170.0" stroke="#2563eb" stroke-width="2"/>
+<polyline points="130.0,300.0 722.9,300.0 722.9,175.5 130.0,175.5 130.0,300.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<line x1="130.0" y1="300.0" x2="722.9" y2="175.5" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="8 5"/>
+<polygon points="130.0,302.0 116.0,322.0 144.0,322.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="130.0" cy="302.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="110.0" y="322.0" width="40.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="110.0" y1="322.0" x2="150.0" y2="322.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="130.0,170.0 112.0,157.0 112.0,183.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="106.0" cy="163.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="106.0" cy="177.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<line x1="100.0" y1="148.0" x2="100.0" y2="192.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="90.0" y="148.0" width="10.0" height="44.0" fill="url(#hatch)" stroke="none"/>
+<line x1="726.9" y1="300.0" x2="788.9" y2="300.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="734.9" y="326.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F/2 = 2 452,5 N</text>
+<line x1="726.9" y1="175.5" x2="788.9" y2="175.5" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="734.9" y="163.5" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F/2 = 2 452,5 N</text>
+<circle cx="96.0" cy="314.0" r="10" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="96.0" y="318.5" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<circle cx="664.0" cy="326.0" r="10" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="664.0" y="330.5" font-size="12" fill="#1f2937" text-anchor="middle">2</text>
+<circle cx="648.0" cy="152.0" r="10" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="648.0" y="156.5" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<circle cx="146.0" cy="154.0" r="10" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="146.0" y="158.5" font-size="12" fill="#1f2937" text-anchor="middle">4</text>
+<rect x="468.7" y="247.7" width="16.0" height="18.0" rx="0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="476.7" y="261.2" font-size="12" fill="#7c3aed" text-anchor="middle">1</text>
+<rect x="295.3" y="204.3" width="16.0" height="18.0" rx="0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="303.3" y="217.8" font-size="12" fill="#7c3aed" text-anchor="middle">2</text>
+<line x1="130.0" y1="330.0" x2="130.0" y2="368.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="650.0" y1="330.0" x2="650.0" y2="368.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="131.0" y1="362.0" x2="649.0" y2="362.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="middle">200 mm</text>
+<line x1="68.0" y1="171.0" x2="68.0" y2="299.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="end">50 mm</text>
+<line x1="60.0" y1="405.0" x2="98.0" y2="405.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="60.0" y1="405.0" x2="60.0" y2="367.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="410.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="359.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">plat 200 × 50 mm, épaisseur 10 mm, acier S235</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="66.0" font-size="14" fill="#dc2626" text-anchor="middle">tirets rouges : déformée amplifiée × 3 000</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="middle">u2 = u3 = 0,00934 mm ; σxx = 9,81 MPa dans les éléments 1 et 2</text>
+</svg>
