@@ -48,6 +48,6 @@
   <text x="740" y="462" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">Option B : −10 JH en moyenne,</text>
   <text x="740" y="482" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="4" paint-order="stroke">pire cas 70 contre 85</text>
 
-  <text x="30" y="480" font-size="12" font-style="italic" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">La PoC ne change pas le scénario favorable :</text>
-  <text x="30" y="498" font-size="12" font-style="italic" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">elle plafonne le scénario défavorable.</text>
+  <text x="30" y="480" font-size="12" font-style="italic" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">Si tout va bien, la PoC coûte 10 JH de plus (70 contre 60) ;</text>
+  <text x="30" y="498" font-size="12" font-style="italic" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">si tout va mal, elle en économise 30 (55 contre 85).</text>
 </svg>
