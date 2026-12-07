@@ -323,37 +323,41 @@ $$F = \frac{f\,P}{\cos\theta + f\sin\theta}$$
 
 $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}{1{,}016} = 57{,}93 \text{ N}$$
 
-**Angle optimal.** $F$ est minimale quand son dénominateur est maximal. On pose :
+**Angle optimal.** $F$ est minimale quand son dénominateur est maximal.
 
-$$D(\theta) = \cos\theta + f\sin\theta$$
+:::: calcul Angle qui rend la traction minimale
+- [3] On étudie le dénominateur, fonction de l'angle :
 
-On dérive, sachant que la dérivée de $\cos$ est $-\sin$ et celle de $\sin$ est $\cos$ :
+  $$D(\theta) = \cos\theta + f\sin\theta$$
 
-$$D'(\theta) = -\sin\theta + f\cos\theta$$
+- [4] La dérivée de $\cos$ est $-\sin$, celle de $\sin$ est $\cos$, et $f$ est une constante.
+- [2] La dérivée de $D$ est :
 
-On cherche l'angle où la dérivée s'annule :
+  $$D'(\theta) = -\sin\theta + f\cos\theta$$
 
-$$-\sin\theta + f\cos\theta = 0 \quad \text{soit} \quad \sin\theta = f\cos\theta$$
+- [3] Le maximum est atteint là où la dérivée s'annule :
 
-On divise les deux membres par $\cos\theta$, non nul entre 0° et 90° :
+  $$-\sin\theta + f\cos\theta = 0 \quad \text{soit} \quad \sin\theta = f\cos\theta$$
 
-$$\tan\theta = f \quad \text{soit} \quad \theta = \varphi = \arctan 0{,}3 \approx 16{,}7°$$
+- [4] On divise les deux membres par $\cos\theta$, non nul entre 0° et 90°.
+- [2] L'angle cherché est l'angle de frottement :
 
-On calcule $D(\varphi)$ en remplaçant $f$ par $\tan\varphi$, puis en mettant au même dénominateur :
+  $$\tan\theta = f \quad \text{soit} \quad \theta = \varphi = \arctan 0{,}3 \approx 16{,}7°$$
 
-$$D(\varphi) = \cos\varphi + \frac{\sin\varphi}{\cos\varphi} \, \sin\varphi = \frac{\cos^2\varphi + \sin^2\varphi}{\cos\varphi} = \frac{1}{\cos\varphi}$$
+- [4] On remplace $f$ par $\tan\varphi = \dfrac{\sin\varphi}{\cos\varphi}$, puis on met au même dénominateur :
 
-On utilise la relation trigonométrique suivante, avec $\cos\varphi > 0$ :
+  $$D(\varphi) = \cos\varphi + \frac{\sin\varphi}{\cos\varphi} \, \sin\varphi = \frac{\cos^2\varphi + \sin^2\varphi}{\cos\varphi} = \frac{1}{\cos\varphi}$$
 
-$$1 + \tan^2\varphi = \frac{1}{\cos^2\varphi} \quad \text{donc} \quad \frac{1}{\cos\varphi} = \sqrt{1 + \tan^2\varphi}$$
+- [4] Avec $\cos\varphi > 0$, la relation $1 + \tan^2\varphi = \dfrac{1}{\cos^2\varphi}$ donne $\dfrac{1}{\cos\varphi} = \sqrt{1 + \tan^2\varphi}$.
+- [3] On remplace $\tan\varphi$ par $f$ :
 
-On remplace $\tan\varphi$ par $f$ :
+  $$D(\varphi) = \sqrt{1 + f^2}$$
 
-$$D(\varphi) = \sqrt{1 + f^2}$$
+- [1] On reporte dans l'expression de $F$ :
 
-On reporte dans l'expression de $F$ :
+  $$F_{\min} = \frac{f\,P}{\sqrt{1 + f^2}}$$
 
-$$F_{\min} = \frac{f\,P}{\sqrt{1 + f^2}}$$
+::::
 
 Application numérique :
 
