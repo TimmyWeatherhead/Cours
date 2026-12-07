@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Répartition linéaire de la contrainte normale σ = −M_fz y / I_Gz dans une section, pour M_fz positif : nulle sur la fibre neutre (tirets), qui passe par G ; compression en haut (rouge), traction en bas (vert) ; à gauche, section rectangulaire symétrique, les deux extrêmes valent ±M_fz v/I_Gz ; à droite, section en T non symétrique, v₁ ≠ v₂ : la fibre la plus éloignée de G porte la plus grande contrainte</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">section symétrique</text>
+<rect x="50.0" y="120.0" width="60.0" height="160.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="80.0" cy="200.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<line x1="18.0" y1="200.0" x2="365.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="240.0" y1="294.0" x2="240.0" y2="98.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.0" y="98.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">y</text>
+<line x1="28.0" y1="121.0" x2="28.0" y2="199.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="28.0" y1="201.0" x2="28.0" y2="279.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="24.0" y1="120.0" x2="40.0" y2="120.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="24.0" y1="280.0" x2="68.0" y2="280.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="24.0" y="165.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">v</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="24.0" y="245.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">v</text>
+<polygon points="240.0,200.0 180.0,120.0 240.0,120.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="240.0,200.0 300.0,280.0 240.0,280.0" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-linejoin="round"/>
+<line x1="240.0" y1="173.6" x2="222.2" y2="173.6" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="240.0" y1="226.4" x2="257.8" y2="226.4" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="240.0" y1="147.2" x2="202.4" y2="147.2" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="240.0" y1="252.8" x2="277.6" y2="252.8" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="240.0" y1="120.0" x2="182.0" y2="120.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="240.0" y1="280.0" x2="298.0" y2="280.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="108.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">σ = −M v / I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="296.0" y="306.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">σ = +M v / I</text>
+<line x1="388.0" y1="30.0" x2="388.0" y2="400.0" stroke="#e5e7eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">section en T</text>
+<polygon points="425.0,150.0 565.0,150.0 565.0,174.0 506.0,174.0 506.0,310.0 484.0,310.0 484.0,174.0 425.0,174.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="495.0" cy="200.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="503.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<line x1="433.0" y1="200.0" x2="745.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="620.0" y1="324.0" x2="620.0" y2="128.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628.0" y="128.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">y</text>
+<line x1="408.0" y1="151.0" x2="408.0" y2="199.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="408.0" y1="201.0" x2="408.0" y2="309.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="404.0" y1="150.0" x2="425.0" y2="150.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="404.0" y1="310.0" x2="483.0" y2="310.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.0" y="180.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">v₁</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.0" y="260.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">v₂</text>
+<polygon points="620.0,200.0 582.5,150.0 620.0,150.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="620.0,200.0 702.5,310.0 620.0,310.0" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-linejoin="round"/>
+<line x1="620.0" y1="183.5" x2="609.6" y2="183.5" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="620.0" y1="236.3" x2="645.2" y2="236.3" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="620.0" y1="167.0" x2="597.2" y2="167.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="620.0" y1="272.6" x2="672.5" y2="272.6" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="620.0" y1="150.0" x2="584.5" y2="150.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="620.0" y1="310.0" x2="700.5" y2="310.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574.5" y="142.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">σ = −M v₁ / I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692.5" y="336.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">σ = +M v₂ / I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="404.0" font-size="13" fill="#1f2937" text-anchor="middle">tirets : fibre neutre, σ = 0 ; M = Mfz &gt; 0, I = IGz</text>
+</svg>

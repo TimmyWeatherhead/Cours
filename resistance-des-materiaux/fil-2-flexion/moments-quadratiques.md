@@ -1,0 +1,754 @@
+---
+titre: Moments quadratiques : la forme de la section compte
+niveau: avance
+classe: BAC+1
+tags: [but-gmp, R2.02, moment quadratique, Huygens, section, profilé, module de flexion]
+ordre: 2
+resume: À aire égale, une poutre résiste d'autant mieux à la flexion que sa matière est loin de l'axe. Le moment quadratique I_Gz = ∫ y² dS mesure cet éloignement ; on le calcule pour le rectangle (b h³/12) et le disque (π d⁴/64), puis pour les sections composées grâce au théorème de Huygens. On en tire le module de flexion W_el = I_Gz/v et l'on apprend à lire un catalogue de profilés IPE.
+---
+
+> **Fil rouge 2 (flexion)** · **Vient de** : [torsion](../fil-1-bases/torsion.md) (moment quadratique polaire), [efforts tranchants et moments fléchissants](efforts-tranchants-moments-flechissants.md) · outil maths : [calcul intégral](../../mathematiques/fil-1-linearite/calcul-integral.md) · **Sert à** : [contraintes normales en flexion](contraintes-flexion.md), [déformée et flèche](deformee-fleche.md), flambement (fil 4)
+
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.02 « Dimensionnement des structures » (caractéristiques des sections : centre de gravité, moment quadratique, théorème de Huygens, module de flexion ; choix d'un profilé) ; repère : fiche F112 « RDM » du PPN du DUT GMP 2010
+
+# Ce que la notion représente
+
+## Une règle plie à plat, pas sur la tranche
+
+Prenez une règle en acier de 30 mm × 3 mm et appuyez au milieu. Posée à plat, elle plie sous le doigt. Posée sur la tranche, on dit **sur chant**, elle ne bouge presque pas.
+
+La matière est la même, l'aire aussi : 90 mm². Seule change la **position de la matière** par rapport à l'axe autour duquel la section tourne quand la poutre fléchit.
+
+![Une règle de 30 mm × 3 mm, même aire S = 90 mm² : 1. posée à plat, I_Gz = 67,5 mm⁴ ; 2. posée sur chant, I_Gz = 6 750 mm⁴, 100 fois plus ; l'axe z de flexion est horizontal et passe par G](img/mqu-regle.svg)
+
+::: facile
+Une règle à plat plie facilement.
+La même règle sur la tranche ne plie presque pas.
+La matière est la même, l'aire aussi.
+Ce qui change : où est la matière.
+Loin de l'axe, elle aide beaucoup plus.
+:::
+
+## L'axe de flexion et la distance à cet axe
+
+Dans le [cours sur les efforts](efforts-tranchants-moments-flechissants.md), le bras de la potence porte un moment fléchissant $M_{fz}$, porté par $\vec{z}$. Sous ce moment, chaque section droite tourne autour de l'axe $(G, \vec{z})$, horizontal, qui passe par son centre de gravité $G$.
+
+Une **fibre**, mince filet de matière parallèle à la ligne moyenne, placée à la hauteur $y$ au-dessus de cet axe, s'allonge ou se raccourcit d'autant plus que $y$ est grand. Elle résiste donc d'autant plus. Son effet compte même deux fois : une fois par sa déformation, une fois par son bras de levier. D'où le carré $y^2$.
+
+::: facile
+La section tourne autour d'un axe horizontal z.
+Cet axe passe par G, le centre de gravité.
+Une fibre loin de l'axe s'allonge beaucoup.
+Elle a aussi un grand bras de levier.
+D'où le carré de la distance, y².
+:::
+
+## Un nombre qui résume la forme : le moment quadratique
+
+On découpe la section en petits morceaux d'aire $dS$. Chacun apporte $y^2\,dS$ ; on fait la somme sur toute la section. Ce nombre s'appelle le **moment quadratique** de la section par rapport à l'axe $(G, \vec{z})$, noté $I_{Gz}$, en mm⁴.
+
+Pour la règle, il passe de 67,5 mm⁴ à plat à 6 750 mm⁴ sur chant : 100 fois plus, pour la même aire. C'est pour cela que les poutres d'acier ont la forme d'un I : la matière est mise loin de l'axe, dans les **semelles**, reliées par une **âme** mince.
+
+```mermaid
+flowchart TB
+    A["Section droite<br/>de la poutre"] --> B["Centre de<br/>gravité G"]
+    B --> C["Moment quadratique<br/>I_Gz = ∫ y² dS"]
+    C --> D["Huygens :<br/>sections composées"]
+    C --> E["Module de flexion<br/>W_el = I_Gz / v"]
+    E --> F["Choix d'un profilé<br/>dans un catalogue"]
+```
+
+> **À retenir** : en flexion, ce n'est pas l'aire qui compte mais la **distance de la matière à l'axe de flexion**, au carré ; le moment quadratique $I_{Gz}$ mesure cette répartition, et un profil en I en tire le meilleur parti.
+
+::: facile
+On coupe la section en petits morceaux.
+Chaque morceau compte pour y² fois son aire.
+On additionne tout : c'est le moment quadratique I.
+Il se mesure en mm⁴.
+Une poutre en I met la matière loin de l'axe.
+:::
+
+# Les formules
+
+## Le centre de gravité d'une section composée
+
+L'axe de flexion passe par le centre de gravité $G$ : il faut donc le placer avant tout calcul. Une section composée se découpe en rectangles d'aires $S_i$, dont les centres $G_i$ sont à la hauteur $y_i$ d'une base choisie. La hauteur de $G$ est la moyenne des $y_i$, pondérée par les aires :
+
+$$y_G = \frac{\sum_i S_i\,y_i}{\sum_i S_i}$$
+
+**Ce que cela représente.**
+
+- **Données.** T renversé : semelle 100 × 10 en bas ($S_1 = 1\,000$ mm², $y_1 = 5$ mm), âme 10 × 90 au-dessus ($S_2 = 900$ mm², $y_2 = 10 + 45 = 55$ mm).
+- **Méthode.** $y_G = (S_1\,y_1 + S_2\,y_2)/(S_1 + S_2) = (1\,000 \times 5 + 900 \times 55)/1\,900$.
+- **Résultat.** $y_G = 54\,500 / 1\,900 \approx 28{,}68$ mm au-dessus de la base.
+- **Interprétation.** $G$ est entre $G_1$ et $G_2$, plus près de la semelle, dont l'aire est la plus grande. Une section symétrique a son $G$ sur l'axe de symétrie, sans calcul.
+
+![Centre de gravité d'une section en T renversé : semelle 100 × 10 en bas (S1 = 1 000 mm², G1 à y1 = 5 mm), âme 10 × 90 au-dessus (S2 = 900 mm², G2 à y2 = 55 mm) ; G est à yG = 28,68 mm de la base, plus près de la semelle](img/mqu-centre.svg)
+
+## Le moment quadratique : définition
+
+Le **moment quadratique** de la section $S$ par rapport à l'axe $(G, \vec{z})$ est la somme, sur toute la section, des petites aires $dS$ multipliées par le carré de leur distance $y$ à l'axe :
+
+$$I_{Gz} = \int_S y^2 \, dS$$
+
+**Ce que cela représente.**
+
+- **Données.** Une section quelconque et son axe $(G, \vec{z})$ ; $y$ est la distance d'un point à cet axe, en mm.
+- **Méthode.** On découpe la section en bandes parallèles à l'axe, de hauteur $dy$, où $y$ est constant : $I_{Gz} = \int y^2\,dS$, somme des $y^2\,dS$.
+- **Résultat.** Un nombre positif en mm⁴, souvent donné en cm⁴ dans les catalogues : 1 cm⁴ $= 10^4$ mm⁴.
+- **Interprétation.** Un morceau 2 fois plus loin de l'axe compte 4 fois plus : $I_{Gz}$ récompense la matière éloignée.
+
+![1. Rectangle b × h découpé en bandes horizontales : la bande à la hauteur y, d'épaisseur dy, a pour aire dS = b dy et apporte y² dS ; 2. disque : le point M est à la distance ρ de G, avec ρ² = y² + z², d'où I0 = I_Gy + I_Gz](img/mqu-bandes.svg)
+
+## Le rectangle et le disque
+
+Pour un rectangle de largeur $b$ (parallèle à l'axe) et de hauteur $h$, puis pour un disque de diamètre $d$, l'intégrale donne :
+
+$$I_{Gz} = \frac{b\,h^3}{12} \qquad I_{Gz} = \frac{\pi\,d^4}{64}$$
+
+**Ce que cela représente.**
+
+- **Données.** Règle de $b = 30$ mm et $h = 3$ mm à plat ; la même avec $b = 3$ mm et $h = 30$ mm sur chant ; disque de $d = 40$ mm.
+- **Méthode.** $I_{Gz} = 30 \times 3^3/12$, puis $I_{Gz} = 3 \times 30^3/12$, puis $I_{Gz} = \pi \times 40^4/64$.
+- **Résultat.** $I_{Gz} = 67{,}5$ mm⁴ à plat, $I_{Gz} = 6\,750$ mm⁴ sur chant, $I_{Gz} \approx 125\,664$ mm⁴ pour le disque.
+- **Interprétation.** La hauteur $h$, dans la direction de $y$, est au cube : c'est elle qui compte. La largeur $b$ n'est qu'à la puissance 1.
+
+::: demonstration
+
+**Données.** Rectangle $b \times h$ centré en $G$ ; disque de diamètre $d$ centré en $G$ ; moment quadratique polaire du disque, vu en [torsion](../fil-1-bases/torsion.md) : $I_0 = \int_S \rho^2\,dS = \pi d^4/32$.
+
+**On cherche.** $I_{Gz} = \int_S y^2\,dS$ pour chacune des deux sections.
+
+**Raisonnement.** Démonstration directe : pour le rectangle, on intègre la fonction $y \mapsto b\,y^2$ en bandes ; pour le disque, on utilise $\rho^2 = y^2 + z^2$ et la symétrie.
+
+:::: calcul Moment quadratique du rectangle et du disque
+- [3] La bande du rectangle à la hauteur $y$, d'épaisseur $dy$, a pour aire sa largeur fois son épaisseur :
+
+  $$dS = b \, dy$$
+
+- [4] Tous les points de cette bande sont à la même distance $y$ de l'axe : ils apportent tous $y^2$.
+- [3] On somme de $y = -h/2$ (bas) à $y = h/2$ (haut), en sortant la constante $b$ :
+
+  $$I_{Gz} = \int_{-h/2}^{h/2} b\,y^2 \, dy = b \left[\frac{y^3}{3}\right]_{-h/2}^{h/2}$$
+
+- [4] Une primitive de $y \mapsto y^2$ est $y \mapsto y^3/3$ ; aux bornes, $(h/2)^3 = h^3/8$ et $(-h/2)^3 = -h^3/8$.
+- [2] La différence des deux valeurs vaut $h^3/8 + h^3/8 = h^3/4$ :
+
+  $$I_{Gz} = b \times \frac{h^3}{4 \times 3}$$
+
+- [3] Disque : un point $M$ de coordonnées $(y, z)$ est à la distance $\rho$ de $G$, et Pythagore donne $\rho^2 = y^2 + z^2$. On intègre sur la section :
+
+  $$I_0 = \int_S y^2\,dS + \int_S z^2\,dS = I_{Gz} + I_{Gy}$$
+
+- [4] Le disque est inchangé par un quart de tour autour de $G$, qui échange les axes $\vec{y}$ et $\vec{z}$ : donc $I_{Gy} = I_{Gz}$.
+- [4] On en déduit $I_0 = 2\,I_{Gz}$, donc $I_{Gz} = I_0/2$, avec $I_0 = \pi d^4/32$.
+- [1] Résultat :
+
+  $$I_{Gz} = \frac{b\,h^3}{12} \qquad I_{Gz} = \frac{\pi\,d^4}{64}$$
+
+::::
+
+**Conclusion.** Rectangle : $I_{Gz} = b\,h^3/12$ ; disque : $I_{Gz} = \pi d^4/64$, la moitié du moment quadratique polaire $I_0$ ; les deux en mm⁴ avec $b$, $h$, $d$ en mm. Pour la règle sur chant, $I_{Gz} = 6\,750$ mm⁴ ; pour le disque de 40 mm, $I_{Gz} \approx 125\,664$ mm⁴.
+
+:::
+
+```python run
+import math
+
+RULER_WIDTH = 30.0       # mm
+RULER_THICKNESS = 3.0    # mm
+DIAMETER = 40.0          # mm
+flat = RULER_WIDTH * RULER_THICKNESS ** 3 / 12
+edge = RULER_THICKNESS * RULER_WIDTH ** 3 / 12
+disc = math.pi * DIAMETER ** 4 / 64
+polar = math.pi * DIAMETER ** 4 / 32
+print(f"règle à plat : I = {flat:.1f} mm⁴".replace(".", ","))
+print(f"règle sur chant : I = {edge:.0f} mm⁴")
+print(f"disque : I = {disc:.0f} mm⁴, I0 = {polar:.0f} mm⁴")
+```
+
+Pour l'arbre de 40 mm du cours de torsion, $I_0 = 251\,327$ mm⁴ et $I_{Gz} = 125\,664$ mm⁴ : on retrouve bien la moitié.
+
+## Le théorème de Huygens
+
+Une section composée est faite de rectangles dont les centres $G_i$ ne sont pas sur l'axe $(G, \vec{z})$. On connaît le moment quadratique de chaque rectangle par rapport à **son propre** axe ; il faut le transporter sur un axe $\Delta$ parallèle, à la distance $d$. Le théorème de Huygens donne :
+
+$$I_\Delta = I_{Gz} + S\,d^2$$
+
+**Ce que cela représente.**
+
+- **Données.** Plat de 100 × 10 mm ($S = 1\,000$ mm²) dont le centre $G$ est à $d = 50$ mm d'un axe $\Delta$ parallèle à $\vec{z}$.
+- **Méthode.** $I_{Gz} = 100 \times 10^3/12 \approx 8\,333$ mm⁴ ; $S\,d^2 = 1\,000 \times 50^2$ ; on additionne.
+- **Résultat.** $I_\Delta = 8\,333 + 2\,500\,000 = 2\,508\,333$ mm⁴.
+- **Interprétation.** Le **terme de transport** $S\,d^2$ vaut 300 fois $I_{Gz}$ : un plat mince loin de l'axe compte surtout par sa distance. C'est le rôle des semelles d'un IPE.
+
+![Théorème de Huygens : plat de 100 × 10 mm (S = 1 000 mm²) dont le centre de gravité G est à d = 50 mm de l'axe Δ parallèle à z : I_Gz = 8 333 mm⁴, S d² = 2 500 000 mm⁴, I_Δ = 2 508 333 mm⁴](img/mqu-huygens.svg)
+
+::: demonstration
+
+**Données.** Une section $S$ de centre de gravité $G$ ; un axe $\Delta$ parallèle à $(G, \vec{z})$, à la distance $d$ ; un point de la section est à la hauteur $y$ au-dessus de $G$, donc à la distance $y + d$ de $\Delta$ (axe $\Delta$ placé sous $G$).
+
+**On cherche.** $I_\Delta = \int_S (y + d)^2\,dS$ en fonction de $I_{Gz}$.
+
+**Raisonnement.** Démonstration directe : on développe le carré, on coupe l'intégrale en trois par linéarité, et l'on utilise la définition du centre de gravité.
+
+:::: calcul Théorème de Huygens
+- [3] Distance d'un point à $\Delta$ : $y + d$. Par définition du moment quadratique :
+
+  $$I_\Delta = \int_S (y + d)^2 \, dS$$
+
+- [4] Identité remarquable : $(y + d)^2 = y^2 + 2\,d\,y + d^2$.
+- [3] Par linéarité de l'intégrale, $d$ étant constant sur toute la section :
+
+  $$I_\Delta = \int_S y^2 \, dS + 2\,d \int_S y \, dS + d^2 \int_S dS$$
+
+- [3] Le premier terme est $I_{Gz}$, par définition ; le dernier vaut $d^2\,S$.
+- [4] Le terme du milieu contient le **moment statique** $\int_S y\,dS = S\,y_G$. Ici $y$ est mesuré depuis l'axe $(G, \vec{z})$ : l'ordonnée de $G$ vaut donc $y_G = 0$, et $\int_S y\,dS = 0$.
+- [1] Résultat :
+
+  $$I_\Delta = I_{Gz} + S\,d^2$$
+
+::::
+
+**Conclusion.** Le moment quadratique par rapport à un axe parallèle à $(G, \vec{z})$, à la distance $d$, vaut $I_\Delta = I_{Gz} + S\,d^2$, en mm⁴ ; comme $S\,d^2 \geq 0$, il n'est jamais plus petit que $I_{Gz}$ : parmi des axes parallèles, celui qui passe par $G$ donne le plus petit moment quadratique. Pour le plat du dessin, $I_\Delta = 2\,508\,333$ mm⁴.
+
+:::
+
+```python run
+WIDTH = 100.0     # mm, parallèle à z
+HEIGHT = 10.0     # mm
+DISTANCE = 50.0   # mm entre G et l'axe delta
+area = WIDTH * HEIGHT
+i_own = WIDTH * HEIGHT ** 3 / 12
+transport = area * DISTANCE ** 2
+print(f"I_Gz = {i_own:.0f} mm⁴, S d² = {transport:.0f} mm⁴")
+print(f"I_delta = {i_own + transport:.0f} mm⁴")
+print(f"S d² / I_Gz = {transport / i_own:.0f}")
+```
+
+## Sections composées : additionner et soustraire
+
+L'intégrale sur une section faite de plusieurs morceaux est la somme des intégrales sur chaque morceau. Par rapport au même axe $(G, \vec{z})$, les moments quadratiques **s'additionnent** ; un trou se **retranche** :
+
+$$I_{Gz} = \sum_i \left(I_{G_i z} + S_i\,d_i^2\right)$$
+
+où $d_i$ est la distance de $G_i$ à $G$.
+
+**Ce que cela représente.**
+
+- **Données.** IPE 180 dessiné sans ses congés : $h = 180$ mm, $b = 91$ mm, âme de 5,3 mm, semelles de 8 mm.
+- **Méthode.** Rectangle plein $91 \times 180$, moins deux vides de $(91 - 5{,}3)/2 = 42{,}85$ mm de large et $180 - 2 \times 8 = 164$ mm de haut, tous centrés sur $G$ ($d_i = 0$) : $I_{Gz} = \left(91 \times 180^3 - 2 \times 42{,}85 \times 164^3\right)/12$.
+- **Résultat.** $44{,}22 \times 10^6 - 31{,}50 \times 10^6 = 12{,}72 \times 10^6$ mm⁴.
+- **Interprétation.** Le catalogue donne $13{,}17 \times 10^6$ mm⁴. L'écart, $0{,}45 \times 10^6$ mm⁴, soit 3,4 % de la valeur du catalogue, vient des congés de raccordement âme-semelle (rayon 9 mm). Pour un tube rond ou rectangulaire, on retranche de même le trou.
+
+![Profil en I sans congés (IPE 180 simplifié : h = 180, b = 91, âme 5,3, semelles 8 mm) obtenu par soustraction : rectangle plein 91 × 180 moins deux vides de 42,85 × 164 ; I_Gz = 12,72 × 10⁶ mm⁴ contre 13,17 × 10⁶ mm⁴ au catalogue, l'écart vient des congés](img/mqu-soustraction.svg)
+
+On ne soustrait que des moments quadratiques calculés **par rapport au même axe**. Si le trou n'est pas centré sur $G$, on transporte d'abord son moment par Huygens.
+
+## Le module de flexion
+
+Le [cours suivant](contraintes-flexion.md) montre que la contrainte normale est la plus grande sur la fibre la plus éloignée de l'axe, à la distance $v$ (la plus grande des deux distances de $G$ au bord haut et au bord bas). On regroupe donc $I_{Gz}$ et $v$ en un seul nombre, le **module de flexion élastique** :
+
+$$W_{el} = \frac{I_{Gz}}{v}$$
+
+**Ce que cela représente.**
+
+- **Données.** IPE 180 : $I_{Gz} = 13{,}17 \times 10^6$ mm⁴, section symétrique, $v = h/2 = 90$ mm.
+- **Méthode.** $W_{el} = 13{,}17 \times 10^6 / 90$.
+- **Résultat.** $W_{el} \approx 146{,}3 \times 10^3$ mm³ $= 146{,}3$ cm³, la valeur du catalogue.
+- **Interprétation.** $W_{el}$ s'exprime en mm³. Le cours suivant écrit $\sigma_{\max} = |M_{fz}|/W_{el}$ : plus $W_{el}$ est grand, plus la contrainte est faible.
+
+Pour un rectangle et pour un disque, on remplace $I_{Gz}$ et $v$ par leurs expressions :
+
+:::: calcul Module de flexion du rectangle et du disque
+- [3] Rectangle : $I_{Gz} = b\,h^3/12$ et $v = h/2$. Diviser par $h/2$ revient à multiplier par $2/h$ :
+
+  $$W_{el} = \frac{b\,h^3}{12} \times \frac{2}{h} = \frac{2\,b\,h^3}{12\,h}$$
+
+- [4] On simplifie par $2\,h$, non nul, en haut et en bas : $h^3/h = h^2$ et $2/12 = 1/6$.
+- [3] Disque : $I_{Gz} = \pi d^4/64$ et $v = d/2$. On multiplie de même par $2/d$ :
+
+  $$W_{el} = \frac{\pi\,d^4}{64} \times \frac{2}{d} = \frac{2\,\pi\,d^4}{64\,d}$$
+
+- [4] On simplifie par $2\,d$, non nul : $d^4/d = d^3$ et $2/64 = 1/32$.
+- [1] Résultat :
+
+  $$W_{el} = \frac{b\,h^2}{6} \qquad W_{el} = \frac{\pi\,d^3}{32}$$
+
+::::
+
+Une section non symétrique, comme un T, a deux distances $v$ : on garde la plus grande, qui donne le plus petit $W_{el}$.
+
+## Lire un catalogue de profilés
+
+Les fabricants européens de poutrelles donnent, pour chaque profilé laminé, ses dimensions et sa masse, fixées par la norme EN 10365 (révisée en 2026), et les caractéristiques de section qui s'en déduisent. Extrait pour deux IPE, valeurs relevées sur le catalogue British Steel « European IPE sections » et la fiche STAD (liens dans « Ressources et liens ») :
+
+| Profilé | $h$ (mm) | $b$ (mm) | $t_w$ (mm) | $t_f$ (mm) | $A$ (cm²) | $I_y$ (cm⁴) | $W_{el,y}$ (cm³) |
+|---|---|---|---|---|---|---|---|
+| IPE 160 | 160 | 82 | 5,0 | 7,4 | 20,09 | 869,3 | 108,7 |
+| IPE 180 | 180 | 91 | 5,3 | 8,0 | 23,95 | 1 317 | 146,3 |
+
+**Ce que cela représente.**
+
+- **Données.** $t_w$ : épaisseur d'âme ; $t_f$ : épaisseur de semelle ; $A$ : aire ; $I_y$ et $W_{el,y}$ : moment quadratique et module de flexion autour de l'axe fort.
+- **Méthode.** On convertit en mm : 1 cm² $= 100$ mm², 1 cm⁴ $= 10^4$ mm⁴, 1 cm³ $= 10^3$ mm³.
+- **Résultat.** IPE 180 : $S = 2\,395$ mm², $I_{Gz} = 13{,}17 \times 10^6$ mm⁴, $W_{el} = 146{,}3 \times 10^3$ mm³.
+- **Interprétation.** L'axe $y$ du catalogue est l'axe **parallèle aux semelles** : c'est notre axe $(G, \vec{z})$. Le $I_y$ du catalogue est donc notre $I_{Gz}$.
+
+## Le rendement géométrique d'une section
+
+Pour comparer des **formes** sans tenir compte de leur taille, on rapporte $I_{Gz}$ à l'aire $S$ et aux distances $v$ et $v'$ de $G$ aux deux fibres extrêmes (haut et bas). Ce nombre sans unité s'appelle le **rendement géométrique** de la section :
+
+$$\rho = \frac{I_{Gz}}{S\,v\,v'}$$
+
+Le programme R2.02 ne le demande pas : c'est un **indicateur de comparaison**, que vous retrouverez sous ce nom et cette notation dans les cours de béton précontraint. Ici, $\rho$ n'est ni la distance au centre vue en torsion, ni le rayon de courbure du cours suivant.
+
+**Ce que cela représente.**
+
+- **Données.** Rectangle, disque, IPE 180 : trois sections symétriques, donc $v' = v$ et $\rho = I_{Gz}/(S\,v^2)$.
+- **Méthode.** Rectangle : $\rho = (b h^3/12)/(b h \times h^2/4)$ ; disque : $\rho = (\pi d^4/64)/(\pi d^2/4 \times d^2/4)$ ; IPE 180 : $\rho = 13{,}17 \times 10^6 / (2\,395 \times 90^2)$.
+- **Résultat.** $\rho = 1/3$ pour tout rectangle, $1/4$ pour tout disque, $0{,}679$ pour l'IPE 180.
+- **Interprétation.** $I_{Gz}/S$ est le moment quadratique par mm² de matière. Le rond plein a le plus mauvais rendement : sa matière est près de l'axe. L'IPE 180 a le double de celui du rectangle.
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $G$, $y_G$ | centre de gravité de la section, sa hauteur (mm) | 28,68 mm au-dessus de la base du T renversé |
+| $S$ | aire de la section (mm²) | 2 395 mm² pour l'IPE 180 |
+| $I_{Gz}$ | moment quadratique par rapport à $(G, \vec{z})$ (mm⁴) | $13{,}17 \times 10^6$ mm⁴ pour l'IPE 180 |
+| $I_0$ | moment quadratique polaire (mm⁴), $I_0 = I_{Gy} + I_{Gz}$ | 251 327 mm⁴ pour un arbre de 40 mm |
+| $d$ | distance entre deux axes parallèles (mm) | 84 mm entre $G$ et un plat de renfort |
+| $S\,d^2$ | terme de transport de Huygens (mm⁴) | $4{,}52 \times 10^6$ mm⁴ par plat de renfort |
+| $v$ | distance de $G$ à la fibre la plus éloignée (mm) | 90 mm pour l'IPE 180 |
+| $W_{el}$ | module de flexion élastique (mm³) | $146{,}3 \times 10^3$ mm³ pour l'IPE 180 |
+| $\rho$ | rendement géométrique $I_{Gz}/(S\,v\,v')$ (sans unité) | 0,679 pour l'IPE 180, 1/3 pour un rectangle |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    A["Torsion :<br/>I0 = ∫ ρ² dS"] --> Q["Moments<br/>quadratiques"]
+    B["Efforts tranchants,<br/>moments fléchissants"] --> Q
+    C["Calcul intégral"] --> Q
+    Q --> D["Contraintes normales<br/>en flexion"]
+    Q --> E["Déformée<br/>et flèche"]
+    Q --> F["Flambement<br/>(fil 4)"]
+```
+
+Ce cours réunit trois outils déjà vus :
+
+- la [torsion](../fil-1-bases/torsion.md) a défini le moment quadratique polaire $I_0 = \int_S \rho^2\,dS$ ; on le coupe ici en deux, $I_0 = I_{Gy} + I_{Gz}$ ;
+- le cours [efforts tranchants et moments fléchissants](efforts-tranchants-moments-flechissants.md) donne $M_{fz}$, qui fait tourner la section autour de $(G, \vec{z})$ ;
+- le [calcul intégral](../../mathematiques/fil-1-linearite/calcul-integral.md) donne les intégrales en bandes.
+
+La suite utilise $I_{Gz}$ partout. Les [contraintes normales en flexion](contraintes-flexion.md) s'écrivent $\sigma = -M_{fz}\,y/I_{Gz}$ et se dimensionnent avec $W_{el}$. La [déformée](deformee-fleche.md) vient de $E\,I_{Gz}\,y'' = M_{fz}$. Le flambement (fil 4) se calcule avec le plus petit moment quadratique de la section.
+
+# Exemple travaillé
+
+**Pour le bras de la potence, on compare quatre formes de même aire $S = 2\,395$ mm², celle d'un IPE 180, donc de même masse : un rond plein, un carré, un rectangle de rapport 2:1 posé sur chant et l'IPE 180. Calculer $I_{Gz}$ et $W_{el}$ de chacune.**
+
+![Quatre sections de même aire S = 2 395 mm², dessinées à la même échelle : 1. rond plein d = 55,2 mm ; 2. carré de 48,9 mm ; 3. rectangle 34,6 × 69,2 mm sur chant ; 4. IPE 180 (h = 180 mm, b = 91 mm, congés non dessinés) ; l'axe de flexion z passe par G](img/mqu-sections.svg)
+
+**Étape 1, les dimensions à aire donnée.** On isole la dimension dans chaque formule d'aire.
+
+- Rond : $S = \pi d^2/4$, donc $d = \sqrt{4S/\pi} = \sqrt{4 \times 2\,395/\pi} \approx 55{,}22$ mm.
+- Carré : $S = a^2$, donc $a = \sqrt{2\,395} \approx 48{,}94$ mm.
+- Rectangle 2:1 : $h = 2b$ et $S = 2b^2$, donc $b = \sqrt{2\,395/2} \approx 34{,}60$ mm et $h \approx 69{,}21$ mm.
+
+**Étape 2, les moments quadratiques.** On écrit chaque formule en fonction de $S$, puis on remplace.
+
+:::: calcul Moments quadratiques à aire donnée
+- [3] Rond : on part de $I_{Gz} = \pi d^4/64$ et de l'aire $S = \pi d^2/4$, d'où $d^2 = 4S/\pi$.
+- [4] On élève au carré, $d^4 = (d^2)^2 = 16\,S^2/\pi^2$, puis on remplace et l'on simplifie par $16\,\pi$ :
+
+  $$I_{Gz} = \frac{\pi}{64} \times \frac{16\,S^2}{\pi^2} = \frac{S^2}{4\,\pi}$$
+
+- [3] Carré de côté $a$ : $I_{Gz} = a \times a^3/12 = a^4/12$, et $a^4 = (a^2)^2 = S^2$, donc $I_{Gz} = S^2/12$.
+- [3] Rectangle sur chant : $I_{Gz} = b\,h^3/12 = (b\,h) \times h^2/12 = S\,h^2/12$.
+- [4] Avec $h = 2b$ : $S = b\,h = 2\,b^2$ et $h^2 = 4\,b^2 = 2\,S$, donc $I_{Gz} = S \times 2\,S/12 = S^2/6$.
+- [2] Application numérique, avec $S^2 = 2\,395^2 = 5\,736\,025$ mm⁴ :
+
+  $$I_{Gz,\text{rond}} = \frac{5\,736\,025}{4\,\pi} \approx 456\,458 \text{ mm}^4$$
+
+- [1] Résultat : rond $\approx 456\,458$ mm⁴ ; carré $S^2/12 \approx 478\,002$ mm⁴ ; rectangle $S^2/6 \approx 956\,004$ mm⁴ ; IPE 180, au catalogue, $13{,}17 \times 10^6$ mm⁴.
+
+::::
+
+**Étape 3, les modules de flexion.** $W_{el} = I_{Gz}/v$, avec $v$ la demi-hauteur, car les quatre sections sont symétriques :
+
+$$W_{el,\text{rond}} = \frac{456\,458}{27{,}61} \approx 16\,532 \text{ mm}^3$$
+
+De même : carré, $478\,002/24{,}47 \approx 19\,535$ mm³ ; rectangle, $956\,004/34{,}60 \approx 27\,626$ mm³ ; IPE 180, $146{,}3 \times 10^3$ mm³.
+
+**Étape 4, vérifier.** Les sections sont symétriques ($v' = v$) : le rendement $\rho = I_{Gz}/(S\,v^2)$ doit valoir 1/4 pour le rond et 1/3 pour le carré :
+
+$$\rho_{\text{rond}} = \frac{456\,458}{2\,395 \times 27{,}61^2} \approx 0{,}250 \;✓$$
+
+Pour le carré, $478\,002/(2\,395 \times 24{,}47^2) \approx 0{,}333$ ✓.
+
+```python run
+import math
+
+AREA = 2395.0            # mm², IPE 180
+IPE_INERTIA = 13.17e6    # mm⁴, IPE 180 (catalogue)
+IPE_HALF_HEIGHT = 90.0   # mm, v = h/2
+d = math.sqrt(4 * AREA / math.pi)
+a = math.sqrt(AREA)
+b = math.sqrt(AREA / 2)
+h = 2 * b
+sections = {
+    "rond": (math.pi * d ** 4 / 64, d / 2),
+    "carré": (a ** 4 / 12, a / 2),
+    "rectangle 2:1": (b * h ** 3 / 12, h / 2),
+    "IPE 180": (IPE_INERTIA, IPE_HALF_HEIGHT),
+}
+for name, (inertia, v) in sections.items():
+    w_el = inertia / v
+    rho = inertia / (AREA * v ** 2)
+    rho_fr = f"{rho:.3f}".replace(".", ",")
+    print(f"{name} : I = {inertia:.0f} mm⁴, W = {w_el:.0f} mm³,"
+          f" rendement = {rho_fr}")
+```
+
+![Graphe en barres exact, quatre sections de même aire 2 395 mm² : I_Gz en 10⁶ mm⁴ = 0,456 (rond), 0,478 (carré), 0,956 (rectangle 2:1), 13,17 (IPE 180) ; W_el en 10³ mm³ = 16,5 ; 19,5 ; 27,6 ; 146,3](img/mqu-graphe-ex.svg)
+
+**Sur le graphe.**
+
+- **Panneau 1.** Le rond et le carré sont presque égaux ; le rectangle sur chant double le carré ; l'IPE 180 vaut 27,6 fois le carré.
+- **Panneau 2.** L'écart se réduit pour $W_{el}$, car l'IPE est haut ($v = 90$ mm) : 7,5 fois le carré.
+- **Interprétation.** À masse égale, l'IPE 180 supporte un moment 7,5 fois plus grand que le carré plein, à contrainte égale.
+
+**Étape 5, interpréter.** Pour la même masse d'acier, la forme seule multiplie la résistance à la flexion par 7,5 et la rigidité par 27,6. C'est pourquoi les bras de potence, les poutres de pont roulant et les bâtis de machines sont des profilés ou des caissons, presque jamais des barres pleines.
+
+# Pièges classiques
+
+> **Piège classique** : confondre la largeur et la hauteur dans $b\,h^3/12$. La hauteur $h$ se mesure **perpendiculairement** à l'axe de flexion. Pour une règle 30 × 3, inverser donne 6 750 mm⁴ au lieu de 67,5 mm⁴, 100 fois trop. Vérifiez : la dimension au cube est celle qui est parallèle à $\vec{y}$.
+
+> **Piège n°2** : additionner des moments quadratiques calculés par rapport à des axes différents. Pour le T de l'exercice 1, la somme des moments propres $1\,109\,167 + 10\,000$ donne $1{,}12 \times 10^6$ mm⁴ au lieu de $3{,}19 \times 10^6$ mm⁴. Transportez d'abord chaque morceau sur l'axe commun $(G, \vec{z})$ par Huygens.
+
+> **Piège n°3** : prendre le $I_z$ du catalogue. Dans les tables européennes, l'axe $y$ est parallèle aux semelles : notre $I_{Gz}$ est le $I_y$ du catalogue. Pour l'IPE 180, le $I_z$ du catalogue vaut 100,9 cm⁴, 13 fois moins que $I_y = 1\,317$ cm⁴ : c'est l'IPE couché à plat.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Section en T soudée
+
+Une poutre de support de rail est faite d'une semelle de 120 × 10 mm soudée en haut d'une âme de 10 × 110 mm (hauteur totale 120 mm).
+
+1. Placer le centre de gravité $G$ depuis la base.
+2. Calculer $I_{Gz}$ par le théorème de Huygens.
+3. Calculer $v$ en haut et en bas, puis $W_{el}$.
+
+**Solution**
+
+1. **Centre de gravité.** Âme : $S_1 = 1\,100$ mm², $y_1 = 55$ mm ; semelle : $S_2 = 1\,200$ mm², $y_2 = 115$ mm. Donc $y_G = 198\,500/2\,300 \approx 86{,}30$ mm.
+2. **Moment quadratique.** $I_{Gz} \approx 3{,}185 \times 10^6$ mm⁴, dont 65 % viennent des termes de transport.
+3. **Fibres extrêmes.** $v_{\text{haut}} = 33{,}70$ mm, $v_{\text{bas}} = 86{,}30$ mm ; on garde $v = 86{,}30$ mm et $W_{el} \approx 36\,907$ mm³.
+
+::: demonstration
+
+**Données.** Âme $10 \times 110$, de la base à 110 mm ; semelle $120 \times 10$, de 110 à 120 mm.
+
+**On cherche.** $y_G$, $I_{Gz}$, $v_{\text{haut}}$, $v_{\text{bas}}$ et $W_{el}$.
+
+**Raisonnement.** Démonstration directe : barycentre des aires pour $G$, puis Huygens pour chaque rectangle, puis somme sur l'axe commun.
+
+:::: calcul Section en T par Huygens
+- [3] Barycentre des deux rectangles, hauteurs mesurées depuis la base :
+
+  $$y_G = \frac{S_1\,y_1 + S_2\,y_2}{S_1 + S_2} = \frac{1\,100 \times 55 + 1\,200 \times 115}{2\,300}$$
+
+- [2] On trouve $y_G = 198\,500/2\,300 \approx 86{,}30$ mm.
+- [4] Distances au centre $G$ : $d_1 = 86{,}30 - 55 = 31{,}30$ mm pour l'âme, $d_2 = 115 - 86{,}30 = 28{,}70$ mm pour la semelle ; dans les produits, on garde les valeurs non arrondies.
+- [3] Âme, moment propre puis transport :
+
+  $$I_1 = \frac{10 \times 110^3}{12} + 1\,100 \times 31{,}30^2 \approx 1\,109\,167 + 1\,077\,958$$
+
+- [3] Semelle, moment propre puis transport :
+
+  $$I_2 = \frac{120 \times 10^3}{12} + 1\,200 \times 28{,}70^2 \approx 10\,000 + 988\,129$$
+
+- [4] Les deux moments sont maintenant calculés par rapport au même axe $(G, \vec{z})$ : on peut les additionner.
+- [2] $I_{Gz} = I_1 + I_2 \approx 3\,185\,254$ mm⁴.
+- [4] Fibres extrêmes : $v_{\text{haut}} = 120 - 86{,}30 = 33{,}70$ mm et $v_{\text{bas}} = 86{,}30$ mm ; la plus grande est en bas.
+- [1] Résultat :
+
+  $$I_{Gz} \approx 3{,}185 \times 10^6 \text{ mm}^4 \qquad W_{el} = \frac{3\,185\,254}{86{,}30} \approx 36\,907 \text{ mm}^3$$
+
+::::
+
+**Conclusion.** $G$ est à 86,30 mm de la base ; $I_{Gz} \approx 3{,}185 \times 10^6$ mm⁴ ; $v = 86{,}30$ mm (fibre du bas) et $W_{el} \approx 36\,907$ mm³.
+
+:::
+
+```python run
+TOTAL_HEIGHT = 120.0           # mm
+web = (10.0, 110.0, 55.0)      # b, h, y du centre (mm)
+flange = (120.0, 10.0, 115.0)
+parts = [web, flange]
+area = sum(b * h for b, h, _ in parts)
+y_g = sum(b * h * y for b, h, y in parts) / area
+inertia = sum(b * h ** 3 / 12 + b * h * (y - y_g) ** 2
+              for b, h, y in parts)
+v_top = TOTAL_HEIGHT - y_g
+v_bottom = y_g
+print(f"yG = {y_g:.2f} mm".replace(".", ","))
+print(f"I_Gz = {inertia:.0f} mm⁴")
+print(f"v haut = {v_top:.2f} mm, v bas = {v_bottom:.2f} mm"
+      .replace(".", ","))
+print(f"W_el = {inertia / max(v_top, v_bottom):.0f} mm³")
+```
+
+![Section en T soudée : semelle 120 × 10 en haut, âme 10 × 110 ; G à 86,30 mm de la base, v haut = 33,70 mm, v bas = 86,30 mm ; graphe en barres exact des quatre termes de I_Gz en 10⁶ mm⁴ : âme propre 1,109, transport âme 1,078, semelle propre 0,010, transport semelle 0,988 ; total 3,185](img/mqu-graphe-ex1.svg)
+
+**Sur le graphe.**
+
+- **Panneau 1.** $G$ est haut, près de la semelle ; la fibre du bas est 2,6 fois plus loin que celle du haut.
+- **Panneau 2.** Le moment propre de la semelle (0,010) est négligeable ; son transport (0,988) compte 99 fois plus.
+- **Interprétation.** Sans Huygens, on oublierait 2,07 × 10⁶ mm⁴, soit 65 % du total.
+
+## Exercice 2 — Tube rectangulaire contre plat
+
+On compare, pour un montant fléchi autour d'un axe horizontal, un plat de 80 × 3 mm et un tube rectangulaire de 80 × 40 × 3 mm (hauteur 80 mm, largeur 40 mm, paroi 3 mm, angles vifs).
+
+1. Calculer $I_{Gz}$ et $W_{el}$ du plat posé à plat, puis sur chant.
+2. Calculer $I_{Gz}$ et $W_{el}$ du tube, par soustraction.
+3. Comparer le tube et le plat sur chant, à masse rapportée.
+
+**Solution**
+
+1. **Plat.** À plat ($b = 80$, $h = 3$) : 180 mm⁴ et 120 mm³. Sur chant ($b = 3$, $h = 80$) : 128 000 mm⁴ et 3 200 mm³.
+2. **Tube.** $I_{Gz} = (40 \times 80^3 - 34 \times 74^3)/12 \approx 558\,532$ mm⁴ ; $W_{el} \approx 13\,963$ mm³.
+3. **Comparaison.** Aires 684 mm² et 240 mm² : le tube pèse 2,85 fois plus, mais son $W_{el}$ est 4,36 fois plus grand.
+
+::: demonstration
+
+**Données.** Plat $80 \times 3$ ; tube extérieur $40 \times 80$, intérieur $(40 - 6) \times (80 - 6) = 34 \times 74$, tous deux centrés sur $G$.
+
+**On cherche.** $I_{Gz}$ et $W_{el}$ de chaque section ; la fonction $I_{Gz}(h)$ d'un plat de base $b = 3$ mm.
+
+**Raisonnement.** Démonstration directe : formule du rectangle pour le plat, soustraction de deux rectangles de même centre pour le tube.
+
+:::: calcul Plat et tube rectangulaire
+- [3] Plat à plat, la hauteur perpendiculaire à l'axe vaut 3 mm :
+
+  $$I_{Gz} = \frac{80 \times 3^3}{12} = 180 \text{ mm}^4 \qquad W_{el} = \frac{180}{1{,}5} = 120 \text{ mm}^3$$
+
+- [3] Plat sur chant, la hauteur vaut 80 mm ; $v = 40$ mm :
+
+  $$I_{Gz} = \frac{3 \times 80^3}{12} = 128\,000 \text{ mm}^4 \qquad W_{el} = \frac{128\,000}{40} = 3\,200 \text{ mm}^3$$
+
+- [4] Base fixée $b = 3$ mm : la fonction $I_{Gz}(h) = 3\,h^3/12$ est en $h^3$ ; doubler $h$ (40 → 80 mm) multiplie $I_{Gz}$ par $2^3 = 8$.
+- [3] Tube : le rectangle plein et le vide ont le même centre $G$, donc le même axe ; on soustrait.
+
+  $$I_{Gz} = \frac{40 \times 80^3 - 34 \times 74^3}{12}$$
+
+- [4] $40 \times 512\,000 = 20\,480\,000$ et $34 \times 405\,224 = 13\,777\,616$ ; la différence vaut $6\,702\,384$, divisée par 12.
+- [2] $I_{Gz} \approx 558\,532$ mm⁴ et $W_{el} = 558\,532/40 \approx 13\,963$ mm³.
+- [4] Aires : $80 \times 3 = 240$ mm² pour le plat, $40 \times 80 - 34 \times 74 = 684$ mm² pour le tube.
+- [1] Résultat :
+
+  $$\frac{W_{el,\text{tube}}}{W_{el,\text{plat}}} = \frac{13\,963}{3\,200} \approx 4{,}36 \qquad \frac{S_{\text{tube}}}{S_{\text{plat}}} = \frac{684}{240} = 2{,}85$$
+
+::::
+
+**Conclusion.** Plat à plat : 180 mm⁴ et 120 mm³ ; sur chant : 128 000 mm⁴ et 3 200 mm³ ; tube : 558 532 mm⁴ et 13 963 mm³, soit 4,36 fois le plat sur chant pour 2,85 fois sa masse.
+
+:::
+
+```python run
+FLAT_WIDTH = 80.0       # mm
+FLAT_THICKNESS = 3.0    # mm
+TUBE_WIDTH = 40.0       # mm
+TUBE_HEIGHT = 80.0      # mm
+WALL = 3.0              # mm
+
+
+def rect_inertia(b, h):
+    """Second moment of area of a b × h rectangle about its own axis, mm⁴."""
+    return b * h ** 3 / 12
+
+
+inner_width = TUBE_WIDTH - 2 * WALL      # 34 mm
+inner_height = TUBE_HEIGHT - 2 * WALL    # 74 mm
+flat = rect_inertia(FLAT_WIDTH, FLAT_THICKNESS)
+edge = rect_inertia(FLAT_THICKNESS, FLAT_WIDTH)
+tube = (rect_inertia(TUBE_WIDTH, TUBE_HEIGHT)
+        - rect_inertia(inner_width, inner_height))
+w_flat = flat / (FLAT_THICKNESS / 2)
+w_edge = edge / (FLAT_WIDTH / 2)
+w_tube = tube / (TUBE_HEIGHT / 2)
+print(f"plat à plat : I = {flat:.0f} mm⁴, W = {w_flat:.0f} mm³")
+print(f"plat sur chant : I = {edge:.0f} mm⁴, W = {w_edge:.0f} mm³")
+print(f"tube : I = {tube:.0f} mm⁴, W = {w_tube:.0f} mm³")
+print(f"rapport des W = {w_tube / w_edge:.2f}".replace(".", ","))
+flat_area = FLAT_WIDTH * FLAT_THICKNESS
+tube_area = TUBE_WIDTH * TUBE_HEIGHT - inner_width * inner_height
+ratio = tube_area / flat_area
+print(f"rapport des aires = {ratio:.2f}".replace(".", ","))
+for h in (40, 80):
+    print(f"h = {h} mm : I = {rect_inertia(FLAT_THICKNESS, h):.0f} mm⁴")
+```
+
+![Graphe exact I_Gz(h) = b h³ / 12 d'un plat de base b = 3 mm, pour h de 0 à 100 mm : 16 000 mm⁴ pour h = 40 mm et 128 000 mm⁴ pour h = 80 mm ; doubler h multiplie I_Gz par 8](img/mqu-graphe-ex2.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $I_{Gz}$ croît comme $h^3$ : la courbe reste plate pour les petites hauteurs puis monte vite.
+- **Points orange.** 16 000 mm⁴ à $h = 40$ mm, 128 000 mm⁴ à $h = 80$ mm : hauteur doublée, $I_{Gz}$ multiplié par 8.
+- **Interprétation.** Le plat sur chant est efficace mais très mince : il se couche de côté sous charge (**déversement**, instabilité voisine du flambement du fil 4). Le tube garde la hauteur et ajoute des parois qui le tiennent.
+
+## Exercice 3 — Renforcer le bras de la potence (exercice pivot : plats soudés ou profilé plus haut ?)
+
+Une potence plus ancienne de l'atelier a les mêmes dimensions que la nôtre ($L = 2$ m, charge $F = 4\,905$ N au bout), mais son bras est un IPE 160 en acier S235. Plutôt que de changer ce bras, on envisage de souder deux plats de 80 × 8 mm sur les faces extérieures des semelles.
+
+- **Résistance pratique.** Coefficient de sécurité $s = 3$, choix pédagogique pour un appareil de levage : $R_{pe} = 235/3 \approx 78{,}3$ MPa.
+- **Contrainte maximale.** On admet, ce que montre le [cours suivant](contraintes-flexion.md), que $\sigma_{\max} = |M_{fz}|_{\max}/W_{el}$.
+
+![Exercice pivot : 1. potence, bras de 2 m encastré en haut du poteau, palan au bout avec F = 4 905 N ; 2. section du bras : IPE 160 (h = 160, b = 82) avec deux plats de 80 × 8 mm soudés sur les semelles, axe z par G](img/mqu-renfort.svg)
+
+1. Calculer la contrainte maximale dans l'IPE 160 seul ; conclure.
+2. Calculer le nouveau $I_{Gz}$ par Huygens, puis le nouveau $W_{el}$ et son gain.
+3. Vérifier la résistance du bras renforcé et comparer avec le passage à un IPE 180.
+
+**Solution**
+
+1. **IPE 160 seul.** $|M_{fz}|_{\max} = F\,L = 9{,}81 \times 10^6$ N·mm à l'encastrement ; $\sigma_{\max} = 9{,}81 \times 10^6/108{,}7 \times 10^3 \approx 90{,}2$ MPa $> 78{,}3$ MPa : le bras ne convient pas.
+2. **Bras renforcé.** $I_{Gz} \approx 17{,}73 \times 10^6$ mm⁴ ; $v = 88$ mm ; $W_{el} \approx 201{,}5 \times 10^3$ mm³, soit 1,85 fois plus.
+3. **Décision.** $\sigma_{\max} \approx 48{,}7$ MPa $\leq 78{,}3$ MPa : le renfort convient. Un IPE 180 neuf ($\sigma_{\max} \approx 67{,}1$ MPa) conviendrait aussi, avec moins d'acier.
+
+::: demonstration
+
+**Données.** IPE 160 : $I_{Gz} = 8{,}693 \times 10^6$ mm⁴, $W_{el} = 108{,}7 \times 10^3$ mm³, $h = 160$ mm, $S = 2\,009$ mm² ; plats $80 \times 8$ ; $F = 4\,905$ N ; $L = 2\,000$ mm ; $R_{pe} = 78{,}3$ MPa ; poids propre du bras négligé devant $F$.
+
+**On cherche.** $\sigma_{\max}$ avant renfort, $I_{Gz}$ et $W_{el}$ après, la fonction $W_{el}(t)$ pour une épaisseur de plat $t$, et la décision.
+
+**Raisonnement.** Démonstration directe : le moment maximal de la console est à l'encastrement ; chaque plat est transporté sur l'axe $(G, \vec{z})$ par Huygens.
+
+:::: calcul Bras de potence renforcé par deux plats
+- [3] Console chargée au bout : le moment est maximal à l'encastrement, avec le bras de levier $L$ :
+
+  $$|M_{fz}|_{\max} = F\,L = 4\,905 \times 2\,000 = 9{,}81 \times 10^6 \text{ N·mm}$$
+
+- [2] IPE 160 seul : $\sigma_{\max} = 9{,}81 \times 10^6 / 108\,700 \approx 90{,}2$ MPa, supérieur à 78,3 MPa.
+- [4] La section renforcée reste symétrique : $G$ ne bouge pas. Le centre d'un plat est à $d = 80 + 8/2 = 84$ mm de $G$.
+- [3] Un plat, moment propre puis transport, avec $S_p = 80 \times 8 = 640$ mm² :
+
+  $$I_p = \frac{80 \times 8^3}{12} + 640 \times 84^2 \approx 3\,413 + 4\,515\,840$$
+
+- [3] On ajoute les deux plats à l'IPE, tous calculés sur l'axe $(G, \vec{z})$ :
+
+  $$I_{Gz} = 8{,}693 \times 10^6 + 2 \times 4\,519\,253 \approx 17{,}73 \times 10^6 \text{ mm}^4$$
+
+- [4] La fibre la plus éloignée est la face extérieure d'un plat : $v = 80 + 8 = 88$ mm.
+- [2] $W_{el} = 17{,}73 \times 10^6 / 88 \approx 201{,}5 \times 10^3$ mm³, et $201{,}5/108{,}7 \approx 1{,}85$.
+- [4] Pour une épaisseur $t$ quelconque, chaque plat a son centre à $80 + t/2$ mm de $G$, et la fibre extrême est à $80 + t$ mm. La même démarche donne la fonction :
+
+  $$W_{el}(t) = \frac{I_{\text{IPE}} + 2\left(80\,t^3/12 + 80\,t\,(80 + t/2)^2\right)}{80 + t}$$
+
+- [4] Le module requis vaut $|M_{fz}|_{\max}/R_{pe}$, avec $R_{pe} = 235/3$ MPa non arrondi : $9{,}81 \times 10^6 \times 3/235 \approx 125{,}2 \times 10^3$ mm³.
+- [1] Résultat :
+
+  $$\sigma_{\max} = \frac{9{,}81 \times 10^6}{201{,}5 \times 10^3} \approx 48{,}7 \text{ MPa} \leq 78{,}3 \text{ MPa}$$
+
+::::
+
+Pour l'IPE 180, $\sigma_{\max} = 9{,}81 \times 10^6/146{,}3 \times 10^3 \approx 67{,}1$ MPa : il convient aussi. Son aire, 2 395 mm², vaut 1,19 fois celle de l'IPE 160 ; le bras renforcé en a $2\,009 + 1\,280 = 3\,289$ mm², 1,64 fois.
+
+**Conclusion.** Le bras en IPE 160 seul travaille à 90,2 MPa, au-dessus de 78,3 MPa ; avec deux plats de 80 × 8, $I_{Gz} \approx 17{,}73 \times 10^6$ mm⁴, $W_{el} \approx 201{,}5 \times 10^3$ mm³ (gain × 1,85) et $\sigma_{\max} \approx 48{,}7$ MPa : le bras renforcé résiste.
+
+:::
+
+```python run
+I_IPE = 8.693e6       # mm⁴, IPE 160 (catalogue)
+W_IPE = 108.7e3       # mm³, IPE 160 (catalogue)
+W_IPE_180 = 146.3e3   # mm³, IPE 180 (catalogue)
+HALF_H = 80.0         # mm, h/2 de l'IPE 160
+PLATE_B = 80.0        # mm, largeur d'un plat
+PLATE_T = 8.0         # mm, épaisseur retenue
+FORCE = 4905.0        # N
+ARM = 2000.0          # mm
+SAFETY_FACTOR = 3
+RE = 235.0            # MPa, acier S235
+RPE = RE / SAFETY_FACTOR
+
+
+def plate_inertia(t):
+    """One plate of thickness t, own term plus Huygens transport, mm⁴."""
+    distance = HALF_H + t / 2
+    return PLATE_B * t ** 3 / 12 + PLATE_B * t * distance ** 2
+
+
+def w_el(t):
+    """Elastic section modulus of the reinforced IPE 160, mm³."""
+    return (I_IPE + 2 * plate_inertia(t)) / (HALF_H + t)
+
+
+moment = FORCE * ARM
+i_new = I_IPE + 2 * plate_inertia(PLATE_T)
+w_new = w_el(PLATE_T)
+print(f"M max = {moment:.0f} N·mm")
+print(f"sigma IPE 160 seul = {moment / W_IPE:.1f} MPa".replace(".", ","))
+print(f"I renforcé = {i_new:.0f} mm⁴")
+gain = f"{w_new / W_IPE:.2f}".replace(".", ",")
+print(f"W renforcé = {w_new:.0f} mm³, gain = {gain}")
+print(f"sigma renforcé = {moment / w_new:.1f} MPa".replace(".", ","))
+print(f"W requis = {moment / RPE:.0f} mm³")
+print(f"sigma IPE 180 = {moment / W_IPE_180:.1f} MPa".replace(".", ","))
+```
+
+![Graphe exact W_el(t) de l'IPE 160 renforcé par deux plats de 80 mm d'épaisseur t, de 0 à 12 mm : 108,7 × 10³ mm³ sans plat, 201,5 × 10³ mm³ pour t = 8 mm ; la droite W_el requis = 125,2 × 10³ mm³ est atteinte pour t = 1,45 mm](img/mqu-graphe-ex3.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $W_{el}(t)$ croît presque linéairement : chaque millimètre de plat ajoute environ $11{,}6 \times 10^3$ mm³.
+- **Droite rouge.** Le module requis, $125{,}2 \times 10^3$ mm³, est atteint dès $t \approx 1{,}45$ mm.
+- **Points orange.** $108{,}7 \times 10^3$ mm³ sans plat, $201{,}5 \times 10^3$ mm³ avec 8 mm : la marge est large.
+- **Interprétation.** Des plats de 8 mm se soudent sans déformer la poutrelle et laissent de la marge pour les soudures et la fatigue.
+
+**Décision : on renforce le bras de l'ancienne potence par deux plats de 80 × 8 mm (48,7 MPa). Pour une potence neuve, un IPE 180 seul (67,1 MPa) est plus léger et évite les soudures.**
+
+C'est le profilé retenu dans le cours sur les [contraintes normales](contraintes-flexion.md) ; sa flèche au bout se calcule dans le cours sur la [déformée](deformee-fleche.md).
+
+# Ce qu'il faut retenir
+
+- En flexion, la forme de la section compte plus que son aire : la matière loin de l'axe $(G, \vec{z})$ travaille le plus.
+- Le centre de gravité d'une section composée est le barycentre des aires :
+  - $\boldsymbol{y_G = \sum S_i\,y_i / \sum S_i}$
+- Le moment quadratique, en mm⁴ :
+  - $\boldsymbol{I_{Gz} = \int_S y^2\,dS}$
+- Rectangle (hauteur $h$ perpendiculaire à l'axe) et disque :
+  - $\boldsymbol{I_{Gz} = b\,h^3/12}$
+  - $\boldsymbol{I_{Gz} = \pi d^4/64 = I_0/2}$
+- Théorème de Huygens, puis somme sur l'axe commun :
+  - $\boldsymbol{I_\Delta = I_{Gz} + S\,d^2}$
+- Module de flexion, en mm³, avec $v$ la plus grande distance de $G$ à une fibre :
+  - $\boldsymbol{W_{el} = I_{Gz}/v}$
+- Rendement géométrique, indicateur de comparaison : 1/4 pour le disque, 1/3 pour le rectangle, environ 0,68 pour l'IPE 180.
+  - $\boldsymbol{\rho = I_{Gz}/(S\,v\,v')}$
+- Catalogue européen : le $I_y$ des tables est notre $I_{Gz}$ ; 1 cm⁴ = 10⁴ mm⁴.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Placer $G$ d'une section composée | $y_G = \sum S_i\,y_i / \sum S_i$ | Les formules, exercice 1 |
+| Calculer $I_{Gz}$ d'un rectangle, d'un disque | $b\,h^3/12$, $\pi d^4/64$ | Les formules |
+| Transporter un moment quadratique | $I_\Delta = I_{Gz} + S\,d^2$ | Exercice 1, exercice 3 |
+| Traiter un tube, un profil en I | soustraire le vide, même axe | Les formules, exercice 2 |
+| Passer à la contrainte maximale | $W_{el} = I_{Gz}/v$, $v$ le plus grand | Exercice 1, exercice 3 |
+| Lire un profilé dans un catalogue | $I_y$ (cm⁴) = notre $I_{Gz}$, $W_{el,y}$ (cm³) | Les formules |
+| Comparer des formes à aire égale | rendement $\rho = I_{Gz}/(S\,v\,v')$ | Exemple travaillé |
+| Renforcer une poutre existante | plats soudés loin de l'axe, Huygens | Exercice 3 |
+
+# Ressources et liens
+
+- [YouTube — moment quadratique d'une section, cours de RDM](https://www.youtube.com/results?search_query=moment+quadratique+section+rdm+cours)
+- [YouTube — théorème de Huygens, section en T](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+de+huygens+moment+quadratique+section+en+T)
+- [YouTube — lire un catalogue de profilés IPE](https://www.youtube.com/results?search_query=catalogue+profil%C3%A9s+IPE+module+de+flexion)
+- [ArcelorMittal — poutrelles en I (gamme IPE 80 à 750 selon EN 10365)](https://constructalia.arcelormittal.com/en/products/i-sections)
+- [British Steel — fiche des profilés européens IPE (h, b, A, Iy, Wel,y)](https://www.britishsteel.co.uk/wp-content/uploads/2026/02/british-steel-european-ipe-sections-datasheet.pdf)
+- [STAD — fiche IPE 160](https://www.stad.fr/en/steel-beams-columns-stock-profile-ipe-160)
+- [STAD — fiche IPE 180](https://www.stad.fr/en/steel-beams-columns-stock-profile-ipe-180)
+- [Calcul intégral (cours de maths du dépôt)](../../mathematiques/fil-1-linearite/calcul-integral.md)
+- [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)
