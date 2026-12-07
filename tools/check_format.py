@@ -1494,7 +1494,7 @@ def check_python_blocks(course: Course, report: Report) -> None:
 
 
 def last_conclusion(course: Course, start: int, end: int) -> str:
-    """The text of the last « **Conclusion.** » between two lines, up to the end of its demonstration."""
+    """The text of the last « **Conclusion.** » between two lines, up to the end of its demonstration or its « **Source.** » line."""
     marker = check_python.RULES['conclusion']
     found: list[str] = []
     for number, line in course.text:
@@ -1503,7 +1503,7 @@ def last_conclusion(course: Course, start: int, end: int) -> str:
         stripped = line.strip()
         if stripped.startswith(marker):
             found = [stripped]
-        elif found and stripped == DEMONSTRATION_CLOSING:
+        elif found and (stripped == DEMONSTRATION_CLOSING or stripped.startswith(PROOF_SOURCE_MARKER)):
             break
         elif found:
             found.append(stripped)

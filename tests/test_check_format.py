@@ -2270,6 +2270,13 @@ class TestFormulaProofs(BaseTest):
         chapter = self.proved().replace('# Le lien dans le fil rouge\n', '# Le lien dans le fil rouge\n' + exercise, 1)
         self.assertOnly(self.enrolled(chapter))
 
+    def test_conclusion_stops_before_the_source(self):
+        """Démonstrations des formules : la conclusion lue pour la vérification Python s'arrête avant la ligne « **Source.** »."""
+        course = cf.Course(Path('x.md'), 'x.md', {}, 1, [], list(enumerate(FORMULA_PROOF.split('\n'), start=2)), [])
+        conclusion = cf.last_conclusion(course, 0, 100)
+        self.assertTrue(conclusion.startswith('**Conclusion.**'))
+        self.assertNotIn('Breton', conclusion)
+
     def test_course_not_enrolled_is_free(self):
         """Démonstrations des formules : un cours pas encore inscrit n'est pas bloqué faute de démonstration."""
         self.assertNotIn('preuve-formule', codes(self.check(MODEL_CHAPTER)))
