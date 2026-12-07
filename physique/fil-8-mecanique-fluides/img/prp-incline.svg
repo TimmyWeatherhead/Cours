@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Paroi plane inclinée d'un angle α sur l'horizontale : on mesure y le long de la paroi depuis la surface ; le centre de gravité G de la surface mouillée est à y_G, à la profondeur h_G = y_G sin α ; la force F = ρ g h_G S est perpendiculaire à la paroi et s'applique au centre de poussée P, plus bas que G : y_P = y_G + I_G / (y_G S)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="60.0" y1="70.0" x2="560.0" y2="70.0" stroke="#2563eb" stroke-width="2"/>
+<polygon points="101,56 119,56 110,68" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="100.0" y1="74.0" x2="120.0" y2="74.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="104.0" y1="79.0" x2="116.0" y2="79.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="360,70 170.7,340.3 560,340.3 560,70" fill="#bfdbfe" fill-opacity="0.35"/>
+<line x1="360.0" y1="70.0" x2="170.7" y2="340.3" stroke="#1f2937" stroke-width="3.5"/>
+<polygon points="360,70 170.7,340.3 160.9,333.4 350.2,63.1" fill="url(#hatch)" opacity="0.7"/>
+<line x1="303.2" y1="151.1" x2="199.1" y2="299.8" stroke="#ea580c" stroke-width="7"/>
+<circle cx="251.2" cy="225.4" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.16387120238903" y="229.4341004038362" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<circle cx="239.8" cy="241.7" r="5" fill="#dc2626"/>
+<line x1="243.1" y1="243.9" x2="166.1" y2="190.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.1684615108951" y="204.58997299105783" font-size="16" fill="#dc2626" text-anchor="end" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253.8070577626383" y="259.6533108807582" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">P</text>
+<line x1="251.2" y1="225.4" x2="251.2" y2="70.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="243.163871202389" y="187.71705020191808" font-size="14" fill="#6b7280" text-anchor="end" font-weight="bold">h_G</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="329.5819356011945" y="151.71705020191808" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">y_G</text>
+<path d="M314.0,70.0 A46,46 0 0 0 333.6,107.7" fill="none" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.00532834295024" y="104.0284140205721" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368" y="62" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">O</text>
+<rect x="600" y="110" width="290" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="146" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">h_G = y_G sin α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="186" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ g h_G S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="226" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">y_P = y_G + I_G / (y_G S)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="270" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">F est perpendiculaire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="292" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">à la paroi</text>
+</svg>
