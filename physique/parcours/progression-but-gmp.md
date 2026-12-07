@@ -209,7 +209,7 @@ $$p + \rho v^2 / 2 + \rho g z = \text{cste}$$
 - **Cours** : [Écoulement d'un fluide réel : nombre de Reynolds et pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md)
 - **Vient de** : [Bernoulli pour un fluide parfait](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md) (BUT), [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT)
 - **Outil maths** : [logarithme décimal](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md)
-- **Sert à** : le choix d'une pompe sur un réseau réel, les efforts sur les coudes et les jets (BAC+3)
+- **Sert à** : le choix d'une pompe sur un réseau réel, [les efforts sur les coudes et les jets](../fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md) (BAC+3)
 - **Formule clé** :
 
 $$\Delta h = \lambda \frac{L}{D} \frac{v^2}{2 g}$$
