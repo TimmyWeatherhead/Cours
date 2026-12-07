@@ -35,5 +35,5 @@
   <text x="436" y="347" font-size="12" fill="#ea580c">→ observation : compteur d'arrêts (1 h)</text>
 
   <text x="460" y="422" font-size="12" fill="#374151" text-anchor="middle">Seul C dépasse le seuil de 500 €/mois ; A est petit mais rapide ; B combine faible gain et cause inconnue.</text>
-  <text x="460" y="442" font-size="12" fill="#374151" text-anchor="middle">Plan du mois : C (3 JH) puis A (1 JH) puis compteur B (0,1 JH) = 4,1 JH sur 5 disponibles. ✓</text>
+  <text x="460" y="442" font-size="12" fill="#374151" text-anchor="middle">Plan du mois : C (3 JH) puis A (1 JH) puis compteur B (0,14 JH) ≈ 4,1 JH sur 5 disponibles. ✓</text>
 </svg>

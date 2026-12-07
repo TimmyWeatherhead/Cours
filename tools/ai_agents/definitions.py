@@ -1,0 +1,85 @@
+"""Application service: the agent files that Claude Code reads (.claude/agents/<id>.md).
+
+Each agent profile gives a file: a front matter (name, description, model,
+tools) and the agent's instructions (guide, passes, how to record them,
+rules, sources). The files are generated, never edited by hand.
+"""
+
+from __future__ import annotations
+
+import json
+
+from .domain import AgentProfile, PipelineSettings
+
+REGISTRY_FILE = 'tools/agents.json'
+GENERATOR = 'python3 tools/agent_definitions.py'
+
+
+def yaml_string(text: str) -> str:
+    """A one-line YAML string (a JSON string is a valid double-quoted YAML string)."""
+    return json.dumps(' '.join(text.split()), ensure_ascii=False)
+
+
+def render(agent: AgentProfile, settings: PipelineSettings) -> str:
+    """The text of the agent's file for Claude Code."""
+    lines = [
+        '---',
+        f'name: {agent.identifier}',
+        f'description: {yaml_string(agent.function)}',
+        f'model: {agent.model}',
+        f'tools: {", ".join(settings.subagent_tools)}',
+        '---',
+        '',
+        f'# {agent.name}',
+        '',
+        agent.function,
+        '',
+        f'Tu es l\'agent « {agent.identifier} » du dépôt Cours. Ce fichier est généré depuis `{REGISTRY_FILE}` '
+        f'par `{GENERATOR}` : on change le registre, puis on relance cette commande, jamais ce fichier à la main.',
+        '',
+    ]
+    if agent.subjects:
+        folders = ', '.join(f'`{subject}`' for subject in agent.subjects)
+        lines += [f'Spécialiste de : {folders}. Tu rédiges les cours de ces dossiers et tu les relis avant '
+                  'la chaîne des agents ; un spécialiste plus précis (un fil) passe avant toi.', '']
+    if not agent.active:
+        lines += ['> Cet agent n\'est pas encore en service. ' + agent.activation,
+                  '> Ne fais ses passes que si on te le demande expressément.', '']
+    lines += ['## Avant de commencer', '', f'1. Lis le guide : `{agent.guide}`.',
+              '2. Lis `tools/format-rules.json`, puis le cours à traiter en entier.']
+    if agent.after:
+        lines.append(f'3. Les passes de ces agents doivent déjà être dans le journal '
+                     f'`guide-redaction/journal-agents.json` : {", ".join(agent.after)}.')
+    lines += ['', f'## Tes {agent.passes} passe(s)', '',
+              'Fais les passes l\'une après l\'autre, chacune sur tout le cours :', '']
+    lines += [f'{number}. {agent.focus_of(number)}' for number in range(1, agent.passes + 1)]
+    lines += ['', 'Après chaque passe, enregistre-la dans le journal, avec ce que tu as relu et corrigé :', '',
+              '```', f'python3 tools/agent_pass.py {agent.identifier} <cours.md> "<constats>"', '```', '',
+              '## Règles', '']
+    if agent.keeps_invariants:
+        lines.append('- Tu ne changes jamais le sens : formules, nombres, code, liens, titres et étiquettes restent '
+                     'identiques. Vérifie avec `python3 tools/humanizer.py --compare <avant> <après>`.')
+    if agent.tool:
+        lines.append(f'- Ton outil automatique : `python3 {agent.tool}` (aussi lancé par check_format.py).')
+    if agent.amends:
+        lines.append(f'- Tu peux corriger les cours après les passes de : {", ".join(agent.amends)} '
+                     '(ils n\'ont pas à repasser).')
+    lines += ['- Le texte des cours est en français ; le code et les noms dans le code sont en anglais.',
+              '- Termine par `python3 tools/check_format.py .` : 0 erreur.',
+              '- Ne fais ni commit ni push : la personne ou le workflow s\'en charge.',
+              '', '## Sources de ta fonction', '']
+    lines += [f'- {source}' for source in agent.sources]
+    return '\n'.join(lines) + '\n'
+
+
+def expected_files(agents: list[AgentProfile], settings: PipelineSettings) -> dict[str, str]:
+    """Path of each agent's file (relative to the repository) and its text."""
+    return {settings.agent_file(a.identifier): render(a, settings) for a in agents}
+
+
+def stale(expected: dict[str, str], present: dict[str, str]) -> list[str]:
+    """What is not up to date: missing files, files that differ, files of agents no longer in the registry."""
+    problems = [f'{name} : absent' if name not in present else f'{name} : pas à jour'
+                for name, text in expected.items() if present.get(name) != text]
+    problems += [f'{name} : agent absent du registre' for name in present if name not in expected]
+    return problems

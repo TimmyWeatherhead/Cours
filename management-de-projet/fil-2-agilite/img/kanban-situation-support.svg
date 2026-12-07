@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" font-family="Arial, Helvetica, sans-serif">
-  <title>Dix jours de l'équipe support : le WIP dérive à 16 sans limite puis se cale sur la limite de 12</title>
+  <title>Dix jours de l'équipe support : le WIP dérive de 10 à 16 sans limite, puis reste à 12 dès le jour 5, où la limite est posée</title>
   <rect x="6" y="6" width="908" height="478" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
   <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Exemple travaillé : dix jours de l'équipe support applicative</text>
 
@@ -24,7 +24,7 @@
     <rect x="450" y="212" width="32" height="168" fill="#ea580c" fill-opacity="0.85"/>
     <rect x="500" y="184" width="32" height="196" fill="#ea580c" fill-opacity="0.85"/>
     <rect x="550" y="156" width="32" height="224" fill="#ea580c" fill-opacity="0.85"/>
-    <rect x="600" y="184" width="32" height="196" fill="#ea580c" fill-opacity="0.85"/>
+    <rect x="600" y="212" width="32" height="168" fill="#2563eb" fill-opacity="0.85"/>
     <rect x="650" y="212" width="32" height="168" fill="#2563eb" fill-opacity="0.85"/>
     <rect x="700" y="212" width="32" height="168" fill="#2563eb" fill-opacity="0.85"/>
     <rect x="750" y="212" width="32" height="168" fill="#2563eb" fill-opacity="0.85"/>
@@ -37,7 +37,7 @@
     <text x="466" y="232">12</text>
     <text x="516" y="204">14</text>
     <text x="566" y="176">16</text>
-    <text x="616" y="204">14</text>
+    <text x="616" y="232">12</text>
     <text x="666" y="232">12</text>
     <text x="716" y="232">12</text>
     <text x="766" y="232">12</text>
@@ -71,7 +71,7 @@
     <text x="866" y="398">J10</text>
   </g>
 
-  <text x="390" y="428" font-size="13" fill="#374151">J1-J4 (orange) : le WIP dérive de 10 à 16 ; J5 : limite posée, il redescend à 14.</text>
-  <text x="390" y="450" font-size="13" fill="#374151">J6-J10 (bleu) : le WIP se cale à 12, et le délai avec lui.</text>
+  <text x="390" y="428" font-size="13" fill="#374151">J1-J4 (orange) : le WIP dérive de 10 à 16 ; J5 : limite posée, 8 livrés, retour à 12.</text>
+  <text x="390" y="450" font-size="13" fill="#374151">J5-J10 (bleu) : le WIP reste à 12 ; le surplus attend en « À faire ».</text>
   <text x="40" y="472" font-size="12" fill="#6b7280">Orange : avant la limite — bleu : après la limite.</text>
 </svg>
