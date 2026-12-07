@@ -4,11 +4,11 @@ niveau: intermediaire
 classe: Première
 filiere: [lycée]
 tags: [premiere, dérivation, tangente, vitesse, accélération, profil de mouvement]
-ordre: 3
+ordre: 4
 resume: Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes. Il donne la vitesse instantanée, le sens de variation et les extremums ; appliqué deux fois, il vérifie qu'un axe de machine respecte ses limites de vitesse et d'accélération.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md), [fonctions de référence et second degré](fonctions-reference-second-degre.md) · **Sert à** : [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md), [intégrales](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [équations différentielles](equations-differentielles.md)
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md), [fonctions de référence et second degré](fonctions-reference-second-degre.md), [polynômes du second degré](polynomes-second-degre.md) · **Sert à** : [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md), [intégrales](integrales.md), [dérivées et différentielles (F111)](derivees-differentielles.md), [équations différentielles](equations-differentielles.md)
 
 > **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · dérivation : taux de variation, sécante, nombre dérivé, tangente, approximation affine, fonction dérivée, dérivées des fonctions usuelles, opérations, sens de variation et extremums · la dérivée seconde est utilisée ici comme en physique ; elle est étudiée en terminale
 
