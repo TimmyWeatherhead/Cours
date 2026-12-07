@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Paroi de la cuve de trempe, 1,2 m de large, 1,5 m d'huile de masse volumique 870 kg/m³ : la pression relative va de 0 à 12,8 kPa au fond ; la force vaut F = ρ g b H² / 2 = 11 522 N, soit 11,5 kN ; elle s'applique à H / 3 = 0,5 m au-dessus du fond</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="70" y="70" width="260" height="270" fill="#fde68a" fill-opacity="0.6"/>
+<line x1="70.0" y1="70.0" x2="330.0" y2="70.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="101,56 119,56 110,68" fill="none" stroke="#ea580c" stroke-width="2"/>
+<line x1="100.0" y1="74.0" x2="120.0" y2="74.0" stroke="#ea580c" stroke-width="1.5"/>
+<line x1="104.0" y1="79.0" x2="116.0" y2="79.0" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="330" y="46" width="14" height="294" fill="url(#hatch)" opacity="0.7"/>
+<line x1="330.0" y1="46.0" x2="330.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="70" y="340" width="274" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="70.0" y1="340.0" x2="344.0" y2="340.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="330,70 330,340 160.0,340 330.0,70" fill="#ea580c" fill-opacity="0.18" stroke="#ea580c" stroke-width="2"/>
+<line x1="303.4" y1="112.2" x2="327.0" y2="112.2" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="276.9" y1="154.4" x2="327.0" y2="154.4" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="250.3" y1="196.6" x2="327.0" y2="196.6" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="223.8" y1="238.8" x2="327.0" y2="238.8" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="197.2" y1="280.9" x2="327.0" y2="280.9" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="170.6" y1="323.1" x2="327.0" y2="323.1" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="350.0" y1="250.0" x2="450.0" y2="250.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="238.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 11,5 kN</text>
+<line x1="470.0" y1="250.0" x2="470.0" y2="340.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="287.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="300.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,5 m</text>
+<line x1="46.0" y1="70.0" x2="46.0" y2="340.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="46.0" y="197.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="185.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">H</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="205.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">1,5 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="366" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">fond : 12,8 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="110" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">huile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="130" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">870 kg/m³</text>
+<rect x="610" y="100" width="280" height="210" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="134" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">largeur b = 1,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="170" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ g b H² / 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="196" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 870 × 9,81 × 1,2 × 1,5² / 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="222" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">= 11 522 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="266" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">à H / 3 du fond</text>
+</svg>
