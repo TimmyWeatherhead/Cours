@@ -178,7 +178,8 @@ Un dessin est un fichier SVG autonome (pas de lien externe), sur **fond blanc** 
 5. **Python** : un calcul numérique (méthode d'Euler, somme de segments, simulation) peut être donné dans un bloc ` ```python run ` : le lecteur l'exécute dans la page. Le texte qui suit donne les résultats affichés.
 6. **Callouts** : un seul `> **À retenir**` et trois `> **Piège …**` par cours. Pas d'autres citations, sauf la ligne « fil rouge » du début.
 7. **Pas de vidéo dans le corps du cours** : seulement des liens, dans « Ressources et liens ».
-8. Longueur : ce qu'il faut pour expliquer (souvent 250 à 400 lignes). Si un cours devient trop long, le couper en deux maillons du même fil.
+8. **Sources de qualité** : chaque définition, formule et démonstration vient d'une source officielle du domaine (programme, BO, Éduscol, texte officiel, norme) ; à défaut, d'une source de qualité universitaire (auteur et établissement identifiés, document relu, daté) ; un site pédagogique ne vient qu'en complément. Chaque formule théorique a sa démonstration repliée `::: demonstration <titre>`, finie par `**Source.** [auteur, titre, établissement](adresse)`. Règles : `tools/source-quality.json` et `guide-redaction/README.md` § 4 quinquies.
+9. Longueur : ce qu'il faut pour expliquer (souvent 250 à 400 lignes). Si un cours devient trop long, le couper en deux maillons du même fil.
 
 # Checklist avant de rendre le chapitre
 

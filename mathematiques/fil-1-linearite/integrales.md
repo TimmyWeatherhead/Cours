@@ -93,6 +93,71 @@ $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
 ![La vitesse v(t) = 6t − 0,3t² sur [0 ; 10] découpée en 2, 5 et 20 rectangles : les sommes valent 206,25, puis 201, puis 200,06, et se rapprochent de l'aire exacte 200](img/integ-rectangles.svg)
 
+
+::: demonstration Les sommes de rectangles tendent vers l'intégrale
+
+**Données.** Une fonction $f$ continue, positive et croissante sur $[a \,; b]$, l'aire $I = \int_a^b f(x)\,\mathrm{d}x$ et les points $x_i = a + i\,h$, avec $h = \frac{b - a}{n}$.
+
+**On cherche.** Pourquoi $S_n$ tend vers $I$ quand $n$ tend vers l'infini.
+
+**Raisonnement.** Démonstration directe : on encadre l'aire et la somme $S_n$ entre deux sommes de rectangles, puis on montre que l'écart tend vers 0.
+
+**Étape 1, encadrer chaque tranche.** Sur $[x_{i-1} \,; x_i]$, la fonction croît, donc $f(x_{i-1}) \le f(x) \le f(x_i)$ pour tout $x$ de la tranche. Le milieu $m_i$ est dans la tranche, donc aussi :
+
+$$f(x_{i-1}) \le f(m_i) \le f(x_i)$$
+
+**Étape 2, encadrer l'aire.** L'aire de la tranche est comprise entre le rectangle sous la courbe, de hauteur $f(x_{i-1})$, et le rectangle au-dessus, de hauteur $f(x_i)$, tous deux de largeur $h$. On note $s_n$ la somme des $n$ rectangles du dessous et $T_n$ celle des $n$ rectangles du dessus :
+
+$$s_n = h \times \big(f(x_0) + f(x_1) + \dots + f(x_{n-1})\big)$$
+
+et
+
+$$T_n = h \times \big(f(x_1) + f(x_2) + \dots + f(x_n)\big)$$
+
+L'aire totale $I$ est la somme des aires des tranches, donc :
+
+$$s_n \le I \le T_n$$
+
+**Étape 3, encadrer la somme.** On multiplie l'encadrement de l'étape 1 par $h > 0$, ce qui garde le sens des inégalités, puis on additionne les $n$ tranches :
+
+$$s_n \le S_n \le T_n$$
+
+**Étape 4, mesurer l'écart.** $I$ et $S_n$ sont dans le même intervalle $[s_n \,; T_n]$, donc leur écart est au plus sa longueur.
+
+:::: calcul La longueur de l'intervalle [s_n ; T_n]
+- [3] On écrit la différence des deux sommes, en mettant $h$ en facteur :
+
+  $$T_n - s_n = h \times \big(f(x_1) + \dots + f(x_n) - f(x_0) - \dots - f(x_{n-1})\big)$$
+
+- [4] Les termes $f(x_1)$, …, $f(x_{n-1})$ sont dans les deux sommes : ils s'annulent deux à deux. Il reste le dernier terme de $T_n$ et le premier de $s_n$ :
+
+  $$T_n - s_n = h\big(f(x_n) - f(x_0)\big)$$
+
+- [4] On remplace $x_0 = a$, $x_n = b$ et $h = \dfrac{b - a}{n}$ :
+
+  $$T_n - s_n = \frac{(b - a)\big(f(b) - f(a)\big)}{n}$$
+
+- [3] Les nombres $I$ et $S_n$ sont tous deux dans l'intervalle $[s_n \,; T_n]$ : leur écart est au plus la longueur $T_n - s_n$ de cet intervalle.
+- [1] L'écart entre la somme et l'intégrale est majoré :
+
+  $$\lvert S_n - I \rvert \le \frac{(b - a)\big(f(b) - f(a)\big)}{n}$$
+
+::::
+
+Le numérateur ne dépend pas de $n$, donc cette borne tend vers 0 quand $n$ tend vers l'infini. Par le théorème des gendarmes, $\lvert S_n - I \rvert$ tend vers 0.
+
+**Étape 5, l'exemple.** La vitesse $v(t) = 6t - 0{,}3t^2 = t\,(6 - 0{,}3t)$ est positive sur $[0 \,; 10]$, et elle y croît, car $v'(t) = 6 - 0{,}6t \ge 0$ pour $t \le 10$. On a $v(0) = 0$ et $v(10) = 60 - 30 = 30$, donc la borne vaut :
+
+$$\frac{(10 - 0) \times (30 - 0)}{n} = \frac{300}{n}$$
+
+Pour $n = 20$, elle garantit un écart d'au plus 15 ; la somme calculée fait bien mieux : $S_{20} \approx 200{,}06$, à 0,06 de 200.
+
+**Conclusion.** Pour $f$ continue, positive et croissante, $S_n$ tend vers $I$. Pour une fonction décroissante, on échange les deux rectangles. Pour une fonction seulement continue, la preuve utilise la continuité uniforme (théorème de Heine) : c'est un résultat d'université.
+
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, proposition 1.3.2, proposition 2.2.2 et théorème 2.1.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral et méthode des rectangles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+
+:::
+
 ## Le théorème fondamental
 
 Si $f$ est continue sur $[a \,; b]$ et si $F$ est une primitive de $f$ sur cet intervalle, c'est-à-dire $F' = f$ :
@@ -113,6 +178,67 @@ On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
 ![L'aire A(x) sous la courbe f de a à x ; quand x avance de h, l'aire gagne une bande de hauteur f(x) et de largeur h : A(x + h) − A(x) ≈ f(x) × h, donc A′(x) = f(x)](img/integ-fondamental.svg)
 
+
+::: demonstration Le théorème fondamental
+
+**Données.** Une fonction $f$ continue, positive et croissante sur $[a \,; b]$, l'aire $A(x) = \int_a^x f(t)\,\mathrm{d}t$ et une primitive $F$ de $f$.
+
+**On cherche.** Pourquoi $\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$.
+
+**Raisonnement.** Démonstration directe : on montre d'abord que $A$ est une primitive de $f$ (démonstration du programme de terminale), puis on compare $A$ et $F$.
+
+**Étape 1, encadrer la bande.** Soit $x$ dans $[a \,; b[$ et $h > 0$ tel que $x + h \le b$. La différence $A(x + h) - A(x)$ est l'aire de la bande comprise entre $x$ et $x + h$.
+
+Sur cette bande, la fonction croît, donc $f(x) \le f(t) \le f(x + h)$ pour tout $t$ de $[x \,; x + h]$ : la bande contient le rectangle de largeur $h$ et de hauteur $f(x)$, et elle est contenue dans celui de hauteur $f(x + h)$.
+
+$$h\,f(x) \le A(x + h) - A(x) \le h\,f(x + h)$$
+
+**Étape 2, diviser par la largeur.** On divise par $h > 0$, ce qui garde le sens des inégalités :
+
+$$f(x) \le \frac{A(x + h) - A(x)}{h} \le f(x + h)$$
+
+**Étape 3, faire tendre $h$ vers 0.** La fonction $f$ est continue en $x$, donc $f(x + h)$ tend vers $f(x)$ quand $h$ tend vers 0. Le taux de variation est coincé entre $f(x)$ et $f(x + h)$ : par le théorème des gendarmes, il tend vers $f(x)$.
+
+**Étape 4, le cas $h < 0$.** Pour $x$ dans $]a \,; b]$ et $x + h \ge a$, le même raisonnement sur la bande $[x + h \,; x]$ donne l'encadrement suivant, donc la même limite :
+
+$$f(x + h) \le \frac{A(x + h) - A(x)}{h} \le f(x)$$
+
+Ainsi $A$ est dérivable sur $[a \,; b]$ (à droite en $a$, à gauche en $b$) et :
+
+$$A'(x) = f(x)$$
+
+**Étape 5, comparer les deux primitives.** $A$ et $F$ ont la même dérivée $f$, donc $(F - A)' = 0$ sur l'intervalle $[a \,; b]$. Une fonction de dérivée nulle sur un intervalle est constante : il existe un réel $C$ tel que $F = A + C$.
+
+**Étape 6, conclure le calcul.** On évalue $F$ en $b$ et en $a$.
+
+:::: calcul De F(b) − F(a) à l'intégrale
+- [3] On écrit $F$ en $b$ et en $a$ avec la relation $F = A + C$ :
+
+  $$F(b) - F(a) = \big(A(b) + C\big) - \big(A(a) + C\big)$$
+
+- [4] Les constantes s'annulent :
+
+  $$F(b) - F(a) = A(b) - A(a)$$
+
+- [4] L'aire de $a$ à $a$ est nulle, donc $A(a) = 0$ ; et $A(b)$ est l'aire de $a$ à $b$, c'est-à-dire l'intégrale :
+
+  $$A(b) - A(a) = \int_a^b f(x)\,\mathrm{d}x$$
+
+- [1] Le théorème fondamental :
+
+  $$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
+
+::::
+
+**Conclusion.** Pour $f$ continue, positive et croissante, l'intégrale vaut $F(b) - F(a)$ pour toute primitive $F$.
+
+- **Fonction continue et positive.** Le programme de terminale admet que $A$ est une primitive de $f$ ; l'étape 6 conclut de la même façon.
+- **Fonction continue de signe quelconque.** Le programme admet qu'elle a des primitives et **définit** l'intégrale par $F(b) - F(a)$.
+
+**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral, démonstration « fonction positive croissante »](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, corollaire 2.3.1, proposition 2.3.3 et théorème 2.3.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
+
+:::
+
 ## Les primitives à connaître
 
 On les retrouve en lisant le tableau des dérivées à l'envers, et on vérifie toujours en dérivant.
@@ -122,7 +248,7 @@ On les retrouve en lisant le tableau des dérivées à l'envers, et on vérifie 
 | $k$ (constante) | $k\,x$ | $(kx)' = k$ |
 | $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ | on abaisse $n + 1$ et on divise : $x^n$ |
 | $\dfrac{1}{x}$ ($x > 0$) | $\ln x$ | |
-| $e^{k t}$ | $\dfrac{e^{k t}}{k}$ | $\left(\frac{e^{kt}}{k}\right)' = e^{kt}$ |
+| $e^{k t}$ ($k \neq 0$) | $\dfrac{e^{k t}}{k}$ | $\left(\frac{e^{kt}}{k}\right)' = e^{kt}$ |
 | $\cos t$ | $\sin t$ | |
 | $\sin t$ | $-\cos t$ | |
 
@@ -131,6 +257,103 @@ L'intégrale est **linéaire**, et elle se découpe (relation de Chasles) :
 $$\int_a^b \big(\alpha f + \beta g\big) = \alpha \int_a^b f + \beta \int_a^b g$$
 
 $$\int_a^b f = \int_a^c f + \int_c^b f$$
+
+
+::: demonstration Les primitives du tableau
+
+**Données.** Les fonctions du tableau, chacune sur un intervalle où elle est définie, avec $n$ entier relatif, $n \neq -1$ (et $x \neq 0$ si $n < 0$), et $k$ réel non nul.
+
+**On cherche.** Pourquoi chaque fonction $F$ du tableau est une primitive de $f$.
+
+**Raisonnement.** Démonstration directe : par définition, $F$ est une primitive de $f$ quand $F' = f$ ; on dérive donc chaque $F$.
+
+**Étape 1, la puissance.**
+
+:::: calcul La dérivée de x^(n+1) / (n+1)
+- [4] La dérivée d'une puissance est $(x^p)' = p\,x^{p-1}$ ; avec $p = n + 1$, elle donne $(x^{n+1})' = (n+1)\,x^{n}$.
+- [3] Le nombre $\dfrac{1}{n+1}$ existe, car $n \neq -1$ ; c'est un facteur constant, qui reste devant la dérivée :
+
+  $$\left(\frac{x^{n+1}}{n+1}\right)' = \frac{(n+1)\,x^{n}}{n+1}$$
+
+- [4] On simplifie par $n + 1$, qui n'est pas nul :
+
+  $$\frac{(n+1)\,x^{n}}{n+1} = x^n$$
+
+- [1] La primitive de la puissance :
+
+  $$\left(\frac{x^{n+1}}{n+1}\right)' = x^n$$
+
+::::
+
+**Étape 2, l'exponentielle.**
+
+:::: calcul La dérivée de e^(kt) / k
+- [4] La dérivée de $e^{u}$ est $u'\,e^{u}$ ; avec $u(t) = kt$ et $u'(t) = k$, elle donne $(e^{kt})' = k\,e^{kt}$.
+- [3] Le nombre $\dfrac{1}{k}$ existe, car $k \neq 0$ ; c'est un facteur constant, qui reste devant la dérivée :
+
+  $$\left(\frac{e^{kt}}{k}\right)' = \frac{k\,e^{kt}}{k}$$
+
+- [4] On simplifie par $k$, qui n'est pas nul :
+
+  $$\frac{k\,e^{kt}}{k} = e^{kt}$$
+
+- [1] La primitive de l'exponentielle :
+
+  $$\left(\frac{e^{kt}}{k}\right)' = e^{kt}$$
+
+::::
+
+**Étape 3, les autres lignes.** Les dérivées du cours donnent $(k\,x)' = k$, $(\ln x)' = \frac{1}{x}$ pour $x > 0$, $(\sin t)' = \cos t$, et $(-\cos t)' = -(-\sin t) = \sin t$.
+
+**Conclusion.** Chaque fonction $F$ du tableau vérifie $F' = f$ : c'est une primitive de $f$. Toute autre primitive s'en déduit en ajoutant une constante.
+
+**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, primitives des fonctions de référence](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.3.1 et proposition 2.3.3](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
+
+:::
+
+::: demonstration Linéarité et relation de Chasles
+
+**Données.** Deux fonctions $f$ et $g$ continues sur un intervalle qui contient $a$, $b$ et $c$, deux réels $\alpha$ et $\beta$, une primitive $F$ de $f$ et une primitive $G$ de $g$.
+
+**On cherche.** Pourquoi l'intégrale est linéaire et se découpe en $c$.
+
+**Raisonnement.** Démonstration directe : on écrit chaque intégrale avec une primitive, par le théorème fondamental.
+
+**Étape 1, la linéarité.**
+
+:::: calcul Une primitive de αf + βg
+- [3] La dérivée d'une somme est la somme des dérivées, et un facteur constant sort de la dérivée :
+
+  $$(\alpha F + \beta G)' = \alpha F' + \beta G' = \alpha f + \beta g$$
+
+- [4] Donc $\alpha F + \beta G$ est une primitive de $\alpha f + \beta g$ ; par le théorème fondamental, on l'évalue en $b$ et en $a$ :
+
+  $$\int_a^b (\alpha f + \beta g) = \big(\alpha F(b) + \beta G(b)\big) - \big(\alpha F(a) + \beta G(a)\big)$$
+
+- [4] On regroupe les termes en $\alpha$ et les termes en $\beta$ :
+
+  $$\int_a^b (\alpha f + \beta g) = \alpha\big(F(b) - F(a)\big) + \beta\big(G(b) - G(a)\big)$$
+
+- [4] Par le théorème fondamental, $F(b) - F(a) = \int_a^b f$ et $G(b) - G(a) = \int_a^b g$.
+- [1] La linéarité de l'intégrale :
+
+  $$\int_a^b (\alpha f + \beta g) = \alpha \int_a^b f + \beta \int_a^b g$$
+
+::::
+
+**Étape 2, la relation de Chasles.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. On ajoute et on retranche $F(c)$ :
+
+$$F(b) - F(a) = \big(F(c) - F(a)\big) + \big(F(b) - F(c)\big)$$
+
+Chaque parenthèse est une intégrale, par le théorème fondamental :
+
+$$\int_a^b f = \int_a^c f + \int_c^b f$$
+
+**Conclusion.** L'intégrale est linéaire, et elle se découpe en tout point $c$ : ce sont deux conséquences directes du théorème fondamental.
+
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, linéarité et relation de Chasles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+
+:::
 
 ## La valeur moyenne
 
@@ -145,9 +368,95 @@ $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 - **Résultat.** $\mu = 20$ m/min.
 - **Interprétation.** Le rectangle de hauteur 20 a la même aire que la zone sous la courbe : ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
 
+
+::: demonstration La valeur moyenne
+
+**Données.** Une fonction $f$ continue sur $[a \,; b]$, avec $a < b$, son minimum $m$ et son maximum $M$ sur cet intervalle (une fonction continue sur un intervalle fermé borné y atteint un minimum et un maximum : résultat admis en terminale).
+
+**On cherche.** Pourquoi le rectangle de hauteur $\mu$ a la même aire, et pourquoi $\mu$ est une valeur prise par $f$.
+
+**Raisonnement.** Démonstration directe : on multiplie la définition par la largeur, puis on intègre l'encadrement $m \le f \le M$.
+
+**Étape 1, la même aire.** On multiplie la définition de $\mu$ par $b - a$ :
+
+$$\mu\,(b - a) = \int_a^b f(x)\,\mathrm{d}x$$
+
+Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangle de hauteur $\mu$ et de largeur $b - a$, à droite l'aire sous la courbe.
+
+**Étape 2, encadrer la moyenne.**
+
+:::: calcul De m ≤ f ≤ M à m ≤ μ ≤ M
+- [3] On intègre l'encadrement $m \le f(x) \le M$ de $a$ à $b$ ; l'intégration des inégalités (positivité de l'intégrale) garde l'ordre, car $a < b$ :
+
+  $$\int_a^b m\,\mathrm{d}x \le \int_a^b f(x)\,\mathrm{d}x \le \int_a^b M\,\mathrm{d}x$$
+
+- [4] Une primitive de la constante $m$ est $x \mapsto m\,x$, donc $\int_a^b m\,\mathrm{d}x = m\,b - m\,a = m\,(b - a)$ ; de même pour $M$ :
+
+  $$m\,(b - a) \le \int_a^b f(x)\,\mathrm{d}x \le M\,(b - a)$$
+
+- [4] On divise par $b - a$, qui est strictement positif :
+
+  $$m \le \frac{1}{b - a}\int_a^b f(x)\,\mathrm{d}x \le M$$
+
+- [1] La moyenne est encadrée par le minimum et le maximum :
+
+  $$m \le \mu \le M$$
+
+::::
+
+**Étape 3, une valeur atteinte.** La fonction $f$ est continue sur $[a \,; b]$ et prend les valeurs $m$ et $M$, en deux points de cet intervalle. Le réel $\mu$ est compris entre $m$ et $M$ : par le théorème des valeurs intermédiaires, appliqué entre ces deux points, il existe $c$ dans $[a \,; b]$ tel que $f(c) = \mu$.
+
+**Conclusion.** La valeur moyenne est la hauteur du rectangle de même aire ; elle est comprise entre le minimum et le maximum, et la fonction l'atteint au moins une fois.
+
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.2.1, corollaire 2.2.1 et proposition 2.2.9](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, positivité et intégration des inégalités, valeur moyenne d'une fonction](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+
+:::
+
 ## Aire au-dessus et en dessous de l'axe
 
 Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 2).
+
+
+::: demonstration L'aire comptée en négatif
+
+**Données.** Une fonction $f$ continue et négative sur $[a \,; b]$, et l'aire $\mathcal{A}$ du domaine compris entre la courbe, l'axe des abscisses et les droites $x = a$ et $x = b$.
+
+**On cherche.** Pourquoi $\int_a^b f(x)\,\mathrm{d}x = -\mathcal{A}$.
+
+**Raisonnement.** Démonstration directe : on passe à la fonction $-f$, qui est positive, puis on utilise la linéarité.
+
+**Étape 1, la fonction symétrique.** La fonction $f$ est négative, donc $-f$ est positive ; elle est continue comme $f$. Sa courbe est la symétrique de celle de $f$ par rapport à l'axe des abscisses, donc le domaine sous sa courbe a la même aire :
+
+$$\int_a^b \big(-f(x)\big)\,\mathrm{d}x = \mathcal{A}$$
+
+**Étape 2, la linéarité.**
+
+:::: calcul De l'aire de −f à l'intégrale de f
+- [3] On écrit $f$ comme $-1$ fois la fonction $-f$ :
+
+  $$\int_a^b f(x)\,\mathrm{d}x = \int_a^b (-1)\big(-f(x)\big)\,\mathrm{d}x$$
+
+- [4] La linéarité fait sortir le facteur constant $-1$ :
+
+  $$\int_a^b (-1)\big(-f(x)\big)\,\mathrm{d}x = -\int_a^b \big(-f(x)\big)\,\mathrm{d}x$$
+
+- [4] On remplace par l'aire trouvée à l'étape 1 :
+
+  $$-\int_a^b \big(-f(x)\big)\,\mathrm{d}x = -\mathcal{A}$$
+
+- [1] L'intégrale d'une fonction négative :
+
+  $$\int_a^b f(x)\,\mathrm{d}x = -\mathcal{A}$$
+
+::::
+
+**Étape 3, un changement de signe.** Si $f$ change de signe en $c$, la relation de Chasles découpe l'intégrale en $c$. Chaque morceau compte son aire avec le signe de $f$ : les aires sous l'axe se retranchent.
+
+**Conclusion.** Là où $f$ est négative, l'intégrale vaut l'opposé de l'aire ; pour une vitesse, elle donne le déplacement, et la distance demande d'intégrer $\lvert v \rvert$.
+
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, intégrale d'une fonction continue de signe quelconque](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -194,13 +503,20 @@ $$\mu = \frac{200}{10} = 20 \text{ m/min}$$
 **Étape 4, contrôler par des rectangles.** Un petit programme refait la somme avec de plus en plus de tranches :
 
 ```python run
-def v(t):
+DURATION = 10  # min
+
+
+def speed(t):
     return 6 * t - 0.3 * t**2
 
-for n in [2, 5, 20, 100]:
-    h = 10 / n
-    S = h * sum(v((i + 0.5) * h) for i in range(n))
-    print(f"{n:>4} rectangles : {S:.3f} m")
+
+for slices in [2, 5, 20, 100]:
+    width = DURATION / slices
+    distance = width * sum(speed((i + 0.5) * width) for i in range(slices))
+    print(f"{slices:>4} rectangles : {distance:.3f} m")
+
+mean_speed = distance / DURATION
+print(f"vitesse moyenne : {mean_speed:.1f} m/min")
 ```
 
 ![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
@@ -276,13 +592,33 @@ $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
 :::
 
 ```python run
-from math import exp, cos, pi
-def rect(f, a, b, n=10_000):
-    h = (b - a) / n
-    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
-print("∫x³ ≈", round(rect(lambda x: x**3, 0, 2), 4))
-print("∫e^(-0,5t) ≈", round(rect(lambda t: exp(-0.5 * t), 0, 2), 4), " formule :", round(2 * (1 - exp(-1)), 4))
-print("∫4cos t ≈", round(rect(lambda t: 4 * cos(t), 0, pi / 2), 4))
+from math import cos, exp, pi
+
+SLICES = 10_000
+
+
+def midpoint_sum(f, a, b):
+    width = (b - a) / SLICES
+    return width * sum(f(a + (i + 0.5) * width) for i in range(SLICES))
+
+
+def cube(x):
+    return x**3
+
+
+def decay(t):
+    return exp(-0.5 * t)
+
+
+def four_cos(t):
+    return 4 * cos(t)
+
+
+exact_decay = 2 * (1 - exp(-1))
+print("∫ x³ de 0 à 2 ≈", round(midpoint_sum(cube, 0, 2), 3))
+print("∫ e^(-0,5t) de 0 à 2 ≈", round(midpoint_sum(decay, 0, 2), 3))
+print("formule 2(1 - e^(-1)) ≈", round(exact_decay, 3))
+print("∫ 4 cos t de 0 à π/2 ≈", round(midpoint_sum(four_cos, 0, pi / 2), 3))
 ```
 
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
@@ -332,7 +668,7 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 
 $$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25$$
 
-**Étape 3.** Par la relation de Chasles, en découpant en 3 où $v$ change de signe :
+**Étape 3.** Par la relation de Chasles, on découpe en 3, où $v$ change de signe ; d'après l'étape 1, $|v| = v$ sur $[0 \,; 3]$ et $|v| = -v$ sur $[3 \,; 5]$, et la linéarité fait sortir le signe moins :
 
 $$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\mathrm{d}t = (X(3) - X(0)) - (X(5) - X(3)) = 45 - (-20) = 65$$
 
@@ -341,11 +677,25 @@ $$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\ma
 :::
 
 ```python run
-v = lambda t: 30 - 10 * t
-n = 100_000; h = 5 / n
-ts = [(i + 0.5) * h for i in range(n)]
-print("déplacement ≈", round(h * sum(v(t) for t in ts), 3), "m")
-print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
+DURATION = 5  # min
+SLICES = 100_000
+
+
+def speed(t):
+    return 30 - 10 * t
+
+
+stop_time = 30 / 10
+width = DURATION / SLICES
+midpoints = [(i + 0.5) * width for i in range(SLICES)]
+displacement = width * sum(speed(t) for t in midpoints)
+forward = width * sum(speed(t) for t in midpoints if t < stop_time)
+backward = -width * sum(speed(t) for t in midpoints if t > stop_time)
+distance = forward + backward
+print(f"arrêt : t = {stop_time:.0f} min")
+print(f"déplacement ≈ {displacement:.1f} m")
+print(f"aller ≈ {forward:.1f} m, retour ≈ {backward:.1f} m")
+print(f"distance ≈ {distance:.1f} m")
 ```
 
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
@@ -389,18 +739,9 @@ print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
 
    Malgré un pic plus haut (20 kW contre 15), elle consomme 9,46 kJ de moins par cycle. Sur un million de cycles :
 
-   $$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+   $$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
 
    soit environ **394 € par an**.
-
-```python run
-from math import exp
-W1 = 30 * (1 - exp(-4))      # kJ, presse actuelle
-W2 = 20 * (1 - exp(-8))      # kJ, servo-presse
-gain_kWh = (W1 - W2) * 1e6 / 3600
-print(f"W1 = {W1:.2f} kJ, W2 = {W2:.2f} kJ")
-print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
-```
 
 ::: demonstration
 
@@ -420,7 +761,7 @@ $$W = \Big[-30\,e^{-t/2}\Big]_0^8 = -30\,e^{-4} + 30 = 30(1 - e^{-4}) \approx 29
 
 **Étape 4.** $-20\,e^{-t}$ est une primitive de $P_2$, donc $W_2 = 20(1 - e^{-8}) \approx 19{,}99$. Le gain vaut $W - W_2 \approx 9{,}46$ kJ par cycle, soit sur un million de cycles :
 
-$$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+$$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
 
 **Conclusion.** La presse consomme environ 29,45 kJ par cycle (12,3 € pour 10 000 cycles), quatre fois moins que l'estimation de 120 kJ ; la servo-presse consomme 19,99 kJ et fait gagner environ 2 627 kWh, soit 394 € par an.
 
@@ -428,11 +769,31 @@ $$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
 
 ```python run
 from math import exp
-W1, W2 = 30 * (1 - exp(-4)), 20 * (1 - exp(-8))
-print(f"W1 = {W1:.2f} kJ ; 10 000 cycles : {W1 * 1e4 / 3600:.1f} kWh, {W1 * 1e4 / 3600 * 0.15:.1f} €")
-print(f"puissance moyenne : {W1 / 8:.2f} kW ; W2 = {W2:.2f} kJ")
-g = (W1 - W2) * 1e6 / 3600
-print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
+
+CYCLE_DURATION = 8  # s
+PEAK_POWER = 15  # kW
+KJ_PER_KWH = 3600
+PRICE_PER_KWH = 0.15  # €
+BATCH_CYCLES = 10_000
+CYCLES_PER_YEAR = 1_000_000
+
+press_energy = 30 * (1 - exp(-4))  # kJ per cycle
+batch_kwh = press_energy * BATCH_CYCLES / KJ_PER_KWH
+batch_cost = batch_kwh * PRICE_PER_KWH
+peak_estimate = PEAK_POWER * CYCLE_DURATION  # kJ
+mean_power = press_energy / CYCLE_DURATION
+servo_energy = 20 * (1 - exp(-8))  # kJ per cycle
+saving_per_cycle = press_energy - servo_energy
+yearly_kwh = saving_per_cycle * CYCLES_PER_YEAR / KJ_PER_KWH
+yearly_euros = yearly_kwh * PRICE_PER_KWH
+
+print(f"presse : W = {press_energy:.2f} kJ par cycle")
+print(f"10 000 cycles : {batch_kwh:.1f} kWh, {batch_cost:.1f} €")
+print(f"estimation {peak_estimate} kJ, environ {peak_estimate / press_energy:.0f} fois trop")
+print(f"puissance moyenne : {mean_power:.1f} kW")
+print(f"servo-presse : W2 = {servo_energy:.2f} kJ par cycle")
+print(f"écart : {saving_per_cycle:.2f} kJ par cycle")
+print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 ```
 
 ![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)

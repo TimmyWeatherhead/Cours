@@ -1,0 +1,59 @@
+{
+  "$comment": "Règle de Timmy (2026-12-07) : une démonstration vient d'une source officielle de son domaine ; à défaut, d'une source qui garde la qualité universitaire de l'information ; règle appliquée à TOUS les agents (fichiers .claude/agents générés, section « Qualité des sources »). Les catégories sont essayées dans l'ordre ; « sufficient » : la catégorie suffit seule. La catégorie officielle reprend en plus les domaines des autorités de tools/official-sources.json (« official_authorities »). Un domaine n'entre dans « universitaire » que s'il répond à tous les « criteria ». Contrôle : code « source-demonstration » de check_format.py (section formula_proofs de format-rules.json).",
+  "tiers": [
+    {
+      "id": "officielle",
+      "label": "Source officielle",
+      "official_authorities": true,
+      "domains": ["eduscol.education.fr", "iso.org", "afnor.org"],
+      "sufficient": true
+    },
+    {
+      "id": "universitaire",
+      "label": "Source universitaire",
+      "domains": [
+        "hal.science", "archives-ouvertes.fr", "theses.fr", "cnrs.fr", "inria.fr", "ens.fr", "ens-lyon.fr",
+        "ens-paris-saclay.fr", "polytechnique.edu", "polytechnique.fr", "centralesupelec.fr", "numdam.org",
+        "persee.fr", "openedition.org", "exo7.emath.fr", "epfl.ch", "ethz.ch", "uclouvain.be", "ulb.ac.be", "ulb.be",
+        "ams.org", "smf.emath.fr", "springer.com", "cambridge.org", "sciencedirect.com"
+      ],
+      "host_patterns": [
+        "(^|\\.)univ-[a-z0-9-]+\\.fr$",
+        "(^|\\.)u-[a-z0-9-]+\\.fr$",
+        "(^|\\.)[a-z0-9-]*universite[a-z0-9-]*\\.fr$",
+        "(^|\\.)insa-[a-z0-9-]+\\.fr$",
+        "\\.edu$",
+        "\\.ac\\.uk$"
+      ],
+      "sufficient": true
+    },
+    {
+      "id": "complement",
+      "label": "Site pédagogique (complément)",
+      "domains": [
+        "bibmath.net", "demonstrations-mathematiques.com", "acadomia.fr", "mathformulas.in", "mathreference.org",
+        "youtube.com"
+      ],
+      "sufficient": false
+    }
+  ],
+  "search_order": [
+    "Chercher d'abord une source officielle du domaine : programme et documents ressources (BO, Éduscol), texte de loi ou de règlement (Légifrance, EUR-Lex), norme.",
+    "À défaut, une source qui répond à TOUS les critères de qualité universitaire ci-dessous.",
+    "Un site pédagogique (bibmath, demonstrations-mathematiques…) ne vient qu'en complément, jamais seul.",
+    "Lire la source elle-même (pas un résumé), noter l'auteur, l'établissement, la date et le numéro du théorème ou de la page, puis la citer dans le cours."
+  ],
+  "criteria": [
+    "Auteur identifiable : enseignant-chercheur ou enseignant du supérieur, nommé sur le document avec son établissement.",
+    "Publié par un établissement d'enseignement supérieur ou de recherche (université, école d'ingénieurs, CNRS, Inria), ou par un éditeur universitaire.",
+    "Relu par des pairs ou validé : revue à comité de lecture, ouvrage d'éditeur universitaire, thèse soutenue, dépôt HAL rattaché à un laboratoire, polycopié d'un cours donné dans l'établissement.",
+    "Daté ou versionné, et cohérent avec le programme officiel du niveau visé.",
+    "Démonstration complète : hypothèses posées, chaque étape justifiée par une définition ou un théorème cité."
+  ],
+  "excluded": [
+    "forums et sites de questions-réponses ;",
+    "blogs, wikis et pages sans auteur identifiable ;",
+    "textes générés par une IA ;",
+    "sites commerciaux de soutien scolaire, sauf en complément d'une source officielle ou universitaire."
+  ]
+}

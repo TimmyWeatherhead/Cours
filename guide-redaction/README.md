@@ -171,7 +171,7 @@ print((3**2 + 4**2) ** 0.5)
   - **Démonstration par l'absurde** : « Supposons que … », conséquences, contradiction (« cela contredit … »), donc la supposition est fausse ;
   - **Raisonnement par disjonction de cas** : on traite séparément des cas qui couvrent toutes les possibilités.
 - Connecteurs logiques de la page Acadomia : « or », « donc », « ainsi », « alors », « supposons que », « cela contredit ».
-- Quand le cours énonce une formule démontrée ailleurs, un lien mène à sa démonstration : [demonstrations-mathematiques.com](https://www.demonstrations-mathematiques.com/) d'abord, sinon [bibmath.net](https://www.bibmath.net/index.php).
+- Quand le cours énonce une formule démontrée ailleurs, un lien mène à sa démonstration, tirée d'une source officielle ou universitaire (§ 4 quinquies) ; [demonstrations-mathematiques.com](https://www.demonstrations-mathematiques.com/) et [bibmath.net](https://www.bibmath.net/index.php) ne viennent qu'en complément.
 - Une égalité par ligne, chaque formule `$$…$$` entourée de lignes vides, même dans la démonstration.
 - **Étapes justifiées** (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : chaque transformation algébrique est **montrée** sur sa propre ligne et **annoncée par une courte phrase** (« on ajoute $P$ aux deux membres », « on divise par $2f$, qui est positif : le sens de l'inégalité ne change pas », « application numérique »). Aucune étape sautée, aucune flèche ⟹ qui condense plusieurs transformations en une.
 - Chaque étape nomme la propriété ou le théorème utilisé, avec les mots de la classe.
@@ -278,6 +278,21 @@ Sa courbe est une parabole tournée vers le haut si $a > 0$, vers le bas si $a <
 - Chaque variante se lit seule : mêmes notions, mêmes nombres, mots et notations de sa classe (§ 3). Les démonstrations, formules de référence et codes Python restent hors de ces blocs, en notation mathématique : ils ne changent pas avec le niveau.
 - Ce n'est ni le texte facile à lire (`::: facile`, pour les lecteurs reconnus par la MDPH), ni le détail des calculs (`:::: calcul`).
 - Contrôlé par le vérificateur dans tous les cours (codes `niveau-classe`, `niveau-ordre`, `niveau-seul`, `niveau-cours`, `niveau-bloc` ; section `level_text` de `tools/format-rules.json`).
+
+## 4 quinquies. La démonstration des formules et la qualité des sources
+
+Demande de Timmy (7 décembre 2026) : « pour chaque formule théorique […] je veux leur démonstration mathématique. Cette démonstration doit être issue de sources officielles dans leur domaine. Si tu n'en trouves pas, recherche suivant des critères qui gardent la qualité universitaire de l'information (à appliquer sur tous les agents). La démonstration doit être proposée (dépliement), pas affichée. »
+
+- Dans la section « Les formules », chaque partie `##` qui montre une formule `$$…$$` se termine par sa démonstration, **repliée** : `::: demonstration <titre>` (le site affiche « Démonstration : <titre> », fermée ; l'impression l'ouvre).
+- Même forme que la démonstration d'un exercice (§ 4) : **Données.**, **On cherche.**, **Raisonnement.**, étapes justifiées, détail `:::: calcul` dès qu'on transforme une fonction (§ 4 ter), **Conclusion.** Quand le programme admet le cas général, la conclusion le dit et renvoie au résultat universitaire.
+- Dernière ligne : `**Source.** [auteur, titre, établissement, année, numéro du théorème](adresse)`, puis `:::`.
+- **Ordre de recherche** (fichier `tools/source-quality.json`, le même pour tous les agents) :
+  1. une source **officielle** du domaine : programme et documents ressources (BO, Éduscol), texte de loi ou de règlement, norme ; les domaines officiels sont ceux du registre `tools/official-sources.json` ;
+  2. à défaut, une source **universitaire** qui répond à tous les critères : auteur identifiable avec son établissement, établissement d'enseignement supérieur ou de recherche ou éditeur universitaire, document relu ou validé (revue à comité de lecture, thèse, HAL, polycopié d'un cours donné), daté, démonstration complète ;
+  3. un site pédagogique (bibmath, demonstrations-mathematiques, Acadomia) ne vient qu'**en complément**, jamais seul ; forums, blogs sans auteur, textes générés par une IA ne sont jamais des sources.
+- Un site qui répond aux critères mais n'est pas encore classé s'ajoute à `tools/source-quality.json` (catégorie `universitaire`), dans la même PR que le cours, avec ses tests verts.
+- Contrôles de `tools/check_format.py` : `preuve-formule` (une formule sans démonstration, dans les cours de `formula_proofs.folders`) et `source-demonstration` (source absente, inconnue ou seulement pédagogique ; une ligne **Source.** est contrôlée dans tous les cours).
+- Premier cours repris : [Intégrales](../mathematiques/fil-1-linearite/integrales.md) (sources : programme de terminale sur Éduscol ; J.-C. Breton, *Intégrale de Riemann*, université de Rennes 1).
 
 ## 5. Ce que contrôle le vérificateur
 

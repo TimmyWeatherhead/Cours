@@ -95,5 +95,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674.0" y="164.0" font-size="12" fill="#374151" text-anchor="end">20</text>
 <line x1="677.0" y1="85.0" x2="683.0" y2="85.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674.0" y="89.0" font-size="12" fill="#374151" text-anchor="end">30</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="350" font-size="13" fill="#374151" text-anchor="middle">Hauteur prise au milieu de chaque tranche. Plus les tranches sont fines, plus la somme approche l'aire exacte : 200.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="350" font-size="13" fill="#374151" text-anchor="middle">v(t) = 6t − 0,3t², hauteur prise au milieu de chaque tranche. Plus les tranches sont fines, plus la somme approche l'aire exacte : 200.</text>
 </svg>
