@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arrosage centralisé de l'atelier : une pompe aspire l'huile soluble dans un bac, la refoule dans une conduite de Ø 25 mm jusqu'à une rampe placée 2,5 m au-dessus de la surface du bac ; la rampe alimente 8 buses de Ø 4 mm, dont chaque jet doit sortir à 12 m/s ; rendement de la pompe 0,55 ; moteurs disponibles : 0,18 kW et 0,25 kW</title>
+<rect x="1" y="1" width="918" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="60" y="360" width="300" height="60" fill="#bfdbfe" fill-opacity="0.6" stroke="none"/>
+<path d="M60,330 L60,420 L360,420 L360,330" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="60.0" y1="360.0" x2="360.0" y2="360.0" stroke="#2563eb" stroke-width="2"/>
+<polygon points="91,346 109,346 100,358" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="90.0" y1="364.0" x2="110.0" y2="364.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="94.0" y1="369.0" x2="106.0" y2="369.0" stroke="#2563eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="448" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">bac : p = p_atm, v ≈ 0, z = 0</text>
+<circle cx="230" cy="300" r="26" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="230,280 214,310 246,310" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268" y="304" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">pompe, η = 0,55</text>
+<line x1="230.0" y1="326.0" x2="230.0" y2="400.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="230.0" y1="274.0" x2="230.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="230.0" y1="100.0" x2="760.0" y2="100.0" stroke="#2563eb" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="200" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">conduite Ø 25 mm</text>
+<line x1="330.0" y1="100.0" x2="330.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="324,124 336,124 332,134 328,134" fill="#1f2937"/>
+<line x1="330.0" y1="138.0" x2="330.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="390.0" y1="100.0" x2="390.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="384,124 396,124 392,134 388,134" fill="#1f2937"/>
+<line x1="390.0" y1="138.0" x2="390.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="450.0" y1="100.0" x2="450.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="444,124 456,124 452,134 448,134" fill="#1f2937"/>
+<line x1="450.0" y1="138.0" x2="450.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="510.0" y1="100.0" x2="510.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="504,124 516,124 512,134 508,134" fill="#1f2937"/>
+<line x1="510.0" y1="138.0" x2="510.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="570.0" y1="100.0" x2="570.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="564,124 576,124 572,134 568,134" fill="#1f2937"/>
+<line x1="570.0" y1="138.0" x2="570.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="630.0" y1="100.0" x2="630.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="624,124 636,124 632,134 628,134" fill="#1f2937"/>
+<line x1="630.0" y1="138.0" x2="630.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="690.0" y1="100.0" x2="690.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="684,124 696,124 692,134 688,134" fill="#1f2937"/>
+<line x1="690.0" y1="138.0" x2="690.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="750.0" y1="100.0" x2="750.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="744,124 756,124 752,134 748,134" fill="#1f2937"/>
+<line x1="750.0" y1="138.0" x2="750.0" y2="190.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="78" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">rampe : 8 buses Ø 4 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="214" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">jets à 12 m/s</text>
+<line x1="800.0" y1="100.0" x2="800.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="222.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808" y="236" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">2,5 m</text>
+<line x1="780.0" y1="360.0" x2="820.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="300" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">moteurs : 0,18 kW ou 0,25 kW</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="324" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">huile soluble : ρ = 1 000 kg/m³</text>
+</svg>

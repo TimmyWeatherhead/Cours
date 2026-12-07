@@ -36,11 +36,13 @@ flowchart TB
     end
     subgraph F8["Fil 8"]
         N10["Forces de pression<br/>sur les parois<br/>BUT 1"]
+        N11["Écoulement d'un fluide parfait<br/>BUT 2"]
     end
     N1 --> N2
     N3 --> N4
     N5 --> N6
     N7 --> N8
+    N10 --> N11
     click N0 href "../fil-1-forces-equilibre/statique-solide-liaisons.md"
     click N1 href "../fil-2-mouvement/cinematique-point-solide.md"
     click N2 href "../fil-2-mouvement/dynamique-solide.md"
@@ -52,6 +54,7 @@ flowchart TB
     click N8 href "../fil-6-thermique/incertitude-thermique-mesure.md"
     click N9 href "../fil-7-fluides/puissance-hydraulique-verins.md"
     click N10 href "../fil-8-mecanique-fluides/forces-pression-parois.md"
+    click N11 href "../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md"
 ```
 
 # Statique du solide (F113) : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
@@ -143,7 +146,7 @@ $$P = p \times Q$$
 - **Cours** : [Forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md)
 - **Vient de** : [pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT)
 - **Outil maths** : [intégrales](../../mathematiques/fil-1-linearite/integrales.md), [moments quadratiques](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md)
-- **Sert à** : dimensionner les cuves, trappes, hublots et vannes ; premier cours du fil 8
+- **Sert à** : [Bernoulli et le fluide parfait](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md) (BUT), dimensionner les cuves, trappes, hublots et vannes
 - **Formule clé** :
 
 $$F = \rho \, g \, h_G \, S$$
@@ -185,3 +188,15 @@ $$\varepsilon = \text{consigne} - \text{mesure}$$
 $$u = a / \sqrt{3}$$
 
 - **Exercice pivot, le contrôle d'un arbre Ø 50 g6** : Dans l'atelier, la mesure corrigée − 23,55 µm ± 1,52 µm chevauche la limite : on ne peut pas décider. Sans correction, on déclarerait à tort la pièce conforme. En salle, − 23,6 µm ± 1,28 µm prouve la conformité.
+
+# Écoulement d'un fluide parfait : théorème de Bernoulli *(fil 8, BAC+2)*
+
+- **Cours** : [Écoulement d'un fluide parfait : théorème de Bernoulli](../fil-8-mecanique-fluides/bernoulli-fluide-parfait.md)
+- **Vient de** : [forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) (BUT), [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), [énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère)
+- **Outil maths** : [racine carrée et fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md)
+- **Sert à** : les fluides réels et les pertes de charge (BUT), le choix d'une pompe
+- **Formule clé** :
+
+$$p + \rho v^2 / 2 + \rho g z = \text{cste}$$
+
+- **Exercice pivot, l'arrosage centralisé de l'atelier** : La pompe débite 72,4 L/min sous 9,84 m de hauteur manométrique ; elle absorbe 212 W, donc on installe le moteur de 0,25 kW. Les pertes de charge du cours suivant augmenteront encore ce besoin.
