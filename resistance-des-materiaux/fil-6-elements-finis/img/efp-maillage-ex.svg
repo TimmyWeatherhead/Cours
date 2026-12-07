@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple travaillé, bras de la potence à l'échelle (même échelle sur x et y) : console IPE 180 de L = 2 m maillée par un seul élément (carré 1) entre le nœud 1, en A, encastré en haut du poteau (v₁ = θ₁ = 0), et le nœud 2, en B, au bout ; inconnues v₂ et θ₂ (sens positifs en violet : vers le haut, sens trigonométrique) ; charge F = 4 905 N vers le bas au nœud 2 (sens réel)</title>
+<rect x="1" y="1" width="758" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="90.0" y="133.0" width="600.0" height="54.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="76.0" y="103.0" width="14.0" height="114.0" fill="url(#hatch)" stroke="none"/>
+<line x1="90.0" y1="103.0" x2="90.0" y2="217.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="108.0" cy="160.0" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="108.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="690.0" cy="160.0" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="690.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="377.0" y="147.0" width="26.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="390.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="121.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="207.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="211.0" font-size="14" fill="#1f2937" text-anchor="start">v₁ = θ₁ = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="211.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">IPE 180, E I = 2,766 × 10¹² N·mm²</text>
+<line x1="690.0" y1="144.0" x2="690.0" y2="68.0" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="86.0" font-size="16" fill="#7c3aed" text-anchor="end" font-weight="bold">v<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+<path d="M727.6,146.3 A40,40 0 0,0 659.4,134.3" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="116.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+<line x1="690.0" y1="189.0" x2="690.0" y2="267.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="259.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">F = 4 905 N</text>
+<line x1="90.0" y1="191.0" x2="90.0" y2="306.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="690.0" y1="191.0" x2="690.0" y2="306.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="91.0" y1="300.0" x2="689.0" y2="300.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="293.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 2 m</text>
+</svg>
