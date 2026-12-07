@@ -559,9 +559,9 @@ print(f"X = {X.real:.3f} {X.imag:+.3f} i ; R = {R:.2f} µm ; φ = {degrees(phi):
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Nombres complexes et géométrie : tout le cours en vidéo](https://youtu.be/ABo2m52oEYw)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer le module d'un nombre complexe](https://youtu.be/Hu0jjS5O2u4)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Passer de la forme trigonométrique à la forme algébrique](https://youtu.be/kmb3-hNiBq8)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Nombres complexes et géométrie : tout le cours en vidéo](https://youtu.be/ABo2m52oEYw)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer le module d'un nombre complexe](https://youtu.be/Hu0jjS5O2u4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Passer de la forme trigonométrique à la forme algébrique](https://youtu.be/kmb3-hNiBq8)
 - [Yvan Monka — Nombres complexes, forme algébrique](https://www.youtube.com/results?search_query=yvan+monka+nombres+complexes+forme+alg%C3%A9brique)
 - [Yvan Monka — Forme exponentielle d'un nombre complexe](https://www.youtube.com/results?search_query=yvan+monka+forme+exponentielle+complexe)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

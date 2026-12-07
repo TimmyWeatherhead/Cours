@@ -422,7 +422,7 @@ print("retour     :", [round(c, 2) for c in retour])
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Résoudre un système à l'aide des matrices](https://youtu.be/vhmGn_x7UZ4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre un système à l'aide des matrices](https://youtu.be/vhmGn_x7UZ4)
 - [YouTube — matrices, terminale maths expertes](https://www.youtube.com/results?search_query=matrices+terminale+maths+expertes+cours)
 - [YouTube — matrice de rotation](https://www.youtube.com/results?search_query=matrice+de+rotation+2D+cours)
 - [YouTube — matrices de rotation 3D en robotique](https://www.youtube.com/results?search_query=matrice+de+rotation+3d+robotique)

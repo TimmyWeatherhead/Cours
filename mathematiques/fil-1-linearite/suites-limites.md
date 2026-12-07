@@ -507,8 +507,8 @@ for b in (15, 16, 18):
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Calculer la limite d'une suite avec les opérations](https://youtu.be/v7hD6s3thp8)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Déterminer une limite par encadrement](https://youtu.be/OdzYjz_vQbw)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer la limite d'une suite avec les opérations](https://youtu.be/v7hD6s3thp8)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer une limite par encadrement](https://youtu.be/OdzYjz_vQbw)
 - [YouTube — suites arithmétiques et géométriques](https://www.youtube.com/results?search_query=suites+arithm%C3%A9tiques+g%C3%A9om%C3%A9triques+cours)
 - [YouTube — limites de suites, terminale](https://www.youtube.com/results?search_query=limites+de+suites+terminale+cours)
 - [YouTube — algorithme de seuil, suites](https://www.youtube.com/results?search_query=algorithme+de+seuil+suite+python)
