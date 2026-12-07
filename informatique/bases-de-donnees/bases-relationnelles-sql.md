@@ -259,7 +259,7 @@ while front:                             # une jointure de plus à chaque tour
 
 # Ressources et liens
 
-- [Programme de NSI de terminale : bases de données (Éduscol, PDF)](https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf)
+- [Programme de numérique et sciences informatiques (NSI) de terminale : bases de données (Éduscol, PDF)](https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf)
 - [Vidéos : modèle relationnel et SQL, NSI terminale (YouTube)](https://www.youtube.com/results?search_query=mod%C3%A8le+relationnel+SQL+NSI+terminale)
 - [Documentation de PostgreSQL : le langage SQL](https://www.postgresql.org/docs/current/sql.html)
-- [V. Berten, Graph DB vs RDBMS (Smals Research, 2017)](https://www.smalsresearch.be/graph-db-vs-rdbms/)
+- [V. Berten, Graph DB (graph database) vs RDBMS (Smals Research, 2017)](https://www.smalsresearch.be/graph-db-vs-rdbms/)

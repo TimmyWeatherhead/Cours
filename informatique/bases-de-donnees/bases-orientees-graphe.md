@@ -7,7 +7,9 @@ ordre: 2
 resume: Une base orientée graphe range les relations elles-mêmes, et non des clés à recoller. Elle répond vite aux questions de parcours (amis d'amis, chaînes d'approvisionnement, fraude), mais ne remplace pas une base relationnelle pour les calculs sur toute une table.
 ---
 
-> **Vient de** · [bases relationnelles et SQL](bases-relationnelles-sql.md) · [modéliser des relations avec des graphes](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md) (maths, fil 6) · **Sert à** · [graphes de connaissance](graphes-de-connaissance.md)
+> **Vient de** · [bases relationnelles et SQL (Structured Query Language)](bases-relationnelles-sql.md) · [modéliser des relations avec des graphes](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md) (mathématiques, fil 6) · **Sert à** · [graphes de connaissance](graphes-de-connaissance.md)
+>
+> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Gérer », niveau 2 « Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité » ; « AC24.04 : Manipuler des données hétérogènes »
 
 # Ce que la notion représente
 
@@ -89,15 +91,15 @@ Le `*1..3` remplace les auto-jointures du cours SQL. Sans borne (`*`), la base s
 
 ## Les autres langages
 
-Les articles de Smals Research recensent plusieurs outils, tous conformes aux propriétés ACID des transactions :
+Les articles de Smals Research recensent plusieurs outils, tous conformes aux propriétés ACID (atomicité, cohérence, isolation, durabilité) des transactions :
 
 - **Cypher.** Neo4j et Memgraph (Memgraph garde tout en mémoire vive).
-- **AQL.** ArangoDB, une base multi-modèle (graphe, documents, clé-valeur).
-- **GSQL.** TigerGraph, pour les très grands graphes.
-- **Gremlin.** Le langage d'Apache TinkerPop, utilisé par JanusGraph, Amazon Neptune ou Azure Cosmos DB.
-- **SPARQL.** Pour les graphes RDF, vus dans le cours sur les [graphes de connaissance](graphes-de-connaissance.md).
+- **AQL** (ArangoDB Query Language). ArangoDB, une base multi-modèle (graphe, documents, clé-valeur).
+- **GSQL** (Graph SQL). TigerGraph, pour les très grands graphes.
+- **Gremlin.** Le langage d'Apache TinkerPop, utilisé par JanusGraph, Amazon Neptune ou Azure Cosmos DB (DataBase, base de données).
+- **SPARQL.** Pour les graphes RDF (Resource Description Framework), vus dans le cours sur les [graphes de connaissance](graphes-de-connaissance.md).
 
-Depuis 2024, la norme ISO/IEC 39075 définit **GQL**, un langage commun pour les graphes de propriétés, très proche de Cypher.
+L'ISO (Organisation internationale de normalisation) et l'IEC (Commission électrotechnique internationale) publient ensemble des normes. Depuis 2024, leur norme ISO/IEC 39075 définit **GQL** (Graph Query Language), un langage commun pour les graphes de propriétés, très proche de Cypher.
 
 # Exemple travaillé
 
@@ -113,7 +115,7 @@ $$50^2 = 2\,500 \qquad 50^3 = 125\,000 \qquad 50^4 = 6\,250\,000 \qquad 50^5 = 3
 
 Dès $p = 4$, on dépasse le million de personnes : on retombe sur les mêmes, des milliers de fois.
 
-**Étape 3, les temps mesurés.** Une étude citée par Smals Research a comparé un SGBD relationnel et Neo4j sur ce réseau :
+**Étape 3, les temps mesurés.** Une étude citée par Smals Research a comparé un SGBD (système de gestion de bases de données) relationnel et Neo4j sur ce réseau :
 
 | Profondeur | SGBD relationnel | Neo4j |
 |---|---|---|

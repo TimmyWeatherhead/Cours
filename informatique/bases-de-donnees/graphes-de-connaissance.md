@@ -7,7 +7,9 @@ ordre: 3
 resume: Un graphe de connaissance relie des concepts par des relations qui ont un sens, décrit par une ontologie. Il réunit des sources variées et en déduit des faits nouveaux. Moteurs de recherche, assistants et recommandations s'en servent.
 ---
 
-> **Vient de** · [bases orientées graphe](bases-orientees-graphe.md) · [bases relationnelles et SQL](bases-relationnelles-sql.md)
+> **Vient de** · [bases orientées graphe](bases-orientees-graphe.md) · [bases relationnelles et SQL (Structured Query Language)](bases-relationnelles-sql.md)
+>
+> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Real.10 « Nouveaux paradigmes de base de données » ; compétence « Gérer », niveau 2, « AC24.04 : Manipuler des données hétérogènes »
 
 # Ce que la notion représente
 
@@ -54,7 +56,7 @@ Elle décrit les liens entre ces objets.
 Elle donne aussi des règles.
 :::
 
-## Le modèle RDF : des triplets
+## Le modèle RDF (Resource Description Framework) : des triplets
 
 Le standard du W3C pour les graphes de connaissance est **RDF**. Chaque fait est un **triplet** sujet, prédicat, objet :
 
@@ -65,9 +67,9 @@ Le standard du W3C pour les graphes de connaissance est **RDF**. Chaque fait est
 | Tour | type | Machine |
 | Machine | sousClasseDe | Équipement |
 
-Chaque sujet, prédicat ou objet (sauf les valeurs simples, comme un nombre) reçoit un identifiant mondial, un **IRI**, qui ressemble à une adresse web. Deux sources qui parlent du même tour utilisent le même IRI : on peut les fusionner sans doublon.
+Chaque sujet, prédicat ou objet (sauf les valeurs simples, comme un nombre) reçoit un identifiant mondial, un **IRI** (Internationalized Resource Identifier), qui ressemble à une adresse web. Deux sources qui parlent du même tour utilisent le même IRI : on peut les fusionner sans doublon.
 
-Les vocabulaires **RDFS** et **OWL** ajoutent le sens : sous-classe, relation transitive, relation inverse. Un **raisonneur** (HermiT, FaCT++) s'en sert pour déduire des faits ou détecter des contradictions.
+Les vocabulaires **RDFS** (RDF Schema) et **OWL** (Web Ontology Language) ajoutent le sens : sous-classe, relation transitive, relation inverse. Un **raisonneur** (HermiT, FaCT++) s'en sert pour déduire des faits ou détecter des contradictions.
 
 ![Graphe de connaissance de l'atelier : triplets roulement fait partie de broche, broche fait partie de Tour, Tour est une Machine, Machine sous-classe de Équipement ; règle de transitivité : le roulement fait partie du Tour (arc déduit en pointillé vert) ; et le Tour est un Équipement (déduit)](img/cdc-triplets.svg)
 
@@ -252,7 +254,7 @@ print("triplets déduits :", len(graphe - ecrits), "; passes :", passe)
 
 - [K. Fokou, Les graphes de connaissance, incontournable pour l'intelligence artificielle (Smals Research, 2020)](https://www.smalsresearch.be/les-graphes-de-connaissance-incontournable-pour-lintelligence-artificielle-2/)
 - [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 2 : graphes de connaissance, RDF (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-2)
-- [W3C, RDF 1.1 Primer](https://www.w3.org/TR/rdf11-primer/)
-- [W3C, SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/)
+- [W3C, RDF `1.1` Primer](https://www.w3.org/TR/rdf11-primer/)
+- [W3C, SPARQL `1.1` Query Language](https://www.w3.org/TR/sparql11-query/)
 - [Wikidata, un graphe de connaissance public](https://www.wikidata.org/)
 - [Vidéos : graphe de connaissance, ontologie et RDF (YouTube)](https://www.youtube.com/results?search_query=graphe+de+connaissance+ontologie+RDF)
