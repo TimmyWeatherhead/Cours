@@ -230,6 +230,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
       "informatique/developpement-web"
@@ -280,9 +281,11 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "physique/fil-1-forces-equilibre",
       "physique/fil-2-mouvement",
+      "physique/fil-3-energie-puissance",
       "informatique/conception-logicielle",
       "informatique/developpement-web"
     ],
@@ -323,6 +326,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
       "informatique/developpement-web"
@@ -348,25 +352,34 @@
       ],
       "BAC+1": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
-        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)"
+        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)",
+        "Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021)",
+        "Licence Mathématiques, fiche nationale RNCP40113 (France compétences)",
+        "Licence Mécanique, fiche nationale RNCP38977 (France compétences)"
       ],
       "BAC+2": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
-        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)"
+        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)",
+        "Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021)",
+        "Licence Mathématiques, fiche nationale RNCP40113 (France compétences)",
+        "Licence Mécanique, fiche nationale RNCP38977 (France compétences)"
       ],
       "BAC+3": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
         "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)",
         "Licence Mécanique, fiche nationale RNCP38977 (France compétences)",
-        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)",
+        "Licence Mathématiques, fiche nationale RNCP40113 (France compétences)"
       ],
       "BAC+4": [
         "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
-        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)",
+        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)"
       ],
       "BAC+5": [
         "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
-        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)",
+        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)"
       ]
     },
     "demonstration_conclusion": "**Conclusion.**",
@@ -485,6 +498,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
       "informatique/developpement-web"
@@ -507,10 +521,11 @@
         "resistance-des-materiaux/fil-2-flexion",
         "resistance-des-materiaux/fil-3-composees",
         "resistance-des-materiaux/fil-4-stabilite-energie",
-      "resistance-des-materiaux/fil-5-fatigue",
-      "conception-industrielle",
-      "informatique/conception-logicielle",
-      "informatique/developpement-web"
+        "resistance-des-materiaux/fil-5-fatigue",
+        "resistance-des-materiaux/fil-6-elements-finis",
+        "conception-industrielle",
+        "informatique/conception-logicielle",
+        "informatique/developpement-web"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -605,10 +620,13 @@
     ]
   },
   "agents": {
-    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
+    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte). Les champs d'en-tête de « fingerprint_ignored_fields » (classement, comme la filière) ne comptent pas dans l'empreinte : les ajouter ne demande pas de refaire les passes.",
     "registry": "agents.json",
     "journal": "guide-redaction/journal-agents.json",
     "fingerprint_length": 12,
+    "fingerprint_ignored_fields": [
+      "filiere"
+    ],
     "required_fields": [
       "id",
       "name",
@@ -1273,6 +1291,116 @@
       "right",
       "begin",
       "end"
+    ]
+  },
+  "tracks": {
+    "$comment": "Filières (demande de Timmy, 2026-12-06 : programmes de la 3e au BAC+5, cours communs). Champ « filiere » d'un cours : une liste (ex. [BUT, licence, prépa]). Chaque filière a ses classes et ses programmes (citations exactes du registre tools/official-sources.json) ; un cours commun cite dans sa ligne « Programme officiel » un programme de chacune de ses filières. Le champ est obligatoire dans les dossiers de « required_folders » (préfixes).",
+    "field": "filiere",
+    "required_folders": [
+      "mathematiques/fil-3-trigonometrie",
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques",
+      "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
+      "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel",
+      "management-de-projet/fil-4-pilotage",
+      "management-de-projet/fil-1-predictif",
+      "management-de-projet/fil-2-agilite",
+      "management-de-projet/fil-3-qualite-lean"
+    ],
+    "tracks": [
+      {
+        "id": "collège",
+        "label": "Collège",
+        "grades": [
+          "3ème"
+        ],
+        "programmes": [
+          "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)"
+        ]
+      },
+      {
+        "id": "lycée",
+        "label": "Lycée général et technologique",
+        "grades": [
+          "Seconde",
+          "Première",
+          "Terminale"
+        ],
+        "programmes": [
+          "Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026)",
+          "Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026)",
+          "Programme de mathématiques de première technologique (BO n° 14 du 2 avril 2026)",
+          "Programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019)",
+          "Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
+          "Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
+          "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)",
+          "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
+        ]
+      },
+      {
+        "id": "BUT",
+        "label": "Bachelor universitaire de technologie",
+        "grades": [
+          "BAC+1",
+          "BAC+2",
+          "BAC+3"
+        ],
+        "programmes": [
+          "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+          "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)"
+        ]
+      },
+      {
+        "id": "prépa",
+        "label": "Classes préparatoires aux grandes écoles",
+        "grades": [
+          "BAC+1",
+          "BAC+2"
+        ],
+        "programmes": [
+          "Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021)",
+          "Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021)"
+        ]
+      },
+      {
+        "id": "licence",
+        "label": "Licence",
+        "grades": [
+          "BAC+1",
+          "BAC+2",
+          "BAC+3"
+        ],
+        "programmes": [
+          "Licence Mathématiques, fiche nationale RNCP40113 (France compétences)",
+          "Licence Mécanique, fiche nationale RNCP38977 (France compétences)"
+        ]
+      },
+      {
+        "id": "master",
+        "label": "Master",
+        "grades": [
+          "BAC+4",
+          "BAC+5"
+        ],
+        "programmes": [
+          "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)",
+          "Master Mécanique, fiche nationale RNCP38682 (France compétences)"
+        ]
+      },
+      {
+        "id": "ingénieur",
+        "label": "Cycle d'ingénieur",
+        "grades": [
+          "BAC+3",
+          "BAC+4",
+          "BAC+5"
+        ],
+        "programmes": [
+          "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+        ]
+      }
     ]
   }
 }

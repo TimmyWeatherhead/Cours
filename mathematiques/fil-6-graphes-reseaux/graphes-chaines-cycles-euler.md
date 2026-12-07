@@ -2,6 +2,7 @@
 titre: Chaînes, cycles et ponts de Königsberg : quand un parcours complet existe-t-il ?
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, graphes, chaîne, cycle, connexité, eulérien, matrice d'adjacence]
 ordre: 2
 resume: Suivre les arêtes sans lever le crayon. Une règle sur les degrés impairs dit, sans essayer, si une tournée peut passer une fois dans chaque allée. La matrice d'adjacence compte les trajets d'une longueur donnée.

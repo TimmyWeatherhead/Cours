@@ -2,6 +2,7 @@
 titre: Files d'attente : dimensionner un poste de contrôle
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, files d'attente, M/M/1, taux d'occupation, loi de Little, goulot, dimensionnement]
 ordre: 10
 resume: Les pièces arrivent au hasard et chaque contrôle dure un temps au hasard. Tant que le poste est peu chargé, tout va bien ; près de 100 % de charge, la file explose. La file M/M/1 chiffre cette attente et dit quand ajouter un poste ou accélérer le goulot.

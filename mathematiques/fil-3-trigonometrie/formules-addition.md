@@ -2,6 +2,7 @@
 titre: Formules d'addition : enchaîner deux rotations, additionner deux vibrations
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, formules d'addition, duplication, trigonométrie, vibrations, déphasage]
 ordre: 3
 resume: cos(a + b) et sin(a + b) vus comme deux rotations enchaînées, les formules de duplication, puis la somme de deux vibrations déphasées en une seule sinusoïde.

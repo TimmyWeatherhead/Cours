@@ -2,6 +2,7 @@
 titre: EVM — valeur acquise : piloter coût et délai avec des chiffres
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, evm, pilotage]
 ordre: 1
 resume: La valeur acquise compare ce qui était prévu, ce qui est réellement acquis et ce qui a coûté, sur une même courbe en S. Elle transforme l'avancement du projet en indicateurs chiffrés (CPI, SPI) et en prévisions d'arrivée (EAC, ETC) pour décider tôt.

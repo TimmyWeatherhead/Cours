@@ -2,6 +2,7 @@
 titre: Scrumban : le tempo du sprint, le flux du Kanban
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [informatique, scrumban, hybride]
 ordre: 4
 resume: L'hybride qui garde la cadence et les événements de Scrum et les limites de flux du Kanban : engagement de sprint allégé, buffer d'urgence, WIP limité et loi de Little. Pour les équipes qui ont un produit en production et des interruptions qui arrivent en continu.

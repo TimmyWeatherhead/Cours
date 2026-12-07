@@ -2,6 +2,7 @@
 titre: Parties prenantes : qui décide, qui bloque, qui aide
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, parties-prenantes, communication]
 ordre: 7
 resume: Identifier exhaustivement les acteurs d'un projet, les classer par pouvoir et intérêt, communiquer au bon rythme et verrouiller qui décide avec un RACI. Ce dernier maillon du fil prédictif traite la première cause d'échec des projets : les gens, pas le planning.

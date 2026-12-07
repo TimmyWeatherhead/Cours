@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Travail du poids entre A, à l'altitude zA, et B, à l'altitude zB : par la pente droite ou par le chemin en escalier, le travail du poids vaut m g (zA − zB) ; il ne dépend que de la différence d'altitude, pas du chemin suivi</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="80.0" y1="390.0" x2="80.0" y2="50.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="56" font-size="15" fill="#374151" text-anchor="start" font-weight="bold">z</text>
+<line x1="150.0" y1="60.0" x2="600.0" y2="280.0" stroke="#2563eb" stroke-width="3"/>
+<path d="M150,60 H262.5 V115.0 H375.0 V170.0 H487.5 V225.0 H600.0 V280.0" fill="none" stroke="#ea580c" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="150" cy="60" r="7" fill="#1f2937"/><circle cx="600" cy="280" r="7" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138" y="52" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612" y="300" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<line x1="74.0" y1="60.0" x2="150.0" y2="60.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="74.0" y1="280.0" x2="600.0" y2="280.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68" y="65" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">zA</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68" y="285" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">zB</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="170" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pente droite</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="32" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">escalier</text>
+<rect x="650" y="110" width="250" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="145" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Par les deux chemins :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="185" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">W(P) = m g (zA − zB)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="225" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sur les paliers : W = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="250" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">(poids ⊥ déplacement)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="285" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">seul Δz compte</text>
+</svg>

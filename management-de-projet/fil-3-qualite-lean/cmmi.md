@@ -2,6 +2,7 @@
 titre: CMMI : l'échelle de maturité qui rend une organisation crédible
 niveau: avance
 classe: BAC+3
+filiere: [BUT]
 tags: [industrie, cmmi, maturite]
 ordre: 4
 resume: Les niveaux de maturité du CMMI V3.0 et ce qui change concrètement à chacun (estimation, revues, mesures), la différence entre niveau de capacité et niveau de maturité, l'évaluation (benchmark appraisal) et ses critiques : ce qu'un équipementier y gagne pour répondre à des appels d'offres.

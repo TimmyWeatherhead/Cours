@@ -30043,6 +30043,997 @@
         "invariants": "6059387f776f"
       }
     ],
+    "physique/fil-3-energie-puissance/energies-conversions.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : valeurs des flux (1000/900/850 J, 2000/1800/1620 J, 12 000/10 200/9 180 J), parts utiles 85 %, 81 %, 76,5 %, courbe Ec = 2 v² conformes au texte ; étiquettes déplacées pour ne plus se chevaucher, textes à 12 px minimum",
+        "fingerprint": "a93c3e4a24c5",
+        "invariants": "5e9c2067a861",
+        "drawings": "eead36d587cf"
+      }
+    ],
+    "physique/fil-3-energie-puissance/travail-energie.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : décomposition F cos θ / F sin θ à 30°, signes du travail, chemin indépendant, Epp = 2452,5 z, W = 750 cos θ, caisse 588,6 J, rampe 25° (angle poids-déplacement 65°), travaux 149,2 / 0 / −60 J conformes ; étiquette F décalée de « arrivée »",
+        "fingerprint": "2196f18d3fe6",
+        "invariants": "1ab2fd7dffb2",
+        "drawings": "6a97bd6742e1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Repasse après relecture en image : arrondi corrigé (149,25 J donne 149,3 J, somme 89,3 J) dans le texte et trv-graphe-ex3 ; flèches de trv-graphe-ex2 raccourcies, F et P ne chevauchent plus les étiquettes",
+        "fingerprint": "d73d2e558146",
+        "invariants": "8b89979482f2",
+        "drawings": "120d1b3a2b80"
+      }
+    ],
+    "physique/fil-3-energie-puissance/energie-cinetique-potentielle.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : Ec = v² (2 kg), échange Epp/Ec à Em = 39,24 J, pertes 58,86 → 50,86 J, v = √(2gh), glissière Em −8 J, freinage 337,5 J sur 2,25 m, 202,5/135 J conformes au texte",
+        "fingerprint": "856a5e354817",
+        "invariants": "0f48a0f880a2",
+        "drawings": "90aa6c10bdcd"
+      }
+    ],
+    "physique/fil-3-energie-puissance/puissance-rendement.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus en image : treuils 490,5/981 W, couple C = F r, chaîne η1 η2, flux 4000/3600/3420 W, aire 300 J, hyperbole 19,1/4,77 N·m, convoyeur 72,5 tr/min, facture 10 kWh conformes ; étiquettes déplacées",
+        "fingerprint": "bc644c9148f2",
+        "invariants": "68d7e0902eea",
+        "drawings": "1893f4ae6b3b"
+      }
+    ],
+    "physique/fil-3-energie-puissance/energetique-bilans-puissance.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus en image : bilan dans les deux sens, ap/ae/vf, intégrale de P(t), flux 964,6 → 800 W (pertes 28,9/93,6/42,1 W), Pc et limite 1,1 kW à 467,5 mm/min, cycle 200+400+100 = 700 J, profil 964,6/150 W, bilan annuel 1 411 kWh conformes",
+        "fingerprint": "790dfd0e7d49",
+        "invariants": "e7ea667356ea",
+        "drawings": "fd2f5fc7875d"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : programme Cnam MEC242/BC02 vérifié ; relation moment-courbure du rectangle démontrée dans un bloc calcul [3]/[4]/[1] (cœur élastique y_e, intégrale de y|σ|, primitives) ; démonstration de M_pl complétée (S_t + S_c = S, définition de M_fz par le torseur de cohésion) ; zone plastifiée écrite avec W_el/W_pl.",
+        "fingerprint": "f29a9d87a82d",
+        "invariants": "394cb5a6fc43"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : tous les calculs refaits et les 3 blocs Python exécutés ; R(θ1) = 110,3 N·mm venait de F a θ²/2 + F H θ³/6 (110,0 + 0,3), le texte n'en donnait que le premier terme : corrigé ; sortie Python passée en .4g (110 → 110,3, égale au texte) ; jambe de force : 1/(1 − 0,32) = 1,47, remplacé par 3,09/2,09 ≈ 1,48 d'après flambement.md ; zone plastifiée 241,6 mm recalculée avec les modules (les moments arrondis donnaient 241,4) ; valeurs partagées (W_el, W_pl, 67,1 MPa, 14,11 mm, P_cr 857,8 kN, 50,5 MPa) conformes.",
+        "fingerprint": "f29a9d87a82d",
+        "invariants": "394cb5a6fc43"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : notations de l'Eurocode définies avant usage (c, r = 9 mm, ε = √(235/R_e) distinct de la déformation) ; paragraphe de la classe de section découpé (≤ 60 mots) ; liens vers flambement, Castigliano, contraintes en flexion et critères vérifiés ; niveau BAC+5 conservé.",
+        "fingerprint": "f29a9d87a82d",
+        "invariants": "394cb5a6fc43"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Cnam CYC9403A, RNCP 42534 (fiche active depuis le 01-09-2026, suite de 39056, échéance 31-08-2029), revérifié le 2026-12-07 ; MEC242 « Mécanique non linéaire des structures » (3e année) et intitulé de BC02 exacts (« protyper [sic] » est la coquille de la fiche officielle). NF EN 1993-1-1, tableau 5.2 (classes de section) : numéro valable dans l'édition 2005 et dans EN 1993-1-1:2022 ; rien à corriger. Registre : applies_until 2029-08-31 ajouté.",
+        "fingerprint": "f29a9d87a82d",
+        "invariants": "394cb5a6fc43"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu et recalculé en Python (εe = 1,12 ‰, Mel = 34,38 kN·m, Mpl = 39,10 kN·m, f = 1,137, M/Mel = 1,469 à 4 κel, Fel = 17 190 N, Fpl = 19 552 N, x ≤ 241,6 mm, δ0 = 14,11 mm, δ = 14,19 mm, MA = 9,880 kN·m, σ = 50,8 MPa, Pcr = 857 833 N, Newton θ = 4,7361 mrad, tête 14,21 mm, 695,3 kN, −18,9 %) ; les 3 blocs python run exécutés, sorties égales au texte ; légendes des SVG cohérentes (82 mm, 1,131, 2,03, 28,6 mm) ; aucune erreur numérique.",
+        "fingerprint": "011cc3131354",
+        "invariants": "d9f6da86d402"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations directes relues (Mpl par N = 0 puis Mfz = −∫ y σ dS, relation moment-courbure, Taylor pour Newton-Raphson, torseur de cohésion sur la forme déplacée et équation y'' + k² y = k²(a + δ), PFS sur la structure tournée et dérivée du résidu) : hypothèses, divisions par des grandeurs non nulles et conclusions avec unité correctes ; classe 1 vérifiée (c/tf = 4,2 ≤ 9ε, c/tw = 27,5 ≤ 72ε), tableau 5.2 de NF EN 1993-1-1:2005 confirmé ; degré d'hyperstaticité renommé n (conflit avec la hauteur h).",
+        "fingerprint": "011cc3131354",
+        "invariants": "d9f6da86d402"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calcul par d'autres chemins (Fel/F = 3,505 contre Re/σ = 3,502, rapport exact 1,0059 contre approché 1,0058, R(θ1) par développement limité 110,0 + 0,3 contre 110,29 direct, kθ choisi pour retrouver δ0, Pcr modèle 2EI/H² contre π²EI/(4H²), cas κ → ∞ donnant Mpl) ; formulation corrigée dans l'exercice 1 : les modules sans congés sont 3,4 % et 3,3 % sous le catalogue (et non « les congés ajoutent 3,4 % »).",
+        "fingerprint": "011cc3131354",
+        "invariants": "d9f6da86d402"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 3 blocs exécutés isolés deux fois, sorties identiques, sans avertissement ; math seul ; durées natives 0,01 à 0,02 s. Le résidu final de Newton-Raphson (1,49e-08 N.mm) dépendait de l'arrondi de la machine et pouvait différer dans Pyodide : il s'affiche maintenant « |R| < 1e-06 N.mm ».",
+        "fingerprint": "84f4d7f5c216",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : concordance : f = 1,50 et 1,698, I = 1 272,5 cm4, Wel 141,4, Wpl 160,9, f 1,138 / 1,137, écarts 3,4 et 3,3 % ; kH = 0,1188, delta 14,19 / 14,11 mm, amplification 1,0059 / 1,0058, M pied 9,880 kN.m (+0,71 %), 50,5 et 50,8 MPa ; theta lin. 4,7028 mrad, theta1 = 4,73619, |R1| = 110,3 N.mm, theta2 = 4,73614 mrad, tête 14,21 mm, 695,3 kN : identique au texte et à la démonstration.",
+        "fingerprint": "84f4d7f5c216",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : noms clairs, PEP 8, lignes < 80 ; bloc 1 : facteurs du rectangle et du rond nommés (rectangle_factor, round_factor) ; bloc 3 : affichage du résidu stable et la boucle de Newton-Raphson lève RuntimeError si elle ne converge pas en MAX_ITERATIONS au lieu de rendre une valeur fausse en silence.",
+        "fingerprint": "84f4d7f5c216",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 3 blocs réexécutés ; f 1,50 / 1,698 / 1,138 / 1,137, Wel 141,4 et Wpl 160,9 cm³ sans congés (écarts 3,4 et 3,3 %), P-Delta 14,19 mm et 1,0059, Newton 4,73619 puis 4,73614 mrad, |R| 110,3 N·mm puis < 1e-06 N·mm, 695,3 kN : concordent avec le texte",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : texte alternatif de nl-section-ipe.svg corrigé (section dessinée sans ses congés, moments M_el = 34,38 et M_pl = 39,10 kN·m calculés avec les modules du catalogue, congés compris), comme le texte (catalogue Stad 146,3 et 166,4 cm³) ; dernier résidu « sous 10^-6 N·mm » conforme à la sortie",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : 146 300 x 235 = 34 380 500 N·mm et 166 400 x 235 = 39 104 000 N·mm recalculés ; 9,81e6/110,3 = 89 000 ; k_theta/H = 695 333 N, -18,9 % sous Euler ; rien d'autre à corriger",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 (exécution) : les 3 blocs python run relancés après la reformulation du texte alternatif de img/nl-section-ipe.svg, chacun extrait et passé à tools/check_python.py (0 erreur, 0 avertissement) puis exécuté deux fois en python3 -I (une fois avec -W error) ; sorties identiques d'une exécution à l'autre, aucune correction.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 (concordance) : sorties identiques au texte et aux démonstrations ; bloc 1 : f = 1,50, 1,698, I = 1272,5 cm4 (12 724 508 mm⁴), Wel 141,4, Wpl 160,9 cm³, f 1,138 contre 1,137 au catalogue, écarts 3,4 et 3,3 % ; bloc 2 : kH 0,1188 rad, delta 14,19 contre 14,11 mm, amplification 1,0059 et 1,0058, M pied 9,880 kN·m (+0,71 %), sigma 50,5 puis 50,8 MPa ; bloc 3 : 4,7028 puis 4,73614 mrad, résidu 110,3 N·mm, tête 14,21 mm, 695,3 kN ; le nouveau texte alternatif (M_el 34,38, M_pl 39,10 kN·m, modules du catalogue) concorde avec le texte.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 (lecture du code) : code inchangé depuis la dernière passe ; constantes nommées en majuscules avec leur unité, noms en anglais, PEP 8, une étape par ligne, pas de numpy, pas de division par zéro ni de boucle sans fin ; aucune correction.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 12 dessins lue en image ; recalculs : ε_e = 1,12 ‰, 4,88 ‰, cœur élastique ±82 mm, 1,469 (rectangle à κ = 4), F_pl = 19,55 kN, δ × 20, θ1 = 0,5, θ2 = 0,4448, zone plastifiée 0,24 m, f = 1,698 / 1,5 / 1,138 / 1,137, P_cr = 857,8 kN, résidus en échelle log.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "nl-mecanisme : la lettre A touchait les hachures de l'encastrement, déplacée à droite du mur ; l'arc θ (rayon 70, 8°) se réduisait à une pointe, rayon porté à 190 et θ posé entre la ligne initiale et le bras.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "nl-rotule-bras : la lettre A touchait les hachures et le mur, décalée à droite.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "nl-newton : l'étiquette θ* ≈ 0,4427 était traversée par la courbe et par la tangente orange ; placée sous l'axe, à droite du point vert.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "nl-pdelta, nl-montage-ex3 : l'étiquette F = 4 905 N touchait la pointe de la flèche, décalée ; nl-montage-ex3 : l'arc θ (6°, rayon 150) caché sous le poteau, rayon porté à 260.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "À signaler (texte non modifié) : la légende de nl-section-ipe dit « Section du bras en IPE 180 à l'échelle (sans congés) » mais M_el = 34,38 kN·m vient du W_el du catalogue (146,3 cm³) ; sans congés, W_el = 141,4 cm³ donne 33,2 kN·m.",
+        "fingerprint": "4487460f6be8",
+        "invariants": "5ed421623118",
+        "drawings": "bfe31006a163"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/elasticite-3d.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : programme RNCP38682 BC05 confirmé, ton et notations du fil 6 (σ, ε en gras, Voigt, γ = 2ε) ; ajout de la démonstration pas à pas de la matrice [D] en contrainte plane (calcul [3]/[4]/[1]) ; étape 3 de l'exemple travaillé passée en bloc :::: calcul ; von Mises de la cale (ex. 1) et contraintes principales (ex. 3) écrits en formules avec application numérique ; centre du cercle noté σm au lieu de C (confusion avec la jauge c).",
+        "fingerprint": "4ddb42272957",
+        "invariants": "cbc702d1dcc3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : trois blocs Python exécutés, sorties identiques au texte (λ 121 154, μ 80 769 MPa ; 476,2/353,7 µm/m, 42,9 et 57,1 MPa ; U 11 599 N·mm, f 4,73 mm ; 48,32/1,49/48,35 MPa, Bredt 1,52 MPa, écarts −0,005 % et −1,8 %) ; recalcul à part de la déformation plane (56,7 ; 8,4 ; 19,5 MPa, +17 %), de l'énergie (5,55 et 4,81 kJ/m³), du cercle de Mohr des déformations (centre 80,7, rayon 149,6, points A, B, C) et du cisaillement par H (0,12 MPa) ; titres et étiquettes des 7 SVG conformes au texte ; valeurs partagées du fil (IPE 180, tube 150×150×8, F, Lamé, 4,73 mm) identiques, σ face tendue 48,28 et comprimée 50,5 MPa cohérents avec le fil 3.",
+        "fingerprint": "4ddb42272957",
+        "invariants": "cbc702d1dcc3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : lecture de l'étudiant de master : formule de Bredt signalée admise (absente des fils 1 à 3) ; repère du paragraphe contrainte plane précisé (plan x, y, alors que la face du poteau est en x, z) ; tableau des symboles : von Mises « sur la face tendue » au lieu de « au pied » (la rosette est à 500 mm) ; liens vers fils 1 à 4 et cours EF suivants vérifiés, tous présents.",
+        "fingerprint": "4ddb42272957",
+        "invariants": "cbc702d1dcc3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Master Mécanique RNCP38682 (fiche active, échéance 30-04-2029), bloc BC05 et compétences citées conformes au texte de France compétences, revérifiés le 2026-12-07 ; lien francecompetences.fr officiel. NF EN 10025-2 (S235) et NF EN 10210 (tube 150 × 150 × 8) : normes en vigueur, citées sans édition, rien à corriger.",
+        "fingerprint": "4ddb42272957",
+        "invariants": "cbc702d1dcc3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu sur tout le cours (Lamé, contrainte plane, déformation plane, rosettes rectangle et delta, cisaillement de flexion par l'équilibre local, énergie et part de distorsion, exemple du poteau, exercices 1 à 3) ; toutes les valeurs recalculées en Python (λ = 121 154 MPa, μ = 80 769 MPa, σxx = 48,30 MPa contre 48,28 MPa en RDM, w = 5,55 kJ/m³, cale 9,52 et 7,07 µm, U = 11 599 N·mm, f = 4,73 mm, von Mises 48,35 contre 48,36 MPa, τ de Bredt 1,52 MPa) ; les 3 blocs python run exécutés, sorties identiques au texte ; formule symbolique ajoutée avant l'application numérique : σxx et σyy en contrainte plane, εzz, σxx en déformation plane, σxx, σzz, σxz, R et tan 2θp dans l'exercice 3",
+        "fingerprint": "40faa8d72929",
+        "invariants": "ef6b4560b1a8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations relues (inversion de Hooke, matrice D en contrainte plane, cisaillement parabolique, cale, énergie et Clapeyron, rosette en delta) : raisonnement direct nommé, hypothèses posées (ν ≠ 0,5, λ + 2μ > 0, faces libres, F non nul), chaque étape justifiée, conclusions avec unité ; justification ajoutée pour σzz = ν(σxx + σyy) en déformation plane, à partir de Hooke avec εzz = 0 (rapport λ/(2(λ + μ)) = ν)",
+        "fingerprint": "40faa8d72929",
+        "invariants": "ef6b4560b1a8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calcul par d'autres chemins : déformation plane refaite avec Lamé (56,66 et 8,36 MPa), cale contrôlée par ν/(1 − ν) = 0,429, flèche par FL³/(3EI), exercice 3 repris par le cercle de Mohr des déformations (ε1 = 230,3, ε2 = −69,0 µm/m, σ1 = 48,37 MPa), cisaillement dû à H estimé à 0,12 MPa, 7/8 de l'énergie dans la première moitié du bras, angle de 10,6° du dessin ; valeurs du fil identiques (IPE 180, tube 150 × 150 × 8, Lamé, 2,3 % de Castigliano) ; aucune erreur numérique restante",
+        "fingerprint": "40faa8d72929",
+        "invariants": "ef6b4560b1a8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 3 blocs exécutés isolés (python3 -I -W error, deux fois, check_code) : aucune erreur ni avertissement, < 0,03 s chacun, bibliothèque standard seule (math), sortie stable et arrondie.",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : toutes les valeurs concordent avec le texte et la démonstration : λ 121 154 et μ 80 769 MPa, −476,2 µm/m et −9,52 µm, λ + 2μ 282 692 MPa, −353,7 µm/m, −7,07 µm, −42,9 MPa, VM 57,1 MPa (ex. 1, VM libre 100 MPa ajouté) ; 17,4 N·mm/mm, U 11 599 N·mm = 11,6 J (J ajouté), f 4,73 mm, écart 0 % (ex. 2) ; 230, −68,67, 18,48 µm/m, 48,32 / 0,08 / 1,49 MPa, σ1 48,37 MPa à 1,8°, VM 48,35 / 48,36 MPa, écarts −0,005 % et −1,8 % (ex. 3). Aucune valeur fausse dans le texte.",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : ex. 1 récrit dans l'ordre de la démonstration (λ + 2μ, ε_zz, σ_xx = λ ε_zz), sans le solveur 3 × 3 inutile ; noms clairs (lame_lambda, lame_mu, constrained_modulus, sigma_side, slice_width, plane_modulus, shear_modulus, von_mises_rdm) ; valeurs magiques nommées (MICRO, UM_PER_MM, N_MM_PER_J, PUSH_RATIO, SIDE ; Ω = (SIDE − WALL)² calculé) ; solveur de Gauss commun réécrit lisiblement (solve_gauss : rows, pivot_col, pivot, factor, back substitution commentée) avec arrêt sur matrice singulière (ValueError « appuis insuffisants », pivot sous 1e-12 du plus grand terme) ; PEP 8, lignes < 80 caractères.",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 3 blocs Python réexécutés (solveur, constantes nommées) ; lambda 121 154, mu 80 769 MPa, eps_zz -476,2 µm/m, dh 9,52 µm, von Mises 100 MPa et 57,1 MPa, U = 11 599 N·mm = 11,6 J, flèche 4,73 mm, rosette 48,35 MPa : concordent avec formules, énoncé, conclusions et dessins ; aucune correction",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : hypothèses, étapes et conclusions inchangées et cohérentes avec les nouvelles sorties (von Mises cale libre, énergie en J)",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : U = F²L³/(6EI) et f = 2U/F recoupés par la formule du fil 2 (écart 0 %), von Mises cale libre = |sigma_zz| ; rien à corriger",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 8 dessins (planche rendue, Playwright) : cube des contraintes (sens positifs, z vers le lecteur), déformations (amplifications ×1 000 et ×10 000, angle 10,6° vérifiés), rosettes 0/45/90 et 0/60/120 (θ de x vers z, z à gauche), ε(θ) = 80,5 + 149,5 cos 2θ + 0,5 sin 2θ, cale (pentes E et λ+2μ, 476,2 et 353,7 µm/m), dU/dx (17,4 N·mm/mm, U = 11 599 N·mm), cercle de Mohr (centre 80,7, rayon 149,6, A, B, C recalculés, même échelle) : conformes.",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede",
+        "drawings": "a322508856ff"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "ela-montage corrigé : la vue de côté avait x vers le haut et y vers la droite, donc z vers le fond, et H dessinée ⊗ « vers l'arrière, −z » était contradictoire ; vue mise en miroir (bras vers la gauche, y vers la gauche, z vers le lecteur ⊙ indiqué dans le repère), si bien que −z part vers le fond, comme le dit le texte, et l'encart vu depuis −y garde z vers la gauche ; le signe +γxz mesuré confirme H selon −z. Étiquette F décollée de sa flèche.",
+        "fingerprint": "b0f78c1acb28",
+        "invariants": "476211964ede",
+        "drawings": "a322508856ff"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/elements-finis-barres.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : programme RNCP38682 BC05 conforme, ton et notations du guide éléments finis ({U}, [K], [T], [B], repère local x') vérifiés ; conclusion de la démonstration locale et énergie U = ½{u'}ᵀ[k']{u'} sorties en blocs $$ (pas de fraction ni de matrice en ligne) ; exercice 1 : étape 1 nommée, addition des deux équations détaillée en trois étapes [4] ; exercice 2 : compatibilité détaillée (allongement projeté, Hooke, N1 = N2 cos²45°) ; Castigliano : dérivée ∂U/∂F = Σ N ℓ/(ES) ∂N/∂F écrite en étapes [3] et [4]",
+        "fingerprint": "b58cec2e3c9d",
+        "invariants": "cec96fef8ed2"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : les 4 blocs Python exécutés, sorties égales au texte (u2 = 0,05870 / v2 = −0,23113 mm, 164 934 et 105 558 N/mm, v4 = −0,0681 mm, 16 efforts et réactions, v10 = −1,783 mm, u10 = −0,306 mm, uH4 = 0,183 mm, rapport 2,65) ; recalculés à part : 113 448 et 56 724 N/mm, Δ = 1,2870·10⁹, Σn²ℓ = 29 157 mm, masse 26,5 kg contre 37,6 kg (−30 %) ; étiquettes des 9 dessins confrontées au texte : conformes",
+        "fingerprint": "b58cec2e3c9d",
+        "invariants": "cec96fef8ed2"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : lecture au niveau master : ddl, tableau de localisation, singularité de [K] définis avant usage ; R_pe = 235/3 avec s = 3 rappelé dans l'exercice 1 comme en traction-compression et treillis-plans ; liens fil 1, fil 4, maths et éléments finis de poutre/plans vérifiés ; valeurs partagées (F = 4 905 N, flèche IPE 4,73 mm, B4 1,783 mm, 18,8 kg/m) cohérentes avec le fil",
+        "fingerprint": "b58cec2e3c9d",
+        "invariants": "cec96fef8ed2"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Master Mécanique RNCP38682 (fiche active, échéance 30-04-2029), bloc BC05 et compétences citées conformes au texte de France compétences, revérifiés le 2026-12-07 ; lien francecompetences.fr officiel. EN 10210-2 (tube 40 × 40 × 2,6) : norme en vigueur, rien à corriger.",
+        "fingerprint": "b58cec2e3c9d",
+        "invariants": "cec96fef8ed2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu et recalculé (Python, valeurs exactes) : k = ES/ℓ, cosinus directeurs, Δ de Cramer, u2, v2, N1, N2, réactions, tige étagée, trois tiges, bras en treillis (16 efforts, réactions, u10 = −0,306 mm, v10 = −1,783 mm, Σn²ℓ = 29 157 mm). Corrigé : k1 de l'exercice 1 (210 000 × 314,2/400 donnait 164 955, formule exacte π d²/4 écrite), diagonale ℓ = 500√2 au lieu de 707,1 arrondi (113 448 N/mm), c et s écrits (x_j − x_i)/ℓ, N1 et N2 de l'exercice 2 en symboles (k_m × 0,0681 donnait 2 875 N), masse 26,5 kg et 37,6 kg et rapport 2,65 détaillés. Les 4 blocs python run tournent, sorties égales au texte.",
+        "fingerprint": "61f94e7c57d3",
+        "invariants": "a754762423f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations relues (directes, hypothèses, étapes justifiées, conclusions avec unité) : matrice locale par fonctions de forme et équilibre, [T]ᵀ[k'][T] = k w wᵀ, signe de {R} = [K_AL]{U_L} − {F_A}, comptage b + r = 9 > 8, compatibilité N1 = N2 cos²45°, Castigliano ∂U/∂F = (F/ES)Σn²ℓ. Corrigé : piège n°2, avec ℓ en m la raideur est 1 000 fois trop grande et non trop petite.",
+        "fingerprint": "61f94e7c57d3",
+        "invariants": "a754762423f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calculs : u2 = N1ℓ1/(ES) et v2 retrouvé par le raccourcissement de la bielle (0,09172 mm projeté, ajouté au cours), u3 = somme des allongements RDM, réactions par moment en H0 (19 620 × 500 = 4 905 × 2 000), u de B4 et H4 par somme des raccourcissements des membrures (−0,306 et +0,183 mm), flèche décomposée membrures 1,345 + montants 0,092 + diagonales 0,346 = 1,783 mm, ordre de grandeur poutre équivalente 1,30 mm en flexion seule. Valeurs partagées cohérentes avec treillis-plans (efforts, 26,5 kg, S = 382 mm²) et deformee-fleche (4,73 mm, L/250 = 8 mm).",
+        "fingerprint": "61f94e7c57d3",
+        "invariants": "a754762423f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 4 blocs exécutés isolés (python3 -I -W error, deux fois, check_code) : aucune erreur ni avertissement, < 0,03 s chacun, bibliothèque standard seule (math), sortie stable (≤ 23 lignes) et arrondie.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : valeurs conformes au texte et aux démonstrations : k1 66 850, k2 53 480 N/mm, u2 0,05870, v2 −0,23113 mm, N1 +3 924, N2 −4 905 N, réactions (−3 924 ; 0) et (+3 924 ; +2 943) N (réaction du nœud 1 et contrôle de v2 ajoutés à la sortie) ; 164 934 / 105 558 N/mm, 0,0297 / 0,0762 mm, 15,6 / 24,4 MPa ; 42 223 / 29 856 N/mm, −0,0681 mm, 2 873 / 1 437 N ; 16 efforts, réactions, B4 (−0,306 ; −1,783) mm, Castigliano 1,783 mm, rapport 2,65. Aucune valeur fausse dans le texte.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : noms clairs (E_MOD, MASS × GRAVITY au lieu de 500 * 9.81, TIE_LENGTH, COS_STRUT, elongation_rdm, n_mid_compat, node_names, top_chords/bottom_chords/posts/diagonals, TIP au lieu de 2 * 9) ; une étape par ligne dans l'ordre de la démonstration (Cramer, N, réactions, contrôles) ; seuil d'affichage nommé ZERO_FORCE ; Castigliano de l'ex. 3 calculé à partir des rapports n = N/F de la démonstration au lieu du « 47 » magique ; solveur de Gauss commun réécrit lisiblement (solve_gauss : rows, pivot_col, pivot, factor, back substitution commentée) avec arrêt sur matrice singulière (ValueError « appuis insuffisants », pivot sous 1e-12 du plus grand terme) ; PEP 8, lignes < 80 caractères.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 4 blocs réexécutés ; u2 = 0,0587, v2 = -0,2311 mm, N1 = +3 924, N2 = -4 905 N, réactions nœud 1 (-3 924 ; 0) et nœud 3 (+3 924 ; +2 943) N, contrôle de v2, treillis 16 efforts et réactions, B4 1,783 mm : conformes au texte étape 6 et aux dessins ; aucune correction",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : Castigliano du treillis par les rapports n = N/F (3, 2, 1, 0 ; -4…-1 ; -1, 0 ; racine de 2) concorde avec l'étape [3] du texte ; conclusions inchangées",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : flèche 1,783 mm identique EF / Castigliano, rapport 4,73/1,783 = 2,65, équilibre des réactions (somme X nulle, somme Y = P) vérifié ; rien à corriger",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 9 dessins : élément et fonctions de forme, assemblage 6 × 6, console (échelle, u2 et v2 × 500 recalculés : 14 et 55 px), tige étagée (0,0297 et 0,0762 mm), trois tiges (v4 × 1 000), maillage et déformée du bras en treillis (v10 = −1,783 mm × 100, u10 = −0,306 mm) : valeurs conformes au texte et aux calculs.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca",
+        "drawings": "4d38aaa5bde0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efb-repere corrigé : le déplacement (u, v) était presque parallèle à la barre (30° contre 33°), si bien que la composante perpendiculaire annoncée par la légende était invisible ; nouveau déplacement nettement hors axe, v puis u bout à bout pour qu'aucune flèche ne croise la projection orange, composante ⊥ fléchée et étiquetée.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca",
+        "drawings": "4d38aaa5bde0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efb-ex2-trois-barres : étiquettes N1 et N3 traversées par les lignes de rappel pointillées, déplacées entre la ligne de rappel et la tige. efb-ex1-tige : étiquette « élément 1 » collée à la courbe, déplacée.",
+        "fingerprint": "1f40e2f2d099",
+        "invariants": "73a34b02efca",
+        "drawings": "4d38aaa5bde0"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/elements-finis-plans.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : réécriture relue (programme Master RNCP38682 BC05, vocabulaire et notations du guide éléments finis, ton du master) ; fractions sorties des phrases (énergie U_e en bloc, terme k_uiui en bloc sous la puce Méthode, identification de [K_e]) ; k0 de l'exemple travaillé défini en bloc et relié à K_u2u2 = 82,5 k0 = 1 903 846 N/mm ; σxx de l'étape 6 en bloc, σyy ≈ 0 montré ; exercice pivot : σθθ et σrθ de Kirsch écrits, σθθ(A) = 3σ = 150 MPa démontré ; remarque sur la décroissance de l'écart plus rapide que O(h)",
+        "fingerprint": "9bb8b1a5268c",
+        "invariants": "5adbd51eabf5"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : les 4 blocs Python exécutés, sorties identiques au texte ; matrice réduite 5 × 5 de l'exemple recalculée (coefficients exacts) ; vérification à la main corrigée (2 695,05 − 242,55 = 2 452,50 N avec les valeurs non arrondies, au lieu de −242,5 N incohérent avec v3 arrondi) ; élément 8 (nœuds 4, 10, 5, b, c, 2A = 7,446 mm²) et déplacements u4, v4, v10, v5 recalculés ; rayons des couronnes, plage 48,76 à 50,25 MPa et 0,75 MPa des bords, m = 2 (−48,7 %) et m = 32 (+0,01 %) recalculés ; contributions du patch 646 154 + 1 846 154 + 1 076 923 + 3 076 923 N/mm vérifiées ; planche des 8 dessins relue contre le texte, conforme",
+        "fingerprint": "9bb8b1a5268c",
+        "invariants": "5adbd51eabf5"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : lecture de l'étudiant de master : points et poids de Gauss à deux points précisés (0,211 L, 0,789 L, poids L/2, comme le programme) ; mouvements de corps rigide définis dans le piège n°3 (raccourci sous 60 mots) ; lien Wikipédia signalé en anglais ; liens vers élasticité 3D, barres, poutres, concentrations de contraintes, critères et traction vérifiés ; données de la platine identiques à concentrations-contraintes.md (200 mm, a = 5 mm, 50 MPa, 150 MPa)",
+        "fingerprint": "9bb8b1a5268c",
+        "invariants": "5adbd51eabf5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Master Mécanique RNCP38682 (fiche active, échéance 30-04-2029), bloc BC05 et compétences citées conformes au texte de France compétences, revérifiés le 2026-12-07 ; lien francecompetences.fr officiel. Aucune norme citée ; rien à corriger.",
+        "fingerprint": "9bb8b1a5268c",
+        "invariants": "5adbd51eabf5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu et recalculé (fractions exactes pour le plat : u2 = 327/35000 mm = FL/(ES), v3 = −981/1400000 mm, matrice réduite 5 × 5 en k0 retrouvée terme à terme, réactions −2 452,5 N aux nœuds 1 et 4) ; exercices 1 et 2 refaits (2A, b, c, B, σ, von Mises 57,96 MPa, K55 = 6 646 154 N/mm, second membre) ; exercice 3 relancé (Kt 2,215 ; 2,749 ; 2,958). Corrigé : εxx et εyy de l'exemple écrits avec les symboles b2 u2/(2A), c3 v3/(2A) et les valeurs non arrondies 0,0093429 et −0,00070071 (l'ancienne application donnait −1,402e−5, pas −1,401e−5) ; déplacements de l'élément 8 donnés à 4 chiffres (9,791 ; −7,003 ; −10,347 ; −6,234 e−4) pour que εyy ≈ −1,057e−4 se retrouve à la main ; termes de von Mises 2 238,0 ; 299,6 ; 818,8 ; 3,1, somme 3 359,4 (les arrondis précédents sommaient à 3 360) ; résultante 24 874 N précisée : 24 813 N sur x = b plus 61 N de cisaillement sur y = b. Les 4 blocs Python tournent, sorties inchangées et égales au texte.",
+        "fingerprint": "a7b832bc6ab4",
+        "invariants": "1d7ae188cfc3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations relues : raisonnement direct nommé dans les 3 exercices, hypothèses (contrainte plane, petits déplacements, élasticité linéaire, unités N et mm) posées, conclusions avec unités. Ajouté : la simplification D33 = E/(1 − ν²) × (1 − ν)/2 = E/(2(1 + ν)) = G, justifiée par 1 − ν² = (1 − ν)(1 + ν) ; le signe de −σxx σyy quand σyy < 0 (von Mises) ; la substitution r = a, cos 2θ = −1 dans σθθ de Kirsch, écrite en symboles sur sa ligne, et σxx(A) = σθθ(A) justifiée par la direction orthoradiale en A ; au patch, le détail de k_v5v5 (D11 et D33 échangent leurs rôles) qui justifie k_u5u5 = k_v5v5. Paragraphe trop long découpé.",
+        "fingerprint": "a7b832bc6ab4",
+        "invariants": "1d7ae188cfc3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calcul par d'autres chemins : plat résolu en fractions exactes (égal à la traction simple FL/(ES) et à −ν σ h/E) ; diagonale du nœud 5 refaite élément par élément avec t/(4A)(D11 b² + D33 c²) ; Kirsch intégré numériquement sur les bords (24 812,8 N + 60,9 N), |σyy| ≤ 0,7425 MPa sur y = b ; convergence refaite avec un solveur en bande indépendant : m = 2 → 1,540 (−48,7 %), m = 32 → 3,0004 (+0,01 %, 2 112 inconnues), m = 64 → 3,0037 (+0,12 %, 8 320 inconnues), conformes au texte et au dessin ; homogénéité de k (mm/mm² × MPa × mm² = N/mm) ; G = 80 769 MPa égal au μ du fil ; données de la platine (200 mm, a = 5 mm, σ = 50 MPa, Kt = 3) identiques à concentrations-contraintes.md.",
+        "fingerprint": "a7b832bc6ab4",
+        "invariants": "1d7ae188cfc3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 4 blocs exécutés par tools/check_python.py et python3 -I -W error, deux fois, sorties identiques, aucun avertissement ; bibliothèque standard seule (math) ; durées natives 0,02 s, 0,02 s, 0,02 s et 0,37 s (bloc de convergence m = 4, 8, 16 : Gauss dense creux, estimé sous 2 s dans Pyodide) ; pas de test réel dans Pyodide (non disponible ici).",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : toutes les valeurs affichées concordent avec le texte et les calculs : u2 = u3 = 0,009343 mm, v3 = v4 = -0,000701 mm, 9,81 MPa, réaction -2 452,5 N ; ex. 1 : 2A = 1 200, 47,3 / -17,3 / 1,01 MPa, von Mises 58,0 ; ex. 2 : K55 = 6 646 154 N/mm, second membre 73 107,7 ; -19 938,5 N, u5 = 0,011, v5 = -0,003, 84,00 / 0 / 16,15 MPa ; ex. 3 : 110,8 / 137,4 / 147,9 MPa, Kt 2,215 / 2,749 / 2,958, écarts -26,2 / -8,4 / -1,4 %, bords 24 874 N. Contrôles hors bloc : élément 8 (b, c, 2A = 7,446), u4, v4, v10, v5 de l'étape 5, m = 2 (Kt 1,54, -48,7 %) et m = 32 (3,000, +0,01 %) recalculés : justes. m = 64 non recalculé (mémoire).",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : noms en anglais, PEP 8, lignes < 80 ; solveur de Gauss à pivot partiel lisible ; corrigé : tailles 8 et 10 en dur remplacées par DOF_COUNT = 2 * len(NODES), coins par CORNERS et range(2 * CORNERS), exact(15, 25) remplacé par exact(*NODES[4]), docstring ajoutée à d_matrix (ex. 2), commentaire d'assemblage. Sorties inchangées.",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 4 blocs réexécutés ; sigma 9,81 MPa, allongement 0,009343 mm, réaction -2 452,5 N, triangle 47,3 / -17,3 / 1,01 MPa et von Mises 58,0 MPa, patch test 84,00 et 16,15 MPa, Kt 2,215 / 2,749 / 2,958 : concordent avec le texte ; aucune correction",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : conclusions inchangées et cohérentes ; rien à corriger",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : RDM barre recoupée, invariance par translation (4e-14 MPa), équilibre bords / réactions 24 874 N ; rien à corriger",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 8 dessins lue en image ; valeurs recalculées : plat u = 0,00934 mm, σxx = 9,81 MPa, déformée × 3 000 (73 px pour 28 mm) ; exercice 1 déplacements × 1 000 conformes à u2, v2, u3, v3 ; patch : u5 = 0,011, v5 = −0,003, σxx = 84, σxy = 16,15 MPa ; rayons 5 ; 8,89 ; 15,81 ; 28,12 ; inconnues 12 à 8 320 ; points de convergence à la bonne ordonnée.",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c",
+        "drawings": "3d61aa9be37a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efc-triangle : l'étiquette du nœud 1 touchait l'axe y du repère ; repère déplacé.",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c",
+        "drawings": "3d61aa9be37a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efc-plat : l'étiquette du nœud 1 chevauchait la base de l'appui articulé ; déplacée à gauche.",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c",
+        "drawings": "3d61aa9be37a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efc-ex1 : la ligne de rappel de la cote 40 mm traversait l'étiquette du nœud 2 ; étiquette déplacée.",
+        "fingerprint": "3f7a11a03544",
+        "invariants": "ed15ac79283c",
+        "drawings": "3d61aa9be37a"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : programme RNCP38682 BC05 relu ; ton master, notations {U}, [K], [B], [N] du guide éléments finis ; « Castigliano lu à l'envers » remplacé par le premier théorème de Castigliano (F = ∂U/∂u), distingué de δ = ∂U/∂F du fil 4 ; calcul des fonctions d'Hermite détaillé (équations en ξ = 1, développement de v, coefficients de v₂ et θ₂ au lieu de « et ainsi de suite ») ; N₄ écrite de la même façon partout ; K₁₄ et K₄₄ intégrés, équilibre des lignes expliqué ; matrice locale 6×6 de portique écrite ; signe +6 b_p H du poteau justifié par v' = −u ; étape 6 de l'exemple en égalités sur leur ligne.",
+        "fingerprint": "79832d4db09d",
+        "invariants": "f2b48190335c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : tous les calculs refaits en Python (EI = 2,766e12 N·mm², 345,7 N/mm, 4,73 mm, 3,55 mrad, −1,48 mm, intégrales K₁₁ à K₄₄, charges 184,4 N et 61 476 N·mm, 0,133 / 0,178 mm, −307,4 / −368,9 / +61,5 N·m, 14,11 / −0,016 / −9,41 / −23,56 mm / −12,95 mrad, réactions 0 N, 4 905 N, 9,81 kN·m) ; les 3 blocs python run exécutés, sorties égales au texte ; textes des 7 SVG confrontés au texte (maximum 4/27 = 0,148 de N₂/ℓ) : conformes ; valeurs cohérentes avec deformee-fleche (fil 2) et energie-castigliano-menabrea (fil 4).",
+        "fingerprint": "79832d4db09d",
+        "invariants": "f2b48190335c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : lecture d'un étudiant de master : notions au niveau BC05 ; lien ajouté vers le cours d'énergie pour Maxwell-Betti et vers l'élément de barre pour les termes ES/ℓ ; paragraphe de 80 mots de l'exercice 3 découpé ; check_format sans autre erreur que [agents].",
+        "fingerprint": "79832d4db09d",
+        "invariants": "f2b48190335c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Master Mécanique RNCP38682 (fiche active, échéance 30-04-2029), bloc BC05 et compétences citées conformes au texte de France compétences, revérifiés le 2026-12-07 ; lien francecompetences.fr officiel. EN 10210 (tube 150 × 150 × 8) : norme en vigueur, rien à corriger.",
+        "fingerprint": "79832d4db09d",
+        "invariants": "f2b48190335c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu et recalculé en Python (EI = 2,766e12 N·mm², EI/L³ = 345,7 N/mm, termes 12k, 6EI/ℓ², 4EI/ℓ, 2EI/ℓ ; q = 0,1844 N/mm, 184,4 N, 61 476 N·mm ; flèche 4,73 mm, rotation 3,55 mrad, −1,48 mm à mi-longueur ; ex. 1 : 0,591 mm, 0,887 mrad, 1,478 mm ; ex. 2 : 0,133 mm, 0,0889 mrad, −307,4 et −368,9 N·m, 16,7 %, 0,178 mm, 33 % ; ex. 3 : u3 = 14,11 mm, v2 = −0,016 mm, θ2 = −9,41 mrad, v3 = −23,56 mm, θ3 = −12,95 mrad, réactions 4 905 N et 9,81 kN·m) ; trois blocs python run exécutés, sorties égales au texte ; symboles ajoutés avant les nombres : v(L/2) = v2/2 − ℓθ2/8, K_uu = 12 × 115,9 et K_vv/K_uu ≈ 225, v2 = −F/(3k) (ex. 1), q = m_ℓ g (ex. 2), v3 = v2 + Lθ2 + w (ex. 3), étape intermédiaire de M_fz(0) = −FL.",
+        "fingerprint": "87303b23684d",
+        "invariants": "bc33971844e0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations relues (Hermite, matrice de rigidité, charges nodales, exemple, exercices 1 à 3) : « Démonstration directe » nommée partout, hypothèses posées (petits déplacements, Euler-Bernoulli, charges aux nœuds), chaque étape justifiée (intégration de E I v'' = M_fz, dérivée d'une composée, premier théorème de Castigliano, symétrie, élimination, inverse 2×2, Maxwell-Betti relié au cours d'énergie), blocs calcul avec [3], [4] et [1] final, conclusions avec unité ; aucune erreur de fond.",
+        "fingerprint": "87303b23684d",
+        "invariants": "bc33971844e0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calcul par d'autres chemins : intégrales ∫b_i b_j dξ refaites (12, 6, 4, 2), ∫N_i dξ (1/2, ℓ/12, 1/2, −ℓ/12), inverse 2×2 du poids propre, ligne 3 − ligne 6 du portique, homogénéité (N2, N4 en mm ; termes en N/mm, N, N·mm), M_fz(L) = qL²/12 = +61,5 N·m, ordres de grandeur (Lθ2 ≈ 18,8 mm, L/250 = 8 mm) ; valeurs partagées du fil 6 et des cours fil 2 et fil 4 cohérentes (u_C cité 14,1 mm au fil 4, arrondi de 14,11).",
+        "fingerprint": "87303b23684d",
+        "invariants": "bc33971844e0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 3 blocs exécutés isolés (python3 -I -W error, deux fois, check_code) : aucune erreur ni avertissement, < 0,03 s chacun, bibliothèque standard seule (math), sortie stable et arrondie.",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : valeurs conformes au texte et aux démonstrations : v2 −0,591 mm, θ2 = θ3 −0,887 mrad, v3 −1,478 mm, Maxwell-Betti écart 0 % ; q 0,1844 N/mm, F2 −184,4 N, M2 61 476 N·mm, v2 −0,133 mm, θ2 −0,0889 mrad, E I v''(0) −307,4 N·m, Mfz(0) −368,9 N·m, 16,7 %, q L/2 seule −0,178 mm ; u2 = u3 14,11, v2 −0,016, θ2 −9,41 mrad, v3 −23,56 mm, θ3 −12,95 mrad, réactions 0 N, 4 905 N, 9,81 kN·m. Aucune valeur fausse dans le texte.",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : noms clairs (beam_stiffness, frame_stiffness, local/rotation au lieu de k/t/kt, theta2 au lieu de t2, k_vv/k_vt/k_tt au lieu de a/b/c, moment_curvature, moment_nodal, v_castigliano) ; constantes nommées (MRAD_PER_RAD, MM_PER_M, N_MM_PER_KN_M, DOFS, ZERO_FORCE) ; abs() qui masquait le signe de la réaction X remplacé par un seuil d'affichage ; ex. 2 suit la démonstration (inverse 2 × 2, puis M1 et Mfz(0) = −M1) ; solveur de Gauss commun réécrit lisiblement (solve_gauss : rows, pivot_col, pivot, factor, back substitution commentée) avec arrêt sur matrice singulière (ValueError « appuis insuffisants », pivot sous 1e-12 du plus grand terme) ; PEP 8, lignes < 80 caractères.",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 3 blocs réexécutés ; v3 = -1,478 mm, theta -0,887 mrad, v2 = -0,133 mm, écart E I v'' 16,7 %, v_C = -23,56 mm, réactions 4 905 N et 9,81 kN·m : concordent avec le texte ; aucune correction",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : étapes et conclusions cohérentes avec les sorties ; rien à corriger",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : comparaisons fil 2 et Castigliano à 0,0 % dans les blocs ; ordre de grandeur et unités vérifiés",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 8 dessins : Hermite (extrémums 0,148 en 1/3 et 2/3), sens positifs (θ et M trigonométriques, poteau tourné de 90°, y' à gauche), maillage à l'échelle (IPE 180 sur 2 m), déformée et moment (−1,478 et −4,73 mm, −9,81 kN·m), Maxwell-Betti (0,591 et 1,478 mm), poids propre (−0,133 et −0,178 mm, −368,9, −307,4, +61,5 N·m), montage (180 px/m sur x et y), déformée du portique × 20 (u2 = 14,11 mm, v3 = −23,56 mm) : conformes ; 14,1 mm pour Castigliano repris tel quel du fil 4.",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586",
+        "drawings": "489ed3761ad6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "efp-deformee-ex3 corrigé : la ligne de rappel de v3 prolongeait les tirets du bras initial, qui semblait long de 2,7 m ; position initiale de C marquée d'un petit cercle et ligne de rappel détachée, en pointillé fin.",
+        "fingerprint": "da2559b5be5a",
+        "invariants": "07fc95ca3586",
+        "drawings": "489ed3761ad6"
+      }
+    ],
+    "resistance-des-materiaux/fil-6-elements-finis/vibrations-poutres.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : programme RNCP38682 BC05 relu, repère Cnam MEC125 « Vibrations des structures » ajouté ; énoncés des trois exercices passés au vouvoiement (Calculez, Comparez, Écrivez…) ; flèche notée δ et non f (f = fréquence), y compris δ_max,8 dans l'exercice 2 et l'antisèche ; fractions sorties du texte courant (m_p v_B'²/2, 33 μL/140) ; principe de Rayleigh justifié (le premier mode minimise R).",
+        "fingerprint": "72907cb9e697",
+        "invariants": "effb42f2cd27"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : les trois blocs Python exécutés, sorties identiques au texte ; recalculés à part : k = 1 037 137,5 N/m, m_eq = 508,86 kg, ω₀ = 45,15 rad/s, f₀ = 7,185 Hz, 7,248 Hz sans masse du bras (0,9 %), [M] et [K] réduites, a, b, c, λ₁ = 2 038, λ₂ = 3,906·10⁶ (314,5 Hz), θ₂/v₂ = 0,749, βL = 0,6862 et 3,9356 (236,4 Hz, écart 33 %), écart EF-analytique 0,00014 %, déterminant de l'équation aux fréquences redéveloppé ; huit SVG confrontés au texte (titres et étiquettes : 4,73, 5,73, 3,73, 0,139 s, 53,66/54,44/37,38 Hz, 7,68/5,47 mm, 7,185/7,116/7,249 Hz) : conformes.",
+        "fingerprint": "72907cb9e697",
+        "invariants": "effb42f2cd27"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : avertissement ajouté sur μ (masse linéique) et λ (valeur propre), à ne pas confondre avec les coefficients de Lamé du cours d'élasticité ; itération inverse, citée dans le fil rouge et utilisée par le Python de l'exercice 3, expliquée avant le bloc ; liens vérifiés (deformee-fleche 4,73 mm, contraintes-flexion 67,1 MPa, energie-castigliano-menabrea, equations-differentielles, dynamique-solide existent) ; signalé : au-dela-lineaire.md ne cite pas ce cours dans « Vient de ».",
+        "fingerprint": "72907cb9e697",
+        "invariants": "effb42f2cd27"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : Master Mécanique RNCP38682 (fiche active, échéance 30-04-2029), bloc BC05 et compétences citées conformes au texte de France compétences, revérifiés le 2026-12-07 ; lien francecompetences.fr officiel. Repère MEC125 « Vibrations des structures » conforme au cursus Cnam CYC9403A (1re année). NF EN 13001-2 (coefficient φ2) : norme en vigueur, rien à corriger.",
+        "fingerprint": "72907cb9e697",
+        "invariants": "effb42f2cd27"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 : calcul littéral relu et chaque valeur recalculée en Python (EI = 2,7657·10⁶ N·m², k = 1 037 137 N/m, m_eq = 508,86 kg, ω₀ = 45,15 rad/s, f₀ = 7,185 Hz, T = 0,139 s, 7,25 Hz par la flèche statique, F/k = 4,73 mm, exercice 1 : 54,44/53,66/37,38 Hz, exercice 2 : 0,407 Hz, 7,68 mm, 1,624, 109,0 MPa, 5,47 mm, 77,6 MPa, exercice 3 : [K], [M], a, b, c, λ₁ = 2 038, f₂ = 314,5 Hz, βL = 0,6862, 236,4 Hz) ; les 3 blocs Python exécutés et leurs sorties égales au texte ; exercice 2 : ajout de la formule littérale δ_max = δ_st + V/ω₀ et de φ_dyn = δ_max/δ_st avant l'application numérique",
+        "fingerprint": "ab0527b00216",
+        "invariants": "2624ccf9f468"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 : démonstrations relues (démonstration directe nommée dans les 3 exercices, hypothèses posées, étapes justifiées, conclusions avec unité) ; équation aux fréquences de la console avec masse en bout refaite (conditions X''(L) = 0 et EI X'''(L) = −M₀ω²X(L), déterminant 2 + 2Cc + 2rβL(cS − sC)) ; le principe de Rayleigh, présenté comme « on démontre », est maintenant annoncé comme admis (démontré en cours de vibrations des systèmes continus), paragraphe coupé à 60 mots",
+        "fingerprint": "ab0527b00216",
+        "invariants": "2624ccf9f468"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 : contre-calcul par d'autres chemins : fractions exactes 33/140 et 13/35 = 156/420, rigidité condensée 3EI/ℓ³ = k, borne de Rayleigh vérifiée (7,185184 Hz par Rayleigh > 7,185153 Hz exact), cas r = 0 qui redonne βL = 1,8751, θ₂/v₂ = 0,749 contre 3/(2L), homogénéité de β⁴ = μω²/(EI) et des unités de [K], ordres de grandeur (piège des unités : facteur √1000 ≈ 32) ; valeurs partagées du fil conformes (k = 1 037 N/mm, f₀ = 7,19 Hz, 4,73 mm, 18,8 kg/m, I = 1 317 cm⁴, σ = 67,1 MPa)",
+        "fingerprint": "ab0527b00216",
+        "invariants": "2624ccf9f468"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1 : 3 blocs exécutés isolés deux fois, sorties identiques, sans avertissement ; math seul ; durées natives 0,02 à 0,04 s.",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2 : concordance avec le texte : beta L = 1,8751, 53,66 / 54,44 (+1,5 %) / 37,38 Hz (-30,3 %) ; 0,407 Hz, 7,19 Hz, rapport 17,7, A = 2,95 et 0,74 mm, flèches 7,68 et 5,47 mm, facteurs 1,624 et 1,156, 109,0 et 77,6 MPa, Re/sigma 2,16 et 3,03 ; beta L = 0,6862, 7,185 Hz, concentrée 7,116 Hz (-0,96 %). Valeurs du texte non affichées recalculées : a = 720,7, b = -2,816e9, c = 5,737e12, lambda1 = 2 038, f2 = 314,5 Hz, theta2/v2 = 0,749, deuxième fréquence exacte 236,4 Hz (+33 %) : justes.",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3 : bloc 2 : constante LOAD_MASS inutilisée supprimée, flèche statique gardée en mm, 60 et 1000 nommés (SECONDS_PER_MINUTE, MM_PER_M). Bloc 3 : dichotomie en ligne remplacée par une fonction bisection (BISECTION_STEPS), piv/kf/mf/kx/mx/top renommés (pivot, k_free, m_free, x_k_x, x_m_x, largest), quotient de Rayleigh sur une ligne nommée omega. Sorties inchangées.",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral : 3 blocs réexécutés ; f exacte 53,66 Hz, Rayleigh 54,44 Hz (+1,5 %), 37,38 Hz (-30,3 %), 0,407 et 7,19 Hz, flèches 7,68 et 5,47 mm, sigma 109,0 et 77,6 MPa, 7,185 Hz : concordent avec le texte ; aucune correction",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : conclusions inchangées et cohérentes avec les sorties ; rien à corriger",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : convergence masse concentrée vers 7,185 Hz, rapports Re/sigma recalculés ; rien à corriger",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 8 dessins lue en image ; recalculs : k = 3EI/L³ = 1 037 N/mm, m_eq = 508,9 kg, φ(0,5) = 0,3125, 33/140, T = 0,139 s, f = 7,19 Hz, 53,66 / 54,44 / 37,38 Hz, minimums −7,68 et −5,47 mm à T/4 = 0,035 s, 7,185 / 7,116 / 7,249 Hz ; positions des points et barres à l'échelle ; rotations θ dans le sens trigonométrique ; poteau et bras à la même échelle. Aucune correction.",
+        "fingerprint": "6f06117d9778",
+        "invariants": "d001128afff5",
+        "drawings": "f0b64437badf"
+      }
+    ],
     "informatique/developpement-web/html-semantique.md": [
       {
         "agent": "prof",

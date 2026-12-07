@@ -2,6 +2,7 @@
 titre: Contrats et achats : partager le risque avec le prestataire
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, contrats, achats]
 ordre: 8
 resume: Forfait, régie ou forfait plafonné : le contrat décide qui paie l'imprévu, et chaque transfert de risque se paie en prime. Ce dernier maillon du fil 1 outille la négociation (clauses, jalons de paiement, avenants) et referme le fil prédictif sur la gouvernance des engagements.

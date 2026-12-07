@@ -2,6 +2,7 @@
 titre: Gestion des stocks : le lot économique de Wilson
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, gestion des stocks, Wilson, lot économique, coût de passation, coût de possession, lean]
 ordre: 9
 resume: Commander gros remplit le magasin, commander petit multiplie les commandes. Le coût total de ces deux factures a un minimum, le lot économique de Wilson, que l'on trouve en annulant une dérivée. La même formule montre pourquoi réduire les temps de réglage fait fondre les stocks.

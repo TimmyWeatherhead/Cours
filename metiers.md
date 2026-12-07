@@ -150,7 +150,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Géométrie dans l'espace](mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md)
 - cours : [Torseurs et statique](mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md)
 - cours : [Thalès et mise à l'échelle](mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
-- à venir : Statique et résistance des matériaux
+- cours : [Torseur de cohésion](resistance-des-materiaux/fil-1-bases/torseur-cohesion.md)
+- cours : [Contraintes normales en flexion](resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)
+- cours : [Déformée et flèche d'une poutre](resistance-des-materiaux/fil-2-flexion/deformee-fleche.md)
 
 ## Fonction : Réglage machine
 
