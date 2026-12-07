@@ -503,13 +503,20 @@ $$\mu = \frac{200}{10} = 20 \text{ m/min}$$
 **Étape 4, contrôler par des rectangles.** Un petit programme refait la somme avec de plus en plus de tranches :
 
 ```python run
-def v(t):
+DURATION = 10  # min
+
+
+def speed(t):
     return 6 * t - 0.3 * t**2
 
-for n in [2, 5, 20, 100]:
-    h = 10 / n
-    S = h * sum(v((i + 0.5) * h) for i in range(n))
-    print(f"{n:>4} rectangles : {S:.3f} m")
+
+for slices in [2, 5, 20, 100]:
+    width = DURATION / slices
+    distance = width * sum(speed((i + 0.5) * width) for i in range(slices))
+    print(f"{slices:>4} rectangles : {distance:.3f} m")
+
+mean_speed = distance / DURATION
+print(f"vitesse moyenne : {mean_speed:.1f} m/min")
 ```
 
 ![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
@@ -585,13 +592,33 @@ $$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
 :::
 
 ```python run
-from math import exp, cos, pi
-def rect(f, a, b, n=10_000):
-    h = (b - a) / n
-    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
-print("∫x³ ≈", round(rect(lambda x: x**3, 0, 2), 4))
-print("∫e^(-0,5t) ≈", round(rect(lambda t: exp(-0.5 * t), 0, 2), 4), " formule :", round(2 * (1 - exp(-1)), 4))
-print("∫4cos t ≈", round(rect(lambda t: 4 * cos(t), 0, pi / 2), 4))
+from math import cos, exp, pi
+
+SLICES = 10_000
+
+
+def midpoint_sum(f, a, b):
+    width = (b - a) / SLICES
+    return width * sum(f(a + (i + 0.5) * width) for i in range(SLICES))
+
+
+def cube(x):
+    return x**3
+
+
+def decay(t):
+    return exp(-0.5 * t)
+
+
+def four_cos(t):
+    return 4 * cos(t)
+
+
+exact_decay = 2 * (1 - exp(-1))
+print("∫ x³ de 0 à 2 ≈", round(midpoint_sum(cube, 0, 2), 3))
+print("∫ e^(-0,5t) de 0 à 2 ≈", round(midpoint_sum(decay, 0, 2), 3))
+print("formule 2(1 - e^(-1)) ≈", round(exact_decay, 3))
+print("∫ 4 cos t de 0 à π/2 ≈", round(midpoint_sum(four_cos, 0, pi / 2), 3))
 ```
 
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
@@ -650,11 +677,25 @@ $$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\ma
 :::
 
 ```python run
-v = lambda t: 30 - 10 * t
-n = 100_000; h = 5 / n
-ts = [(i + 0.5) * h for i in range(n)]
-print("déplacement ≈", round(h * sum(v(t) for t in ts), 3), "m")
-print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
+DURATION = 5  # min
+SLICES = 100_000
+
+
+def speed(t):
+    return 30 - 10 * t
+
+
+stop_time = 30 / 10
+width = DURATION / SLICES
+midpoints = [(i + 0.5) * width for i in range(SLICES)]
+displacement = width * sum(speed(t) for t in midpoints)
+forward = width * sum(speed(t) for t in midpoints if t < stop_time)
+backward = -width * sum(speed(t) for t in midpoints if t > stop_time)
+distance = forward + backward
+print(f"arrêt : t = {stop_time:.0f} min")
+print(f"déplacement ≈ {displacement:.1f} m")
+print(f"aller ≈ {forward:.1f} m, retour ≈ {backward:.1f} m")
+print(f"distance ≈ {distance:.1f} m")
 ```
 
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
@@ -702,15 +743,6 @@ print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
 
    soit environ **394 € par an**.
 
-```python run
-from math import exp
-W1 = 30 * (1 - exp(-4))      # kJ, presse actuelle
-W2 = 20 * (1 - exp(-8))      # kJ, servo-presse
-gain_kWh = (W1 - W2) * 1e6 / 3600
-print(f"W1 = {W1:.2f} kJ, W2 = {W2:.2f} kJ")
-print(f"gain : {gain_kWh:.0f} kWh/an, soit {gain_kWh * 0.15:.0f} €/an")
-```
-
 ::: demonstration
 
 **Données.** $P(t) = 15\,e^{-t/2}$ et $P_2(t) = 20\,e^{-t}$ (kW) sur $[0 \,; 8]$ ; 1 kWh = 3 600 kJ ; 0,15 €/kWh.
@@ -737,11 +769,31 @@ $$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600
 
 ```python run
 from math import exp
-W1, W2 = 30 * (1 - exp(-4)), 20 * (1 - exp(-8))
-print(f"W1 = {W1:.2f} kJ ; 10 000 cycles : {W1 * 1e4 / 3600:.1f} kWh, {W1 * 1e4 / 3600 * 0.15:.1f} €")
-print(f"puissance moyenne : {W1 / 8:.2f} kW ; W2 = {W2:.2f} kJ")
-g = (W1 - W2) * 1e6 / 3600
-print(f"gain : {g:.0f} kWh/an, {g * 0.15:.0f} €/an")
+
+CYCLE_DURATION = 8  # s
+PEAK_POWER = 15  # kW
+KJ_PER_KWH = 3600
+PRICE_PER_KWH = 0.15  # €
+BATCH_CYCLES = 10_000
+CYCLES_PER_YEAR = 1_000_000
+
+press_energy = 30 * (1 - exp(-4))  # kJ per cycle
+batch_kwh = press_energy * BATCH_CYCLES / KJ_PER_KWH
+batch_cost = batch_kwh * PRICE_PER_KWH
+peak_estimate = PEAK_POWER * CYCLE_DURATION  # kJ
+mean_power = press_energy / CYCLE_DURATION
+servo_energy = 20 * (1 - exp(-8))  # kJ per cycle
+saving_per_cycle = press_energy - servo_energy
+yearly_kwh = saving_per_cycle * CYCLES_PER_YEAR / KJ_PER_KWH
+yearly_euros = yearly_kwh * PRICE_PER_KWH
+
+print(f"presse : W = {press_energy:.2f} kJ par cycle")
+print(f"10 000 cycles : {batch_kwh:.1f} kWh, {batch_cost:.1f} €")
+print(f"estimation {peak_estimate} kJ, environ {peak_estimate / press_energy:.0f} fois trop")
+print(f"puissance moyenne : {mean_power:.1f} kW")
+print(f"servo-presse : W2 = {servo_energy:.2f} kJ par cycle")
+print(f"écart : {saving_per_cycle:.2f} kJ par cycle")
+print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 ```
 
 ![Puissance de la presse P(t) = 15 e^(−t/2) (aire 29,45 kJ) et de la servo-presse P₂(t) = 20 e^(−t) (aire 19,99 kJ) sur 8 s ; le rectangle pointillé 15 kW × 8 s = 120 kJ de l'estimation fautive](img/integ-graphe-ex3.svg)

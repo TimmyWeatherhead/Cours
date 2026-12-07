@@ -7119,6 +7119,33 @@
         "findings": "Passe 3, contre-calcul : sommes des milieux refaites par l'erreur exacte de la méthode du point milieu pour un polynôme de degré 2 (S_n = 200 + h²/4, d'où 206,25, 201, 200,0625) ; borne 300/n = 15 pour n = 20 cohérente avec l'écart 0,06 ; cas h < 0 refait sur la bande [x + h ; x] ; aires de l'exercice 2 refaites par les triangles (3 × 30 / 2 = 45, 2 × 20 / 2 = 20) ; W ≤ 120 kJ et rapport 120 / 29,45 ≈ 4,07 ; unités kJ, kWh, € et m/min contrôlées. Rien d'autre à corriger.",
         "fingerprint": "00e3c8aaa8ae",
         "invariants": "e81d794cbc8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 5 blocs python run extraits et lancés par tools/check_python.py (isolé, deux graines, avertissements = erreurs) et par python3 -I -W error : aucune erreur, sorties stables. Seul module importé : math (bibliothèque standard, présent dans Pyodide) ; pas d'input/open/eval ; durée courte (100 000 tranches au plus). Pas de Pyodide local : compatibilité jugée sur les modules (math seul). Aucune correction nécessaire à ce stade.",
+        "fingerprint": "00e3c8aaa8ae",
+        "invariants": "e81d794cbc8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : exemple travaillé 200,003 m pour 100 rectangles (texte 200 m), ajout de la vitesse moyenne 20 m/min ; exercice 1 arrondi ramené à 3 décimales comme le texte (1,264, 4, 4) ; exercice 2 : 25 m et 65 m conformes ; exercice 3 : bloc en double placé avant la démonstration supprimé (le guide met la vérification Python après la démonstration), le bloc restant affiche 29,45 kJ, 81,8 kWh, 12,3 €, 3,7 kW (au lieu de 3,68, arrondi du texte), 19,99 kJ, écart 9,46 kJ par cycle (ajouté), 2 627 kWh et 394 € par an, comme la solution, la démonstration et le dessin integ-graphe-ex3. Avertissement python-concordance à la ligne 505 : faux positif de l'outil, last_conclusion prend la ligne Source (L3, 2009, 2.2.3…) de la démonstration de formule précédente.",
+        "fingerprint": "dd74327ce452",
+        "invariants": "07a18e6ddb77"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 4 blocs réécrits en PEP 8 (imports en tête et triés, deux lignes vides autour des fonctions, plus de lambda affectée ni de point-virgule, une instruction par ligne), noms anglais explicites (speed, midpoint_sum, width, slices, displacement, forward, backward, press_energy, servo_energy, saving_per_cycle, yearly_kwh), constantes nommées (DURATION, SLICES, CYCLE_DURATION, PEAK_POWER, KJ_PER_KWH, PRICE_PER_KWH, BATCH_CYCLES, CYCLES_PER_YEAR), une étape par ligne dans l'ordre des démonstrations : exercice 2 affiche l'arrêt t = 3 min, 25 m, aller 45 m, retour 20 m, distance 65 m ; exercice 3 suit les étapes 1 à 4 (29,45 kJ, 81,8 kWh, 12,3 €, environ 4 fois trop, 3,7 kW, 19,99 kJ, 9,46 kJ, 2 627 kWh, 394 €). Vitesse moyenne de l'exemple calculée à partir de la somme de rectangles et non recopiée. Cas limites : aucune division par une variable pouvant être nulle, pas de racine, pas de boucle while. Relancés : check_python sans erreur, sorties stables.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
