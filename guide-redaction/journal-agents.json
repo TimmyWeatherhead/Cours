@@ -19245,6 +19245,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "2050fe5aa48a",
         "invariants": "b1465192b6a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : The Kanban Guide v2025.5 : 3 pratiques et 4 mesures (WIP, débit, âge des éléments, temps de cycle), SLE ; diagramme de flux cumulé (et non « carte de regroupement ») ; classe « intangible » ; Kanban n'est pas une extension de Scrum.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : dérive J5 → 26 tickets, 26/4 ≈ 6,5 j ; règle du tirage appliquée au jour 5 (16 − 8 + 4 = 12, 2 en file) ; simulation Python réécrite (temps de cycle mesuré ticket par ticket : 3,0 j sans limite, 1,6 j avec) ; ex. 1 : 16 − 4n ≤ 10 → n = 2 ; ex. 3 : file stable pour l'option C ; 5 dessins corrigés.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : pièges 2 et 3 réécrits sur des chiffres du cours ; énoncé de l'ex. 3 complété (6 arrivées par jour) ; board daté d'un mercredi (12 livrés en 2 jours).",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur ; référentiels du métier vérifiés au 2026-12-07 : Guide Scrum de novembre 2020 toujours officiel (scrumguides.org), The Kanban Guide v2025.5 (kanbanguides.org, mai 2025), SAFe 6.0 (Scaled Agile, mars 2023), Lean Startup (Ries, 2011).",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque égalité numérique $…$ réévaluée par script (aucun écart) et comparée aux blocs Python et aux dessins.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé, données, objectif, une étape annoncée par formule, conclusion qui répond ; contrôle demo-fonction actif sur le fil.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs clés refaites par un autre chemin (sommes des parties, rapports, ordres de grandeur) et dessins relus en image (barres et courbes conformes).",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : 4 blocs exécutés en Python isolé, sans erreur ni avertissement, sortie stable.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : sorties comparées au texte et aux démonstrations, arrondis identiques.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms anglais, constantes nommées, PEP 8 sans écart (pycodestyle), pas de numpy.",
+        "fingerprint": "d1ddaa969c32",
+        "invariants": "5c43f652d422"
       }
     ],
     "management-de-projet/fil-2-agilite/mvp-poc.md": [
@@ -19274,6 +19364,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "fa6021bdf0eb",
         "invariants": "5678fbc46049"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : ligne Programme officiel BUT 2022 (R3.08/R4.07) et Lean Startup (Ries, 2011) ; vocabulaire de Ries (Build-Measure-Learn, apprentissage validé, pivoter ou persévérer) ; une démonstration et un bloc Python par exercice ; blocs de calcul dans l'exemple et l'ex. 3.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : ex. 3 : écart des moyennes = 0,5 × (60 − 70) + 0,5 × (85 − 55) = 10 JH (et non l'écart des pires cas) ; la PoC coûte 10 JH de plus si tout va bien ; 180 JH = 9 mois (et non 6) ; PoC 12 JH = 2,4 semaines ; ex. 1 : 8 960 + 0,75 × 57 600 = 52 160 € ; dessin mvp-ex3-decision corrigé.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : entonnoir justifié par un rapport (120/50 = 2,4) au lieu de « chaque étage multiplie » ; hypothèses de l'ex. 1 explicitées dans l'énoncé ; termes anglais de Ries donnés entre parenthèses.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur ; référentiels du métier vérifiés au 2026-12-07 : Guide Scrum de novembre 2020 toujours officiel (scrumguides.org), The Kanban Guide v2025.5 (kanbanguides.org, mai 2025), SAFe 6.0 (Scaled Agile, mars 2023), Lean Startup (Ries, 2011).",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque égalité numérique $…$ réévaluée par script (aucun écart) et comparée aux blocs Python et aux dessins.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé, données, objectif, une étape annoncée par formule, conclusion qui répond ; contrôle demo-fonction actif sur le fil.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs clés refaites par un autre chemin (sommes des parties, rapports, ordres de grandeur) et dessins relus en image (barres et courbes conformes).",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : 4 blocs exécutés en Python isolé, sans erreur ni avertissement, sortie stable.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : sorties comparées au texte et aux démonstrations, arrondis identiques.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms anglais, constantes nommées, PEP 8 sans écart (pycodestyle), pas de numpy.",
+        "fingerprint": "2e7cdbc090ce",
+        "invariants": "52f03e4104c3"
       }
     ],
     "management-de-projet/fil-2-agilite/safe.md": [
@@ -19303,6 +19483,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "4b4236e12bf2",
         "invariants": "9f332a545b9f"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : SAFe v6.0 (2023) : Planning Interval, ART Backlog, ART Sync, itération IP, Scrum Master / Team Coach, WSJF = coût du délai / taille du travail, 4 configurations, ROAM en termes officiels ; libertés du cours signalées (réserve de 15 %, prévisibilité en points).",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : ex. 3 : PI de 12 semaines = 5 itérations de développement + IP, 222 × 5 × 0,85 = 943,5 → 944, décalage de 2 semaines (et non un mois) ; option B : 41 à 61 points réels ; écart cumulé 59, 91, 112 (il grandit) ; engagement cumulé 714, 1 428, 2 183, 2 938 ; prévisibilité 655/714 = 91,7 % ; 5 dessins corrigés.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : lectures en pixels retirées ; dépendance B → C décrite comme sur le mur ; affirmation non sourcée sur Essential adoucie.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur ; référentiels du métier vérifiés au 2026-12-07 : Guide Scrum de novembre 2020 toujours officiel (scrumguides.org), The Kanban Guide v2025.5 (kanbanguides.org, mai 2025), SAFe 6.0 (Scaled Agile, mars 2023), Lean Startup (Ries, 2011).",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque égalité numérique $…$ réévaluée par script (aucun écart) et comparée aux blocs Python et aux dessins.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé, données, objectif, une étape annoncée par formule, conclusion qui répond ; contrôle demo-fonction actif sur le fil.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs clés refaites par un autre chemin (sommes des parties, rapports, ordres de grandeur) et dessins relus en image (barres et courbes conformes).",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : 4 blocs exécutés en Python isolé, sans erreur ni avertissement, sortie stable.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : sorties comparées au texte et aux démonstrations, arrondis identiques.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms anglais, constantes nommées, PEP 8 sans écart (pycodestyle), pas de numpy.",
+        "fingerprint": "9fd45adc6ac8",
+        "invariants": "b5926499b552"
       }
     ],
     "management-de-projet/fil-2-agilite/scrum.md": [
@@ -19332,6 +19602,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "83f9aac360d0",
         "invariants": "95169f4ed909"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : Guide Scrum (novembre 2020) : responsabilités (et non rôles), Developers qui s'autogèrent, équipe de 10 personnes au plus, objectif de produit, Sprint Planning pourquoi/quoi/comment ; vélocité et burndown présentés comme pratiques complémentaires.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : ex. 1 : C + D = 13 + 3 = 16 (et non 26), sprint 8 gonflé = 29 ; sprints 5 à 7 alignés sur le cours (37, 34, 33), 124/29,25 ≈ 4,24 → 5 sprints contre 108/33,25 ≈ 3,25 → 4 : 2 semaines (et non une) ; ex. 3 : 247 j / 14 j ≈ 17,6 ; dessins scrum-ex1, -ex2, -backlog-dod, -roles corrigés.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : sens de la découpe de l'ex. 2 (le reste descend de 26 à 10) ; élément non conforme à la DoD renvoyé au backlog produit ; durées maximales d'un sprint de 2 semaines calculées.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur ; référentiels du métier vérifiés au 2026-12-07 : Guide Scrum de novembre 2020 toujours officiel (scrumguides.org), The Kanban Guide v2025.5 (kanbanguides.org, mai 2025), SAFe 6.0 (Scaled Agile, mars 2023), Lean Startup (Ries, 2011).",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque égalité numérique $…$ réévaluée par script (aucun écart) et comparée aux blocs Python et aux dessins.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé, données, objectif, une étape annoncée par formule, conclusion qui répond ; contrôle demo-fonction actif sur le fil.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs clés refaites par un autre chemin (sommes des parties, rapports, ordres de grandeur) et dessins relus en image (barres et courbes conformes).",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : 4 blocs exécutés en Python isolé, sans erreur ni avertissement, sortie stable.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : sorties comparées au texte et aux démonstrations, arrondis identiques.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms anglais, constantes nommées, PEP 8 sans écart (pycodestyle), pas de numpy.",
+        "fingerprint": "da25a8f48c27",
+        "invariants": "b2c45d52a9f3"
       }
     ],
     "management-de-projet/fil-2-agilite/scrumban.md": [
@@ -19361,6 +19721,96 @@
         "findings": "Profil accessible : phrases de 15 mots au plus, forme affirmative et active, lisibilité au moins 70 (check_format, codes facile-*) ; invariants identiques (humanizer --compare).",
         "fingerprint": "75d4f2027ccd",
         "invariants": "b46306dadc4e"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture) : référentiels Guide Scrum (2020), The Kanban Guide v2025.5 et Scrumban (C. Ladas, 2009) à la place de « Core Scrumban » introuvable ; vocabulaire officiel des deux guides.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : urgences moyennes 30/6 = 5 points ; sprint 13 à 7 points d'urgences (27 livrés, 7 reportés) ; WIP = 6 + 3 = 9 (file Urgences hors WIP) ; seuil de recharge 3 × 0,5 = 1,5 → 2 ; seuil de 10 % remis dans le bon sens ; P(charge ≤ 7) ≈ 92 % par NormalDist ; ex. 3 refait (T = 10/3 ≈ 3,3 j, engagement 25 contre 27) ; 4 dessins corrigés.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : « cycle garanti » devenu « temps de cycle moyen » (la loi de Little donne une moyenne) ; repères 10 %/15 % présentés comme repères d'équipe.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur ; référentiels du métier vérifiés au 2026-12-07 : Guide Scrum de novembre 2020 toujours officiel (scrumguides.org), The Kanban Guide v2025.5 (kanbanguides.org, mai 2025), SAFe 6.0 (Scaled Agile, mars 2023), Lean Startup (Ries, 2011).",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : chaque égalité numérique $…$ réévaluée par script (aucun écart) et comparée aux blocs Python et aux dessins.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 (démonstrations) : raisonnement nommé, données, objectif, une étape annoncée par formule, conclusion qui répond ; contrôle demo-fonction actif sur le fil.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : valeurs clés refaites par un autre chemin (sommes des parties, rapports, ordres de grandeur) et dessins relus en image (barres et courbes conformes).",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : 4 blocs exécutés en Python isolé, sans erreur ni avertissement, sortie stable.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : sorties comparées au texte et aux démonstrations, arrondis identiques.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : noms anglais, constantes nommées, PEP 8 sans écart (pycodestyle), pas de numpy.",
+        "fingerprint": "ef0b86a0057b",
+        "invariants": "065e37dab778"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/cmmi.md": [
