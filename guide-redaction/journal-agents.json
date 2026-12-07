@@ -36458,6 +36458,42 @@
         "fingerprint": "85d5e89ab337",
         "invariants": "4ed4890312dd"
       }
+    ],
+    "physique/fil-4-matiere-contrainte/pression-appuis.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins lus sur la planche rendue : valeurs conformes au texte (196,2 N ; 0,0098 et 0,039 MPa ; 29,43 N, 314,2 mm², 0,094 MPa ; 1 600 mm², 0,32 MPa ; 2,55 et 63,7 MPa, 392,7 N) ; étiquettes déplacées pour ne plus chevaucher les flèches, la pastille et la ligne limite ; pièce décalée pour que la vis de bride aille dans la table et non dans la pièce.",
+        "fingerprint": "3ca2372e5097",
+        "invariants": "492d78d7919c",
+        "drawings": "8b73e213d935"
+      }
+    ],
+    "physique/fil-4-matiere-contrainte/pression-fluides.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins lus sur la planche rendue : valeurs conformes au texte et aux calculs (1 963,5 et 1 649,3 mm² ; 1 178 N à 6 bar, F = 196,35 × p ; 7 bar absolus pour 6 relatifs ; couvercle 31 415,9 mm² et 18 850 N ; 56,4 mm et 1 870 N pour Ø 63 ; rentrée 990 et 1 682 N, marges 0,9 et 71 %) ; étiquettes et flèches du vérin, du couvercle et du chariot déplacées pour ne plus se chevaucher ni sortir du cadre.",
+        "fingerprint": "7fc9c2406a14",
+        "invariants": "74993fdd1420",
+        "drawings": "8fa3d3f20247"
+      }
+    ],
+    "physique/fil-4-matiere-contrainte/hooke-traction.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus sur la planche rendue : valeurs conformes au texte (k ≈ 0,49 N/mm, 19,62 et 29,43 N pour 40 et 60 mm ; Re 235, Rm 360, A 26 % ; σ 152,8 MPa à 65 % de Re, ε 7,28 × 10⁻⁴, ΔL 0,22 mm ; 4,76 × 10⁻⁴ et 1,43 × 10⁻³, 0,095 et 0,29 mm ; tirant 198,9, 127,3 et 88,4 MPa, d min 10,4 mm, ΔL 0,51 mm, Re/σ 2,66) ; flèches du tirant orientées vers l'extérieur (traction), éprouvette et courbe recadrées, notation s remplacée par Re / σ.",
+        "fingerprint": "0b587bcb3bd2",
+        "invariants": "a8fb43d501d3",
+        "drawings": "3aef69effab5"
+      }
     ]
   }
 }

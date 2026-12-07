@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pression de contact de la bride selon la pastille : avec la pastille de diamètre 10 mm, 2,55 MPa, sous la limite de 5 MPa de l'aluminium ; avec une vis à bout pointu dont le contact mesure 2 mm de diamètre, 63,7 MPa, plus de 12 fois la limite ; la force maximale admissible avec la pastille est de 392,7 N</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Pression de contact sous la bride (F = 200 N)</text>
+<rect x="200" y="311.3" width="120" height="8.7" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="289.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">2,55 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pastille Ø 10</text>
+<rect x="500" y="103.4" width="120" height="216.6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="93.41999999999999" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">63,7 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">bout pointu Ø 2</text>
+<path d="M500,70 l20,-8 l20,8 l20,-8 l20,8 l20,-8 l20,8" fill="none" stroke="#dc2626" stroke-width="2"/>
+<line x1="150.0" y1="303.0" x2="680.0" y2="303.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142" y="299.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">limite alu</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142" y="315.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">5 MPa</text>
+<line x1="120.0" y1="320.0" x2="720.0" y2="320.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="720" y="110" width="180" height="140" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="140" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">F max admissible</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="164" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">avec la pastille :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5 × 78,54</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="226" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">≈ 392,7 N</text>
+</svg>
