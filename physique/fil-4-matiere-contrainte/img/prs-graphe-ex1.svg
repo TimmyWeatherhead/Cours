@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pièce de 12 kg posée sur 4 tampons en caoutchouc de diamètre 20 mm : chaque tampon porte le quart du poids, 29,43 N, sur une surface de 314,2 mm² ; la pression vaut environ 0,094 MPa</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="320" width="800" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="320.0" x2="860.0" y2="320.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="180" y="150" width="560" height="110" rx="6" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="210" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce de 12 kg</text>
+<rect x="195" y="260" width="50" height="60" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<line x1="220.0" y1="320.0" x2="220.0" y2="276.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<rect x="345" y="260" width="50" height="60" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<line x1="370.0" y1="320.0" x2="370.0" y2="276.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<rect x="525" y="260" width="50" height="60" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<line x1="550.0" y1="320.0" x2="550.0" y2="276.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<rect x="675" y="260" width="50" height="60" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<line x1="700.0" y1="320.0" x2="700.0" y2="276.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="300" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">4 × 29,43 N</text>
+<line x1="460.0" y1="225.0" x2="460.0" y2="295.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="460.0" cy="225.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="474" y="246" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 117,7 N</text>
+<line x1="195.0" y1="345.0" x2="245.0" y2="345.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="337.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="368" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 20 mm</text>
+<rect x="40" y="40" width="260" height="90" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="72" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">S = π × 20² / 4 ≈ 314,2 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="104" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">p ≈ 29,43 / 314,2 ≈ 0,094 MPa</text>
+</svg>
