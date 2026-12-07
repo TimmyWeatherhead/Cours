@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vidange d'un réservoir par un orifice placé 2 m sous la surface libre : entre la surface, où p = p_atm et v ≈ 0, et le jet, où p = p_atm, Bernoulli donne v = √(2 g h) = 6,26 m/s ; c'est la vitesse d'une chute libre de 2 m ; par un orifice de Ø 20 mm, le débit idéal vaut 118 L/min</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80" y="80" width="250" height="270" fill="#bfdbfe" fill-opacity="0.45"/>
+<line x1="80.0" y1="80.0" x2="330.0" y2="80.0" stroke="#2563eb" stroke-width="2"/>
+<polygon points="131,66 149,66 140,78" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="130.0" y1="84.0" x2="150.0" y2="84.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="134.0" y1="89.0" x2="146.0" y2="89.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M80,40 L80,350 L330,350 L330,328" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="330.0" y1="40.0" x2="330.0" y2="312.0" stroke="#1f2937" stroke-width="3"/>
+<path d="M330.0,320.0 L340.0,320.2 L350.0,320.7 L360.0,321.6 L370.0,322.9 L380.0,324.5 L390.0,326.5 L400.0,328.8 L410.0,331.5 L420.0,334.6 L430.0,338.0 L440.0,341.8 L450.0,345.9 L460.0,350.4 L470.0,355.3 L480.0,360.5 L490.0,366.1 L500.0,372.0" fill="none" stroke="#2563eb" stroke-width="6"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="336.0" y1="298.0" x2="410.0" y2="298.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418" y="304" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">v = 6,26 m/s</text>
+<line x1="280.0" y1="80.0" x2="280.0" y2="320.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="272" y="205.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">h = 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="108" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">point A : surface</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="128" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">p = p_atm, v ≈ 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418" y="330" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">point B : jet, p = p_atm</text>
+<rect x="650" y="90" width="240" height="210" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="124" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Torricelli :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="158" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">v = √(2 g h)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="196" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">√(2 × 9,81 × 2) = 6,26 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="236" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">orifice Ø 20 mm :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="260" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Q = 118 L/min</text>
+</svg>
