@@ -102,22 +102,34 @@ $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
 **Raisonnement.** Démonstration directe : on encadre l'aire et la somme $S_n$ entre deux sommes de rectangles, puis on montre que l'écart tend vers 0.
 
-**Étape 1, encadrer chaque tranche.** Sur $[x_{i-1} \,; x_i]$, la fonction croît, donc $f(x_{i-1}) \le f(x) \le f(x_i)$. Le milieu $m_i$ est dans la tranche, donc aussi :
+**Étape 1, encadrer chaque tranche.** Sur $[x_{i-1} \,; x_i]$, la fonction croît, donc $f(x_{i-1}) \le f(x) \le f(x_i)$ pour tout $x$ de la tranche. Le milieu $m_i$ est dans la tranche, donc aussi :
 
 $$f(x_{i-1}) \le f(m_i) \le f(x_i)$$
 
-**Étape 2, encadrer l'aire.** L'aire de la tranche est comprise entre le rectangle sous la courbe, de hauteur $f(x_{i-1})$, et le rectangle au-dessus, de hauteur $f(x_i)$. On additionne les $n$ tranches. Avec $s_n = h \sum f(x_{i-1})$ et $T_n = h \sum f(x_i)$, il vient :
+**Étape 2, encadrer l'aire.** L'aire de la tranche est comprise entre le rectangle sous la courbe, de hauteur $f(x_{i-1})$, et le rectangle au-dessus, de hauteur $f(x_i)$, tous deux de largeur $h$. On note $s_n$ la somme des $n$ rectangles du dessous et $T_n$ celle des $n$ rectangles du dessus :
+
+$$s_n = h \times \big(f(x_0) + f(x_1) + \dots + f(x_{n-1})\big)$$
+
+et
+
+$$T_n = h \times \big(f(x_1) + f(x_2) + \dots + f(x_n)\big)$$
+
+L'aire totale $I$ est la somme des aires des tranches, donc :
 
 $$s_n \le I \le T_n$$
 
-**Étape 3, encadrer la somme.** On multiplie l'encadrement de l'étape 1 par $h > 0$ et on additionne :
+**Étape 3, encadrer la somme.** On multiplie l'encadrement de l'étape 1 par $h > 0$, ce qui garde le sens des inégalités, puis on additionne les $n$ tranches :
 
 $$s_n \le S_n \le T_n$$
 
 **Étape 4, mesurer l'écart.** $I$ et $S_n$ sont dans le même intervalle $[s_n \,; T_n]$, donc leur écart est au plus sa longueur.
 
 :::: calcul La longueur de l'intervalle [s_n ; T_n]
-- [3] On écrit la différence des deux sommes ; tous les termes du milieu s'en vont :
+- [3] On écrit la différence des deux sommes, en mettant $h$ en facteur :
+
+  $$T_n - s_n = h \times \big(f(x_1) + \dots + f(x_n) - f(x_0) - \dots - f(x_{n-1})\big)$$
+
+- [4] Les termes $f(x_1)$, …, $f(x_{n-1})$ sont dans les deux sommes : ils s'annulent deux à deux. Il reste le dernier terme de $T_n$ et le premier de $s_n$ :
 
   $$T_n - s_n = h\big(f(x_n) - f(x_0)\big)$$
 
@@ -125,21 +137,27 @@ $$s_n \le S_n \le T_n$$
 
   $$T_n - s_n = \frac{(b - a)\big(f(b) - f(a)\big)}{n}$$
 
-- [1] L'écart tend vers 0 :
+- [3] Les nombres $I$ et $S_n$ sont tous deux dans l'intervalle $[s_n \,; T_n]$ : leur écart est au plus la longueur $T_n - s_n$ de cet intervalle.
+- [1] L'écart entre la somme et l'intégrale est majoré :
 
   $$\lvert S_n - I \rvert \le \frac{(b - a)\big(f(b) - f(a)\big)}{n}$$
 
 ::::
 
-Le numérateur ne dépend pas de $n$, donc cette borne tend vers 0 quand $n$ tend vers l'infini.
+Le numérateur ne dépend pas de $n$, donc cette borne tend vers 0 quand $n$ tend vers l'infini. Par le théorème des gendarmes, $\lvert S_n - I \rvert$ tend vers 0.
 
-**Étape 5, l'exemple.** La vitesse $v(t) = 6t - 0{,}3t^2$ croît sur $[0 \,; 10]$, car $v'(t) = 6 - 0{,}6t \ge 0$. La borne vaut $\frac{10 \times 30}{n} = \frac{300}{n}$ : elle garantit l'écart, les sommes calculées font encore mieux.
+**Étape 5, l'exemple.** La vitesse $v(t) = 6t - 0{,}3t^2 = t\,(6 - 0{,}3t)$ est positive sur $[0 \,; 10]$, et elle y croît, car $v'(t) = 6 - 0{,}6t \ge 0$ pour $t \le 10$. On a $v(0) = 0$ et $v(10) = 60 - 30 = 30$, donc la borne vaut :
+
+$$\frac{(10 - 0) \times (30 - 0)}{n} = \frac{300}{n}$$
+
+Pour $n = 20$, elle garantit un écart d'au plus 15 ; la somme calculée fait bien mieux : $S_{20} \approx 200{,}06$, à 0,06 de 200.
 
 **Conclusion.** Pour $f$ continue, positive et croissante, $S_n$ tend vers $I$. Pour une fonction décroissante, on échange les deux rectangles. Pour une fonction seulement continue, la preuve utilise la continuité uniforme (théorème de Heine) : c'est un résultat d'université.
 
 **Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, proposition 2.2.2 et théorème 2.1.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral et méthode des rectangles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
+
 ## Le théorème fondamental
 
 Si $f$ est continue sur $[a \,; b]$ et si $F$ est une primitive de $f$ sur cet intervalle, c'est-à-dire $F' = f$ :
@@ -169,7 +187,9 @@ On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
 **Raisonnement.** Démonstration directe : on montre d'abord que $A$ est une primitive de $f$ (démonstration du programme de terminale), puis on compare $A$ et $F$.
 
-**Étape 1, encadrer la bande.** Soit $x$ dans $[a \,; b[$ et $h > 0$ assez petit. Entre $x$ et $x + h$, la fonction croît : la bande est comprise entre deux rectangles de largeur $h$, de hauteurs $f(x)$ et $f(x + h)$.
+**Étape 1, encadrer la bande.** Soit $x$ dans $[a \,; b[$ et $h > 0$ tel que $x + h \le b$. La différence $A(x + h) - A(x)$ est l'aire de la bande comprise entre $x$ et $x + h$.
+
+Sur cette bande, la fonction croît, donc $f(x) \le f(t) \le f(x + h)$ pour tout $t$ de $[x \,; x + h]$ : la bande contient le rectangle de largeur $h$ et de hauteur $f(x)$, et elle est contenue dans celui de hauteur $f(x + h)$.
 
 $$h\,f(x) \le A(x + h) - A(x) \le h\,f(x + h)$$
 
@@ -177,13 +197,19 @@ $$h\,f(x) \le A(x + h) - A(x) \le h\,f(x + h)$$
 
 $$f(x) \le \frac{A(x + h) - A(x)}{h} \le f(x + h)$$
 
-**Étape 3, faire tendre $h$ vers 0.** La fonction $f$ est continue, donc $f(x + h)$ tend vers $f(x)$. Par le théorème des gendarmes, le taux de variation tend vers $f(x)$. Pour $h < 0$, le même encadrement, écrit sur $[x + h \,; x]$, donne la même limite. Donc :
+**Étape 3, faire tendre $h$ vers 0.** La fonction $f$ est continue en $x$, donc $f(x + h)$ tend vers $f(x)$ quand $h$ tend vers 0. Le taux de variation est coincé entre $f(x)$ et $f(x + h)$ : par le théorème des gendarmes, il tend vers $f(x)$.
+
+**Étape 4, le cas $h < 0$.** Pour $x$ dans $]a \,; b]$ et $x + h \ge a$, le même raisonnement sur la bande $[x + h \,; x]$ donne l'encadrement suivant, donc la même limite :
+
+$$f(x + h) \le \frac{A(x + h) - A(x)}{h} \le f(x)$$
+
+Ainsi $A$ est dérivable sur $[a \,; b]$ et :
 
 $$A'(x) = f(x)$$
 
-**Étape 4, comparer les deux primitives.** $A$ et $F$ ont la même dérivée $f$, donc $(F - A)' = 0$ sur l'intervalle $[a \,; b]$. Une fonction de dérivée nulle sur un intervalle est constante : il existe un réel $C$ tel que $F = A + C$.
+**Étape 5, comparer les deux primitives.** $A$ et $F$ ont la même dérivée $f$, donc $(F - A)' = 0$ sur l'intervalle $[a \,; b]$. Une fonction de dérivée nulle sur un intervalle est constante : il existe un réel $C$ tel que $F = A + C$.
 
-**Étape 5, conclure le calcul.**
+**Étape 6, conclure le calcul.** On évalue $F$ en $b$ et en $a$.
 
 :::: calcul De F(b) − F(a) à l'intégrale
 - [3] On écrit $F$ en $b$ et en $a$ avec la relation $F = A + C$ :
@@ -194,7 +220,7 @@ $$A'(x) = f(x)$$
 
   $$F(b) - F(a) = A(b) - A(a)$$
 
-- [4] L'aire de $a$ à $a$ est nulle, $A(a) = 0$, et $A(b)$ est l'aire de $a$ à $b$ :
+- [4] L'aire de $a$ à $a$ est nulle, donc $A(a) = 0$ ; et $A(b)$ est l'aire de $a$ à $b$, c'est-à-dire l'intégrale :
 
   $$A(b) - A(a) = \int_a^b f(x)\,\mathrm{d}x$$
 
@@ -204,11 +230,15 @@ $$A'(x) = f(x)$$
 
 ::::
 
-**Conclusion.** Pour $f$ continue, positive et croissante, l'intégrale vaut $F(b) - F(a)$ pour toute primitive $F$. Pour une fonction continue quelconque, le programme admet le résultat ; l'université le démontre avec le théorème de la moyenne.
+**Conclusion.** Pour $f$ continue, positive et croissante, l'intégrale vaut $F(b) - F(a)$ pour toute primitive $F$.
+
+- **Fonction continue et positive.** Le programme de terminale admet que $A$ est une primitive de $f$ ; l'étape 6 conclut de la même façon.
+- **Fonction continue de signe quelconque.** Le programme admet qu'elle a des primitives et **définit** l'intégrale par $F(b) - F(a)$.
 
 **Source.** [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral, démonstration « fonction positive croissante »](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, corollaire 2.3.1, proposition 2.3.3 et théorème 2.3.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
 
 :::
+
 ## Les primitives à connaître
 
 On les retrouve en lisant le tableau des dérivées à l'envers, et on vérifie toujours en dérivant.
@@ -218,7 +248,7 @@ On les retrouve en lisant le tableau des dérivées à l'envers, et on vérifie 
 | $k$ (constante) | $k\,x$ | $(kx)' = k$ |
 | $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ | on abaisse $n + 1$ et on divise : $x^n$ |
 | $\dfrac{1}{x}$ ($x > 0$) | $\ln x$ | |
-| $e^{k t}$ | $\dfrac{e^{k t}}{k}$ | $\left(\frac{e^{kt}}{k}\right)' = e^{kt}$ |
+| $e^{k t}$ ($k \neq 0$) | $\dfrac{e^{k t}}{k}$ | $\left(\frac{e^{kt}}{k}\right)' = e^{kt}$ |
 | $\cos t$ | $\sin t$ | |
 | $\sin t$ | $-\cos t$ | |
 
@@ -231,7 +261,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
 ::: demonstration Les primitives du tableau
 
-**Données.** Les fonctions du tableau, chacune sur un intervalle où elle est définie, avec $n \neq -1$ et $k \neq 0$.
+**Données.** Les fonctions du tableau, chacune sur un intervalle où elle est définie, avec $n$ entier relatif, $n \neq -1$ (et $x \neq 0$ si $n < 0$), et $k$ réel non nul.
 
 **On cherche.** Pourquoi chaque fonction $F$ du tableau est une primitive de $f$.
 
@@ -240,7 +270,8 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 **Étape 1, la puissance.**
 
 :::: calcul La dérivée de x^(n+1) / (n+1)
-- [3] On dérive $x^{n+1}$ ; le nombre $\dfrac{1}{n+1}$ est un facteur constant, car $n \neq -1$ :
+- [4] La dérivée d'une puissance est $(x^p)' = p\,x^{p-1}$ ; avec $p = n + 1$, elle donne $(x^{n+1})' = (n+1)\,x^{n}$.
+- [3] Le nombre $\dfrac{1}{n+1}$ existe, car $n \neq -1$ ; c'est un facteur constant, qui reste devant la dérivée :
 
   $$\left(\frac{x^{n+1}}{n+1}\right)' = \frac{(n+1)\,x^{n}}{n+1}$$
 
@@ -257,7 +288,8 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 **Étape 2, l'exponentielle.**
 
 :::: calcul La dérivée de e^(kt) / k
-- [3] La dérivée de $e^{kt}$ est $k\,e^{kt}$ ; le facteur $\dfrac{1}{k}$ est constant, car $k \neq 0$ :
+- [4] La dérivée de $e^{u}$ est $u'\,e^{u}$ ; avec $u(t) = kt$ et $u'(t) = k$, elle donne $(e^{kt})' = k\,e^{kt}$.
+- [3] Le nombre $\dfrac{1}{k}$ existe, car $k \neq 0$ ; c'est un facteur constant, qui reste devant la dérivée :
 
   $$\left(\frac{e^{kt}}{k}\right)' = \frac{k\,e^{kt}}{k}$$
 
@@ -294,7 +326,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
   $$(\alpha F + \beta G)' = \alpha F' + \beta G' = \alpha f + \beta g$$
 
-- [4] Donc $\alpha F + \beta G$ est une primitive de $\alpha f + \beta g$ ; on l'évalue en $b$ et en $a$ :
+- [4] Donc $\alpha F + \beta G$ est une primitive de $\alpha f + \beta g$ ; par le théorème fondamental, on l'évalue en $b$ et en $a$ :
 
   $$\int_a^b (\alpha f + \beta g) = \big(\alpha F(b) + \beta G(b)\big) - \big(\alpha F(a) + \beta G(a)\big)$$
 
@@ -302,13 +334,14 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
   $$\int_a^b (\alpha f + \beta g) = \alpha\big(F(b) - F(a)\big) + \beta\big(G(b) - G(a)\big)$$
 
-- [1] On reconnaît les deux intégrales :
+- [4] Par le théorème fondamental, $F(b) - F(a) = \int_a^b f$ et $G(b) - G(a) = \int_a^b g$.
+- [1] La linéarité de l'intégrale :
 
   $$\int_a^b (\alpha f + \beta g) = \alpha \int_a^b f + \beta \int_a^b g$$
 
 ::::
 
-**Étape 2, la relation de Chasles.** On ajoute et on retranche $F(c)$ :
+**Étape 2, la relation de Chasles.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. On ajoute et on retranche $F(c)$ :
 
 $$F(b) - F(a) = \big(F(c) - F(a)\big) + \big(F(b) - F(c)\big)$$
 
@@ -321,6 +354,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 **Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, linéarité et relation de Chasles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
+
 ## La valeur moyenne
 
 La valeur moyenne de $f$ sur $[a \,; b]$ est la hauteur du rectangle qui a la même aire :
@@ -337,7 +371,7 @@ $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 
 ::: demonstration La valeur moyenne
 
-**Données.** Une fonction $f$ continue sur $[a \,; b]$, avec $a < b$, son minimum $m$ et son maximum $M$ sur cet intervalle.
+**Données.** Une fonction $f$ continue sur $[a \,; b]$, avec $a < b$, son minimum $m$ et son maximum $M$ sur cet intervalle (une fonction continue sur un intervalle fermé borné y atteint un minimum et un maximum : résultat admis en terminale).
 
 **On cherche.** Pourquoi le rectangle de hauteur $\mu$ a la même aire, et pourquoi $\mu$ est une valeur prise par $f$.
 
@@ -347,16 +381,16 @@ $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 
 $$\mu\,(b - a) = \int_a^b f(x)\,\mathrm{d}x$$
 
-À gauche, on lit l'aire du rectangle de hauteur $\mu$ et de largeur $b - a$.
+Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangle de hauteur $\mu$ et de largeur $b - a$, à droite l'aire sous la courbe.
 
 **Étape 2, encadrer la moyenne.**
 
 :::: calcul De m ≤ f ≤ M à m ≤ μ ≤ M
-- [3] On intègre l'encadrement $m \le f(x) \le M$ de $a$ à $b$ ; l'intégration des inégalités garde l'ordre, car $a < b$ :
+- [3] On intègre l'encadrement $m \le f(x) \le M$ de $a$ à $b$ ; l'intégration des inégalités (positivité de l'intégrale) garde l'ordre, car $a < b$ :
 
   $$\int_a^b m\,\mathrm{d}x \le \int_a^b f(x)\,\mathrm{d}x \le \int_a^b M\,\mathrm{d}x$$
 
-- [4] L'intégrale d'une constante est l'aire d'un rectangle :
+- [4] Une primitive de la constante $m$ est $x \mapsto m\,x$, donc $\int_a^b m\,\mathrm{d}x = m\,b - m\,a = m\,(b - a)$ ; de même pour $M$ :
 
   $$m\,(b - a) \le \int_a^b f(x)\,\mathrm{d}x \le M\,(b - a)$$
 
@@ -370,13 +404,14 @@ $$\mu\,(b - a) = \int_a^b f(x)\,\mathrm{d}x$$
 
 ::::
 
-**Étape 3, une valeur atteinte.** La fonction $f$ est continue sur $[a \,; b]$ et prend les valeurs $m$ et $M$. Par le théorème des valeurs intermédiaires, elle prend aussi la valeur $\mu$ : il existe $c$ dans $[a \,; b]$ tel que $f(c) = \mu$.
+**Étape 3, une valeur atteinte.** La fonction $f$ est continue sur $[a \,; b]$ et prend les valeurs $m$ et $M$, en deux points de cet intervalle. Le réel $\mu$ est compris entre $m$ et $M$ : par le théorème des valeurs intermédiaires, appliqué entre ces deux points, il existe $c$ dans $[a \,; b]$ tel que $f(c) = \mu$.
 
 **Conclusion.** La valeur moyenne est la hauteur du rectangle de même aire ; elle est comprise entre le minimum et le maximum, et la fonction l'atteint au moins une fois.
 
 **Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.2.1 et proposition 2.2.9](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, positivité et intégration des inégalités](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
+
 ## Aire au-dessus et en dessous de l'axe
 
 Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 2).
@@ -390,7 +425,7 @@ Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une 
 
 **Raisonnement.** Démonstration directe : on passe à la fonction $-f$, qui est positive, puis on utilise la linéarité.
 
-**Étape 1, la fonction symétrique.** La fonction $-f$ est continue et positive. Sa courbe est la symétrique de celle de $f$ par rapport à l'axe des abscisses, donc le domaine sous sa courbe a la même aire :
+**Étape 1, la fonction symétrique.** La fonction $f$ est négative, donc $-f$ est positive ; elle est continue comme $f$. Sa courbe est la symétrique de celle de $f$ par rapport à l'axe des abscisses, donc le domaine sous sa courbe a la même aire :
 
 $$\int_a^b \big(-f(x)\big)\,\mathrm{d}x = \mathcal{A}$$
 
@@ -422,6 +457,7 @@ $$\int_a^b \big(-f(x)\big)\,\mathrm{d}x = \mathcal{A}$$
 **Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, intégrale d'une fonction continue de signe quelconque](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
+
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
 | $\int_a^b$ | somme de $a$ à $b$ | de $t = 0$ à $t = 10$ min |
