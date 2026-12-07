@@ -237,6 +237,54 @@
       "replaced_by": null,
       "verified": "2026-12-06",
       "note": "La fiche RNCP 42534 prend la suite de la fiche 39056."
+    },
+    {
+      "id": "cpge-1re-annee-2021",
+      "citation": "Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021)",
+      "authority": "france",
+      "url": "https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm",
+      "status": "en vigueur",
+      "applies_from": "2021-09-01",
+      "applies_until": null,
+      "replaced_by": null,
+      "verified": "2026-12-07",
+      "note": "Arrêtés du 5 janvier 2021 (JORF du 7 février 2021), BO spécial n° 1 du 11 février 2021 : programmes de première année des classes préparatoires scientifiques (MPSI, MP2I, PCSI, PTSI…), dont le programme de mathématiques de MP2I (NOR ESRS2035779A). Première année à la rentrée 2021."
+    },
+    {
+      "id": "cpge-mp-mpi-2021",
+      "citation": "Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021)",
+      "authority": "france",
+      "url": "https://www.education.gouv.fr/bo/21/Hebdo31/ESRS2111702A.htm",
+      "status": "en vigueur",
+      "applies_from": "2022-09-01",
+      "applies_until": null,
+      "replaced_by": null,
+      "verified": "2026-12-07",
+      "note": "BO n° 31 du 26 août 2021 : programmes de deuxième année des classes préparatoires ; annexe « Classes préparatoires MP et MPI, programme de mathématiques » (ensecsup702), programme MPI (ensecsup756). Deuxième année à la rentrée 2022."
+    },
+    {
+      "id": "licence-mathematiques-rncp40113",
+      "citation": "Licence Mathématiques, fiche nationale RNCP40113 (France compétences)",
+      "authority": "france",
+      "url": "https://www.francecompetences.fr/recherche/rncp/40113/",
+      "status": "en vigueur",
+      "applies_from": "2025-01-01",
+      "applies_until": "2029-12-31",
+      "replaced_by": null,
+      "verified": "2026-12-07",
+      "note": "Fiche nationale, niveau 6, active ; publiée le 27-01-2025, échéance de l'enregistrement le 31-12-2029, dernière délivrance possible le 31-12-2033. Référentiel de compétences (pas de programme de contenu national)."
+    },
+    {
+      "id": "master-mathematiques-rncp39416",
+      "citation": "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)",
+      "authority": "france",
+      "url": "https://www.francecompetences.fr/recherche/rncp/39416/",
+      "status": "en vigueur",
+      "applies_from": null,
+      "applies_until": "2029-08-31",
+      "replaced_by": null,
+      "verified": "2026-12-07",
+      "note": "Fiche nationale « Master Mathématiques et applications », niveau 7, active ; publiée le 19-07-2024, échéance de l'enregistrement le 31-08-2029, dernière délivrance possible le 31-08-2032. Référentiel de compétences (pas de programme de contenu national)."
     }
   ]
 }
