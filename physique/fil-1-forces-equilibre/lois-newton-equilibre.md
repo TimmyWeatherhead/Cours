@@ -220,19 +220,26 @@ $$\vec{T_1} \begin{pmatrix} -T\sin\theta \\ T\cos\theta \end{pmatrix} \qquad \ve
 
 **Équilibre sur $y$.**
 
-$$T\cos\theta + T\cos\theta - P = 0$$
+:::: calcul Tension d'une élingue
+- [2] La somme des coordonnées sur $y$ est nulle :
 
-On regroupe les deux termes identiques :
+  $$T\cos\theta + T\cos\theta - P = 0$$
 
-$$2\,T\cos\theta - P = 0$$
+- [4] Les deux termes en $T\cos\theta$ sont identiques : on les regroupe.
+- [3] On obtient :
 
-On ajoute $P$ aux deux membres :
+  $$2\,T\cos\theta - P = 0$$
 
-$$2\,T\cos\theta = P$$
+- [4] On ajoute $P$ aux deux membres :
 
-On divise les deux membres par $2\cos\theta$, non nul pour $\theta < 90°$ :
+  $$2\,T\cos\theta = P$$
 
-$$T = \frac{P}{2\cos\theta}$$
+- [4] On divise les deux membres par $2\cos\theta$, non nul pour $\theta < 90°$.
+- [1] La tension de chaque élingue vaut :
+
+  $$T = \frac{P}{2\cos\theta}$$
+
+::::
 
 **Application numérique.**
 
@@ -293,23 +300,31 @@ Un vérin pousse un chariot de 200 kg avec une force horizontale de 500 N. On n�
 
 **Deuxième loi, projetée sur l'horizontale.**
 
-$$F = m\,\frac{\Delta v}{\Delta t}$$
+:::: calcul Accélération, vitesse et distance du chariot
+- [2] La deuxième loi de Newton, projetée sur l'horizontale, s'écrit :
 
-On divise les deux membres par la masse $m$ :
+  $$F = m\,\frac{\Delta v}{\Delta t}$$
 
-$$\frac{\Delta v}{\Delta t} = \frac{F}{m}$$
+- [4] On divise les deux membres par la masse $m$, non nulle :
 
-Application numérique :
+  $$\frac{\Delta v}{\Delta t} = \frac{F}{m}$$
 
-$$\frac{\Delta v}{\Delta t} = \frac{500}{200} = 2{,}5 \text{ m/s}^2$$
+- [2] Application numérique :
 
-**Vitesse.** Départ arrêté, la vitesse gagne 2,5 m/s par seconde :
+  $$\frac{\Delta v}{\Delta t} = \frac{500}{200} = 2{,}5 \text{ m/s}^2$$
 
-$$v(t) = \frac{F}{m} \, t \qquad v(2) = 2{,}5 \times 2 = 5 \text{ m/s}$$
+- [3] Départ arrêté, la vitesse gagne 2,5 m/s par seconde : c'est une fonction linéaire du temps.
+- [4] La vitesse vaut 0 à $t = 0$, puis augmente de $\dfrac{F}{m}$ chaque seconde :
 
-**Distance.** Aire du triangle sous la courbe $v(t)$ entre 0 et $t$ :
+  $$v(t) = \frac{F}{m} \, t \qquad v(2) = 2{,}5 \times 2 = 5 \text{ m/s}$$
 
-$$d = \frac{1}{2} \, t \, v(t) = \frac{1}{2} \times 2 \times 5 = 5 \text{ m}$$
+- [3] La distance est l'aire du triangle sous la courbe $v(t)$, entre 0 et $t$.
+- [4] L'aire d'un triangle vaut la moitié du produit de la base ($t$) par la hauteur ($v(t)$).
+- [1] Après 2 s, la vitesse vaut 5 m/s et la distance parcourue vaut :
+
+  $$d = \frac{1}{2} \, t \, v(t) = \frac{1}{2} \times 2 \times 5 = 5 \text{ m}$$
+
+::::
 
 **Conclusion.** Après 2 s, le chariot roule à 5 m/s et a parcouru 5 m.
 

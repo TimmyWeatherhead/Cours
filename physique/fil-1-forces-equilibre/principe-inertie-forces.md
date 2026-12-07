@@ -325,17 +325,21 @@ $$f = F_x = F \cos \alpha = 234{,}9 \text{ N}$$
 
 $$R - P + F_y = 0$$
 
-On ajoute $P$ et on retranche $F_y$ aux deux membres :
+:::: calcul Réaction du sol
+- [3] On isole $R$ : on ajoute $P$ et on retranche $F_y$ aux deux membres :
 
-$$R = P - F_y$$
+  $$R = P - F_y$$
 
-On remplace $P$ par $m \, g$ et $F_y$ par $-F \sin \alpha$ ; moins par moins donne plus :
+- [4] On remplace $P$ par $m \, g$ et $F_y$ par $-F \sin \alpha$ ; moins par moins donne plus.
+- [2] La réaction du sol s'écrit :
 
-$$R = m \, g - (-F \sin \alpha) = m \, g + F \sin \alpha$$
+  $$R = m \, g - (-F \sin \alpha) = m \, g + F \sin \alpha$$
 
-Application numérique :
+- [1] Application numérique :
 
-$$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+  $$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+
+::::
 
 **Conclusion.** $f = 234{,}9$ N et $R = 1\,557{,}0$ N : en poussant vers le bas, l'opérateur appuie le chariot sur le sol.
 
@@ -414,21 +418,24 @@ $$\vec{P} \begin{pmatrix} P \sin \alpha \\ -P \cos \alpha \end{pmatrix} \qquad \
 
 $$\vec{P} + \vec{R} + \vec{f} = \vec{0}$$
 
-On additionne les coordonnées sur chaque axe :
+:::: calcul Frottement et réaction le long de la pente
+- [3] On additionne les coordonnées sur chaque axe :
 
-$$\text{sur } x : \; P \sin \alpha + 0 - f = 0 \qquad \text{sur } y : \; -P \cos \alpha + R + 0 = 0$$
+  $$\text{sur } x : \; P \sin \alpha + 0 - f = 0 \qquad \text{sur } y : \; -P \cos \alpha + R + 0 = 0$$
 
-Sur $x$, on ajoute $f$ aux deux membres ; sur $y$, on ajoute $P \cos \alpha$ :
+- [4] Sur $x$, on ajoute $f$ aux deux membres ; sur $y$, on ajoute $P \cos \alpha$ :
 
-$$f = P \sin \alpha \qquad R = P \cos \alpha$$
+  $$f = P \sin \alpha \qquad R = P \cos \alpha$$
 
-On remplace $P$ par $m \, g$ :
+- [2] On remplace $P$ par $m \, g$ :
 
-$$f = m \, g \sin \alpha \qquad R = m \, g \cos \alpha$$
+  $$f = m \, g \sin \alpha \qquad R = m \, g \cos \alpha$$
 
-Application numérique :
+- [1] Application numérique :
 
-$$f = 2 \times 9{,}81 \times \sin 10° = 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° = 19{,}32 \text{ N}$$
+  $$f = 2 \times 9{,}81 \times \sin 10° = 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° = 19{,}32 \text{ N}$$
+
+::::
 
 **Étape 3, rapport.**
 
