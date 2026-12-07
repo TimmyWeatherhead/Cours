@@ -9,7 +9,7 @@ resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfa
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 16271 (expression fonctionnelle du besoin)** · **Point de départ du fil** · **Sert à** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
 
 # Ce que la méthode représente
 

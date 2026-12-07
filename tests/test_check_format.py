@@ -1031,7 +1031,7 @@ class TestPhysics(BaseTest):
 
 WRITTEN_FOLDER = 'mathematiques/fil-1-linearite'
 MASTER_PROGRAMME = 'Master Mécanique, fiche nationale RNCP38682 (France compétences)'
-BUT_PROGRAMME = 'Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)'
+BUT_PROGRAMME = 'Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)'
 
 
 def demonstration(result: str) -> str:

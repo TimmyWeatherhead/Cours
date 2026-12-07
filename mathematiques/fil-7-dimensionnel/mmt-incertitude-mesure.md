@@ -9,7 +9,7 @@ resume: Une machine à mesurer tridimensionnelle palpe quelques points et calcul
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [budget d'incertitude GUM](incertitude-gum-budget.md) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [décision de conformité](decision-conformite-capabilite-mesure.md), [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (machine à mesurer tridimensionnelle, stratégie de mesure, incertitude) et R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques : écart type, moyenne)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (machine à mesurer tridimensionnelle, stratégie de mesure, incertitude) et R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques : écart type, moyenne)
 
 # Ce que la notion représente
 

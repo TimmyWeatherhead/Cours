@@ -9,7 +9,7 @@ resume: Le cycle en V relie chaque niveau d'exigences à son niveau d'essais : l
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : ISO/IEC/IEEE 15288 (ingénierie système)** · **Vient de** : [Cycle de vie d'un projet](cycle-de-vie.md) · **Sert à** : [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet) et ressources de conception (vérification et validation) ; référentiel du métier : ISO/IEC/IEEE 15288
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet) et ressources de conception (vérification et validation) ; référentiel du métier : ISO/IEC/IEEE 15288
 
 # Ce que la méthode représente
 

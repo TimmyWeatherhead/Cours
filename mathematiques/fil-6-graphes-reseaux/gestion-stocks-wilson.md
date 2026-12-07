@@ -9,7 +9,7 @@ resume: Commander gros remplit le magasin, commander petit multiplie les command
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [programmation linéaire](programmation-lineaire.md) · [la dérivation](../fil-1-linearite/derivation-vitesse.md) (fil 1) · [fonction inverse](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [files d'attente et dimensionnement](files-attente-dimensionnement.md), taille des lots de production, [kaizen et SMED](../../management-de-projet/fil-3-qualite-lean/kaizen.md) (management de projet)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (gestion des flux et des stocks, taille des lots) ; outils de la ressource R1.04 « Mathématiques appliquées et outils scientifiques » (fonction inverse, dérivée, minimum d'une fonction)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (gestion des flux et des stocks, taille des lots) ; outils de la ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonction inverse, dérivée, minimum d'une fonction)
 
 # Ce que la notion représente
 

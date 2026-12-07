@@ -9,7 +9,7 @@ resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en 
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (incertitude de mesure, choix d'un instrument) et R1.04 « Mathématiques appliquées et outils scientifiques » (statistiques : écart type, loi normale)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (incertitude de mesure, choix d'un instrument) et R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques : écart type, loi normale)
 
 # Ce que la notion représente
 
