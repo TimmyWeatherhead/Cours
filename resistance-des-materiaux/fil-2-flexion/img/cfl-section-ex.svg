@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Bras de la potence, section d'encastrement en IPE 180, M_fz = −9 810 N·m : graphe exact de σ = −M_fz y / I_Gz en fonction de y, même échelle que la section dessinée à gauche ; σ = 67,1 MPa en traction en haut (y = 90 mm), −67,1 MPa en compression en bas (y = −90 mm), nulle sur la fibre neutre ; tirets rouges : Rpe = 78,3 MPa (S235, s = 3)</title>
+<rect x="1" y="1" width="758" height="518" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="26.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Mfz = −9 810 N·m (encastrement du bras), S235, s = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30.0" y="84.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">tirets rouges : ±Rpe = ±78,3 MPa</text>
+<polygon points="47.2,126.0 192.8,126.0 192.8,138.8 124.2,138.8 124.2,401.2 192.8,401.2 192.8,414.0 47.2,414.0 47.2,401.2 115.8,401.2 115.8,138.8 47.2,138.8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="120.0" cy="270.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132.0" y="262.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="446.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">IPE 180</text>
+<line x1="60.0" y1="270.0" x2="700.0" y2="270.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="375.0" y1="78.0" x2="375.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="375.0" y1="462.0" x2="375.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">−75</text>
+<line x1="420.0" y1="78.0" x2="420.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="420.0" y1="462.0" x2="420.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">−50</text>
+<line x1="465.0" y1="78.0" x2="465.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="465.0" y1="462.0" x2="465.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">−25</text>
+<line x1="510.0" y1="78.0" x2="510.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="510.0" y1="462.0" x2="510.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="555.0" y1="78.0" x2="555.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="555.0" y1="462.0" x2="555.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">25</text>
+<line x1="600.0" y1="78.0" x2="600.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="600.0" y1="462.0" x2="600.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">50</text>
+<line x1="645.0" y1="78.0" x2="645.0" y2="462.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="645.0" y1="462.0" x2="645.0" y2="467.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="645.0" y="484.0" font-size="13" fill="#1f2937" text-anchor="middle">75</text>
+<line x1="330.0" y1="414.0" x2="690.0" y2="414.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="414.0" x2="330.0" y2="414.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="419.0" font-size="13" fill="#1f2937" text-anchor="end">−90</text>
+<line x1="330.0" y1="366.0" x2="690.0" y2="366.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="366.0" x2="330.0" y2="366.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="371.0" font-size="13" fill="#1f2937" text-anchor="end">−60</text>
+<line x1="330.0" y1="318.0" x2="690.0" y2="318.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="318.0" x2="330.0" y2="318.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="323.0" font-size="13" fill="#1f2937" text-anchor="end">−30</text>
+<line x1="330.0" y1="270.0" x2="690.0" y2="270.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="270.0" x2="330.0" y2="270.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="275.0" font-size="13" fill="#1f2937" text-anchor="end">0</text>
+<line x1="330.0" y1="222.0" x2="690.0" y2="222.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="222.0" x2="330.0" y2="222.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="227.0" font-size="13" fill="#1f2937" text-anchor="end">30</text>
+<line x1="330.0" y1="174.0" x2="690.0" y2="174.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="174.0" x2="330.0" y2="174.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="179.0" font-size="13" fill="#1f2937" text-anchor="end">60</text>
+<line x1="330.0" y1="126.0" x2="690.0" y2="126.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.0" y1="126.0" x2="330.0" y2="126.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.0" y="131.0" font-size="13" fill="#1f2937" text-anchor="end">90</text>
+<line x1="330.0" y1="462.0" x2="704.0" y2="462.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="330.0" y1="462.0" x2="330.0" y2="64.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="330.0" y1="270.0" x2="690.0" y2="270.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="484.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="58.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">y (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="506.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">σ (MPa)</text>
+<line x1="510.0" y1="462.0" x2="510.0" y2="78.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="651.0" y1="462.0" x2="651.0" y2="78.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="369.0" y1="462.0" x2="369.0" y2="78.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<polygon points="510.0,270.0 630.7,126.0 510.0,126.0" fill="#ffedd5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="510.0,270.0 389.3,414.0 510.0,414.0" fill="#ffedd5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polyline points="389.3,414.0 630.7,126.0" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round"/>
+<line x1="196.8" y1="126.0" x2="330.0" y2="126.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="630.7" cy="126.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="618.7" y="114.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">67,1 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="618.7" y="96.0" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">traction</text>
+<line x1="196.8" y1="414.0" x2="330.0" y2="414.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="389.3" cy="414.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="401.3" y="438.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">−67,1 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="401.3" y="456.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">compression</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="262.0" font-size="13" fill="#6b7280" text-anchor="start">fibre neutre</text>
+</svg>

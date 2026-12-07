@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Section en T soudée : semelle 120 × 10 en haut, âme 10 × 110 ; G à 86,30 mm de la base, v haut = 33,70 mm, v bas = 86,30 mm ; graphe en barres exact des quatre termes de I_Gz en 10⁶ mm⁴ : âme propre 1,109, transport âme 1,078, semelle propre 0,010, transport semelle 0,988 ; total 3,185</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Section et position de G</text>
+<rect x="157.0" y="114.0" width="26.0" height="286.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="14.0" y="88.0" width="312.0" height="26.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<line x1="0.0" y1="175.6" x2="340.0" y2="175.6" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="5.0" y="167.6" font-size="15" fill="#7c3aed" text-anchor="start" font-style="italic">z</text>
+<circle cx="170.0" cy="175.6" r="5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.0" y="197.6" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">G</text>
+<line x1="260.0" y1="88.0" x2="260.0" y2="175.6" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="136.8" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">v haut = 33,70</text>
+<line x1="260.0" y1="175.6" x2="260.0" y2="400.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="292.8" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">v bas = 86,30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="148.0" y="322.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">âme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.0" y="56.8" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">semelle 120 × 10</text>
+<line x1="500.0" y1="380.0" x2="880.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="380.0" x2="500.0" y2="380.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="385.0" font-size="13" fill="#1f2937" text-anchor="end">0</text>
+<line x1="500.0" y1="338.6" x2="880.0" y2="338.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="338.6" x2="500.0" y2="338.6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="343.6" font-size="13" fill="#1f2937" text-anchor="end">0,2</text>
+<line x1="500.0" y1="297.1" x2="880.0" y2="297.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="297.1" x2="500.0" y2="297.1" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="302.1" font-size="13" fill="#1f2937" text-anchor="end">0,4</text>
+<line x1="500.0" y1="255.7" x2="880.0" y2="255.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="255.7" x2="500.0" y2="255.7" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="260.7" font-size="13" fill="#1f2937" text-anchor="end">0,6</text>
+<line x1="500.0" y1="214.3" x2="880.0" y2="214.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="214.3" x2="500.0" y2="214.3" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="219.3" font-size="13" fill="#1f2937" text-anchor="end">0,8</text>
+<line x1="500.0" y1="172.9" x2="880.0" y2="172.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="172.9" x2="500.0" y2="172.9" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="177.9" font-size="13" fill="#1f2937" text-anchor="end">1</text>
+<line x1="500.0" y1="131.4" x2="880.0" y2="131.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="131.4" x2="500.0" y2="131.4" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="136.4" font-size="13" fill="#1f2937" text-anchor="end">1,2</text>
+<line x1="500.0" y1="90.0" x2="880.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="90.0" x2="500.0" y2="90.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.0" y="95.0" font-size="13" fill="#1f2937" text-anchor="end">1,4</text>
+<line x1="500.0" y1="380.0" x2="894.0" y2="380.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="500.0" y1="380.0" x2="500.0" y2="76.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="896.0" y="402.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="504.0" y="70.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">10⁶ mm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="48.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les quatre termes de I_Gz</text>
+<rect x="520.9" y="150.2" width="53.2" height="229.8" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.5" y="142.2" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">1,109</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.5" y="402.0" font-size="13" fill="#1f2937" text-anchor="middle">âme</text>
+<rect x="615.9" y="156.7" width="53.2" height="223.3" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="148.7" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">1,078</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="402.0" font-size="13" fill="#1f2937" text-anchor="middle">âme S d²</text>
+<rect x="710.9" y="377.9" width="53.2" height="2.1" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="737.5" y="369.9" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,010</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="737.5" y="402.0" font-size="13" fill="#1f2937" text-anchor="middle">semelle</text>
+<rect x="805.9" y="175.3" width="53.2" height="204.7" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832.5" y="167.3" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0,988</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832.5" y="402.0" font-size="13" fill="#1f2937" text-anchor="middle">sem. S d²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="432.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">total I_Gz = 3,185 × 10⁶ mm⁴</text>
+</svg>

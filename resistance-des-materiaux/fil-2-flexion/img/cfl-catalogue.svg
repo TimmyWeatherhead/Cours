@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Profilé IPE 180 dessiné à l'échelle (h = 180 mm, b = 91 mm, âme de 5,3 mm, semelles de 8 mm, congés non dessinés), âme verticale : la flexion se fait autour de l'axe z du cours, noté y-y dans les catalogues ; à droite, extrait de catalogue du module de flexion W_el : IPE 140, 77,3 cm³ ; IPE 160, 108,7 cm³ ; IPE 180, 146,3 cm³ ; IPE 200, 194,3 cm³</title>
+<rect x="1" y="1" width="758" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="112.7,77.0 267.4,77.0 267.4,90.6 194.5,90.6 194.5,369.4 267.4,369.4 267.4,383.0 112.7,383.0 112.7,369.4 185.5,369.4 185.5,90.6 112.7,90.6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="190.0" cy="230.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="202.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<line x1="130.0" y1="230.0" x2="300.0" y2="230.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="8 4"/>
+<line x1="194.0" y1="310.0" x2="230.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.0" y="335.0" font-size="13" fill="#1f2937" text-anchor="start">âme : 5,3</text>
+<line x1="250.0" y1="83.8" x2="285.0" y2="117.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="289.0" y="122.0" font-size="13" fill="#1f2937" text-anchor="start">semelle : 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="235.0" font-size="13" fill="#6b7280" text-anchor="start">y-y (catalogue)</text>
+<line x1="190.0" y1="230.0" x2="190.0" y2="40.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="54.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold" font-style="italic">y</text>
+<circle cx="150.0" cy="260.0" r="7" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="150.0" cy="260.0" r="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="265.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold" font-style="italic">z</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="end">z vers vous</text>
+<line x1="85.0" y1="78.0" x2="85.0" y2="382.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="77.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="end">h = 180</text>
+<line x1="80.0" y1="77.0" x2="112.7" y2="77.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="80.0" y1="383.0" x2="112.7" y2="383.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="112.7" y1="387.0" x2="112.7" y2="419.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="267.4" y1="387.0" x2="267.4" y2="419.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="113.7" y1="413.0" x2="266.4" y2="413.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="406.0" font-size="14" fill="#1f2937" text-anchor="middle">b = 91</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">IPE 180 (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">extrait de catalogue</text>
+<rect x="450.0" y="96.0" width="260.0" height="36.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="120.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">profilé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="120.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">W<tspan font-size="10" baseline-shift="sub">el</tspan><tspan font-size="14"> (cm³)</tspan></text>
+<rect x="450.0" y="136.0" width="260.0" height="36.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle">IPE 140</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle">77,3</text>
+<rect x="450.0" y="172.0" width="260.0" height="36.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="196.0" font-size="14" fill="#1f2937" text-anchor="middle">IPE 160</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="196.0" font-size="14" fill="#1f2937" text-anchor="middle">108,7</text>
+<rect x="450.0" y="208.0" width="260.0" height="36.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="232.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">IPE 180</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="232.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">146,3</text>
+<rect x="450.0" y="244.0" width="260.0" height="36.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle">IPE 200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle">194,3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle">Wel = IGz / v, avec v = h / 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="344.0" font-size="13" fill="#1f2937" text-anchor="middle">plus h est grand, plus Wel est grand</text>
+</svg>

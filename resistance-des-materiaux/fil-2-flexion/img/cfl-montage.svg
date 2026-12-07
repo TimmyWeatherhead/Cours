@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot : poutre principale d'un pont roulant, portée de 6 m sur deux appuis A et B, charge répartie q = 0,5 kN/m sur toute la longueur et palan P = 10 kN au milieu C (3 m de chaque appui), échelle de 100 px par mètre</title>
+<rect x="1" y="1" width="758" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80.0" y="181.0" width="600.0" height="18.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="80.0,199.0 64.6,221.0 95.4,221.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="80.0" cy="199.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="58.0" y="221.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="58.0" y1="221.0" x2="102.0" y2="221.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="680.0,199.0 664.6,216.6 695.4,216.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="680.0" cy="199.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="672.3" cy="221.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="687.7" cy="221.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="658.0" y="226.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="658.0" y1="226.6" x2="702.0" y2="226.6" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="80.0" y1="141.0" x2="680.0" y2="141.0" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="80.0" y1="141.0" x2="80.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="110.0" y1="141.0" x2="110.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="140.0" y1="141.0" x2="140.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="170.0" y1="141.0" x2="170.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="200.0" y1="141.0" x2="200.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="230.0" y1="141.0" x2="230.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="260.0" y1="141.0" x2="260.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="290.0" y1="141.0" x2="290.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="320.0" y1="141.0" x2="320.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="350.0" y1="141.0" x2="350.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="380.0" y1="141.0" x2="380.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="410.0" y1="141.0" x2="410.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="440.0" y1="141.0" x2="440.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="470.0" y1="141.0" x2="470.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="500.0" y1="141.0" x2="500.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="530.0" y1="141.0" x2="530.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="560.0" y1="141.0" x2="560.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="590.0" y1="141.0" x2="590.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="620.0" y1="141.0" x2="620.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="650.0" y1="141.0" x2="650.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<line x1="680.0" y1="141.0" x2="680.0" y2="179.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="124.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">q = 0,5 kN/m</text>
+<rect x="358.0" y="199.0" width="44.0" height="30.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="start">palan</text>
+<line x1="380.0" y1="229.0" x2="380.0" y2="289.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="262.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">P = 10 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="120.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="120.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="132.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<line x1="80.0" y1="230.0" x2="80.0" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="680.0" y1="230.0" x2="680.0" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="81.0" y1="330.0" x2="679.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 6 m</text>
+<line x1="80.0" y1="230.0" x2="80.0" y2="306.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="380.0" y1="230.0" x2="380.0" y2="306.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="81.0" y1="300.0" x2="379.0" y2="300.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="293.0" font-size="14" fill="#1f2937" text-anchor="middle">3 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="60.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">poutre IPE à choisir</text>
+</svg>

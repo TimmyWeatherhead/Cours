@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 3, section de la poutre reconstituée soudée, à l'échelle : deux semelles 150 × 12 mm, une âme 300 × 8 mm, hauteur totale 324 mm ; quatre cordons de soudure d'angle relient l'âme aux semelles ; effort tranchant T = 60 kN vers le bas</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="186.2,77.3 313.8,77.3 313.8,87.5 253.4,87.5 253.4,342.5 313.8,342.5 313.8,352.7 186.2,352.7 186.2,342.5 246.6,342.5 246.6,87.5 186.2,87.5" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="246.6,87.5 237.6,87.5 246.6,96.5" fill="#1f2937" stroke="#1f2937" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="246.6,342.5 237.6,342.5 246.6,333.5" fill="#1f2937" stroke="#1f2937" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="253.4,87.5 262.4,87.5 253.4,96.5" fill="#1f2937" stroke="#1f2937" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="253.4,342.5 262.4,342.5 253.4,333.5" fill="#1f2937" stroke="#1f2937" stroke-width="1" stroke-linejoin="round"/>
+<line x1="190.0" y1="215.0" x2="310.0" y2="215.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236.0" y="207.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">G</text>
+<line x1="186.2" y1="77.3" x2="186.2" y2="61.3" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="313.8" y1="77.3" x2="313.8" y2="61.3" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="187.2" y1="55.3" x2="312.8" y2="55.3" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="48.3" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<line x1="156.2" y1="88.5" x2="156.2" y2="341.5" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="148.2" y="220.0" font-size="14" fill="#1f2937" text-anchor="end">300</text>
+<line x1="148.2" y1="87.5" x2="242.0" y2="87.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="148.2" y1="342.5" x2="242.0" y2="342.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="335.8" y1="78.3" x2="335.8" y2="86.5" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.8" y="87.4" font-size="14" fill="#1f2937" text-anchor="start"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="347.8" y="89.3" font-size="14" fill="#1f2937" text-anchor="start">12</text>
+<line x1="317.8" y1="77.3" x2="343.8" y2="77.3" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="317.8" y1="87.5" x2="343.8" y2="87.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.0" y="285.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">âme ép. 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="353.8" y="127.5" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">cordons de soudure (×4)</text>
+<line x1="351.8" y1="123.5" x2="262.0" y2="93.5" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="280.0" y1="175.0" x2="280.0" y2="245.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.0" y="205.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">T = 60 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="start">acier S235</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="324.0" font-size="14" fill="#1f2937" text-anchor="start">cotes en mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="348.0" font-size="14" fill="#1f2937" text-anchor="start">h = 300 + 2 × 12 = 324</text>
+</svg>
