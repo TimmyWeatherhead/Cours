@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
-  <title>Liste des fonctions de service du moyen de palettisation, réunie à partir des pieuvres de toutes les situations de vie : trois fonctions principales en bleu, FP1 des cartons de la ligne 3 aux palettes EUR, FP2 du cariste aux palettes, FP3 de la filmeuse aux palettes ; dix fonctions contraintes FC1 à FC10 relient le produit à l'opérateur, au technicien de maintenance, au convoyeur amont, à l'énergie 400 V, à l'ambiance, aux personnes, au sol, aux deux formats de carton, au nettoyage et à l'air comprimé 6 bar</title>
+  <title>Liste des fonctions de service du moyen de palettisation, réunie à partir des pieuvres de toutes les situations de vie : trois fonctions principales en bleu, FP1 des cartons de la ligne 3 aux palettes EUR, FP2 du cariste aux palettes, FP3 de la filmeuse aux palettes ; dix fonctions contraintes FC1 à FC10 relient le produit à l'opérateur, au technicien de maintenance, au convoyeur amont, à l'énergie 400 V, à l'ambiance, aux exigences de sécurité des machines, au sol, aux deux formats de carton, au nettoyage et à l'air comprimé 6 bar</title>
   <rect x="5" y="5" width="1090" height="750" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="550.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Les 13 fonctions de service du moyen de palettisation</text>
   <rect x="890" y="315" width="180" height="120" rx="8" fill="#2563eb" opacity="0.12"/>
@@ -70,8 +70,8 @@
   <text x="830.7" y="219.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="middle">FC5</text>
   <rect x="40" y="620" width="180" height="62" rx="8" fill="#dc2626" opacity="0.12"/>
   <rect x="40" y="620" width="180" height="62" rx="8" fill="none" stroke="#dc2626" stroke-width="2"/>
-  <text x="130.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">personnes autour</text>
-  <text x="130.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">du poste</text>
+  <text x="130.0" y="646.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">exigences de</text>
+  <text x="130.0" y="663.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">sécurité des machines</text>
   <line x1="130.0" y1="620.0" x2="478.3" y2="412.7" stroke="#dc2626" stroke-width="2.5"/>
   <rect x="244.32117818244774" y="526.0723976149175" width="50" height="22" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
   <text x="269.3" y="542.1" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6</text>

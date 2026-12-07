@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660">
+  <title>Chaîne d'information et chaînes d'énergie de la cellule de palettisation : acquérir (capteur de présence carton, vacuostat, barrière immatérielle), traiter (automate programmable), communiquer (pupitre, liaison vers le robot) ; chaîne électrique du robot, 400 V, variateurs, servomoteurs, réducteurs, bras ; chaîne pneumatique du préhenseur, air 6 bar, distributeur, générateur de vide à effet Venturi, tuyaux, ventouses ; matière d'œuvre : le carton passe du convoyeur à la palette</title>
+  <rect x="5" y="5" width="1090" height="650" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="550.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Chaîne d'information et chaînes d'énergie de la cellule</text>
+  <text x="586.0" y="76.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="end">Chaîne d'information</text>
+  <rect x="60" y="90" width="150" height="64" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="60" y="90" width="150" height="64" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="135.0" y="112.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Acquérir</text>
+  <text x="135.0" y="131.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">capteur de présence,</text>
+  <text x="135.0" y="146.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">vacuostat, barrière</text>
+  <rect x="248" y="90" width="150" height="64" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="248" y="90" width="150" height="64" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="323.0" y="112.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Traiter</text>
+  <text x="323.0" y="131.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">automate</text>
+  <text x="323.0" y="146.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">programmable</text>
+  <line x1="210.0" y1="122.0" x2="246.0" y2="122.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="246.0,122.0 236.8,125.9 236.8,118.1" fill="#2563eb"/>
+  <rect x="436" y="90" width="150" height="64" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="436" y="90" width="150" height="64" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="511.0" y="112.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Communiquer</text>
+  <text x="511.0" y="131.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">pupitre, liaison</text>
+  <text x="511.0" y="146.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">vers le robot</text>
+  <line x1="398.0" y1="122.0" x2="434.0" y2="122.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="434.0,122.0 424.8,125.9 424.8,118.1" fill="#2563eb"/>
+  <text x="962.0" y="286.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="end">Chaîne d'énergie électrique (robot)</text>
+  <text x="962.0" y="416.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="end">Chaîne d'énergie pneumatique (préhenseur)</text>
+  <rect x="60" y="300" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="60" y="300" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="135.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Alimenter</text>
+  <text x="135.0" y="341.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">réseau 400 V,</text>
+  <text x="135.0" y="356.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">sectionneur</text>
+  <rect x="248" y="300" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="248" y="300" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="323.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Distribuer</text>
+  <text x="323.0" y="341.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">variateurs</text>
+  <line x1="210.0" y1="332.0" x2="246.0" y2="332.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="246.0,332.0 236.8,335.9 236.8,328.1" fill="#ea580c"/>
+  <rect x="436" y="300" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="436" y="300" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="511.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Convertir</text>
+  <text x="511.0" y="341.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">servomoteurs</text>
+  <line x1="398.0" y1="332.0" x2="434.0" y2="332.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="434.0,332.0 424.8,335.9 424.8,328.1" fill="#ea580c"/>
+  <rect x="624" y="300" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="624" y="300" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="699.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Transmettre</text>
+  <text x="699.0" y="341.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">réducteurs</text>
+  <line x1="586.0" y1="332.0" x2="622.0" y2="332.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="622.0,332.0 612.8,335.9 612.8,328.1" fill="#ea580c"/>
+  <rect x="812" y="300" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="812" y="300" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="887.0" y="322.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Agir</text>
+  <text x="887.0" y="341.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">bras du robot</text>
+  <line x1="774.0" y1="332.0" x2="810.0" y2="332.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="810.0,332.0 800.8,335.9 800.8,328.1" fill="#ea580c"/>
+  <rect x="60" y="430" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="60" y="430" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="135.0" y="452.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Alimenter</text>
+  <text x="135.0" y="471.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">air 6 bar, filtre-</text>
+  <text x="135.0" y="486.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">régulateur</text>
+  <rect x="248" y="430" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="248" y="430" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="323.0" y="452.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Distribuer</text>
+  <text x="323.0" y="471.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">distributeur</text>
+  <line x1="210.0" y1="462.0" x2="246.0" y2="462.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="246.0,462.0 236.8,465.9 236.8,458.1" fill="#ea580c"/>
+  <rect x="436" y="430" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="436" y="430" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="511.0" y="452.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Convertir</text>
+  <text x="511.0" y="471.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">générateur de</text>
+  <text x="511.0" y="486.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">vide (Venturi)</text>
+  <line x1="398.0" y1="462.0" x2="434.0" y2="462.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="434.0,462.0 424.8,465.9 424.8,458.1" fill="#ea580c"/>
+  <rect x="624" y="430" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="624" y="430" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="699.0" y="452.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Transmettre</text>
+  <text x="699.0" y="471.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">tuyaux</text>
+  <line x1="586.0" y1="462.0" x2="622.0" y2="462.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="622.0,462.0 612.8,465.9 612.8,458.1" fill="#ea580c"/>
+  <rect x="812" y="430" width="150" height="64" rx="8" fill="#ea580c" opacity="0.12"/>
+  <rect x="812" y="430" width="150" height="64" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="887.0" y="452.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Agir</text>
+  <text x="887.0" y="471.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">ventouses</text>
+  <line x1="774.0" y1="462.0" x2="810.0" y2="462.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="810.0,462.0 800.8,465.9 800.8,458.1" fill="#ea580c"/>
+  <line x1="511.0" y1="154.0" x2="511.0" y2="220.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="511.0" y1="220.0" x2="323.0" y2="220.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="323.0" y1="220.0" x2="323.0" y2="298.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="323.0,298.0 319.1,288.8 326.9,288.8" fill="#2563eb"/>
+  <text x="393.0" y="212.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">ordres</text>
+  <line x1="323.0" y1="220.0" x2="229.0" y2="220.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="229.0" y1="220.0" x2="229.0" y2="400.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="229.0" y1="400.0" x2="278.0" y2="400.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="278.0" y1="400.0" x2="278.0" y2="428.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="278.0,428.0 274.1,418.8 281.9,418.8" fill="#2563eb"/>
+  <rect x="60" y="544" width="230" height="52" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="60" y="544" width="230" height="52" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="175.0" y="565.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">carton arrêté en butée</text>
+  <text x="175.0" y="581.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">sur le convoyeur</text>
+  <rect x="812" y="544" width="230" height="52" rx="8" fill="#059669" opacity="0.12"/>
+  <rect x="812" y="544" width="230" height="52" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="927.0" y="565.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">carton déposé</text>
+  <text x="927.0" y="581.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">sur la palette</text>
+  <line x1="290.0" y1="570.0" x2="808.0" y2="570.0" stroke="#059669" stroke-width="5"/>
+  <line x1="790.0" y1="570.0" x2="810.0" y2="570.0" stroke="#059669" stroke-width="5"/>
+  <polygon points="810.0,570.0 795.3,576.2 795.3,563.8" fill="#059669"/>
+  <text x="551.0" y="558.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="middle">matière d'œuvre : le carton</text>
+  <line x1="887.0" y1="494.0" x2="887.0" y2="542.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="887.0,542.0 883.1,532.8 890.9,532.8" fill="#ea580c"/>
+  <line x1="972.0" y1="332.0" x2="972.0" y2="530.0" stroke="#ea580c" stroke-width="2.5"/>
+  <line x1="962.0" y1="332.0" x2="972.0" y2="332.0" stroke="#ea580c" stroke-width="2.5"/>
+  <line x1="972.0" y1="530.0" x2="972.0" y2="542.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="972.0,542.0 968.1,532.8 975.9,532.8" fill="#ea580c"/>
+  <line x1="1042.0" y1="570.0" x2="1062.0" y2="570.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="1062.0" y1="570.0" x2="1062.0" y2="60.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="1062.0" y1="60.0" x2="135.0" y2="60.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="135.0" y1="60.0" x2="135.0" y2="88.0" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="135.0,88.0 131.1,78.8 138.9,78.8" fill="#2563eb"/>
+  <text x="700.0" y="54.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">comptes rendus : carton présent, vide atteint, zone libre</text>
+</svg>

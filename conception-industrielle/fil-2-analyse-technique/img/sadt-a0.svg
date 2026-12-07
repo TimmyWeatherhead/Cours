@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="820" viewBox="0 0 1140 820">
+  <title>Diagramme A0 de la cellule en escalier : A1 alimenter les cartons, A2 saisir et déplacer, A3 constituer la couche, A4 gérer les palettes vides et pleines ; flèches internes : carton en butée 1 200/h (A1 vers A2), carton présenté 1 200/h (A2 vers A3), palette complète 30/h (A3 vers A4), palette vide en poste 30/h (A4 vers A3) ; les 11 flèches frontières du diagramme A-0 se retrouvent : I1, I2, C1 à C4, O1 à O4 et M1</title>
+  <rect x="5" y="5" width="1130" height="810" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="570.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Diagramme A0 : 4 boîtes, et les 11 flèches du A-0 se retrouvent</text>
+  <path d="M 70 70 L 70 96 L 810 96 L 810 610" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="810.0,610.0 806.1,600.8 813.9,600.8" fill="#ea580c"/>
+  <path d="M 150 96 L 150 160" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="150.0,160.0 146.1,150.8 153.9,150.8" fill="#ea580c"/>
+  <path d="M 370 96 L 370 310" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="370.0,310.0 366.1,300.8 373.9,300.8" fill="#ea580c"/>
+  <path d="M 590 96 L 590 460" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="590.0,460.0 586.1,450.8 593.9,450.8" fill="#ea580c"/>
+  <text x="78.0" y="78.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">C1 (W)</text>
+  <path d="M 260 70 L 260 114 L 920 114 L 920 610" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="920.0,610.0 916.1,600.8 923.9,600.8" fill="#ea580c"/>
+  <path d="M 260 114 L 260 160" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="260.0,160.0 256.1,150.8 263.9,150.8" fill="#ea580c"/>
+  <text x="268.0" y="78.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">C4 (E)</text>
+  <path d="M 480 70 L 480 310" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="480.0,310.0 476.1,300.8 483.9,300.8" fill="#ea580c"/>
+  <text x="488.0" y="78.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">C3 (R)</text>
+  <path d="M 700 70 L 700 460" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="700.0,460.0 696.1,450.8 703.9,450.8" fill="#ea580c"/>
+  <text x="708.0" y="78.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">C2 (C)</text>
+  <path d="M 205 790 L 205 760 L 865 760 L 865 690" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="865.0,690.0 868.9,699.2 861.1,699.2" fill="#7c3aed"/>
+  <path d="M 205 760 L 205 240" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="205.0,240.0 208.9,249.2 201.1,249.2" fill="#7c3aed"/>
+  <path d="M 425 760 L 425 390" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="425.0,390.0 428.9,399.2 421.1,399.2" fill="#7c3aed"/>
+  <path d="M 645 760 L 645 540" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="645.0,540.0 648.9,549.2 641.1,549.2" fill="#7c3aed"/>
+  <text x="213.0" y="782.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">M1</text>
+  <text x="197.0" y="262.0" font-family="Arial, sans-serif" font-size="13" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="end">convoyeur d'accumulation</text>
+  <text x="417.0" y="412.0" font-family="Arial, sans-serif" font-size="13" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="end">robot et préhenseur</text>
+  <text x="637.0" y="602.0" font-family="Arial, sans-serif" font-size="13" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="end">robot et préhenseur</text>
+  <text x="857.0" y="712.0" font-family="Arial, sans-serif" font-size="13" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="end">magasin et table de sortie</text>
+  <rect x="120" y="160" width="170" height="80" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="205.0" y="196.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Alimenter</text>
+  <text x="205.0" y="214.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">les cartons</text>
+  <text x="282.0" y="232.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="end">A1</text>
+  <rect x="340" y="310" width="170" height="80" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="425.0" y="346.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Saisir</text>
+  <text x="425.0" y="364.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">et déplacer</text>
+  <text x="502.0" y="382.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="end">A2</text>
+  <rect x="560" y="460" width="170" height="80" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="645.0" y="496.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Constituer</text>
+  <text x="645.0" y="514.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">la couche</text>
+  <text x="722.0" y="532.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="end">A3</text>
+  <rect x="780" y="610" width="170" height="80" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="865.0" y="646.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Gérer les palettes</text>
+  <text x="865.0" y="664.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">vides et pleines</text>
+  <text x="942.0" y="682.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="end">A4</text>
+  <path d="M 20 200 L 120 200" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="120.0,200.0 110.8,203.9 110.8,196.1" fill="#2563eb"/>
+  <text x="30.0" y="192.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">I1 cartons</text>
+  <text x="30.0" y="218.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">1 200/h</text>
+  <path d="M 20 640 L 780 640" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <polygon points="780.0,640.0 770.8,643.9 770.8,636.1" fill="#b45309"/>
+  <text x="30.0" y="632.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#b45309" text-anchor="start">I2 palettes vides, 30/h</text>
+  <path d="M 290 200 L 315 200 L 315 350 L 340 350" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="340.0,350.0 330.8,353.9 330.8,346.1" fill="#2563eb"/>
+  <text x="323.0" y="255.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="start">carton en butée</text>
+  <text x="323.0" y="272.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="start">1 200/h</text>
+  <path d="M 510 340 L 535 340 L 535 490 L 560 490" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="560.0,490.0 550.8,493.9 550.8,486.1" fill="#2563eb"/>
+  <text x="543.0" y="405.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="start">carton présenté</text>
+  <text x="543.0" y="422.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="start">1 200/h</text>
+  <path d="M 730 515 L 755 515 L 755 665 L 780 665" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="780.0,665.0 770.8,668.9 770.8,661.1" fill="#059669"/>
+  <text x="763.0" y="540.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="start">palette complète</text>
+  <text x="763.0" y="557.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="start">30/h</text>
+  <path d="M 950 634 L 965 634 L 965 582 L 530 582 L 530 522 L 560 522" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <polygon points="560.0,522.0 550.8,525.9 550.8,518.1" fill="#b45309"/>
+  <text x="522.0" y="512.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#b45309" text-anchor="end">palette vide en poste, 30/h</text>
+  <path d="M 950 672 L 1120 672" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="1120.0,672.0 1110.8,675.9 1110.8,668.1" fill="#059669"/>
+  <text x="1116.0" y="665.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="end">O1 palettes pleines, 30/h</text>
+  <path d="M 510 355 L 1120 355" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="1120.0,355.0 1110.8,358.9 1110.8,351.1" fill="#dc2626"/>
+  <text x="1116.0" y="348.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="end">O2 cartons écartés</text>
+  <path d="M 510 380 L 1120 380" fill="none" stroke="#6b7280" stroke-width="2.5"/>
+  <polygon points="1120.0,380.0 1110.8,383.9 1110.8,376.1" fill="#6b7280"/>
+  <text x="1116.0" y="398.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#6b7280" text-anchor="end">O4 pertes</text>
+  <path d="M 730 472 L 1120 472" fill="none" stroke="#0891b2" stroke-width="2.5"/>
+  <polygon points="1120.0,472.0 1110.8,475.9 1110.8,468.1" fill="#0891b2"/>
+  <text x="1116.0" y="465.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#0891b2" text-anchor="end">O3 comptes rendus</text>
+  <text x="40.0" y="802.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="start">Nœud : A0</text>
+</svg>

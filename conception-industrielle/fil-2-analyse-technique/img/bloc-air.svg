@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Débit d'air moyen du générateur de vide comparé au débit disponible de 100 NL/min : 85,3 NL/min aujourd'hui (20 cartons/min, alimentation 1,6 s par cycle), 102,4 NL/min demain (24 cartons/min, 1,6 s), 89,6 NL/min demain sans pré-vide (24 cartons/min, 1,4 s)</title>
+  <rect x="5" y="5" width="890" height="510" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Air du générateur de vide : besoin moyen et débit disponible</text>
+  <line x1="114.0" y1="420.0" x2="120.0" y2="420.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="424.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0</text>
+  <line x1="114.0" y1="370.0" x2="120.0" y2="370.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="374.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">20</text>
+  <line x1="120.0" y1="370.0" x2="840.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="114.0" y1="320.0" x2="120.0" y2="320.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="324.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">40</text>
+  <line x1="120.0" y1="320.0" x2="840.0" y2="320.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="114.0" y1="270.0" x2="120.0" y2="270.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="274.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">60</text>
+  <line x1="120.0" y1="270.0" x2="840.0" y2="270.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="114.0" y1="220.0" x2="120.0" y2="220.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="224.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">80</text>
+  <line x1="120.0" y1="220.0" x2="840.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="114.0" y1="170.0" x2="120.0" y2="170.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="174.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">100</text>
+  <line x1="120.0" y1="170.0" x2="840.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="114.0" y1="120.0" x2="120.0" y2="120.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="108.0" y="124.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">120</text>
+  <line x1="120.0" y1="120.0" x2="840.0" y2="120.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="120.0" y1="420.0" x2="840.0" y2="420.0" stroke="#374151" stroke-width="2"/>
+  <line x1="120.0" y1="420.0" x2="120.0" y2="120.0" stroke="#374151" stroke-width="2"/>
+  <text x="110.0" y="106.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">débit moyen (NL/min)</text>
+  <rect x="180" y="206.66666666666669" width="140" height="213.33333333333331" rx="2" fill="#059669" opacity="0.25"/>
+  <rect x="180" y="206.66666666666669" width="140" height="213.33333333333331" rx="2" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="250.0" y="318.3" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">85,3 NL/min</text>
+  <text x="250.0" y="442.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">aujourd'hui</text>
+  <text x="250.0" y="460.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">20 cartons/min, 1,6 s</text>
+  <rect x="400" y="164.0" width="140" height="256.0" rx="2" fill="#dc2626" opacity="0.25"/>
+  <rect x="400" y="164.0" width="140" height="256.0" rx="2" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="470.0" y="297.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">102,4 NL/min</text>
+  <text x="470.0" y="442.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">demain</text>
+  <text x="470.0" y="460.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">24 cartons/min, 1,6 s</text>
+  <rect x="620" y="196.00000000000003" width="140" height="223.99999999999997" rx="2" fill="#059669" opacity="0.25"/>
+  <rect x="620" y="196.00000000000003" width="140" height="223.99999999999997" rx="2" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="690.0" y="313.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">89,6 NL/min</text>
+  <text x="690.0" y="442.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">demain, sans pré-vide</text>
+  <text x="690.0" y="460.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">24 cartons/min, 1,4 s</text>
+  <line x1="120.0" y1="170.0" x2="840.0" y2="170.0" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="9 5"/>
+  <text x="835.0" y="162.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="end">disponible : 100 NL/min</text>
+  <text x="450.0" y="495.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">débit moyen = cartons par minute × 160 NL/min × durée d'alimentation (s) / 60</text>
+</svg>
