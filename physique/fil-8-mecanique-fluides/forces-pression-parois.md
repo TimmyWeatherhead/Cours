@@ -7,7 +7,7 @@ ordre: 1
 resume: Sur une paroi plane, la pression d'un liquide au repos donne une force F = ρ g h_G S, celle qu'exercerait la pression du centre de gravité G sur toute la surface. Comme la pression croît avec la profondeur, cette force s'applique plus bas que G, au centre de poussée, h_P = h_G + I_G / (h_G S). Sur une paroi courbe, la composante horizontale est la force sur la projection verticale, et la composante verticale le poids du liquide au-dessus.
 ---
 
-> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md), [moments quadratiques](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md) · **Sert à** : dimensionner les cuves, trappes, hublots et vannes ; premier cours du fil 8
+> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md), [moments quadratiques](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md) · **Sert à** : [Bernoulli et le fluide parfait](bernoulli-fluide-parfait.md) (BUT), dimensionner les cuves, trappes, hublots et vannes
 
 # Ce que la notion représente
 

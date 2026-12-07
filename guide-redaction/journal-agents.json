@@ -36711,6 +36711,28 @@
         "fingerprint": "5cc7ea98411f",
         "invariants": "61a0be48ce9e",
         "drawings": "5e7d18378512"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul le bandeau change (Sert à : Bernoulli) ; 10 dessins prp- inchangés, relus lors de la passe 1",
+        "fingerprint": "1f9132b6ba1f",
+        "invariants": "e3f7083db86f",
+        "drawings": "8c95e2b741cf"
+      }
+    ],
+    "physique/fil-8-mecanique-fluides/bernoulli-fluide-parfait.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins relus à l'écran : tube de courant, ligne de charge (20,50 m), Torricelli (6,26 m/s, 118 L/min), Venturi, Pitot (1 125 Pa), exemple de la conduite montante (1,54 bar), vidange v = √(2gh), débitmètre (149 L/min), montage et charges de l'arrosage (9,84 m, 212 W) ; corrigés : conduite du Venturi d'épaisseur nulle, jet de Torricelli hors du cadre, encadré du Pitot sur l'étiquette Δp, conduite de l'exemple plus fine en bas qu'en haut, étiquettes superposées, valeurs manquantes",
+        "fingerprint": "16bb058777fd",
+        "invariants": "f6e9903498fc",
+        "drawings": "3b8ccc8bfd51"
       }
     ]
   }
