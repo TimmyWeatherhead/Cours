@@ -72,6 +72,14 @@ jobs:
           prompt: ${{ steps.chain.outputs.prompt }}
           claude_args: ${{ steps.chain.outputs.args }}
           show_full_output: false
+      - name: Keep Claude's transcript (refused commands, errors) for 3 days
+        if: always() && steps.chain.outputs.todo == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: claude-transcript
+          path: ${{ runner.temp }}/claude-execution-output.json
+          retention-days: 3
+          if-no-files-found: ignore
       - name: Check the result
         if: steps.chain.outputs.todo == 'true'
         env:
