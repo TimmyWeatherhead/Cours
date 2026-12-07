@@ -1,5 +1,5 @@
 ---
 nom: Python
 ordre: 1
-description: Le langage Python et la programmation orientée objet.
+description: La programmation orientée objet en Python, de la terminale au BUT.
 ---

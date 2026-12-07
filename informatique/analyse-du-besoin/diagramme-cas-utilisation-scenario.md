@@ -1,543 +1,704 @@
 ---
-titre: Description textuelle d'un scénario (cas d'utilisation)
-tags: [uml, analyse, cas-utilisation, scénario, bdd, exigences]
-niveau: debutant-avance
+titre: "Décrire un cas d'utilisation : scénarios, règles de gestion et tests d'acceptation"
+niveau: debutant
+classe: BAC+1
+tags: [but-informatique, ddd, analyse-du-besoin, cas-utilisation, scenario, regles-de-gestion, exigences, tests-acceptation]
 ordre: 1
-resume: Décrire un cas d'utilisation par écrit : identification, scénario nominal, alternatives, règles de gestion et exigences, jusqu'aux tests BDD.
+resume: Un cas d'utilisation se décrit par écrit en trois parties. L'identification, puis les scénarios encadrés par les préconditions et les postconditions, enfin les exigences non fonctionnelles. Appliquée au cas « Noter une intervention » de la GMAO, cette description donne les règles de gestion, puis les tests d'acceptation écrits en Python.
 ---
 
-Un cas d'utilisation se décrit textuellement en **3 parties** :
+> **Fil rouge (analyse du besoin)** · **Référentiel : Object Management Group (OMG), langage de modélisation unifié, Unified Modeling Language (UML), version 2.5.1 (2017) ; Alistair Cockburn, *Writing Effective Use Cases* (2000)** · **Vient de** : [UML 2 : les diagrammes de structure](../uml/uml2-par-la-pratique.md), [UML 2 : les diagrammes de comportement](../uml/uml-diagrammes-comportement.md) · **Sert à** : [Langage omniprésent et contextes délimités](../conception-logicielle/ddd-langage-et-contextes.md), [Les tests d'abord](../conception-logicielle/tests-d-abord.md), [Architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
+>
+> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Conduire », niveau 1 « Identifier les besoins métiers des clients et des utilisateurs » ; apprentissage critique « AC15.01 : Appréhender les besoins du client et de l'utilisateur » ; compétence « Réaliser », niveau 1, apprentissage critique « AC11.03 : Faire des essais et évaluer leurs résultats en regard des spécifications » ; situation d'apprentissage et d'évaluation (SAÉ) `1.01` « Implémentation d'un besoin client » (semestre 1)
 
-1. **Identification du cas**
-2. **Description du cas**
-   - Préconditions
-   - Scénario : échanges Acteur ⇄ Système
-     - Scénario nominal
-     - Alternatives
-   - Postconditions
-3. **Spécifications non fonctionnelles**
-   - Spécification des besoins techniques
-   - Spécification des besoins UI (interface utilisateur)
+# Ce que la méthode représente
 
----
+## Le problème : un besoin dit à l'oral
 
-# Partie 1 — Les fondamentaux
+Une petite et moyenne entreprise (PME) d'usinage fait écrire sa gestion de maintenance assistée par ordinateur (GMAO). Le chef d'atelier explique son besoin en une phrase : « Les techniciens notent leurs interventions, sans dépasser la journée prévue. »
 
-## Identification du cas
+Cette phrase laisse des questions ouvertes. Qui note ? Que se passe-t-il si la journée est dépassée ? Et si le bon de travail est déjà clos ? Le développeur qui devine les réponses écrira un logiciel que l'atelier n'a pas demandé.
 
-| Rubrique | Contenu |
-|---|---|
-| **Nom** | Nom du cas, formulé avec une tournure infinitive (ex. : *Effectuer un virement*) |
-| **Objectif** | Description résumée permettant de comprendre l'intention principale du cas d'utilisation |
-| **Acteurs principaux** | Ceux qui vont réaliser le cas d'utilisation |
-| **Acteurs secondaires** | Ceux qui ne font que recevoir des informations à l'issue de la réalisation du cas d'utilisation |
-| **Dates** | Les dates de création et de mise à jour de la description courante |
-| **Responsable** | Le nom des responsables |
-| **Version** | Le numéro de version |
+Ce cours donne une méthode pour écrire le besoin avant de le coder. Chaque phrase écrite pourra ensuite être vérifiée par un test.
 
-## Description du cas
+## Cas d'utilisation, acteur et scénario
 
-- **Les préconditions** : elles décrivent dans quel état doit être le système (l'application) avant que ce cas d'utilisation puisse être déclenché.
+Un **acteur** est un rôle joué par une personne ou par un autre système qui échange avec le système étudié. Le technicien est un acteur ; Alice Martin, badge `T-07`, joue ce rôle.
 
-- **Scénarios** : description des interactions sous la forme d'échanges d'événements entre l'acteur et le système. On distingue :
-    - le **scénario nominal**, qui se déroule quand il n'y a pas de variantes conditionnées ni d'erreur ;
-    - les **alternatives** et les **scénarios d'exception**.
+Un **cas d'utilisation** est un service rendu par le système à un acteur, qui lui apporte un résultat observable. Son nom est un verbe à l'infinitif suivi d'un complément : « Noter une intervention ».
 
-    > Ne pas prendre en compte trop de cas.
+Un **scénario** est une suite d'échanges entre l'acteur et le système, du déclenchement du cas jusqu'à sa fin. Un même cas a plusieurs scénarios : celui où tout se passe bien, et ceux où un obstacle survient.
 
-- **Les postconditions** : elles décrivent l'état du système à l'issue des différents scénarios.
+Le diagramme des cas d'utilisation de la norme UML (Unified Modeling Language, langage de modélisation unifié) montre les cas et les acteurs. Il est présenté dans le cours [UML 2 : les diagrammes de comportement](../uml/uml-diagrammes-comportement.md). Il ne dit rien du déroulement : c'est le rôle de la description textuelle.
 
-## Spécifications non fonctionnelles
+## Les trois parties d'une description textuelle
 
-- **Besoins techniques** : contraintes de performance, sécurité, environnement d'exécution…
-- **Besoins UI** : contraintes sur l'interface utilisateur.
+La norme UML 2.5.1 de l'OMG, publiée en décembre 2017, n'impose aucun modèle de texte. Alistair Cockburn (2000) en a fixé les rubriques : acteurs, préconditions, garanties, scénario de succès, variantes. Pascal Roques les range en trois parties.
 
----
-
-# Partie 2 — Approfondissement expert
-
-> Cette partie étend le document source avec les pratiques professionnelles de l'ingénierie des exigences.
-
-## Le format tabulaire normalisé
-
-En contexte professionnel, la description libre est souvent remplacée par un **format tabulaire** — plus facile à versionner, tracer et tester. Voici le cas « Effectuer un virement » sous cette forme :
-
-| Champ | Contenu |
-|---|---|
-| **ID** | UC-BANQUE-001 |
-| **Nom** | Effectuer un virement |
-| **Objectif** | Transférer un montant d'un compte vers un autre |
-| **Acteur principal** | Client |
-| **Acteurs secondaires** | Système bancaire central (interbancaire) |
-| **Préconditions** | • Distributeur en état de marche, en attente d'une carte<br>• Au moins un compte du client connu du système |
-| **Déclencheur** | Insertion de la carte dans le lecteur |
-| **Scénario nominal** | Voir ci-dessous (SN-1 à SN-10) |
-| **Alternatives** | A1, A2, A3 |
-| **Exceptions** | E1 |
-| **Postconditions garanties** | Le système attend l'insertion d'une nouvelle carte |
-| **Postconditions (chemin nominal)** | Compte d'origine débité ; compte destination crédité |
-| **Fréquence estimée** | ~50 000/jour (dimensionnement) |
-| **Risques** | Moyen (transactions financières, audit obligatoire) |
-| **Version / Date** | 1.0 — 10/10/2010 — Bob Latrume |
-
-> **Points expert** : un **identifiant stable** (`UC-xxx-001`) est indispensable pour la traceabilité ; distinguer les postconditions **garanties** (même en cas d'échec) des postconditions **de succès** évite les ambiguïtés ; le **déclencheur** explicite le point d'entrée du cas.
-
-## Scénario nominal : règles de rédaction professionnelles
-
-Le scénario nominal de l'exemple, réécrit selon les bonnes pratiques :
-
-| # | Acteur | Système |
-|---|---|---|
-| 1 | Introduit sa carte dans le lecteur | — |
-| 2 | — | Lit la carte, demande le code confidentiel |
-| 3 | Saisit son code | — |
-| 4 | — | Vérifie la validité du code [RG-01] |
-| 5 | Demande à effectuer un virement | — |
-| 6 | — | Demande compte d'origine, montant, compte de destination |
-| 7 | — | Vérifie l'existence des comptes et le solde [RG-02, RG-03] |
-| 8 | — | Enregistre le transfert [RG-04] |
-| 9 | — | Affiche un message de réussite |
-| 10 | — | Restitue la carte |
-
-**Règles de rédaction expertes :**
-
-1. **Une action par étape** — jamais de « et » qui masque deux responsabilités.
-2. **Alterner acteur / système** — chaque étape appartient à l'un ou à l'autre ; le format à deux colonnes le rend évident.
-3. **Nommer les règles de gestion** (`[RG-xx]`) dans les étapes qui les appliquent, et les détailler dans une section dédiée (cf. § 7) : c'est ce qui rend le scénario *testable*.
-4. **Pas de détails d'interface** (« cliquer sur le bouton vert ») — décrire l'*intention* (le *quoi*), pas l'*interaction* (le *comment*). Les détails UI relèvent des spécifications non fonctionnelles / maquettes.
-5. **Tournure active et vérifiable** — « Le système enregistre le mouvement » plutôt que « le mouvement est enregistré ». On doit pouvoir écrire un test qui échoue si l'action n'a pas eu lieu.
-6. **Numéroter les étapes** et référencer les alternatives **par numéro d'étape** (`En (7)…`), jamais par « si… » glissé dans le nominal.
-
-## Alternatives et exceptions : la distinction qui compte
-
-| Type | Définition | Conséquence sur le nominal | Exemple du cas virement |
-|---|---|---|---|
-| **Alternative** | Variante *prévue* du comportement ; le cas reste un succès | Reprend le nominal à une étape donnée | Code erroné → retour en (2) |
-| **Exception** | Échec ; le cas se termine **en échec** | Abandonne le nominal, exécute un chemin de rattrapage | Vérification du solde impossible → terminer en (10) |
-
-**Discipline experte :**
-
-- Chaque alternative/exception cite **l'étape d'origine** et **le point de reprise** (ou de terminaison) : c'est ce qui les rend exploitables par les développeurs et testeurs.
-- Expliciter l'**état final** de chaque chemin : après E1, la carte est restituée mais **aucun transfert n'a eu lieu** — la postcondition « comptes crédités/débités » ne s'applique pas. C'est pourquoi on sépare postconditions garanties / de succès (cf. § 4).
-- Ne pas multiplier les alternatives (« ne pas prendre en compte trop de cas ») : un cas d'utilisation qui dépasse ~10 chemins doit être **décomposé** (cf. § 8) ou ses variantes externalisées en **règles de gestion** paramétrables.
-
-## Règles de gestion : extraire la logique métier
-
-Les décisions métier noyées dans les étapes doivent être extraites, identifiées et versionnées séparément — elles changent plus souvent que le scénario lui-même :
-
-| ID | Règle | Source |
-|---|---|---|
-| **RG-01** | Le code confidentiel est validé après au plus 3 tentatives ; au-delà, la carte est retenue | Alternative (4) |
-| **RG-02** | Les comptes d'origine et de destination doivent exister | Alternative (7) |
-| **RG-03** | Le montant doit être inférieur ou égal au solde du compte d'origine | Alternative (7) |
-| **RG-04** | Le transfert est atomique : débit et crédit réussissent ensemble, ou rien n'est enregistré | Étape (8) — *implicite, à expliciter* |
-
-> **Point expert** : la règle « (7) … si montant >= 30 » du document source est ambiguë (30 quoi ? euros ? plancher ?). Une règle de gestion rédigée correctement est **sans ambiguïté, atomique, testable et datée**. L'atomicité de RG-04 (débit/crédit) n'était même pas mentionnée dans le PDF : c'est le genre d'exigence implicite qui cause les incidents en production — sur une transaction bancaire, on parle de **transaction de base de données** (commit/rollback).
-
-## Relations entre cas d'utilisation : `include`, `extend`, généralisation
-
-Quand le modèle grandit, il faut structurer les cas entre eux :
-
-| Relation | Notation | Sémantique | Exemple |
-|---|---|---|---|
-| **Inclusion** | `--include-->` | Le cas de base exécute **toujours** le cas inclus | « Effectuer un virement » include « S'authentifier » (étapes 1-4) |
-| **Extension** | `--extend-->` | Le cas étendant s'exécute **parfois**, sous condition | « Alerter la surveillance » extend « Effectuer un virement » (si montant > seuil) |
-| **Généralisation** | `--|>` | Spécialisation : la fille hérite du comportement | « Virement instantané » généralise « Effectuer un virement » |
-
-**Applications au cas virement :**
-
-- Les étapes (1) à (4) forment un cas réutilisable : **« S'authentifier au DAB »** — inclus par tous les cas du distributeur (retrait, consultation, virement). → *include*.
-- La retenue de carte après 3 échecs est un comportement conditionnel : **« Retenir la carte »** — *extend* de « S'authentifier », point d'extension à l'étape (4).
-- Un futur **« Virement instantané »** (SEPA instant) hériterait du cas de base en redéfinissant RG-04. → *généralisation*.
-
-> **Règle de décision** : `include` pour **factoriser** (éviter la duplication entre cas), `extend` pour **optionnaliser** (isoler ce qui n'arrive que parfois). Si vous hésitez, demandez-vous : le cas inclus s'exécute-t-il *toujours* (include) ou *parfois* (extend) ?
-
-## Spécifications non fonctionnelles : le niveau expert
-
-Les « besoins techniques » et « besoins UI » se spécifient par catégories, avec des **critères mesurables** :
-
-| Catégorie | Exigences pour le cas virement | Critère mesurable |
-|---|---|---|
-| **Performance** | Temps de réponse de la vérification de solde | p95 < 2 s ; timeout applicatif 5 s → E1 |
-| **Sécurité** | Code confidentiel chiffré en transit et jamais journalisé ; conformité PCI-DSS ; blocage après 3 échecs (RG-01) | Audit annuel ; aucune trace du PIN dans les logs |
-| **Fiabilité** | Transaction atomique (RG-04) ; pas de débit sans crédit en cas de coupure | Reprise sur incident testée ; idempotence du step (8) |
-| **Disponibilité** | Distributeur opérationnel | 99,5 % (SLA) |
-| **Auditabilité** | Chaque virement journalisé (horodatage, comptes, montant, résultat) | Rétention 10 ans, conformité réglementaire bancaire |
-| **Concurrence** | Deux virements simultanés sur le même compte : le solde ne peut pas devenir négatif | Test de charge ; verrouillage optimiste/pessimiste documenté |
-| **UI/UX** | Masquage de la saisie du code ; messages d'erreur non techniques (pas de stack trace) ; affichage du montant avant confirmation | Maquettes validées ; test utilisateur |
-| **i18n/Accessibilité** | Messages multilingues ; lecteur de carte accessible (RGAA/WCAG) | Audit accessibilité |
-
-> **Point expert** : une exigence non fonctionnelle sans **critère mesurable** n'est pas une exigence (« le système doit être rapide » n'est pas testable ; « p95 < 2 s » l'est). C'est le cœur de la méthode SMART appliquée aux exigences.
-
-## Du scénario aux tests : BDD et Gherkin
-
-Le scénario nominal et les alternatives sont le **matériau direct des tests d'acceptation** (méthode BDD — Behavior Driven Development). Chaque chemin (nominal, alternative, exception) devient un scénario Gherkin :
-
-```gherkin
-# Chemin nominal
-Fonctionnalité: Effectuer un virement
-  En tant que client de la banque
-  Je veux transférer un montant d'un compte vers un autre
-  Afin de payer un bénéficiaire
-
-  Contexte:
-    Étant donné un distributeur en état de marche
-    Et une carte valide associée au compte "FR76-111" crédité de 500 €
-
-  Scénario: Virement nominal
-    Quand le client s'authentifie avec son code confidentiel
-    Et il effectue un virement de 200 € vers le compte "FR76-222"
-    Alors le compte "FR76-111" est débité de 200 €
-    Et le compte "FR76-222" est crédité de 200 €
-    Et le système affiche un message de réussite
-    Et le système restitue la carte
-
-  Scénario: Solde insuffisant [RG-03 — alternative en (7)]
-    Quand le client s'authentifie avec son code confidentiel
-    Et il effectue un virement de 600 € vers le compte "FR76-222"
-    Alors un message d'insuffisance de solde est affiché
-    Et le système demande à nouveau les informations du virement
-    Et aucun montant n'est transféré
-
-  Scénario: Code erroné 3 fois [RG-01 — alternative en (4)]
-    Quand le client saisit un code erroné 3 fois
-    Alors un message d'erreur est affiché
-    Et la carte est retenue
-    Et aucun montant n'est transféré
+```mermaid
+flowchart TB
+    D["Description textuelle<br/>du cas d'utilisation"] --> I["1. Identification<br/>nom, objectif, acteurs"]
+    D --> S["2. Description des scénarios"]
+    D --> N["3. Exigences<br/>non fonctionnelles"]
+    S --> P["Préconditions"]
+    S --> SN["Scénario nominal"]
+    S --> AE["Alternatives<br/>et exceptions"]
+    S --> PC["Postconditions"]
 ```
 
-**Correspondance chemin ⇄ test :**
+**Sur le schéma.**
 
-| Chemin du cas | Scénario de test |
-|---|---|
-| Nominal (1-10) | « Virement nominal » |
-| Alternative en (4) [RG-01] | « Code erroné 3 fois » |
-| Alternative en (7) [RG-02] | « Compte inexistant » |
-| Alternative en (7) [RG-03] | « Solde insuffisant » |
-| Exception en (7) [E1] | « Vérification du solde indisponible » |
+- **Partie 1, identification.** Elle dit de quoi l'on parle : nom, objectif, acteurs, version.
+- **Partie 2, scénarios.** Elle dit comment le cas se déroule, entre un état de départ et un état d'arrivée.
+- **Partie 3, exigences non fonctionnelles.** Elle dit avec quelle qualité le service est rendu : délai, sécurité, ergonomie.
+- **Interprétation.** Les règles de gestion, citées dans les scénarios, sont rangées à part : elles changent plus souvent que le déroulement.
 
-> **Point expert** : si un chemin du cas d'utilisation n'a pas de test, il est *non spécifié de fait* (specification by example). La couverture des chemins est le premier indicateur de complétude du cas.
+## Exigence, règle de gestion et test d'acceptation
 
-## Traceabilité et cycle de vie
+Une **exigence fonctionnelle** décrit un service que le système rend : « le système enregistre l'intervention ». Une **exigence non fonctionnelle** décrit une qualité de ce service, avec un seuil mesurable : « la réponse s'affiche en moins de 2 s ».
 
-En environnement professionnel, le cas d'utilisation vit dans un référentiel d'exigences et reste lié à ses réalisations :
+Une **règle de gestion** est une règle du métier que le système doit appliquer. Elle existait déjà sur le papier, avant le logiciel : « le total des interventions d'un bon ne dépasse pas son budget ».
+
+Un **test d'acceptation** vérifie un scénario du point de vue de l'acteur. Il s'écrit en trois temps : **Étant donné** un état de départ, **Quand** l'acteur agit, **Alors** le système produit le résultat attendu.
+
+Ce schéma vient du développement piloté par le comportement, Behaviour-Driven Development (BDD), proposé par Dan North et Chris Matts. Le langage Gherkin de l'outil Cucumber l'écrit en français avec les mots « Étant donné », « Quand », « Alors ».
+
+# Les règles et les outils
+
+## Règle 1 — Identifier le cas : nom, objectif, acteurs
+
+L'identification tient dans un tableau. Le modèle ci-dessous est celui de toute la GMAO.
+
+| Rubrique | Contenu | Exemple de la GMAO |
+|---|---|---|
+| Identifiant | code stable : cas d'utilisation (CU) numéro 1 | `CU-01` |
+| Nom | verbe à l'infinitif et complément | Noter une intervention |
+| Objectif | intention du cas, en une phrase | ajouter une réparation à un bon sans dépasser le budget |
+| Acteur principal | celui qui déclenche le cas | technicien |
+| Acteur secondaire | celui que le système informe ou sollicite | chef d'atelier |
+| Version, date, responsable | suivi des modifications | version 1, 7 décembre 2026, équipe GMAO |
+
+- **Acteur principal.** Il déclenche le cas et attend son résultat.
+- **Acteur secondaire.** Il est sollicité ou informé par le système pendant le cas, sans le déclencher.
+- **Identifiant.** Il ne change jamais, même si le nom change : les tests et les tickets s'y réfèrent.
+
+## Règle 2 — Écrire le scénario nominal, une action par étape
+
+Le **scénario nominal** est le scénario où tout se passe bien : aucune erreur, aucune variante. On l'écrit en étapes numérotées.
+
+- **Une action par étape.** Un « et » qui relie deux verbes cache deux étapes ; on les sépare.
+- **Un sujet par étape.** Chaque étape commence par l'acteur ou par « Le système ».
+- **L'intention, pas l'interface.** On écrit « indique la durée », jamais « clique sur le bouton vert ». Les écrans relèvent des maquettes.
+- **Les règles citées.** Une étape qui applique une règle de gestion (RG) la nomme entre crochets : `[RG-01]`.
+
+Le scénario nominal de « Noter une intervention » compte huit étapes.
+
+| N° | Acteur : technicien | Système |
+|---|---|---|
+| 1 | Demande à noter une intervention | |
+| 2 | | Demande le numéro du bon de travail |
+| 3 | Indique le bon `WO-2026-014` | |
+| 4 | | Demande la durée de l'intervention |
+| 5 | Indique la durée, en minutes | |
+| 6 | | Vérifie que la durée respecte le budget [RG-01, RG-02] |
+| 7 | | Enregistre l'intervention dans le bon |
+| 8 | | Affiche le nouveau total et le reste |
+
+L'étape 8 affiche deux nombres, mais c'est une seule action : afficher. Le programme ci-dessous relit un brouillon de trois étapes. Il est plus strict que la règle : il signale tout « et », que l'on relit ensuite à la main.
+
+```python run
+from dataclasses import dataclass
+
+ACTORS = ("Le technicien", "Le système")
+UI_WORDS = ("clique", "bouton", "écran", "menu")
+JOIN_WORD = " et "
+
+
+@dataclass(frozen=True)
+class Step:
+    number: int
+    text: str
+
+    def defects(self):
+        found = []
+        if not self.text.startswith(ACTORS):
+            found.append("sujet absent")
+        if any(word in self.text for word in UI_WORDS):
+            found.append("détail d'interface")
+        if JOIN_WORD in self.text:
+            found.append("deux actions")
+        return found
+
+
+draft = (
+    Step(1, "Le technicien clique sur le bouton « Noter »."),
+    Step(2, "Le système enregistre et vérifie le budget."),
+    Step(3, "Le système affiche le nouveau total."),
+)
+for step in draft:
+    found = step.defects()
+    print(f"Étape {step.number} :", ", ".join(found) if found else "conforme")
+```
+
+## Règle 3 — Donner à chaque alternative son départ et sa reprise
+
+Une **alternative** est une variante prévue du scénario nominal : le cas se termine quand même par un succès. Une **exception** est un obstacle qui fait finir le cas en échec. Roques parle d'« enchaînements alternatifs » et d'« enchaînements d'erreur ».
+
+Chaque variante s'écrit avec trois informations : l'étape où elle part, la condition qui la déclenche, et l'étape où le scénario reprend ou se termine.
+
+- **A1, en (3).** Le numéro de bon est inconnu. Le système l'indique ; le scénario reprend en (2).
+- **A2, en (6).** La durée ferait dépasser le budget [RG-01]. Le système affiche le reste disponible, puis prévient le chef d'atelier ; le scénario reprend en (4).
+- **E1, en (3).** Le bon est clos [RG-03]. Le système l'indique ; le cas se termine en échec, rien n'est enregistré.
+
+```mermaid
+flowchart TB
+    S3["(3) Le technicien<br/>indique le bon"] --> C1{"Bon clos ?"}
+    C1 -- oui --> E1["E1 : fin en échec"]
+    C1 -- non --> S5["(4) et (5)<br/>durée indiquée"]
+    S5 --> C2{"T + d ≤ B ?"}
+    C2 -- non --> A2["A2 : reste affiché"]
+    A2 --> S5
+    C2 -- oui --> S7["(7) et (8)<br/>enregistrement"]
+```
+
+**Sur le schéma.**
+
+- **Losange « Bon clos ? ».** C'est l'exception E1 : elle sort du cas sans rien enregistrer.
+- **Losange « T + d ≤ B ? ».** $T$ est le total déjà noté, $d$ la durée demandée, $B$ le budget ; c'est la règle RG-01.
+- **Boucle A2.** Le scénario revient à la demande de durée : le technicien peut proposer une durée plus courte.
+- **Interprétation.** Chaque branche finit soit par l'enregistrement, soit par l'échec E1 : aucun chemin ne reste sans fin. A1, plus simple, n'est pas dessiné.
+
+## Règle 4 — Poser des préconditions et des postconditions vérifiables
+
+Une **précondition** est un état du système exigé avant que le cas puisse commencer. Une **postcondition** est un état du système à la fin du cas.
+
+- **Préconditions de CU-01.** Le technicien est identifié par son badge ; le bon de travail existe dans la GMAO.
+- **Postcondition garantie.** Vraie à la fin de tout scénario, même en échec : le total du bon reste au plus égal au budget.
+- **Postcondition de succès.** Vraie après un scénario qui réussit, nominal ou alternative : l'intervention est enregistrée, le total a augmenté de $d$.
+
+Cockburn appelle ces deux sortes de postconditions *minimal guarantees* et *success guarantees*. Une postcondition décrit un état que l'on peut contrôler, jamais une intention : « le total vaut 360 min » se vérifie, « le technicien est satisfait » ne se vérifie pas.
+
+```python run
+BUDGET_MINUTES = 480
+NOTED_MINUTES = (90, 150, 120)
+REQUESTS = (180, 120)
+
+
+class WorkOrder:
+    """Domain object touched by the use case 'Noter une intervention'."""
+
+    def __init__(self, order_id, budget_minutes):
+        self.order_id = order_id
+        self.budget_minutes = budget_minutes
+        self.total_minutes = 0
+
+    def record(self, minutes):
+        if self.total_minutes + minutes > self.budget_minutes:
+            return False
+        self.total_minutes += minutes
+        return True
+
+
+def guaranteed_postcondition(order):
+    return order.total_minutes <= order.budget_minutes
+
+
+order = WorkOrder("WO-2026-014", BUDGET_MINUTES)
+for minutes in NOTED_MINUTES:
+    order.record(minutes)
+for minutes in REQUESTS:
+    accepted = order.record(minutes)
+    print(f"Demande de {minutes} min :",
+          "acceptée" if accepted else "refusée",
+          f"; total {order.total_minutes} min ; garantie tenue :",
+          "oui" if guaranteed_postcondition(order) else "non")
+```
+
+## Règle 5 — Ranger les règles de gestion et mesurer les exigences
+
+Une règle de gestion a un identifiant, un énoncé sans ambiguïté et l'étape qui l'applique. Elle se teste seule.
+
+| Identifiant | Règle de gestion | Étape |
+|---|---|---|
+| RG-01 | le total plus la durée demandée ne dépasse pas le budget : $T + d \leq B$ | (6) |
+| RG-02 | une durée est un nombre entier de minutes, strictement positif | (6) |
+| RG-03 | un bon clos n'accepte plus aucune intervention | (3) |
+
+Une exigence non fonctionnelle (ENF) sans seuil n'est pas vérifiable. « L'application est rapide » ne se teste pas ; « la réponse s'affiche en moins de 2 s » se teste.
+
+| Identifiant | Catégorie | Exigence mesurable |
+|---|---|---|
+| ENF-01 | performance | chaque réponse s'affiche en moins de 2 s sur la tablette de l'atelier |
+| ENF-02 | sécurité | seul un technicien identifié par son badge peut noter une intervention |
+| ENF-03 | ergonomie | chaque zone à toucher mesure au moins 10 mm de côté, pour une saisie avec des gants |
+
+```python run
+RESPONSE_LIMIT_S = 2.0
+MEASURED_TIMES_S = (0.8, 1.2, 1.9)
+
+
+def rg_02_valid_duration(minutes):
+    """RG-02: a duration is a whole, strictly positive number of minutes."""
+    return isinstance(minutes, int) and minutes > 0
+
+
+def enf_01_met(times):
+    """ENF-01: every response is displayed in less than 2 s."""
+    return all(time < RESPONSE_LIMIT_S for time in times)
+
+
+for value in (90, 0, -30):
+    print(f"RG-02 pour {value} min :",
+          "valide" if rg_02_valid_duration(value) else "refusée")
+slowest = str(max(MEASURED_TIMES_S)).replace(".", ",")
+print(f"ENF-01 : réponse la plus lente {slowest} s ;",
+      "respectée" if enf_01_met(MEASURED_TIMES_S) else "non respectée")
+```
+
+## Règle 6 — Écrire un test d'acceptation par scénario
+
+Chaque scénario (le nominal, chaque alternative, chaque exception) devient au moins un test d'acceptation. Un scénario sans test n'est vérifié par personne.
 
 ```text
-Exigence métier (EX-01)
-   └──> Cas d'utilisation (UC-BANQUE-001)
-            ├──> Règles de gestion (RG-01..04)
-            ├──> Diagramme de séquence système (SS-001)
-            ├──> Code / composants (issue, ticket)
-            └──> Tests d'acceptation (Gherkin, Jira Xray…)
+Scénario : refus d'une intervention qui dépasse le budget [A2, RG-01]
+  Étant donné le bon WO-2026-014 ouvert, budget 480 min, 360 min notées
+  Quand le technicien note une intervention de 180 min
+  Alors le système refuse l'intervention
+  Et le total du bon reste 360 min
 ```
 
-- **Versionner** chaque modification du cas (qui, quand, quoi) — le champ `Version` de l'identification n'est pas décoratif.
-- **Tracer** chaque exigence jusqu'au test : en cas de régression, on sait quel cas, quelle règle et quel ticket sont impactés.
-- **Statuts** : `brouillon` → `validé` (par le métier) → `implémenté` → `testé` → `livré`. Un cas non validé par le métier n'est pas une base de développement.
+En Python, le test garde les trois temps, marqués par des commentaires `# Given`, `# When`, `# Then`. Il appelle le domaine directement, sans interface ni base de données.
 
-## Anti-patterns fréquents (revue de cas d'utilisation)
+```python run
+BUDGET_MINUTES = 480
+NOTED_MINUTES = (90, 150, 120)
+OVER_BUDGET_REQUEST = 180
+EXPECTED_TOTAL = 360
 
-| Anti-pattern | Problème | Correction |
-|---|---|---|
-| « Le système clique sur OK » | Décrit l'UI, pas l'intention | « Le système confirme l'opération » |
-| Étapes avec « et » (« vérifie et enregistre ») | Deux responsabilités, test ambigu | Scinder en deux étapes |
-| Alternatives sans point de reprise | Développeur invente le comportement | « En (7) … l'étape (6) est reproduite » |
-| Cas d'utilisation de 20 chemins | Illisible, intestable | Décomposer via `include`/`extend`, extraire les RG |
-| Nom au participe (« Virement effectué ») | Pas une action | Tournure infinitive : « Effectuer un virement » |
-| Précondition triviale (« l'utilisateur est connecté ») quand le cas **include** une authentification | Redondance ou incohérence | Choisir : précondition **ou** cas inclus, pas les deux |
-| Postcondition « le virement est effectué » | Reprend l'objectif, n'apporte rien | Décrire **l'état du système** : soldes modifiés, journal écrit |
-| Absence d'exceptions techniques | Le code réel devra inventer les comportements d'erreur | Expliciter E1 (indisponibilité), timeout, etc. |
 
-## Passage à la conception : le cas d'utilisation ne suffit pas
+class BudgetExceededError(Exception):
+    """RG-01: the intervention would exceed the work order budget."""
 
-Un cas d'utilisation décrit le **quoi** (comportement observable). La conception ajoute le **comment** :
 
-- **Diagramme de séquence système** : même contenu que le scénario, formalisé UML (lignes de vie Acteur/Système, messages synchrones) — généralement un diagramme par chemin significatif.
-- **Diagramme de classes / domaine** : `Compte`, `Client`, `Mouvement`… les entités impliquées par RG-02 à RG-04.
-- **Modèle de données et transactions** : RG-04 se traduit en transaction ACID (cf. § 7).
-- **Machine à états** du DAB (en attente → carte insérée → authentifié → transaction → restitution) : utile quand les cas partagent un état global.
+class WorkOrder:
+    def __init__(self, budget_minutes):
+        self.budget_minutes = budget_minutes
+        self.total_minutes = 0
 
-> **Limite à connaître** : les cas d'utilisation excellent pour le fonctionnel interactif, mais sont inadaptés aux systèmes temps réel, batchs ou événementiels purs — on préfère alors les stories, les specifications by example ou les modèles de flux d'événements.
+    def record(self, minutes):
+        if self.total_minutes + minutes > self.budget_minutes:
+            raise BudgetExceededError(f"{minutes} min")
+        self.total_minutes += minutes
 
----
 
-# Exemple complet : « Effectuer un virement » (version source)
+def test_over_budget_intervention_is_refused():
+    # Given: WO-2026-014 is open, 480 min budget, 360 min recorded
+    order = WorkOrder(BUDGET_MINUTES)
+    for minutes in NOTED_MINUTES:
+        order.record(minutes)
+    # When: the technician records 180 min
+    try:
+        order.record(OVER_BUDGET_REQUEST)
+    except BudgetExceededError:
+        refused = True
+    else:
+        refused = False
+    # Then: refused, and the total stays at 360 min
+    assert refused
+    assert order.total_minutes == EXPECTED_TOTAL
 
-## Identification
 
-| Rubrique | Valeur |
-|---|---|
-| **Objectif** | Transférer un montant d'un compte vers un autre |
-| **Acteur** | Client de la banque |
-| **Date** | 10/10/2010 |
-| **Auteur** | Bob Latrume |
-| **Version** | 1.0 |
+test_over_budget_intervention_is_refused()
+print("Test d'acceptation A2 réussi : 180 min refusées, total 360 min")
+```
 
-## Pré-conditions
+# Le lien dans le fil rouge
 
-- Le distributeur est en état de marche et attend l'insertion d'une carte.
-- Il existe au moins un compte du client connu par le système.
+```mermaid
+flowchart TB
+    B["Besoin dit à l'oral<br/>par le chef d'atelier"] --> U["Cas d'utilisation<br/>CU-01 décrit par écrit"]
+    U --> R["Règles de gestion<br/>RG-01 à RG-03"]
+    U --> T["Tests d'acceptation<br/>un par scénario"]
+    R --> D["Domaine DDD<br/>WorkOrder et Duration"]
+    T --> S["Service d'application<br/>RecordIntervention"]
+```
 
-## Scénario nominal
+Les mots de la description, bon de travail, intervention, budget, deviennent le langage omniprésent du [cours sur le langage et les contextes](../conception-logicielle/ddd-langage-et-contextes.md). Le code les reprend en anglais : `WorkOrder`, `Intervention`, `Duration`.
 
-1. Le client introduit sa carte dans le lecteur de carte du distributeur.
-2. Le système lit la carte et demande au client d'entrer son code confidentiel.
-3. Le client rentre son code.
-4. Le système vérifie la validité du code.
-5. Le client demande à effectuer un virement.
-6. Le système demande au client le numéro du compte d'origine, le montant et le numéro du compte de destination.
-7. Le système vérifie l'existence des comptes et le solde du compte d'origine (si montant >= 30).
-8. Le système enregistre le mouvement du montant à partir du compte d'origine vers le compte destination.
-9. Le système affiche un message de réussite.
-10. Le système restitue sa carte au client.
+Les règles de gestion deviennent des invariants de l'agrégat `WorkOrder` : voir [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md). Le cas CU-01 lui-même devient le service d'application `RecordIntervention` de l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md).
 
-## Alternatives
+Les tests d'acceptation s'écrivent avant le code, comme dans [Les tests d'abord](../conception-logicielle/tests-d-abord.md). En équipe [Scrum](../../management-de-projet/fil-2-agilite/scrum.md), ils servent de critères d'acceptation des éléments du carnet de produit.
 
-- **En (4)** : le code du client est incorrect. Un message est affiché et l'étape (2) est reproduite. Au bout de trois erreurs, un message est affiché et la carte n'est pas restituée.
-- **En (7)** : si un numéro de compte n'existe pas, un message est affiché et l'étape (6) est reproduite.
-- **En (7)** : si le solde du compte d'origine est inférieur au montant à transférer, un message est affiché et l'étape (6) est reproduite.
+# Exemple travaillé
 
-## Exception
+Le chef d'atelier relit la description de CU-01 avec l'équipe. Il la teste sur la journée du 7 décembre 2026, pour le bon `WO-2026-014` de la presse `PRESSE-03`.
 
-- **En (7)** : le système n'est pas en mesure de vérifier le solde. Un message annonçant le problème est affiché, puis l'étape (10) est réalisée.
+**Étape 1 — Vérifier les préconditions.** Alice Martin s'identifie avec le badge `T-07` ; le bon existe et il est ouvert. Le cas peut commencer.
 
-## Post-conditions
+**Étape 2 — Dérouler le nominal trois fois.** Les interventions de 90, 150 puis 120 min suivent les étapes (1) à (8). Chacune respecte RG-01 :
 
-- Le compte d'origine est débité du montant.
-- Le compte destination est crédité du montant.
-- Le système attend l'insertion de la carte d'un nouveau client.
+$$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360 \leq 480$$
 
----
+**Étape 3 — Dérouler l'alternative A2.** Un technicien demande 180 min. À l'étape (6), le système calcule :
 
----
+$$T + d_4 = 360 + 180 = 540 > 480$$
+
+Il affiche le reste, $B - T = 480 - 360 = 120$ min, et le scénario reprend en (4).
+
+**Étape 4 — Reprendre en (4).** Le technicien indique 120 min. Cette fois, $360 + 120 = 480 \leq 480$ : l'intervention est enregistrée, le budget est atteint.
+
+**Étape 5 — Dérouler l'exception E1.** Le chef d'atelier clôt le bon. Une demande de 30 min arrive ensuite : à l'étape (3), le système signale que le bon est clos, et le cas finit en échec.
+
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min ; demandes $d_1 = 90$, $d_2 = 150$, $d_3 = 120$, $d_4 = 180$ min, puis 120 min, puis 30 min après clôture.
+- **Méthode.** On applique RG-01 à chaque demande, après RG-03 :
+
+  $$T + d_4 = 360 + 180 = 540 > 480$$
+
+- **Résultat.** Total final $T = 360 + 120 = 480$ min ; trois scénarios ont été parcourus : nominal, A2, E1.
+- **Interprétation.** La postcondition garantie $T \leq B$ a tenu après chaque demande, même refusée.
+
+# Pièges classiques
+
+> **Piège classique** : décrire l'interface au lieu de l'intention. « Le technicien clique sur le bouton vert » lie la description à un écran.
+>
+> Quand l'atelier passe d'un ordinateur à une tablette, toute la description est à réécrire.
+>
+> Moyen de détection : aucun mot d'interface (bouton, écran, menu, clic) dans le scénario ; ces détails vont dans les maquettes.
+
+> **Piège n°2** : écrire une alternative sans point de reprise. « Si la durée dépasse le budget, un message s'affiche. » Et ensuite ?
+>
+> Le développeur choisit seul : retour au menu, nouvelle saisie, ou enregistrement malgré tout. Trois équipes feront trois logiciels différents.
+>
+> Moyen de détection : chaque alternative cite son étape de départ et son étape de reprise ; chaque exception dit l'état final.
+
+> **Piège n°3** : écrire une postcondition qui répète l'objectif. « L'intervention est notée » n'apprend rien de plus que le nom du cas.
+>
+> Personne ne sait ce qu'il faut vérifier, ni ce qui reste vrai après un échec.
+>
+> Moyen de détection : chaque postcondition décrit un état contrôlable du système, avec une valeur : « le total du bon vaut 360 min ».
 
 # Exercices corrigés
 
-Quatre exercices progressifs pour maîtriser la rédaction et la revue de cas d'utilisation. Cherchez la solution avant de la lire : chaque énoncé est volontairement incomplet ou fautif, comme dans la vraie vie.
+Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Débutant : compléter une description
+## Exercice 1 — Relire un scénario mal rédigé
 
-**Énoncé.** On vous donne le début de la description textuelle du cas « Retirer de l'argent au distributeur ». Complétez les éléments manquants : le nom des deux acteurs, les préconditions, le scénario nominal (5 étapes maximum) et une postcondition.
+Un stagiaire a écrit le scénario nominal du cas « Clore un bon de travail ». L'acteur principal est le chef d'atelier ; la règle RG-05 dit que seul un bon ouvert peut être clos.
 
-**Compétences visées.** Distinguer acteurs principaux et secondaires (§1) ; formuler des préconditions vérifiables (§2) ; rédiger un scénario nominal avec alternance acteur/système (§5) ; distinguer postcondition de succès et état final du système.
+1. Le chef d'atelier clique sur le bouton rouge « Clôturer ».
+2. Le système vérifie que le bon est ouvert et le clôt.
+3. Le bon est clos.
 
-> **Identification**
-> - Objectif : Obtenir des billets depuis son compte bancaire
-> - Acteurs : ???
-> - Version : 1.0
-
-**Solution.**
-
-- **Acteurs** : principal = le Client (il réalise le cas) ; secondaire = le Système bancaire central (il reçoit les informations de débit sans agir directement).
-- **Préconditions** :
-    - le distributeur est en état de marche et dispose de billets ;
-    - le client possède une carte et un compte connus du système.
-- **Scénario nominal** (5 étapes) :
-    1. Le client introduit sa carte dans le lecteur.
-    2. Le système vérifie la carte et demande le code confidentiel.
-    3. Le client saisit son code.
-    4. Le système valide le code et demande le montant du retrait.
-    5. Le système délivre les billets, le reçu, et restitue la carte.
-- **Postcondition** : le compte du client est débité du montant retiré.
-
-**Critères de réussite** : tournure infinitive pour le nom, une action par étape, alternance acteur/système, aucune mention d'interface (pas de « bouton », pas d'« écran tactile »).
-
-## Exercice 2 — Intermédiaire : alternatives, exceptions et règles de gestion
-
-**Énoncé.** Une équipe a rédigé ce cas d'utilisation pour un logiciel de bibliothèque :
-
-> **Cas « Emprunter un livre »**
-> 1. L'adhérent présente son dossier.
-> 2. Le bibliothécaire scanne la carte et le livre.
-> 3. Le système enregistre l'emprunt et vérifie que l'adhérent n'a pas dépassé 5 emprunts et que le livre est disponible, sinon un message est affiché.
-> 4. Le système fixe la date de retour à 21 jours plus tard et imprime le bon de prêt.
-
-**Compétences visées.** Détecter les défauts de rédaction d'un cas existant (§12) ; scinder des étapes multi-responsabilités (§5) ; expliciter les alternatives avec point de reprise (§6) ; extraire et formaliser des règles de gestion (§7).
-
-1. Identifiez les défauts de rédaction (au moins 3).
-2. Réécrivez les étapes 3 et 4.
-3. Extrayez les règles de gestion et formatez-les en tableau (ID, règle, source).
+Relevez les défauts selon la règle 2, puis réécrivez le scénario.
 
 **Solution.**
 
-**Défauts identifiés :**
+L'étape 1 décrit l'interface : « clique sur le bouton rouge ». L'étape 2 contient deux actions reliées par « et » : vérifier, puis clore. L'étape 3 n'a pas de sujet actif : c'est une postcondition, pas une étape. Enfin, l'étape 2 applique RG-05 sans la citer.
 
-1. L'étape 3 enchaîne **trois responsabilités** avec un « et » et un « sinon » : l'enregistrement, deux vérifications et le message d'erreur — impossible à tester étape par étape.
-2. Les conditions d'échec sont noyées dans le nominal : il manque des **alternatives explicites** avec point de reprise.
-3. La règle métier « 5 emprunts » et « 21 jours » est **implicite et non identifiée** (pas de RG).
-4. L'étape 4 mélange décision métier (21 jours) et action d'interface (imprimer).
+Le scénario corrigé compte quatre étapes :
 
-**Réécriture :**
+1. Le chef d'atelier demande la clôture du bon `WO-2026-014`.
+2. Le système vérifie que le bon est ouvert [RG-05].
+3. Le système clôt le bon.
+4. Le système informe le magasin, acteur secondaire, de la clôture.
 
-| # | Acteur | Système |
-|---|---|---|
-| 3 | — | Vérifie que le livre est disponible [RG-01] |
-| 4 | — | Vérifie que l'adhérent a moins de 5 emprunts en cours [RG-02] |
-| 5 | — | Enregistre l'emprunt avec une date de retour à J+21 [RG-03] |
-| 6 | — | Imprime le bon de prêt |
+La phrase « le bon est clos » devient la postcondition de succès. L'étape 4 deviendra, en deuxième année, l'événement de domaine `WorkOrderClosed` du cours [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md).
 
-*Alternatives* : en (3), si le livre n'est pas disponible, un message est affiché et le cas se termine. En (4), si l'adhérent a atteint la limite, un message est affiché et le cas se termine.
+::: demonstration
 
-**Règles de gestion :**
+**Données.** Trois étapes ; les quatre critères de la règle 2 : une action, un sujet, l'intention, les règles citées.
 
-| ID | Règle | Source |
-|---|---|---|
-| RG-01 | Un livre déjà emprunté ne peut pas être prêté | Alternative en (3) |
-| RG-02 | Un adhérent a au plus 5 emprunts simultanés | Alternative en (4) |
-| RG-03 | La durée d'un prêt est de 21 jours | Étape (5) |
+**On cherche.** La liste des défauts, puis un scénario sans défaut.
 
-## Exercice 3 — Expert : revue et refactoring d'un cas d'utilisation
+**Raisonnement.** Démonstration directe : on applique chaque critère de la règle 2 à chaque étape, puis on corrige chaque défaut trouvé.
 
-**Énoncé.** Voici un cas d'utilisation tel qu'un junior l'a rédigé. Effectuez une **revue complète** : liste des anti-patterns (avec la section du cours qui s'y rapporte), puis proposition de refactoring (relations `include`/`extend` si pertinent, extraction des RG, ajout des exceptions oubliées).
+**Étape 1, les critères appliqués.** On relit les étapes une à une.
 
-**Compétences visées.** Conduire une revue systématique d'un cas d'utilisation (§12) ; appliquer les relations `include`/`extend` pour restructurer (§8) ; identifier les exigences implicites critiques (atomicité, §7) ; spécifier les exceptions techniques et leurs états finaux (§6).
+:::: calcul Défauts de la version du stagiaire
+- [3] Étape 1 : les mots « clique » et « bouton » décrivent l'écran, donc le critère « l'intention » n'est pas respecté.
+- [3] Étape 2 : deux verbes, « vérifie » et « clôt », reliés par « et », donc deux actions en une étape.
+- [3] Étape 3 : le sujet est « le bon », ni l'acteur ni le système, donc le critère « un sujet » n'est pas respecté.
+- [4] Les règles citées : l'étape 2 applique RG-05 sans la nommer, ce qui fait un quatrième défaut.
+- [1] Résultat : 4 défauts, un au moins par étape.
 
-> **Cas « Valider une commande »**
-> 1. Le client clique sur le bouton « Payer maintenant ».
-> 2. Le système vérifie le stock, vérifie l'adresse de livraison, vérifie le moyen de paiement et si tout est bon il débite le client, réserve le stock, envoie un email de confirmation et affiche la page de succès.
-> 3. Si le paiement échoue, le système plante.
-> 4. La commande est passée.
+::::
 
-**Solution.**
+**Étape 2, la correction.** On remplace le clic par l'intention ; on sépare la vérification et la clôture ; on déplace l'étape 3 dans les postconditions ; on cite RG-05. L'étape 2 devient deux étapes, l'étape 3 disparaît, et l'information du magasin s'ajoute : $3 + 1 - 1 + 1 = 4$ étapes.
 
-**Revue — anti-patterns relevés :**
+**Conclusion.** La version du stagiaire a 4 défauts ; le scénario corrigé compte 4 étapes conformes.
 
-| # | Défaut | Section du cours |
-|---|---|---|
-| 1 | « Le client clique sur le bouton » : détail d'interface, pas l'intention | §12 (anti-pattern UI) |
-| 2 | Étape 2 : **cinq** responsabilités en une étape, « si tout est bon » non testable | §5 (une action par étape) |
-| 3 | Aucune alternative nommée, aucun point de reprise | §6 (alternatives/exceptions) |
-| 4 | « Le système plante » : comportement d'exception non spécifié | §6, §12 |
-| 5 | Aucune règle de gestion identifiée (stock, paiement, réservation) | §7 |
-| 6 | Étape 4 au participe : n'est pas une action | §12 |
-| 7 | L'atomicité paiement/stock n'est jamais évoquée : exigence implicite critique | §7 (RG-04 du cas virement) |
-| 8 | L'email de confirmation suggère un comportement **optionnel** (email non envoyé si service indisponible ?) — candidat `extend` | §8 |
+:::
 
-**Refactoring proposé :**
+```python run
+SUBJECTS = ("Le chef d'atelier", "Le système")
+UI_WORDS = ("clique", "bouton", "écran")
+RULE_TAG = "[RG-"
+CHECK_VERB = "vérifie"
 
-- **Extraction** : les étapes de vérification du client + paiement forment un cas réutilisable **« S'authentifier et payer »** — *include* (réutilisé par « Retourner une commande »).
-- **Extension** : **« Envoyer une confirmation par email »** — *extend* du cas de base (le cas reste un succès même si l'email échoue ; l'état final le précise).
-- **Nouveau scénario nominal** :
 
-| # | Acteur | Système |
-|---|---|---|
-| 1 | Confirme sa commande | — |
-| 2 | — | Vérifie la disponibilité du stock [RG-01] |
-| 3 | — | Vérifie la validité de l'adresse de livraison [RG-02] |
-| 4 | — | Débite le client et réserve le stock **de façon atomique** [RG-03] |
-| 5 | — | Passe la commande au statut « validée » |
-| 6 | — | Affiche la confirmation de commande |
+def defects(step):
+    found = []
+    if not step.startswith(SUBJECTS):
+        found.append("sujet")
+    if any(word in step for word in UI_WORDS):
+        found.append("interface")
+    if " et " in step:
+        found.append("deux actions")
+    if CHECK_VERB in step and RULE_TAG not in step:
+        found.append("règle non citée")
+    return found
 
-- **Alternatives** : en (2) stock insuffisant → message, fin du cas. En (3) adresse invalide → le système demande une correction, reprise en (3).
-- **Exceptions** : en (4) paiement refusé par la banque → message, retour au choix du moyen de paiement (reprise en (3) du cas inclus). En (4) indisponibilité du service de paiement → message « réessayez plus tard », la commande reste « en attente », **rien n'est débité ni réservé** (atomicité).
-- **Règles de gestion** :
 
-| ID | Règle | Source |
-|---|---|---|
-| RG-01 | Une ligne de commande est réservable si le stock disponible couvre la quantité | Alternative en (2) |
-| RG-02 | L'adresse doit être complète et conforme au format postal du pays | Alternative en (3) |
-| RG-03 | Débit et réservation de stock sont **indissociables** : les deux réussissent, ou aucun n'est enregistré | Exception en (4) |
-
-**Critères de réussite expert** : le cas refactorisé ne contient que des étapes observables et testables, chaque chemin d'échec a un état final explicite, et rien d'essentiel (atomicité, email optionnel) ne reste implicite.
-
-## Exercice 4 — Expert : rédiger un dossier complet depuis un brief métier
-
-**Énoncé.** Brief du client : *« Nous lançons une plateforme de réservation de créneaux pour salles de sport. Un membre choisit un créneau, réserve s'il reste des places, et peut annuler jusqu'à 2 heures avant. Aux heures de pointe, 500 membres se connectent en même temps ; la réservation doit prendre moins de 2 secondes. Le RGPD s'applique. Les centres veulent pouvoir bloquer les réservations des membres ayant des impayés. »*
-
-Rédigez le **dossier complet** du cas « Réserver un créneau » : identification tabulaire (avec ID, déclencheur, postconditions garanties), scénario nominal en tableau acteur/système, alternatives, exceptions, règles de gestion, spécifications non fonctionnelles **mesurables** et un scénario Gherkin.
-
-**Compétences visées.** Transformer un brief métier en exigences tracées (§11) ; rédiger un dossier au format tabulaire complet (§4) ; rendre les exigences non fonctionnelles mesurables (§9) ; anticiper les exigences implicites de concurrence (§7) ; formaliser les tests d'acceptation en Gherkin (§10).
-
-**Solution (corrigé type).**
-
-**Identification tabulaire :**
-
-| Champ | Contenu |
-|---|---|
-| **ID** | UC-SPORT-001 |
-| **Nom** | Réserver un créneau |
-| **Objectif** | Permettre à un membre de réserver une place dans un créneau |
-| **Acteur principal** | Membre |
-| **Acteurs secondaires** | Responsable de centre (statistiques d'occupation) |
-| **Préconditions** | • Le membre est authentifié (cas inclus « S'authentifier »)<br>• Le planning du centre est publié |
-| **Déclencheur** | Le membre consulte un créneau disponible |
-| **Postconditions garanties** | Le créneau affiche un nombre de places à jour (réservé ou non) |
-| **Postconditions de succès** | Une réservation est créée ; la capacité du créneau est décrémentée |
-| **Version** | 1.0 — [date] |
-
-**Scénario nominal :**
-
-| # | Acteur | Système |
-|---|---|---|
-| 1 | Sélectionne un créneau | — |
-| 2 | — | Vérifie que le membre n'a pas d'impayé [RG-01] |
-| 3 | — | Vérifie qu'il reste des places [RG-02] |
-| 4 | — | Crée la réservation et décrémente la capacité **atomiquement** [RG-03] |
-| 5 | — | Affiche la confirmation avec l'heure limite d'annulation |
-
-**Alternatives** : en (2), membre avec impayés → message « contactez votre centre », fin du cas. En (3), plus de places → le système propose la liste d'attente (variante, hors périmètre v1).
-
-**Exceptions** : en (3) ou (4), contention sur la dernière place (deux membres simultanés) → le système garantit qu'un seul des deux obtient la place [RG-03, verrouillage] ; le perdant reçoit le message « créneau complet ».
-
-**Règles de gestion :**
-
-| ID | Règle | Source |
-|---|---|---|
-| RG-01 | Un membre ayant un impayé en cours ne peut pas réserver | Alternative en (2) — exigence client |
-| RG-02 | Une réservation n'est possible que si la capacité du créneau n'est pas atteinte | Alternative en (3) |
-| RG-03 | Création de réservation et décrément de capacité sont atomiques ; une place ne peut être attribuée qu'à un seul membre | Exception — exigence implicite de concurrence |
-| RG-04 | L'annulation est possible jusqu'à 2 h avant le début du créneau | Cas « Annuler une réservation » (lien) |
-
-**Spécifications non fonctionnelles mesurables :**
-
-| Catégorie | Exigence | Critère |
-|---|---|---|
-| Performance | Temps de réservation | p95 < 2 s (exigence client) ; test de charge 500 utilisateurs simultanés |
-| Concurrence | Pas de sur-réservation | 0 place attribuée au-delà de la capacité, vérifié par test de contention |
-| Conformité | RGPD | Consentement tracé ; droit à l'effacement < 30 jours ; minimisation des données |
-| Disponibilité | Pic d'usage (lundi 12 h) | SLA 99,5 % ; dégradation gracieuse (file d'attente) |
-| Sécurité | Comptes membres | Authentification forte ; données personnelles chiffrées au repos |
-| Auditabilité | Impayés / blocages | Journal des décisions RG-01 (qui, quand, pourquoi) |
-
-**Scénario Gherkin (chemin nominal + contention) :**
-
-```gherkin
-Fonctionnalité: Réserver un créneau
-  En tant que membre du centre
-  Je veux réserver une place dans un créneau
-  Afin de m'assurer d'avoir ma séance
-
-  Contexte:
-    Étant donné un membre authentifié sans impayé
-    Et un créneau "Yoga lundi 12h" d'une capacité de 20 places
-
-  Scénario: Réservation nominale
-    Quand le membre réserve le créneau "Yoga lundi 12h"
-    Alors une réservation est créée
-    Et le créneau affiche 19 places restantes
-    Et la confirmation indique l'heure limite d'annulation
-
-  Scénario: Dernière place, deux membres simultanés [RG-03]
-    Étant donné un créneau "HIIT mardi 18h" d'une capacité de 1 place
-    Quand deux membres réservent ce créneau au même instant
-    Alors exactement un membre obtient la réservation
-    Et l'autre reçoit le message "créneau complet"
-
-  Scénario: Membre avec impayé [RG-01]
-    Étant donné un membre avec un impayé en cours
-    Quand le membre réserve le créneau "Yoga lundi 12h"
-    Alors un message "contactez votre centre" est affiché
-    Et aucune réservation n'est créée
+draft = ("Le chef d'atelier clique sur le bouton rouge « Clôturer ».",
+         "Le système vérifie que le bon est ouvert et le clôt.",
+         "Le bon est clos.")
+fixed = ("Le chef d'atelier demande la clôture du bon WO-2026-014.",
+         "Le système vérifie que le bon est ouvert [RG-05].",
+         "Le système clôt le bon.",
+         "Le système informe le magasin de la clôture.")
+for label, steps in (("Version du stagiaire", draft),
+                     ("Version corrigée", fixed)):
+    count = sum(len(defects(step)) for step in steps)
+    print(f"{label} : {len(steps)} étapes, {count} défaut(s)")
 ```
 
-> **Critères de réussite expert** : chaque exigence du brief trouve une trace dans le dossier (RG-01 ← impayés, NFR performance ← 2 s, RGPD ← conformité, RG-03 ← concurrence implicite) ; aucune exigence non mesurable ; les chemins d'échec ont tous un état final explicite.
+## Exercice 2 — Trier les phrases du chef d'atelier
 
----
+Le chef d'atelier a dicté cinq phrases pour le cas « Sortir une pièce détachée » du magasin.
 
-# Ressources
+1. « Le magasinier enregistre la sortie d'une pièce pour un bon de travail. »
+2. « On ne sort pas plus de pièces qu'il n'y en a en stock. »
+3. « L'écran doit être rapide. »
+4. « Seul un magasinier identifié peut sortir une pièce. »
+5. « Le système affiche le stock restant après la sortie. »
 
-- [UML 2.5 specification — Use Cases (OMG)](https://www.omg.org/spec/UML/2.5.1) — référence formelle
-- A. Cockburn, *Writing Effective Use Cases* (Addison-Wesley) — la référence sur les formats tabulaires et les niveaux de granularité
-- [Cucumber / Gherkin](https://cucumber.io/docs/gherkin/reference/) — scénarios d'acceptation exécutables
-- [Cyrille Bauduin — Rédiger un cas d'utilisation](http://www.uml.fr) — bonnes pratiques en français
-- [OpenMDAO UML use case include/extend](https://en.wikipedia.org/wiki/Use_case) — synthèse des relations entre cas
+Classez chaque phrase : exigence fonctionnelle, règle de gestion ou exigence non fonctionnelle. Rendez mesurable celle qui ne l'est pas. Appliquez la règle de stock à une sortie de 5 joints, quand 12 sont en stock.
+
+**Solution.**
+
+Les phrases 1 et 5 sont des exigences fonctionnelles : des services que le système rend. La phrase 2 est une règle de gestion, déjà vraie sur le papier : RG-04, $q \leq S$, avec $q$ la quantité sortie et $S$ le stock.
+
+Les phrases 3 et 4 sont des exigences non fonctionnelles. La phrase 4 est mesurable : on teste qu'un magasinier non identifié est refusé. La phrase 3 ne l'est pas ; elle devient « le stock restant s'affiche en moins de 2 s ».
+
+Pour 5 joints sur 12, la règle est respectée : $5 \leq 12$. Le stock restant vaut $12 - 5 = 7$ joints.
+
+::: demonstration
+
+**Données.** Cinq phrases ; stock $S = 12$ joints ; quantité demandée $q = 5$ joints.
+
+**On cherche.** La catégorie de chaque phrase, une version mesurable de la phrase 3, puis le stock restant.
+
+**Raisonnement.** Démonstration directe : on applique les définitions du cours à chaque phrase, puis la règle RG-04 aux nombres de l'énoncé.
+
+**Étape 1, les définitions appliquées.** Une exigence fonctionnelle dit **ce que** fait le système ; une exigence non fonctionnelle dit **avec quelle qualité** ; une règle de gestion vaut même sans logiciel.
+
+Les phrases 1 et 5 disent ce que fait le système ; les phrases 3 et 4, avec quelle qualité ; la phrase 2 vaudrait aussi sur un carnet papier.
+
+**Étape 2, la règle de stock.** On applique RG-04, puis on calcule le reste.
+
+:::: calcul Sortie de 5 joints
+- [3] La règle RG-04 s'écrit $q \leq S$ : on compare la quantité demandée au stock.
+- [4] Application numérique : $q = 5$ et $S = 12$, et $5 \leq 12$, donc la sortie est autorisée.
+- [3] Le stock restant est la différence entre le stock et la quantité sortie :
+
+  $$S' = S - q$$
+
+- [4] On remplace par les valeurs de l'énoncé : $S' = 12 - 5 = 7$.
+- [1] Résultat : $S' = 7$ joints.
+
+::::
+
+**Conclusion.** Phrases 1 et 5 : exigences fonctionnelles ; phrase 2 : règle de gestion RG-04 ; phrases 3 et 4 : exigences non fonctionnelles, la phrase 3 devenant « en moins de 2 s ». Après la sortie, il reste 7 joints.
+
+:::
+
+```python run
+STOCK_JOINTS = 12
+REQUESTED_JOINTS = 5
+CATEGORIES = {
+    1: "exigence fonctionnelle",
+    2: "règle de gestion RG-04",
+    3: "exigence non fonctionnelle (moins de 2 s)",
+    4: "exigence non fonctionnelle (sécurité)",
+    5: "exigence fonctionnelle",
+}
+
+
+def rg_04_allows(quantity, stock):
+    """RG-04: never take out more spare parts than the stock holds."""
+    return quantity <= stock
+
+
+for number, category in CATEGORIES.items():
+    print(f"Phrase {number} : {category}")
+if rg_04_allows(REQUESTED_JOINTS, STOCK_JOINTS):
+    remaining = STOCK_JOINTS - REQUESTED_JOINTS
+    print(f"Sortie de {REQUESTED_JOINTS} joints autorisée ;",
+          f"stock restant : {remaining} joints")
+```
+
+## Exercice 3 — Un test par scénario (exercice pivot : des scénarios aux tests d'acceptation)
+
+Le bon `WO-2026-014` a un budget $B = 480$ min et un total $T = 360$ min. Trois demandes arrivent pour le cas CU-01 :
+
+- une demande de 180 min, bon ouvert ;
+- une demande de 120 min, bon ouvert ;
+- une demande de 30 min, après la clôture du bon.
+
+1. Dites quel scénario suit chaque demande : nominal, A2 ou E1.
+2. Démontrez que ces trois scénarios couvrent toutes les demandes possibles, et que la postcondition garantie $T \leq B$ tient dans chacun.
+3. Écrivez les trois tests d'acceptation en Python.
+
+**Solution.**
+
+La demande de 180 min suit A2 : $360 + 180 = 540 > 480$, elle est refusée. Celle de 120 min suit le nominal : $360 + 120 = 480 \leq 480$, le total passe à 480 min. Celle de 30 min suit E1 : le bon est clos.
+
+Toute demande tombe dans l'un des trois cas. Le bon est clos ; ou il est ouvert et la durée tient dans le budget ; ou il est ouvert et elle n'y tient pas. Dans chacun, le total reste au plus égal à 480 min.
+
+Les trois tests d'acceptation suivent le schéma Étant donné, Quand, Alors.
+
+::: demonstration
+
+**Données.** $B = 480$ min ; $T = 360$ min ; demandes $d = 180$, $d = 120$ puis $d = 30$ min, la dernière sur un bon clos.
+
+**On cherche.** Le scénario de chaque demande ; une preuve que $T \leq B$ après toute demande.
+
+**Raisonnement.** Raisonnement par disjonction de cas : le bon est clos, ou il est ouvert avec $T + d \leq B$, ou il est ouvert avec $T + d > B$ ; ces trois cas couvrent toutes les possibilités.
+
+**Étape 1, les trois cas couvrent tout.** Le bon est soit clos, soit ouvert. S'il est ouvert, on a soit $T + d \leq B$, soit $T + d > B$. Il n'existe pas d'autre situation.
+
+**Étape 2, la garantie dans chaque cas.** On suppose $T \leq B$ avant la demande, puis on regarde le total $T'$ après la demande.
+
+:::: calcul Total après la demande, cas par cas
+- [3] Cas 1, bon clos (E1) : RG-03 interdit tout ajout, donc $T' = T$.
+- [4] Or $T \leq B$ avant la demande, donc $T' \leq B$.
+- [3] Cas 2, bon ouvert et $T + d \leq B$ (nominal) : l'intervention est enregistrée, donc $T' = T + d$, et $T + d \leq B$ par la condition du cas.
+- [4] Application numérique pour $d = 120$ min : $T' = 360 + 120 = 480$, et $480 \leq 480$.
+- [3] Cas 3, bon ouvert et $T + d > B$ (A2) : RG-01 refuse l'ajout, donc $T' = T$.
+- [4] Application numérique pour $d = 180$ min : $T + d = 360 + 180 = 540 > 480$, donc $T' = 360 \leq 480$.
+- [1] Résultat : dans les trois cas, $T' \leq B$.
+
+::::
+
+**Étape 3, un test par cas.** Chaque cas est un scénario de la description : un test d'acceptation par cas les vérifie tous les trois.
+
+**Conclusion.** 180 min suit A2 (total 360 min), 120 min suit le nominal (total 480 min), 30 min suit E1 (rien n'est enregistré). La postcondition garantie $T \leq 480$ min tient dans les trois scénarios.
+
+:::
+
+```python run
+BUDGET_MINUTES = 480
+CURRENT_TOTAL = 360
+OVER_BUDGET_REQUEST = 180
+FITTING_REQUEST = 120
+LATE_REQUEST = 30
+
+
+class BudgetExceededError(Exception):
+    """RG-01: total plus duration would exceed the budget."""
+
+
+class WorkOrderClosedError(Exception):
+    """RG-03: a closed work order accepts no intervention."""
+
+
+class WorkOrder:
+    def __init__(self, budget_minutes, total_minutes):
+        self.budget_minutes = budget_minutes
+        self.total_minutes = total_minutes
+        self.closed = False
+
+    def record(self, minutes):
+        if self.closed:
+            raise WorkOrderClosedError("bon clos")
+        if self.total_minutes + minutes > self.budget_minutes:
+            raise BudgetExceededError(f"{minutes} min")
+        self.total_minutes += minutes
+
+
+def given_open_order():
+    return WorkOrder(BUDGET_MINUTES, CURRENT_TOTAL)
+
+
+def refused(order, minutes, error_type):
+    try:
+        order.record(minutes)
+    except error_type:
+        return True
+    return False
+
+
+def test_nominal_fitting_request_is_recorded():
+    order = given_open_order()
+    order.record(FITTING_REQUEST)
+    assert order.total_minutes == BUDGET_MINUTES
+
+
+def test_a2_over_budget_request_is_refused():
+    order = given_open_order()
+    assert refused(order, OVER_BUDGET_REQUEST, BudgetExceededError)
+    assert order.total_minutes == CURRENT_TOTAL
+
+
+def test_e1_closed_order_refuses_any_request():
+    order = given_open_order()
+    order.closed = True
+    assert refused(order, LATE_REQUEST, WorkOrderClosedError)
+    assert order.total_minutes <= BUDGET_MINUTES
+
+
+TESTS = (test_nominal_fitting_request_is_recorded,
+         test_a2_over_budget_request_is_refused,
+         test_e1_closed_order_refuses_any_request)
+for test in TESTS:
+    test()
+print(f"{len(TESTS)} tests réussis : nominal, A2 et E1")
+print(f"Nominal {FITTING_REQUEST} min : total {BUDGET_MINUTES} min")
+print(f"A2 {OVER_BUDGET_REQUEST} min : total {CURRENT_TOTAL} min")
+print(f"E1 {LATE_REQUEST} min : rien n'est enregistré")
+```
+
+# Ce qu'il faut retenir
+
+- Un cas d'utilisation est un service rendu à un acteur ; son nom est un verbe à l'infinitif : « Noter une intervention ».
+
+- Sa description textuelle a trois parties : identification, scénarios, exigences non fonctionnelles.
+
+- Le scénario nominal est numéroté, une action par étape, sans détail d'interface ; il cite les règles de gestion qu'il applique.
+
+- Chaque alternative a une étape de départ et une étape de reprise ; chaque exception a un état final.
+
+- La postcondition garantie reste vraie même en échec :
+
+  - $\boldsymbol{T \leq B}$, ici $\boldsymbol{360 \leq 480}$ min
+
+- Une exigence non fonctionnelle a un seuil mesurable : « en moins de 2 s ».
+
+- Chaque scénario devient au moins un test d'acceptation : Étant donné, Quand, Alors.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / règle | Section |
+|---|---|---|
+| Nommer et situer le cas | identification : identifiant, nom à l'infinitif, acteurs | Règle 1 |
+| Décrire le déroulement normal | scénario nominal numéroté, une action par étape | Règle 2 |
+| Prévoir les variantes et les échecs | alternatives et exceptions, départ et reprise | Règle 3 |
+| Dire l'état avant et après | préconditions, postconditions garantie et de succès | Règle 4 |
+| Isoler la logique du métier | règles de gestion RG-01, RG-02… | Règle 5 |
+| Rendre une qualité vérifiable | exigence non fonctionnelle avec seuil | Règle 5 |
+| Vérifier un scénario | test d'acceptation Étant donné, Quand, Alors | Règle 6 |
+| Relire un scénario | critères de la règle 2, étape par étape | Exercice 1 |
+| Prouver que les tests couvrent tout | disjonction de cas sur les scénarios | Exercice 3 |
+
+# Ressources et liens
+
+- [OMG, *Unified Modeling Language 2.5.1* (décembre 2017), chapitre 18 « Use Cases »](https://www.omg.org/spec/UML/2.5.1)
+- [Alistair Cockburn, *Writing Effective Use Cases* (Addison-Wesley, 2000)](https://www.informit.com/store/writing-effective-use-cases-9780201702255)
+- [Pascal Roques, *`UML 2.5` par la pratique*, 8e édition (Eyrolles)](https://www.eyrolles.com/Livre/9782212125658)
+- [Cucumber, référence du langage Gherkin (Étant donné, Quand, Alors)](https://cucumber.io/docs/gherkin/reference/)
+- [Martin Fowler, *Given When Then*](https://martinfowler.com/bliki/GivenWhenThen.html)
+- [Documentation Python : l'instruction `assert`](https://docs.python.org/fr/3/reference/simple_stmts.html#the-assert-statement)
+- [Documentation Python : `dataclasses`, classes de données](https://docs.python.org/fr/3/library/dataclasses.html)
+- [Ministère de l'Enseignement supérieur, programme national du BUT Informatique (2023)](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/informatique-30855.pdf)

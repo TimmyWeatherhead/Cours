@@ -233,6 +233,11 @@
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "opening": "::: demonstration",
@@ -287,6 +292,11 @@
       "physique/fil-2-mouvement",
       "physique/fil-3-energie-puissance",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "required_levels": [
@@ -329,6 +339,11 @@
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "programme_marker": "> **Programme officiel**",
@@ -501,6 +516,11 @@
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "explanation": {
@@ -525,6 +545,11 @@
         "resistance-des-materiaux/fil-6-elements-finis",
         "conception-industrielle",
         "informatique/conception-logicielle",
+        "informatique/analyse-du-besoin",
+        "informatique/bases-de-donnees",
+        "informatique/design-patterns",
+        "informatique/python",
+        "informatique/uml",
         "informatique/developpement-web"
       ],
       "paragraph_max_words": 60,
@@ -721,6 +746,11 @@
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "language_field": "langue",
@@ -948,6 +978,11 @@
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
       "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
       "informatique/developpement-web"
     ],
     "easy_read_block": {
