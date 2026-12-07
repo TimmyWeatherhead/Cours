@@ -274,7 +274,8 @@
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "conception-industrielle",
       "physique/fil-1-forces-equilibre",
-      "physique/fil-2-mouvement"
+      "physique/fil-2-mouvement",
+      "physique/fil-3-energie-puissance"
     ],
     "required_levels": [
       3,

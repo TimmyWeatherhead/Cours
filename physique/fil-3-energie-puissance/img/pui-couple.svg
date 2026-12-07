@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Tambour de rayon r entraîné en rotation à la vitesse angulaire ω : la force F, tangente au tambour, exerce un couple C = F × r ; la puissance transmise vaut P = C × ω, avec ω en radians par seconde ; ω = 2 π N / 60 si N est en tours par minute</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<circle cx="280" cy="210" r="110" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+<circle cx="280" cy="210" r="10" fill="#1f2937"/>
+<line x1="280.0" y1="210.0" x2="280.0" y2="100.0" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="155.0" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">r</text>
+<line x1="280.0" y1="100.0" x2="430.0" y2="100.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="280.0" cy="100.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="106" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">F</text>
+<path d="M350,340 A150,150 0 0 0 428,240" fill="none" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="320" font-size="20" fill="#059669" text-anchor="middle" font-weight="bold">ω</text>
+<rect x="520" y="80" width="380" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="116" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Couple : C = F × r</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="146" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">(N · m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="190" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Puissance : P = C × ω</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="220" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">(W, avec ω en rad/s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="264" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">ω = 2 π N / 60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="294" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">(N en tr/min)</text>
+</svg>
