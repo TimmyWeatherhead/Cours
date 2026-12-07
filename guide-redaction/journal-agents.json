@@ -36470,6 +36470,18 @@
         "invariants": "492d78d7919c",
         "drawings": "8b73e213d935"
       }
+    ],
+    "physique/fil-4-matiere-contrainte/pression-fluides.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins lus sur la planche rendue : valeurs conformes au texte et aux calculs (1 963,5 et 1 649,3 mm² ; 1 178 N à 6 bar, F = 196,35 × p ; 7 bar absolus pour 6 relatifs ; couvercle 31 415,9 mm² et 18 850 N ; 56,4 mm et 1 870 N pour Ø 63 ; rentrée 990 et 1 682 N, marges 0,9 et 71 %) ; étiquettes et flèches du vérin, du couvercle et du chariot déplacées pour ne plus se chevaucher ni sortir du cadre.",
+        "fingerprint": "7fc9c2406a14",
+        "invariants": "74993fdd1420",
+        "drawings": "8fa3d3f20247"
+      }
     ]
   }
 }
