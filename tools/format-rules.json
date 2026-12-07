@@ -16,7 +16,8 @@
   "maths": {
     "subject_folders": [
       "mathematiques",
-      "physique"
+      "physique",
+      "resistance-des-materiaux"
     ],
     "chapter_folder_prefix": "fil-",
     "sections": [
@@ -35,7 +36,10 @@
       "seconde": "debutant",
       "premiere": "intermediaire",
       "terminale": "intermediaire",
-      "but-gmp": "avance"
+      "but-gmp": "avance",
+      "licence": "avance",
+      "master": "expert",
+      "ingenieur": "expert"
     },
     "exercises_sentence": "Mettez en pratique. Essayez chaque exercice avant de regarder la solution.",
     "trap_titles": [
@@ -46,7 +50,8 @@
     "cheat_sheet_header": "| Ce que je veux faire | Outil / formule | Section |",
     "directory_links": {
       "mathematiques": "[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)",
-      "physique": "[Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)"
+      "physique": "[Annuaire des sites de physique (cours, exercices, annales)](../parcours/ressources.md)",
+      "resistance-des-materiaux": "[Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)"
     },
     "section_keys": [
       "representation",
@@ -135,6 +140,18 @@
         "BAC+1",
         "BAC+2",
         "BAC+3"
+      ],
+      "licence": [
+        "BAC+3"
+      ],
+      "master": [
+        "BAC+4",
+        "BAC+5"
+      ],
+      "ingenieur": [
+        "BAC+3",
+        "BAC+4",
+        "BAC+5"
       ]
     },
     "glossary_file": "glossaire.md",
@@ -203,7 +220,11 @@
       "mathematiques/fil-1-linearite",
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif", "conception-industrielle"
+      "mathematiques/fil-7-dimensionnel",
+      "management-de-projet/fil-4-pilotage",
+      "management-de-projet/fil-1-predictif",
+      "resistance-des-materiaux/fil-1-bases",
+      "conception-industrielle"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -216,19 +237,35 @@
     "step": "^- \\[(\\d+)\\](?:\\s+(.*))?$",
     "continuation_indent": 2,
     "levels": [
-      { "rank": 1, "name": "Résultat seul" },
-      { "rank": 2, "name": "Étapes clés" },
-      { "rank": 3, "name": "Détaillé" },
-      { "rank": 4, "name": "Toutes les étapes" }
+      {
+        "rank": 1,
+        "name": "Résultat seul"
+      },
+      {
+        "rank": 2,
+        "name": "Étapes clés"
+      },
+      {
+        "rank": 3,
+        "name": "Détaillé"
+      },
+      {
+        "rank": 4,
+        "name": "Toutes les étapes"
+      }
     ],
     "result_level": 1,
-    "required_levels": [1, 4]
+    "required_levels": [
+      1,
+      4
+    ]
   },
   "function_demonstrations": {
     "$comment": "Règle de Timmy (2026-12-06 21:59) : « toute la démonstration des fonctions doivent être détaillées pas à pas dans les cours et les exercices ». Une démonstration « ::: demonstration » qui parle d'une fonction (un motif de « patterns ») contient un bloc « :::: calcul » avec des étapes aux niveaux de « required_levels ». Contrôle bloquant (code demo-fonction) dans les dossiers de « folders » : un fil y entre quand il a été repris ; `python3 tools/function_demonstrations.py` liste les cours qui restent à reprendre dans les dossiers des démonstrations.",
     "folders": [
       "management-de-projet/fil-1-predictif",
       "management-de-projet/fil-4-pilotage",
+      "resistance-des-materiaux/fil-1-bases",
       "conception-industrielle"
     ],
     "required_levels": [
@@ -259,7 +296,10 @@
       "mathematiques/fil-2-geometrie-vecteurs",
       "mathematiques/fil-6-graphes-reseaux",
       "mathematiques/fil-7-dimensionnel",
-      "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif", "conception-industrielle"
+      "management-de-projet/fil-4-pilotage",
+      "management-de-projet/fil-1-predictif",
+      "resistance-des-materiaux/fil-1-bases",
+      "conception-industrielle"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -281,13 +321,25 @@
         "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
       ],
       "BAC+1": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)"
       ],
       "BAC+2": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)"
       ],
       "BAC+3": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+        "Licence Mécanique, fiche nationale RNCP38977 (France compétences)",
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+      ],
+      "BAC+4": [
+        "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
+        "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
+      ],
+      "BAC+5": [
+        "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
         "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
       ]
     },
@@ -390,27 +442,74 @@
       "Démonstration par l'absurde",
       "Raisonnement par disjonction de cas"
     ],
-    "reasoning_folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif", "conception-industrielle"],
+    "reasoning_folders": [
+      "mathematiques/fil-3-trigonometrie",
+      "mathematiques/fil-4-statistiques",
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
+      "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel",
+      "management-de-projet/fil-4-pilotage",
+      "management-de-projet/fil-1-predictif",
+      "resistance-des-materiaux/fil-1-bases",
+      "conception-industrielle"
+    ],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
       "folders": [
-        "mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs",
+        "mathematiques/fil-1-linearite",
+        "mathematiques/fil-2-geometrie-vecteurs",
         "mathematiques/fil-3-trigonometrie",
         "mathematiques/fil-4-statistiques",
         "mathematiques/fil-5-algorithmique",
         "mathematiques/fil-6-graphes-reseaux",
-      "mathematiques/fil-7-dimensionnel", "management-de-projet/fil-4-pilotage", "management-de-projet/fil-1-predictif", "conception-industrielle"
+        "mathematiques/fil-7-dimensionnel",
+        "management-de-projet/fil-4-pilotage",
+        "management-de-projet/fil-1-predictif",
+        "resistance-des-materiaux/fil-1-bases",
+      "conception-industrielle"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
       "literal": {
         "$comment": "Calcul littéral (demande de Timmy) : les puces « Méthode » et « Résultat » écrivent le calcul avec les symboles, dans une formule $…$ ou $$…$$ qui contient une relation (=, ≈, <…), pas en phrases.",
-        "labels": ["Méthode", "Résultat"],
-        "relations": ["=", "\\approx", "\\simeq", "<", ">", "\\leq", "\\geq", "\\leqslant", "\\geqslant", "\\le ", "\\ge ", "\\neq", "\\in", "\\Leftrightarrow", "\\iff", "\\to"]
+        "labels": [
+          "Méthode",
+          "Résultat"
+        ],
+        "relations": [
+          "=",
+          "\\approx",
+          "\\simeq",
+          "<",
+          ">",
+          "\\leq",
+          "\\geq",
+          "\\leqslant",
+          "\\geqslant",
+          "\\le ",
+          "\\ge ",
+          "\\neq",
+          "\\in",
+          "\\Leftrightarrow",
+          "\\iff",
+          "\\to"
+        ]
       },
       "steps": {
         "$comment": "Étapes justifiées (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : dans une démonstration, une transformation par formule, chacune annoncée par une courte phrase ; pas de flèche d'implication qui saute des étapes.",
-        "implications": ["\\Longrightarrow", "\\Rightarrow", "\\implies", "\\iff", "\\Leftrightarrow", "\\Longleftrightarrow", "⟹", "⇒", "⇔"]
+        "implications": [
+          "\\Longrightarrow",
+          "\\Rightarrow",
+          "\\implies",
+          "\\iff",
+          "\\Leftrightarrow",
+          "\\Longleftrightarrow",
+          "⟹",
+          "⇒",
+          "⇔"
+        ]
       },
       "header_quotes": [
         "> **Fil rouge",
@@ -445,7 +544,23 @@
   "official_sources": {
     "$comment": "Agent des sources officielles (demande de Timmy, 2026-12-06) : registre des textes officiels cités par les cours (État français, Union européenne et zone euro, ONU). Le programme de la ligne « Programme officiel » doit être un texte du registre qui s'applique aujourd'hui ; un lien dont le texte nomme un texte officiel doit pointer vers un domaine officiel du registre ; le registre est revérifié au plus tard tous les « max_age_days » jours (voir official-sources.json). Relevé hebdomadaire : tools/check_sources.py.",
     "registry": "official-sources.json",
-    "official_markers": ["BO", "Bulletin officiel", "Journal officiel", "JORF", "Légifrance", "arrêté", "décret", "Loi n°", "ordonnance", "circulaire", "règlement (UE)", "directive (UE)", "RNCP", "PPN", "programme officiel"]
+    "official_markers": [
+      "BO",
+      "Bulletin officiel",
+      "Journal officiel",
+      "JORF",
+      "Légifrance",
+      "arrêté",
+      "décret",
+      "Loi n°",
+      "ordonnance",
+      "circulaire",
+      "règlement (UE)",
+      "directive (UE)",
+      "RNCP",
+      "PPN",
+      "programme officiel"
+    ]
   },
   "agents": {
     "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
@@ -1071,8 +1186,10 @@
     "$comment": "Agent schémas (tools/figure_reading/, agent « schemas » de tools/agents.json) : chaque dessin des cours de ces dossiers est lu comme une image. Contrôle automatique : étiquette hors du cadre, étiquettes qui se recouvrent (avertissement), coquille dans le titre ou une étiquette (vocabulaire du guide, virgule décimale, usage du français), valeur décimale annoncée par le texte de l'image (« ![…] ») et absente du dessin (avertissement). Lecture par image : planche du cours (python3 tools/check_figures.py <cours> --sheet <page.html>) rendue par un navigateur puis lue par l'agent. La largeur d'une étiquette est estimée à char_width × taille × nombre de caractères ; sa hauteur à ascent × taille au-dessus de la ligne et descent × taille en dessous.",
     "folders": [
       "mathematiques",
-      "physique"
-    , "conception-industrielle"],
+      "physique",
+      "resistance-des-materiaux",
+      "conception-industrielle"
+    ],
     "reading": {
       "metrics": "figure_reading/font-metrics.json",
       "char_width": 0.55,
