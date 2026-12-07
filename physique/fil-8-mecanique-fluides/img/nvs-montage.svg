@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La presse hydraulique : vérin de Ø 100 mm sous 120 bar, qui tient 94,2 kN ; vanne fermée, l'huile fuit de la chambre haute vers la chambre basse par le jeu radial entre piston et cylindre, de 20 µm, sur une longueur de guidage de 30 mm ; huile de viscosité 0,040 Pa·s à 40 °C ; la presse descend lentement : c'est la dérive</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="200" y="60" width="20" height="300" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<rect x="420" y="60" width="20" height="300" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<rect x="220" y="60" width="200" height="110" fill="#fde68a" fill-opacity="0.8"/>
+<rect x="220" y="230" width="200" height="130" fill="#fde68a" fill-opacity="0.4"/>
+<rect x="223" y="170" width="194" height="60" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<rect x="292.0" y="230" width="56" height="170" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="120" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">p = 120 bar</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="205" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">piston Ø 100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="300" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">p ≈ 0</text>
+<path d="M418.5,150 L418.5,250" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="418.5" y1="200.0" x2="418.5" y2="250.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="450.0" y1="200.0" x2="560.0" y2="200.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="196" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">jeu radial h = 20 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="218" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">longueur L = 30 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="392" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">force tenue : 94,2 kN</text>
+<rect x="600" y="260" width="290" height="120" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="292" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">huile VG 46 à 40 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 0,040 Pa·s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="348" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">vanne fermée : la presse dérive</text>
+</svg>

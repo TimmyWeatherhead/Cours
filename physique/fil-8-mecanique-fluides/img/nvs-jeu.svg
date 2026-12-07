@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Fuite par un jeu étroit : entre deux parois fixes séparées de h, sous une différence de pression Δp sur une longueur L, l'huile s'écoule en régime laminaire avec un profil parabolique ; le débit par mètre de largeur vaut h³ Δp / (12 μ L) ; pour un jeu annulaire de diamètre D, la largeur est π D ; le débit varie comme le cube du jeu : doubler le jeu multiplie la fuite par 8</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="120" y="80" width="440" height="70" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="120" y="250" width="440" height="70" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="120" y="150" width="440" height="100" fill="#fde68a" fill-opacity="0.55"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="120" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">piston</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="292" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cylindre</text>
+<line x1="260.0" y1="170.0" x2="349.6" y2="170.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="260.0" y1="190.0" x2="394.4" y2="190.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="260.0" y1="210.0" x2="394.4" y2="210.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="260.0" y1="230.0" x2="349.6" y2="230.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<path d="M260.0,150.0 L286.6,155.0 L310.4,160.0 L331.4,165.0 L349.6,170.0 L365.0,175.0 L377.6,180.0 L387.4,185.0 L394.4,190.0 L398.6,195.0 L400.0,200.0 L398.6,205.0 L394.4,210.0 L387.4,215.0 L377.6,220.0 L365.0,225.0 L349.6,230.0 L331.4,235.0 L310.4,240.0 L286.6,245.0 L260.0,250.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="260.0" y1="150.0" x2="260.0" y2="250.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="190.0" font-size="16" fill="#dc2626" text-anchor="end" font-weight="bold">p₁</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="214.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">haute</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="190.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">p₂</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="214.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">basse</text>
+<line x1="530.0" y1="150.0" x2="530.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522" y="205.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">h</text>
+<line x1="120.0" y1="360.0" x2="560.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L</text>
+<rect x="640" y="100" width="250" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="136" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">q = h³ Δp / (12 μ L)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="162" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">par mètre de largeur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="204" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">jeu annulaire :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Q = π D h³ Δp / (12 μ L)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="270" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">h × 2 : fuite × 8</text>
+</svg>
