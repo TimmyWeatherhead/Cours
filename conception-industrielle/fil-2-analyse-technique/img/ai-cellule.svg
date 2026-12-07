@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+  <title>Cellule robotisée de palettisation vue de dessus, à l'échelle (barre de 1 m) : le convoyeur d'accumulation (bleu) amène les cartons jusqu'à la butée ; le robot à 4 axes (violet) atteint 2,4 m autour de son axe (cercle violet) et dépose les cartons sur le poste gauche ou le poste droit (vert), deux palettes EUR de 1 200 × 800 mm ; le magasin de palettes vides (brun) ; la table de sortie (orange) mène les palettes pleines vers la filmeuse ; l'enceinte grillagée (rouge), les barrières immatérielles et le portillon protègent les personnes ; l'automate et le pupitre (cyan) sont hors de l'enceinte.</title>
+  <rect x="5" y="5" width="990" height="650" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="500.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">La cellule robotisée vue comme un système de constituants</text>
+  <rect x="260.0" y="110.0" width="480.0" height="436.0" rx="0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="752.0" y="124.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="start">enceinte grillagée</text>
+  <text x="752.0" y="141.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="start">(2 m de haut)</text>
+  <circle cx="500" cy="330" r="192.0" fill="#7c3aed" opacity="0.05"/>
+  <circle cx="500.0" cy="330.0" r="192.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+  <line x1="500.0" y1="330.0" x2="666.3" y2="426.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="592.6" y="402.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="start">rayon 2,4 m</text>
+  <rect x="480.0" y="58" width="40.0" height="192.0" rx="2" fill="#2563eb" opacity="0.18"/>
+  <rect x="480.0" y="58" width="40.0" height="192.0" rx="2" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <rect x="488.0" y="66" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="488.0" y="108" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="488.0" y="150" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="488.0" y="192" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <line x1="476.0" y1="250.0" x2="524.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+  <text x="468.0" y="80.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">convoyeur</text>
+  <text x="468.0" y="97.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">d'accumulation</text>
+  <text x="532.0" y="254.0" font-family="Arial, sans-serif" font-size="13" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#1f2937" text-anchor="start">butée et capteur</text>
+  <circle cx="500.0" cy="330.0" r="32.0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="500.0" y="328.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">robot</text>
+  <text x="500.0" y="344.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed" text-anchor="middle">4 axes</text>
+  <rect x="348.0" y="282.0" width="64.0" height="96.0" rx="2" fill="#059669" opacity="0.18"/>
+  <rect x="348.0" y="282.0" width="64.0" height="96.0" rx="2" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="380.0" y="274.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="middle">poste gauche</text>
+  <text x="380.0" y="334.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">palette</text>
+  <text x="380.0" y="350.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">EUR</text>
+  <line x1="340.0" y1="546.0" x2="420.0" y2="546.0" stroke="#ea580c" stroke-width="5"/>
+  <line x1="380.0" y1="382.0" x2="380.0" y2="576.0" stroke="#059669" stroke-width="2"/>
+  <polygon points="380.0,576.0 376.5,567.7 383.5,567.7" fill="#059669"/>
+  <rect x="588.0" y="282.0" width="64.0" height="96.0" rx="2" fill="#059669" opacity="0.18"/>
+  <rect x="588.0" y="282.0" width="64.0" height="96.0" rx="2" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="620.0" y="274.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="middle">poste droit</text>
+  <text x="620.0" y="334.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">palette</text>
+  <text x="620.0" y="350.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">EUR</text>
+  <line x1="580.0" y1="546.0" x2="660.0" y2="546.0" stroke="#ea580c" stroke-width="5"/>
+  <line x1="620.0" y1="382.0" x2="620.0" y2="576.0" stroke="#059669" stroke-width="2"/>
+  <polygon points="620.0,576.0 616.5,567.7 623.5,567.7" fill="#059669"/>
+  <text x="500.0" y="536.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">barrières immatérielles (traits orange)</text>
+  <rect x="588.0" y="122.0" width="64.0" height="72.0" rx="2" fill="#b45309" opacity="0.18"/>
+  <rect x="588.0" y="122.0" width="64.0" height="72.0" rx="2" fill="none" stroke="#b45309" stroke-width="2"/>
+  <text x="620.0" y="152.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#b45309" text-anchor="middle">magasin</text>
+  <text x="620.0" y="167.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#b45309" text-anchor="middle">palettes</text>
+  <text x="620.0" y="182.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#b45309" text-anchor="middle">vides</text>
+  <rect x="340.0" y="580.0" width="392.0" height="36.0" rx="2" fill="#ea580c" opacity="0.18"/>
+  <rect x="340.0" y="580.0" width="392.0" height="36.0" rx="2" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="536.0" y="603.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">table de sortie à rouleaux</text>
+  <line x1="732.0" y1="598.0" x2="788.0" y2="598.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="788.0,598.0 778.8,601.9 778.8,594.1" fill="#ea580c"/>
+  <rect x="792.0" y="568.0" width="88.0" height="64.0" rx="4" fill="#6b7280" opacity="0.15"/>
+  <rect x="792.0" y="568.0" width="88.0" height="64.0" rx="4" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="836.0" y="603.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">filmeuse</text>
+  <line x1="740.0" y1="258.0" x2="740.0" y2="322.0" stroke="#1f2937" stroke-width="6"/>
+  <text x="752.0" y="282.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="start">portillon de</text>
+  <text x="752.0" y="297.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="start">maintenance</text>
+  <text x="752.0" y="312.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="start">(interrupteur</text>
+  <text x="752.0" y="327.0" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="start">de sécurité)</text>
+  <rect x="40" y="230" width="170" height="70" rx="8" fill="#0891b2" opacity="0.12"/>
+  <rect x="40" y="230" width="170" height="70" rx="8" fill="none" stroke="#0891b2" stroke-width="2"/>
+  <text x="125.0" y="258.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0891b2" text-anchor="middle">automate (API)</text>
+  <text x="125.0" y="274.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0891b2" text-anchor="middle">+ automate de sécurité</text>
+  <rect x="40" y="330" width="170" height="70" rx="8" fill="#0891b2" opacity="0.12"/>
+  <rect x="40" y="330" width="170" height="70" rx="8" fill="none" stroke="#0891b2" stroke-width="2"/>
+  <text x="125.0" y="358.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0891b2" text-anchor="middle">pupitre opérateur</text>
+  <text x="125.0" y="374.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0891b2" text-anchor="middle">+ arrêt d'urgence</text>
+  <line x1="40.0" y1="600.0" x2="120.0" y2="600.0" stroke="#1f2937" stroke-width="3"/>
+  <line x1="40.0" y1="594.0" x2="40.0" y2="606.0" stroke="#1f2937" stroke-width="2"/>
+  <line x1="120.0" y1="594.0" x2="120.0" y2="606.0" stroke="#1f2937" stroke-width="2"/>
+  <text x="80.0" y="625.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">1 m</text>
+</svg>
