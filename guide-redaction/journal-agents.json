@@ -36578,6 +36578,18 @@
         "invariants": "b6a4e3c8c76d",
         "drawings": "098c7e0fea61"
       }
+    ],
+    "physique/fil-6-thermique/chaleur-transferts.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus à l'écran : trois modes (conduction vers le bâti, convection montante, rayonnement vers le mur) ; réservoir entrée/sortie/niveau ; paroi 0,02 m², 10 mm, 10 °C : acier 1 000 W, laine de roche 0,8 W ; équilibre broche 250 W = 7,5 (θ − 20) à 53,3 °C ; moteur 589 W, hS 16, mc 20 700, τ 1 294 s, 43,3 °C à τ et 55,0 °C à 3τ, équilibre 56,8 ; armoire 31 et 26 °C ; huile 80→40 °C en 26,7 min, 40 MJ ; montage broche roulements/air/eau ; broche air 53,3 °C τ 736 s, eau 23,3 °C τ 73,6 s, bande 1,39 °C. Étiquettes déplacées (bâti, rayonnement, arbre, bande verte) et valeurs ajoutées (36,8 ; 0,02 m²).",
+        "fingerprint": "4795ccf54986",
+        "invariants": "783b8e369617",
+        "drawings": "e0fcde964a6e"
+      }
     ]
   }
 }
