@@ -9,7 +9,7 @@ resume: Vue de très près, une surface usinée est un relief de sillons et de c
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (état de surface, rugosimètre) et R2.04 « Mathématiques appliquées et outils scientifiques » (intégrale, valeur moyenne d'une fonction) ; la valeur moyenne d'une fonction est au programme de spécialité de terminale
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (état de surface, rugosimètre) et R2.04 « Mathématiques appliquées et outils scientifiques » (intégrale, valeur moyenne d'une fonction) ; la valeur moyenne d'une fonction est au programme de spécialité de terminale
 
 # Ce que la notion représente
 

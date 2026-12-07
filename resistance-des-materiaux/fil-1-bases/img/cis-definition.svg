@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cisaillement d'une barre entre deux lames : la mâchoire fixe pousse vers le haut et la lame mobile vers le bas, deux forces F opposées très proches ; la section S entre les deux glisse : le torseur de cohésion s'y réduit à l'effort tranchant T = F</title>
+<rect x="1" y="1" width="758" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80.0" y="160.0" width="600.0" height="44.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="188.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">barre</text>
+<rect x="80.0" y="204.0" width="280.0" height="70.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="82.0" y="206.0" width="276.0" height="66.0" fill="url(#hatch)" stroke="none"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="300.0" font-size="15" fill="#1f2937" text-anchor="middle">mâchoire fixe</text>
+<rect x="366.0" y="70.0" width="110.0" height="90.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="421.0" y="60.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">lame mobile</text>
+<line x1="372.0" y1="100.0" x2="372.0" y2="156.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.0" y="125.0" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<line x1="354.0" y1="270.0" x2="354.0" y2="208.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="336.0" y="250.0" font-size="18" fill="#7c3aed" text-anchor="end" font-weight="bold">F</text>
+<line x1="363.0" y1="140.0" x2="363.0" y2="226.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="240.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">section cisaillée S</text>
+<line x1="518.0" y1="236.0" x2="368.0" y2="196.0" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="354.0" y1="272.0" x2="354.0" y2="300.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="372.0" y1="160.0" x2="372.0" y2="300.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="355.0" y1="294.0" x2="371.0" y2="294.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.0" y="299.0" font-size="14" fill="#1f2937" text-anchor="start">écart très petit</text>
+<rect x="560.0" y="60.0" width="180.0" height="80.0" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="86.0" font-size="14" fill="#1f2937" text-anchor="middle">dans la section S :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="108.0" font-size="14" fill="#1f2937" text-anchor="middle">N = 0 ; M ≈ 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="130.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">T = F</text>
+</svg>

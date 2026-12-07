@@ -171,12 +171,48 @@
       "citation": "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021)",
       "authority": "france",
       "url": "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special4/ESRS2114777A.htm",
-      "status": "en vigueur",
+      "status": "remplacé",
       "applies_from": "2021-09-01",
+      "applies_until": "2022-08-31",
+      "replaced_by": "but-gmp-2022",
+      "verified": "2026-12-07",
+      "note": "Arrêté du 27 mai 2021 (JORF n° 133 du 10 juin 2021, NOR ESRS2114777A), annexe 10 Génie mécanique et productique, 1re année. Revérifié le 6 décembre 2026 sur Légifrance (JORFTEXT000043630576) : l'arrêté est abrogé à compter de la rentrée 2022-2023 pour les étudiants entrant en IUT, par le I de l'article 4 de l'arrêté du 15 avril 2022 (BO spécial n° 4 du 26 mai 2022), dont l'article 3 applique le nouveau programme dès la rentrée 2022 aux étudiants entrant en 1re et 2e années. Le programme de 1re année est donc remplacé par l'annexe 10 de l'arrêté du 15 avril 2022, qui reprend R2.02 « Dimensionnement des structures » au semestre 2 (au semestre 1, « Science des matériaux » y est R1.02). Passé en « remplacé » le 7 décembre 2026 : tous les cours citent désormais but-gmp-2022 ; numérotation du S1 vérifiée sur l'annexe 10 de 2022 (R1.03 Mathématiques, R1.07 Métrologie)."
+    },
+    {
+      "id": "but-gmp-2022",
+      "citation": "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+      "authority": "france",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/bo/22/Special4/ESRS2211617A.htm",
+      "status": "en vigueur",
+      "applies_from": "2022-09-01",
       "applies_until": null,
       "replaced_by": null,
       "verified": "2026-12-06",
-      "note": "Première année ; les deuxième et troisième années sont au BO spécial n° 4 du 26 mai 2022."
+      "note": "Arrêté du 15 avril 2022 (JORF n° 95 du 23 avril 2022, NOR ESRS2211617A, Légifrance JORFTEXT000045638999), annexe 10 Génie mécanique et productique : les trois années (semestres 1 à 6), avec R2.02 « Dimensionnement des structures » au semestre 2, puis R3.02, R4.02, R5.02 et R6.01 « Dimensionnement des Structures » dans les cinq parcours. Article 3 : 1re et 2e années à la rentrée 2022, 3e année à la rentrée 2023 ; article 4 : abroge l'arrêté du 27 mai 2021 (BO spécial n° 4 du 17 juin 2021) à la rentrée 2022. Version en vigueur au 6 décembre 2026 sur Légifrance : modifié par l'arrêté du 15 février 2023 (article 2) et l'arrêté du 8 août 2023 (NOR ESRS2321085A, remplace les annexes 5, 15 et 16, pas l'annexe 10 GMP)."
+    },
+    {
+      "id": "licence-mecanique-rncp38977",
+      "citation": "Licence Mécanique, fiche nationale RNCP38977 (France compétences)",
+      "authority": "france",
+      "url": "https://www.francecompetences.fr/recherche/rncp/38977/",
+      "status": "en vigueur",
+      "applies_from": null,
+      "applies_until": "2029-06-30",
+      "replaced_by": null,
+      "verified": "2026-12-06",
+      "note": "Fiche active, échéance de l'enregistrement le 30-06-2029 ; remplace la fiche RNCP24535 (inactive). Bloc BC06 « Utiliser des concepts théoriques pour résoudre des problèmes d'ingénierie mécanique en industrie ou en bureau d'études ». Revérifié le 6 décembre 2026 sur France compétences : fiche active, sept blocs BC01 à BC07."
+    },
+    {
+      "id": "master-mecanique-rncp38682",
+      "citation": "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
+      "authority": "france",
+      "url": "https://www.francecompetences.fr/recherche/rncp/38682/",
+      "status": "en vigueur",
+      "applies_from": null,
+      "applies_until": "2029-04-30",
+      "replaced_by": null,
+      "verified": "2026-12-06",
+      "note": "Fiche active, échéance de l'enregistrement le 30-04-2029 ; remplace la fiche RNCP34069 (inactive). Bloc BC05 « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux de mécanique ». Revérifié le 6 décembre 2026 sur France compétences : fiche active, dernière délivrance possible le 30-04-2032, sept blocs BC01 à BC07."
     },
     {
       "id": "dut-gmp-2010",
@@ -186,7 +222,7 @@
       "status": "remplacé",
       "applies_from": "2010-09-01",
       "applies_until": "2021-08-31",
-      "replaced_by": "but-gmp-2021",
+      "replaced_by": "but-gmp-2022",
       "verified": "2026-12-06",
       "note": "Le BUT remplace le DUT à la rentrée 2021. Les fiches F111, F211… restent un repère historique, citées après le programme du BUT."
     },

@@ -9,7 +9,7 @@ resume: Le diagramme FAST relie une fonction de service aux fonctions techniques
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN 12973 (management par la valeur) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [De la fonction de service à la fonction technique](analyse-fonctionnelle-interne.md) · **Sert à** : [SADT (Structured Analysis and Design Technique) et IDEF0 (Integration Definition for Function Modeling)](sadt-idef0.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » et niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources « Ingénierie de construction mécanique » des semestres 1 et 2 (R1.04 et R2.05 dans la numérotation du BO du 26 mai 2022) ; référentiel du métier : NF EN 12973 et NF EN 1325
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » et niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources « Ingénierie de construction mécanique » R1.04 et R2.05 (semestres 1 et 2) ; référentiel du métier : NF EN 12973 et NF EN 1325
 
 # Ce que la méthode représente
 

@@ -9,7 +9,7 @@ resume: L'hybride structuré qui couvre la majorité des grandes organisations �
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMI Pulse of the Profession (l'hybride gagne) + State of Agile** · **Vient de** : [EVM — valeur acquise](evm.md), [Portefeuille de projets](portefeuille.md), [Scrum](../fil-2-agilite/scrum.md), [PRINCE2](../fil-1-predictif/prince2.md) · **Sert à** : c'est le dernier maillon du fil — au-delà, la pratique du terrain
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiels du métier : PMBOK Guide 8e édition (PMI, 2025) et Guide Scrum (2020)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiels du métier : PMBOK Guide 8e édition (PMI, 2025) et Guide Scrum (2020)
 
 # Ce que la méthode représente
 

@@ -9,7 +9,7 @@ resume: Combien produire de chaque pièce quand les heures machine et la matièr
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md) · [algèbre linéaire, systèmes (F212)](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2) · [second degré, sommet d'une parabole](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [gestion des stocks, quantité de Wilson](gestion-stocks-wilson.md), plan de production, chargement des machines, affectation des ressources
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques (systèmes linéaires, inéquations) au service de la ressource R2.09 « Organisation et pilotage industriel » (plan de production, charge des machines) · les inéquations du premier degré et les systèmes de deux équations sont vus en seconde (BO n° 14 du 2 avril 2026) ; l'optimisation linéaire est un approfondissement
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques (systèmes linéaires, inéquations) au service de la ressource R2.09 « Organisation et pilotage industriel » (plan de production, charge des machines) · les inéquations du premier degré et les systèmes de deux équations sont vus en seconde (BO n° 14 du 2 avril 2026) ; l'optimisation linéaire est un approfondissement
 
 # Ce que la notion représente
 

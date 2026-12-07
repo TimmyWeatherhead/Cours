@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poutre sur deux appuis : articulation en A (x = 0), appui simple en B (x = 4 m), charge de 10 kN vers le bas en C, au milieu (x = 2 m)</title>
+<rect x="1" y="1" width="758" height="268" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="120.0" y="121.0" width="520.0" height="18.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="120.0,139.0 104.6,161.0 135.4,161.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="120.0" cy="139.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="98.0" y="161.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="98.0" y1="161.0" x2="142.0" y2="161.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="640.0,139.0 624.6,156.6 655.4,156.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="640.0" cy="139.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="632.3" cy="161.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="647.7" cy="161.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="618.0" y="166.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="618.0" y1="166.6" x2="662.0" y2="166.6" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="380.0" y1="40.0" x2="380.0" y2="119.0" stroke="#ea580c" stroke-width="3.0" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394.0" y="62.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">10 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="364.0" y="112.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<line x1="120.0" y1="175.0" x2="120.0" y2="221.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="380.0" y1="175.0" x2="380.0" y2="221.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="121.0" y1="215.0" x2="379.0" y2="215.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="208.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="380.0" y1="142.0" x2="380.0" y2="221.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="640.0" y1="142.0" x2="640.0" y2="221.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="381.0" y1="215.0" x2="639.0" y2="215.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="208.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="680.0" y1="250.0" x2="720.0" y2="250.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="680.0" y1="250.0" x2="680.0" y2="212.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="255.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="202.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+</svg>

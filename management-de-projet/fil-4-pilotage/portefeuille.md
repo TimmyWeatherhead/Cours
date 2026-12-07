@@ -9,7 +9,7 @@ resume: Au niveau du portefeuille, la ressource rare n'est plus le budget mais l
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : Standard for Portfolio Management (PMI)** · **Vient de** : [EVM — valeur acquise](evm.md) · [Risques et incertitudes](risques.md) · **Sert à** : [Approches hybrides](hybrides.md) · [OKR et pilotage stratégique](okr.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressource R4.07 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R4.MPI.12 « Management » ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025) et ISO 21502:2020
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R4.07 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R4.MPI.12 « Management » ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025) et ISO 21502:2020
 
 # Ce que la méthode représente
 

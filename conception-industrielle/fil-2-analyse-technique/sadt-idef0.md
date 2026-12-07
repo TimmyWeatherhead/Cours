@@ -9,7 +9,7 @@ resume: Le FAST dit par quelles solutions la cellule réalise ses fonctions ; la
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : méthode SADT (Structured Analysis and Design Technique) et sa forme normalisée IDEF0 (Integration Definition for Function Modeling), norme `IEEE Std 1320.1-1998` de l'Institute of Electrical and Electronics Engineers (IEEE)** · **Vient de** : [Le diagramme FAST](diagramme-fast.md), méthode Function Analysis System Technique (FAST) · **Sert à** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Développer », niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources R3.05 et R4.05 « Ingénierie de construction mécanique » ; référentiel du métier : modèle IDEF0, norme `IEEE Std 1320.1-1998`
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources R3.05 et R4.05 « Ingénierie de construction mécanique » ; référentiel du métier : modèle IDEF0, norme `IEEE Std 1320.1-1998`
 
 # Ce que la méthode représente
 

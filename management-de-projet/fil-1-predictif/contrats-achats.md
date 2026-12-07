@@ -9,7 +9,7 @@ resume: Forfait, régie ou forfait plafonné : le contrat décide qui paie l'imp
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK Guide (PMI) — domaine « ressources », achats** · **Vient de** : [Parties prenantes](parties-prenantes.md), [PMBOK et domaines de pratique](pmbok.md), [Estimation](../fil-4-pilotage/estimation.md) · **Sert à** : dernier maillon du fil 1 — le fil se referme ici et ouvre sur le pilotage par la valeur (fil 4)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (relations clients et fournisseurs) ; textes officiels : Code de la commande publique (2019) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (relations clients et fournisseurs) ; textes officiels : Code de la commande publique (2019) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025)
 
 # Ce que la méthode représente
 
