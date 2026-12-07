@@ -447,6 +447,8 @@ print("primitive 2 en N = 1e6 et 1e9 :", round(1000 * log(1 + 1e3)), round(1000 
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Intégrales, partie 1 : l'intégrale de Riemann](https://pod.univ-lille.fr/exo7/integrales/video/1012-integrales-partie-1-lintegrale-de-riemann/)
+- [Vidéo — Exo7 (Université de Lille) : Intégrales, partie 4 : intégration par parties, changement de variable](https://pod.univ-lille.fr/exo7/integrales/video/1015-integrales-partie-4-integration-par-parties-changement-de-variable/)
 - [YouTube — intégration par parties](https://www.youtube.com/results?search_query=int%C3%A9gration+par+parties+cours)
 - [YouTube — changement de variable dans une intégrale](https://www.youtube.com/results?search_query=changement+de+variable+int%C3%A9grale+cours)
 - [YouTube — intégrales impropres et convergence](https://www.youtube.com/results?search_query=int%C3%A9grale+impropre+convergence+cours)

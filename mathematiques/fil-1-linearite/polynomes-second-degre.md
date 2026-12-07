@@ -858,6 +858,8 @@ print("pièce de 45 mm : hauteur au plus", fr(lowest), "mm")
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer la forme canonique d'un polynôme de degré 2](https://youtu.be/OQHf-hX9JhM)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Représenter graphiquement un polynôme de degré 2](https://youtu.be/KK76UohzUW4)
 - [YouTube — forme canonique d'un polynôme du second degré, première](https://www.youtube.com/results?search_query=forme+canonique+second+degr%C3%A9+premi%C3%A8re)
 - [YouTube — discriminant et racines, première](https://www.youtube.com/results?search_query=discriminant+racines+second+degr%C3%A9+premi%C3%A8re)
 - [YouTube — somme et produit des racines](https://www.youtube.com/results?search_query=somme+et+produit+des+racines+second+degr%C3%A9)

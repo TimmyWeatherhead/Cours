@@ -530,6 +530,7 @@ for e in (0.01, 0.001):
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Développements limités, partie 1 : formules de Taylor](https://pod.univ-lille.fr/exo7/video/1017-developpements-limites-partie-1-formules-de-taylor/)
 - [YouTube — formule de Taylor, intuition géométrique](https://www.youtube.com/results?search_query=formule+de+Taylor+intuition+g%C3%A9om%C3%A9trique)
 - [YouTube — reste de Lagrange, exercices](https://www.youtube.com/results?search_query=Taylor+Lagrange+reste+exercice+corrig%C3%A9)
 - [YouTube — tolérance de corde FAO](https://www.youtube.com/results?search_query=tol%C3%A9rance+de+corde+FAO+usinage)
