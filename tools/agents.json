@@ -555,6 +555,71 @@
       ]
     },
     {
+      "id": "redacteur-rdm",
+      "name": "Agent rédacteur de résistance des matériaux",
+      "function": "Rédige les cours de résistance des matériaux (BAC+1 à BAC+5) et les relit sur le fond avant la chaîne des agents : hypothèses de la RDM, conventions de signe du torseur de cohésion, unités, valeurs de matériaux et de profilés tirées de normes en vigueur, même exemple de la potence d'atelier d'un cours à l'autre, dessins de montage à l'échelle.",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-07",
+        "session": "fil « Écrire les cours de résistance des matériaux »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        }
+      ],
+      "mcp_stack_note": "serveurs MCP vus dans la fiche de session et dans ses messages ; liste à confirmer par le fil lui-même",
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (programmes officiels)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3",
+        "Playwright + Chromium (captures)"
+      ],
+      "guide": "guide-redaction/rdm/README.md",
+      "passes": 1,
+      "focus": [
+        "Passe 1, rédaction ou relecture de fond : modèle du chapitre, notations et données communes du guide, chaque valeur recalculée et sourcée, cohérence avec les autres cours de la matière."
+      ],
+      "folders_from": null,
+      "sources": [
+        "guide-redaction/rdm/README.md",
+        "guide-redaction/README.md",
+        "https://www.enseignementsup-recherche.gouv.fr/fr/bo/22/Special4/ESRS2211617A.htm",
+        "https://www.francecompetences.fr/recherche/rncp/38977/",
+        "https://www.francecompetences.fr/recherche/rncp/38682/",
+        "https://www.cnam.fr/formation/sciences/mecanique-theorique/dimensionnement-des-structures-1",
+        "https://eurocodes.jrc.ec.europa.eu/"
+      ],
+      "subjects": [
+        "resistance-des-materiaux"
+      ]
+    },
+    {
       "id": "verificateur",
       "name": "Agent vérificateur (calcul littéral)",
       "function": "Relit chaque calcul littéral et chaque démonstration en notation symbolique (KaTeX) : la formule écrite avec ses symboles avant toute valeur numérique, chaque transformation justifiée, puis l'application numérique ; recalcule chaque valeur, contrôle le type de raisonnement, les hypothèses, les connecteurs et la conclusion, relie les formules du cours à leur démonstration en ligne, et corrige les erreurs.",

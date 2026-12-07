@@ -30,6 +30,7 @@ def parse_agent(entry: dict) -> AgentProfile:
         amends=tuple(entry.get('amends', [])),
         keeps_invariants=entry.get('keeps_invariants', False),
         tool=entry.get('tool'),
+        subjects=tuple(entry.get('subjects', [])),
     )
 
 

@@ -1394,6 +1394,17 @@ class TestAgents(BaseTest):
         broken = {'agents': [dict(cf.agent('prof'), sources=[])]}
         self.assertTrue(cf.check_registry(broken))
 
+    def test_registry_specialist_subjects_must_be_folder_names(self):
+        """Agents IA : les dossiers d'un spécialiste (« subjects ») sont une liste de chemins non vides, sans barre finale."""
+        self.assertEqual(cf.check_registry({'agents': [dict(cf.agent('prof'), subjects=['resistance-des-materiaux'], folders_from=None)]}), [])
+        for broken in ('resistance-des-materiaux', [''], ['resistance-des-materiaux/']):
+            self.assertTrue(cf.check_registry({'agents': [dict(cf.agent('prof'), subjects=broken, folders_from=None)]}), broken)
+
+    def test_registry_specialist_writes_but_is_not_in_the_chain(self):
+        """Agents IA : un spécialiste de matière rédige ou relit à la demande, il n'a pas de passes obligatoires (« folders_from » vide)."""
+        broken = {'agents': [dict(cf.agent('prof'), subjects=['resistance-des-materiaux'], folders_from='writing')]}
+        self.assertTrue(cf.check_registry(broken))
+
     def test_all_passes_report_nothing(self):
         """Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler."""
         self.assertOnly(self.journal_check())

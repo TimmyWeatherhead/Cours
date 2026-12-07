@@ -2,18 +2,18 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1423 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1433 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 238 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 240 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
 | Cours | planche de lecture de l'agent schémas `tools/check_figures.py` | tous les dessins d'un cours | `python3 tools/check_figures.py <cours.md> --sheet planche.html` | non (outil de l'agent, rendu par un navigateur) |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
-| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 43 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
+| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 51 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
@@ -272,7 +272,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
 | Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
 
-### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (26)
+### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (28)
 
 | Test | Code vérifié |
 |---|---|
@@ -282,6 +282,8 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Agents IA : un agent du registre sans pile MCP est refusé. | `agents` |
 | Agents IA : un agent du registre sans nationalité ni origine est refusé. | `agents` |
 | Agents IA : un agent du registre sans sources pour sa fonction est refusé. | `agents` |
+| Agents IA : les dossiers d'un spécialiste (« subjects ») sont une liste de chemins non vides, sans barre finale. | `agents` |
+| Agents IA : un spécialiste de matière rédige ou relit à la demande, il n'a pas de passes obligatoires (« folders_from » vide). | `agents` |
 | Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler. | — |
 | Agents IA : cours qui n'a eu que 2 passes de l'agent prof sur les 3 du réglage. | `agents` |
 | Agents IA : le nombre de passes vient du réglage global ; à 4, les cours à 3 passes sont signalés. | `agents` |
@@ -556,7 +558,7 @@ Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine :
 - le mode --check sort en erreur tant qu'un fichier n'est pas à jour
 - les fichiers du dépôt sont à jour avec le vrai registre
 
-### Chaîne des agents sur un cours déposé (19)
+### Chaîne des agents sur un cours déposé (27)
 
 - seuls les agents en service passent, dans l'ordre « after », avec leur nombre de passes
 - un agent sans dossiers (rédacteur, passes facultatives) n'est pas dans la chaîne
@@ -577,6 +579,14 @@ Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine :
 - message conventionnel avec la matière en portée, court, sans coauteur
 - le domaine des agents ne dépend ni des services, ni des fichiers, ni de git (DDD, règle de Timmy)
 - les fichiers que le workflow écrit sont ignorés par git, et « git add » ne les nomme jamais (git refuse un fichier ignoré nommé)
+- un cours de la matière est confié au spécialiste de cette matière
+- le spécialiste du fil passe avant celui de la matière
+- un dossier au nom voisin n'est pas couvert (pas de préfixe de nom partiel)
+- un agent sans matière, ou hors service, n'est le spécialiste de rien
+- la consigne du workflow nomme chaque spécialiste et ses dossiers, à passer avant la chaîne
+- sans spécialiste dans le registre, la consigne ne parle pas de spécialiste
+- le fichier Claude Code d'un spécialiste dit de quels dossiers il est le spécialiste
+- dans le vrai registre, chaque dossier d'un spécialiste existe dans le dépôt
 
 ### Entretien du lundi des agents (7)
 
