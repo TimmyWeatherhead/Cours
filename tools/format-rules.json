@@ -110,7 +110,8 @@
     "index.md",
     "README.md",
     "glossaire.md",
-    "metiers.md"
+    "metiers.md",
+    "prompts.md"
   ],
   "skipped_folders": [
     "tools",
@@ -1464,5 +1465,28 @@
         }
       ]
     }
+  },
+  "prompts": {
+    "$comment": "Bibliothèque des prompts (page « Prompts » du site) : prompts.md range chaque prompt du dépôt dans un groupe « ## Nom », avec « - description : … », « - en-tête : garder|retirer » (les agents de Claude Code gardent leur en-tête) et une ligne « - prompt : [titre](chemin) » par fichier. Tout fichier qui correspond à un motif de patterns (sauf not_prompts) doit y être listé.",
+    "file": "prompts.md",
+    "keys": {
+      "description": "description",
+      "prompt": "prompt",
+      "front_matter": "en-tête"
+    },
+    "front_matter_values": {
+      "keep": "garder",
+      "drop": "retirer"
+    },
+    "patterns": [
+      ".claude/agents/*.md",
+      "*/parcours/prompt-*.md",
+      "*/parcours/modele-*.md",
+      "informatique/prompt/*.md",
+      "guide-redaction/*.md"
+    ],
+    "not_prompts": [
+      "index.md"
+    ]
   }
 }
