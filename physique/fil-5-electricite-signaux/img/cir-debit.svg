@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L'intensité est un débit de charges : si 6 C traversent la section d'un fil en 2 s, l'intensité vaut 6 / 2 = 3 A, c'est-à-dire 3 coulombs par seconde</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80" y="110" width="560" height="70" rx="35" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<ellipse cx="360" cy="145" rx="16" ry="35" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="98" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">section du fil</text>
+<circle cx="110" cy="132" r="7" fill="#2563eb"/>
+<circle cx="148" cy="158" r="7" fill="#2563eb"/>
+<circle cx="186" cy="132" r="7" fill="#2563eb"/>
+<circle cx="224" cy="158" r="7" fill="#2563eb"/>
+<circle cx="262" cy="132" r="7" fill="#2563eb"/>
+<circle cx="300" cy="158" r="7" fill="#2563eb"/>
+<circle cx="338" cy="132" r="7" fill="#2563eb"/>
+<circle cx="376" cy="158" r="7" fill="#2563eb"/>
+<circle cx="414" cy="132" r="7" fill="#2563eb"/>
+<circle cx="452" cy="158" r="7" fill="#2563eb"/>
+<circle cx="490" cy="132" r="7" fill="#2563eb"/>
+<circle cx="528" cy="158" r="7" fill="#2563eb"/>
+<circle cx="566" cy="132" r="7" fill="#2563eb"/>
+<circle cx="604" cy="158" r="7" fill="#2563eb"/>
+<line x1="250.0" y1="210.0" x2="470.0" y2="210.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="236" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">sens de déplacement des charges</text>
+<rect x="680" y="80" width="220" height="150" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="112" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 6 C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">t = 2 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="178" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">I = Q / t</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="206" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 3 A</text>
+</svg>

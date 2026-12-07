@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un circuit doit être une boucle fermée : interrupteur ouvert, aucun courant ne circule et la lampe reste éteinte ; interrupteur fermé, le courant fait le tour de la boucle et la lampe brille</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Interrupteur ouvert</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Interrupteur fermé</text>
+<line x1="120.0" y1="150.0" x2="120.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="120.0" y1="186.0" x2="120.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="100.0" y1="174.0" x2="140.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="110.0" y1="186.0" x2="130.0" y2="186.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="146" y="172.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<path d="M120.0,150.0 L120.0,90.0 L200.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="200.0" y1="90.0" x2="214.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="246.0" y1="90.0" x2="260.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="214.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="246.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<line x1="214.0" y1="90.0" x2="242.0" y2="72.0" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M260.0,90.0 L340.0,90.0 L340.0,150.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="340.0" y1="150.0" x2="340.0" y2="164.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="340.0" y1="196.0" x2="340.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="340" cy="180.0" r="16" fill="#fef9c3" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="328.7" y1="168.7" x2="351.3" y2="191.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="328.7" y1="191.3" x2="351.3" y2="168.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M340.0,210.0 L340.0,270.0 L120.0,270.0 L120.0,210.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="580.0" y1="150.0" x2="580.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="580.0" y1="186.0" x2="580.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="560.0" y1="174.0" x2="600.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="570.0" y1="186.0" x2="590.0" y2="186.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="606" y="172.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<path d="M580.0,150.0 L580.0,90.0 L660.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="660.0" y1="90.0" x2="674.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="706.0" y1="90.0" x2="720.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="674.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<circle cx="706.0" cy="90.0" r="4.5" fill="#1f2937"/>
+<line x1="674.0" y1="90.0" x2="706.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M720.0,90.0 L800.0,90.0 L800.0,150.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="150.0" x2="800.0" y2="164.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="196.0" x2="800.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="800" cy="180.0" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="788.7" y1="168.7" x2="811.3" y2="191.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="788.7" y1="191.3" x2="811.3" y2="168.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M800.0,210.0 L800.0,270.0 L580.0,270.0 L580.0,210.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="320" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">boucle ouverte : I = 0, lampe éteinte</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="615.0" y1="90.0" x2="635.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="800.0" y1="215.0" x2="800.0" y2="235.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="710.0" y1="270.0" x2="690.0" y2="270.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="320" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">boucle fermée : le courant circule</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="184" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">pile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="184" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">lampe</text>
+</svg>
