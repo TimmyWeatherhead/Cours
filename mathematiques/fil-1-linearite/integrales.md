@@ -203,7 +203,7 @@ $$f(x) \le \frac{A(x + h) - A(x)}{h} \le f(x + h)$$
 
 $$f(x + h) \le \frac{A(x + h) - A(x)}{h} \le f(x)$$
 
-Ainsi $A$ est dérivable sur $[a \,; b]$ et :
+Ainsi $A$ est dérivable sur $[a \,; b]$ (à droite en $a$, à gauche en $b$) et :
 
 $$A'(x) = f(x)$$
 
@@ -641,7 +641,7 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 
 $$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25$$
 
-**Étape 3.** Par la relation de Chasles, en découpant en 3 où $v$ change de signe :
+**Étape 3.** Par la relation de Chasles, on découpe en 3, où $v$ change de signe ; d'après l'étape 1, $|v| = v$ sur $[0 \,; 3]$ et $|v| = -v$ sur $[3 \,; 5]$, et la linéarité fait sortir le signe moins :
 
 $$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\mathrm{d}t = (X(3) - X(0)) - (X(5) - X(3)) = 45 - (-20) = 65$$
 
@@ -698,7 +698,7 @@ print("distance ≈", round(h * sum(abs(v(t)) for t in ts), 3), "m")
 
    Malgré un pic plus haut (20 kW contre 15), elle consomme 9,46 kJ de moins par cycle. Sur un million de cycles :
 
-   $$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+   $$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
 
    soit environ **394 € par an**.
 
@@ -729,7 +729,7 @@ $$W = \Big[-30\,e^{-t/2}\Big]_0^8 = -30\,e^{-4} + 30 = 30(1 - e^{-4}) \approx 29
 
 **Étape 4.** $-20\,e^{-t}$ est une primitive de $P_2$, donc $W_2 = 20(1 - e^{-8}) \approx 19{,}99$. Le gain vaut $W - W_2 \approx 9{,}46$ kJ par cycle, soit sur un million de cycles :
 
-$$\frac{9{,}46 \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+$$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
 
 **Conclusion.** La presse consomme environ 29,45 kJ par cycle (12,3 € pour 10 000 cycles), quatre fois moins que l'estimation de 120 kJ ; la servo-presse consomme 19,99 kJ et fait gagner environ 2 627 kWh, soit 394 € par an.
 
