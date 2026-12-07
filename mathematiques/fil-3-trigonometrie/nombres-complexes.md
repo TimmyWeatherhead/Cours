@@ -8,7 +8,7 @@ ordre: 4
 resume: La forme algébrique a + ib, le module et l'argument, la forme exponentielle reiθ, puis les complexes comme outil des vibrations : une sinusoïde devient une flèche.
 ---
 
-> **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [formules d'addition](formules-addition.md) · [radians et cercle trigonométrique](radians-cercle-trigo.md) · second degré (fil 1) · **Sert à** : [changement de base : multiplier par eⁱᶿ](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
+> **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [formules d'addition](formules-addition.md) · [radians et cercle trigonométrique](radians-cercle-trigo.md) · [second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · **Sert à** : [polynômes et racines complexes](polynomes-racines-complexes.md) · [changement de base : multiplier par eⁱᶿ](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué, équation du second degré à coefficients réels) et point de vue géométrique (module, argument, forme exponentielle) ; aussi en terminale STI2D
 
