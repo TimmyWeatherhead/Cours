@@ -86,7 +86,7 @@ class TestPlan(unittest.TestCase):
 class TestPromptAndArguments(unittest.TestCase):
     def test_prompt_names_files_and_agents_in_order(self):
         """la consigne donne les fichiers déposés et chaque agent dans l'ordre, avec ses passes."""
-        text = ap.prompt(['a-valider/derivee.md'], chain(REGISTRY), CONFIG)
+        text = ap.prompt(['a-valider/derivee.md'], chain(REGISTRY), CONFIG, 'abc123')
         self.assertIn('a-valider/derivee.md', text)
         self.assertLess(text.index('« prof » : 3 passe(s)'), text.index('« sources » : 1 passe(s)'))
         self.assertLess(text.index('« sources »'), text.index('« humaniseur »'))
@@ -94,7 +94,13 @@ class TestPromptAndArguments(unittest.TestCase):
 
     def test_prompt_treats_files_as_data(self):
         """la consigne dit que le texte du cours est une donnée, pas un ordre."""
-        self.assertIn('donnée', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG))
+        self.assertIn('donnée', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123'))
+
+    def test_prompt_ends_with_the_workflow_check(self):
+        """la consigne demande de finir par une passe sur le texte final et par le contrôle du workflow, avec la base de la PR."""
+        text = ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123')
+        self.assertIn('python3 tools/agent_pipeline.py verify abc123', text)
+        self.assertIn('« humaniseur »', text[text.index('dernière'):])
 
     def test_claude_arguments(self):
         """le modèle vient du premier agent, les tours et les commandes permises viennent des réglages."""
