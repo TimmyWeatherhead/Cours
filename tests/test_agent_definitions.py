@@ -19,9 +19,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
-import agent_definitions as ad  # noqa: E402
+import agent_definitions as cli  # noqa: E402
+from ai_agents import definitions as ad, repository  # noqa: E402
+from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
 
-CONFIG = {'agents_dir': '.claude/agents', 'subagent_tools': ['Read', 'Edit', 'Bash']}
+CONFIG = parse_settings({'agents_dir': '.claude/agents', 'inbox': 'a-valider', 'kept_in_inbox': ['README.md'],
+                         'base_branch': 'main', 'commit': {'name': 'Marklhor', 'email': 'm@example.org'},
+                         'commit_type': 'feat', 'commit_subject_max': 72, 'max_turns': 50,
+                         'subagent_tools': ['Read', 'Edit', 'Bash'], 'main_tools': ['Read'], 'allowed_bash': []})
 
 
 def entry(**changes) -> dict:
@@ -37,7 +42,7 @@ def entry(**changes) -> dict:
         'sources': ['https://exemple.gouv.fr/programme', 'guide-redaction/README.md'],
     }
     base.update(changes)
-    return base
+    return parse_agent(base)
 
 
 def front_matter(text: str) -> dict[str, str]:
@@ -109,10 +114,16 @@ class TestFiles(unittest.TestCase):
     def setUp(self):
         self.folder = tempfile.TemporaryDirectory()
         self.root = Path(self.folder.name)
-        self.registry = {'agents': [entry(), entry(id='sources', name='Agent des sources')]}
+        self.registry = [entry(), entry(id='sources', name='Agent des sources')]
 
     def tearDown(self):
         self.folder.cleanup()
+
+    def write(self, agents):
+        repository.replace_agent_files(self.root, CONFIG, ad.expected_files(agents, CONFIG))
+
+    def stale(self, agents):
+        return ad.stale(ad.expected_files(agents, CONFIG), repository.read_agent_files(self.root, CONFIG))
 
     def test_one_file_per_agent(self):
         """un fichier .claude/agents/<id>.md par agent du registre."""
@@ -121,40 +132,42 @@ class TestFiles(unittest.TestCase):
 
     def test_write_then_up_to_date(self):
         """après génération, la vérification ne trouve rien à refaire."""
-        ad.write(self.root, self.registry, CONFIG)
-        self.assertEqual(ad.stale(self.root, self.registry, CONFIG), [])
+        self.write(self.registry)
+        self.assertEqual(self.stale(self.registry), [])
 
     def test_missing_file(self):
         """un fichier d'agent absent est signalé."""
-        ad.write(self.root, self.registry, CONFIG)
+        self.write(self.registry)
         (self.root / '.claude/agents/sources.md').unlink()
-        self.assertEqual(ad.stale(self.root, self.registry, CONFIG), ['.claude/agents/sources.md : absent'])
+        self.assertEqual(self.stale(self.registry), ['.claude/agents/sources.md : absent'])
 
     def test_hand_edited_file(self):
         """un fichier modifié à la main (ou un registre changé sans régénérer) est signalé."""
-        ad.write(self.root, self.registry, CONFIG)
+        self.write(self.registry)
         path = self.root / '.claude/agents/prof.md'
         path.write_text(path.read_text(encoding='utf-8') + 'ajout\n', encoding='utf-8')
-        self.assertEqual(ad.stale(self.root, self.registry, CONFIG), ['.claude/agents/prof.md : pas à jour'])
+        self.assertEqual(self.stale(self.registry), ['.claude/agents/prof.md : pas à jour'])
 
     def test_agent_removed_from_registry(self):
         """un fichier d'agent qui n'est plus dans le registre est signalé, et la génération le retire."""
-        ad.write(self.root, self.registry, CONFIG)
-        smaller = {'agents': self.registry['agents'][:1]}
-        self.assertEqual(ad.stale(self.root, smaller, CONFIG), ['.claude/agents/sources.md : agent absent du registre'])
-        ad.write(self.root, smaller, CONFIG)
+        self.write(self.registry)
+        smaller = self.registry[:1]
+        self.assertEqual(self.stale(smaller), ['.claude/agents/sources.md : agent absent du registre'])
+        self.write(smaller)
         self.assertFalse((self.root / '.claude/agents/sources.md').exists())
 
     def test_check_mode_exit_code(self):
         """le mode --check sort en erreur tant qu'un fichier n'est pas à jour."""
-        self.assertEqual(ad.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 1)
-        self.assertEqual(ad.main(['--root', str(self.root)], self.registry, CONFIG), 0)
-        self.assertEqual(ad.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 0)
+        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 1)
+        self.assertEqual(cli.main(['--root', str(self.root)], self.registry, CONFIG), 0)
+        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 0)
 
     def test_real_registry_files_are_up_to_date(self):
         """les fichiers du dépôt sont à jour avec le vrai registre."""
         root = Path(__file__).resolve().parent.parent
-        self.assertEqual(ad.stale(root, ad.load_registry(root), ad.load_config(root)), [])
+        settings = repository.load_settings(root)
+        expected = ad.expected_files(repository.load_agents(root), settings)
+        self.assertEqual(ad.stale(expected, repository.read_agent_files(root, settings)), [])
 
 
 if __name__ == '__main__':
