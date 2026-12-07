@@ -547,6 +547,8 @@ print("cases vues avec la palette :", len(avec_palette), "; T atteinte :", T in 
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
 - [Vidéos : parcours en largeur et en profondeur d'un graphe, NSI terminale (YouTube)](https://www.youtube.com/results?search_query=parcours+en+largeur+profondeur+graphe+NSI+terminale)
 - [Vidéos : file et pile en Python (YouTube)](https://www.youtube.com/results?search_query=file+pile+python+NSI)
 - [Programme de NSI de terminale, algorithmes sur les graphes (Éduscol, PDF)](https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf)
