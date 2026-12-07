@@ -36518,6 +36518,18 @@
         "invariants": "73af608f4f06",
         "drawings": "c02aa0580cc2"
       }
+    ],
+    "physique/fil-5-electricite-signaux/capteurs-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins relue à l'écran : pente 1,6/200 = 0,008 V/N et triangle 100→300 N juste ; escalier 3 bits à marches de 1 V ; résolutions 0,39/0,098/0,024/0,0015 mm ; 50,03 mm lu 50,00 (10 bits) et 50,02 (12 bits) ; 8 palpations, moyenne 25,0105, s = 1,85 µm recalculé, bande moyenne ± s placée ; intervalles 842-858 et 848-852 face à 845-855 °C. Coquille écart-type corrigée dans le dessin 7.",
+        "fingerprint": "ee6b9919edfa",
+        "invariants": "a74ace83d5b4",
+        "drawings": "0b55670c90af"
+      }
     ]
   }
 }
