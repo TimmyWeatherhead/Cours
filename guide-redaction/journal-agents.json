@@ -7082,6 +7082,16 @@
         "findings": "Ligne Programme officiel : programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019), registre vérifié le 2026-12-06 : remplacé par l'arrêté du 26 février 2026 (BO n° 14 du 2 avril 2026) mais applicable jusqu'au 31 août 2027, donc en vigueur pour les terminales de 2026-2027. Annexe Éduscol spe246annexe1158907 relue : primitives des fonctions de référence ; linéarité, positivité et intégration des inégalités ; relation de Chasles ; valeur moyenne d'une fonction ; fonction continue de signe quelconque ; démonstration pour une fonction positive croissante ; méthodes des rectangles, des milieux, des trapèzes, citations conformes. Cours de J.-C. Breton relu (page de titre : L3, université de Rennes 1, version du 21 décembre 2009 ; pieds de page : La Rochelle) : numéros 2.1.1, 2.2.1 à 2.2.4, 2.2.9, 2.3.1, 2.3.3 conformes aux énoncés cités. Ajouts : proposition 1.3.2 (somme de Riemann entre les sommes de Darboux, étape 3 des rectangles), définition 2.3.1 (primitive, tableau des primitives), corollaire 2.2.1 (intégration des inégalités, valeur moyenne) ; libellé Éduscol de la valeur moyenne complété. Liens officiels sur eduscol.education.gouv.fr uniquement.",
         "fingerprint": "ed078c642db9",
         "invariants": "eefdb8ffa64b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue. integ-fondamental.svg corrigé pour coller à la démonstration (f croissante) : x et x + h déplacés dans une zone où f croît, graduation x + h alignée sur le bord de la bande (était décalée de 10 px), flèche f(x) placée à l'abscisse exacte x (était 14 px à gauche), rectangles h f(x) et h f(x + h) en pointillés avec étiquette f(x + h), encadrement h f(x) ≤ A(x + h) − A(x) ≤ h f(x + h) écrit, coquille « taux : ≈ f(x) » remplacée, étiquette de la bande sortie de la courbe, textes vides supprimés. integ-rectangles.svg : hauteurs des rectangles (milieux) et sommes 206,25 / 201 / 200,06 vérifiées, formule v(t) = 6t − 0,3t² ajoutée à la légende. integ-graphe-ex.svg : formule de v ajoutée au titre du graphe 1. Autres dessins (ex1, ex2, presse, ex3) relus : valeurs justes.",
+        "fingerprint": "ed078c642db9",
+        "invariants": "eefdb8ffa64b",
+        "drawings": "e9222467ad9e"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
