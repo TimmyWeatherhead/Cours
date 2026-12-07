@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2, bras de potence en treillis, à l'échelle : poteau de 3 m ; barre horizontale AB de 2 m en haut du poteau ; barre de force CB (jambe de force) du point C, 1,5 m sous A, au bout B ; nœuds A, B, C articulés ; charge F = 4 905 N en B, vers le bas ; longueur de CB : 2,5 m</title>
+<rect x="1" y="1" width="798" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80.0" y="410.0" width="80.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="80.0" y1="410.0" x2="160.0" y2="410.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="111.0" y="64.0" width="18.0" height="346.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<line x1="129.0" y1="80.0" x2="349.0" y2="80.0" stroke="#059669" stroke-width="6"/>
+<line x1="129.0" y1="245.0" x2="349.0" y2="80.0" stroke="#2563eb" stroke-width="6"/>
+<circle cx="129.0" cy="80.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.0" y="86.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="349.0" cy="80.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="363.0" y="68.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="129.0" cy="245.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.0" y="251.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<line x1="349.0" y1="90.0" x2="349.0" y2="165.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="359.0" y="150.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="129.0" y1="72.0" x2="129.0" y2="46.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="349.0" y1="72.0" x2="349.0" y2="46.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="130.0" y1="40.0" x2="348.0" y2="40.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="239.0" y="33.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="79.0" y1="81.0" x2="79.0" y2="244.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="71.0" y="167.5" font-size="14" fill="#1f2937" text-anchor="end">1,5 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.0" y="190.5" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">CB = 2,5 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="239.0" y="106.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">barre AB</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">nœuds articulés :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="start">chaque barre ne porte</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="start">qu’un effort normal</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="215.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">jambe de force CB :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="start">tube rond EN 10210, S235,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="260.0" font-size="14" fill="#1f2937" text-anchor="start">articulé aux deux bouts</text>
+</svg>

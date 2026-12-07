@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple travaillé, graphes exacts. 1. Déformée de la potence (bleu) et position initiale (tirets gris), même échelle sur x et y, déplacements multipliés par 20 : le poteau se courbe (u = F L x²/(2 E I)), sa tête B se déplace de 14,1 mm vers la droite et tourne de 9,41 mrad en sens horaire ; le bout C descend de 23,56 mm. 2. Les trois parts du déplacement vertical de C : flexion du bras 4,73 mm, flexion du poteau 18,81 mm, compression du poteau 0,016 mm (invisible) ; le cisaillement du bras, négligé, vaudrait 0,108 mm</title>
+<rect x="1" y="1" width="758" height="478" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. déformée, déplacements × 20</text>
+<rect x="30.0" y="400.0" width="60.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="30.0" y1="400.0" x2="90.0" y2="400.0" stroke="#1f2937" stroke-width="3"/>
+<polyline points="60.0,400.0 60.0,100.0 260.0,100.0" fill="none" stroke="#6b7280" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="60.0,400.0 60.0,395.0 60.0,390.0 60.1,385.0 60.1,380.0 60.2,375.0 60.3,370.0 60.4,365.0 60.5,360.0 60.6,355.0 60.8,350.0 60.9,345.0 61.1,340.0 61.3,335.0 61.5,330.0 61.8,325.0 62.0,320.0 62.3,315.0 62.5,310.0 62.8,305.0 63.1,300.0 63.5,295.0 63.8,290.0 64.1,285.0 64.5,280.0 64.9,275.0 65.3,270.0 65.7,265.0 66.1,260.0 66.6,255.0 67.1,250.0 67.5,245.0 68.0,240.0 68.5,235.0 69.1,230.0 69.6,225.0 70.2,220.0 70.7,215.0 71.3,210.0 71.9,205.0 72.5,200.0 73.2,195.0 73.8,190.0 74.5,185.0 75.2,180.0 75.9,175.0 76.6,170.0 77.3,165.0 78.1,160.0 78.8,155.0 79.6,150.0 80.4,145.0 81.2,140.0 82.0,135.0 82.9,130.0 83.7,125.0 84.6,120.0 85.5,115.0 86.4,110.0 87.3,105.0 88.2,100.0 91.6,100.7 94.9,101.3 98.2,101.9 101.6,102.6 104.9,103.3 108.2,103.9 111.6,104.6 114.9,105.3 118.2,106.0 121.6,106.7 124.9,107.4 128.2,108.1 131.6,108.8 134.9,109.5 138.2,110.2 141.6,111.0 144.9,111.7 148.2,112.5 151.6,113.2 154.9,114.0 158.2,114.7 161.6,115.5 164.9,116.3 168.2,117.0 171.6,117.8 174.9,118.6 178.2,119.4 181.6,120.2 184.9,121.0 188.2,121.8 191.6,122.6 194.9,123.4 198.2,124.2 201.6,125.0 204.9,125.9 208.2,126.7 211.6,127.5 214.9,128.3 218.2,129.2 221.6,130.0 224.9,130.9 228.2,131.7 231.6,132.5 234.9,133.4 238.2,134.2 241.6,135.1 244.9,135.9 248.2,136.8 251.6,137.6 254.9,138.5 258.2,139.4 261.6,140.2 264.9,141.1 268.2,141.9 271.6,142.8 274.9,143.7 278.2,144.5 281.6,145.4 284.9,146.2 288.2,147.1" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="288.2" cy="147.1" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="294.0" y1="100.0" x2="294.0" y2="147.1" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="264.0" y1="100.0" x2="300.0" y2="100.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="294.2" y1="147.1" x2="300.0" y2="147.1" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.0" y="125.6" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">v = 23,56 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.0" y="143.6" font-size="14" fill="#dc2626" text-anchor="start">vers le bas</text>
+<line x1="60.0" y1="74.0" x2="88.2" y2="74.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.1" y="64.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">14,1 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="340.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">poteau courbé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="184.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">B tourne de 9,41 mrad</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="202.0" font-size="14" fill="#7c3aed" text-anchor="start">(sens horaire)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. parts de v (mm)</text>
+<line x1="450.0" y1="90.0" x2="450.0" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="450.0" y1="390.0" x2="450.0" y2="395.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="517.5" y1="90.0" x2="517.5" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="517.5" y1="390.0" x2="517.5" y2="395.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="517.5" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="585.0" y1="90.0" x2="585.0" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="585.0" y1="390.0" x2="585.0" y2="395.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="585.0" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="652.5" y1="90.0" x2="652.5" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="652.5" y1="390.0" x2="652.5" y2="395.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="652.5" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">15</text>
+<line x1="720.0" y1="90.0" x2="720.0" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="720.0" y1="390.0" x2="720.0" y2="395.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="412.0" font-size="13" fill="#1f2937" text-anchor="middle">20</text>
+<line x1="450.0" y1="390.0" x2="734.0" y2="390.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="450.0" y1="84.0" x2="450.0" y2="390.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="432.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">mm</text>
+<rect x="450.0" y="120.0" width="63.8" height="26.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="456.0" y="112.0" font-size="14" fill="#1f2937" text-anchor="start">flexion du bras</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.8" y="139.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">4,73</text>
+<rect x="450.0" y="192.0" width="254.0" height="26.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="456.0" y="184.0" font-size="14" fill="#1f2937" text-anchor="start">flexion du poteau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="211.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">18,81</text>
+<rect x="450.0" y="264.0" width="1.5" height="26.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="456.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="start">compression du poteau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.5" y="283.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">0,016</text>
+<rect x="450.0" y="336.0" width="1.5" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="456.0" y="328.0" font-size="14" fill="#1f2937" text-anchor="start">cisaillement du bras</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.5" y="355.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">0,108 (négligé)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="456.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">total : 23,56 mm</text>
+</svg>

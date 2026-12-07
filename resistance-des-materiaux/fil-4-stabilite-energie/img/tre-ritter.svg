@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Méthode de Ritter sur le bras en treillis : coupure dans le premier panneau, à travers H0H1, H0B1 et B0B1 ; on garde la partie droite ; les trois efforts N1, N2, N3 sont dessinés dans le sens de la traction, sortant de la partie isolée ; moments en H0 (bras de levier 0,5 m pour N3, 2 m pour F) et en B1 (0,5 m pour N1, 1,5 m pour F) ; résultats N1 = +14 715 N, N2 = +6 937 N, N3 = −19 620 N</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="88.0" y="40.0" width="20.0" height="240.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="88.0" y="40.0" width="20.0" height="240.0" fill="url(#hatch)" stroke="none"/>
+<line x1="130.0" y1="80.0" x2="221.0" y2="80.0" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="229.0" y1="80.0" x2="300.0" y2="80.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="300.0" y1="80.0" x2="470.0" y2="80.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="470.0" y1="80.0" x2="640.0" y2="80.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="640.0" y1="80.0" x2="810.0" y2="80.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="130.0" y1="250.0" x2="221.0" y2="250.0" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="229.0" y1="250.0" x2="300.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="300.0" y1="250.0" x2="470.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="470.0" y1="250.0" x2="640.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="640.0" y1="250.0" x2="810.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="300.0" y1="80.0" x2="300.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="470.0" y1="80.0" x2="470.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="640.0" y1="80.0" x2="640.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="810.0" y1="80.0" x2="810.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="130.0" y1="80.0" x2="221.0" y2="171.0" stroke="#6b7280" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="229.0" y1="179.0" x2="300.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="300.0" y1="80.0" x2="470.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="470.0" y1="80.0" x2="640.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="640.0" y1="80.0" x2="810.0" y2="250.0" stroke="#1f2937" stroke-width="4"/>
+<polygon points="110.0,69.0 110.0,91.0 130.0,80.0" fill="#ffffff" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110.0,239.0 110.0,261.0 130.0,250.0" fill="#ffffff" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="130.0" cy="80.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="130.0" cy="250.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="300.0" cy="80.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="300.0" cy="250.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="470.0" cy="80.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="470.0" cy="250.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="640.0" cy="80.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="640.0" cy="250.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="810.0" cy="80.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="810.0" cy="250.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="225.0" y1="30.0" x2="225.0" y2="285.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="26.0" font-size="13" fill="#7c3aed" text-anchor="start">coupure</text>
+<line x1="229.0" y1="80.0" x2="181.0" y2="80.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="70.0" font-size="15" fill="#7c3aed" text-anchor="end">N<tspan font-size="11" baseline-shift="sub">1</tspan></text>
+<line x1="229.0" y1="179.0" x2="195.0" y2="145.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="189.0" y="161.0" font-size="15" fill="#7c3aed" text-anchor="end">N<tspan font-size="11" baseline-shift="sub">2</tspan></text>
+<line x1="229.0" y1="250.0" x2="181.0" y2="250.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="274.0" font-size="15" fill="#7c3aed" text-anchor="end">N<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+<circle cx="130.0" cy="80.0" r="7" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="300.0" cy="250.0" r="7" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="82.0" y="68.0" font-size="13" fill="#7c3aed" text-anchor="end">centre H<tspan font-size="9" baseline-shift="sub">0</tspan><tspan font-size="13" dx="1.5"></tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="274.0" font-size="13" fill="#7c3aed" text-anchor="start">centre B<tspan font-size="9" baseline-shift="sub">1</tspan><tspan font-size="13" dx="1.5"></tspan></text>
+<line x1="810.0" y1="256.0" x2="810.0" y2="312.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="302.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
+<line x1="130.0" y1="258.0" x2="130.0" y2="324.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="810.0" y1="258.0" x2="810.0" y2="324.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="131.0" y1="318.0" x2="809.0" y2="318.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="307.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m (bras de levier de F autour de H<tspan font-size="10" baseline-shift="sub">0</tspan><tspan font-size="14" dx="1.5">)</tspan></text>
+<line x1="301.0" y1="350.0" x2="809.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="339.0" font-size="14" fill="#1f2937" text-anchor="middle">1,5 m (autour de B<tspan font-size="10" baseline-shift="sub">1</tspan><tspan font-size="14" dx="1.5">)</tspan></text>
+<line x1="300.0" y1="280.0" x2="300.0" y2="356.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="392.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">N<tspan font-size="11" baseline-shift="sub">1</tspan><tspan font-size="15" dx="1.5"> = +14 715 N (tendue)</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="392.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">N<tspan font-size="11" baseline-shift="sub">2</tspan><tspan font-size="15" dx="1.5"> = +6 937 N (tendue)</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="392.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">N<tspan font-size="11" baseline-shift="sub">3</tspan><tspan font-size="15" dx="1.5"> = −19 620 N</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="414.0" font-size="14" fill="#dc2626" text-anchor="start">(comprimée)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="422.0" font-size="13" fill="#1f2937" text-anchor="start">N<tspan font-size="9" baseline-shift="sub">1</tspan><tspan font-size="13" dx="1.5">, N<tspan font-size="9" baseline-shift="sub">2</tspan><tspan font-size="13" dx="1.5">, N<tspan font-size="9" baseline-shift="sub">3</tspan><tspan font-size="13" dx="1.5"> dessinés en traction : un signe − veut dire compression</tspan></tspan></tspan></text>
+</svg>
