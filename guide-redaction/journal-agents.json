@@ -36590,6 +36590,18 @@
         "invariants": "783b8e369617",
         "drawings": "e0fcde964a6e"
       }
+    ],
+    "physique/fil-6-thermique/incertitude-thermique-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : valeurs recalculées (L Δα 0,35 µm/°C, correction 1,05 µm, u therm 0,41/0,17/0,66 µm, τ 3 680 s, 170 min, 19,2 et 1,2 µm, intervalles −25,07/−22,03, −24,02/−20,98, −24,88/−22,32) ; bornes des intervalles et conditions de l'exercice 1 ajoutées aux dessins ; limites g6 et modèle u therm de la source corrigés",
+        "fingerprint": "77a53d8c006a",
+        "invariants": "1ec079374cb3",
+        "drawings": "a324555661ff"
+      }
     ]
   }
 }

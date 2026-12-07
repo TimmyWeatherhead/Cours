@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Contrôle d'un arbre Ø 50 g6 en acier par comparaison : un comparateur sur colonne est réglé sur un étalon en carbure, puis on mesure l'écart de l'arbre ; deux thermomètres donnent la température de la pièce et de l'étalon</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="300" width="800" height="24" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="346" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">marbre</text>
+<rect x="110" y="80" width="20" height="220" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<rect x="130" y="110" width="140" height="18" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<circle cx="290" cy="120" r="30" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="290.0" y1="120.0" x2="306.0" y2="102.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="290.0" y1="150.0" x2="290.0" y2="196.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="70" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">comparateur</text>
+<rect x="230" y="200" width="120" height="100" rx="6" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="246" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="266" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">acier Ø 50 g6</text>
+<rect x="480" y="200" width="120" height="100" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="246" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="266" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">carbure</text>
+<rect x="375" y="200" width="10" height="70" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<circle cx="380" cy="276" r="9" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="396" y="214" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">θ pièce</text>
+<rect x="625" y="200" width="10" height="70" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<circle cx="630" cy="276" r="9" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646" y="214" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">θ étalon</text>
+<rect x="700" y="80" width="200" height="150" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="112" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tolérance g6 :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="136" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">49,975 à 49,991 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="170" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">écarts : − 25 à − 9 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="204" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">atelier : 23 °C ± 2 °C</text>
+</svg>
