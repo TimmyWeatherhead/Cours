@@ -127,6 +127,8 @@ La liste exacte est dans `writing.vocabulary` de `tools/format-rules.json`. Un t
 
 - **Programme** : BUT GMP, ressource R2.12 « Informatique » ; PPN 2010 F116 « Informatique générale » (langage structuré, tableur) et F317 « Base de données » ; Python suit le vocabulaire du lycée (§ 3.2).
 - **Référentiels** : UML 2.5.1 (OMG) pour les diagrammes, documentation officielle de Python pour le langage.
+- **BUT Informatique** (chapitre `informatique/conception-logicielle/`) : on cite le « Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) », dont l'annexe remplace l'annexe 15 de l'arrêté du 15 avril 2022 : compétence, niveau, ressource (R3.03, R3.04, R4.01, R5.Real.08…) et apprentissage critique entre guillemets (« AC21.04 : … »).
+- **Développement en DDD** (règle de Timmy, 7 décembre 2026) : le code d'exemple des cours d'informatique applique le Domain-Driven Design : domaine sans dépendance à l'infrastructure, objets-valeurs immuables, noms du langage omniprésent en anglais, textes affichés en français.
 
 ## 4. La démonstration pas à pas
 
@@ -290,6 +292,10 @@ Pour tous les cours :
 | `source-officielle` | le programme de la ligne `> **Programme officiel**` est un texte du registre des sources officielles (`tools/official-sources.json`) qui s'applique aujourd'hui ; un texte remplacé est refusé, avec le nom de son remplaçant |
 | `source-lien` | un lien dont le texte nomme un texte officiel (`official_sources.official_markers` : BO, arrêté, décret, Journal officiel, règlement (UE)…) pointe vers un domaine officiel du registre (État français, Union européenne, ONU), jamais vers une copie |
 | `source-registre` | le registre garde ses invariants (adresse sur un domaine de son autorité, remplaçant connu, date de fin d'un texte remplacé) et chaque texte est revérifié au plus tard `policy.max_age_days` jours (31) après sa dernière vérification |
+| `filiere-inconnue`, `filiere-classe`, `filiere-double` | le champ `filiere` (liste : collège, lycée, BUT, prépa, licence, master, ingénieur) ne nomme que des filières du catalogue (`tracks` de `format-rules.json`), une fois chacune, qui ont la classe du cours |
+| `filiere-programme` | un cours commun à plusieurs filières cite, dans sa ligne `> **Programme officiel**`, un programme de **chacune** de ses filières ; il apparaît dans la page de progression de chaque filière, sans copie |
+| `filiere-absente` | le champ `filiere` est obligatoire dans les dossiers de `tracks.required_folders` |
+| `filiere-registre` | chaque programme d'une filière est une citation exacte du registre des sources officielles |
 
 Un bloc `::: demonstration` est toujours refermé par `:::`.
 

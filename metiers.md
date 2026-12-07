@@ -216,7 +216,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [UML 2](informatique/uml/uml2-par-la-pratique.md)
 - cours : [Design patterns](informatique/design-patterns/design-patterns.md)
-- à venir : Bases de données, SQL
+- cours : [Langage omniprésent et contextes](informatique/conception-logicielle/ddd-langage-et-contextes.md)
+- cours : [Entités, objets-valeurs, agrégats](informatique/conception-logicielle/entites-objets-valeurs-agregats.md)
+- cours : [Tests d'abord](informatique/conception-logicielle/tests-d-abord.md)
+- cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
+- cours : [Bases relationnelles et SQL](informatique/bases-de-donnees/bases-relationnelles-sql.md)
 
 ## Fonction : Web design
 
@@ -233,7 +237,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - description : Modélise, interroge et administre les données.
 - cours : [UML 2](informatique/uml/uml2-par-la-pratique.md)
 - cours : [Probabilités](mathematiques/fil-4-statistiques/probabilites-simples.md)
-- à venir : Bases de données, SQL
+- cours : [Bases relationnelles et SQL](informatique/bases-de-donnees/bases-relationnelles-sql.md)
+- cours : [Entités, objets-valeurs, agrégats](informatique/conception-logicielle/entites-objets-valeurs-agregats.md)
 
 ## Fonction : Développement avec l'IA
 
@@ -241,6 +246,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - description : Développe en s'appuyant sur des assistants d'IA.
 - cours : [Un site en une requête](informatique/prompt/site-cours-en-une-requete.md)
 - cours : [Python : objets](informatique/python/poo.md)
+- cours : [Tests d'abord](informatique/conception-logicielle/tests-d-abord.md)
+- cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
 - cours : [Algèbre linéaire](mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md)
 - cours : [Moindres carrés](mathematiques/fil-5-algorithmique/moindres-carres.md)
 

@@ -28,7 +28,7 @@ Toute méthode de gestion de projet répond d'abord à une question simple. Les 
 | Quelle tâche retarde tout le projet ? | Chemin critique | [Waterfall et chemin critique](../fil-1-predictif/waterfall-chemin-critique.md) |
 | Qui valide quoi, à quelle étape ? | PRINCE2 | [PRINCE2](../fil-1-predictif/prince2.md) |
 | Faut-on continuer ou arrêter le projet ? | Stage-Gate | [Stage-Gate](../fil-1-predictif/stage-gate.md) |
-| Comment structurer tout le projet dans un référentiel ? | PMBOK | [PMBOK et domaines de pratique](../fil-1-predictif/pmbok.md) |
+| Comment structurer tout le projet dans un référentiel ? | PMBOK | [PMBOK et domaines de performance](../fil-1-predictif/pmbok.md) |
 | Qui décide, qui bloque, qui informe ? | Parties prenantes | [Parties prenantes](../fil-1-predictif/parties-prenantes.md) |
 | Forfait ou régie, et qui porte le risque ? | Contrats et achats | [Contrats et achats](../fil-1-predictif/contrats-achats.md) |
 | Comment tester une idée sans tout investir ? | MVP / PoC | [MVP et PoC](../fil-2-agilite/mvp-poc.md) |
