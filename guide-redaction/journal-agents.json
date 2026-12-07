@@ -36530,6 +36530,18 @@
         "invariants": "a74ace83d5b4",
         "drawings": "0b55670c90af"
       }
+    ],
+    "physique/fil-5-electricite-signaux/signaux-sinusoidaux.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus à l'écran : point tournant à 60° projeté sur la sinusoïde, un tour = 360° = T ; secteur 325 V crête, T = 20 ms entre crêtes à 5 et 25 ms ; u² de 0 à 105 800 V², moyenne 52 900 = 230² ; i en retard de 2 ms (36°) ; points 5/10/15 ms à 325/0/−325 V ; variateur 566 V/20 ms et 283 V/40 ms, U/f = 8 V/Hz ; φ = 0,628 rad, cos φ = 0,81 ; vibration 1,2 V crête, 0,85 V eff, T = 10 ms ; montage broche, palier, capteur, oscilloscope. Étiquettes déplacées hors des courbes (U eff, moyenne, θ, rayon, broche).",
+        "fingerprint": "8966575b4954",
+        "invariants": "022cfbc9c993",
+        "drawings": "1a7c9636c59a"
+      }
     ]
   }
 }
