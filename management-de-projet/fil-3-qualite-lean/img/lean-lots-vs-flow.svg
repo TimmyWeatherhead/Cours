@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
-  <title>4. Lot de 50 en transfert en bloc contre flux pièce à pièce</title>
+  <title>4. Lot de 50 en transfert en bloc contre flux pièce à pièce (lancement toutes les 15 min)</title>
   <rect x="10" y="10" width="900" height="400" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
   <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">4. Lot de 50 vs pièce à pièce — même usine, mêmes 4 postes, délais différents</text>
 
@@ -29,13 +29,14 @@
 
   <!-- frise temps lot : 2000 min → 560 px -->
   <rect x="60" y="158" width="560" height="20" fill="#ea580c"/>
-  <text x="630" y="173" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">1re et 50e pièces : 2 000 min (33 h 20)</text>
+  <text x="630" y="166" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">lot livré à 2 000 min (33 h 20)</text>
+  <text x="630" y="182" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">1re pièce contrôlée à 1 559 min</text>
 
   <line x1="40" y1="200" x2="880" y2="200" stroke="#e5e7eb"/>
 
   <!-- couloir B : pièce à pièce -->
   <text x="40" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#059669">Flux tiré : pièce à pièce</text>
-  <text x="700" y="230" font-family="Arial, sans-serif" font-size="13" fill="#059669">WIP = 4 pièces max</text>
+  <text x="700" y="230" font-family="Arial, sans-serif" font-size="13" fill="#059669">WIP ≤ 3 pièces</text>
 
   <rect x="60" y="255" width="90" height="40" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
   <text x="105" y="279" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Découpe</text>
@@ -55,5 +56,5 @@
   <rect x="60" y="315" width="217" height="20" fill="#059669"/>
   <text x="287" y="330" font-family="Arial, sans-serif" font-size="12" fill="#1f2937">1re pièce : 40 min ; 50e pièce : 775 min (12 h 55)</text>
 
-  <text x="40" y="390" font-family="Arial, sans-serif" font-size="13" fill="#374151">Le lot livre sa 1re pièce après 2 000 min ; le flux pièce à pièce la livre après 40 min et produit 2,6 fois plus vite.</text>
+  <text x="40" y="390" font-family="Arial, sans-serif" font-size="13" fill="#374151">Lot : 50 pièces livrées en bloc à 2 000 min. Pièce à pièce : 1re à 40 min, 50e à 775 min, 2,6 fois moins.</text>
 </svg>

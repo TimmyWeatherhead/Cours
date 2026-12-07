@@ -41,5 +41,5 @@
   <text x="740" y="352" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">P7</text>
   <text x="840" y="352" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">P8</text>
 
-  <text x="460" y="386" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">MAE = 23,2 % — aucune erreur ne tient dans ±10 %.</text>
+  <text x="460" y="386" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">MAPE = 23,2 % ; biais = +10,4 % ; aucune erreur ne tient dans ±10 %.</text>
 </svg>
