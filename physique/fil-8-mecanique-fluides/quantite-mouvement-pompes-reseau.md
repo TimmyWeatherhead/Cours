@@ -7,7 +7,7 @@ ordre: 4
 resume: En écoulement permanent, la somme des forces extérieures sur un volume de contrôle vaut le débit de quantité de mouvement qui sort moins celui qui entre, ΣF = ρ Q (v₂ − v₁). Un jet qui frappe une plaque la pousse de ρ Q v, deux fois plus s'il est renvoyé ; un coude subit p S + ρ Q v sur chaque axe. Une pompe centrifuge travaille à l'intersection de sa courbe H(Q) et de la courbe du réseau ; les lois de similitude, Q ∝ N, H ∝ N², P ∝ N³, permettent de la régler par la vitesse.
 ---
 
-> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [fluides réels et pertes de charge](pertes-de-charge-fluides-reels.md) (BUT), [Bernoulli](bernoulli-fluide-parfait.md) (BUT), [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) · **Sert à** : le dimensionnement des supports de tuyauterie, le choix et le réglage d'une pompe
+> **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [fluides réels et pertes de charge](pertes-de-charge-fluides-reels.md) (BUT), [Bernoulli](bernoulli-fluide-parfait.md) (BUT), [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) · **Sert à** : le dimensionnement des supports de tuyauterie, le choix et le réglage d'une pompe, [les équations de Navier-Stokes](navier-stokes-poiseuille-couche-limite.md) (BAC+4)
 
 # Ce que la notion représente
 
@@ -154,6 +154,7 @@ flowchart TB
     click D href "../fil-2-mouvement/dynamique-solide.md"
     click B href "bernoulli-fluide-parfait.md"
     click P href "pertes-de-charge-fluides-reels.md"
+    click N href "navier-stokes-poiseuille-couche-limite.md"
 ```
 
 Le [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) s'écrivait pour un solide de masse fixe ; ici, il s'écrit pour un débit de masse qui traverse un volume. Bernoulli donnait les vitesses et les pressions, ce cours en tire les forces. La courbe du réseau reprend les [pertes de charge](pertes-de-charge-fluides-reels.md) : elle n'est autre que la hauteur manométrique du cours précédent, calculée pour chaque débit.
