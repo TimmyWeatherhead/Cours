@@ -42,7 +42,7 @@ Les 4 fils rouges :
 
 Maillons de chaque fil :
 
-- **Fil 1** : cycle de vie d'un projet → cycle en V → Waterfall et chemin critique → PRINCE2 → Stage-Gate → PMBOK et domaines de pratique
+- **Fil 1** : cycle de vie d'un projet → cycle en V → Waterfall et chemin critique → PRINCE2 → Stage-Gate → PMBOK (domaines de performance) → parties prenantes → contrats et achats
 - **Fil 2** : MVP et PoC → Scrum → Kanban → Scrumban → SAFe (à l'échelle)
 - **Fil 3** : Lean (gaspillages, valeur) → Kaizen → Six Sigma (DMAIC) → CMMI
 - **Fil 4** : jalons, lots et planning → EVM (valeur acquise) → estimation → risques et incertitudes → portefeuille de projets → approches hybrides → OKR (dernier maillon)
@@ -51,13 +51,15 @@ Maillons de chaque fil :
 
 Pour le niveau avancé, les notions s'alignent sur les référentiels professionnels reconnus :
 
-- **PMI** : PMBOK (domaines de performance, groupes de processus), PMP, Standard for Portfolio Management
-- **AXELOS** : PRINCE2 (principes, thèmes, processus)
-- **Scrum.org / Scrum Alliance** : Scrum Guide, PSM
-- **Kanban University** : méthode Kanban (system of evolutionary change)
-- **Scaled Agile** : SAFe
-- **iSixSigma / ASQ** : DMAIC, ceintures, capabilité
-- **CMMI Institute / ISACA** : CMMI V3
+- **PMI** : PMBOK Guide 8e édition (2025) : 6 principes, 7 domaines de performance, 5 domaines de focalisation (les anciens groupes de processus), 40 processus ; PMP, Standard for Portfolio Management
+- **PeopleCert (AXELOS)** : PRINCE2 7e édition (2023) : principes, pratiques (anciens « thèmes »), processus
+- **Scrum.org / Scrum Alliance** : Guide Scrum (K. Schwaber et J. Sutherland, novembre 2020), PSM
+- **Kanban** : The Kanban Guide v2025.5 (3 pratiques, 4 mesures du flux) ; méthode Kanban de Kanban University
+- **Scaled Agile** : SAFe v6.0 (PI = Planning Interval)
+- **ISO** : ISO 13053-1 et 13053-2:2011 (DMAIC), ISO 18404:2015 (compétences Lean et Six Sigma), ISO 9001:2026 (management de la qualité), ISO 21502 (management de projet)
+- **CMMI Institute / ISACA** : CMMI V3.0 (2023)
+
+Le programme officiel vient avant les référentiels : chaque cours cite sa classe (BAC+1 à BAC+3) et le Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022), ressources « Organisation et pilotage industriel » (R2.09, R3.08, R4.07, R5.08, R6.05) ou du parcours MPI. Les règles de rédaction et de citation sont dans `guide-redaction/README.md`.
 
 Esprit du référentiel, valable à tous les niveaux : « donner la maîtrise des outils de management utiles aux situations réelles de projet ». Les exemples viennent du terrain ; la théorie académique pure est écartée.
 
@@ -94,11 +96,15 @@ Dans `titre` et `resume`, pas de KaTeX : les indices s'écrivent en caractères 
 
 ## 5.2 Ligne « fil rouge »
 
-Juste après l'en-tête, une citation sur une ligne :
+Juste après l'en-tête, deux lignes de citation séparées par une ligne `>` vide : le fil rouge, puis le programme officiel.
 
 ```
-> **Fil rouge 2 (agilité)** · **Référentiel : Scrum Guide** · **Vient de** : [MVP et PoC](mvp-poc.md) · **Sert à** : [Kanban](kanban.md), [SAFe](safe.md)
+> **Fil rouge 2 (agilité)** · **Référentiel : Guide Scrum (K. Schwaber et J. Sutherland, novembre 2020)** · **Vient de** : [MVP et PoC](mvp-poc.md) · **Sert à** : [Kanban](kanban.md), [SAFe](safe.md)
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (conduite de projet) ; référentiel du métier : Guide Scrum (K. Schwaber et J. Sutherland, novembre 2020)
 ```
+
+La ligne `> **Programme officiel**` est obligatoire (contrôlée par `tools/check_format.py`) : le programme cité doit être en vigueur dans le registre `tools/official-sources.json`.
 
 ## 5.3 Sections, dans cet ordre
 
