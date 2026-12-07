@@ -466,6 +466,8 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer la propriété de la somme des degrés](https://youtu.be/gznmzmzjBsQ)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
 - [Vidéos : introduction aux graphes, sommets, arêtes et degrés (YouTube)](https://www.youtube.com/results?search_query=graphe+sommet+ar%C3%AAte+degr%C3%A9+cours)
 - [Vidéos : la formule des degrés, lemme des poignées de main (YouTube)](https://www.youtube.com/results?search_query=lemme+des+poign%C3%A9es+de+main+graphe)
 - [Vidéos : graphe complet et nombre d'arêtes (YouTube)](https://www.youtube.com/results?search_query=graphe+complet+nombre+d%27ar%C3%AAtes)

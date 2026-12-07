@@ -982,6 +982,8 @@ print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 1 : définitions](https://pod.univ-lille.fr/exo7/polynomes/video/1517-polynomes-partie-1-definitions/)
+- [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 3 : racine d'un polynôme, factorisation](https://pod.univ-lille.fr/exo7/polynomes/video/1519-polynomes-partie-3-racine-dun-polynome-factorisation/)
 - [YouTube — polynôme d'interpolation de Lagrange, cours et exemple](https://www.youtube.com/results?search_query=polyn%C3%B4me+interpolation+Lagrange+cours)
 - [YouTube — matrice de Vandermonde et interpolation](https://www.youtube.com/results?search_query=matrice+de+Vandermonde+interpolation)
 - [YouTube — phénomène de Runge](https://www.youtube.com/results?search_query=ph%C3%A9nom%C3%A8ne+de+Runge+interpolation)

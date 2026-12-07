@@ -928,6 +928,9 @@ Le programme retrouve $-14 \pm 48i$, $-30 \pm 40i$ et la racine double $-50$, to
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation du second degré dans ℂ](https://youtu.be/KCnorHy5FE4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Factoriser un polynôme dont une racine est connue](https://youtu.be/1Y-JtI6nNXU)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation de degré 3 dont une racine est connue](https://youtu.be/KqghKmQ9gOk)
 - [YouTube — factorisation de zⁿ − aⁿ, maths expertes](https://www.youtube.com/results?search_query=factorisation+z%5En+-+a%5En+maths+expertes)
 - [YouTube — polynômes et racines complexes, terminale maths expertes](https://www.youtube.com/results?search_query=polyn%C3%B4mes+racines+complexes+terminale+maths+expertes)
 - [YouTube — équation de degré 3 avec une racine connue](https://www.youtube.com/results?search_query=%C3%A9quation+degr%C3%A9+3+racine+%C3%A9vidente+complexe+terminale)
