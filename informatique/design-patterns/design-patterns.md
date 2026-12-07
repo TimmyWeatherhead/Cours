@@ -1232,6 +1232,8 @@ Eric Evans (*Domain-Driven Design*, 2003) systematise la conception pilotée par
 - **Aggregates** : clusters d'objets cohérents avec une racine unique contrôlant les invariants (le pattern **Composite** + les règles du §7 de votre cours d'analyse).
 - **Anemic Domain Model, revisité** : l'anti-pattern §8 disparaît quand les invariants vivent dans l'agrégat (`Compte.debiter()` refuse le découvert, plutôt qu'un service externe qui modifie `compte.solde`).
 
+Le chapitre [Conception logicielle (DDD)](../conception-logicielle/ddd-langage-et-contextes.md) reprend ces notions pas à pas : [langage omniprésent et contextes délimités](../conception-logicielle/ddd-langage-et-contextes.md), [entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [tests d'abord](../conception-logicielle/tests-d-abord.md) et [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md).
+
 ## Patterns de concurrence (schémas complémentaires)
 
 - **Producer/Consumer** avec `queue.Queue` : découpler producteurs et consommateurs (Observer + Command mis en file).
@@ -1459,7 +1461,7 @@ class SqlUow(UniteDeTravail): ...          # production : vraie transaction SQL
 class EnMemoireUow(UniteDeTravail): ...    # tests : dictionnaire en mémoire
 ```
 
-**Points expert** : l'atomicité est portée par le **context manager** (`__exit__` commit/rollback) — un seul point de contrôle ; le service ne connaît ni SQL ni ORM (DIP) ; les tests injectent `EnMemoireUow` sans base de données (testabilité) ; les invariants sont dans `Commande.valider()` (domaine riche). C'est exactement l'architecture « ports & adapters » (hexagonale) appliquée aux patterns de Fowler.
+**Points expert** : l'atomicité est portée par le **context manager** (`__exit__` commit/rollback) — un seul point de contrôle ; le service ne connaît ni SQL ni ORM (DIP) ; les tests injectent `EnMemoireUow` sans base de données (testabilité) ; les invariants sont dans `Commande.valider()` (domaine riche). C'est exactement l'architecture « ports & adapters » ([hexagonale](../conception-logicielle/architecture-hexagonale.md)) appliquée aux patterns de Fowler.
 
 # Antisèche
 
