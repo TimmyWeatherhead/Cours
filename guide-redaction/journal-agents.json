@@ -2661,6 +2661,106 @@
         "fingerprint": "58dec18e7fb6",
         "invariants": "e270d8447426",
         "drawings": "4448566eb34e"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864",
+        "drawings": "07eaef566930"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "06191efeca18",
+        "invariants": "a6aa41329864"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -33844,6 +33944,106 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
         "fingerprint": "3e201fecc4ff",
         "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63",
+        "drawings": "462cef0bdd42"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
+        "fingerprint": "30f559f291e1",
+        "invariants": "ccf20738de63"
       }
     ],
     "mathematiques/fil-3-trigonometrie/polynomes-racines-complexes.md": [
@@ -33946,6 +34146,108 @@
         "findings": "Blocs Python exécutés deux fois (type complex), sorties arrondies identiques au texte.",
         "fingerprint": "6d1667480b23",
         "invariants": "06620a4d90f5"
+      }
+    ],
+    "mathematiques/fil-5-algorithmique/polynomes-interpolation-ajustement.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : cours neuf relu contre les trois programmes cités (BUT R1.03 et R2.04 ; MPSI et MP2I « Polynômes et fractions rationnelles », g) interpolation de Lagrange ; licence RNCP40113 BC07) ; existence et unicité démontrées ; moindres carrés de degré 2 signalés en approfondissement pour la prépa.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : valeurs recalculées (1 + 3,5x − 1,5x² ; came 0,4x − 0,005x², angle 21,8°, aire 213,3 mm² ; Runge P4 écart 0,44 ; usure VB = 0,03 + 0,005t + 0,0002t², T ≈ 26,3 min, VB(25) = 0,28 mm) ; blocs Python exécutés.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : lecture de l'élève ; différence interpoler / ajuster expliquée avant les formules ; critère VB = 0,3 mm de l'usure en dépouille (ISO 3685) conservé.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme du BUT GMP (BO spécial n° 4 du 26 mai 2022), programmes de CPGE de première année (BO spécial n° 1 du 11 février 2021, annexe MPSI/MP2I) et fiche RNCP40113 : textes du registre en vigueur, parties citées relues.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "11 dessins relus en image : base de Lagrange, Runge (P4 écart 0,44 ; P10 à 1,96 en x = ±0,94), came par A, B, C, usure et résidus (parabole ±0,01 sans tendance, droite en arc).",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c",
+        "drawings": "3b71d7a4bd23"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Démonstrations et calculs littéraux refaits (Lagrange, unicité par l'absurde, Vandermonde, équations normales, pivot de Gauss).",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations et calculs littéraux refaits (Lagrange, unicité par l'absurde, Vandermonde, équations normales, pivot de Gauss).",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations et calculs littéraux refaits (Lagrange, unicité par l'absurde, Vandermonde, équations normales, pivot de Gauss).",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "ec17b38a2e73",
+        "invariants": "d3b942de6b8c"
       }
     ]
   }
