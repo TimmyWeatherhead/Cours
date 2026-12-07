@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Décision de conformité de l'arbre Ø 50 g6, écarts de − 25 à − 9 µm : dans l'atelier, mesure corrigée − 23,55 µm, U = 1,52 µm, intervalle de − 25,07 à − 22,03 µm à cheval sur la limite ; sans correction, − 22,5 µm, intervalle de − 24,02 à − 20,98 µm, conformité prouvée à tort ; en salle, − 23,6 µm, U = 1,28 µm, intervalle de − 24,88 à − 22,32 µm, conformité prouvée</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="192.0" y="60" width="576.0" height="260" fill="#d1fae5" opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="52" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">tolérance g6 : − 25 à − 9 µm</text>
+<line x1="192.0" y1="60.0" x2="192.0" y2="320.0" stroke="#059669" stroke-width="2"/>
+<line x1="120.0" y1="320.0" x2="840.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="315.0" x2="120.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 27</text>
+<line x1="156.0" y1="315.0" x2="156.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="192.0" y1="315.0" x2="192.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="192.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 25</text>
+<line x1="228.0" y1="315.0" x2="228.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="264.0" y1="315.0" x2="264.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 23</text>
+<line x1="300.0" y1="315.0" x2="300.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="336.0" y1="315.0" x2="336.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="336.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 21</text>
+<line x1="372.0" y1="315.0" x2="372.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="408.0" y1="315.0" x2="408.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 19</text>
+<line x1="444.0" y1="315.0" x2="444.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="480.0" y1="315.0" x2="480.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 17</text>
+<line x1="516.0" y1="315.0" x2="516.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="552.0" y1="315.0" x2="552.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="552.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 15</text>
+<line x1="588.0" y1="315.0" x2="588.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="624.0" y1="315.0" x2="624.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="624.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 13</text>
+<line x1="660.0" y1="315.0" x2="660.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="696.0" y1="315.0" x2="696.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 11</text>
+<line x1="732.0" y1="315.0" x2="732.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="768.0" y1="315.0" x2="768.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="768.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 9</text>
+<line x1="804.0" y1="315.0" x2="804.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="840.0" y1="315.0" x2="840.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="344" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">− 7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="324" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">µm</text>
+<line x1="189.5" y1="110.0" x2="298.9" y2="110.0" stroke="#ea580c" stroke-width="4"/>
+<line x1="189.5" y1="100.0" x2="189.5" y2="120.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="298.9" y1="100.0" x2="298.9" y2="120.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="244.2" cy="110" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.91999999999996" y="115" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">atelier corrigé : à cheval, indécidable</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="244.2" y="96" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">−23,55 ± 1,52</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="189.48" y="136" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">− 25,07</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.91999999999996" y="136" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">− 22,03</text>
+<line x1="227.3" y1="180.0" x2="336.7" y2="180.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="227.3" y1="170.0" x2="227.3" y2="190.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="336.7" y1="170.0" x2="336.7" y2="190.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="282.0" cy="180" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="348.72" y="185" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">atelier sans correction : faux « conforme »</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="166" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">−22,5 ± 1,52</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="227.28000000000003" y="206" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">− 24,02</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="336.72" y="206" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">− 20,98</text>
+<line x1="196.3" y1="250.0" x2="288.5" y2="250.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="196.3" y1="240.0" x2="196.3" y2="260.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="288.5" y1="240.0" x2="288.5" y2="260.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="242.4" cy="250" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.48" y="255" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">salle à 20 °C : conformité prouvée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="242.39999999999995" y="236" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">−23,6 ± 1,28</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196.3199999999999" y="276" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">− 24,88</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="288.48" y="276" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">− 22,32</text>
+</svg>

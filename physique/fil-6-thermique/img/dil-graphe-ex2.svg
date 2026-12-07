@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Correction des mesures faites à 35 °C : chaque diamètre est diminué de 9 µm ; la pièce A, lue 50,021 mm, vaut 50,012 mm à 20 °C ; la pièce B, lue 50,028 mm hors tolérance, vaut 50,019 mm à 20 °C et est conforme ; tolérance de 50,000 à 50,025 mm</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="198.8" y="60" width="443.7" height="210" fill="#d1fae5" opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.6250000001025" y="52" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">tolérance : 50,000 à 50,025 mm</text>
+<line x1="110.0" y1="270.0" x2="820.0" y2="270.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="110.0" y1="264.0" x2="110.0" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="198.8" y1="264.0" x2="198.8" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="198.7500000000473" y="296" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">50,000</text>
+<line x1="287.5" y1="264.0" x2="287.5" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="376.3" y1="264.0" x2="376.3" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.25000000001575" y="296" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">50,010</text>
+<line x1="465.0" y1="264.0" x2="465.0" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="553.7" y1="264.0" x2="553.7" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.7499999999843" y="296" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">50,020</text>
+<line x1="642.5" y1="264.0" x2="642.5" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="731.2" y1="264.0" x2="731.2" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="731.2499999999527" y="296" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">50,030</text>
+<line x1="820.0" y1="264.0" x2="820.0" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="274" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">mm</text>
+<circle cx="571.5" cy="120" r="8" fill="#dc2626"/>
+<circle cx="411.8" cy="120" r="8" fill="#2563eb"/>
+<line x1="561.5" y1="120.0" x2="423.8" y2="120.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="585.5000000000693" y="125" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">A lue à 35 °C : 50,021</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="397.7500000000599" y="125" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">50,012 à 20 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="491.62500000006463" y="106" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">− 9 µm</text>
+<circle cx="695.8" cy="200" r="8" fill="#dc2626"/>
+<circle cx="536.0" cy="200" r="8" fill="#2563eb"/>
+<line x1="685.8" y1="200.0" x2="548.0" y2="200.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="709.7500000000347" y="205" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">B lue à 35 °C : 50,028</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.0000000000252" y="205" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">50,019 à 20 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="615.87500000003" y="186" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">− 9 µm</text>
+</svg>

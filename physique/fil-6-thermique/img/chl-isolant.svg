@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Conduction à travers une paroi de 0,02 m² et 10 mm d'épaisseur pour un écart de 10 °C : 1 000 W à travers l'acier, λ = 50 W/(m·K) ; 0,8 W à travers la laine de roche, λ = 0,04 W/(m·K)</title>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="240" y="80" width="40" height="190" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="60" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">acier</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="322" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">λ = 50 W/(m·K)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="120" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">30 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="120" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20 °C</text>
+<line x1="150.0" y1="180.0" x2="380.0" y2="180.0" stroke="#ea580c" stroke-width="5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="210" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="186" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">1 000 W</text>
+<rect x="650" y="80" width="40" height="190" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="60" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">laine de roche</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="322" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">λ = 0,04 W/(m·K)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="120" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">30 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="120" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20 °C</text>
+<line x1="560.0" y1="180.0" x2="790.0" y2="180.0" stroke="#ea580c" stroke-width="1.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="205" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="186" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">0,8 W</text>
+<line x1="240.0" y1="284.0" x2="280.0" y2="284.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="289" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">e = 10 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">paroi de 0,02 m², écart de 10 °C</text>
+</svg>

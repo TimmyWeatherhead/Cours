@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Image du bilan thermique : un réservoir se remplit par la puissance dissipée et se vide par les transferts ; le niveau représente la température ; l'équilibre est atteint quand ce qui entre égale ce qui sort</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="300" y="90" width="260" height="210" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<rect x="303" y="170" width="254" height="127" fill="#fee2e2"/>
+<line x1="303.0" y1="170.0" x2="557.0" y2="170.0" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="240" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">énergie stockée m c θ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580" y="175" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">niveau = température</text>
+<line x1="200.0" y1="60.0" x2="380.0" y2="60.0" stroke="#ea580c" stroke-width="6"/>
+<line x1="380.0" y1="60.0" x2="380.0" y2="140.0" stroke="#ea580c" stroke-width="6" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="46" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">entrée : puissance dissipée</text>
+<line x1="557.0" y1="280.0" x2="700.0" y2="280.0" stroke="#2563eb" stroke-width="6" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="276" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">sortie : transferts</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="298" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">h S (θ − θ air)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="340" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">équilibre : entrée = sortie, le niveau ne bouge plus</text>
+</svg>

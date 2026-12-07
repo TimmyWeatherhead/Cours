@@ -36566,6 +36566,42 @@
         "invariants": "8b039b33fb04",
         "drawings": "31c1ff0ce3c8"
       }
+    ],
+    "physique/fil-6-thermique/dilatation-thermique.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : barre 1 000 mm, ΔL = 0,48 mm pour 40 °C (exagéré, signalé) ; plaque et trou agrandis ensemble ; α et ΔL sur 1 m / 10 °C : 0,012 ; 0,05 ; 0,12 ; 0,17 ; 0,23 mm ; ΔD = 0,6 µm/°C, 9 µm à 35 °C, tolérance 25 µm ; σ = 2,52 MPa/°C, 75,6 MPa à 30 °C, Re 235 vers 93 °C ; corrections A 50,021→50,012 et B 50,028→50,019 dans 50,000-50,025 ; montage retrait 79,96/80,00 ; D(θ) 0,96 µm/°C, contact 62 °C, jeu 0,10 à 166 °C. Pente et formule ajoutées dans les dessins.",
+        "fingerprint": "517e75b936d9",
+        "invariants": "b6a4e3c8c76d",
+        "drawings": "098c7e0fea61"
+      }
+    ],
+    "physique/fil-6-thermique/chaleur-transferts.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus à l'écran : trois modes (conduction vers le bâti, convection montante, rayonnement vers le mur) ; réservoir entrée/sortie/niveau ; paroi 0,02 m², 10 mm, 10 °C : acier 1 000 W, laine de roche 0,8 W ; équilibre broche 250 W = 7,5 (θ − 20) à 53,3 °C ; moteur 589 W, hS 16, mc 20 700, τ 1 294 s, 43,3 °C à τ et 55,0 °C à 3τ, équilibre 56,8 ; armoire 31 et 26 °C ; huile 80→40 °C en 26,7 min, 40 MJ ; montage broche roulements/air/eau ; broche air 53,3 °C τ 736 s, eau 23,3 °C τ 73,6 s, bande 1,39 °C. Étiquettes déplacées (bâti, rayonnement, arbre, bande verte) et valeurs ajoutées (36,8 ; 0,02 m²).",
+        "fingerprint": "4795ccf54986",
+        "invariants": "783b8e369617",
+        "drawings": "e0fcde964a6e"
+      }
+    ],
+    "physique/fil-6-thermique/incertitude-thermique-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : valeurs recalculées (L Δα 0,35 µm/°C, correction 1,05 µm, u therm 0,41/0,17/0,66 µm, τ 3 680 s, 170 min, 19,2 et 1,2 µm, intervalles −25,07/−22,03, −24,02/−20,98, −24,88/−22,32) ; bornes des intervalles et conditions de l'exercice 1 ajoutées aux dessins ; limites g6 et modèle u therm de la source corrigés",
+        "fingerprint": "77a53d8c006a",
+        "invariants": "1ec079374cb3",
+        "drawings": "a324555661ff"
+      }
     ]
   }
 }

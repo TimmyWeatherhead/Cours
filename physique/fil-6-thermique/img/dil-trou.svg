@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une plaque percée chauffée : la plaque et son trou s'agrandissent dans la même proportion ; le trou de 40 mm passe à 40 × (1 + α Δθ) ; dessin exagéré</title>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">tout s'agrandit dans la même proportion, le trou aussi (dessin exagéré)</text>
+<rect x="120.0" y="102.0" width="220" height="176.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="230" cy="190" r="50" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="180.0" y1="190.0" x2="280.0" y2="190.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="296" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">plaque froide</text>
+<rect x="500.0" y="78.0" width="280" height="224.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="640" cy="190" r="64" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="576.0" y1="190.0" x2="704.0" y2="190.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="320.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">plaque chaude</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="182" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="182" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 40 + ΔD</text>
+<line x1="370.0" y1="190.0" x2="470.0" y2="190.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="176" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">chauffage</text>
+</svg>
