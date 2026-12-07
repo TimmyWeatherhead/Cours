@@ -9,7 +9,7 @@ resume: PRINCE2 encadre le projet par un business case tenu à jour, des étapes
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PRINCE2 (AXELOS)** · **Vient de** : [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md) · **Sert à** : [Stage-Gate](stage-gate.md), [EVM — valeur acquise](../fil-4-pilotage/evm.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; référentiel du métier : PRINCE2 7e édition (PeopleCert / Axelos)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; référentiel du métier : PRINCE2 7e édition (PeopleCert / Axelos)
 
 # Ce que la méthode représente
 

@@ -68,8 +68,8 @@ flowchart TB
     end
 
     subgraph P3["Palier 3 · BUT GMP —<br/>ressources du BUT"]
-        C1["R1.04 · Dérivées et<br/>différentielles (S1)"]
-        C2["R1.04 · Loi normale,<br/>estimation, tests (S1)"]
+        C1["R1.03 · Dérivées et<br/>différentielles (S1)"]
+        C2["R1.03 · Loi normale,<br/>estimation, tests (S1)"]
         C3["R2.04 · Calcul<br/>intégral (S2)"]
         C4["R2.04 · Algèbre<br/>linéaire (S2)"]
         C5["R3.04 · Plusieurs<br/>variables,<br/>incertitudes (S3)"]

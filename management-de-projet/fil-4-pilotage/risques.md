@@ -9,7 +9,7 @@ resume: Le registre des risques chiffre chaque menace identifiée (probabilité 
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), domaine « incertitude »** · **Vient de** : [Estimation](estimation.md), [EVM — valeur acquise](evm.md) · **Sert à** : [Portefeuille de projets](portefeuille.md), [PMBOK et domaines de pratique](../fil-1-predictif/pmbok.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; outils de probabilités des ressources de mathématiques (espérance) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « risques »
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; outils de probabilités des ressources de mathématiques (espérance) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « risques »
 
 # Ce que la méthode représente
 

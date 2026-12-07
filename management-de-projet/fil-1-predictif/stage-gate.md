@@ -9,7 +9,7 @@ resume: Le processus Stage-Gate découpe le développement d'un nouveau produit 
 
 > **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : Stage-Gate (R. G. Cooper)** · **Vient de** : [Cycle en V](cycle-en-v.md), [PRINCE2](prince2.md) · **Sert à** : [Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (développement de produit, revues de projet) ; référentiel du métier : Stage-Gate (R. G. Cooper), pratique d'entreprise sans norme officielle
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (développement de produit, revues de projet) ; référentiel du métier : Stage-Gate (R. G. Cooper), pratique d'entreprise sans norme officielle
 
 # Ce que la méthode représente
 
