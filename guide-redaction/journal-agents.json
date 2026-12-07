@@ -32792,6 +32792,16 @@
         "fingerprint": "bc644c9148f2",
         "invariants": "68d7e0902eea",
         "drawings": "1893f4ae6b3b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul le bandeau change (lien vers le nouveau cours poulies, palans et courroies) ; 8 dessins pui- relus à l'écran, inchangés et conformes au texte",
+        "fingerprint": "2631186541c4",
+        "invariants": "b18c55afa728",
+        "drawings": "c84e64e3356c"
       }
     ],
     "physique/fil-3-energie-puissance/energetique-bilans-puissance.md": [
@@ -32804,6 +32814,26 @@
         "fingerprint": "790dfd0e7d49",
         "invariants": "e7ea667356ea",
         "drawings": "fd2f5fc7875d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre du cours a changé (5 → 6, poulies inséré avant) ; 8 dessins bil- relus à l'écran, inchangés et conformes au texte",
+        "fingerprint": "b532ae735889",
+        "invariants": "7dc4bc509bb9",
+        "drawings": "c60b96ecef57"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul le bandeau change (Vient de : poulies, palans et courroies) ; 8 dessins bil- relus à l'écran, inchangés",
+        "fingerprint": "5dc9d4f82749",
+        "invariants": "87c5568809d4",
+        "drawings": "7c3bc336efd7"
       }
     ],
     "resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md": [
@@ -36647,6 +36677,18 @@
         "fingerprint": "21d01eb6107f",
         "invariants": "a8b7f15a0b94",
         "drawings": "8f59d23ffba7"
+      }
+    ],
+    "physique/fil-3-energie-puissance/poulies-palans-courroies.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "13 dessins relus à l'écran : poulie fixe et mobile, 4 palans, règle d'or (aires égales 1 200 J), rendement du palan, courroie 90/180, tensions T1/T2 et formule d'Euler, exemple 4 brins (1 085, 1 042, 1 000, 960, 922 N), exercices 1 à 3 ; corrigés : flèche P sur l'étiquette « charge », étiquettes de barres sur la ligne idéale, 180° : 2,57 sur la courbe, texte brun trop clair, valeurs manquantes (0,951, 0,774, 0,641, 5,98 m/min, 1,5 m)",
+        "fingerprint": "c4869325cc2f",
+        "invariants": "df347fc8cfcb",
+        "drawings": "5acbd6ffb47f"
       }
     ]
   }
