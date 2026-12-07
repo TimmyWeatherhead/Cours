@@ -135,6 +135,7 @@ AGENTS = RULES['agents']
 REGISTRY = json.loads(Path(__file__).with_name(AGENTS['registry']).read_text(encoding='utf-8'))
 JOURNAL_FILE = AGENTS['journal']
 FINGERPRINT_LENGTH = AGENTS['fingerprint_length']
+FINGERPRINT_IGNORED_FIELDS = tuple(AGENTS['fingerprint_ignored_fields'])
 AGENT_FIELDS = AGENTS['required_fields']
 DISTRIBUTION_FIELDS = AGENTS['distribution_fields']
 ORIGIN_FIELDS = AGENTS['origin_fields']
@@ -1453,8 +1454,24 @@ def agent_folders(entry: dict) -> list[str]:
 
 
 def fingerprint(path: Path) -> str:
-    """A short fingerprint of a course's text: it changes as soon as the course changes."""
-    return hashlib.sha256(path.read_bytes()).hexdigest()[:FINGERPRINT_LENGTH]
+    """A short fingerprint of a course's text: it changes as soon as the course changes (classification fields of the header excepted)."""
+    return content_fingerprint(path.read_bytes())
+
+
+def content_fingerprint(content: bytes) -> str:
+    """The short fingerprint of a course's content (classification fields of the header excepted)."""
+    return hashlib.sha256(without_ignored_fields(content)).hexdigest()[:FINGERPRINT_LENGTH]
+
+
+def without_ignored_fields(content: bytes) -> bytes:
+    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS (a course without them is unchanged)."""
+    lines = content.split(b'\n')
+    if not lines or lines[0].strip() != b'---':
+        return content
+    end = next((i for i, line in enumerate(lines[1:], 1) if line.strip() == b'---'), 0)
+    prefixes = tuple(f'{field}:'.encode() for field in FINGERPRINT_IGNORED_FIELDS)
+    kept = [line for i, line in enumerate(lines) if not (0 < i < end and line.startswith(prefixes))]
+    return b'\n'.join(kept)
 
 
 def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
@@ -1470,7 +1487,7 @@ def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
 
 def drawings_fingerprint(root: Path, name: str) -> str:
     """A short fingerprint of a course and of its drawings: it changes as soon as the text or one drawing changes."""
-    digest = hashlib.sha256((root / name).read_bytes())
+    digest = hashlib.sha256(without_ignored_fields((root / name).read_bytes()))
     for drawing in sorted({path for _, path in course_drawings(root, name)}):
         digest.update(drawing.read_bytes())
     return digest.hexdigest()[:FINGERPRINT_LENGTH]

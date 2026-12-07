@@ -2,6 +2,7 @@
 titre: De la proportionnalité aux fonctions : décrire une dépendance
 niveau: debutant
 classe: 3ème
+filiere: [collège]
 tags: [3eme, proportionnalité, fonction affine, pourcentages, échelles, coût de série]
 ordre: 1
 resume: Le coefficient de proportionnalité est la première machine mathématique ; la fonction affine ajoute un coût fixe. Échelles de plans, évolutions successives en pourcentage, coûts de série et choix d'un procédé se lisent sur une droite.

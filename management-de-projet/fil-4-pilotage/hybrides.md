@@ -2,6 +2,7 @@
 titre: Approches hybrides : le prédictif pour le cadre, l'agile pour le contenu
 niveau: avance
 classe: BAC+3
+filiere: [BUT]
 tags: [transversal, hybride, gouvernance]
 ordre: 5
 resume: L'hybride structuré qui couvre la majorité des grandes organisations — cadre prédictif (jalons, budget EVM, contrats) et exécution agile (sprints, backlog) — appliqué à un produit connecté de 14 mois, avec la jonction chiffrée entre release map et vélocité, et la gouvernance double.

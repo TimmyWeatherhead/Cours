@@ -2,6 +2,7 @@
 titre: Calcul intégral (F211)
 niveau: avance
 classe: BAC+1
+filiere: [BUT]
 tags: [but-gmp, F211, par parties, changement de variable, intégrale impropre, moment quadratique, MTBF]
 ordre: 9
 resume: Trois outils pour intégrer les vraies courbes de l'atelier : par parties pour un produit, changement de variable pour une composée, passage à la limite pour une borne infinie. Énergie d'un démarrage, moment quadratique d'une poutre, durée de vie moyenne d'un capteur.

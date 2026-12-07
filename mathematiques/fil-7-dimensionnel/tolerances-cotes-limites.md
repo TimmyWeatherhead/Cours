@@ -2,6 +2,7 @@
 titre: Cotes limites et tolérances : ce que le plan promet
 niveau: debutant
 classe: Seconde
+filiere: [lycée]
 tags: [seconde, tolérances, cotes limites, écarts, ajustement, ISO 286, dessin de définition]
 ordre: 1
 resume: Une cote de plan n'est jamais une valeur exacte : c'est un intervalle. On lit la cote nominale et ses deux écarts, on en tire les cotes limites et la tolérance, puis le jeu entre un arbre et son alésage.
