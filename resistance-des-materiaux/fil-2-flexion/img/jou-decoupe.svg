@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Démonstration de la formule de Jourawski : tranche de poutre entre x et x + dx, vue de côté ; on isole la partie A* située au-dessus de la cote y ; les contraintes normales σ(x) et σ(x + dx) agissent sur ses faces verticales, la contrainte tangentielle τyx sur sa face du bas, de largeur b(y) ; flèches dans le sens positif</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="270.0" y="90.0" width="200.0" height="260.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="270.0" y="90.0" width="200.0" height="75.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="124.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">partie A*</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="144.0" font-size="13" fill="#ea580c" text-anchor="middle">au-dessus de y</text>
+<line x1="240.0" y1="220.0" x2="500.0" y2="220.0" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506.0" y="225.0" font-size="13" fill="#1f2937" text-anchor="start">fibre moyenne (G)</text>
+<line x1="260.0" y1="165.0" x2="480.0" y2="165.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="270.0" y1="98.0" x2="218.8" y2="98.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="470.0" y1="98.0" x2="534.0" y2="98.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="270.0" y1="120.0" x2="228.0" y2="120.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="470.0" y1="120.0" x2="522.5" y2="120.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="270.0" y1="142.0" x2="237.2" y2="142.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="470.0" y1="142.0" x2="510.9" y2="142.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="270.0" y1="159.0" x2="244.4" y2="159.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<line x1="470.0" y1="159.0" x2="502.0" y2="159.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="206.0" y="76.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">σ(x)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="548.0" y="76.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">σ(x + dx)</text>
+<line x1="330.0" y1="177.0" x2="286.0" y2="177.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<line x1="390.0" y1="177.0" x2="346.0" y2="177.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<line x1="450.0" y1="177.0" x2="406.0" y2="177.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.0" y="205.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">τ<tspan font-size="12" baseline-shift="sub">yx</tspan><tspan font-size="16"> · b(y) · dx</tspan></text>
+<line x1="150.0" y1="166.0" x2="150.0" y2="219.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142.0" y="197.5" font-size="16" fill="#1f2937" text-anchor="end">y</text>
+<line x1="142.0" y1="165.0" x2="260.0" y2="165.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="142.0" y1="220.0" x2="240.0" y2="220.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="270.0" y1="350.0" x2="270.0" y2="390.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="470.0" y1="350.0" x2="470.0" y2="390.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="271.0" y1="384.0" x2="469.0" y2="384.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="377.0" font-size="15" fill="#1f2937" text-anchor="middle">dx</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="412.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="412.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x + dx</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="start">flèches : sens positif</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="310.0" font-size="13" fill="#1f2937" text-anchor="start">(σ &gt; 0 : traction)</text>
+<line x1="60.0" y1="400.0" x2="96.0" y2="400.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="60.0" y1="400.0" x2="60.0" y2="364.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.0" y="405.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="356.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+</svg>
