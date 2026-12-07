@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Profils de vitesse dans une conduite : un fluide parfait glisse en bloc, avec la même vitesse partout ; un fluide réel colle à la paroi, où sa vitesse est nulle ; en régime laminaire, le profil est une parabole dont le maximum vaut deux fois la vitesse moyenne ; en régime turbulent, il est aplati au centre et très raide près des parois</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="50" y="90" width="40" height="200" fill="#bfdbfe" fill-opacity="0.45"/>
+<rect x="50" y="80" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<rect x="50" y="290" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="50.0" y1="90.0" x2="90.0" y2="90.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="50.0" y1="290.0" x2="90.0" y2="290.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="56" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">fluide parfait</text>
+<line x1="90.0" y1="90.0" x2="160.0" y2="90.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="115.0" x2="160.0" y2="115.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="140.0" x2="160.0" y2="140.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="165.0" x2="160.0" y2="165.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="190.0" x2="160.0" y2="190.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="215.0" x2="160.0" y2="215.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="240.0" x2="160.0" y2="240.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="265.0" x2="160.0" y2="265.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="90.0" y1="290.0" x2="160.0" y2="290.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<path d="M160.0,90.0 L160.0,95.0 L160.0,100.0 L160.0,105.0 L160.0,110.0 L160.0,115.0 L160.0,120.0 L160.0,125.0 L160.0,130.0 L160.0,135.0 L160.0,140.0 L160.0,145.0 L160.0,150.0 L160.0,155.0 L160.0,160.0 L160.0,165.0 L160.0,170.0 L160.0,175.0 L160.0,180.0 L160.0,185.0 L160.0,190.0 L160.0,195.0 L160.0,200.0 L160.0,205.0 L160.0,210.0 L160.0,215.0 L160.0,220.0 L160.0,225.0 L160.0,230.0 L160.0,235.0 L160.0,240.0 L160.0,245.0 L160.0,250.0 L160.0,255.0 L160.0,260.0 L160.0,265.0 L160.0,270.0 L160.0,275.0 L160.0,280.0 L160.0,285.0 L160.0,290.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="90.0" y1="90.0" x2="90.0" y2="290.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="160.0" y1="90.0" x2="160.0" y2="290.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="350" y="90" width="40" height="200" fill="#bfdbfe" fill-opacity="0.45"/>
+<rect x="350" y="80" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<rect x="350" y="290" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="350.0" y1="90.0" x2="390.0" y2="90.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="350.0" y1="290.0" x2="390.0" y2="290.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="56" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">réel, laminaire</text>
+<line x1="390.0" y1="115.0" x2="451.2" y2="115.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="140.0" x2="495.0" y2="140.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="165.0" x2="521.2" y2="165.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="190.0" x2="530.0" y2="190.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="215.0" x2="521.2" y2="215.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="240.0" x2="495.0" y2="240.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="390.0" y1="265.0" x2="451.2" y2="265.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<path d="M390.0,90.0 L403.6,95.0 L416.6,100.0 L428.9,105.0 L440.4,110.0 L451.2,115.0 L461.4,120.0 L470.8,125.0 L479.6,130.0 L487.6,135.0 L495.0,140.0 L501.7,145.0 L507.6,150.0 L512.9,155.0 L517.4,160.0 L521.2,165.0 L524.4,170.0 L526.9,175.0 L528.6,180.0 L529.6,185.0 L530.0,190.0 L529.6,195.0 L528.6,200.0 L526.9,205.0 L524.4,210.0 L521.2,215.0 L517.4,220.0 L512.9,225.0 L507.6,230.0 L501.7,235.0 L495.0,240.0 L487.6,245.0 L479.6,250.0 L470.9,255.0 L461.4,260.0 L451.2,265.0 L440.4,270.0 L428.8,275.0 L416.6,280.0 L403.6,285.0 L390.0,290.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="390.0" y1="90.0" x2="390.0" y2="290.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="460.0" y1="90.0" x2="460.0" y2="290.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="650" y="90" width="40" height="200" fill="#bfdbfe" fill-opacity="0.45"/>
+<rect x="650" y="80" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<rect x="650" y="290" width="40" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="650.0" y1="90.0" x2="690.0" y2="90.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="650.0" y1="290.0" x2="690.0" y2="290.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="56" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">réel, turbulent</text>
+<line x1="690.0" y1="115.0" x2="760.1" y2="115.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="140.0" x2="767.3" y2="140.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="165.0" x2="772.0" y2="165.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="190.0" x2="775.4" y2="190.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="215.0" x2="772.0" y2="215.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="240.0" x2="767.3" y2="240.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="690.0" y1="265.0" x2="760.1" y2="265.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<path d="M690.0,90.0 L745.7,95.0 L751.5,100.0 L755.1,105.0 L757.9,110.0 L760.1,115.0 L761.9,120.0 L763.5,125.0 L764.9,130.0 L766.2,135.0 L767.3,140.0 L768.4,145.0 L769.4,150.0 L770.3,155.0 L771.2,160.0 L772.0,165.0 L772.7,170.0 L773.4,175.0 L774.1,180.0 L774.8,185.0 L775.4,190.0 L774.8,195.0 L774.1,200.0 L773.4,205.0 L772.7,210.0 L772.0,215.0 L771.2,220.0 L770.3,225.0 L769.4,230.0 L768.4,235.0 L767.3,240.0 L766.2,245.0 L764.9,250.0 L763.5,255.0 L761.9,260.0 L760.1,265.0 L757.9,270.0 L755.1,275.0 L751.5,280.0 L745.7,285.0 L690.0,290.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="690.0" y1="90.0" x2="690.0" y2="290.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="760.0" y1="90.0" x2="760.0" y2="290.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="330" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">trait vert pointillé : vitesse moyenne ; v = 0 à la paroi pour un fluide réel</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="354" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">laminaire : v max = 2 × v moyenne ; turbulent : v max ≈ 1,22 × v moyenne</text>
+</svg>
