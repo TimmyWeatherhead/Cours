@@ -2,6 +2,7 @@
 titre: Lean : voir la valeur, éliminer le reste
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, lean, valeur]
 ordre: 1
 resume: Le Lean vu depuis un atelier d'usinage aux délais trop longs : définir la valeur côté client, cartographier le flux avec une VSM chiffrée (12 jours dont 40 minutes de VA), reconnaître les 8 gaspillages, calculer le takt time, tirer le flux au kanban et comparer gros lots et one-piece flow.

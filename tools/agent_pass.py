@@ -18,7 +18,6 @@ agent) also records the fingerprint of the course and of its drawings.
 from __future__ import annotations
 
 import datetime
-import hashlib
 import json
 import subprocess
 import sys
@@ -61,7 +60,7 @@ def backfill_invariants(root: Path, course: str, passes: list[dict]) -> None:
     shown = subprocess.run(['git', 'show', f'HEAD:{course}'], cwd=root, capture_output=True, check=False)
     if shown.returncode == 0:
         texts.append(shown.stdout)
-    known = {hashlib.sha256(text).hexdigest()[: cf.FINGERPRINT_LENGTH]: text.decode('utf-8') for text in texts}
+    known = {cf.content_fingerprint(text): text.decode('utf-8') for text in texts}
     for p in passes:
         if 'invariants' not in p and p.get('fingerprint') in known:
             p['invariants'] = humanizer.invariants_fingerprint(known[p['fingerprint']])

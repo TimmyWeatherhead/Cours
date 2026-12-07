@@ -2,6 +2,7 @@
 titre: L'incertitude de mesure : le GUM et le budget d'incertitude
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, métrologie, GUM, incertitude-type, budget d'incertitude, loi rectangulaire, JCGM 100]
 ordre: 3
 resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en une incertitude-type, les combine par la racine de la somme des carrés, puis élargit le résultat pour couvrir 95 % : on énonce une valeur avec son incertitude, et le budget montre où progresser.

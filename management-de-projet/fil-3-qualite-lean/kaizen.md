@@ -2,6 +2,7 @@
 titre: Kaizen : améliorer un peu, tous les jours, avec ceux qui font
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, kaizen, amelioration-continue]
 ordre: 2
 resume: La boucle d'amélioration continue par petits pas — chantier kaizen de 5 jours, PDCA, 5 pourquoi, SMED et standardisation — appliquée à la réduction du temps de changement d'une série de montage de 45 à 12 minutes, avec carte de contrôle avant/après.

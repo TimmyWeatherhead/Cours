@@ -2,6 +2,7 @@
 titre: PMBOK : la boîte à outils complète du chef de projet
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, pmbok, referentiel]
 ordre: 6
 resume: Le PMBOK n'est pas une méthode mais le référentiel de connaissances du métier : 5 domaines de focalisation, 7 domaines de performance, réserves chiffrées et mesure EVM. Ce dernier maillon du fil prédictif assemble la boîte à outils complète et prépare le pilotage de portefeuille.

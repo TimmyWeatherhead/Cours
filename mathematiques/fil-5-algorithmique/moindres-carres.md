@@ -2,6 +2,7 @@
 titre: Moindres carrés (F115) : ajuster une droite à des mesures
 niveau: avance
 classe: BAC+1
+filiere: [BUT]
 tags: [but-gmp, F115, moindres carrés, régression linéaire, étalonnage, résidus, capteur]
 ordre: 4
 resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à résoudre ; on cherche la droite qui passe au plus près de tous les points, celle qui rend minimale la somme des carrés des écarts. À l'atelier, c'est l'étalonnage d'un capteur.

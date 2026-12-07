@@ -2,6 +2,7 @@
 titre: Tolérancement géométrique : les zones de tolérance ISO 1101
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, ISO 1101, tolérance géométrique, zone de tolérance, références, perpendicularité, coaxialité, position]
 ordre: 6
 resume: Une cote ne dit pas tout. Une pièce aux cotes justes peut être inutilisable si un alésage penche ou si deux alésages ne sont pas alignés. La norme ISO 1101 ajoute des zones de tolérance, définies par rapport à des références, dans lesquelles un axe ou une surface réelle doit rester.
