@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Circuit de la presse : une pompe aspire l'huile du réservoir et la refoule dans une ligne de diamètre 12 mm vers un distributeur, qui alimente le vérin de diamètre 100 mm, tige 56 mm, course 200 mm ; l'huile chassée du vérin retourne au réservoir</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="60" y="280" width="200" height="90" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="330" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">réservoir</text>
+<circle cx="160" cy="200" r="34" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="160,172 140,212 180,212" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="204" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">pompe</text>
+<line x1="160.0" y1="280.0" x2="160.0" y2="234.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="160.0" y1="166.0" x2="160.0" y2="110.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="160.0" y1="110.0" x2="360.0" y2="110.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="98" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">ligne Ø 12 mm</text>
+<rect x="360" y="90" width="120" height="44" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="118" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">distributeur</text>
+<line x1="450.0" y1="134.0" x2="450.0" y2="300.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="450.0" y1="300.0" x2="260.0" y2="300.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355" y="320" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">retour</text>
+<line x1="400.0" y1="90.0" x2="400.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="400.0" y1="60.0" x2="560.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="560.0" y1="60.0" x2="560.0" y2="92.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="540" y="92" width="300" height="90" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<rect x="543" y="95" width="120" height="84" fill="#fde68a"/>
+<rect x="663" y="95" width="16" height="84" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<rect x="679" y="122" width="221" height="30" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="214" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">vérin Ø 100, tige Ø 56</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="236" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">course 200 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="145" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Q</text>
+</svg>

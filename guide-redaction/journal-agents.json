@@ -36614,6 +36614,18 @@
         "invariants": "8d7fdd3b7158",
         "drawings": "383634bef228"
       }
+    ],
+    "physique/fil-7-fluides/debit-continuite.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : colonne S v (250 cm³/s), continuité Ø 40 → Ø 20 (1 → 4 m/s, 1,26 L/s), nœud 25 = 15 + 10, v(D) pour 15 L/min (8,9 mm, Ø 12 à 2,21 m/s ; aspiration 14,6 mm, 0,51 et 1,24 m/s), branches 11,78 et 8,22 L/min à 2,73 m/s, circuit de la presse, chronogramme 13,6 s et 9,36 s ; étiquette Ø 16 déplacée pour ne plus chevaucher la limite ; erreurs de la source corrigées (section annulaire, rentrée 4,31 s au lieu de 0,43 s, débit 22,7 L/min, exercice des branches incohérent réécrit)",
+        "fingerprint": "b1443bfb208f",
+        "invariants": "bf1c30a23be2",
+        "drawings": "698023b6ed41"
+      }
     ]
   }
 }
