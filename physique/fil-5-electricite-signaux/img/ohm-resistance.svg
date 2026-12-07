@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Même tension de 12 V sur deux résistances : avec 10 Ω, l'intensité vaut 1,2 A ; avec 40 Ω, elle vaut 0,3 A, 4 fois moins ; plus la résistance est grande, plus elle freine le courant</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Petite résistance</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Grande résistance (× 4)</text>
+<line x1="120.0" y1="150.0" x2="120.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="120.0" y1="186.0" x2="120.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="100.0" y1="174.0" x2="140.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="110.0" y1="186.0" x2="130.0" y2="186.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="146" y="172.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94" y="184.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">12 V</text>
+<path d="M120.0,150.0 L120.0,90.0 L340.0,90.0 L340.0,150.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="340.0" y1="150.0" x2="340.0" y2="158.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="340.0" y1="202.0" x2="340.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="332" y="158.0" width="16" height="44" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="358" y="184.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">R = 10 Ω</text>
+<path d="M340.0,210.0 L340.0,270.0 L120.0,270.0 L120.0,210.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="220.0" y1="90.0" x2="240.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I = 1,2 A</text>
+<line x1="580.0" y1="150.0" x2="580.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="580.0" y1="186.0" x2="580.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="560.0" y1="174.0" x2="600.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="570.0" y1="186.0" x2="590.0" y2="186.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="606" y="172.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554" y="184.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">12 V</text>
+<path d="M580.0,150.0 L580.0,90.0 L800.0,90.0 L800.0,150.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="150.0" x2="800.0" y2="158.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="800.0" y1="202.0" x2="800.0" y2="210.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="792" y="158.0" width="16" height="44" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="818" y="184.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">R = 40 Ω</text>
+<path d="M800.0,210.0 L800.0,270.0 L580.0,270.0 L580.0,210.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="680.0" y1="90.0" x2="700.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I = 0,3 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="320" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">le courant passe facilement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="320" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">le courant est 4 fois plus faible</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Four de trempe régulé : un thermocouple mesure la température de l'enceinte ; le régulateur PI compare la mesure à la consigne de 850 °C toutes les 10 s et règle la puissance envoyée aux résistances</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="100" y="90" width="360" height="230" rx="10" fill="#fee2e2" stroke="#1f2937" stroke-width="3"/>
+<rect x="130" y="120" width="300" height="170" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="214" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">enceinte</text>
+<path d="M150,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M190,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M230,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M270,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M310,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M350,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M390,280 l10,-12 l10,12 l10,-12" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280" y="344" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">résistances</text>
+<rect x="372" y="60" width="12" height="140" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392" y="82" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">thermocouple</text>
+<rect x="620" y="110" width="220" height="120" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="146" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">régulateur PI</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="174" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">consigne : 850 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="198" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">calcul toutes les 10 s</text>
+<path d="M378.0,60.0 L378.0,40.0 L730.0,40.0 L730.0,110.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="32" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">mesure</text>
+<path d="M730.0,230.0 L730.0,300.0 L460.0,300.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="480.0" y1="300.0" x2="462.0" y2="300.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="290" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">puissance u (%)</text>
+</svg>
