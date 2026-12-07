@@ -34,6 +34,9 @@ flowchart TB
     subgraph F7["Fil 7"]
         N9["Puissance hydraulique et vérins<br/>BUT 1"]
     end
+    subgraph F8["Fil 8"]
+        N10["Forces de pression<br/>sur les parois<br/>BUT 1"]
+    end
     N1 --> N2
     N3 --> N4
     N5 --> N6
@@ -48,6 +51,7 @@ flowchart TB
     click N7 href "../fil-6-thermique/chaleur-transferts.md"
     click N8 href "../fil-6-thermique/incertitude-thermique-mesure.md"
     click N9 href "../fil-7-fluides/puissance-hydraulique-verins.md"
+    click N10 href "../fil-8-mecanique-fluides/forces-pression-parois.md"
 ```
 
 # Statique du solide (F113) : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
@@ -133,6 +137,18 @@ $$\tau = m \, c / (h \, S)$$
 $$P = p \times Q$$
 
 - **Exercice pivot, la centrale de la presse** : Pour une course en 2 s, la pompe débite 47,1 L/min et absorbe 1 674 W : il faut un moteur de 2,2 kW. Les 175 W de pertes moyennes stabilisent l'huile vers 31,7 °C, sans échangeur.
+
+# Forces de pression sur les parois *(fil 8, BAC+1)*
+
+- **Cours** : [Forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md)
+- **Vient de** : [pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT)
+- **Outil maths** : [intégrales](../../mathematiques/fil-1-linearite/integrales.md), [moments quadratiques](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md)
+- **Sert à** : dimensionner les cuves, trappes, hublots et vannes ; premier cours du fil 8
+- **Formule clé** :
+
+$$F = \rho \, g \, h_G \, S$$
+
+- **Exercice pivot, la trappe de vidange de la cuve de trempe** : Le verrou reprend 1 309 N, 1 963 N avec la sécurité : le modèle de 1,6 kN ne suffit pas, on monte le verrou de 2,5 kN.
 
 # Énergétique (F314) : bilans de puissance et choix d'un moteur *(fil 3, BAC+2)*
 
