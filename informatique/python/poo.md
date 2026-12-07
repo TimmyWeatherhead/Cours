@@ -1022,6 +1022,8 @@ Ces approches sont simples et efficaces pour inspecter les attributs d'une insta
 
 En Python, vous pouvez implémenter une injection de dépendance (DI) manuellement, sans utiliser de bibliothèque tierce. L'idée est de passer les dépendances d'une classe sous forme d'arguments, plutôt que de les créer directement dans la classe elle-même. Cela permet une meilleure flexibilité, testabilité et séparation des préoccupations. Voici un exemple simple pour illustrer le concept.
 
+C'est la base de l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md), où le domaine reçoit ses dépôts par injection, et des [tests d'abord](../conception-logicielle/tests-d-abord.md), qui injectent un faux dépôt en mémoire.
+
 ## Exemple de base (sans injection)
 
 Prenons un scénario classique où une classe `Service` dépend d'un `Repository` pour fonctionner. Sans injection de dépendance, vous auriez quelque chose comme :
