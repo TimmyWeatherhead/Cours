@@ -9,7 +9,7 @@ resume: Le diagramme de blocs montre les constituants d'une solution et les flux
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : langage de modélisation des systèmes SysML, diagrammes de blocs ; normes françaises (NF) reprenant des normes européennes (EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 17952 (analyse fonctionnelle)** · **Vient de** : [SADT (analyse fonctionnelle descendante) et IDEF0 (sa forme normalisée) : modéliser les activités](sadt-idef0.md) · **Sert à** : [Des fonctions techniques à l'AMDEC (analyse des modes de défaillance, de leurs effets et de leur criticité)](vers-amdec.md), [UML (langage de modélisation unifié) 2 par la pratique](../../informatique/uml/uml2-par-la-pratique.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » (apprentissage critique « Situer les éléments d'un système simple et leurs interactions, dans l'espace, dans le temps ») et niveau 2 « Proposer des solutions dans un cas complexe » ; ressource R1.04 « Ingénierie de construction mécanique » ; domaine « Ingénierie des systèmes cyber-physiques » (électricité, automatisme et informatique) ; référentiel du métier : NF EN 1325 et NF EN 17952
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » (apprentissage critique « Situer les éléments d'un système simple et leurs interactions, dans l'espace, dans le temps ») et niveau 2 « Proposer des solutions dans un cas complexe » ; ressources R1.04 « Ingénierie de construction mécanique » et R1.08 « Ingénierie des systèmes cyberphysiques » ; référentiel du métier : NF EN 1325 et NF EN 17952
 
 # Ce que la méthode représente
 
@@ -169,7 +169,7 @@ $$P_a = \frac{P_u}{\eta}$$
 
 ## Règle 5 — L'air du générateur de vide : un débit moyen
 
-Le générateur de vide à effet Venturi consomme de l'air comprimé tant que le distributeur l'alimente. Son débit $q_v$ est donné en normolitres par minute. Il ne fonctionne qu'une partie du cycle, pendant la durée $t_v$, en secondes. On divise donc par 60 pour passer des secondes aux minutes. Le volume d'air par cycle vaut :
+Le générateur de vide à effet Venturi consomme de l'air comprimé tant que le distributeur l'alimente. Son débit $q_v$ est donné en normolitres par minute. Il ne fonctionne qu'une partie du cycle, pendant la durée $t_v$, en secondes. Le débit compte par minute, la durée en secondes : on divise par 60. Le volume d'air par cycle vaut :
 
 $$V_c = \frac{q_v \times t_v}{60}$$
 
