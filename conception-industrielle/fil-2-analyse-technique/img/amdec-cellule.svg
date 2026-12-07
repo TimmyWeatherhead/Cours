@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680">
+  <title>Plan de la cellule robotisée de palettisation, vue de dessus, même disposition que dans l'analyse interne, sans échelle : convoyeur d'accumulation arrivant par le haut avec butée et capteur de présence (M4), robot à 4 axes au centre avec son préhenseur à ventouses (M2) et son vacuostat (M1), générateur de vide et silencieux (M5), postes de palettisation gauche et droit avec barrières immatérielles aux sorties de palettes (M3), magasin de palettes vides en haut à droite, table de sortie vers la filmeuse en bas, enceinte grillagée de 2 m et portillon de maintenance à droite</title>
+  <rect x="5" y="5" width="990" height="670" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="500.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Cellule de palettisation : où se trouvent les 5 modes de défaillance</text>
+  <rect x="214.0" y="100.0" width="512.0" height="436.0" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="738.0" y="114.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">enceinte grillagée</text>
+  <text x="738.0" y="131.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">de 2 m</text>
+  <line x1="726.0" y1="248.0" x2="726.0" y2="312.0" stroke="#ffffff" stroke-width="6"/>
+  <line x1="726.0" y1="248.0" x2="756.0" y2="304.0" stroke="#6b7280" stroke-width="3"/>
+  <text x="766.0" y="276.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="start">portillon de</text>
+  <text x="766.0" y="293.0" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="start">maintenance</text>
+  <rect x="450.0" y="58" width="40.0" height="182.0" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="458.0" y="66" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="458.0" y="108" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="458.0" y="150" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="458.0" y="192" width="24.0" height="32.0" rx="1" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <text x="438.0" y="74.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#b45309" text-anchor="end">convoyeur d'accumulation</text>
+  <text x="438.0" y="91.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#b45309" text-anchor="end">(ligne 3)</text>
+  <rect x="446.0" y="237.0" width="48.0" height="6" rx="1" fill="#1f2937" stroke="#1f2937" stroke-width="2"/>
+  <text x="438.0" y="245.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">butée et capteur</text>
+  <circle cx="470.0" cy="320.0" r="32.0" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="470.0" y="322.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">robot</text>
+  <text x="470.0" y="337.0" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed" text-anchor="middle">4 axes</text>
+  <rect x="452" y="248.0" width="36" height="32" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="500.4" y="214.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">préhenseur à ventouses</text>
+  <text x="496.4" y="278.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0891b2" text-anchor="start">vacuostat</text>
+  <rect x="395" y="400" width="150" height="44" rx="6" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="470.0" y="419.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0891b2" text-anchor="middle">générateur de vide</text>
+  <text x="470.0" y="436.0" font-family="Arial, sans-serif" font-size="13" fill="#0891b2" text-anchor="middle">et silencieux</text>
+  <rect x="286.0" y="272.0" width="64.0" height="96.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="318.0" y="302.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">poste</text>
+  <text x="318.0" y="317.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">gauche</text>
+  <text x="318.0" y="332.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">palette</text>
+  <text x="318.0" y="347.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">EUR</text>
+  <line x1="278.0" y1="536.0" x2="358.0" y2="536.0" stroke="#dc2626" stroke-width="5"/>
+  <line x1="318.0" y1="372.0" x2="318.0" y2="566.0" stroke="#059669" stroke-width="2"/>
+  <polygon points="318.0,566.0 314.5,557.7 321.5,557.7" fill="#059669"/>
+  <rect x="590.0" y="272.0" width="64.0" height="96.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="622.0" y="302.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">poste</text>
+  <text x="622.0" y="317.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">droit</text>
+  <text x="622.0" y="332.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">palette</text>
+  <text x="622.0" y="347.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">EUR</text>
+  <line x1="582.0" y1="536.0" x2="662.0" y2="536.0" stroke="#dc2626" stroke-width="5"/>
+  <line x1="622.0" y1="372.0" x2="622.0" y2="566.0" stroke="#059669" stroke-width="2"/>
+  <polygon points="622.0,566.0 618.5,557.7 625.5,557.7" fill="#059669"/>
+  <text x="470.0" y="524.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">barrières immatérielles aux sorties de palettes</text>
+  <rect x="538.0" y="112.0" width="110" height="58" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="593.0" y="136.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">magasin de</text>
+  <text x="593.0" y="154.0" font-family="Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">palettes vides</text>
+  <rect x="278.0" y="570.0" width="384.0" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="470.0" y="593.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">table de sortie à rouleaux</text>
+  <line x1="662.0" y1="588.0" x2="718.0" y2="588.0" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="718.0,588.0 708.8,591.9 708.8,584.1" fill="#2563eb"/>
+  <rect x="722.0" y="566.0" width="90" height="44" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="767.0" y="593.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="middle">filmeuse</text>
+  <circle cx="528.4" cy="302.0" r="15" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="528.4" y="307.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">M1</text>
+  <circle cx="672.4" cy="209.0" r="15" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="672.4" y="214.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">M2</text>
+  <circle cx="684.0" cy="536.0" r="15" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="684.0" y="541.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">M3</text>
+  <circle cx="313.0" cy="240.0" r="15" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="313.0" y="245.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">M4</text>
+  <circle cx="568.0" cy="422.0" r="15" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="568.0" y="427.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">M5</text>
+  <text x="500.0" y="662.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">M1 vacuostat aveugle · M2 ventouse usée · M3 barrière shuntée · M4 butée bloquée · M5 silencieux colmaté</text>
+</svg>

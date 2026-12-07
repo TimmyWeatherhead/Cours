@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="740" viewBox="0 0 1180 740">
+  <title>Diagramme FAST de la fonction FP1, constituer des palettes EUR à partir des cartons de la ligne 3 : FT1 amener le carton en position de prise (convoyeur d'accumulation, butée, capteur de présence), FT2 saisir le carton (générateur de vide Venturi ou pompe à vide écartée, 4 ventouses de 50 mm, vacuostat), FT3 déplacer et déposer le carton (robot à 4 axes), FT4 fournir une palette vide (magasin), FT5 compter et piloter la palettisation (automate programmable, recette par format)</title>
+  <rect x="5" y="5" width="1170" height="730" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="590.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">FAST de FP1 : constituer des palettes avec la cellule robotisée</text>
+  <rect x="30" y="370.0" width="170" height="76" rx="6" fill="#7c3aed" opacity="0.1"/>
+  <rect x="30" y="370.0" width="170" height="76" rx="6" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="115.0" y="388.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FP1 constituer</text>
+  <text x="115.0" y="404.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">des palettes EUR</text>
+  <text x="115.0" y="420.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">à partir des cartons</text>
+  <text x="115.0" y="436.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">de la ligne 3</text>
+  <line x1="200.0" y1="408.0" x2="217.5" y2="408.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="184.0" x2="217.5" y2="632.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="184.0" x2="235.0" y2="184.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="394.0" x2="235.0" y2="394.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="520.0" x2="235.0" y2="520.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="576.0" x2="235.0" y2="576.0" stroke="#374151" stroke-width="2"/>
+  <line x1="217.5" y1="632.0" x2="235.0" y2="632.0" stroke="#374151" stroke-width="2"/>
+  <rect x="235" y="162.0" width="180" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="235" y="162.0" width="180" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="325.0" y="180.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT1 amener le carton</text>
+  <text x="325.0" y="196.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">en position de prise</text>
+  <line x1="415.0" y1="184.0" x2="437.5" y2="184.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="128.0" x2="437.5" y2="240.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="128.0" x2="460.0" y2="128.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="184.0" x2="460.0" y2="184.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="240.0" x2="460.0" y2="240.0" stroke="#374151" stroke-width="2"/>
+  <rect x="460" y="106.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="106.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="124.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT11 accumuler</text>
+  <text x="545.0" y="140.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">les cartons</text>
+  <line x1="630.0" y1="128.0" x2="910.0" y2="128.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="106.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="106.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="124.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Convoyeur d'accumulation</text>
+  <text x="1025.0" y="140.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">à rouleaux</text>
+  <rect x="460" y="162.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="162.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="180.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT12 arrêter</text>
+  <text x="545.0" y="196.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="630.0" y1="184.0" x2="910.0" y2="184.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="162.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="162.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="188.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Butée</text>
+  <rect x="460" y="218.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="218.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="236.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT13 détecter</text>
+  <text x="545.0" y="252.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="630.0" y1="240.0" x2="910.0" y2="240.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="218.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="218.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="244.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Capteur de présence</text>
+  <rect x="235" y="372.0" width="180" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="235" y="372.0" width="180" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="325.0" y="390.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT2 saisir</text>
+  <text x="325.0" y="406.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="415.0" y1="394.0" x2="437.5" y2="394.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="324.0" x2="437.5" y2="464.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="324.0" x2="460.0" y2="324.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="408.0" x2="460.0" y2="408.0" stroke="#374151" stroke-width="2"/>
+  <line x1="437.5" y1="464.0" x2="460.0" y2="464.0" stroke="#374151" stroke-width="2"/>
+  <rect x="460" y="302.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="302.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="320.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT21 créer</text>
+  <text x="545.0" y="336.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">le vide</text>
+  <line x1="630.0" y1="324.0" x2="770.0" y2="324.0" stroke="#374151" stroke-width="2"/>
+  <line x1="770.0" y1="296.0" x2="770.0" y2="352.0" stroke="#374151" stroke-width="2"/>
+  <line x1="770.0" y1="296.0" x2="910.0" y2="296.0" stroke="#374151" stroke-width="2"/>
+  <line x1="770.0" y1="352.0" x2="910.0" y2="352.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="770.0" cy="324.0" r="13" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="770.0" y="328.5" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="middle">ou</text>
+  <rect x="910" y="274.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="274.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="292.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Générateur de vide</text>
+  <text x="1025.0" y="308.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Venturi (air 6 bar)</text>
+  <rect x="910" y="330.0" width="230" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1025.0" y="348.5" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Pompe à vide</text>
+  <text x="1025.0" y="364.5" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">électrique (écartée)</text>
+  <rect x="460" y="386.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="386.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="404.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT22 maintenir</text>
+  <text x="545.0" y="420.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="630.0" y1="408.0" x2="910.0" y2="408.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="386.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="386.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="404.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">4 ventouses</text>
+  <text x="1025.0" y="420.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">de diamètre 50 mm</text>
+  <rect x="460" y="442.0" width="170" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="460" y="442.0" width="170" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="545.0" y="460.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT23 contrôler</text>
+  <text x="545.0" y="476.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">la prise</text>
+  <line x1="630.0" y1="464.0" x2="910.0" y2="464.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="442.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="442.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="468.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Vacuostat</text>
+  <rect x="235" y="498.0" width="180" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="235" y="498.0" width="180" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="325.0" y="516.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT3 déplacer et</text>
+  <text x="325.0" y="532.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">déposer le carton</text>
+  <line x1="415.0" y1="520.0" x2="910.0" y2="520.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="498.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="498.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="516.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Robot polyarticulé</text>
+  <text x="1025.0" y="532.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">à 4 axes</text>
+  <rect x="235" y="554.0" width="180" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="235" y="554.0" width="180" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="325.0" y="572.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT4 fournir une</text>
+  <text x="325.0" y="588.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">palette vide</text>
+  <line x1="415.0" y1="576.0" x2="910.0" y2="576.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="554.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="554.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="572.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Magasin de</text>
+  <text x="1025.0" y="588.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">palettes vides</text>
+  <rect x="235" y="610.0" width="180" height="44" rx="6" fill="#2563eb" opacity="0.1"/>
+  <rect x="235" y="610.0" width="180" height="44" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="325.0" y="628.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT5 compter et piloter</text>
+  <text x="325.0" y="644.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">la palettisation</text>
+  <line x1="415.0" y1="632.0" x2="910.0" y2="632.0" stroke="#374151" stroke-width="2"/>
+  <rect x="910" y="610.0" width="230" height="44" rx="6" fill="#059669" opacity="0.1"/>
+  <rect x="910" y="610.0" width="230" height="44" rx="6" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="1025.0" y="628.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Automate programmable</text>
+  <text x="1025.0" y="644.5" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">(recette par format)</text>
+  <text x="115.0" y="76.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">Fonction de service</text>
+  <text x="432.5" y="76.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">Fonctions techniques (niveaux 1 et 2)</text>
+  <text x="1025.0" y="76.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">Solutions constructives</text>
+  <line x1="740.0" y1="680.0" x2="880.0" y2="680.0" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="880.0,680.0 868.9,684.7 868.9,675.3" fill="#2563eb"/>
+  <text x="810.0" y="670.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">comment ?</text>
+  <line x1="420.0" y1="680.0" x2="280.0" y2="680.0" stroke="#7c3aed" stroke-width="2.5"/>
+  <polygon points="280.0,680.0 291.1,675.3 291.1,684.7" fill="#7c3aed"/>
+  <text x="350.0" y="670.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">pourquoi ?</text>
+  <text x="590.0" y="712.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Trait gris pointillé : solution écartée ; « ou » : alternative.</text>
+</svg>

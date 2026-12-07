@@ -9,7 +9,7 @@ resume: Chaque relation du diagramme pieuvre devient une fonction de service, é
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN) : NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md) · **Sert à** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.05 « Ingénierie de construction mécanique » (identification du besoin : relation besoin-fonctions-solutions) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.04 « Ingénierie de construction mécanique » (numérotation du BO du 26 mai 2022) ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
 
 # Ce que la méthode représente
 
@@ -103,13 +103,13 @@ La liste du moyen de palettisation réunit les pieuvres de toutes les situations
 
 FC2 résume en une phrase les trois fonctions de la pieuvre de maintenance : remplacer les pièces d'usure, consigner l'énergie électrique et purger l'air comprimé.
 
-![Liste des fonctions de service du moyen de palettisation, réunie à partir des pieuvres de toutes les situations de vie : trois fonctions principales en bleu, FP1 des cartons de la ligne 3 aux palettes EUR, FP2 du cariste aux palettes, FP3 de la filmeuse aux palettes ; dix fonctions contraintes FC1 à FC10 relient le produit à l'opérateur, au technicien de maintenance, au convoyeur amont, à l'énergie 400 V, à l'ambiance, aux personnes, au sol, aux deux formats de carton, au nettoyage et à l'air comprimé 6 bar](img/fs-pieuvre-fonctions.svg)
+![Liste des fonctions de service du moyen de palettisation, réunie à partir des pieuvres de toutes les situations de vie : trois fonctions principales en bleu, FP1 des cartons de la ligne 3 aux palettes EUR, FP2 du cariste aux palettes, FP3 de la filmeuse aux palettes ; dix fonctions contraintes FC1 à FC10 relient le produit à l'opérateur, au technicien de maintenance, au convoyeur amont, à l'énergie 400 V, à l'ambiance, aux exigences de sécurité des machines, au sol, aux deux formats de carton, au nettoyage et à l'air comprimé 6 bar](img/fs-pieuvre-fonctions.svg)
 
 **Sur le schéma.**
 
 - **Traits bleus.** FP1, FP2 et FP3 partent des cartons, du cariste et de la filmeuse, traversent le produit et arrivent aux palettes EUR : chacune relie deux éléments.
 - **Traits du haut.** FC1 à FC5 relient chacun le produit à un seul élément : opérateur en orange, technicien en brun, convoyeur amont en rose, énergie électrique en vert, ambiance en cyan.
-- **Traits du bas.** FC6 en rouge pour les personnes, FC7 en gris pour le sol, FC8 en violet pour les formats de carton. FC9, en noir, vise le nettoyage ; FC10, en vert, l'air comprimé.
+- **Traits du bas.** FC6 en rouge pour les exigences de sécurité des machines, FC7 en gris pour le sol, FC8 en violet pour les formats de carton. FC9, en noir, vise le nettoyage ; FC10, en vert, l'air comprimé.
 - **Ligne du bas.** Elle rappelle la situation de vie d'où vient chaque fonction : production normale, maintenance ou nettoyage.
 - **Interprétation.** On compte $3 + 10 = 13$ fonctions : chaque trait des pieuvres a reçu une phrase et un code.
 
@@ -167,7 +167,7 @@ $$w_i = \frac{N_i}{S} \times 100$$
 
 La formule suppose $S > 0$, c'est-à-dire au moins une comparaison gagnée. Si toutes les paires sont à égalité, aucun poids n'est défini.
 
-La somme des poids vaut alors toujours 100 %, car la somme des $N_i$ vaut $S$ :
+La somme des poids vaut toujours 100 %, car la somme des $N_i$ vaut $S$ :
 
 $$\sum_i w_i = \frac{\sum_i N_i}{S} \times 100 = \frac{S}{S} \times 100 = 100$$
 
@@ -629,7 +629,7 @@ $$\sum_i w_i = 35 + 10 + 5 + 0 + 35 + 15 = 100$$
 
 $$w_{FP1} + w_{FC6} + w_{FC8} = 35 + 35 + 15 = 85$$
 
-La moitié des fonctions porte donc 85 % du poids. Or les poids servent à doser l'effort de spécification. Cet effort va donc d'abord vers FP1, FC6 et FC8.
+La moitié des fonctions porte 85 % du poids. Or les poids servent à doser l'effort de spécification. Cet effort va donc d'abord vers FP1, FC6 et FC8.
 
 **Conclusion.** Les poids valent 35 % pour FP1 et FC6, 15 % pour FC8, 10 % pour FC1, 5 % pour FC2 et 0 % pour FC5. FP1, FC6 et FC8 portent 85 % du poids : elles méritent le plus d'attention au cahier des charges.
 

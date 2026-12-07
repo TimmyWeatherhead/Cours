@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Bilan de puissance de la chaîne d'énergie du robot : puissance absorbée 2,45 kW, 2,35 kW après les variateurs (rendement 0,96), 2,12 kW après les servomoteurs (0,90), 1,80 kW utiles après les réducteurs (0,85) ; rendement global 0,734 ; pertes 0,10, 0,24 et 0,32 kW</title>
+  <rect x="5" y="5" width="890" height="510" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Chaîne d'énergie du robot : la puissance après chaque bloc</text>
+  <line x1="104.0" y1="430.0" x2="110.0" y2="430.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="434.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,0</text>
+  <line x1="104.0" y1="375.0" x2="110.0" y2="375.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="379.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0,5</text>
+  <line x1="110.0" y1="375.0" x2="850.0" y2="375.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="320.0" x2="110.0" y2="320.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="324.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">1,0</text>
+  <line x1="110.0" y1="320.0" x2="850.0" y2="320.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="265.0" x2="110.0" y2="265.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="269.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">1,5</text>
+  <line x1="110.0" y1="265.0" x2="850.0" y2="265.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="210.0" x2="110.0" y2="210.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="214.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">2,0</text>
+  <line x1="110.0" y1="210.0" x2="850.0" y2="210.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="155.0" x2="110.0" y2="155.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="159.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">2,5</text>
+  <line x1="110.0" y1="155.0" x2="850.0" y2="155.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="100.0" x2="110.0" y2="100.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="104.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">3,0</text>
+  <line x1="110.0" y1="100.0" x2="850.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110.0" y1="430.0" x2="850.0" y2="430.0" stroke="#374151" stroke-width="2"/>
+  <line x1="110.0" y1="430.0" x2="110.0" y2="100.0" stroke="#374151" stroke-width="2"/>
+  <text x="100.0" y="86.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">puissance (kW)</text>
+  <rect x="150" y="160.39215686274508" width="120" height="269.6078431372549" rx="2" fill="#ea580c" opacity="0.25"/>
+  <rect x="150" y="160.39215686274508" width="120" height="269.6078431372549" rx="2" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="210.0" y="186.4" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">2,45 kW</text>
+  <text x="210.0" y="452.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">absorbée</text>
+  <rect x="330" y="171.1764705882353" width="120" height="258.8235294117647" rx="2" fill="#ea580c" opacity="0.25"/>
+  <rect x="330" y="171.1764705882353" width="120" height="258.8235294117647" rx="2" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="390.0" y="197.2" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">2,35 kW</text>
+  <text x="390.0" y="452.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">après variateurs</text>
+  <rect x="510" y="197.05882352941174" width="120" height="232.94117647058826" rx="2" fill="#ea580c" opacity="0.25"/>
+  <rect x="510" y="197.05882352941174" width="120" height="232.94117647058826" rx="2" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="570.0" y="223.1" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">2,12 kW</text>
+  <text x="570.0" y="452.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">après servomoteurs</text>
+  <rect x="690" y="232.0" width="120" height="198.0" rx="2" fill="#059669" opacity="0.25"/>
+  <rect x="690" y="232.0" width="120" height="198.0" rx="2" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="750.0" y="258.0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">1,80 kW</text>
+  <text x="750.0" y="452.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">utile (bras)</text>
+  <rect x="330" y="160.39215686274508" width="120" height="10.784313725490222" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="300.0" y="195.8" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="middle">η = 0,96</text>
+  <rect x="510" y="171.1764705882353" width="120" height="25.882352941176435" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="480.0" y="214.1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="middle">η = 0,90</text>
+  <rect x="690" y="197.05882352941174" width="120" height="34.94117647058826" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="660.0" y="244.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="middle">η = 0,85</text>
+  <text x="390.0" y="150.4" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">pertes 0,10 kW</text>
+  <text x="570.0" y="161.2" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">pertes 0,24 kW</text>
+  <text x="750.0" y="187.1" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">pertes 0,32 kW</text>
+  <text x="480.0" y="488.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">rendement global η = 0,96 × 0,90 × 0,85 ≈ 0,734</text>
+</svg>
