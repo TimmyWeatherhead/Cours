@@ -7,7 +7,7 @@
     </marker>
   </defs>
   <rect x="10" y="10" width="900" height="420" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="17" font-weight="bold" fill="#1f2937">1. Les trois niveaux de SAFe — la plupart des entreprises s'arrêtent à l'Essential</text>
+  <text x="30" y="46" font-size="17" font-weight="bold" fill="#1f2937">1. Les trois niveaux de SAFe 6.0 — Essential est le socle de toutes les configurations</text>
 
   <rect x="60" y="72" width="800" height="84" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
   <text x="80" y="102" font-size="15" font-weight="bold" fill="#7c3aed">Niveau Portefeuille</text>

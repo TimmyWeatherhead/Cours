@@ -5,7 +5,7 @@
     <marker id="fg" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#9ca3af"/></marker>
   </defs>
   <rect x="6" y="6" width="908" height="648" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
-  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Board Kanban de l'équipe support — un mardi matin</text>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Board Kanban de l'équipe support — un mercredi matin</text>
   <text x="40" y="64" font-size="13" fill="#6b7280">5 développeurs · arrivée ≈ 6 tickets par jour ouvré · limite totale : 12 tickets démarrés (8 en cours + 4 en validation)</text>
 
   <text x="30" y="92" font-size="13" font-weight="bold" fill="#1f2937">1. Les étapes du flux</text>
@@ -76,7 +76,7 @@
     <rect x="738" y="178" width="136" height="30" rx="4" fill="#2563eb"/><text x="806" y="198" fill="#ffffff">INC-493</text>
     <rect x="738" y="214" width="136" height="30" rx="4" fill="#2563eb"/><text x="806" y="234" fill="#ffffff">EVO-488</text>
   </g>
-  <text x="806" y="272" font-size="12" fill="#374151" text-anchor="middle">12 livrés depuis lundi,</text>
+  <text x="806" y="272" font-size="12" fill="#374151" text-anchor="middle">12 livrés en 2 jours,</text>
   <text x="806" y="288" font-size="12" fill="#374151" text-anchor="middle">soit 6 par jour ouvré</text>
 
   <!-- fleche de tirage -->
@@ -88,6 +88,6 @@
     <rect x="36" y="638" width="14" height="14" rx="3" fill="#ea580c"/><text x="56" y="650">Accéléré (incident prod.)</text>
     <rect x="246" y="638" width="14" height="14" rx="3" fill="#7c3aed"/><text x="266" y="650">Date fixe (engagement client)</text>
     <rect x="466" y="638" width="14" height="14" rx="3" fill="#2563eb"/><text x="486" y="650">Standard (FIFO)</text>
-    <rect x="636" y="638" width="14" height="14" rx="3" fill="#6b7280"/><text x="656" y="650">Information (place restante)</text>
+    <rect x="636" y="638" width="14" height="14" rx="3" fill="#6b7280"/><text x="656" y="650">Intangible (place restante)</text>
   </g>
 </svg>

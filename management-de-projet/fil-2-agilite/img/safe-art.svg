@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
-<title>Le train agile (ART) : Product Management, System Architect et RTE au-dessus, un backlog de programme unique au centre, six équipes Scrum et Kanban en dessous, toutes à la même cadence de deux semaines</title>
+<title>Le train agile (ART) : Product Management, System Architect et RTE au-dessus, un ART Backlog (backlog du train) unique au centre, six équipes Scrum et Kanban en dessous, toutes à la même cadence de deux semaines</title>
   <style>text{font-family:Arial,Helvetica,sans-serif;stroke:#fff;stroke-width:5px;paint-order:stroke;stroke-linejoin:round;}</style>
   <defs>
     <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
@@ -14,7 +14,7 @@
 
   <rect x="60" y="70" width="250" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
   <text x="185" y="96" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Product Management</text>
-  <text x="185" y="116" font-size="12" fill="#374151" text-anchor="middle">priorise les features du programme</text>
+  <text x="185" y="116" font-size="12" fill="#374151" text-anchor="middle">priorise les features du train</text>
 
   <rect x="335" y="70" width="250" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
   <text x="460" y="96" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">System Architect</text>
@@ -31,7 +31,7 @@
   <text x="900" y="166" font-size="12" fill="#ea580c" text-anchor="end">le train</text>
 
   <rect x="60" y="192" width="800" height="56" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
-  <text x="460" y="216" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">Backlog de programme : features priorisées (WSJF) + enablers d'architecture</text>
+  <text x="460" y="216" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">ART Backlog : features priorisées (WSJF) + enablers d'architecture</text>
   <text x="460" y="236" font-size="12" fill="#374151" text-anchor="middle">un seul backlog pour les 6 équipes — c'est lui qui aligne tout le train</text>
 
   <path d="M 185 250 L 185 264" fill="none" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#fv)"/>
@@ -65,6 +65,6 @@
   <text x="730" y="456" font-size="12" fill="#374151" text-anchor="middle">flux continu, WIP limité</text>
 
 
-  <text x="30" y="510" font-size="12" fill="#6b7280">Orange : rôles à l'échelle · Violet : backlog de programme · Bleu : les 6 équipes livrent toutes à la même cadence de 2 semaines</text>
-  <text x="30" y="530" font-size="12" fill="#6b7280">Flèche pointillée du RTE : synchronisation bi-hebdomadaire (Scrum of Scrums) et gestion des dépendances inter-équipes</text>
+  <text x="30" y="510" font-size="12" fill="#6b7280">Orange : rôles à l'échelle · Violet : ART Backlog (backlog du train) · Bleu : les 6 équipes livrent toutes à la même cadence de 2 semaines</text>
+  <text x="30" y="530" font-size="12" fill="#6b7280">Flèche pointillée du RTE : ART Sync (Coach Sync + PO Sync) et gestion des dépendances inter-équipes</text>
 </svg>
