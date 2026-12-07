@@ -44,6 +44,7 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
+from tracks import load_catalog
 import figure_reading
 import function_demonstrations
 from french_text import usage as french_usage
@@ -122,6 +123,10 @@ URL = re.compile(r'https?://\S+')
 QUOTED = re.compile(r'«[^»]*»')
 
 OFFICIAL_SOURCES = RULES['official_sources']
+TRACKS_RULES = RULES['tracks']
+TRACK_FIELD = TRACKS_RULES['field']
+TRACK_FOLDERS = TRACKS_RULES['required_folders']
+TRACKS = load_catalog(TRACKS_RULES)
 SOURCES_FILE = OFFICIAL_SOURCES['registry']
 SOURCES = load_registry(Path(__file__).with_name(SOURCES_FILE))
 OFFICIAL_MARKERS = tuple(OFFICIAL_SOURCES['official_markers'])
@@ -1408,10 +1413,24 @@ def check_official_sources(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
+def check_tracks(course: Course, report: Report) -> None:
+    """The tracks (filières) of the course: known, with the course's grade, each one's programme cited; required in some folders."""
+    value = course.header.get(TRACK_FIELD)
+    if value is None:
+        if in_folders(course.name, TRACK_FOLDERS):
+            report.error('filiere-absente', course.name, 2, f'champ « {TRACK_FIELD} » absent : liste des filières du cours ({", ".join(TRACKS.names())})')
+        return
+    line = next((line for _n, line in course.text if line.startswith(PROGRAMME_MARKER)), None)
+    for finding in TRACKS.review(yaml_list(value), course.header.get(GRADE_FIELD, ''), line):
+        report.error(finding.code, course.name, 2, finding.message)
+
+
 def check_sources_registry(report: Report) -> None:
     """The registry of official sources keeps its invariants and is re-verified in time."""
     for message in SOURCES.problems(today()):
         report.error('source-registre', f'tools/{SOURCES_FILE}', 1, message)
+    for message in TRACKS.problems({text.citation for text in SOURCES.texts}):
+        report.error('filiere-registre', 'tools/format-rules.json', 1, message)
 
 
 # --- AI agents: registry and journal of passes ----------------------------------
@@ -1682,6 +1701,7 @@ def check(root: Path) -> Report:
         if in_folders(course.name, HUMANIZER_FOLDERS):
             check_humanized(course, report)
         check_official_sources(course, report)
+        check_tracks(course, report)
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)
             check_justified_steps(course, report)
