@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exemple travaillé : 1. l'arbre du tambour (d = 40 mm) sur deux paliers distants de 300 mm, tambour au milieu, F = 4 905 N, d'où Mf max = 367,9 N·m au milieu et Mt = 490,5 N·m ; le point A est sur la fibre inférieure, tendue ; 2. l'élément de matière en A porte σ = 58,5 MPa (flexion) et τ = 39,0 MPa (torsion)</title>
+<rect x="1" y="1" width="778" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Arbre du tambour, d = 40 mm</text>
+<rect x="67.0" y="168.0" width="26.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="58.0" y="194.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="58.0" y1="194.0" x2="102.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="347.0" y="168.0" width="26.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="338.0" y="194.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="338.0" y1="194.0" x2="382.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="175.0" y="105.0" width="90.0" height="110.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="50.0" y="152.0" width="340.0" height="16.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="98.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<line x1="250.0" y1="218.0" x2="250.0" y2="280.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="268.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="80.0" y1="200.0" x2="80.0" y2="246.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="220.0" y1="200.0" x2="220.0" y2="246.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="81.0" y1="240.0" x2="219.0" y2="240.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="233.0" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<line x1="220.0" y1="200.0" x2="220.0" y2="246.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="360.0" y1="200.0" x2="360.0" y2="246.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="221.0" y1="240.0" x2="359.0" y2="240.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="233.0" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="76.0" y="265.0" font-size="13" fill="#1f2937" text-anchor="start">ℓ = 300 mm</text>
+<path d="M47.0,137.5 A26,26 0 0 0 73.0,182.5" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="36.0" y="126.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">M<tspan font-size="10" baseline-shift="sub">t</tspan></text>
+<line x1="80.0" y1="168.0" x2="360.0" y2="168.0" stroke="#7c3aed" stroke-width="3.5"/>
+<line x1="214.0" y1="168.0" x2="176.0" y2="210.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="214.0" cy="168.0" r="4.5" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="188.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="217.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">A : fibre tendue</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">Mf max = F ℓ/4 = 367,9 N·m ; Mt = F r = 490,5 N·m</text>
+<line x1="440.0" y1="50.0" x2="440.0" y2="360.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Matière au point A</text>
+<rect x="556.0" y="156.0" width="68.0" height="68.0" rx="0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<line x1="628.0" y1="190.0" x2="662.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="552.0" y1="190.0" x2="518.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="178.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">σ = 58,5 MPa</text>
+<line x1="634.0" y1="218.0" x2="634.0" y2="162.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="546.0" y1="162.0" x2="546.0" y2="218.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="562.0" y1="146.0" x2="618.0" y2="146.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="618.0" y1="234.0" x2="562.0" y2="234.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="136.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">τ = 39,0 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle">x : axe de l'arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle">τ dans le sens de Mt</text>
+</svg>

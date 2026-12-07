@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 500" width="780" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flexion déviée du poteau, tube 150 × 150 × 8, bras tourné de θ = 30°, vue de dessus (y vers la droite, z vers le haut, x vers le lecteur) : moment fléchissant M perpendiculaire au bras, de composantes M_fz = F L cos θ = 8 496 N·m (sur z) et M_fy = −F L sin θ = −4 905 N·m (sur −y) ; l'axe neutre (vert) est perpendiculaire au bras, à 1,66 mm de G du côté opposé ; contraintes aux coins : −68,5 MPa au coin côté bras (le plus sollicité), 66,4 MPa au coin opposé, −19,2 et 17,0 MPa aux deux autres</title>
+<rect x="1" y="1" width="778" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="165.0" y="135.0" width="270.0" height="270.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="179.4" y="149.4" width="241.2" height="241.2" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="300.0" cy="270.0" r="3.5" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">G</text>
+<line x1="300.0" y1="270.0" x2="500.0" y2="270.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="275.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<line x1="300.0" y1="270.0" x2="300.0" y2="65.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="57.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">z</text>
+<circle cx="140.0" cy="90.0" r="7" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="140.0" cy="90.0" r="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152.0" y="108.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.0" y="110.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">x</text>
+<line x1="300.0" y1="270.0" x2="499.2" y2="155.0" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="507.2" y="149.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">vers le bras</text>
+<path d="M475.0,270.0 A175,175 0 0 0 451.6,182.5" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="482.0" y="230.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">θ = 30°</text>
+<line x1="400.9" y1="450.8" x2="193.9" y2="92.2" stroke="#059669" stroke-width="2.5" stroke-dasharray="10 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.9" y="96.2" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">axe neutre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="50.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">vecteur moment</text>
+<line x1="650.0" y1="190.0" x2="720.0" y2="190.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<line x1="650.0" y1="190.0" x2="650.0" y2="70.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="78.0" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">z</text>
+<line x1="650.0" y1="190.0" x2="600.0" y2="103.4" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<line x1="650.0" y1="190.0" x2="605.5" y2="112.9" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="592.0" y="99.4" font-size="16" fill="#7c3aed" text-anchor="end" font-weight="bold">M</text>
+<line x1="653.0" y1="190.0" x2="653.0" y2="103.4" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)"/>
+<line x1="653.0" y1="190.0" x2="653.0" y2="111.2" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="664.0" y="135.0" font-size="14" fill="#7c3aed" text-anchor="start">M<tspan font-size="10" baseline-shift="sub">fz</tspan></text>
+<line x1="650.0" y1="194.0" x2="600.0" y2="194.0" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)"/>
+<line x1="650.0" y1="194.0" x2="604.5" y2="194.0" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625.0" y="216.0" font-size="14" fill="#7c3aed" text-anchor="middle">M<tspan font-size="10" baseline-shift="sub">fy</tspan></text>
+<line x1="600.0" y1="103.4" x2="653.0" y2="103.4" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="600.0" y1="103.4" x2="600.0" y2="194.0" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="242.0" font-size="13" fill="#7c3aed" text-anchor="middle">(perpendiculaire au bras)</text>
+<circle cx="435.0" cy="135.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445.0" y="125.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">−68,5 MPa</text>
+<circle cx="165.0" cy="405.0" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="427.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">66,4 MPa</text>
+<circle cx="435.0" cy="405.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445.0" y="427.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">−19,2 MPa</text>
+<circle cx="165.0" cy="135.0" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="125.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">17,0 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="330.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">M<tspan font-size="11" baseline-shift="sub">fz</tspan><tspan font-size="15"> = F L cos θ</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="352.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">= 8 496 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="385.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">M<tspan font-size="11" baseline-shift="sub">fy</tspan><tspan font-size="15"> = −F L sin θ</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="407.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">= −4 905 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="440.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">axe neutre à 1,66 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="460.0" font-size="14" fill="#059669" text-anchor="start">de G, côté opposé au bras</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="480.0" font-size="13" fill="#1f2937" text-anchor="middle">rouge : compression ; vert : traction</text>
+</svg>

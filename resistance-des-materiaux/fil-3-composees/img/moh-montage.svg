@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot : à gauche, l'arbre du treuil (d = 45 mm) entre ses paliers, tambour au milieu, câble F = 4 905 N, couple M_t = 490,5 N·m venu du réducteur à gauche, point A en bas de la section juste à gauche du milieu, côté réducteur ; à droite, la surface autour de A vue de dessous, avec x le long de l'axe et y la direction circonférentielle : un défaut allongé fait 150° avec x, sa facette a pour normale n à θ = 60° de x</title>
+<rect x="1" y="1" width="858" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="190.0" y="110.0" width="100.0" height="100.0" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="100.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<rect x="20.0" y="128.0" width="50.0" height="64.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="45.0" y="212.0" font-size="13" fill="#6b7280" text-anchor="middle">réducteur</text>
+<rect x="70.0" y="148.0" width="380.0" height="24.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="110.0" y1="172.0" x2="370.0" y2="172.0" stroke="#7c3aed" stroke-width="4"/>
+<rect x="95.0" y="138.0" width="30.0" height="44.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<polygon points="110.0,182.0 98.8,198.0 121.2,198.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="110.0" cy="182.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="94.0" y="198.0" width="32.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="94.0" y1="198.0" x2="126.0" y2="198.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="355.0" y="138.0" width="30.0" height="44.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<polygon points="370.0,182.0 358.8,198.0 381.2,198.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="370.0" cy="182.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="354.0" y="198.0" width="32.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="354.0" y1="198.0" x2="386.0" y2="198.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="240.0" y1="210.0" x2="240.0" y2="280.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="240.0" y1="250.0" x2="240.0" y2="310.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="305.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<path d="M86,140 A20,20 0 1,0 86,180" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="110.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">M<tspan font-size="11" baseline-shift="sub">t</tspan><tspan font-size="15"> = 490,5 N·m</tspan></text>
+<line x1="234.0" y1="172.0" x2="186.0" y2="232.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="234.0" cy="172.0" r="5" fill="#1f2937" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="224.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.0" y="242.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">A : fibre du bas, tendue</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="60.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">arbre plein d = 45 mm, S235</text>
+<line x1="110.0" y1="205.0" x2="110.0" y2="351.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="370.0" y1="205.0" x2="370.0" y2="351.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="111.0" y1="345.0" x2="369.0" y2="345.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle">ℓ = 300 mm</text>
+<rect x="540.0" y="80.0" width="280.0" height="220.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="middle">surface autour de A (vue de dessous)</text>
+<line x1="550.0" y1="190.0" x2="830.0" y2="190.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832.0" y="212.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<line x1="680.0" y1="290.0" x2="680.0" y2="90.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="694.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">y</text>
+<line x1="762.3" y1="237.5" x2="597.7" y2="142.5" stroke="#b45309" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="772.6" y="266.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">défaut</text>
+<line x1="680.0" y1="190.0" x2="725.0" y2="112.1" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="734.0" y="103.4" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">n</text>
+<path d="M730,190 A50,50 0 0,0 705.0,146.7" fill="none" stroke="#1f2937" stroke-width="1.8" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="174.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">θ = 60°</text>
+</svg>

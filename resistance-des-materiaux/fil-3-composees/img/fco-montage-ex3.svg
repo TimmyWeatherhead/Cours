@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" width="780" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot, vue de dessus à l'échelle (0,15 px par mm) : poteau en tube carré au centre O, bras de L = 2 m tourné de l'angle θ autour du poteau (ici θ = 45°), position θ = 0 en pointillé le long de y ; la charge F = 4 905 N, au bout du bras, est dirigée vers le bas (suivant −x, elle s'enfonce dans la feuille) ; y vers la droite, z vers le haut, x vers le lecteur</title>
+<rect x="1" y="1" width="778" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="250.0" y="343.2" width="300.0" height="13.7" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="250.0" y1="350.0" x2="590.0" y2="350.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="378.0" font-size="14" fill="#6b7280" text-anchor="start">θ = 0</text>
+<polygon points="254.8,354.8 245.2,345.2 457.3,133.0 467.0,142.7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="238.8" y="338.8" width="22.5" height="22.5" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="239.9" y="339.9" width="20.1" height="20.1" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="238.8" y="338.8" width="22.5" height="22.5" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="382.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="340.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">poteau</text>
+<circle cx="462.1" cy="137.9" r="11" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="455.1" y1="130.9" x2="469.1" y2="144.9" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="455.1" y1="144.9" x2="469.1" y2="130.9" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="444.1" y="103.9" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="444.1" y="123.9" font-size="13" fill="#ea580c" text-anchor="end">(vers le bas)</text>
+<path d="M400.0,350.0 A150,150 0 0 0 356.1,243.9" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="298.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">θ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.9" y="222.7" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">L = 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.9" y="240.7" font-size="13" fill="#2563eb" text-anchor="end">bras IPE 180</text>
+<line x1="80.0" y1="440.0" x2="120.0" y2="440.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="80.0" y1="440.0" x2="80.0" y2="400.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="445.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="392.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">z</text>
+<circle cx="80.0" cy="440.0" r="7" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="80.0" cy="440.0" r="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92.0" y="458.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="62.0" y="460.0" font-size="15" fill="#1f2937" text-anchor="end" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="50.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tubes essayés (EN 10210, S235)</text>
+<rect x="552.0" y="82.0" width="56.0" height="56.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<rect x="555.2" y="85.2" width="49.6" height="49.6" rx="0" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="160.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">140 × 140 × 8</text>
+<rect x="680.0" y="80.0" width="60.0" height="60.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="683.2" y="83.2" width="53.6" height="53.6" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="160.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">150 × 150 × 8</text>
+</svg>
