@@ -25,8 +25,10 @@ import check_format as cf  # noqa: E402
 from ai_agents import pipeline as ap, repository  # noqa: E402
 from ai_agents.domain import ChainError, Step, chain, commit_header, specialists  # noqa: E402
 from ai_agents.definitions import render  # noqa: E402
+from source_quality.repository import load_policy  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
 
+POLICY = load_policy(Path(__file__).resolve().parent.parent)
 CONFIG = parse_settings({
     'agents_dir': '.claude/agents',
     'inbox': 'a-valider',
@@ -262,9 +264,9 @@ class TestSpecialists(unittest.TestCase):
 
     def test_agent_file_names_its_subjects(self):
         """le fichier Claude Code d'un spécialiste dit de quels dossiers il est le spécialiste."""
-        text = render(SPECIALISTS[-2], CONFIG)
+        text = render(SPECIALISTS[-2], CONFIG, POLICY)
         self.assertIn('Spécialiste de : `resistance-des-materiaux/fil-6-elements-finis`', text)
-        self.assertNotIn('Spécialiste de', render(REGISTRY[0], CONFIG))
+        self.assertNotIn('Spécialiste de', render(REGISTRY[0], CONFIG, POLICY))
 
     def test_real_specialists_cover_existing_folders(self):
         """dans le vrai registre, chaque dossier d'un spécialiste existe dans le dépôt."""

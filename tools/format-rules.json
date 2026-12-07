@@ -327,6 +327,14 @@
       "\\b[Ff]onction\\b"
     ]
   },
+  "formula_proofs": {
+    "$comment": "Règle de Timmy (2026-12-07) : « pour chaque formule théorique […] je veux leur démonstration mathématique […] issue de sources officielles dans leur domaine ; si tu n'en trouves pas, recherche suivant des critères qui gardent la qualité universitaire de l'information ; la démonstration doit être proposée (dépliement), pas affichée ». Dans un cours de « folders » (chapitre ou fichier), chaque partie « ## » de la section « section » qui montre une formule $$…$$ contient un bloc « ::: demonstration <titre> » (replié sur le site) ; toute démonstration de ces cours cite sa source sur une ligne « source_marker » [titre](adresse), classée par tools/source-quality.json (officielle ou universitaire ; un site pédagogique seul ne suffit pas). Dans les autres cours, une ligne « source_marker » est contrôlée de la même façon. Codes : preuve-formule, source-demonstration.",
+    "section": "Les formules",
+    "source_marker": "**Source.**",
+    "folders": [
+      "mathematiques/fil-1-linearite/integrales.md"
+    ]
+  },
   "writing": {
     "$comment": "Guide de rédaction (guide-redaction/README.md) : règles contrôlables des cours réécrits selon les programmes officiels. Un dossier (matière ou fil) entre dans « folders » quand il est réécrit ; il entre aussi dans demonstrations.folders. Chaque démonstration nomme son raisonnement sur une ligne « **Raisonnement.** <type> … », type pris dans reasoning_kinds (page Acadomia sur la rédaction des démonstrations). La règle du raisonnement ne vaut que pour reasoning_folders : un fil y entre quand il est réécrit ou vérifié avec elle.",
     "guide": "guide-redaction/README.md",

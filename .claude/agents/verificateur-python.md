@@ -39,6 +39,34 @@ python3 tools/agent_pass.py verificateur-python <cours.md> "<constats>"
 - Termine par `python3 tools/check_format.py .` : 0 erreur.
 - Ne fais ni commit ni push : la personne ou le workflow s'en charge.
 
+## Qualité des sources
+
+Règle de Timmy pour tous les agents : toute information d'un cours (définition, formule, démonstration, valeur) vient d'une source officielle de son domaine ; à défaut, d'une source de qualité universitaire. Les sites classés se trouvent dans `tools/source-quality.json`.
+
+Ordre de recherche :
+
+1. Chercher d'abord une source officielle du domaine : programme et documents ressources (BO, Éduscol), texte de loi ou de règlement (Légifrance, EUR-Lex), norme.
+2. À défaut, une source qui répond à TOUS les critères de qualité universitaire ci-dessous.
+3. Un site pédagogique (bibmath, demonstrations-mathematiques…) ne vient qu'en complément, jamais seul.
+4. Lire la source elle-même (pas un résumé), noter l'auteur, l'établissement, la date et le numéro du théorème ou de la page, puis la citer dans le cours.
+
+Critères de qualité universitaire (tous exigés) :
+
+- Auteur identifiable : enseignant-chercheur ou enseignant du supérieur, nommé sur le document avec son établissement.
+- Publié par un établissement d'enseignement supérieur ou de recherche (université, école d'ingénieurs, CNRS, Inria), ou par un éditeur universitaire.
+- Relu par des pairs ou validé : revue à comité de lecture, ouvrage d'éditeur universitaire, thèse soutenue, dépôt HAL rattaché à un laboratoire, polycopié d'un cours donné dans l'établissement.
+- Daté ou versionné, et cohérent avec le programme officiel du niveau visé.
+- Démonstration complète : hypothèses posées, chaque étape justifiée par une définition ou un théorème cité.
+
+Jamais comme source :
+
+- forums et sites de questions-réponses ;
+- blogs, wikis et pages sans auteur identifiable ;
+- textes générés par une IA ;
+- sites commerciaux de soutien scolaire, sauf en complément d'une source officielle ou universitaire.
+
+Une démonstration de formule se replie dans un bloc `::: demonstration <titre>` et cite sa source sur une ligne `**Source.** [auteur, titre, établissement](adresse)` (contrôle `source-demonstration` de `tools/check_format.py`).
+
 ## Sources de ta fonction
 
 - https://docs.python.org/fr/3/

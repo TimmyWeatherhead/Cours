@@ -34,15 +34,19 @@ _today = mock.patch.object(cf, 'today', return_value=SOURCES_DAY)
 _tracks = mock.patch.object(cf, 'TRACK_FOLDERS', [])
 #: The progression pages by track are checked only in the tests that create one (TestTrackProgression).
 _track_pages = mock.patch.object(cf, 'TRACK_PAGES', [])
+#: The formulas need their demonstration only in the tests that enrol the course themselves (TestFormulaProofs).
+_formula_proofs = mock.patch.object(cf, 'FORMULA_PROOF_FOLDERS', [])
 
 
 def setUpModule() -> None:
     _today.start()
     _tracks.start()
     _track_pages.start()
+    _formula_proofs.start()
 
 
 def tearDownModule() -> None:
+    _formula_proofs.stop()
     _track_pages.stop()
     _tracks.stop()
     _today.stop()
@@ -2205,6 +2209,70 @@ class TestFunctionDemonstrations(BaseTest):
             (root / 'b.md').write_text(self.detailed(), encoding='utf-8')
             listing = fd.courses_to_rework(root, ['.'])
         self.assertEqual([(course.name, len(course.lines)) for course in listing], [('a.md', 3)])
+
+
+# --- Demonstrations of the formulas, from official or university sources ------------
+
+
+FORMULA_PROOF = """
+::: demonstration L'intégrale de x²
+
+**Données.** La fonction $x \\mapsto x^2$ sur $[0 \\,; 1]$.
+
+**Étape 1.** $\\frac{x^3}{3}$ est une primitive de $x^2$.
+
+**Conclusion.** L'intégrale vaut $\\frac{1}{3}$.
+
+**Source.** [J.-C. Breton, Intégrale de Riemann, université de Rennes 1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
+
+:::
+"""
+PROVED_MARK = '**Ce que cela représente.** L\'aire sous la parabole.'
+COURSE_NAME = 'mathematiques/fil-1-linearite/integrales.md'
+
+
+class TestFormulaProofs(BaseTest):
+    """Démonstrations des formules : dépliables, une par formule, tirées d'une source officielle ou universitaire."""
+
+    def enrolled(self, chapter: str) -> cf.Report:
+        with mock.patch.object(cf, 'FORMULA_PROOF_FOLDERS', [COURSE_NAME]):
+            return self.check(chapter)
+
+    def proved(self, source_line: str | None = None) -> str:
+        proof = FORMULA_PROOF if source_line is None else FORMULA_PROOF.replace(next(line for line in FORMULA_PROOF.split('\n') if line.startswith('**Source.**')), source_line)
+        return self.replace_in_model(PROVED_MARK, PROVED_MARK + '\n' + proof)
+
+    def test_proved_formula_passes(self):
+        """Démonstrations des formules : une formule démontrée, avec une source universitaire, ne déclenche rien."""
+        self.assertOnly(self.enrolled(self.proved()))
+
+    def test_formula_without_proof(self):
+        """Démonstrations des formules : dans un cours inscrit, une formule sans démonstration dépliable est signalée."""
+        self.assertReports(self.enrolled(MODEL_CHAPTER), 'preuve-formule')
+
+    def test_proof_without_source(self):
+        """Démonstrations des formules : une démonstration sans ligne « **Source.** » est signalée."""
+        self.assertReports(self.enrolled(self.proved('')), 'source-demonstration')
+
+    def test_complement_alone_is_not_enough(self):
+        """Démonstrations des formules : un site pédagogique seul (bibmath) ne suffit pas comme source."""
+        chapter = self.proved('**Source.** [Bibm@th](https://www.bibmath.net/ressources/index.php)')
+        self.assertReports(self.enrolled(chapter), 'source-demonstration')
+
+    def test_unknown_source_anywhere(self):
+        """Démonstrations des formules : une source inconnue est signalée dans tout cours, même non inscrit."""
+        chapter = self.proved('**Source.** [Un blog](https://blog.example.com/integrale)')
+        self.assertReports(self.check(chapter), 'source-demonstration')
+
+    def test_exercise_demonstration_needs_no_source(self):
+        """Démonstrations des formules : la démonstration d'un exercice (hors « Les formules ») n'a pas à citer de source."""
+        exercise = FORMULA_PROOF.replace(next(line for line in FORMULA_PROOF.split('\n') if line.startswith('**Source.**')), '')
+        chapter = self.proved().replace('# Le lien dans le fil rouge\n', '# Le lien dans le fil rouge\n' + exercise, 1)
+        self.assertOnly(self.enrolled(chapter))
+
+    def test_course_not_enrolled_is_free(self):
+        """Démonstrations des formules : un cours pas encore inscrit n'est pas bloqué faute de démonstration."""
+        self.assertNotIn('preuve-formule', codes(self.check(MODEL_CHAPTER)))
 
 
 # --- Drawings agent (lecture des schémas par image) ------------------------------
