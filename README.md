@@ -51,3 +51,7 @@ Les outils du dépôt (`tools/`) suivent les mêmes règles que le site :
 - le test est écrit avant le code ; chaque test a une phrase en français qui dit ce qu'il vérifie (elle sert à l'inventaire) ;
 - commits au format conventionnel (`feat:`, `fix:`, `docs:`, `test:`, `ci:`…), auteur Marklhor seul ;
 - la CI passe avant toute fusion.
+
+## Prompts
+
+[`prompts.md`](prompts.md) rassemble tous les prompts du dépôt (recréer le site, écrire un cours, agents IA de `.claude/agents/`, guides des agents) pour la page **Prompts** du site. Le vérificateur signale tout prompt oublié (motifs de la section `prompts` de `tools/format-rules.json`) : un nouvel agent ou un nouveau prompt de parcours s'y ajoute en une ligne.
