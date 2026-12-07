@@ -7073,6 +7073,15 @@
         "findings": "Relu les six démonstrations au niveau d'un élève de terminale (programme 2019) : variables muettes x et t introduites (« pour tout x de la tranche », « pour tout t de [x ; x + h] ») ; valeur moyenne : la lecture « aire du rectangle » réservée au cas f positive ; paragraphe trop long de l'étape 1 du théorème fondamental découpé. Notions hors programme signalées comme telles : continuité uniforme et théorème de Heine (université, dans l'approfondissement), existence du minimum et du maximum d'une fonction continue sur un segment (admise). Vocabulaire de la classe : primitive, théorème des gendarmes, théorème des valeurs intermédiaires, positivité, relation de Chasles. Chaque niveau des blocs :::: calcul se lit seul. Lignes Source. (Éduscol, J.-C. Breton, Rennes 1) conservées. Restent deux avertissements anciens hors des démonstrations (python-concordance l. 505, maths-retenir-ligne l. 760), hors du périmètre de cette reprise.",
         "fingerprint": "f7cec2a396ef",
         "invariants": "93d155a785f3"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019), registre vérifié le 2026-12-06 : remplacé par l'arrêté du 26 février 2026 (BO n° 14 du 2 avril 2026) mais applicable jusqu'au 31 août 2027, donc en vigueur pour les terminales de 2026-2027. Annexe Éduscol spe246annexe1158907 relue : primitives des fonctions de référence ; linéarité, positivité et intégration des inégalités ; relation de Chasles ; valeur moyenne d'une fonction ; fonction continue de signe quelconque ; démonstration pour une fonction positive croissante ; méthodes des rectangles, des milieux, des trapèzes, citations conformes. Cours de J.-C. Breton relu (page de titre : L3, université de Rennes 1, version du 21 décembre 2009 ; pieds de page : La Rochelle) : numéros 2.1.1, 2.2.1 à 2.2.4, 2.2.9, 2.3.1, 2.3.3 conformes aux énoncés cités. Ajouts : proposition 1.3.2 (somme de Riemann entre les sommes de Darboux, étape 3 des rectangles), définition 2.3.1 (primitive, tableau des primitives), corollaire 2.2.1 (intégration des inégalités, valeur moyenne) ; libellé Éduscol de la valeur moyenne complété. Liens officiels sur eduscol.education.gouv.fr uniquement.",
+        "fingerprint": "ed078c642db9",
+        "invariants": "eefdb8ffa64b"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
