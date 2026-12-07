@@ -290,6 +290,10 @@ Pour tous les cours :
 | `source-officielle` | le programme de la ligne `> **Programme officiel**` est un texte du registre des sources officielles (`tools/official-sources.json`) qui s'applique aujourd'hui ; un texte remplacé est refusé, avec le nom de son remplaçant |
 | `source-lien` | un lien dont le texte nomme un texte officiel (`official_sources.official_markers` : BO, arrêté, décret, Journal officiel, règlement (UE)…) pointe vers un domaine officiel du registre (État français, Union européenne, ONU), jamais vers une copie |
 | `source-registre` | le registre garde ses invariants (adresse sur un domaine de son autorité, remplaçant connu, date de fin d'un texte remplacé) et chaque texte est revérifié au plus tard `policy.max_age_days` jours (31) après sa dernière vérification |
+| `filiere-inconnue`, `filiere-classe`, `filiere-double` | le champ `filiere` (liste : collège, lycée, BUT, prépa, licence, master, ingénieur) ne nomme que des filières du catalogue (`tracks` de `format-rules.json`), une fois chacune, qui ont la classe du cours |
+| `filiere-programme` | un cours commun à plusieurs filières cite, dans sa ligne `> **Programme officiel**`, un programme de **chacune** de ses filières ; il apparaît dans la page de progression de chaque filière, sans copie |
+| `filiere-absente` | le champ `filiere` est obligatoire dans les dossiers de `tracks.required_folders` |
+| `filiere-registre` | chaque programme d'une filière est une citation exacte du registre des sources officielles |
 
 Un bloc `::: demonstration` est toujours refermé par `:::`.
 
