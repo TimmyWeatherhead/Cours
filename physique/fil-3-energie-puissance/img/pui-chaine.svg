@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chaîne de puissance : le réseau fournit la puissance absorbée au moteur, de rendement η1 ; le moteur fournit sa puissance au réducteur, de rendement η2 ; le réducteur fournit la puissance utile au tapis ; chaque bloc a ses pertes, et le rendement total vaut η1 × η2</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Chaîne de puissance : les rendements se multiplient</text>
+<rect x="20" y="80" width="160" height="70" rx="10" fill="#f9fafb" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="110" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Réseau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="134" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">source</text>
+<line x1="182.0" y1="115.0" x2="256.0" y2="115.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="102" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">P absorbée</text>
+<rect x="260" y="80" width="160" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="110" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="134" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">η1</text>
+<line x1="422.0" y1="115.0" x2="496.0" y2="115.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="102" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">η1 × P abs</text>
+<line x1="340.0" y1="152.0" x2="340.0" y2="198.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="218" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">pertes (chaleur)</text>
+<rect x="500" y="80" width="160" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="110" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Réducteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="134" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">η2</text>
+<line x1="662.0" y1="115.0" x2="736.0" y2="115.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="102" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">P utile</text>
+<line x1="580.0" y1="152.0" x2="580.0" y2="198.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="218" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">pertes (chaleur)</text>
+<rect x="740" y="80" width="160" height="70" rx="10" fill="#f9fafb" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="110" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Tapis</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="134" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">récepteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="262" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">η total = P utile / P absorbée = η1 × η2</text>
+</svg>
