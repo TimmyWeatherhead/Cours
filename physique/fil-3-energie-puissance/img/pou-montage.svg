@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Palan électrique de l'atelier : un motoréducteur tourne à 75 tr/min, rendement 0,90 ; une courroie relie sa poulie de 100 mm à la poulie menée, de diamètre d₂ à choisir, calée sur le tambour de Ø 160 mm ; le câble part du tambour, passe sur une poulie de renvoi fixée à la poutre, descend à la moufle mobile puis remonte à un point fixe : 2 brins portent le moule de 500 kg, qui doit monter à 6 m/min</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="480" y="26" width="300" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="480.0" y1="40.0" x2="780.0" y2="40.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="40" y="96" width="120" height="56" rx="8" fill="#ede9fe" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="120" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">motoréducteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="140" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">75 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="176" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">η = 0,90</text>
+<line x1="160.0" y1="124.0" x2="200.0" y2="124.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="203.9" y1="102.9" x2="360.9" y2="57.7" stroke="#92400e" stroke-width="3"/>
+<line x1="203.9" y1="145.1" x2="360.9" y2="190.3" stroke="#92400e" stroke-width="3"/>
+<path d="M203.9,102.9 A22,22 0 0 0 203.9,145.1" fill="none" stroke="#92400e" stroke-width="3"/>
+<path d="M360.9,57.7 A69,69 0 1 1 360.9,190.3" fill="none" stroke="#92400e" stroke-width="3"/>
+<circle cx="210.0" cy="124.0" r="19" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="210.0" cy="124.0" r="4.2" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="210.0" cy="124.0" r="2.5" fill="#1f2937"/>
+<circle cx="380.0" cy="124.0" r="66" fill="#ffffff" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="380.0" cy="124.0" r="14.5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="380.0" cy="124.0" r="2.5" fill="#6b7280"/>
+<circle cx="380" cy="124" r="35" fill="#ffedd5" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="380" cy="124" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="176" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">d₁ = 100 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="220" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">poulie menée : d₂ = ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="242" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">tambour : Ø 160 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290" y="58" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">courroie, η = 0,96</text>
+<line x1="380.0" y1="89.0" x2="600.0" y2="89.0" stroke="#92400e" stroke-width="3"/>
+<line x1="600.0" y1="40.0" x2="600.0" y2="114.0" stroke="#1f2937" stroke-width="3"/>
+<path d="M575.0,114.0 A25,25 0 0 1 625.0,114.0" fill="none" stroke="#92400e" stroke-width="3"/>
+<line x1="625.0" y1="114.0" x2="625.0" y2="300.0" stroke="#92400e" stroke-width="3"/>
+<path d="M625.0,300.0 A25,25 0 0 0 675.0,300.0" fill="none" stroke="#92400e" stroke-width="3"/>
+<line x1="675.0" y1="300.0" x2="675.0" y2="40.0" stroke="#92400e" stroke-width="3"/>
+<circle cx="600.0" cy="114.0" r="25" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="600.0" cy="114.0" r="5.5" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="600.0" cy="114.0" r="2.5" fill="#1f2937"/>
+<circle cx="650.0" cy="300.0" r="25" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="650.0" cy="300.0" r="5.5" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="650.0" cy="300.0" r="2.5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="160" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">renvoi</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="296" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">moufle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="316" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">mobile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="230" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2 brins</text>
+<line x1="650.0" y1="300.0" x2="650.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="590" y="340" width="120" height="54" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="371.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moule 500 kg</text>
+<line x1="740.0" y1="400.0" x2="740.0" y2="350.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="752" y="380" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">6 m/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="74" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">câble</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="300" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">poulies du palan : η = 0,96</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40" y="324" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">moteurs : 0,55 kW ou 0,75 kW</text>
+</svg>

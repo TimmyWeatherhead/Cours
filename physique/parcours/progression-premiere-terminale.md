@@ -173,7 +173,7 @@ $$\sum \vec{F}_{\text{ext}} = m \, \vec{a}$$
 - **Cours** : [Puissance, couple et rendement d'une chaîne](../fil-3-energie-puissance/puissance-rendement.md)
 - **Vient de** : [énergie cinétique et énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère), [travail d'une force](../fil-3-energie-puissance/travail-energie.md) (1ère)
 - **Outil maths** : [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md)
-- **Sert à** : [bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) (BUT)
+- **Sert à** : [poulies, palans et courroies](../fil-3-energie-puissance/poulies-palans-courroies.md) (BUT), [bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) (BUT)
 - **Formule clé** :
 
 $$P = C \, \omega$$

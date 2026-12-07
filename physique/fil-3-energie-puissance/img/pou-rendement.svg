@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Rendement d'un palan en fonction du nombre de brins n, pour trois rendements de poulie : avec des poulies à 0,98, il vaut 0,951 à 4 brins ; à 0,96, il vaut 0,904 à 4 brins ; à 0,90, il tombe à 0,774 à 4 brins et 0,641 à 8 brins ; chaque brin ajouté divise l'effort mais coûte une poulie de plus</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="96.0" y1="330.0" x2="594.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="334.0" x2="100.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">n : nombre de brins</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="34" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">η du palan</text>
+<line x1="130.0" y1="327.0" x2="130.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="190.0" y1="327.0" x2="190.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="250.0" y1="327.0" x2="250.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="310.0" y1="327.0" x2="310.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="370.0" y1="327.0" x2="370.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="430.0" y1="327.0" x2="430.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="490.0" y1="327.0" x2="490.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">7</text>
+<line x1="550.0" y1="327.0" x2="550.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="97.0" y1="330.0" x2="103.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0,6</text>
+<line x1="97.0" y1="257.5" x2="103.0" y2="257.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="261.5" font-size="12" fill="#374151" text-anchor="end">0,7</text>
+<line x1="97.0" y1="185.0" x2="103.0" y2="185.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="188.99999999999997" font-size="12" fill="#374151" text-anchor="end">0,8</text>
+<line x1="97.0" y1="112.5" x2="103.0" y2="112.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="116.49999999999997" font-size="12" fill="#374151" text-anchor="end">0,9</text>
+<line x1="97.0" y1="40.0" x2="103.0" y2="40.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="44.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<path d="M130.0,54.5 L190.0,61.6 L250.0,68.6 L310.0,75.5 L370.0,82.4 L430.0,89.1 L490.0,95.7 L550.0,102.3" fill="none" stroke="#059669" stroke-width="2.5"/>
+<circle cx="130.0" cy="54.5" r="5" fill="#059669"/>
+<circle cx="190.0" cy="61.6" r="5" fill="#059669"/>
+<circle cx="250.0" cy="68.6" r="5" fill="#059669"/>
+<circle cx="310.0" cy="75.5" r="5" fill="#059669"/>
+<circle cx="370.0" cy="82.4" r="5" fill="#059669"/>
+<circle cx="430.0" cy="89.1" r="5" fill="#059669"/>
+<circle cx="490.0" cy="95.7" r="5" fill="#059669"/>
+<circle cx="550.0" cy="102.3" r="5" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="107.2945471522417" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">poulies à 0,98</text>
+<path d="M130.0,69.0 L190.0,82.9 L250.0,96.5 L310.0,109.7 L370.0,122.5 L430.0,135.0 L490.0,147.2 L550.0,159.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="130.0" cy="69.0" r="5" fill="#2563eb"/>
+<circle cx="190.0" cy="82.9" r="5" fill="#2563eb"/>
+<circle cx="250.0" cy="96.5" r="5" fill="#2563eb"/>
+<circle cx="310.0" cy="109.7" r="5" fill="#2563eb"/>
+<circle cx="370.0" cy="122.5" r="5" fill="#2563eb"/>
+<circle cx="430.0" cy="135.0" r="5" fill="#2563eb"/>
+<circle cx="490.0" cy="147.2" r="5" fill="#2563eb"/>
+<circle cx="550.0" cy="159.0" r="5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="164.02233428983814" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">poulies à 0,96</text>
+<path d="M130.0,112.5 L190.0,145.1 L250.0,175.6 L310.0,204.0 L370.0,230.6 L430.0,255.4 L490.0,278.7 L550.0,300.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="130.0" cy="112.5" r="5" fill="#ea580c"/>
+<circle cx="190.0" cy="145.1" r="5" fill="#ea580c"/>
+<circle cx="250.0" cy="175.6" r="5" fill="#ea580c"/>
+<circle cx="310.0" cy="204.0" r="5" fill="#ea580c"/>
+<circle cx="370.0" cy="230.6" r="5" fill="#ea580c"/>
+<circle cx="430.0" cy="255.4" r="5" fill="#ea580c"/>
+<circle cx="490.0" cy="278.7" r="5" fill="#ea580c"/>
+<circle cx="550.0" cy="300.5" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="305.47481815624997" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">poulies à 0,90</text>
+<circle cx="310.0" cy="109.6" r="8" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="63.525000000000006" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">0,951</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="227.84999999999997" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,774</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="324.275" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,641</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="135.59999999999997" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">4 brins : 0,904</text>
+<rect x="700" y="90" width="200" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="126" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">η du palan =</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="156" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">(η + η² + … + ηⁿ) / n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="200" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">F = P / (η + … + ηⁿ)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="244" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">idéal (η = 1) :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800" y="270" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F = P / n</text>
+</svg>
