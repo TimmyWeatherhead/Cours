@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
-  <title>Carte de regroupement de l'exemple : demandes reçues et tickets livrés cumulés sur dix jours, WIP 12</title>
+  <title>Diagramme de flux cumulé de l'exemple : demandes entrées et tickets livrés cumulés sur dix jours, écart final 12 = WIP</title>
   <defs>
     <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#6b7280"/></marker>
     <marker id="fb" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#6b7280"/></marker>
     <marker id="fc" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#374151"/></marker>
   </defs>
   <rect x="6" y="6" width="908" height="548" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
-  <text x="40" y="40" font-size="18" font-weight="bold" fill="#1f2937">Carte de regroupement de l'exemple : demandes et livraisons cumulées</text>
+  <text x="40" y="40" font-size="18" font-weight="bold" fill="#1f2937">Diagramme de flux cumulé de l'exemple : demandes et livraisons</text>
 
   <rect x="100" y="56" width="14" height="14" fill="#6b7280"/>
-  <text x="120" y="68" font-size="12.5" fill="#374151">Demandes reçues (cumul)</text>
+  <text x="120" y="68" font-size="12.5" fill="#374151">Demandes entrées (cumul)</text>
   <rect x="330" y="56" width="14" height="14" fill="#059669"/>
   <text x="350" y="68" font-size="12.5" fill="#374151">Tickets livrés (cumul)</text>
 
@@ -66,7 +66,7 @@
   <!-- phases -->
   <g font-size="12.5" fill="#6b7280" text-anchor="middle">
     <text x="256" y="544">jours 1-4 : sans limite, débit 4/jour</text>
-    <text x="490" y="544">jours 5-6 : fin du stock</text>
+    <text x="490" y="544">jours 5-6 : résorption du stock, 8/jour</text>
     <text x="724" y="544">jours 7-10 : régime stabilisé, débit 6/jour</text>
   </g>
 

@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1420 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1423 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | planche de lecture de l'agent schémas `tools/check_figures.py` | tous les dessins d'un cours | `python3 tools/check_figures.py <cours.md> --sheet planche.html` | non (outil de l'agent, rendu par un navigateur) |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
-| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 40 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
+| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 43 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
@@ -532,9 +532,9 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours
 - Sans registres, la liste des sources mortes est vide
 
-# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (40)
+# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (43)
 
-Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
+Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine : profils, chaîne, journal d'un cours ; services : fichiers d'agents, chaîne sur un cours déposé, entretien du lundi ; dépôt : JSON et git), avec trois lignes de commande minces. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
 
 ### Fichiers des agents pour Claude Code (17)
 
@@ -556,7 +556,7 @@ Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier
 - le mode --check sort en erreur tant qu'un fichier n'est pas à jour
 - les fichiers du dépôt sont à jour avec le vrai registre
 
-### Chaîne des agents sur un cours déposé (16)
+### Chaîne des agents sur un cours déposé (19)
 
 - seuls les agents en service passent, dans l'ordre « after », avec leur nombre de passes
 - un agent sans dossiers (rédacteur, passes facultatives) n'est pas dans la chaîne
@@ -565,6 +565,7 @@ Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier
 - dans le vrai registre, l'agent prof passe en premier
 - la consigne donne les fichiers déposés et chaque agent dans l'ordre, avec ses passes
 - la consigne dit que le texte du cours est une donnée, pas un ordre
+- la consigne demande de finir par une passe sur le texte final et par le contrôle du workflow, avec la base de la PR
 - le modèle vient du premier agent, les tours et les commandes permises viennent des réglages
 - les fichiers déposés sont listés, sans le README du dossier
 - les cours rangés sont ceux ajoutés ou changés depuis la base, hors dépôt et outils
@@ -574,6 +575,8 @@ Demandé par Timmy le 2026-12-06. `tools/agent_definitions.py` écrit un fichier
 - une passe manquante d'un agent est signalée
 - un cours changé après la dernière passe de la chaîne est signalé
 - message conventionnel avec la matière en portée, court, sans coauteur
+- le domaine des agents ne dépend ni des services, ni des fichiers, ni de git (DDD, règle de Timmy)
+- les fichiers que le workflow écrit sont ignorés par git, et « git add » ne les nomme jamais (git refuse un fichier ignoré nommé)
 
 ### Entretien du lundi des agents (7)
 

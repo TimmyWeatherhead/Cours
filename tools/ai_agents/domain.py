@@ -1,0 +1,148 @@
+"""Domain of the AI agents: agent profiles, the chain they form, their passes on a course.
+
+An agent profile says what an agent does, with which model, how many passes
+and in which focus, which agents must pass before it (« after ») and which it
+may correct (« amends »). The chain is the ordered list of the agents in
+service that have folders: each comes after the agents it follows. A course's
+journal records the passes; it is complete when every agent of the chain
+made all its passes and the last one read the current text.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from pathlib import PurePosixPath
+
+INHERITED_MODEL = 'inherit'
+
+
+@dataclass(frozen=True)
+class AgentProfile:
+    """One agent of the registry."""
+
+    identifier: str
+    name: str
+    function: str
+    model_id: str | None
+    guide: str
+    passes: int
+    focus: tuple[str, ...]
+    folders_from: str | None
+    sources: tuple[str, ...] = ()
+    active: bool = True
+    activation: str = ''
+    after: tuple[str, ...] = ()
+    amends: tuple[str, ...] = ()
+    keeps_invariants: bool = False
+    tool: str | None = None
+
+    @property
+    def model(self) -> str:
+        """The model given to Claude Code: the registry's, or the session's when the registry names none."""
+        return self.model_id or INHERITED_MODEL
+
+    def focus_of(self, number: int) -> str:
+        """The focus of the pass with this number (from 1), the list starting again when there are more passes."""
+        return self.focus[(number - 1) % len(self.focus)]
+
+    @property
+    def in_chain(self) -> bool:
+        """True when the agent passes on every dropped course: in service and with folders."""
+        return self.active and bool(self.folders_from)
+
+    @property
+    def web_sources(self) -> tuple[str, ...]:
+        return tuple(s for s in self.sources if s.startswith(('http://', 'https://')))
+
+
+@dataclass(frozen=True)
+class Step:
+    """One agent of the chain, with its number of passes."""
+
+    agent_id: str
+    name: str
+    passes: int
+
+
+class ChainError(ValueError):
+    """The agents wait for one another (« after » in a loop)."""
+
+
+def chain(agents: list[AgentProfile]) -> list[Step]:
+    """Agents in service with folders, each after the agents of its « after » (registry order otherwise)."""
+    candidates = [a for a in agents if a.in_chain]
+    known = {a.identifier for a in candidates}
+    ordered: list[AgentProfile] = []
+    waiting = list(candidates)
+    while waiting:
+        done = {a.identifier for a in ordered}
+        ready = [a for a in waiting if all(p in done or p not in known for p in a.after)]
+        if not ready:
+            raise ChainError('ordre des agents impossible (« after » en boucle) : '
+                             + ', '.join(a.identifier for a in waiting))
+        ordered.append(ready[0])
+        waiting.remove(ready[0])
+    return [Step(a.identifier, a.name, a.passes) for a in ordered]
+
+
+@dataclass(frozen=True)
+class PassRecord:
+    """One pass of an agent on a course, with the fingerprint of the text it read."""
+
+    agent_id: str
+    number: int
+    fingerprint: str
+
+
+@dataclass(frozen=True)
+class CourseJournal:
+    """The passes made on one course: aggregate that knows whether the chain is complete."""
+
+    course: str
+    passes: tuple[PassRecord, ...]
+
+    def count(self, agent_id: str) -> int:
+        return sum(1 for p in self.passes if p.agent_id == agent_id)
+
+    def problems(self, steps: list[Step], current_fingerprint: str) -> list[str]:
+        """Missing passes of each agent; otherwise, a text changed after the last pass of the chain."""
+        found = [f'{self.course} : {self.count(s.agent_id)} passe(s) de l\'{s.name} sur {s.passes}'
+                 for s in steps if self.count(s.agent_id) < s.passes]
+        if found or not steps:
+            return found
+        last = [p for p in self.passes if p.agent_id == steps[-1].agent_id][-1]
+        if last.fingerprint != current_fingerprint:
+            return [f'{self.course} : changé après la dernière passe de l\'{steps[-1].name}']
+        return []
+
+
+@dataclass(frozen=True)
+class PipelineSettings:
+    """Settings of the agents in Claude Code and GitHub (tools/agents-pipeline.json)."""
+
+    agents_dir: str
+    inbox: str
+    kept_in_inbox: tuple[str, ...]
+    base_branch: str
+    author_name: str
+    author_email: str
+    commit_type: str
+    commit_subject_max: int
+    max_turns: int
+    subagent_tools: tuple[str, ...]
+    main_tools: tuple[str, ...]
+    allowed_bash: tuple[str, ...]
+
+    def agent_file(self, agent_id: str) -> str:
+        return f'{self.agents_dir}/{agent_id}.md'
+
+
+def commit_header(courses: list[str], settings: PipelineSettings) -> str:
+    """A Conventional Commits header: the subject as scope when there is only one, never too long."""
+    subjects = sorted({PurePosixPath(c).parts[0] for c in courses})
+    names = ', '.join(PurePosixPath(c).stem for c in courses)
+    scope = f'({subjects[0]})' if len(subjects) == 1 else ''
+    header = f'{settings.commit_type}{scope}: add {names} after the agents\' passes'
+    if len(header) <= settings.commit_subject_max:
+        return header
+    return f'{settings.commit_type}: add {len(courses)} course(s) after the agents\' passes'
