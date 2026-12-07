@@ -27971,6 +27971,626 @@
         "invariants": "26249680de13",
         "drawings": "9c498577d67e"
       }
+    ],
+    "informatique/conception-logicielle/ddd-langage-et-contextes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme relu avec le référentiel du BUT Informatique (annexe 15) ; R3.03 « Analyse » est une ressource du semestre 3, donc la ligne programme cite désormais la compétence « Conduire » au niveau 2 « Appliquer une démarche de suivi de projet en fonction des besoins métiers des clients et des utilisateurs », en rappelant le niveau 1. Budget justifié par 8 × 60 = 480 min ; « Or » sans prémisse remplacé par « On sait que » (exercice 1) ; étape [3] du calcul de l'exercice 1 reformulée (cas disjoints : chaque entrée dans un seul contexte) ; données de l'exercice 2 réécrites sans symbole vide ; paragraphe de 65 mots de la règle 2 découpé.",
+        "fingerprint": "c9f7c93a3fb0",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 7 blocs Python exécutés et confrontés au texte : glossaire de 6 entrées, 90 + 150 + 120 = 360 min, reste 120 min, 540 > 480 refusé, créneau 8 h-10 h 30 = 150 min, 13 h 30-15 h 30 = 120 min (reste 0), 13 h 30-16 h 30 = 180 min (dépassement 60 min), 9 entrées pour 8 mots, 3 tests réussis. Diagrammes Mermaid relus avec leurs puces « Sur le schéma » : conformes. Incohérence corrigée : la règle 3 donnait une classe Intervention à la Planification alors que le glossaire la nomme Booking.",
+        "fingerprint": "c9f7c93a3fb0",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : objet-valeur défini à sa première apparition (règle 1, lien vers le cours de programmation orientée objet), agrégat glosé à la règle 2, invariant défini dans l'exercice 2, paquet Python expliqué (dossier de modules) ; noyau partagé justifié (le Magasin rattache chaque pièce à sa machine). Liens du fil rouge et vers les cours voisins vérifiés : tous les fichiers existent. Aucun terme hors programme laissé sans définition.",
+        "fingerprint": "c9f7c93a3fb0",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée à l'entrée but-informatique-2023 du registre, à Légifrance (JORFTEXT000047989144, arrêté du 8 août 2023, JORF du 24 août 2023, article 1er : annexe 15 remplacée, en vigueur, aucune modification ni remplaçant trouvés) et au programme de l'annexe 15 (informatique-30855.pdf) : compétence « Conduire », niveau 2 « Appliquer une démarche de suivi de projet en fonction des besoins métiers des clients et des utilisateurs », niveau 1 « Identifier les besoins métiers des clients et des utilisateurs » et ressource R3.03 « Analyse » exacts ; aucune correction. Aucun lien vers un texte officiel dans le cours.",
+        "fingerprint": "c9f7c93a3fb0",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne signale aucune remarque (lisibilité 77). Retirés sans remplacement : l'échauffement « Mettez en pratique. », le cliché « traite ce problème à la racine », l'antithèse « ne devine pas… : il les apprend », la formule creuse « c'est le signe que » et le connecteur « Ainsi, » de l'étape 4 de l'exercice 3 (remplacé par « donc »).",
+        "fingerprint": "bd5a15c8866e",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : aucune phrase de plus de 30 mots, aucun avertissement rythme. Phrases cassées en deux là où l'idée était double (interprétation du schéma des contextes, interprétation de la règle 2, piège n° 3 : « traduire de tête. C'est là que naissent les erreurs »). Le reste alterne déjà phrases courtes et longues, et les listes ont 3 ou 4 puces selon le contenu.",
+        "fingerprint": "bd5a15c8866e",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : cours relu en entier au niveau BAC+2, en gardant « vous » dans les consignes et « on » dans l'exposé. humanizer.py --compare : invariants identiques (empreinte c65934e8c88e avant et après), donc formules, nombres (480, 360, 120, 180, 60 min), code, liens, titres et étiquettes inchangés. check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "bd5a15c8866e",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py : 0 remarque) ; tournure fautive corrigée (« commence par le métier, de ses mots et de ses règles » devient « par le métier, ses mots et ses règles ») ; « Dans la PME » remplacé par « Dans l'entreprise » pour éviter la répétition ; aucun anglicisme ni mot familier relevé.",
+        "fingerprint": "e174b073ed79",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (Étape, Écrire, Entrées) et ligature œ (cœur) conformes ; sigle PME développé à sa première apparition dans le texte (petite ou moyenne entreprise) ; GMAO, DDD et UML déjà développés ; titres des pièges imposés laissés tels quels.",
+        "fingerprint": "e174b073ed79",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BUT (niveau B2), phrases courtes et exemples chiffrés cohérents (480, 360, 120, 180 min) ; aucun bloc « ::: facile » dans ce cours, donc rien à contrôler au profil accessible ; humanizer.py --compare : invariants identiques, le sens est gardé.",
+        "fingerprint": "e174b073ed79",
+        "invariants": "c65934e8c88e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 7 blocs python run tournent isolés, deux fois, avertissements en erreurs, sans module hors bibliothèque standard ni appel interdit ; sorties stables avant et après corrections.",
+        "fingerprint": "4220b4d13526",
+        "invariants": "4e3c950cc043"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et aux démonstrations (6 entrées du glossaire, 360 et 120 min, 180 min refusées, 150 min, 4/2/3 et 9 entrées pour 8 mots, 120 min puis 480 et 0 min, 540 min et dépassement de 60 min) ; tout concorde, unités en min, aucun texte à modifier.",
+        "fingerprint": "4220b4d13526",
+        "invariants": "4e3c950cc043"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code (DDD) : exception du domaine WorkOrderBudgetExceeded au lieu d'un ValueError nu, Duration enrichi (__sub__, exceeds), interventions typées list[Duration], identifiants nommés ; couche anticorruption en timedelta (division exacte, une étape par ligne) rendant un objet-valeur Duration validé aussi dans l'exercice 2 (plus de minutes en entier nu) ; contextes commentés ; variable t renommée term ; calculs sortis des f-strings dans l'exercice 3.",
+        "fingerprint": "4220b4d13526",
+        "invariants": "4e3c950cc043"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs ont été recalculées en Python avec des entiers exacts (480, 360, 120, 540, 150, 180, 60, 9 et 8) ; elles sont justes et concordent avec les blocs Python. Les puces Méthode et Résultat (règles 2 et 4, exemple travaillé) écrivent maintenant d'abord le calcul avec ses symboles (T = d1 + d2 + d3, R = B - T, d = tf - td, c - R), puis l'application numérique. Dans l'exemple travaillé, l'étape intermédiaire 990 - 810 a été ajoutée.",
+        "fingerprint": "c7afae9f5f4e",
+        "invariants": "36b3026c9d17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les types de raisonnement sont justes (disjonction de cas, démonstration directe, démonstration par l'absurde). Exercice 1 : la justification de l'étape Maintenance est précisée, l'application numérique donne N = 9, le nombre de mots m = N - 1 est mis en symboles et le résultat donne N et m. Exercice 2 : symboles td, tf, formule d = tf - td avant l'application numérique, invariant T + d <= B écrit avant la comparaison. Exercice 3 : symboles d1, d2, d3 et c dans Tu et Tt ; le dépassement est écrit c - (B - Tt). Les conclusions répondent aux questions, avec leurs unités.",
+        "fingerprint": "c7afae9f5f4e",
+        "invariants": "36b3026c9d17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : les durées sont refaites en heures décimales (10,5 - 8 = 2,5 h, soit 150 min ; 16,5 - 13,5 = 3 h, soit 180 min ; 15,5 - 13,5 = 2 h, soit 120 min). Le reste est refait par un autre chemin (480 - 360 = 120, puis 180 - 120 = 60). Cas limite de l'exercice 2 : l'égalité 480 <= 480 est bien permise. Homogénéité : toutes les grandeurs sont en minutes. Les blocs Python n'ont pas été modifiés et sont justes.",
+        "fingerprint": "c7afae9f5f4e",
+        "invariants": "36b3026c9d17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 7 blocs Python tournent sans erreur ni avertissement (check_python.py, exécution isolée), sorties identiques d'une exécution à l'autre ; valeurs concordantes avec le texte et les démonstrations littérales actuels : glossaire de 6 entrées dont 2 pour « intervention », total 360 min, reste 120 min, refus de 180 min (540 > 480), créneau traduit en 150 min, exercice 1 (4 + 2 + 3 = 9 entrées, 8 mots), exercice 2 (120 min, total 480, reste 0), exercice 3 (540 min contre 360, dépassement de 60 min). Aucune modification.",
+        "fingerprint": "c7afae9f5f4e",
+        "invariants": "36b3026c9d17"
+      }
+    ],
+    "informatique/conception-logicielle/entites-objets-valeurs-agregats.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme du BUT Informatique relu sur le texte officiel (enseignementsup-recherche.gouv.fr) ; ajout de l'apprentissage critique « AC21.03 : Adopter de bonnes pratiques de conception et de programmation » à côté de R4.01 et R3.04. « Le technicien Alice Martin » corrigé en « La technicienne ». Service d'application défini avant son emploi, avec un lien vers le cours sur les cas d'utilisation. Puce eq=False reformulée. @property et pull_events() expliqués. La solution de l'exercice 1 traite maintenant la quantité de joints, et celle de l'exercice 2 présente ses trois tests.",
+        "fingerprint": "1e708e632262",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 8 blocs Python ont été exécutés et les totaux refaits (90 + 150 + 120 = 360 ; 540 > 480 ; reste 120 ; variante 360 + 120 = 480, reste 0). Les schémas Mermaid ont été confrontés au texte. Incohérence corrigée : l'exemple travaillé disait que l'exercice 3 « rejouait » une journée close à 360 min, alors que l'exercice 3 la clôt à 480 min ; c'est maintenant présenté comme une variante. La règle 4 promettait le refus d'un ajout après clôture sans le montrer : add_intervention a été ajoutée au code avec le refus de 30 min. L'entité Technician de l'exercice 1 a reçu isinstance et __hash__, comme dans la règle 1.",
+        "fingerprint": "1e708e632262",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notions relues au niveau BAC+2 (récurrence et absurde vus en mathématiques discrètes, dataclasses présentées dans le cours de POO). « Le bon est clos, donc il est refusé » remplacé par « l'ajout est refusé ». Le blocage entre deux techniciens dans le piège 3 est maintenant expliqué (même agrégat modifié par deux enregistrements). Liens vérifiés vers les cours du fil et vers poo, uml, design-patterns, bases SQL et cas d'utilisation ; check_format : 0 erreur hors agents et 0 avertissement.",
+        "fingerprint": "1e708e632262",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée à l'entrée but-informatique-2023 du registre, à Légifrance (JORFTEXT000047989144, arrêté du 8 août 2023, JORF du 24 août 2023, article 1er : annexe 15 remplacée, en vigueur, aucune modification ni remplaçant trouvés) et au programme de l'annexe 15 (informatique-30855.pdf) : compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète », AC21.03 « Adopter de bonnes pratiques de conception et de programmation », ressources R4.01 « Architecture logicielle » et R3.04 « Qualité de développement » exacts ; aucune correction. Aucun lien vers un texte officiel dans le cours.",
+        "fingerprint": "1e708e632262",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne relève aucune remarque ; échauffement « Mettez en pratique. » retiré avant les exercices, sans remplacement ; aucune formule creuse, emphase ni récapitulatif restant.",
+        "fingerprint": "c0be1995b77e",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : phrases à deux idées coupées au deux-points ou à la relative (relevé des événements, règle 5 sur l'état de départ, preuve par récurrence de l'exercice 2, étape 3 par l'absurde de l'exercice 3) ; « demande des règles » remplacé par « suit des règles », avec « au départ » pour l'état vide.",
+        "fingerprint": "c0be1995b77e",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : cours relu en entier au niveau BAC+2, vouvoiement des exercices et « on » du cours gardés ; humanizer.py --compare : invariants identiques (de219963b627), lisibilité 79 puis 80 ; check_format sans erreur hors [agents] ni avertissement.",
+        "fingerprint": "c0be1995b77e",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier ; accords, ne explétifs (« avant que le bon n'existe », « sans que personne ne le voie »), « quel que soit » et registre vérifiés dans le TLFi, Le Robert et Larousse ; aucune faute ni anglicisme à corriger ; check_french.py : 0 remarque.",
+        "fingerprint": "7d3329c68e11",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (Étape, Événement, À) conformes ; sigle PME développé à sa première apparition (« petite et moyenne entreprise (PME) ») et GMAO mis après sa forme développée ; DDD, UML et SQL déjà développés ; titres imposés des pièges laissés tels quels.",
+        "fingerprint": "7d3329c68e11",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un lecteur de BAC+2 (B2), phrases courtes et vocabulaire défini avant usage ; le cours n'a pas de bloc « facile » à contrôler au profil accessible ; humanizer.py --compare : invariants identiques, sens gardé ; check_format.py : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "7d3329c68e11",
+        "invariants": "de219963b627"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 8 blocs python run passent tools/check_python.py (isolés, deux exécutions identiques, avertissements traités en erreurs) ; seule la bibliothèque standard est utilisée (dataclasses, datetime), donc tout tourne dans Pyodide ; pas d'appel interdit, pas d'aléa, sortie courte et stable.",
+        "fingerprint": "e6aff8339042",
+        "invariants": "b0ce6a2f2c65"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les sorties correspondent au texte et aux démonstrations (240, 360, 120, 540 > 480, 480 et reste 0 min, événement du 07/12/2026, refus de 30 min) ; le message de refus de la règle 3 affiche maintenant « 540 min > 480 min » au lieu de « 540 min > budget », comme dans l'exercice 3.",
+        "fingerprint": "e6aff8339042",
+        "invariants": "b0ce6a2f2c65"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code (DDD et PEP 8) : la fabrique de la règle 5 renvoyait une racine en dataclass figée comparée par valeur ; c'est maintenant une entité comparée par order_id, avec une liste privée. Dans l'exercice 3, la racine garde son budget (plus de constante globale) et l'on relève ses événements par pull_events() sur _events privé, comme à la règle 4. Les affectations multiples sont coupées en une affectation par ligne, les valeurs magiques (180, 30, 360, 120, 480, dates) deviennent des constantes nommées et rest devient remaining_minutes. Le test de dépassement utilise try/except/else et les exceptions ont une docstring. Le domaine reste sans infrastructure, avec des noms en anglais et des messages affichés en français.",
+        "fingerprint": "e6aff8339042",
+        "invariants": "b0ce6a2f2c65"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : tous les calculs en minutes recalculés en Python (360, 120, 540, 390, 480, 0 min ; 8 blocs exécutés, sorties conformes au texte). Calculs réécrits en symboles avant l'application numérique : T = d1 + d2 + d3, T + d4, B - T dans la règle 3, l'exemple travaillé et les exercices 2 et 3 ; données nommées d1 à d5.",
+        "fingerprint": "cc336af4f66e",
+        "invariants": "49836c007f8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : exercice 2, hypothèse « tout ajout passe par la racine » posée, hérédité justifiée cas par cas (condition d'acceptation, BudgetExceededError, hypothèse de récurrence), conclusion de la récurrence ajoutée (étape 3), étapes renumérotées ; exercice 3, absurde généralisé à une durée d quelconque, avec l'argument qu'aucune méthode ne rouvre le bon ; paragraphe trop long découpé.",
+        "fingerprint": "cc336af4f66e",
+        "invariants": "49836c007f8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : reste B - T = 120 min comparé directement aux demandes (180 > 120 refusée, 120 = 120 acceptée) ; homogénéité en minutes vérifiée ; exercice 3, contre-calcul ajouté (480 + 30 = 510 > 480 : le budget refuserait aussi, mais l'état clos est testé en premier). Blocs Python non modifiés, aucun n'est faux.",
+        "fingerprint": "cc336af4f66e",
+        "invariants": "49836c007f8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 8 blocs Python tournent sans erreur ni avertissement, sorties stables ; valeurs concordantes avec le texte et les démonstrations actuels : 90 + 150 = 240 min, total 360 min et reste 120 min, refus de 180 min (540 > 480), événement WorkOrderClosed du 07/12/2026 à 360 min (exemple travaillé) puis à 480 min (exercice 3), refus de 30 min sur bon clos, égalité des durées de 90 min et techniciens T-07 et T-12 distincts, 3 tests réussis. Aucune modification.",
+        "fingerprint": "cc336af4f66e",
+        "invariants": "49836c007f8b"
+      }
+    ],
+    "informatique/conception-logicielle/tests-d-abord.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme (compétence Réaliser niveau 2, AC21.04, R3.04) vérifié dans le registre ; vouvoiement aux règles 1 ; lambda et raises expliqués à la règle 1 ; adaptateur défini avant usage (règle 6) ; règle 5 resserrée (raises dupliqué supprimé, test de clôture qui agissait deux fois contre la règle 4 retiré, renvoi aux deux tests de l'exemple) ; phrase « en quelques millisecondes » répétée supprimée ; renvoi « catalogue cité en fin de cours » faux remplacé par Refactoring (1999) ; WorkOrder de l'exercice 3 allégé (machine inutile) ; calcul de l'exercice 1 rendu lisible à chaque niveau.",
+        "fingerprint": "15cbc52201f2",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : 5 blocs Python exécutés, sorties confrontées au texte (240, 360, 120, 540 min, 6/4/3/3 tests). Erreur corrigée à l'exercice 2 : le test à 121 min ne distingue pas > de >= (la sortie Python le disait) ; seul le test à 120 min les sépare, celui à 121 min fixe la frontière par le haut (solution, question 2, conclusion). Étape 5 : le test de frontière passe aussitôt avec >, on le voit rouge en écrivant >= exprès. Étape 3 : rouge par AttributeError ajouté ; étape 6 : deux tests de clôture, total six cohérent. Exercice 1 : la sortie calcule les sommes au lieu d'afficher les constantes. Schémas Mermaid conformes au texte.",
+        "fingerprint": "15cbc52201f2",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève (BAC+2) : « racine » précisée en racine de l'agrégat ; service d'application glosé ; lien vers le cours sur les cas d'utilisation ajouté ; « trois tests suffisent » corrigé en trois situations (la clôture compte deux tests) ; liens internes vérifiés (poo, SQL, scrum, design patterns, analyse du besoin). check_format : 0 erreur hors agents, 0 avertissement ; 936 à 912 lignes.",
+        "fingerprint": "15cbc52201f2",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée à l'entrée but-informatique-2023 du registre, à Légifrance (JORFTEXT000047989144, arrêté du 8 août 2023, JORF du 24 août 2023, article 1er : annexe 15 remplacée, en vigueur, aucune modification ni remplaçant trouvés) et au programme de l'annexe 15 (informatique-30855.pdf) : compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète », AC21.04 « Vérifier et valider la qualité de l'application par les tests », ressource R3.04 « Qualité de développement » exacts ; aucune correction. Aucun lien vers un texte officiel dans le cours.",
+        "fingerprint": "15cbc52201f2",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py 0 remarque ; antithèse « n'est pas écrire n'importe quoi. C'est… » retirée (règle 2), formule floue « tests rapides et vrais » remplacée par ce que vérifient les tests ; phrase obligatoire des exercices gardée.",
+        "fingerprint": "4b90a8f47415",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : phrases de 26 à 34 mots coupées (règle du budget, piège du >=, étape 1 de l'exemple, faux dépôt, solution de l'exercice 2) ; liste des cinq tests introduite par une phrase courte, « Cinq tests » sans verbe réécrit.",
+        "fingerprint": "4b90a8f47415",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, voix haute et fidélité : personne unifiée sur « on » (règle 1 passait au « vous »), incise « Le code, lui, reste en anglais » ; humanizer.py --compare : invariants identiques (ed6ad835e48c), check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "4b90a8f47415",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french 0 remarque ; « retrancher T aux deux membres » corrigé en « des deux membres » (TLFi : retrancher qqch. de qqch.) ; « tenir un port », tour impropre, remplacé par « mettre en œuvre » (3 occurrences) ; « une dataclass » francisé en « une classe de données (dataclass) ».",
+        "fingerprint": "82b3de20f67f",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées et ligature œ conformes ; sigles développés à leur première apparition (GMAO, TDD, DDD, SQL) ; BUT, BO, PME et « Piège n°2 » viennent de textes imposés ou de la liste des sigles admis, laissés tels quels.",
+        "fingerprint": "82b3de20f67f",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BUT (niveau B2) ; le cours ne contient aucun bloc « ::: facile », donc rien à contrôler au profil accessible ; humanizer --compare : invariants identiques (formules, nombres, code, liens, titres) ; check_format : seules restent les erreurs [agents].",
+        "fingerprint": "82b3de20f67f",
+        "invariants": "ed6ad835e48c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 5 blocs python run exécutés isolément par tools/check_python.py et deux fois avec -W error ; aucune erreur, aucun avertissement, sortie identique d'une exécution à l'autre, bibliothèque standard seule (dataclasses, typing, collections.abc), compatible Pyodide.",
+        "fingerprint": "d36b3033f614",
+        "invariants": "ddea9e0ab332"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs affichées conformes au texte et aux démonstrations (240 et 360 min, reste 120 min, 6, 4 et 3 tests réussis, frontière 120/121/180 min, 360 + 180 = 540 > 480, un seul appel à save) ; l'exercice 3 tente maintenant vraiment l'ajout de 180 min et affiche le refus et le compteur de save resté à 1.",
+        "fingerprint": "d36b3033f614",
+        "invariants": "ddea9e0ab332"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : tests de l'exemple travaillé remis au plan Préparer, Agir, Vérifier comme dans les règles 4 et 5 ; annotations précisées (list[Intervention], list[WorkOrderClosed], Callable pour raises) ; noms clarifiés (item, minutes, order au lieu de i, m, o ; refused_with_greater et refused_with_greater_or_equal au lieu de refused_strict et refused_wrong) ; une étape par ligne, lignes de 79 caractères au plus ; domaine sans dépendance à l'infrastructure, objets-valeurs figés, noms en anglais et textes affichés en français.",
+        "fingerprint": "d36b3033f614",
+        "invariants": "ddea9e0ab332"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : symboles B, d1, d2, d3, T, R = B - T et d définis dans l'exemple travaillé ; chaque calcul (règles 4 et 5, étapes 2 à 5, « Ce que cela représente », exercices 1 et 3) écrit d'abord en symboles (T = d1 + d2 + d3, R = B - T, T + d ≤ B) avant l'application numérique ; valeurs 240, 360, 120, 540, 480 et 481 min refaites, en accord avec les cinq blocs Python exécutés.",
+        "fingerprint": "5c1a65e95470",
+        "invariants": "b621ec7ea012"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : exercice 1, étape d'égalité par valeur ajoutée (__eq__ de la classe de données, 4 tests justifiés au lieu de 3) et étape 240 + 120 au calcul ; exercice 2, hypothèse d entier positif ou nul, écritures > et >= posées, ligne T + d - T ≤ B - T montrée, sous-cas d < 120 ajouté (les deux écritures acceptent), conclusion qui rappelle que les deux cas couvrent toutes les durées ; exercice 3, raisonnement nommé pour chaque partie (directe puis par l'absurde), absurde réécrit : save n'est atteint que si T + d ≤ B, d'où 540 ≤ 480, contradiction.",
+        "fingerprint": "5c1a65e95470",
+        "invariants": "b621ec7ea012"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : somme prise dans l'ordre inverse (120 + 150 + 90 = 360), reste par différence (480 - 120 = 360), dépassement de 540 - 480 = 60 min, balayage de d de 0 à 199 min : seul d = 120 sépare > de >=, plus petite durée refusée 121 min ; homogénéité : toutes les grandeurs sont en minutes ; blocs Python non modifiés, tous justes.",
+        "fingerprint": "5c1a65e95470",
+        "invariants": "b621ec7ea012"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 5 blocs Python tournent sans erreur ni avertissement, sorties stables ; valeurs concordantes avec le texte et les démonstrations actuels : test du refus de -15 min rouge, 6 tests verts avec total 360 min et reste 120 min, exercice 1 (4 tests, 240 puis 360 min), exercice 2 (plus grande intervention 120 min ; seul le test à 120 min distingue > et >=, 121 et 180 min non), exercice 3 (3 tests, total sauvegardé 360 min, 1 appel à save inchangé après le refus de 180 min, 540 > 480). Aucune modification.",
+        "fingerprint": "5c1a65e95470",
+        "invariants": "b621ec7ea012"
+      }
+    ],
+    "informatique/conception-logicielle/architecture-hexagonale.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : relu le cours entier face au programme du BUT Informatique (Réaliser niveau 3, AC31.01, R5.Real.08) et au brief du chapitre. Précisé la règle de dépendance (chaque couche importe aussi sa propre couche), défini les codes de statut HTTP 201, 404 et 422 avant de les employer, rappelé ce qu'est l'agrégat dans la présentation des couches ; complété la démonstration par l'absurde de l'exercice 3 : hypothèse T ≤ B avant l'appel (360 ≤ 480) et disjonction refus / acceptation (T' = T ou T' = T + d) pour conclure T' ≤ B.",
+        "fingerprint": "f03724f13a7e",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : exécuté les 4 blocs Python (360 min, reste 120 min, 540 > 480 refusé, 5 + 2 + 2 = 9 dépendances dont 2 interdites, 4 lignes, 3 tests réussis). Corrigé la lecture du schéma hexagonal (les flèches ne vont pas toutes vers le domaine ou le port, et Mermaid ne place pas les dépôts en bas) ; corrigé post_intervention, qui renvoyait 404 « bon inconnu » pour un formulaire sans champ minutes (KeyError attrapée) ; ajouté remaining() à WorkOrder dans l'exercice 3 pour coller à la règle 4 (le service rend une Duration).",
+        "fingerprint": "f03724f13a7e",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : vérifié que chaque terme (couche, port, adaptateur, dépôt, sous-typage structurel, SOLID, injection, point d'assemblage) est défini avant usage et reste au niveau BAC+3 ; vérifié l'existence des liens relatifs et le contenu visé (injection dans poo.md, SOLID et Repository dans design-patterns.md) ; ajouté le lien vers le langage omniprésent dans le piège 3 ; coupé une phrase de 31 mots ; check_format : 0 erreur hors [agents], 0 avertissement pour ce cours.",
+        "fingerprint": "f03724f13a7e",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée à l'entrée but-informatique-2023 du registre, à Légifrance (JORFTEXT000047989144, arrêté du 8 août 2023, JORF du 24 août 2023, article 1er : annexe 15 remplacée, en vigueur, aucune modification ni remplaçant trouvés) et au programme de l'annexe 15 (informatique-30855.pdf) : compétence « Réaliser », niveau 3 « Adapter des applications sur un ensemble de supports (embarqué, web, mobile, IoT…) », AC31.01 « Choisir et implémenter les architectures adaptées », ressource R5.Real.08 « Qualité de développement » exacts ; aucune correction. Aucun lien vers un texte officiel dans le cours.",
+        "fingerprint": "f03724f13a7e",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne signale aucune remarque ; deux antithèses dramatiques reformulées sans emphase (« c'est la technique qui dépend du domaine », « la direction des flèches, jamais ») et « une seule a décidé : le domaine » rendu en phrase simple ; phrase d'exercices imposée par format-rules gardée.",
+        "fingerprint": "d0d4aadab784",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : aucune phrase de plus de 30 mots ; « Ce qui compte, c'est… » remplacé par une phrase directe ; « a besoin de…, mais il ne doit pas » ramené à une idée ; « Passer en production revient à » remplacé par le verbe d'action « on change une ligne » ; « sans le dire » précisé en « sans en porter le nom ».",
+        "fingerprint": "d0d4aadab784",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : cours relu en entier au niveau BAC+3, personne « on » gardée, étiquettes (Données, Méthode, Résultat, Interprétation, Raisonnement, Conclusion) intactes ; humanizer.py --compare : invariants identiques (3ae08f7b96b7), formules, nombres, code, liens et titres inchangés ; check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "d0d4aadab784",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py : 0 remarque) ; « clore / il clôt » vérifiés au TLFi ; « en deux endroits » remplacé par « à deux endroits » (Robert), « ces sept sont permises » précisé en « ces sept dépendances sont permises » ; aucun anglicisme ni mot familier hors noms d'ouvrages et code.",
+        "fingerprint": "52327899b0ac",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? » et dans les guillemets « » conformes, capitales accentuées (Étape, Événement) et ligature cœur correctes ; préposition répétée dans « à un « haut » et à un « bas » » ; sigles GMAO, SQL, HTTP et SOLID développés à leur première apparition dans le corps ; titres des pièges (« n°2 ») imposés, non modifiés.",
+        "fingerprint": "52327899b0ac",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un étudiant de BAC+3 (BUT Informatique), progression domaine, port, adaptateur, assemblage claire ; aucun bloc facile à lire dans ce cours, donc rien à contrôler au profil accessible ; humanizer.py --compare : invariants identiques (formules, nombres, code, liens, titres).",
+        "fingerprint": "52327899b0ac",
+        "invariants": "3ae08f7b96b7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run extraits et passés à tools/check_python.py (isolés, deux exécutions) puis relancés après correction : 0 erreur, 0 avertissement, sorties identiques d'une exécution à l'autre, bibliothèque standard seule (dataclasses, typing), compatible Pyodide.",
+        "fingerprint": "10ce90c39fcd",
+        "invariants": "7c6f76dfa21f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et au tableau : 90+150+120 = 360 min, 540 > 480 min refusé, reste 120 min ; 5 + 2 = 7 dépendances permises sur 9, 2 interdites ; 4 lignes ; codes 201 (reste 0 min) et 422, événement WorkOrderClosed à 360 min. Toutes les valeurs concordent avec leur unité ; aucun texte à corriger.",
+        "fingerprint": "10ce90c39fcd",
+        "invariants": "7c6f76dfa21f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code (DDD) : Duration rendu comparable (order=True), avec soustraction et refus d'une durée négative ; comparaisons faites sur les objets-valeurs plutôt que sur .minutes ; exercice 2 : DomainError au lieu de ValueError, port WorkOrderRepository (Protocol) ajouté, le service rend order.remaining() au lieu de calculer le reste lui-même, adaptateur en lignes nommé (row_adapter) au lieu de réutiliser la variable de boucle, nom oid remplacé ; exercice 1 : classement par une fonction direction() au lieu d'index d[0]/d[1] ; exercice 3 : port, cas 404 de la route du cours, annotations de types, nom m remplacé, chaque test affiche son résultat.",
+        "fingerprint": "10ce90c39fcd",
+        "invariants": "7c6f76dfa21f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : totaux et restes refaits en Python (90 + 150 + 120 = 360 min, 480 - 360 = 120 min, 360 + 180 = 540 > 480, 360 + 120 = 480, 1 + 3 = 4 lignes, 5 + 2 + 2 = 9 dépendances, 9 - 7 = 2). Énoncés, démonstrations, sorties Python et schémas concordent. Règle 1 : r_s et r_c sont maintenant nommés (rang de la source, rang de la cible).",
+        "fingerprint": "c7214facdbf2",
+        "invariants": "6059387f776f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : exercice 1, l'étape 3 contredisait la solution (on supprime l'import work_order -> sql_repository, on ne le remplace pas par le port) ; elle est corrigée et justifie 0 <= r_s. Exercice 3 : l'étape 2 s'appuie sur la règle de l'agrégat ; ajout d'une étape 5 de récurrence (initialisation T = 0, hérédité par l'absurde) ; le résultat [1] ne généralise plus à partir de trois demandes.",
+        "fingerprint": "c7214facdbf2",
+        "invariants": "6059387f776f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : les valeurs sont recalculées par un autre chemin (reste 0 = 480 - 480, refus après clôture à 390 <= 480, homogénéité des minutes, cas égal 480 <= 480 accepté). Phrase de 34 mots coupée en deux. Les blocs python run n'ont pas été modifiés et sont justes. check_format : 0 erreur hors [agents], 0 avertissement.",
+        "fingerprint": "c7214facdbf2",
+        "invariants": "6059387f776f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe de relecture après les retouches du vérificateur : les 4 blocs Python tournent sans erreur ni avertissement, sorties stables ; valeurs concordantes avec le texte et les démonstrations actuels : 90, 240, 360 min acceptées, 180 min refusée (540 > 480), reste 120 min ; exercice 1 (5 vers le centre, 2 même couche, 7 permises sur 9, 2 interdites nommées comme dans le texte) ; exercice 2 (deux adaptateurs à 360 min et 120 min de reste, 4 lignes) ; exercice 3 (201 et reste 0 min, 422 pour 180 min, 422 après clôture avec événement à 360 min, 3 tests réussis). Aucune modification.",
+        "fingerprint": "c7214facdbf2",
+        "invariants": "6059387f776f"
+      }
     ]
   }
 }
