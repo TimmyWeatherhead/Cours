@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <title>Histogramme des poids des six fonctions de l'exercice pivot, à l'échelle : FP1 35 %, FC6 35 %, FC8 15 %, FC1 10 %, FC2 5 % et FC5 0 % ; les trois premières réunissent 85 % du poids total</title>
+  <rect x="5" y="5" width="890" height="510" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Poids des six fonctions : histogramme à l'échelle</text>
+  <line x1="104.0" y1="420.0" x2="110.0" y2="420.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="424.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">0 %</text>
+  <line x1="104.0" y1="340.0" x2="110.0" y2="340.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="344.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">10 %</text>
+  <line x1="110.0" y1="340.0" x2="830.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="260.0" x2="110.0" y2="260.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="264.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">20 %</text>
+  <line x1="110.0" y1="260.0" x2="830.0" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="180.0" x2="110.0" y2="180.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="184.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">30 %</text>
+  <line x1="110.0" y1="180.0" x2="830.0" y2="180.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="104.0" y1="100.0" x2="110.0" y2="100.0" stroke="#374151" stroke-width="1.5"/>
+  <text x="98.0" y="104.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">40 %</text>
+  <line x1="110.0" y1="100.0" x2="830.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="110.0" y1="420.0" x2="830.0" y2="420.0" stroke="#374151" stroke-width="2"/>
+  <line x1="110.0" y1="420.0" x2="110.0" y2="100.0" stroke="#374151" stroke-width="2"/>
+  <text x="100.0" y="86.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start">poids</text>
+  <rect x="137.0" y="140.0" width="66.0" height="280.0" fill="#2563eb" opacity="0.85"/>
+  <text x="170.0" y="132.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">35 %</text>
+  <text x="170.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">FP1</text>
+  <text x="170.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">7 points</text>
+  <rect x="257.0" y="140.0" width="66.0" height="280.0" fill="#dc2626" opacity="0.85"/>
+  <text x="290.0" y="132.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#dc2626" text-anchor="middle">35 %</text>
+  <text x="290.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">FC6</text>
+  <text x="290.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">7 points</text>
+  <rect x="377.0" y="300.0" width="66.0" height="120.0" fill="#7c3aed" opacity="0.85"/>
+  <text x="410.0" y="292.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#7c3aed" text-anchor="middle">15 %</text>
+  <text x="410.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c3aed" text-anchor="middle">FC8</text>
+  <text x="410.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">3 points</text>
+  <rect x="497.0" y="340.0" width="66.0" height="80.0" fill="#ea580c" opacity="0.85"/>
+  <text x="530.0" y="332.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="middle">10 %</text>
+  <text x="530.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">FC1</text>
+  <text x="530.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">2 points</text>
+  <rect x="617.0" y="380.0" width="66.0" height="40.0" fill="#b45309" opacity="0.85"/>
+  <text x="650.0" y="372.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#b45309" text-anchor="middle">5 %</text>
+  <text x="650.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">FC2</text>
+  <text x="650.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">1 point</text>
+  <text x="770.0" y="412.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#0891b2" text-anchor="middle">0 %</text>
+  <text x="770.0" y="444.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="middle">FC5</text>
+  <text x="770.0" y="464.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0 point</text>
+  <text x="830.0" y="490.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">valeurs exactes, aucun arrondi ; somme 100 %</text>
+  <line x1="118.0" y1="104.0" x2="462.0" y2="104.0" stroke="#059669" stroke-width="2"/>
+  <line x1="118.0" y1="104.0" x2="118.0" y2="114.0" stroke="#059669" stroke-width="2"/>
+  <line x1="462.0" y1="104.0" x2="462.0" y2="114.0" stroke="#059669" stroke-width="2"/>
+  <text x="290.0" y="96.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#059669" text-anchor="middle">FP1 + FC6 + FC8 : 85 % du poids</text>
+</svg>
