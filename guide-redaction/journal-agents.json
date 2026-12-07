@@ -36494,6 +36494,18 @@
         "invariants": "a8fb43d501d3",
         "drawings": "3aef69effab5"
       }
+    ],
+    "physique/fil-5-electricite-signaux/circuits-electriques-simples.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus sur la planche rendue : symboles normalisés (pile, lampe, interrupteur, ampèremètre en série, voltmètre en dérivation, bobine) ; sens du courant de la borne + vers la borne − ; valeurs conformes au texte (6 + 6 V, 12 V par branche ; 6 C en 2 s = 3 A ; 30 C en 60 s à 0,5 A ; 4,5 V et 0,2 A ; presse 24 V sur KA porte fermée, 24 V sur le contact ouvert porte ouverte) ; étiquettes de tension écartées des piles et des lampes.",
+        "fingerprint": "21a324048f22",
+        "invariants": "77c87e2a9d7f",
+        "drawings": "6966a96b02df"
+      }
     ]
   }
 }
