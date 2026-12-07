@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1594 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1602 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 248 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 252 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
@@ -16,7 +16,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 51 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
-| Cours | filières des cours `tests/test_tracks.py` | 12 | même commande | `check-format.yml` |
+| Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
@@ -400,9 +400,20 @@ Champ `filiere` d'un cours (une liste) : chaque filière est connue du catalogue
 | Filières : champ « filiere » absent dans un dossier où il est obligatoire. | `filiere-absente` |
 | Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire. | aucun |
 
-### Filières : domaine et vrai catalogue (`tests/test_tracks.py`) (12)
+### Filières : page de progression générée (4)
 
-Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogue fabriqué dans le test, puis le vrai catalogue confronté au registre des sources officielles.
+La partie « # Les cours par filière » des pages de `tracks.progression.pages` est générée par `python3 tools/track_progression.py` ; le vérificateur la compare à ce qu'il génère lui-même.
+
+| Test | Code vérifié |
+|---|---|
+| Progression par filière : page dont la partie générée liste le cours dans sa filière, rien à signaler. | aucun |
+| Progression par filière : page dont la partie générée ne suit plus les filières des cours. | `filiere-progression` |
+| Progression par filière : page absente. | `filiere-progression` |
+| Progression par filière : page sans la partie « Les cours par filière ». | `filiere-progression` |
+
+### Filières : domaine, page de progression et vrai catalogue (`tests/test_tracks.py`) (16)
+
+Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogue fabriqué dans le test, page de progression rendue à partir de cours fabriqués, puis le vrai catalogue confronté au registre des sources officielles.
 
 | Test |
 |---|
@@ -415,6 +426,10 @@ Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogu
 | Catalogue : filière déclarée sans ligne « Programme officiel ». |
 | Catalogue : la même filière écrite deux fois. |
 | Catalogue : un programme d'une filière absent du registre des sources officielles est signalé. |
+| Progression : un cours commun BUT et prépa apparaît dans les deux filières. |
+| Progression : dans une filière, les cours sont rangés par classe, puis par fil. |
+| Progression : une filière sans cours n'a pas de partie. |
+| Progression : le tableau donne la classe, le lien relatif vers le cours et les autres filières du cours. |
 | Vrai catalogue : chaque programme de filière est une citation exacte du registre des sources officielles. |
 | Vrai catalogue : collège, lycée, BUT, prépa, licence, master et ingénieur. |
 | Vrai catalogue : le programme d'une filière est accepté pour chaque classe de la filière (programmes_by_grade). |
@@ -529,7 +544,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **guide de rédaction** (dossiers réécrits, `writing.folders`) : ligne « Programme officiel » avec un programme de la classe du cours ; termes officiels (`vocabulaire`) ; virgule décimale et espace avant l'unité ; chaque exercice avec sa démonstration `::: demonstration` finie par « **Conclusion.** » et sa vérification ` ```python run ` (voir `guide-redaction/README.md`) ;
 - **blocs Python** (`tools/check_python.py`, tous les cours) : chaque bloc ```python run compile (avertissements refusés), n'importe que des modules de `python_check.allowed_modules`, n'appelle ni input, open, eval… ; s'exécute sans erreur en moins de `timeout_seconds`, affiche quelque chose et au plus `max_output_lines` lignes, la même sortie deux fois (graine fixée) ; avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée ;
 - **humaniseur** (dossiers humanisés, `humanizer.folders`) : aucun tic d'IA de la langue du cours (`tic-ia`) ; mots surveillés au plus N fois par cours (`tic-ia-frequent`, avertissement) ; phrase de 30 mots au plus (`phrase-longue`) ; pas de paragraphe aux phrases de même longueur (`rythme`, avertissement) ; 3 passes du humaniseur après celles du prof ; chaque passe garde l'empreinte des invariants (`sens-modifie`) ;
-- **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
+- **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; page de progression par filière à jour (`filiere-progression`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées ;
 - **agent schémas** (dossiers `figures.folders` : mathématiques, statistiques comprises, et physique) : aucune étiquette hors du cadre, largeur mesurée caractère par caractère sur la police Arial (`schema-hors-cadre`) ; pas de coquille dans le titre ou une étiquette : vocabulaire du guide, virgule décimale, usage du français (`schema-coquille`) ; étiquettes qui se recouvrent (`schema-chevauchement`, avertissement) ; valeur décimale annoncée par le texte de l'image et absente du dessin (`schema-valeur`, avertissement) ; une passe de l'agent sur chaque cours à dessins, enregistrée avec l'empreinte du cours ET de ses dessins (`agents`).
 

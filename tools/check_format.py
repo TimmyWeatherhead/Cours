@@ -44,7 +44,7 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
-from tracks import load_catalog
+from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import figure_reading
 import function_demonstrations
 from french_text import usage as french_usage
@@ -127,6 +127,8 @@ TRACKS_RULES = RULES['tracks']
 TRACK_FIELD = TRACKS_RULES['field']
 TRACK_FOLDERS = TRACKS_RULES['required_folders']
 TRACKS = load_catalog(TRACKS_RULES)
+TRACK_PROGRESSION = TRACKS_RULES['progression']
+TRACK_PAGES = TRACK_PROGRESSION['pages']
 SOURCES_FILE = OFFICIAL_SOURCES['registry']
 SOURCES = load_registry(Path(__file__).with_name(SOURCES_FILE))
 OFFICIAL_MARKERS = tuple(OFFICIAL_SOURCES['official_markers'])
@@ -1426,6 +1428,48 @@ def check_tracks(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, 2, finding.message)
 
 
+def track_progression_section(root: Path, page: dict) -> str:
+    """The generated section of a progression page: the courses of its folders, listed in each of their tracks."""
+    cards = []
+    for path in sorted(p for folder in page['folders'] for p in (root / folder).rglob('*.md')):
+        relative = path.relative_to(root)
+        course = read_course(path, root) if is_course_file(relative) else None
+        if course is None or TRACK_FIELD not in course.header:
+            continue
+        tracks = tuple(dict.fromkeys(yaml_list(course.header[TRACK_FIELD])))
+        cards.append(CourseCard(relative.as_posix(), course.header.get('titre', ''), course.header.get(GRADE_FIELD, ''), tracks))
+    groups = progression_by_track(TRACKS, cards)
+    body = render_progression(TRACKS, groups, page['page'], tuple(TRACK_PROGRESSION['columns']))
+    return f"{TRACK_PROGRESSION['section']}\n\n{body}"
+
+
+def replace_progression_section(text: str, section: str) -> str | None:
+    """The page with its generated section replaced (up to the next « # » heading); None when the page has no such section."""
+    heading = TRACK_PROGRESSION['section']
+    lines = text.split('\n')
+    if heading not in lines:
+        return None
+    start = lines.index(heading)
+    end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('# ')), len(lines))
+    tail = '\n'.join(lines[end:])
+    return '\n'.join(lines[:start]) + '\n' + section + ('\n' + tail if tail else '')
+
+
+def check_track_progressions(root: Path, report: Report) -> None:
+    """Each progression page by track lists, in its generated section, every course of its folders in each of its tracks."""
+    for page in TRACK_PAGES:
+        path = root / page['page']
+        if not path.exists():
+            report.error('filiere-progression', page['page'], 1, 'page de progression par filière absente : la créer, puis python3 tools/track_progression.py')
+            continue
+        text = path.read_text(encoding='utf-8')
+        expected = replace_progression_section(text, track_progression_section(root, page))
+        if expected is None:
+            report.error('filiere-progression', page['page'], 1, f'partie « {TRACK_PROGRESSION["section"]} » absente')
+        elif expected != text:
+            report.error('filiere-progression', page['page'], 1, 'page pas à jour avec les filières des cours : lancer python3 tools/track_progression.py')
+
+
 def check_sources_registry(report: Report) -> None:
     """The registry of official sources keeps its invariants and is re-verified in time."""
     for message in SOURCES.problems(today()):
@@ -1741,6 +1785,7 @@ def check(root: Path) -> Report:
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
     check_sources_registry(report)
+    check_track_progressions(root, report)
     check_agents(root, courses, report)
     return report
 
