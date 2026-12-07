@@ -36482,6 +36482,18 @@
         "invariants": "74993fdd1420",
         "drawings": "8fa3d3f20247"
       }
+    ],
+    "physique/fil-4-matiere-contrainte/hooke-traction.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus sur la planche rendue : valeurs conformes au texte (k ≈ 0,49 N/mm, 19,62 et 29,43 N pour 40 et 60 mm ; Re 235, Rm 360, A 26 % ; σ 152,8 MPa à 65 % de Re, ε 7,28 × 10⁻⁴, ΔL 0,22 mm ; 4,76 × 10⁻⁴ et 1,43 × 10⁻³, 0,095 et 0,29 mm ; tirant 198,9, 127,3 et 88,4 MPa, d min 10,4 mm, ΔL 0,51 mm, Re/σ 2,66) ; flèches du tirant orientées vers l'extérieur (traction), éprouvette et courbe recadrées, notation s remplacée par Re / σ.",
+        "fingerprint": "0b587bcb3bd2",
+        "invariants": "a8fb43d501d3",
+        "drawings": "3aef69effab5"
+      }
     ]
   }
 }
