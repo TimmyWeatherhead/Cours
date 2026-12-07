@@ -7146,6 +7146,79 @@
         "findings": "Passe 3, lecture du code : les 4 blocs réécrits en PEP 8 (imports en tête et triés, deux lignes vides autour des fonctions, plus de lambda affectée ni de point-virgule, une instruction par ligne), noms anglais explicites (speed, midpoint_sum, width, slices, displacement, forward, backward, press_energy, servo_energy, saving_per_cycle, yearly_kwh), constantes nommées (DURATION, SLICES, CYCLE_DURATION, PEAK_POWER, KJ_PER_KWH, PRICE_PER_KWH, BATCH_CYCLES, CYCLES_PER_YEAR), une étape par ligne dans l'ordre des démonstrations : exercice 2 affiche l'arrêt t = 3 min, 25 m, aller 45 m, retour 20 m, distance 65 m ; exercice 3 suit les étapes 1 à 4 (29,45 kJ, 81,8 kWh, 12,3 €, environ 4 fois trop, 3,7 kW, 19,99 kJ, 9,46 kJ, 2 627 kWh, 394 €). Vitesse moyenne de l'exemple calculée à partir de la somme de rectangles et non recopiée. Cas limites : aucune division par une variable pouvant être nulle, pas de racine, pas de boucle while. Relancés : check_python sans erreur, sorties stables.",
         "fingerprint": "c18e87d3f98f",
         "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de relecture élève (terminale) des changements depuis 666a00b : lignes Source (Breton prop. 1.3.2, déf. 2.3.1, cor. 2.2.1), étape 4 du théorème fondamental (dérivabilité à droite en a, à gauche en b : lisible en terminale), exercice 2 (|v| = v puis -v, signe sorti par linéarité : clair), exercice 3 (calcul 9,457... x 10^6 / 3600 ≈ 2 627 kWh cohérent avec énoncé et conclusion, bloc en double bien supprimé), blocs Python PEP 8 (noms anglais, sorties en français, cohérentes avec le texte). Aucune correction nécessaire, texte inchangé.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 6 apres corrections du verificateur (ex2 |v| = v puis -v, ex3 2 627 kWh, blocs Python reecrits) : relu les 7 dessins contre le texte modifie ; dessins inchanges depuis 3173159. integ-graphe-ex3 : 29,45 et 19,99 kJ, 120 kJ pointille, conformes a W, W2 et a l'ecart 9,46 kJ ; integ-graphe-ex2 : +45 aller, -20 retour, arret t = 3, deplacement 25 m, distance 65 m, conformes a l'etape 3 et au programme ; integ-graphe-ex : 200 m, moyenne 20, pente 22,5 conformes ; ex1, rectangles, fondamental, presse sans lien avec les changements. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686",
+        "drawings": "adfb1796835f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe calcul littéral : relu le diff depuis 120fce1 (4 blocs python run réécrits, bloc en double de l'exercice 3 supprimé) ; exécuté les 4 blocs : 206,250 / 201,000 / 200,062 / 200,003 m et 20,0 m/min (exemple), 4 ; 1,264 ; 1,264 ; 4 (ex. 1), arrêt t = 3, 25 / 45 / 20 / 65 m (ex. 2), 29,45 kJ, 81,8 kWh, 12,3 €, 4 fois, 3,7 kW, 19,99 kJ, 9,46 kJ, 2 627 kWh, 394 € (ex. 3) : toutes concordent avec les formules littérales et les applications numériques du texte. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe démonstrations : relu les démonstrations de l'exemple et des exercices 1 à 3 (texte inchangé depuis mes passes 10 à 12) ; chaque valeur imprimée par Python reprend une étape : découpage en t = 3 par Chasles (ex. 2, aller/retour séparés dans le code), majoration W ≤ 120 kJ par positivité et ratio ≈ 4 (ex. 3), formule 2(1 − e^{-1}) comparée à la somme (ex. 1). Hypothèses, connecteurs et conclusions inchangés et corrects. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe contre-calcul : erreur de la méthode du point milieu refaite à la main, (b − a) h² |v''| / 24 = 0,25 h² avec v'' = −0,6 : 6,25 ; 1 ; 0,0625 ; 0,0025 m, exactement les écarts imprimés à 200 m ; 2 rectangles recalculés (13,125 + 28,125) × 5 = 206,25 ; ex. 3 : 120 / 29,45 ≈ 4,07, 30(1 − e^{-4})/8 ≈ 3,68 kW, 9,457 × 10^6 / 3 600 × 0,15 ≈ 394,05 € ; unités (kJ, kWh, €, m/min) cohérentes entre texte, code et légendes des dessins. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 4 blocs python run extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement ; relancés aussi avec python3 -I -W error. Modules math seuls (chargés dans Pyodide), aucun appel interdit, sortie courte et stable. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : bloc 1 206.250 / 201.000 / 200.062 / 200.003 m et 20.0 m/min = texte 206,25, 201, 200,06, 200 et µ = 20 ; bloc 2 4.0, 1.264, 4.0 = démonstration et légende ; bloc 3 t = 3 min, 25, 45, 20, 65 m = solution, démonstration et dessin ; bloc 4 29.45 kJ, 81.8 kWh, 12.3 €, 4 fois, 3.7 kW, 19.99 kJ, 9.46 kJ, 2627 kWh, 394 € = texte, conclusion et légende. Unités présentes, arrondis conformes. Aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms anglais clairs (speed, midpoint_sum, press_energy, saving_per_cycle), PEP 8 respectée, constantes nommées (DURATION, SLICES, KJ_PER_KWH, PRICE_PER_KWH, BATCH_CYCLES, CYCLES_PER_YEAR), une étape par ligne dans l'ordre de la démonstration, pas de numpy ; cas limites : boucles bornées par range, divisions par des constantes non nulles, pas de racine. Texte inchangé depuis les passes 10 à 12 ; aucune correction.",
+        "fingerprint": "c18e87d3f98f",
+        "invariants": "2c3410e48686"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
