@@ -7046,6 +7046,33 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "06f6d1beeb68",
         "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Relu les six démonstrations repliées de « Les formules ». Sommes de rectangles : s_n et T_n écrits en entier (plus de symbole Σ), télescopage détaillé en [3]/[4], justification de |S_n − I| ≤ T_n − s_n, théorème des gendarmes cité, positivité de v vérifiée, borne 300/n chiffrée pour n = 20. Théorème fondamental : condition x + h ≤ b, cas h < 0 en étape séparée avec son encadrement, conclusion corrigée (le programme admet que A est une primitive pour f continue positive et DÉFINIT l'intégrale par F(b) − F(a) pour f de signe quelconque ; l'ancienne phrase « le programme admet le résultat » était inexacte). Primitives : n entier relatif, k ≠ 0 ajouté au tableau, règles (x^p)′ et (e^u)′ citées en [4]. Linéarité/Chasles : théorème fondamental cité à chaque usage. Valeur moyenne : existence de m et M signalée comme admise, intégrale d'une constante par primitive (et non « aire », faux si m < 0), TVI appliqué entre les deux points. Aire en négatif : positivité de −f justifiée. Lignes vides ajoutées entre ::: et le titre suivant. Lignes Source. conservées.",
+        "fingerprint": "afdbcec02145",
+        "invariants": "42794cd0a5f8"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Calculs refaits en Python : S_2 = 206,25, S_5 = 201, S_20 ≈ 200,0625 ; T_n − s_n = 150, 60, 15 = 300/n pour n = 2, 5, 20, et |S_n − 200| ≤ 300/n vérifié ; v(2,5) = 13,125, v(7,5) = 28,125, v(10) = 30, v(5) = 22,5 ; croisement v = 20 en t ≈ 4,23 (dessin : 4,2 min). Dérivées des primitives du tableau vérifiées numériquement (n = −3, 2, 5 ; e^(kt)/k avec k = −0,4 ; −cos). Dessins integ-rectangles.svg et integ-fondamental.svg confrontés au texte des démonstrations : valeurs et étiquettes concordantes. Aucune nouvelle erreur.",
+        "fingerprint": "afdbcec02145",
+        "invariants": "42794cd0a5f8"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Relu les six démonstrations au niveau d'un élève de terminale (programme 2019) : variables muettes x et t introduites (« pour tout x de la tranche », « pour tout t de [x ; x + h] ») ; valeur moyenne : la lecture « aire du rectangle » réservée au cas f positive ; paragraphe trop long de l'étape 1 du théorème fondamental découpé. Notions hors programme signalées comme telles : continuité uniforme et théorème de Heine (université, dans l'approfondissement), existence du minimum et du maximum d'une fonction continue sur un segment (admise). Vocabulaire de la classe : primitive, théorème des gendarmes, théorème des valeurs intermédiaires, positivité, relation de Chasles. Chaque niveau des blocs :::: calcul se lit seul. Lignes Source. (Éduscol, J.-C. Breton, Rennes 1) conservées. Restent deux avertissements anciens hors des démonstrations (python-concordance l. 505, maths-retenir-ligne l. 760), hors du périmètre de cette reprise.",
+        "fingerprint": "f7cec2a396ef",
+        "invariants": "93d155a785f3"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
