@@ -9,7 +9,7 @@ resume: Quand certaines tâches doivent finir avant que d'autres commencent, le 
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · [chaînes et cycles](graphes-chaines-cycles-euler.md) · **Sert à** : [arbres couvrants, coloration, affectation](graphes-applications-industrielles.md), [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) (management de projet), planification d'atelier
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · 2e et 3e années au BO spécial n° 4 du 26 mai 2022 ; ressource R2.09 « Organisation et pilotage industriel » (planification, ordonnancement, diagramme de Gantt) ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e et 3e années au BO spécial n° 4 du 26 mai 2022 ; ressource R2.09 « Organisation et pilotage industriel » (planification, ordonnancement, diagramme de Gantt) ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
 
 # Ce que la notion représente
 

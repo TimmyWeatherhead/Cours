@@ -324,7 +324,7 @@ flowchart TB
 > **Cours** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md)
 
 - **Prérequis** : probas conditionnelles (P2.11), écart type (P1.9).
-- **Programme officiel** : la loi binomiale (schéma de Bernoulli, épreuves indépendantes) est au programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La **loi normale n'y figure pas** : elle s'étudie en BAC+1, dans la ressource R1.04 du BUT GMP (voir la [progression BUT GMP](progression-but-gmp.md)).
+- **Programme officiel** : la loi binomiale (schéma de Bernoulli, épreuves indépendantes) est au programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La **loi normale n'y figure pas** : elle s'étudie en BAC+1, dans la ressource R1.03 du BUT GMP (voir la [progression BUT GMP](progression-but-gmp.md)).
 - **Extension** : loi normale et échantillonnage, puis **MSP, capabilité, tolérancement statistique** (BUT) : le maillon vers le cœur du métier.
 - **Application GMP** : nombre de pièces défectueuses dans un lot contrôlé, règle d'acceptation d'un lot.
 - **Formules clés** :
@@ -403,7 +403,7 @@ flowchart TB
 
 - **Prérequis** : fonctions de référence (P2.1), écart type (P1.9), loi binomiale (P2.12).
 - **Programme officiel** : intervalles, $|x - a| \le r$ et inégalités en seconde (BO n° 14 du 2 avril 2026) ; variance d'une somme de variables aléatoires indépendantes et géométrie dans l'espace en spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La loi normale et la règle $T = 6\sigma$ sont des approfondissements de BAC+1.
-- **Extension** : incertitude de mesure, contrôle sur machine à mesurer, décision de conformité (BUT, ressources R1.08 et R2.08).
+- **Extension** : incertitude de mesure, contrôle sur machine à mesurer, décision de conformité (BUT, ressources R1.07 et R2.08).
 - **Application GMP** : cotation fonctionnelle d'un montage, jeu entre deux pièces, choix entre pire cas et méthode statistique.
 - **Formules clés** :
 
