@@ -65,8 +65,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 
 <path d="M 705 262 L 705 312 L 754 312" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#fl3)"/>
 <rect x="758" y="288" width="132" height="50" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
-<text x="824" y="309" class="l" text-anchor="middle">Retour au sprint</text>
-<text x="824" y="327" class="l" text-anchor="middle">backlog</text>
+<text x="824" y="309" class="l" text-anchor="middle">Retour au</text>
+<text x="824" y="327" class="l" text-anchor="middle">backlog produit</text>
 <text x="486" y="380" class="l">La DoD est la même pour toutes les stories : « fini » ne veut</text>
 <text x="486" y="400" class="l">dire qu'une seule chose, cochée case par case.</text>
 </svg>

@@ -74,7 +74,7 @@
   <text x="660" y="286" font-size="12" fill="#6b7280" text-anchor="middle">API paiements</text>
   <rect x="730" y="244" width="150" height="58" fill="#f0fdf4" stroke="#059669"/>
   <text x="805" y="262" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="middle">6 objectifs</text>
-  <text x="805" y="280" font-size="12" fill="#dc2626" text-anchor="middle">1 risque Owné</text>
+  <text x="805" y="280" font-size="12" fill="#dc2626" text-anchor="middle">1 risque attribué</text>
   <text x="805" y="296" font-size="12" fill="#374151" text-anchor="middle">vote : confiance</text>
 
   <rect x="50" y="302" width="120" height="58" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
@@ -136,6 +136,6 @@
 
   <text x="30" y="508" font-size="13" font-weight="bold" fill="#1f2937">Jour 2 — plan de confiance et risques ROAM</text>
   <text x="30" y="530" font-size="12.5" fill="#374151">Chaque équipe lit son plan devant le train, puis tout le monde vote. Risques classés ROAM :</text>
-  <text x="30" y="552" font-size="12.5" fill="#374151">Résolu sur place · Owné (un nommé pilote, ex. équipe C) · Accepté · Mitigé (contournement planifié)</text>
+  <text x="30" y="552" font-size="12.5" fill="#374151">Resolved : résolu sur place · Owned : attribué à un responsable (ex. équipe C) · Accepted : accepté · Mitigated : atténué</text>
   <text x="30" y="574" font-size="12" fill="#6b7280">Jaune : points planifiés par itération · Rouge : dépendance inter-équipes · Vert : objectifs du plan de confiance</text>
 </svg>
