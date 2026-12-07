@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice pivot : la flèche OA de 2 m est articulée sur le poteau en O ; un tirant BA relie le point B du poteau, 1 m au-dessus de O, au bout A de la flèche ; le palan charge A de F = 4 905 N ; α est l'angle entre le tirant et la flèche</title>
+<rect x="1" y="1" width="818" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="100.0" y="440.0" width="100.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="100.0" y1="440.0" x2="200.0" y2="440.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="120.0" y="30.0" width="18.0" height="410.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="400.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">poteau</text>
+<line x1="138.0" y1="50.0" x2="150.0" y2="50.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="138.0" y1="300.0" x2="150.0" y2="300.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="150.0" y="291.0" width="500.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="334.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">flèche</text>
+<line x1="150.0" y1="50.0" x2="650.0" y2="300.0" stroke="#7c3aed" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.0" y="161.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">tirant</text>
+<circle cx="150.0" cy="300.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="150.0" cy="50.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="650.0" cy="300.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="158.0" y="284.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.0" y="286.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<path d="M580.0,300.0 A70,70 0 0 1 587.4,268.7" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="562.0" y="288.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">α</text>
+<line x1="650.0" y1="312.0" x2="650.0" y2="390.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.0" y="370.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="150.0" y1="312.0" x2="150.0" y2="411.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="650.0" y1="312.0" x2="650.0" y2="411.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="151.0" y1="405.0" x2="649.0" y2="405.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="398.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="770.0" y1="51.0" x2="770.0" y2="299.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="762.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="end">1 m</text>
+<line x1="150.0" y1="50.0" x2="776.0" y2="50.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="658.0" y1="300.0" x2="776.0" y2="300.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="200.0" y="440.0" width="590.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="200.0" y1="440.0" x2="790.0" y2="440.0" stroke="#1f2937" stroke-width="2.5"/>
+</svg>

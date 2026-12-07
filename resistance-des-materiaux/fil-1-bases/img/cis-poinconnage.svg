@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poinçonnage d'un trou de diamètre d dans une tôle d'épaisseur e : le poinçon pousse avec F, la matrice retient ; la surface cisaillée est le cylindre de périmètre π d et de hauteur e, d'aire π d e</title>
+<rect x="1" y="1" width="758" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="40.0" y="230.0" width="180.0" height="60.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="42.0" y="232.0" width="176.0" height="56.0" fill="url(#hatch)" stroke="none"/>
+<rect x="290.0" y="230.0" width="180.0" height="60.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="292.0" y="232.0" width="176.0" height="56.0" fill="url(#hatch)" stroke="none"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="316.0" font-size="15" fill="#1f2937" text-anchor="middle">matrice</text>
+<rect x="40.0" y="200.0" width="430.0" height="30.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="192.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">tôle</text>
+<rect x="220.0" y="60.0" width="70.0" height="140.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="90.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">poinçon</text>
+<line x1="255.0" y1="20.0" x2="255.0" y2="56.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="272.0" y="42.0" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<line x1="220.0" y1="196.0" x2="220.0" y2="234.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="290.0" y1="196.0" x2="290.0" y2="234.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="220.0" y1="292.0" x2="220.0" y2="356.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="290.0" y1="292.0" x2="290.0" y2="356.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="221.0" y1="350.0" x2="289.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="343.0" font-size="17" fill="#1f2937" text-anchor="middle">d</text>
+<line x1="500.0" y1="201.0" x2="500.0" y2="229.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="508.0" y="220.0" font-size="17" fill="#1f2937" text-anchor="start">e</text>
+<path d="M570,150 L570,230 A70,20 0 0 0 710,230 L710,150" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<ellipse cx="640" cy="150" rx="70" ry="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="104.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">débouchure</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="200.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">surface</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="218.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">cisaillée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="290.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">aire = π d × e</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="318.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">F = Rg × π d × e</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une barre tendue par deux forces N est coupée : sur une petite facette dS de la coupure, la matière exerce un vecteur contrainte C ; sa projection sur la normale x est la contrainte normale σ, sa projection dans le plan de la coupure est la contrainte tangentielle τ</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="70.0" y="150.0" width="140.0" height="60.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="240.0" y="150.0" width="140.0" height="60.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2" fill-opacity="0.6"/>
+<line x1="225.0" y1="120.0" x2="225.0" y2="240.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="112.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">coupure</text>
+<line x1="70.0" y1="180.0" x2="20.0" y2="180.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="168.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">N</text>
+<line x1="380.0" y1="180.0" x2="430.0" y2="180.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="168.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">N</text>
+<line x1="210.0" y1="164.0" x2="232.0" y2="164.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="210.0" y1="176.0" x2="232.0" y2="176.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="210.0" y1="188.0" x2="232.0" y2="188.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="210.0" y1="200.0" x2="232.0" y2="200.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="236.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">partie I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="236.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">partie II</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="middle">II tire sur I à travers</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="308.0" font-size="13" fill="#1f2937" text-anchor="middle">toute la coupure</text>
+<line x1="232.0" y1="176.0" x2="470.0" y2="120.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="470.0" y="60.0" width="330.0" height="290.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="84.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">zoom sur une facette dS</text>
+<polygon points="620.0,150.0 660.0,130.0 660.0,290.0 620.0,310.0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="668.0" y="310.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">dS</text>
+<circle cx="640.0" cy="220.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="780.0" y1="220.0" x2="780.0" y2="130.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="640.0" y1="130.0" x2="780.0" y2="130.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="640.0" y1="220.0" x2="780.0" y2="130.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="786.0" y="122.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">C</text>
+<line x1="640.0" y1="220.0" x2="780.0" y2="220.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="244.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">σ (normale)</text>
+<line x1="640.0" y1="220.0" x2="640.0" y2="130.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="150.0" font-size="16" fill="#059669" text-anchor="end" font-weight="bold">τ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="168.0" font-size="13" fill="#059669" text-anchor="end">(tangentielle)</text>
+<line x1="500.0" y1="328.0" x2="560.0" y2="328.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="568.0" y="333.0" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">x (normale n)</text>
+</svg>

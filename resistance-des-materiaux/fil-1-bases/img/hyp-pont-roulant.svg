@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le pont roulant de l'atelier : une poutre IPE 300 de 6 m de portée posée par ses chariots d'extrémité sur deux chemins de roulement ; le palan, avec sa charge, pèse P = 10 000 N et se trouve à 2 m du chemin de gauche</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="70.0" y="160.0" width="40.0" height="240.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="60.0" y="144.0" width="60.0" height="16.0" rx="0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<rect x="650.0" y="160.0" width="40.0" height="240.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="640.0" y="144.0" width="60.0" height="16.0" rx="0" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="start">poteau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="end">poteau</text>
+<rect x="40.0" y="400.0" width="680.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="40.0" y1="400.0" x2="720.0" y2="400.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="62.0" y="110.0" width="56.0" height="26.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="76.0" cy="138.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="104.0" cy="138.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="642.0" y="110.0" width="56.0" height="26.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="656.0" cy="138.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="684.0" cy="138.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="90.0" y="94.0" width="580.0" height="22.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="84.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">poutre IPE 300 (42,2 kg/m)</text>
+<rect x="261.3" y="116.0" width="44.0" height="26.0" rx="3" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<line x1="283.3" y1="142.0" x2="283.3" y2="270.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="243.3" y="270.0" width="80.0" height="56.0" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.3" y="135.0" font-size="14" fill="#1f2937" text-anchor="start">palan</text>
+<line x1="353.3" y1="270.0" x2="353.3" y2="340.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="363.3" y="320.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">P = 10 000 N</text>
+<line x1="90.0" y1="90.0" x2="90.0" y2="56.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="283.3" y1="90.0" x2="283.3" y2="56.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="91.0" y1="50.0" x2="282.3" y2="50.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.7" y="43.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="90.0" y1="90.0" x2="90.0" y2="36.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="670.0" y1="90.0" x2="670.0" y2="36.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="91.0" y1="30.0" x2="669.0" y2="30.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="23.0" font-size="14" fill="#1f2937" text-anchor="middle"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="23.0" font-size="14" fill="#1f2937" text-anchor="middle">portée 6 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="185.0" font-size="13" fill="#b45309" text-anchor="start">chariot d'extrémité</text>
+<line x1="552.0" y1="180.0" x2="640.0" y2="128.0" stroke="#b45309" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="225.0" font-size="13" fill="#1f2937" text-anchor="start">chemin de roulement</text>
+<line x1="558.0" y1="220.0" x2="644.0" y2="158.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

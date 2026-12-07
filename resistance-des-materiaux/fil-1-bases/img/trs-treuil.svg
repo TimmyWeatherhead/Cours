@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le treuil du palan : vue de bout, le câble s'enroule sur un tambour de rayon 100 mm et porte F = 4 905 N, d'où un moment de torsion M_t = 490,5 N·m sur l'arbre ; vue de côté, l'arbre du tambour entre deux paliers, entraîné par le réducteur, tordu entre le réducteur et le tambour</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">vue de bout</text>
+<circle cx="170.0" cy="170.0" r="100" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="170.0" cy="170.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="170.0" cy="170.0" r="3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="270.0" y1="170.0" x2="270.0" y2="330.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="244.0" y="330.0" width="52.0" height="40.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<line x1="314.0" y1="300.0" x2="314.0" y2="380.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="395.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="170.0" y1="170.0" x2="268.0" y2="170.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="162.0" font-size="14" fill="#1f2937" text-anchor="middle">r = 100 mm</text>
+<path d="M106.1,193.3 A68,68 0 0,1 227.7,134.0" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166.0" y="90.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">M<tspan font-size="12" baseline-shift="sub">t</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="298.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">M<tspan font-size="11" baseline-shift="sub">t</tspan><tspan font-size="15"> = F × r = 490,5 N·m</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="318.0" font-size="14" fill="#7c3aed" text-anchor="middle">(moment de la charge)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">vue de côté</text>
+<rect x="330.0" y="130.0" width="70.0" height="80.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.0" y="234.0" font-size="14" fill="#1f2937" text-anchor="middle">réducteur</text>
+<rect x="400.0" y="161.0" width="330.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="426.0" y="179.0" width="28.0" height="30.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="416.0" y="209.0" width="48.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="416.0" y1="209.0" x2="464.0" y2="209.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="686.0" y="179.0" width="28.0" height="30.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="676.0" y="209.0" width="48.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="676.0" y1="209.0" x2="724.0" y2="209.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="244.0" font-size="14" fill="#1f2937" text-anchor="middle">palier</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="244.0" font-size="14" fill="#1f2937" text-anchor="middle">palier</text>
+<rect x="520.0" y="110.0" width="130.0" height="120.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="585.0" y="175.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<line x1="640.0" y1="230.0" x2="640.0" y2="330.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="614.0" y="330.0" width="52.0" height="40.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="148.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle">partie tordue :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="308.0" font-size="14" fill="#1f2937" text-anchor="middle">réducteur → tambour</text>
+</svg>

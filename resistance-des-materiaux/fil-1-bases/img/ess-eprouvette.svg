@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Essai de traction (NF EN ISO 6892-1) : la machine tire sur l'éprouvette par ses mors ; un capteur mesure la force F, un extensomètre mesure l'allongement entre deux repères distants de L₀ = 50 mm ; éprouvette ronde de diamètre d₀ = 10 mm, S₀ = 78,54 mm²</title>
+<rect x="1" y="1" width="818" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="30.0" y="30.0" width="370.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="48.0" font-size="13" fill="#1f2937" text-anchor="middle">traverse mobile</text>
+<rect x="30.0" y="414.0" width="370.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="432.0" font-size="13" fill="#1f2937" text-anchor="middle">bâti fixe</text>
+<rect x="40.0" y="56.0" width="16.0" height="358.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="374.0" y="56.0" width="16.0" height="358.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="180.0" y="56.0" width="60.0" height="26.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="75.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">capteur de force</text>
+<rect x="175.0" y="82.0" width="70.0" height="50.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<rect x="175.0" y="338.0" width="70.0" height="50.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="112.0" font-size="13" fill="#b45309" text-anchor="start" font-weight="bold">mors</text>
+<rect x="200.0" y="388.0" width="20.0" height="26.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="192.0,92.0 228.0,92.0 228.0,150.0 218.0,170.0 218.0,300.0 228.0,320.0 228.0,378.0 192.0,378.0 192.0,320.0 202.0,300.0 202.0,170.0 192.0,150.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="196.0" y1="190.0" x2="224.0" y2="190.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="196.0" y1="280.0" x2="224.0" y2="280.0" stroke="#dc2626" stroke-width="2.5"/>
+<rect x="112.0" y="184.0" width="50.0" height="102.0" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<line x1="162.0" y1="190.0" x2="202.0" y2="190.0" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="162.0" y1="280.0" x2="202.0" y2="280.0" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="137.0" y="175.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">extensomètre</text>
+<line x1="330.0" y1="26.0" x2="330.0" y2="6.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="20.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">monte</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="44.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">éprouvette ronde</text>
+<polygon points="430.0,110.0 480.0,110.0 500.0,125.0 700.0,125.0 720.0,110.0 770.0,110.0 770.0,170.0 720.0,170.0 700.0,155.0 500.0,155.0 480.0,170.0 430.0,170.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="550.0" y1="118.0" x2="550.0" y2="162.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="650.0" y1="118.0" x2="650.0" y2="162.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="550.0" y1="118.0" x2="550.0" y2="96.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="650.0" y1="118.0" x2="650.0" y2="96.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="551.0" y1="90.0" x2="649.0" y2="90.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="83.0" font-size="14" fill="#1f2937" text-anchor="middle">L₀ = 50 mm</text>
+<line x1="600.0" y1="126.0" x2="600.0" y2="154.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="608.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="200.0" font-size="14" fill="#1f2937" text-anchor="start">d₀ = 10 mm</text>
+<line x1="606.0" y1="192.0" x2="600.0" y2="158.0" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="200.0" font-size="13" fill="#1f2937" text-anchor="middle">tête</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745.0" y="200.0" font-size="13" fill="#1f2937" text-anchor="middle">tête</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="250.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">S₀ = π d₀² / 4 = 78,54 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="middle">la machine enregistre :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle">la force F (N) et</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="344.0" font-size="14" fill="#1f2937" text-anchor="middle">l'allongement ΔL (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="390.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">on trace σ = F / S₀</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="412.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">en fonction de ε = ΔL / L₀</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Rapport L / h (longueur sur plus grande dimension de la section), en échelle logarithmique, pour six pièces de l'atelier : bride de serrage 2,67, axe de chape 3, bras de manivelle 6, arbre de transmission 15, poutre de pont roulant 20, tirant 75 ; zone limite entre 5 et 10</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="394.3" y="60.0" width="70.7" height="276.0" rx="0" fill="#ffedd5" stroke="none" stroke-width="0"/>
+<rect x="230.0" y="60.0" width="164.3" height="276.0" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.5"/>
+<line x1="230.0" y1="60.0" x2="230.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="230.0" y1="336.0" x2="230.0" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+<line x1="300.7" y1="60.0" x2="300.7" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="300.7" y1="336.0" x2="300.7" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.7" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="394.3" y1="60.0" x2="394.3" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="394.3" y1="336.0" x2="394.3" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394.3" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="465.0" y1="60.0" x2="465.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="465.0" y1="336.0" x2="465.0" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="535.7" y1="60.0" x2="535.7" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="535.7" y1="336.0" x2="535.7" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="535.7" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">20</text>
+<line x1="629.3" y1="60.0" x2="629.3" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="629.3" y1="336.0" x2="629.3" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="629.3" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">50</text>
+<line x1="700.0" y1="60.0" x2="700.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="700.0" y1="336.0" x2="700.0" y2="341.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="358.0" font-size="13" fill="#1f2937" text-anchor="middle">100</text>
+<line x1="230.0" y1="336.0" x2="714.0" y2="336.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="230.0" y1="336.0" x2="230.0" y2="50.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="380.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">L / h (échelle log)</text>
+<rect x="230.0" y="71.0" width="100.1" height="24.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="88.0" font-size="14" fill="#1f2937" text-anchor="end">bride de serrage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="338.1" y="88.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">2,67</text>
+<rect x="230.0" y="117.0" width="112.1" height="24.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="134.0" font-size="14" fill="#1f2937" text-anchor="end">axe de chape</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.1" y="134.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">3</text>
+<rect x="230.0" y="163.0" width="182.9" height="24.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="end">bras de manivelle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.9" y="180.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">6</text>
+<rect x="230.0" y="209.0" width="276.4" height="24.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="226.0" font-size="14" fill="#1f2937" text-anchor="end">arbre de transmission</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.4" y="226.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">15</text>
+<rect x="230.0" y="255.0" width="305.7" height="24.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="272.0" font-size="14" fill="#1f2937" text-anchor="end">poutre de pont roulant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="543.7" y="272.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">20</text>
+<rect x="230.0" y="301.0" width="440.6" height="24.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="318.0" font-size="14" fill="#1f2937" text-anchor="end">tirant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.6" y="318.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">75</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.1" y="44.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">pas une poutre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="429.6" y="44.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">limite</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.5" y="44.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">poutre</text>
+</svg>

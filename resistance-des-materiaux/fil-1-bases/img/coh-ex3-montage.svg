@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le poteau de la potence (3 m, encastré dans le sol, axe x vers le haut, axe y vers la gauche) porte en haut la flèche de 2 m chargée par F = 4 905 N au bout ; coupure en G à la hauteur x ; la partie II comprend le haut du poteau et la flèche</title>
+<rect x="1" y="1" width="758" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="150.0" y="420.0" width="100.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="150.0" y1="420.0" x2="250.0" y2="420.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="187.0" y="75.0" width="26.0" height="345.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="213.0" y="75.0" width="230.0" height="20.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="437.0" y1="95.0" x2="437.0" y2="185.0" stroke="#ea580c" stroke-width="3.0" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.0" y="155.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<line x1="166.0" y1="282.0" x2="234.0" y2="282.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="242.0" y="287.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">G</text>
+<rect x="178" y="65" width="280" height="40" rx="8" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="178" y="105" width="44" height="171.0" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="222.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">partie II</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="370.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">partie I</text>
+<line x1="130.0" y1="283.0" x2="130.0" y2="419.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.0" y="356.0" font-size="14" fill="#1f2937" text-anchor="end">x</text>
+<line x1="590.0" y1="76.0" x2="590.0" y2="419.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598.0" y="252.5" font-size="14" fill="#1f2937" text-anchor="start">3 m</text>
+<line x1="470.0" y1="75.0" x2="598.0" y2="75.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="250.0" y1="420.0" x2="598.0" y2="420.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="213.0" y1="71.0" x2="213.0" y2="51.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="443.0" y1="71.0" x2="443.0" y2="51.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="214.0" y1="45.0" x2="442.0" y2="45.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="328.0" y="38.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 2 m</text>
+<line x1="70.0" y1="200.0" x2="70.0" y2="150.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="70.0" y1="200.0" x2="30.0" y2="200.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="140.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30.0" y="222.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="224.0" font-size="12" fill="#1f2937" text-anchor="start">z vers vous</text>
+</svg>
