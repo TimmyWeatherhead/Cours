@@ -31056,6 +31056,106 @@
         "fingerprint": "b0f78c1acb28",
         "invariants": "476211964ede",
         "drawings": "a322508856ff"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "passe 1 : exercice pivot relu (énoncé, texte alternatif, démonstration) ; repères vérifiés : poteau x vers le haut, y vers le bras, z = x ∧ y vers le lecteur sur le montage (bras à gauche), bras x = y_poteau, y vers le haut, donc z_bras = −z_poteau ; H suivant −z du poteau = +z du bras, comme dans l'exercice 2 de flexion déviée ; étape [4] de signe scindée en deux étapes (M_t, puis sens de τ) et bras de levier vertical d x explicité",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "passe 2 : calculs refaits : M_t = (d x + L y) ∧ (−H z) · x = −H L ; τ de torsion positif suivant x ∧ u, ici M_t < 0 et u = −y à la rosette, d'où +z, σxz RDM = +1,52 MPa ; mesure γxz = 18,48 µm/m, σxz = 1,49 MPa, même signe ; dessin ela-montage rendu et comparé (⊗ H vers l'arrière, z vers le lecteur, encart z vers la gauche vu depuis −y) : conforme",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "passe 3 : incohérence corrigée pour l'étudiant de master : l'énoncé et les données écrivaient M_t = H L alors que l'étape [4] trouve M_t = −H L ; remplacé par |M_t| = H L et τ = |M_t|/(2 Ω e) ; check_format : seulement des erreurs [agents]",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Le diff ne touche que l'exercice pivot (orientation de H, signe de Mt, Bredt avec |Mt|) : aucune citation officielle modifiée. L'en-tête et le lien citent toujours Master Mécanique RNCP38682, bloc RNCP38682BC05, avec le libellé et les deux compétences conformes au registre (fiche en vigueur, vérifiée le 2026-12-07, lien francecompetences.fr officiel). Aucune correction nécessaire.",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "passe 1 calcul littéral, exercice pivot après la reprise des signes : |M_t| = H L = 245,25 × 2 000 = 490 500 N·mm, Bredt tau = |M_t|/(2 Omega e) = 1,520 MPa, sigma RDM = 48,28 MPa, von Mises RDM = 48,356 MPa ; rosette eps_zz = -68,67, gamma_xz = +18,48 µm/m, sigma_xz = +1,49 MPa ; bloc Python exécuté, ses sorties concordent avec la solution et la démonstration ; aucune correction",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "passe 2 démonstrations : produits vectoriels refaits, (L y ∧ (-H z))·x = -H L dans le repère direct du poteau (x vers le haut, y vers le bras, z = x ∧ y), la partie d x ne donne pas de moment autour de x ; sens de tau, -x ∧ (-y) = +z, donc sigma_xz RDM = +1,52 MPa, de même signe que la mesure ; z_bras = x_bras ∧ y_bras = y_poteau ∧ x_poteau = -z_poteau, cohérent avec l'exercice 2 du cours de flexion déviée (H suivant +z du bras) ; aucune correction",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "passe 3 contre-calcul : produits vectoriels recalculés par numpy, moment -490 500 N·mm, sens (0, 0, 1) ; facette normale +x : le moment de tau (x ∧ u) vaut r tau x, ce qui confirme la convention ; figure ela-montage.svg vérifiée : y vers la gauche, z vers le lecteur, H en croix (vers l'arrière, -z), encart vu depuis -y avec z à gauche ; écarts -0,005 % (von Mises) et -1,8 % (tau) retrouvés ; aucune correction",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "passe 1, exécution : les 3 blocs python run extraits, exécutés avec python3 -I -W error deux fois chacun, donnent des sorties identiques ; tools/check_python.py renvoie 0 sur chaque bloc ; aucune correction",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "passe 2, concordance : sigma_xx 48,32, sigma_xz +1,49 MPa, gamma_xz 18,48 µm/m, sigma1 à 1,8°, von Mises mesuré 48,35 MPa, RDM sigma 48,28, tau 1,52, von Mises 48,36 MPa, écarts -0,005 % et -1,8 % : tout concorde avec le texte (l. 637, 659-690) après la reprise de l'orientation de H ; blocs 1 et 2 inchangés et toujours concordants",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "passe 3, lecture du code : blocs inchangés depuis la passe précédente, noms clairs, PEP 8, constantes nommées, pas de numpy ; rien à corriger",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche rendue (/tmp/rdm/elafix.html, Playwright) ; ela-montage : H dessinée en ⊗ vers l'arrière (−z du poteau, repère x haut, y gauche, z vers le lecteur direct), conforme au texte et au <title> ; encart vu depuis −y avec z à gauche juste, jauges a 0°, b 60°, c 120° bien orientées. ela-mohr-ex3 : A (230 ; 9,2) au-dessus de l'axe, donc γxz > 0 et σxz ≈ +1,49 MPa, signe confirmé par la torsion Mt = −490 N·m de H ; B (14 ; −133,9) et C (−2 ; 124,7) recalculés, à −120° et −240° de A ; centre 80,7, rayon 149,6, ε1 230,3, ε2 −69,0 exacts. Aucune correction ; check_figures sans erreur.",
+        "fingerprint": "d80b19864918",
+        "invariants": "64fc8533ab14",
+        "drawings": "1d721a138567"
       }
     ],
     "resistance-des-materiaux/fil-6-elements-finis/elements-finis-barres.md": [
