@@ -9,7 +9,7 @@ resume: Trois questions d'usine, trois outils de graphes. Relier tous les postes
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [ordonnancement, PERT](graphes-ordonnancement-pert.md) · [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · **Sert à** : [programmation linéaire](programmation-lineaire.md) (BUT), conception de réseaux d'atelier, planification des ressources, affectation
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (implantation d'atelier, planification et affectation des ressources) · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (implantation d'atelier, planification et affectation des ressources) · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
 
 # Ce que la notion représente
 

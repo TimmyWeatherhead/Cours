@@ -9,7 +9,7 @@ resume: Les pièces arrivent au hasard et chaque contrôle dure un temps au hasa
 
 > **Fil rouge 6 (graphes & réseaux), clôture du fil** · **Vient de** : [gestion des stocks et lot de Wilson](gestion-stocks-wilson.md) (un compromis entre deux coûts) · [la loi exponentielle](../fil-4-statistiques/fiabilite.md) (fil 4, les durées au hasard) · [programmation linéaire](programmation-lineaire.md) · **Sert à** : dimensionner un poste de contrôle, une machine partagée, une flotte d'outillages ; trouver le goulot d'une ligne ; [le Lean et la loi de Little](../../management-de-projet/fil-3-qualite-lean/lean.md) (management de projet)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressource R2.09 « Organisation et pilotage industriel » (flux, goulot, dimensionnement des postes) ; outils de probabilités des ressources de mathématiques (loi exponentielle, moyenne) · la théorie des files d'attente est un approfondissement de ces ressources
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (flux, goulot, dimensionnement des postes) ; outils de probabilités des ressources de mathématiques (loi exponentielle, moyenne) · la théorie des files d'attente est un approfondissement de ces ressources
 
 # Ce que la notion représente
 
