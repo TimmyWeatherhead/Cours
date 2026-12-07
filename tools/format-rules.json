@@ -230,6 +230,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle"
     ],
@@ -279,6 +280,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "physique/fil-1-forces-equilibre",
       "physique/fil-2-mouvement",
@@ -322,6 +324,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle"
     ],
@@ -492,6 +495,7 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
       "informatique/conception-logicielle"
     ],
@@ -514,6 +518,7 @@
         "resistance-des-materiaux/fil-3-composees",
         "resistance-des-materiaux/fil-4-stabilite-energie",
         "resistance-des-materiaux/fil-5-fatigue",
+      "resistance-des-materiaux/fil-6-elements-finis",
         "conception-industrielle",
         "informatique/conception-logicielle"
       ],
