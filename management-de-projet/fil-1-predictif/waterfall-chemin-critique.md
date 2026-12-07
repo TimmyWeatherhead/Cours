@@ -2,6 +2,7 @@
 titre: Waterfall et chemin critique : séquencer quand tout se tient
 niveau: intermediaire
 classe: BAC+1
+filiere: [BUT]
 tags: [industrie, waterfall, planning]
 ordre: 3
 resume: Le séquencement prédictif complet — phases en cascade, réseau de tâches, calcul du chemin critique avec dates au plus tôt et au plus tard, marges totales et libres, diagramme de Gantt — appliqué à l'installation d'une ligne de conditionnement de 70 jours.

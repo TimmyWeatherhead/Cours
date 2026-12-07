@@ -2,6 +2,7 @@
 titre: Scrum : livrer un incrément toutes les deux semaines
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [informatique, scrum, agilite]
 ordre: 2
 resume: Le cadre Scrum complet — responsabilités, événements, artefacts — appliqué au développement d'une application web pour un client interne : backlog produit ordonné, Definition of Done, vélocité et burndown chiffrés, et détection du « Scrum de nom seulement » (Water-Scrum-Fall).

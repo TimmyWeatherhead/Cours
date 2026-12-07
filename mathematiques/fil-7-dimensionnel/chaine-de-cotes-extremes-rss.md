@@ -2,6 +2,7 @@
 titre: Chaînes de cotes : le pire cas et la méthode statistique RSS
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, chaîne de cotes, tolérance, pire cas, RSS, Monte-Carlo, loi normale]
 ordre: 2
 resume: Un jeu fonctionnel dépend de plusieurs cotes qui s'enchaînent. En pire cas, leurs tolérances s'additionnent ; avec la méthode statistique RSS, ce sont leurs carrés qui s'additionnent, ce qui laisse plus de marge à la fabrication, à condition que les cotes soient indépendantes.
