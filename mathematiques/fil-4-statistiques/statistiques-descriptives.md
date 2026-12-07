@@ -575,6 +575,9 @@ for nom, x in machines.items():
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Statistiques : tout le cours en vidéo](https://youtu.be/DtJAwfouGfY)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer et interpréter une moyenne](https://youtu.be/a-RRUlS_CR8)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Moyenne pondérée](https://youtu.be/U1NamiLxBaI)
 - [YouTube — moyenne, médiane, étendue (3ème)](https://www.youtube.com/results?search_query=moyenne+m%C3%A9diane+%C3%A9tendue+3%C3%A8me+cours)
 - [YouTube — quartiles et boîte à moustaches (3ème)](https://www.youtube.com/results?search_query=quartiles+bo%C3%AEte+%C3%A0+moustaches+3%C3%A8me)
 - [YouTube — écart type et variance (seconde)](https://www.youtube.com/results?search_query=%C3%A9cart-type+variance+seconde+cours)

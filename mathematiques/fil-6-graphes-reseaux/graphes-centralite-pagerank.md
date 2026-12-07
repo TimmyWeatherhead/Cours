@@ -546,6 +546,8 @@ print("avec A3-B2 :", intermediarites(convoyeurs + [("A3", "B2")]))
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice de transition d'un graphe probabiliste](https://youtu.be/KRi0C_zOsHs)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer un état stable](https://youtu.be/PS756B-M0Dw)
 - [Vidéos : chaînes de Markov et distribution invariante, maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+de+Markov+distribution+invariante+maths+expertes)
 - [Vidéos : l'algorithme PageRank expliqué (YouTube)](https://www.youtube.com/results?search_query=algorithme+PageRank+expliqu%C3%A9)
 - [Vidéos : centralité d'un réseau, degré, proximité, intermédiarité (YouTube)](https://www.youtube.com/results?search_query=centralit%C3%A9+interm%C3%A9diarit%C3%A9+proximit%C3%A9+graphe)

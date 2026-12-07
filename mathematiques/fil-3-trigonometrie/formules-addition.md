@@ -531,5 +531,7 @@ for wt in (0, 53.1, 90, 200):
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules d'addition](https://youtu.be/WcTWAazcXds)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules de duplication](https://youtu.be/RPtAUl3oLco)
 - [Yvan Monka — Formules d'addition et de duplication](https://www.youtube.com/results?search_query=yvan+monka+formules+addition+duplication+trigonom%C3%A9trie)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

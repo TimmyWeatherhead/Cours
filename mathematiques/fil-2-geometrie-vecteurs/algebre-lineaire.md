@@ -502,6 +502,8 @@ print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Matrices, partie 5 : inverse d'une matrice, systèmes linéaires](https://pod.univ-lille.fr/exo7/video/1672-matrices-partie-5-inverse-dune-matrice-systemes-lineaires-et-matrices-elementaires/)
+- [Vidéo — Exo7 (Université de Lille) : Matrices et applications linéaires, partie 3 : matrice d'une application linéaire](https://pod.univ-lille.fr/exo7/video/2757-matrices-et-applications-lineaires-partie-3-matrice-dune-application-lineaire/)
 - [Yvan Monka — Matrices et systèmes (maths expertes)](https://www.youtube.com/results?search_query=yvan+monka+matrices+syst%C3%A8mes)
 - [YouTube — diagonalisation d'une matrice, cours](https://www.youtube.com/results?search_query=diagonalisation+matrice+cours+valeurs+propres)
 - [YouTube — contraintes principales, cercle de Mohr](https://www.youtube.com/results?search_query=contraintes+principales+cercle+de+mohr+cours)

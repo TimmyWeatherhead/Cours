@@ -551,6 +551,9 @@ print("Tmin vitesse =", round(150 / vlim, 3), "s ; Tmin accélération =", round
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Dérivation : tout le cours en vidéo](https://youtu.be/uMSNllPBFhQ)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer graphiquement le nombre dérivé](https://youtu.be/f7AuwNAagAQ)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer l'équation d'une tangente](https://youtu.be/fKEGoo50Xmo)
 - [YouTube — nombre dérivé et tangente, 1ère](https://www.youtube.com/results?search_query=nombre+d%C3%A9riv%C3%A9+tangente+premi%C3%A8re)
 - [YouTube — dérivées des fonctions usuelles](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9es+fonctions+usuelles+premi%C3%A8re)
 - [YouTube — dérivée et variations d'une fonction](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9e+sens+de+variation+premi%C3%A8re)
