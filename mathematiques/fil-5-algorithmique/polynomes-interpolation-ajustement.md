@@ -1,0 +1,991 @@
+---
+titre: Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures
+niveau: avance
+classe: BAC+1
+filiere: [BUT, prépa, licence]
+tags: [but-gmp, F115, F212, interpolation, polynômes de Lagrange, matrice de Vandermonde, phénomène de Runge, moindres carrés, ajustement polynomial, came, usure d'outil]
+ordre: 5
+resume: Par n + 1 points d'abscisses distinctes passe un seul polynôme de degré au plus n, celui de Lagrange, que l'on retrouve par un système de Vandermonde. Quand les mesures sont bruitées, on ajuste plutôt une parabole par les moindres carrés. À l'atelier, un profil de came imposé par trois points et la courbe d'usure d'un outil de tournage.
+---
+
+> **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115, F212** · **Vient de** : [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · [Moindres carrés](moindres-carres.md) · **Sert à** : [Algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2, systèmes linéaires) · [Formule de Taylor](../fil-1-linearite/formule-taylor.md) (fil 1, une autre approximation polynomiale)
+
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 puis R2.04 « Mathématiques appliquées et outils scientifiques » (fonctions, statistiques, calcul matriciel et systèmes linéaires) ; repère : fiches F115 (ajustement par la méthode des moindres carrés) et F212 (systèmes linéaires) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitre « Polynômes et fractions rationnelles », sous-partie g) « Formule d'interpolation de Lagrange » (existence et unicité, expression de P) ; l'ajustement par les moindres carrés y est un approfondissement ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC07 « Modéliser et résoudre des problèmes avec des outils théoriques »
+
+# Ce que la notion représente
+
+## Une table de mesures ne se calcule pas
+
+À l'atelier, beaucoup de grandeurs ne sont connues que par quelques valeurs. Le plan impose trois points d'une came. On relève l'usure d'un outil de tournage toutes les cinq minutes, au microscope, pendant toute une série d'essais. Une machine de mesure tridimensionnelle (MMT) palpe cinq points.
+
+Entre deux valeurs, on ne sait rien. Pour calculer une valeur intermédiaire, une pente ou une aire, il faut une **formule** qui passe par ces valeurs, ou tout près.
+
+On choisit presque toujours un **polynôme** $P(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_n x^n$, pour trois raisons :
+
+- **Évaluer.** $P(x)$ ne demande que des additions et des multiplications : un tableur ou une commande numérique le calcule directement.
+- **Dériver.** La règle $(x^k)' = k\,x^{k-1}$ donne tout de suite une pente ou une vitesse.
+- **Intégrer.** Une primitive de $x^k$ est $\dfrac{x^{k+1}}{k+1}$ : une aire ou une valeur moyenne se calcule exactement.
+
+::: facile
+On connaît une grandeur en quelques points seulement.
+On veut une formule pour calculer entre ces points.
+On choisit un **polynôme**.
+Un polynôme se calcule avec des additions et des multiplications.
+Il se dérive et il s'intègre facilement.
+:::
+
+## Passer par les points, ou passer près
+
+Il y a deux façons de faire passer une courbe par des points.
+
+**Interpoler**, c'est passer **exactement** par chaque point. On le fait quand les points sont imposés (une cote du plan) ou très précis. **Ajuster**, c'est passer **au plus près** des points, sans forcément en toucher aucun. On le fait quand les points sont des mesures, avec leur petite erreur.
+
+**Ce que cela représente.**
+
+- **Données.** Dessin 1 : trois points $(0 \,;\, 1)$, $(1 \,;\, 3)$, $(2 \,;\, 2)$. Dessin 2 : cinq mesures, de $(0 \,;\, 0{,}9)$ à $(4 \,;\, 9{,}5)$.
+- **Méthode.** On cherche dans les deux cas une parabole $y = a + bx + cx^2$, qui n'a que trois coefficients.
+- **Résultat.** À gauche, $P(x) = 1 + 3{,}5x - 1{,}5x^2$ passe par les trois points. À droite, $y = 1 + 0{,}1x + 0{,}5x^2$ laisse des résidus entre $-0{,}2$ et $0{,}2$.
+- **Interprétation.** Trois coefficients permettent de tenir trois conditions. Avec cinq points, la parabole ne peut plus que s'en approcher : on ajuste.
+
+![1. Interpoler : la parabole P(x) = 1 + 3,5x − 1,5x² passe par les trois points (0 ; 1), (1 ; 3), (2 ; 2). 2. Ajuster : la parabole y = 1 + 0,1x + 0,5x² passe au plus près de cinq mesures, avec des résidus −0,1 ; 0,2 ; 0 ; −0,2 ; 0,1](img/polyi-idee.svg)
+
+::: facile
+**Interpoler**, c'est passer par tous les points.
+**Ajuster**, c'est passer le plus près possible des points.
+On interpole des points sûrs.
+On ajuste des mesures un peu fausses.
+:::
+
+## Autant de conditions que de coefficients
+
+Deux points fixent une droite, trois points fixent une parabole. Un polynôme de degré au plus $n$ a $n + 1$ coefficients $a_0, a_1, \dots, a_n$. Chaque point impose une égalité $P(x_i) = y_i$.
+
+Avec $n + 1$ points, on a autant d'équations que d'inconnues : on peut interpoler. Avec plus de points que de coefficients, on a trop d'équations : on ajuste.
+
+```mermaid
+flowchart TB
+    M["Points connus<br/>(xᵢ ; yᵢ)"] --> E["Points exacts<br/>n + 1 points"]
+    M --> B["Mesures bruitées<br/>beaucoup de points"]
+    E --> L["Interpoler :<br/>Lagrange, Vandermonde"]
+    B --> A["Ajuster :<br/>moindres carrés"]
+    L --> P["Polynôme P(x)"]
+    A --> P
+    P --> U["Évaluer, dériver,<br/>intégrer"]
+```
+
+> **À retenir** : par $n + 1$ points d'abscisses distinctes passe **un seul** polynôme de degré au plus $n$ : c'est l'interpolation de Lagrange. Quand les points sont des mesures bruitées, on ne les interpole pas : on **ajuste** un polynôme de petit degré par les moindres carrés.
+
+::: facile
+Avec 2 points, on trace une droite.
+Avec 3 points, on trace une parabole.
+Plus de points que de coefficients : on ajuste.
+:::
+
+# Les formules
+
+## La base de Lagrange
+
+On se donne $n + 1$ abscisses **distinctes** $x_0, x_1, \dots, x_n$. Pour chaque indice $i$, on fabrique un polynôme qui vaut 1 en $x_i$ et 0 en toutes les autres abscisses :
+
+$$L_i(x) = \prod_{j \neq i} \frac{x - x_j}{x_i - x_j}$$
+
+Le symbole $\prod$ désigne un produit : on multiplie les fractions pour tous les $j$ de 0 à $n$, sauf $j = i$. Chaque $L_i$ est un produit de $n$ facteurs du premier degré : c'est un polynôme de degré $n$.
+
+Le **polynôme d'interpolation de Lagrange** est la somme des $L_i$, chacun multiplié par la valeur à atteindre :
+
+$$P(x) = \sum_{i=0}^{n} y_i\,L_i(x)$$
+
+Exemple avec les trois points $(0 \,;\, 1)$, $(1 \,;\, 3)$, $(2 \,;\, 2)$.
+
+:::: calcul La base de Lagrange pour les abscisses 0, 1, 2
+- [3] Pour $L_0$, on garde les facteurs $j = 1$ et $j = 2$ :
+
+  $$L_0(x) = \frac{x - 1}{0 - 1} \times \frac{x - 2}{0 - 2} = \frac{(x - 1)(x - 2)}{2}$$
+
+- [3] Pour $L_1$, on garde $j = 0$ et $j = 2$ :
+
+  $$L_1(x) = \frac{x - 0}{1 - 0} \times \frac{x - 2}{1 - 2} = -x(x - 2)$$
+
+- [3] Pour $L_2$, on garde $j = 0$ et $j = 1$ :
+
+  $$L_2(x) = \frac{x - 0}{2 - 0} \times \frac{x - 1}{2 - 1} = \frac{x(x - 1)}{2}$$
+
+- [4] On développe chaque polynôme de la base :
+
+  $$L_0(x) = 0{,}5x^2 - 1{,}5x + 1 \qquad L_1(x) = -x^2 + 2x \qquad L_2(x) = 0{,}5x^2 - 0{,}5x$$
+
+- [3] On forme la somme pondérée par les ordonnées 1, 3 et 2 :
+
+  $$P(x) = 1 \times L_0(x) + 3 \times L_1(x) + 2 \times L_2(x)$$
+
+- [4] On multiplie, puis on regroupe les termes de même degré :
+
+  $$P(x) = (0{,}5 - 3 + 1)\,x^2 + (-1{,}5 + 6 - 1)\,x + 1$$
+
+- [1] Le polynôme d'interpolation :
+
+  $$P(x) = 1 + 3{,}5x - 1{,}5x^2$$
+
+::::
+
+**Ce que cela représente.**
+
+- **Données.** Les abscisses 0, 1, 2 et les ordonnées 1, 3, 2.
+- **Méthode.** Chaque $L_i$ vaut 1 en $x_i$ et 0 ailleurs, par exemple $L_1(0) = 0$, $L_1(1) = -1 \times (-1) = 1$ et $L_1(2) = 0$.
+- **Résultat.** En $x = 1$, seul $L_1$ ne s'annule pas, donc $P(1) = 3 \times L_1(1) = 3$.
+- **Interprétation.** Dans la somme, chaque $L_i$ « allume » sa propre valeur $y_i$ et « éteint » les autres (dessin 2).
+
+![1. La base de Lagrange pour les abscisses 0, 1, 2 : L₀ = (x − 1)(x − 2)/2, L₁ = −x(x − 2), L₂ = x(x − 1)/2 valent 1 en leur abscisse et 0 aux deux autres. 2. Les pointillés 1·L₀, 3·L₁, 2·L₂ et leur somme P(x) = 1 + 3,5x − 1,5x², qui passe par (0 ; 1), (1 ; 3), (2 ; 2)](img/polyi-lagrange.svg)
+
+## Existence et unicité du polynôme d'interpolation
+
+**Théorème.** Soit $n + 1$ réels $x_0, \dots, x_n$ deux à deux distincts et $n + 1$ réels $y_0, \dots, y_n$. Il existe un **unique** polynôme $P$ de degré au plus $n$ tel que $P(x_i) = y_i$ pour tout $i$.
+
+La preuve utilise une propriété des polynômes vue en début de prépa. Un polynôme non nul de degré au plus $n$ a **au plus $n$ racines** ([résumé de cours de Bibm@th](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mathsup%2Fcours%2Fpolynome.html)).
+
+::: demonstration
+
+**Données.** $n + 1$ abscisses $x_0, \dots, x_n$ deux à deux distinctes et $n + 1$ valeurs $y_0, \dots, y_n$.
+
+**On cherche.** Un polynôme $P$ de degré au plus $n$ tel que $P(x_j) = y_j$ pour tout $j$, et la preuve qu'il est seul.
+
+**Raisonnement.** Démonstration directe pour l'existence, en construisant $P$ avec la base de Lagrange ; démonstration par l'absurde pour l'unicité, en comptant les racines d'une différence.
+
+**Étape 1, existence.** On pose $P(x) = \sum_{i=0}^{n} y_i\,L_i(x)$. C'est une somme de polynômes de degré $n$, donc un polynôme de degré au plus $n$.
+
+:::: calcul Valeur de P en une abscisse x_j
+- [3] Pour $i \neq j$, le produit $L_i(x_j)$ contient le facteur d'indice $j$ :
+
+  $$\frac{x_j - x_j}{x_i - x_j} = 0$$
+
+- [4] Ce facteur existe bien : son dénominateur $x_i - x_j$ n'est pas nul, car les abscisses sont distinctes. Donc $L_i(x_j) = 0$.
+- [3] Pour $i = j$, chaque facteur vaut 1 :
+
+  $$\frac{x_j - x_k}{x_j - x_k} = 1 \qquad (k \neq j)$$
+
+- [4] Donc $L_j(x_j) = 1$. On remplace dans la somme :
+
+  $$P(x_j) = y_j \times 1 + \sum_{i \neq j} y_i \times 0$$
+
+- [1] Pour tout $j$ :
+
+  $$P(x_j) = y_j$$
+
+::::
+
+**Étape 2, unicité.** Supposons qu'un autre polynôme $Q$, de degré au plus $n$, vérifie aussi $Q(x_j) = y_j$ pour tout $j$, avec $Q \neq P$. On pose $D = P - Q$ ; c'est un polynôme de degré au plus $n$, non nul. Pour tout $j$ :
+
+$$D(x_j) = P(x_j) - Q(x_j) = y_j - y_j = 0$$
+
+Les $n + 1$ abscisses distinctes sont donc $n + 1$ racines de $D$. Or un polynôme non nul de degré au plus $n$ a au plus $n$ racines. Cela contredit $n + 1 > n$. La supposition est fausse, donc $Q = P$.
+
+**Conclusion.** Pour $n + 1$ abscisses distinctes, il existe un et un seul polynôme de degré au plus $n$ qui prend les valeurs $y_0, \dots, y_n$ : c'est $P(x) = \sum_{i=0}^{n} y_i\,L_i(x)$.
+
+:::
+
+```python run
+def lagrange_value(xs, ys, x):
+    """Value at x of the Lagrange interpolation polynomial."""
+    total = 0.0
+    for i, x_i in enumerate(xs):
+        weight = 1.0
+        for j, x_j in enumerate(xs):
+            if j != i:
+                weight *= (x - x_j) / (x_i - x_j)
+        total += ys[i] * weight
+    return total
+
+
+def fr(value):
+    return f"{round(value, 4):g}".replace(".", ",")
+
+
+xs = [0, 1, 2]
+ys = [1, 3, 2]
+for x in xs:
+    print(f"P({x}) = {fr(lagrange_value(xs, ys, x))}")
+for x in [0.5, 1.5, 3]:
+    developed = 1 + 3.5 * x - 1.5 * x**2
+    print(f"x = {fr(x)} : Lagrange {fr(lagrange_value(xs, ys, x))}, forme développée {fr(developed)}")
+```
+
+Le programme retrouve $P(0) = 1$, $P(1) = 3$, $P(2) = 2$, puis les mêmes valeurs par la base de Lagrange et par $1 + 3{,}5x - 1{,}5x^2$ : par exemple $P(3) = -2$ des deux façons.
+
+## Le même polynôme par un système : la matrice de Vandermonde
+
+On peut aussi chercher directement les coefficients de $P(x) = a_0 + a_1 x + \dots + a_n x^n$. Chaque point donne une équation linéaire en $a_0, \dots, a_n$ :
+
+$$a_0 + a_1\,x_i + a_2\,x_i^2 + \dots + a_n\,x_i^n = y_i$$
+
+On obtient un système de $n + 1$ équations à $n + 1$ inconnues. Sa matrice, de lignes $(1, x_i, x_i^2, \dots, x_i^n)$, s'appelle la **matrice de Vandermonde**. Son déterminant vaut le produit des écarts entre abscisses :
+
+$$\det V = \prod_{i < j} (x_j - x_i)$$
+
+Il n'est pas nul quand les abscisses sont distinctes : le système a une solution unique, celle du théorème. On résout ce système comme dans le cours d'[algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md), par substitution ou par le pivot de Gauss.
+
+:::: calcul Le système de Vandermonde pour (0 ; 1), (1 ; 3), (2 ; 2)
+- [3] On écrit $P(x_i) = y_i$ pour chaque point, avec $P(x) = a + bx + cx^2$ :
+
+  $$a = 1 \qquad a + b + c = 3 \qquad a + 2b + 4c = 2$$
+
+- [4] On remplace $a$ par 1 dans les deux dernières équations :
+
+  $$b + c = 2 \qquad 2b + 4c = 1$$
+
+- [4] On retranche deux fois la première de ces équations à la seconde :
+
+  $$2c = 1 - 4 = -3$$
+
+- [3] On en déduit $c = -1{,}5$, puis $b = 2 - c$ :
+
+  $$b = 2 + 1{,}5 = 3{,}5$$
+
+- [1] Les coefficients sont ceux trouvés par Lagrange :
+
+  $$a = 1 \qquad b = 3{,}5 \qquad c = -1{,}5$$
+
+::::
+
+**Ce que cela représente.**
+
+- **Données.** Les trois conditions $P(0) = 1$, $P(1) = 3$, $P(2) = 2$, une par couleur (dessin 1).
+- **Méthode.** Chaque condition devient une ligne de la matrice ; le déterminant se calcule avec les écarts entre abscisses :
+
+  $$\det V = (1 - 0)(2 - 0)(2 - 1) = 2$$
+
+- **Résultat.** $\det V = 2 \neq 0$, donc une solution unique : $a = 1$, $b = 3{,}5$, $c = -1{,}5$.
+- **Interprétation.** Lagrange donne $P$ sans résoudre de système ; Vandermonde donne directement ses coefficients. Les deux méthodes trouvent le même polynôme, puisqu'il est unique.
+
+![1. Les trois conditions P(0) = 1, P(1) = 3, P(2) = 2 sur P(x) = a + bx + cx², une couleur par point. 2. Le système de Vandermonde : lignes (1, 0, 0), (1, 1, 1), (1, 2, 4), second membre (1, 3, 2), déterminant (1 − 0)(2 − 0)(2 − 1) = 2, solution a = 1, b = 3,5, c = −1,5](img/polyi-vandermonde.svg)
+
+## La limite de l'interpolation : le phénomène de Runge
+
+On pourrait croire qu'en prenant plus de points, le polynôme d'interpolation colle mieux à la courbe. C'est faux en général. Le mathématicien Carl Runge l'a montré en 1901 avec la fonction
+
+$$f(x) = \frac{1}{1 + 25x^2}$$
+
+sur $[-1 \,;\, 1]$, interpolée en des points équidistants. Plus le degré monte, plus le polynôme **oscille** près des bords.
+
+**Ce que cela représente.**
+
+- **Données.** La fonction $f$ (en bleu) et ses polynômes d'interpolation $P_4$ (5 points) et $P_{10}$ (11 points), en orange.
+- **Méthode.** On compare $P_{10}$ et $f$ près du bord, en $x = 0{,}94$ :
+
+  $$f(0{,}94) = \frac{1}{1 + 25 \times 0{,}8836} \approx 0{,}043$$
+
+- **Résultat.** $P_{10}(0{,}94) \approx 1{,}96$, alors que $f(0{,}94) \approx 0{,}04$. Avec 5 points, l'écart maximal n'était que de $0{,}44$.
+- **Interprétation.** Monter le degré a multiplié l'erreur par plus de quatre. On interpole donc avec un **petit degré**, ou on choisit d'autres abscisses ([interpolation de Tchebychev](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fi%2Finterpolationtchebychev.html)).
+
+![Phénomène de Runge pour f(x) = 1/(1 + 25x²) sur [−1 ; 1]. 1. Avec 5 points équidistants, P₄ s'écarte de f d'au plus 0,44. 2. Avec 11 points équidistants, P₁₀ monte à 1,96 près de x = ±0,94, où f vaut 0,04](img/polyi-runge.svg)
+
+## L'ajustement par un polynôme de degré 2
+
+Le cours [Moindres carrés](moindres-carres.md) ajustait une **droite**. Quand les points dessinent une courbure, on ajuste une **parabole** $y = a + bx + cx^2$. Pour $N$ points $(x_i \,;\, y_i)$, avec $N > 3$, le résidu du point $i$ est
+
+$$e_i = y_i - (a + b\,x_i + c\,x_i^2)$$
+
+et on cherche $a$, $b$, $c$ qui rendent minimale la somme des carrés des résidus :
+
+$$S(a, b, c) = \sum_{i=1}^{N} \left(y_i - a - b\,x_i - c\,x_i^2\right)^2$$
+
+Le minimum vérifie trois **équations normales**. Elles forment un système linéaire $3 \times 3$ dont les coefficients sont des sommes de puissances des $x_i$ :
+
+$$N\,a + \Big(\sum x_i\Big)\,b + \Big(\sum x_i^2\Big)\,c = \sum y_i$$
+
+$$\Big(\sum x_i\Big)\,a + \Big(\sum x_i^2\Big)\,b + \Big(\sum x_i^3\Big)\,c = \sum x_i\,y_i$$
+
+$$\Big(\sum x_i^2\Big)\,a + \Big(\sum x_i^3\Big)\,b + \Big(\sum x_i^4\Big)\,c = \sum x_i^2\,y_i$$
+
+L'idée de la preuve vient du second degré. Au minimum, on ne peut pas faire mieux en changeant **un seul** coefficient. Or, les deux autres étant fixés, $S$ est un polynôme du second degré en ce coefficient : il doit être à son **sommet**.
+
+::: demonstration
+
+**Données.** $N$ points $(x_i \,;\, y_i)$ et la somme $S(a, b, c)$ des carrés des résidus.
+
+**On cherche.** Les conditions que vérifient $a$, $b$, $c$ quand $S$ est minimale.
+
+**Raisonnement.** Démonstration directe : on fixe deux coefficients, $S$ devient une fonction polynôme du second degré du troisième, et son minimum est au sommet de la parabole, en $-\dfrac{B}{2A}$.
+
+**Étape 1, la condition sur $a$.**
+
+:::: calcul S vue comme une fonction de a seul
+- [3] On fixe $b$ et $c$ et on note $r_i = y_i - b\,x_i - c\,x_i^2$. Alors $S = \sum (r_i - a)^2$.
+- [4] On développe chaque carré et on regroupe selon les puissances de $a$ :
+
+  $$S(a) = N\,a^2 - 2\Big(\sum r_i\Big)\,a + \sum r_i^2$$
+
+- [3] C'est un polynôme du second degré en $a$, avec $A = N > 0$ : son minimum est au sommet $a = -\dfrac{B}{2A}$.
+- [4] Ici $B = -2\sum r_i$, donc le sommet vérifie :
+
+  $$N\,a = \sum r_i = \sum y_i - b\sum x_i - c\sum x_i^2$$
+
+- [1] On fait passer les termes en $b$ et $c$ à gauche : c'est la première équation normale.
+
+  $$N\,a + \Big(\sum x_i\Big)\,b + \Big(\sum x_i^2\Big)\,c = \sum y_i$$
+
+::::
+
+**Étape 2, les conditions sur $b$ et $c$.** On fixe $a$ et $c$, et on pose $s_i = y_i - a - c\,x_i^2$. Alors $S = \sum (s_i - b\,x_i)^2$, un polynôme du second degré en $b$ de coefficient $\sum x_i^2 > 0$. Son sommet donne
+
+$$\Big(\sum x_i^2\Big)\,b = \sum x_i\,s_i$$
+
+On remplace $s_i$ et on regroupe : c'est la deuxième équation normale. Le même calcul en $c$, avec le coefficient $\sum x_i^4$, donne la troisième.
+
+**Conclusion.** Si $S$ atteint son minimum en $(a \,;\, b \,;\, c)$, ces trois nombres vérifient les trois équations normales. On admet que, dès qu'il y a au moins trois abscisses distinctes, ce système a une solution unique, qui donne bien le minimum.
+
+:::
+
+On résout à la main l'exemple du dessin 2 du début : cinq mesures en $x = 0, 1, 2, 3, 4$.
+
+| $x_i$ | 0 | 1 | 2 | 3 | 4 | Somme |
+|---|---|---|---|---|---|---|
+| $y_i$ | 0,9 | 1,8 | 3,2 | 5,6 | 9,5 | 21 |
+| $x_i^2$ | 0 | 1 | 4 | 9 | 16 | 30 |
+| $x_i^3$ | 0 | 1 | 8 | 27 | 64 | 100 |
+| $x_i^4$ | 0 | 1 | 16 | 81 | 256 | 354 |
+| $x_i\,y_i$ | 0 | 1,8 | 6,4 | 16,8 | 38 | 63 |
+| $x_i^2\,y_i$ | 0 | 1,8 | 12,8 | 50,4 | 152 | 217 |
+
+Avec $N = 5$ et $\sum x_i = 10$, on écrit les équations normales, puis on élimine les inconnues une à une (pivot de Gauss).
+
+:::: calcul Les équations normales pour x = 0, 1, 2, 3, 4
+- [3] On remplace les sommes du tableau dans les trois équations normales :
+
+  $$5a + 10b + 30c = 21$$
+
+  $$10a + 30b + 100c = 63$$
+
+  $$30a + 100b + 354c = 217$$
+
+- [4] On retranche deux fois la première équation à la deuxième :
+
+  $$10b + 40c = 21$$
+
+- [4] On retranche six fois la première équation à la troisième :
+
+  $$40b + 174c = 91$$
+
+- [4] On retranche quatre fois l'équation $10b + 40c = 21$ à l'équation $40b + 174c = 91$ :
+
+  $$14c = 91 - 84 = 7$$
+
+- [3] On en déduit $c = 0{,}5$, puis on remonte : $10b = 21 - 40 \times 0{,}5 = 1$, donc $b = 0{,}1$.
+- [4] La première équation donne enfin $a$ :
+
+  $$5a = 21 - 10 \times 0{,}1 - 30 \times 0{,}5 = 5$$
+
+- [1] La parabole des moindres carrés :
+
+  $$y = 1 + 0{,}1x + 0{,}5x^2$$
+
+::::
+
+Le même calcul en Python, sans bibliothèque extérieure : on construit les sommes, puis on résout le système $3 \times 3$ par le pivot de Gauss.
+
+```python run
+def solve(matrix, rhs):
+    """Gauss elimination with partial pivoting."""
+    size = len(matrix)
+    rows = [row[:] + [value] for row, value in zip(matrix, rhs)]
+    for col in range(size):
+        pivot = max(range(col, size), key=lambda r: abs(rows[r][col]))
+        rows[col], rows[pivot] = rows[pivot], rows[col]
+        for r in range(size):
+            if r != col:
+                factor = rows[r][col] / rows[col][col]
+                rows[r] = [u - factor * v for u, v in zip(rows[r], rows[col])]
+    return [rows[i][size] / rows[i][i] for i in range(size)]
+
+
+def fit_degree_2(xs, ys):
+    """Normal equations of the least-squares parabola y = a + b x + c x²."""
+    s = [sum(x**p for x in xs) for p in range(5)]
+    t = [sum(x**p * y for x, y in zip(xs, ys)) for p in range(3)]
+    matrix = [[s[0], s[1], s[2]], [s[1], s[2], s[3]], [s[2], s[3], s[4]]]
+    return solve(matrix, t)
+
+
+def fr(value):
+    return f"{round(value, 4) + 0.0:g}".replace(".", ",")
+
+
+xs = [0, 1, 2, 3, 4]
+ys = [0.9, 1.8, 3.2, 5.6, 9.5]
+a, b, c = fit_degree_2(xs, ys)
+residuals = [y - (a + b * x + c * x**2) for x, y in zip(xs, ys)]
+print(f"y = {fr(a)} + {fr(b)} x + {fr(c)} x²")
+print("résidus :", " ; ".join(fr(e) for e in residuals))
+print("somme des carrés :", fr(sum(e * e for e in residuals)))
+```
+
+Le programme affiche $y = 1 + 0{,}1x + 0{,}5x^2$, les résidus $-0{,}1$ ; $0{,}2$ ; $0$ ; $-0{,}2$ ; $0{,}1$ et une somme des carrés de $0{,}1$.
+
+**Ce que cela représente.**
+
+- **Données.** Les cinq mesures, la parabole ajustée et ses résidus (dessin 1).
+- **Méthode.** On fixe $a = 1$ et $b = 0{,}1$, et on trace $S$ en fonction de $c$ seul. Ici $\sum e_i\,x_i^2 = 0$, donc :
+
+  $$S(c) = 0{,}1 + 354\,(c - 0{,}5)^2$$
+
+- **Résultat.** Une parabole de sommet $(0{,}5 \,;\, 0{,}1)$ ; par exemple $S(0{,}4) = 0{,}1 + 354 \times 0{,}01 = 3{,}64$.
+- **Interprétation.** La valeur $c = 0{,}5$ est l'abscisse du sommet : c'est exactement ce que dit la troisième équation normale (dessin 2).
+
+![1. Les cinq mesures (0 ; 0,9), (1 ; 1,8), (2 ; 3,2), (3 ; 5,6), (4 ; 9,5), la parabole des moindres carrés y = 1 + 0,1x + 0,5x² et les résidus −0,1 ; 0,2 ; 0 ; −0,2 ; 0,1, somme des carrés 0,1. 2. La somme des carrés S(c) = 0,1 + 354(c − 0,5)² quand a = 1 et b = 0,1 sont fixés : une parabole de sommet (0,5 ; 0,1), avec S(0,4) = 3,64](img/polyi-ajustement.svg)
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $x_0, \dots, x_n$ | abscisses distinctes des points | positions imposées sur une came |
+| $L_i(x)$ | polynôme de base de Lagrange : 1 en $x_i$, 0 ailleurs | poids d'une mesure dans une valeur interpolée |
+| $P(x) = \sum y_i\,L_i(x)$ | polynôme d'interpolation, de degré au plus $n$ | profil qui passe par les cotes du plan |
+| $V$ | matrice de Vandermonde, lignes $(1, x_i, x_i^2, \dots)$ | système des coefficients du profil |
+| $e_i$ | résidu : mesure moins valeur du modèle | écart d'une mesure d'usure à la courbe |
+| $S(a, b, c)$ | somme des carrés des résidus | critère de l'ajustement |
+| $\sum x_i^k$ | sommes de puissances des abscisses | coefficients des équations normales |
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+    S["Second degré (1ère)<br/>sommet, racines"] --> N["Interpolation<br/>et ajustement"]
+    M["Moindres carrés<br/>droite"] --> N
+    N --> A["Algèbre linéaire<br/>systèmes, Vandermonde"]
+    N --> T["Formule de Taylor<br/>autre polynôme"]
+    N --> G["Atelier : came,<br/>usure, MMT"]
+```
+
+Le cours [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) trouvait une parabole qui s'annule en deux réels donnés : c'est déjà une interpolation, avec la forme factorisée. Il donnait aussi le sommet d'une parabole, qui justifie ici les équations normales. Le cours [Moindres carrés](moindres-carres.md) ajustait une droite ; ce cours passe à la parabole et sépare clairement interpoler et ajuster.
+
+Les équations de Vandermonde et les équations normales sont des systèmes linéaires : le cours d'[algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md) les écrit avec des matrices et les résout. La [formule de Taylor](../fil-1-linearite/formule-taylor.md) construit un autre polynôme d'approximation : il ne passe pas par plusieurs points, il recopie les dérivées en un seul point.
+
+# Exemple travaillé
+
+**Le profil d'une came plate imposé par trois points.** Une came plate à translation soulève le galet d'un poussoir. Le bureau d'études impose trois points de la rampe, en millimètres : $A(0 \,;\, 0)$, $B(20 \,;\, 6)$ et $C(40 \,;\, 8)$. Après $C$, un palier horizontal maintient la levée à 8 mm.
+
+On cherche le profil polynomial de degré 2, puis deux cotes de contrôle, la pente aux deux extrémités et l'aire de la partie en relief.
+
+![1. Came plate à translation dessinée à l'échelle : la rampe va de A(0 ; 0) à C(40 ; 8) en passant par B(20 ; 6), puis un palier à 8 mm ; le galet du poussoir roule sur la rampe. 2. Les trois points imposés, la pente à l'entrée P′(0) = 0,4 et l'angle de pression 21,8°, inférieur à 30°](img/polyi-came.svg)
+
+**Étape 1, poser le problème.** Trois abscisses distinctes 0, 20 et 40 : d'après le théorème, un seul polynôme $P$ de degré au plus 2 passe par $A$, $B$ et $C$.
+
+**Étape 2, la formule de Lagrange.** Le terme de $A$ disparaît, car $y_A = 0$. Il reste deux termes.
+
+$$P(x) = 6 \times \frac{(x - 0)(x - 40)}{(20 - 0)(20 - 40)} + 8 \times \frac{(x - 0)(x - 20)}{(40 - 0)(40 - 20)}$$
+
+Les dénominateurs valent $-400$ et $800$. On simplifie chaque fraction :
+
+$$P(x) = -0{,}015\,x(x - 40) + 0{,}01\,x(x - 20)$$
+
+On développe, puis on regroupe les termes en $x^2$ et en $x$ :
+
+$$P(x) = -0{,}015x^2 + 0{,}6x + 0{,}01x^2 - 0{,}2x = 0{,}4x - 0{,}005x^2$$
+
+**Étape 3, contrôler par le système de Vandermonde.** Avec $P(x) = a + bx + cx^2$, le point $A$ donne $a = 0$. Les points $B$ et $C$ donnent
+
+$$20b + 400c = 6 \qquad 40b + 1600c = 8$$
+
+On retranche deux fois la première à la seconde : $800c = -4$, donc $c = -0{,}005$. Puis $20b = 6 + 2 = 8$, donc $b = 0{,}4$ ✓.
+
+**Étape 4, évaluer : les cotes de contrôle.**
+
+$$P(10) = 4 - 0{,}5 = 3{,}5 \text{ mm} \qquad P(30) = 12 - 4{,}5 = 7{,}5 \text{ mm}$$
+
+**Étape 5, dériver : la pente aux extrémités.** La dérivée est $P'(x) = 0{,}4 - 0{,}01x$. À l'entrée, $P'(0) = 0{,}4$ ; l'angle de la rampe vaut
+
+$$\arctan 0{,}4 \approx 21{,}8°$$
+
+C'est l'angle de pression du galet : il reste sous 30°, la limite habituelle pour un poussoir à galet. En $C$, $P'(40) = 0{,}4 - 0{,}4 = 0$ : la rampe arrive **horizontale** sur le palier, sans cassure.
+
+**Étape 6, intégrer : l'aire de la partie en relief.** Une primitive de $P$ est $0{,}2x^2 - \dfrac{0{,}005}{3}x^3$, donc
+
+$$\int_0^{40} P(x)\,\mathrm{d}x = 0{,}2 \times 1600 - \frac{0{,}005 \times 64\,000}{3} = 320 - \frac{320}{3} \approx 213{,}3 \text{ mm}^2$$
+
+```python run
+import math
+
+
+def profile(x):
+    return 0.4 * x - 0.005 * x**2
+
+
+def slope(x):
+    return 0.4 - 0.01 * x
+
+
+def fr(value):
+    return f"{round(value, 1):g}".replace(".", ",")
+
+
+for x, y in [(0, 0), (20, 6), (40, 8)]:
+    print(f"P({x}) = {fr(profile(x))} mm (imposé : {y} mm)")
+print(f"cotes de contrôle : P(10) = {fr(profile(10))} mm, P(30) = {fr(profile(30))} mm")
+angle = math.degrees(math.atan(slope(0)))
+print(f"pente à l'entrée {fr(slope(0))}, angle {fr(angle)}° ; pente en C {fr(slope(40))}")
+area = 0.2 * 40**2 - 0.005 * 40**3 / 3
+print(f"aire sous la rampe : {fr(area)} mm²")
+```
+
+![Graphe de P(x) = 0,4x − 0,005x² sur [0 ; 40] : la courbe passe par A(0 ; 0), B(20 ; 6), C(40 ; 8) ; tangente de pente 0,4 en A et tangente horizontale en C ; cotes de contrôle P(10) = 3,5 et P(30) = 7,5 ; aire sous la courbe 213,3 mm²](img/polyi-graphe-ex.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** La courbe passe exactement par $A$, $B$ et $C$ : c'est une interpolation.
+- **Points violets.** Les cotes de contrôle $P(10) = 3{,}5$ et $P(30) = 7{,}5$, lues sur le polynôme.
+- **Tangentes.** En $A$, la tangente $y = 0{,}4x$ ; en $C$, la tangente horizontale $y = 8$, car $P'(40) = 0$.
+- **Aire verte.** $\int_0^{40} P(x)\,\mathrm{d}x = 640/3 \approx 213{,}3$ mm².
+- **Interprétation.** Un seul polynôme a servi à évaluer, à dériver et à intégrer.
+
+**Étape 7, interpréter.** Le profil $y = 0{,}4x - 0{,}005x^2$ tient les trois cotes du plan. Son raccord horizontal en $C$ vient du choix des points : le sommet de la parabole tombe en $x = 40$. Pour une came de 12 mm d'épaisseur, le relief a un volume de $213{,}3 \times 12 \approx 2560$ mm³.
+
+# Pièges classiques
+
+> **Piège classique** : monter le degré pour « coller mieux ». Avec 11 points équidistants, le polynôme d'interpolation de $f(x) = \frac{1}{1 + 25x^2}$ vaut environ 1,96 en $x = 0{,}94$, où $f$ vaut 0,04 : c'est le phénomène de Runge. On interpole avec peu de points, ou par morceaux de petit degré.
+
+> **Piège n°2** : interpoler des mesures bruitées. Les mesures $(0 \,;\, 0)$, $(1 \,;\, 1{,}1)$, $(2 \,;\, 1{,}9)$, $(3 \,;\, 3)$ suivent $y = x$ à 0,1 près. Leur polynôme d'interpolation $1{,}45x - 0{,}45x^2 + 0{,}1x^3$ recopie le bruit et donne $P(5) = 8{,}5$ au lieu d'environ 5. Des mesures s'ajustent, elles ne s'interpolent pas.
+
+> **Piège n°3** : écrire les équations normales avec des abscisses grandes et non centrées. Pour sept temps de 0 à 30 min, $\sum t_i^4 = 1\,421\,875$ côtoie $N = 7$ dans le même système, et les arrondis faussent la solution. On pose d'abord $u = (t - 15)/5$, de 0 en 15 min : $\sum u_i = \sum u_i^3 = 0$ et $\sum u_i^4 = 196$.
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Lagrange et Vandermonde avec quatre points
+
+On cherche le polynôme $P$ de degré au plus 3 qui passe par les points $(0 \,;\, 1)$, $(1 \,;\, 0)$, $(2 \,;\, 1)$ et $(3 \,;\, 10)$.
+
+1. Écrire les quatre polynômes de la base de Lagrange $L_0$, $L_1$, $L_2$, $L_3$.
+2. Calculer $P(1{,}5)$ par la formule de Lagrange, sans développer $P$.
+3. Trouver les coefficients de $P$ par le système de Vandermonde, puis contrôler $P(1{,}5)$.
+
+**Solution**
+
+1. **La base.** Les dénominateurs sont les produits des écarts entre abscisses :
+
+   $$L_0(x) = -\frac{(x - 1)(x - 2)(x - 3)}{6} \qquad L_1(x) = \frac{x(x - 2)(x - 3)}{2}$$
+
+   $$L_2(x) = -\frac{x(x - 1)(x - 3)}{2} \qquad L_3(x) = \frac{x(x - 1)(x - 2)}{6}$$
+
+2. **Les poids en 1,5.** On remplace $x$ par 1,5 dans chaque $L_i$ :
+
+   $$L_0(1{,}5) = -0{,}0625 \qquad L_1(1{,}5) = 0{,}5625 \qquad L_2(1{,}5) = 0{,}5625 \qquad L_3(1{,}5) = -0{,}0625$$
+
+   Puis on fait la somme pondérée par les ordonnées 1, 0, 1 et 10 :
+
+   $$P(1{,}5) = -0{,}0625 + 0 + 0{,}5625 - 0{,}625 = -0{,}125$$
+
+3. **Vandermonde.** On trouve $a_0 = 1$, $a_1 = 0$, $a_2 = -2$, $a_3 = 1$, soit $P(x) = x^3 - 2x^2 + 1$. Contrôle : $P(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125$ ✓.
+
+::: demonstration
+
+**Données.** Les points $(0 \,;\, 1)$, $(1 \,;\, 0)$, $(2 \,;\, 1)$, $(3 \,;\, 10)$, d'abscisses distinctes.
+
+**On cherche.** La base de Lagrange, la valeur $P(1{,}5)$ et les coefficients du polynôme $P(x) = a_0 + a_1x + a_2x^2 + a_3x^3$.
+
+**Raisonnement.** Démonstration directe : la formule de Lagrange donne la valeur en 1,5, puis le pivot de Gauss résout le système de Vandermonde.
+
+**Étape 1, les poids en 1,5.**
+
+:::: calcul Les quatre valeurs L_i(1,5)
+- [3] Les écarts $1{,}5 - x_j$ valent $1{,}5$ ; $0{,}5$ ; $-0{,}5$ ; $-1{,}5$ pour $x_j = 0, 1, 2, 3$.
+- [4] Pour $L_0$, on multiplie les écarts aux abscisses 1, 2, 3 et on divise par $(0 - 1)(0 - 2)(0 - 3) = -6$ :
+
+  $$L_0(1{,}5) = \frac{0{,}5 \times (-0{,}5) \times (-1{,}5)}{-6} = -0{,}0625$$
+
+- [4] Pour $L_1$, le dénominateur vaut $(1 - 0)(1 - 2)(1 - 3) = 2$ :
+
+  $$L_1(1{,}5) = \frac{1{,}5 \times (-0{,}5) \times (-1{,}5)}{2} = 0{,}5625$$
+
+- [4] Pour $L_2$ et $L_3$, les dénominateurs valent $-2$ et $6$ :
+
+  $$L_2(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-1{,}5)}{-2} = 0{,}5625 \qquad L_3(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-0{,}5)}{6} = -0{,}0625$$
+
+- [3] Contrôle : la somme des poids vaut 1, car le polynôme constant 1 est son propre interpolé.
+- [1] Valeur interpolée :
+
+  $$P(1{,}5) = 1 \times (-0{,}0625) + 0 + 1 \times 0{,}5625 + 10 \times (-0{,}0625) = -0{,}125$$
+
+::::
+
+**Étape 2, le système de Vandermonde.**
+
+:::: calcul Coefficients de P
+- [3] Le point $(0 \,;\, 1)$ donne $a_0 = 1$. Les trois autres points donnent, après avoir retiré 1 :
+
+  $$a_1 + a_2 + a_3 = -1 \qquad 2a_1 + 4a_2 + 8a_3 = 0 \qquad 3a_1 + 9a_2 + 27a_3 = 9$$
+
+- [4] On retranche deux fois la première équation à la deuxième, puis on divise par 2 :
+
+  $$a_2 + 3a_3 = 1$$
+
+- [4] On retranche trois fois la première équation à la troisième, puis on divise par 6 :
+
+  $$a_2 + 4a_3 = 2$$
+
+- [4] On retranche ces deux équations : $a_3 = 1$. Alors $a_2 = 1 - 3 = -2$ et $a_1 = -1 + 2 - 1 = 0$.
+- [1] Le polynôme d'interpolation :
+
+  $$P(x) = x^3 - 2x^2 + 1$$
+
+::::
+
+**Étape 3, contrôle.** On remplace $x$ par 1,5 dans la forme développée :
+
+$$P(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125$$
+
+**Conclusion.** Le polynôme qui passe par les quatre points est $P(x) = x^3 - 2x^2 + 1$, et $P(1{,}5) = -0{,}125$ par les deux méthodes.
+
+:::
+
+```python run
+def basis_value(xs, i, x):
+    weight = 1.0
+    for j, x_j in enumerate(xs):
+        if j != i:
+            weight *= (x - x_j) / (xs[i] - x_j)
+    return weight
+
+
+def fr(value):
+    return f"{round(value, 4):g}".replace(".", ",")
+
+
+xs = [0, 1, 2, 3]
+ys = [1, 0, 1, 10]
+weights = [basis_value(xs, i, 1.5) for i in range(4)]
+print("poids en 1,5 :", " ; ".join(fr(w) for w in weights), "; somme :", fr(sum(weights)))
+print("Lagrange : P(1,5) =", fr(sum(y * w for y, w in zip(ys, weights))))
+print("forme développée : P(1,5) =", fr(1.5**3 - 2 * 1.5**2 + 1))
+print("contrôle des points :", [x**3 - 2 * x**2 + 1 for x in xs])
+```
+
+![1. P(x) = x³ − 2x² + 1 passe par (0 ; 1), (1 ; 0), (2 ; 1), (3 ; 10) ; le point violet P(1,5) = −0,125. 2. Les poids de Lagrange en 1,5 : −0,0625 ; 0,5625 ; 0,5625 ; −0,0625, de somme 1](img/polyi-graphe-ex1.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $P(x) = x^3 - 2x^2 + 1$ passe par les quatre points orange.
+- **Point violet.** $P(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125$, un peu sous l'axe, entre les racines.
+- **Barres.** Les deux points voisins de 1,5 pèsent $0{,}5625$ chacun ; les deux points lointains, $-0{,}0625$.
+- **Interprétation.** Une valeur interpolée est une moyenne pondérée des mesures : les points proches comptent le plus.
+
+## Exercice 2 — Interpoler ou ajuster une gorge palpée sur MMT
+
+Une MMT palpe cinq points d'une gorge dont le profil nominal est $y = 1 + x^2$, en millimètres :
+
+| $x$ (mm) | −2 | −1 | 0 | 1 | 2 |
+|---|---|---|---|---|---|
+| $y$ (mm) | 4,99 | 1,91 | 1,18 | 1,85 | 5,07 |
+
+On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 3^2 = 10$ mm.
+
+1. Le polynôme d'interpolation $P_4$ passe par les cinq points. Calculer les poids $L_i(3)$, puis $P_4(3)$.
+2. Ajuster une parabole $y = a + bx + cx^2$ par les moindres carrés, puis calculer sa valeur en 3.
+3. Quelle méthode retenir ? Expliquer l'écart de l'autre.
+
+**Solution**
+
+1. **Interpolation.** On repère chaque poids par l'abscisse de son point. Les poids valent $L_{-2}(3) = 1$, $L_{-1}(3) = -5$, $L_0(3) = 10$, $L_1(3) = -10$, $L_2(3) = 5$. Donc :
+
+   $$P_4(3) = 4{,}99 - 5 \times 1{,}91 + 10 \times 1{,}18 - 10 \times 1{,}85 + 5 \times 5{,}07 = 14{,}09$$
+
+2. **Ajustement.** Les abscisses sont symétriques, donc $\sum x_i = \sum x_i^3 = 0$. Avec $\sum x_i^2 = 10$ et $\sum x_i^4 = 34$, les équations normales donnent $a = 1$, $b = 0{,}01$, $c = 1$. La parabole vaut en 3 :
+
+   $$1 + 0{,}01 \times 3 + 3^2 = 10{,}03$$
+
+3. **Choix.** L'ajustement donne 10,03 mm, à 0,03 mm de la cote nominale ; l'interpolation donne 14,09 mm, à 4 mm. On retient l'**ajustement**.
+
+   Les poids de Lagrange en 3 vont jusqu'à 10 en valeur absolue. L'erreur de 0,18 mm au point central devient à elle seule $10 \times 0{,}18 = 1{,}8$ mm.
+
+::: demonstration
+
+**Données.** Abscisses $-2, -1, 0, 1, 2$ ; mesures $4{,}99$ ; $1{,}91$ ; $1{,}18$ ; $1{,}85$ ; $5{,}07$ ; cote nominale en 3 : 10 mm.
+
+**On cherche.** $P_4(3)$, la parabole des moindres carrés et sa valeur en 3.
+
+**Raisonnement.** Démonstration directe : la formule de Lagrange donne $P_4(3)$ ; les équations normales, simplifiées par la symétrie des abscisses, donnent la parabole ajustée.
+
+**Étape 1, les poids de Lagrange en 3.**
+
+:::: calcul Les cinq valeurs L_i(3)
+- [3] Les écarts $3 - x_j$ valent 5, 4, 3, 2, 1 pour $x_j = -2, -1, 0, 1, 2$.
+- [4] Pour $L_{-2}$, on multiplie les écarts aux quatre autres abscisses et on divise par les écarts entre abscisses :
+
+  $$L_{-2}(3) = \frac{4 \times 3 \times 2 \times 1}{(-1)(-2)(-3)(-4)} = \frac{24}{24} = 1$$
+
+- [4] De même pour $L_{-1}$ et $L_0$ :
+
+  $$L_{-1}(3) = \frac{5 \times 3 \times 2 \times 1}{1 \times (-1)(-2)(-3)} = \frac{30}{-6} = -5 \qquad L_0(3) = \frac{5 \times 4 \times 2 \times 1}{2 \times 1 \times (-1)(-2)} = 10$$
+
+- [4] Puis pour $L_1$ et $L_2$ :
+
+  $$L_1(3) = \frac{5 \times 4 \times 3 \times 1}{3 \times 2 \times 1 \times (-1)} = -10 \qquad L_2(3) = \frac{5 \times 4 \times 3 \times 2}{4 \times 3 \times 2 \times 1} = 5$$
+
+- [3] Contrôle : $1 - 5 + 10 - 10 + 5 = 1$.
+- [1] Valeur interpolée :
+
+  $$P_4(3) = 4{,}99 - 9{,}55 + 11{,}8 - 18{,}5 + 25{,}35 = 14{,}09$$
+
+::::
+
+**Étape 2, la parabole ajustée.**
+
+:::: calcul Équations normales symétriques
+- [3] Les sommes de puissances valent $N = 5$, $\sum x_i = 0$, $\sum x_i^2 = 10$, $\sum x_i^3 = 0$, $\sum x_i^4 = 34$.
+- [4] Les seconds membres valent :
+
+  $$\sum y_i = 15 \qquad \sum x_i\,y_i = 0{,}1 \qquad \sum x_i^2\,y_i = 44$$
+
+- [3] Les équations normales se réduisent à :
+
+  $$5a + 10c = 15 \qquad 10b = 0{,}1 \qquad 10a + 34c = 44$$
+
+- [4] On retranche deux fois la première à la troisième : $14c = 44 - 30 = 14$, donc $c = 1$. Puis $5a = 15 - 10$ donne $a = 1$, et $b = 0{,}01$.
+- [1] La parabole des moindres carrés :
+
+  $$y = 1 + 0{,}01x + x^2$$
+
+::::
+
+**Étape 3, la valeur en 3.** On remplace $x$ par 3 :
+
+$$y(3) = 1 + 0{,}03 + 9 = 10{,}03$$
+
+**Conclusion.** $P_4(3) = 14{,}09$ mm, à 4,09 mm de la cote nominale ; la parabole ajustée $y = 1 + 0{,}01x + x^2$ donne 10,03 mm, à 0,03 mm. On retient l'ajustement.
+
+:::
+
+```python run
+def basis_value(xs, i, x):
+    weight = 1.0
+    for j, x_j in enumerate(xs):
+        if j != i:
+            weight *= (x - x_j) / (xs[i] - x_j)
+    return weight
+
+
+def fr(value):
+    return f"{round(value, 2):g}".replace(".", ",")
+
+
+xs = [-2, -1, 0, 1, 2]
+ys = [4.99, 1.91, 1.18, 1.85, 5.07]
+weights = [basis_value(xs, i, 3) for i in range(5)]
+print("poids en 3 :", " ; ".join(fr(w) for w in weights))
+print("interpolation : P4(3) =", fr(sum(y * w for y, w in zip(ys, weights))))
+n, s2, s4 = 5, sum(x**2 for x in xs), sum(x**4 for x in xs)
+sy = sum(ys)
+sxy = sum(x * y for x, y in zip(xs, ys))
+sx2y = sum(x**2 * y for x, y in zip(xs, ys))
+c = (n * sx2y - s2 * sy) / (n * s4 - s2**2)
+a = (sy - s2 * c) / n
+b = sxy / s2
+print(f"ajustement : y = {fr(a)} + {fr(b)} x + {fr(c)} x², valeur en 3 : {fr(a + 3 * b + 9 * c)}")
+```
+
+![1. Les cinq points palpés, la parabole ajustée y = 1 + 0,01x + x² en bleu et le polynôme d'interpolation de degré 4 en orange ; en x = 3 : 10,03 pour l'ajustement, 14,09 pour l'interpolation, cote nominale 10. 2. Les poids de Lagrange en x = 3 : 1 ; −5 ; 10 ; −10 ; 5](img/polyi-graphe-ex2.svg)
+
+**Sur le graphe.**
+
+- **Entre −2 et 2.** Les deux courbes restent proches et passent près des cinq points noirs.
+- **En x = 3.** La courbe orange s'envole à $P_4(3) = 14{,}09$ ; la bleue donne $1 + 0{,}03 + 9 = 10{,}03$, près du point vert nominal 10.
+- **Barres.** Les poids $1$, $-5$, $10$, $-10$, $5$ ont une somme de valeurs absolues de 31 : ils amplifient le bruit.
+- **Interprétation.** Hors des points, l'interpolation de mesures bruitées n'est pas fiable ; l'ajustement lisse le bruit.
+
+## Exercice 3 — La courbe d'usure d'un outil de tournage (exercice pivot : fabrication)
+
+**Énoncé.** On tourne un acier C45 avec une plaquette carbure, à vitesse de coupe constante. Toutes les 5 minutes, on arrête la coupe et on mesure au microscope d'atelier l'**usure en dépouille** $VB$, la largeur de la bande usée sur la face de dépouille. La norme ISO 3685 prend comme critère de fin de vie $VB = 0{,}3$ mm.
+
+| $t$ (min) | 0 | 5 | 10 | 15 | 20 | 25 | 30 |
+|---|---|---|---|---|---|---|---|
+| $VB$ (mm) | 0,02 | 0,07 | 0,11 | 0,15 | 0,20 | 0,27 | 0,37 |
+
+![1. Un outil de tournage en coupe, vu de côté : la plaquette carbure, sa face de coupe sur laquelle glisse le copeau et sa face de dépouille au-dessus de la pièce ; l'usure est entourée près de l'arête. 2. Zoom sur la face de dépouille vue de face : la bande d'usure de largeur VB le long de l'arête de coupe ; critère de fin de vie VB = 0,3 mm](img/polyi-usure.svg)
+
+On pose $u = \dfrac{t - 15}{5}$, qui vaut $-3, -2, \dots, 3$.
+
+1. La droite des moindres carrés de ces mesures est $VB = 0{,}17 + 0{,}055u$. Calculer ses résidus. Que montrent-ils ?
+2. Écrire et résoudre les équations normales de l'ajustement $VB = a + bu + cu^2$.
+3. Revenir à la variable $t$, puis calculer la durée de vie $T$ de l'outil, telle que $VB(T) = 0{,}3$ mm.
+4. Comparer la vitesse d'usure au début et à la fin. Toutes les combien de minutes faut-il changer la plaquette ?
+
+**Solution**
+
+1. **Résidus de la droite.** Mesure moins droite, en millimètres : $0{,}015$ ; $0{,}01$ ; $-0{,}005$ ; $-0{,}02$ ; $-0{,}025$ ; $-0{,}01$ ; $0{,}035$. Ils sont positifs aux deux bouts et négatifs au milieu : ils dessinent un **arc**. L'usure n'est pas linéaire, elle accélère : on ajuste une parabole.
+
+2. **Équations normales.** Les abscisses $u_i$ sont symétriques : $\sum u_i = \sum u_i^3 = 0$, $\sum u_i^2 = 28$, $\sum u_i^4 = 196$. Avec $\sum VB_i = 1{,}19$, $\sum u_i\,VB_i = 1{,}54$ et $\sum u_i^2\,VB_i = 5{,}18$ :
+
+   $$7a + 28c = 1{,}19 \qquad 28b = 1{,}54 \qquad 28a + 196c = 5{,}18$$
+
+   On trouve $c = 0{,}005$, $a = 0{,}15$ et $b = 0{,}055$, soit $VB = 0{,}15 + 0{,}055u + 0{,}005u^2$. Les résidus valent tous $\pm 0{,}01$ ou 0, sans tendance.
+
+3. **Durée de vie.** En remplaçant $u$ par $\dfrac{t - 15}{5}$ :
+
+   $$VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$$
+
+   L'équation $VB(T) = 0{,}3$ devient $T^2 + 25T - 1350 = 0$, de racine positive $T \approx 26{,}3$ min.
+
+4. **Vitesse d'usure et décision.** $VB'(t) = 0{,}005 + 0{,}0004t$ vaut 0,005 mm/min au début et environ 0,0155 mm/min à 26,3 min : l'usure va trois fois plus vite en fin de vie. On change la plaquette toutes les **25 minutes** : $VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28$ mm, sous le critère.
+
+::: demonstration
+
+**Données.** Sept couples $(t_i \,;\, VB_i)$ ; changement de variable $u = (t - 15)/5$ ; critère $VB = 0{,}3$ mm.
+
+**On cherche.** Les résidus de la droite, la parabole $VB = a + bu + cu^2$ des moindres carrés, son expression en $t$, la durée de vie $T$ et la vitesse d'usure.
+
+**Raisonnement.** Démonstration directe : on écrit les équations normales en $u$, on les résout, on revient à $t$ par substitution, puis on résout une équation du second degré.
+
+**Étape 1, les résidus de la droite.** Pour $u = -3$, la droite donne $0{,}17 - 0{,}165 = 0{,}005$, d'où un résidu $0{,}02 - 0{,}005 = 0{,}015$. Le même calcul aux six autres points donne $0{,}01$ ; $-0{,}005$ ; $-0{,}02$ ; $-0{,}025$ ; $-0{,}01$ ; $0{,}035$ : signes $+, +, -, -, -, -, +$, en arc.
+
+**Étape 2, les équations normales.**
+
+:::: calcul Sommes et résolution en u
+- [3] Les puissances de $u = -3, \dots, 3$ donnent $\sum u_i^2 = 2 \times (9 + 4 + 1) = 28$ et $\sum u_i^4 = 2 \times (81 + 16 + 1) = 196$.
+- [4] On additionne les mesures dans l'ordre :
+
+  $$\sum VB_i = 0{,}02 + 0{,}07 + 0{,}11 + 0{,}15 + 0{,}20 + 0{,}27 + 0{,}37 = 1{,}19$$
+
+  On multiplie chaque mesure par $u_i$, puis on additionne :
+
+  $$\sum u_i\,VB_i = -0{,}06 - 0{,}14 - 0{,}11 + 0 + 0{,}20 + 0{,}54 + 1{,}11 = 1{,}54$$
+
+  On multiplie chaque mesure par $u_i^2$, puis on additionne :
+
+  $$\sum u_i^2\,VB_i = 0{,}18 + 0{,}28 + 0{,}11 + 0 + 0{,}20 + 1{,}08 + 3{,}33 = 5{,}18$$
+
+- [3] La deuxième équation normale donne directement $b$ :
+
+  $$b = \frac{1{,}54}{28} = 0{,}055$$
+
+- [4] On retranche quatre fois la première équation, $28a + 112c = 4{,}76$, à la troisième :
+
+  $$84c = 5{,}18 - 4{,}76 = 0{,}42$$
+
+- [4] Donc $c = 0{,}005$. La première équation donne $7a = 1{,}19 - 28 \times 0{,}005 = 1{,}05$, donc $a = 0{,}15$.
+- [1] La parabole des moindres carrés en $u$ :
+
+  $$VB = 0{,}15 + 0{,}055u + 0{,}005u^2$$
+
+::::
+
+**Étape 3, retour à $t$ et durée de vie.**
+
+:::: calcul La fonction VB(t) et l'équation VB(T) = 0,3
+- [3] On remplace $u$ par $\dfrac{t - 15}{5}$ ; on a $0{,}055u = 0{,}011(t - 15)$ et $0{,}005u^2 = 0{,}0002(t - 15)^2$.
+- [4] On développe $(t - 15)^2 = t^2 - 30t + 225$ et on regroupe :
+
+  $$VB(t) = 0{,}15 - 0{,}165 + 0{,}045 + (0{,}011 - 0{,}006)\,t + 0{,}0002t^2$$
+
+- [3] On obtient $VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$. On écrit $VB(T) = 0{,}3$ et on retranche 0,3 aux deux membres :
+
+  $$0{,}0002T^2 + 0{,}005T - 0{,}27 = 0$$
+
+- [4] On multiplie les deux membres par 5000, nombre positif non nul :
+
+  $$T^2 + 25T - 1350 = 0$$
+
+- [4] Le discriminant vaut $\Delta = 25^2 + 4 \times 1350 = 6025$, et $\sqrt{6025} \approx 77{,}62$. La racine négative n'a pas de sens pour un temps.
+- [1] Durée de vie :
+
+  $$T = \frac{-25 + \sqrt{6025}}{2} \approx 26{,}3 \text{ min}$$
+
+::::
+
+**Étape 4, vitesse d'usure.** La dérivée de $VB$ est $VB'(t) = 0{,}005 + 0{,}0004t$. On l'évalue au début et à la fin :
+
+$$VB'(0) = 0{,}005 \text{ mm/min} \qquad VB'(26{,}3) \approx 0{,}0155 \text{ mm/min}$$
+
+On contrôle la périodicité de changement proposée, 25 min :
+
+$$VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28 \text{ mm}$$
+
+**Conclusion.** Les résidus de la droite sont en arc ; la parabole des moindres carrés est $VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$. La durée de vie vaut $T \approx 26{,}3$ min, et l'usure va environ trois fois plus vite en fin de vie. Avec un changement toutes les 25 min, $VB = 0{,}28$ mm reste sous 0,3 mm.
+
+:::
+
+```python run
+import math
+
+
+def solve(matrix, rhs):
+    """Gauss elimination with partial pivoting."""
+    size = len(matrix)
+    rows = [row[:] + [value] for row, value in zip(matrix, rhs)]
+    for col in range(size):
+        pivot = max(range(col, size), key=lambda r: abs(rows[r][col]))
+        rows[col], rows[pivot] = rows[pivot], rows[col]
+        for r in range(size):
+            if r != col:
+                factor = rows[r][col] / rows[col][col]
+                rows[r] = [p - factor * q for p, q in zip(rows[r], rows[col])]
+    return [rows[i][size] / rows[i][i] for i in range(size)]
+
+
+def fr(value, digits=4):
+    return f"{round(value, digits):g}".replace(".", ",")
+
+
+times = [0, 5, 10, 15, 20, 25, 30]
+wear = [0.02, 0.07, 0.11, 0.15, 0.20, 0.27, 0.37]
+us = [(t - 15) / 5 for t in times]
+print("résidus de la droite :", " ; ".join(fr(w - (0.17 + 0.055 * u), 3) for u, w in zip(us, wear)))
+s = [sum(u**p for u in us) for p in range(5)]
+rhs = [sum(u**p * w for u, w in zip(us, wear)) for p in range(3)]
+a, b, c = solve([[s[0], s[1], s[2]], [s[1], s[2], s[3]], [s[2], s[3], s[4]]], rhs)
+print(f"VB = {fr(a)} + {fr(b)} u + {fr(c)} u²")
+print("résidus de la parabole :", " ; ".join(fr(w - (a + b * u + c * u**2), 3) for u, w in zip(us, wear)))
+life = (-25 + math.sqrt(25**2 + 4 * 1350)) / 2
+print(f"durée de vie T = {fr(life, 1)} min")
+print(f"vitesse d'usure : {fr(0.005)} puis {fr(0.005 + 0.0004 * life)} mm/min")
+print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
+```
+
+![1. Usure VB en fonction du temps de coupe : les sept mesures, la parabole VB = 0,03 + 0,005t + 0,0002t² en bleu et la droite des moindres carrés en gris ; la parabole atteint VB = 0,3 mm en T ≈ 26,3 min. 2. Les résidus : en arc pour la droite, de +0,015 à −0,025 puis +0,035 ; ±0,01 sans tendance pour la parabole](img/polyi-graphe-ex3.svg)
+
+**Sur le graphe.**
+
+- **Panneau 1.** La parabole bleue suit les points qui montent de plus en plus vite ; la droite grise passe au-dessus au milieu et en dessous aux bouts.
+- **Durée de vie.** La parabole coupe la ligne rouge $VB = 0{,}3$ en $T = (-25 + \sqrt{6025})/2 \approx 26{,}3$ min.
+- **Panneau 2.** Les résidus de la droite forment un arc, de $+0{,}015$ à $-0{,}025$ puis $+0{,}035$. Ceux de la parabole restent à $\pm 0{,}01$, la résolution du microscope.
+- **Interprétation.** Un arc dans les résidus signale qu'il manque un terme en $t^2$ au modèle.
+
+**Décision : on change la plaquette toutes les 25 minutes de coupe, avec $VB(25) = 0{,}28$ mm. La parabole sert aussi à suivre la dérive : une mesure qui s'écarte de plus de 0,02 mm de la courbe signale un problème de coupe.**
+
+# Ce qu'il faut retenir
+
+- La base de Lagrange vaut 1 en une abscisse et 0 aux autres :
+  - $\boldsymbol{L_i(x) = \displaystyle\prod_{j \neq i} \frac{x - x_j}{x_i - x_j}}$
+- Le polynôme d'interpolation, unique pour $n + 1$ abscisses distinctes :
+  - $\boldsymbol{P(x) = \displaystyle\sum_{i=0}^{n} y_i\,L_i(x)}$
+- Le système de Vandermonde donne les mêmes coefficients :
+  - $\boldsymbol{a_0 + a_1\,x_i + \dots + a_n\,x_i^n = y_i}$
+  - $\boldsymbol{\det V = \displaystyle\prod_{i < j} (x_j - x_i) \neq 0}$
+- L'ajustement de degré 2 minimise la somme des carrés des résidus :
+  - $\boldsymbol{S = \displaystyle\sum \left(y_i - a - b\,x_i - c\,x_i^2\right)^2}$
+- Les équations normales :
+  - $\boldsymbol{N a + (\sum x_i)\,b + (\sum x_i^2)\,c = \sum y_i}$
+  - $\boldsymbol{(\sum x_i)\,a + (\sum x_i^2)\,b + (\sum x_i^3)\,c = \sum x_i y_i}$
+  - $\boldsymbol{(\sum x_i^2)\,a + (\sum x_i^3)\,b + (\sum x_i^4)\,c = \sum x_i^2 y_i}$
+- On interpole des points exacts, avec peu de points ; on ajuste des mesures bruitées, avec un petit degré.
+- Image mentale : la courbe qui passe par chaque point, et la parabole qui passe au milieu du nuage, entourée de petits résidus.
+- En GMP : profil de came, cotes de contrôle, courbe d'usure, palpage sur MMT.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Faire passer un polynôme par $n + 1$ points | base de Lagrange, $P = \sum y_i\,L_i$ | Les formules, exemple travaillé |
+| Calculer une valeur interpolée sans développer | poids $L_i(x)$, puis $\sum y_i\,L_i(x)$ | Exercice 1, exercice 2 |
+| Obtenir les coefficients du polynôme | système de Vandermonde, pivot de Gauss | Exercice 1 |
+| Évaluer, dériver, intégrer un profil | $P(x)$, $P'(x)$, $\int P(x)\,\mathrm{d}x$ | Exemple travaillé |
+| Ajuster une parabole à des mesures | équations normales $3 \times 3$ | Les formules, exercices 2 et 3 |
+| Simplifier les équations normales | centrer la variable : $u = (t - 15)/5$ | Exercice 3 |
+| Savoir si une droite suffit | résidus en arc : ajouter un terme en $x^2$ | Exercice 3 |
+| Éviter les oscillations | petit degré, ou ajustement | Phénomène de Runge, exercice 2 |
+
+# Ressources et liens
+
+- [YouTube — polynôme d'interpolation de Lagrange, cours et exemple](https://www.youtube.com/results?search_query=polyn%C3%B4me+interpolation+Lagrange+cours)
+- [YouTube — matrice de Vandermonde et interpolation](https://www.youtube.com/results?search_query=matrice+de+Vandermonde+interpolation)
+- [YouTube — phénomène de Runge](https://www.youtube.com/results?search_query=ph%C3%A9nom%C3%A8ne+de+Runge+interpolation)
+- [YouTube — régression polynomiale, moindres carrés degré 2](https://www.youtube.com/results?search_query=r%C3%A9gression+polynomiale+moindres+carr%C3%A9s+degr%C3%A9+2)
+- [YouTube — usure en dépouille VB et durée de vie d'un outil](https://www.youtube.com/results?search_query=usure+en+d%C3%A9pouille+VB+dur%C3%A9e+de+vie+outil+coupe)
+- [Bibm@th — polynômes interpolateurs de Lagrange](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fp%2Fpolynomelagrange.html)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

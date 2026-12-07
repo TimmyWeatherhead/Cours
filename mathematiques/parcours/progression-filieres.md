@@ -81,6 +81,7 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | BAC+1 | [Estimation et tests d'hypothèse (F115)](../fil-4-statistiques/estimation-tests-hypothese.md) | — |
 | BAC+1 | [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md) | — |
 | BAC+1 | [Moindres carrés (F115) : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md) | — |
+| BAC+1 | [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) | prépa, licence |
 | BAC+2 | [Équations différentielles : prévoir comment un système évolue](../fil-1-linearite/equations-differentielles.md) | prépa, licence |
 | BAC+2 | [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md) | prépa, licence |
 | BAC+2 | [Courbes paramétrées (F411) : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md) | — |
@@ -106,6 +107,7 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | BAC+1 | [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md) | BUT, licence |
 | BAC+1 | [Formule de Taylor : remplacer une fonction par un polynôme](../fil-1-linearite/formule-taylor.md) | BUT, licence |
 | BAC+1 | [Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md) | BUT, licence |
+| BAC+1 | [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) | BUT, licence |
 | BAC+2 | [Équations différentielles : prévoir comment un système évolue](../fil-1-linearite/equations-differentielles.md) | BUT, licence |
 | BAC+2 | [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md) | BUT, licence |
 
@@ -117,5 +119,6 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | BAC+1 | [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md) | BUT, prépa |
 | BAC+1 | [Formule de Taylor : remplacer une fonction par un polynôme](../fil-1-linearite/formule-taylor.md) | BUT, prépa |
 | BAC+1 | [Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md) | BUT, prépa |
+| BAC+1 | [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) | BUT, prépa |
 | BAC+2 | [Équations différentielles : prévoir comment un système évolue](../fil-1-linearite/equations-differentielles.md) | BUT, prépa |
 | BAC+2 | [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md) | BUT, prépa |
