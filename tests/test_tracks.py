@@ -21,7 +21,7 @@ TOOLS = Path(__file__).resolve().parent.parent / 'tools'
 sys.path.insert(0, str(TOOLS))
 
 from official_sources import load_registry  # noqa: E402
-from tracks import Track, TrackCatalog, load_catalog  # noqa: E402
+from tracks import CourseCard, Track, TrackCatalog, load_catalog, progression_by_track, render_progression  # noqa: E402
 
 BUT = Track('BUT', 'Bachelor universitaire de technologie', ('BAC+1', 'BAC+2', 'BAC+3'), ('Programme national du BUT',))
 PREPA = Track('prépa', 'Classes préparatoires', ('BAC+1', 'BAC+2'), ('classes préparatoires de première année', 'classes préparatoires MP'))
@@ -80,6 +80,39 @@ class TestTrackCatalog(unittest.TestCase):
         problems = CATALOG.problems({'Programme national du BUT'})
         self.assertEqual(len(problems), 2)
         self.assertIn('prépa', problems[0])
+
+
+class TestProgression(unittest.TestCase):
+    """La page de progression par filière : chaque cours rangé dans chacune de ses filières, sans copie."""
+
+    CARDS = (
+        CourseCard('mathematiques/fil-1/taylor.md', 'Taylor', 'BAC+1', ('BUT', 'prépa')),
+        CourseCard('mathematiques/fil-1/edo.md', 'Équations différentielles', 'BAC+2', ('BUT',)),
+        CourseCard('mathematiques/fil-2/algebre.md', 'Algèbre linéaire', 'BAC+1', ('BUT',)),
+    )
+
+    def test_common_course_listed_in_each_track(self):
+        """Progression : un cours commun BUT et prépa apparaît dans les deux filières."""
+        groups = dict(progression_by_track(CATALOG, self.CARDS))
+        self.assertEqual([card.title for card in groups['prépa']], ['Taylor'])
+        self.assertIn('Taylor', [card.title for card in groups['BUT']])
+
+    def test_courses_sorted_by_grade_then_path(self):
+        """Progression : dans une filière, les cours sont rangés par classe, puis par fil."""
+        groups = dict(progression_by_track(CATALOG, self.CARDS))
+        self.assertEqual([card.title for card in groups['BUT']], ['Taylor', 'Algèbre linéaire', 'Équations différentielles'])
+
+    def test_track_without_course_is_left_out(self):
+        """Progression : une filière sans cours n'a pas de partie."""
+        groups = dict(progression_by_track(CATALOG, self.CARDS[1:]))
+        self.assertNotIn('prépa', groups)
+
+    def test_render_links_relative_to_the_page(self):
+        """Progression : le tableau donne la classe, le lien relatif vers le cours et les autres filières du cours."""
+        text = render_progression(CATALOG, progression_by_track(CATALOG, self.CARDS[:1]), 'mathematiques/parcours/progression.md', ('Classe', 'Cours', 'Aussi en'))
+        self.assertIn('## Classes préparatoires', text)
+        self.assertIn('| BAC+1 | [Taylor](../fil-1/taylor.md) | prépa |', text)
+        self.assertIn('| BAC+1 | [Taylor](../fil-1/taylor.md) | BUT |', text)
 
 
 class TestRealCatalog(unittest.TestCase):

@@ -2,6 +2,7 @@
 titre: PRINCE2 : gouverner un projet par étapes et par tolérances
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, prince2, gouvernance]
 ordre: 4
 resume: PRINCE2 encadre le projet par un business case tenu à jour, des étapes de management et des tolérances déléguées en cascade. Ce chapitre couvre les 7 principes, 7 thèmes et 7 processus, le comité de pilotage et le déclenchement chiffré des exceptions — le socle des gouvernances Stage-Gate et EVM.

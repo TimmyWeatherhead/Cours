@@ -2,6 +2,7 @@
 titre: SAFe : faire collaborer six équipes agiles sur un même produit
 niveau: avance
 classe: BAC+3
+filiere: [BUT]
 tags: [informatique, safe, echelle]
 ordre: 5
 resume: Le passage de l'agilité d'une équipe à celle d'un train de 5 à 12 équipes, selon SAFe v6.0 : Planning Interval (PI) de 10 semaines, PI Planning, rôles du train (RTE, Product Management, System Architect), engagement, réserve et prévisibilité, niveaux Essential, Large Solution et Portfolio, et quand ne pas choisir SAFe.

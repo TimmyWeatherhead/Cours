@@ -2,6 +2,7 @@
 titre: Mesurer sur une MMT : stratégie de palpage et incertitude
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, métrologie, MMT, ISO 15530-3, ISO 10360, palpage, moindres carrés]
 ordre: 4
 resume: Une machine à mesurer tridimensionnelle palpe quelques points et calcule la forme qui passe au plus près. Son incertitude se construit en mesurant une pièce étalon dans les mêmes conditions (ISO 15530-3) ; le nombre et la place des points, et la température, pèsent autant que la machine elle-même.

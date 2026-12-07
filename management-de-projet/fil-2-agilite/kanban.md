@@ -2,6 +2,7 @@
 titre: Kanban : visualiser le flux continu et limiter le travail en cours
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [informatique, kanban, flux]
 ordre: 3
 resume: Le cadre de gestion du flux continu : board, limites de WIP, les quatre mesures du flux (WIP, débit, âge des éléments, temps de cycle), loi de Little, classes de service et diagramme de flux cumulé. Pour piloter une équipe qui reçoit des demandes sans interruption : support, maintenance, exploitation.

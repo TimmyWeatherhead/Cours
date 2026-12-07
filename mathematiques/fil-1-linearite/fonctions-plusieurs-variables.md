@@ -2,6 +2,7 @@
 titre: Fonctions de plusieurs variables (F311)
 niveau: avance
 classe: BAC+2
+filiere: [BUT, prépa, licence]
 tags: [but-gmp, F311, dérivées partielles, gradient, différentielle totale, incertitudes, intégrale double, moment quadratique]
 ordre: 10
 resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gradient, différentielle totale pour propager les incertitudes de mesure, et intégrales doubles pour les sections, les centres de gravité et les moments quadratiques.
@@ -9,7 +10,7 @@ resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gr
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F311 (S3)** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md) · [calcul intégral (F211)](calcul-integral.md) · [repères et vecteurs](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) (fil 2) · **Sert à** : métrologie (budget d'incertitude), RDM (moments quadratiques), thermique, [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R3.04 et métrologie (budget d'incertitude) ; repère : fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R3.04 et métrologie (budget d'incertitude) ; repère : fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021) · chapitre « Calcul différentiel et optimisation » (dérivées partielles, gradient) ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
 # Ce que la notion représente
 

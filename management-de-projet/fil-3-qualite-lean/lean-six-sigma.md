@@ -2,6 +2,7 @@
 titre: Lean Six Sigma : éliminer les défauts d'un processus avec la démarche DMAIC
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [industrie, dmaic, six-sigma]
 ordre: 3
 resume: La démarche DMAIC appliquée à une ligne d'usinage qui produit trop de défauts : mesurer la capabilité (Cp, Cpk), compter les défauts (DPMO, niveau sigma), chiffrer les gaspillages et verrouiller le gain avec une carte de contrôle.
