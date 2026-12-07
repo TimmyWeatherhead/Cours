@@ -36506,6 +36506,18 @@
         "invariants": "77c87e2a9d7f",
         "drawings": "6966a96b02df"
       }
+    ],
+    "physique/fil-5-electricite-signaux/tension-courant-ohm.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins lus sur la planche rendue : valeurs conformes au texte (12 V sur 10 et 40 Ω : 1,2 et 0,3 A ; caractéristique droite de pente 60 Ω, 24 V pour 0,4 A, lampe en courbe ; 966 W, 2,415 kWh, 3,6 × 10⁶ J ; câble 1,5 Ω, 6 V, 224 V, 920 = 24 + 896 W ; 9,6 W ; 0,60 € ; 12 capteurs 0,6 A, fusible 1 A atteint à 20) ; étiquettes déplacées hors des courbes et des fils.",
+        "fingerprint": "d5aabc81b4dc",
+        "invariants": "73af608f4f06",
+        "drawings": "c02aa0580cc2"
+      }
     ]
   }
 }
