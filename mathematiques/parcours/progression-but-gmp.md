@@ -6,7 +6,7 @@ ordre: 5
 resume: Palier 3 : les ressources du programme national du BUT GMP (mathématiques, métrologie, organisation industrielle) et les cours qui les traitent.
 ---
 
-> Objectif du palier : **faire converger les 7 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** : le programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021 pour la première année, du 26 mai 2022 pour les deuxième et troisième années). Le BUT range les maths dans des **ressources** par semestre (R1.04, R2.04, R3.04 « Mathématiques appliquées et outils scientifiques »), à côté des ressources qui les utilisent (R1.08 et R2.08 « Métrologie », R2.09 « Organisation et pilotage industriel », mécanique).
+> Objectif du palier : **faire converger les 7 fils rouges vers les mathématiques du métier**, en suivant le **programme officiel** : le programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022, annexe 10 : les trois années). Le BUT range les maths dans des **ressources** par semestre (R1.03, R2.04, R3.04 « Mathématiques appliquées et outils scientifiques »), à côté des ressources qui les utilisent (R1.07 et R2.08 « Métrologie », R2.09 « Organisation et pilotage industriel », mécanique).
 >
 > Les **fiches F111 à F411** de l'ancien PPN du DUT GMP (2010) restent citées comme **repères** : elles détaillent les contenus, et beaucoup de manuels sont encore rangés ainsi. Vérifie la répartition exacte dans ton IUT : chaque établissement adapte une part du programme.
 >
@@ -16,12 +16,12 @@ resume: Palier 3 : les ressources du programme national du BUT GMP (mathématiqu
 
 | Ressource | Semestre | Contenus des cours | Repère (PPN 2010) |
 |---|---|---|---|
-| **R1.04** | S1 | Dérivées, différentielles, Taylor ; loi normale, estimation, tests ; moindres carrés | F111, F115 |
-| **R1.04 puis R2.04** | S1-S2 | Calcul intégral | F211 |
+| **R1.03** | S1 | Dérivées, différentielles, Taylor ; loi normale, estimation, tests ; moindres carrés | F111, F115 |
+| **R1.03 puis R2.04** | S1-S2 | Calcul intégral | F211 |
 | **R2.04** | S2 | Algèbre linéaire : matrices, systèmes ; équations différentielles (avec R3.04) | F212, F211 |
 | **R3.04** | S3 | Fonctions de plusieurs variables, incertitudes | F311 |
 | maths de 2e année | S3-S4 | Courbes paramétrées (trajectoires d'outil en FAO) | F411 |
-| **R1.08 et R2.08** « Métrologie » | S1-S2 | Incertitude de mesure, MMT, état de surface, conformité | F115, F334 |
+| **R1.07 et R2.08** « Métrologie » | S1-S2 | Incertitude de mesure, MMT, état de surface, conformité | F115, F334 |
 | **R2.09** « Organisation et pilotage industriel » | S2 | Ordonnancement, stocks, programmation linéaire, files d'attente | F233 |
 | Mécanique ; compétence « Exploiter » | selon les ressources | Torseurs, transmissions ; MSP, fiabilité | F321, F334 |
 
@@ -31,7 +31,7 @@ Les cours de remise à niveau du palier 1 (proportionnalité, trigonométrie du 
 
 ```mermaid
 flowchart TB
-    subgraph S1["Semestre 1 · R1.04"]
+    subgraph S1["Semestre 1 · R1.03"]
         F111["Dérivées<br/>et différentielles"]
         F115["Loi normale,<br/>estimation, tests"]
     end
@@ -45,7 +45,7 @@ flowchart TB
     subgraph S4["2e année"]
         F411["Courbes<br/>(CAO, FAO)"]
     end
-    subgraph MET["R1.08 · R2.08 Métrologie"]
+    subgraph MET["R1.07 · R2.08 Métrologie"]
         M7["Incertitude,<br/>MMT, conformité"]
     end
     subgraph ORG["R2.09 Organisation"]
@@ -73,7 +73,7 @@ flowchart TB
 
 ---
 
-# R1.04 · Dérivées et différentielles *(S1 — fil 1 · repère F111)*
+# R1.03 · Dérivées et différentielles *(S1 — fil 1 · repère F111)*
 
 > **Cours** : [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md)
 
@@ -95,7 +95,7 @@ flowchart TB
 
 - **Exercice pivot** : un rayon usiné vaut $R = 25{,}0$ mm à $\pm 0{,}1$ mm près. Estimer l'incertitude sur l'aire $A = \pi R^2$ par la différentielle. *Rép. : $\mathrm{d}A = 2\pi R\,\mathrm{d}R \approx 15{,}7$ mm², soit $\pm 0{,}1 \times 2\pi \times 25 \approx \pm 15{,}7$ mm² (±0,8 % de l'aire, car l'erreur relative double : $\mathrm{d}A/A = 2\,\mathrm{d}R/R$).*
 
-# R1.04 · Loi normale et échantillonnage *(S1 — fil 4 · repère F115)*
+# R1.03 · Loi normale et échantillonnage *(S1 — fil 4 · repère F115)*
 
 > **Cours** : [Loi normale et échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md)
 
@@ -119,11 +119,11 @@ flowchart TB
 - **Exercice pivot** : une cote usinée suit $\mathcal{N}(25{,}00 \,; 0{,}01^2)$. Le tolérancement est $[24{,}97 \,; 25{,}03]$. Quelle proportion de pièces est théoriquement conforme ? *Rép. : $25{,}03 = \mu + 3\sigma$ et $24{,}97 = \mu - 3\sigma$, donc environ 99,7 %.*
 - **Ressources vidéo** : [YouTube — loi normale](https://www.youtube.com/results?search_query=loi+normale+cours)
 
-# R1.04 · Estimation et tests *(S1 — fil 4 · repère F115)* ⭐ cœur du métier
+# R1.03 · Estimation et tests *(S1 — fil 4 · repère F115)* ⭐ cœur du métier
 
 > **Cours** : [Estimation et tests d'hypothèse (F115)](../fil-4-statistiques/estimation-tests-hypothese.md)
 
-- **Prérequis** : loi binomiale (P2.12), loi normale (R1.04, ci-dessus).
+- **Prérequis** : loi binomiale (P2.12), loi normale (R1.03, ci-dessus).
 - **Extension** : métrologie et contrôle qualité (modules métrologie/qualité), fonctions de plusieurs variables et incertitudes (F311), fiabilité.
 - **Application GMP** : **contrôle qualité** (la fiche F115 du PPN de 2010 visait déjà « les applications, en particulier en contrôle-qualité », avec tableur).
 - **Programme officiel** : statistique descriptive et probabilités ; **loi binomiale, loi normale** ; **échantillonnage, estimation, tests d'hypothèse**.
@@ -144,7 +144,7 @@ flowchart TB
 
 - **Exercice pivot** : sur 36 pièces, diamètre moyen 25,03 mm, écart-type 0,012 mm. Donner l'intervalle de confiance à 95 % de la moyenne et conclure sur la cible 25,00 mm. *Rép. : $25{,}03 \pm 1{,}96 \times 0{,}012/6 = 25{,}03 \pm 0{,}004$ → [25,026 ; 25,034], la cible 25,00 est hors intervalle : la machine est décentrée.*
 
-# R1.04 puis R2.04 · Calcul intégral *(S1-S2 — fil 1 · repère F211)*
+# R1.03 puis R2.04 · Calcul intégral *(S1-S2 — fil 1 · repère F211)*
 
 > **Cours** : [Calcul intégral (F211)](../fil-1-linearite/calcul-integral.md)
 
@@ -274,11 +274,11 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 - **Formule clé** : $a = \frac{\text{cov}(x,y)}{\text{var}(x)}$, $b = \bar{y} - a\bar{x}$, $r^2$.
 - **Schéma à produire** : nuage de points bruités, droite optimale, résidus en flèches verticales.
 
-## Métrologie : incertitude, MMT, conformité *(R1.08 et R2.08 — fil 7)*
+## Métrologie : incertitude, MMT, conformité *(R1.07 et R2.08 — fil 7)*
 
 > **Cours** : [L'incertitude de mesure : le GUM et le budget d'incertitude](../fil-7-dimensionnel/incertitude-gum-budget.md), [Mesurer sur une MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md), [Contrôler une tolérance géométrique sur MMT](../fil-7-dimensionnel/controle-geometrique-mmt.md), [État de surface et rugosité](../fil-7-dimensionnel/etat-surface-rugosite.md), [Décider de la conformité et qualifier le moyen de mesure](../fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 
-- **Prérequis** : loi normale (R1.04), fonctions de plusieurs variables (F311), chaînes de cotes (P2.15), moindres carrés.
+- **Prérequis** : loi normale (R1.03), fonctions de plusieurs variables (F311), chaînes de cotes (P2.15), moindres carrés.
 - **Formules clés** : $u_c = \sqrt{u_1^2 + u_2^2 + \dots}$, incertitude élargie $U = k\,u_c$ avec $k = 2$ ; une pièce est déclarée conforme quand sa mesure est dans la tolérance **réduite de $U$ de chaque côté** (règle de l'ISO 14253-1).
 - **Schéma à produire** : la tolérance, puis la zone de conformité plus étroite et les deux zones d'incertitude où l'on ne peut pas décider.
 - **Exercice pivot** : un budget compte l'étalonnage ($0{,}58$ µm), la résolution ($0{,}29$ µm) et la répétabilité ($0{,}60$ µm). Incertitude élargie ? *Rép. : $u_c = \sqrt{0{,}58^2 + 0{,}29^2 + 0{,}60^2} \approx 0{,}88$ µm, $U = 2u_c \approx 1{,}8$ µm.*

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois pièces de la potence et leur sollicitation : la tige de suspension du palan en traction (N = 4 905 N) ; l'axe de chape cisaillé dans ses deux plans de cisaillement (T = 2 452,5 N chacun) ; l'arbre du tambour, porté par deux paliers, en torsion entre le palier de droite et le moteur (Mt = 490,5 N·m)</title>
+<rect x="1" y="1" width="758" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="12.0" y="12.0" width="236.0" height="316.0" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<rect x="262.0" y="12.0" width="236.0" height="316.0" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<rect x="512.0" y="12.0" width="236.0" height="316.0" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">tige : traction</text>
+<rect x="60.0" y="58.0" width="140.0" height="16.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="122.0" y="74.0" width="16.0" height="76.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="122.0" y="200.0" width="16.0" height="56.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="110.0" y1="175.0" x2="150.0" y2="175.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="130.0" y1="200.0" x2="130.0" y2="156.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="146.0" y="196.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">N = 4 905 N</text>
+<rect x="108.0" y="256.0" width="44.0" height="26.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<line x1="130.0" y1="282.0" x2="130.0" y2="318.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="312.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
+<line x1="88.0" y1="250.0" x2="88.0" y2="120.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="end" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">axe : cisaillement</text>
+<rect x="290.0" y="58.0" width="180.0" height="16.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="310.0" y="74.0" width="18.0" height="110.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="432.0" y="74.0" width="18.0" height="110.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="296.0" y="150.0" width="168.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="356.0" y="140.0" width="48.0" height="100.0" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<rect x="296.0" y="150.0" width="168.0" height="18.0" rx="0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="342.0" y1="120.0" x2="342.0" y2="200.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="418.0" y1="120.0" x2="418.0" y2="200.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="380.0" y1="240.0" x2="380.0" y2="290.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.0" y="280.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="108.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">T = 2 452,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="318.0" font-size="13" fill="#dc2626" text-anchor="middle">deux plans de cisaillement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">arbre : torsion</text>
+<rect x="522.0" y="141.0" width="168.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="542.0" y="110.0" width="56.0" height="80.0" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="102.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">tambour</text>
+<rect x="524.0" y="129.0" width="12.0" height="12.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="524.0" y="159.0" width="12.0" height="12.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="604.0" y="129.0" width="12.0" height="12.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="604.0" y="159.0" width="12.0" height="12.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="518.0" y="210.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">palier</text>
+<line x1="530.0" y1="198.0" x2="530.0" y2="174.0" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.0" y="210.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">palier</text>
+<line x1="632.0" y1="198.0" x2="614.0" y2="174.0" stroke="#6b7280" stroke-width="1"/>
+<rect x="690.0" y="120.0" width="46.0" height="60.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="713.0" y="204.0" font-size="13" fill="#1f2937" text-anchor="middle">moteur</text>
+<line x1="570.0" y1="190.0" x2="570.0" y2="240.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="570.0" y1="240.0" x2="570.0" y2="290.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="582.0" y="280.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<line x1="650.0" y1="128.0" x2="650.0" y2="172.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M660.3,178.2 A30,30 0 0 0 660.3,121.8" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="238.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Mt = 490,5 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle">rayon du tambour 0,1 m</text>
+</svg>

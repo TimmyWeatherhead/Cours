@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une tige de 400 mm et de section S = 78,54 mm² (d = 10 mm) tirée par deux forces F = 4 905 N ; près des extrémités, zones perturbées (Saint-Venant) ; loin des charges, on coupe : sur la partie I, l'effort normal N = 4 905 N se répartit uniformément, σ = N / S = 62,5 MPa</title>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Barre entière</text>
+<rect x="170.0" y="94.0" width="60.0" height="32.0" rx="0" fill="#ffedd5" stroke="none" stroke-width="0"/>
+<rect x="570.0" y="94.0" width="60.0" height="32.0" rx="0" fill="#ffedd5" stroke="none" stroke-width="0"/>
+<rect x="170.0" y="94.0" width="460.0" height="32.0" rx="2" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="110.0" x2="80.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="630.0" y1="110.0" x2="720.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="96.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="96.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="148.0" font-size="13" fill="#b45309" text-anchor="middle">zone perturbée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="148.0" font-size="13" fill="#b45309" text-anchor="middle">zone perturbée</text>
+<line x1="400.0" y1="80.0" x2="400.0" y2="140.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="72.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">coupure, section S</text>
+<line x1="170.0" y1="156.0" x2="170.0" y2="188.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="630.0" y1="156.0" x2="630.0" y2="188.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="171.0" y1="182.0" x2="629.0" y2="182.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 400 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="230.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Partie I isolée</text>
+<rect x="170.0" y="284.0" width="230.0" height="32.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="300.0" x2="80.0" y2="300.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="286.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285.0" y="305.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">I</text>
+<line x1="400.0" y1="285.0" x2="440.0" y2="285.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="290.0" x2="440.0" y2="290.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="295.0" x2="440.0" y2="295.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="300.0" x2="440.0" y2="300.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="305.0" x2="440.0" y2="305.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="310.0" x2="440.0" y2="310.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="315.0" x2="440.0" y2="315.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="400.0" y1="282.0" x2="400.0" y2="318.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.0" y="274.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">σ uniforme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.0" y="306.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">σ = N / S = 62,5 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.0" y="334.0" font-size="14" fill="#7c3aed" text-anchor="start">N = 4 905 N ; S = 78,54 mm² (d = 10 mm)</text>
+</svg>

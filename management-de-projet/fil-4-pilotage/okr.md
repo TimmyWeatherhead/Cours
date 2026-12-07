@@ -9,7 +9,7 @@ resume: Le dernier maillon du fil 4 : les OKR traduisent la stratégie en 3 obje
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : Measure What Matters (J. Doerr) + Standard for Portfolio Management (PMI)** · **Vient de** : [Approches hybrides](hybrides.md), [Portefeuille de projets](portefeuille.md) · **Sert à** : dernier maillon du fil — la boucle est fermée : la stratégie redémarre le [portefeuille](portefeuille.md), qui relance les projets
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » (pilotage par objectifs) ; les OKR sont une pratique d'entreprise, sans norme officielle
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » (pilotage par objectifs) ; les OKR sont une pratique d'entreprise, sans norme officielle
 
 # Ce que la méthode représente
 

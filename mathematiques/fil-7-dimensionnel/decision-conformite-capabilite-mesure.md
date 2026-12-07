@@ -9,7 +9,7 @@ resume: Une mesure n'est jamais seule, elle vient avec son incertitude U. La nor
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [incertitude sur MMT](mmt-incertitude-mesure.md) (BUT) · [tolérances et cotes limites](tolerances-cotes-limites.md) (Seconde) · [capabilité du procédé](../fil-4-statistiques/msp-capabilite.md) (fil 4) · **Sert à** : la réception des pièces, le litige avec un fournisseur, le choix du moyen de mesure ; [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (déclaration de conformité, aptitude d'un moyen de mesure) et compétence « Exploiter » (qualité) ; repère : fiche F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (déclaration de conformité, aptitude d'un moyen de mesure) et compétence « Exploiter » (qualité) ; repère : fiche F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 

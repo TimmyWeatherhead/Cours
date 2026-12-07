@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Modèle poutre du pont roulant : ligne moyenne AB de 6 m, articulation en A, appui simple en B, poids propre q = 414 N/m réparti, P = 10 000 N à 2 m de A ; réactions R_A = 7 908,7 N et R_B = 4 575,3 N ; zones où Saint-Venant ne s'applique pas, d'environ 0,3 m, autour de A, de B et du palan</title>
+<rect x="1" y="1" width="758" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="90.0" y="150.0" width="29.0" height="80.0" rx="0" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<rect x="254.3" y="150.0" width="58.0" height="80.0" rx="0" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<rect x="641.0" y="150.0" width="29.0" height="80.0" rx="0" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<line x1="90.0" y1="190.0" x2="670.0" y2="190.0" stroke="#2563eb" stroke-width="5"/>
+<polygon points="90.0,192.0 74.6,214.0 105.4,214.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="90.0" cy="192.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="68.0" y="214.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="68.0" y1="214.0" x2="112.0" y2="214.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="670.0,192.0 654.6,209.6 685.4,209.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="670.0" cy="192.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="662.3" cy="214.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="677.7" cy="214.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="648.0" y="219.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="648.0" y1="219.6" x2="692.0" y2="219.6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="76.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="684.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<line x1="90.0" y1="152.0" x2="670.0" y2="152.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="90.0" y1="152.0" x2="90.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="119.0" y1="152.0" x2="119.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="148.0" y1="152.0" x2="148.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="177.0" y1="152.0" x2="177.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="206.0" y1="152.0" x2="206.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="235.0" y1="152.0" x2="235.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="264.0" y1="152.0" x2="264.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="293.0" y1="152.0" x2="293.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="322.0" y1="152.0" x2="322.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="351.0" y1="152.0" x2="351.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="380.0" y1="152.0" x2="380.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="409.0" y1="152.0" x2="409.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="438.0" y1="152.0" x2="438.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="467.0" y1="152.0" x2="467.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="496.0" y1="152.0" x2="496.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="525.0" y1="152.0" x2="525.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="554.0" y1="152.0" x2="554.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="583.0" y1="152.0" x2="583.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="612.0" y1="152.0" x2="612.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="641.0" y1="152.0" x2="641.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="670.0" y1="152.0" x2="670.0" y2="184.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.0" y="140.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">q = 414 N/m</text>
+<line x1="283.3" y1="70.0" x2="283.3" y2="148.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="293.3" y="90.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">P = 10 000 N</text>
+<line x1="90.0" y1="310.0" x2="90.0" y2="236.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="290.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">R<tspan font-size="10" baseline-shift="sub">A</tspan><tspan font-size="14"> = 7 908,7 N</tspan></text>
+<line x1="670.0" y1="310.0" x2="670.0" y2="236.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="658.0" y="290.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">R<tspan font-size="10" baseline-shift="sub">B</tspan><tspan font-size="14"> = 4 575,3 N</tspan></text>
+<line x1="90.0" y1="230.0" x2="90.0" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="283.3" y1="230.0" x2="283.3" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="91.0" y1="330.0" x2="282.3" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.7" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="283.3" y1="230.0" x2="283.3" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="670.0" y1="230.0" x2="670.0" y2="336.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="284.3" y1="330.0" x2="669.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.7" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle">4 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="36.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">zones rouges : ≈ 0,3 m, Saint-Venant ne s'applique pas</text>
+</svg>

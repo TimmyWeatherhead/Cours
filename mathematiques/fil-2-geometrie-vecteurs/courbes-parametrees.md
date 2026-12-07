@@ -9,7 +9,7 @@ resume: Décrire une trajectoire par un point qui bouge, calculer sa vitesse et 
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F411 (S4)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md) (fil 1) · [calcul intégral (F211)](../fil-1-linearite/calcul-integral.md) (fil 1) · [algèbre linéaire (F212)](algebre-lineaire.md) · **Sert à** : CAO (profils, raccordements), FAO (trajectoires d'outil, interpolation hélicoïdale), cames, métrologie de forme
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources de mathématiques « Mathématiques appliquées et outils scientifiques » de deuxième année, au service de la fabrication (trajectoires d'outil en FAO) ; repère : fiche F411 (courbes paramétrées : vecteur vitesse, longueur d'arc, coordonnées polaires, courbure, courbes de l'espace) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques « Mathématiques appliquées et outils scientifiques » de deuxième année, au service de la fabrication (trajectoires d'outil en FAO) ; repère : fiche F411 (courbes paramétrées : vecteur vitesse, longueur d'arc, coordonnées polaires, courbure, courbes de l'espace) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
