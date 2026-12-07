@@ -36554,6 +36554,18 @@
         "invariants": "e68b45f41f61",
         "drawings": "8cfde9c302c0"
       }
+    ],
+    "physique/fil-5-electricite-signaux/asservissements.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : boucle consigne, comparateur, correcteur, actionneur, procédé, capteur, retour soustrait ; premier ordre τ = 0,5 s, 63 % à τ, 95 % à 1,5 s, tangente à l'origine jusqu'à 1 en τ ; ε/c = 1/(1+KpK) : 20/10/5 % pour 4/9/19 ; four ε = 8 °C sur 60 s, aire 480, u = 16 + 48 + 0 = 64 % ; convoyeur 0,8 et 0,95 m/s pour Kp 200 et 950, K = 0,02 ajouté ; axe ouvert 950 tr/min à 1,2 s, fermé 800 tr/min, 760 à 0,24 s ; barres P/I 40+20, 24+32, 12+38, 4+40 ; montage four PI. Étiquettes 950/1000 et tangente déplacées.",
+        "fingerprint": "b7b10f71484c",
+        "invariants": "8b039b33fb04",
+        "drawings": "31c1ff0ce3c8"
+      }
     ]
   }
 }
