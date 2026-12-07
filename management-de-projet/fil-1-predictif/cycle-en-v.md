@@ -2,6 +2,7 @@
 titre: Cycle en V : décomposer les exigences, valider en miroir
 niveau: intermediaire
 classe: BAC+1
+filiere: [BUT]
 tags: [industrie, cycle-en-v, validation]
 ordre: 2
 resume: Le cycle en V relie chaque niveau d'exigences à son niveau d'essais : la descente décompose les besoins du client, la remontée prouve qu'ils sont satisfaits. C'est le squelette des projets industriels prédictifs, de la machine spéciale au système embarqué.

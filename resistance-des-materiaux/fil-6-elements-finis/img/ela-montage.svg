@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot, à l'échelle : potence d'atelier vue de côté, poteau tube 150 × 150 × 8 de 3 m encastré au sol, bras IPE 180 de 2 m ; au bout, F = 4 905 N vers le bas et la poussée de l'opérateur H = 245 N (vers l'arrière, −z) ; rosette en delta collée à 500 mm du sol sur la face tendue, opposée au bras ; en encart, la face vue depuis −y, z vers la gauche : jauge a à 0° (axe x du poteau), b à 60°, c à 120°, θ compté de x vers z</title>
+<rect x="1" y="1" width="898" height="518" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="280.0" y="450.0" width="118.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="280.0" y1="450.0" x2="398.0" y2="450.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="330.0" y="90.0" width="18.0" height="360.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="90.0" y="90.0" width="240.0" height="21.6" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="94.0" y1="111.6" x2="94.0" y2="181.6" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="171.6" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<circle cx="94.0" cy="68.0" r="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<line x1="87.0" y1="61.0" x2="101.0" y2="75.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="87.0" y1="75.0" x2="101.0" y2="61.0" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="74.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">H = 245 N (vers l’arrière, −z)</text>
+<line x1="91.0" y1="38.0" x2="329.0" y2="38.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="31.0" font-size="14" fill="#1f2937" text-anchor="middle">2 000 mm</text>
+<line x1="470.0" y1="91.0" x2="470.0" y2="449.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="478.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="start">3 000 mm</text>
+<rect x="348.0" y="382.0" width="6.0" height="16.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<line x1="354.0" y1="390.0" x2="382.0" y2="350.0" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="344.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">rosette</text>
+<line x1="310.0" y1="391.0" x2="310.0" y2="449.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.0" y="425.0" font-size="14" fill="#1f2937" text-anchor="end">500 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="250.0" font-size="14" fill="#2563eb" text-anchor="end">poteau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="268.0" font-size="13" fill="#2563eb" text-anchor="end">150 × 150 × 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="129.6" font-size="14" fill="#2563eb" text-anchor="middle">bras IPE 180</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="150.0" font-size="13" fill="#059669" text-anchor="start">face</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="166.0" font-size="13" fill="#059669" text-anchor="start">tendue</text>
+<line x1="80.0" y1="500.0" x2="80.0" y2="460.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="80.0" y1="500.0" x2="40.0" y2="500.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="466.0" font-size="14" fill="#1f2937" text-anchor="start" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="32.0" y="505.0" font-size="14" fill="#1f2937" text-anchor="end" font-style="italic">y</text>
+<circle cx="100.0" cy="500.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="100.0" cy="500.0" r="1.8" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="505.0" font-size="13" fill="#1f2937" text-anchor="start">z (vers le lecteur)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="505.0" font-size="13" fill="#6b7280" text-anchor="middle">échelle : 1 px = 8,33 mm (même échelle sur x et y)</text>
+<rect x="560.0" y="120.0" width="320.0" height="300.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="144.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">face tendue vue depuis −y</text>
+<circle cx="730.0" cy="290.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<polygon points="719.0,258.0 719.0,206.0 741.0,206.0 741.0,258.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="722.0" y1="252.0" x2="722.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="726.0" y1="252.0" x2="726.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="730.0" y1="252.0" x2="730.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="734.0" y1="252.0" x2="734.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="738.0" y1="252.0" x2="738.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="195.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">a</text>
+<polygon points="696.8,283.5 651.8,257.5 662.8,238.5 707.8,264.5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="693.1" y1="277.9" x2="658.5" y2="257.9" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="695.1" y1="274.5" x2="660.5" y2="254.5" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="697.1" y1="271.0" x2="662.5" y2="251.0" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="699.1" y1="267.5" x2="664.5" y2="247.5" stroke="#7c3aed" stroke-width="1.2"/>
+<line x1="701.1" y1="264.1" x2="666.5" y2="244.1" stroke="#7c3aed" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.4" y="245.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">b</text>
+<polygon points="707.8,315.5 662.8,341.5 651.8,322.5 696.8,296.5" fill="#d1fae5" stroke="#059669" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="701.1" y1="315.9" x2="666.5" y2="335.9" stroke="#059669" stroke-width="1.2"/>
+<line x1="699.1" y1="312.5" x2="664.5" y2="332.5" stroke="#059669" stroke-width="1.2"/>
+<line x1="697.1" y1="309.0" x2="662.5" y2="329.0" stroke="#059669" stroke-width="1.2"/>
+<line x1="695.1" y1="305.5" x2="660.5" y2="325.5" stroke="#059669" stroke-width="1.2"/>
+<line x1="693.1" y1="302.1" x2="658.5" y2="322.1" stroke="#059669" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="643.4" y="345.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">c</text>
+<line x1="840.0" y1="370.0" x2="840.0" y2="320.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="840.0" y1="370.0" x2="790.0" y2="370.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="312.0" font-size="14" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="375.0" font-size="14" fill="#1f2937" text-anchor="end" font-style="italic">z</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="868.0" y="406.0" font-size="12" fill="#6b7280" text-anchor="end">θ de x vers z : a 0°, b 60°, c 120°</text>
+</svg>

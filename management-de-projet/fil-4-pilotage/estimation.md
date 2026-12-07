@@ -2,6 +2,7 @@
 titre: Estimation : chiffrer avant de s'engager
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [transversal, estimation, planning]
 ordre: 2
 resume: Toute estimation d'un projet se trompe dans le même sens — par défaut. Les trois points PERT, l'estimation paramétrique et le Monte Carlo transforment un chiffre unique et optimiste en une plage honnête (P50, P90) sur laquelle on peut s'engager avec une réserve calculée.

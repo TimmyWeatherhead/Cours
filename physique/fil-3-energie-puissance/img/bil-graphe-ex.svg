@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flux de puissance de la broche : 964,6 W sont appelés au réseau ; le variateur perd 28,9 W, il reste 935,7 W ; le moteur perd 93,6 W, il reste 842,1 W ; la transmission perd 42,1 W ; 800 W arrivent à la coupe ; pertes totales 164,6 W, soit 17,1 % de la puissance appelée</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Broche : 964,6 W appelés au réseau, 800 W à la coupe</text>
+<rect x="60.0" y="90.0" width="200.0" height="82.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="60.0" y1="90.0" x2="260.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="60.0" y1="172.0" x2="260.0" y2="172.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M260.0,169.5 A12.5,12.5 0 0 1 272.5,182.0 L272.5,242.0 L278.5,242.0 L271.2,256.0 L264.0,242.0 L270.0,242.0 L270.0,182.0 A10,10 0 0 0 260.0,172.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="271.22825" y="275.991" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">28,9 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="271.22825" y="293.991" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">variateur</text>
+<rect x="260.0" y="90.0" width="210.0" height="79.5" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="260.0" y1="90.0" x2="470.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="260.0" y1="169.5" x2="470.0" y2="169.5" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M470.0,161.6 A18.0,18.0 0 0 1 488.0,179.5 L488.0,239.5 L494.0,239.5 L484.0,253.5 L474.0,239.5 L480.0,239.5 L480.0,179.5 A10,10 0 0 0 470.0,169.5 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="483.978" y="273.5345" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">93,6 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="483.978" y="291.5345" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">moteur</text>
+<rect x="470.0" y="90.0" width="210.0" height="71.6" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="470.0" y1="90.0" x2="680.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="470.0" y1="161.6" x2="680.0" y2="161.6" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M680.0,158.0 A13.6,13.6 0 0 1 693.6,171.6 L693.6,231.6 L699.6,231.6 L691.8,245.6 L684.0,231.6 L690.0,231.6 L690.0,171.6 A10,10 0 0 0 680.0,161.6 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="691.78925" y="265.5785" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">42,1 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="691.78925" y="283.5785" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">transmission</text>
+<rect x="680.0" y="90.0" width="150.0" height="68.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="680.0" y1="90.0" x2="830.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="680.0" y1="158.0" x2="830.0" y2="158.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="830.0,82.0 856.0,124.0 830.0,166.0" fill="#2563eb" fill-opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">réseau : 964,6 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">coupe : 800 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="220" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">η = 0,829</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="244" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">pertes : 164,6 W</text>
+</svg>

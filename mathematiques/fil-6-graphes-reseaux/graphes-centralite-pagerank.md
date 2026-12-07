@@ -2,6 +2,7 @@
 titre: Mesurer l'importance d'un sommet : centralités et PageRank
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, maths expertes, graphes, centralité, intermédiarité, proximité, PageRank, chaîne de Markov]
 ordre: 5
 resume: Quel poste placer au centre, quelle machine protéger en priorité, quelle fiche technique afficher en premier ? Trois mesures de centralité et l'idée du PageRank répondent avec des distances et une matrice.

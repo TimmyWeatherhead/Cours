@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 2, nœud tenu par trois tiges Ø 16 mm, à l'échelle : nœuds 1, 2, 3 articulés au plafond, à 1 m l'un de l'autre, nœud 4 à 1 m sous le nœud 2 ; élément 2 vertical, éléments 1 et 3 inclinés à 45° ; F = 4 905 N vers le bas au nœud 4 ; tiges tendues (bleu) : N1 = N3 = +1 437 N, N2 = +2 873 N ; position déplacée du nœud 4 (tirets, × 1000) : v4 = −0,0681 mm, u4 = 0 par symétrie</title>
+<rect x="1" y="1" width="898" height="518" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="150.0" y="56.0" width="600.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="150.0" y1="70.0" x2="750.0" y2="70.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="188.0,70.0 212.0,70.0 200.0,90.0" fill="#ffffff" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="438.0,70.0 462.0,70.0 450.0,90.0" fill="#ffffff" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="688.0,70.0 712.0,70.0 700.0,90.0" fill="#ffffff" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<line x1="450.0" y1="340.0" x2="200.0" y2="90.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="450.0" y1="340.0" x2="450.0" y2="90.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="450.0" y1="340.0" x2="700.0" y2="90.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="200.0" y1="90.0" x2="450.0" y2="357.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="450.0" y1="90.0" x2="450.0" y2="357.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="700.0" y1="90.0" x2="450.0" y2="357.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="200.0" cy="90.0" r="11" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="200.0" y="94.5" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+<circle cx="450.0" cy="90.0" r="11" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="450.0" y="94.5" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+<circle cx="700.0" cy="90.0" r="11" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="700.0" y="94.5" font-size="13" fill="#1f2937" text-anchor="middle">3</text>
+<circle cx="450.0" cy="340.0" r="11" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="450.0" y="344.5" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+<rect x="314.0" y="204.0" width="22.0" height="22.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="325.0" y="219.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="439.0" y="204.0" width="22.0" height="22.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="450.0" y="219.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">2</text>
+<rect x="564.0" y="204.0" width="22.0" height="22.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="575.0" y="219.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="212.0" y="255.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">N₁ = +1 437 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="255.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">N₃ = +1 437 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="464.0" y="160.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">N₂ = +2 873 N</text>
+<circle cx="450.0" cy="357.0" r="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="450.0" y1="365.0" x2="450.0" y2="427.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="419.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="361.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">v₄ = −0,0681 mm</text>
+<line x1="200.0" y1="104.0" x2="200.0" y2="466.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="450.0" y1="104.0" x2="450.0" y2="466.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="201.0" y1="460.0" x2="449.0" y2="460.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="453.0" font-size="14" fill="#1f2937" text-anchor="middle">1 m</text>
+<line x1="451.0" y1="460.0" x2="699.0" y2="460.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="453.0" font-size="14" fill="#1f2937" text-anchor="middle">1 m</text>
+<line x1="820.0" y1="91.0" x2="820.0" y2="339.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="828.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="start">1 m</text>
+<line x1="464.0" y1="340.0" x2="826.0" y2="340.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="714.0" y1="90.0" x2="826.0" y2="90.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="700.0" y1="104.0" x2="700.0" y2="466.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="500.0" font-size="13" fill="#6b7280" text-anchor="middle">tiges Ø 16 mm ; position déplacée en tirets, déplacement × 1000</text>
+</svg>
