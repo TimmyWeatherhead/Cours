@@ -36542,6 +36542,18 @@
         "invariants": "022cfbc9c993",
         "drawings": "1a7c9636c59a"
       }
+    ],
+    "physique/fil-5-electricite-signaux/electromecanique-moteurs.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : chaîne 0,97 × 0,9 × 0,95 ≈ 0,83 ; stator 3 bobines à 120°, champ 1 500 tr/min, rotor 1 450, g ≈ 3,3 % ; n s = 30 f (750/1 500/3 000 tr/min à 25/50/100 Hz) ; touret 736 → 552 W, 184 W perdus, C = 1,85 N·m ; axe CN 3 426 W, pertes 103/399/146/278 W, 2 500 W à l'outil ; C = 0,6 I, points 1,2/5,4/8,4 N·m, seuil 12 A = 7,2 N·m ; convoyeur 5 889 → 5 300 → 5 035 W, 35 → 663 N·m, 3 316 N à 1,52 m/s ; montage moteur, réducteur 1/20, tambour r = 0,2 m. Étiquettes déplacées (bobines lisibles, à vide, bourrage, r, vitesses).",
+        "fingerprint": "cf1f2cb4920b",
+        "invariants": "e68b45f41f61",
+        "drawings": "8cfde9c302c0"
+      }
     ]
   }
 }
