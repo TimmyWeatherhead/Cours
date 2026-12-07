@@ -38,6 +38,10 @@ def render(agent: AgentProfile, settings: PipelineSettings) -> str:
         f'par `{GENERATOR}` : on change le registre, puis on relance cette commande, jamais ce fichier à la main.',
         '',
     ]
+    if agent.subjects:
+        folders = ', '.join(f'`{subject}`' for subject in agent.subjects)
+        lines += [f'Spécialiste de : {folders}. Tu rédiges les cours de ces dossiers et tu les relis avant '
+                  'la chaîne des agents ; un spécialiste plus précis (un fil) passe avant toi.', '']
     if not agent.active:
         lines += ['> Cet agent n\'est pas encore en service. ' + agent.activation,
                   '> Ne fais ses passes que si on te le demande expressément.', '']
