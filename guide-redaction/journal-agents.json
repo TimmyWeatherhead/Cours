@@ -29422,6 +29422,171 @@
         "invariants": "e6e0ad8f6f17",
         "drawings": "3acd1289e1f6"
       }
+    ],
+    "informatique/python/boucles-python.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : cours de 37 lignes repris en entier pour la classe BAC+1 (BUT GMP), champ classe ajouté ; ligne Programme officiel (BUT GMP 2022, ressource Informatique de 1re année, vocabulaire du programme de seconde, repère fiche F116 du PPN 2010) ; ligne de fil rouge avec lien vers algorithmique-boucles (Seconde, non modifié) et poo ; définitions en gras avant usage (boucle, tour, corps, boucle bornée/non bornée, variable de boucle, affectation, accumulateur, boucle infinie) ; tableau range, tableau d'état du while (128 en 7 tours) ; exemple travaillé d'atelier (temps d'usinage, 200 s, 40 s) ; 3 pièges ; 3 exercices corrigés, chacun avec Solution, démonstration (Données, On cherche, Raisonnement, étapes, Conclusion), bloc :::: calcul aux niveaux [1] à [4] et vérification python run ; exercice 1 d'origine conservé (somme 1 à 10 = 55). Aucune instruction adressée à un agent dans le cours d'origine.",
+        "fingerprint": "d13301e116f7",
+        "invariants": "63e976204993"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs python run exécutés (check_python, 0 erreur) et chaque valeur du texte refaite par assertions : range(5) donne 0 à 4 ; while n < 100 donne 128 en 7 tours, n <= 128 donne 256 en 8 tours ; totaux 42, 80, 125, 165, 200 et moyenne 40 s ; somme 1 à 10 = 55 (sommes partielles 1 à 55), range(1, 10) donne 45 ; stock 115 après 11 h, 80 après 12 h, 400/35 = 80/7 ≈ 11,43 ; à 40 vis/h, 100 après 10 h et 60 après 11 h, while stock > 100 s'arrête à 10 h. Corrigé : piège n°3 affirmait qu'une ligne non décalée sous for sort de la boucle (faux : IndentationError), remplacé par le cas du print décalé ; trois étapes [2] des blocs calcul renvoyaient à une étape cachée (11,43, « donc 5 fois 11 », « total et moyenne ») et se lisent maintenant seules. Pas de dessin dans ce cours.",
+        "fingerprint": "64b0bdb5f1c8",
+        "invariants": "e082ced51aaa"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève (BAC+1, débutant en Python) : notions vérifiées au niveau de la classe (puissances de 2, inéquation du premier degré, moyenne, commutativité et associativité de l'addition : rien hors programme, pas de break ni de compréhension de liste) ; ajouté la définition de la liste avant son premier usage et une phrase sur len, utilisée dans l'exemple sans être expliquée ; « tour CN » écrit en entier (tour à commande numérique) ; chaque niveau de détail des blocs calcul relu seul ; liens relatifs vérifiés (algorithmique-boucles, dichotomie, moindres-carres en mathématiques/fil-5, poo.md) ; vocabulaire du lycée (boucle bornée, non bornée, affectation) employé partout. Reste à confirmer par un humain : le code de la ressource Informatique du BUT GMP 2022 (le guide indique R2.12, qui semble être Langues dans l'annexe 2022), d'où la ressource citée sans code.",
+        "fingerprint": "d77e97a0ada4",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel confrontée au registre : BUT GMP 2022 (but-gmp-2022, en vigueur, annexe 10 présente sur le site du ministère), programme de seconde (seconde-2026, arrêté MENE2602914A, applicable rentrée 2026, lien du registre précisé vers la page du texte), PPN DUT GMP 2010 (dut-gmp-2010, remplacé, cité comme repère après le BUT). Code de la ressource Informatique non confirmé dans l'annexe 10 de 2022 (R2.12 est le code de 2021) : le cours la cite sans code, à garder ainsi ; noté au registre. Intitulé F116 non relu dans le PDF de 2010 (illisible par l'outil). Seul lien externe : documentation Python, pas un texte officiel. Cours non modifié.",
+        "fingerprint": "d77e97a0ada4",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : rapport humanizer.py à 0 remarque ; relecture manuelle du cours entier. Retiré la tournure emphatique « c'est le symbole >= qui traduit exactement » (interprétation de l'exercice 3), remplacée par une phrase simple et la raison ; conditionnel passé alourdi de l'exercice 3 (« Écrire ... aurait arrêté ») reformulé. Gardé : « Ce n'est pas une équation » (mise en garde utile, pas une antithèse de style), la phrase d'entrée des exercices (imposée par format-rules), « La règle tient en trois temps » (vraie règle en trois étapes). Aucune instruction adressée à un agent dans le cours. Invariants inchangés (0baa6e2b1bc8).",
+        "fingerprint": "4aa03dfa924a",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : 0 phrase de plus de 30 mots au rapport ; coupé trois phrases à rallonge (définition de la liste sortie de la phrase sur for, piège n°3 sur le print décalé, étape 1 de la démonstration de l’exercice 1). Ajouté une transition avant le tableau du choix de la boucle, qui arrivait sans phrase d’entrée après la règle de l’accumulateur. Piège n°3 rendu concret (on voit défiler 5 totaux). Paragraphes relus : pas de série de phrases de même longueur. Une première coupe avait inversé l’ordre de deux formules (i, s) : repérée par l’empreinte, rétablie. Invariants inchangés (0baa6e2b1bc8).",
+        "fingerprint": "22f2b04f7d61",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : cours relu en entier comme un professeur le dirait en classe de BAC+1. Précisé pourquoi l’affectation n’est pas une équation (Python calcule la partie droite, puis range le résultat dans la variable de gauche) ; phrase sur len coupée en deux, avec un « donc » qui dit le lien ; piège n°2 : « On vérifie que » devenu « Il faut donc que », plus naturel à l’oral. Fidélité : en-tête, titres, formules, nombres, code, liens et étiquettes identiques ; un ajout de `total` en code changeait l’empreinte, remplacé par des mots. Invariants identiques à ceux du prof et des sources (0baa6e2b1bc8), humanizer.py à 0 remarque, lisibilité 90.",
+        "fingerprint": "2bea6cad4924",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french.py à 0 remarque. Corrigé : « le programme marche » (familier, Robert) devenu « fonctionne » ; « même souci » (sens affaibli, familier) devenu « même erreur » ; « pour toujours » devenu « indéfiniment » (registre soutenu) ; « on recommande des vis » (ambigu, calque de « recommend ») devenu « on passe commande de vis » ; « soustraire 500 aux deux membres » devenu « des deux membres » (construction soustraire qqch. de qqch., TLFi). Vérifiés et gardés : accumulateur, itération, indentées, réapprovisionnement (TLFi, Larousse). Aucune instruction adressée à un agent dans le cours. Invariants inchangés (0baa6e2b1bc8).",
+        "fingerprint": "8fa2f277bac0",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? » et dans les guillemets « » relues une à une (code et formules exclus), aucun guillemet droit dans le texte, capitales accentuées (À retenir, Écrire, Étape, Énoncé) correctes, points de suspension en « … », pas de mot à ligature œ. Graphies vérifiées : deux-points, par-dessus, avant-dernier (TLFi) ; « n° 4 » espacé dans la ligne Programme officiel ; « Piège n°2 » et « Piège n°3 » imposés par format-rules (titres des pièges), non relus. Corrigé : virgule superflue avant « et » dans la question de l'exemple travaillé. Sigles : BUT, GMP, BO, DUT, PPN, BAC sont au registre des sigles connus (acronym.known, cadre du site) ; GMP est écrit en entier dans la ligne Programme officiel ; aucun autre sigle dans le texte (tour CN déjà écrit en entier par le prof). Invariants inchangés (0baa6e2b1bc8).",
+        "fingerprint": "1153deea2a3f",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : cours relu en entier pour un élève de BAC+1 débutant en Python, rien à reprendre dans le texte du cours (définitions avant usage, phrases courtes, lisibilité 91). Texte facile à lire ajouté en 6 blocs « ::: facile », à la fin des sections Répéter le même geste, Deux boucles, deux situations, boucle bornée for et range, boucle non bornée while, Cumuler dans une boucle et de l'exemple travaillé : phrases de 15 mots au plus, une idée par phrase, nombres en chiffres, voix active, sans italique, sans point-virgule, vocabulaire du cours gardé (boucle, tour, accumulateur) ; contrôlés au profil accessible par check_format.py, 0 remarque. Texte écrit par une IA, sans le logo FALC : à faire relire par des lecteurs concernés. Fidélité : formules, nombres, code, liens, titres et étiquettes identiques, invariants 0baa6e2b1bc8 (humanizer.py, blocs facile hors invariants).",
+        "fingerprint": "7140a2f6daf2",
+        "invariants": "0baa6e2b1bc8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche rendue par tools/check_figures.py --sheet, 0 dessin. Le cours (dossier informatique, hors de figures.folders) n'a ni SVG ni image ; ses seuls supports visuels sont des tableaux (range, tableaux d'état, choix de boucle, antisèche), relus et conformes aux calculs (2^7 = 128 en 7 tours, total 200 s et moyenne 40 s, somme 55, stock 80 vis après 12 h et 60 vis après 11 h à 40 vis/h). Rien à corriger.",
+        "fingerprint": "7140a2f6daf2",
+        "invariants": "0baa6e2b1bc8",
+        "drawings": "7140a2f6daf2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : chaque valeur refaite à la main et par les blocs python run exécutés par check_format (range(5) : 0 à 4 ; 2^6 = 64 < 100 et 2^7 = 128, 7 tours ; n <= 128 : 2^8 = 256, 8 tours ; sommes partielles 42, 80, 125, 165, 200, moyenne 200/5 = 40 s ; somme 1 à 10 = 55, range(1, 10) = 45 ; 500 − 35 × 11 = 115, 500 − 35 × 12 = 80, 400/35 = 80/7 ≈ 11,43 ; 500 − 40 × 10 = 100, 500 − 40 × 11 = 60). Corrigé : l'exemple travaillé écrit d'abord T = t1 + … + t5 et t̄ = T/n avant l'application numérique ; puce Méthode de l'exercice 3 fausse (« tant que S_k ≥ 100 ») devenue « tant que S_{k−1} ≥ 100 », le test portant sur le stock avant le tour ; étape 4 de l'exercice 3 (40 vis/h) résolue en littéral dans un bloc calcul (500 − 40k < 100, −40k < −400, k > 10, k = 11) au lieu de deux essais ; tableau range : « strictement inférieur à b (pas p > 0) ». Unités (s, vis) et arrondi 11,43 vérifiés ; pas de dessin.",
+        "fingerprint": "e674d18b6dc4",
+        "invariants": "defd6e0e83a5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les trois démonstrations relues (type nommé : démonstration directe, conforme à la page Acadomia ; Données, On cherche, étapes, Conclusion qui répond aux deux questions avec l'unité). Exercice 1 : commutativité et associativité de l'addition citées, 5 paires de somme 11, rien à reprendre. Exercice 2 : n = 2^k justifié (suite géométrique de premier terme 1 et de raison 2) ; ajouté une étape [4] qui justifie que la boucle ne s'arrête pas avant le 7e tour (raison 2 > 1, suite croissante, donc 2^k < 100 pour k ≤ 6) ; étape 3 (n <= 128) : la condition est vraie pour k = 0 à 7 par croissance, d'où 8 tours. Exercice 3 : ajouté le lien entre la boucle et l'inéquation (le stock diminue, la boucle s'arrête au premier entier k tel que S < 100) ; le passage de k > 400/35 à k = 12 s'appuyait sur la valeur approchée 11,43, ajouté l'encadrement exact 7 × 11 = 77 < 80 < 84 = 7 × 12, donc 11 < 80/7 < 12. Connecteurs (or, donc, alors) relus. Formule de cours à relier : la somme 1 + … + n, page sommes-usuelles de demonstrations-mathematiques.com repérée pour la passe 3.",
+        "fingerprint": "5a3970bd7398",
+        "invariants": "398eeed98398"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : chaque calcul refait par un autre chemin. Exemple travaillé : 5 × 40 = 200, et somme des écarts à la moyenne (+2, −2, +5, 0, −5) nulle, ajoutée en étape [4] du bloc calcul (avant l'étape [1], qui reste la dernière). Exercice 1 : formule n(n + 1)/2 = 10 × 11 / 2 = 55 (et 9 × 10 / 2 = 45 pour le piège range(1, 10)), ajoutée en contrôle dans la démonstration avec le lien vers sa démonstration (demonstrations-mathematiques.com, sommes usuelles) et dans le bloc python run. Exercice 2 : ordre de grandeur, 100 entre 2^6 = 64 et 2^7 = 128, donc 7 tours. Exercice 3 : il faut retirer plus de 500 − 100 = 400 vis, or 35 × 11 = 385 < 400 < 420 = 35 × 12, ajouté avec l'homogénéité (vis/h × h = vis) ; à 40 vis/h, 40 × 10 = 400 exactement, d'où l'inégalité stricte et 11 h. Relecture de correcteur : piège n°3 (35 au lieu de 200) et « while stock > 100 s'arrête une heure trop tôt » à 40 vis/h confirmés ; check_format à 0 erreur, blocs Python exécutés.",
+        "fingerprint": "6599ebd454d1",
+        "invariants": "66d5b51e8f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (temps du lot, somme 1 à 10, tours du while, seuil de stock) passent tools/check_python.py (isolés, deux graines, avertissements = erreurs) et check_format.py sans erreur ni avertissement ; aucun import, seulement des fonctions intégrées (range, len, round, print), donc rien qui manque dans Pyodide ; pas d'appel interdit, sortie courte, identique d'une exécution à l'autre ; boucles while toutes finies (n double, stock baisse de 35 ou 40). Rien à corriger.",
+        "fingerprint": "6599ebd454d1",
+        "invariants": "66d5b51e8f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux tableaux d'état et aux démonstrations. Exemple : total 200 s (tableau 42, 80, 125, 165, 200) et moyenne 40.0 s = 200/5 = 40 s. Exercice 1 : 55 par la boucle, par les 5 paires de 11 et par n(n+1)/2 ; 45 avec range(1, 10). Exercice 2 : 7 tours, n = 128 ; 8 tours, n = 256 avec n <= 128. Exercice 3 : 12 h et 80 vis à 35 vis/h, 11 h et 60 vis à 40 vis/h, 400/35 arrondi à 11.43 comme le 11,43 du calcul. Piège n°3 (35 au lieu de 200) refait à la main. Unités (s, vis, vis/h, h) présentes. Rien à corriger.",
+        "fingerprint": "6599ebd454d1",
+        "invariants": "66d5b51e8f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms passés en anglais et rendus cohérents entre énoncés et vérifications (temps -> times, heures -> hours comme dans le bloc run, liste -> values dans l'antisèche, wrong -> wrong_total, rate -> screws_per_hour) ; moyenne calculée sur sa propre ligne (mean), avec une phrase sur le 40.0 affiché par / ; valeurs magiques nommées (LAST = 10 et range(1, LAST + 1), pair_count et pair_sum pour les 5 paires de 11 de la démonstration, INITIAL_STOCK, REORDER_LEVEL, RATES, screws_to_remove = 400) ; ligne print de plus de 79 caractères coupée (PEP 8). Cas limites : les while finissent (n double à partir de 1, débit > 0 commenté), aucune division par zéro (len(times) = 5, RATES[0] = 35), pas de racine, pas de numpy. Blocs modifiés repassés dans check_python.py et check_format.py : 0 erreur, sorties inchangées.",
+        "fingerprint": "a96ab90a2ec3",
+        "invariants": "e7ff4adf56c3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe finale après l'ajout de trois liens internes (suite géométrique, moyenne, gestion des stocks) ; code inchangé. Exécution : les 4 blocs python run passent check_code via check_format (isolés, deux exécutions identiques, avertissements traités comme erreurs), sans aucun constat. Concordance : 200 s et 40.0 s (le texte cite 40.0) ; 55/55/55 et 45 ; 7 tours avec n = 128 et 8 tours avec n = 256 ; 12 h et 80 vis, 11 h et 60 vis, 400/35 = 11.43 ; tout concorde avec le texte et les démonstrations. Lecture : noms clairs, constantes nommées, arrêt garanti (débit > 0), pas de numpy. Les 3 liens ajoutés pointent vers des fichiers existants. Aucune correction. check_format : 0 erreur.",
+        "fingerprint": "d0dbce1fb1a6",
+        "invariants": "1000da9e1e56"
+      }
     ]
   }
 }
