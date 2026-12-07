@@ -4,7 +4,7 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, exponentielle, logarithme, refroidissement, demi-vie, croissance continue]
-ordre: 5
+ordre: 6
 resume: Quand le temps devient continu, la suite géométrique qⁿ devient eᵏᵗ, la seule fonction égale à sa propre dérivée. Le logarithme fait le chemin inverse : il retrouve le temps qu'il faut pour refroidir, fuir ou doubler.
 ---
 
