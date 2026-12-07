@@ -2,7 +2,7 @@
 titre: Formule de Taylor : remplacer une fonction par un polynôme
 niveau: avance
 classe: BAC+1
-filiere: [BUT]
+filiere: [BUT, prépa, licence]
 tags: [but-gmp, F111, Taylor, développement limité, approximation, reste de Lagrange, FAO]
 ordre: 8
 resume: Un polynôme qui a la même valeur, la même pente, la même courbure… qu'une fonction en un point la copie autour de ce point. La formule de Taylor le construit et le reste de Lagrange dit de combien il se trompe. Application : la tolérance de corde d'un parcours d'outil en FAO.
@@ -10,7 +10,7 @@ resume: Un polynôme qui a la même valeur, la même pente, la même courbure…
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Fiche PPN : F111 (S1), approfondissement** · **Vient de** : [dérivées et différentielles (F111)](derivees-differentielles.md), [suites et limites](suites-limites.md), [exponentielle et logarithme](exponentielle-logarithme.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md), [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), [équations différentielles](equations-differentielles.md), [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4), [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication) ; repère : fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication) ; repère : fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitre « Analyse asymptotique » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
 # Ce que la notion représente
 

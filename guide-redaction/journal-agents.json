@@ -6607,6 +6607,106 @@
         "fingerprint": "01cb1c05ee8b",
         "invariants": "a6b463dd02d0",
         "drawings": "bc005ee1916a"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b",
+        "drawings": "077588fcae49"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "fd2a1d7aa10d",
+        "invariants": "ef87c03fec8b"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -7022,6 +7122,106 @@
         "fingerprint": "6d28c53ca709",
         "invariants": "35760dbc1f62",
         "drawings": "8e42fc1485bd"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20",
+        "drawings": "119217527196"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "96be98e38059",
+        "invariants": "d15d84c2dd20"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
@@ -7473,6 +7673,106 @@
         "fingerprint": "82cc5305ca37",
         "invariants": "a179eaa12f54",
         "drawings": "dd93e7c6b4a3"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142",
+        "drawings": "bfefa9068892"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a3e5101ee4c7",
+        "invariants": "e65b950f4142"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -7888,6 +8188,106 @@
         "fingerprint": "febd072d389a",
         "invariants": "8c5c1f3464fe",
         "drawings": "598fe62a469b"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194",
+        "drawings": "b636e48e6d60"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "5dbd84406f52",
+        "invariants": "02e1b77c3194"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -8303,6 +8703,106 @@
         "fingerprint": "28828b79f58a",
         "invariants": "a00a7a6fb84c",
         "drawings": "be20889a40a0"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1",
+        "drawings": "a6cc0ad4808f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "a5062a6a979e",
+        "invariants": "dfa742c8f8b1"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md": [
@@ -8660,6 +9160,106 @@
         "fingerprint": "04b601c7ee80",
         "invariants": "c9e0265fe073",
         "drawings": "a4bbc2c243a9"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne « Programme officiel » : cours commun BUT, prépa et licence ; chapitre du programme de CPGE et bloc BC06 de la licence vérifiés sur les textes ; contenu du cours inchangé.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programmes de CPGE (BO spécial n° 1 du 11-2-2021 ; BO n° 31 du 26-8-2021) et fiche RNCP40113 : textes du registre en vigueur, chapitres cités relus sur les annexes officielles.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8",
+        "drawings": "78d1c6cb5426"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
+        "fingerprint": "d7fffb037e00",
+        "invariants": "628094729ee8"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [

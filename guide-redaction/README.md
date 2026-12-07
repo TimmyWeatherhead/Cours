@@ -296,6 +296,7 @@ Pour tous les cours :
 | `filiere-programme` | un cours commun à plusieurs filières cite, dans sa ligne `> **Programme officiel**`, un programme de **chacune** de ses filières ; il apparaît dans la page de progression de chaque filière, sans copie |
 | `filiere-absente` | le champ `filiere` est obligatoire dans les dossiers de `tracks.required_folders` |
 | `filiere-registre` | chaque programme d'une filière est une citation exacte du registre des sources officielles |
+| `filiere-progression` | la partie « # Les cours par filière » de chaque page de `tracks.progression.pages` (maths : `mathematiques/parcours/progression-filieres.md`) est à jour : la régénérer par `python3 tools/track_progression.py` après tout changement de filière |
 
 Un bloc `::: demonstration` est toujours refermé par `:::`.
 

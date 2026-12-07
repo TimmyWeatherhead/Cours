@@ -1401,6 +1401,23 @@
           "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
         ]
       }
-    ]
+    ],
+    "progression": {
+      "$comment": "Pages de progression par filière : la partie « section » de chaque page est générée par « python3 tools/track_progression.py » à partir du champ « filiere » des cours de ses dossiers ; le vérificateur la refuse si elle n'est plus à jour (code filiere-progression). Le reste de la page s'écrit à la main.",
+      "section": "# Les cours par filière",
+      "columns": [
+        "Classe",
+        "Cours",
+        "Aussi en"
+      ],
+      "pages": [
+        {
+          "page": "mathematiques/parcours/progression-filieres.md",
+          "folders": [
+            "mathematiques"
+          ]
+        }
+      ]
+    }
   }
 }
