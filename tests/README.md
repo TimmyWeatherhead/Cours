@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1602 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1627 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 252 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
+| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 257 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
 | Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
 | Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
 | Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
@@ -17,10 +17,11 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
+| Cours | texte adapté au niveau de lecture `tests/test_level_text.py` | 7 | même commande | `check-format.yml` |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 1136 dans 168 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
+| site-cours | tests unitaires et de composants (Vitest) | 1149 dans 171 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
 | site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
 | site-cours | affichage sur chaque écran `tools/check-screens.ts` | toutes les pages, aux 6 tailles de `tools/screens.json` (360 à 1920 px), au chargement, après rechargement et en changeant la taille de la fenêtre sans recharger : en-tête, menu et contenu bien placés, rien ne dépasse le bord de l'écran | `npm run screens -- http://localhost:4173/` (après `npm run build-only` et `npx vite preview`) | `ci.yml`, à chaque PR et push |
 | site-cours | réglages et secrets `tools/check-config.ts` | chaque fichier de `config/` validé, aucun jeton ni clé dans le dépôt | `npm run check:config` | `ci.yml` et le crochet de commit (dans `npm run check`) |
@@ -527,6 +528,30 @@ Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) 
 | Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours. | `facile-phrase` |
 | Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ». | `facile-bloc` |
 
+### Texte adapté au niveau de lecture : blocs « ::: niveau » dans tous les cours (5)
+
+| Test | Code vérifié |
+|---|---|
+| Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien. | — |
+| Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul ». | `niveau-seul` |
+| Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe ». | `niveau-classe` |
+| Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours ». | `niveau-cours` |
+| Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc ». | `niveau-bloc` |
+
+### Texte adapté au niveau de lecture : domaine (`tests/test_level_text.py`) (7)
+
+Tests unitaires du paquet `tools/level_text/` (conception par le domaine) : passages lus dans des lignes écrites dans le test, échelle de classes fabriquée.
+
+| Test |
+|---|
+| Niveau de lecture : un passage écrit pour la 3e et pour la terminale, dans un cours de terminale, rien à signaler. |
+| Niveau de lecture : deux blocs séparés par du texte sont deux passages (chacun seul : erreur « niveau-seul »). |
+| Niveau de lecture : classe absente de l'échelle de index.md (« niveau-classe »). |
+| Niveau de lecture : variantes d'un passage rangées de la plus jeune classe à la plus avancée (« niveau-ordre »). |
+| Niveau de lecture : un lecteur de la classe du cours doit avoir une variante écrite pour sa classe ou avant (« niveau-cours »). |
+| Niveau de lecture : bloc « ::: niveau » jamais refermé (« niveau-bloc »). |
+| Niveau de lecture : la classe s'écrit comme on veut (« bac+1 » = « BAC+1 »). |
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -545,6 +570,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **blocs Python** (`tools/check_python.py`, tous les cours) : chaque bloc ```python run compile (avertissements refusés), n'importe que des modules de `python_check.allowed_modules`, n'appelle ni input, open, eval… ; s'exécute sans erreur en moins de `timeout_seconds`, affiche quelque chose et au plus `max_output_lines` lignes, la même sortie deux fois (graine fixée) ; avertissements : nombre non arrondi, aucune valeur de la conclusion retrouvée ;
 - **humaniseur** (dossiers humanisés, `humanizer.folders`) : aucun tic d'IA de la langue du cours (`tic-ia`) ; mots surveillés au plus N fois par cours (`tic-ia-frequent`, avertissement) ; phrase de 30 mots au plus (`phrase-longue`) ; pas de paragraphe aux phrases de même longueur (`rythme`, avertissement) ; 3 passes du humaniseur après celles du prof ; chaque passe garde l'empreinte des invariants (`sens-modifie`) ;
 - **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; page de progression par filière à jour (`filiere-progression`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
+- **texte adapté au niveau de lecture** (tous les cours, section `level_text`) : blocs « ::: niveau <classe> » refermés (`niveau-bloc`), classe de l'échelle `classes` (`niveau-classe`), variantes d'un passage rangées de la plus jeune classe à la plus avancée (`niveau-ordre`), au moins deux (`niveau-seul`), une pour la classe du cours ou avant (`niveau-cours`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées ;
 - **agent schémas** (dossiers `figures.folders` : mathématiques, statistiques comprises, et physique) : aucune étiquette hors du cadre, largeur mesurée caractère par caractère sur la police Arial (`schema-hors-cadre`) ; pas de coquille dans le titre ou une étiquette : vocabulaire du guide, virgule décimale, usage du français (`schema-coquille`) ; étiquettes qui se recouvrent (`schema-chevauchement`, avertissement) ; valeur décimale annoncée par le texte de l'image et absente du dessin (`schema-valeur`, avertissement) ; une passe de l'agent sur chaque cours à dessins, enregistrée avec l'empreinte du cours ET de ses dessins (`agents`).
 
@@ -2579,6 +2605,52 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - opens the explanation of the term touched and closes the others
 - leaves the explanation open when the reader touches inside it, to follow the source link
 - gives each counted notion with the definition shown in the text
+
+</details>
+
+### `src/reading/domain/__tests__/levelText.spec.ts` (5)
+
+**Vérifie** : Le choix de la variante d'un passage écrit pour plusieurs classes (« ::: niveau »), selon la classe du lecteur.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- shows the variant written for the reader year when there is one
+- shows the latest variant written for a year up to the reader one
+- shows the easiest variant to a reader younger than every variant
+- never shows a variant written for an unknown year while another fits
+- shows the first variant when no year is known
+
+</details>
+
+### `src/reading/ui/__tests__/levelText.spec.ts` (4)
+
+**Vérifie** : Le texte de la page qui change dès que le lecteur choisit sa classe : une variante par passage, les passages adaptés marqués.
+
+**Simule** : un article construit dans **jsdom**.
+
+<details><summary>Les tests</summary>
+
+- shows one variant of each passage, the one of the reader year
+- changes the text as soon as the reader picks another year
+- marks the passages that have several variants
+- leaves a page without variants untouched
+
+</details>
+
+### `src/catalog/infrastructure/build/__tests__/markdownItLevelText.spec.ts` (4)
+
+**Vérifie** : Les blocs « ::: niveau <classe> » rendus en divisions qui nomment leur classe.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- turns a ::: niveau block into a division that names its year
+- keeps the variants of a passage next to each other
+- escapes the year written in the course
+- renders the formulas written inside a variant
 
 </details>
 

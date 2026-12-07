@@ -1917,6 +1917,33 @@ class TestEasyRead(BaseTest):
         """Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc »."""
         self.assertOnly(self.chapter('::: facile\nOn coupe l\'aire en bandes fines.\n'), 'facile-bloc')
 
+class TestLevelText(BaseTest):
+    """Text adapted to the reading level (« ::: niveau <classe> »), in every course."""
+
+    def chapter(self, block: str) -> cf.Report:
+        return self.check(self.replace_in_model("On découpe l'aire en rectangles fins.", "On découpe l'aire en rectangles fins.\n\n" + block))
+
+    def test_passage_for_two_years(self):
+        """Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien."""
+        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe l\'aire en bandes.\n:::\n\n::: niveau BAC+1\nOn subdivise l\'intervalle.\n:::\n'))
+
+    def test_passage_for_one_year(self):
+        """Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul »."""
+        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe l\'aire en bandes.\n:::\n'), 'niveau-seul')
+
+    def test_unknown_year(self):
+        """Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe »."""
+        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe.\n:::\n\n::: niveau BTS\nOn subdivise.\n:::\n'), 'niveau-classe')
+
+    def test_no_variant_for_the_course_year(self):
+        """Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours »."""
+        self.assertOnly(self.chapter('::: niveau BAC+2\nOn coupe.\n:::\n\n::: niveau BAC+3\nOn subdivise.\n:::\n'), 'niveau-cours')
+
+    def test_unclosed_block(self):
+        """Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc »."""
+        self.assertReports(self.chapter('::: niveau 3ème\nOn coupe.\n'), 'niveau-bloc')
+
+
 class TestReport(BaseTest):
     def test_json_and_github_summary(self):
         """JSON et résumé GitHub."""
