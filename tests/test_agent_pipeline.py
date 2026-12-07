@@ -187,5 +187,18 @@ class TestRepository(unittest.TestCase):
         self.assertTrue(long.startswith('feat: '))
 
 
+class TestWorkflow(unittest.TestCase):
+    def test_workflow_files_ignored_and_never_named_in_git_add(self):
+        """les fichiers que le workflow écrit sont ignorés par git, et « git add » ne les nomme jamais (git refuse un fichier ignoré nommé)."""
+        root = Path(__file__).resolve().parent.parent
+        ignored = (root / '.gitignore').read_text(encoding='utf-8').split()
+        written = ['commit-message.txt', 'agents.patch']
+        self.assertTrue(set(written) <= set(ignored))
+        workflow = (root / '.github/workflows/agents-new-course.yml').read_text(encoding='utf-8')
+        for line in workflow.splitlines():
+            if 'git add' in line:
+                self.assertFalse(any(name in line for name in written), line.strip())
+
+
 if __name__ == '__main__':
     unittest.main()

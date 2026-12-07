@@ -79,7 +79,7 @@ jobs:
           python3 -m unittest discover -s tests
           python3 tools/check_format.py .
           python3 tools/agent_pipeline.py commit-message "$BASE" > commit-message.txt
-          git add --all -- . ':!commit-message.txt'
+          git add --all
           git diff --cached --binary > agents.patch
       - name: Keep the result for the next job
         if: steps.chain.outputs.todo == 'true'
