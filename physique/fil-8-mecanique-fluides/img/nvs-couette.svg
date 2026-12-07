@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Écoulement de Couette entre deux plaques : la plaque du bas est fixe, celle du haut glisse à la vitesse U ; le fluide colle aux deux parois, sa vitesse varie en ligne droite de 0 à U sur l'épaisseur h ; la contrainte de cisaillement τ = μ du/dy = μ U / h est la même partout ; pour une huile de viscosité 0,040 Pa·s, un film de 0,1 mm et 1 m/s, τ = 400 Pa</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="80" y="100" width="440" height="200" fill="#fde68a" fill-opacity="0.5"/>
+<rect x="80" y="300" width="440" height="10" fill="url(#hatch)" opacity="0.7"/>
+<line x1="80.0" y1="300.0" x2="520.0" y2="300.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="80" y="76" width="440" height="24" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="430.0" y1="60.0" x2="510.0" y2="60.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="66" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">U</text>
+<line x1="200.0" y1="300.0" x2="200.0" y2="100.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="200.0" y1="275.0" x2="225.0" y2="275.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="250.0" x2="250.0" y2="250.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="225.0" x2="275.0" y2="225.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="200.0" x2="300.0" y2="200.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="175.0" x2="325.0" y2="175.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="150.0" x2="350.0" y2="150.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="125.0" x2="375.0" y2="125.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="100.0" x2="400.0" y2="100.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ab)"/>
+<line x1="200.0" y1="300.0" x2="400.0" y2="100.0" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="106" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">u = U</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="192" y="294" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">u = 0</text>
+<line x1="560.0" y1="100.0" x2="560.0" y2="300.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570" y="205.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="336" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">paroi fixe</text>
+<rect x="620" y="90" width="270" height="210" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="124" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">u(y) = U y / h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="164" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">τ = μ du/dy = μ U / h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="204" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 0,040 Pa·s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="228" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">h = 0,1 mm, U = 1 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="264" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">τ = 400 Pa</text>
+</svg>

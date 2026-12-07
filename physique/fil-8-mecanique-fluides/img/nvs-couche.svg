@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Couche limite sur une plaque plane : loin de la plaque, le fluide garde sa vitesse U ; près de la paroi, il est freiné dans une couche mince dont l'épaisseur croît avec la distance x au bord d'attaque, δ = 5 x / √Re_x en régime laminaire ; vers Re_x = 5 × 10⁵, la couche limite devient turbulente et s'épaissit plus vite ; pour de l'eau à 1 m/s, à 0,2 m du bord, Re_x = 2 × 10⁵ et δ = 2,24 mm</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="80" y="300" width="740" height="16" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<line x1="20.0" y1="90.0" x2="70.0" y2="90.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="20.0" y1="116.0" x2="70.0" y2="116.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="20.0" y1="142.0" x2="70.0" y2="142.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="20.0" y1="168.0" x2="70.0" y2="168.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="20.0" y1="194.0" x2="70.0" y2="194.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="20" y="80" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">U</text>
+<path d="M80.0,300.0 L85.0,292.5 L90.0,289.4 L95.0,287.1 L100.0,285.1 L105.0,283.3 L110.0,281.7 L115.0,280.3 L120.0,278.9 L125.0,277.6 L130.0,276.4 L135.0,275.3 L140.0,274.2 L145.0,273.1 L150.0,272.1 L155.0,271.1 L160.0,270.2 L165.0,269.2 L170.0,268.3 L175.0,267.5 L180.0,266.6 L185.0,265.8 L190.0,265.0 L195.0,264.2 L200.0,263.4 L205.0,262.7 L210.0,262.0 L215.0,261.2 L220.0,260.5 L225.0,259.8 L230.0,259.1 L235.0,258.5 L240.0,257.8 L245.0,257.1 L250.0,256.5 L255.0,255.9 L260.0,255.2 L265.0,254.6 L270.0,254.0 L275.0,253.4 L280.0,252.8 L285.0,252.2 L290.0,251.6 L295.0,251.1 L300.0,250.5 L305.0,249.9 L310.0,249.4 L315.0,248.8 L320.0,248.3 L325.0,247.8 L330.0,247.2 L335.0,246.7 L340.0,246.2 L345.0,245.7 L350.0,245.2 L355.0,244.7 L360.0,244.2 L365.0,243.7 L370.0,243.2 L375.0,242.7 L380.0,242.2 L385.0,241.7 L390.0,241.2 L395.0,240.8 L400.0,240.3 L405.0,239.8 L410.0,239.4 L415.0,238.9 L420.0,238.5 L425.0,238.0 L430.0,237.6 L435.0,237.1 L440.0,236.7 L445.0,236.2 L450.0,235.8 L455.0,235.4 L460.0,234.9 L465.0,234.5 L470.0,234.1 L475.0,233.7 L480.0,233.3 L485.0,232.8 L490.0,232.4 L495.0,232.0 L500.0,231.6 L505.0,231.2 L510.0,230.8 L515.0,230.4 L520.0,230.0 L520.0,230.0 L530.0,227.4 L540.0,224.8 L550.0,222.2 L560.0,219.6 L570.0,217.0 L580.0,214.4 L590.0,211.8 L600.0,209.2 L610.0,206.6 L620.0,204.0 L630.0,201.4 L640.0,198.8 L650.0,196.2 L660.0,193.6 L670.0,191.0 L680.0,188.4 L690.0,185.8 L700.0,183.2 L710.0,180.6 L720.0,178.0 L730.0,175.4 L740.0,172.8 L750.0,170.2 L760.0,167.6 L770.0,165.0 L780.0,162.4 L790.0,159.8 L800.0,157.2 L810.0,154.6 L820.0,152.0" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-dasharray="8 5"/>
+<rect x="519" y="150" width="2" height="150" fill="#6b7280"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="140" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">transition, Re_x ≈ 5 × 10⁵</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="220" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">laminaire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="140" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">turbulente</text>
+<line x1="240.0" y1="293.0" x2="254.1" y2="293.0" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="285.9" x2="265.6" y2="285.9" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="278.9" x2="274.5" y2="278.9" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="271.9" x2="280.9" y2="271.9" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="264.8" x2="284.7" y2="264.8" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="257.8" x2="286.0" y2="257.8" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="240.0" y1="300.0" x2="240.0" y2="257.8" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="420.0" y1="289.7" x2="434.1" y2="289.7" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="279.5" x2="445.6" y2="279.5" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="269.2" x2="454.5" y2="269.2" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="259.0" x2="460.9" y2="259.0" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="248.7" x2="464.7" y2="248.7" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="238.5" x2="466.0" y2="238.5" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="420.0" y1="300.0" x2="420.0" y2="238.5" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="700.0" y1="280.5" x2="735.6" y2="280.5" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="261.1" x2="739.3" y2="261.1" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="241.6" x2="741.7" y2="241.6" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="222.1" x2="743.4" y2="222.1" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="202.7" x2="744.8" y2="202.7" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="183.2" x2="746.0" y2="183.2" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="700.0" y1="300.0" x2="700.0" y2="183.2" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250" y="247.7884117591131" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">δ(x)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80" y="340" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">bord d’attaque, x = 0</text>
+<rect x="600" y="50" width="290" height="90" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">δ = 5 x / √Re_x, Re_x = U x / ν</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="104" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">eau, 1 m/s, x = 0,2 m :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745" y="124" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Re_x = 2 × 10⁵, δ = 2,24 mm</text>
+</svg>

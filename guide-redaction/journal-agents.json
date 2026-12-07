@@ -37005,6 +37005,28 @@
         "fingerprint": "f2fe37d5bdd0",
         "invariants": "3483b3d0ac15",
         "drawings": "22e01468a9a6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Bandeau et lien du schéma Mermaid vers Navier-Stokes ajoutés ; dessins inchangés",
+        "fingerprint": "d7c0100553aa",
+        "invariants": "5163c43dd87e",
+        "drawings": "bcc8f04878d2"
+      }
+    ],
+    "physique/fil-8-mecanique-fluides/navier-stokes-poiseuille-couche-limite.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins lus sur la planche rendue : Couette (profil linéaire, τ 400 Pa), bilan Navier-Stokes, Poiseuille (SVG invalide par < corrigé, diagramme de τ recentré, étiquettes écartées), jeu (h³), couche limite (δ laminaire puis turbulente, transition 5 × 10⁵, 2,24 mm), graphes ex (parabole 8 m/s, 1,00 bar, 80 Pa, 48,3 L/min), ex1 (hyperbole 160/80/40 N), ex2 (√x, 6,71 mm, transition 1,5 m), montage presse (94,2 kN, 120 bar, 20 µm), ex3 (cube, 16,0 mm/min, 13,6 µm, 1,84 à froid, étiquette déplacée) ; valeurs recalculées en Python",
+        "fingerprint": "94ffff0ae021",
+        "invariants": "4a3f19c8d240",
+        "drawings": "cec48fbd5d14"
       }
     ]
   }
