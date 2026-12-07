@@ -263,7 +263,7 @@ FC5 pèse 0 % : elle ne change pas la note, mais ses critères F0 restent contr�
 
 **Étape 1 — Contrôler le critère F0.** L'offre annonce 25 palettes/h pour un niveau de 24 : $25 \geq 24$. L'offre n'est pas éliminée et C1 reçoit la note 4.
 
-**Étape 2 — Calculer $r$ pour les autres critères.** On applique la règle 4, critère par critère :
+**Étape 2 — Calculer $r$ pour les autres critères.** On applique la règle 4, $r_i = (x_i - x_{N,i})/(x_{L,i} - x_{N,i})$, critère par critère :
 
 $$r_2 = \frac{76{,}5 - 75}{78 - 75} = 0{,}5 \qquad r_3 = \frac{17 - 15}{20 - 15} = 0{,}4$$
 
@@ -319,11 +319,16 @@ def grade(value, level, limit, is_minimum):
     return 0
 
 
-notes = [grade(*args) for args in zip(OFFER_P, LEVELS, LIMITS, IS_MINIMUM)]
-global_note = sum(w * n for w, n in zip(WEIGHTS, notes))
+criteria = zip(OFFER_P, LEVELS, LIMITS, IS_MINIMUM)
+notes = [grade(value, level, limit, is_minimum) for value, level, limit, is_minimum in criteria]
 print("Notes de l'offre P :", notes)
-print(f"Note globale N = {global_note:.2f} sur {NOTE_MAX}".replace(".", ","))
-print(f"Satisfaction S = {global_note / NOTE_MAX:.2f}".replace(".", ","))
+if None in notes:
+    print("Offre P éliminée : un critère F0 est manqué")
+else:
+    global_note = sum(weight * note for weight, note in zip(WEIGHTS, notes))
+    satisfaction = global_note / NOTE_MAX
+    print(f"Note globale N = {global_note:.2f} sur {NOTE_MAX}".replace(".", ","))
+    print(f"Satisfaction S = {satisfaction:.2f}".replace(".", ","))
 ```
 
 # Pièges classiques
@@ -372,9 +377,11 @@ Encombrement : $e = 5/25 = 20\,\%$ et $r = 1$, note 1. L'offre est exactement à
 
 **Raisonnement.** Démonstration directe : on applique les formules de la règle 4, puis la grille de la règle 5.
 
-**Étape 1, la formule de l'écart.** L'écart relatif s'écrit :
+**Étape 1, les formules.** L'écart relatif s'écrit :
 
 $$e = \frac{x - x_N}{x_N}$$
+
+La part de tolérance consommée, établie à la règle 4, vaut $r = (x - x_N)/(x_L - x_N)$, avec $x_L \neq x_N$ pour ces trois critères.
 
 **Étape 2, changement de format.** Application numérique :
 
@@ -434,7 +441,8 @@ for name, value, level, limit in CRITERIA:
     gap = (value - level) / level
     ratio = (value - level) / (limit - level)
     status = "dans la limite" if ratio <= 1 else "hors limite"
-    line = f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, {status}, note {note_from_ratio(ratio)}"
+    note = note_from_ratio(ratio)
+    line = f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, {status}, note {note}"
     print(line.replace(".", ","))
 ```
 
@@ -496,12 +504,12 @@ Ainsi $1\,119 \leq 1\,144$, avec une marge de $1\,144 - 1\,119 = 25$ mm.
 
 ```python run
 PALLET_HEIGHT_MM = 144
-SHEET_MM = 3
+SHEET_THICKNESS_MM = 3
 HEIGHT_LIMIT_MM = 1144
 FORMATS = [("format actuel", 5, 200), ("nouveau format", 6, 160)]
 
 for name, layers, carton_height in FORMATS:
-    height = PALLET_HEIGHT_MM + layers * carton_height + (layers - 1) * SHEET_MM
+    height = PALLET_HEIGHT_MM + layers * carton_height + (layers - 1) * SHEET_THICKNESS_MM
     margin = HEIGHT_LIMIT_MM - height
     if margin >= 0:
         print(f"{name} : H = {height} mm, marge {margin} mm, conforme")
@@ -589,7 +597,7 @@ $$r_4 = \frac{5 - 2}{4 - 2} = 1{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}
 
 ::::
 
-La satisfaction s'en déduit :
+La satisfaction s'en déduit, d'après $S = N/4$ :
 
 $$S_B = \frac{2{,}45}{4} \approx 0{,}61$$
 
@@ -597,13 +605,13 @@ $$S_B = \frac{2{,}45}{4} \approx 0{,}61$$
 
 $$N_A = 0{,}35 \times 0 + 0{,}35 \times 4 + 0{,}15 \times 4 + 0{,}10 \times 4 + 0{,}05 \times 4 = 2{,}60$$
 
-Ainsi $N_A > N_B$, mais A reste éliminée par l'étape 1.
+On le vérifie par un autre chemin : A a 4 partout sauf sur C1, donc $N_A = 4 \times (1 - 0{,}35) = 2{,}60$. Ainsi $N_A > N_B$, mais A reste éliminée par l'étape 1.
 
 **Étape 6, la négociation.** À 3 jours, le rapport devient :
 
 $$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5$$
 
-Or $1/3 < 0{,}5 \leq 2/3$, donc $n_4 = 2$ et la note gagne $0{,}10 \times 2$ :
+Or $1/3 < 0{,}5 \leq 2/3$, donc $n_4 = 2$. Seule $n_4$ change, donc $N_B$ augmente de $w_4 \times (2 - 0) = 0{,}10 \times 2$ :
 
 $$N_B = 2{,}45 + 0{,}20 = 2{,}65$$
 
@@ -641,10 +649,11 @@ def grade(value, level, limit, is_minimum):
 
 def evaluate(values):
     """Return the notes, the global note N and whether an F0 criterion is missed."""
-    results = [grade(*args) for args in zip(values, LEVELS, LIMITS, IS_MINIMUM)]
+    criteria = zip(values, LEVELS, LIMITS, IS_MINIMUM)
+    results = [grade(value, level, limit, is_minimum) for value, level, limit, is_minimum in criteria]
     notes = [note for note, _ in results]
-    eliminated = any(out for _, out in results)
-    total = sum(w * n for w, n in zip(WEIGHTS, notes))
+    eliminated = any(missed for _, missed in results)
+    total = sum(weight * note for weight, note in zip(WEIGHTS, notes))
     return notes, total, eliminated
 
 
@@ -656,7 +665,8 @@ for name, values in OFFERS.items():
 negotiated = list(OFFERS["B"])
 negotiated[TRAINING_INDEX] = NEGOTIATED_TRAINING_DAYS
 notes, total, _ = evaluate(negotiated)
-line = f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : notes {notes}, N = {total:.2f}, S = {total / NOTE_MAX:.2f}"
+satisfaction = total / NOTE_MAX
+line = f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : notes {notes}, N = {total:.2f}, S = {satisfaction:.2f}"
 print(line.replace(".", ","))
 ```
 

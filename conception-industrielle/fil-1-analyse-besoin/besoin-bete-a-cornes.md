@@ -117,7 +117,7 @@ Ici $c_c$ est la cadence des cartons, en cartons par minute, et $n_c$ le nombre 
 
 - **Données.** $c_c = 20$ cartons/min et $n_c = 5 \times 8 = 40$ cartons par palette (5 couches de 8 cartons).
 - **Méthode.** On convertit la cadence en cartons par heure, puis on divise par le nombre de cartons d'une palette : $c_p = \dfrac{20 \times 60}{40}$.
-- **Résultat.** $c_p = 30$ palettes par heure, soit une palette toutes les 2 minutes.
+- **Résultat.** $c_p = 30$ palettes par heure, soit une palette toutes les $\dfrac{60}{c_p} = \dfrac{60}{30} = 2$ minutes.
 - **Interprétation.** Le futur produit devra fermer une palette toutes les 2 minutes ; cette valeur ira dans le cahier des charges.
 
 Le second nombre mesure la charge que portent aujourd'hui les opérateurs. C'est la **masse manutentionnée** par heure, $m_h$ :
@@ -128,7 +128,7 @@ $$m_h = c_c \times 60 \times m_c$$
 
 - **Données.** $c_c = 20$ cartons/min et $m_c = 12$ kg par carton.
 - **Méthode.** On multiplie le nombre de cartons par heure par la masse d'un carton : $m_h = 20 \times 60 \times 12$.
-- **Résultat.** $m_h = 14\,400$ kg/h, soit 14,4 t par heure au poste, ou 7,2 t par opérateur.
+- **Résultat.** $m_h = 14\,400$ kg/h au poste ; pour deux opérateurs, $\dfrac{m_h}{2} = 7\,200$ kg/h chacun.
 - **Interprétation.** C'est la cause du besoin : chaque opérateur soulève plus de 7 tonnes par heure, et les douleurs de dos se multiplient.
 
 ## Règle 4 — Valider le besoin : quatre questions avant d'investir
@@ -142,12 +142,12 @@ La méthode APTE pose quatre questions.
 - **Qu'est-ce qui peut le faire évoluer ?** On liste les changements prévisibles : cadence, format, réglementation.
 - **Qu'est-ce qui peut le faire disparaître ?** On liste ce qui rendrait le produit inutile, et l'on estime la probabilité de cette disparition.
 
-![Validation du besoin du moyen de palettisation : cause (14,4 t soulevées par heure au poste), but (palettes stables prêtes à expédier, sans port de charge), évolution (24 cartons par minute, carton de 8 kg) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
+![Validation du besoin du moyen de palettisation : cause (14,4 t soulevées par heure au poste), but (palettes de 40 cartons prêtes à expédier, sans port de charge), évolution (24 cartons par minute, carton de 8 kg) et disparition (passage aux bacs roulants), avec une probabilité de disparition de 4 % par an](img/af-validation.svg)
 
 **Sur le schéma.**
 
 - **Cause, en bleu.** Les 14,4 t soulevées par heure au poste, calculées à la règle 3.
-- **But, en vert.** Le même que celui de la bête à cornes : des palettes stables, sans port de charge.
+- **But, en vert.** Le même que celui de la bête à cornes : des palettes de 40 cartons prêtes à expédier, sans port de charge.
 - **Évolution, en orange.** La cadence pourrait passer à 24 cartons par minute, avec un carton de 8 kg : le produit devra l'accepter.
 - **Disparition, en rouge.** Le client principal pourrait exiger des bacs roulants à la place des palettes ; on estime ce risque à 4 % par an.
 - **Interprétation.** Les deux cases du bas laissent le besoin en place. Elles lui ajoutent des exigences et un risque à chiffrer.
@@ -158,7 +158,9 @@ On note $p$ la probabilité que le besoin disparaisse pendant une année. On sup
 
 $$P_n = (1 - p)^n$$
 
-C'est un produit de $n$ probabilités égales à $1 - p$, comme dans une répétition d'épreuves indépendantes. On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise. La disparition du besoin est un risque du projet, au sens du cours [Risques](../../management-de-projet/fil-4-pilotage/risques.md).
+L'événement « le besoin existe encore après $n$ années » est l'intersection de $n$ événements « le besoin survit à l'année $k$ », chacun de probabilité $1 - p$. Ces événements sont supposés indépendants, donc la probabilité de leur intersection est le produit de leurs probabilités ([mémento sur les probabilités, bibmath.net](https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=proba)).
+
+On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise. La disparition du besoin est un risque du projet, au sens du cours [Risques](../../management-de-projet/fil-4-pilotage/risques.md).
 
 ![Probabilité que le besoin existe encore après n années, (1 − p) puissance n, pour p = 4 % par an (courbe bleue, 0,75 à 7 ans) et p = 15 % par an (courbe orange, 0,32 à 7 ans) ; le seuil de 0,70 et l'horizon d'amortissement de 7 ans sont tracés](img/af-stabilite.svg)
 
@@ -208,15 +210,15 @@ La biscuiterie prépare l'achat de son moyen de palettisation. Le responsable de
 
 **Étape 2 — Tracer la bête à cornes.** L'utilisateur est le service conditionnement ; la matière d'œuvre, les cartons de 12 kg ; le but, constituer des palettes de 40 cartons prêtes à expédier (règle 2).
 
-**Étape 3 — Chiffrer.** La règle 3 donne $c_p = 30$ palettes par heure et $m_h = 14\,400$ kg/h. Sur un poste de 7 heures, la masse soulevée vaut :
+**Étape 3 — Chiffrer.** La règle 3 donne $c_p = 30$ palettes par heure et $m_h = 14\,400$ kg/h. Sur un poste de durée $t_{\text{poste}} = 7$ h, la masse soulevée vaut :
 
-$$m_{\text{poste}} = 14\,400 \times 7 = 100\,800\ \text{kg}$$
+$$m_{\text{poste}} = m_h \times t_{\text{poste}} = 14\,400 \times 7 = 100\,800\ \text{kg}$$
 
-Cela représente environ 101 t par poste, soit 50,4 t par opérateur.
+Cela représente environ 101 t par poste. Les deux opérateurs se la partagent, soit $\dfrac{m_{\text{poste}}}{2} = 50\,400$ kg chacun.
 
 **Étape 4 — Valider.** La cause est réelle : les ports de charge. Le but est bien celui de l'atelier, et l'on note l'évolution vers 24 cartons/min. Le risque de disparition est estimé à 4 % par an ; sur 7 ans d'amortissement :
 
-$$P_7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
+$$P_7 = (1 - p)^7 = (1 - 0{,}04)^7 = 0{,}96^7 \approx 0{,}75$$
 
 **Ce que cela représente.**
 
@@ -229,19 +231,27 @@ Quelques lignes de Python refont le calcul :
 
 ```python run
 CARTONS_PER_MINUTE = 20
-CARTONS_PER_PALLET = 5 * 8
+MINUTES_PER_HOUR = 60
+LAYERS_PER_PALLET = 5
+CARTONS_PER_LAYER = 8
 CARTON_MASS_KG = 12
 SHIFT_HOURS = 7
+OPERATORS = 2
 YEARLY_LOSS = 0.04
 YEARS = 7
 THRESHOLD = 0.70
 
-pallets_per_hour = CARTONS_PER_MINUTE * 60 / CARTONS_PER_PALLET
-mass_per_hour = CARTONS_PER_MINUTE * 60 * CARTON_MASS_KG
+cartons_per_pallet = LAYERS_PER_PALLET * CARTONS_PER_LAYER
+cartons_per_hour = CARTONS_PER_MINUTE * MINUTES_PER_HOUR
+pallets_per_hour = cartons_per_hour / cartons_per_pallet
+mass_per_hour = cartons_per_hour * CARTON_MASS_KG
+mass_per_shift = mass_per_hour * SHIFT_HOURS
+mass_per_operator = mass_per_shift / OPERATORS
 survival = (1 - YEARLY_LOSS) ** YEARS
 
 print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
-print(f"Masse par heure : {mass_per_hour} kg, par poste : {mass_per_hour * SHIFT_HOURS} kg")
+print(f"Masse par heure : {mass_per_hour} kg, par poste : {mass_per_shift} kg")
+print(f"Masse par opérateur et par poste : {mass_per_operator:.0f} kg")
 print(f"Probabilité que le besoin existe dans {YEARS} ans : {survival:.2f}")
 print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 ```
@@ -313,10 +323,13 @@ $$N_{\text{min}} = \frac{N}{60} = \frac{360}{60} = 6$$
 ```python run
 CARTERS_PER_HOUR = 90
 SCREWS_PER_CARTER = 4
+MINUTES_PER_HOUR = 60
 
 screwings_per_hour = CARTERS_PER_HOUR * SCREWS_PER_CARTER
+screwings_per_minute = screwings_per_hour / MINUTES_PER_HOUR
+
 print(f"Vissages par heure : {screwings_per_hour}")
-print(f"Vissages par minute : {screwings_per_hour / 60:.0f}")
+print(f"Vissages par minute : {screwings_per_minute:.0f}")
 ```
 
 ## Exercice 2 — Valider un besoin qui peut disparaître
@@ -390,6 +403,7 @@ THRESHOLD = 0.60
 
 survival = (1 - YEARLY_LOSS) ** YEARS
 max_loss = 1 - THRESHOLD ** (1 / YEARS)
+
 print(f"P6 = {survival:.3f}")
 print("Besoin validé" if survival >= THRESHOLD else "Besoin non validé")
 print(f"Probabilité annuelle maximale : {max_loss * 100:.1f} %")
@@ -421,19 +435,23 @@ La charge baisse de 20 %, mais chaque opérateur soulèverait encore 5,76 t par 
 
 $$n_c = 6 \times 10 = 60$$
 
-**Étape 2, cadence de palettes.** On convertit la cadence en cartons par heure, puis on divise par $n_c$ :
+**Étape 2, cadence de palettes.** On convertit la cadence en cartons par heure, puis on divise par $n_c$ (règle 3) :
 
-$$c_p = \frac{24 \times 60}{60} = 24$$
+$$c_p = \frac{c_c \times 60}{n_c} = \frac{24 \times 60}{60} = 24$$
 
-**Étape 3, masse manutentionnée.** On multiplie les cartons par heure par la masse d'un carton :
+**Étape 3, masse manutentionnée.** On multiplie les cartons par heure par la masse d'un carton (règle 3) :
 
-$$m_h = 24 \times 60 \times 8 = 11\,520$$
+$$m_h = c_c \times 60 \times m_c = 24 \times 60 \times 8 = 11\,520$$
 
-Le poste compte deux opérateurs, donc chacun porterait la moitié :
+Le poste compte deux opérateurs, donc chacun porterait la moitié, en kilogrammes par heure :
 
-$$\frac{11\,520}{2} = 5\,760$$
+$$m_{\text{op}} = \frac{m_h}{2} = \frac{11\,520}{2} = 5\,760$$
 
-**Étape 4, la cause.** Or 5 760 kg par heure et par opérateur reste une charge très lourde, donc la cause du besoin demeure.
+**Étape 4, la cause.** Aujourd'hui, chaque opérateur porte $7\,200$ kg/h (règle 3). On compare les deux charges :
+
+$$\frac{m_{\text{op}}}{7\,200} = \frac{5\,760}{7\,200} = 0{,}80$$
+
+La charge baisse de 20 % seulement. Or 5 760 kg par heure restent une charge lourde, répétée sur tout le poste, donc la cause du besoin demeure : le changement ne fait pas disparaître le besoin.
 
 **Étape 5, la stabilité.** $p$ et $n$ ne changent pas : on reprend la formule de la règle 5 avec $p = 0{,}04$ et $n = 7$.
 
@@ -455,26 +473,35 @@ $$\frac{11\,520}{2} = 5\,760$$
 
 Or $0{,}751 \geq 0{,}70$ : le seuil est atteint.
 
-**Conclusion.** Après le changement, il faut 24 palettes par heure et le poste manutentionnerait 11 520 kg/h ; le besoin reste validé, avec deux formats de carton à accepter.
+**Conclusion.** Après le changement, il faut 24 palettes par heure et le poste manutentionnerait 11 520 kg/h. Le besoin ne disparaît pas, car chaque opérateur porterait encore 5 760 kg/h. Comme $P_7 \approx 0{,}75 \geq 0{,}70$, il reste validé, avec deux formats de carton à accepter.
 
 :::
 
 ```python run
 CARTONS_PER_MINUTE = 24
+MINUTES_PER_HOUR = 60
 CARTON_MASS_KG = 8
-CARTONS_PER_PALLET = 6 * 10
+LAYERS_PER_PALLET = 6
+CARTONS_PER_LAYER = 10
 OPERATORS = 2
+CURRENT_LOAD_PER_OPERATOR_KG_H = 7200
 YEARLY_LOSS = 0.04
 YEARS = 7
 THRESHOLD = 0.70
 
-pallets_per_hour = CARTONS_PER_MINUTE * 60 / CARTONS_PER_PALLET
-mass_per_hour = CARTONS_PER_MINUTE * 60 * CARTON_MASS_KG
+cartons_per_pallet = LAYERS_PER_PALLET * CARTONS_PER_LAYER
+cartons_per_hour = CARTONS_PER_MINUTE * MINUTES_PER_HOUR
+pallets_per_hour = cartons_per_hour / cartons_per_pallet
+mass_per_hour = cartons_per_hour * CARTON_MASS_KG
+mass_per_operator = mass_per_hour / OPERATORS
+load_ratio = mass_per_operator / CURRENT_LOAD_PER_OPERATOR_KG_H
 survival = (1 - YEARLY_LOSS) ** YEARS
+decision = "besoin validé" if survival >= THRESHOLD else "besoin à revoir"
 
 print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
-print(f"Masse : {mass_per_hour} kg/h, soit {mass_per_hour / OPERATORS:.0f} kg/h par opérateur")
-print(f"P7 = {survival:.3f}", "-> besoin validé" if survival >= THRESHOLD else "-> besoin à revoir")
+print(f"Masse : {mass_per_hour} kg/h, soit {mass_per_operator:.0f} kg/h par opérateur")
+print(f"Rapport à la charge actuelle : {load_ratio:.2f}")
+print(f"P7 = {survival:.3f} -> {decision}")
 ```
 
 # Ce qu'il faut retenir
