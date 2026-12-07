@@ -36854,6 +36854,69 @@
         "findings": "Passe finale après l'ajout de trois liens internes (suite géométrique, moyenne, gestion des stocks) ; code inchangé. Exécution : les 4 blocs python run passent check_code via check_format (isolés, deux exécutions identiques, avertissements traités comme erreurs), sans aucun constat. Concordance : 200 s et 40.0 s (le texte cite 40.0) ; 55/55/55 et 45 ; 7 tours avec n = 128 et 8 tours avec n = 256 ; 12 h et 80 vis, 11 h et 60 vis, 400/35 = 11.43 ; tout concorde avec le texte et les démonstrations. Lecture : noms clairs, constantes nommées, arrêt garanti (débit > 0), pas de numpy. Les 3 liens ajoutés pointent vers des fichiers existants. Aucune correction. check_format : 0 erreur.",
         "fingerprint": "d0dbce1fb1a6",
         "invariants": "1000da9e1e56"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : relu tout le cours, chaque valeur refaite en Python (fractions exactes) : range(5) = 0..4 ; liste times, n = len(times) = 5 tours (ligne 81, accord avec la liste et le bloc python run) ; tableau while 1→128 en 7 tours ; cumuls 42, 80, 125, 165, 200, T = 200 s, moyenne 200/5 = 40 s (Python affiche 40.0), écarts +2, -2, +5, 0, -5 de somme nulle ; piège 3 (35 au lieu de 200) ; exercice 1 : cumuls 1..55, 5 × 11 = 55, n(n+1)/2 = 55, range(1, 10) donne 45 ; exercice 2 : 7 tours n = 128, avec <= 128 8 tours n = 256 ; exercice 3 : 400/35 = 80/7 ≈ 11,43, k = 12, S = 80, S11 = 115, 385 et 420 vis ; à 40 vis/h k = 11, S10 = 100, S11 = 60 ; sorties des trois blocs python run conformes au texte. Unités (s, vis, vis/h × h) cohérentes. Aucune erreur, aucune correction.",
+        "fingerprint": "7f30ff578bdb",
+        "invariants": "5fe327476cb3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les trois démonstrations nomment leur raisonnement (démonstration directe), posent Données et On cherche, justifient chaque étape (commutativité et associativité de l'addition ; suite géométrique de raison 2 > 1 donc croissante ; soustraction conservant le sens, division par un négatif qui le change) et concluent en répondant aux questions. Formule n(n + 1)/2 reliée à sa démonstration (demonstrations-mathematiques.com/sommes-usuelles, vérifiée : méthode de Gauss par paires). Corrigé ligne 434 (exercice 3, étape [2]) : la conclusion k = 12 s'appuyait sur la valeur approchée 11,43 ; elle s'appuie désormais sur l'encadrement exact 11 < 80/7 < 12, visible aussi au niveau de détail [2].",
+        "fingerprint": "7beb3131bc78",
+        "invariants": "e8e4f276a29a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : chaque résultat refait par un autre chemin. Exercice 2 : log2(100) ≈ 6,64, donc 7 tours et 2^7 = 128 ; avec <= 128, floor(log2 128) + 1 = 8 tours, 2^8 = 256. Exercice 3 : floor(400/35) + 1 = 12, 500 − 420 = 80 ; 400/40 = 10 tombe pile sur le seuil, d'où 11 h et 60 vis (cas particulier de l'égalité contrôlé). Exercice 1 : formule 10 × 11 / 2 = 55 contre cumul direct. Exemple : 5 × 40 = 200 contre la somme, écarts à la moyenne de somme nulle. Homogénéité : s, vis, (vis/h) × h = vis. Relecture de correcteur : le symbole n de la puce Résultat (ligne 81) n'était pas défini ; la puce Données (ligne 79) écrit désormais « contient $n = 5$ valeurs ». Pas d'autre erreur.",
+        "fingerprint": "320597f99c43",
+        "invariants": "f1c133ea2146"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (lignes 163, 289, 359, 483) passés à tools/check_python.py (0 erreur, 0 avertissement) puis exécutés deux fois en Python isolé (-I -W error) : sorties identiques, sans avertissement. Blocs non exécutés (range(5), liste times, while n < 100, boucle du stock) relancés à part : 0..4, 42..35, 128, '12 80', conformes au texte. Aucun module importé, seulement print, len, range, round : compatibles Pyodide ; pas de Pyodide local, l'exécution sur le site n'a pas été rejouée dans un navigateur. Aucune correction.",
+        "fingerprint": "320597f99c43",
+        "invariants": "f1c133ea2146"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : exemple travaillé, sortie 'total : 200 s' et 'moyenne : 40.0 s' = T = 200 s et t̄ = 200/5 = 40 s, n = 5 = len(times) (lignes 79 et 81) ; exercice 1 : 55 par la boucle, par les 5 paires de 11 et par n(n+1)/2, 45 avec range(1, 10), comme le texte ; exercice 2 : 7 tours n = 128 et 8 tours n = 256, comme le tableau d'état et la démonstration ; exercice 3 : 12 h et 80 vis, 11 h et 60 vis, 400/35 ≈ 11.43 = 11,43 du texte. Écart relevé : le bloc de l'exercice 3 n'affiche ni la fraction 80/7 ni l'encadrement exact 11 < 80/7 < 12 de la nouvelle étape [2], et le libellé '400 / 35' est écrit en dur ; corrigé en passe 3.",
+        "fingerprint": "320597f99c43",
+        "invariants": "f1c133ea2146"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms anglais clairs (times, total, mean, pair_count, turns, screws_per_hour, screws_to_remove), PEP 8 respectée, constantes nommées (LAST, INITIAL_STOCK, REORDER_LEVEL, RATES), pas de numpy. Cas limites : len(times) = 5 non nul ; boucles while finies (n doublé depuis 1, débit > 0 commenté) ; pas de racine ni de division par une variable nulle. Corrections : exercice 1, libellé 'somme de 1 à 10' écrit avec LAST ; exercice 3, la fin du bloc suit l'étape [2] de la démonstration : import de fractions (module autorisé, présent dans Pyodide) en tête, Fraction(400, 35) affichée 80/7 ≈ 11.43, encadrement exact '11 < 80/7 < 12' par division entière, puis 'plus petit entier k : 12 h' ; le libellé '400 / 35' écrit en dur est remplacé par les variables. Blocs relancés : check_python 0 erreur, sorties identiques à deux exécutions.",
+        "fingerprint": "0108cd34b601",
+        "invariants": "d95f9d2de6f7"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les modifications de verificateur-python (git diff). Exercice 1 : le libellé construit depuis LAST affiche « somme de 1 à 10 : 55 », identique au texte ; s = 5 × 11 = 55, n(n+1)/2 = 10 × 11 / 2 = 55 et range(1, 10) donne 45, recalculés en Python. Exercice 3 : bloc exécuté, sorties 12 h / 80 vis et 11 h / 60 vis, 400/35 = 80/7 ≈ 11,43 (Fraction exacte), encadrement 7 × 11 = 77 < 80 < 84 = 7 × 12 donc 11 < 80/7 < 12, plus petit entier strictement supérieur = partie entière + 1 = 12, valable même si la borne était entière ; S11 = 115, S12 = 80, 500 − 40 × 10 = 100, 500 − 40 × 11 = 60. Le bloc suit maintenant les étapes du calcul littéral (fraction exacte, encadrement, entier) et la ligne [2] raisonne sur 80/7 et non sur la valeur approchée. Aucune correction nécessaire.",
+        "fingerprint": "0108cd34b601",
+        "invariants": "d95f9d2de6f7"
       }
     ]
   }
