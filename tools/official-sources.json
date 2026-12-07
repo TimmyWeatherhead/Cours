@@ -211,8 +211,8 @@
       "applies_from": null,
       "applies_until": "2029-04-30",
       "replaced_by": null,
-      "verified": "2026-12-06",
-      "note": "Fiche active, échéance de l'enregistrement le 30-04-2029 ; remplace la fiche RNCP34069 (inactive). Bloc BC05 « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux de mécanique ». Revérifié le 6 décembre 2026 sur France compétences : fiche active, dernière délivrance possible le 30-04-2032, sept blocs BC01 à BC07."
+      "verified": "2026-12-07",
+      "note": "Fiche active, échéance de l'enregistrement le 30-04-2029 ; remplace la fiche RNCP34069 (inactive). Bloc BC05 « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux de mécanique ». Revérifié le 6 décembre 2026 sur France compétences : fiche active, dernière délivrance possible le 30-04-2032, sept blocs BC01 à BC07. Revérifié le 7 décembre 2026 : fiche active, échéance 30-04-2029 ; compétences de BC05 citées par le fil 6 conformes (« Dimensionner ou modéliser tout ou partie de systèmes mécaniques et énergétiques » « en mettant en place les méthodes analytiques ou numériques adaptées » ; « Mobiliser les connaissances théoriques approfondies dans les domaines de la mécanique (fluides, solides) »)."
     },
     {
       "id": "dut-gmp-2010",
@@ -233,10 +233,10 @@
       "url": "https://www.francecompetences.fr/recherche/rncp/42534/",
       "status": "en vigueur",
       "applies_from": null,
-      "applies_until": null,
+      "applies_until": "2029-08-31",
       "replaced_by": null,
-      "verified": "2026-12-06",
-      "note": "La fiche RNCP 42534 prend la suite de la fiche 39056."
+      "verified": "2026-12-07",
+      "note": "La fiche RNCP 42534 prend la suite de la fiche 39056. Revérifiée le 7 décembre 2026 sur France compétences : fiche active, formations depuis le 01-09-2026, échéance de l'enregistrement le 31-08-2029, dernière délivrance possible le 31-08-2033 ; bloc RNCP42534BC02 « Concevoir, dimensionner et protyper des produits ou des systèmes mécaniques industriels complexes » (coquille « protyper » de la fiche officielle). Cursus CYC9403A (cnam.fr) : MEC125 « Vibrations des structures » (1re année), MEC242 « Mécanique non linéaire des structures » (3e année)."
     }
   ]
 }

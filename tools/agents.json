@@ -620,6 +620,69 @@
       ]
     },
     {
+      "id": "elements-finis",
+      "name": "Agent éléments finis",
+      "function": "Rédige et relit sur le fond les cours d'élasticité et d'éléments finis (BAC+4, BAC+5) : hypothèses du modèle, matrices de rigidité et de masse démontrées, assemblage et conditions aux limites montrés, résolution déroulée à la main puis refaite en Python standard, chaque résultat comparé à la solution de RDM d'un cours déjà écrit.",
+      "distribution": {
+        "model": "Claude Opus 5.5",
+        "model_id": "claude-opus-5-5",
+        "publisher": "Anthropic",
+        "product": "Claude Code"
+      },
+      "origin": {
+        "platform": "Claude Code, session distante dans un projet claude.ai (fils de projet)",
+        "publisher": "Anthropic PBC",
+        "headquarters": "San Francisco (Californie)",
+        "environment": "machine Anthropic dans le cloud (anthropic_cloud)",
+        "verified": "2026-12-07",
+        "session": "fil « Écrire les cours de résistance des matériaux »"
+      },
+      "nationality": "États-Unis",
+      "mcp_stack": [
+        {
+          "server": "hearthbot",
+          "role": "fils du projet : messages, cases à cocher, cartes de décision, liens entre fils"
+        },
+        {
+          "server": "memory",
+          "role": "mémoire du projet (/channel_private/) entre les fils"
+        },
+        {
+          "server": "claude-code-remote",
+          "role": "sessions Claude Code : suivi des PR GitHub, fiches de session, rappels"
+        }
+      ],
+      "mcp_stack_note": "serveurs MCP vus dans la fiche de session et dans ses messages ; liste à confirmer par le fil lui-même",
+      "builtin_tools": [
+        "Bash",
+        "Read",
+        "Edit",
+        "Write",
+        "WebFetch (programmes officiels)",
+        "WebSearch",
+        "gh (API REST GitHub)",
+        "git",
+        "Python 3",
+        "Playwright + Chromium (captures)"
+      ],
+      "guide": "guide-redaction/elements-finis/README.md",
+      "passes": 1,
+      "focus": [
+        "Passe 1, rédaction ou relecture de fond : démarche des éléments finis dans l'ordre du guide, matrices démontrées, résolution à la main et en Python, comparaison chiffrée avec la RDM."
+      ],
+      "folders_from": null,
+      "sources": [
+        "guide-redaction/elements-finis/README.md",
+        "guide-redaction/rdm/README.md",
+        "https://www.francecompetences.fr/recherche/rncp/38682/",
+        "https://www.francecompetences.fr/recherche/rncp/42534/",
+        "https://code-aster.org/"
+      ],
+      "subjects": [
+        "resistance-des-materiaux/fil-6-elements-finis"
+      ]
+    },
+    {
       "id": "verificateur",
       "name": "Agent vérificateur (calcul littéral)",
       "function": "Relit chaque calcul littéral et chaque démonstration en notation symbolique (KaTeX) : la formule écrite avec ses symboles avant toute valeur numérique, chaque transformation justifiée, puis l'application numérique ; recalcule chaque valeur, contrôle le type de raisonnement, les hypothèses, les connecteurs et la conclusion, relie les formules du cours à leur démonstration en ligne, et corrige les erreurs.",
