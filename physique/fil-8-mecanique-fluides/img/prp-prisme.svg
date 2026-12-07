@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La force sur une paroi rectangulaire verticale de largeur b = 1 m, avec 2 m d'eau : vue de côté, la pression forme un triangle de 0 à 19,6 kPa ; la force est l'aire du triangle fois la largeur, F = ρ g H² b / 2 = 19 620 N ; elle passe par le centre de gravité du triangle, à H / 3 = 0,67 m au-dessus du fond, soit 1,33 m sous la surface</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="80" y="70" width="220" height="260" fill="#bfdbfe" fill-opacity="0.35"/>
+<line x1="80.0" y1="70.0" x2="300.0" y2="70.0" stroke="#2563eb" stroke-width="2"/>
+<rect x="300" y="50" width="14" height="280" fill="url(#hatch)" opacity="0.7"/>
+<line x1="300.0" y1="50.0" x2="300.0" y2="330.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="80" y="330" width="234" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="80.0" y1="330.0" x2="314.0" y2="330.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="300,70 300,330 120.0,330 300.0,70" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="2"/>
+<line x1="271.9" y1="110.6" x2="297.0" y2="110.6" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="243.8" y1="151.2" x2="297.0" y2="151.2" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="215.6" y1="191.9" x2="297.0" y2="191.9" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="187.5" y1="232.5" x2="297.0" y2="232.5" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="159.4" y1="273.1" x2="297.0" y2="273.1" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="131.2" y1="313.8" x2="297.0" y2="313.8" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="320.0" y1="243.3" x2="410.0" y2="243.3" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366" y="231.33333333333334" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 19 620 N</text>
+<line x1="430.0" y1="243.3" x2="430.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="278.6666666666667" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="291.6666666666667" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">H / 3 = 0,67 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="313.6666666666667" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">soit 1,33 m sous la surface</text>
+<line x1="60.0" y1="70.0" x2="60.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54" y="205.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">H = 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="356" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">p fond = 19,6 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="50" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">vue de côté</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="50" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">paroi vue de face</text>
+<rect x="640" y="90" width="130" height="200" fill="#dbeafe" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="640.0" y1="310.0" x2="770.0" y2="310.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="332.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">b = 1 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="184.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">surface</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="204.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">mouillée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="370" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">F = ρ g H² b / 2 = 1 000 × 9,81 × 2² × 1 / 2</text>
+</svg>
