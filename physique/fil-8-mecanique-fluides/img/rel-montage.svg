@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le circuit d'arrosage réel : conduite de Ø 25 mm en acier, ε = 0,05 mm, longue de 6 m ; une crépine d'aspiration (K = 0,5), trois coudes (K = 0,9 chacun), une vanne (K = 2) et l'entrée dans la rampe (K = 0,5), soit K = 5,7 ; débit 72,4 L/min, 8 jets à 12 m/s, rampe à 2,5 m ; pompe de rendement 0,55 ; moteurs 0,25 kW et 0,37 kW</title>
+<rect x="1" y="1" width="918" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="360" width="300" height="60" fill="#bfdbfe" fill-opacity="0.6" stroke="none"/>
+<path d="M60,330 L60,420 L360,420 L360,330" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="60.0" y1="360.0" x2="360.0" y2="360.0" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="448" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">bac d'huile soluble</text>
+<rect x="222" y="392" width="16" height="16" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="246" y="406" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">crépine 0,5</text>
+<circle cx="230" cy="300" r="26" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="230,280 214,310 246,310" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268" y="304" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">pompe, η = 0,55</text>
+<line x1="230.0" y1="326.0" x2="230.0" y2="392.0" stroke="#1f2937" stroke-width="3"/>
+<path d="M230,274 L230,180 L130,180 L130,100 L760,100" fill="none" stroke="#2563eb" stroke-width="5"/>
+<circle cx="230" cy="180" r="7" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+<circle cx="130" cy="180" r="7" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+<circle cx="130" cy="100" r="7" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="206" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">3 coudes : 3 × 0,9</text>
+<polygon points="240,90 260,100 240,110" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/><polygon points="280,90 260,100 280,110" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="80" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">vanne 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="80" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">entrée rampe 0,5</text>
+<line x1="380.0" y1="100.0" x2="380.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="374,124 386,124 382,134 378,134" fill="#1f2937"/>
+<line x1="380.0" y1="138.0" x2="380.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="432.0" y1="100.0" x2="432.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="426,124 438,124 434,134 430,134" fill="#1f2937"/>
+<line x1="432.0" y1="138.0" x2="432.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="484.0" y1="100.0" x2="484.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="478,124 490,124 486,134 482,134" fill="#1f2937"/>
+<line x1="484.0" y1="138.0" x2="484.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="536.0" y1="100.0" x2="536.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="530,124 542,124 538,134 534,134" fill="#1f2937"/>
+<line x1="536.0" y1="138.0" x2="536.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="588.0" y1="100.0" x2="588.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="582,124 594,124 590,134 586,134" fill="#1f2937"/>
+<line x1="588.0" y1="138.0" x2="588.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="640.0" y1="100.0" x2="640.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="634,124 646,124 642,134 638,134" fill="#1f2937"/>
+<line x1="640.0" y1="138.0" x2="640.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="692.0" y1="100.0" x2="692.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="686,124 698,124 694,134 690,134" fill="#1f2937"/>
+<line x1="692.0" y1="138.0" x2="692.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="744.0" y1="100.0" x2="744.0" y2="124.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="738,124 750,124 746,134 742,134" fill="#1f2937"/>
+<line x1="744.0" y1="138.0" x2="744.0" y2="180.0" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="204" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">8 jets à 12 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="250" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">conduite acier Ø 25, L = 6 m, ε = 0,05 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="274" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Q = 72,4 L/min ; K total = 5,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="298" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">moteurs : 0,25 kW ou 0,37 kW</text>
+<line x1="820.0" y1="100.0" x2="820.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="222.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="828" y="236" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">2,5 m</text>
+<line x1="800.0" y1="360.0" x2="840.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>
