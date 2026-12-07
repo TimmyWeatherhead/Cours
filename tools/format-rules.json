@@ -230,7 +230,8 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
-      "conception-industrielle"
+      "conception-industrielle",
+      "informatique/conception-logicielle"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
@@ -280,7 +281,8 @@
       "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle",
       "physique/fil-1-forces-equilibre",
-      "physique/fil-2-mouvement"
+      "physique/fil-2-mouvement",
+      "informatique/conception-logicielle"
     ],
     "required_levels": [
       3,
@@ -319,7 +321,8 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
-      "conception-industrielle"
+      "conception-industrielle",
+      "informatique/conception-logicielle"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -341,13 +344,16 @@
         "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
       ],
       "BAC+1": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)"
       ],
       "BAC+2": [
-        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)"
+        "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)"
       ],
       "BAC+3": [
         "Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)",
+        "Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023)",
         "Licence Mécanique, fiche nationale RNCP38977 (France compétences)",
         "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
       ],
@@ -476,7 +482,8 @@
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
       "resistance-des-materiaux/fil-5-fatigue",
-      "conception-industrielle"
+      "conception-industrielle",
+      "informatique/conception-logicielle"
     ],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
@@ -496,8 +503,9 @@
         "resistance-des-materiaux/fil-2-flexion",
         "resistance-des-materiaux/fil-3-composees",
         "resistance-des-materiaux/fil-4-stabilite-energie",
-        "resistance-des-materiaux/fil-5-fatigue",
-      "conception-industrielle"
+      "resistance-des-materiaux/fil-5-fatigue",
+      "conception-industrielle",
+      "informatique/conception-logicielle"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -685,7 +693,8 @@
     "guide": "guide-redaction/humaniseur/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
-      "conception-industrielle"
+      "conception-industrielle",
+      "informatique/conception-logicielle"
     ],
     "language_field": "langue",
     "default_language": "fr",
@@ -910,7 +919,8 @@
     "guide": "guide-redaction/texte-fr/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
-      "conception-industrielle"
+      "conception-industrielle",
+      "informatique/conception-logicielle"
     ],
     "easy_read_block": {
       "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",
