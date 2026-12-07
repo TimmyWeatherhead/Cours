@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage par retrait : la couronne d'acier, d'alésage 79,96 mm, est chauffée pour s'agrandir au-delà de l'arbre de Ø 80 mm ; elle glisse sur l'arbre avec un jeu de 0,10 mm, puis serre de 0,04 mm en refroidissant</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80" y="150" width="380" height="80" rx="6" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="196" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">arbre Ø 80,00 mm</text>
+<rect x="520" y="110" width="80" height="40" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<rect x="520" y="230" width="80" height="40" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="520.0" y1="150.0" x2="600.0" y2="150.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="520.0" y1="230.0" x2="600.0" y2="230.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="96" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">couronne chaude</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="296" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">alésage à froid : 79,96 mm</text>
+<line x1="500.0" y1="190.0" x2="470.0" y2="190.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="196" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">glisse</text>
+<path d="M530,360 q-8,-10 0,-20 q8,-10 0,-20" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M560,360 q-8,-10 0,-20 q8,-10 0,-20" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M590,360 q-8,-10 0,-20 q8,-10 0,-20" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="346" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">chauffage au four</text>
+<rect x="660" y="110" width="240" height="160" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="142" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">serrage voulu : 0,04 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="168" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">jeu de montage : 0,10 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="206" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ΔD nécessaire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="230" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 0,04 + 0,10 = 0,14 mm</text>
+</svg>
