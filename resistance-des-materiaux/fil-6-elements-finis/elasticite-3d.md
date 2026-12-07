@@ -620,13 +620,15 @@ print(f"formule du fil 2 : {beam_formula:.2f} mm, écart {abs(gap):.2f} %")
 
 ## Exercice 3 — La rosette du poteau quand l'opérateur pousse (exercice pivot : des allongements mesurés à la contrainte de von Mises)
 
-On remplace la rosette de l'exemple par une **rosette en delta** (jauges a, b, c à 0°, 60°, 120° de $\vec{x}$, vers $\vec{z}$), au même endroit. L'opérateur pousse la charge avec $H = 0{,}05\,F \approx 245$ N, horizontalement, vers l'arrière de la figure ($-\vec{z}$), comme dans le [cours de flexion déviée](../fil-3-composees/flexion-traction-deviee.md). La rosette lit $\varepsilon_a = 230$, $\varepsilon_b = 14$ et $\varepsilon_c = -2$ µm/m.
+On remplace la rosette de l'exemple par une **rosette en delta** (jauges a, b, c à 0°, 60°, 120° de $\vec{x}$, vers $\vec{z}$), au même endroit. La rosette lit $\varepsilon_a = 230$, $\varepsilon_b = 14$ et $\varepsilon_c = -2$ µm/m.
 
-![Montage de l'exercice pivot, à l'échelle : potence d'atelier vue de côté, poteau tube 150 × 150 × 8 de 3 m encastré au sol, bras IPE 180 de 2 m ; au bout, F = 4 905 N vers le bas et la poussée de l'opérateur H = 245 N (vers l'arrière, −z) ; rosette en delta collée à 500 mm du sol sur la face tendue, opposée au bras ; en encart, la face vue depuis −y, z vers la gauche : jauge a à 0° (axe x du poteau), b à 60°, c à 120°, θ compté de x vers z](img/ela-montage.svg)
+L'opérateur pousse la charge avec $H = 0{,}05\,F \approx 245$ N, horizontalement, vers l'arrière de la figure, suivant $-\vec{z}$ dans le repère du poteau : c'est la poussée suivant $+\vec{z}$ du repère du bras du [cours de flexion déviée](../fil-3-composees/flexion-traction-deviee.md), car $\vec{z}_{\text{bras}} = -\vec{z}_{\text{poteau}}$.
+
+![Montage de l'exercice pivot, à l'échelle : potence d'atelier vue de côté, poteau tube 150 × 150 × 8 de 3 m encastré au sol, bras IPE 180 de 2 m ; au bout, F = 4 905 N vers le bas et la poussée de l'opérateur H = 245 N (vers l'arrière, −z du poteau, soit +z du bras) ; rosette en delta collée à 500 mm du sol sur la face tendue, opposée au bras ; en encart, la face vue depuis −y, z vers la gauche : jauge a à 0° (axe x du poteau), b à 60°, c à 120°, θ compté de x vers z](img/ela-montage.svg)
 
 1. Trouver $\varepsilon_{xx}$, $\varepsilon_{zz}$ et $\gamma_{xz}$ en résolvant le système des trois jauges.
 2. En déduire $\sigma_{xx}$, $\sigma_{zz}$, $\sigma_{xz}$, puis les contraintes principales et la contrainte de von Mises.
-3. Comparer à la RDM : flexion composée, plus la torsion du tube par $M_t = H\,L$, avec la formule de Bredt d'un tube mince fermé (admise ici), $\tau = M_t/(2\,\Omega\,e)$, où $\Omega = (150 - 8)^2$ mm² est l'aire enfermée par la ligne moyenne.
+3. Comparer à la RDM : flexion composée, plus la torsion du tube par un moment de valeur absolue $|M_t| = H\,L$, avec la formule de Bredt d'un tube mince fermé (admise ici), $\tau = |M_t|/(2\,\Omega\,e)$, où $\Omega = (150 - 8)^2$ mm² est l'aire enfermée par la ligne moyenne.
 
 **Solution**
 
@@ -636,7 +638,7 @@ On remplace la rosette de l'exemple par une **rosette en delta** (jauges a, b, c
 
 ::: demonstration
 
-**Données.** $\varepsilon_a = 230$, $\varepsilon_b = 14$, $\varepsilon_c = -2$ µm/m à 0°, 60°, 120° ; $E/(1 - \nu^2) \approx 230\,769$ MPa ; $G \approx 80\,769$ MPa ; $M_t = H\,L = 245{,}25 \times 2\,000 = 490\,500$ N·mm ; $\Omega = 142^2 = 20\,164$ mm², $e = 8$ mm.
+**Données.** $\varepsilon_a = 230$, $\varepsilon_b = 14$, $\varepsilon_c = -2$ µm/m à 0°, 60°, 120° ; $E/(1 - \nu^2) \approx 230\,769$ MPa ; $G \approx 80\,769$ MPa ; $|M_t| = H\,L = 245{,}25 \times 2\,000 = 490\,500$ N·mm ; $\Omega = 142^2 = 20\,164$ mm², $e = 8$ mm.
 
 **On cherche.** $\varepsilon_{xx}$, $\varepsilon_{zz}$, $\gamma_{xz}$, les contraintes, $\sigma_{\text{éq,VM}}$, puis l'écart avec la RDM.
 
@@ -674,8 +676,10 @@ On remplace la rosette de l'exemple par une **rosette en delta** (jauges a, b, c
 
 - [3] RDM, formule de Bredt :
 
-  $$\tau = \frac{M_t}{2\,\Omega\,e} = \frac{490\,500}{2 \times 20\,164 \times 8} \approx 1{,}52 \text{ MPa}$$
+  $$\tau = \frac{|M_t|}{2\,\Omega\,e} = \frac{490\,500}{2 \times 20\,164 \times 8} \approx 1{,}52 \text{ MPa}$$
 
+- [4] Signe : le bras va suivant $\vec{y}$ du poteau ($\vec{x}$ vers le haut, $\vec{y}$ vers le bras). De $G$ au point de charge, le vecteur vaut $d\,\vec{x} + L\,\vec{y}$, avec $d$ la hauteur du bras au-dessus de la coupe ; sa partie $d\,\vec{x}$, parallèle à l'axe, ne donne aucun moment autour de $\vec{x}$, donc $M_t = (L\,\vec{y} \wedge (-H\,\vec{z})) \cdot \vec{x} = -H\,L$ : négatif, de valeur absolue $H\,L$.
+- [4] Sur la facette de normale $+\vec{x}$, un $M_t$ positif donne en un point $P$ une contrainte suivant $\vec{x} \wedge \vec{u}$, où $\vec{u}$ est le vecteur unitaire de $G$ vers $P$ ; ici $M_t < 0$ et, à la rosette, $\vec{u} = -\vec{y}$ ($y = -75$ mm), d'où le sens $-\vec{x} \wedge (-\vec{y}) = +\vec{z}$ : $\sigma_{xz,\text{RDM}} = +\tau \approx 1{,}52$ MPa, du même signe que la mesure.
 - [4] À mi-largeur de la face, $H$ ne fléchit pas le poteau ($z = 0$ est sur l'axe neutre de cette flexion) ; l'effort tranchant $H$ ajoute 0,12 MPa au plus, négligé.
 - [1] Résultat :
 
