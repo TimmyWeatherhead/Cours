@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Correction thermique d'un arbre en acier comparé à un étalon en carbure : L Δα = 0,35 µm par °C ; à 23 °C, la correction vaut 1,05 µm ; la température, connue entre 21 et 25 °C, laisse la correction entre 0,35 et 1,75 µm</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="96.0" y1="310.0" x2="634.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="314.0" x2="100.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">θ (°C)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="34" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">correction (µm)</text>
+<line x1="100.0" y1="307.0" x2="100.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">18</text>
+<line x1="204.0" y1="307.0" x2="204.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="308.0" y1="307.0" x2="308.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">22</text>
+<line x1="412.0" y1="307.0" x2="412.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">24</text>
+<line x1="516.0" y1="307.0" x2="516.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">26</text>
+<line x1="620.0" y1="307.0" x2="620.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">28</text>
+<line x1="97.0" y1="310.0" x2="103.0" y2="310.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="314.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="265.0" x2="103.0" y2="265.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="269.0" font-size="12" fill="#374151" text-anchor="end">0,5</text>
+<line x1="97.0" y1="220.0" x2="103.0" y2="220.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="224.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="97.0" y1="175.0" x2="103.0" y2="175.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="179.0" font-size="12" fill="#374151" text-anchor="end">1,5</text>
+<line x1="97.0" y1="130.0" x2="103.0" y2="130.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="134.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="85.0" x2="103.0" y2="85.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="89.0" font-size="12" fill="#374151" text-anchor="end">2,5</text>
+<line x1="97.0" y1="40.0" x2="103.0" y2="40.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="44.0" font-size="12" fill="#374151" text-anchor="end">3</text>
+<rect x="256.0" y="40.0" width="208.0" height="270.0" fill="#ffedd5" opacity="0.6"/>
+<polyline points="204.0,310.0 206.1,308.7 208.2,307.5 210.2,306.2 212.3,305.0 214.4,303.7 216.5,302.4 218.6,301.2 220.6,299.9 222.7,298.7 224.8,297.4 226.9,296.1 229.0,294.9 231.0,293.6 233.1,292.4 235.2,291.1 237.3,289.8 239.4,288.6 241.4,287.3 243.5,286.1 245.6,284.8 247.7,283.5 249.8,282.3 251.8,281.0 253.9,279.8 256.0,278.5 258.1,277.2 260.2,276.0 262.2,274.7 264.3,273.5 266.4,272.2 268.5,270.9 270.6,269.7 272.6,268.4 274.7,267.2 276.8,265.9 278.9,264.6 281.0,263.4 283.0,262.1 285.1,260.9 287.2,259.6 289.3,258.3 291.4,257.1 293.4,255.8 295.5,254.6 297.6,253.3 299.7,252.0 301.8,250.8 303.8,249.5 305.9,248.3 308.0,247.0 310.1,245.7 312.2,244.5 314.2,243.2 316.3,242.0 318.4,240.7 320.5,239.4 322.6,238.2 324.6,236.9 326.7,235.7 328.8,234.4 330.9,233.1 333.0,231.9 335.0,230.6 337.1,229.4 339.2,228.1 341.3,226.8 343.4,225.6 345.4,224.3 347.5,223.1 349.6,221.8 351.7,220.5 353.8,219.3 355.8,218.0 357.9,216.8 360.0,215.5 362.1,214.2 364.2,213.0 366.2,211.7 368.3,210.5 370.4,209.2 372.5,207.9 374.6,206.7 376.6,205.4 378.7,204.2 380.8,202.9 382.9,201.6 385.0,200.4 387.0,199.1 389.1,197.9 391.2,196.6 393.3,195.3 395.4,194.1 397.4,192.8 399.5,191.6 401.6,190.3 403.7,189.0 405.8,187.8 407.8,186.5 409.9,185.3 412.0,184.0 414.1,182.7 416.2,181.5 418.2,180.2 420.3,179.0 422.4,177.7 424.5,176.4 426.6,175.2 428.6,173.9 430.7,172.7 432.8,171.4 434.9,170.1 437.0,168.9 439.0,167.6 441.1,166.4 443.2,165.1 445.3,163.8 447.4,162.6 449.4,161.3 451.5,160.1 453.6,158.8 455.7,157.5 457.8,156.3 459.8,155.0 461.9,153.8 464.0,152.5 466.1,151.2 468.2,150.0 470.2,148.7 472.3,147.5 474.4,146.2 476.5,144.9 478.6,143.7 480.6,142.4 482.7,141.2 484.8,139.9 486.9,138.6 489.0,137.4 491.0,136.1 493.1,134.9 495.2,133.6 497.3,132.3 499.4,131.1 501.4,129.8 503.5,128.6 505.6,127.3 507.7,126.0 509.8,124.8 511.8,123.5 513.9,122.3 516.0,121.0 518.1,119.7 520.2,118.5 522.2,117.2 524.3,116.0 526.4,114.7 528.5,113.4 530.6,112.2 532.6,110.9 534.7,109.7 536.8,108.4 538.9,107.1 541.0,105.9 543.0,104.6 545.1,103.4 547.2,102.1 549.3,100.8 551.4,99.6 553.4,98.3 555.5,97.1 557.6,95.8 559.7,94.5 561.8,93.3 563.8,92.0 565.9,90.8 568.0,89.5 570.1,88.2 572.2,87.0 574.2,85.7 576.3,84.5 578.4,83.2 580.5,81.9 582.6,80.7 584.6,79.4 586.7,78.2 588.8,76.9 590.9,75.6 593.0,74.4 595.0,73.1 597.1,71.9 599.2,70.6 601.3,69.3 603.4,68.1 605.4,66.8 607.5,65.6 609.6,64.3 611.7,63.0 613.8,61.8 615.8,60.5 617.9,59.3 620.0,58.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="360.0" cy="215.5" r="7" fill="#dc2626"/>
+<line x1="100.0" y1="215.5" x2="360.0" y2="215.5" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="372.0" y="235.5" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">23 °C : 1,05 µm</text>
+<circle cx="256.0" cy="278.5" r="5" fill="#ea580c"/>
+<circle cx="464.0" cy="152.5" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.0" y="298.5" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">0,35</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="472.0" y="156.5" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">1,75</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="58.00000000000003" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">21 à 25 °C</text>
+<rect x="680" y="100" width="220" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="126" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">L = 50 000 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="148" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Δα = 7 × 10⁻⁶ par °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="172" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">L Δα = 0,35 µm par °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">0,35 × (23 − 20)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="226" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">= 1,05 µm</text>
+</svg>

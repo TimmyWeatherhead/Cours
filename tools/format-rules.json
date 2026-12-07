@@ -298,6 +298,7 @@
       "physique/fil-3-energie-puissance",
       "physique/fil-4-matiere-contrainte",
       "physique/fil-5-electricite-signaux",
+      "physique/fil-6-thermique",
       "informatique/conception-logicielle",
       "informatique/analyse-du-besoin",
       "informatique/bases-de-donnees",
