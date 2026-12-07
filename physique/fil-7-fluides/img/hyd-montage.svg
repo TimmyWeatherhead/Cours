@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Centrale hydraulique de la presse : un moteur électrique entraîne la pompe, qui aspire dans le réservoir ; un limiteur de pression protège le circuit ; le distributeur envoie l'huile au vérin de diamètre 100 mm, qui pousse une charge de 8 kN ; le retour passe par le réservoir, qui évacue la chaleur</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="60" y="300" width="300" height="80" fill="#fde68a" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="346" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">réservoir : évacue la chaleur</text>
+<circle cx="120" cy="200" r="30" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="206" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120" y="156" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<line x1="150.0" y1="200.0" x2="190.0" y2="200.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="220" cy="200" r="30" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="220,176 202,212 238,212" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256" y="240" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">pompe</text>
+<line x1="220.0" y1="300.0" x2="220.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="220.0" y1="170.0" x2="220.0" y2="110.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="220.0" y1="110.0" x2="480.0" y2="110.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="330.0" y1="110.0" x2="330.0" y2="300.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="312" y="170" width="36" height="50" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356" y="200" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">limiteur</text>
+<rect x="480" y="88" width="120" height="44" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="116" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">distributeur</text>
+<line x1="570.0" y1="132.0" x2="570.0" y2="330.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="570.0" y1="330.0" x2="360.0" y2="330.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="520.0" y1="88.0" x2="520.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="520.0" y1="60.0" x2="650.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="650.0" y1="60.0" x2="650.0" y2="150.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="620" y="150" width="90" height="150" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<rect x="623" y="153" width="84" height="60" fill="#fde68a"/>
+<rect x="623" y="213" width="84" height="14" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<rect x="652" y="227" width="26" height="110" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<rect x="620" y="337" width="90" height="40" rx="4" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="665" y="362" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">charge</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724" y="190" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">vérin Ø 100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724" y="212" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">tige Ø 56</text>
+<line x1="735.0" y1="320.0" x2="735.0" y2="376.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="747" y="356" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">8 kN</text>
+</svg>

@@ -7,7 +7,7 @@ ordre: 2
 resume: Un gaz sous pression pousse sur toutes les parois qu'il touche, perpendiculairement à chacune. Un vérin transforme cette pression en force, F = p × S, sur la face pleine du piston en sortie et sur la face annulaire, plus petite, en rentrée. Le manomètre lit une pression relative, au-dessus de l'atmosphère.
 ---
 
-> **Fil rouge 4 (matière sous contrainte)** · **Vient de** : [pression, appuis et écrasement](pression-appuis.md) (3ème) · outil maths : [proportionnalité et racine carrée](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [loi de Hooke et traction](hooke-traction.md) (1ère), puis la [traction et la compression en résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) (BUT)
+> **Fil rouge 4 (matière sous contrainte)** · **Vient de** : [pression, appuis et écrasement](pression-appuis.md) (3ème) · outil maths : [proportionnalité et racine carrée](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [loi de Hooke et traction](hooke-traction.md) et la [statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), puis la [traction et la compression en résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) (BUT)
 
 # Ce que la notion représente
 
