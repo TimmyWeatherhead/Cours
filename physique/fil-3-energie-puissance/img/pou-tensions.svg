@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Tensions dans une courroie plate : la poulie motrice de 90 mm reçoit un couple de 10 N·m ; elle tire sur le brin du bas, le brin tendu, T₁ = 381 N ; le brin du haut, le brin mou, garde T₂ = 159 N ; la courroie enveloppe la petite poulie sur θ = 167° ; C₁ = (T₁ − T₂) × R₁ et, à la limite du glissement, T₁ / T₂ = exp(f θ) = 2,40 avec f = 0,3</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="154.9" y1="155.3" x2="549.9" y2="110.6" stroke="#92400e" stroke-width="2"/>
+<line x1="154.9" y1="244.7" x2="549.9" y2="289.4" stroke="#92400e" stroke-width="5"/>
+<path d="M154.9,155.3 A45.0,45.0 0 0 0 154.9,244.7" fill="none" stroke="#92400e" stroke-width="3"/>
+<path d="M549.9,110.6 A90.0,90.0 0 1 1 549.9,289.4" fill="none" stroke="#92400e" stroke-width="3"/>
+<circle cx="160.0" cy="200.0" r="41.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="160.0" cy="200.0" r="9.0" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="160.0" cy="200.0" r="2.5" fill="#1f2937"/>
+<circle cx="560.0" cy="200.0" r="86.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="560.0" cy="200.0" r="18.9" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="560.0" cy="200.0" r="2.5" fill="#1f2937"/>
+<path d="M153.1,139.4 A61.0,61.0 0 0 0 153.1,260.6" fill="none" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="89.0" y="205" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">θ = 167°</text>
+<path d="M138.6,182.1 A27.9,27.9 0 0 1 181.4,182.1" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="125.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">motrice : 1 450 tr/min</text>
+<line x1="214.6" y1="148.5" x2="284.1" y2="140.7" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.985258705054" y="106.41067238848382" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">brin mou : T₂ = 159 N</text>
+<line x1="214.6" y1="251.5" x2="333.8" y2="265.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.7313276930684" y="296.0893276115162" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">brin tendu : T₁ = 381 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="96.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">menée : Ø 180 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="309.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">C₁ = 10 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="372" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C₁ = (T₁ − T₂) × R₁ = 222 N × 0,045 m = 10 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="398" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">limite du glissement : T₁ / T₂ = exp(f θ) = exp(0,3 × 2,916) = 2,40</text>
+</svg>

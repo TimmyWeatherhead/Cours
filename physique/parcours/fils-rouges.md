@@ -82,16 +82,19 @@ flowchart TB
     N1["Travail d'une force et<br/>énergie potentielle de pesanteur<br/>1ère"]
     N2["Énergie cinétique, énergie<br/>mécanique et conservation<br/>1ère"]
     N3["Puissance, couple et<br/>rendement d'une chaîne<br/>Tle"]
-    N4["Énergétique<br/>BUT 2"]
+    N4["Poulies, palans et<br/>transmissions par courroie<br/>BUT 1"]
+    N5["Énergétique<br/>BUT 2"]
     N0 --> N1
     N1 --> N2
     N2 --> N3
     N3 --> N4
+    N4 --> N5
     click N0 href "../fil-3-energie-puissance/energies-conversions.md"
     click N1 href "../fil-3-energie-puissance/travail-energie.md"
     click N2 href "../fil-3-energie-puissance/energie-cinetique-potentielle.md"
     click N3 href "../fil-3-energie-puissance/puissance-rendement.md"
-    click N4 href "../fil-3-energie-puissance/energetique-bilans-puissance.md"
+    click N4 href "../fil-3-energie-puissance/poulies-palans-courroies.md"
+    click N5 href "../fil-3-energie-puissance/energetique-bilans-puissance.md"
 ```
 
 | Maillon | Classe | Formule clé | Exercice pivot |
@@ -100,6 +103,7 @@ flowchart TB
 | [Travail d'une force et énergie potentielle de pesanteur](../fil-3-energie-puissance/travail-energie.md) | Première | $W = F \, d \cos\theta$ | La rampe de chargement |
 | [Énergie cinétique, énergie mécanique et conservation](../fil-3-energie-puissance/energie-cinetique-potentielle.md) | Première | $E_c = m \, v^2 / 2$ | Le freinage du chariot |
 | [Puissance, couple et rendement d'une chaîne](../fil-3-energie-puissance/puissance-rendement.md) | Terminale | $P = C \, \omega$ | Le convoyeur de l'atelier |
+| [Poulies, palans et transmissions par courroie](../fil-3-energie-puissance/poulies-palans-courroies.md) | BAC+1 | $F = P / n \qquad N_2 / N_1 = d_1 / d_2$ | Le palan électrique de l'atelier |
 | [Énergétique (F314) : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) | BAC+2 | $P_{\text{absorbée}} = P_{\text{utile}} / \eta$ | Le bilan annuel d'une fraiseuse |
 
 # Fil rouge 4 · Matière sous contrainte
