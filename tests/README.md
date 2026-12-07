@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1644 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1665 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -13,8 +13,9 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | planche de lecture de l'agent schémas `tools/check_figures.py` | tous les dessins d'un cours | `python3 tools/check_figures.py <cours.md> --sheet planche.html` | non (outil de l'agent, rendu par un navigateur) |
 | Cours | vérificateur de Python `tests/test_check_python.py` | 27 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois) |
 | Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
-| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 51 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
+| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 53 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
 | Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
+| Cours | qualité des sources (officielle, sinon universitaire) `tests/test_source_quality.py` | 11 | même commande | `check-format.yml` |
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
 | Cours | texte adapté au niveau de lecture `tests/test_level_text.py` | 7 | même commande | `check-format.yml` |
@@ -553,6 +554,35 @@ Tests unitaires du paquet `tools/level_text/` (conception par le domaine) : pass
 | Niveau de lecture : bloc « ::: niveau » jamais refermé (« niveau-bloc »). |
 | Niveau de lecture : la classe s'écrit comme on veut (« bac+1 » = « BAC+1 »). |
 
+### Démonstrations des formules : dépliables, sources officielles ou universitaires (8)
+
+Demande de Timmy (2026-12-07) : chaque formule théorique a sa démonstration repliée (`::: demonstration <titre>`), tirée d'une source officielle, sinon universitaire (`tools/source-quality.json`, section `formula_proofs` de `tools/format-rules.json`).
+
+- Démonstrations des formules : une formule démontrée, avec une source universitaire, ne déclenche rien.
+- Démonstrations des formules : dans un cours inscrit, une formule sans démonstration dépliable est signalée.
+- Démonstrations des formules : une démonstration sans ligne « **Source.** » est signalée.
+- Démonstrations des formules : un site pédagogique seul (bibmath) ne suffit pas comme source.
+- Démonstrations des formules : une source inconnue est signalée dans tout cours, même non inscrit.
+- Démonstrations des formules : la démonstration d'un exercice (hors « Les formules ») n'a pas à citer de source.
+- Démonstrations des formules : la conclusion lue pour la vérification Python s'arrête avant la ligne « **Source.** ».
+- Démonstrations des formules : un cours pas encore inscrit n'est pas bloqué faute de démonstration.
+
+### Qualité des sources : domaine et vrai fichier de règles (`tests/test_source_quality.py`) (11)
+
+Règle de Timmy (2026-12-07), pour tous les agents : source officielle d'abord, à défaut source de qualité universitaire, site pédagogique seulement en complément. Code en DDD dans `tools/source_quality/` (domaine : catégories de sources, politique ; dépôt : `tools/source-quality.json` et les autorités de `tools/official-sources.json`). **Simule** : une petite politique écrite dans le test, puis le vrai fichier.
+
+- qualité des sources : un site de l'État et ses sous-domaines sont des sources officielles.
+- qualité des sources : un domaine qui imite un site officiel (education.gouv.fr.exemple.com) n'est pas reconnu.
+- qualité des sources : un site d'université (univ-….fr, .edu) ou HAL est une source universitaire.
+- qualité des sources : un site pédagogique est classé « complément » et ne suffit pas seul.
+- qualité des sources : un blog inconnu n'est dans aucune catégorie.
+- démonstration : une source officielle ou universitaire suffit, un complément peut s'y ajouter.
+- démonstration : sans lien de source, la démonstration est signalée.
+- démonstration : un site pédagogique seul ne suffit pas.
+- démonstration : un site inconnu est nommé, pour qu'on le classe dans tools/source-quality.json s'il répond aux critères.
+- qualité des sources : les domaines officiels viennent du registre des sources officielles (Légifrance, Éduscol, UE, ONU).
+- qualité des sources : le fichier de règles donne l'ordre de recherche, les critères universitaires et les exclusions.
+
 ### Le rapport affiché et le fichier JSON (1)
 
 | Test | Code vérifié |
@@ -572,6 +602,7 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **humaniseur** (dossiers humanisés, `humanizer.folders`) : aucun tic d'IA de la langue du cours (`tic-ia`) ; mots surveillés au plus N fois par cours (`tic-ia-frequent`, avertissement) ; phrase de 30 mots au plus (`phrase-longue`) ; pas de paragraphe aux phrases de même longueur (`rythme`, avertissement) ; 3 passes du humaniseur après celles du prof ; chaque passe garde l'empreinte des invariants (`sens-modifie`) ;
 - **filières** (champ `filiere`, liste) : filière connue (`filiere-inconnue`), qui a la classe du cours (`filiere-classe`), écrite une fois (`filiere-double`), son programme cité dans la ligne « Programme officiel » (`filiere-programme`) ; champ obligatoire dans `tracks.required_folders` (`filiere-absente`) ; page de progression par filière à jour (`filiere-progression`) ; chaque programme d'une filière est une citation du registre des sources officielles (`filiere-registre`) ;
 - **texte adapté au niveau de lecture** (tous les cours, section `level_text`) : blocs « ::: niveau <classe> » refermés (`niveau-bloc`), classe de l'échelle `classes` (`niveau-classe`), variantes d'un passage rangées de la plus jeune classe à la plus avancée (`niveau-ordre`), au moins deux (`niveau-seul`), une pour la classe du cours ou avant (`niveau-cours`) ;
+- **démonstrations des formules** (cours de `formula_proofs.folders`) : chaque partie `##` de « Les formules » qui montre une formule `$$` a sa démonstration repliée (`preuve-formule`) ; chaque démonstration de ces formules, et toute ligne « **Source.** » d'un cours, cite une source officielle ou universitaire classée par `tools/source-quality.json`, un site pédagogique seul ne suffit pas (`source-demonstration`) ;
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées ;
 - **agent schémas** (dossiers `figures.folders` : mathématiques, statistiques comprises, et physique) : aucune étiquette hors du cadre, largeur mesurée caractère par caractère sur la police Arial (`schema-hors-cadre`) ; pas de coquille dans le titre ou une étiquette : vocabulaire du guide, virgule décimale, usage du français (`schema-coquille`) ; étiquettes qui se recouvrent (`schema-chevauchement`, avertissement) ; valeur décimale annoncée par le texte de l'image et absente du dessin (`schema-valeur`, avertissement) ; une passe de l'agent sur chaque cours à dessins, enregistrée avec l'empreinte du cours ET de ses dessins (`agents`).
 
@@ -614,12 +645,14 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours
 - Sans registres, la liste des sources mortes est vide
 
-# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (43)
+# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (45)
 
 Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine : profils, chaîne, journal d'un cours ; services : fichiers d'agents, chaîne sur un cours déposé, entretien du lundi ; dépôt : JSON et git), avec trois lignes de commande minces. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
 
-### Fichiers des agents pour Claude Code (17)
+### Fichiers des agents pour Claude Code (19)
 
+- qualité des sources : chaque fichier d'agent donne l'ordre de recherche, les critères universitaires et les exclusions
+- qualité des sources : tous les agents du vrai registre ont la section, avant les sources de leur fonction
 - l'en-tête donne le nom, la description sur une ligne, le modèle du registre et les outils
 - une fonction avec guillemets et retours à la ligne reste une seule chaîne YAML valide
 - sans identifiant de modèle dans le registre, l'agent prend le modèle de la session
