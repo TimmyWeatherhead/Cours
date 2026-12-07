@@ -199,7 +199,7 @@ La fonction `new_order()` prépare le bon `WO-2026-014` avec ses trois intervent
 
 Le [cas d'utilisation](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md) `RecordIntervention` (enregistrer une intervention) lit un bon, lui ajoute une intervention et le sauvegarde. Il passe par un **port**, le `WorkOrderRepository` (dépôt des bons de travail). Ce port est une interface : `get(id)` et `save(order)`, décrite avec `typing.Protocol`. Un **adaptateur** est le code qui met en œuvre ce port avec une technique précise.
 
-En production, un adaptateur range les bons dans les tables d'une [base relationnelle](../bases-de-donnees/bases-relationnelles-sql.md), interrogée en SQL (Structured Query Language). Dans les tests, on le remplace par une **doublure de test** : un objet qui prend la place d'une dépendance réelle. Le service le reçoit dans son constructeur, par [injection de dépendance](../python/poo.md).
+En production, un adaptateur range les bons dans les tables d'une [base relationnelle](../bases-de-donnees/bases-relationnelles-sql.md), interrogée en SQL (Structured Query Language). Dans les tests, on le remplace par une **doublure de test** : un objet qui prend la place d'une dépendance réelle. Le service le reçoit dans son constructeur, par [injection de dépendance](../python/poo-heritage-polymorphisme.md).
 
 | Doublure | Ce qu'elle fait | Exemple dans la GMAO |
 |---|---|---|
