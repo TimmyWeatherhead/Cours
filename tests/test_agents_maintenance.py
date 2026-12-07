@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
-import agents_maintenance as am  # noqa: E402
+from ai_agents import maintenance as am  # noqa: E402
 from official_sources.domain import OfficialText  # noqa: E402
 from official_sources.review import Review  # noqa: E402
 

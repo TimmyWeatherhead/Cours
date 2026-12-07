@@ -16245,6 +16245,16 @@
         "fingerprint": "bffba8a40e7b",
         "invariants": "d0c477fa38f2",
         "drawings": "814376d560dd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "e01343625acd",
+        "invariants": "f3ae984c44ff",
+        "drawings": "65b591325812"
       }
     ],
     "physique/fil-1-forces-equilibre/lois-newton-equilibre.md": [
@@ -16294,6 +16304,16 @@
         "fingerprint": "8e81edd7f1f9",
         "invariants": "c2c41226eb69",
         "drawings": "8db4551cb186"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "9db6cfc85274",
+        "invariants": "548c9a4fe3ad",
+        "drawings": "3f3c173b966b"
       }
     ],
     "physique/fil-1-forces-equilibre/principe-inertie-forces.md": [
@@ -16343,6 +16363,16 @@
         "fingerprint": "cb4082eb917b",
         "invariants": "e8533e466ae2",
         "drawings": "3cf068766105"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "cab467f68773",
+        "invariants": "4042ca9f88ee",
+        "drawings": "f6c31199c51d"
       }
     ],
     "physique/fil-1-forces-equilibre/statique-solide-liaisons.md": [
@@ -16451,6 +16481,16 @@
         "fingerprint": "d9e690e64ab4",
         "invariants": "38f8083ab62e",
         "drawings": "cb7576302dc9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "17641ba333d5",
+        "invariants": "ea76267387b7",
+        "drawings": "fbeb6e1a4452"
       }
     ],
     "physique/fil-2-mouvement/dynamique-solide.md": [
@@ -16569,6 +16609,16 @@
         "fingerprint": "f10db26d913d",
         "invariants": "c3981d21d9e5",
         "drawings": "1455105bb023"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "41c1d5194efb",
+        "invariants": "6d3ac3c06720",
+        "drawings": "94e8b3bb4405"
       }
     ],
     "physique/fil-2-mouvement/mouvement-vitesse-instantanee.md": [
@@ -16618,6 +16668,16 @@
         "fingerprint": "a9c51df977b1",
         "invariants": "70f1142546a7",
         "drawings": "ff94d8741d98"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de check_figures relue image par image : dessins inchangés par cette reprise, aucun hors-cadre ni coquille, valeurs cohérentes avec le texte (dont 4,905 t² + 0,274 t − 0,40 = 0 et M1M2 = 0,104 m). Seul le texte des démonstrations change (blocs :::: calcul). L'avertissement schema-valeur « 0,1 » vise un coefficient de formule, rien à dessiner.",
+        "fingerprint": "49a47f91de27",
+        "invariants": "e77ba7de323d",
+        "drawings": "45d64702f3df"
       }
     ],
     "physique/fil-2-mouvement/mouvements-vitesse-moyenne.md": [
