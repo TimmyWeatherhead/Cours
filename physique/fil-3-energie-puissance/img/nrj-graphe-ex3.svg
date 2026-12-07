@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flux d'énergie du pont roulant pendant une montée : 12 000 J électriques entrent ; le moteur perd 1 800 J en chaleur, il reste 10 200 J ; le réducteur perd 1 020 J ; 9 180 J sont stockés en énergie de position de la charge, soit 76,5 % de l'énergie reçue</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le pont roulant : 12 000 J reçus, 9 180 J stockés</text>
+<rect x="60.0" y="90.0" width="260.0" height="78.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="60.0" y1="90.0" x2="320.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="60.0" y1="168.0" x2="320.0" y2="168.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M320.0,156.3 A21.7,21.7 0 0 1 341.7,178.0 L341.7,248.0 L347.7,248.0 L335.9,262.0 L324.0,248.0 L330.0,248.0 L330.0,178.0 A10,10 0 0 0 320.0,168.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.85" y="282.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">1 800 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.85" y="300.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">chaleur du moteur</text>
+<rect x="320.0" y="90.0" width="270.0" height="66.3" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="320.0" y1="90.0" x2="590.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="320.0" y1="156.3" x2="590.0" y2="156.3" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M590.0,149.7 A16.6,16.6 0 0 1 606.6,166.3 L606.6,236.3 L612.6,236.3 L603.3,250.3 L594.0,236.3 L600.0,236.3 L600.0,166.3 A10,10 0 0 0 590.0,156.3 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="603.315" y="270.3" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">1 020 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="603.315" y="288.3" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">frottements du réducteur</text>
+<rect x="590.0" y="90.0" width="240.0" height="59.7" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="590.0" y1="90.0" x2="830.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="590.0" y1="149.7" x2="830.0" y2="149.7" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="830.0,82.0 856.0,119.8 830.0,157.7" fill="#2563eb" fill-opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">électrique : 12 000 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">position : 9 180 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">réducteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">charge</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="205" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">part utile : 9 180 / 12 000 = 76,5 %</text>
+</svg>
