@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flux d'énergie de la perceuse : 1000 J d'énergie électrique entrent ; le moteur perd 100 J en chaleur, il reste 900 J ; le mandrin perd 50 J en frottements ; 850 J arrivent au foret, soit 85 % de l'énergie reçue</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La perceuse : 1000 J reçus, 850 J utiles</text>
+<rect x="60.0" y="90.0" width="260.0" height="80.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="60.0" y1="90.0" x2="320.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="60.0" y1="170.0" x2="320.0" y2="170.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M320.0,162.0 A18.0,18.0 0 0 1 338.0,180.0 L338.0,250.0 L344.0,250.0 L334.0,264.0 L324.0,250.0 L330.0,250.0 L330.0,180.0 A10,10 0 0 0 320.0,170.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="284.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">100 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="302.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">chaleur du moteur</text>
+<rect x="320.0" y="90.0" width="270.0" height="72.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="320.0" y1="90.0" x2="590.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="320.0" y1="162.0" x2="590.0" y2="162.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M590.0,158.0 A14.0,14.0 0 0 1 604.0,172.0 L604.0,242.0 L610.0,242.0 L602.0,256.0 L594.0,242.0 L600.0,242.0 L600.0,172.0 A10,10 0 0 0 590.0,162.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="276.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">50 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="294.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">frottements du mandrin</text>
+<rect x="590.0" y="90.0" width="240.0" height="68.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="590.0" y1="90.0" x2="830.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="590.0" y1="158.0" x2="830.0" y2="158.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="830.0,82.0 856.0,124.0 830.0,166.0" fill="#2563eb" fill-opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">électrique : 1000 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">au foret : 850 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">mandrin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">foret</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="205" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">part utile : 850 / 1000 = 85 %</text>
+</svg>

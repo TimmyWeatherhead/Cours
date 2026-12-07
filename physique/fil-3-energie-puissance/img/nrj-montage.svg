@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pont roulant de l'atelier : sur la poutre roule un chariot qui porte le moteur électrique, le réducteur et le tambour ; le câble s'enroule sur le tambour et soulève la charge accrochée au crochet, au-dessus du sol de l'atelier</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="60" width="800" height="26" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="78" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">poutre</text>
+<rect x="300" y="86" width="300" height="70" rx="6" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="172" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">chariot</text>
+<rect x="312" y="98" width="80" height="46" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352.0" y="125.32" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<rect x="404" y="98" width="80" height="46" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="444.0" y="125.32" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">réducteur</text>
+<circle cx="540" cy="121" r="30" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540" y="125" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">tambour</text>
+<line x1="392.0" y1="121.0" x2="404.0" y2="121.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="484.0" y1="121.0" x2="510.0" y2="121.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="570.0" y1="121.0" x2="570.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<path d="M570,250 q0,12 -9,12 q-9,0 -9,-9" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="520" y="262" width="100" height="60" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="297.04" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">charge</text>
+<line x1="60.0" y1="360.0" x2="860.0" y2="360.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="60" y="360" width="800" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="650.0" y1="322.0" x2="650.0" y2="360.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="333.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662" y="346" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">hauteur</text>
+<line x1="700.0" y1="300.0" x2="700.0" y2="210.0" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712" y="260" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">montée</text>
+<path d="M200,130 q-40,10 -40,60 L160,360" fill="none" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="250" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">réseau</text>
+</svg>

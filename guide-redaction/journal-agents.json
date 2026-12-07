@@ -30042,6 +30042,76 @@
         "fingerprint": "c7214facdbf2",
         "invariants": "6059387f776f"
       }
+    ],
+    "physique/fil-3-energie-puissance/energies-conversions.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : valeurs des flux (1000/900/850 J, 2000/1800/1620 J, 12 000/10 200/9 180 J), parts utiles 85 %, 81 %, 76,5 %, courbe Ec = 2 v² conformes au texte ; étiquettes déplacées pour ne plus se chevaucher, textes à 12 px minimum",
+        "fingerprint": "a93c3e4a24c5",
+        "invariants": "5e9c2067a861",
+        "drawings": "eead36d587cf"
+      }
+    ],
+    "physique/fil-3-energie-puissance/travail-energie.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : décomposition F cos θ / F sin θ à 30°, signes du travail, chemin indépendant, Epp = 2452,5 z, W = 750 cos θ, caisse 588,6 J, rampe 25° (angle poids-déplacement 65°), travaux 149,2 / 0 / −60 J conformes ; étiquette F décalée de « arrivée »",
+        "fingerprint": "2196f18d3fe6",
+        "invariants": "1ab2fd7dffb2",
+        "drawings": "6a97bd6742e1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Repasse après relecture en image : arrondi corrigé (149,25 J donne 149,3 J, somme 89,3 J) dans le texte et trv-graphe-ex3 ; flèches de trv-graphe-ex2 raccourcies, F et P ne chevauchent plus les étiquettes",
+        "fingerprint": "d73d2e558146",
+        "invariants": "8b89979482f2",
+        "drawings": "120d1b3a2b80"
+      }
+    ],
+    "physique/fil-3-energie-puissance/energie-cinetique-potentielle.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en image : Ec = v² (2 kg), échange Epp/Ec à Em = 39,24 J, pertes 58,86 → 50,86 J, v = √(2gh), glissière Em −8 J, freinage 337,5 J sur 2,25 m, 202,5/135 J conformes au texte",
+        "fingerprint": "856a5e354817",
+        "invariants": "0f48a0f880a2",
+        "drawings": "90aa6c10bdcd"
+      }
+    ],
+    "physique/fil-3-energie-puissance/puissance-rendement.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus en image : treuils 490,5/981 W, couple C = F r, chaîne η1 η2, flux 4000/3600/3420 W, aire 300 J, hyperbole 19,1/4,77 N·m, convoyeur 72,5 tr/min, facture 10 kWh conformes ; étiquettes déplacées",
+        "fingerprint": "bc644c9148f2",
+        "invariants": "68d7e0902eea",
+        "drawings": "1893f4ae6b3b"
+      }
+    ],
+    "physique/fil-3-energie-puissance/energetique-bilans-puissance.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus en image : bilan dans les deux sens, ap/ae/vf, intégrale de P(t), flux 964,6 → 800 W (pertes 28,9/93,6/42,1 W), Pc et limite 1,1 kW à 467,5 mm/min, cycle 200+400+100 = 700 J, profil 964,6/150 W, bilan annuel 1 411 kWh conformes",
+        "fingerprint": "790dfd0e7d49",
+        "invariants": "e7ea667356ea",
+        "drawings": "fd2f5fc7875d"
+      }
     ]
   }
 }
