@@ -222,6 +222,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Entités, objets-valeurs, agrégats](informatique/conception-logicielle/entites-objets-valeurs-agregats.md)
 - cours : [Tests d'abord](informatique/conception-logicielle/tests-d-abord.md)
 - cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
+- cours : [HTTP et API REST](informatique/developpement-web/http-api-rest.md)
 - cours : [Bases relationnelles et SQL](informatique/bases-de-donnees/bases-relationnelles-sql.md)
 
 ## Fonction : Web design
@@ -231,7 +232,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [Thalès et mise à l'échelle](mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
 - cours : [Un site en une requête](informatique/prompt/site-cours-en-une-requete.md)
-- à venir : Web : HTML, CSS, accessibilité
+- cours : [HTML sémantique](informatique/developpement-web/html-semantique.md)
+- cours : [CSS et mise en page](informatique/developpement-web/css-mise-en-page.md)
+- cours : [Accessibilité et RGAA](informatique/developpement-web/accessibilite-rgaa.md)
+- cours : [HTTP et API REST](informatique/developpement-web/http-api-rest.md)
 
 ## Fonction : Bases de données
 
