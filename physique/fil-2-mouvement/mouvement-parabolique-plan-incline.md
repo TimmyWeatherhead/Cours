@@ -233,9 +233,18 @@ $\vec{g}$ est vertical, vers le bas, et l'axe $(Oy)$ est orienté vers le haut :
 
 $$a_x = 0 \qquad a_y = -g$$
 
-**Étape 2, vitesse et position.** Primitives avec $v_x(0) = v_0$, $v_y(0) = 0$, $x(0) = 0$, $y(0) = h$ :
+**Étape 2, vitesse et position.**
 
-$$v_x = v_0 \qquad v_y = -g \, t \qquad x = v_0 \, t \qquad y = h - \frac{1}{2} \, g \, t^2$$
+:::: calcul Vitesse et position du copeau
+- [3] La vitesse est une primitive de l'accélération, la position une primitive de la vitesse.
+- [4] Une primitive d'une constante $k$ est $k\,t + C$, et une primitive de $k\,t$ est $\dfrac{1}{2}\,k\,t^2 + C$ ; chaque constante $C$ se lit à $t = 0$.
+- [4] Sur $x$ : $a_x = 0$ donne $v_x = C_1$, et $v_x(0) = v_0$ donne $C_1 = v_0$. Puis $x = v_0\,t + C_2$, et $x(0) = 0$ donne $C_2 = 0$.
+- [4] Sur $y$ : $a_y = -g$ donne $v_y = -g\,t + C_3$, et $v_y(0) = 0$ donne $C_3 = 0$. Puis $y = -\dfrac{1}{2}\,g\,t^2 + C_4$, et $y(0) = h$ donne $C_4 = h$.
+- [1] Les équations horaires du copeau sont :
+
+  $$v_x = v_0 \qquad v_y = -g \, t \qquad x = v_0 \, t \qquad y = h - \frac{1}{2} \, g \, t^2$$
+
+::::
 
 **Étape 3, trajectoire.** On isole $t$ dans $x = v_0 \, t$ en divisant par $v_0$ :
 
@@ -321,17 +330,23 @@ Une pièce de 2 kg est lâchée sans vitesse initiale sur un plan incliné à 15
 
 **Données.** $m = 2$ kg ; $\alpha = 15°$ ; $L = 0{,}5$ m ; $v_0 = 0$ ; pas de frottement.
 
-**Étape 1, projection sur $(Ox)$**, le long du plan :
+**Étape 1, projection sur $(Ox)$**, le long du plan.
 
-$$m \, g \sin \alpha = m \, a$$
+:::: calcul Accélération sur le plan sans frottement
+- [3] Sur l'axe du plan, seule la composante du poids $m \, g \sin \alpha$ agit ; la réaction est perpendiculaire.
+- [2] La deuxième loi de Newton projetée sur $(Ox)$ s'écrit :
 
-On divise les deux membres par $m$ :
+  $$m \, g \sin \alpha = m \, a$$
 
-$$a = g \sin \alpha$$
+- [4] On divise les deux membres par la masse $m$, non nulle :
 
-Application numérique :
+  $$a = g \sin \alpha$$
 
-$$a = 9{,}81 \times \sin 15° \approx 2{,}54 \text{ m/s}^2$$
+- [1] Application numérique :
+
+  $$a = 9{,}81 \times \sin 15° \approx 2{,}54 \text{ m/s}^2$$
+
+::::
 
 **Étape 2, projection sur $(Oy)$**, perpendiculaire au plan :
 
@@ -454,25 +469,31 @@ $$v_B = \sqrt{2 \, a \, L} = \sqrt{2 \times 1{,}118 \times 0{,}5} \approx 1{,}05
 
 $$v_{0x} = v_B \cos \alpha \approx 1{,}021 \text{ m/s} \qquad v_{0y} = -v_B \sin \alpha \approx -0{,}274 \text{ m/s}$$
 
-**Étape 5, instant de l'impact.** On cherche la racine positive de :
+**Étape 5, instant de l'impact.**
 
-$$y(t) = h + v_{0y} \, t - \frac{1}{2} \, g \, t^2 = 0$$
+:::: calcul Instant où la pièce touche le bac
+- [3] La pièce touche le bac quand sa hauteur s'annule. On cherche la racine positive de :
 
-On multiplie par $-1$ et on ordonne en puissances de $t$ :
+  $$y(t) = h + v_{0y} \, t - \frac{1}{2} \, g \, t^2 = 0$$
 
-$$\frac{1}{2} \, g \, t^2 - v_{0y} \, t - h = 0$$
+- [4] On multiplie les deux membres par $-1$ et on ordonne en puissances de $t$ :
 
-C'est une équation du second degré $A \, t^2 + B \, t + C = 0$ avec $A = \frac{g}{2}$, $B = -v_{0y}$ et $C = -h$. Son discriminant vaut :
+  $$\frac{1}{2} \, g \, t^2 - v_{0y} \, t - h = 0$$
 
-$$\Delta = B^2 - 4 \, A \, C = v_{0y}^2 + 2 \, g \, h > 0$$
+- [4] C'est une équation du second degré $A \, t^2 + B \, t + C = 0$ avec $A = \frac{g}{2}$, $B = -v_{0y}$ et $C = -h$. Son discriminant vaut :
 
-$A > 0$ et $C < 0$ : les racines sont de signes contraires. On garde la racine positive :
+  $$\Delta = B^2 - 4 \, A \, C = v_{0y}^2 + 2 \, g \, h > 0$$
 
-$$t = \frac{-B + \sqrt{\Delta}}{2 \, A} = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2 \, g \, h}}{g}$$
+- [4] $A > 0$ et $C < 0$ : le produit des racines $\dfrac{C}{A}$ est négatif, elles sont de signes contraires. On garde la racine positive.
+- [2] L'instant de l'impact s'écrit :
 
-Application numérique :
+  $$t = \frac{-B + \sqrt{\Delta}}{2 \, A} = \frac{v_{0y} + \sqrt{v_{0y}^2 + 2 \, g \, h}}{g}$$
 
-$$t = \frac{-0{,}274 + \sqrt{0{,}274^2 + 2 \times 9{,}81 \times 0{,}40}}{9{,}81} \approx 0{,}259 \text{ s}$$
+- [1] Application numérique :
+
+  $$t = \frac{-0{,}274 + \sqrt{0{,}274^2 + 2 \times 9{,}81 \times 0{,}40}}{9{,}81} \approx 0{,}259 \text{ s}$$
+
+::::
 
 **Étape 6, point d'impact.**
 

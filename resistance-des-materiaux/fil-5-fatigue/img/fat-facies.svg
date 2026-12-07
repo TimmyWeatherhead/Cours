@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Rupture par fatigue d'un arbre épaulé. 1. L'arbre tourne ; la fissure s'amorce en A, au pied du congé de l'épaulement, sur la surface. 2. Faciès de la section rompue (schéma) : zone d'amorçage en A ; zone de propagation lisse, avec des lignes d'arrêt en arcs centrés sur A ; zone de rupture finale, rugueuse, du côté opposé</title>
+<rect x="1" y="1" width="818" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="36.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Arbre épaulé, vue de face</text>
+<rect x="40.0" y="146.0" width="130.0" height="108.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="170.0" y="134.0" width="190.0" height="132.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="30.0" y1="200.0" x2="380.0" y2="200.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="10 4 2 4"/>
+<line x1="167.0" y1="254.0" x2="163.0" y2="228.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="167.0" cy="254.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="157.0" y="280.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">A : amorçage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="181.0" y="236.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">fissure</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="105.0" y="132.0" font-size="14" fill="#1f2937" text-anchor="middle">d = 45 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.0" y="120.0" font-size="14" fill="#1f2937" text-anchor="middle">D = 55 mm</text>
+<path d="M60,310.0 A60,18 0 1,0 150,310.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="105.0" y="365.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">rotation</text>
+<path d="M197.0,304.0 C520,330 560,320 566,290" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">coupe dans la section de A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="36.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Faciès de rupture (schéma)</text>
+<circle cx="640.0" cy="190.0" r="100" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M550.7,145.0 A100,100 0 0,1 729.3,145.0 Z" fill="#fee2e2" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M600.8,282.0 A40,40 0 0,1 679.2,282.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M570.5,261.9 A75,75 0 0,1 709.5,261.9" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M548.1,229.5 A110,110 0 0,1 731.9,229.5" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M540.0,192.0 A140,140 0 0,1 740.0,192.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="640.0" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="316.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">A : amorçage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="120.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">rupture finale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="200.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">propagation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="218.0" font-size="13" fill="#2563eb" text-anchor="end">(lisse)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="230.0" font-size="13" fill="#2563eb" text-anchor="start">lignes</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="246.0" font-size="13" fill="#2563eb" text-anchor="start">d'arrêt</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle">rugueuse en haut, lisse en bas</text>
+</svg>

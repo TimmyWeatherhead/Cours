@@ -53,7 +53,7 @@
 
   <!-- flèche de retour : validité 3 ans -->
   <path d="M 835 185 C 835 300, 115 300, 115 192" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrv)"/>
-  <text x="475" y="308" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">validité du niveau : 3 ans, puis réévaluation</text>
+  <text x="475" y="308" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">validité du niveau : 3 ans, puis benchmark ou sustainment</text>
 
-  <text x="460" y="358" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Sur l'exemple du chapitre : 25 entretiens, 6 semaines de preuves, équipe dirigée par un lead appraiser accrédité.</text>
+  <text x="460" y="358" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Sur l'exemple du chapitre : 25 entretiens, 6 semaines de preuves, équipe dirigée par un lead appraiser certifié.</text>
 </svg>
