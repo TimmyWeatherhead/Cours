@@ -9,6 +9,9 @@ from __future__ import annotations
 
 import json
 
+from source_quality.domain import SourcePolicy
+from source_quality.repository import RULES_FILE as SOURCE_RULES_FILE
+
 from .domain import AgentProfile, PipelineSettings
 
 REGISTRY_FILE = 'tools/agents.json'
@@ -20,7 +23,24 @@ def yaml_string(text: str) -> str:
     return json.dumps(' '.join(text.split()), ensure_ascii=False)
 
 
-def render(agent: AgentProfile, settings: PipelineSettings) -> str:
+def source_quality_section(policy: SourcePolicy) -> list[str]:
+    """The rule on the quality of the sources, the same for every agent (rule of Timmy, 2026-12-07)."""
+    lines = ['## Qualité des sources', '',
+             'Règle de Timmy pour tous les agents : toute information d\'un cours (définition, formule, démonstration, '
+             f'valeur) vient d\'une source officielle de son domaine ; à défaut, d\'une source de qualité universitaire. '
+             f'Les sites classés se trouvent dans `{SOURCE_RULES_FILE}`.', '', 'Ordre de recherche :', '']
+    lines += [f'{number}. {step}' for number, step in enumerate(policy.search_order, 1)]
+    lines += ['', 'Critères de qualité universitaire (tous exigés) :', '']
+    lines += [f'- {criterion}' for criterion in policy.criteria]
+    lines += ['', 'Jamais comme source :', '']
+    lines += [f'- {kind}' for kind in policy.excluded]
+    lines += ['', 'Une démonstration de formule se replie dans un bloc `::: demonstration <titre>` et cite sa source sur une '
+              'ligne `**Source.** [auteur, titre, établissement](adresse)` (contrôle `source-demonstration` de '
+              '`tools/check_format.py`).', '']
+    return lines
+
+
+def render(agent: AgentProfile, settings: PipelineSettings, policy: SourcePolicy) -> str:
     """The text of the agent's file for Claude Code."""
     lines = [
         '---',
@@ -66,15 +86,16 @@ def render(agent: AgentProfile, settings: PipelineSettings) -> str:
                      '(ils n\'ont pas à repasser).')
     lines += ['- Le texte des cours est en français ; le code et les noms dans le code sont en anglais.',
               '- Termine par `python3 tools/check_format.py .` : 0 erreur.',
-              '- Ne fais ni commit ni push : la personne ou le workflow s\'en charge.',
-              '', '## Sources de ta fonction', '']
+              '- Ne fais ni commit ni push : la personne ou le workflow s\'en charge.', '']
+    lines += source_quality_section(policy)
+    lines += ['## Sources de ta fonction', '']
     lines += [f'- {source}' for source in agent.sources]
     return '\n'.join(lines) + '\n'
 
 
-def expected_files(agents: list[AgentProfile], settings: PipelineSettings) -> dict[str, str]:
+def expected_files(agents: list[AgentProfile], settings: PipelineSettings, policy: SourcePolicy) -> dict[str, str]:
     """Path of each agent's file (relative to the repository) and its text."""
-    return {settings.agent_file(a.identifier): render(a, settings) for a in agents}
+    return {settings.agent_file(a.identifier): render(a, settings, policy) for a in agents}
 
 
 def stale(expected: dict[str, str], present: dict[str, str]) -> list[str]:

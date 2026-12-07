@@ -16,14 +16,17 @@ from pathlib import Path
 
 from ai_agents import definitions, repository
 from ai_agents.domain import AgentProfile, PipelineSettings
+from source_quality.domain import SourcePolicy
+from source_quality.repository import load_policy
 
 
 def main(arguments: list[str], agents: list[AgentProfile] | None = None,
-         settings: PipelineSettings | None = None) -> int:
+         settings: PipelineSettings | None = None, policy: SourcePolicy | None = None) -> int:
     root = Path(arguments[arguments.index('--root') + 1]) if '--root' in arguments else Path('.')
     agents = agents if agents is not None else repository.load_agents(root)
     settings = settings if settings is not None else repository.load_settings(root)
-    expected = definitions.expected_files(agents, settings)
+    policy = policy if policy is not None else load_policy(root)
+    expected = definitions.expected_files(agents, settings, policy)
     if '--check' in arguments:
         problems = definitions.stale(expected, repository.read_agent_files(root, settings))
         for problem in problems:

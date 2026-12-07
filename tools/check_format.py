@@ -44,6 +44,8 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
+from source_quality import repository as source_quality
+from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import level_text
@@ -94,6 +96,13 @@ DETAIL_LEVELS = {level['rank']: level['name'] for level in CALCULATIONS['levels'
 RESULT_LEVEL = CALCULATIONS['result_level']
 REQUIRED_DETAIL_LEVELS = CALCULATIONS['required_levels']
 FUNCTION_DEMONSTRATION_FOLDERS = RULES['function_demonstrations']['folders']
+
+FORMULA_PROOFS = RULES['formula_proofs']
+FORMULA_PROOF_FOLDERS = FORMULA_PROOFS['folders']
+FORMULA_SECTION = '# ' + FORMULA_PROOFS['section']
+PROOF_SOURCE_MARKER = FORMULA_PROOFS['source_marker']
+SOURCE_POLICY = source_quality.load_policy(Path(__file__).resolve().parent.parent)
+WEB_LINK = re.compile(r'\]\((https?://[^)\s]+)\)')
 
 WRITING = RULES['writing']
 WRITING_FOLDERS = WRITING['folders']
@@ -346,6 +355,72 @@ def check_common(course: Course, report: Report) -> None:
     check_calculation_blocks(course, report)
     check_katex(course, report)
     check_images_and_links(course, report)
+
+
+def demonstration_spans(course: Course) -> list[tuple[int, list[tuple[int, str]]]]:
+    """Each « ::: demonstration » block of the body: its opening line and its lines."""
+    spans: list[tuple[int, list[tuple[int, str]]]] = []
+    current: list[tuple[int, str]] | None = None
+    for number, line in course.text:
+        stripped = line.strip()
+        if stripped.startswith(DEMONSTRATION_OPENING):
+            current = []
+            spans.append((number, current))
+        elif current is not None and stripped == DEMONSTRATION_CLOSING:
+            current = None
+        elif current is not None:
+            current.append((number, line))
+    return spans
+
+
+def formula_section_lines(course: Course) -> set[int]:
+    """Numbers of the body lines inside the formulas' section (« # Les formules »)."""
+    inside, found = False, set()
+    for number, line in course.text:
+        if line.startswith('# '):
+            inside = line.strip() == FORMULA_SECTION
+        elif inside:
+            found.add(number)
+    return found
+
+
+def check_proof_sources(course: Course, report: Report, enrolled: bool) -> None:
+    """A demonstration that cites its source cites an official or university one (tools/source-quality.json).
+
+    In an enrolled course, every demonstration of the formulas' section must cite one on a « **Source.** » line.
+    """
+    in_formulas = formula_section_lines(course)
+    for opened, lines in demonstration_spans(course):
+        source_lines = [(n, l) for n, l in lines if l.strip().startswith(PROOF_SOURCE_MARKER)]
+        if not source_lines and not (enrolled and opened in in_formulas):
+            continue
+        urls = [url for _n, line in source_lines for url in WEB_LINK.findall(line)]
+        for finding in proof_findings(SOURCE_POLICY, urls):
+            report.error('source-demonstration', course.name, source_lines[0][0] if source_lines else opened,
+                         f'{finding} sur une ligne « {PROOF_SOURCE_MARKER} [titre](adresse) »')
+
+
+def check_formula_proofs(course: Course, report: Report) -> None:
+    """In an enrolled course, each « ## » part of the formulas' section that shows a display formula holds its demonstration."""
+    inside, part, has_formula, has_proof = False, None, False, False
+
+    def close() -> None:
+        if part is not None and has_formula and not has_proof:
+            report.error('preuve-formule', course.name, part[0], f'« {part[1]} » : chaque formule a sa démonstration dépliable « {DEMONSTRATION_OPENING} <titre> » tirée d\'une source officielle ou universitaire')
+
+    for number, line in course.text:
+        stripped = line.strip()
+        if line.startswith('# '):
+            close()
+            inside, part = stripped == FORMULA_SECTION, None
+        elif inside and line.startswith('## '):
+            close()
+            part, has_formula, has_proof = (number, stripped[3:]), False, False
+        elif inside and part is not None:
+            has_formula = has_formula or stripped.startswith('$$')
+            has_proof = has_proof or stripped.startswith(DEMONSTRATION_OPENING)
+    close()
+
 
 
 def check_demonstration_blocks(course: Course, report: Report) -> None:
@@ -1796,6 +1871,10 @@ def check(root: Path) -> Report:
         if in_folders(course.name, HUMANIZER_FOLDERS):
             check_humanized(course, report)
         check_official_sources(course, report)
+        enrolled = in_folders(course.name, FORMULA_PROOF_FOLDERS)
+        check_proof_sources(course, report, enrolled)
+        if enrolled:
+            check_formula_proofs(course, report)
         check_tracks(course, report)
         if in_folders(course.name, EXPLANATION_FOLDERS):
             check_explanations(course, report)

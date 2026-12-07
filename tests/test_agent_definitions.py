@@ -22,11 +22,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import agent_definitions as cli  # noqa: E402
 from ai_agents import definitions as ad, repository  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
+from source_quality.domain import SourcePolicy, SourceTier  # noqa: E402
+from source_quality.repository import load_policy  # noqa: E402
 
 CONFIG = parse_settings({'agents_dir': '.claude/agents', 'inbox': 'a-valider', 'kept_in_inbox': ['README.md'],
                          'base_branch': 'main', 'commit': {'name': 'Marklhor', 'email': 'm@example.org'},
                          'commit_type': 'feat', 'commit_subject_max': 72, 'max_turns': 50,
                          'subagent_tools': ['Read', 'Edit', 'Bash'], 'main_tools': ['Read'], 'allowed_bash': []})
+
+POLICY = SourcePolicy(
+    tiers=(SourceTier('officielle', 'Source officielle', ('education.gouv.fr',), (), True),),
+    criteria=('Auteur universitaire identifiable.',),
+    excluded=('forums ;',),
+    search_order=('Chercher d\'abord une source officielle.',),
+)
 
 
 def entry(**changes) -> dict:
@@ -52,9 +61,24 @@ def front_matter(text: str) -> dict[str, str]:
 
 
 class TestRender(unittest.TestCase):
+    def test_every_agent_gets_the_source_quality_rules(self):
+        """qualité des sources : chaque fichier d'agent donne l'ordre de recherche, les critères universitaires et les exclusions."""
+        text = ad.render(entry(id='humaniseur', folders_from=None), CONFIG, POLICY)
+        section = text[text.index('## Qualité des sources'):]
+        for line in ("Chercher d'abord une source officielle.", 'Auteur universitaire identifiable.', 'forums ;',
+                     'tools/source-quality.json', '**Source.**'):
+            self.assertIn(line, section)
+
+    def test_real_agents_all_carry_the_rule(self):
+        """qualité des sources : tous les agents du vrai registre ont la section, avant les sources de leur fonction."""
+        root = Path(__file__).resolve().parent.parent
+        files = ad.expected_files(repository.load_agents(root), repository.load_settings(root), load_policy(root))
+        for name, text in files.items():
+            self.assertLess(text.index('## Qualité des sources'), text.index('## Sources de ta fonction'), name)
+
     def test_front_matter_for_claude_code(self):
         """l'en-tête donne le nom, la description sur une ligne, le modèle du registre et les outils."""
-        fields = front_matter(ad.render(entry(), CONFIG))
+        fields = front_matter(ad.render(entry(), CONFIG, POLICY))
         self.assertEqual(fields['name'], 'prof')
         self.assertEqual(fields['description'], '"Réécrit chaque cours comme un professeur : « programme » cité."')
         self.assertEqual(fields['model'], 'claude-opus-5-5')
@@ -62,17 +86,17 @@ class TestRender(unittest.TestCase):
 
     def test_description_is_safe_yaml(self):
         """une fonction avec guillemets et retours à la ligne reste une seule chaîne YAML valide."""
-        fields = front_matter(ad.render(entry(function='Dit "bonjour"\net part.'), CONFIG))
+        fields = front_matter(ad.render(entry(function='Dit "bonjour"\net part.'), CONFIG, POLICY))
         self.assertEqual(fields['description'], '"Dit \\"bonjour\\" et part."')
 
     def test_model_inherited_without_model_id(self):
         """sans identifiant de modèle dans le registre, l'agent prend le modèle de la session."""
-        fields = front_matter(ad.render(entry(distribution={'model': 'X'}), CONFIG))
+        fields = front_matter(ad.render(entry(distribution={'model': 'X'}), CONFIG, POLICY))
         self.assertEqual(fields['model'], 'inherit')
 
     def test_body_lists_passes_and_recording(self):
         """le corps donne le guide, chaque passe dans l'ordre et la commande qui l'enregistre."""
-        text = ad.render(entry(), CONFIG)
+        text = ad.render(entry(), CONFIG, POLICY)
         self.assertIn('guide-redaction/README.md', text)
         self.assertLess(text.index('Passe 1, réécriture.'), text.index('Passe 2, exactitude.'))
         self.assertIn('python3 tools/agent_pass.py prof <cours.md>', text)
@@ -80,34 +104,34 @@ class TestRender(unittest.TestCase):
 
     def test_body_says_generated(self):
         """le fichier dit qu'il est généré et comment le refaire."""
-        self.assertIn('python3 tools/agent_definitions.py', ad.render(entry(), CONFIG))
+        self.assertIn('python3 tools/agent_definitions.py', ad.render(entry(), CONFIG, POLICY))
 
     def test_sources_listed(self):
         """chaque source de la fonction de l'agent est listée."""
-        text = ad.render(entry(), CONFIG)
+        text = ad.render(entry(), CONFIG, POLICY)
         self.assertIn('- https://exemple.gouv.fr/programme', text)
         self.assertIn('- guide-redaction/README.md', text)
 
     def test_order_and_amends(self):
         """les agents qui passent avant lui et ceux qu'il peut corriger sont nommés."""
-        text = ad.render(entry(after=['prof', 'sources'], amends=['prof']), CONFIG)
+        text = ad.render(entry(after=['prof', 'sources'], amends=['prof']), CONFIG, POLICY)
         self.assertIn('prof, sources', text)
         self.assertIn('corriger', text)
 
     def test_invariants_rule(self):
         """un agent qui garde le sens doit comparer les invariants avant et après."""
-        self.assertIn('humanizer.py --compare', ad.render(entry(keeps_invariants=True), CONFIG))
-        self.assertNotIn('humanizer.py --compare', ad.render(entry(), CONFIG))
+        self.assertIn('humanizer.py --compare', ad.render(entry(keeps_invariants=True), CONFIG, POLICY))
+        self.assertNotIn('humanizer.py --compare', ad.render(entry(), CONFIG, POLICY))
 
     def test_inactive_agent_warned(self):
         """un agent pas encore en service le dit, avec sa mise en service."""
-        text = ad.render(entry(active=False, activation='À la fin de la réécriture.'), CONFIG)
+        text = ad.render(entry(active=False, activation='À la fin de la réécriture.'), CONFIG, POLICY)
         self.assertIn("pas encore en service", text)
         self.assertIn('À la fin de la réécriture.', text)
 
     def test_tool_named(self):
         """l'outil automatique de l'agent est donné."""
-        self.assertIn('tools/check_python.py', ad.render(entry(tool='tools/check_python.py'), CONFIG))
+        self.assertIn('tools/check_python.py', ad.render(entry(tool='tools/check_python.py'), CONFIG, POLICY))
 
 
 class TestFiles(unittest.TestCase):
@@ -120,14 +144,14 @@ class TestFiles(unittest.TestCase):
         self.folder.cleanup()
 
     def write(self, agents):
-        repository.replace_agent_files(self.root, CONFIG, ad.expected_files(agents, CONFIG))
+        repository.replace_agent_files(self.root, CONFIG, ad.expected_files(agents, CONFIG, POLICY))
 
     def stale(self, agents):
-        return ad.stale(ad.expected_files(agents, CONFIG), repository.read_agent_files(self.root, CONFIG))
+        return ad.stale(ad.expected_files(agents, CONFIG, POLICY), repository.read_agent_files(self.root, CONFIG))
 
     def test_one_file_per_agent(self):
         """un fichier .claude/agents/<id>.md par agent du registre."""
-        files = ad.expected_files(self.registry, CONFIG)
+        files = ad.expected_files(self.registry, CONFIG, POLICY)
         self.assertEqual(sorted(files), ['.claude/agents/prof.md', '.claude/agents/sources.md'])
 
     def test_write_then_up_to_date(self):
@@ -158,15 +182,15 @@ class TestFiles(unittest.TestCase):
 
     def test_check_mode_exit_code(self):
         """le mode --check sort en erreur tant qu'un fichier n'est pas à jour."""
-        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 1)
-        self.assertEqual(cli.main(['--root', str(self.root)], self.registry, CONFIG), 0)
-        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG), 0)
+        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG, POLICY), 1)
+        self.assertEqual(cli.main(['--root', str(self.root)], self.registry, CONFIG, POLICY), 0)
+        self.assertEqual(cli.main(['--check', '--root', str(self.root)], self.registry, CONFIG, POLICY), 0)
 
     def test_real_registry_files_are_up_to_date(self):
         """les fichiers du dépôt sont à jour avec le vrai registre."""
         root = Path(__file__).resolve().parent.parent
         settings = repository.load_settings(root)
-        expected = ad.expected_files(repository.load_agents(root), settings)
+        expected = ad.expected_files(repository.load_agents(root), settings, load_policy(root))
         self.assertEqual(ad.stale(expected, repository.read_agent_files(root, settings)), [])
 
 
