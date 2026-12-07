@@ -227,6 +227,7 @@
       "resistance-des-materiaux/fil-2-flexion",
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
+      "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle"
     ],
     "opening": "::: demonstration",
@@ -272,6 +273,7 @@
       "resistance-des-materiaux/fil-2-flexion",
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
+      "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle"
     ],
     "required_levels": [
@@ -308,6 +310,7 @@
       "resistance-des-materiaux/fil-2-flexion",
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
+      "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle"
     ],
     "programme_marker": "> **Programme officiel**",
@@ -462,6 +465,7 @@
       "resistance-des-materiaux/fil-2-flexion",
       "resistance-des-materiaux/fil-3-composees",
       "resistance-des-materiaux/fil-4-stabilite-energie",
+      "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle"
     ],
     "explanation": {
@@ -480,6 +484,7 @@
         "resistance-des-materiaux/fil-2-flexion",
         "resistance-des-materiaux/fil-3-composees",
         "resistance-des-materiaux/fil-4-stabilite-energie",
+        "resistance-des-materiaux/fil-5-fatigue",
       "conception-industrielle"
       ],
       "paragraph_max_words": 60,
