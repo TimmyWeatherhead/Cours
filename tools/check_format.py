@@ -45,6 +45,7 @@ from french_text import review as french_review
 import check_python
 from official_sources import CitationCheck, load_registry
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import level_text
 import figure_reading
 import function_demonstrations
 from french_text import usage as french_usage
@@ -164,6 +165,7 @@ MIN_TEXT_SIZE = float(DRAWINGS['min_text_size'])
 MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
 READING = RULES['reading']
+LEVEL_TEXT = RULES['level_text']
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
 GRADE_FIELD = READING['grade_field']
@@ -990,6 +992,20 @@ def declared_grades(root: Path) -> set[str]:
     return {grade_key(g) for g in yaml_list(course.header.get(GRADES_FIELD, ''))} if course else set()
 
 
+def grade_scale(root: Path) -> level_text.GradeScale:
+    """The school years of the root index.md, youngest first (text adapted to the reading level)."""
+    index = root / ROOT_INDEX
+    course = read_course(index, root) if index.is_file() else None
+    return level_text.GradeScale(tuple(yaml_list(course.header.get(GRADES_FIELD, ''))) if course else ())
+
+
+def check_level_text(course: Course, scale: level_text.GradeScale, report: Report) -> None:
+    """Passages written once per school year (« ::: niveau <classe> »), in every course: the site shows the one of the reader's year."""
+    found, problems = level_text.passages(course.text, LEVEL_TEXT['opening'], LEVEL_TEXT['closing'])
+    for finding in problems + level_text.review(found, scale, course.header.get(GRADE_FIELD)):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
 def check_grade(course: Course, grades: set[str], report: Report) -> None:
     grade = course.header.get(GRADE_FIELD)
     if grade and grade_key(grade) not in grades:
@@ -1739,6 +1755,7 @@ def check(root: Path) -> Report:
     report = Report()
     drawings: set[Path] = set()
     grades = declared_grades(root)
+    scale = grade_scale(root)
     courses: set[str] = set()
     figures_read: set[Path] = set()
     check_glossary(root, grades, report)
@@ -1771,6 +1788,7 @@ def check(root: Path) -> Report:
         if in_folders(course.name, FIGURE_FOLDERS):
             check_figures(root, course.name, report, figures_read)
         check_easy_read(course, report)
+        check_level_text(course, scale, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
