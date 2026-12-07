@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Loi de comportement élastique parfaitement plastique de l'acier S235, graphe exact de σ en MPa en fonction de ε en ‰ : droite de pente E = 210 000 MPa jusqu'à ε_e = R_e / E ≈ 1,12 ‰ et σ = R_e = 235 MPa, puis palier horizontal à 235 MPa jusqu'à 10 ‰ ; une décharge depuis 6 ‰ redescend parallèlement à la droite élastique (tirets) et laisse une déformation permanente de 4,88 ‰</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="90.0" y1="60.0" x2="90.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="350.0" x2="90.0" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="147.1" y1="60.0" x2="147.1" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="147.1" y1="350.0" x2="147.1" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="147.1" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+<line x1="204.3" y1="60.0" x2="204.3" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="204.3" y1="350.0" x2="204.3" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.3" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="261.4" y1="60.0" x2="261.4" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="261.4" y1="350.0" x2="261.4" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="261.4" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="318.6" y1="60.0" x2="318.6" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="318.6" y1="350.0" x2="318.6" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318.6" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="375.7" y1="60.0" x2="375.7" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="375.7" y1="350.0" x2="375.7" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.7" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="432.9" y1="60.0" x2="432.9" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="432.9" y1="350.0" x2="432.9" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.9" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="490.0" y1="60.0" x2="490.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="490.0" y1="350.0" x2="490.0" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">7</text>
+<line x1="547.1" y1="60.0" x2="547.1" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="547.1" y1="350.0" x2="547.1" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.1" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="604.3" y1="60.0" x2="604.3" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="604.3" y1="350.0" x2="604.3" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.3" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">9</text>
+<line x1="661.4" y1="60.0" x2="661.4" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="661.4" y1="350.0" x2="661.4" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="661.4" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="90.0" y1="350.0" x2="690.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="350.0" x2="90.0" y2="350.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="355.0" font-size="13" fill="#1f2937" text-anchor="end">0</text>
+<line x1="90.0" y1="301.7" x2="690.0" y2="301.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="301.7" x2="90.0" y2="301.7" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="306.7" font-size="13" fill="#1f2937" text-anchor="end">50</text>
+<line x1="90.0" y1="253.3" x2="690.0" y2="253.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="253.3" x2="90.0" y2="253.3" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="258.3" font-size="13" fill="#1f2937" text-anchor="end">100</text>
+<line x1="90.0" y1="205.0" x2="690.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="205.0" x2="90.0" y2="205.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="210.0" font-size="13" fill="#1f2937" text-anchor="end">150</text>
+<line x1="90.0" y1="156.7" x2="690.0" y2="156.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="156.7" x2="90.0" y2="156.7" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="161.7" font-size="13" fill="#1f2937" text-anchor="end">200</text>
+<line x1="90.0" y1="108.3" x2="690.0" y2="108.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="108.3" x2="90.0" y2="108.3" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="113.3" font-size="13" fill="#1f2937" text-anchor="end">250</text>
+<line x1="90.0" y1="60.0" x2="690.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="60.0" x2="90.0" y2="60.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="65.0" font-size="13" fill="#1f2937" text-anchor="end">300</text>
+<line x1="90.0" y1="350.0" x2="704.0" y2="350.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="90.0" y1="350.0" x2="90.0" y2="46.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">ε (‰)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="40.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">σ (MPa)</text>
+<polyline points="90.0,350.0 153.9,122.8 661.4,122.8" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="432.9,122.8 368.9,350.0" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<line x1="368.9" y1="350.0" x2="368.9" y2="350.0" stroke="#7c3aed" stroke-width="1"/>
+<circle cx="153.9" cy="122.8" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="163.9" y="108.8" font-size="14" fill="#1f2937" text-anchor="start">ε<tspan font-size="10" baseline-shift="sub">e</tspan><tspan font-size="14"> ≈ 1,12 ‰</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="108.8" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">R<tspan font-size="10" baseline-shift="sub">e</tspan><tspan font-size="14"> = 235 MPa</tspan></text>
+<line x1="153.9" y1="122.8" x2="153.9" y2="350.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="90.0" y1="122.8" x2="153.9" y2="122.8" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.1" y="156.8" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">palier plastique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.9" y="243.7" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">décharge</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.9" y="338.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">4,88 ‰</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115.7" y="205.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold" font-style="italic">E</text>
+</svg>

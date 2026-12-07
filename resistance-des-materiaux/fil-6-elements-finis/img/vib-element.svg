@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Élément de poutre d'Euler-Bernoulli de longueur ℓ entre les nœuds 1 et 2 : quatre degrés de liberté, déplacements v₁, v₂ (flèches vers le haut, sens positif) et rotations θ₁, θ₂ (arcs dans le sens trigonométrique, sens positif, θ = dv/dx). En bas à gauche, masse concentrée : μℓ/2 sur chaque nœud, rien sur les rotations ; à droite, masse consistante : la masse μ reste répartie et la matrice [M] = μℓ/420 [156 …] couple les quatre degrés de liberté</title>
+<rect x="1" y="1" width="778" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="150.0" y="133.0" width="480.0" height="14.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="150.0" cy="140.0" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="150.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="630.0" cy="140.0" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="630.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="378.0" y="168.0" width="24.0" height="24.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="390.0" y="185.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<line x1="150.0" y1="156.0" x2="150.0" y2="231.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="630.0" y1="156.0" x2="630.0" y2="231.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="151.0" y1="225.0" x2="629.0" y2="225.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle">ℓ</text>
+<line x1="150.0" y1="124.0" x2="150.0" y2="60.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="78.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">v<tspan font-size="12" baseline-shift="sub">1</tspan></text>
+<path d="M118.1,151.6 A34,34 0 0,0 179.4,157.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.0" y="186.0" font-size="16" fill="#7c3aed" text-anchor="end" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">1</tspan></text>
+<line x1="630.0" y1="124.0" x2="630.0" y2="60.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="78.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">v<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+<path d="M598.1,151.6 A34,34 0 0,0 659.4,157.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="586.0" y="186.0" font-size="16" fill="#7c3aed" text-anchor="end" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+<line x1="60.0" y1="110.0" x2="110.0" y2="110.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="60.0" y1="110.0" x2="60.0" y2="60.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.0" y="115.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="50.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="290.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">masse concentrée</text>
+<line x1="80.0" y1="340.0" x2="320.0" y2="340.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="80.0" cy="340.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="320.0" cy="340.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="380.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">μℓ/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="380.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">μℓ/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="290.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">masse consistante</text>
+<rect x="470.0" y="330.0" width="240.0" height="20.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="380.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">μ répartie sur ℓ</text>
+</svg>
