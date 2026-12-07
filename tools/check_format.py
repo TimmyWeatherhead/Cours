@@ -44,6 +44,7 @@ from french_text import review as french_review
 
 import check_python
 from official_sources import CitationCheck, load_registry
+from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import level_text
 import figure_reading
@@ -1085,6 +1086,21 @@ def check_glossary(root: Path, grades: set[str], report: Report) -> None:
 # --- Career profiles -------------------------------------------------------------
 
 
+PROMPT_RULES = load_prompt_rules(RULES['prompts'])
+
+
+def check_prompts(root: Path, report: Report) -> None:
+    """The prompt library (prompts.md): its groups, and every prompt of the repository listed once."""
+    path = root / PROMPT_RULES.file
+    if not path.is_file():
+        return
+    library, findings = read_library(path.read_text(encoding='utf-8'), PROMPT_RULES)
+    files = repository_files(root)
+    findings += review_prompts(library, files, expected_prompts(files, PROMPT_RULES))
+    for finding in findings:
+        report.error(finding.code, PROMPT_RULES.file, finding.line, finding.message)
+
+
 def check_careers(root: Path, grades: set[str], report: Report) -> None:
     """The career profiles: « ## Genre : Nom » entries, then « - clé : valeur » lines."""
     path = root / CAREERS_FILE
@@ -1760,6 +1776,7 @@ def check(root: Path) -> Report:
     figures_read: set[Path] = set()
     check_glossary(root, grades, report)
     check_careers(root, grades, report)
+    check_prompts(root, report)
     for path in sorted(root.rglob('*.md')):
         relative = path.relative_to(root)
         if not is_course_file(relative):

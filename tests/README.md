@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1627 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1644 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt | Suite | Tests | Lancer | En CI |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
 | Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
 | Cours | texte adapté au niveau de lecture `tests/test_level_text.py` | 7 | même commande | `check-format.yml` |
+| Cours | bibliothèque des prompts `tests/test_prompt_library.py` | 17 | même commande | `check-format.yml` (chaque prompt du dépôt listé dans `prompts.md`) |
 | Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
 | Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
 | Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
@@ -811,6 +812,30 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 | Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué). |
 | Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
 | Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
+
+# 1 septies. Dépôt Cours : la bibliothèque des prompts (17)
+
+`tests/test_prompt_library.py` : paquet `tools/prompt_library/` (conception par le domaine) et fichier `prompts.md`, lu par la page « Prompts » du site. Tests unitaires sur des textes écrits dans le test, puis le vérificateur sur un dossier temporaire et sur le vrai dépôt.
+
+| Test |
+|---|
+| Prompts : Les groupes sont lus dans l'ordre du fichier, avec leur description et leurs prompts. |
+| Prompts : « en-tête : garder » garde l'en-tête du fichier (agents de Claude Code) ; sinon il est retiré. |
+| Prompts : Ligne de liste sans « clé : valeur » : signalée. |
+| Prompts : Clé inconnue : signalée, avec les clés possibles. |
+| Prompts : « en-tête » ne vaut que « garder » ou « retirer ». |
+| Prompts : Ligne « prompt » sans lien Markdown : signalée. |
+| Prompts : Groupe sans description : signalé. |
+| Prompts : Groupe sans aucun prompt : signalé. |
+| Prompts : Deux groupes du même nom : signalé. |
+| Prompts : Bibliothèque complète : aucune remarque. |
+| Prompts : Prompt listé dont le fichier n'existe pas : signalé. |
+| Prompts : Prompt du dépôt absent de prompts.md (nouvel agent par exemple) : signalé. |
+| Prompts : Le même fichier listé deux fois : signalé. |
+| Prompts : Agents, prompts et gabarits des parcours, dossier prompt et guides : attendus ; index.md et cours : non. |
+| Prompts : Les mots du fichier et les motifs viennent de format-rules.json, section « prompts ». |
+| Prompts : check_format signale un agent de .claude/agents absent de prompts.md. |
+| Prompts : Le vrai prompts.md du dépôt liste tous les prompts, et seulement des fichiers qui existent. |
 
 # 2. Dépôt site-cours : les tests du site (1136)
 
