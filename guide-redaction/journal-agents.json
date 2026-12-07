@@ -9542,6 +9542,106 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "7d4c84625a56",
         "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31",
+        "drawings": "328d9ebfc824"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "63ae791bd3eb",
+        "invariants": "3faad273fc31"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -34248,6 +34348,208 @@
         "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
         "fingerprint": "ec17b38a2e73",
         "invariants": "d3b942de6b8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027",
+        "drawings": "f000963c5807"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
+        "fingerprint": "9ca6a32e47e1",
+        "invariants": "66c92a17d027"
+      }
+    ],
+    "mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Nouveau cours BAC+4 (master, ingénieur) : programme RNCP39416 BC05 et UE Cnam MEC101 cités, vocabulaire (forme quadratique, signature, hessienne, fonctions de forme) conforme.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : pivot potence recalculé (k = 345,71 N/mm, Δ1 = 4 149, Δ2 = 5,737e12, v2 = −4,73 mm, θ2 = −3,55e-3 rad, U = 11 599 N·mm), tige étagée u2 = 0,0297, u3 = 0,0762 mm.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : démonstrations pas à pas avec blocs calcul [3]/[4], liens Vient de / Sert à vers les cours existants, humaniseur 0 remarque.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources vérifiées : RNCP39416 bloc BC05 (francecompetences.fr), Cnam MEC101 et cursus CYC9403A (cnam.fr), en vigueur.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins rendus en PNG et relus : ellipses q = 1, 4, 9 (demi-axes 0,41 et 1,22 pour λ1 = 6), Lagrange quadratique min −0,125, Hermite ±0,148 en 1/3 et 2/3, M (−4,73 ; −7,09), M (0,0297 ; 0,0762) : justes.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9",
+        "drawings": "c9fde4738c00"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral avant valeurs : Sylvester n = 2, spectral 5x²+4xy+2y² = 6X²+Y², K barre par intégration de BᵀESB : justes.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Exercices 1-3 recalculés : (1,0) minimum f = −2, (−1,0) col f = 2 ; valeurs propres 3 et −1 ; max H2/ℓ = 4/27 ≈ 0,148.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Pivot : Δ2 = 12k²L², v2 = −FL³/(3EI), flèche mi-longueur −1,48 mm, Clapeyron U = ½F|v2| : cohérents.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "5 blocs exécutés en isolé (python -I -W error), sorties identiques au texte.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "pycodestyle --max-line-length=120 sans remarque, noms en anglais, constantes nommées.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Exécution répétée : sortie stable, arrondis comme le texte.",
+        "fingerprint": "d68c2e347b2b",
+        "invariants": "09cf0c6ff8e9"
       }
     ]
   }

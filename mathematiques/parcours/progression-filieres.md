@@ -122,3 +122,15 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | BAC+1 | [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) | BUT, prépa |
 | BAC+2 | [Équations différentielles : prévoir comment un système évolue](../fil-1-linearite/equations-differentielles.md) | BUT, prépa |
 | BAC+2 | [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md) | BUT, prépa |
+
+## Master
+
+| Classe | Cours | Aussi en |
+|---|---|---|
+| BAC+4 | [Polynômes de plusieurs variables et formes quadratiques : les fonctions de forme des éléments finis](../fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md) | ingénieur |
+
+## Cycle d'ingénieur
+
+| Classe | Cours | Aussi en |
+|---|---|---|
+| BAC+4 | [Polynômes de plusieurs variables et formes quadratiques : les fonctions de forme des éléments finis](../fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md) | master |
