@@ -9,7 +9,7 @@ resume: La valeur acquise compare ce qui était prévu, ce qui est réellement a
 
 > **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), contrôle des coûts** · **Vient de** : [PRINCE2](../fil-1-predictif/prince2.md) · **Sert à** : [Estimation](estimation.md), [Risques et incertitudes](risques.md), [Portefeuille de projets](portefeuille.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (suivi des coûts et des délais) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « finances », et ISO 21502:2020
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (suivi des coûts et des délais) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « finances », et ISO 21502:2020
 
 # Ce que la méthode représente
 

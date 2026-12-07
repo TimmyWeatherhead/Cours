@@ -9,7 +9,7 @@ resume: Sur la machine à mesurer, un cadre ISO 1101 devient un programme en qua
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [incertitude sur MMT](mmt-incertitude-mesure.md) · [décision de conformité](decision-conformite-capabilite-mesure.md) · [état de surface](etat-surface-rugosite.md) (BUT) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · **Sert à** : la réception complète d'une pièce ; ce cours ferme le fil 7
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021) · ressources R1.08 et R2.08 « Métrologie » (contrôle des spécifications géométriques sur machine à mesurer tridimensionnelle) et R2.04 « Mathématiques appliquées et outils scientifiques » (ajustement par moindres carrés)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (contrôle des spécifications géométriques sur machine à mesurer tridimensionnelle) et R2.04 « Mathématiques appliquées et outils scientifiques » (ajustement par moindres carrés)
 
 # Ce que la notion représente
 

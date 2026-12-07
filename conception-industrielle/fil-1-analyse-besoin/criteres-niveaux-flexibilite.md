@@ -9,7 +9,7 @@ resume: Une fonction de service ne se vérifie que si elle porte des chiffres. O
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md) · **Sert à** : [Le cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 17 juin 2021), 2e et 3e années au BO spécial n° 4 du 26 mai 2022 · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » ; composante essentielle « En déterminant les paramètres caractéristiques correspondant au besoin » ; référentiel du métier : NF EN 16271 et NF EN 1325
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » ; composante essentielle « En déterminant les paramètres caractéristiques correspondant au besoin » ; référentiel du métier : NF EN 16271 et NF EN 1325
 
 # Ce que la méthode représente
 
