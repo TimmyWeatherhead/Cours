@@ -542,6 +542,8 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Graphes pondérés](https://youtu.be/ZEiOWcqX7S4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Trouver le plus court chemin avec l'algorithme de Dijkstra](https://youtu.be/rHylCtXtdNs)
 - [Vidéos : algorithme de Dijkstra pas à pas, tableau (YouTube)](https://www.youtube.com/results?search_query=algorithme+de+dijkstra+tableau+pas+%C3%A0+pas)
 - [Vidéos : graphe pondéré et plus court chemin, terminale (YouTube)](https://www.youtube.com/results?search_query=graphe+pond%C3%A9r%C3%A9+plus+court+chemin+terminale)
 - [Vidéos : pourquoi Dijkstra échoue avec des poids négatifs (YouTube)](https://www.youtube.com/results?search_query=dijkstra+poids+n%C3%A9gatifs+bellman+ford)
