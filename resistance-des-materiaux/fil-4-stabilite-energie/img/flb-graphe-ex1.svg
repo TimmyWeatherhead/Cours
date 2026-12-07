@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1, tube 150 × 150 × 8 de L = 3 m (i ≈ 57,7 mm), élancement λ = L_f / i pour les quatre appuis, diagramme exact : encastré-libre 104,0 ; articulé-articulé 52,0 ; encastré-articulé 36,4 ; encastré-encastré 26,0 ; tirets rouges : λ_lim = 93,9 ; seul le cas encastré-libre est au-dessus, dans le domaine d'Euler</title>
+<rect x="1" y="1" width="798" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="90.0" y1="360.0" x2="710.0" y2="360.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="360.0" x2="90.0" y2="360.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="365.0" font-size="13" fill="#1f2937" text-anchor="end">0</text>
+<line x1="90.0" y1="310.0" x2="710.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="310.0" x2="90.0" y2="310.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="315.0" font-size="13" fill="#1f2937" text-anchor="end">20</text>
+<line x1="90.0" y1="260.0" x2="710.0" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="260.0" x2="90.0" y2="260.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="265.0" font-size="13" fill="#1f2937" text-anchor="end">40</text>
+<line x1="90.0" y1="210.0" x2="710.0" y2="210.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="210.0" x2="90.0" y2="210.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="end">60</text>
+<line x1="90.0" y1="160.0" x2="710.0" y2="160.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="160.0" x2="90.0" y2="160.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="end">80</text>
+<line x1="90.0" y1="110.0" x2="710.0" y2="110.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="110.0" x2="90.0" y2="110.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="115.0" font-size="13" fill="#1f2937" text-anchor="end">100</text>
+<line x1="90.0" y1="60.0" x2="710.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="85.0" y1="60.0" x2="90.0" y2="60.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="81.0" y="65.0" font-size="13" fill="#1f2937" text-anchor="end">120</text>
+<line x1="90.0" y1="360.0" x2="724.0" y2="360.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="90.0" y1="360.0" x2="90.0" y2="46.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="382.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="40.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">λ</text>
+<rect x="128.8" y="99.9" width="77.5" height="260.1" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="89.9" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">104,0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="384.0" font-size="13" fill="#1f2937" text-anchor="middle">encastré–libre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="404.0" font-size="13" fill="#1f2937" text-anchor="middle">L<tspan font-size="9" baseline-shift="sub">f</tspan><tspan font-size="13"> = 2 L</tspan></text>
+<rect x="283.8" y="230.0" width="77.5" height="130.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.5" y="220.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">52,0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.5" y="384.0" font-size="13" fill="#1f2937" text-anchor="middle">articulé–articulé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.5" y="404.0" font-size="13" fill="#1f2937" text-anchor="middle">L<tspan font-size="9" baseline-shift="sub">f</tspan><tspan font-size="13"> = L</tspan></text>
+<rect x="438.8" y="269.0" width="77.5" height="91.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.5" y="259.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">36,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.5" y="384.0" font-size="13" fill="#1f2937" text-anchor="middle">encastré–articulé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.5" y="404.0" font-size="13" fill="#1f2937" text-anchor="middle">L<tspan font-size="9" baseline-shift="sub">f</tspan><tspan font-size="13"> = 0,7 L</tspan></text>
+<rect x="593.8" y="295.0" width="77.5" height="65.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.5" y="285.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">26,0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.5" y="384.0" font-size="13" fill="#1f2937" text-anchor="middle">encastré–encastré</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.5" y="404.0" font-size="13" fill="#1f2937" text-anchor="middle">L<tspan font-size="9" baseline-shift="sub">f</tspan><tspan font-size="13"> = 0,5 L</tspan></text>
+<line x1="90.0" y1="125.2" x2="710.0" y2="125.2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="117.2" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">λ<tspan font-size="10" baseline-shift="sub">lim</tspan><tspan font-size="14"> = 93,9</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="30.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">tube 150 × 150 × 8, L = 3 m, i ≈ 57,7 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="430.0" font-size="13" fill="#1f2937" text-anchor="middle">bleu : domaine d’Euler ; gris : pièce trop courte pour Euler</text>
+</svg>

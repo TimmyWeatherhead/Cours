@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Compter les barres : 1. un triangle sur un pivot et un appui simple, n = 3, b = 3, r = 3, b + r = 6 = 2n, isostatique ; 2. un carré sans diagonale, b + r = 7 &lt; 8, mécanisme qui se déforme (pointillés) ; 3. un carré avec ses deux diagonales, b + r = 9 &gt; 8, hyperstatique de degré 1</title>
+<rect x="1" y="1" width="918" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="34.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">1. Isostatique</text>
+<line x1="70.0" y1="220.0" x2="250.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="250.0" y1="220.0" x2="160.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="160.0" y1="100.0" x2="70.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<polygon points="70.0,220.0 54.6,242.0 85.4,242.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="70.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="48.0" y="242.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="48.0" y1="242.0" x2="92.0" y2="242.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="250.0,220.0 234.6,237.6 265.4,237.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="250.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="242.3" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="257.7" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="228.0" y="247.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="228.0" y1="247.6" x2="272.0" y2="247.6" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="70.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="250.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="160.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">n = 3, b = 3, r = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="304.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">b + r = 6 = 2n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="34.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">2. Mécanisme</text>
+<polyline points="375.0,220.0 535.0,220.0 575.0,110.0 415.0,110.0 375.0,220.0" fill="none" stroke="#6b7280" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="85.0" font-size="13" fill="#6b7280" text-anchor="start">déformé</text>
+<line x1="375.0" y1="220.0" x2="535.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="535.0" y1="220.0" x2="535.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="535.0" y1="100.0" x2="375.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="375.0" y1="100.0" x2="375.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<polygon points="375.0,220.0 359.6,242.0 390.4,242.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="375.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="353.0" y="242.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="353.0" y1="242.0" x2="397.0" y2="242.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="535.0,220.0 519.6,237.6 550.4,237.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="535.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="527.3" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="542.7" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="513.0" y="247.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="513.0" y1="247.6" x2="557.0" y2="247.6" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="375.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="535.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="535.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="375.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">n = 4, b = 4, r = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="304.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">b + r = 7 &lt; 8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="34.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">3. Hyperstatique</text>
+<line x1="685.0" y1="220.0" x2="845.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="845.0" y1="220.0" x2="845.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="845.0" y1="100.0" x2="685.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="685.0" y1="100.0" x2="685.0" y2="220.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="685.0" y1="220.0" x2="845.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="845.0" y1="220.0" x2="685.0" y2="100.0" stroke="#1f2937" stroke-width="4"/>
+<polygon points="685.0,220.0 669.6,242.0 700.4,242.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="685.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="663.0" y="242.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="663.0" y1="242.0" x2="707.0" y2="242.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="845.0,220.0 829.6,237.6 860.4,237.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="845.0" cy="220.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="837.3" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="852.7" cy="242.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="823.0" y="247.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="823.0" y1="247.6" x2="867.0" y2="247.6" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="685.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="845.0" cy="220.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="845.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="685.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">n = 4, b = 6, r = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="304.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">b + r = 9 &gt; 8</text>
+</svg>

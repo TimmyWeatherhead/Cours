@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les hypothèses du treillis : 1. un petit treillis triangulé, nœuds articulés, charge F appliquée à un nœud ; 2. une barre tendue (N &gt; 0) : la barre est tirée à ses deux bouts et elle tire les nœuds ; 3. une barre comprimée (N &lt; 0) : la barre est poussée et elle pousse les nœuds</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le modèle</text>
+<line x1="60.0" y1="230.0" x2="260.0" y2="230.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="260.0" y1="230.0" x2="160.0" y2="130.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="160.0" y1="130.0" x2="60.0" y2="230.0" stroke="#1f2937" stroke-width="4"/>
+<polygon points="60.0,230.0 44.6,252.0 75.4,252.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="60.0" cy="230.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="38.0" y="252.0" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="38.0" y1="252.0" x2="82.0" y2="252.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="260.0,230.0 244.6,247.6 275.4,247.6" fill="#ffffff" stroke="#1f2937" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="260.0" cy="230.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="252.3" cy="252.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<circle cx="267.7" cy="252.6" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.0"/>
+<rect x="238.0" y="257.6" width="44.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="238.0" y1="257.6" x2="282.0" y2="257.6" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="60.0" cy="230.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="260.0" cy="230.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="160.0" cy="130.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="160.0" y1="60.0" x2="160.0" y2="122.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="80.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="100.0" font-size="13" fill="#1f2937" text-anchor="start">charge au nœud</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle">nœuds articulés (cercles)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Barre tendue : N &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="middle">efforts sur la barre</text>
+<line x1="400.0" y1="110.0" x2="540.0" y2="110.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="400.0" y1="110.0" x2="350.0" y2="110.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="540.0" y1="110.0" x2="590.0" y2="110.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="140.0" font-size="13" fill="#1f2937" text-anchor="middle">barre allongée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="190.0" font-size="13" fill="#1f2937" text-anchor="middle">efforts de la barre sur les nœuds</text>
+<line x1="386.0" y1="235.0" x2="554.0" y2="235.0" stroke="#dbeafe" stroke-width="10"/>
+<circle cx="380.0" cy="235.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="560.0" cy="235.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="380.0" y1="235.0" x2="430.0" y2="235.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="560.0" y1="235.0" x2="510.0" y2="235.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="285.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">elle tire les nœuds</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Barre comprimée : N &lt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="middle">efforts sur la barre</text>
+<line x1="700.0" y1="110.0" x2="840.0" y2="110.0" stroke="#dc2626" stroke-width="6"/>
+<line x1="650.0" y1="110.0" x2="698.0" y2="110.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="890.0" y1="110.0" x2="842.0" y2="110.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="140.0" font-size="13" fill="#1f2937" text-anchor="middle">barre raccourcie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="190.0" font-size="13" fill="#1f2937" text-anchor="middle">efforts de la barre sur les nœuds</text>
+<line x1="686.0" y1="235.0" x2="854.0" y2="235.0" stroke="#fee2e2" stroke-width="10"/>
+<circle cx="680.0" cy="235.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="860.0" cy="235.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="674.0" y1="235.0" x2="634.0" y2="235.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="866.0" y1="235.0" x2="906.0" y2="235.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="285.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">elle pousse les nœuds</text>
+</svg>

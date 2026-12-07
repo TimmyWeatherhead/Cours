@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice pivot, la potence d'atelier avec un bras en treillis : 1. poteau de 3 m, bras de 2 m de long et 0,5 m de haut en 4 panneaux, articulé sur le poteau en H0 et B0, palan de 500 kg au nœud B4, F = 4 905 N ; 2. section du tube carré EN 10210 40 × 40 × 2,6 : S = 382 mm², I = 8,80 cm⁴, i = 15,2 mm, 3,00 kg/m</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. La potence</text>
+<rect x="40.0" y="405.0" width="220.0" height="10.0" fill="url(#hatch)" stroke="none"/>
+<line x1="40.0" y1="405.0" x2="260.0" y2="405.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="100.0" y="75.0" width="20.0" height="330.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="62.0" y1="76.0" x2="62.0" y2="404.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="end">3 m</text>
+<line x1="120.0" y1="75.0" x2="175.0" y2="75.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="175.0" y1="75.0" x2="230.0" y2="75.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="230.0" y1="75.0" x2="285.0" y2="75.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="285.0" y1="75.0" x2="340.0" y2="75.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="120.0" y1="130.0" x2="175.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="175.0" y1="130.0" x2="230.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="230.0" y1="130.0" x2="285.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="285.0" y1="130.0" x2="340.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="175.0" y1="75.0" x2="175.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="230.0" y1="75.0" x2="230.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="285.0" y1="75.0" x2="285.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="340.0" y1="75.0" x2="340.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="120.0" y1="75.0" x2="175.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="175.0" y1="75.0" x2="230.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="230.0" y1="75.0" x2="285.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="285.0" y1="75.0" x2="340.0" y2="130.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120.0" cy="75.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="120.0" cy="130.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="175.0" cy="75.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="175.0" cy="130.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="230.0" cy="75.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="230.0" cy="130.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="285.0" cy="75.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="285.0" cy="130.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="340.0" cy="75.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="340.0" cy="130.0" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="end">H<tspan font-size="9" baseline-shift="sub">0</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.0" y="148.0" font-size="13" fill="#1f2937" text-anchor="start">B<tspan font-size="9" baseline-shift="sub">0</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="348.0" y="134.0" font-size="13" fill="#1f2937" text-anchor="start">B<tspan font-size="9" baseline-shift="sub">4</tspan></text>
+<line x1="121.0" y1="61.0" x2="339.0" y2="61.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
+<line x1="368.0" y1="76.0" x2="368.0" y2="129.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.0" y="107.5" font-size="14" fill="#1f2937" text-anchor="start">0,5 m</text>
+<line x1="340.0" y1="134.0" x2="340.0" y2="200.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="326.0" y="200.0" width="28.0" height="22.0" rx="3" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="362.0" y="216.0" font-size="13" fill="#1f2937" text-anchor="start">palan</text>
+<line x1="340.0" y1="222.0" x2="340.0" y2="270.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="316.0" y="270.0" width="48.0" height="40.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="296.0" font-size="13" fill="#1f2937" text-anchor="middle">500 kg</text>
+<line x1="384.0" y1="270.0" x2="384.0" y2="340.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="326.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Section des barres</text>
+<rect x="576.0" y="106.0" width="128.0" height="128.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="584.3" y="114.3" width="111.4" height="111.4" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<line x1="577.0" y1="88.0" x2="703.0" y2="88.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle">40 mm</text>
+<line x1="558.0" y1="107.0" x2="558.0" y2="233.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="end">40 mm</text>
+<line x1="708.0" y1="170.0" x2="744.0" y2="140.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="138.0" font-size="14" fill="#1f2937" text-anchor="start">t = 2,6 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="264.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">tube carré EN 10210</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="284.0" font-size="14" fill="#1f2937" text-anchor="middle">40 × 40 × 2,6, acier S235</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="314.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">S = 382 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="336.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">I = 8,80 cm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="358.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">i = 15,2 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="380.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">m = 3,00 kg/m</text>
+</svg>

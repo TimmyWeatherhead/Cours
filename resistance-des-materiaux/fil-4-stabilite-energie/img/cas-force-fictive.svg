@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Force fictive et couple fictif sur la potence (schéma). 1. Pour le déplacement horizontal du bout C, où n'agit que F vertical, on ajoute en C une force fictive Q horizontale vers la droite (violet, tirets) ; u_C = ∂U/∂Q calculé puis évalué en Q = 0, compté positif vers la droite. 2. Pour la rotation de C, on ajoute un couple fictif Γ, sens horaire ; θ_C = ∂U/∂Γ en Γ = 0, compté positif dans le sens horaire</title>
+<rect x="1" y="1" width="758" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60.0" y="370.0" width="60.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="60.0" y1="370.0" x2="120.0" y2="370.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="90.0" y1="370.0" x2="90.0" y2="115.0" stroke="#2563eb" stroke-width="7"/>
+<line x1="90.0" y1="115.0" x2="260.0" y2="115.0" stroke="#2563eb" stroke-width="7"/>
+<circle cx="90.0" cy="115.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="260.0" cy="115.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="78.0" y="362.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="78.0" y="107.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.0" y="99.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="260.0" y1="121.0" x2="260.0" y2="185.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="252.0" y="175.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="36.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. force fictive Q</text>
+<line x1="268.0" y1="115.0" x2="338.0" y2="115.0" stroke="#7c3aed" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="103.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">Q</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="235.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">u<tspan font-size="11" baseline-shift="sub">C</tspan><tspan font-size="15"> = ∂U/∂Q en Q = 0</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="257.0" font-size="14" fill="#1f2937" text-anchor="start">(positif vers la droite)</text>
+<rect x="440.0" y="370.0" width="60.0" height="14.0" fill="url(#hatch)" stroke="none"/>
+<line x1="440.0" y1="370.0" x2="500.0" y2="370.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="470.0" y1="370.0" x2="470.0" y2="115.0" stroke="#2563eb" stroke-width="7"/>
+<line x1="470.0" y1="115.0" x2="640.0" y2="115.0" stroke="#2563eb" stroke-width="7"/>
+<circle cx="470.0" cy="115.0" r="4" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="640.0" cy="115.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458.0" y="362.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458.0" y="107.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="137.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="640.0" y1="121.0" x2="640.0" y2="185.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="175.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="36.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. couple fictif Γ</text>
+<path d="M610.6,98.0 A34,34 0 0,1 669.4,98.0" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674.0" y="79.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">Γ (horaire)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="235.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">θ<tspan font-size="11" baseline-shift="sub">C</tspan><tspan font-size="15"> = ∂U/∂Γ en Γ = 0</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="257.0" font-size="14" fill="#1f2937" text-anchor="start">(positif en sens horaire)</text>
+</svg>
