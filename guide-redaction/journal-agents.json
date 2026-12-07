@@ -24197,6 +24197,570 @@
         "invariants": "97f53bf65d13",
         "drawings": "0f9b883ba39a"
       }
+    ],
+    "resistance-des-materiaux/fil-2-flexion/efforts-tranchants-moments-flechissants.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : PFS de l'exemple détaillé (L·Y_B = (qL + P)·L/2), signe de M'max(a) justifié, phrases d'annonce des tronçons 2 et 3 de l'exercice 3.",
+        "fingerprint": "0d2287e5c953",
+        "invariants": "5a1ced1ffe7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : tous les calculs refaits (6,5 kN, 17,25 kN·m, 184,4 N/m, −10 179 N·m, 15 et 13,33 kN·m, 9,6/8,4 kN, 11,52 kN·m) ; poids propre IPE 300 remplacé par l'IPE 220 du fil, q = 0,5 kN/m présenté comme charge forfaitaire.",
+        "fingerprint": "0d2287e5c953",
+        "invariants": "5a1ced1ffe7e"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : notions au niveau R2.02 ; liens vers contraintes-flexion et cisaillement-flexion ajoutés, renvoi à un cours inexistant retiré.",
+        "fingerprint": "0d2287e5c953",
+        "invariants": "5a1ced1ffe7e"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme : but-gmp-2022 (BO spécial n° 4 du 26 mai 2022, en vigueur), R2.02 au bon titre, fiche F112 en repère ; aucun texte normatif cité.",
+        "fingerprint": "0d2287e5c953",
+        "invariants": "5a1ced1ffe7e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 : calculs littéraux et applications numériques refaits et Python lancé (17,25 kN·m, −10 179 N·m, −5 274 N, 13,33 et 15 kN·m, 2,4 m, 11,52 kN·m, 69,6 MPa) : exacts.",
+        "fingerprint": "569b004c4839",
+        "invariants": "02ff43447f33"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 : démonstrations directes justifiées ; conclusion de l'exercice 3 précisée (|T_y| = 9,6 kN) et « T_y = ∓5 kN » remplacé par −5 kN à gauche, +5 kN à droite.",
+        "fingerprint": "569b004c4839",
+        "invariants": "02ff43447f33"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 : contre-calcul par l'aire du diagramme de T_y, retour à 0 aux extrémités, homogénéité : tout concorde.",
+        "fingerprint": "569b004c4839",
+        "invariants": "02ff43447f33"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 : les 3 blocs passent check_python.py, tournent en mode isolé sans import : compatibles Pyodide.",
+        "fingerprint": "3243bc0be65e",
+        "invariants": "ab5416cb33c2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 : chaque valeur affichée correspond au texte, à la démonstration et aux dessins (184,4 N/m, −5 274 N, −10 179 N·m, 13,33 et 15 kN·m, 9,6/8,4 kN, 2,4 m, 11,52 kN·m).",
+        "fingerprint": "3243bc0be65e",
+        "invariants": "ab5416cb33c2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 : constantes nommées (HOIST_MASS, STEPS, LOADED_LENGTH, P_POSITION), moments de l'exercice 1 une étape par ligne, sorties identiques.",
+        "fingerprint": "3243bc0be65e",
+        "invariants": "ab5416cb33c2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les retouches Python : les 3 blocs suivent les démonstrations dans le même ordre et retrouvent toutes les valeurs ; texte inchangé sur le fond.",
+        "fingerprint": "3243bc0be65e",
+        "invariants": "ab5416cb33c2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus : valeurs, sauts, paraboles et maxima conformes aux calculs, sens positifs du tronçon dx justes ; dia-ex1-bras : trait de rappel de −9 810 N·m redessiné sans croiser la courbe.",
+        "fingerprint": "3243bc0be65e",
+        "invariants": "ab5416cb33c2",
+        "drawings": "40fa5f23161e"
+      }
+    ],
+    "resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : rendement géométrique I/(S v v') présenté comme indicateur hors R2.02 ; titre du pivot « plats soudés ou profilé plus haut ? » ; IPE 160 = ancienne potence ; moment statique défini ; 2 blocs calcul ajoutés.",
+        "fingerprint": "370b3de49fed",
+        "invariants": "fbb32c33245f"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : 6 blocs Python exécutés et valeurs refaites (yG 86,30 mm, I 3 185 254 mm⁴, 17,73·10⁶ mm⁴, 201,5·10³ mm³, 90,2/48,7/67,1 MPa) ; trois formulations corrigées ; étiquette de mqu-graphe-ex3 déplacée.",
+        "fingerprint": "370b3de49fed",
+        "invariants": "fbb32c33245f"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : « fibre » définie, déversement situé par rapport au fil 4, notions hors programme signalées, liens internes vérifiés.",
+        "fingerprint": "370b3de49fed",
+        "invariants": "fbb32c33245f"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme et R2.02 corrects ; phrase sur l'EN 10365 corrigée (dimensions et masses, pas caractéristiques de section), révision NF EN 10365 de juillet 2026 notée.",
+        "fingerprint": "0fb69f0730b2",
+        "invariants": "e9f5c2270c23"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Relecture après la retouche des sources : phrase sur l'EN 10365 juste et claire au niveau BAC+1, cohérente avec le tableau IPE 160/180 ; aucune modification.",
+        "fingerprint": "0fb69f0730b2",
+        "invariants": "e9f5c2270c23"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 : valeurs recalculées et 6 blocs Python lancés ; module requis réécrit 9,81·10⁶ × 3/235 pour donner 125,2·10³ mm³.",
+        "fingerprint": "32d21ea85b2f",
+        "invariants": "d33160ae3654"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 : démonstrations directes justifiées ; hypothèse « poids propre négligé » ajoutée à l'exercice 3, distances non arrondies précisées à l'exercice 1.",
+        "fingerprint": "32d21ea85b2f",
+        "invariants": "d33160ae3654"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 : contre-calculs (I en fonction de S, rendements, rapports, homogénéité de W_el(t)) sans autre erreur.",
+        "fingerprint": "32d21ea85b2f",
+        "invariants": "d33160ae3654"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 : les 6 blocs passent check_python.py, tournent en mode isolé avec math seulement.",
+        "fingerprint": "3e9d61dca479",
+        "invariants": "b87d1057c73d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 : toutes les valeurs affichées concordent avec le texte (86,30 mm, 3 185 254 mm⁴, 201 494 mm³, 90,2/48,7/67,1 MPa…), t ≈ 1,45 mm confirmé.",
+        "fingerprint": "3e9d61dca479",
+        "invariants": "b87d1057c73d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 : constantes nommées, fonction plate_inertia, lignes vides PEP 8 et docstrings ajoutées, sorties identiques.",
+        "fingerprint": "3e9d61dca479",
+        "invariants": "b87d1057c73d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les retouches Python : les 6 blocs reprennent les formules du texte et retrouvent toutes les valeurs ; seul écart d'ordre sans conséquence (contrôle I(h) affiché en fin de bloc).",
+        "fingerprint": "3e9d61dca479",
+        "invariants": "b87d1057c73d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "11 dessins à l'échelle, barres et courbes justes ; mqu-sections : « semelle 8 » déplacée hors de la cote h = 180, trait de rappel ajouté pour « âme 5,3 ».",
+        "fingerprint": "3e9d61dca479",
+        "invariants": "b87d1057c73d",
+        "drawings": "bacdd671ed63"
+      }
+    ],
+    "resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : « Sert à » complété, pivot aligné sur deformee-fleche (q = 0,5 kN/m, IPE 220 imposé par la flèche), 3 blocs calcul ajoutés (Mfz(x), position limite du palan, exercice 1), fractions en blocs.",
+        "fingerprint": "42010621c26a",
+        "invariants": "54f087e314f9"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : valeurs refaites (67,1 MPa, 125,2 cm³, 69,6 MPa, 1 736 mm, 33,0/82,4/49,5/123,6 MPa, 110,1 cm³, 158,7/117,9 MPa) ; cohérence avec moments-quadratiques et deformee-fleche ; Python de l'exercice 1 affiche le rapport 10.",
+        "fingerprint": "42010621c26a",
+        "invariants": "54f087e314f9"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : niveau BAC+1 respecté ; calcul avec poids propre en bloc, superposition expliquée en mots.",
+        "fingerprint": "42010621c26a",
+        "invariants": "54f087e314f9"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme et R2.02 corrects ; NF EN 1561 (EN 1561:2011) et valeurs EN-GJL-250 correctes ; Eurocode 3 présenté comme hypothèse simplifiée.",
+        "fingerprint": "42010621c26a",
+        "invariants": "54f087e314f9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 : valeurs recalculées ; deux quotients par R_pe arrondi remplacés par 235/3 et 235/1,5 ; symboles ajoutés dans la puce Méthode du T.",
+        "fingerprint": "10109b3fb039",
+        "invariants": "64193db83b2e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 : démonstrations directes correctes ; exercice 2 complété (IGz inchangé, deux contraintes en calcul littéral).",
+        "fingerprint": "10109b3fb039",
+        "invariants": "64193db83b2e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 : contre-calculs (Huygens depuis la base, ρ, homogénéité, IPE 220 en flèche) justes ; fraction 2 700/270 simplifiée en 450/45.",
+        "fingerprint": "10109b3fb039",
+        "invariants": "64193db83b2e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 : les 3 blocs passent check_python.py et tournent en mode isolé, bibliothèque standard seulement.",
+        "fingerprint": "d09106eda279",
+        "invariants": "3764cfe08c98"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 : exercice 1 arrondi comme le texte (44,4 et 4,44 MPa) ; autres valeurs déjà concordantes.",
+        "fingerprint": "d09106eda279",
+        "invariants": "3764cfe08c98"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 : cotes du T et coefficient de sécurité en constantes nommées, yG puis IGz pas à pas dans l'ordre de la démonstration.",
+        "fingerprint": "d09106eda279",
+        "invariants": "3764cfe08c98"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les retouches Python : les 3 blocs suivent les démonstrations et les sorties concordent avec le texte.",
+        "fingerprint": "d09106eda279",
+        "invariants": "3764cfe08c98"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Valeurs et sens des moments justes ; flèche ρ partant de C (cfl-deformation), G du T à sa vraie place (cfl-repartition), « fibre neutre » ne masque plus −Rpe (cfl-section-ex, cfl-graphe-ex3).",
+        "fingerprint": "d09106eda279",
+        "invariants": "3764cfe08c98",
+        "drawings": "571f5814a430"
+      }
+    ],
+    "resistance-des-materiaux/fil-2-flexion/deformee-fleche.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : pivot reparti des données de contraintes-flexion (L = 6 m, P = 10 kN, q = 0,5 kN/m, s = 1,5, IPE 180), étape 6 comparant L/500 et L/250, déformée du cas 3 déduite pas à pas, affirmation non vérifiée sur ArcelorMittal retirée.",
+        "fingerprint": "bf63b4bcb663",
+        "invariants": "e4bd0ceab4ad"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : calculs refaits et 3 blocs Python exécutés (4,73 mm, 3,62 mm, 4,86 mm, 19,3/13,1/9,18 mm, I_min 2 121 cm⁴) ; affichage −0.00 corrigé, vérification L/250 ajoutée.",
+        "fingerprint": "bf63b4bcb663",
+        "invariants": "e4bd0ceab4ad"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : formule générale de la courbure signalée comme admise en R3.02, paragraphe long découpé, liens vérifiés.",
+        "fingerprint": "bf63b4bcb663",
+        "invariants": "e4bd0ceab4ad"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme et R3.02 corrects ; limites L/200 et L/400 de NF EN 1993-1-1/NA et renvoi à NF EN 1993-6 bien présentés (transition vers les Eurocodes de 2e génération).",
+        "fingerprint": "bf63b4bcb663",
+        "invariants": "e4bd0ceab4ad"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 : toutes les valeurs recalculées et Python concordant ; étapes « on divise par E·I » et 5·q·L⁴/384 rendues explicites.",
+        "fingerprint": "24978a793c59",
+        "invariants": "aceee9902cc2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 : démonstrations directes justifiées, signes de Mfz conformes à E·I·y'' = Mfz ; rien à corriger.",
+        "fingerprint": "24978a793c59",
+        "invariants": "aceee9902cc2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 : homogénéité, forme factorisée, rapport 9,18 mm, σmax 117,9 MPa, terme de courbure négligeable : aucune erreur.",
+        "fingerprint": "24978a793c59",
+        "invariants": "aceee9902cc2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 : les 3 blocs passent le vérificateur et tournent en mode isolé sans avertissement.",
+        "fingerprint": "2af8987cdb7d",
+        "invariants": "667fb4387f50"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 : exercice 3 affiché au même arrondi que le texte (19,3, 13,1, 9,18 mm) ; autres valeurs concordantes.",
+        "fingerprint": "2af8987cdb7d",
+        "invariants": "667fb4387f50"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 : GRAVITY, F_LIMIT_LOOSE et load_term nommés, sorties inchangées.",
+        "fingerprint": "2af8987cdb7d",
+        "invariants": "667fb4387f50"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les retouches Python : déformée et flèches reprises du texte, valeurs retrouvées ; texte inchangé.",
+        "fingerprint": "2af8987cdb7d",
+        "invariants": "667fb4387f50"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Flèches, rotations, exagération ~110 et échelles justes ; def-console-ipe : flèche F placée sur la section du bout B.",
+        "fingerprint": "2af8987cdb7d",
+        "invariants": "667fb4387f50",
+        "drawings": "b900e8ae1883"
+      }
+    ],
+    "resistance-des-materiaux/fil-2-flexion/cisaillement-flexion.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : gorge minimale de 3 mm présentée avec prudence (NF EN 1993-1-8 § 4.5.2 (2), « il convient »), renvoi à un cours inexistant retiré, « minimum recommandé ».",
+        "fingerprint": "0507b332b5b2",
+        "invariants": "4d36f1771509"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : calculs refaits (5,65/4,40/0,26 MPa, 6,25/4,69/4,17 MPa, 72 et 6 MPa, 26,3 MPa, 159,5 N/mm, 2,04 mm) ; coefficient exact 1/576, « inférieur à 0,2 % », « environ 12 fois ».",
+        "fingerprint": "0507b332b5b2",
+        "invariants": "4d36f1771509"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : dérivée partielle et gorge a définies, « au premier ordre » justifié, lien vers le cisaillement du fil 1.",
+        "fingerprint": "0507b332b5b2",
+        "invariants": "4d36f1771509"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme et R3.02 corrects ; NF EN 1993-1-8:2005 § 4.5.2 (2) gorge ≥ 3 mm exacte, § 6.5.2 de la révision 2024 confirmé par source secondaire.",
+        "fingerprint": "0507b332b5b2",
+        "invariants": "4d36f1771509"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 : valeurs recalculées et exactes ; formules littérales placées avant chaque application numérique (τ(0), τ_âme, q, μ, |M_fz|, taux), rapport 1,5 calculé exactement.",
+        "fingerprint": "5faef7f80f6d",
+        "invariants": "311a9484fd73"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2 : démonstrations directes correctes ; maximum de la parabole justifié, F gardé avant simplification, conclusions des exercices 1 et 3 complétées.",
+        "fingerprint": "5faef7f80f6d",
+        "invariants": "311a9484fd73"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 : unités, écarts 0,15 % et 5,0 %, flux retrouvé par τ × largeur, I sans congés cohérent : aucune autre erreur.",
+        "fingerprint": "5faef7f80f6d",
+        "invariants": "311a9484fd73"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 : les 3 blocs passent le vérificateur et tournent en mode isolé sans import.",
+        "fingerprint": "9a2025049f8d",
+        "invariants": "7268d123039a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 : toutes les valeurs affichées étaient celles du texte (6,25/4,69/4,17 MPa, 72 et 6 MPa, 26,3 MPa, 159,5 N/mm, 2,04 mm).",
+        "fingerprint": "9a2025049f8d",
+        "invariants": "7268d123039a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 : YIELD et SAFETY nommés, moment statique de la demi-âme écrit comme dans la démonstration.",
+        "fingerprint": "9a2025049f8d",
+        "invariants": "7268d123039a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Relecture après les retouches Python : Jourawski et formules du texte appliqués, sorties concordantes.",
+        "fingerprint": "9a2025049f8d",
+        "invariants": "7268d123039a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus : sens positifs de τxy, τyx, σ et valeurs justes, sections à l'échelle des graphes τ(y) ; aucun défaut.",
+        "fingerprint": "9a2025049f8d",
+        "invariants": "7268d123039a",
+        "drawings": "2701fa16e77b"
+      }
     ]
   }
 }

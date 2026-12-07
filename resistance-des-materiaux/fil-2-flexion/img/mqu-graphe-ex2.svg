@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphe exact I_Gz(h) = b h³ / 12 d'un plat de base b = 3 mm, pour h de 0 à 100 mm : 16 000 mm⁴ pour h = 40 mm et 128 000 mm⁴ pour h = 80 mm ; doubler h multiplie I_Gz par 8</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="100.0" y1="60.0" x2="100.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="350.0" x2="100.0" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="158.2" y1="60.0" x2="158.2" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="158.2" y1="350.0" x2="158.2" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="158.2" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="216.4" y1="60.0" x2="216.4" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="216.4" y1="350.0" x2="216.4" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.4" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">20</text>
+<line x1="274.5" y1="60.0" x2="274.5" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="274.5" y1="350.0" x2="274.5" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="274.5" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">30</text>
+<line x1="332.7" y1="60.0" x2="332.7" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="332.7" y1="350.0" x2="332.7" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.7" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">40</text>
+<line x1="390.9" y1="60.0" x2="390.9" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="390.9" y1="350.0" x2="390.9" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.9" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">50</text>
+<line x1="449.1" y1="60.0" x2="449.1" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="449.1" y1="350.0" x2="449.1" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.1" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">60</text>
+<line x1="507.3" y1="60.0" x2="507.3" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="507.3" y1="350.0" x2="507.3" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="507.3" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">70</text>
+<line x1="565.5" y1="60.0" x2="565.5" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="565.5" y1="350.0" x2="565.5" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.5" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">80</text>
+<line x1="623.6" y1="60.0" x2="623.6" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="623.6" y1="350.0" x2="623.6" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="623.6" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">90</text>
+<line x1="681.8" y1="60.0" x2="681.8" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="681.8" y1="350.0" x2="681.8" y2="355.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="681.8" y="372.0" font-size="13" fill="#1f2937" text-anchor="middle">100</text>
+<line x1="100.0" y1="350.0" x2="740.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="350.0" x2="100.0" y2="350.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="355.0" font-size="13" fill="#1f2937" text-anchor="end">0</text>
+<line x1="100.0" y1="327.7" x2="740.0" y2="327.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="327.7" x2="100.0" y2="327.7" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="332.7" font-size="13" fill="#1f2937" text-anchor="end">20</text>
+<line x1="100.0" y1="305.4" x2="740.0" y2="305.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="305.4" x2="100.0" y2="305.4" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="310.4" font-size="13" fill="#1f2937" text-anchor="end">40</text>
+<line x1="100.0" y1="283.1" x2="740.0" y2="283.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="283.1" x2="100.0" y2="283.1" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="288.1" font-size="13" fill="#1f2937" text-anchor="end">60</text>
+<line x1="100.0" y1="260.8" x2="740.0" y2="260.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="260.8" x2="100.0" y2="260.8" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="265.8" font-size="13" fill="#1f2937" text-anchor="end">80</text>
+<line x1="100.0" y1="238.5" x2="740.0" y2="238.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="238.5" x2="100.0" y2="238.5" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="243.5" font-size="13" fill="#1f2937" text-anchor="end">100</text>
+<line x1="100.0" y1="216.2" x2="740.0" y2="216.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="216.2" x2="100.0" y2="216.2" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="221.2" font-size="13" fill="#1f2937" text-anchor="end">120</text>
+<line x1="100.0" y1="193.8" x2="740.0" y2="193.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="193.8" x2="100.0" y2="193.8" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="198.8" font-size="13" fill="#1f2937" text-anchor="end">140</text>
+<line x1="100.0" y1="171.5" x2="740.0" y2="171.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="171.5" x2="100.0" y2="171.5" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="176.5" font-size="13" fill="#1f2937" text-anchor="end">160</text>
+<line x1="100.0" y1="149.2" x2="740.0" y2="149.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="149.2" x2="100.0" y2="149.2" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="154.2" font-size="13" fill="#1f2937" text-anchor="end">180</text>
+<line x1="100.0" y1="126.9" x2="740.0" y2="126.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="126.9" x2="100.0" y2="126.9" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="131.9" font-size="13" fill="#1f2937" text-anchor="end">200</text>
+<line x1="100.0" y1="104.6" x2="740.0" y2="104.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="104.6" x2="100.0" y2="104.6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="109.6" font-size="13" fill="#1f2937" text-anchor="end">220</text>
+<line x1="100.0" y1="82.3" x2="740.0" y2="82.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="82.3" x2="100.0" y2="82.3" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="87.3" font-size="13" fill="#1f2937" text-anchor="end">240</text>
+<line x1="100.0" y1="60.0" x2="740.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="60.0" x2="100.0" y2="60.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="91.0" y="65.0" font-size="13" fill="#1f2937" text-anchor="end">260</text>
+<line x1="100.0" y1="350.0" x2="754.0" y2="350.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="100.0" y1="350.0" x2="100.0" y2="46.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">h (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="40.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">I_Gz (10³ mm⁴)</text>
+<polyline points="100.0,350.0 102.9,350.0 105.8,350.0 108.7,350.0 111.6,350.0 114.5,350.0 117.5,350.0 120.4,350.0 123.3,350.0 126.2,350.0 129.1,350.0 132.0,350.0 134.9,349.9 137.8,349.9 140.7,349.9 143.6,349.9 146.5,349.9 149.5,349.8 152.4,349.8 155.3,349.8 158.2,349.7 161.1,349.7 164.0,349.6 166.9,349.6 169.8,349.5 172.7,349.5 175.6,349.4 178.5,349.3 181.5,349.2 184.4,349.1 187.3,349.1 190.2,349.0 193.1,348.9 196.0,348.7 198.9,348.6 201.8,348.5 204.7,348.4 207.6,348.2 210.5,348.1 213.5,347.9 216.4,347.8 219.3,347.6 222.2,347.4 225.1,347.2 228.0,347.0 230.9,346.8 233.8,346.6 236.7,346.4 239.6,346.1 242.5,345.9 245.5,345.6 248.4,345.4 251.3,345.1 254.2,344.8 257.1,344.5 260.0,344.2 262.9,343.9 265.8,343.5 268.7,343.2 271.6,342.8 274.5,342.5 277.5,342.1 280.4,341.7 283.3,341.3 286.2,340.9 289.1,340.4 292.0,340.0 294.9,339.5 297.8,339.0 300.7,338.5 303.6,338.0 306.5,337.5 309.5,337.0 312.4,336.4 315.3,335.9 318.2,335.3 321.1,334.7 324.0,334.1 326.9,333.5 329.8,332.8 332.7,332.2 335.6,331.5 338.5,330.8 341.5,330.1 344.4,329.3 347.3,328.6 350.2,327.8 353.1,327.0 356.0,326.2 358.9,325.4 361.8,324.6 364.7,323.7 367.6,322.9 370.5,322.0 373.5,321.0 376.4,320.1 379.3,319.2 382.2,318.2 385.1,317.2 388.0,316.2 390.9,315.1 393.8,314.1 396.7,313.0 399.6,311.9 402.5,310.8 405.5,309.7 408.4,308.5 411.3,307.3 414.2,306.1 417.1,304.9 420.0,303.6 422.9,302.3 425.8,301.0 428.7,299.7 431.6,298.4 434.5,297.0 437.5,295.6 440.4,294.2 443.3,292.7 446.2,291.3 449.1,289.8 452.0,288.3 454.9,286.7 457.8,285.1 460.7,283.5 463.6,281.9 466.5,280.3 469.5,278.6 472.4,276.9 475.3,275.2 478.2,273.4 481.1,271.6 484.0,269.8 486.9,268.0 489.8,266.1 492.7,264.2 495.6,262.3 498.5,260.4 501.5,258.4 504.4,256.4 507.3,254.4 510.2,252.3 513.1,250.2 516.0,248.1 518.9,245.9 521.8,243.7 524.7,241.5 527.6,239.3 530.5,237.0 533.5,234.7 536.4,232.4 539.3,230.0 542.2,227.6 545.1,225.2 548.0,222.7 550.9,220.2 553.8,217.7 556.7,215.1 559.6,212.5 562.5,209.9 565.5,207.2 568.4,204.5 571.3,201.8 574.2,199.0 577.1,196.3 580.0,193.4 582.9,190.6 585.8,187.7 588.7,184.7 591.6,181.8 594.5,178.8 597.5,175.7 600.4,172.6 603.3,169.5 606.2,166.4 609.1,163.2 612.0,160.0 614.9,156.7 617.8,153.4 620.7,150.1 623.6,146.7 626.5,143.3 629.5,139.9 632.4,136.4 635.3,132.9 638.2,129.3 641.1,125.7 644.0,122.1 646.9,118.4 649.8,114.7 652.7,110.9 655.6,107.1 658.5,103.3 661.5,99.4 664.4,95.5 667.3,91.5 670.2,87.6 673.1,83.5 676.0,79.4 678.9,75.3 681.8,71.2" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<line x1="332.7" y1="332.2" x2="332.7" y2="350.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="100.0" y1="332.2" x2="332.7" y2="332.2" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="332.7" cy="332.2" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<line x1="565.5" y1="207.2" x2="565.5" y2="350.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="100.0" y1="207.2" x2="565.5" y2="207.2" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="565.5" cy="207.2" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.7" y="318.2" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">16 000 mm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.5" y="195.2" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">128 000 mm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="623.3" y="114.7" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">I = 3 h³ / 12</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Support en fonte EN-GJL-250, section en T (table 80 × 10 mm, âme 10 × 60 mm, I_Gz = 606 667 mm⁴) sous M_fz = +1,5 kN·m, dessin à l'échelle et graphes exacts de σ ; en haut, table en haut (v = 20 mm en haut, 50 mm en bas) : −49,5 MPa en haut, +123,6 MPa en bas, au-delà de la limite en traction 62,5 MPa ; en bas, T renversé : −123,6 MPa en haut, +49,5 MPa en bas, sous la limite</title>
+<rect x="1" y="1" width="758" height="558" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">table en haut</text>
+<rect x="50.0" y="100.0" width="120.0" height="15.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="102.5" y="115.0" width="15.0" height="90.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<line x1="52.0" y1="115.0" x2="101.5" y2="115.0" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="110.0" cy="130.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<line x1="30.0" y1="101.0" x2="30.0" y2="129.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="30.0" y1="131.0" x2="30.0" y2="204.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="36.0" y="120.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="36.0" y="172.5" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">50</text>
+<line x1="26.0" y1="100.0" x2="50.0" y2="100.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="26.0" y1="205.0" x2="50.0" y2="205.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="176.0" y1="130.0" x2="640.0" y2="130.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="420.0" y1="217.0" x2="420.0" y2="80.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">y</text>
+<polygon points="420.0,130.0 340.9,100.0 420.0,100.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="420.0,130.0 617.8,205.0 420.0,205.0" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-linejoin="round"/>
+<line x1="170.0" y1="100.0" x2="420.0" y2="100.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="170.0" y1="205.0" x2="420.0" y2="205.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.9" y="92.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">−49,5 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625.8" y="210.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">+123,6 MPa</text>
+<line x1="520.0" y1="90.0" x2="520.0" y2="217.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="86.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">limite en traction 62,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="241.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">traction en bas : rompt</text>
+<line x1="20.0" y1="285.0" x2="740.0" y2="285.0" stroke="#e5e7eb" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">T renversé (table en bas)</text>
+<rect x="102.5" y="345.0" width="15.0" height="90.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<rect x="50.0" y="435.0" width="120.0" height="15.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="110.0" cy="420.0" r="4" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.0" y="425.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
+<line x1="30.0" y1="346.0" x2="30.0" y2="419.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<line x1="30.0" y1="421.0" x2="30.0" y2="449.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#av)" marker-start="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="36.0" y="387.5" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="36.0" y="440.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">20</text>
+<line x1="26.0" y1="345.0" x2="50.0" y2="345.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="26.0" y1="450.0" x2="50.0" y2="450.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="176.0" y1="420.0" x2="640.0" y2="420.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="420.0" y1="462.0" x2="420.0" y2="325.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.0" y="329.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">y</text>
+<polygon points="420.0,420.0 222.2,345.0 420.0,345.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="420.0,420.0 499.1,450.0 420.0,450.0" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-linejoin="round"/>
+<line x1="170.0" y1="345.0" x2="420.0" y2="345.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="170.0" y1="450.0" x2="420.0" y2="450.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="214.2" y="337.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">−123,6 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.0" y="455.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">+49,5 MPa</text>
+<line x1="520.0" y1="380.0" x2="520.0" y2="462.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="376.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">limite en traction 62,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="486.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">traction en bas : tient</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="545.0" font-size="13" fill="#1f2937" text-anchor="middle">cotes en mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="545.0" font-size="13" fill="#1f2937" text-anchor="middle">Mfz = +1,5 kN·m ; σ en MPa</text>
+</svg>

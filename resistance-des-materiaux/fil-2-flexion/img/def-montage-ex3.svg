@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Montage de l'exercice pivot, à l'échelle (même échelle sur x et y) : la poutre du pont roulant, 6 m entre les galets qui roulent sur les deux chemins de roulement (appuis A et B) ; le chariot et son palan au milieu exercent P = 10 kN ; la charge répartie q = 0,5 kN/m représente le poids propre et les équipements ; profilé IPE à choisir (IPE 180 retenu en résistance)</title>
+<rect x="1" y="1" width="758" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0891b2"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db2777"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="80.0" y="181.0" width="600.0" height="18.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="221.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">poutre IPE 180</text>
+<rect x="55.0" y="199.0" width="50.0" height="18.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<circle cx="80.0" cy="229.0" r="12" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="50.0" y="241.0" width="60.0" height="16.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="281.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">rail</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="46.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<rect x="655.0" y="199.0" width="50.0" height="18.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<circle cx="680.0" cy="229.0" r="12" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="650.0" y="241.0" width="60.0" height="16.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="281.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">rail</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="714.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<rect x="340.0" y="145.0" width="80.0" height="36.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="168.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">chariot</text>
+<line x1="380.0" y1="199.0" x2="380.0" y2="229.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="360.0" y="229.0" width="40.0" height="26.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352.0" y="247.0" font-size="13" fill="#1f2937" text-anchor="end">palan</text>
+<line x1="380.0" y1="259.0" x2="380.0" y2="303.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="289.0" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">P = 10 kN, au milieu</text>
+<line x1="80.0" y1="101.0" x2="680.0" y2="101.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="80.0" y1="101.0" x2="80.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="110.0" y1="101.0" x2="110.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="140.0" y1="101.0" x2="140.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="170.0" y1="101.0" x2="170.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="200.0" y1="101.0" x2="200.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="230.0" y1="101.0" x2="230.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="260.0" y1="101.0" x2="260.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="290.0" y1="101.0" x2="290.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="320.0" y1="101.0" x2="320.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="440.0" y1="101.0" x2="440.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="470.0" y1="101.0" x2="470.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="500.0" y1="101.0" x2="500.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="530.0" y1="101.0" x2="530.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="560.0" y1="101.0" x2="560.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="590.0" y1="101.0" x2="590.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="620.0" y1="101.0" x2="620.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="650.0" y1="101.0" x2="650.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="680.0" y1="101.0" x2="680.0" y2="179.0" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="89.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">q = 0,5 kN/m sur toute la poutre</text>
+<line x1="80.0" y1="291.0" x2="80.0" y2="358.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="680.0" y1="291.0" x2="680.0" y2="358.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="81.0" y1="352.0" x2="679.0" y2="352.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="345.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 6 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="34.0" font-size="13" fill="#6b7280" text-anchor="end">poutre dessinée en IPE 180 (hauteur 18 cm)</text>
+</svg>
