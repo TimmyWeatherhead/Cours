@@ -1217,6 +1217,49 @@ class TestWritingGuide(BaseTest):
             self.assertOnly(self.check(it=it), 'demonstration')
 
 
+class TestTracks(BaseTest):
+    """Filières d'un cours (champ « filiere », liste) : cours communs à plusieurs filières."""
+
+    setUp = TestWritingGuide.setUp
+    check = TestWritingGuide.check
+    replace_in_written = TestWritingGuide.replace_in_written
+
+    def with_tracks(self, tracks: str, chapter: str = WRITTEN_CHAPTER) -> str:
+        return chapter.replace('classe: BAC+1\n', f'classe: BAC+1\nfiliere: [{tracks}]\n', 1)
+
+    def test_course_of_one_track(self):
+        """Filières : cours du BUT qui cite le programme du BUT, rien à signaler."""
+        self.assertOnly(self.check(self.with_tracks('BUT')))
+
+    def test_common_course_cites_each_track(self):
+        """Filières : cours commun BUT et prépa qui cite le programme de chacune, rien à signaler."""
+        both = f'{BUT_PROGRAMME} · R1.03 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021)'
+        self.assertOnly(self.check(self.with_tracks('BUT, prépa', self.replace_in_written(BUT_PROGRAMME, both))))
+
+    def test_common_course_misses_a_track_programme(self):
+        """Filières : cours commun BUT et prépa qui ne cite que le programme du BUT."""
+        self.assertOnly(self.check(self.with_tracks('BUT, prépa')), 'filiere-programme')
+
+    def test_unknown_track(self):
+        """Filières : filière inconnue du catalogue (format-rules.json, section « tracks »)."""
+        self.assertOnly(self.check(self.with_tracks('BTS')), 'filiere-inconnue')
+
+    def test_track_without_the_grade(self):
+        """Filières : filière qui n'a pas la classe du cours (master en BAC+1)."""
+        self.assertOnly(self.check(self.with_tracks('master')), 'filiere-classe')
+
+    def test_track_required_in_folder(self):
+        """Filières : champ « filiere » absent dans un dossier où il est obligatoire."""
+        with mock.patch.object(cf, 'TRACK_FOLDERS', [f'{WRITTEN_FOLDER}/integrales.md']):
+            self.assertOnly(self.check(), 'filiere-absente')
+            self.assertOnly(self.check(self.with_tracks('BUT')))
+
+    def test_track_not_required_elsewhere(self):
+        """Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire."""
+        with mock.patch.object(cf, 'TRACK_FOLDERS', []):
+            self.assertOnly(self.check())
+
+
 class TestReasoning(BaseTest):
     """Each demonstration of a rewritten course names its kind of reasoning (page Acadomia)."""
 
