@@ -141,7 +141,7 @@ Le résultat s'écrit dans une grille en escalier. Chaque case contient le code 
 
 $$C = \frac{n(n - 1)}{2}$$
 
-Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparaisons. Mais chaque paire est alors comptée deux fois, d'où la division par 2.
+Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparaisons. Mais chaque paire est alors comptée deux fois, d'où la division par 2. On reconnaît le nombre de façons de choisir 2 fonctions parmi $n$, noté $\binom{n}{2}$.
 
 **Ce que cela représente.**
 
@@ -155,7 +155,7 @@ Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparais
 **Sur le schéma.**
 
 - **Case de la ligne FP1, colonne FC5.** On y lit « FP1 2 » en bleu : constituer les palettes est moyennement plus important que résister à l'ambiance.
-- **Case grise « égal 0 ».** Le groupe juge FP1 et FC6 d'égale importance : aucune des deux ne marque de point.
+- **Case « égal 0 », écrite en gris.** Le groupe juge FP1 et FC6 d'égale importance : aucune des deux ne marque de point.
 - **Colonne Total.** On additionne les notes de chaque fonction, où qu'elles soient dans la grille : $3 + 0 + 3 + 2 = 8$ points.
 - **Interprétation.** La grille compte $\dfrac{4 \times 3}{2} = 6$ cases, une par paire de fonctions.
 
@@ -165,7 +165,13 @@ On note $N_i$ le total de points de la fonction $i$, et $S$ la somme des totaux 
 
 $$w_i = \frac{N_i}{S} \times 100$$
 
-La somme des poids vaut toujours 100 %, car la somme des $N_i$ vaut $S$. Quand on arrondit les poids, on annonce la précision. Puis on vérifie que la somme des valeurs affichées reste égale ou très proche de 100 %.
+La formule suppose $S > 0$, c'est-à-dire au moins une comparaison gagnée. Si toutes les paires sont à égalité, aucun poids n'est défini.
+
+La somme des poids vaut alors toujours 100 %, car la somme des $N_i$ vaut $S$ :
+
+$$\sum_i w_i = \frac{\sum_i N_i}{S} \times 100 = \frac{S}{S} \times 100 = 100$$
+
+Quand on arrondit les poids, on annonce la précision. Puis on vérifie que la somme des valeurs affichées reste égale ou très proche de 100 %.
 
 On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus lourde à la plus légère. La hauteur de chaque barre est proportionnelle au poids.
 
@@ -231,7 +237,9 @@ La biscuiterie réunit son groupe de travail : le responsable des méthodes, un 
 
 **Étape 4 — Additionner et calculer les poids.** On obtient $N_{FP1} = 2 + 1 = 3$, $N_{FC5} = 0$, $N_{FC6} = 2 + 1 = 3$ et $N_{FC8} = 2$. La somme des totaux vaut :
 
-$$S = 3 + 0 + 3 + 2 = 8$$
+$$S = N_{FP1} + N_{FC5} + N_{FC6} + N_{FC8} = 3 + 0 + 3 + 2 = 8$$
+
+Contre-calcul : chaque note va à une seule fonction, donc $S$ est aussi la somme des six notes du tableau, $2 + 0 + 1 + 2 + 2 + 1 = 8$.
 
 Voici le calcul des quatre poids :
 
@@ -270,17 +278,25 @@ COMPARISONS = {
     ("FC6", "FC8"): ("FC6", 1),
 }
 
-n = len(FUNCTIONS)
-print(f"Comparaisons : {n * (n - 1) // 2}")
+PERCENT = 100
+
+function_count = len(FUNCTIONS)
+comparison_count = function_count * (function_count - 1) // 2
+print(f"Comparaisons : {comparison_count}")
+
 totals = {name: 0 for name in FUNCTIONS}
 for winner, mark in COMPARISONS.values():
-    if winner is not None:
+    if winner is not None:  # None: tie, no point for anyone
         totals[winner] += mark
 total_sum = sum(totals.values())
-weights = {name: totals[name] / total_sum * 100 for name in FUNCTIONS}
+weights = {name: totals[name] / total_sum * PERCENT for name in FUNCTIONS}
+
 for name in FUNCTIONS:
-    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {weights[name]:g} %".replace(".", ","))
-print(f"Somme des totaux : {total_sum}, somme des poids : {sum(weights.values()):g} %")
+    unit = "points" if totals[name] > 1 else "point"
+    line = f"{name} : {totals[name]} {unit}, poids {weights[name]:g} %"
+    print(line.replace(".", ","))
+weight_sum = sum(weights.values())
+print(f"Somme des totaux : {total_sum}, somme des poids : {weight_sum:g} %")
 ```
 
 # Pièges classiques
@@ -357,11 +373,11 @@ Pour $n = 13$ fonctions, il faut $C = \dfrac{13 \times 12}{2} = 78$ comparaisons
 
 ::::
 
-**Étape 2, la durée.** Chaque comparaison dure 2 minutes, donc :
+**Étape 2, la durée.** On note $d = 2$ min la durée d'une comparaison. Les comparaisons se suivent, donc leurs durées s'additionnent :
 
-$$D = 78 \times 2 = 156 \text{ min}$$
+$$D = C \times d = 78 \times 2 = 156 \text{ min}$$
 
-**Étape 3, la conversion.** Une heure compte 60 minutes, et $156 = 2 \times 60 + 36$, donc la réunion dure 2 h 36 min.
+**Étape 3, la conversion.** Une heure compte 60 minutes, et $156 = 2 \times 60 + 36$, donc la réunion dure 2 h 36 min. Contre-calcul : $156 / 60 = 2{,}6$ h, et $0{,}6 \times 60 = 36$ min.
 
 **Conclusion.** Le tri croisé des treize fonctions demande 78 comparaisons, soit 156 minutes de réunion, ou 2 h 36 min.
 
@@ -370,11 +386,14 @@ $$D = 78 \times 2 = 156 \text{ min}$$
 ```python run
 FUNCTION_COUNT = 13
 MINUTES_PER_COMPARISON = 2
+MINUTES_PER_HOUR = 60
 
-comparisons = FUNCTION_COUNT * (FUNCTION_COUNT - 1) // 2
+ordered_pairs = FUNCTION_COUNT * (FUNCTION_COUNT - 1)
+comparisons = ordered_pairs // 2
 duration = comparisons * MINUTES_PER_COMPARISON
+hours, minutes = divmod(duration, MINUTES_PER_HOUR)
 print(f"Comparaisons : {comparisons}")
-print(f"Durée de la réunion : {duration} min, soit {duration // 60} h {duration % 60} min")
+print(f"Durée de la réunion : {duration} min, soit {hours} h {minutes} min")
 ```
 
 ## Exercice 2 — Tri croisé d'un moyen de vissage
@@ -406,9 +425,11 @@ Les totaux sont $N_{FP1} = 7$, $N_{FC1} = 3$, $N_{FC2} = 1$ et $N_{FC3} = 0$, d'
 
 **Raisonnement.** Démonstration directe : on additionne les notes de chaque fonction, puis on applique la formule du poids.
 
-**Étape 1, nombre de comparaisons.** On applique la règle 4 :
+**Étape 1, nombre de comparaisons.** On applique la règle 4 avec $n = 4$ :
 
-$$C = \frac{4 \times 3}{2} = 6$$
+$$C = \frac{n(n - 1)}{2} = \frac{4 \times 3}{2} = 6$$
+
+L'énoncé donne six comparaisons, donc la liste est complète.
 
 **Étape 2, totaux.** FP1 gagne trois comparaisons, notées 2, 2 et 3 :
 
@@ -422,7 +443,9 @@ FC2 gagne une seule comparaison, donc $N_{FC2} = 1$ ; FC3 n'en gagne aucune, don
 
 **Étape 3, somme des totaux.** On additionne les quatre totaux :
 
-$$S = 7 + 3 + 1 + 0 = 11$$
+$$S = N_{FP1} + N_{FC1} + N_{FC2} + N_{FC3} = 7 + 3 + 1 + 0 = 11$$
+
+Contre-calcul : la somme des six notes de l'énoncé vaut aussi $2 + 2 + 3 + 1 + 2 + 1 = 11$.
 
 **Étape 4, poids.** On applique la formule du poids à chaque fonction, avec $S = 11$ :
 
@@ -455,6 +478,10 @@ $$S = 7 + 3 + 1 + 0 = 11$$
 
 $$63{,}6 + 27{,}3 + 9{,}1 + 0 = 100{,}0$$
 
+Les valeurs exactes, elles, ont la même somme sans arrondi :
+
+$$\frac{700}{11} + \frac{300}{11} + \frac{100}{11} + 0 = \frac{1\,100}{11} = 100$$
+
 **Conclusion.** Les poids valent environ 63,6 % pour FP1, 27,3 % pour FC1, 9,1 % pour FC2 et 0 % pour FC3 ; ils totalisent 100 %.
 
 :::
@@ -470,17 +497,30 @@ COMPARISONS = {
     ("FC2", "FC3"): ("FC2", 1),
 }
 
-n = len(FUNCTIONS)
-print(f"Comparaisons attendues : {n * (n - 1) // 2}, données : {len(COMPARISONS)}")
+PERCENT = 100
+DECIMALS = 1  # weights rounded to the tenth
+
+function_count = len(FUNCTIONS)
+expected = function_count * (function_count - 1) // 2
+print(f"Comparaisons attendues : {expected}, données : {len(COMPARISONS)}")
+
 totals = {name: 0 for name in FUNCTIONS}
 for winner, mark in COMPARISONS.values():
-    if winner is not None:
+    if winner is not None:  # None: tie, no point for anyone
         totals[winner] += mark
 total_sum = sum(totals.values())
-rounded = {name: round(totals[name] / total_sum * 100, 1) for name in FUNCTIONS}
+rounded = {
+    name: round(totals[name] / total_sum * PERCENT, DECIMALS)
+    for name in FUNCTIONS
+}
+
 for name in FUNCTIONS:
-    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {rounded[name]:g} %".replace(".", ","))
-print(f"S = {total_sum}, somme des poids arrondis : {sum(rounded.values()):.1f} %".replace(".", ","))
+    unit = "points" if totals[name] > 1 else "point"
+    line = f"{name} : {totals[name]} {unit}, poids {rounded[name]:g} %"
+    print(line.replace(".", ","))
+rounded_sum = sum(rounded.values())
+line = f"S = {total_sum}, somme des poids arrondis : {rounded_sum:.1f} %"
+print(line.replace(".", ","))
 ```
 
 ## Exercice 3 — Hiérarchiser six fonctions du moyen de palettisation (exercice pivot : décision)
@@ -514,8 +554,8 @@ Les totaux valent $N_{FP1} = 7$, $N_{FC1} = 2$, $N_{FC2} = 1$, $N_{FC5} = 0$, $N
 **Sur le schéma.**
 
 - **Ligne FP1, en bleu.** Quatre cases gagnées, notées 2, 2, 2 et 1, et une égalité avec FC6 : $N_{FP1} = 7$.
-- **Cases rouges.** FC6 gagne quatre comparaisons, notées 2, 2, 2 et 1 : $N_{FC6} = 7$.
-- **Cases grises « égal 0 ».** Deux égalités, FP1 contre FC6 et FC1 contre FC8 : elles ne rapportent aucun point.
+- **Cases écrites en rouge.** FC6 gagne quatre comparaisons, notées 2, 2, 2 et 1 : $N_{FC6} = 7$.
+- **Cases « égal 0 », écrites en gris.** Deux égalités, FP1 contre FC6 et FC1 contre FC8 : elles ne rapportent aucun point.
 - **Interprétation.** La grille compte $\dfrac{6 \times 5}{2} = 15$ cases et la colonne Total donne $S = 20$.
 
 ![Histogramme des poids des six fonctions de l'exercice pivot, à l'échelle : FP1 35 %, FC6 35 %, FC8 15 %, FC1 10 %, FC2 5 % et FC5 0 % ; les trois premières réunissent 85 % du poids total](img/fs-histogramme-pivot.svg)
@@ -538,9 +578,11 @@ Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de
 
 **Raisonnement.** Démonstration directe : on additionne les notes de chaque fonction, on applique la formule du poids, puis on compare les poids.
 
-**Étape 1, nombre de comparaisons.** On applique la règle 4 :
+**Étape 1, nombre de comparaisons.** On applique la règle 4 avec $n = 6$ :
 
-$$C = \frac{6 \times 5}{2} = 15$$
+$$C = \frac{n(n - 1)}{2} = \frac{6 \times 5}{2} = 15$$
+
+Le tableau compte quinze paires, toutes distinctes, donc aucune comparaison ne manque.
 
 **Étape 2, totaux des deux fonctions de tête.** FP1 gagne contre FC1, FC2, FC5 et FC8 :
 
@@ -558,7 +600,9 @@ FC1 gagne contre FC2 et FC5, donc $N_{FC1} = 1 + 1 = 2$. FC2 gagne seulement con
 
 **Étape 4, somme des totaux.** On additionne les six totaux :
 
-$$S = 7 + 2 + 1 + 0 + 7 + 3 = 20$$
+$$S = \sum_i N_i = 7 + 2 + 1 + 0 + 7 + 3 = 20$$
+
+Contre-calcul : les quinze notes du tableau ont la même somme, $2 + 2 + 2 + 0 + 1 + 1 + 1 + 2 + 0 + 1 + 2 + 1 + 2 + 2 + 1 = 20$.
 
 **Étape 5, poids.** On applique la formule du poids à chaque fonction, avec $S = 20$ :
 
@@ -579,13 +623,13 @@ $$S = 7 + 2 + 1 + 0 + 7 + 3 = 20$$
 
 **Étape 6, vérification.** La somme des poids vaut :
 
-$$35 + 10 + 5 + 0 + 35 + 15 = 100$$
+$$\sum_i w_i = 35 + 10 + 5 + 0 + 35 + 15 = 100$$
 
 **Étape 7, la décision.** Les trois fonctions les plus lourdes réunissent :
 
-$$35 + 35 + 15 = 85$$
+$$w_{FP1} + w_{FC6} + w_{FC8} = 35 + 35 + 15 = 85$$
 
-Or la moitié des fonctions porte 85 % du poids, donc l'effort de spécification va d'abord vers FP1, FC6 et FC8.
+La moitié des fonctions porte donc 85 % du poids. Or les poids servent à doser l'effort de spécification. Cet effort va donc d'abord vers FP1, FC6 et FC8.
 
 **Conclusion.** Les poids valent 35 % pour FP1 et FC6, 15 % pour FC8, 10 % pour FC1, 5 % pour FC2 et 0 % pour FC5. FP1, FC6 et FC8 portent 85 % du poids : elles méritent le plus d'attention au cahier des charges.
 
@@ -604,21 +648,29 @@ COMPARISONS = {
     ("FC6", "FC8"): ("FC6", 1),
 }
 TOP_COUNT = 3
+PERCENT = 100
 
-n = len(FUNCTIONS)
-print(f"Comparaisons attendues : {n * (n - 1) // 2}, données : {len(COMPARISONS)}")
+function_count = len(FUNCTIONS)
+expected = function_count * (function_count - 1) // 2
+print(f"Comparaisons attendues : {expected}, données : {len(COMPARISONS)}")
+
 totals = {name: 0 for name in FUNCTIONS}
 for winner, mark in COMPARISONS.values():
-    if winner is not None:
+    if winner is not None:  # None: tie, no point for anyone
         totals[winner] += mark
 total_sum = sum(totals.values())
-weights = {name: totals[name] / total_sum * 100 for name in FUNCTIONS}
-ranking = sorted(FUNCTIONS, key=lambda name: -weights[name])
+weights = {name: totals[name] / total_sum * PERCENT for name in FUNCTIONS}
+
+# Heaviest first; sorted() keeps the list order between equal weights.
+ranking = sorted(FUNCTIONS, key=weights.get, reverse=True)
 for name in ranking:
-    print(f"{name} : {totals[name]} point{'s' if totals[name] > 1 else ''}, poids {weights[name]:g} %")
+    unit = "points" if totals[name] > 1 else "point"
+    print(f"{name} : {totals[name]} {unit}, poids {weights[name]:g} %")
 print(f"S = {total_sum}, somme des poids : {sum(weights.values()):g} %")
+
 top = ranking[:TOP_COUNT]
-print(f"Fonctions prioritaires : {', '.join(top)}, {sum(weights[name] for name in top):g} % du poids")
+top_weight = sum(weights[name] for name in top)
+print(f"Fonctions prioritaires : {', '.join(top)}, {top_weight:g} % du poids")
 ```
 
 # Ce qu'il faut retenir

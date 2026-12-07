@@ -183,8 +183,8 @@ $$t_p = \frac{3\,600}{c_p}$$
 **Ce que cela représente.**
 
 - **Données.** Cadence $c_p = 30$ palettes par heure, calculée dans le cours précédent ; un poste dure 7 h.
-- **Méthode.** On divise les secondes d'une heure par la cadence : $t_p = \dfrac{3\,600}{30}$.
-- **Résultat.** $t_p = 120$ s, et $7 \times 30 = 210$ palettes par poste.
+- **Méthode.** On divise les secondes d'une heure par la cadence : $t_p = \dfrac{3\,600}{30}$. On multiplie ensuite la durée du poste $T$ par la cadence : $N_{\text{poste}} = T \times c_p$.
+- **Résultat.** $t_p = 120$ s, et $N_{\text{poste}} = 7 \times 30 = 210$ palettes par poste.
 - **Interprétation.** Le lien entre le cariste et les palettes revient 210 fois par poste : c'est une interaction forte, à garder dans la pieuvre.
 
 Ces durées ne sont pas encore des exigences. Le cours [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) les transformera en critères chiffrés.
@@ -203,6 +203,7 @@ Ces durées ne sont pas encore des exigences. Le cours [Critères, niveaux et fl
 | $d_i$ | nombre de fonctions qui touchent l'élément $i$ | 3 pour les palettes EUR |
 | $\sum d_i = 2N_{FP} + N_{FC}$ | contrôle du décompte | $14 = 2 \times 3 + 8$ |
 | $t_p = 3\,600 / c_p$ | temps disponible par palette, en secondes | 120 s |
+| $N_{\text{poste}} = T \times c_p$ | palettes par poste de durée $T$ (en h) | 210 palettes |
 
 # Le lien dans le fil rouge
 
@@ -229,7 +230,7 @@ La biscuiterie prépare la pieuvre de la situation maintenance. Le technicien de
 
 **Étape 3 — Dénombrer les paires.** Avec $n = 5$, la règle 4 donne :
 
-$$N_p = \frac{5 \times 4}{2} = 10$$
+$$N_p = \frac{n(n - 1)}{2} = \frac{5 \times 4}{2} = 10$$
 
 **Étape 4 — Examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance. Les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
 
@@ -274,18 +275,26 @@ MAIN_FUNCTIONS = {"M1": ("technicien", "pièces de rechange"),
 CONSTRAINTS = {"M4": "exigences de sécurité"}
 
 pairs = list(combinations(ELEMENTS, 2))
-degree = {e: 0 for e in ELEMENTS}
-for a, b in MAIN_FUNCTIONS.values():
-    degree[a] += 1
-    degree[b] += 1
-for e in CONSTRAINTS.values():
-    degree[e] += 1
+
+degree = {element: 0 for element in ELEMENTS}
+for first, second in MAIN_FUNCTIONS.values():
+    degree[first] += 1
+    degree[second] += 1
+for element in CONSTRAINTS.values():
+    degree[element] += 1
+
+degree_sum = sum(degree.values())
+expected_sum = 2 * len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
+missing = [element for element, count in degree.items() if count == 0]
+function_count = len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
 
 print(f"Paires à examiner : {len(pairs)}")
-print(f"Somme des d_i : {sum(degree.values())}, 2 FP + FC = {2 * len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
-missing = [e for e, d in degree.items() if d == 0]
-print("Pieuvre exhaustive" if not missing else f"Éléments sans fonction : {missing}")
-print(f"Fonctions de la situation : {len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
+print(f"Somme des d_i : {degree_sum}, 2 FP + FC = {expected_sum}")
+if missing:
+    print(f"Éléments sans fonction : {missing}")
+else:
+    print("Pieuvre exhaustive")
+print(f"Fonctions de la situation : {function_count}")
 ```
 
 # Pièges classiques
@@ -344,7 +353,7 @@ On fait de même avec 9 éléments :
 
 $$N_p(9) = \frac{9 \times 8}{2} = 36$$
 
-**Étape 3, la différence générale.** On calcule $N_p(n + 1) - N_p(n)$ pour un entier $n \geq 2$ quelconque :
+**Étape 3, la différence générale.** On calcule $N_p(n + 1) - N_p(n)$ pour un entier $n \geq 1$ quelconque :
 
 :::: calcul Paires ajoutées par un nouvel élément
 - [2] On écrit les deux nombres de paires avec la formule de la règle 4 :
@@ -374,13 +383,15 @@ $$N_p(9) = \frac{9 \times 8}{2} = 36$$
 ```python run
 from math import comb
 
-ELEMENTS = 8
+ELEMENT_COUNT = 8
 
-before = comb(ELEMENTS, 2)
-after = comb(ELEMENTS + 1, 2)
-print(f"Paires avec {ELEMENTS} éléments : {before}")
-print(f"Paires avec {ELEMENTS + 1} éléments : {after}")
-print(f"Paires ajoutées : {after - before}")
+pairs_before = comb(ELEMENT_COUNT, 2)
+pairs_after = comb(ELEMENT_COUNT + 1, 2)
+added_pairs = pairs_after - pairs_before
+
+print(f"Paires avec {ELEMENT_COUNT} éléments : {pairs_before}")
+print(f"Paires avec {ELEMENT_COUNT + 1} éléments : {pairs_after}")
+print(f"Paires ajoutées : {added_pairs}")
 ```
 
 ## Exercice 2 — La situation changement de format
@@ -403,11 +414,11 @@ Le temps par palette vaut 120 s ; 10 min font 600 s, soit 5 palettes, donc 200 c
 
 **Données.** $n = 6$ puis $n = 5$ ; $c_p = 30$ palettes par heure ; 40 cartons par palette au format actuel ; arrêt de 10 min.
 
-**On cherche.** L'écart de paires, puis le nombre de palettes et de cartons perdus.
+**On cherche.** Le bon nombre d'éléments $n$, l'écart de paires, puis le nombre de palettes et de cartons perdus.
 
 **Raisonnement.** Démonstration directe : on applique les formules des règles 4 et 5.
 
-**Étape 1, les paires.** On part de la liste de l'élève :
+**Étape 1, les paires.** Les deux formats de carton ne sont jamais présents ensemble : ils forment un seul élément, donc $n = 5$. On part de la liste de l'élève :
 
 $$N_p(6) = \frac{6 \times 5}{2} = 15$$
 
@@ -419,24 +430,24 @@ D'après l'exercice 1, l'écart vaut $n = 5$, et l'on a bien $15 - 10 = 5$.
 
 **Étape 2, le temps par palette.** La règle 5 donne :
 
-$$t_p = \frac{3\,600}{30} = 120$$
+$$t_p = \frac{3\,600}{c_p} = \frac{3\,600}{30} = 120 \text{ s}$$
 
 **Étape 3, les palettes perdues.** On divise la durée de l'arrêt par le temps par palette.
 
 :::: calcul Palettes non produites pendant 10 min
 - [4] On convertit l'arrêt en secondes, l'unité de $t_p$ : $10 \times 60 = 600$ s.
-- [3] Le nombre de palettes perdues vaut la durée de l'arrêt divisée par $t_p$.
+- [3] Le nombre de palettes perdues vaut la durée de l'arrêt $\Delta t$ divisée par $t_p$ : $N_{\text{pal}} = \dfrac{\Delta t}{t_p}$.
 - [2] On remplace : $\dfrac{600}{120}$.
 - [4] Les secondes se simplifient : le résultat est un nombre de palettes.
 - [1] Résultat :
 
-  $$\frac{600}{120} = 5$$
+  $$N_{\text{pal}} = \frac{600}{120} = 5$$
 
 ::::
 
 **Étape 4, les cartons perdus.** Chaque palette compte 40 cartons :
 
-$$5 \times 40 = 200$$
+$$N_{\text{cartons}} = 40 \times N_{\text{pal}} = 40 \times 5 = 200$$
 
 On retrouve ce nombre par la cadence des cartons : 20 cartons par minute pendant 10 min donnent aussi 200 cartons.
 
@@ -447,21 +458,29 @@ On retrouve ce nombre par la cadence des cartons : 20 cartons par minute pendant
 ```python run
 from math import comb
 
-LISTED = 6
-KEPT = 5
+LISTED_ELEMENTS = 6
+KEPT_ELEMENTS = 5
 PALLETS_PER_HOUR = 30
 CARTONS_PER_PALLET = 40
-CHANGEOVER_MIN = 10
-CARTONS_PER_MINUTE = 20
+CHANGEOVER_MINUTES = 10
 SECONDS_PER_HOUR = 3600
 SECONDS_PER_MINUTE = 60
+MINUTES_PER_HOUR = 60
 
+extra_pairs = comb(LISTED_ELEMENTS, 2) - comb(KEPT_ELEMENTS, 2)
 time_per_pallet = SECONDS_PER_HOUR / PALLETS_PER_HOUR
-lost_pallets = CHANGEOVER_MIN * SECONDS_PER_MINUTE / time_per_pallet
-print(f"Paires en trop : {comb(LISTED, 2) - comb(KEPT, 2)}")
+changeover_seconds = CHANGEOVER_MINUTES * SECONDS_PER_MINUTE
+lost_pallets = changeover_seconds / time_per_pallet
+lost_cartons = lost_pallets * CARTONS_PER_PALLET
+
+cartons_per_minute = PALLETS_PER_HOUR * CARTONS_PER_PALLET / MINUTES_PER_HOUR
+check_cartons = cartons_per_minute * CHANGEOVER_MINUTES
+
+print(f"Paires en trop : {extra_pairs}")
 print(f"Temps par palette : {time_per_pallet:.0f} s")
-print(f"Palettes perdues : {lost_pallets:.0f}, cartons perdus : {lost_pallets * CARTONS_PER_PALLET:.0f}")
-print(f"Contrôle par la cadence des cartons : {CARTONS_PER_MINUTE * CHANGEOVER_MIN} cartons")
+print(f"Palettes perdues : {lost_pallets:.0f}, "
+      f"cartons perdus : {lost_cartons:.0f}")
+print(f"Contrôle par la cadence des cartons : {check_cartons:.0f} cartons")
 ```
 
 ## Exercice 3 — La pieuvre de la production normale (exercice pivot : décision)
@@ -499,7 +518,7 @@ Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2 
 | FC8 (cartons) | accepter les deux formats de carton de la ligne 3, 12 kg puis 8 kg |
 | FC10 (air comprimé) | utiliser l'air comprimé à 6 bar |
 
-![Pieuvre de la situation production normale du moyen de palettisation : onze éléments du milieu extérieur gardés sur treize candidats, 55 paires examinées ; trois fonctions principales FP1 à FP3 en bleu passent par le produit, huit fonctions contraintes en orange, FC1 opérateur, FC3 convoyeur amont, FC4 énergie 400 V, FC5 ambiance, FC6 personnes, FC7 sol, FC8 deux formats de carton, FC10 air comprimé 6 bar ; technicien de maintenance et service des achats écartés](img/me-pieuvre-production.svg)
+![Pieuvre de la situation production normale du moyen de palettisation : onze éléments du milieu extérieur gardés sur treize candidats, 55 paires examinées ; trois fonctions principales FP1 à FP3 en bleu passent par le produit, huit fonctions contraintes en orange, FC1 opérateur, FC3 convoyeur amont, FC4 énergie 400 V, FC5 ambiance, FC6 exigences de sécurité des machines, FC7 sol, FC8 deux formats de carton, FC10 air comprimé 6 bar ; technicien de maintenance et service des achats écartés](img/me-pieuvre-production.svg)
 
 **Sur le schéma.**
 
@@ -542,45 +561,64 @@ Les deux membres sont égaux, et chaque $d_i \geq 1$ : aucun élément n'est oub
 
 $$N_F = N_{FP} + N_{FC} = 3 + 8 = 11$$
 
-**Étape 5, la fréquence de FP2.** Le temps disponible par palette vaut $t_p = \dfrac{3\,600}{30} = 120$ s. Sur un poste de 7 h :
+**Étape 5, la fréquence de FP2.** Le temps disponible par palette vaut $t_p = \dfrac{3\,600}{c_p} = \dfrac{3\,600}{30} = 120$ s. Sur un poste de durée $T = 7$ h :
 
-$$7 \times 30 = 210$$
+$$N_{\text{poste}} = T \times c_p = 7 \times 30 = 210$$
 
-**Conclusion.** On garde 11 éléments sur 13, ce qui évite 23 paires sur 78. La pieuvre compte 3 fonctions principales et 8 fonctions contraintes, soit 11 fonctions. Le contrôle donne 14 des deux côtés. FP2 revient toutes les 120 s, 210 fois par poste.
+**Conclusion.** On garde 11 éléments sur 13, ce qui évite 23 paires sur 78. La pieuvre compte 3 fonctions principales et 8 fonctions contraintes, soit 11 fonctions. Le contrôle donne 14 des deux côtés. FP2 revient toutes les 120 s, 210 fois par poste. La pieuvre est donc prête pour le cours suivant.
 
 :::
 
 ```python run
-from itertools import combinations
+from math import comb
 
-CANDIDATES = 13
 DISCARDED = ["technicien de maintenance", "service des achats"]
-ELEMENTS = ["opérateur", "cariste", "cartons", "palettes", "convoyeur amont", "filmeuse",
-            "énergie électrique", "air comprimé", "ambiance", "sol", "exigences de sécurité"]
-MAIN_FUNCTIONS = {"FP1": ("cartons", "palettes"), "FP2": ("cariste", "palettes"),
+ELEMENTS = ["opérateur", "cariste", "cartons", "palettes",
+            "convoyeur amont", "filmeuse", "énergie électrique",
+            "air comprimé", "ambiance", "sol", "exigences de sécurité"]
+MAIN_FUNCTIONS = {"FP1": ("cartons", "palettes"),
+                  "FP2": ("cariste", "palettes"),
                   "FP3": ("filmeuse", "palettes")}
-CONSTRAINTS = {"FC1": "opérateur", "FC3": "convoyeur amont", "FC4": "énergie électrique",
-               "FC5": "ambiance", "FC6": "exigences de sécurité", "FC7": "sol",
+CONSTRAINTS = {"FC1": "opérateur", "FC3": "convoyeur amont",
+               "FC4": "énergie électrique", "FC5": "ambiance",
+               "FC6": "exigences de sécurité", "FC7": "sol",
                "FC8": "cartons", "FC10": "air comprimé"}
 PALLETS_PER_HOUR = 30
 SHIFT_HOURS = 7
 SECONDS_PER_HOUR = 3600
 
-raw_pairs = CANDIDATES * (CANDIDATES - 1) // 2
-pairs = len(list(combinations(ELEMENTS, 2)))
-degree = {e: 0 for e in ELEMENTS}
-for a, b in MAIN_FUNCTIONS.values():
-    degree[a] += 1
-    degree[b] += 1
-for e in CONSTRAINTS.values():
-    degree[e] += 1
+candidate_count = len(ELEMENTS) + len(DISCARDED)
+raw_pairs = comb(candidate_count, 2)
+kept_pairs = comb(len(ELEMENTS), 2)
+avoided_pairs = raw_pairs - kept_pairs
 
-print(f"Éléments gardés : {len(ELEMENTS)} sur {len(ELEMENTS) + len(DISCARDED)}")
-print(f"Paires : {pairs} au lieu de {raw_pairs}, soit {raw_pairs - pairs} évitées")
-print(f"Somme des d_i : {sum(degree.values())}, 2 FP + FC = {2 * len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
-print("Pieuvre exhaustive" if min(degree.values()) >= 1 else "Élément sans fonction")
-print(f"Fonctions : {len(MAIN_FUNCTIONS)} FP + {len(CONSTRAINTS)} FC = {len(MAIN_FUNCTIONS) + len(CONSTRAINTS)}")
-print(f"FP2 toutes les {SECONDS_PER_HOUR / PALLETS_PER_HOUR:.0f} s, {PALLETS_PER_HOUR * SHIFT_HOURS} fois par poste")
+degree = {element: 0 for element in ELEMENTS}
+for first, second in MAIN_FUNCTIONS.values():
+    degree[first] += 1
+    degree[second] += 1
+for element in CONSTRAINTS.values():
+    degree[element] += 1
+
+degree_sum = sum(degree.values())
+expected_sum = 2 * len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
+exhaustive = min(degree.values()) >= 1
+function_count = len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
+
+time_per_pallet = SECONDS_PER_HOUR / PALLETS_PER_HOUR
+pallets_per_shift = PALLETS_PER_HOUR * SHIFT_HOURS
+ready = exhaustive and degree_sum == expected_sum
+
+print(f"Éléments gardés : {len(ELEMENTS)} sur {candidate_count}")
+print(f"Paires : {kept_pairs} au lieu de {raw_pairs}, "
+      f"soit {avoided_pairs} évitées")
+print(f"Somme des d_i : {degree_sum}, 2 FP + FC = {expected_sum}")
+print("Pieuvre exhaustive" if exhaustive else "Élément sans fonction")
+print(f"Fonctions : {len(MAIN_FUNCTIONS)} FP + {len(CONSTRAINTS)} FC "
+      f"= {function_count}")
+print(f"FP2 toutes les {time_per_pallet:.0f} s, "
+      f"{pallets_per_shift} fois par poste")
+print("Pieuvre prête pour le cours suivant" if ready
+      else "Pieuvre à reprendre")
 ```
 
 # Ce qu'il faut retenir

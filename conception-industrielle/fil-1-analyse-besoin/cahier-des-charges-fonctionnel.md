@@ -158,6 +158,8 @@ La **note globale** $N$ et la **satisfaction** $S$, entre 0 et 1, valent :
 
 $$N = \sum_{i} w_i \, n_i \qquad S = \frac{N}{4}$$
 
+$N$ est une moyenne pondérée : les poids sont positifs et totalisent 1. Elle reste donc entre la plus petite et la plus grande note, soit $0 \leq N \leq 4$. En divisant par 4, on obtient $0 \leq S \leq 1$.
+
 Le **coût global** $C$ ajoute au prix d'achat $C_a$ les dépenses d'exploitation $C_e$ par an, sur la durée d'amortissement de $N_{an}$ années :
 
 $$C = C_a + N_{an} \times C_e$$
@@ -236,17 +238,21 @@ $$c_p = \frac{60 \times c_c}{n_c}$$
 
 - [3] Nouveau format : $n_c = 6 \times 10 = 60$ cartons par palette, pour $c_c = 24$ cartons/min.
 - [4] En une heure, la ligne sort $60 \times 24 = 1\,440$ cartons, et $1\,440 / 60 = 24$.
+- [2] Nouveau format :
+
+  $$c_{p,2} = \frac{60 \times 24}{60} = 24$$
+
 - [1] Résultat : $c_{p,1} = 30$ palettes/h et $c_{p,2} = 24$ palettes/h.
 
 ::::
 
 Le CdCF garde donc deux niveaux F0, un par format : au moins 30 palettes/h aujourd'hui, au moins 24 palettes/h dans deux ans. Un seul chiffre ne suffit pas, car le format le plus rapide en cartons n'est pas le plus rapide en palettes.
 
-**Étape 3 — Chiffrer la masse et la hauteur des palettes.** La palette vide pèse environ 25 kg et mesure 144 mm de haut. Avec $m_c$ la masse d'un carton, en kg, la masse chargée vaut $m = n_c \times m_c + 25$ :
+**Étape 3 — Chiffrer la masse et la hauteur des palettes.** La palette vide pèse $m_0 \approx 25$ kg et mesure $h_0 = 144$ mm de haut. Avec $m_c$ la masse d'un carton, en kg, la masse chargée vaut $m = n_c \times m_c + m_0$, en kg :
 
 $$m_1 = 40 \times 12 + 25 = 505 \qquad m_2 = 60 \times 8 + 25 = 505$$
 
-La hauteur chargée vaut $h = \text{couches} \times \text{hauteur d'un carton} + 144$ :
+On note $n_k$ le nombre de couches et $h_c$ la hauteur d'un carton, en mm. La hauteur chargée vaut $h = n_k \times h_c + h_0$, en mm :
 
 $$h_1 = 5 \times 200 + 144 = 1\,144 \qquad h_2 = 6 \times 160 + 144 = 1\,104$$
 
@@ -264,26 +270,34 @@ $$h_1 = 5 \times 200 + 144 = 1\,144 \qquad h_2 = 6 \times 160 + 144 = 1\,104$$
 Le calcul des niveaux se vérifie en quelques lignes :
 
 ```python run
+MINUTES_PER_HOUR = 60
 EMPTY_PALLET_KG = 25
 EMPTY_PALLET_MM = 144
 FORMATS = {
-    "actuel": {"per_min": 20, "layers": 5, "per_layer": 8, "mass_kg": 12, "height_mm": 200},
-    "futur": {"per_min": 24, "layers": 6, "per_layer": 10, "mass_kg": 8, "height_mm": 160},
+    "actuel": {"cartons_per_min": 20, "layers": 5, "cartons_per_layer": 8,
+               "carton_kg": 12, "carton_mm": 200},
+    "futur": {"cartons_per_min": 24, "layers": 6, "cartons_per_layer": 10,
+              "carton_kg": 8, "carton_mm": 160},
 }
 
 results = {}
-for name, f in FORMATS.items():
-    cartons = f["layers"] * f["per_layer"]
-    pallets_per_hour = f["per_min"] * 60 / cartons
-    mass = cartons * f["mass_kg"] + EMPTY_PALLET_KG
-    height = f["layers"] * f["height_mm"] + EMPTY_PALLET_MM
-    results[name] = (pallets_per_hour, mass, height)
-    print(f"Format {name} : {pallets_per_hour:.0f} palettes/h, {mass} kg, {height} mm")
+for name, data in FORMATS.items():
+    cartons_per_pallet = data["layers"] * data["cartons_per_layer"]
+    cartons_per_hour = MINUTES_PER_HOUR * data["cartons_per_min"]
+    pallets_per_hour = cartons_per_hour / cartons_per_pallet
+    mass_kg = cartons_per_pallet * data["carton_kg"] + EMPTY_PALLET_KG
+    height_mm = data["layers"] * data["carton_mm"] + EMPTY_PALLET_MM
+    results[name] = (pallets_per_hour, mass_kg, height_mm)
+    print(f"Format {name} : {pallets_per_hour:.0f} palettes/h, "
+          f"{mass_kg} kg, {height_mm} mm")
 
-for name, r in results.items():
-    print(f"Niveau F0 de cadence, format {name} : au moins {r[0]:.0f} palettes/h")
-print(f"Charge à porter : {max(r[1] for r in results.values())} kg")
-print(f"Hauteur maximale : {max(r[2] for r in results.values())} mm")
+for name, (pallets_per_hour, _, _) in results.items():
+    print(f"Niveau F0 de cadence, format {name} : "
+          f"au moins {pallets_per_hour:.0f} palettes/h")
+max_mass_kg = max(mass_kg for _, mass_kg, _ in results.values())
+max_height_mm = max(height_mm for _, _, height_mm in results.values())
+print(f"Charge à porter : {max_mass_kg} kg")
+print(f"Hauteur maximale : {max_height_mm} mm")
 ```
 
 # Pièges classiques
@@ -379,13 +393,19 @@ WITHOUT_TEST = [5, 7, 9]
 FACTORY_TESTS = [1, 2, 3, 4, 7]
 SITE_TESTS = [5, 6, 8, 9, 10]
 
+PERCENT = 100
+
 covered = CRITERIA_COUNT - len(WITHOUT_TEST)
 coverage = covered / CRITERIA_COUNT
 print(f"Critères couverts : {covered} sur {CRITERIA_COUNT}")
-print(f"Taux de couverture avant correction : {coverage * 100:.0f} %")
-after = len(FACTORY_TESTS) + len(SITE_TESTS)
-print(f"Après correction : {after / CRITERIA_COUNT * 100:.0f} %")
-print(f"Essais en usine : {len(FACTORY_TESTS)}, essais sur site : {len(SITE_TESTS)}")
+print(f"Taux de couverture avant correction : {coverage * PERCENT:.0f} %")
+covered_after = covered + len(WITHOUT_TEST)
+tested = len(FACTORY_TESTS) + len(SITE_TESTS)
+assert tested == covered_after, "each criterion needs exactly one test"
+coverage_after = covered_after / CRITERIA_COUNT
+print(f"Après correction : {coverage_after * PERCENT:.0f} %")
+print(f"Essais en usine : {len(FACTORY_TESTS)}, "
+      f"essais sur site : {len(SITE_TESTS)}")
 ```
 
 ## Exercice 2 — Comparer deux offres par leur valeur
@@ -429,7 +449,7 @@ En millions d'euros, $C_X = 0{,}180$ et $C_Y = 0{,}240$.
 
 $$V_X = \frac{0{,}72}{0{,}180} = 4{,}00 \qquad V_Y = \frac{0{,}80}{0{,}240} \approx 3{,}33$$
 
-Or $4{,}00 > 3{,}33$, donc l'offre X a la meilleure valeur.
+Or $4{,}00 > 3{,}33$, donc l'offre X a la meilleure valeur. Sans arrondi, le produit en croix le confirme : $S_X \times C_Y = 0{,}1728$ dépasse $S_Y \times C_X = 0{,}144$.
 
 **Étape 4, le coût d'égalité.** On cherche le coût global $C_Y^{*}$ qui donnerait à Y la valeur de X.
 
@@ -448,7 +468,7 @@ Or $4{,}00 > 3{,}33$, donc l'offre X a la meilleure valeur.
 
 ::::
 
-La baisse nécessaire vaut donc $0{,}240 - 0{,}200 = 0{,}040$ M€, soit 40 k€.
+La baisse nécessaire vaut donc $0{,}240 - 0{,}200 = 0{,}040$ M€, soit 40 k€. Contrôle : $0{,}80 / 0{,}200 = 4{,}00$, la valeur de X.
 
 **Conclusion.** $V_X = 4{,}00$ et $V_Y \approx 3{,}33$ par million d'euros : on retient X ; Y n'égalerait X qu'avec un coût global de 0,200 M€, soit 40 k€ de moins.
 
@@ -458,7 +478,14 @@ La baisse nécessaire vaut donc $0{,}240 - 0{,}200 = 0{,}040$ M€, soit 40 k€
 YEARS = 5
 NOTE_MAX = 4
 KILO_PER_MEGA = 1000
-OFFERS = {"X": (2.88, 120, 12), "Y": (3.20, 165, 15)}  # N, purchase k€, yearly k€
+# Global note N, purchase and installation (k€), operation per year (k€)
+OFFERS = {"X": (2.88, 120, 12), "Y": (3.20, 165, 15)}
+
+
+def french(text):
+    """Write the decimal separator as a comma."""
+    return text.replace(".", ",")
+
 
 satisfactions = {}
 costs = {}
@@ -467,11 +494,14 @@ for name, (note, purchase, yearly) in OFFERS.items():
     satisfactions[name] = note / NOTE_MAX
     costs[name] = (purchase + YEARS * yearly) / KILO_PER_MEGA
     values[name] = satisfactions[name] / costs[name]
-    print(f"Offre {name} : S = {satisfactions[name]:.2f}, C = {costs[name]:.3f} M€, V = {values[name]:.2f} par M€".replace(".", ","))
+    print(french(f"Offre {name} : S = {satisfactions[name]:.2f}, "
+                 f"C = {costs[name]:.3f} M€, "
+                 f"V = {values[name]:.2f} par M€"))
 
 target_cost = satisfactions["Y"] / values["X"]
-print(f"Coût global d'égalité pour Y : {target_cost:.3f} M€".replace(".", ","))
-print(f"Baisse nécessaire : {(costs['Y'] - target_cost) * KILO_PER_MEGA:.0f} k€")
+reduction_k = (costs["Y"] - target_cost) * KILO_PER_MEGA
+print(french(f"Coût global d'égalité pour Y : {target_cost:.3f} M€"))
+print(f"Baisse nécessaire : {reduction_k:.0f} k€")
 ```
 
 ## Exercice 3 — Choisir le moyen de palettisation (exercice pivot : décision)
@@ -532,17 +562,17 @@ L'offre A égalerait B avec un coût global de 0,336 M€, soit 22 k€ de moins
 
 **Étape 1, le critère F0.** Or $18 < 24$, donc l'offre C n'atteint pas le niveau impératif : elle est éliminée. Comme $30 \geq 24$ et $28 \geq 24$, A et B restent, avec $n_1 = 4$.
 
-**Étape 2, les rapports de A.** On applique $r = (x - x_N)/(x_L - x_N)$ aux critères C2 à C5 :
+**Étape 2, les rapports de A.** Pour chaque critère, $x$ est la valeur de l'offre, $x_N$ le niveau et $x_L$ la limite. On applique $r = (x - x_N)/(x_L - x_N)$ aux critères C2 à C5 :
 
 $$r_2 = \frac{74 - 75}{78 - 75} \approx -0{,}33 \qquad r_3 = \frac{18 - 15}{20 - 15} = 0{,}6$$
 
-Les deux derniers critères donnent $r_4 = \dfrac{2 - 2}{4 - 2} = 0$ et $r_5 = \dfrac{2{,}5 - 2}{3 - 2} = 0{,}5$. La grille donne donc les notes 4, 2, 4 et 2.
+Les deux derniers critères donnent $r_4 = \dfrac{2 - 2}{4 - 2} = 0$ et $r_5 = \dfrac{2{,}5 - 2}{3 - 2} = 0{,}5$. Or $r_2 \leq 0$ et $r_4 \leq 0$, tandis que $1/3 < 0{,}6 \leq 2/3$ et $1/3 < 0{,}5 \leq 2/3$. La grille de la règle 5 du cours précédent donne donc les notes 4, 2, 4 et 2.
 
 **Étape 3, les rapports de B.** De la même manière :
 
 $$r_2 = \frac{75{,}5 - 75}{78 - 75} \approx 0{,}17 \qquad r_3 = \frac{12 - 15}{20 - 15} = -0{,}6$$
 
-Puis $r_4 = \dfrac{3 - 2}{4 - 2} = 0{,}5$ et $r_5 = \dfrac{2 - 2}{3 - 2} = 0$. La grille donne les notes 3, 4, 2 et 4.
+Puis $r_4 = \dfrac{3 - 2}{4 - 2} = 0{,}5$ et $r_5 = \dfrac{2 - 2}{3 - 2} = 0$. Or $0 < 0{,}17 \leq 1/3$, $r_3 \leq 0$, $1/3 < 0{,}5 \leq 2/3$ et $r_5 \leq 0$. La grille donne donc les notes 3, 4, 2 et 4.
 
 **Étape 4, les notes globales.** D'après $N = \sum w_i n_i$ :
 
@@ -564,7 +594,7 @@ En millions d'euros, $C_A = 0{,}358$ et $C_B = 0{,}322$.
 
 $$V_A = \frac{0{,}90}{0{,}358} \approx 2{,}51 \qquad V_B = \frac{0{,}8625}{0{,}322} \approx 2{,}68$$
 
-Ainsi $V_B > V_A$.
+Ainsi $V_B > V_A$. Le contre-calcul sans arrondi le confirme, par produit en croix des coûts positifs : $S_B \times C_A = 0{,}308\,775$ dépasse $S_A \times C_B = 0{,}2898$.
 
 **Étape 7, le coût d'égalité.** On cherche le coût global $C_A^{*}$ qui donnerait à A la valeur de B :
 
@@ -573,7 +603,7 @@ Ainsi $V_B > V_A$.
 
   $$\frac{S_A}{C_A^{*}} = \frac{S_B}{C_B}$$
 
-- [4] Les coûts sont strictement positifs : on peut multiplier les deux membres par $C_A^{*}$ et par $C_B$ sans changer l'égalité.
+- [4] Les coûts sont strictement positifs et $S_B \neq 0$ : on peut multiplier par $C_A^{*}$ et $C_B$, puis diviser par $S_B$.
 - [3] On isole $C_A^{*}$ par un produit en croix :
 
   $$C_A^{*} = \frac{S_A \times C_B}{S_B}$$
@@ -586,7 +616,7 @@ Ainsi $V_B > V_A$.
 
 ::::
 
-La baisse nécessaire vaut donc $0{,}358 - 0{,}336 = 0{,}022$ M€, soit 22 k€.
+La baisse nécessaire vaut donc $0{,}358 - 0{,}336 = 0{,}022$ M€, soit 22 k€. Contrôle : $0{,}90 / 0{,}336 \approx 2{,}68$, la valeur de B.
 
 **Conclusion.** L'offre C est éliminée ; $V_A \approx 2{,}51$ et $V_B \approx 2{,}68$ par million d'euros : on retient B, sauf si A baisse son coût global d'au moins 22 k€, jusqu'à 0,336 M€.
 
@@ -600,6 +630,8 @@ WEIGHTS = [0.35, 0.35, 0.15, 0.10, 0.05]
 LEVELS = [24, 75, 15, 2, 2]
 LIMITS = [24, 78, 20, 4, 3]
 IS_MINIMUM = [True, False, False, False, False]
+# Upper bound of the ratio r for each note (rule 5 of the previous course)
+NOTE_BOUNDS = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
 OFFERS = {
     "A": {"values": [30, 74, 18, 2, 2.5], "purchase": 260, "yearly": 14},
     "B": {"values": [28, 75.5, 12, 3, 2], "purchase": 210, "yearly": 16},
@@ -607,13 +639,18 @@ OFFERS = {
 }
 
 
+def french(text):
+    """Write the decimal separator as a comma."""
+    return text.replace(".", ",")
+
+
 def grade(value, level, limit, is_minimum):
-    """Return (note, eliminated) following rule 5 of the previous course."""
-    if limit == level:
+    """Return (note, eliminated) for one criterion."""
+    if limit == level:  # F0: no tolerance, the level must be reached
         reached = value >= level if is_minimum else value <= level
         return (NOTE_MAX, False) if reached else (0, True)
     ratio = (value - level) / (limit - level)
-    for bound, note in [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]:
+    for bound, note in NOTE_BOUNDS:
         if ratio <= bound:
             return note, False
     return 0, False
@@ -621,23 +658,31 @@ def grade(value, level, limit, is_minimum):
 
 results = {}
 for name, offer in OFFERS.items():
-    graded = [grade(*args) for args in zip(offer["values"], LEVELS, LIMITS, IS_MINIMUM)]
+    criteria = zip(offer["values"], LEVELS, LIMITS, IS_MINIMUM)
+    graded = [grade(*criterion) for criterion in criteria]
     notes = [note for note, _ in graded]
-    note = sum(w * n for w, n in zip(WEIGHTS, notes))
-    satisfaction = note / NOTE_MAX
+    eliminated = any(out for _, out in graded)
+    global_note = sum(w * n for w, n in zip(WEIGHTS, notes))
+    satisfaction = global_note / NOTE_MAX
     cost = (offer["purchase"] + YEARS * offer["yearly"]) / KILO_PER_MEGA
     value = satisfaction / cost
-    if any(out for _, out in graded):
-        print(f"Offre {name} : éliminée (F0) ; sans le F0, V vaudrait {value:.2f} par M€".replace(".", ","))
+    if eliminated:
+        print(french(f"Offre {name} : éliminée (F0) ; "
+                     f"sans le F0, V vaudrait {value:.2f} par M€"))
         continue
     results[name] = (satisfaction, cost, value)
-    print(f"Offre {name} : notes {notes}, N = {note:.2f}, S = {satisfaction:.4f}, C = {cost:.3f} M€, V = {value:.2f} par M€".replace(".", ","))
+    print(french(f"Offre {name} : notes {notes}, N = {global_note:.2f}, "
+                 f"S = {satisfaction:.4f}, C = {cost:.3f} M€, "
+                 f"V = {value:.2f} par M€"))
 
-best = max(results, key=lambda k: results[k][2])
-other = min(results, key=lambda k: results[k][2])
+best = max(results, key=lambda name: results[name][2])
+other = min(results, key=lambda name: results[name][2])
 print(f"Offre retenue : {best}")
-break_even = results[other][0] / results[best][2]
-print(f"{other} égalerait {best} à C = {break_even:.3f} M€, soit {(results[other][1] - break_even) * KILO_PER_MEGA:.0f} k€ de baisse".replace(".", ","))
+other_satisfaction, other_cost, _ = results[other]
+break_even = other_satisfaction / results[best][2]
+reduction_k = (other_cost - break_even) * KILO_PER_MEGA
+print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
+             f"soit {reduction_k:.0f} k€ de baisse"))
 ```
 
 # Ce qu'il faut retenir
