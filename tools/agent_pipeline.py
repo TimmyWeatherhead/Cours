@@ -4,7 +4,7 @@
 Usage (from the workflow agents-new-course.yml):
     python3 tools/agent_pipeline.py plan              agents in order, with their passes
     python3 tools/agent_pipeline.py inbox             files waiting in a-valider/
-    python3 tools/agent_pipeline.py prompt            the prompt given to Claude
+    python3 tools/agent_pipeline.py prompt <base>     the prompt given to Claude
     python3 tools/agent_pipeline.py claude-args       the arguments of the Claude CLI
     python3 tools/agent_pipeline.py verify <base>     checks the result; exits with 1 on a problem
     python3 tools/agent_pipeline.py commit-message <base>
@@ -37,8 +37,8 @@ def main(arguments: list[str]) -> int:
             print(f'{step.agent_id} {step.passes}')
     elif command == 'inbox':
         print('\n'.join(repository.inbox_files(root, settings)))
-    elif command == 'prompt':
-        print(pipeline.prompt(repository.inbox_files(root, settings), chain(agents), settings))
+    elif command == 'prompt' and len(arguments) == 2:
+        print(pipeline.prompt(repository.inbox_files(root, settings), chain(agents), settings, arguments[1]))
     elif command == 'claude-args':
         print(pipeline.claude_arguments(agents, settings))
     elif command == 'verify' and len(arguments) == 2:

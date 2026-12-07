@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="Arial, Helvetica, sans-serif">
-  <title>Carte de regroupement générique : bandes cumulées par colonne avec annotations de lecture</title>
+  <title>Diagramme de flux cumulé générique : bandes cumulées par colonne avec annotations de lecture</title>
   <defs>
     <marker id="ca" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#374151"/></marker>
     <marker id="cs" markerWidth="9" markerHeight="9" refX="1" refY="3.5" orient="auto"><path d="M8,0 L0,3.5 L8,7 Z" fill="#374151"/></marker>
   </defs>
   <rect x="6" y="6" width="908" height="508" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
-  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Carte de regroupement du board : les flux cumulés</text>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Diagramme de flux cumulé (CFD) du board</text>
 
   <!-- bandes empilees : 6 px par ticket (0 a y = 440), 78 px par jour -->
   <polygon points="100,320 880,80 880,152 100,368" fill="#6b7280" fill-opacity="0.3"/>
@@ -45,7 +45,7 @@
     <text x="120" y="108">1. Largeur d'une bande = WIP de l'étape</text>
     <text x="120" y="140">2. Pente du bas = débit (tickets/jour)</text>
     <text x="120" y="172">3. Bande grise = la file d'attente « À faire »</text>
-    <text x="545" y="90">4. Écart horizontal = temps de cycle</text>
+    <text x="545" y="90">4. Écart horizontal ≈ temps de cycle</text>
   </g>
   <path d="M 370 104 Q 400 220 336 324" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#ca)"/>
   <path d="M 350 136 Q 700 160 834 262" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#ca)"/>

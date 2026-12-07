@@ -46,6 +46,8 @@ jobs:
           fetch-depth: 0
       - name: Read the dropped files and the agents' chain
         id: chain
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           files=$(python3 tools/agent_pipeline.py inbox)
           if [ -z "$files" ]; then echo "Rien à traiter dans a-valider/."; echo "todo=false" >> "$GITHUB_OUTPUT"; exit 0; fi
@@ -53,7 +55,7 @@ jobs:
           python3 tools/agent_definitions.py --check
           {
             echo 'prompt<<END_OF_PROMPT'
-            python3 tools/agent_pipeline.py prompt
+            python3 tools/agent_pipeline.py prompt "$BASE"
             echo 'END_OF_PROMPT'
             echo "args=$(python3 tools/agent_pipeline.py claude-args)"
           } >> "$GITHUB_OUTPUT"
