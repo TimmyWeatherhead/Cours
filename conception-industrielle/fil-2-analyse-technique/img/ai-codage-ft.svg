@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+  <title>Codage des fonctions techniques de la fonction de service FP1, constituer des palettes EUR : FT1 amener le carton en position de prise (FT11 accumuler les cartons, FT12 arrêter le carton, FT13 détecter le carton), FT2 saisir le carton (FT21 créer le vide, FT22 maintenir le carton, FT23 contrôler la prise), FT3 déplacer et déposer le carton, FT4 fournir une palette vide, FT5 compter et piloter la palettisation ; chaque fonction technique de dernier niveau porte en gris le constituant qui l'assure.</title>
+  <rect x="5" y="5" width="990" height="630" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="500.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">De FP1 aux fonctions techniques : le codage FT1, FT11…</text>
+  <rect x="30" y="280" width="160" height="80" rx="8" fill="#2563eb" opacity="0.12"/>
+  <rect x="30" y="280" width="160" height="80" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="110.0" y="298.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FP1 : constituer</text>
+  <text x="110.0" y="314.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">des palettes EUR</text>
+  <text x="110.0" y="330.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">à partir des cartons</text>
+  <text x="110.0" y="346.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">de la ligne 3</text>
+  <path d="M 190 320 C 215 320, 215 105, 240 105" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="240" y="75" width="270" height="60" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="240" y="75" width="270" height="60" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="375.0" y="100.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT1 amener le carton</text>
+  <text x="375.0" y="118.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">en position de prise</text>
+  <line x1="510.0" y1="105.0" x2="560.0" y2="63.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="45" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="45" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="68.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT11 accumuler les cartons</text>
+  <text x="800.0" y="68.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">convoyeur d'accumulation</text>
+  <line x1="510.0" y1="105.0" x2="560.0" y2="108.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="90" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="90" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT12 arrêter le carton</text>
+  <text x="800.0" y="113.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">butée</text>
+  <line x1="510.0" y1="105.0" x2="560.0" y2="153.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="135" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="135" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="158.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT13 détecter le carton</text>
+  <text x="800.0" y="158.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">capteur de présence</text>
+  <path d="M 190 320 C 215 320, 215 245, 240 245" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="240" y="215" width="270" height="60" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="240" y="215" width="270" height="60" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="375.0" y="240.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT2 saisir</text>
+  <text x="375.0" y="258.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="510.0" y1="245.0" x2="560.0" y2="218.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="200" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="200" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="223.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT21 créer le vide</text>
+  <text x="800.0" y="223.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">générateur de vide Venturi</text>
+  <line x1="510.0" y1="245.0" x2="560.0" y2="263.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="245" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="245" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="268.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT22 maintenir le carton</text>
+  <text x="800.0" y="268.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">4 ventouses de 50 mm</text>
+  <line x1="510.0" y1="245.0" x2="560.0" y2="308.0" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="560" y="290" width="230" height="36" rx="6" fill="#ea580c" opacity="0.12"/>
+  <rect x="560" y="290" width="230" height="36" rx="6" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="675.0" y="313.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT23 contrôler la prise</text>
+  <text x="800.0" y="313.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">vacuostat</text>
+  <path d="M 190 320 C 215 320, 215 385, 240 385" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="240" y="355" width="270" height="60" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="240" y="355" width="270" height="60" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="375.0" y="380.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT3 déplacer et déposer</text>
+  <text x="375.0" y="398.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">le carton</text>
+  <line x1="510.0" y1="385.0" x2="792.0" y2="385.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="800.0" y="390.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">robot polyarticulé à 4 axes</text>
+  <path d="M 190 320 C 215 320, 215 480, 240 480" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="240" y="450" width="270" height="60" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="240" y="450" width="270" height="60" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="375.0" y="475.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT4 fournir une palette</text>
+  <text x="375.0" y="493.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">vide au poste</text>
+  <line x1="510.0" y1="480.0" x2="792.0" y2="480.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="800.0" y="485.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">magasin de palettes vides</text>
+  <path d="M 190 320 C 215 320, 215 575, 240 575" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <rect x="240" y="545" width="270" height="60" rx="8" fill="#7c3aed" opacity="0.12"/>
+  <rect x="240" y="545" width="270" height="60" rx="8" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="375.0" y="570.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT5 compter et piloter</text>
+  <text x="375.0" y="588.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">la palettisation</text>
+  <line x1="510.0" y1="575.0" x2="792.0" y2="575.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="800.0" y="580.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">automate (API) et recette</text>
+  <text x="375.0" y="625.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">violet : fonctions techniques de premier niveau</text>
+  <text x="720.0" y="625.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">orange : second niveau ; gris : constituant</text>
+</svg>

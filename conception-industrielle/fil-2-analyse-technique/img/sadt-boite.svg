@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+  <title>Boîte d'activité de la méthode SADT : un verbe à l'infinitif suivi de la matière d'œuvre ; entrée à gauche (matière d'œuvre entrante, en bleu) ; données de contrôle en haut (W énergie, C configuration, R réglage, E exploitation, en orange) ; sorties à droite (matière d'œuvre avec valeur ajoutée en vert, pertes et nuisances en gris, comptes rendus en cyan) ; support en bas (le système qui réalise l'activité, en violet)</title>
+  <rect x="5" y="5" width="950" height="550" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="480.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">La boîte d'activité : une action et ses quatre côtés</text>
+  <rect x="340" y="230" width="280" height="120" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="480.0" y="286.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Verbe à l'infinitif</text>
+  <text x="480.0" y="304.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">+ matière d'œuvre</text>
+  <text x="612.0" y="342.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="end">A1</text>
+  <line x1="380.0" y1="150.0" x2="380.0" y2="230.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="380.0,230.0 375.3,218.9 384.7,218.9" fill="#ea580c"/>
+  <text x="380.0" y="128.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="middle">W</text>
+  <line x1="447.0" y1="150.0" x2="447.0" y2="230.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="447.0,230.0 442.3,218.9 451.7,218.9" fill="#ea580c"/>
+  <text x="447.0" y="128.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="middle">C</text>
+  <line x1="514.0" y1="150.0" x2="514.0" y2="230.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="514.0,230.0 509.3,218.9 518.7,218.9" fill="#ea580c"/>
+  <text x="514.0" y="128.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="middle">R</text>
+  <line x1="581.0" y1="150.0" x2="581.0" y2="230.0" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="581.0,230.0 576.3,218.9 585.7,218.9" fill="#ea580c"/>
+  <text x="581.0" y="128.0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="middle">E</text>
+  <text x="480.0" y="74.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Données de contrôle (en haut) : elles déclenchent</text>
+  <text x="480.0" y="92.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">ou règlent l'activité, sans être transformées</text>
+  <text x="640.0" y="128.0" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" text-anchor="start">W énergie · C configuration</text>
+  <text x="640.0" y="146.0" font-family="Arial, sans-serif" font-size="13" fill="#ea580c" text-anchor="start">R réglage · E exploitation</text>
+  <line x1="60.0" y1="290.0" x2="340.0" y2="290.0" stroke="#2563eb" stroke-width="3"/>
+  <polygon points="340.0,290.0 328.0,295.1 328.0,284.9" fill="#2563eb"/>
+  <text x="50.0" y="238.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">Entrée (à gauche) :</text>
+  <text x="50.0" y="255.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">matière d'œuvre</text>
+  <text x="50.0" y="272.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">entrante</text>
+  <line x1="620.0" y1="255.0" x2="900.0" y2="255.0" stroke="#059669" stroke-width="3"/>
+  <polygon points="900.0,255.0 888.0,260.1 888.0,249.9" fill="#059669"/>
+  <text x="642.0" y="230.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="start">matière d'œuvre</text>
+  <text x="642.0" y="247.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="start">+ valeur ajoutée</text>
+  <line x1="620.0" y1="290.0" x2="900.0" y2="290.0" stroke="#6b7280" stroke-width="2.5"/>
+  <polygon points="900.0,290.0 888.0,295.1 888.0,284.9" fill="#6b7280"/>
+  <text x="642.0" y="282.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6b7280" text-anchor="start">pertes et nuisances</text>
+  <line x1="620.0" y1="325.0" x2="900.0" y2="325.0" stroke="#0891b2" stroke-width="2.5"/>
+  <polygon points="900.0,325.0 888.0,330.1 888.0,319.9" fill="#0891b2"/>
+  <text x="642.0" y="317.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0891b2" text-anchor="start">comptes rendus</text>
+  <text x="910.0" y="200.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Sorties (à droite)</text>
+  <line x1="480.0" y1="470.0" x2="480.0" y2="350.0" stroke="#7c3aed" stroke-width="3"/>
+  <polygon points="480.0,350.0 485.1,362.0 474.9,362.0" fill="#7c3aed"/>
+  <text x="494.0" y="420.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">Support (en bas) : le système</text>
+  <text x="494.0" y="438.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="start">qui réalise l'activité</text>
+  <text x="494.0" y="456.0" font-family="Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="start">(robot, convoyeur, opérateur…)</text>
+  <text x="480.0" y="520.0" font-family="Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">La flèche du haut commande, la flèche du bas exécute, la flèche de gauche est transformée.</text>
+</svg>
