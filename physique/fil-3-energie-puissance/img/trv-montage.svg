@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Rampe de chargement inclinée de 25° : une pièce de 12 kg glisse de A, en haut, à B, en bas, sur 3,0 m ; la hauteur de la rampe vaut h = 3,0 × sin 25° ≈ 1,27 m</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<polygon points="160.0,110.0 667.5,346.7 160.0,346.7" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="60" y="346.6662265747917" width="800" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="346.7" x2="860.0" y2="346.7" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="184.4,119.2 246.0,147.9 266.3,104.4 204.7,75.7" fill="#e5e7eb" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.36654202745717" y="116.79309324148907" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
+<circle cx="160.0" cy="110.0" r="6" fill="#1f2937"/><circle cx="667.5" cy="346.7" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="148" y="104" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.5323607405239" y="334.6662265747917" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<line x1="120.0" y1="110.0" x2="120.0" y2="346.7" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="220.33311328739586" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="233.33311328739586" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="433.90901865203875" y="200.58172639851625" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">AB = 3,0 m</text>
+<path d="M577.5,346.7 A90,90 0 0 1 586.0,308.6" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="558.1872079430914" y="327.46498981372423" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">25°</text>
+</svg>
