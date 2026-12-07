@@ -1,650 +1,745 @@
 ---
-titre: UML 2 par la pratique
-tags: [uml, modelisation, analyse, conception, architecture]
-niveau: debutant-expert
+titre: "UML 2 : les diagrammes de structure"
+niveau: debutant
+classe: BAC+1
+tags: [but-informatique, uml, ddd, diagramme-de-classes, modelisation, conception]
 ordre: 1
-resume: Les 14 diagrammes UML 2.5 par la pratique, la démarche par études de cas de Pascal Roques, les bonnes pratiques Agile Modeling et les outils modernes.
+resume: UML est un langage graphique normalisé par l'OMG, pas une méthode. Ce cours présente ses quatorze diagrammes, puis détaille les diagrammes de structure sur la GMAO de l'atelier. Classes, associations, multiplicités, composition, agrégation, généralisation, objets et paquets y sont traduits en Python, sans perdre une règle du métier.
 ---
 
-# Introduction : qu'est-ce qu'UML ?
+> **Fil rouge (modélisation UML)** · **Référentiel : OMG (Object Management Group), *Unified Modeling Language* (UML) 2.5.1, décembre 2017 ; Pascal Roques, *UML `2.5` par la pratique*, Eyrolles, 8e édition, 2018** · **Vient de** : [La programmation orientée objet en Python](../python/poo.md) · **Sert à** : [UML 2 : les diagrammes de comportement](uml-diagrammes-comportement.md), [Héritage et polymorphisme](../python/poo-heritage-polymorphisme.md), [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [Bases relationnelles et SQL (langage de requêtes structuré)](../bases-de-donnees/bases-relationnelles-sql.md)
+>
+> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 1 « Développer des applications informatiques simples » ; apprentissage critique « AC11.02 : Élaborer des conceptions simples » ; ressource R2.01 « Développement orienté objets » (semestre 2)
 
-**UML** (*Unified Modeling Language*) est un **langage de modélisation graphique** destiné à comprendre, spécifier, concevoir et documenter les systèmes logiciels. Ce n'est **pas une méthode** : UML dit *comment dessiner*, pas *quoi dessiner ni dans quel ordre*. C'est le rôle de la démarche — celle que Pascal Roques enseigne depuis plus de 25 ans à travers son ouvrage de référence, *UML 2 par la pratique* (Eyrolles, 6e édition, 2021, couvrant UML 2.5).
+# Ce que la méthode représente
 
-**Repères historiques** :
+## Le problème : dessiner le logiciel avant de le coder
 
-- **1995-1997** : fusion des approches de **Grady Booch** (méthode Booch), **James Rumbaugh** (OMT) et **Ivar Jacobson** (OOSE — inventeur des cas d'utilisation), les « trois amis », réunis chez Rational → UML 1.0.
-- **1997** : UML devient un standard de l'**OMG** (*Object Management Group*).
-- **2005** : UML 2 — refonte majeure (fragments d'interactions, activités à jetons, composants…).
-- **2017 → 2023+** : UML **2.5 / 2.5.1** — consolidation, 14 types de diagrammes, standard ISO.
+Une petite et moyenne entreprise (PME) d'usinage écrit sa gestion de maintenance assistée par ordinateur (GMAO). Le chef d'atelier décrit son métier en une phrase.
 
-**Pourquoi modéliser encore, à l'ère de l'agile ?**
+« Un bon de travail porte sur une machine. Il regroupe des interventions, chacune faite par un technicien. Le bon a un budget de temps qu'il ne doit pas dépasser. »
 
-1. **Communiquer** : un diagramme de classes vaut mille malentendus de réunion.
-2. **Spécifier** : les diagrammes d'interaction et de cas d'utilisation sont le matériau des tests d'acceptation (cf. cours *analyse du besoin*, §10).
-3. **Découvrir** : dessiner révèle les trous dans la compréhension du domaine.
-4. **Décider** : un diagramme de déploiement ou de composants structure les choix techniques.
+Avant d'écrire une ligne de Python, l'équipe doit se mettre d'accord sur ces mots. Combien d'interventions par bon ? Une intervention survit-elle à la suppression de son bon ? Un dessin normalisé répond à ces questions sans ambiguïté.
 
-**La leçon de Roques, d'entrée** : on ne dessine pas *tous* les diagrammes pour *tous* les projets. Un projet typique utilise 4 à 6 types de diagrammes, choisis selon la question à laquelle on veut répondre. C'est la thèse centrale de *UML 2 par la pratique* : **la modélisation est pilotée par les questions, pas par la checklist**.
+## UML : un langage, pas une méthode
 
-## La taxonomie des 14 diagrammes (UML 2.5)
+UML, le langage de modélisation unifié (*Unified Modeling Language*), est un **langage graphique** pour décrire un logiciel. Il fixe la notation : une forme, un trait, un symbole ont un sens précis.
 
-```mermaid
-flowchart LR
-  UML["Diagrammes UML 2.5"]
-  UML --> S["Structure : ce que le système est"]
-  UML --> C["Comportement : ce que le système fait"]
-  S --> classes["Classes ★"]
-  S --> objets["Objets"]
-  S --> paquetages["Paquetages"]
-  S --> composants["Composants"]
-  S --> deploiement["Déploiement"]
-  S --> composite["Structure composite"]
-  S --> profil["Profil"]
-  C --> cu["Cas d'utilisation ★"]
-  C --> activites["Activités"]
-  C --> etats["États-transitions"]
-  C --> I["Interactions"]
-  I --> sequence["Séquence ★"]
-  I --> communication["Communication"]
-  I --> apercu["Aperçu d'interaction"]
-  I --> timing["Timing"]
-```
+UML n'est **pas une méthode**. Il dit comment dessiner, pas quoi dessiner ni dans quel ordre. La démarche est un autre sujet, résumé dans le [cours sur les diagrammes de comportement](uml-diagrammes-comportement.md).
 
-★ : les trois diagrammes les plus utilisés.
+**Repères historiques.**
 
-Deux grandes familles :
+- **1995 à 1997.** Grady Booch, James Rumbaugh et Ivar Jacobson fusionnent leurs notations chez Rational.
+- **1997.** L'OMG, consortium d'entreprises qui publie des normes, adopte UML `1.1`.
+- **2005.** UML 2 refond le langage : fragments d'interaction, nouveaux diagrammes.
+- **2011.** UML 2.4.1 ; c'est cette version que reprend la norme internationale 19505 de l'ISO, en 2012.
+- **2015 puis 2017.** UML `2.5` simplifie la spécification ; UML 2.5.1, de décembre 2017, est la version en vigueur.
 
-- **Diagrammes de structure** (*statiques*) : ce que le système **est** — classes, objets, paquetages, composants, déploiement, structure composite, profil.
-- **Diagrammes de comportement** (*dynamiques*) : ce que le système **fait** — cas d'utilisation, activités, états-transitions, et les 4 diagrammes d'**interactions** (séquence, communication, aperçu d'interaction, timing).
+## Les quatorze diagrammes en un tableau
 
-## La démarche « par la pratique » (Roques)
+UML 2.5.1 compte quatorze types de diagrammes, rangés en deux familles. Un **diagramme de structure** montre ce que le système **est**, à un instant. Un **diagramme de comportement** montre ce que le système **fait**, au fil du temps.
 
-Le fil conducteur du livre de Roques, que ce cours suit, est de faire vivre les diagrammes **dans l'ordre d'un vrai projet** :
-
-| Phase | Questions posées | Diagrammes dominants |
-|---|---|---|
-| **Expression des besoins** | Que doit faire le système ? Pour qui ? | **Cas d'utilisation** + descriptions textuelles |
-| **Analyse du domaine** | Quels concepts, quelles règles métier ? | **Classes** (vue domaine), objets, **états** pour les entités à cycle de vie |
-| **Conception dynamique** | Comment les objets collaborent-ils ? | **Séquence**, communication, **activités** |
-| **Architecture & implémentation** | Comment s'organise le code ? Comment se déploie ? | Paquetages, **composants**, déploiement |
-
-> **Principe directeur** : commencez toujours par les **cas d'utilisation** (le besoin), puis les **classes** (le domaine). Un diagramme sans question posée est un diagramme jetable.
-
-# Diagramme de cas d'utilisation
-
-**Intention** : représenter ce que le système doit faire du point de vue de ses **utilisateurs** (acteurs) — la frontière fonctionnelle du système.
-
-## Éléments de notation
-
-| Élément | Notation | Rôle |
-|---|---|---|
-| **Acteur** | Bonhomme (ou rectangle avec `«actor»` pour un système externe) | Rôle joué à l'extérieur du système |
-| **Cas d'utilisation** | Ellipse, nom en **infinitif** | Une fonctionnalité observable de l'extérieur |
-| **Association** | Ligne pleine | L'acteur participe au cas |
-| **Système** | Rectangle englobant | La frontière (nom du système en haut) |
-| **`«include»`** | Pointillé fléché vers le cas inclus | Le cas de base exécute **toujours** le cas inclus |
-| **`«extend»`** | Pointillé fléché **vers le cas de base** | Comportement **optionnel/conditionnel** |
-| **Généralisation** | Ligne pleine, triangle **vide** vers le parent | Spécialisation d'acteur ou de cas |
-
-**Sens de la flèche — le piège n°1 du débutant** : `«include»` part du cas **de base** vers le cas inclus (« Retirer » --include--> « S'authentifier ») ; `«extend»` part du cas **d'extension** vers le cas de base (« Retenir la carte » --extend--> « S'authentifier »). Moyen mnémotechnique : dans les deux cas, **la flèche pointe vers ce qui est réutilisé ou enrichi**.
-
-```mermaid
-usecase-beta
-direction LR
-actor Client
-actor SB("Système bancaire")
-systemBoundary DAB["Distributeur de billets"]
-  RET("Retirer de l'argent")
-  VIR("Effectuer un virement")
-  AUTH("S'authentifier")
-  RECU("Retenir la carte")
-end
-Client --> RET
-Client --> VIR
-RET --> SB
-VIR --> SB
-RET ..> : include AUTH
-VIR ..> : include AUTH
-RECU ..> : extend AUTH
-```
-
-## Règles d'or (Roques + bonnes pratiques modernes)
-
-1. **Pas de décomposition fonctionnelle** : les cas d'utilisation ne sont pas un organigramme. « Saisir le code », « Vérifier le code » ne sont **pas** des cas — ce sont des étapes de la description textuelle d'un seul cas « S'authentifier ».
-2. **Nom à l'infinitif**, une action observable : « Retirer de l'argent », pas « Retrait ».
-3. **Chaque cas se décrit textuellement** (préconditions, scénario nominal, alternatives, exceptions, postconditions) — le diagramme seul ne suffit jamais. Voir le cours *Description textuelle d'un scénario*.
-4. **L'acteur est un rôle, pas une personne** : Marie peut être à la fois « Client » et « Opérateur ».
-5. **Acteur secondaire** : celui qui **reçoit** des informations sans déclencher (système bancaire, service d'impression).
-6. **Limitez à 10-15 cas par diagramme** ; au-delà, regroupez par paquetages ou par acteurs.
-7. **Pratique agile (Ambler, *Agile Modeling*)** : « modélisez juste assez » — un diagramme de cas d'utilisation global à main levée + les descriptions textuelles des cas *prioritaires* seulement. Les autres s'écriront quand on les développera.
-
-# Diagramme de classes
-
-**Intention** : la pierre angulaire d'UML — représenter les **concepts du domaine** (analyse) ou les **classes du code** (conception), leurs **données** (attributs), leur **comportement** (opérations) et leurs **relations**.
-
-## La classe : trois compartiments
-
-```text
-┌──────────────────────────────┐
-│        NomDeLaClasse         │   «stéréotype» / {abstract} au-dessus
-├──────────────────────────────┤
-│ - attribut : Type            │   - privé   + public   # protégé   ~ paquetage
-│ / attributDerive : Type      │   / = calculé
-├──────────────────────────────┤
-│ + operation(p : Type): Retour│   souligné = statique
-│ + operationAbstraite()       │   italique = abstraite
-└──────────────────────────────┘
-```
-
-## Les relations — le cœur du diagramme
-
-| Relation | Notation | Sémantique | Exemple |
+| Famille | Diagramme | Question à laquelle il répond | Cours |
 |---|---|---|---|
-| **Association** | ligne pleine | lien structurel « connaît » | Client — Compte |
-| **Association navigable** | flèche | sens d'accès en mémoire | Commande --> Client |
-| **Agrégation** | losange **blanc** (côté conteneur) | « a un… mais survivable » | Équipe ○— Joueurs |
-| **Composition** | losange **noir** | « fait partie de…, cycle de vie lié » | Maison ◆— Pièces |
-| **Héritage** | triangle **blanc** (côté mère) | « est un » | CompteEpargne —|> CompteBancaire |
-| **Réalisation** | triangle + pointillés | « implémente » | Cercle ..|> Forme |
-| **Dépendance** | pointillés fléchés | usage temporaire | Panier ..> Tarification |
+| Structure | Classes | Quels concepts, quels liens ? | ce cours |
+| Structure | Objets | Quel état à un instant donné ? | ce cours |
+| Structure | Paquets | Comment ranger le modèle ? | ce cours |
+| Structure | Composants | Quelles briques remplaçables ? | cité |
+| Structure | Structure composite | Quelles parties à l'intérieur d'une classe ? | cité |
+| Structure | Déploiement | Sur quelles machines tourne le code ? | cité |
+| Structure | Profil | Comment étendre UML pour un domaine ? | cité |
+| Comportement | Cas d'utilisation | Que fait le système, pour qui ? | [comportement](uml-diagrammes-comportement.md) |
+| Comportement | Activité | Quel enchaînement d'actions ? | [comportement](uml-diagrammes-comportement.md) |
+| Comportement | États-transitions | Quel cycle de vie d'un objet ? | [comportement](uml-diagrammes-comportement.md) |
+| Interaction | Séquence | Quels messages, dans quel ordre ? | [comportement](uml-diagrammes-comportement.md) |
+| Interaction | Communication | Quels messages, sur quels liens ? | cité |
+| Interaction | Vue d'ensemble des interactions | Comment s'enchaînent les séquences ? | cité |
+| Interaction | Temporel (*timing*) | Quand change une valeur ? | cité |
 
-**Multiplicités** (à chaque extrémité d'association) : `1`, `0..1`, `0..*` (étoile = n'importe quel nombre), `1..*`, `3..7`. Une association peut porter des **rôles** (`emprunteur`, `preteur`) et devenir une **classe d'association** (une `Réservation` entre un `Membre` et un `Créneau`).
+Les quatre diagrammes d'interaction sont des diagrammes de comportement. Un projet n'utilise jamais les quatorze : on choisit ceux qui répondent à une question posée.
 
-## Agrégation ou composition ? Le test décisif
+## La classe et ses trois compartiments
 
-- **Composition** : si le contenant disparaît, le contenu disparaît. `Commande` et ses `LigneCommande` : supprimer la commande supprime ses lignes. **Losange noir**.
-- **Agrégation** : le contenu peut exister seul ou être réaffecté. `Equipe` et `Joueur` : dissoudre l'équipe ne supprime pas les joueurs. **Losange blanc**.
+Une **classe** décrit une famille d'objets qui partagent les mêmes attributs et les mêmes opérations. On la dessine comme un rectangle à trois compartiments.
 
-> En pratique : la plupart des associations UML « weak » deviennent en code des attributs simples ; la composition se traduit souvent par `cascade delete` ou par des objets créés et détruits ensemble. Le choix UML est **une décision métier** avant d'être une décision technique.
+- **Nom.** En haut, au singulier : `WorkOrder`, « bon de travail ».
+- **Attributs.** Au milieu, sous la forme `visibilité nom : Type`.
+- **Opérations.** En bas, sous la forme `visibilité nom(paramètre : Type) : TypeRetour`.
 
-## De l'analyse à la conception : les trois vues d'un diagramme de classes
+La **visibilité** dit qui peut lire ou appeler un membre de la classe. Quatre signes la notent.
 
-Roques distingue trois niveaux d'un même diagramme — une pratique essentielle :
-
-1. **Vue domaine (analyse)** : les concepts métier et leurs règles — `Compte`, `Client`, `Virement`, sans types précis ni méthodes techniques.
-2. **Vue conception** : types précis, visibilités, navigabilité, design patterns choisis.
-3. **Vue implémentation** : mappée sur le langage (cf. cours *design patterns*, §9.1 : Repository, DTO…).
-
-**Bonne pratique moderne** : ne maintenez que la **vue domaine** comme référence durable ; les vues conception/implémentation sont des instantanés qui vieillissent vite — le code, lui, ne ment jamais (*UML Distilled*, Fowler : « le diagramme le plus utile est celui qui vient d'être jeté après avoir servi à décider »).
-
-```mermaid
-classDiagram
-  direction TB
-  class Client {
-    -nom : String
-    -adresse : String
-  }
-  class CompteBancaire {
-    <<abstract>>
-    -solde : Decimal
-    +debiter(m : Decimal)
-    +get_solde() Decimal
-  }
-  class CompteEpargne {
-    -tauxInteret : Decimal
-    +calculerInterets()
-  }
-  Client "1" o-- "0..*" CompteBancaire : possède
-  CompteBancaire <|-- CompteEpargne
-```
-
-## Diagramme d'objets
-
-**Intention** : un **instantané** du diagramme de classes à un instant donné — des instances avec leurs valeurs. Utile pour valider la compréhension des multiplicités et illustrer un scénario.
-
-```text
-client1 : Client          compte1 : CompteEpargne
-  nom = "Dupont"            solde = 1250.00
-                            taux = 0.02
-```
-
-Notation : `nomObjet : Classe` souligné, attributs = `nom = valeur`. Un objet sans nom (`: Compte`) est anonyme.
-
-# Les diagrammes d'interactions
-
-Les **4 diagrammes d'interaction** (séquence, communication, aperçu d'interaction, timing) montrent la **même information** sous des angles différents. Le **diagramme de séquence** est de loin le plus utilisé — les trois autres le complètent occasionnellement.
-
-## Diagramme de séquence
-
-**Intention** : montrer les **échanges de messages entre objets dans l'ordre chronologique** — la vision dynamique de la collaboration.
-
-```mermaid
-sequenceDiagram
-  autonumber
-  actor Client
-  participant DAB as : DAB
-  participant SB as : SystèmeBancaire
-  Client->>+DAB: retirer(montant)
-  DAB->>+SB: verifierSolde(compte, montant)
-  SB-->>-DAB: soldeSuffisant
-  DAB->>+SB: enregistrerDebit(compte, montant)
-  SB-->>-DAB: ok
-  DAB-->>-Client: billets, reçu et carte
-```
-
-**Éléments** :
-
-- **Ligne de vie** (`: Classe` ou `objet : Classe`) : la colonne verticale, surmontée de l'icône de l'acteur ou de l'objet.
-- **Bande d'activation** : rectangle fin qui matérialise la durée de vie de l'objet pendant l'échange.
-- **Message synchrone** (flèche pleine) : l'émetteur **attend** la réponse — recrée une bande d'activation chez le récepteur.
-- **Message asynchrone** (flèche pleine, tête ouverte) : l'émetteur ne bloque pas (événements, messages de files).
-- **Réponse** (flèche pointillée) : retour de valeur.
-- **Message de création** : flèche vers une ligne de vie naissante (`«create»`) ; **destruction** : croix `X` en fin de ligne de vie.
-- **Messages trouvés/perdus** : flèche venant du bord du diagramme (signal externe) ou vers le bord.
-
-### Les fragments combinatoires (UML 2) — l'outil clé de l'expert
-
-Un **fragment** (`cadre` avec un opérateur en coin) permet d'exprimer la logique de contrôle :
-
-| Opérateur | Nom | Sémantique |
-|---|---|---|
-| `alt` | alternatives | plusieurs branches séparées par des pointillés, une seule exécutée [garde] |
-| `opt` | option | exécute si [garde] vraie |
-| `loop` | boucle | répétition `loop [n fois]` ou `loop [tant que garde]` |
-| `par` | parallèle | régions exécutées **en parallèle** (concurrence !) |
-| `break` | rupture | si [garde] vraie, exécute le fragment puis **abandonne le reste** du fragment qui le contient |
-| `ref` | référence | pointe vers un autre diagramme d'interaction (factorisation) |
-| `sd` | frame englobante | cadre global du diagramme |
-
-```mermaid
-sequenceDiagram
-  actor Client
-  participant DAB as : DAB
-  participant SB as : SystèmeBancaire
-  Client->>DAB: insérerCarte()
-  loop tant que le code est faux, 3 fois au plus
-    DAB->>Client: demanderCode()
-    Client->>DAB: saisirCode(code)
-    DAB->>SB: verifierCode(code)
-    SB-->>DAB: résultat
-  end
-  break code faux 3 fois
-    DAB->>Client: retenirCarte()
-  end
-  Client->>DAB: demanderRetrait(montant)
-  DAB->>SB: verifierSolde(montant)
-  SB-->>DAB: résultat
-  alt solde suffisant
-    DAB->>SB: debiter(montant)
-    SB-->>DAB: ok
-    DAB->>Client: délivrerBillets()
-  else solde insuffisant
-    DAB->>Client: messageErreur()
-  end
-  DAB->>Client: restituerCarte()
-```
-
-**Règles d'or** :
-
-1. **Temps vertical, messages horizontaux** — plus un message est bas, plus il est tard.
-2. Un séquence couvre **un seul scénario** (un chemin du cas d'utilisation). Le fragment `alt` juxtapose des variantes mais ne décrira jamais *tous* les chemins — ne cherchez pas l'exhaustivité (cf. cours *analyse du besoin*, « ne pas prendre en compte trop de cas »).
-3. Le séquence système (acteur ⇄ système entier) est la **traduction directe** de la description textuelle du cas d'utilisation — Roques recommande de systématiser ce passage : chaque cas prioritaire gagne son séquence système.
-4. **Pratique experte** : distinguez les niveaux — séquence *système* (analyse, acteur vs système) vs séquence *d'objet* (conception, objets internes). Ne mélangez pas.
-5. **Asynchrone et concurrence** : le fragment `par` et les messages asynchrones documentent les architectures événementielles — crucial pour l'expert (microservices, `asyncio`).
-
-## Diagramme de communication
-
-**Version « topologique » du séquence** : objets reliés par leurs liens (issus du diagramme de classes), messages numérotés sur les liens : `1.1 : verifier()`. Utile pour voir **qui connaît qui** (structure), pas **quand** (ordre). En agile, on l'utilise rarement — mais il force une bonne question : *cet objet a-t-il vraiment besoin de connaître celui-là ?* (couplage).
-
-## Aperçu d'interaction et diagramme de timing
-
-- **Aperçu d'interaction** : un « organigramme de diagrammes de séquence » — fragments `alt`/`opt` qui référencent des `sd` via `ref`. Utile pour les scénarios à nombreux embranchements.
-- **Timing** : contraintes temporelles sur l'évolution d'une valeur (domaine temps-réel/embedded). Hors périmètre du développement applicatif classique.
-
-# Diagramme d'états-transitions (machine à états)
-
-**Intention** : décrire le **cycle de vie d'une entité** — les états qu'elle traverse et les transitions (événements) qui les relient. **Un seul diagramme = une seule entité.**
-
-**Éléments** :
-
-- **État initial** : point noir plein ; **état final** : point noir cerclé.
-- **État** : rectangle aux coins arrondis ; nom + actions internes :
-    - `entry / action` — à l'entrée dans l'état ;
-    - `do / activité` — pendant (peut être interrompue) ;
-    - `exit / action` — à la sortie.
-- **Transition** : flèche étiquetée `événement [garde] / action`.
-- **États composés** : un état peut contenir des sous-états (hiérarchie) et des régions **parallèles** (concurrence : un `DAB` peut être simultanément en état `Réseau{connecté|coupé}` et état `Tiroir{ouvert|fermé}`).
-- **Pseudo-états** : choix (losange), jonction, historique `H` (retour au dernier sous-état visité), fork/join.
-
-```mermaid
-stateDiagram-v2
-  state "En attente" as EnAttente
-  state "Payée" as Payee
-  state "Annulée" as Annulee
-  state "Remboursée" as Remboursee
-  EnAttente : entry / notifierClient()
-  Payee : do / préparerExpédition()
-  [*] --> EnAttente
-  EnAttente --> Payee : payer
-  EnAttente --> Annulee : annuler
-  Payee --> Remboursee : annuler / rembourser()
-  Payee --> [*] : expédier
-  Annulee --> [*]
-  Remboursee --> [*]
-```
-
-**Quand l'utiliser** : uniquement pour les entités **à cycle de vie riche** (commande, inscription, incident, connexion). Si une classe a un attribut `statut` et que le code trie dessus (`if statut == ...`), c'est le signal qu'un diagramme d'états est nécessaire — et qu'en conception, le **pattern State** (cf. cours *design patterns*, §6.8) traduira le diagramme en code.
-
-**Règles d'or** : transitions interdites = absentes du diagramme (pas d'exception à gérer) ; chaque état doit être **justifiable en une phrase métier** ; vérifiez que chaque chemin mène à un état final ou reste volontairement cyclique.
-
-# Diagramme d'activités
-
-**Intention** : modéliser un **flux de travail** — une logique de processus avec actions, décisions, parallélisme, échanges entre acteurs. C'est le diagramme le plus proche de l'organigramme, généralisé (jetons, concurrent, interruptions).
-
-```mermaid
-flowchart TD
-  subgraph client ["Client"]
-    debut@{ shape: sm-circ, label: "Début" }
-    fusion{" "}
-    choisir("Choisir les articles")
-    corriger("Corriger le panier")
-  end
-  subgraph systeme ["Système"]
-    verifier("Vérifier le stock")
-    decision{"Stock suffisant ?"}
-    enregistrer("Enregistrer la commande")
-    fin@{ shape: fr-circ, label: "Fin" }
-  end
-  style debut fill:#8b5cf6,stroke:#8b5cf6
-  style fin fill:#8b5cf6,stroke:#8b5cf6
-  debut --> fusion --> choisir --> verifier --> decision
-  decision -- "[oui]" --> enregistrer --> fin
-  decision -- "[non]" --> corriger --> fusion
-```
-
-**Éléments** :
-
-- **Action** : rectangle aux coins arrondis (une étape, atomique).
-- **Nœud initial** (point noir) / **nœuds finals** : point noir cerclé (final d'activité, arrête toute l'activité) ou cercle barré d'une croix (final de flux, arrête seulement ce chemin).
-- **Décision** : losange avec **[gardes]** obligatoires entre elles — `[oui]`, `[non]`, `[montant > 0]`.
-- **Fusion** : losange sans garde (reconvergence).
-- **Fork / Join** (barres épaisses) : **parallélisme** — plusieurs jetons, exécution concurrente, synchronisation.
-- **Partitions (swimlanes)** : colonnes/rangées par acteur ou service — montrent **qui** fait quoi (essentiel pour les processus métier).
-- **Signaux** : `envoi` (convexe) / `réception` (concave) — communication inter-processus.
-- **Épingles (pins)** et flux d'**objets** : les données qui circulent entre actions.
-- **Interrompable** : une région peut être interrompue par un événement (utile pour les timeouts).
-
-**Différence avec la machine à états — classique de l'examen** : la machine à états décrit **ce qu'une seule entité subit** (centrée sur un objet, déclenchée par des événements) ; le diagramme d'activités décrit **un flux de travail** (centré sur un processus, séquencé par des actions qui finissent pour laisser place aux suivantes).
-
-**Usages modernes** : processus métier (BPMN est le concurrent spécialisé — plus riche côté métier, voir §10), algorithmes à branches, workflows d'approbation. En code : les moteurs de workflow (Camunda, Temporal) implémentent ces sémantiques ; le **pattern Strategy** et la **Chain of Responsibility** (cours *design patterns*) en sont les versions orientées objets.
-
-# Diagrammes d'implémentation : paquetages, composants, déploiement
-
-## Diagramme de paquetages
-
-**Intention** : organiser les éléments du modèle en **paquetages** (dossiers logiques) et documenter leurs dépendances.
-
-Notation : dossier à onglet ; dépendance pointillée fléchée `A ..> B` signifie « A a besoin de B » ; `«import»` fusionne les éléments publics. **Règle d'or** : les dépendances ne doivent **jamais** former de cycle (sinon paquetages à fusionner ou interface à extraire). C'est l'outil des règles d'architecture (« la couche domaine ne dépend de rien », cf. architecture hexagonale, cours *design patterns* §9).
-
-## Diagramme de composants
-
-**Intention** : représenter les **briques logicielles remplaçables** (composants) et leurs **interfaces** — la vue architecturale modulaire.
-
-- **Composant** : rectangle avec l'icône composant (ou stéréotype `«component»`).
-- **Interface fournie** (`lollipop` — cercle) : les services offerts.
-- **Interface requise** (`socket` — demi-cercle) : les services consommés.
-- **Assemblage** : une interface requise se branche sur une interface fournie de même nom.
+- **`+` public.** Tout le monde y accède.
+- **`-` privé.** Seule la classe y accède ; en Python, on préfixe le nom d'un tiret bas, `_interventions`.
+- **`#` protégé.** La classe et ses sous-classes y accèdent.
+- **`~` paquet.** Les classes du même paquet y accèdent.
 
 ```mermaid
 classDiagram
-  direction LR
-  class ServiceCommande {
-    <<component>>
-  }
-  class ServiceStock {
-    <<component>>
-  }
-  class IPassageCommande {
-    <<interface>>
-  }
-  class IConsultationStock {
-    <<interface>>
-  }
-  ServiceCommande ..|> IPassageCommande : fournit
-  ServiceStock ..|> IConsultationStock : fournit
-  ServiceCommande ..> IConsultationStock : «use»
+    direction TB
+    class Duration {
+        <<valueObject>>
+        +minutes : int
+        +add(other : Duration) Duration
+    }
+    class WorkOrder {
+        +order_id : str
+        -budget : Duration
+        -closed : bool
+        +add_intervention(i : Intervention)
+        +total() Duration
+        +close()
+    }
 ```
 
-Mermaid ne dessine pas la boule et la douille : le schéma utilise la notation équivalente d'UML, où le composant **réalise** l'interface qu'il fournit (pointillé, triangle vide) et **utilise** celle qu'il requiert (dépendance `«use»`).
+**Sur le schéma.**
 
-> **Lien avec le code** : interface fournie = module `__init__.py` public / API REST ; interface requise = port injecté (DIP). Un composant ne connaît que les **interfaces** des autres — c'est la condition du remplacement (et du mock en test, cf. cours *analyse du besoin* §12).
+- **`Duration`.** Le stéréotype `«valueObject»` marque un objet-valeur : il se compare par sa valeur et ne change jamais.
+- **`WorkOrder`.** L'identifiant est public, le budget et l'état « clos » sont privés.
+- **Opérations.** `total()` renvoie une `Duration` ; Mermaid écrit le type de retour après la parenthèse, sans deux-points.
+- **Interprétation.** Le budget n'est modifiable par personne : seule `add_intervention` le consulte, avant d'ajouter.
 
-## Diagramme de déploiement
+Un **stéréotype**, écrit entre chevrons « », précise la nature d'un élément. UML note ainsi le mot-clé `«interface»` ; `«valueObject»` est un stéréotype ajouté par l'équipe, pour le vocabulaire de la conception pilotée par le domaine (DDD, *Domain-Driven Design*).
 
-**Intention** : représenter le **matériel** (nœuds) et le **logiciel déployé** — la vue physique.
+# Les règles et les outils
 
-- **Nœud** (`«device»` serveur, `«executionEnvironment»` conteneur, OS…) : cube 3D.
-- **Artefacts** (`«artifact»`) : fichiers exécutables/bibliothèques déployés dans les nœuds.
-- **Canaux de communication** : lignes entre nœuds étiquetées (HTTPS, AMQP…).
+## Règle 1 — Une association se lit avec ses multiplicités
+
+Une **association** est un lien durable entre deux classes : un trait plein. À chaque bout, une **multiplicité** dit combien d'objets de ce côté sont liés à **un** objet de l'autre côté.
+
+| Multiplicité | Lecture |
+|---|---|
+| `1` | exactement un |
+| `0..1` | zéro ou un |
+| `*` ou `0..*` | un nombre quelconque, zéro compris |
+| `1..*` | au moins un |
+| `2..4` | de deux à quatre |
+
+Un **rôle** nomme un bout de l'association : il dit ce que l'objet est pour l'autre. Une flèche ajoutée au trait donne la **navigabilité** : le sens dans lequel le code peut suivre le lien.
+
+```mermaid
+classDiagram
+    direction TB
+    class Intervention {
+        +duration : Duration
+    }
+    class Technician {
+        +badge : str
+        +name : str
+    }
+    Intervention "0..*" --> "1" Technician : intervenant
+```
+
+**Sur le schéma.**
+
+- **Côté technicien.** La multiplicité `1` dit qu'une intervention est faite par exactement un technicien, de rôle « intervenant ».
+- **Côté intervention.** La multiplicité `0..*` dit qu'un technicien a fait zéro, une ou plusieurs interventions.
+- **Flèche.** L'intervention connaît son technicien ; le technicien ne garde pas la liste de ses interventions.
+- **Interprétation.** En Python, l'intervention reçoit un attribut `performer` ; une intervention sans technicien est impossible.
+
+Le technicien est une entité suivie par son badge. Dans le code, l'intervention garde donc son **identifiant**, `T-07`, et non l'objet entier : deux agrégats DDD se désignent par identifiant. L'exercice 1 vérifie en Python les nombres que permet chaque multiplicité.
+
+## Règle 2 — Composition ou agrégation : la partie survit-elle au tout ?
+
+La **composition** est une association forte, dessinée par un **losange noir** du côté du tout. UML 2.5.1 lui donne deux règles.
+
+- **Un seul propriétaire.** Une partie appartient à un seul composite à la fois : la multiplicité côté tout vaut `1` ou `0..1`.
+- **Destruction en cascade.** Supprimer le composite supprime ses parties.
+
+L'**agrégation** est dessinée par un **losange blanc** du côté du groupe. Elle dit « est regroupé dans », sans destruction en cascade : la partie peut changer de groupe, ou rester seule.
+
+```mermaid
+classDiagram
+    direction TB
+    class WorkOrder {
+        +order_id : str
+    }
+    class Intervention {
+        +duration : Duration
+    }
+    class MaintenanceTeam {
+        +name : str
+    }
+    class Technician {
+        +badge : str
+    }
+    WorkOrder "1" *-- "0..*" Intervention : contient
+    MaintenanceTeam "0..1" o-- "1..*" Technician : membres
+```
+
+**Sur le schéma.**
+
+- **Losange noir.** Une intervention appartient à exactement un bon ; supprimer `WO-2026-014` supprime ses trois interventions.
+- **Losange blanc.** Si l'atelier dissout l'équipe, Alice Martin (`T-07`) reste salariée : elle n'est pas supprimée.
+- **Côté équipe.** Dans la multiplicité `0..1`, le `0` permet au technicien d'exister sans équipe.
+- **Interprétation.** La composition trace la frontière de l'agrégat DDD : on n'atteint une intervention qu'en passant par son bon.
+
+En Python, le composite **crée** ses parties et les garde dans une liste privée. Le groupe d'une agrégation ne garde que des identifiants, et ne détruit rien. L'exercice 2 vérifie les deux comportements.
+
+La norme reconnaît que le sens précis de l'agrégation varie selon les équipes. Dans le doute, une association simple suffit ; on réserve le losange noir aux vraies cascades.
+
+## Règle 3 — Généralisation et réalisation : « est un » et « tient le contrat »
+
+La **généralisation** relie une classe fille à sa classe mère par un trait plein, terminé par un **triangle blanc** côté mère. Elle se lit « est un » : une intervention corrective **est une** intervention.
+
+Une classe **abstraite**, notée en italique ou `{abstract}`, ne crée aucun objet directement. Seules ses filles en créent.
+
+La **réalisation** relie une classe à une **interface**, un contrat d'opérations sans code. On la dessine en pointillés avec un triangle blanc. En Python, l'interface s'écrit avec `typing.Protocol`.
+
+```mermaid
+classDiagram
+    direction TB
+    class Intervention {
+        <<abstract>>
+        +minutes : int
+    }
+    class CorrectiveIntervention {
+        +failure : str
+        +label() str
+    }
+    class PreventiveIntervention {
+        +plan : str
+    }
+    Intervention <|-- CorrectiveIntervention
+    Intervention <|-- PreventiveIntervention
+    class WorkOrderRepository {
+        <<interface>>
+        +get(order_id : str) WorkOrder
+        +save(order : WorkOrder)
+    }
+    class InMemoryWorkOrderRepository
+    WorkOrderRepository <|.. InMemoryWorkOrderRepository
+```
+
+**Sur le schéma.**
+
+- **Trait plein, triangle blanc.** Les deux interventions filles héritent de l'attribut `minutes` de leur mère abstraite.
+- **Pointillés, triangle blanc.** `InMemoryWorkOrderRepository` réalise le port `WorkOrderRepository` : il en a toutes les opérations.
+- **Interprétation.** Le domaine ne connaît que l'interface ; le dépôt en mémoire est un adaptateur, remplaçable par un dépôt SQL.
+
+Le programme traduit la fille corrective et le port. Pour rester court, le dépôt n'y range que l'identifiant du bon. L'héritage et `Protocol` sont repris dans le cours [Héritage et polymorphisme](../python/poo-heritage-polymorphisme.md).
+
+```python run
+from dataclasses import dataclass
+from typing import Protocol
+
+LEAK_MINUTES = 90
+
+
+@dataclass(frozen=True)
+class Intervention:
+    minutes: int
+
+
+@dataclass(frozen=True)
+class CorrectiveIntervention(Intervention):
+    """Generalization: a corrective intervention is an intervention."""
+
+    failure: str
+
+    def label(self):
+        return f"corrective ({self.failure}), {self.minutes} min"
+
+
+class WorkOrderRepository(Protocol):
+    """Port (interface): the contract the domain relies on."""
+
+    def get(self, order_id: str) -> str: ...
+
+    def save(self, order_id: str) -> None: ...
+
+
+class InMemoryWorkOrderRepository:
+    """Adapter: realizes the port with a set, without inheriting."""
+
+    def __init__(self):
+        self._ids = set()
+
+    def get(self, order_id):
+        return order_id if order_id in self._ids else None
+
+    def save(self, order_id):
+        self._ids.add(order_id)
+
+
+leak = CorrectiveIntervention(LEAK_MINUTES, "fuite d'huile")
+print("Intervention", leak.label())
+print("Est une Intervention :",
+      "oui" if isinstance(leak, Intervention) else "non")
+repository: WorkOrderRepository = InMemoryWorkOrderRepository()
+repository.save("WO-2026-014")
+print("Bon relu dans le dépôt :", repository.get("WO-2026-014"))
+```
+
+## Règle 4 — Paquets et dépendances : le domaine ne dépend de rien
+
+Un **paquet** (*package*) regroupe des éléments du modèle, comme un dossier. Une **dépendance** est une flèche en pointillés : `A ⇢ B` se lit « A a besoin de B ». Si B change, A peut devoir changer.
+
+La GMAO range son code en trois paquets. Les dépendances vont toujours vers le domaine, jamais dans l'autre sens, et ne forment aucun cycle.
 
 ```mermaid
 flowchart TB
-  subgraph vps ["«device» VPS"]
-    subgraph docker ["«executionEnvironment» Docker"]
-      gw["«artifact» api-gateway"]
-      app["«artifact» app-web.war"]
+    subgraph INF["«package» infrastructure"]
+        R["InMemoryWorkOrderRepository"]
     end
-  end
-  subgraph cloud ["«executionEnvironment» Cloud managé"]
-    db[("PostgreSQL")]
-    backup[("Sauvegardes S3")]
-  end
-  gw -- "HTTPS" --> app
-  app -- "JDBC (TLS)" --> db
-  db -. "sauvegarde" .-> backup
+    subgraph APP["«package» application"]
+        S["RecordIntervention"]
+    end
+    subgraph DOM["«package» domain"]
+        W["WorkOrder, Duration"]
+    end
+    INF -.->|dépend de| DOM
+    APP -.->|dépend de| DOM
 ```
 
-**Pratique moderne** : en environnement cloud/conteneurs, le diagramme de déploiement UML cède souvent la place aux schémas d'architecture (C4 *Container*, §9) — mais la sémantique (nœuds, artefacts, canaux) reste le vocabulaire à connaître.
+**Sur le schéma.**
 
-## Structure composite et profils (niveau avancé)
+- **`domain`.** Le bon, la durée, le port : aucune flèche n'en sort.
+- **`application`.** Le service `RecordIntervention` exécute un cas d'utilisation et appelle le domaine.
+- **`infrastructure`.** Les adaptateurs, comme le dépôt en mémoire, réalisent les ports du domaine.
+- **Interprétation.** Changer de base de données ne touche pas au domaine : c'est l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md).
 
-- **Structure composite** : la structure interne d'un composant (parts, ports, connecteurs) — précieux pour concevoir un composant réellement décomposable, rarement utilisé en pratique.
-- **Profils** (`«profile»` + stéréotypes, contraintes, tagged values) : l'extension légère d'UML pour un domaine (SysML pour les systèmes embarqués en est le plus grand descendant). À utiliser avec parcimonie : un stéréotype non outillé n'est qu'un label.
+## Règle 5 — Le diagramme d'objets : une photo du système
 
-# Quel diagramme pour quelle question ? (synthèse Roques)
+Un **diagramme d'objets** montre des instances à un instant donné, avec leurs valeurs. Chaque objet s'écrit `nom : Classe`, souligné sur papier ; ses attributs s'écrivent `nom = valeur`. Les traits entre objets sont des **liens**, instances des associations.
 
-| Question | Diagramme |
+Il sert à **vérifier** un diagramme de classes : chaque objet respecte-t-il les multiplicités ? Voici le bon `WO-2026-014` en fin de matinée.
+
+```mermaid
+flowchart TB
+    WO["wo014 : WorkOrder<br/>order_id = WO-2026-014<br/>budget = 480 min"]
+    I1["i1 : Intervention<br/>minutes = 90"]
+    I2["i2 : Intervention<br/>minutes = 150"]
+    I3["i3 : Intervention<br/>minutes = 120"]
+    T7["t07 : Technician<br/>badge = T-07"]
+    T12["t12 : Technician<br/>badge = T-12"]
+    WO --- I1
+    WO --- I2
+    WO --- I3
+    I1 --- T7
+    I2 --- T12
+    I3 --- T7
+```
+
+**Sur le schéma.**
+
+- **`wo014`.** Un bon, de budget 480 min, pour la machine `PRESSE-03`.
+- **Trois interventions.** Chacune est liée à un seul bon et à un seul technicien : les multiplicités `1` sont respectées.
+- **`t07`.** Alice Martin a deux interventions ; `0..*` le permet.
+- **Interprétation.** Le total vaut 360 min, sous le budget : la photo respecte l'invariant du bon.
+
+## Du diagramme de classes au code Python
+
+| Élément UML | Traduction Python dans le domaine |
 |---|---|
-| Que doit faire le système ? Pour qui ? | **Cas d'utilisation** + description textuelle |
-| Quels sont les concepts et règles du domaine ? | **Classes** (vue domaine) |
-| Quels sont les états possibles de cette entité ? | **États-transitions** |
-| Comment se déroule ce scénario pas à pas ? | **Séquence** (système puis objets) |
-| Qui connaît qui dans la collaboration ? | **Communication** |
-| Comment se déroule ce processus, avec qui, en parallèle ? | **Activités** (partitions) |
-| Comment le code est-il organisé ? | **Paquetages**, **Composants** |
-| Où tourne le logiciel ? | **Déploiement** |
-| Quel est l'état du domaine à un instant donné ? | **Objets** |
+| Classe | `class WorkOrder:` |
+| Objet-valeur `«valueObject»` | `@dataclass(frozen=True)` |
+| Attribut privé `-budget` | `self._budget` |
+| Association `1` vers une entité d'un autre agrégat | attribut identifiant : `performer: str` |
+| Association `0..*` | liste privée, exposée en `tuple` |
+| Composition | le tout crée ses parties et les garde seul |
+| Agrégation | le groupe garde des identifiants, sans détruire |
+| Généralisation | `class CorrectiveIntervention(Intervention):` |
+| Interface et réalisation | `typing.Protocol` et classe qui en a les méthodes |
+| Dépendance entre paquets | `import` dans un seul sens : vers `domain` |
 
-# Bonnes pratiques modernes : UML à l'ère de l'agile
+# Le lien dans le fil rouge
 
-## Agile Modeling (Scott Ambler)
-
-Les cinq pratiques qui rendent UML vivant dans une équipe agile :
-
-1. **Model with a purpose** — chaque diagramme répond à une question précise ; si vous ne savez pas laquelle, ne le dessinez pas.
-2. **Travel light** — la documentation qui n'est pas maintenue devient mensongère ; gardez le minimum vivant, jetez le reste.
-3. **Just barely good enough** — un diagramme à main levée qui provoque la bonne discussion vaut mieux qu'un diagramme CASE parfait que personne ne relit.
-4. **Multiple models in parallel** — passez du statique au dynamique : c'est en les confrontant (le séquence révèle les attributs manquants du diagramme de classes) qu'on découvre les trous.
-5. **Active stakeholder participation** — les diagrammes de cas d'utilisation et d'activités se valident **avec le métier**, pas entre développeurs.
-
-## Diagrammes as code : PlantUML et Mermaid
-
-La pratique devenue standard dans les équipes d'ingénierie : **versionner les diagrammes dans le dépôt git**, comme le code. Avantages : diff, revue de code, régénération, cohérence.
-
-```text
-+ PlantUML : couvre presque tout UML 2.5, syntaxe déclarative
-+ Mermaid : intégré nativement dans GitHub/GitLab Markdown — cas d'utilisation, séquence, états, classes, flux (utilisé dans ce cours)
-+ Structurizr / C4 : architectures logicielles (§9.3)
-- Outils graphiques (draw.io, Enterprise Architect) : pour les schémas libres et les modèles outillés
+```mermaid
+flowchart TB
+    A["POO en Python<br/>classes et objets"] --> B["UML : diagrammes<br/>de structure"]
+    B --> C["UML : diagrammes<br/>de comportement"]
+    B --> D["Héritage et<br/>polymorphisme"]
+    C --> E["Analyse du besoin<br/>cas d'utilisation"]
+    B --> F["Entités, valeurs<br/>et agrégats"]
 ```
 
-**Règle de gestion documentaire** : les fichiers `.puml`/`.mmd` vivent dans le dépôt (`docs/architecture/`), rendus en CI ; les `.svg` générés ne sont jamais édités à la main.
+Le cours de [programmation orientée objet](../python/poo.md) a écrit des classes en Python. Ce cours les dessine, pour en discuter avant de coder. Le diagramme de classes répond à « qu'est-ce que le système est ? ».
 
-**Ce cours applique lui-même cette pratique** : chaque diagramme est écrit en Mermaid directement dans le texte du cours, et le site le dessine à la publication. Le bouton « Code » d'un schéma montre sa source : modifiable, diffable en revue de code, toujours identique à ce que le lecteur voit.
+Le cours suivant, [les diagrammes de comportement](uml-diagrammes-comportement.md), répond à « que fait-il ? » : cas d'utilisation, séquence, activité, cycle de vie du bon de travail. La description textuelle d'un cas est dans le cours d'[analyse du besoin](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md).
 
-## Le modèle C4 (Simon Brown) — complément moderne d'UML
+La composition du bon et de ses interventions devient l'agrégat du cours [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md). Les associations deviennent des clés étrangères dans le cours de [bases relationnelles](../bases-de-donnees/bases-relationnelles-sql.md).
 
-Pour l'**architecture** d'un système, le modèle C4 (Context, Containers, Components, Code) a largement remplacé les diagrammes de déploiement/composants UML, car il propose des **niveaux de zoom** normalisés pour un public varié :
+# Exemple travaillé
 
-| Niveau | Question | Équivalent UML |
-|---|---|---|
-| **C1 — Context** | Système + utilisateurs + systèmes externes | Diagramme de cas d'utilisation / contexte |
-| **C2 — Containers** | Applications, bases, files de messages | Déploiement (vue logique) |
-| **C3 — Components** | Modules dans un conteneur | Composants |
-| **C4 — Code** | Classes d'un module | Classes / séquence |
+Le chef d'atelier a donné sa phrase : un bon porte sur une machine, regroupe des interventions faites par des techniciens, et respecte un budget. On construit le diagramme de classes en cinq étapes.
 
-> **Positionnement expert** : UML reste la référence pour les **détails de conception** (classes, interactions, états) et l'**analyse du besoin** (cas d'utilisation) ; C4 excelle pour la **communication d'architecture**. Les deux se complètent : C1/C2 en C4, C3/C4 en UML.
+**Étape 1 — Repérer les noms.** Les noms communs du métier deviennent des classes : bon de travail (`WorkOrder`), machine (`Machine`), intervention (`Intervention`), technicien (`Technician`), équipe (`MaintenanceTeam`).
 
-## UML et les tests (boucle avec l'analyse du besoin)
+**Étape 2 — Repérer les valeurs.** « Budget » et « durée » sont des quantités sans identité : une seule classe objet-valeur, `Duration`, sert d'attribut aux deux.
 
-- Cas d'utilisation + descriptions textuelles → scénarios **Gherkin** (cf. cours *analyse du besoin*, §10).
-- Diagramme d'états → **couverture des transitions** : chaque transition = au moins un test ; chaque [garde] = une classe d'équivalence.
-- Séquence `alt`/`loop` → matrice de chemins de test (chaque branche d'un `alt`, itérations 0/1/n).
-- Diagramme d'activités → tests d'intégration de bout en bout (chemins nominaux et d'exception).
+**Étape 3 — Poser les associations.** Les verbes donnent les liens : « porte sur », « regroupe », « faite par ». On écrit une multiplicité à chaque bout, en posant la question dans les deux sens.
 
-## Erreurs fréquentes (revue de modèles)
+**Étape 4 — Choisir composition ou agrégation.** Une intervention meurt avec son bon : composition. Un technicien survit à son équipe, dont il peut changer au gré des plannings de l'atelier : agrégation. Et la machine ? Elle survit au bon, d'où une association simple.
 
-| Erreur | Symptôme | Remède |
-|---|---|---|
-| Décomposition fonctionnelle des cas | 20 cas en cascade « saisir → vérifier → enregistrer » | Un cas = une intention d'acteur ; les étapes vont dans la description textuelle |
-| Diagramme de classes = diagramme de base de données | Tout en associations navigables, aucun comportement | Modéliser les responsabilités, pas les tables (anti-pattern Anemic Model, cf. cours *design patterns* §8) |
-| Multiplicités oubliées | Associations sans `1`, `0..*` | Une multiplicité manquante = un invariant métier non spécifié |
-| Séquence « God diagram » | Un séquence qui couvre 5 cas | Un scénario par diagramme ; factoriser avec `ref` |
-| Machine à états de processus | Un état par étape du workflow | États = statuts de l'entité ; processus = diagramme d'activités |
-| Diagramme-musée | Modèles maintenus « pour la documentation » | Travel light : garder le modèle qui guide les décisions, archiver le reste |
+**Étape 5 — Vérifier par un diagramme d'objets.** On dessine `WO-2026-014` avec ses interventions de 90, 150 et 120 min, et l'on contrôle multiplicités et budget.
+
+```mermaid
+classDiagram
+    direction TB
+    class WorkOrder {
+        +order_id : str
+        -budget : Duration
+        +add_intervention(i : Intervention)
+        +total() Duration
+        +close()
+    }
+    class Intervention {
+        +duration : Duration
+    }
+    class Duration {
+        <<valueObject>>
+        +minutes : int
+    }
+    class Machine {
+        +code : str
+    }
+    class Technician {
+        +badge : str
+    }
+    class MaintenanceTeam {
+        +name : str
+    }
+    WorkOrder "0..*" --> "1" Machine : concerne
+    WorkOrder "1" *-- "0..*" Intervention : contient
+    Intervention "0..*" --> "1" Technician : intervenant
+    MaintenanceTeam "0..1" o-- "1..*" Technician : membres
+```
+
+**Sur le schéma.**
+
+- **Composition.** Le bon possède ses interventions ; c'est la frontière de l'agrégat.
+- **Deux associations navigables.** Le bon connaît sa machine, l'intervention connaît son technicien ; en code, par leur identifiant.
+- **Agrégation.** L'équipe regroupe des techniciens qui lui survivent.
+- **Interprétation.** Le budget n'apparaît pas comme une flèche : c'est un attribut de type `Duration`, objet-valeur.
+
+**Ce que cela représente.**
+
+- **Données.** Le bon `WO-2026-014`, budget $B = 480$ min, trois interventions de 90, 150 et 120 min, puis une demande de 180 min.
+- **Méthode.** On cumule les trois durées, puis on teste la demande :
+
+  $$T + d_4 = 360 + 180 = 540 > 480$$
+
+- **Résultat.** $T = 360$ min ; la demande de 180 min est refusée, le reste vaut $B - T = 120$ min.
+- **Interprétation.** Le diagramme dit où vit la règle : dans `WorkOrder.add_intervention`, la seule porte vers les interventions.
+
+# Pièges classiques
+
+> **Piège classique** : mettre un losange noir partout. On dessine `MaintenanceTeam *-- Technician`, par habitude.
+>
+> Le modèle dit alors que dissoudre l'équipe supprime Alice Martin. Le code suit le modèle, et un `del` efface des salariés.
+>
+> Moyen de détection : pour chaque losange noir, demandez « si je supprime le tout, la partie disparaît-elle pour le métier ? ». Si la réponse est non, ce n'est pas une composition.
+
+> **Piège n°2** : dessiner un lien deux fois. On écrit l'attribut `technician : Technician` dans `Intervention`, **et** on trace l'association vers `Technician`.
+>
+> Le lecteur croit à deux liens distincts. Les outils qui génèrent du code produisent deux attributs.
+>
+> Moyen de détection : un attribut dont le type est une classe du diagramme doit devenir une association. On garde en attribut les seuls types simples et les objets-valeurs, comme `Duration`.
+
+> **Piège n°3** : employer la généralisation pour un rôle. On crée `TeamLeader` fille de `Technician` pour le chef d'équipe.
+>
+> Le jour où Alice devient chef d'équipe, il faudrait changer la classe d'un objet existant : impossible, sans recréer l'objet.
+>
+> Moyen de détection : « est un » doit rester vrai toute la vie de l'objet. Un rôle qui change se modélise par une association, ici `MaintenanceTeam` vers `Technician` de rôle « chef ».
 
 # Exercices corrigés
 
-## Exercice 1 — Débutant : lire un diagramme de classes
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-**Énoncé.** Soit le diagramme : `Adherent "1" -- "0..*" Emprunt -- "1" Livre`. Répondez : un adhérent peut-il avoir 0 emprunt ? Un livre peut-il apparaître dans 2 emprunts simultanés ? Quelle relation ajouterait-on si la bibliothèque devait enregistrer, pour chaque emprunt, le **bibliothécaire** qui l'a enregistré ?
+## Exercice 1 — Lire quatre multiplicités
 
-**Compétences visées.** Lire les multiplicités et identifier la classe d'association (§3.2).
+On reprend le diagramme de l'exemple travaillé. Pour chaque situation, dites si le modèle l'autorise.
 
-**Solution.** Oui (`0..*` autorise zéro). Pour le livre, le diagramme ne permet pas de conclure : le `1` côté Livre dit seulement que **chaque emprunt porte sur un seul livre**. Le nombre d'emprunts d'un même livre se lit à l'autre bout, côté Emprunt, et cette multiplicité n'est pas écrite. Pour interdire deux emprunts en cours du même livre, il faudrait écrire `0..1` côté Emprunt. Pour le bibliothécaire : association ternaire → on modélise `Emprunt` comme **classe d'association** (ou classe à part entière) portant l'association Adhérent–Livre **plus** l'association vers `Bibliothecaire`.
-
-## Exercice 2 — Intermédiaire : séquence avec fragments
-
-**Énoncé.** À partir de la description textuelle du cas « Effectuer un virement » (cours *analyse du besoin*), dessinez le diagramme de séquence **système** couvrant : le scénario nominal, l'alternative « code erroné (3 tentatives) » et l'exception « vérification du solde impossible ». Utilisez au moins les fragments `loop`, `break` et `alt`.
-
-**Compétences visées.** Passer de la description textuelle au séquence système ; choisir les fragments combinatoires (§4.1).
-
-**Solution (Mermaid).**
-
-```mermaid
-sequenceDiagram
-  actor Client
-  participant DAB as : DAB
-  participant SB as : SystèmeBancaire
-  Client->>DAB: insérerCarte()
-  loop tant que le code est faux, 3 fois au plus
-    DAB->>Client: demanderCode()
-    Client->>DAB: saisirCode(code)
-    DAB->>SB: verifierCode(code)
-    SB-->>DAB: résultat
-  end
-  break code faux 3 fois
-    DAB->>Client: message + retenirCarte()
-  end
-  Client->>DAB: demanderVirement(origine, dest, montant)
-  DAB->>SB: verifierComptesEtSolde(origine, dest, montant)
-  alt comptes et solde vérifiés
-    SB-->>DAB: ok
-    DAB->>SB: enregistrerVirement()
-    SB-->>DAB: confirmé
-    DAB->>Client: messageRéussite()
-  else vérification impossible
-    SB-->>DAB: erreur
-    DAB->>Client: messageProblème()
-  end
-  DAB->>Client: restituerCarte()
-```
-
-**Points de contrôle** : la boucle s'arrête dès que le code est bon (sa garde le dit) ; le `break` (3 erreurs) est placé **après** la boucle : il retient la carte et **met fin à tout le scénario**. Placé dans la boucle, il n'aurait abandonné que la boucle, et le virement aurait continué avec une carte retenue ; l'exception « vérification impossible » est la seconde branche de l'`alt` (pas un `break`, car le scénario continue jusqu'à la restitution de carte) ; la restitution est **hors** de l'`alt` car elle est une postcondition garantie des deux chemins.
-
-## Exercice 3 — Expert : machine à états d'un compte en découvert autorisé
-
-**Énoncé.** Un compte bancaire a un découvert autorisé de 500 €. Un débit est refusé s'il conduit le solde sous −500 €. Un compte en découvert depuis plus de 90 jours d'affilée est clôturé d'office. Modélisez la machine à états complète (états, gardes, actions internes, état composé si pertinent), puis indiquez le pattern de code correspondant et la stratégie de test.
-
-**Compétences visées.** Modéliser un cycle de vie riche (§5) ; dériver tests et code du modèle (§9.4, cours *design patterns* §6.8).
+1. Le bon `WO-2026-015` vient d'être créé et n'a aucune intervention.
+2. Une intervention de 30 min n'a pas d'intervenant.
+3. Karim Diallo (`T-12`) est membre de deux équipes.
+4. L'équipe « Presses » n'a plus aucun membre.
 
 **Solution.**
 
-**États** : `Crediteur` (solde ≥ 0), `Decouvert` (−500 < solde < 0, avec compteur de durée), `Cloture` (final). **Transitions** :
-- `Crediteur --debit [solde - m >= 0]--> Crediteur` (auto-transition : l'état ne change pas, le solde oui)
-- `Crediteur --debit [solde - m < 0 && solde - m >= -500]--> Decouvert` (`entry / démarrerChrono90j`)
-- `Decouvert --debit [solde - m >= -500]--> Decouvert` ; `Decouvert --credit [solde >= 0]--> Crediteur` (`exit / arrêterChrono`)
-- `Decouvert --[90 jours en découvert]--> Cloture` (transition automatique par événement temporel)
-- Tout débit `[solde - m < -500]` : **transition absente** → refus (postcondition : état inchangé, message).
+La situation 1 est autorisée : côté `Intervention`, la multiplicité `0..*` admet zéro. La situation 2 est interdite : côté `Technician`, la multiplicité `1` exige exactement un intervenant.
 
-**Pattern de code** : **State** (une classe par état, transitions explicites) — ou **machine à états déclarative** (`transitions` table-driven) si les gardes sont nombreuses. La durée du découvert se modélise par une action `entry` qui démarre un chrono (événement `timeout(90j)`).
+La situation 3 est interdite : côté `MaintenanceTeam`, `0..1` permet au plus une équipe. La situation 4 est interdite : côté `Technician`, `1..*` exige au moins un membre.
 
-**Tests dérivés** : couverture de transitions (une passe par transition), couverture de gardes (débit à −499,99 acceptable, à −500,01 refusé), test du timeout (avancer l'horloge de 91 jours → clôture), et test de la **non-transition** (débit interdit : état inchangé — souvent oublié).
+::: demonstration
 
-## Exercice 4 — Expert : d'un brief métier au jeu complet de diagrammes
+**Données.** Les multiplicités du diagramme : `0..*` (interventions d'un bon), `1` (intervenant), `0..1` (équipe d'un technicien), `1..*` (membres d'une équipe).
 
-**Énoncé.** Brief : *« Une plateforme de tickets support : le client ouvre un ticket ; un agent le traite par priorité ; le client peut le rouvrir sous 7 jours après clôture ; les agents voient la file par équipe ; un ticket critiques déclenche une notification au manager. Le système doit rester réactif avec 10 000 tickets ouverts. »* Produisez : 1) le diagramme de cas d'utilisation (avec include/extend), 2) le diagramme de classes domaine, 3) la machine à états du ticket, 4) un séquence système pour « Rouvrir un ticket », 5) les exigences non fonctionnelles tracées.
+**On cherche.** Pour chaque situation, si le nombre d'objets liés est permis.
 
-**Compétences visées.** Démarche complète de Roques (§1.2, §8) ; cohérence entre diagrammes statiques et dynamiques ; tracé des NFR (§9).
+**Raisonnement.** Raisonnement par disjonction de cas : un nombre $n$ d'objets liés est soit inférieur à la borne basse, soit supérieur à la borne haute, soit entre les deux.
 
-**Solution (corrigé type).**
+**Étape 1, la règle de lecture.** La multiplicité $m..M$ écrite près d'une classe borne le nombre $n$ d'objets de cette classe liés à **un** objet de l'autre bout. La situation est permise si, et seulement si, $m \leq n \leq M$.
 
-1) **Cas d'utilisation** — acteurs : Client, Agent, Manager (secondaire), Système de notification (secondaire). Cas : `Ouvrir un ticket` (Client), `Traiter un ticket` (Agent, include `Consulter la file`), `Clôturer un ticket` (Agent), `Rouvrir un ticket` (Client, extend de `Clôturer`… non : extend pointe **vers** le cas de base — ici `Rouvrir` est un cas autonome qui étend le cycle de vie, à représenter comme cas séparé avec contrainte temporelle en garde), `Notifier le manager` (système, extend de `Ouvrir` avec garde `[priorité = critique]`), `Consulter la file par équipe` (Agent).
+**Étape 2, les quatre cas.** On compte $n$ dans chaque situation, puis on le compare aux bornes.
 
-2) **Classes domaine** — `Ticket` (agrégat racine : priorité, statut, délais), `Client`, `Agent` (héritant de `Utilisateur`), `Equipe` (agrégation d'agents), `Message` (composition Ticket ◆— Messages), association classe `Affectation` entre `Ticket` et `Agent` (rôle, date). Multiplicités : `Client 1 -- 0..* Ticket`, `Equipe 1 -- 1..* Agent`.
+:::: calcul Comparaison aux bornes
+- [3] Situation 1 : $n = 0$ intervention, bornes $m = 0$ et $M = *$, illimitée.
+- [4] On a $0 \leq 0$, et aucune borne haute ne limite : $n$ est entre les bornes, donc permis.
+- [3] Situation 2 : $n = 0$ intervenant, bornes $m = M = 1$.
+- [4] On a $0 < 1$ : $n$ est sous la borne basse, donc interdit.
+- [3] Situation 3 : $n = 2$ équipes pour `T-12`, bornes $m = 0$ et $M = 1$.
+- [4] On a $2 > 1$ : $n$ dépasse la borne haute, donc interdit.
+- [3] Situation 4 : $n = 0$ membre, bornes $m = 1$ et $M = *$.
+- [4] On a $0 < 1$ : $n$ est sous la borne basse, donc interdit.
+- [1] Résultat : situation 1 permise ; situations 2, 3 et 4 interdites.
 
-3) **Machine à états du ticket** — `Ouvert --affecter--> EnCours --résoudre--> Resolu --validerClient--> Cloturé --rouvrir [< 7 jours]--> EnCours` ; `Resolu --rouvrir [< 7 jours]--> EnCours` ; après 7 jours, transition absente → impossibilité (avec action `entry / archiver` sur `Cloturé`). Garde `[priorité = critique]` sur `entry / notifierManager` de `Ouvert`.
+::::
 
-4) **Séquence « Rouvrir »** — Client → Système : `rouvrir(ticketId)` ; Système : `opt [now - dateCloture < 7j]` → changer état, `ref` vers le séquence « Traiter » ; branche `else` → message « délai dépassé ». Point de contrôle : la **garde du `opt` duplique la [garde] de la machine à états** — c'est volontaire et doit rester cohérent (un seul référentiel de règle en pratique : la règle de gestion RG-xx).
+**Conclusion.** Le modèle autorise un bon sans intervention, et lui seul. Une intervention sans intervenant, un technicien dans deux équipes et une équipe vide sont interdits.
 
-5) **NFR tracées** — réactivité : p95 < 500 ms sur consultation de file à 10 000 tickets ouverts (index, pagination obligatoire — traceable vers le diagramme de classes via l'association `Equipe--Tickets` paginée) ; notification critique : délai < 5 s (trace vers l'extend du cas d'utilisation) ; traçabilité : chaque transition d'état journalisée.
+:::
 
-> **Critère de réussite expert** : chaque exigence du brief apparaît dans **au moins un diagramme**, chaque garde de la machine à états est réutilisée dans le séquence correspondant, et les multiplicités du domaine justifient les règles d'unicité. La cohérence **entre** diagrammes est le vrai produit de la modélisation.
+```python run
+SITUATIONS = (
+    ("bon sans intervention", "0..*", 0),
+    ("intervention sans intervenant", "1", 0),
+    ("T-12 dans deux équipes", "0..1", 2),
+    ("équipe sans membre", "1..*", 0),
+)
 
-# Antisèche
 
-| Notation | Signification |
-|---|---|
-| Bonhomme | Acteur (rôle externe) |
-| Ellipse | Cas d'utilisation (nom à l'infinitif) |
-| `«include»` (vers l'inclus) | Toujours exécuté par le cas de base |
-| `«extend»` (vers la base) | Comportement conditionnel/optionnel |
-| Rectangle 3 compartiments | Classe (- privé, + public, # protégé) |
-| Losange **noir** | Composition (cycle de vie lié) |
-| Losange **blanc** | Agrégation (référence partagée) |
-| Triangle **blanc** | Héritage / généralisation |
-| Flèche pointillée | Dépendance / réalisation |
-| `1`, `0..1`, `0..*`, `1..*` | Multiplicités |
-| Flèche pleine (séquence) | Message synchrone / asynchrone |
-| Flèche pointillée (séquence) | Réponse |
-| `alt` `opt` `loop` `par` `break` `ref` | Fragments combinatoires |
-| Point noir / point cerclé | État initial / final |
-| Coins arrondis | État (machine) ou action (activités) |
-| Losange + [gardes] | Décision (activités) |
-| Barre épaisse | Fork/Join (parallélisme) |
-| Cercle / demi-cercle | Interface fournie / requise (composants) |
-| Cube (3D) | Nœud de déploiement |
+def bounds(multiplicity):
+    """Returns (low, high); high is None when the bound is '*'."""
+    if multiplicity == "*":
+        return 0, None
+    low, _, high = multiplicity.partition("..")
+    high = high or low
+    return int(low), None if high == "*" else int(high)
 
-# Ressources
 
-## Livres de référence
+def allows(multiplicity, count):
+    low, high = bounds(multiplicity)
+    return low <= count and (high is None or count <= high)
 
-- **Pascal Roques** — *UML 2 par la pratique : études de cas et exercices corrigés*, Eyrolles, 6e édition (2021) — l'ouvrage qui structure ce cours
-- **Martin Fowler** — *UML Distilled*, Addison-Wesley (3e éd.) — l'essentiel d'UML en 200 pages, la sélection des diagrammes vraiment utiles
-- **Scott Ambler** — *Agile Modeling* (2002) et <https://agilemodeling.com/> — modéliser juste assez, dans l'agile
-- **Grady Booch, James Rumbaugh, Ivar Jacobson** — *The Unified Modeling Language User Guide* (2e éd.) — la référence des « trois amis »
-- **Simon Brown** — *Software Architecture for Developers* et <https://c4model.com/> — le modèle C4
 
-## Spécifications et outils
+for name, multiplicity, count in SITUATIONS:
+    verdict = "permise" if allows(multiplicity, count) else "interdite"
+    print(f"{name} ({multiplicity}, n = {count}) : {verdict}")
+```
 
-- [Spécification officielle UML 2.5.1 — OMG](https://www.omg.org/spec/UML/2.5.1) — la norme complète
-- [PlantUML](https://plantuml.com/fr/) — diagrammes as code
-- [Mermaid](https://mermaid.js.org/) — diagrammes dans le Markdown (GitHub/GitLab natif, utilisé dans ce cours)
-- [StarUML](https://staruml.io/) — outil de modélisation UML 2.5
-- [draw.io / diagrams.net](https://www.drawio.com/) — schémas libres
+## Exercice 2 — Composition, agrégation ou association ?
 
-## Cours liés (même dossier de cours)
+Le magasin de l'atelier gère les pièces détachées (`SparePart`). On hésite pour trois liens.
 
-- *Description textuelle d'un scénario (cas d'utilisation)* — la description textuelle qui accompagne chaque cas (section 2)
-- *La Programmation Orientée Objet en Python* — les concepts objets derrière le diagramme de classes
-- *Les Design Patterns* — les patterns State, Observer, Strategy traduisent les diagrammes d'états et d'interactions en code (§9.4)
+1. Le bon de travail et ses interventions.
+2. L'équipe de maintenance et ses techniciens.
+3. Le bon de travail et les pièces détachées qu'il consomme, comme 12 joints.
+
+Pour chaque lien, choisissez le symbole et justifiez-le. Vérifiez ensuite en Python ce qui reste après la suppression du bon et la dissolution de l'équipe.
+
+**Solution.**
+
+Le lien 1 est une composition, losange noir : l'intervention n'existe que dans son bon. Le lien 2 est une agrégation, losange blanc : le technicien survit à l'équipe.
+
+Le lien 3 est une association simple. La pièce appartient au contexte Magasin, qui la suit par sa référence ; le bon ne la crée ni ne la détruit.
+
+Après suppression du bon, il reste 0 intervention. Après dissolution de l'équipe, il reste 2 techniciens.
+
+::: demonstration
+
+**Données.** La multiplicité `1` côté `WorkOrder` pour une intervention ; le bon `WO-2026-014` et ses 3 interventions ; l'équipe de 2 techniciens, `T-07` et `T-12`.
+
+**On cherche.** Le symbole de chaque lien et le nombre d'objets restants.
+
+**Raisonnement.** Démonstration par l'absurde pour le lien 1, puis démonstration directe pour les liens 2 et 3.
+
+**Étape 1, le lien 1 par l'absurde.** Supposons que les interventions survivent à la suppression de `WO-2026-014`. Chacune serait alors liée à zéro bon. Or la multiplicité côté `WorkOrder` vaut `1`. Cela contredit le modèle : la supposition est fausse, et la suppression du bon emporte ses interventions.
+
+**Étape 2, les liens 2 et 3.** Un technicien a un contrat de travail indépendant de son équipe : il lui survit, donc agrégation. La pièce existe en stock avant le bon et après lui : ni cascade ni regroupement, donc association simple.
+
+:::: calcul Objets restants
+- [3] Avant la suppression, le bon possède $n_I = 3$ interventions.
+- [4] La composition détruit chaque partie avec le tout : on retire les 3 interventions, $n_I = 3 - 3 = 0$.
+- [3] Avant la dissolution, l'équipe regroupe $n_T = 2$ techniciens.
+- [4] L'agrégation ne détruit aucune partie : on retire 0 technicien, $n_T = 2 - 0 = 2$.
+- [1] Résultat : $n_I = 0$ intervention et $n_T = 2$ techniciens.
+
+::::
+
+**Conclusion.** Bon et interventions : composition ; équipe et techniciens : agrégation ; bon et pièces : association. Il reste 0 intervention et 2 techniciens.
+
+:::
+
+```python run
+from dataclasses import dataclass
+
+REQUESTS = (90, 150, 120)
+
+
+@dataclass(frozen=True)
+class Intervention:
+    minutes: int
+
+
+class WorkOrder:
+    def __init__(self, order_id):
+        self.order_id = order_id
+        self._interventions = [Intervention(m) for m in REQUESTS]
+
+    @property
+    def interventions(self):
+        return tuple(self._interventions)
+
+
+orders = {"WO-2026-014": WorkOrder("WO-2026-014")}
+technicians = {"T-07": "Alice Martin", "T-12": "Karim Diallo"}
+teams = {"Presses": ["T-07", "T-12"]}
+
+del orders["WO-2026-014"]
+del teams["Presses"]
+remaining = sum(len(order.interventions) for order in orders.values())
+print(f"Interventions restantes : {remaining}")
+print(f"Techniciens restants : {len(technicians)}")
+```
+
+## Exercice 3 — Du diagramme au code (exercice pivot : diagramme de classes de la GMAO)
+
+On part du diagramme de classes de l'exemple travaillé. Le matin, Alice (`T-07`) note 90 min, Karim (`T-12`) 150 min, puis Alice 120 min sur `WO-2026-014`. L'après-midi, Karim demande 180 min.
+
+1. Écrivez les classes Python du paquet `domain` : `Duration`, `Intervention`, `WorkOrder`.
+2. Construisez le diagramme d'objets de fin de matinée et vérifiez ses multiplicités.
+3. Montrez que la demande de 180 min est refusée, et donnez le total et le reste.
+
+**Solution.**
+
+`Duration` est un objet-valeur figé ; `Intervention` aussi, avec une durée et le badge de son intervenant. `WorkOrder` crée ses interventions, les garde dans une liste privée et vérifie le budget avant tout ajout.
+
+Le diagramme d'objets a un bon, trois interventions et deux techniciens ; chaque intervention a un seul intervenant. Le total vaut 360 min ; la demande de 180 min donnerait 540 min, au-delà des 480 min : refus, et il reste 120 min.
+
+::: demonstration
+
+**Données.** Budget $B = 480$ min ; durées $d_1 = 90$, $d_2 = 150$, $d_3 = 120$ min ; demande $d_4 = 180$ min ; multiplicités `1` (intervenant) et `0..*` (interventions).
+
+**On cherche.** Le respect des multiplicités, le sort de la demande, le total et le reste.
+
+**Raisonnement.** Démonstration directe : des règles du diagramme au résultat, chaque étape justifiée.
+
+**Étape 1, les multiplicités.** Chaque `Intervention` est créée avec un badge non vide : elle a exactement un intervenant, donc `1` est respecté. Le bon en a trois, et $0 \leq 3$, donc `0..*` est respecté.
+
+**Étape 2, le budget.** La seule porte vers les interventions est `add_intervention`, par la composition. Elle accepte $d$ si, et seulement si, $T + d \leq B$.
+
+:::: calcul Total, demande et reste
+- [3] On additionne les trois durées du matin, toutes acceptées une à une :
+
+  $$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360 \text{ min}$$
+
+- [4] Chaque ajout a respecté le budget : $90 \leq 480$, puis $240 \leq 480$, puis $360 \leq 480$.
+- [3] On teste la demande de l'après-midi : $T + d_4 = 360 + 180 = 540$.
+- [4] Or $540 > 480$ : la condition $T + d_4 \leq B$ est fausse, donc la demande est refusée et $T$ ne change pas.
+- [4] Le reste est la différence entre le budget et le total : $B - T = 480 - 360 = 120$ min.
+- [1] Résultat : demande refusée, $T = 360$ min, reste $120$ min.
+
+::::
+
+**Conclusion.** Le diagramme d'objets respecte les multiplicités. La demande de 180 min est refusée ; le total reste 360 min et il reste 120 min.
+
+:::
+
+```python run
+from dataclasses import dataclass
+
+BUDGET_MINUTES = 480
+MORNING = (("T-07", 90), ("T-12", 150), ("T-07", 120))
+AFTERNOON = ("T-12", 180)
+
+
+@dataclass(frozen=True)
+class Duration:
+    minutes: int
+
+    def __add__(self, other):
+        return Duration(self.minutes + other.minutes)
+
+
+@dataclass(frozen=True)
+class Intervention:
+    duration: Duration
+    performer: str
+
+
+class BudgetExceededError(Exception):
+    pass
+
+
+class WorkOrder:
+    def __init__(self, order_id, machine_code, budget):
+        self.order_id = order_id
+        self.machine_code = machine_code
+        self._budget = budget
+        self._interventions = []
+
+    @property
+    def interventions(self):
+        return tuple(self._interventions)
+
+    def total(self):
+        return sum((i.duration for i in self._interventions), Duration(0))
+
+    def add_intervention(self, performer, duration):
+        new_total = self.total() + duration
+        if new_total.minutes > self._budget.minutes:
+            raise BudgetExceededError(f"{new_total.minutes} min")
+        self._interventions.append(Intervention(duration, performer))
+
+
+order = WorkOrder("WO-2026-014", "PRESSE-03", Duration(BUDGET_MINUTES))
+for badge, minutes in MORNING:
+    order.add_intervention(badge, Duration(minutes))
+one_performer = all(i.performer for i in order.interventions)
+print(f"Objets : 1 bon, {len(order.interventions)} interventions, "
+      f"{len({i.performer for i in order.interventions})} techniciens")
+print("Un intervenant par intervention :", "oui" if one_performer else "non")
+badge, minutes = AFTERNOON
+try:
+    order.add_intervention(badge, Duration(minutes))
+except BudgetExceededError as error:
+    print(f"Demande de {minutes} min refusée : total {error} > "
+          f"{BUDGET_MINUTES} min")
+total = order.total().minutes
+print(f"Total : {total} min ; reste : {BUDGET_MINUTES - total} min")
+```
+
+# Ce qu'il faut retenir
+
+- UML est un langage graphique normalisé par l'OMG, pas une méthode ; la version en vigueur est UML 2.5.1 (2017).
+
+- Quatorze diagrammes : sept de structure (ce que le système est), sept de comportement (ce qu'il fait), dont quatre d'interaction.
+
+- Une classe a trois compartiments : nom, attributs, opérations ; `+` public, `-` privé, `#` protégé, `~` paquet.
+
+- Une multiplicité, lue près d'une classe, compte les objets de cette classe liés à un objet de l'autre bout.
+
+  - $\boldsymbol{m \leq n \leq M}$ pour une multiplicité $m..M$
+
+- Composition (losange noir) : un seul propriétaire, destruction en cascade. Agrégation (losange blanc) : regroupement sans cascade.
+
+- Généralisation (triangle blanc, trait plein) : « est un », vrai toute la vie de l'objet. Réalisation (pointillés) : tenir le contrat d'une interface.
+
+- Les dépendances entre paquets vont vers le domaine, sans cycle ; un diagramme d'objets vérifie un diagramme de classes.
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / notation | Section |
+|---|---|---|
+| Décrire une famille d'objets | classe à trois compartiments | La classe |
+| Cacher un attribut | visibilité `-`, `_nom` en Python | La classe |
+| Relier deux classes | association, trait plein | Règle 1 |
+| Dire combien d'objets sont liés | multiplicité `1`, `0..1`, `0..*`, `1..*` | Règle 1 |
+| Détruire les parties avec le tout | composition, losange noir | Règle 2 |
+| Regrouper sans détruire | agrégation, losange blanc | Règle 2 |
+| Dire « est un » | généralisation, triangle blanc | Règle 3 |
+| Tenir le contrat d'une interface | réalisation, `typing.Protocol` | Règle 3 |
+| Ranger le modèle | paquets, dépendances sans cycle | Règle 4 |
+| Vérifier un modèle sur un cas | diagramme d'objets | Règle 5 |
+| Passer au code | tableau de traduction | Du diagramme au code |
+
+# Ressources et liens
+
+- [OMG, *Unified Modeling Language* 2.5.1, spécification officielle](https://www.omg.org/spec/UML/2.5.1)
+- [Pascal Roques, *UML `2.5` par la pratique*, Eyrolles, 8e édition](https://www.eyrolles.com/Livre/9782212125658)
+- [Martin Fowler, *UML as Sketch* : UML pour discuter, pas pour tout décrire](https://martinfowler.com/bliki/UmlAsSketch.html)
+- [Martin Fowler, *UML Mode* : esquisse, plan ou langage de programmation](https://martinfowler.com/bliki/UmlMode.html)
+- [Mermaid, syntaxe du diagramme de classes](https://mermaid.js.org/syntax/classDiagram.html)
+- [Documentation Python : `dataclasses`, classes de données](https://docs.python.org/fr/3/library/dataclasses.html)
+- [Documentation Python : `typing.Protocol`, interfaces structurelles](https://docs.python.org/fr/3/library/typing.html#typing.Protocol)

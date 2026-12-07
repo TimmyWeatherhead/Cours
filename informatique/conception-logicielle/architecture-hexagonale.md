@@ -193,7 +193,7 @@ class RecordIntervention:
         return order.remaining()
 ```
 
-Le service reçoit son dépôt par son constructeur : c'est l'**injection de dépendance**, vue au cours de [programmation orientée objet](../python/poo.md). Il ne contient aucun `if` sur le budget : s'il en contenait un, la règle existerait à deux endroits.
+Le service reçoit son dépôt par son constructeur : c'est l'**injection de dépendance**, vue au cours sur l'[héritage et le polymorphisme](../python/poo-heritage-polymorphisme.md). Il ne contient aucun `if` sur le budget : s'il en contenait un, la règle existerait à deux endroits.
 
 ## Règle 5 — Les adaptateurs primaires traduisent, l'assemblage branche
 
