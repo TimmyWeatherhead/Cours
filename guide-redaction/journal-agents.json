@@ -5284,6 +5284,106 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "d691226642d4",
         "invariants": "83b910597b0d"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600",
+        "drawings": "6a9b897d256f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "615fb17336b4",
+        "invariants": "ebd05b268600"
       }
     ],
     "mathematiques/fil-1-linearite/derivation-vitesse.md": [
@@ -5511,6 +5611,106 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "c399a3c37030",
         "invariants": "e3b66b0182de"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398",
+        "drawings": "77ed73645ca4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
+        "fingerprint": "f56f8bf130f3",
+        "invariants": "d95bce307398"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [
@@ -5738,6 +5938,106 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "ba3f289c7ca0",
         "invariants": "dec5d636e2c5"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81",
+        "drawings": "c8a6e1c445e0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "149349d5400a",
+        "invariants": "909417f34d81"
       }
     ],
     "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
@@ -5965,6 +6265,106 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "41def15d869a",
         "invariants": "2c5da291b921"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17",
+        "drawings": "44cc8782b987"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2a8921c6ad27",
+        "invariants": "9647c703aa17"
       }
     ],
     "mathematiques/fil-1-linearite/integrales.md": [
@@ -6192,6 +6592,106 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "b7c5bbcb7470",
         "invariants": "6ea34bf54ca4"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40",
+        "drawings": "9a554c2a5ef6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "06f6d1beeb68",
+        "invariants": "5b439d5a3f40"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
@@ -6707,6 +7207,106 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "fd2a1d7aa10d",
         "invariants": "ef87c03fec8b"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24",
+        "drawings": "540972760ba2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "35669a71bf14",
+        "invariants": "f11f495a8c24"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -7222,6 +7822,106 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "96be98e38059",
         "invariants": "d15d84c2dd20"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03",
+        "drawings": "c35b99f0875b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "2e6f5ce9df32",
+        "invariants": "57a355e8fd03"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
@@ -7773,6 +8473,106 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "a3e5101ee4c7",
         "invariants": "e65b950f4142"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad",
+        "drawings": "bd5fdfa391f5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "e2eb2683f755",
+        "invariants": "69e93a6d76ad"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -8288,6 +9088,106 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "5dbd84406f52",
         "invariants": "02e1b77c3194"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef",
+        "drawings": "e80e093384f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "7d4c84625a56",
+        "invariants": "6c416eda82ef"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -8803,6 +9703,106 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "a5062a6a979e",
         "invariants": "dfa742c8f8b1"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316",
+        "drawings": "95f97900d56e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
+        "fingerprint": "36cafde183e3",
+        "invariants": "c45420584316"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md": [
@@ -32288,6 +33288,108 @@
         "findings": "Passe de relecture après les retouches du vérificateur : les 5 blocs python run tournent sans erreur ni avertissement ; toutes les valeurs concordent avec le texte et les démonstrations actuels : 420 puis 480 min, donc POST non idempotente ; codes 200, 422 (540 > 480) et 201 avec reste 0 ; codes a à f 200, 201, 422, 404, 400, 404, soit 2 en classe 2 et 4 en classe 4 ; corps de 52 caractères pour 54 octets, relecture identique ; tests 201, 422, 404. Rien n'a été modifié.",
         "fingerprint": "300debcc4962",
         "invariants": "07dc21df2ffa"
+      }
+    ],
+    "mathematiques/fil-1-linearite/polynomes-second-degre.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : cours neuf relu contre le programme de première 2026 (partie « Équations, fonctions polynômes du second degré », démonstration de la résolution exigée) ; notations du lycée, somme et produit au cœur, s et p en approfondissement.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : valeurs recalculées (Δ = 1,44 et sommet (4 ; 3,6) de l'exemple, f(10) = 14, f(20) = 24, f(17,5) = 21,875 du pivot) ; blocs Python exécutés et comparés au texte.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : lecture de l'élève ; quatre phrases de plus de 30 mots coupées (conclusion et décision du pivot, outils, À retenir).",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de spécialité de première générale (BO n° 14 du 2 avril 2026) : texte du registre en vigueur, partie citée relue mot pour mot.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins rendus en PNG et relus : profil f(x) = −0,02x(x − 80) (points (10 ; 14), (20 ; 24), 17,5 et 62,5), six paraboles du signe (Δ = 16, 0, −4), étiquettes dans le cadre.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961",
+        "drawings": "ace5e7c278e1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calculs littéraux et démonstrations refaits (forme canonique, discriminant, somme et produit, exercices).",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Calculs littéraux et démonstrations refaits (forme canonique, discriminant, somme et produit, exercices).",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Calculs littéraux et démonstrations refaits (forme canonique, discriminant, somme et produit, exercices).",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
+        "fingerprint": "08c637004a2b",
+        "invariants": "0a19638c0961"
       }
     ]
   }
