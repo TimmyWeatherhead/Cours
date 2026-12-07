@@ -59,6 +59,7 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | Terminale | [Matrices et rotations : tourner les vecteurs](../fil-2-geometrie-vecteurs/matrices-rotations.md) | — |
 | Terminale | [Formules d'addition : enchaîner deux rotations, additionner deux vibrations](../fil-3-trigonometrie/formules-addition.md) | — |
 | Terminale | [Nombres complexes : un point du plan qu'on peut multiplier](../fil-3-trigonometrie/nombres-complexes.md) | — |
+| Terminale | [Polynômes et racines complexes : factoriser par z − a](../fil-3-trigonometrie/polynomes-racines-complexes.md) | — |
 | Terminale | [Dichotomie : la boucle qui coupe en deux](../fil-5-algorithmique/dichotomie.md) | — |
 | Terminale | [Mesurer l'importance d'un sommet : centralités et PageRank](../fil-6-graphes-reseaux/graphes-centralite-pagerank.md) | — |
 | Terminale | [Chaînes, cycles et ponts de Königsberg : quand un parcours complet existe-t-il ?](../fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md) | — |
