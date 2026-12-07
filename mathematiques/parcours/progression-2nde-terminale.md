@@ -72,6 +72,8 @@ flowchart TB
 # P2.1 · Variations, extremums, fonctions de référence *(fil 1, 2nde)*
 
 > **Cours** : [Fonctions de référence et second degré : carré, inverse, racine, parabole](../fil-1-linearite/fonctions-reference-second-degre.md)
+>
+> **Suite en première** : [Polynômes du second degré : trois écritures d'une même parabole](../fil-1-linearite/polynomes-second-degre.md) (forme canonique, discriminant, somme et produit des racines, signe)
 
 - **Prérequis** : fonctions (P1.3).
 - **Extension** : dérivation (P2.2) — qui *automatise* la lecture des variations.

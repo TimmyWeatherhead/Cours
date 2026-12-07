@@ -47,6 +47,7 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | Seconde | [Algorithmique et boucles : faire répéter la machine](../fil-5-algorithmique/algorithmique-boucles.md) | — |
 | Seconde | [Cotes limites et tolérances : ce que le plan promet](../fil-7-dimensionnel/tolerances-cotes-limites.md) | — |
 | Première | [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md) | — |
+| Première | [Polynômes du second degré : trois écritures d'une même parabole](../fil-1-linearite/polynomes-second-degre.md) | — |
 | Première | [Produit scalaire : projeter, mesurer un angle, tester l'orthogonalité](../fil-2-geometrie-vecteurs/produit-scalaire.md) | — |
 | Première | [Radians et cercle trigonométrique : faire tourner l'angle](../fil-3-trigonometrie/radians-cercle-trigo.md) | — |
 | Première | [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) | — |

@@ -4,7 +4,7 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, intégrale, primitive, aire, valeur moyenne, énergie]
-ordre: 6
+ordre: 7
 resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la courbe, limite d'une somme de rectangles. Elle fait le chemin inverse de la dérivée, de la vitesse à la distance et de la puissance à l'énergie.
 ---
 
