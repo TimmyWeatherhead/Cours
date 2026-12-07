@@ -212,13 +212,23 @@ $$x(0) = 0{,}1 \times (0^2 + 0) = 0 \qquad x(3) = 0{,}1 \times (3^2 + 3) = 1{,}2
 
 $$v_{\text{moy}} = \frac{x(t_2) - x(t_1)}{t_2 - t_1} = \frac{1{,}2 - 0}{3 - 0} = 0{,}4 \text{ m/s}$$
 
-**Étape 3, vitesse instantanée approchée** en $t_2$ :
+**Étape 3, vitesse instantanée approchée** en $t_2$.
 
-$$v(t_2) \approx \frac{x(t_2) - x(t_2 - \Delta t)}{\Delta t}$$
+:::: calcul Vitesse instantanée à 3 s
+- [3] On prend la vitesse moyenne sur un intervalle très court, qui finit en $t_2$ :
 
-Application numérique :
+  $$v(t_2) \approx \frac{x(t_2) - x(t_2 - \Delta t)}{\Delta t}$$
 
-$$x(2{,}99) = 0{,}1 \times (2{,}99^2 + 2{,}99) = 1{,}19301 \text{ m} \qquad v(3) \approx \frac{1{,}2 - 1{,}19301}{0{,}01} = 0{,}699 \text{ m/s}$$
+- [4] On calcule la position juste avant, en remplaçant $t$ par $2{,}99$ dans $x(t) = 0{,}1 \, (t^2 + t)$ :
+
+  $$x(2{,}99) = 0{,}1 \times (8{,}9401 + 2{,}99) = 0{,}1 \times 11{,}9301 = 1{,}19301 \text{ m}$$
+
+- [4] Le déplacement pendant les dernières 0,01 s vaut $1{,}2 - 1{,}19301 = 0{,}00699$ m.
+- [1] La vitesse instantanée à 3 s vaut environ :
+
+  $$v(3) \approx \frac{0{,}00699}{0{,}01} = 0{,}699 \text{ m/s}$$
+
+::::
 
 **Conclusion.** $v_{\text{moy}} = 0{,}4$ m/s et $v(3) \approx 0{,}7$ m/s : à 3 s, le chariot va presque deux fois plus vite que sa vitesse moyenne.
 
@@ -266,19 +276,24 @@ Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tour
 
 **Données.** $R = 0{,}2$ m ; angle entre deux positions $\theta = 30°$ ; $\Delta t = 0{,}1$ s.
 
-**Étape 1, corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle $\theta$ en deux :
+**Étape 1, corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle $\theta$ en deux.
 
-Dans le triangle rectangle formé par $O$, $M_1$ et le pied $H$ de la hauteur, le sinus de l'angle en $O$ est le côté opposé sur l'hypoténuse :
+:::: calcul Longueur de la corde
+- [3] Dans le triangle rectangle formé par $O$, $M_1$ et le pied $H$ de la hauteur, le sinus de l'angle en $O$ est le côté opposé sur l'hypoténuse.
+- [4] L'angle en $O$ vaut $\dfrac{\theta}{2}$, l'hypoténuse $OM_1 = R$ et le côté opposé $M_1H = \dfrac{M_1M_2}{2}$ :
 
-$$\sin \frac{\theta}{2} = \frac{M_1H}{OM_1} = \frac{M_1M_2 / 2}{R}$$
+  $$\sin \frac{\theta}{2} = \frac{M_1H}{OM_1} = \frac{M_1M_2 / 2}{R}$$
 
-On multiplie les deux membres par $2 \, R$ :
+- [4] On multiplie les deux membres par $2 \, R$.
+- [2] La corde s'écrit :
 
-$$M_1M_2 = 2 \, R \sin \frac{\theta}{2}$$
+  $$M_1M_2 = 2 \, R \sin \frac{\theta}{2}$$
 
-Application numérique :
+- [1] Application numérique :
 
-$$M_1M_2 = 2 \times 0{,}2 \times \sin 15° \approx 0{,}1035 \text{ m}$$
+  $$M_1M_2 = 2 \times 0{,}2 \times \sin 15° \approx 0{,}1035 \text{ m}$$
+
+::::
 
 **Étape 2, vitesse approchée.**
 
@@ -353,19 +368,32 @@ Application numérique :
 
 $$\frac{2{,}25 - 0}{0{,}5} = 4{,}5 \quad \frac{4 - 2{,}25}{0{,}5} = 3{,}5 \quad \frac{5{,}25 - 4}{0{,}5} = 2{,}5 \quad \frac{6 - 5{,}25}{0{,}5} = 1{,}5 \quad \frac{6{,}25 - 6}{0{,}5} = 0{,}5$$
 
-**Étape 3, symétrie.** Pour tout $h$ :
+**Étape 3, symétrie.**
 
-$$x(2{,}5 + h) = 5 \, (2{,}5 + h) - (2{,}5 + h)^2$$
+:::: calcul Position symétrique autour de 2,5 s
+- [3] Pour tout $h$, on calcule la position à la date $2{,}5 + h$ :
 
-On développe, avec $(2{,}5 + h)^2 = 6{,}25 + 5 \, h + h^2$ :
+  $$x(2{,}5 + h) = 5 \, (2{,}5 + h) - (2{,}5 + h)^2$$
 
-$$x(2{,}5 + h) = 12{,}5 + 5 \, h - 6{,}25 - 5 \, h - h^2 = 6{,}25 - h^2$$
+- [4] On développe le carré : $(2{,}5 + h)^2 = 6{,}25 + 5 \, h + h^2$.
+- [4] On distribue le 5 et on enlève les parenthèses, en changeant le signe de chaque terme du carré :
 
-Le même calcul avec $-h$ donne aussi $6{,}25 - h^2$, car $(-h)^2 = h^2$ :
+  $$x(2{,}5 + h) = 12{,}5 + 5 \, h - 6{,}25 - 5 \, h - h^2$$
 
-$$x(2{,}5 + h) = x(2{,}5 - h) = 6{,}25 - h^2$$
+- [3] Les termes en $5 \, h$ s'annulent :
 
-Un carré est positif ou nul, donc $6{,}25 - h^2 \leq 6{,}25$.
+  $$x(2{,}5 + h) = 6{,}25 - h^2$$
+
+- [4] Le même calcul avec $-h$ donne aussi $6{,}25 - h^2$, car $(-h)^2 = h^2$.
+- [2] Les positions sont symétriques autour de 2,5 s :
+
+  $$x(2{,}5 + h) = x(2{,}5 - h) = 6{,}25 - h^2$$
+
+- [1] Un carré est positif ou nul, donc :
+
+  $$x(2{,}5 + h) = 6{,}25 - h^2 \leq 6{,}25$$
+
+::::
 
 **Conclusion.** $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : c'est la position d'arrêt.
 
