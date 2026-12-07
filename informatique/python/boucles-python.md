@@ -76,9 +76,9 @@ for t in times:
 
 **Ce que cela représente.**
 
-- **Données.** La liste `times` (« temps », en anglais) contient 5 valeurs.
+- **Données.** La liste `times` (« temps », en anglais) contient $n = 5$ valeurs.
 - **Méthode.** La boucle fait un tour par élément : la variable `t` vaut $t_1 = 42$, puis $t_2 = 38$, …, puis $t_5 = 35$.
-- **Résultat.** Le corps de la boucle est exécuté $5$ fois.
+- **Résultat.** Le corps de la boucle est exécuté $n = 5$ fois, une fois par élément.
 - **Interprétation.** On n'a pas besoin de connaître la longueur de la liste : la boucle s'arrête seule au dernier élément.
 
 ::: facile
@@ -291,7 +291,7 @@ LAST = 10                          # last integer of the sum
 total = 0
 for i in range(1, LAST + 1):       # range(1, 11): 11 is excluded
     total = total + i
-print("somme de 1 à 10 :", total)
+print("somme de 1 à", LAST, ":", total)
 pair_count = LAST // 2             # 5 pairs
 pair_sum = 1 + LAST                # each pair is worth 11
 print("paires :", pair_count * pair_sum)
@@ -431,7 +431,7 @@ $$S = 500 - 35k$$
   $$\frac{400}{35} = \frac{80}{7} \approx 11{,}43$$
 
 - [4] On encadre la fraction sans valeur approchée : $7 \times 11 = 77 < 80$ et $80 < 84 = 7 \times 12$, donc $11 < \dfrac{80}{7} < 12$.
-- [2] On obtient $k > \dfrac{400}{35}$, avec $\dfrac{400}{35} \approx 11{,}43$. Le nombre d'heures est un entier : le plus petit entier strictement supérieur à $11{,}43$ est 12.
+- [2] On obtient $k > \dfrac{400}{35} = \dfrac{80}{7}$, avec $11 < \dfrac{80}{7} < 12$. Le nombre d'heures est un entier : le plus petit entier strictement supérieur à $\dfrac{80}{7}$ est 12.
 - [1] Résultat :
 
   $$k = 12$$
@@ -481,6 +481,8 @@ Et $60 < 100$ : on commande après 11 heures.
 :::
 
 ```python run
+from fractions import Fraction
+
 INITIAL_STOCK = 500                # screws
 REORDER_LEVEL = 100                # order when the stock is below this
 RATES = (35, 40)                   # screws per hour, each > 0: loop ends
@@ -493,7 +495,13 @@ for screws_per_hour in RATES:
     print(screws_per_hour, "vis/h : commande après", hours, "h,",
           "stock", stock, "vis")
 screws_to_remove = INITIAL_STOCK - REORDER_LEVEL   # 400 screws
-print("400 / 35 =", round(screws_to_remove / RATES[0], 2))
+first_rate = RATES[0]                              # 35 screws per hour
+bound = Fraction(screws_to_remove, first_rate)     # 400/35 = 80/7
+print(screws_to_remove, "/", first_rate, "=", bound,
+      "≈", round(float(bound), 2))
+whole_hours = screws_to_remove // first_rate       # 11
+print("encadrement :", whole_hours, "<", bound, "<", whole_hours + 1)
+print("plus petit entier k :", whole_hours + 1, "h")
 ```
 
 **Ce que cela représente.**
