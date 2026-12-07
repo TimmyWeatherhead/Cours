@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pression de l'eau sur la paroi verticale d'un bac de 2 m de profondeur : la pression relative vaut 0 à la surface, 9,81 kPa à 1 m et 19,6 kPa au fond ; elle croît linéairement avec la profondeur, p = ρ g h ; les flèches, perpendiculaires à la paroi, s'allongent vers le bas et forment un triangle</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="60" y="60" width="320" height="280" fill="#bfdbfe" fill-opacity="0.45"/>
+<line x1="60.0" y1="60.0" x2="380.0" y2="60.0" stroke="#2563eb" stroke-width="2"/>
+<polygon points="101,46 119,46 110,58" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="100.0" y1="64.0" x2="120.0" y2="64.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="104.0" y1="69.0" x2="116.0" y2="69.0" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="60" y="340" width="334" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="60.0" y1="340.0" x2="394.0" y2="340.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="380" y="40" width="14" height="300" fill="url(#hatch)" opacity="0.7"/>
+<line x1="380.0" y1="40.0" x2="380.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="380,60 380,340 180.0,340 380.0,60" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="2"/>
+<line x1="353.0" y1="97.8" x2="377.0" y2="97.8" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="325.9" y1="135.7" x2="377.0" y2="135.7" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="298.9" y1="173.5" x2="377.0" y2="173.5" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="271.9" y1="211.4" x2="377.0" y2="211.4" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="244.9" y1="249.2" x2="377.0" y2="249.2" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="217.8" y1="287.0" x2="377.0" y2="287.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="190.8" y1="324.9" x2="377.0" y2="324.9" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="396.0" y1="200.0" x2="420.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426" y="205" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">h = 1 m : 9,81 kPa</text>
+<line x1="396.0" y1="340.0" x2="420.0" y2="340.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426" y="345" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">h = 2 m : 19,6 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426" y="65" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">h = 0 : p = 0</text>
+<rect x="640" y="90" width="250" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="126" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pression relative</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="166" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">p = ρ g h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="206" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">proportionnelle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="228" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">à la profondeur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="270" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">eau : 9,81 kPa par mètre</text>
+</svg>

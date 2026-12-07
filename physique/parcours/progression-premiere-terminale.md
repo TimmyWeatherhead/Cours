@@ -137,7 +137,7 @@ $$U = a \times x + b$$
 - **Cours** : [Pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md)
 - **Vient de** : [pression d'un gaz et force d'un vérin](../fil-4-matiere-contrainte/pression-fluides.md) (2nde)
 - **Outil maths** : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md)
-- **Sert à** : [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), puis la [puissance hydraulique et les vérins](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT)
+- **Sert à** : [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), puis la [puissance hydraulique et les vérins](../fil-7-fluides/puissance-hydraulique-verins.md) (BUT), et les [forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) (BUT)
 - **Formule clé** :
 
 $$p = p_0 + \rho \, g \, h$$
