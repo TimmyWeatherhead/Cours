@@ -15641,6 +15641,953 @@
         "fingerprint": "a0e6b8860cd9",
         "invariants": "df28292253ac"
       }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/fonctions-de-service.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction complète au modèle du chapitre (structure de besoin-bete-a-cornes.md) : fonctions de service, FP/FC, usage/estime, six contrôles de formulation, codes FP1 à FC9, tri croisé noté de 0 à 3, C = n(n-1)/2, poids w = N/S x 100 ; exemple 4 fonctions (S = 8, 37,5/37,5/25/0 %), exercices 1 (45 comparaisons, 90 min), 2 (S = 11, arrondis au dixième annoncés, somme 100,0 %), pivot 6 fonctions (S = 20, 35/35/15/10/5/0 %, 85 % sur FP1, FC6, FC8). Cinq SVG fs-* relus en PNG. Python des 4 blocs exécuté, sorties conformes aux conclusions. Corrigé : phrases longues, tirets d'incise, négations et nombres en lettres des blocs faciles, sigles EUR, APTE, FP1, FC1, FC2.",
+        "fingerprint": "5fd91e43d4ef",
+        "invariants": "c2c2f9b3fa3d"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme du BUT GMP relu (compétence « Spécifier », R1.05, SAÉ du semestre 1) ; définition de la fonction de service rattachée au vocabulaire NF EN 1325 ; sigles NF et EN développés dans la ligne Référentiel (avertissements levés) ; bloc « :::: calcul » ajouté à l'étape 4 de l'exemple (w = N × 12,5 : 37,5 %, 37,5 %, 25 %, 0 %) ; exercice 1 b précisé (pas de fonction, critère de FP1) et unité ajoutée à D = 156 min.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les quatre blocs Python exécutés (6 et 78 comparaisons, 156 min ; S = 8, 11 et 20 ; poids 63,6/27,3/9,1/0 et 35/10/5/0/35/15 %, 85 % pour FP1, FC6, FC8), sorties alignées sur les conclusions (0 % au lieu de 0,0 %, 25 % au lieu de 25,0 %, somme des poids calculée sur les poids) ; les cinq dessins fs-* rendus et confrontés au texte : cases du tri croisé, totaux, hauteurs des barres et couleurs citées conformes.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : argument de l'égalité FP1-FC6 reformulé (il contredisait la note 0) ; « croît comme le carré de n » précisé en « à peu près comme n²/2 » ; liens ajoutés vers le premier cours du fil (moyen de vissage, évolution du carton) ; aucune notion hors programme BAC+1 repérée.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 1325 et NF EN 16271 en vigueur, citées en paraphrase seulement ; ligne identique aux cours 1 et 2 ; aucune correction.",
+        "fingerprint": "4a795636ace2",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, rapport humanizer.py à 0 remarque et aucun mot surveillé au-delà du seuil. Retirés : la métaphore « colonne vertébrale du futur cahier des charges » (remplacée par « le futur cahier des charges se construit à partir d'elles »), le passe-partout « Le code permet de citer » (devenu « sert à citer ») et l'antithèse « moins discutée, pas inutile » de l'exemple travaillé, réécrite en deux phrases alignées sur le piège n°2 (un poids nul veut dire que les autres fonctions passent avant elle).",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : deux phrases à trois propositions coupées (le tri croisé qui compare puis donne un poids ; l'arrondi des poids puis la vérification de la somme), voix passive de l'étape 7 de l'exercice pivot passée à l'actif (« la moitié des fonctions porte 85 % du poids »), « se détaille ainsi » remplacé par « Voici le calcul des quatre poids ». Aucun paragraphe au rythme plat signalé.",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : deux tournures alourdies corrigées (« on y lit », « situations de vie du cours précédent »). humanizer.py --compare entre la version d'origine et la version finale : invariants identiques (formules, nombres 13 fonctions, 6, 15 et 78 comparaisons, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, code, liens et titres inchangés).",
+        "fingerprint": "b1093bbde919",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french.py au profil standard à 0 remarque ; accords, tournures et registre vérifiés (« croît », « tomber juste », « l'emporter sur », « orange » invariable dans « Barres orange et brune »). Une correction : l'emploi critiqué de « dédiés » (au sens de « spécifiques ») dans la décision de l'exercice pivot devient « des essais de réception propres à chacune ».",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (Étape, Élément, Écrire), points de suspension (FC1…) et unités (2 h 36 min, 6 bar, 400 V) conformes ; sigles NF, EN, EUR, FP, FC, SAÉ et APTE développés à leur première apparition. BO et BUT restent dans la ligne Programme officiel imposée, et AFNOR dans le texte des liens, identique dans les cinq cours du fil. Aucune correction nécessaire.",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : solution 1 d précisée pour l'élève (« le sujet est écrit alors qu'il doit rester sous-entendu, et il nomme une solution, le robot »), en lien avec le contrôle de la règle 1. Les quatre blocs ::: facile ont été relus au profil accessible : 0 remarque. humanizer.py --compare entre la version d'avant les passes et la version finale : invariants identiques (13 fonctions, 6, 15 et 78 comparaisons, 156 min, poids 37,5/25/0 %, 63,6/27,3/9,1/0 %, 35/10/5/0/35/15 %, 85 %, code, liens et titres).",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 5 dessins fs-* rendue avec Playwright/Chromium et lue dessin par dessin. Pieuvre des 13 fonctions : FP1 à FP3 et FC1 à FC10 conformes au tableau, couleurs conformes aux puces « Sur le schéma ». Tris croisés : totaux recalculés à partir des cases (3/0/3/2, somme 8 ; 7/2/1/0/7/3, somme 20), conformes aux tableaux de comparaison et aux poids 37,5/37,5/25/0 % et 35/10/5/0/35/15 %. Histogrammes à l'échelle exacte (8 px pour 1 %), accolade verte des 85 % sur FP1, FC6 et FC8. Aucun débordement, aucun chevauchement, aucune coquille : rien à corriger.",
+        "fingerprint": "c1c53f8a414b",
+        "invariants": "098e0caa33e7",
+        "drawings": "9d4986a8b57f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python avec des fractions exactes (C = 6, 78 et 15 ; S = 8, 11 et 20 ; poids 37,5/37,5/25/0, 700/11 ≈ 63,6, 300/11 ≈ 27,3, 100/11 ≈ 9,1, 35/10/5/0/35/15 % ; 156 min = 2 h 36 min) : aucune erreur, les 4 blocs Python, les 4 dessins régénérés (c3.py) et les textes concordent. La formule littérale est désormais écrite avant l'application numérique : D = C × d (exercice 1), C = n(n − 1)/2 (exercices 2 et 3), S comme somme des N_i (exemple et exercices 2 et 3), somme des w_i et w_FP1 + w_FC6 + w_FC8 = 85 (pivot).",
+        "fingerprint": "5d171ba9d1f7",
+        "invariants": "7045ec8be82c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : démonstration directe nommée dans les trois exercices, conclusions qui répondent aux questions. J'ai ajouté l'hypothèse S > 0 de la formule du poids, la démonstration littérale de la somme des poids (somme des w_i = S/S × 100 = 100), le lien entre C et le coefficient binomial « 2 parmi n », la phrase qui conclut à la complétude de la liste dans les exercices 2 et 3, et une étape 7 du pivot remise en ordre (« donc… Or… donc »).",
+        "fingerprint": "5d171ba9d1f7",
+        "invariants": "7045ec8be82c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : S est recalculée par un autre chemin, la somme des notes de toutes les cases (2+0+1+2+2+1 = 8 ; 2+2+3+1+2+1 = 11 ; quinze notes = 20). J'ai ajouté la somme exacte de l'exercice 2 (1 100/11 = 100) et la conversion 156/60 = 2,6 h, soit 36 min. À la relecture, « cases grises » et « cases rouges » sont devenues « écrites en gris » et « écrites en rouge », car sur les dessins ce sont les textes qui sont colorés, pas les fonds.",
+        "fingerprint": "5d171ba9d1f7",
+        "invariants": "7045ec8be82c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (exemple travaillé, exercices 1, 2 et 3) extraits et passés à tools/check_python.py puis lancés deux fois en Python isolé : aucune erreur, aucun avertissement, sorties identiques d'une exécution à l'autre, bibliothèque standard seule (compatible Pyodide). Rien à corriger.",
+        "fingerprint": "dca10251d0c5",
+        "invariants": "3957fb91b7bf"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : chaque sortie comparée au texte et aux démonstrations : 6 comparaisons, poids 37,5/0/37,5/25 % (S = 8) ; 78 comparaisons, 156 min = 2 h 36 min ; 63,6/27,3/9,1/0 % (S = 11, somme arrondie 100,0 %) ; 15 comparaisons, 35/10/5/0/35/15 % (S = 20), FP1+FC6+FC8 = 85 %, ordre identique à l'histogramme. Tout concorde, arrondis et unités compris ; aucune valeur changée.",
+        "fingerprint": "dca10251d0c5",
+        "invariants": "3957fb91b7bf"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : 10 lignes de plus de 79 caractères (PEP 8) coupées ; nom n remplacé par function_count et expected ; constantes PERCENT, DECIMALS et MINUTES_PER_HOUR à la place de 100, 1 et 60 ; conversion en heures par divmod ; pluriel « point(s) » sorti de la f-string ; tri par sorted(key=weights.get, reverse=True) au lieu d'une clé négative ; commentaire sur le cas d'égalité (None). Sorties strictement identiques avant et après (diff vide) ; division par S sans risque ici car S > 0 dans les trois jeux de données.",
+        "fingerprint": "dca10251d0c5",
+        "invariants": "3957fb91b7bf"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Recontrôle après la réécriture des blocs Python : les 4 blocs exécutés isolés, sorties comparées aux calculs littéraux : 6 comparaisons, totaux 3/0/3/2, S = 8, poids 37,5/0/37,5/25 % ; 78 comparaisons, 156 min = 2 h 36 min ; totaux 7/3/1/0, S = 11, 700/11 ≈ 63,6, 300/11 ≈ 27,3, 100/11 ≈ 9,1, somme arrondie 100,0 ; 15 comparaisons (somme des 15 notes du tableau = 20, ordre du contre-calcul vérifié), poids 35/35/15/10/5/0 %, FP1 + FC6 + FC8 = 85 %, tri stable dans l'ordre de l'histogramme. Tout concorde ; aucune correction.",
+        "fingerprint": "dca10251d0c5",
+        "invariants": "3957fb91b7bf"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image après la reprise des légendes : les 5 dessins fs-* rendus et relus. Les nouvelles puces concordent avec les cases : « égal 0 » écrit en gris (FP1-FC6 dans l'exemple ; FP1-FC6 et FC1-FC8 dans le pivot), FC6 écrit en rouge avec 2, 2, 2 et 1 (N = 7), FP1 en bleu avec 2, 2, 2, 1 et une égalité (N = 7) ; totaux 3/0/3/2 (S = 8) et 7/2/1/0/7/3 (S = 20), histogrammes à l'échelle (37,5/37,5/25/0 % ; 35/35/15/10/5/0 %, accolade 85 %), pieuvre des 13 fonctions conforme au tableau. Rien à corriger.",
+        "fingerprint": "dca10251d0c5",
+        "invariants": "3957fb91b7bf",
+        "drawings": "eff85f00cd26"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction complète au modèle du cours 1 du fil : 3 sections de sens avec blocs faciles, 5 règles (situations de vie, EME sans solution, FP/FC, paires n(n-1)/2, exhaustivité et décompte, t_p = 3600/c_p), exemple maintenance (5 EME, 10 paires, 4 fonctions), 3 exercices dont pivot production normale (13 candidats, 11 gardés, 55 paires, 3 FP + 8 FC, contrôle 14 = 14). 5 SVG relus en PNG. Python vérifié : sorties égales aux conclusions. Sigles FP/FC/EUR développés.",
+        "fingerprint": "9be9f9613066",
+        "invariants": "7b83b52cc195"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : programme officiel (PPN BUT GMP 2021, compétence Spécifier niveau 1, R1.05) vérifié identique au modèle du fil ; ajout de trois blocs « :::: calcul » (dénombrement n(n − 1)/2 en règle 4, égalité somme des d_i = 2N_FP + N_FC en règle 5, palettes perdues 600/120 = 5 dans l'exercice 2), bloc calcul de l'exercice 1 réordonné pour que chaque niveau se lise seul ; précision de vocabulaire NF EN 16271 (FP et FC sont des fonctions de service, « contrainte » seul désigne une limite imposée au concepteur).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés (10 paires, 7 = 2 × 3 + 1 et 4 fonctions en maintenance ; 28, 36, +8 paires ; 5 paires en trop, 120 s, 5 palettes, 200 cartons, recoupés par 20 cartons/min × 10 min ; 11 sur 13, 55 au lieu de 78, 14 = 2 × 3 + 8, 11 fonctions, 210 fois par poste) concordent avec les conclusions ; les 5 dessins me-* rendus et relus, valeurs et couleurs conformes ; légende de me-cycle-de-vie corrigée (« situation grise du centre » devenu « après S3, S4 et S5 », S5 étant encadrée en bleu).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notation « 2 parmi n » lue et justifiée par comptage, sans formule factorielle hors niveau ; terme « consigner » défini dans l'exemple maintenance ; renvoi « le cours 4 » remplacé par un lien vers criteres-niveaux-flexibilite.md ; codes FP1-FP3 et FC1-FC10 vérifiés identiques à fonctions-de-service.md (FC2 maintenance et FC9 nettoyage hors production).",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. NF EN 16271, NF EN 1325 et NF EN 17952 (juin 2024) en vigueur, présentées comme référentiels du métier, sans citation mot pour mot ; ligne identique aux cours 1 et 3 ; aucune correction.",
+        "fingerprint": "a3a9363cb3d5",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, humanizer.py sans remarque ; « l'essentiel du temps » remplacé par « presque tout le temps », antithèse du piège classique (« morceaux de machine, pas des éléments de l'atelier ») réécrite en deux phrases, cliché « au cœur de la production » retiré, « aucun élément n'est vide » précisé en « sans fonction ».",
+        "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : liste symétrique de trois défauts de l'introduction cassée, cinq phrases longues coupées au connecteur (repérage M1 à M3, fonction contrainte M4, moyens de détection du piège classique et du piège n°2, conclusion de l'exercice 1), « sert de contrôle de calcul » remplacé par « contrôle le décompte ».",
+        "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : répétition « raison d'être du produit » retirée, « cette grille évite les oublis » dit à l'actif ; humanizer.py --compare contre la version initiale : invariants identiques (empreinte ed7d9c5497d6), check_format sans erreur hors [agents].",
+        "fingerprint": "a050f9ec4c44",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier, check_french.py au profil standard sans remarque. Sept corrections. « Chacun de ses morceaux » devient « Chacune de ses parties », et « morceaux de machine » devient « organes de machine » (registre). La phrase ambiguë « On ne voit plus que la consignation… » devient « Le dessin cache alors que… » (ne… que lu comme une restriction). L'article manquant est ajouté : « vaut la durée de l'arrêt ». « Avant et après le tri » devient « Avant le tri », car un seul calcul suit. La phrase « Deux codes manquent : FC2, pour la maintenance, et FC9 (…) » est rendue symétrique. L'accord de « calculée » est rattaché à « Cadence $c_p$ ».",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : relu les espaces avant « : ; ? », les guillemets « », les capitales accentuées (À, É), l'absence de « ... » et les sigles NF, EN, SAÉ, EME, APTE, FP, FC, EUR. Tous sont développés à leur première apparition. Seul AFNOR ne l'était pas : il est développé dans le lien de ressource NF EN 16271 (« Association française de normalisation (AFNOR) »). La ligne « Programme officiel » (BUT, BO) et les titres « Piège n°2 » et « Piège n°3 » sont imposés et communs au fil : ils restent inchangés.",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : les 3 blocs « ::: facile » sont contrôlés au profil accessible, sans remarque. Dans le 3e bloc, « des traits entre eux » était ambigu : il devient « entre la machine et son entourage », puis « Ces traits sont les fonctions ». À l'étape 1 de l'exercice 2, « Pour les deux listes » ne montrait qu'une liste : la phrase devient « On part de la liste de l'élève ». humanizer.py --compare contre la version d'avant les passes : invariants identiques. check_format sans erreur pour ce cours hors [agents], function_demonstrations sans remarque.",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 5 dessins me-* rendue en PNG (playwright) et lue dessin par dessin : valeurs du graphe des paires à l'échelle exacte (1 à 78, 55 en orange pour n = 11, 78 en gris pour n = 13), 11 éléments, 3 FP et 8 FC (FC1, FC3 à FC8, FC10) de la pieuvre de production conformes au tableau, M1 à M4 et d_i de la pieuvre maintenance conformes à l'exemple, couleurs citées dans « Sur le schéma » justes, aucune étiquette hors cadre ni chevauchement. Correction : légende « bleu : exemples du cours » de me-paires.svg remplacée par « bleu : autres valeurs de n » (les barres bleues ne sont pas toutes des exemples du cours), script /tmp/af/gen/c2.py modifié et dessin régénéré, les 4 autres inchangés.",
+        "fingerprint": "f4f2d78ec07b",
+        "invariants": "ed7d9c5497d6",
+        "drawings": "5e29ffa6eccb"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs ont été recalculées en calcul exact (paires 1 à 78 pour n = 2 à 13, 55, 78, 23, 10, 28, 36, 8, 15, 10, 5, t_p = 120 s, 5 palettes, 200 cartons, 210 palettes par poste, sommes des d_i 7 et 14). Les 4 blocs Python ont été exécutés et le graphe me-paires relu : tout concorde, aucune valeur n'est fausse. Corrections : chaque application numérique est maintenant précédée de sa formule en symboles (N_p = n(n − 1)/2 à l'étape 3 de l'exemple, t_p = 3 600/c_p dans les exercices 2 et 3, N_pal = Δt/t_p, N_cartons = 40 × N_pal, N_poste = T × c_p en règle 5 et à l'étape 5 de l'exercice 3). L'unité s est ajoutée au t_p = 120 de l'exercice 2, et une ligne N_poste est ajoutée au tableau des symboles.",
+        "fingerprint": "6d4e0261fe3b",
+        "invariants": "fc51af08cb65"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les 3 démonstrations directes ont été relues (type nommé, données, étapes justifiées par les règles 4 et 5, conclusions). L'exercice 1 démontre la différence pour n ≥ 1 au lieu de n ≥ 2, puisque la formule vaut déjà pour N_p(1) = 0. Dans l'exercice 2, la question 1 (fusion des deux formats, n = 5) n'apparaissait que dans la solution : elle est ajoutée au « On cherche » et à l'étape 1. Dans l'exercice 3, la conclusion ne répondait pas à la décision demandée : elle dit maintenant « prête pour le cours suivant », et le bloc Python l'affiche. Les deux formules N_p et Σd_i sont démontrées dans le cours (blocs calcul) : aucun lien externe n'est nécessaire.",
+        "fingerprint": "6d4e0261fe3b",
+        "invariants": "fc51af08cb65"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : 23 paires évitées retrouvées par la différence de l'exercice 1 (12 + 11) ; 5 paires en trop retrouvées par N_p(6) − N_p(5) = 5 ; 200 cartons retrouvés par 20 cartons/min × 10 min, et 30 palettes/h × 40 = 20 cartons/min. Autres chemins : 210 = 7 × 3 600/120 ; homogénéité de t_p (s), de N_pal (sans unité) et de N_poste (palettes) ; facteur « environ quatre » quand on double la liste (4,5 pour n = 5, 4,2 pour n = 11). Les codes FP1-FP3 et FC1-FC10 sont identiques à fonctions-de-service.md, et un paragraphe de 61 mots a été raccourci. check_format ne signale aucune erreur hors [agents], function_demonstrations aucune remarque.",
+        "fingerprint": "6d4e0261fe3b",
+        "invariants": "fc51af08cb65"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 4 blocs (pieuvre maintenance, exercices 1, 2 et 3) tournent isolés avec avertissements traités en erreurs et passent tools/check_python.py ; deux exécutions donnent la même sortie, modules itertools et math disponibles dans Pyodide, aucun appel interdit. Rien à corriger. Pas d'essai direct dans Pyodide sur le site (pas de navigateur disponible ici).",
+        "fingerprint": "03610bd8fa0a",
+        "invariants": "e1d772ec778c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : toutes les valeurs affichées correspondent au texte et aux démonstrations : 10 paires, somme 7 = 2×3+1, 4 fonctions (maintenance) ; 28, 36, +8 paires ; 5 paires en trop, 120 s, 5 palettes, 200 cartons ; 11 sur 13, 55 au lieu de 78 (23 évitées), 14 = 14, 3 FP + 8 FC = 11, 120 s et 210 palettes par poste. Entiers sans décimales parasites, unités présentes. Aucune valeur changée.",
+        "fingerprint": "03610bd8fa0a",
+        "invariants": "e1d772ec778c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : les 4 blocs réécrits avec les mêmes sorties : noms à une lettre (e, a, b, d) remplacés par element, first, second, count ; constante ELEMENTS=8 renommée ELEMENT_COUNT ; lignes de plus de 79 caractères coupées (PEP 8) ; une étape par ligne (degree_sum, expected_sum, lost_cartons, avoided_pairs...) ; exercice 2 : la cadence de 20 cartons/min, valeur magique, est désormais calculée (30 × 40 / 60) ; exercice 3 : constante CANDIDATES=13 redondante supprimée (13 = 11 gardés + 2 écartés) et paires calculées par comb() des deux côtés.",
+        "fingerprint": "03610bd8fa0a",
+        "invariants": "e1d772ec778c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Recontrôle après la réécriture des blocs Python : les 4 blocs exécutés isolés, sorties comparées au texte : 10 paires et Σd_i = 7 = 2×3 + 1, 4 fonctions ; 28, 36 et 8 paires ajoutées (= n, démonstration N_p(n+1) − N_p(n) = n relue) ; 15 − 10 = 5 paires en trop, 120 s, 5 palettes et 200 cartons, contrôle 30×40/60 = 20 cartons/min × 10 = 200 ; 11 éléments sur 13, 55 au lieu de 78 (23 évitées), Σd_i = 3 + 2 + 9 = 14 = 2×3 + 8, 11 fonctions, 120 s et 210 palettes par poste. Tout concorde ; aucune correction.",
+        "fingerprint": "03610bd8fa0a",
+        "invariants": "e1d772ec778c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : les 5 dessins me-* rendus et relus (paires 1 à 78, 55 en orange, 78 en gris ; 11 éléments, 3 FP et 8 FC ; M1 à M4 ; cycle S1 à S6 et cadres bleus conformes aux puces). Corrigé : le texte alternatif de me-pieuvre-production attribuait FC6 aux « personnes », alors que le dessin et le tableau du cours la relient aux exigences de sécurité des machines ; remplacé par « FC6 exigences de sécurité des machines » dans le cours et dans le SVG (script c2.py).",
+        "fingerprint": "9e3a0e242bba",
+        "invariants": "e1d772ec778c",
+        "drawings": "a3196a685275"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Recontrôle après la retouche de l'agent schémas : seul le texte alternatif de me-pieuvre-production.svg (l. 521) change, pour dire « FC6 exigences de sécurité des machines » ; c'est cohérent avec la grille (l. 87), le tableau des FC (l. 516) et le dictionnaire du bloc 4 (l. 584), et la liste compte toujours 8 FC (FC1, 3, 4, 5, 6, 7, 8, 10). Aucun calcul ni démonstration n'est touché. Les 4 blocs python run, ré-exécutés isolés (python3 -I), donnent toujours 10 paires et Σd_i = 7 ; 28, 36 et 8 paires ajoutées ; 5 paires en trop, 120 s, 5 palettes et 200 cartons (contrôle 200) ; 11 éléments sur 13, 55 paires au lieu de 78 (23 évitées), Σd_i = 14 = 2×3 + 8, 3 FP + 8 FC = 11, 120 s et 210 palettes par poste. Tout concorde avec le texte ; aucune correction.",
+        "fingerprint": "9e3a0e242bba",
+        "invariants": "e1d772ec778c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Recontrôle après changement des seuls textes alternatifs et légendes (aucun bloc Python modifié) : les 4 blocs python run ré-exécutés isolés (python3 -I -W error) deux fois, sorties identiques, tools/check_python.py sans constat. Sorties concordantes avec le texte et avec la légende du dessin me-paires.svg (28, 36, 55 et 78 paires) : 10 paires, somme 7 = 7, 4 fonctions ; 28, 36, +8 paires ; 5 paires en trop, 120 s, 5 palettes, 200 cartons (contrôle 20 cartons/min × 10 min) ; 11 sur 13, 55 au lieu de 78 (23 évitées), 14 = 14, 3 FP + 8 FC = 11, 120 s et 210 palettes par poste. Rien à corriger, aucun fichier modifié.",
+        "fingerprint": "9e3a0e242bba",
+        "invariants": "e1d772ec778c"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md": [
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Rédaction au modèle de besoin-bete-a-cornes.md : 5 règles (critère mesurable, niveau et limite, classes F0 à F3 avec tableau de caractérisation FP1 et FC1 à FC9 aligné sur fonctions-de-service.md, écart relatif e et part de tolérance r, notation 0 à 4 et note pondérée N, satisfaction S). Poids repris de l'exercice pivot du cours 3 (35, 35, 15, 10, 5 %). Exemple offre P : N = 2,80, S = 0,70. Exercices : tolérance (notes 3, 1, 1), hauteur avec intercalaires 1 156 mm hors F0, pivot A éliminée F0 (N 2,60) et B retenue (N 2,45, S 0,61 ; 2,65 après négociation). Quatre dessins cr- rendus en PNG et relus ; quatre blocs Python exécutés et conformes aux conclusions.",
+        "fingerprint": "a4cb0c37ee8b",
+        "invariants": "cd0ed55273a7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : ligne de programme corrigée (l'apprentissage critique « Traduire les besoins clients en exigences techniques », introuvable dans l'annexe 10 du BUT GMP, est remplacé par le libellé du niveau 2 de « Spécifier ») ; sigles NF, EN et EUR développés à leur première apparition ; quatre blocs « :::: calcul » ajoutés (simplification de r = e/e_L, N = 2,80 de l'offre P, H = 1 156 mm de l'exercice 2, N_B = 2,45 de l'exercice 3) ; blocs Python : grille de notation en constante NOTE_GRID, sorties à virgule décimale, « marge -12 mm » remplacé par « dépassement 12 mm ».",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : tous les calculs refaits et les quatre blocs Python exécutés (offre P : notes 4, 2, 2, 2, 4, N = 2,80, S = 0,70 ; exercice 1 : r = 0,2, 0,75 et 1, notes 3, 1, 1 ; exercice 2 : 1 156 et 1 119 mm ; exercice 3 : N_A = 2,60 éliminée, N_B = 2,45, S_B ≈ 0,61, puis 2,65 et 0,66), tous conformes ; dessins rendus et relus : cr-caracterisation montrait une fonction abrégée alors que le texte la dit « reprise telle quelle », remplacée par le libellé exact de FP1 (cadre élargi, texte alternatif mis à jour) ; cr-pivot-offres : l'étiquette « 2 » de l'offre A en C4 chevauchait le trait du niveau, décalée.",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : notions utilisées sans définition ajoutées (tolérance, disponibilité, décibel pondéré A, dB(A)) ; tournures ambiguës corrigées (« proposer moins que le niveau » devient « moins bien que le niveau » pour couvrir les critères maximum, « dépasse le niveau » des points bleus devient « fait mieux », « marche » devient « convient ») ; liens vers le cycle en V, les contrats et achats et les risques vérifiés ; aucune notion hors du niveau BAC+2.",
+        "fingerprint": "6d218bdc7622",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre et aux annexes 10 des BO spéciaux n° 4 du 17 juin 2021 et du 26 mai 2022 : niveau 2 de « Spécifier » exact ; la parenthèse « (caractérisation des exigences techniques du besoin) », absente du programme, remplacée par la composante essentielle officielle « En déterminant les paramètres caractéristiques correspondant au besoin ». NF EN 16271 et NF EN 1325 en vigueur, citées en paraphrase.",
+        "fingerprint": "f47009098f3b",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Relecture de la ligne de programme corrigée par l'agent des sources : composante essentielle officielle « En déterminant les paramètres caractéristiques correspondant au besoin », même forme que le cours 5 ; reste du cours inchangé.",
+        "fingerprint": "f47009098f3b",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, rapport humanizer.py à 0 remarque. Retirés : la chute récapitulative « Ce sont deux questions différentes » (règle 3, poids et flexibilité fusionnés en une phrase), l'antithèse de l'interprétation du graphe des notes (remplacée par « Un critère F0 manqué élimine l'offre, quelle que soit sa note globale »), et la formule creuse « Le calcul se vérifie en quelques lignes ».",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : la phrase de 26 mots sur la mesure à la réception est coupée en deux, et l'énumération en trois « ni » du problème est réduite à deux. Exemples concrets ajoutés sans nouveau chiffre : changement de format (maximum) et disponibilité (minimum) pour la limite d'acceptation, disponibilité pour le signe du dénominateur de r. La répétition « en bureau d'études » est retirée de la règle 3.",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : « en deçà » devient « en dessous », l'anglicisme « plus est mieux / moins est mieux » est réécrit (piège n°3), et l'introduction de la caractérisation passe au vouvoiement en trois phrases courtes. humanizer.py --compare : invariants identiques passe par passe et depuis la version d'origine (empreinte 2b63c693a61d). check_format : 0 erreur hors [agents].",
+        "fingerprint": "eb6e0bf3df69",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : tout le cours relu, et les mots douteux vérifiés (en lice, au-dessous/au-dessus, en dessous, vert pâle invariable, quelles que soient). Aucune faute d'usage, aucun anglicisme ni mot familier (check_french : 0 remarque). Règle 3 : « sa température de fonctionnement est F0 » devient « son critère de température de fonctionnement est classé F0 », car c'est le critère qui reçoit la classe.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : relu les espaces avant « : ; ! ? », les guillemets « », les capitales accentuées (Étape, État), la ligature de cœur, les points-virgules dans les listes de valeurs et l'espace entre nombre et unité. Une juxtaposition par virgule (« Le poids dit… ; la flexibilité dit… ») est remplacée par un point-virgule. Sigles développés à leur première apparition : NF, EN, FP1, EUR, FC, APTE ; dB(A) est expliqué après le tableau. BO, BUT et AFNOR restent tels que dans le cours modèle, car la ligne du programme et le titre du lien sont repris à l'identique.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un lecteur de BAC+2 (vouvoiement, une idée par phrase) et 3 blocs facile contrôlés au profil accessible. « Il lui manque combien… » devient « Il lui manque 2 réponses : combien et à quelle vitesse » (nombre écrit en chiffres). La négation « Un mot comme fiable ne se mesure pas » devient « Le mot fiable reste trop vague pour une mesure » (forme affirmative, mot clé en gras). Profil accessible : 0 remarque. humanizer --compare : invariants identiques.",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins cr-* rendue en PNG (playwright) et lue dessin par dessin ; échelles vérifiées au pixel (fenêtre F2 : 50 px/min, bornes 16,7 et 18,3 min, offre P à 17 min en note 2 car r = 0,4 ; offres A et B à leur abscisse exacte sur les cinq axes ; barres empilées 1,40 + 0,70 + 0,15 + 0,20 = 2,45 et 1,40 + 0,60 + 0,40 + 0,20 = 2,60 à 170 px par point), couleurs des puces « Sur le schéma/graphe » et textes alternatifs conformes. Corrigé cr-pivot-notes.svg : les lignes de grille se voyaient à travers les barres pâles de l'offre A (fond blanc opaque ajouté sous chaque segment, script /tmp/af/gen/c4.py).",
+        "fingerprint": "aab40dfbdace",
+        "invariants": "2b63c693a61d",
+        "drawings": "eebc2dbfc69f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : recalcul exact (fractions) de toutes les valeurs : H = 1 144 et H' = 1 104 mm ; e = 2/15 ≈ 0,133 et r = 0,4 ; bornes 16,7 et 18,3 min ; offre P N = 14/5 = 2,80 et S = 0,70 ; exercice 1 r = 0,2, 0,75 et 1 ; exercice 2 1 156 et 1 119 mm ; exercice 3 N_A = 2,60, N_B = 2,45 (S ≈ 0,61) puis 2,65 (S ≈ 0,66). Tout est juste et identique aux 4 blocs Python, au script c4.py et aux 4 dessins ; poids 35/35/15/10/5 % conformes à fonctions-de-service.md. J'ai écrit la formule littérale avant l'application numérique : r_i dans l'étape 2 de l'exemple, r dans l'étape 1 de l'exercice 1, S = N/4 pour S_B dans l'exercice 3.",
+        "fingerprint": "7c36a64314bb",
+        "invariants": "2ad544db5ffc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : type de raisonnement nommé dans chaque démonstration (directe pour les exercices 1 et 2, disjonction de cas pour le pivot), hypothèse x_L ≠ x_N posée pour r (les critères F0 sont traités à part), simplification de r justifiée pas à pas, conclusions qui répondent aux questions. J'ai justifié l'étape 6 du pivot par la linéarité de N : seule n_4 change, donc N_B augmente de w_4 × (2 − 0) = 0,20.",
+        "fingerprint": "7c36a64314bb",
+        "invariants": "2ad544db5ffc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : N refait par le déficit, N = 4 − Σ w_i (4 − n_i), ce qui donne 2,80 pour P et 2,45 pour B. J'ai aussi vérifié H − H' = 40 mm et 1 156 − 1 119 = 37 mm, le signe de r pour un critère minimum (piège n°3 : 94 % donne r = 0,5) et que e et r sont sans dimension. Ajout dans l'étape 5 du pivot d'une vérification par un autre chemin, N_A = 4 × (1 − 0,35) = 2,60. Aucune erreur trouvée dans les valeurs.",
+        "fingerprint": "7c36a64314bb",
+        "invariants": "2ad544db5ffc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs Python (offre P, exercices 1, 2 et 3) exécutés isolés (python -I, avertissements = erreurs) deux fois, sorties identiques, aucun import (compatible Pyodide), check_python sans constat ; rien à corriger.",
+        "fingerprint": "8fd6ad0c9b49",
+        "invariants": "93a05e35b7b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et aux démonstrations, toutes justes et arrondies comme le texte : offre P notes 4-2-2-2-4, N = 2,80, S = 0,70 ; ex. 1 e = 6,7 % / -1,6 % / 20,0 %, r = 0,20 / 0,75 / 1,00, notes 3-1-1 ; ex. 2 H = 1156 mm (dépassement 12 mm) et 1119 mm (marge 25 mm) ; ex. 3 N_A = 2,60 éliminée, N_B = 2,45 et S = 0,61, puis 2,65 et 0,66 à 3 jours de formation.",
+        "fingerprint": "8fd6ad0c9b49",
+        "invariants": "93a05e35b7b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : bloc de l'offre P corrigé (grade renvoie None pour un F0 manqué et sum aurait planté) : contrôle F0 avant le calcul de N, comme le demande le piège n°2 ; zip(*args) et w, n remplacés par des noms explicites (value, level, limit, weight, note) ; SHEET_MM renommé SHEET_THICKNESS_MM ; note et satisfaction calculées sur leur propre ligne avant l'affichage ; sorties inchangées.",
+        "fingerprint": "8fd6ad0c9b49",
+        "invariants": "93a05e35b7b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Recontrôle après la réécriture des blocs Python (contrôle F0 avant le calcul de N dans le bloc de l'offre P) : le nouveau bloc donne notes 4-2-2-2-4, N = 2,80, S = 0,70, comme l'exemple (r2 = 0,5, r3 = 0,4, r4 = 0,5, r5 = −0,5) et le piège n°2 ; exercice 1 : e = 6,7 / −1,6 / 20,0 %, r = 0,20 / 0,75 / 1,00, notes 3-1-1 ; exercice 2 : H = 1 156 mm (12 mm de trop, F0) et H' = 1 119 mm (25 mm de marge) ; exercice 3 : N_A = 4 × 0,65 = 2,60 (r ≈ −0,67, −0,6, 0, −1) mais éliminée, N_B = 2,45, S ≈ 0,61, puis 2,65 et 0,66 à 3 jours. Tout concorde ; aucune correction.",
+        "fingerprint": "8fd6ad0c9b49",
+        "invariants": "93a05e35b7b4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : les 4 dessins cr-* rendus et relus ; fenêtre F2 (niveau 15, limite 20, bornes 16,7 et 18,3 min, offre P à 17 min en note 2, 16 min en note 3), offres A et B à leur abscisse sur les cinq axes, barres à 170 px par point (A : 1,40 C2 + 0,60 + 0,40 + 0,20 = 2,60, aucune part de C1 ; B : 1,40 + 0,70 + 0,15 + 0,20 = 2,45, S ≈ 0,61) conformes au texte et aux formules ajoutées. Rien à corriger.",
+        "fingerprint": "8fd6ad0c9b49",
+        "invariants": "93a05e35b7b4",
+        "drawings": "ba5cfa59e53d"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : cours relu en entier face au programme du BUT GMP (Spécifier niveau 1, R1.05) ; ajout de l'attendu officiel « formuler l'ensemble des attentes du client », sigles NF et EN développés dans la ligne du fil, étape 3 de l'exercice 1 écrite avec les symboles (N_min = N/60 = 6), calcul de l'exercice 2 refait sans arrondi intermédiaire (p ≤ 1 − 0,60^(1/6) ≈ 0,082), bloc « :::: calcul » ajouté à l'exercice 3 pour P7 = 0,96^7 ≈ 0,751 (étapes [2] à [4]), énoncé de l'exercice 2 au rythme varié.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés (30 palettes/h, 14 400 et 100 800 kg ; 360 et 6 vissages ; P6 = 0,531 et p max 8,2 % ; 24 palettes/h, 11 520 et 5 760 kg/h, P7 = 0,751) concordent avec les conclusions ; les 4 dessins af-* rendus et confrontés au texte (couleurs, valeurs, courbes à l'échelle) ; corrigé le passage sous le seuil de la courbe orange (« vers 2,2 ans » au lieu de « avant 3 ans »), ajouté la droite violette d'amortissement dans « Sur le graphe », Résultat de l'exemple écrit P7 ≈ 0,75 > 0,70.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : durée d'amortissement définie avant d'être utilisée (règle 4), racine sixième 0,60^(1/6) expliquée et sa saisie à la calculatrice donnée (exercice 2), aucune notion hors programme BAC+1 restante ; liens ajoutés vers Risques (disparition du besoin) et Parties prenantes (utilisateur et acheteur), tous les liens relatifs vérifiés.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée au registre (but-gmp-2021, en vigueur, vérifié le 2026-12-06) et à l'annexe 10 du BO spécial n° 4 du 17 juin 2021 : compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » exact ; titre de R1.05 « Ingénierie de construction mécanique », contenu « relation besoin-fonctions-solutions » et SAÉ « Analyse de produit grand public » du semestre 1 conformes au programme national. Normes NF EN 1325 (avril 2014), NF EN 16271 (février 2013) et NF EN 12973 (janvier 2020) présentées comme référentiels du métier, en vigueur sur boutique.afnor.org ; définitions paraphrasées, aucune citation longue ; aucune correction.",
+        "fingerprint": "b26d186806e2",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : humanizer.py ne signalait aucun tic (0 remarque, indice 81). J'ai retiré l'adverbe d'emphase « vraiment » (ce qui compte pour l'atelier), et j'ai remplacé deux antithèses : « Un besoin énoncé n'est pas encore un besoin validé » (règle 4) et « ne remettent pas le besoin en cause : elles ajoutent… » (interprétation du schéma de validation), sans ajouter de formule creuse.",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : 5 phrases à deux propositions coupées au connecteur. Il s'agit de la valeur qui grandit et baisse, du produit qui satisfait le besoin par ses fonctions, du palettiseur à couches où le double « alors » devient « pourtant », et du paragraphe « Le lien dans le fil rouge ». J'ai aussi cassé la liste symétrique à trois termes de l'étape 4 de l'exemple travaillé (cause, but, évolution).",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : relu en entier. Le fragment « Soit environ 101 t par poste… » de l'étape 3 devient une phrase complète, et l'annonce du bloc Python est rendue concrète. humanizer.py --compare entre la version d'avant et celle d'après donne des invariants identiques (empreinte acadb15df917 inchangée) ; check_format : 0 erreur hors [agents].",
+        "fingerprint": "eb876612f062",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : tout le cours relu (check_french.py profil standard : 0 remarque). 10 tournures corrigées. « remplir le même but » devient « atteindre le même but ». « retrancher 1 aux deux membres » devient « retrancher 1 des deux membres ». « en utilisant que » devient « en utilisant le fait que ». « se plaignent du poignet » devient « se plaignent de douleurs au poignet ». « on estime sa probabilité » (ambigu) devient « la probabilité de cette disparition ». « avant d'être payée » devient « avant d'être amortie ». Registre relevé : « pour moins cher » devient « pour un coût moindre », « vivra avec la machine » devient « travaillera avec », « Cela fait » devient « Cela représente », « on le tape » devient « on le saisit […] sur la calculatrice ».",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées (À, É), ligature œ (matière d'œuvre) et points de suspension contrôlés, sans faute trouvée. Sigles développés à leur première apparition : NF, EN, SAÉ, APTE. Sigles laissés tels quels : BUT, BO et R1.05, dans la ligne imposée du programme, et AFNOR, dans le texte des liens. Titres imposés des pièges (« Piège n°2 ») non modifiés.",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : texte relu pour un élève de BAC+1 (niveau B2). Les 3 blocs ::: facile ont été contrôlés au profil accessible (check_french.py --profil accessible : 0 remarque, phrases de 15 mots au plus, aucun sigle, forme affirmative). Invariants identiques à l'état d'avant les passes (humanizer.py --compare : sens gardé). Les données du fil n'ont pas changé : 30 et 24 palettes/h, 14 400 et 11 520 kg/h, P7 ≈ 0,75, seuil 0,70, P6 ≈ 0,53, p ≤ 8,2 %. check_format.py ne signale rien pour ce cours hors [agents].",
+        "fingerprint": "56c45064d816",
+        "invariants": "acadb15df917"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins rendue en PNG (playwright) et lue dessin par dessin ; valeurs du graphe de stabilité justes (0,96^7 ≈ 0,75, 0,85^7 ≈ 0,32, croisements du seuil 0,70 à 8,7 et 2,2 ans, horizon 7 ans) et couleurs conformes au texte. Corrigé : cornes bleue et orange qui entraient dans l'ellipse du produit (af-bete-a-cornes, af-bete-palettisation) arrêtées à son bord ; traits pointillés de af-validation qui traversaient l'ellipse « Besoin » repartis depuis son bord ; case « Dans quel but ? » alignée sur la bête à cornes (« constituer des palettes stables, prêtes à expédier, sans port de charge ») ; textes alternatifs et titres de af-bete-palettisation et af-validation remis d'accord avec les dessins (20 cartons par minute, prêtes à expédier, 14,4 t soulevées par heure, carton de 8 kg).",
+        "fingerprint": "891093c27dc8",
+        "invariants": "c1a2f82d839e",
+        "drawings": "059ef2dc2883"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs refaites en Python (30 palettes/h, 14 400 kg/h, 100 800 kg par poste, 0,96^7 = 0,7514, 0,85^7 = 0,3206, seuil franchi à 8,74 et 2,19 ans, 0,9^6 = 0,531, 1 − 0,60^(1/6) = 0,0816, 24 palettes/h, 11 520 et 5 760 kg/h), justes et identiques entre texte, démonstrations, blocs Python et graphe de stabilité. Formule en symboles placée avant l'application numérique là où elle manquait : m_poste = m_h × t_poste (exemple, étape 3, avec 50 400 kg par opérateur = m_poste/2), P_7 = (1 − p)^7 (étape 4), c_p = c_c × 60 / n_c, m_h = c_c × 60 × m_c et m_op = m_h / 2 (exercice 3, étapes 2 et 3), 60 / c_p = 2 min et m_h / 2 = 7 200 kg/h (règle 3).",
+        "fingerprint": "dbff63b47f94",
+        "invariants": "f69627846ea5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les trois démonstrations sont des démonstrations directes avec données, hypothèses et conclusion ; règle 5 justifiée par la propriété de l'intersection d'événements indépendants (produit des probabilités), avec un lien vers le mémento des probabilités de bibmath.net ; étape 4 de l'exercice 3 justifiée par le rapport 5 760 / 7 200 = 0,80 et connecteurs « Or … donc » ; conclusion de l'exercice 3 complétée pour répondre aux trois questions (le besoin ne disparaît pas, P_7 ≈ 0,75 ≥ 0,70).",
+        "fingerprint": "dbff63b47f94",
+        "invariants": "f69627846ea5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : chaque résultat refait par un autre chemin (2 min par palette donc 30/h, 30 × 40 × 12 = 14 400 kg/h, exp(7 ln 0,96) = 0,7514 et minorant de Bernoulli 1 − 7p = 0,72, 0,81^3 = 0,531, 0,9184^6 = 0,600, 192/240 = 0,80, 1,5 carter/min × 4 = 6), unités homogènes (cartons/min × min/h ÷ cartons/palette = palettes/h) ; « plus de deux chances sur trois » vérifié (0,68 > 0,667). Relecture de correcteur : constante MINUTES_PER_HOUR nommée dans les trois blocs Python qui utilisaient 60 ; aucune valeur changée, rien à signaler pour les autres cours du fil.",
+        "fingerprint": "dbff63b47f94",
+        "invariants": "f69627846ea5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run lancés isolés avec tools/check_python.py et python -I -W error, avant et après correction. Aucune erreur, aucun avertissement, aucun import (bibliothèque standard seulement, rien qui pose problème dans Pyodide), sortie identique d'une exécution à l'autre.",
+        "fingerprint": "da4d1df3c3b2",
+        "invariants": "ad9fe13d6009"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et aux démonstrations (30 palettes/h, 14 400 et 100 800 kg, P7 ≈ 0,75 ; 360 et 6 vissages ; P6 ≈ 0,531, p max 8,2 % ; 24 palettes/h, 11 520 et 5 760 kg/h, P7 ≈ 0,751), toutes justes. Ajout des valeurs de la démonstration qui manquaient : 50 400 kg par opérateur et par poste (exemple travaillé) et le rapport 0,80 à la charge actuelle (exercice 3).",
+        "fingerprint": "da4d1df3c3b2",
+        "invariants": "ad9fe13d6009"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : calculs sortis des print (masse par poste, vissages par minute, masse par opérateur, décision), une étape par ligne dans l'ordre de la démonstration (cartons par palette, cartons par heure, cadence, masse). Constantes nommées à la place de 5 * 8 et 6 * 10 (LAYERS_PER_PALLET, CARTONS_PER_LAYER) et CURRENT_LOAD_PER_OPERATOR_KG_H = 7200 ajouté. PEP 8 respecté, pas de numpy. Aucun cas limite : tous les diviseurs sont des constantes non nulles et aucune boucle.",
+        "fingerprint": "da4d1df3c3b2",
+        "invariants": "ad9fe13d6009"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Recontrôle après la réécriture des blocs Python : les 4 blocs exécutés isolés (python -I), sorties confrontées aux calculs littéraux et aux démonstrations : 30 palettes/h, 14 400 et 100 800 kg, 50 400 kg par opérateur, P7 = 0,96^7 ≈ 0,7514 ; 360 et 6 vissages ; P6 = 0,9^6 ≈ 0,531, p ≤ 1 − 0,6^(1/6) ≈ 0,0816 ; 24 palettes/h, 11 520 et 5 760 kg/h, rapport 0,80 à 7 200 kg/h, P7 ≈ 0,751. Tout concorde, y compris le piège n°3 (0,85^7 ≈ 0,32) ; aucune correction.",
+        "fingerprint": "da4d1df3c3b2",
+        "invariants": "ad9fe13d6009"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image après les ajouts du vérificateur : les 4 dessins af-* rendus en PNG et relus (0,96^7 ≈ 0,75 et 0,85^7 ≈ 0,32 à n = 7, seuil 0,70 franchi vers 8,7 et 2,2 ans, 14,4 t = 20 × 12 kg × 60, couleurs des puces justes). Corrigé : la case « Dans quel but ? » de af-validation disait « palettes stables » alors que la puce affirme que c'est le même but que la bête à cornes (« palettes de 40 cartons prêtes à expédier, sans port de charge ») ; case, texte alternatif (script c1.py) et puce alignés sur la bête à cornes.",
+        "fingerprint": "f84c2d20fd70",
+        "invariants": "e7f15650c1d0",
+        "drawings": "fa55408ef92d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Recontrôle après la retouche de l'agent schémas : seuls le texte alternatif de af-validation.svg (l. 145) et la puce « But, en vert » (l. 150) changent, pour dire « palettes de 40 cartons prêtes à expédier, sans port de charge » ; c'est mot pour mot le but de la bête à cornes (l. 99, 105, 211), sans toucher aucun calcul ni démonstration. Les 4 blocs python run, ré-exécutés isolés (python3 -I), donnent toujours 30 palettes/h, 14 400 et 100 800 kg, 50 400 kg par opérateur, P7 = 0,96^7 ≈ 0,75 ; 360 et 6 vissages ; P6 ≈ 0,531, p max ≈ 8,2 % ; 24 palettes/h, 11 520 et 5 760 kg/h, rapport 0,80, P7 ≈ 0,751. Tout concorde avec le texte ; aucune correction.",
+        "fingerprint": "f84c2d20fd70",
+        "invariants": "e7f15650c1d0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Recontrôle après changement des seuls textes alternatifs et légendes (aucun bloc Python modifié) : les 4 blocs python run ré-exécutés isolés (python3 -I -W error) deux fois, sorties identiques, tools/check_python.py sans constat. Sorties concordantes avec le texte : 30 palettes/h, 14 400 et 100 800 kg, 50 400 kg par opérateur et par poste, P7 = 0,75 ; 360 et 6 vissages ; P6 = 0,531 (texte 0,53), p max 8,2 % ; 24 palettes/h, 11 520 et 5 760 kg/h, rapport 0,80 (baisse de 20 %), P7 = 0,751. Rien à corriger, aucun fichier modifié.",
+        "fingerprint": "f84c2d20fd70",
+        "invariants": "e7f15650c1d0"
+      }
+    ],
+    "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : ligne Programme officiel corrigée (l'apprentissage critique « Structurer un cahier des charges contractuel… » est introuvable dans l'annexe 10 du BO spécial n° 4 du 26 mai 2022 ; remplacé par la composante essentielle de Spécifier « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques ») ; exemple travaillé : cadence réécrite avec c_c, n_c, indices définis et bloc « :::: calcul » (30 et 24 palettes/h), blocs « :::: calcul » ajoutés à l'étape 4 de l'exercice 1 (τ = 1, 5 + 5 essais) et à l'étape 4 de l'exercice 2 (C_Y* = S_Y / V_X = 0,200 M€).",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : les 4 blocs Python exécutés et chaque valeur refaite (505 kg, 1 144 et 1 104 mm, τ = 0,70 puis 1, V_X = 4,00, V_Y ≈ 3,33, N_A = 3,60, N_B = 3,45, V_A ≈ 2,51, V_B ≈ 2,68, C_A* = 0,336 M€, offre C S = 0,65 et V ≈ 6,37) ; corrigé une contradiction : l'exemple retenait un seul niveau de 30 palettes/h alors que le tableau du cours 4 fixe deux niveaux F0 (30 au format actuel, 24 au nouveau), ligne « cadence au format actuel » ajoutée au tableau de la règle 2 et Python adapté ; masse de palette passée de « au plus 505 kg » à « au moins 505 kg acceptés » ; les 4 dessins cdcf-* rendus et relus, conformes au texte, sans retouche.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : symbole m_c défini, indices 1 et 2 des formats expliqués, piège n°3 précisé (offre C notée 0 sur la cadence au lieu d'être éliminée) ; notions relues au niveau BAC+2 (FAT et SAT développés, droites d'iso-valeur définies, contenu contractuel ingénieur bien rangé en Approfondissement) ; lien ajouté vers Risques dans le piège classique, liens Contrats et achats, Cycle en V et Parties prenantes vérifiés.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne « Programme officiel » confrontée aux annexes 10 des BO spéciaux n° 4 de 2021 et 2022 : niveaux 2 et 3 de « Spécifier » et composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » exacts. Bloc BC01 du diplôme d'ingénieur du Cnam, spécialité mécanique, vérifié mot pour mot sur la fiche RNCP 42534 (active, France compétences) ; NF EN 16271 (remplace NF X50-151, annulée), NF EN 12973 et NF EN 1325 en vigueur ; aucune correction.",
+        "fingerprint": "228e6418e6dd",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : cours relu en entier, humanizer.py ne signale aucun tic. Quatre tournures creuses ou dramatiques retirées : « l'aboutissement des quatre cours » (devient « rassemble le travail »), « Le cœur de la partie 2 », l'antithèse « ne sert pas qu'à choisir : il dit aussi », et « Le nombre seul ne dit rien » (devient « ne dit pas si l'offre est bonne »).",
+        "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : la phrase abstraite « La différence change la répartition des responsabilités » devient « Cette différence décide qui doit corriger une machine trop lente ». La suite « Les satisfactions valent… Les coûts globaux valent… Les valeurs valent » des exercices 2 et 3 est variée en « On en tire ». La phrase du piège n°2 est coupée en deux, et la phrase finale de la règle 5 est reformulée (« Le lieu d'essai… se fixe dès la rédaction »).",
+        "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : appel à variantes (« découvre parfois une réponse ») et exercice 2 (« L'acheteur peut en faire un objectif de négociation ») relus et ajustés. humanizer.py --compare entre la version de départ et la version finale : invariants identiques (formules, nombres, code, liens et titres inchangés). check_format : 0 erreur hors [agents].",
+        "fingerprint": "8a345d5aeabb",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : cours relu en entier (check_french.py profil standard : 0 remarque, aucun anglicisme ni mot familier) ; corrigé « achetée et installée C_a = 260 k€, exploitée C_e = 14 k€ » en « achetée et installée pour … exploitée pour … », « C'est plus du double des autres offres » en « plus du double de la valeur des autres offres » (piège n°3), et le « Il » ambigu de la règle 2 en « Ce tableau reprend celui du cours précédent ».",
+        "fingerprint": "27a35ebca6cf",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant : ; ! ?, guillemets « », capitales accentuées (À, É), absence de guillemets droits et de « ... » contrôlés sans faute ; sigles CdCF, NF EN, EUR, FP/FC, M€, FAT, SAT déjà développés, Cnam développé à sa première apparition (Conservatoire national des arts et métiers) ; « iso-valeur » gardé avec trait d'union pour rester identique au dessin cdcf-valeur.svg.",
+        "fingerprint": "27a35ebca6cf",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : les 4 blocs ::: facile relus au profil accessible (0 remarque) ; « dit le but à tenir … Il tient les nombres du but » réécrit en « dit le **but** à atteindre … Il s'engage à atteindre les nombres du but » ; humanizer.py --compare avant/après : invariants identiques (formules, nombres, code, liens, titres) ; check_format.py : aucune erreur sur ce cours hors [agents].",
+        "fingerprint": "27a35ebca6cf",
+        "invariants": "d277c6625d8c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 4 dessins cdcf-* rendue en PNG et lue dessin par dessin ; notes de la grille (A 4, 4, 2, 4, 2 ; B 4, 3, 4, 2, 4), N, S, C, V et coordonnées des points A (0,358 ; 0,90), B (0,322 ; 0,86), C (0,102 ; 0,65) conformes au texte et aux calculs, droites d'iso-valeur à l'échelle. Corrigé : la ligne de rappel de l'étiquette A croisait la droite V = 2 près de son étiquette (étiquette déplacée à droite du point, dans le vide) ; la puce des flèches de cdcf-structure disait que les fournisseurs répondent par la flèche brune, qui va en fait du document vers eux (texte réécrit).",
+        "fingerprint": "2a48dfb38fdd",
+        "invariants": "d277c6625d8c",
+        "drawings": "ce6ca1608092"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-06",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs ont été recalculées en Python, en fractions exactes (30 et 24 palettes/h, 505 kg, 1 144 et 1 104 mm, tau 70 % puis 100 %, V_X = 4,00, V_Y ≈ 3,33, C_Y* = 0,200 M€, N_A = 18/5, N_B = 69/20, V_A ≈ 2,51, V_B ≈ 2,68, C_A* = 42/125 = 0,336 M€, offre C 6,37). Elles concordent avec la démonstration, les 4 blocs Python et les dessins cdcf-grille et cdcf-valeur. Corrections : formule littérale c_{p,2} ajoutée dans le calcul de l'étape 2. À l'étape 3, la formule de hauteur écrite en mots devient h = n_k × h_c + h_0, et la masse s'écrit avec m_0 (unités précisées). Dans l'exercice 3, x, x_N et x_L sont définis avant la formule de r.",
+        "fingerprint": "c611c235aa4d",
+        "invariants": "b7cfdbe9c4c2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-06",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Passe 2, démonstrations : les trois démonstrations directes ont leurs données, l'objet cherché, des étapes justifiées et une conclusion qui répond à la question. Ajouts : à la règle 4, la justification de 0 ≤ N ≤ 4 et 0 ≤ S ≤ 1 (propriété de la moyenne pondérée à poids positifs de somme 1). Dans l'exercice 3, chaque note est justifiée par le seuil de la grille de la règle 5 du cours précédent. Au calcul du coût d'égalité, l'hypothèse S_B ≠ 0 est posée avant la division.",
+        "fingerprint": "c611c235aa4d",
+        "invariants": "b7cfdbe9c4c2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-06",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : les comparaisons ont été refaites sans arrondi, par produit en croix sur des coûts positifs. Pour l'exercice 2, S_X × C_Y = 0,1728 > S_Y × C_X = 0,144 ; pour l'exercice 3, S_B × C_A = 0,308775 > S_A × C_B = 0,2898. Chaque coût d'égalité a été vérifié à rebours (0,80 / 0,200 = 4,00 ; 0,90 / 0,336 ≈ 2,68), et ces contrôles ont été ajoutés au texte. Homogénéité des unités (k€ et M€, palettes/h, kg, mm), cohérence avec le cours 4 (poids, niveaux, limites, grille) et rapport C/B ≈ 2,38 (« plus du double ») confirmés. Aucune valeur fausse n'a été trouvée.",
+        "fingerprint": "c611c235aa4d",
+        "invariants": "b7cfdbe9c4c2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (niveaux des deux formats, taux de couverture, exercice 2, exercice 3) exécutés isolés avec python -I -W error et par check_python.py (via check_format) : aucune erreur ni avertissement, sortie stable, modules de la bibliothèque standard seulement (compatibles Pyodide), aucun appel interdit.",
+        "fingerprint": "6e1d2c588b8f",
+        "invariants": "d4999f4bd665"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : chaque sortie comparée au texte et aux démonstrations : 30 et 24 palettes/h, 505 kg, 1 144 mm ; 7 sur 10, 70 % puis 100 %, 5 essais en usine et 5 sur site ; S = 0,72 et 0,80, C = 0,180 et 0,240 M€, V = 4,00 et 3,33, 0,200 M€ et 40 k€ ; notes 4,4,2,4,2 et 4,3,4,2,4, N = 3,60 et 3,45, S = 0,90 et 0,8625, C = 0,358 et 0,322 M€, V = 2,51 et 2,68, C éliminée (6,37 sans le F0), 0,336 M€ et 22 k€ : tout concorde avec les unités, aucune valeur changée.",
+        "fingerprint": "6e1d2c588b8f",
+        "invariants": "d4999f4bd665"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms à une lettre remplacés (f, r, k, note globale nommée global_note), constantes nommées ajoutées (MINUTES_PER_HOUR, PERCENT, NOTE_BOUNDS), calcul de cadence en deux étapes comme la démonstration (cartons par heure, puis palettes par heure), taux après correction calculé comme 7 + 3 avec contrôle usine + site = 10, fonction french() pour la virgule décimale, lignes ramenées sous 79 caractères (PEP 8), commentaire sur le cas F0 (limite = niveau, pas de division par zéro) ; sorties identiques à l'octet près avant et après.",
+        "fingerprint": "6e1d2c588b8f",
+        "invariants": "d4999f4bd665"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Recontrôle après la réécriture des blocs Python : les 4 blocs exécutés isolés, sorties comparées au texte et aux démonstrations : 30 et 24 palettes/h, 505 kg pour les deux formats, 1 144 et 1 104 mm ; τ = 7/10 puis 10/10, 5 essais usine + 5 site ; S = 0,72 et 0,80, C = 0,180 et 0,240 M€, V = 4,00 et 3,33, C* = 0,200 M€ (40 k€) ; notes 4-4-2-4-2 et 4-3-4-2-4, N = 3,60 et 3,45, S = 0,90 et 0,8625, C = 0,358 et 0,322 M€, V ≈ 2,51 et 2,68, produits en croix 0,308 775 > 0,2898, C_A* = 0,2898/0,8625 = 0,336 exactement (22 k€) ; offre C éliminée, S = 0,65 et V ≈ 6,37 hors F0, comme le piège n°3 et le graphe. Tout concorde ; aucune correction.",
+        "fingerprint": "6e1d2c588b8f",
+        "invariants": "d4999f4bd665"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : les 4 dessins cdcf-* rendus et relus ; grille recalculée (A : N = 3,60, S = 0,90, V = 0,90/0,358 ≈ 2,51 ; B : N = 3,45, S ≈ 0,86, V ≈ 2,68 ; C éliminée à 18 palettes/h, V = 6,37 hors concours), notes conformes aux fenêtres F1 à F3, points A, B, C et droites d'iso-valeur à l'échelle, flèches violette et brune et cadres de traçabilité conformes aux puces. Rien à corriger.",
+        "fingerprint": "6e1d2c588b8f",
+        "invariants": "d4999f4bd665",
+        "drawings": "4637b4622814"
+      }
     ]
   }
 }

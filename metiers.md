@@ -66,7 +66,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
 - cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
 - cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
-- à venir : Analyse fonctionnelle et cahier des charges fonctionnel
+- cours : [Le besoin et sa validation](conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md)
+- cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
 - à venir : Sécurité des machines et marquage CE
 - à venir : AMDEC procédé et machine
 - à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
