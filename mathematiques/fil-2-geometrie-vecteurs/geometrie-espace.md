@@ -462,8 +462,8 @@ print(f"bridage mini (f = 0,15) : {Ft / 0.15 - Fn:.0f} N")
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : Vecteurs, droites et plans de l'espace : le cours en vidéo](https://youtu.be/EoT48VtnUJ4)
-- [Vidéo — Yvan Monka (maths-et-tiques) : Reconnaître une base de l'espace](https://youtu.be/5a9pE6XQna4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Vecteurs, droites et plans de l'espace : le cours en vidéo](https://youtu.be/EoT48VtnUJ4)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Reconnaître une base de l'espace](https://youtu.be/5a9pE6XQna4)
 - [YouTube — équation cartésienne d'un plan, terminale](https://www.youtube.com/results?search_query=%C3%A9quation+cart%C3%A9sienne+plan+vecteur+normal+terminale)
 - [YouTube — distance d'un point à un plan](https://www.youtube.com/results?search_query=distance+d%27un+point+%C3%A0+un+plan+terminale)
 - [YouTube — vecteurs de l'espace, coordonnées](https://www.youtube.com/results?search_query=vecteurs+de+l%27espace+coordonn%C3%A9es+terminale)

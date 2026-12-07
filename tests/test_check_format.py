@@ -195,7 +195,7 @@ $$m = 7{,}85 \\times 9 = 70{,}65$$
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral](https://youtu.be/pFKzXZrMVxs)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : calcul intégral](https://youtu.be/pFKzXZrMVxs)
 - [YouTube — intégrales](https://www.youtube.com/results?search_query=integrale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
 """
@@ -724,14 +724,24 @@ class TestCourseEnd(BaseTest):
 
     def test_course_without_chosen_video(self):
         """Ressources sans vidéo choisie (seulement des recherches YouTube) : avertissement."""
-        chapter = self.replace_in_model('- [Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral](https://youtu.be/pFKzXZrMVxs)\n', '')
+        chapter = self.replace_in_model('- [Vidéo — Yvan Monka (« maths-et-tiques ») : calcul intégral](https://youtu.be/pFKzXZrMVxs)\n', '')
         report = self.check(chapter)
         self.assertOnly(report, 'maths-video-choisie')
         self.assertReports(report, 'maths-video-choisie', cf.WARNING)
 
     def test_chosen_video_must_name_its_author(self):
         """Vidéo choisie sans « Vidéo — Auteur » : non reconnue."""
-        chapter = self.replace_in_model('[Vidéo — Yvan Monka (maths-et-tiques) : calcul intégral]', '[calcul intégral]')
+        chapter = self.replace_in_model('[Vidéo — Yvan Monka (« maths-et-tiques ») : calcul intégral]', '[calcul intégral]')
+        self.assertOnly(self.check(chapter), 'maths-video-choisie')
+
+    def test_chosen_video_from_exo7_lille_pod(self):
+        """Vidéo choisie hébergée par l'Université de Lille (Exo7, Lille.Pod) : reconnue."""
+        chapter = self.replace_in_model('https://youtu.be/pFKzXZrMVxs', 'https://pod.univ-lille.fr/exo7/video/1017-developpements-limites-partie-1-formules-de-taylor/')
+        self.assertOnly(self.check(chapter))
+
+    def test_chosen_video_from_another_site(self):
+        """Vidéo choisie hébergée ailleurs que sur YouTube ou Lille.Pod : non reconnue."""
+        chapter = self.replace_in_model('https://youtu.be/pFKzXZrMVxs', 'https://example.com/video/1017')
         self.assertOnly(self.check(chapter), 'maths-video-choisie')
 
     def test_embedded_video(self):
@@ -1471,6 +1481,19 @@ class TestAgents(BaseTest):
             path.write_text(WRITTEN_CHAPTER.replace('filiere: [BUT]\n', '', 1), encoding='utf-8')
             self.assertEqual(cf.fingerprint(path), before)
             path.write_text(WRITTEN_CHAPTER.replace('classe: BAC+1\n', 'classe: BAC+2\n', 1), encoding='utf-8')
+            self.assertNotEqual(cf.fingerprint(path), before)
+
+    def test_fingerprint_ignores_chosen_videos(self):
+        """Agents IA : ajouter une vidéo choisie dans « Ressources et liens » (lien externe que les agents ne relisent pas) ne change pas l'empreinte ; changer une recherche YouTube la change."""
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'cours.md'
+            path.write_text(WRITTEN_CHAPTER, encoding='utf-8')
+            before = cf.fingerprint(path)
+            video = '- [Vidéo — Yvan Monka (« maths-et-tiques ») : Dériver une fonction](https://youtu.be/abc-123_X)\n'
+            path.write_text(WRITTEN_CHAPTER.replace('# Ressources et liens\n\n', '# Ressources et liens\n\n' + video, 1), encoding='utf-8')
+            self.assertIn(video, path.read_text(encoding='utf-8'))
+            self.assertEqual(cf.fingerprint(path), before)
+            path.write_text(WRITTEN_CHAPTER.replace('# Ressources et liens\n\n', '# Ressources et liens\n\n- [YouTube — autre](https://www.youtube.com/results?search_query=autre)\n', 1), encoding='utf-8')
             self.assertNotEqual(cf.fingerprint(path), before)
 
     def test_registry_lists_the_professor_agent(self):
