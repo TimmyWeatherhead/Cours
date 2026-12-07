@@ -442,6 +442,160 @@
         "fingerprint": "1d08c624acef",
         "invariants": "0f4d959f25e4",
         "drawings": "a90614264b5a"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 7,
+        "date": "2026-12-07",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-07",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d",
+        "drawings": "4b6597863c8a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "c001398bada4",
+        "invariants": "890ffba1d15d"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
@@ -1084,6 +1238,106 @@
         "fingerprint": "492ee3b65994",
         "invariants": "b5ee79c75728",
         "drawings": "a8a2c59da22c"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307",
+        "drawings": "30d53e546d0c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "61c0af3faf26",
+        "invariants": "65c09551f307"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
@@ -33490,6 +33744,208 @@
         "findings": "Blocs Python exécutés deux fois, sorties arrondies identiques au texte.",
         "fingerprint": "08c637004a2b",
         "invariants": "0a19638c0961"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd",
+        "drawings": "08df9abf89d8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
+        "fingerprint": "3e201fecc4ff",
+        "invariants": "262508ba8bfd"
+      }
+    ],
+    "mathematiques/fil-3-trigonometrie/polynomes-racines-complexes.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 : cours neuf relu contre le programme de maths expertes 2019 (« Équations polynomiales » : identité zⁿ − aⁿ, factorisation par z − a, au plus n racines, démonstrations exigées faites en entier) ; Viète en approfondissement.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 : valeurs recalculées (z³ − 4z² + 9z − 10 = (z − 2)(z² − 2z + 5), racines 1 ± 2i ; pivot : Δ = −3 686 400, r = −14 ± 48i, module 50 = √(k/m), T ≈ 0,131 s, c critique 2 000 N·s/m) ; blocs Python exécutés.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 : lecture de l'élève ; équation caractéristique admise dans le pivot et signalée comme telle ; liens avec le second degré et les vibrations.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme de mathématiques expertes (BO spécial n° 8 du 25 juillet 2019) : texte du registre en vigueur jusqu'en juin 2027 ; parties « Équations polynomiales », « point de vue algébrique » et « Utilisation des nombres complexes en géométrie » relues sur l'annexe officielle.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins relus en image : plans complexes à échelle égale, racines −14 ± 48i et −30 ± 40i sur le cercle de rayon 50, enveloppe 2e^(−14t), x(T) ≈ 0,32, carré des racines de z⁴ = 16.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5",
+        "drawings": "82e64ef4ec3a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Démonstrations et calculs littéraux refaits (identité, factorisation, récurrence, conjuguées, racines de l'unité, exercices).",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration (demonstrations-mathematiques.com, bibmath.net).",
+        "findings": "Démonstrations et calculs littéraux refaits (identité, factorisation, récurrence, conjuguées, racines de l'unité, exercices).",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations et calculs littéraux refaits (identité, factorisation, récurrence, conjuguées, racines de l'unité, exercices).",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Blocs Python exécutés deux fois (type complex), sorties arrondies identiques au texte.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Blocs Python exécutés deux fois (type complex), sorties arrondies identiques au texte.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-07",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Blocs Python exécutés deux fois (type complex), sorties arrondies identiques au texte.",
+        "fingerprint": "6d1667480b23",
+        "invariants": "06620a4d90f5"
       }
     ]
   }
