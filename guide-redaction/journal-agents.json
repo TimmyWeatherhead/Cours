@@ -7092,6 +7092,33 @@
         "fingerprint": "ed078c642db9",
         "invariants": "eefdb8ffa64b",
         "drawings": "e9222467ad9e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-07",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : formules littérales avant valeurs dans les 6 démonstrations et les exercices ; valeurs recalculées en Python (S_2 = 206,25, S_5 = 201, S_20 = 200,0625, borne 300/n, croisement 4,2 min, 2(1 − e^-1) ≈ 1,264, 64 %, 45/20/65 m, W ≈ 29,45 kJ, 81,8 kWh, 12,3 €, μ ≈ 3,7 kW, W2 ≈ 19,99 kJ, 2 627 kWh, 394 €). Corrigé : 9,46 × 10^6 / 3 600 donne 2 628 et non 2 627 ; formule réécrite avec (W − W2) = 9,457… (exercice 3, solution et démonstration).",
+        "fingerprint": "00e3c8aaa8ae",
+        "invariants": "e81d794cbc8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-07",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : type de raisonnement nommé partout ; hypothèses (f continue positive croissante, a < b, n ≠ −1, k ≠ 0, min/max admis) ; sens des inégalités (multiplication par h > 0, division par −h > 0 dans le cas h < 0, division par b − a > 0) ; gendarmes, TVI, fonction de dérivée nulle constante ; conclusions. Corrigé : dérivabilité de A précisée aux bornes (à droite en a, à gauche en b) ; exercice 2, étape 3 : ajout de |v| = v sur [0 ; 3], |v| = −v sur [3 ; 5] et de la linéarité, qui manquaient pour passer de Chasles à ∫v − ∫v.",
+        "fingerprint": "00e3c8aaa8ae",
+        "invariants": "e81d794cbc8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-07",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : sommes des milieux refaites par l'erreur exacte de la méthode du point milieu pour un polynôme de degré 2 (S_n = 200 + h²/4, d'où 206,25, 201, 200,0625) ; borne 300/n = 15 pour n = 20 cohérente avec l'écart 0,06 ; cas h < 0 refait sur la bande [x + h ; x] ; aires de l'exercice 2 refaites par les triangles (3 × 30 / 2 = 45, 2 × 20 / 2 = 20) ; W ≤ 120 kJ et rapport 120 / 29,45 ≈ 4,07 ; unités kJ, kWh, € et m/min contrôlées. Rien d'autre à corriger.",
+        "fingerprint": "00e3c8aaa8ae",
+        "invariants": "e81d794cbc8b"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
