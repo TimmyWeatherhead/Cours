@@ -205,3 +205,17 @@ flowchart TB
 | [Pression et statique des fluides](../fil-7-fluides/pression-statique-fluides.md) | Première | $p = p_0 + \rho \, g \, h$ | La presse d'atelier |
 | [Débit et continuité](../fil-7-fluides/debit-continuite.md) | Terminale | $Q = S \times v$ | Le cycle de la presse |
 | [Puissance hydraulique et vérins](../fil-7-fluides/puissance-hydraulique-verins.md) | BAC+1 | $P = p \times Q$ | La centrale de la presse |
+
+# Fil rouge 8 · Mécanique des fluides
+
+> La mécanique des fluides du BUT au master, de BAC+1 à BAC+4 : la poussée sur une paroi, l'écoulement d'un fluide parfait, les pertes de charge des fluides réels, les efforts d'un jet et d'un réseau, jusqu'aux équations de Navier-Stokes.
+
+```mermaid
+flowchart TB
+    N0["Forces de pression<br/>sur les parois<br/>BUT 1"]
+    click N0 href "../fil-8-mecanique-fluides/forces-pression-parois.md"
+```
+
+| Maillon | Classe | Formule clé | Exercice pivot |
+|---|---|---|---|
+| [Forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) | BAC+1 | $F = \rho \, g \, h_G \, S$ | La trappe de vidange de la cuve de trempe |

@@ -36653,6 +36653,16 @@
         "fingerprint": "8afb73d9e0ec",
         "invariants": "8d7fdd3b7158",
         "drawings": "383634bef228"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seul le bandeau change (Sert à : forces de pression sur les parois, fil 8) ; 8 dessins pst- relus à l'écran, inchangés et conformes au texte",
+        "fingerprint": "8023b71c1108",
+        "invariants": "e0178b3bf969",
+        "drawings": "f75c695f1abb"
       }
     ],
     "physique/fil-7-fluides/debit-continuite.md": [
@@ -36689,6 +36699,18 @@
         "fingerprint": "c4869325cc2f",
         "invariants": "df347fc8cfcb",
         "drawings": "5acbd6ffb47f"
+      }
+    ],
+    "physique/fil-8-mecanique-fluides/forces-pression-parois.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins relus à l'écran : profil de pression, prisme (19 620 N à H/3), plaque immergée (trapèze, P 5,9 cm sous G), paroi inclinée, vanne quart de cylindre (4 905 / 7 705 / 9 134 N à 57,5°), cuve de trempe (11,5 kN), hublot (écart R²/4h_G), trappe inclinée 60° (3 398 N à 2/3), montage et trappe isolée (verrou 1 309 N, charnière 1 166 N) ; corrigés : vanne courbe dont les forces étaient dessinées du mauvais côté et l'eau hors de la vanne, triangle de la trappe inclinée sous le fond, angle α mal placé, étiquettes superposées, valeurs manquantes (0,5 m, 1,7 m, 1,33 m, 0,6 m)",
+        "fingerprint": "5cc7ea98411f",
+        "invariants": "61a0be48ce9e",
+        "drawings": "5e7d18378512"
       }
     ]
   }

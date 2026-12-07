@@ -7,7 +7,7 @@ ordre: 1
 resume: Dans un liquide au repos, la pression grandit avec la profondeur, p = p0 + ρ g h. Le principe de Pascal transmet une variation de pression à tout le fluide : une presse multiplie la force par le rapport des surfaces, F = p × S, et divise la course d'autant. La poussée d'Archimède vaut le poids du fluide déplacé, ρ g V.
 ---
 
-> **Fil rouge 7 (fluides et hydraulique)** · **Vient de** : [pression d'un gaz et force d'un vérin](../fil-4-matiere-contrainte/pression-fluides.md) (2nde) · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [débit et continuité](debit-continuite.md) (Tle), puis la [puissance hydraulique et les vérins](puissance-hydraulique-verins.md) (BUT)
+> **Fil rouge 7 (fluides et hydraulique)** · **Vient de** : [pression d'un gaz et force d'un vérin](../fil-4-matiere-contrainte/pression-fluides.md) (2nde) · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [débit et continuité](debit-continuite.md) (Tle), puis la [puissance hydraulique et les vérins](puissance-hydraulique-verins.md) (BUT), et les [forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) (BUT)
 
 # Ce que la notion représente
 

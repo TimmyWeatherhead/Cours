@@ -300,6 +300,7 @@
       "physique/fil-5-electricite-signaux",
       "physique/fil-6-thermique",
       "physique/fil-7-fluides",
+      "physique/fil-8-mecanique-fluides",
       "informatique/conception-logicielle",
       "informatique/analyse-du-besoin",
       "informatique/bases-de-donnees",
