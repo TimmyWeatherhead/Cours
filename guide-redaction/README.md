@@ -255,6 +255,30 @@ Règle de Timmy (6 décembre 2026, 21 h 59) : « toute la démonstration des fon
 - La règle vaut aussi dans le texte du cours, hors exercices : une propriété démontrée dans « Ce que la notion représente » ou « Les règles » suit le même modèle.
 - Contrôlé par le vérificateur (code `demo-fonction`, section `function_demonstrations` de `tools/format-rules.json`) dans les dossiers de `function_demonstrations.folders` : un fil y entre quand il a été repris. `python3 tools/function_demonstrations.py` liste les cours qui restent à reprendre.
 
+## 4 quater. Le texte adapté au niveau de lecture : `::: niveau`
+
+Demande de Timmy (6 décembre 2026, précisée à 21 h 58) : le texte **s'adapte tout seul** au niveau de lecture. Quand le lecteur choisit sa classe dans « Lire au niveau », les passages écrits pour plusieurs classes changent aussitôt ; une page imprimée ou un PDF indique en tête le niveau choisi.
+
+Un passage s'écrit une fois par classe, en blocs qui se suivent (séparés seulement par des lignes vides). Chaque bloc nomme la **première** classe pour laquelle il est écrit :
+
+~~~markdown
+::: niveau 3ème
+Une fonction de degré 2 dessine une courbe en forme d'arche : la parabole.
+Elle monte, atteint un sommet, puis redescend (ou l'inverse).
+:::
+
+::: niveau Première
+Une fonction polynôme du second degré s'écrit $f(x) = ax^2 + bx + c$ avec $a \neq 0$.
+Sa courbe est une parabole tournée vers le haut si $a > 0$, vers le bas si $a < 0$.
+:::
+~~~
+
+- Le site montre la variante écrite pour la classe du lecteur, ou la dernière écrite avant elle ; un lecteur plus jeune que toutes les variantes lit la plus simple. Sans choix, on lit la variante de la classe du cours.
+- Les classes viennent de l'échelle `classes` de `index.md`, rangées de la plus jeune à la plus avancée, une fois chacune ; au moins deux variantes ; une variante pour la classe du cours ou une classe avant.
+- Chaque variante se lit seule : mêmes notions, mêmes nombres, mots et notations de sa classe (§ 3). Les démonstrations, formules de référence et codes Python restent hors de ces blocs, en notation mathématique : ils ne changent pas avec le niveau.
+- Ce n'est ni le texte facile à lire (`::: facile`, pour les lecteurs reconnus par la MDPH), ni le détail des calculs (`:::: calcul`).
+- Contrôlé par le vérificateur dans tous les cours (codes `niveau-classe`, `niveau-ordre`, `niveau-seul`, `niveau-cours`, `niveau-bloc` ; section `level_text` de `tools/format-rules.json`).
+
 ## 5. Ce que contrôle le vérificateur
 
 Pour les dossiers de `writing.folders` :

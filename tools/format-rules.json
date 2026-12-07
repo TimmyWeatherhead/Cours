@@ -244,6 +244,11 @@
     "closing": ":::",
     "python": "```python run"
   },
+  "level_text": {
+    "$comment": "Texte adapté au niveau de lecture (demande de Timmy, 2026-12-06, automatique depuis 21:58) : un passage écrit une fois par classe, en blocs « ::: niveau <classe> » … « ::: » qui se suivent (séparés seulement par des lignes vides). Le site montre la variante de la classe choisie dans « Lire au niveau », ou la dernière écrite avant elle ; un lecteur plus jeune que toutes les variantes a la plus simple. Classes de l'échelle « classes » de index.md, rangées de la plus jeune à la plus avancée, au moins deux variantes, une pour la classe du cours ou avant. Les démonstrations restent en notation mathématique, hors de ces blocs.",
+    "opening": "::: niveau",
+    "closing": ":::"
+  },
   "calculation_steps": {
     "$comment": "Détail des calculs (choix B de Timmy, 2026-12-06) : un bloc « :::: calcul [titre] » … « :::: » (quatre deux-points, pour pouvoir le mettre dans une démonstration), une puce « - [niveau] … » par étape. Le lecteur choisit le niveau sur le site ; une étape s'affiche quand son niveau est inférieur ou égal au niveau choisi. La dernière étape est le résultat.",
     "opening": ":::: calcul",
