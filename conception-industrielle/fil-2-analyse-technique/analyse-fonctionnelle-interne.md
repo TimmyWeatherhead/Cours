@@ -587,7 +587,7 @@ Après décision, $\tau_F = 13/13 = 100\,\%$, $\tau_C = 9/9 = 100\,\%$, et la ma
 
   $$\tau_F = \frac{n_{F,1}}{n_F} = \frac{12}{13}$$
 
-- [4] Avec 13 au dénominateur et 12 au numérateur, la division ne tombe pas juste : on arrondit au dixième de pour cent, et on le dit.
+- [4] Avec 13 au dénominateur, la division de 12 ne tombe pas juste : on arrondit au dixième de pour cent, et on le dit.
 - [3] Application numérique : $\dfrac{12}{13} \approx 0{,}923$.
 - [3] Taux de constituants utiles : $\tau_C = \dfrac{9}{10} = 0{,}9$.
 - [4] Les deux taux sont inférieurs à 1 : chacun des deux contrôles échoue.
@@ -599,7 +599,7 @@ Après décision, $\tau_F = 13/13 = 100\,\%$, $\tau_C = 9/9 = 100\,\%$, et la ma
 
 **Étape 3, l'étiqueteuse.** Elle ne contribue à aucune fonction du CdCF. Donc la retirer ne fait perdre aucune fonction : $n_C$ passe à 9, tous utiles, et la commande n'augmente pas de 9 k€.
 
-**Étape 4, la fonction FC9.** On la confie à l'automate et aux protections, déjà présents. Or FC9 était la seule colonne vide (étape 1), donc $n_{F,1}$ passe à 13, et l'on ajoute 2 contributions :
+**Étape 4, la fonction FC9.** On la confie à l'automate et aux protections, déjà présents. FC9 était la seule colonne vide (étape 1) : $n_{F,1}$ passe à 13, et l'on ajoute 2 contributions :
 
 $$27 + 2 = 29$$
 

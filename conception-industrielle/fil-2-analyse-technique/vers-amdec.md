@@ -140,7 +140,7 @@ La **criticité** $C$ de la ligne est le produit des trois notes :
 
 $$C = G \times F \times D$$
 
-Les classes de fréquence ne se chevauchent pas : « au moins » ouvre une classe, « moins de » la ferme. Un mode qui survient 4 fois par an relève de $F = 3$.
+Les classes de fréquence ne se chevauchent pas : chaque borne appartient à une seule classe. Un mode qui survient 4 fois par an relève de $F = 3$ ; un mode qui survient une fois par semaine aussi.
 
 La criticité va de $1 \times 1 \times 1 = 1$ à $4 \times 4 \times 4 = 64$. Les grilles se fixent avant la première cotation. Ensuite, le groupe de travail ne les change plus.
 
@@ -568,7 +568,7 @@ Or $0{,}947 < 0{,}95$, donc la cellule de ce fournisseur ne tient pas l'exigence
 
   $$M \geq A_{\min} \times (M + r)$$
 
-- [4] On divise par $A_{\min}$, qui est positif : le sens ne change pas, puis on retranche $M$ aux deux membres.
+- [4] On divise par $A_{\min}$, qui est positif, donc le sens ne change pas. Puis on retranche $M$ aux deux membres.
 
   $$r \leq \frac{M}{A_{\min}} - M = M \times \frac{1 - A_{\min}}{A_{\min}}$$
 

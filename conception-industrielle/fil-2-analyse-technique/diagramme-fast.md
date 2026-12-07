@@ -383,7 +383,7 @@ Le préhenseur porte 4 ventouses de diamètre 50 mm. Le vacuostat de FT23 (contr
 
 Il faut $4 \times \Delta p \times S \geq 355{,}4$ N, avec $S \approx 1{,}963 \times 10^{-3}$ m². On en tire $\Delta p_{\min} \approx 45\,260$ Pa, soit environ 0,45 bar.
 
-Contre-calcul : le besoin de 3,02 ventouses sur 4 permet de réduire la dépression dans le même rapport, $0{,}6 \times 3{,}02 / 4 \approx 0{,}45$ bar.
+Contre-calcul : il ne faut que 3,02 ventouses sur 4, donc la dépression peut baisser dans le même rapport, $0{,}6 \times 3{,}02 / 4 \approx 0{,}45$ bar.
 
 On règle le vacuostat à 0,5 bar. Ce seuil est au-dessus de 0,45 bar, donc le robot s'arrête avant que le carton ne glisse. Il reste sous 0,6 bar, donc une petite fuite sur un carton poussiéreux ne déclenche pas d'arrêt inutile.
 
