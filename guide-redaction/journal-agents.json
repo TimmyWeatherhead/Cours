@@ -36494,6 +36494,78 @@
         "invariants": "a8fb43d501d3",
         "drawings": "3aef69effab5"
       }
+    ],
+    "physique/fil-5-electricite-signaux/circuits-electriques-simples.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins lus sur la planche rendue : symboles normalisés (pile, lampe, interrupteur, ampèremètre en série, voltmètre en dérivation, bobine) ; sens du courant de la borne + vers la borne − ; valeurs conformes au texte (6 + 6 V, 12 V par branche ; 6 C en 2 s = 3 A ; 30 C en 60 s à 0,5 A ; 4,5 V et 0,2 A ; presse 24 V sur KA porte fermée, 24 V sur le contact ouvert porte ouverte) ; étiquettes de tension écartées des piles et des lampes.",
+        "fingerprint": "21a324048f22",
+        "invariants": "77c87e2a9d7f",
+        "drawings": "6966a96b02df"
+      }
+    ],
+    "physique/fil-5-electricite-signaux/tension-courant-ohm.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins lus sur la planche rendue : valeurs conformes au texte (12 V sur 10 et 40 Ω : 1,2 et 0,3 A ; caractéristique droite de pente 60 Ω, 24 V pour 0,4 A, lampe en courbe ; 966 W, 2,415 kWh, 3,6 × 10⁶ J ; câble 1,5 Ω, 6 V, 224 V, 920 = 24 + 896 W ; 9,6 W ; 0,60 € ; 12 capteurs 0,6 A, fusible 1 A atteint à 20) ; étiquettes déplacées hors des courbes et des fils.",
+        "fingerprint": "d5aabc81b4dc",
+        "invariants": "73af608f4f06",
+        "drawings": "c02aa0580cc2"
+      }
+    ],
+    "physique/fil-5-electricite-signaux/capteurs-mesure.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins relue à l'écran : pente 1,6/200 = 0,008 V/N et triangle 100→300 N juste ; escalier 3 bits à marches de 1 V ; résolutions 0,39/0,098/0,024/0,0015 mm ; 50,03 mm lu 50,00 (10 bits) et 50,02 (12 bits) ; 8 palpations, moyenne 25,0105, s = 1,85 µm recalculé, bande moyenne ± s placée ; intervalles 842-858 et 848-852 face à 845-855 °C. Coquille écart-type corrigée dans le dessin 7.",
+        "fingerprint": "ee6b9919edfa",
+        "invariants": "a74ace83d5b4",
+        "drawings": "0b55670c90af"
+      }
+    ],
+    "physique/fil-5-electricite-signaux/signaux-sinusoidaux.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus à l'écran : point tournant à 60° projeté sur la sinusoïde, un tour = 360° = T ; secteur 325 V crête, T = 20 ms entre crêtes à 5 et 25 ms ; u² de 0 à 105 800 V², moyenne 52 900 = 230² ; i en retard de 2 ms (36°) ; points 5/10/15 ms à 325/0/−325 V ; variateur 566 V/20 ms et 283 V/40 ms, U/f = 8 V/Hz ; φ = 0,628 rad, cos φ = 0,81 ; vibration 1,2 V crête, 0,85 V eff, T = 10 ms ; montage broche, palier, capteur, oscilloscope. Étiquettes déplacées hors des courbes (U eff, moyenne, θ, rayon, broche).",
+        "fingerprint": "8966575b4954",
+        "invariants": "022cfbc9c993",
+        "drawings": "1a7c9636c59a"
+      }
+    ],
+    "physique/fil-5-electricite-signaux/electromecanique-moteurs.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : chaîne 0,97 × 0,9 × 0,95 ≈ 0,83 ; stator 3 bobines à 120°, champ 1 500 tr/min, rotor 1 450, g ≈ 3,3 % ; n s = 30 f (750/1 500/3 000 tr/min à 25/50/100 Hz) ; touret 736 → 552 W, 184 W perdus, C = 1,85 N·m ; axe CN 3 426 W, pertes 103/399/146/278 W, 2 500 W à l'outil ; C = 0,6 I, points 1,2/5,4/8,4 N·m, seuil 12 A = 7,2 N·m ; convoyeur 5 889 → 5 300 → 5 035 W, 35 → 663 N·m, 3 316 N à 1,52 m/s ; montage moteur, réducteur 1/20, tambour r = 0,2 m. Étiquettes déplacées (bobines lisibles, à vide, bourrage, r, vitesses).",
+        "fingerprint": "cf1f2cb4920b",
+        "invariants": "e68b45f41f61",
+        "drawings": "8cfde9c302c0"
+      }
+    ],
+    "physique/fil-5-electricite-signaux/asservissements.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins relus à l'écran : boucle consigne, comparateur, correcteur, actionneur, procédé, capteur, retour soustrait ; premier ordre τ = 0,5 s, 63 % à τ, 95 % à 1,5 s, tangente à l'origine jusqu'à 1 en τ ; ε/c = 1/(1+KpK) : 20/10/5 % pour 4/9/19 ; four ε = 8 °C sur 60 s, aire 480, u = 16 + 48 + 0 = 64 % ; convoyeur 0,8 et 0,95 m/s pour Kp 200 et 950, K = 0,02 ajouté ; axe ouvert 950 tr/min à 1,2 s, fermé 800 tr/min, 760 à 0,24 s ; barres P/I 40+20, 24+32, 12+38, 4+40 ; montage four PI. Étiquettes 950/1000 et tangente déplacées.",
+        "fingerprint": "b7b10f71484c",
+        "invariants": "8b039b33fb04",
+        "drawings": "31c1ff0ce3c8"
+      }
     ]
   }
 }

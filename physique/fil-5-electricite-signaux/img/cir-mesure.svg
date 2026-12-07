@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mesurer dans un circuit : l'ampèremètre se branche en série, dans la boucle, pour mesurer l'intensité I ; le voltmètre se branche en dérivation, aux bornes de la lampe, pour mesurer la tension U</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="160.0" y1="160.0" x2="160.0" y2="184.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="160.0" y1="196.0" x2="160.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="140.0" y1="184.0" x2="180.0" y2="184.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="150.0" y1="196.0" x2="170.0" y2="196.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186" y="182" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<path d="M160.0,160.0 L160.0,80.0 L300.0,80.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="300.0" y1="80.0" x2="314.0" y2="80.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="346.0" y1="80.0" x2="360.0" y2="80.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="330" cy="80" r="16" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="86" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">A</text>
+<path d="M360.0,80.0 L520.0,80.0 L520.0,160.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="520.0" y1="160.0" x2="520.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="520.0" y1="206.0" x2="520.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="520" cy="190" r="16" fill="#fde047" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="508.7" y1="178.7" x2="531.3" y2="201.3" stroke="#1f2937" stroke-width="2"/>
+<line x1="508.7" y1="201.3" x2="531.3" y2="178.7" stroke="#1f2937" stroke-width="2"/>
+<path d="M520.0,220.0 L520.0,300.0 L160.0,300.0 L160.0,220.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="520.0" cy="130.0" r="4.5" fill="#1f2937"/>
+<circle cx="520.0" cy="250.0" r="4.5" fill="#1f2937"/>
+<path d="M520.0,130.0 L620.0,130.0 L620.0,160.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="620.0" y1="160.0" x2="620.0" y2="174.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="620.0" y1="206.0" x2="620.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="620" cy="190" r="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620" y="196" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">V</text>
+<path d="M620.0,220.0 L620.0,250.0 L520.0,250.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="56" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">ampèremètre : en série</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="194" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">voltmètre : en dérivation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="214" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">aux bornes de la lampe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="194" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">pile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340" y="340" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">I en ampères (A) ; U en volts (V)</text>
+</svg>

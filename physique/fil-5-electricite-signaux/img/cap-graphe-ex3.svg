@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Capteurs de température pour la consigne 850 °C ± 5 °C : le capteur A, précis à ± 8 °C, peut annoncer 850 °C pour un four réellement entre 842 et 858 °C, hors de la tolérance ; le capteur B, précis à ± 2 °C, reste entre 848 et 852 °C</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="338.3" y="70" width="283.3" height="220" fill="#d1fae5" opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="60" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">tolérance : 845 à 855 °C</text>
+<line x1="140.0" y1="290.0" x2="820.0" y2="290.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="140.0" y1="284.0" x2="140.0" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">838</text>
+<line x1="196.7" y1="284.0" x2="196.7" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="253.3" y1="284.0" x2="253.3" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="253.33333333333331" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">842</text>
+<line x1="310.0" y1="284.0" x2="310.0" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="366.7" y1="284.0" x2="366.7" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366.66666666666663" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">846</text>
+<line x1="423.3" y1="284.0" x2="423.3" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="480.0" y1="284.0" x2="480.0" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">850</text>
+<line x1="536.7" y1="284.0" x2="536.7" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="593.3" y1="284.0" x2="593.3" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="593.3333333333333" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">854</text>
+<line x1="650.0" y1="284.0" x2="650.0" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="706.7" y1="284.0" x2="706.7" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.6666666666667" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">858</text>
+<line x1="763.3" y1="284.0" x2="763.3" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="820.0" y1="284.0" x2="820.0" y2="296.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="316" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">862</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830" y="294" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">°C</text>
+<line x1="253.3" y1="140.0" x2="706.7" y2="140.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="253.3" y1="128.0" x2="253.3" y2="152.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="706.7" y1="128.0" x2="706.7" y2="152.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="480.0" cy="140" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="718.6666666666667" y="145" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">capteur A : 850 ± 8 °C</text>
+<line x1="423.3" y1="220.0" x2="536.7" y2="220.0" stroke="#2563eb" stroke-width="4"/>
+<line x1="423.3" y1="208.0" x2="423.3" y2="232.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="536.7" y1="208.0" x2="536.7" y2="232.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="480.0" cy="220" r="7" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="548.6666666666667" y="225" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">capteur B : 850 ± 2 °C</text>
+<line x1="480.0" y1="70.0" x2="480.0" y2="290.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Commande du four aux instants 0, 10, 20 et 30 s : erreurs 20, 12, 6 et 2 °C ; terme P 40, 24, 12 et 4 % ; terme I 20, 32, 38 et 40 % ; commande totale 60, 56, 50 et 44 % ; le terme I prend le relais du terme P</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="110.0" y1="320.0" x2="640.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="110.0" y1="320.0" x2="110.0" y2="40.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118" y="36" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">u (%)</text>
+<line x1="106.0" y1="320.0" x2="114.0" y2="320.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102" y="324.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="106.0" y1="236.0" x2="114.0" y2="236.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102" y="240.0" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="106.0" y1="152.0" x2="114.0" y2="152.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102" y="156.0" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="106.0" y1="68.0" x2="114.0" y2="68.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102" y="72.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<rect x="150" y="236.0" width="70" height="84.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="150" y="68.0" width="70" height="168.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="283.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">I 20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="157.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">P 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="58.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">60 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">t = 0 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="362" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">ε = 20 °C</text>
+<rect x="275" y="185.6" width="70" height="134.4" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="275" y="84.8" width="70" height="100.8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310" y="257.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">I 32</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310" y="140.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">P 24</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310" y="74.79999999999998" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">56 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">t = 10 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310" y="362" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">ε = 12 °C</text>
+<rect x="400" y="160.4" width="70" height="159.6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="400" y="110.0" width="70" height="50.4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="245.2" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">I 38</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="140.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">P 12</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="100.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">50 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">t = 20 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435" y="362" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">ε = 6 °C</text>
+<rect x="525" y="152.0" width="70" height="168.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="525" y="135.2" width="70" height="16.8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="241.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">I 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="603" y="148.6" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">P 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="125.19999999999999" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">44 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">t = 30 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="362" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">ε = 2 °C</text>
+<rect x="690" y="100" width="210" height="180" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="132" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">u = Kp ε + Ki ∫ε dt</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="166" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">P : 2 × ε</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="196" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">I : 0,1 × aire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="238" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">I prend le relais</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="260" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">quand ε → 0</text>
+</svg>
