@@ -36458,6 +36458,18 @@
         "fingerprint": "85d5e89ab337",
         "invariants": "4ed4890312dd"
       }
+    ],
+    "physique/fil-4-matiere-contrainte/pression-appuis.md": [
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-07",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins lus sur la planche rendue : valeurs conformes au texte (196,2 N ; 0,0098 et 0,039 MPa ; 29,43 N, 314,2 mm², 0,094 MPa ; 1 600 mm², 0,32 MPa ; 2,55 et 63,7 MPa, 392,7 N) ; étiquettes déplacées pour ne plus chevaucher les flèches, la pastille et la ligne limite ; pièce décalée pour que la vis de bride aille dans la table et non dans la pièce.",
+        "fingerprint": "3ca2372e5097",
+        "invariants": "492d78d7919c",
+        "drawings": "8b73e213d935"
+      }
     ]
   }
 }
