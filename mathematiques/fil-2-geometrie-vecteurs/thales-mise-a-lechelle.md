@@ -427,6 +427,8 @@ print(f"volume réel : {volume * k**3:.0f} cm³, masse alu : {volume * k**3 * 2.
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Théorème de Thalès : tout le cours en vidéo](https://youtu.be/puuHhlf0jAQ)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une longueur avec le théorème de Thalès](https://youtu.be/zP16D2Zrv1A)
 - [YouTube — théorème de Thalès, 3ème](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+de+thal%C3%A8s+3%C3%A8me+cours)
 - [YouTube — réciproque du théorème de Thalès](https://www.youtube.com/results?search_query=r%C3%A9ciproque+th%C3%A9or%C3%A8me+de+thal%C3%A8s)
 - [YouTube — agrandissement, réduction, aires et volumes](https://www.youtube.com/results?search_query=agrandissement+r%C3%A9duction+aires+volumes+3%C3%A8me)

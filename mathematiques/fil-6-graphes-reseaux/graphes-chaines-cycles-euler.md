@@ -570,6 +570,9 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaîne eulérienne](https://youtu.be/5Pe7LegHvBc)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer le théorème d'Euler](https://youtu.be/DFqQUcINSa8)
 - [Vidéos : les ponts de Königsberg et les graphes eulériens (YouTube)](https://www.youtube.com/results?search_query=ponts+de+K%C3%B6nigsberg+graphe+eul%C3%A9rien)
 - [Vidéos : chaîne eulérienne, théorème d'Euler, terminale maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+eul%C3%A9rienne+th%C3%A9or%C3%A8me+euler+maths+expertes)
 - [Vidéos : matrice d'adjacence et nombre de chemins (YouTube)](https://www.youtube.com/results?search_query=matrice+d%27adjacence+nombre+de+chemins+puissance)

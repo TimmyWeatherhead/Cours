@@ -555,6 +555,9 @@ print("S(5) =", S(5), " S(10) =", S(10))
 
 # Ressources et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Étudier le sens de variation d'une fonction](https://youtu.be/TWbjEeiZXnw)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer la forme canonique d'un polynôme de degré 2](https://youtu.be/OQHf-hX9JhM)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Représenter graphiquement un polynôme de degré 2](https://youtu.be/KK76UohzUW4)
 - [Yvan Monka — Fonctions de référence (2nde)](https://www.youtube.com/results?search_query=yvan+monka+fonctions+de+r%C3%A9f%C3%A9rence+seconde)
 - [Yvan Monka — Second degré, discriminant (1ère)](https://www.youtube.com/results?search_query=yvan+monka+second+degr%C3%A9+discriminant)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
