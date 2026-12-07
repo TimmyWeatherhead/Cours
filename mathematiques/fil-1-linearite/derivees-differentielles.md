@@ -502,6 +502,8 @@ print(f"V = {V:.0f} mm³")
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Dérivées, partie 1 : définition](https://pod.univ-lille.fr/exo7/derivees/video/1021-derivees-partie-1-definition/)
+- [Vidéo — Exo7 (Université de Lille) : Dérivées, partie 2 : calculs](https://pod.univ-lille.fr/exo7/derivees/video/1022-derivees-partie-2-calculs/)
 - [YouTube — différentielle et propagation d'incertitude](https://www.youtube.com/results?search_query=diff%C3%A9rentielle+propagation+incertitudes+m%C3%A9trologie)
 - [YouTube — développements limités, cours](https://www.youtube.com/results?search_query=d%C3%A9veloppements+limit%C3%A9s+cours+premi%C3%A8re+ann%C3%A9e)
 - [YouTube — fonctions hyperboliques](https://www.youtube.com/results?search_query=fonctions+hyperboliques+cosh+sinh+cours)

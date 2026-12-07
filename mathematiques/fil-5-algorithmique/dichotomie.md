@@ -496,6 +496,7 @@ print("h entre", round(a, 6), "et", round(b, 6), "m")
 
 # Ressources et liens
 
+- [Vidéo — Exo7 (Université de Lille) : Zéros des fonctions, partie 2 : méthode de la sécante](https://pod.univ-lille.fr/exo7/video/1667-zeros-des-fonctions-partie-2-methode-de-la-secante/)
 - [YouTube — théorème des valeurs intermédiaires, terminale](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires+terminale)
 - [YouTube — algorithme de dichotomie en Python](https://www.youtube.com/results?search_query=algorithme+dichotomie+python+terminale)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
