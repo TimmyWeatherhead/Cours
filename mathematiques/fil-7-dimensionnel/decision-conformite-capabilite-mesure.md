@@ -2,6 +2,7 @@
 titre: Décider de la conformité et qualifier le moyen de mesure
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, métrologie, ISO 14253-1, décision de conformité, zone d'incertitude, capabilité de mesure, Cg, Cgk]
 ordre: 5
 resume: Une mesure n'est jamais seule, elle vient avec son incertitude U. La norme ISO 14253-1 impose de prouver la conformité en tenant compte de U, ce qui crée une zone d'incertitude autour de chaque limite. Le moyen de mesure se choisit avec la règle du 4:1 et se qualifie avec les indices Cg et Cgk.

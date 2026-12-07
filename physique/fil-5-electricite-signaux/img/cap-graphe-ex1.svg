@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Zoom sur la mesure de position : sur 10 bits, une marche mesure 0,098 mm ; sur 12 bits, 4 fois plus fine, 0,024 mm ; la même position réelle de 50,03 mm est lue 50,00 mm sur 10 bits et 50,02 mm sur 12 bits</title>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="96.0" y1="280.0" x2="634.0" y2="280.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="284.0" x2="100.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636" y="285.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">position réelle (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="34" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">valeur lue (mm)</text>
+<line x1="100.0" y1="277.0" x2="100.0" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="298.0" font-size="12" fill="#374151" text-anchor="middle">49,9</text>
+<line x1="273.3" y1="277.0" x2="273.3" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="273.3333333333333" y="298.0" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<line x1="446.7" y1="277.0" x2="446.7" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="446.66666666666663" y="298.0" font-size="12" fill="#374151" text-anchor="middle">50,1</text>
+<line x1="620.0" y1="277.0" x2="620.0" y2="283.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="619.9999999999877" y="298.0" font-size="12" fill="#374151" text-anchor="middle">50,2</text>
+<line x1="97.0" y1="280.0" x2="103.0" y2="280.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="284.0" font-size="12" fill="#374151" text-anchor="end">49,9</text>
+<line x1="97.0" y1="200.0" x2="103.0" y2="200.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="204.0" font-size="12" fill="#374151" text-anchor="end">50</text>
+<line x1="97.0" y1="120.0" x2="103.0" y2="120.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="124.0" font-size="12" fill="#374151" text-anchor="end">50,1</text>
+<line x1="97.0" y1="40.0" x2="103.0" y2="40.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="44.000000000005684" font-size="12" fill="#374151" text-anchor="end">50,2</text>
+<path d="M104.1,278.1 L273.3,278.1 M273.3,200.0 L442.6,200.0 M442.6,121.9 L611.9,121.9 M611.9,43.8 L620.0,43.8 " fill="none" stroke="#ea580c" stroke-width="3"/>
+<path d="M104.1,278.1 L146.4,278.1 M146.4,258.6 L188.7,258.6 M188.7,239.1 L231.0,239.1 M231.0,219.5 L273.3,219.5 M273.3,200.0 L315.7,200.0 M315.7,180.5 L358.0,180.5 M358.0,160.9 L400.3,160.9 M400.3,141.4 L442.6,141.4 M442.6,121.9 L484.9,121.9 M484.9,102.3 L527.2,102.3 M527.2,82.8 L569.6,82.8 M569.6,63.3 L611.9,63.3 M611.9,43.8 L620.0,43.8 " fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="325.3" y1="280.0" x2="325.3" y2="40.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="331.33333333333456" y="56.000000000002274" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">50,03 mm</text>
+<rect x="680" y="80" width="220" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="112" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">10 bits : 0,098 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="140" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">12 bits : 0,024 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="180" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">50,03 mm est lu :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="204" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">50,00 mm sur 10 bits</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="226" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">50,02 mm sur 12 bits</text>
+</svg>

@@ -232,11 +232,22 @@
       "resistance-des-materiaux/fil-5-fatigue",
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "opening": "::: demonstration",
     "closing": ":::",
     "python": "```python run"
+  },
+  "level_text": {
+    "$comment": "Texte adapté au niveau de lecture (demande de Timmy, 2026-12-06, automatique depuis 21:58) : un passage écrit une fois par classe, en blocs « ::: niveau <classe> » … « ::: » qui se suivent (séparés seulement par des lignes vides). Le site montre la variante de la classe choisie dans « Lire au niveau », ou la dernière écrite avant elle ; un lecteur plus jeune que toutes les variantes a la plus simple. Classes de l'échelle « classes » de index.md, rangées de la plus jeune à la plus avancée, au moins deux variantes, une pour la classe du cours ou avant. Les démonstrations restent en notation mathématique, hors de ces blocs.",
+    "opening": "::: niveau",
+    "closing": ":::"
   },
   "calculation_steps": {
     "$comment": "Détail des calculs (choix B de Timmy, 2026-12-06) : un bloc « :::: calcul [titre] » … « :::: » (quatre deux-points, pour pouvoir le mettre dans une démonstration), une puce « - [niveau] … » par étape. Le lecteur choisit le niveau sur le site ; une étape s'affiche quand son niveau est inférieur ou égal au niveau choisi. La dernière étape est le résultat.",
@@ -285,7 +296,17 @@
       "physique/fil-1-forces-equilibre",
       "physique/fil-2-mouvement",
       "physique/fil-3-energie-puissance",
-      "informatique/conception-logicielle"
+      "physique/fil-4-matiere-contrainte",
+      "physique/fil-5-electricite-signaux",
+      "physique/fil-6-thermique",
+      "physique/fil-7-fluides",
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "required_levels": [
       3,
@@ -326,7 +347,13 @@
       "resistance-des-materiaux/fil-5-fatigue",
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
@@ -497,7 +524,13 @@
       "resistance-des-materiaux/fil-5-fatigue",
       "resistance-des-materiaux/fil-6-elements-finis",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "explanation": {
       "$comment": "Explication d'un résultat (guide § 4) : le marqueur seul sur sa ligne, puis une liste de puces courtes qui commencent par une étiquette en gras finie par un point. Pas de paragraphe en bloc.",
@@ -518,9 +551,15 @@
         "resistance-des-materiaux/fil-3-composees",
         "resistance-des-materiaux/fil-4-stabilite-energie",
         "resistance-des-materiaux/fil-5-fatigue",
-      "resistance-des-materiaux/fil-6-elements-finis",
+        "resistance-des-materiaux/fil-6-elements-finis",
         "conception-industrielle",
-        "informatique/conception-logicielle"
+        "informatique/conception-logicielle",
+        "informatique/analyse-du-besoin",
+        "informatique/bases-de-donnees",
+        "informatique/design-patterns",
+        "informatique/python",
+        "informatique/uml",
+        "informatique/developpement-web"
       ],
       "paragraph_max_words": 60,
       "item_max_words": 40,
@@ -615,10 +654,13 @@
     ]
   },
   "agents": {
-    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte).",
+    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte). Les champs d'en-tête de « fingerprint_ignored_fields » (classement, comme la filière) ne comptent pas dans l'empreinte : les ajouter ne demande pas de refaire les passes.",
     "registry": "agents.json",
     "journal": "guide-redaction/journal-agents.json",
     "fingerprint_length": 12,
+    "fingerprint_ignored_fields": [
+      "filiere"
+    ],
     "required_fields": [
       "id",
       "name",
@@ -665,7 +707,10 @@
       "operator",
       "dataclasses",
       "typing",
-      "textwrap"
+      "textwrap",
+      "json",
+      "html",
+      "re"
     ],
     "forbidden_calls": [
       "input",
@@ -709,7 +754,13 @@
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "language_field": "langue",
     "default_language": "fr",
@@ -935,7 +986,13 @@
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
       "conception-industrielle",
-      "informatique/conception-logicielle"
+      "informatique/conception-logicielle",
+      "informatique/analyse-du-besoin",
+      "informatique/bases-de-donnees",
+      "informatique/design-patterns",
+      "informatique/python",
+      "informatique/uml",
+      "informatique/developpement-web"
     ],
     "easy_read_block": {
       "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",
@@ -1283,7 +1340,19 @@
   "tracks": {
     "$comment": "Filières (demande de Timmy, 2026-12-06 : programmes de la 3e au BAC+5, cours communs). Champ « filiere » d'un cours : une liste (ex. [BUT, licence, prépa]). Chaque filière a ses classes et ses programmes (citations exactes du registre tools/official-sources.json) ; un cours commun cite dans sa ligne « Programme officiel » un programme de chacune de ses filières. Le champ est obligatoire dans les dossiers de « required_folders » (préfixes).",
     "field": "filiere",
-    "required_folders": [],
+    "required_folders": [
+      "mathematiques/fil-3-trigonometrie",
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-4-statistiques",
+      "mathematiques/fil-1-linearite",
+      "mathematiques/fil-2-geometrie-vecteurs",
+      "mathematiques/fil-6-graphes-reseaux",
+      "mathematiques/fil-7-dimensionnel",
+      "management-de-projet/fil-4-pilotage",
+      "management-de-projet/fil-1-predictif",
+      "management-de-projet/fil-2-agilite",
+      "management-de-projet/fil-3-qualite-lean"
+    ],
     "tracks": [
       {
         "id": "collège",
@@ -1376,6 +1445,23 @@
           "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)"
         ]
       }
-    ]
+    ],
+    "progression": {
+      "$comment": "Pages de progression par filière : la partie « section » de chaque page est générée par « python3 tools/track_progression.py » à partir du champ « filiere » des cours de ses dossiers ; le vérificateur la refuse si elle n'est plus à jour (code filiere-progression). Le reste de la page s'écrit à la main.",
+      "section": "# Les cours par filière",
+      "columns": [
+        "Classe",
+        "Cours",
+        "Aussi en"
+      ],
+      "pages": [
+        {
+          "page": "mathematiques/parcours/progression-filieres.md",
+          "folders": [
+            "mathematiques"
+          ]
+        }
+      ]
+    }
   }
 }

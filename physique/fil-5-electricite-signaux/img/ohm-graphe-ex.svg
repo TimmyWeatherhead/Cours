@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Étuve alimentée en 230 V par un long câble de résistance 1,5 Ω : l'intensité de 4 A crée une chute de tension de 6 V dans le câble, l'étuve reçoit 224 V ; la source fournit 920 W, dont 24 W perdus en chaleur dans le câble et 896 W reçus par l'étuve</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="90.0" y1="170.0" x2="90.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="90.0" y1="206.0" x2="90.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="70.0" y1="194.0" x2="110.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="80.0" y1="206.0" x2="100.0" y2="206.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116" y="192" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64" y="204" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">230 V</text>
+<path d="M90.0,170.0 L90.0,90.0 L210.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="210.0" y1="90.0" x2="218.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="262.0" y1="90.0" x2="270.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="218" y="82" width="44" height="16" fill="#fee2e2" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="66" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">câble : 1,5 Ω</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="124" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">6 V</text>
+<path d="M270.0,90.0 L400.0,90.0 L400.0,170.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="400.0" y1="170.0" x2="400.0" y2="178.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="400.0" y1="222.0" x2="400.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="392" y="178" width="16" height="44" fill="#ffedd5" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="196" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">étuve</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="216" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">224 V</text>
+<path d="M400.0,230.0 L400.0,310.0 L90.0,310.0 L90.0,230.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="140.0" y1="90.0" x2="160.0" y2="90.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="78" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I = 4 A</text>
+<rect x="560" y="109.2" width="70" height="220.8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="595" y="101.20000000000002" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">920 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="595" y="350" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">source</text>
+<rect x="670" y="324.2" width="70" height="5.8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="316.24" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">24 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705" y="350" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">câble</text>
+<rect x="780" y="115.0" width="70" height="215.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="106.96000000000001" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">896 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="350" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">étuve</text>
+<line x1="545.0" y1="330.0" x2="900.0" y2="330.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="376" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">920 = 24 + 896 W</text>
+</svg>

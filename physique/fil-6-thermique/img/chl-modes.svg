@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les trois modes de transfert de la chaleur d'un moteur chaud : conduction vers le bâti par le contact, convection vers l'air qui monte en se réchauffant, rayonnement vers le mur à distance</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="300" y="130" width="220" height="130" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="190" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur chaud</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="214" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">60 °C</text>
+<rect x="220" y="260" width="380" height="40" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="286" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">bâti</text>
+<line x1="330.0" y1="236.0" x2="330.0" y2="300.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="410.0" y1="236.0" x2="410.0" y2="300.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="490.0" y1="236.0" x2="490.0" y2="300.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="330" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">conduction : par le contact</text>
+<path d="M340,120 q-10,-14 0,-28 q10,-14 0,-28" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="340.0" y1="64.0" x2="340.0" y2="52.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M410,120 q-10,-14 0,-28 q10,-14 0,-28" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="410.0" y1="64.0" x2="410.0" y2="52.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M480,120 q-10,-14 0,-28 q10,-14 0,-28" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="480.0" y1="64.0" x2="480.0" y2="52.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="36" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">convection : l'air chaud monte</text>
+<rect x="800" y="60" width="40" height="260" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="345" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">mur</text>
+<path d="M545,150 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="763.0" y1="150.0" x2="777.0" y2="150.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M545,195 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="763.0" y1="195.0" x2="777.0" y2="195.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M545,240 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0 q13.8,-8 27.5,0 q13.8,8 27.5,0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="763.0" y1="240.0" x2="777.0" y2="240.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="122" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">rayonnement : à distance, sans contact</text>
+</svg>

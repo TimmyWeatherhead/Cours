@@ -1,1444 +1,699 @@
 ---
-titre: La Programmation Orientée Objet en Python
-niveau: debutant-avance
-tags: [python, poo, classes, héritage, encapsulation]
+titre: Programmation orientée objet en Python
+niveau: debutant
+classe: Terminale
+tags: [python, poo, classe, objet, attribut, methode, encapsulation, nsi, ddd]
 ordre: 1
-resume: Classes, méthodes, encapsulation, héritage, polymorphisme, méthodes magiques, dataclasses, typage et injection de dépendance.
+resume: Une classe décrit un type d'objet, ses attributs et ses méthodes ; chaque objet créé à partir d'elle en est une instance. Ce cours écrit le bon de travail de la GMAO de l'atelier, cache son total derrière une interface qui refuse un dépassement de budget, puis fige la durée en objet-valeur avec une classe de données.
 ---
 
-# Introduction à la Programmation Orientée Objet (POO)
+> **Fil rouge (programmation objet, gestion de la maintenance de l'atelier)** · **Référentiel : documentation officielle de Python 3, tutoriel « Classes » ; Eric Evans, *Domain-Driven Design* (2003)** · **Vient de** : [Algorithmique et boucles](../../mathematiques/fil-5-algorithmique/algorithmique-boucles.md) · **Sert à** : [Héritage et polymorphisme en Python](poo-heritage-polymorphisme.md), [UML (Unified Modeling Language) 2 : les diagrammes de structure](../uml/uml2-par-la-pratique.md), [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md)
+>
+> **Programme officiel** · Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · rubrique « Structures de données » : contenu « Vocabulaire de la programmation objet : classes, attributs, méthodes, objets. » ; capacités attendues « Écrire la définition d'une classe. Accéder aux attributs et méthodes d'une classe. » ; contenu « Structures de données, interface et implémentation. », capacité « Distinguer interface et implémentation. »
 
-## Qu'est-ce que la POO ?
+# Ce que la notion représente
 
-La programmation orientée objet (POO) est un paradigme de programmation basé sur la conception de logiciels en termes d'objets, qui sont des instances de classes. En Python, la POO permet une approche plus modulaire, réutilisable et facile à maintenir.
+## Le problème : des variables éparpillées
 
-L'intérêt de la POO apparaît dès qu'un programme grandit :
+Une petite et moyenne entreprise (PME) d'usinage écrit sa gestion de maintenance assistée par ordinateur (GMAO). Le chef d'atelier ouvre un **bon de travail** : la fiche qui regroupe les réparations faites sur une machine.
 
-- **Regrouper données et comportement** : au lieu de passer dix variables à dix fonctions, on regroupe les données et les fonctions qui les manipulent dans une même entité.
-- **Réutiliser le code** : une classe bien conçue peut être héritée, composée, étendue, sans la réécrire.
-- **Modéliser le monde réel** : un compte bancaire, un joueur, un fichier… autant de concepts qui se transposent naturellement en classes.
-- **Limiter les effets de bord** : l'encapsulation protège l'état interne des objets contre les modifications accidentelles.
+Le bon `WO-2026-014` porte sur la presse `PRESSE-03`. Son budget est de 480 min, une journée de 8 h. Les techniciens y notent trois interventions de 90, 150 et 120 min.
 
-Ce cours explore la POO en Python avec des exemples pratiques et les meilleures pratiques.
+Sans objet, on range ces données dans des variables séparées : `order_id`, `machine`, `budget`, `total`. Pour un second bon, il en faut quatre autres. Rien n'empêche alors une fonction d'ajouter 180 min au mauvais total, ou de dépasser le budget.
 
-## Le vocabulaire de base
+La **programmation orientée objet** (POO) regroupe dans un même objet les données d'une chose du métier et les opérations permises sur elle. Le programme de terminale en donne le vocabulaire : classe, attribut, méthode, objet.
 
-Avant de commencer, fixons le vocabulaire — tout le reste du cours s'appuie dessus :
+## Classe et objet
 
-| Terme | Définition | Exemple |
-|---|---|---|
-| **Classe** | Le modèle (plan, moule) qui décrit les données et le comportement d'un type d'objet | `class Animal:` |
-| **Objet** | Une entité créée à partir d'une classe, avec son propre état | `chat = Animal("Félix", "Chat")` |
-| **Instance** | Synonyme d'objet : on dit que `chat` est une *instance* de `Animal` | — |
-| **Attribut** | Une variable attachée à une classe ou à une instance | `chat.nom` |
-| **Méthode** | Une fonction définie dans une classe, appelée sur un objet | `chat.se_deplacer()` |
-| **Constructeur** | La méthode spéciale appelée à la création de l'objet | `__init__` |
+Une **classe** est la définition d'un nouveau type : elle décrit les données que porte chaque objet de ce type et les opérations qu'il sait faire. On l'écrit une seule fois.
 
-> **À retenir** : la classe est le plan, l'objet est la maison construite à partir du plan. On peut construire autant de maisons (objets) qu'on veut à partir du même plan (classe).
+Un **objet** est une valeur créée à partir d'une classe. On dit aussi qu'il est une **instance** de cette classe. Créer un objet s'appelle **instancier** la classe. La classe `WorkOrder` (« bon de travail ») décrit tous les bons. Les bons `WO-2026-014` et `WO-2026-015` sont deux objets distincts de cette même classe.
 
-## Les quatre piliers de la POO
+## Attribut et méthode
 
-La POO repose sur quatre concepts fondamentaux, chacun couvert par une section de ce cours :
+Un **attribut** est une donnée rattachée à un objet. Chaque bon a ses propres attributs : son identifiant, sa machine, son budget, son total.
 
-1. **L'encapsulation** (section 4) : regrouper les données et les méthodes dans une classe, et masquer/protéger les données internes.
-2. **L'abstraction** (section 7) : exposer une interface simple et masquer les détails d'implémentation.
-3. **L'héritage** (section 5) : créer de nouvelles classes à partir de classes existantes.
-4. **Le polymorphisme** (section 6) : faire réagir différemment des objets différents à un même appel.
+Une **méthode** est une fonction définie dans la classe, qui agit sur un objet. On l'appelle sur un objet précis : `order.add_intervention(90)` ajoute 90 min au bon `order`, et à lui seul.
 
-# Premières classes
+On accède à un attribut ou à une méthode par la **notation pointée** : le nom de l'objet, un point, puis le nom de l'attribut ou de la méthode.
 
-## Définir une classe et créer des objets
+## Interface et implémentation
 
-Les classes sont des modèles à partir desquels les objets sont créés. Chaque objet est une instance d'une classe.
+L'**interface** d'une classe est la liste des méthodes que l'on peut appeler, avec ce qu'elles font. L'**implémentation** est la façon dont elles sont écrites : les attributs internes et le code des méthodes.
 
-**Exemple : classe minimale**
+L'**encapsulation** consiste à ne passer que par l'interface. Le bon de travail garde son total pour lui ; on ne peut que lui demander d'ajouter une intervention. Avant d'ajouter, il vérifie son budget.
 
-```python
-class MaClasse:
-    pass
+Une règle du métier qui doit être vraie à tout instant s'appelle un **invariant**. Ici, le total des interventions ne dépasse jamais le budget de 480 min.
 
-monInstance = MaClasse()
-monInstance.attribut1 = "valeur1"
-monInstance.attribut2 = 123
-
-print(monInstance.attribut2)  # 123
-print(monInstance.__dict__)  # {'attribut1': 'valeur1', 'attribut2': 123}
+```mermaid
+classDiagram
+    class WorkOrder {
+        +order_id : str
+        +machine : str
+        +budget_minutes : int
+        -_total_minutes : int
+        +add_intervention(minutes)
+        +remaining() int
+        +close()
+    }
 ```
 
-Ici, les attributs sont définis à la volée sur l'objet. Cela fonctionne, mais ce n'est pas la bonne pratique : on préfère définir les attributs dans le constructeur.
+**Sur le schéma.**
 
-## Le constructeur `__init__` et le mot-clé `self`
+- **Nom de la classe.** En haut, `WorkOrder` : le type « bon de travail ».
+- **Attributs.** Au milieu ; le signe `+` marque ce qui est public, le signe `-` ce qui est interne.
+- **Méthodes.** En bas : l'interface que les autres parties du programme appellent.
+- **Interprétation.** Le total est interne : seule `add_intervention` le modifie, après avoir vérifié le budget.
 
-**Exemple : classe avec constructeur**
+# Les règles et les outils
 
-```python
-class Animal:
+## Règle 1 — On définit une classe avec `class`, on l'instancie en l'appelant
 
-    nbAnimal = 0  # attribut de classe (partagé par toutes les instances)
+La définition commence par le mot-clé `class`, suivi du nom de la classe. Le guide de style de Python, la PEP (Python Enhancement Proposal) 8, demande que ce nom s'écrive en `CamelCase` : `WorkOrder`.
 
-    def __init__(self, nom, espece):
-        self.nom = nom       # attributs d'instance
-        self.espece = espece
-        self.compteAnimal()
+- **Constructeur.** La méthode spéciale `__init__` est appelée à chaque création d'objet ; elle donne leur valeur de départ aux attributs.
+- **Le paramètre `self`.** Premier paramètre de toute méthode, il désigne l'objet sur lequel la méthode agit.
+- **Instanciation.** On appelle la classe comme une fonction : `WorkOrder("WO-2026-014", "PRESSE-03", 480)` crée un objet.
 
-    def se_deplacer(self):
-        print(f"{self.nom} se déplace.")
+```python run
+PRESS_BUDGET_MINUTES = 480
+LATHE_BUDGET_MINUTES = 240
 
-    @staticmethod
-    def estAnimal():
-        print("Est un animal")
 
-    @classmethod
-    def compteAnimal(cls):
-        cls.nbAnimal += 1
+class WorkOrder:
+    """A work order of the Maintenance context."""
+
+    def __init__(self, order_id, machine, budget_minutes):
+        self.order_id = order_id
+        self.machine = machine
+        self.budget_minutes = budget_minutes
+        self.total_minutes = 0
+
+
+order = WorkOrder("WO-2026-014", "PRESSE-03", PRESS_BUDGET_MINUTES)
+other = WorkOrder("WO-2026-015", "TOUR-01", LATHE_BUDGET_MINUTES)
+print("Bon", order.order_id, "sur", order.machine)
+print("Budget :", order.budget_minutes, "min ; total :",
+      order.total_minutes, "min")
+print("Budget de l'autre bon :", other.budget_minutes, "min")
+print("Classe de order :", type(order).__name__)
 ```
 
-```python
-chat = Animal("Félix", "Chat")
-chat.se_deplacer()  # Félix se déplace.
-chat.estAnimal()    # Est un animal
-print(Animal.nbAnimal)  # 1
-chat2 = Animal("Gribouille", "Chat")
-print(Animal.nbAnimal)  # 2
+## Règle 2 — On appelle une méthode sur un objet par la notation pointée
 
-chat.nouvelAttribut = "je n'aime pas les chiens"  # possible, mais à éviter
-print(chat.nouvelAttribut)  # je n'aime pas les chiens
+Une méthode s'écrit dans le corps de la classe, comme une fonction, avec `self` en premier paramètre. Python remplit `self` tout seul.
+
+- **Appel.** `order.add_intervention(90)` équivaut à `WorkOrder.add_intervention(order, 90)` : l'objet devient `self`.
+- **Accès aux attributs.** Dans la méthode, `self.total_minutes` désigne le total de cet objet-là.
+- **Attribut de classe.** Une variable écrite directement dans le corps de la classe est partagée par tous les objets ; on la réserve aux constantes.
+
+```python run
+PRESS_BUDGET_MINUTES = 480
+FIRST_REQUESTS = (90, 150, 120)
+
+
+class WorkOrder:
+    unit = "min"  # class attribute, shared by every work order
+
+    def __init__(self, order_id, budget_minutes):
+        self.order_id = order_id
+        self.budget_minutes = budget_minutes
+        self.total_minutes = 0
+
+    def add_intervention(self, minutes):
+        self.total_minutes = self.total_minutes + minutes
+
+    def remaining(self):
+        return self.budget_minutes - self.total_minutes
+
+
+order = WorkOrder("WO-2026-014", PRESS_BUDGET_MINUTES)
+for minutes in FIRST_REQUESTS:
+    order.add_intervention(minutes)
+print("Total :", order.total_minutes, WorkOrder.unit)
+print("Reste :", order.remaining(), order.unit)
+same = WorkOrder.remaining(order) == order.remaining()
+print("Deux écritures du même appel :", "identiques" if same else "non")
 ```
 
-Points clés :
+**Ce que cela représente.**
 
-- `__init__` : ce qui se passe à l'instanciation de la classe ; cette méthode se nomme le **constructeur**.
-- `self` : référence à l'instance en cours. C'est le premier paramètre de toute méthode d'instance — Python le remplit automatiquement : `chat.se_deplacer()` est équivalent à `Animal.se_deplacer(chat)`.
+- **Données.** Budget $B = 480$ min ; interventions $d_1 = 90$, $d_2 = 150$ et $d_3 = 120$ min.
+- **Méthode.** Chaque appel ajoute une durée au total $T$, puis `remaining` calcule le reste :
 
-> **Piège classique** : oublier `self` dans la signature d'une méthode d'instance. `def se_deplacer():` lèvera un `TypeError` à l'appel, car Python passe l'instance en premier argument.
+  $$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360 \text{ min}$$
 
-## Le processus d'instanciation : `__new__` et `__init__`
+  $$B - T = 480 - 360 = 120 \text{ min}$$
 
-Lorsque vous créez une instance d'une classe, Python appelle d'abord la méthode `__new__()` pour créer l'objet, puis la méthode `__init__()` pour initialiser les attributs de l'objet. La méthode `__new__()` est une méthode statique de la classe `object`. Elle a la signature suivante :
+- **Résultat.** $T = 360$ min et il reste 120 min.
+- **Interprétation.** Cette classe accepte encore n'importe quel ajout : rien n'empêche $T$ de dépasser $B$. La règle 3 corrige ce défaut.
 
-`object.__new__(cls, *args, **kwargs)`
+## Règle 3 — L'encapsulation : la méthode garde l'invariant
 
-- Les paramètres \*args et \*\*kwargs doivent correspondre aux paramètres de la méthode `__init__()` de la classe.
-    - Plus d'infos sur ces arguments : [args-kwargs-python - GeeksforGeeks](https://www.geeksforgeeks.org/args-kwargs-python/)
+Pour protéger le budget, le bon doit être le seul à modifier son total. On distingue alors l'interface, publique, de l'implémentation, interne.
 
-```python
-class Person:
-    def __init__(self, name):
-        self.name = name
+- **Attribut interne.** Un nom qui commence par un tiret bas, `_total_minutes`, signale « usage interne » : par convention, aucun code hors de la classe ne l'écrit.
+- **Vérifier avant d'agir.** `add_intervention` calcule le nouveau total, le compare au budget, puis seulement modifie l'attribut.
+- **Lecture seule.** Le décorateur `@property` permet de lire `order.total_minutes` comme un attribut, sans pouvoir l'affecter.
+- **Erreur du métier.** Un refus lève une exception nommée dans les mots du métier : `BudgetExceededError`.
 
+```python run
+PRESS_BUDGET_MINUTES = 480
+FIRST_REQUESTS = (90, 150, 120)
+OVER_BUDGET_REQUEST = 180
 
-person1 = Person('John')
-print(person1.__dict__)  # {'name': 'John'}
 
-person2 = object.__new__(Person, 'Marcel')
-print(person2.__dict__)  # {}
-person2.__init__('Marcel')
-print(person2.__dict__)  # {'name': 'Marcel'}
-```
+class BudgetExceededError(Exception):
+    """The intervention would exceed the work order budget."""
 
-On voit que `__new__` crée l'objet vide (dictionnaire d'attributs vide), et que `__init__` le remplit. En pratique, on ne redéfinit `__new__` que dans des cas particuliers (voir le pattern Singleton, section 13).
 
-Pour plus d'informations : [python-`__new__` - Python Tutorial](https://www.pythontutorial.net/python-oop/python-__new__/)
-
-## Attributs de classe vs attributs d'instance
-
-C'est une distinction essentielle pour un débutant :
-
-- Un **attribut d'instance** est défini avec `self.attribut = ...` : chaque objet possède sa propre copie.
-- Un **attribut de classe** est défini directement dans le corps de la classe : il est **partagé** par toutes les instances.
-
-```python
-class Compteur:
-    total = 0            # attribut de classe
-
-    def __init__(self, nom):
-        self.nom = nom   # attribut d'instance
-        Compteur.total += 1
-
-a = Compteur("a")
-b = Compteur("b")
-print(a.nom, b.nom)    # a b        (chaque instance a le sien)
-print(Compteur.total)  # 2          (partagé par toutes)
-print(a.total)         # 2          (accessible via l'instance, mais c'est le même)
-```
-
-> **Piège classique** : affecter `self.total = 5` ne modifie pas l'attribut de classe — cela **crée un attribut d'instance du même nom** qui le masque. Pour modifier un attribut de classe, passez par la classe : `Compteur.total = 5`.
-
-> **Piège n°2** : n'utilisez jamais un objet mutable (liste, dict…) comme valeur par défaut d'un attribut de classe partagé si vous ne voulez pas qu'il soit commun à toutes les instances. Préférez l'initialiser dans `__init__` avec `self.ma_liste = []`.
-
-# Les trois types de méthodes
-
-Plus d'infos : [python-cls - Built In](https://builtin.com/software-engineering-perspectives/python-cls)
-
-## Méthodes d'instance et `self`
-
-**self** : référence à l'instance actuelle de la classe, utilisée pour accéder aux variables et méthodes appartenant à la classe. Si on instancie la classe, cela correspond à `Instance_de_ma_classe_1.attribut`.
-
-C'est le type de méthode le plus courant : il opère sur les données d'un objet précis.
-
-## Méthodes de classe et `cls`
-
-[**@classmethod**](https://diveintopython.org/fr/learn/classes/class-decorator) : le décorateur de méthode de classe est utilisé pour définir une méthode qui est liée à la classe et non à l'instance de la classe. Il prend un paramètre *cls* au lieu de *self*.
-
-**cls** : mot-clé utilisé pour accéder à une méthode de classe, qui est un modèle de code pour la création d'objets.
-
-```python
-class Animal:
-    nbAnimal = 0
-
-    @classmethod
-    def compteAnimal(cls):
-        cls.nbAnimal += 1
-
-Animal.compteAnimal()   # appelable directement sur la classe
-print(Animal.nbAnimal)  # 1
-```
-
-## Méthodes statiques
-
-[**@staticmethod**](https://www.pythonpool.com/python-cls-vs-self/) : une méthode statique peut être appelée sans l'objet de la classe. Nous utilisons le décorateur *@staticmethod* pour déclarer une méthode statique. Cette méthode ne nécessite ni la référence *self* ni la référence *cls* car elle ne dépend d'aucun attribut d'instance ou de classe.
-
-```python
-class MathUtils:
-    @staticmethod
-    def pi():
-        return 3.14
-
-print(MathUtils.pi())  # 3.14
-```
-
-## Quelle méthode choisir ?
-
-La différence entre les mots-clés **self** et **cls** réside uniquement dans le type de méthode :
-
-- Si la méthode créée est une **méthode d'instance**, le mot réservé **self** doit être utilisé.
-- Si la méthode est une **méthode de classe**, le mot-clé **cls** doit être utilisé.
-- Si la méthode est une **méthode statique**, aucun de ces mots ne sera utilisé. Les méthodes statiques sont autonomes et n'ont pas accès aux variables d'instance ou de classe, ni aux méthodes d'instance ou de classe.
-
-**Tableau récapitulatif**
-
-| Type | Décorateur | Premier paramètre | Accès à l'instance ? | Accès à la classe ? | Usage typique |
-|---|---|---|---|---|---|
-| Instance | aucun | `self` | oui | oui (via `self.__class__`) | comportement d'un objet |
-| Classe | `@classmethod` | `cls` | non | oui | fabrique, compteur d'instances |
-| Statique | `@staticmethod` | aucun | non | non | fonction utilitaire liée à la classe |
-
-En cas de doute : utilisez une méthode d'instance, c'est le cas le plus fréquent.
-
-## Constructeurs alternatifs avec `@classmethod`
-
-Les méthodes de classe sont très utilisées comme **fabriques** (factory methods) : elles créent des instances pré-configurées. Voir l'exemple complet dans la section 5.2 (`Oiseau.Pigeon(...)`).
-
-## Méthodes de classe vs méthodes d'instance en pratique
-
-- Les méthodes de classe sont appelées sur la classe elle-même plutôt que sur une instance. Elles sont définies avec le décorateur `@classmethod`.
-
-- Les méthodes statiques sont similaires, mais elles ne prennent ni instance ni classe comme argument et sont marquées avec `@staticmethod`.
-
-Pour plus d'infos : [Méthodes de classes et statiques - PythonForge](https://pythonforge.com/methodes-de-classes-et-statiques/)
-
-```python
-class MathUtils:
-    @classmethod
-    def carre(cls, x):
-        return x * x
-
-    @staticmethod
-    def pi():
-        return 3.14
-
-print(MathUtils.carre(5))  # 25
-print(MathUtils.pi())      # 3.14
-
-instance = MathUtils()
-print(instance.carre(3))   # 9
-print(instance.pi())       # 3.14
-```
-
-# Encapsulation
-
-Plus d'infos : [Attributs et méthodes privés - PythonForge](https://pythonforge.com/attributs-et-methodes-prives/)
-
-L'encapsulation est une technique qui restreint l'accès direct à certaines données d'un objet. L'encapsulation est l'un des quatre concepts fondamentaux de la programmation orientée objet, qui sont l'abstraction, l'encapsulation, l'héritage et le polymorphisme. C'est le regroupement de données et de méthodes dans une classe afin de masquer les informations et de restreindre l'accès de l'extérieur. Ce concept permet à une classe de protéger son état interne.
-
-L'encapsulation agit comme une couche de protection qui empêche l'accès aux données encapsulées par un code défini en dehors de la classe dans laquelle elles sont définies. Elle assure donc la sécurité en cachant les données du monde extérieur.
-
-## Attributs privés : les conventions `_` et `__`
-
-En Python, il n'existe pas de « privé » strict comme en Java ou C++ : ce sont des **conventions**, renforcées par un mécanisme de renaming (name mangling) :
-
-- `_attribut` (un underscore) : convention signifiant « usage interne ». Python ne fait rien de spécial, mais les développeurs savent qu'ils ne devraient pas y toucher.
-- `__attribut` (deux underscores) : déclenche le **name mangling** — l'attribut est renommé en interne `_Classe__attribut`, ce qui empêche l'accès direct (et les collisions d'héritage).
-
-**Exemple : attributs privés**
-
-```python
-class CompteBancaire:
-
-    def __init__(self, solde):
-        self.__solde = solde  # attribut "privé"
-
-    def deposer(self, montant):
-        self.__solde += montant
-
-    def get_solde(self):
-        return self.__solde
-```
-
-```python
-monCompteBancaire = CompteBancaire(3000)
-monCompteBancaire.get_solde()  # 3000
-```
-
-```python
-monCompteBancaire = CompteBancaire(3000)
-print(monCompteBancaire.__solde)
-
-# AttributeError                            Traceback (most recent call last)
-# Cell In[10], line 2
-#       1 monCompteBancaire = CompteBancaire(3000)
-# ----> 2 print(monCompteBancaire.__solde)
-
-# AttributeError: 'CompteBancaire' object has no attribute '__solde'
-```
-
-L'attribut `__solde` (**avec 2 tirets du 8**) est considéré comme privé et n'est accessible que via la méthode `get_solde()`.
-
-> **Bonne pratique** : utilisez `_attribut` (un seul underscore) par défaut, et `__attribut` uniquement quand vous voulez vraiment empêcher l'accès (notamment en héritage). L'accès se fait alors par des méthodes ou des properties, jamais par un contournement du type `obj._CompteBancaire__solde`.
-
-## Le décorateur `@property`
-
-[**@property**](https://pythonforge.com/property/) est un décorateur intégré au langage Python qui est utilisé pour faire en sorte que des fonctions telles que les getters et les setters dans une classe se comportent comme des propriétés de classe.
-
-```python
-class CompteBancaire:
-    def __init__(self, solde):
-        self.__solde = solde
-
-    def deposer(self, montant):
-        self.__solde += montant
-
-    @property  # définition d'une property
-    def Solde(self):
-        return self.__solde
-
-    @Solde.setter  # utilisation de la property
-    def Solde(self, newSolde):
-        self.__solde = newSolde
-
-    @property  # définition d'une autre property
-    def MonSolde(self):
-        print(f"Mon solde est de {self.__solde}")
-```
-
-```python
-monCompte = CompteBancaire(3000)
-print(monCompte.Solde)
-monCompte.Solde = -250
-print(monCompte.Solde)
-
-# 3000
-# -250
-```
-
-- Les propriétés permettent de définir des méthodes qui sont **appelées comme des attributs**.
-
-- Cela permet un contrôle fin sur l'accès et la modification d'attributs tout en gardant une syntaxe simple.
-
-C'est dans un setter que l'encapsulation prend tout son sens : on peut y ajouter une **validation**. Exemple plus réaliste :
-
-```python
-class CompteBancaire:
-    def __init__(self, solde):
-        self.solde = solde  # passe par le setter ci-dessous
+class WorkOrder:
+    def __init__(self, order_id, budget_minutes):
+        self.order_id = order_id
+        self.budget_minutes = budget_minutes
+        self._total_minutes = 0
 
     @property
-    def solde(self):
-        return self.__solde
+    def total_minutes(self):
+        return self._total_minutes
 
-    @solde.setter
-    def solde(self, valeur):
-        if valeur < 0:
-            raise ValueError("Le solde ne peut pas être négatif")
-        self.__solde = valeur
+    def add_intervention(self, minutes):
+        new_total = self._total_minutes + minutes
+        if new_total > self.budget_minutes:
+            raise BudgetExceededError(
+                f"{new_total} min > {self.budget_minutes} min")
+        self._total_minutes = new_total
 
-compte = CompteBancaire(100)
-compte.solde = -50  # ValueError: Le solde ne peut pas être négatif
+
+order = WorkOrder("WO-2026-014", PRESS_BUDGET_MINUTES)
+for minutes in FIRST_REQUESTS:
+    order.add_intervention(minutes)
+try:
+    order.add_intervention(OVER_BUDGET_REQUEST)
+except BudgetExceededError as error:
+    print(f"Ajout de {OVER_BUDGET_REQUEST} min refusé :", error)
+try:
+    order.total_minutes = 0
+except AttributeError:
+    print("Affectation du total refusée : lecture seule")
+print("Total :", order.total_minutes, "min")
 ```
 
-Une property peut aussi être en **lecture seule** : définissez uniquement le getter, sans setter. Toute tentative d'affectation lèvera alors une `AttributeError`.
+**Ce que cela représente.**
 
-```python
-class Rectangle:
-    def __init__(self, largeur, hauteur):
-        self.largeur = largeur
-        self.hauteur = hauteur
+- **Données.** Total $T = 360$ min, budget $B = 480$ min, demande $d = 180$ min.
+- **Méthode.** La méthode calcule le nouveau total, puis le compare au budget :
 
-    @property
-    def aire(self):  # lecture seule : calculée à la demande
-        return self.largeur * self.hauteur
+  $$T + d = 360 + 180 = 540 \text{ min}$$
 
-r = Rectangle(5, 10)
-print(r.aire)  # 50
-r.aire = 100   # AttributeError: can't set attribute
-```
+  $$540 > 480$$
 
-# Héritage
+- **Résultat.** La demande est refusée ; le total reste $T = 360$ min.
+- **Interprétation.** Le code extérieur ne peut ni ajouter sans contrôle, ni écrire le total : l'invariant $T \leq B$ est gardé par la classe.
 
-## Le principe
+En Python, le tiret bas est une convention, pas une interdiction. Un nom à deux tirets bas, `__total`, est renommé par Python en `_WorkOrder__total` : l'accès direct devient plus difficile, sans être impossible.
 
-L'héritage permet de créer de nouvelles classes (classes **filles**, ou dérivées) basées sur des classes existantes (classes **mères**, ou de base). La classe fille récupère automatiquement tous les attributs et méthodes de la classe mère, et peut :
+## Règle 4 — Les méthodes spéciales `__repr__` et `__eq__`
 
-- **ajouter** de nouveaux attributs et méthodes ;
-- **redéfinir** (override) des méthodes existantes pour les adapter ;
-- **étendre** des méthodes existantes en appelant `super()`.
+Une **méthode spéciale** a un nom entouré de deux tirets bas. Python l'appelle tout seul dans une situation précise : `__init__` à la création, `__repr__` à l'affichage, `__eq__` pour l'opérateur `==`.
 
-```python
-class Animal:
-    def __init__(self, nom, espece):
-        self.nom = nom
-        self.espece = espece
+Une durée de 90 min se représente par un objet `Duration`. Sans méthode spéciale, deux durées de 90 min sont deux objets différents, et `==` répond « différents ».
 
-    def se_deplacer(self):
-        print(f"{self.nom} se déplace.")
+- **`__repr__`.** Rend un texte qui décrit l'objet, utilisé par `print` et par l'interpréteur.
+- **`__eq__`.** Dit quand deux objets sont égaux ; par défaut, `==` compare l'identité, comme `is`.
 
-class Chien(Animal):  # Chien hérite d'Animal
-    def aboyer(self):  # méthode propre à la classe fille
-        print(f"{self.nom} aboie : Wouf !")
+```python run
+class RawDuration:
+    """No special method: == compares identities."""
 
-medor = Chien("Médor", "chien")
-medor.se_deplacer()  # Médor se déplace.        ← hérité d'Animal
-medor.aboyer()       # Médor aboie : Wouf !     ← propre à Chien
-```
+    def __init__(self, minutes):
+        self.minutes = minutes
 
-Pour tester la relation entre classes, Python fournit `isinstance()` (l'objet est-il une instance de cette classe ou d'une de ses filles ?) et `issubclass()` :
 
-```python
-print(isinstance(medor, Animal))    # True
-print(isinstance(medor, Chien))     # True
-print(issubclass(Chien, Animal))    # True
-```
+class Duration:
+    """A duration in whole minutes, compared by value."""
 
-## Redéfinition, `super()` et constructeurs alternatifs
-
-**Exemple complet : héritage et polymorphisme**
-
-```python
-class Oiseau(Animal):
-
-    # Redéfinition du constructeur dans la classe fille en ajoutant un nouvel attribut couleurPlume
-    def __init__(self, nomOiseau, especeOiseau, couleurPlume):
-        # Appelle le constructeur de la classe parent avec les valeurs d'attributs "nomOiseau" et "especeOiseau"
-        super().__init__(nomOiseau, especeOiseau)
-        # Le constructeur de Oiseau affecte la valeur couleurPlume au nouvel attribut
-        self.couleurPlume = couleurPlume
-
-    # Constructeur alternatif avec utilisation du décorateur @classmethod
-    @classmethod
-    def Pigeon(cls, nomPigeon):
-        return cls(nomPigeon, especeOiseau="pigeon", couleurPlume="gris")
-
-    def se_deplacer(self):
-        print(f"{self.nom} vole dans les airs.")
-
-    # Polymorphisme
-    def estAnimal(self):
-        super().estAnimal()
-        print("mais il vole")
-
-    @staticmethod
-    def estUnOiseau():
-        print("cet animal est un oiseau")
-```
-
-```python
-chien = Animal("médor", "chien")
-chien.estAnimal()
-print("")
-Aigle = Oiseau("Rollback", "Aigle de Java", "brun foncé")
-Aigle.estAnimal()
-print("")
-LePigeon = Oiseau.Pigeon("Rat volant")
-print(LePigeon.couleurPlume)
-print(LePigeon.nom)
-LePigeon.estAnimal()
-LePigeon.estUnOiseau()
-
-# Est un animal
-
-# Est un animal
-# mais il vole
-
-# gris
-# Rat volant
-# Est un animal
-# mais il vole
-# cet animal est un oiseau
-```
-
-### Le mot-clé [`super()`](https://www.geeksforgeeks.org/python-super/)
-
-1. `super().__init__()` est utilisé pour appeler la méthode `__init__()` de la superclasse dans une classe dérivée. Cette méthode est nécessaire pour s'assurer que le code d'initialisation de la classe de base est exécuté avant celui de la classe dérivée.
-
-2. `super().uneMethodeDeClasse()` : l'utilisation de `super()` permet d'éviter de faire explicitement référence aux classes de base par leur nom et garantit que les méthodes correctes sont appelées en présence d'héritage multiple. Il est utile pour accéder aux méthodes remplacées, éviter la duplication de code et fournir un accès à l'héritage multiple coopératif.
-
-> **Piège classique** : redéfinir `__init__` dans la classe fille **sans** appeler `super().__init__(...)`. Les attributs définis par la classe mère n'existeront alors pas sur l'objet, et l'appel de méthodes héritées plantera avec une `AttributeError`.
-
-### [Constructeurs multiples](https://ecoagi.ai/fr/topics/Python/python-multiple-constructors)
-
-Dans l'exemple ci-dessus, la classe `Oiseau` possède une méthode de classe `Pigeon` qui permet de construire un type spécifique d'oiseau.
-
-**En Python, une classe ne comporte qu'un seul constructeur (`__init__`) : Python ne prend pas en charge nativement la surcharge du constructeur.**
-
-Pour proposer plusieurs façons de construire un objet, on utilise des méthodes de classe (comme `Pigeon` ci-dessus) comme **constructeurs alternatifs**. Le module functools fournit aussi le décorateur `@functools.singledispatchmethod`, qui permet à une méthode de se comporter différemment en fonction du type d'un argument particulier.
-
-## Héritage multiple et MRO
-
-Une classe peut hériter de plusieurs classes mères. Dans ce cas, Python doit décider dans quel ordre chercher une méthode : c'est le **MRO** (Method Resolution Order), calculé par l'algorithme C3 et consultable via `Classe.__mro__` ou `Classe.mro()`.
-
-```python
-class Volant:
-    def deplacement(self):
-        print("Je vole")
-
-class Nageant:
-    def deplacement(self):
-        print("Je nage")
-
-class Canard(Volant, Nageant):  # héritage multiple
-    pass
-
-donald = Canard()
-donald.deplacement()  # Je vole  (Volant est trouvé en premier)
-
-print(Canard.mro())
-# [<class 'Canard'>, <class 'Volant'>, <class 'Nageant'>, <class 'object'>]
-```
-
-Règle simple : Python cherche la méthode dans la classe, puis dans ses parents **de gauche à droite et de haut en bas**. Utilisez l'héritage multiple avec parcimonie, et appelez toujours `super()` dans les constructeurs pour que chaque classe de la chaîne soit correctement initialisée.
-
-## Composition plutôt qu'héritage
-
-Hériter n'est pas toujours la bonne réponse. Une règle d'or :
-
-- **« est un »** → héritage : un `Chien` *est un* `Animal`.
-- **« a un »** → composition : une `Voiture` *a un* `Moteur`.
-
-```python
-class Moteur:
-    def __init__(self, puissance):
-        self.puissance = puissance
-
-    def demarrer(self):
-        print("Vroum !")
-
-class Voiture:
-    def __init__(self, marque, puissance):
-        self.marque = marque
-        self.moteur = Moteur(puissance)  # composition : Voiture "a un" Moteur
-
-    def demarrer(self):
-        print(f"Démarrage de la {self.marque}")
-        self.moteur.demarrer()  # on délègue au composant
-
-v = Voiture("Peugeot", 110)
-v.demarrer()
-# Démarrage de la Peugeot
-# Vroum !
-```
-
-La composition est souvent plus flexible : on peut changer le composant à la volée (un autre `Moteur`), la tester facilement (injecter un faux composant, cf. section 12) et éviter les chaînes d'héritage complexes.
-
-# Polymorphisme
-
-Le polymorphisme permet à une même méthode de se comporter différemment selon l'objet auquel elle est appliquée. C'est la conséquence naturelle de l'héritage et de la redéfinition : un code unique manipule des objets de types différents, chacun réagissant à sa manière.
-
-**Exemple classique**
-
-```python
-class Animal:
-    def speak(self):
-        raise NotImplementedError("Subclass must implement this method")
-
-class Dog(Animal):
-    def speak(self):
-        return "Woof!"
-
-class Cat(Animal):
-    def speak(self):
-        return "Meow!"
-
-# Create a list of Animal objects
-animals = [Dog(), Cat()]
-
-# Call the speak method on each object
-for animal in animals:
-    print(animal.speak())
-
-# Woof!
-# Meow!
-```
-
-Autres exemples sur le polymorphisme :
-
-- [python_polymorphism - W3Schools](https://www.w3schools.com/PYTHON/python_polymorphism.asp)
-- [polymorphism-in-python - GeeksforGeeks](https://www.geeksforgeeks.org/polymorphism-in-python/)
-
-## Le duck typing : le polymorphisme « à la Python »
-
-En Python, l'héritage n'est même pas nécessaire pour faire du polymorphisme. La philosophie du *duck typing* :
-
-> « Si je vois un oiseau qui vole comme un canard et cancane comme un canard, alors c'est un canard. »
-
-Autrement dit : ce qui compte, ce n'est pas le type de l'objet, mais les **méthodes qu'il possède**. Toute la stdlib Python repose sur ce principe.
-
-```python
-class Chien:
-    def speak(self):
-        return "Woof!"
-
-class Robot:  # aucun lien de parenté avec Chien !
-    def speak(self):
-        return "Bip bip"
-
-for thing in [Chien(), Robot()]:
-    print(thing.speak())  # fonctionne : les deux objets "savent parler"
-# Woof!
-# Bip bip
-```
-
-> **À retenir** : en Python, on ne demande pas « quel est ton type ? » mais « sais-tu faire ? ». C'est pourquoi on écrit rarement des hiérarchies de classes profondes : des objets simples qui exposent les mêmes méthodes suffisent souvent.
-
-# Abstraction
-
-- L'abstraction consiste à définir des interfaces et à masquer les détails de l'implémentation.
-
-- En Python, cela est réalisé avec des classes abstraites et des méthodes abstraites via le module `abc`.
-
-    - Plus d'infos : [abstract-classes-in-python - GeeksforGeeks](https://www.geeksforgeeks.org/abstract-classes-in-python/)
-
-Une **classe abstraite** ne peut pas être instanciée directement : elle sert de contrat. Toute classe fille **doit** implémenter les méthodes abstraites, sinon Python refusera de l'instancier.
-
-**Exemple : classe abstraite**
-
-```python
-from abc import ABC, abstractmethod
-
-class Forme(ABC):  # classe abstraite
-    @abstractmethod
-    def aire(self):  # méthode abstraite
-        pass
-
-class Cercle(Forme):
-    def __init__(self, rayon):
-        self.rayon = rayon
-
-    def aire(self):
-        return 3.14 * (self.rayon ** 2)
-
-class Carre(Forme):
-    def __init__(self, cote):
-        self.cote = cote
-
-    def aire(self):
-        return self.cote ** 2
-
-formes = [Cercle(2), Carre(3)]
-for f in formes:
-    print(f.aire())  # 12.56 / 9
-
-f = Forme()  # TypeError: Can't instantiate abstract class Forme
-```
-
-Ici, `Forme` est une classe abstraite, et `Cercle`, `Carre` implémentent la méthode abstraite `aire`.
-
-> **Quand l'utiliser ?** Quand vous voulez **imposer un contrat** : « toutes mes formes savent calculer leur aire ». C'est plus strict que le duck typing, et cela se combine bien avec le polymorphisme (boucle sur des objets de types différents).
-
-# Les méthodes magiques (dunder methods)
-
-Les méthodes magiques sont des méthodes spéciales avec des noms entourés de double underscore, comme `__init__`, `__str__`, `__repr__`, etc. Elles permettent de définir le comportement des objets dans différents contextes (affichage, comparaison, opérateurs, itération…).
-
-Plus d'infos :
-
-- [magicmethods - rszalski](https://rszalski.github.io/magicmethods/)
-- [Les méthodes magiques en POO Python - Très Facile](https://www.tresfacile.net/les-methodes-magiques-en-poo-python/)
-- [Explore the Magic Methods in Python - Analytics Vidhya](https://www.analyticsvidhya.com/blog/2021/08/explore-the-magic-methods-in-python/)
-
-## `__str__` et `__repr__`
-
-- `__str__` fournit la représentation informelle d'un objet sous forme de chaîne de caractères, à l'intention de l'utilisateur (appelée par `print()` et `str()`).
-
-- `__repr__` fournit la représentation officielle d'un objet sous forme de chaîne de caractères, destinée au programmeur (console interactive, débogueur). Idéalement, `repr(obj)` est une expression Python qui recrée l'objet.
-
-    Plus d'info : [python-repr-vs-str - Real Python](https://realpython.com/python-repr-vs-str/)
-
-```python
-class Personne:
-    def __init__(self, nom, age):
-        self.nom = nom
-        self.age = age
-
-    def __str__(self):
-        return f"Personne: {self.nom}, Age: {self.age}"
+    def __init__(self, minutes):
+        self.minutes = minutes
 
     def __repr__(self):
-        return f"Personne({self.nom!r}, {self.age})"
+        return f"Duration({self.minutes})"
 
-p = Personne("Alice", 30)
-print(str(p))   # Personne: Alice, Age: 30
-print(repr(p))  # Personne('Alice', 30)
+    def __eq__(self, other):
+        return isinstance(other, Duration) and self.minutes == other.minutes
+
+
+def verdict(flag):
+    return "égales" if flag else "différentes"
+
+
+print("Sans __eq__ :", verdict(RawDuration(90) == RawDuration(90)))
+print("Avec __eq__ :", verdict(Duration(90) == Duration(90)))
+print("Même objet ?", "oui" if Duration(90) is Duration(90) else "non")
+print("Affichage :", Duration(90))
 ```
 
-> **Conseil** : définissez toujours `__repr__` (c'est le filet de sécurité utilisé partout, y compris dans les listes), et ajoutez `__str__` seulement si vous voulez un affichage plus joli pour l'utilisateur.
+## Approfondissement : la classe de données figée, `@dataclass(frozen=True)`
 
-## Surcharge des opérateurs
+Cette partie dépasse le programme de terminale ; elle prépare le cours de [conception pilotée par le domaine](../conception-logicielle/entites-objets-valeurs-agregats.md).
 
-En Python, il est possible de surcharger les opérateurs (comme `+`, `-`, `<`, `=`, etc.) en définissant des méthodes spéciales dans les classes.
+Une durée n'a pas d'identité : deux durées de 90 min sont interchangeables. On ne la modifie pas, on en calcule une autre. Un tel objet, défini par sa seule valeur et jamais modifié, s'appelle un **objet-valeur**.
 
-Pour plus d'infos sur les méthodes magiques des opérateurs : <https://rszalski.github.io/magicmethods/#operators>
+Le décorateur `@dataclass` du module `dataclasses` (PEP 557) écrit pour nous `__init__`, `__repr__` et `__eq__` à partir des attributs annotés. Avec `frozen=True`, toute affectation lève `FrozenInstanceError`.
 
-**Exemple : surcharge de l'opérateur +**
+- **`__post_init__`.** Appelée juste après `__init__`, elle refuse une durée négative : une durée invalide n'existe jamais.
+- **`__add__`.** Méthode spéciale de l'opérateur `+` ; elle rend une nouvelle durée, l'ancienne ne bouge pas.
+- **Domaine pur.** Le code n'importe que la bibliothèque standard, aucune base de données.
 
-```python
-class Vecteur:
-    def __init__(self, x, y):
-        self.x = x
-        self.y = y
+```python run
+from dataclasses import FrozenInstanceError, dataclass
 
-    def __add__(self, autre):
-        return Vecteur(self.x + autre.x, self.y + autre.y)
 
-    def get_x(self):
-        return self.x
+@dataclass(frozen=True)
+class Duration:
+    """Value object: a whole number of minutes."""
 
-v1 = Vecteur(1, 2)
-v2 = Vecteur(3, 4)
-v3 = v1 + v2  # équivalent à v1.__add__(v2)
-
-v1.get_x()
-print(v3.x, v3.y)  # 4 6
-```
-
-## Autres méthodes magiques utiles
-
-| Méthode | Déclenchée par | Rôle |
-|---|---|---|
-| `__eq__(self, other)` | `a == b` | comparaison d'égalité |
-| `__lt__`, `__gt__`, `__le__`, `__ge__` | `<`, `>`, `<=`, `>=` | comparaisons (tri) |
-| `__len__(self)` | `len(obj)` | taille de l'objet |
-| `__getitem__(self, i)` | `obj[i]` | accès par index / clé |
-| `__contains__(self, x)` | `x in obj` | test d'appartenance |
-| `__iter__` / `__next__` | boucle `for` | rende l'objet itérable |
-| `__call__(self, ...)` | `obj(...)` | rende l'objet appelable comme une fonction |
-
-```python
-class Panier:
-    def __init__(self):
-        self.articles = []
-
-    def ajouter(self, article):
-        self.articles.append(article)
-
-    def __len__(self):                 # len(panier)
-        return len(self.articles)
-
-    def __contains__(self, article):   # article in panier
-        return article in self.articles
-
-    def __eq__(self, other):           # panier1 == panier2
-        return self.articles == other.articles
-
-panier = Panier()
-panier.ajouter("pommes")
-panier.ajouter("poires")
-
-print(len(panier))        # 2
-print("pommes" in panier) # True
-```
-
-> **Conseil** : si vous définissez `__eq__`, pensez aussi à `__hash__` si vos objets doivent servir de clés de dictionnaire ou vivre dans des ensembles (l'égalité et le hash doivent être cohérents).
-
-# Les dataclasses
-
-Les dataclasses, introduites en Python 3.7, génèrent automatiquement `__init__`, `__repr__` et `__eq__` à partir d'annotations de type. Elles sont idéales pour les classes qui servent surtout à **porter des données** (et évitent d'écrire du code répétitif).
-
-```python
-from dataclasses import dataclass
-
-@dataclass
-class Personne:
-    nom: str
-    age: int
-    ville: str = "Paris"  # valeur par défaut
-
-p = Personne("Alice", 30)
-print(p)              # Personne(nom='Alice', age=30, ville='Paris')  ← __repr__ gratuit
-print(p == Personne("Alice", 30))  # True  ← __eq__ gratuit
-```
-
-Options utiles :
-
-- `@dataclass(frozen=True)` : objets immuables (aucun attribut modifiable).
-- `field(default_factory=list)` : valeur par défaut mutable sans piège de partage.
-
-```python
-from dataclasses import dataclass, field
-
-@dataclass
-class Panier:
-    articles: list = field(default_factory=list)  # liste propre à chaque instance
-```
-
-Pour ajouter des validations à une dataclass, on utilise la méthode spéciale `__post_init__`, appelée automatiquement après l'initialisation (voir section 10.5).
-
-# Typage statique
-
-En Python, les variables ne sont pas typées statiquement comme dans certains langages (C++, Java). Cependant, il est possible de contraindre le type des variables d'attributs de classe à l'aide de plusieurs techniques : les annotations de type, les vérifications manuelles dans les méthodes, ou l'utilisation de bibliothèques spécialisées telles que pydantic.
-
-## Utilisation des annotations de type (type hinting)
-
-Depuis Python 3.5, on peut utiliser les annotations de type pour indiquer les types d'attributs, bien qu'elles ne soient pas strictement appliquées au moment de l'exécution. Elles servent principalement à des fins de documentation et sont vérifiées par des outils comme mypy.
-
-Exemple d'annotation de type :
-
-```python
-class Personne:
-    nom: str
-    age: int
-
-    def __init__(self, nom: str, age: int):
-        self.nom = nom
-        self.age = age
-```
-
-Ici, `nom` doit être une chaîne de caractères et `age` un entier. Cependant, Python ne lèvera pas d'erreur si les types ne correspondent pas. Pour cette raison, il faut souvent utiliser un validateur manuel ou des outils externes pour une vérification stricte.
-
-## Vérifications manuelles des types dans le constructeur
-
-On peut ajouter des vérifications dans la méthode `__init__` pour garantir que les types passés à un attribut sont corrects.
-
-Exemple de validation de type dans `__init__` :
-
-```python
-class Personne:
-    def __init__(self, nom: str, age: int):
-        if not isinstance(nom, str):
-            raise TypeError(f"nom doit être une chaîne de caractères, pas {type(nom).__name__}")
-        if not isinstance(age, int):
-            raise TypeError(f"age doit être un entier, pas {type(age).__name__}")
-
-        self.nom = nom
-        self.age = age
-
-# Utilisation correcte
-p = Personne("Alice", 30)
-
-# Tentative d'utilisation incorrecte
-p = Personne("Alice", "trente")  # Lève une erreur TypeError
-```
-
-Cette méthode vous permet de vérifier explicitement le type des variables au moment de la création de l'objet.
-
-## Utilisation des propriétés pour valider le type
-
-Une autre approche consiste à utiliser des propriétés pour intercepter l'accès aux attributs et vérifier les types lorsque les valeurs sont définies.
-
-Exemple avec propriétés :
-
-```python
-class Personne:
-    def __init__(self, nom: str, age: int):
-        self.__nom = None
-        self.__age = None
-        self.nom = nom  # Utilise la propriété
-        self.age = age  # Utilise la propriété
-
-    @property
-    def nom(self) -> str:
-        return self.__nom
-
-    @nom.setter
-    def nom(self, value: str):
-        if not isinstance(value, str):
-            raise TypeError(f"Le nom doit être une chaîne de caractères, pas {type(value).__name__}")
-        self.__nom = value
-
-    @property
-    def age(self) -> int:
-        return self.__age
-
-    @age.setter
-    def age(self, value: int):
-        if not isinstance(value, int):
-            raise TypeError(f"L'âge doit être un entier, pas {type(value).__name__}")
-        self.__age = value
-
-# Utilisation correcte
-p = Personne("Alice", 30)
-
-# Tentative d'utilisation incorrecte
-p.nom = 123  # Lève une TypeError
-```
-
-Dans cet exemple, chaque tentative de modification de `nom` ou `age` est validée via le setter de la propriété, garantissant que les types sont conformes aux attentes.
-
-## Utilisation de la bibliothèque pydantic
-
-Si vous souhaitez appliquer des contraintes de type plus strictes avec des vérifications automatiques au moment de l'instanciation, vous pouvez utiliser la bibliothèque pydantic. C'est une bibliothèque qui permet de valider et d'annoter des types avec des contraintes fortes.
-
-Exemple avec pydantic :
-
-```python
-from pydantic import BaseModel
-
-class Personne(BaseModel):
-    nom: str
-    age: int
-
-# Utilisation correcte
-p = Personne(nom="Alice", age=30)
-
-# Tentative d'utilisation incorrecte
-p = Personne(nom="Alice", age="trente")  # Lève une ValidationError
-```
-
-## Utilisation des dataclasses avec `__post_init__`
-
-Les dataclasses simplifient la création de classes. Vous pouvez également y ajouter des vérifications de type avec la méthode spéciale `__post_init__`, qui est appelée après l'initialisation de l'objet.
-
-Exemple avec dataclass :
-
-```python
-from dataclasses import dataclass
-
-@dataclass
-class Personne:
-    nom: str
-    age: int
+    minutes: int
 
     def __post_init__(self):
-        if not isinstance(self.nom, str):
-            raise TypeError(f"nom doit être une chaîne de caractères, pas {type(self.nom).__name__}")
-        if not isinstance(self.age, int):
-            raise TypeError(f"age doit être un entier, pas {type(self.age).__name__}")
+        if self.minutes < 0:
+            raise ValueError("une durée ne peut pas être négative")
 
-# Utilisation correcte
-p = Personne("Alice", 30)
+    def __add__(self, other):
+        return Duration(self.minutes + other.minutes)
 
-# Tentative d'utilisation incorrecte
-p = Personne("Alice", "trente")  # Lève une TypeError
+
+first = Duration(90)
+total = first + Duration(150) + Duration(120)
+print("Somme :", total)
+print("90 min et 90 min :", "égales" if first == Duration(90) else "non")
+try:
+    first.minutes = 60
+except FrozenInstanceError:
+    print("Modification refusée : la durée est figée")
+try:
+    Duration(-30)
+except ValueError as error:
+    print("Création refusée :", error)
 ```
 
-## Conclusion
+## Tableau des termes
 
-Voici un résumé des différentes techniques pour contraindre le type des attributs dans une classe en Python :
+| Terme | Définition | Exemple dans la GMAO |
+|---|---|---|
+| Classe | définition d'un type d'objet | `WorkOrder` |
+| Objet, instance | valeur créée à partir d'une classe | le bon `WO-2026-014` |
+| Attribut | donnée rattachée à un objet | `order.budget_minutes`, 480 |
+| Méthode | fonction de la classe, appelée sur un objet | `order.add_intervention(90)` |
+| Constructeur | méthode `__init__`, appelée à la création | `WorkOrder("WO-2026-014", …)` |
+| Interface | méthodes que l'on peut appeler | `add_intervention`, `remaining` |
+| Implémentation | attributs internes et code des méthodes | `_total_minutes` |
+| Invariant | règle vraie à tout instant | $T \leq B$, soit $360 \leq 480$ min |
+| Objet-valeur | objet défini par sa valeur, figé | `Duration(90)` |
 
-1. Type hinting avec des annotations de type (sans vérification stricte).
+# Le lien dans le fil rouge
 
-2. Vérification manuelle dans le constructeur pour appliquer les types.
-
-3. Utilisation de propriétés pour contrôler l'accès et valider les types.
-
-4. Utilisation des dataclasses avec la méthode `__post_init__`.
-
-5. Utilisation de pydantic pour des vérifications strictes des types et des valeurs.
-
-Selon le besoin, vous pouvez choisir la méthode la plus appropriée pour vos projets, en gardant à l'esprit que Python reste un langage dynamique et que ces solutions ajoutent souvent une forme de validation à l'exécution.
-
-# Inspecter un objet : `vars()`, `__dict__` et `dir()`
-
-Pour afficher tous les attributs d'une instance de classe en Python, on peut utiliser la fonction intégrée `vars()` ou `__dict__`. Ces deux méthodes retournent un dictionnaire contenant les attributs d'instance de l'objet avec leurs valeurs respectives. Voici plusieurs façons de procéder :
-
-## Utilisation de `vars()`
-
-La fonction `vars()` renvoie un dictionnaire contenant les attributs de l'objet.
-
-```python
-class Personne:
-    def __init__(self, nom, age):
-        self.nom = nom
-        self.age = age
-
-p = Personne("Alice", 30)
-print(vars(p))  # Affiche {'nom': 'Alice', 'age': 30}
+```mermaid
+flowchart TB
+    A["Algorithmique<br/>variables et boucles"] --> B["Classes et objets<br/>ce cours"]
+    B --> C["Héritage<br/>et polymorphisme"]
+    B --> D["UML<br/>diagramme de classes"]
+    C --> E["Entités, valeurs<br/>et agrégats"]
+    D --> E
 ```
 
-`vars(p)` retourne un dictionnaire avec tous les attributs de l'instance `p`.
+Le cours d'[algorithmique](../../mathematiques/fil-5-algorithmique/algorithmique-boucles.md) a donné les variables, les conditions et les boucles. Ce cours les range dans des classes : le bon de travail devient un objet qui garde son budget.
 
-## Accès direct avec `__dict__`
+Le cours suivant, [héritage et polymorphisme](poo-heritage-polymorphisme.md), relie plusieurs classes entre elles ; il présente aussi l'injection de dépendance et les protocoles du module `typing`. Le [diagramme de classes UML](../uml/uml2-par-la-pratique.md) les dessine avant le code. Enfin, le cours [entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md) reprend `WorkOrder` et `Duration` comme briques du modèle du domaine.
 
-Chaque instance d'objet a un attribut `__dict__` qui contient les attributs d'instance sous forme de dictionnaire.
+# Exemple travaillé
 
-```python
-p = Personne("Alice", 30)
-print(p.__dict__)  # {'nom': 'Alice', 'age': 30}
-```
+**Étape 1 — Créer le bon.** On instancie `WorkOrder("WO-2026-014", "PRESSE-03", Duration(480))`. Le constructeur met le total à 0 min et l'état à « ouvert ».
 
-## Utilisation de `dir()`
+**Étape 2 — Noter les interventions.** On appelle trois fois `add_intervention`, avec 90, 150 puis 120 min. Chaque ajout respecte l'invariant :
 
-La fonction `dir()` renvoie une liste de tous les attributs et méthodes d'un objet, y compris ceux hérités. C'est utile si vous souhaitez voir à la fois les attributs d'instance et les méthodes, mais cela inclut également des attributs spéciaux (précédés de `__`).
+$$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360 \leq 480$$
 
-```python
-p = Personne("Alice", 30)
-print(dir(p))  # Affiche tous les attributs et méthodes (y compris hérités et spéciaux)
-# ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', ..., 'age', 'nom']
+**Étape 3 — Refuser le dépassement.** Un technicien demande 180 min. La méthode calcule le nouveau total, le compare au budget, et refuse :
 
-print(', '.join(i for i in dir(p) if not i.startswith('__')))
-# age, nom
-```
+$$T + d_4 = 360 + 180 = 540 > 480$$
 
-## Lister les attributs sans les méthodes
+**Étape 4 — Clore le bon.** La méthode `close()` passe l'état à « clos ». Toute demande ultérieure est refusée, quelle que soit sa durée.
 
-Si vous souhaitez obtenir uniquement les attributs d'instance (et exclure les méthodes), vous pouvez filtrer avec `vars()` ou `__dict__`.
-
-```python
-class Personne:
-    def __init__(self, nom, age):
-        self.nom = nom
-        self.age = age
-
-    def saluer(self):
-        print("Bonjour !")
-
-p = Personne("Alice", 30)
-for attr, value in vars(p).items():
-    print(f"{attr} : {value}")
-
-# nom : Alice
-# age : 30
-```
-
-Ici, on affiche les attributs et leurs valeurs, en excluant les méthodes comme `saluer`.
-
-## Conclusion
-
-- `vars(obj)` : renvoie un dictionnaire contenant les attributs de l'instance.
-- `obj.__dict__` : fournit directement l'accès au dictionnaire interne des attributs de l'instance.
-- `dir(obj)` : liste tous les attributs et méthodes, y compris hérités et spéciaux.
-
-Ces approches sont simples et efficaces pour inspecter les attributs d'une instance.
-
-# Injection de dépendance sans bibliothèque
-
-En Python, vous pouvez implémenter une injection de dépendance (DI) manuellement, sans utiliser de bibliothèque tierce. L'idée est de passer les dépendances d'une classe sous forme d'arguments, plutôt que de les créer directement dans la classe elle-même. Cela permet une meilleure flexibilité, testabilité et séparation des préoccupations. Voici un exemple simple pour illustrer le concept.
-
-C'est la base de l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md), où le domaine reçoit ses dépôts par injection, et des [tests d'abord](../conception-logicielle/tests-d-abord.md), qui injectent un faux dépôt en mémoire.
-
-## Exemple de base (sans injection)
-
-Prenons un scénario classique où une classe `Service` dépend d'un `Repository` pour fonctionner. Sans injection de dépendance, vous auriez quelque chose comme :
-
-```python
-class Repository:
-    def get_data(self):
-        return "Données du repository"
-
-class Service:
-    def __init__(self):
-        self.repository = Repository()  # Ici, la dépendance est créée directement dans la classe
-
-    def process(self):
-        data = self.repository.get_data()
-        print(f"Traitement des données: {data}")
-
-# Utilisation
-service = Service()
-service.process()
-```
-
-## Version avec injection de dépendance
-
-Avec l'injection de dépendance, vous fournissez l'objet `Repository` à la classe `Service` de l'extérieur, plutôt que de le créer à l'intérieur de la classe. Cela permet de tester ou de remplacer facilement le `Repository` si nécessaire (par exemple, pour des tests unitaires).
-
-```python
-class Repository:
-    def get_data(self):
-        return "Données du repository"
-
-class Service:
-    def __init__(self, repository):
-        self.repository = repository  # Injection de la dépendance
-
-    def process(self):
-        data = self.repository.get_data()
-        print(f"Traitement des données: {data}")
-
-# Utilisation
-repository = Repository()
-service = Service(repository)  # On injecte l'instance de Repository
-service.process()
-```
-
-## Avantages de cette approche
-
-- **Testabilité** : il est plus facile de tester la classe `Service` en injectant un faux `Repository` (mock).
-- **Flexibilité** : vous pouvez changer l'implémentation de `Repository` sans modifier `Service`.
-- **Responsabilité unique** : `Service` ne s'occupe plus de créer ses dépendances, il se concentre uniquement sur son travail.
-
-## Exemple avec un faux objet (mock)
-
-En tests unitaires, vous pouvez utiliser un faux objet pour simuler le comportement de `Repository` :
-
-```python
-class FakeRepository:
-    def get_data(self):
-        return "Données simulées pour les tests"
-
-# Utilisation avec FakeRepository
-fake_repository = FakeRepository()
-service = Service(fake_repository)
-service.process()  # Cela affichera "Traitement des données: Données simulées pour les tests"
-```
-
-En résumé, pour faire une injection de dépendance en Python sans bibliothèque supplémentaire, il suffit de passer vos dépendances en paramètre à vos classes, ce qui vous offre plus de flexibilité et améliore la maintenabilité de votre code.
-
-# Le design pattern Singleton
-
-Le design pattern Singleton assure qu'une classe n'ait qu'une seule instance et fournit un point d'accès global à cette instance. C'est le cas d'usage type pour une configuration, une connexion de base de données ou un gestionnaire de cache.
-
-Exemple :
-
-```python
-class Singleton:
-    _instance = None
-
-    def __new__(cls, *args, **kwargs):
-        if not cls._instance:
-            cls._instance = super(Singleton, cls).__new__(cls, *args, **kwargs)
-        return cls._instance
-
-s1 = Singleton()
-s2 = Singleton()
-print(s1 is s2)  # True
-```
-
-Notez que l'implémentation s'appuie sur `__new__` (section 2.3) : c'est à ce niveau que l'on intercepte la création pour réutiliser la même instance.
-
-> **À connaître, à utiliser avec modération** : le Singleton rend le code plus difficile à tester (état global) et masque les dépendances. Souvent, une simple variable au niveau du module ou une injection de dépendance (section 12) est préférable.
-
-# Arguments optionnels d'un constructeur
-
-En Python, vous pouvez rendre les arguments d'un constructeur optionnels en leur assignant des valeurs par défaut dans la définition de la méthode `__init__`. Cela permet de créer des objets de la classe avec ou sans certains arguments, selon les besoins.
-
-## Utilisation de valeurs par défaut
-
-L'approche la plus simple consiste à attribuer une valeur par défaut à un argument dans la signature de la méthode. Si l'argument n'est pas fourni lors de l'instanciation de l'objet, la valeur par défaut sera utilisée.
-
-```python
-class MyClass:
-    def __init__(self, arg1, arg2=None):
-        self.arg1 = arg1
-        self.arg2 = arg2
-
-# Utilisation avec un seul argument
-obj1 = MyClass('valeur1')  # arg2 est None par défaut
-
-# Utilisation avec deux arguments
-obj2 = MyClass('valeur1', 'valeur2')
-
-print(obj1.arg1, obj1.arg2)  # Output: valeur1 None
-print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
-```
-
-## Utilisation de None pour indiquer une absence de valeur
-
-Utiliser `None` comme valeur par défaut permet d'indiquer qu'un argument est optionnel tout en laissant la possibilité de faire une vérification ou de mettre en place un comportement alternatif dans le constructeur.
-
-```python
-class MyClass:
-    def __init__(self, arg1, arg2=None):
-        self.arg1 = arg1
-        # Si arg2 n'est pas fourni, on attribue une valeur par défaut
-        if arg2 is None:
-            self.arg2 = "Valeur par défaut"
-        else:
-            self.arg2 = arg2
-
-# Exemple d'utilisation
-obj1 = MyClass('valeur1')  # arg2 prendra "Valeur par défaut"
-obj2 = MyClass('valeur1', 'valeur2')  # arg2 prend la valeur fournie
-
-print(obj1.arg1, obj1.arg2)  # Output: valeur1 Valeur par défaut
-print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
-```
-
-> **Piège classique** : n'utilisez jamais une valeur mutable (liste, dict) comme valeur par défaut dans `__init__` : `def __init__(self, items=[])` partage la **même liste** entre toutes les instances. Utilisez `items=None` puis `self.items = items if items is not None else []`.
-
-## Utilisation d'arguments nommés avec \*\*kwargs
-
-Parfois, il peut être utile d'accepter un nombre variable d'arguments optionnels sans les lister explicitement. Dans ce cas, vous pouvez utiliser `**kwargs`, qui capture tous les arguments nommés supplémentaires dans un dictionnaire.
-
-```python
-class MyClass:
-    def __init__(self, arg1, **kwargs):
-        self.arg1 = arg1
-        self.arg2 = kwargs.get('arg2', 'Valeur par défaut')
-        self.arg3 = kwargs.get('arg3', 'Autre valeur par défaut')
-
-# Utilisation avec différents arguments
-obj1 = MyClass('valeur1')  # arg2 et arg3 prennent leurs valeurs par défaut
-obj2 = MyClass('valeur1', arg2='valeur2')  # arg3 prend sa valeur par défaut
-
-print(obj1.arg1, obj1.arg2, obj1.arg3)  # Output: valeur1 Valeur par défaut Autre valeur par défaut
-print(obj2.arg1, obj2.arg2, obj2.arg3)  # Output: valeur1 valeur2 Autre valeur par défaut
-```
-
-## Utilisation de dataclass pour des arguments optionnels (Python 3.7+)
-
-Avec les dataclasses, vous pouvez définir facilement des classes avec des arguments optionnels sans avoir à implémenter vous-même un constructeur. Les valeurs par défaut sont définies directement dans la classe.
-
-```python
+```python run
 from dataclasses import dataclass
 
-@dataclass
-class MyClass:
-    arg1: str
-    arg2: str = "Valeur par défaut"
+PRESS_BUDGET_MINUTES = 480
+FIRST_REQUESTS = (90, 150, 120)
+OVER_BUDGET_REQUEST = 180
+LATE_REQUEST = 30
 
-# Utilisation avec ou sans arg2
-obj1 = MyClass('valeur1')
-obj2 = MyClass('valeur1', 'valeur2')
 
-print(obj1.arg1, obj1.arg2)  # Output: valeur1 Valeur par défaut
-print(obj2.arg1, obj2.arg2)  # Output: valeur1 valeur2
+@dataclass(frozen=True)
+class Duration:
+    minutes: int
+
+    def __add__(self, other):
+        return Duration(self.minutes + other.minutes)
+
+
+class WorkOrder:
+    def __init__(self, order_id, machine, budget):
+        self.order_id = order_id
+        self.machine = machine
+        self.budget = budget
+        self._total = Duration(0)
+        self._closed = False
+
+    def add_intervention(self, duration):
+        if self._closed:
+            raise ValueError("bon clos, ajout impossible")
+        new_total = self._total + duration
+        if new_total.minutes > self.budget.minutes:
+            raise ValueError(f"{new_total.minutes} min > budget")
+        self._total = new_total
+
+    def close(self):
+        self._closed = True
+
+    def remaining(self):
+        return self.budget.minutes - self._total.minutes
+
+
+def record(order, minutes):
+    try:
+        order.add_intervention(Duration(minutes))
+        print(f"{minutes} min accepté, reste {order.remaining()} min")
+    except ValueError as error:
+        print(f"{minutes} min refusé : {error}")
+
+
+order = WorkOrder("WO-2026-014", "PRESSE-03",
+                  Duration(PRESS_BUDGET_MINUTES))
+for minutes in FIRST_REQUESTS + (OVER_BUDGET_REQUEST,):
+    record(order, minutes)
+order.close()
+record(order, LATE_REQUEST)
 ```
 
-## Résumé
+**Ce que cela représente.**
 
-- Utilisez `None` ou des valeurs par défaut dans la signature pour des arguments optionnels classiques.
-- `**kwargs` permet de gérer des arguments nommés optionnels et flexibles.
-- Les dataclasses simplifient la gestion des arguments optionnels à partir de Python 3.7.
+- **Données.** Budget $B = 480$ min ; demandes $d_1 = 90$, $d_2 = 150$, $d_3 = 120$, $d_4 = 180$ min, puis $d_5 = 30$ min après la clôture.
+- **Méthode.** On cumule les ajouts acceptés, puis on teste la quatrième demande : $T + d_4 = 360 + 180 = 540 > 480$.
+- **Résultat.** Total final $T = 360$ min, reste $B - T = 480 - 360 = 120$ min.
+- **Interprétation.** Deux règles ont joué : le budget refuse 180 min, la clôture refuse 30 min, alors que $360 + 30 = 390 \leq 480$.
 
-# Bonnes pratiques de la POO en Python
+# Pièges classiques
 
-1. Utiliser l'encapsulation : protégez les données en utilisant des attributs privés et des méthodes pour y accéder.
+> **Piège classique** : oublier `self` dans la définition d'une méthode. On écrit `def remaining():` dans la classe `WorkOrder`.
+>
+> L'appel `order.remaining()` passe pourtant l'objet en premier argument : Python lève `TypeError`, car la méthode n'attend aucun argument.
+>
+> Moyen de détection : toute méthode d'instance commence par `self` ; le message « takes 0 positional arguments but 1 was given » signale l'oubli.
 
-2. Respecter le principe DRY (Don't Repeat Yourself) : évitez les redondances en utilisant l'héritage et la composition.
+> **Piège n°2** : écrire une liste dans le corps de la classe. Avec `interventions = []` sous `class WorkOrder:`, la liste est un attribut de classe, partagé.
+>
+> Une intervention ajoutée au bon `WO-2026-014` apparaît aussi dans le bon `WO-2026-015`.
+>
+> Moyen de détection : toute donnée propre à un objet se crée dans `__init__`, avec `self.interventions = []`.
 
-3. Favoriser la composition plutôt que l'héritage : utilisez la composition lorsque cela est possible pour réduire la complexité de l'héritage multiple.
-
-4. Nommer les attributs et méthodes de manière descriptive : les noms doivent être explicites sur leur rôle. En Python, la convention [PEP 8](https://peps.python.org/pep-0008/) veut que les classes soient en `PascalCase` et les attributs/méthodes en `snake_case`.
-
-5. Utiliser les propriétés pour gérer l'accès aux attributs : les propriétés permettent d'ajouter des validations lors de l'accès ou de la modification des attributs.
-
-6. Surcharger les opérateurs lorsque cela est pertinent : ne surchargez pas les opérateurs de manière excessive. Utilisez cette fonctionnalité uniquement si cela rend le code plus lisible et intuitif.
-
-7. Documenter vos classes et méthodes : utilisez des docstrings pour expliquer l'intention des classes, méthodes et fonctions, notamment si leur comportement est complexe.
-
-8. Minimiser l'utilisation des variables globales : les variables globales peuvent entraîner des comportements imprévisibles et difficiles à déboguer.
-
-9. Une classe = une responsabilité : si une classe fait trop de choses (cercle de Dieu / God object), découpez-la en classes plus simples.
-
-10. Tester vos classes et méthodes : utilisez des tests unitaires pour valider le bon fonctionnement des différentes classes et méthodes. ([unittest](https://gayerie.dev/docs/python/python3/unittest.html), [Pytest](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest))
-
-# Erreurs classiques du débutant
-
-Quelques pièges rencontrés par presque tous les débutants en POO Python — les connaître évite des heures de débogage :
-
-1. **Oublier `self`** dans la signature d'une méthode d'instance → `TypeError: se_deplacer() takes 0 positional arguments but 1 was given`. Rappelez-vous : Python passe l'instance en premier argument.
-
-2. **Confondre attribut de classe et attribut d'instance** : `self.attribut = valeur` crée un attribut propre à l'objet, même si un attribut de classe du même nom existe. Voir section 2.4.
-
-3. **Oublier `super().__init__()`** dans une classe fille : les attributs de la classe mère n'existent pas, et l'appel de méthodes héritées plante avec une `AttributeError`. Voir section 5.2.
-
-4. **Valeur par défaut mutable** : `def __init__(self, items=[])` ou `def __init__(self, items={})` partage le même objet entre toutes les instances. Utilisez `None` + initialisation dans le corps, ou `field(default_factory=list)` en dataclass.
-
-5. **Modifier un objet dans une méthode sans le rendre explicite** : une méthode qui modifie l'objet doit le faire via `self`, et une méthode qui retourne un nouvel objet ne devrait pas modifier l'original (pensez immuable vs mutable).
-
-6. **Appeler une méthode au lieu de lire un attribut (ou l'inverse)** : `p.nom` vs `p.nom()` — vérifiez s'il s'agit d'une property ou d'une méthode.
-
-7. **Abuser de l'héritage** : multiplier les niveaux d'héritage (> 2-3) rend le code difficile à suivre. Préférez la composition (section 5.4).
-
-8. **Accéder à un attribut « privé » de l'extérieur** : si vous devez écrire `obj._Classe__attribut`, c'est que la conception est à revoir — ajoutez une méthode ou une property.
+> **Piège n°3** : contourner l'interface. Un développeur pressé écrit `order._total_minutes = 540` au lieu d'appeler `add_intervention`.
+>
+> Python l'accepte, car le tiret bas n'est qu'une convention. Le bon affiche 540 min pour 480 min de budget, sans aucune erreur.
+>
+> Moyen de détection : aucun nom commençant par `_` n'apparaît hors de sa classe ; une relecture de code ou un outil d'analyse le signale.
 
 # Exercices corrigés
 
-Mettez en pratique les concepts du cours. Essayez chaque exercice avant de regarder la solution.
+Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Classe `Point` (constructeur, méthodes, méthodes magiques)
+## Exercice 1 — Écrire la classe `Duration`
 
-Créez une classe `Point` avec des coordonnées `x` et `y`, qui sait :
+On veut une classe `Duration` qui représente une durée en minutes entières.
 
-- calculer sa distance à un autre point (méthode d'instance) ;
-- s'additionner avec un autre point (opérateur `+`) ;
-- s'afficher joliment (`__repr__`).
+1. Écrivez son constructeur : il reçoit `minutes` et lève `ValueError` si la valeur est négative.
+2. Écrivez une méthode `plus(other)` qui rend une nouvelle durée, somme des deux.
+3. Calculez la durée totale des interventions de 90, 150 et 120 min, puis essayez de créer une durée de $-30$ min.
 
-**Solution**
+**Solution.**
 
-```python
-import math
+Le constructeur teste la valeur avant de créer l'attribut : une durée de $-30$ min est refusée. La méthode `plus` additionne les attributs `minutes` des deux objets et rend un nouvel objet. La somme des trois interventions vaut 360 min.
 
-class Point:
-    def __init__(self, x, y):
-        self.x = x
-        self.y = y
+::: demonstration
 
-    def distance(self, autre):
-        return math.sqrt((self.x - autre.x) ** 2 + (self.y - autre.y) ** 2)
+**Données.** Trois durées $d_1 = 90$, $d_2 = 150$, $d_3 = 120$ min ; une valeur $m = -30$.
 
-    def __add__(self, autre):
-        return Point(self.x + autre.x, self.y + autre.y)
+**On cherche.** La durée totale, et le sort de la valeur $m$.
 
-    def __repr__(self):
-        return f"Point({self.x}, {self.y})"
+**Raisonnement.** Raisonnement par disjonction de cas : la valeur reçue par le constructeur est soit positive ou nulle, soit négative ; ces deux cas couvrent tous les entiers.
 
-p1 = Point(1, 2)
-p2 = Point(4, 6)
-print(p1.distance(p2))  # 5.0
-print(p1 + p2)          # Point(5, 8)
+**Étape 1, les deux cas du constructeur.** On examine le test `if minutes < 0`.
+
+:::: calcul Création d'une durée
+- [3] Cas $m \geq 0$ : le test `minutes < 0` est faux, donc le constructeur affecte `self.minutes = m` et l'objet existe.
+- [3] Cas $m < 0$ : le test est vrai, donc le constructeur lève `ValueError` avant toute affectation.
+- [4] Ici $m = -30$ et $-30 < 0$ : on est dans le second cas, l'objet n'est pas créé.
+- [4] Les durées 90, 150 et 120 sont positives : on est dans le premier cas, les trois objets sont créés.
+- [1] Résultat : tout objet `Duration` existant a un attribut `minutes` positif ou nul.
+
+::::
+
+**Étape 2, la somme.** On applique `plus` deux fois ; chaque appel additionne les attributs.
+
+:::: calcul Durée totale
+- [3] Premier appel : $d_1 + d_2 = 90 + 150 = 240$ min, rendu dans un nouvel objet.
+- [4] La somme de deux entiers positifs est positive : $240 \geq 0$, donc le constructeur accepte ce nouvel objet.
+- [3] Second appel : $240 + d_3 = 240 + 120 = 360$ min.
+- [4] De même, $360 \geq 0$ : le nouvel objet est accepté ; les objets de départ n'ont pas changé.
+- [1] Résultat :
+
+  $$d_1 + d_2 + d_3 = 360 \text{ min}$$
+
+::::
+
+**Conclusion.** La durée totale vaut 360 min ; la création d'une durée de $-30$ min lève `ValueError`.
+
+:::
+
+```python run
+FIRST_REQUESTS = (90, 150, 120)
+NEGATIVE_VALUE = -30
+
+
+class Duration:
+    def __init__(self, minutes):
+        if minutes < 0:
+            raise ValueError("une durée ne peut pas être négative")
+        self.minutes = minutes
+
+    def plus(self, other):
+        return Duration(self.minutes + other.minutes)
+
+
+total = Duration(0)
+for minutes in FIRST_REQUESTS:
+    total = total.plus(Duration(minutes))
+print("Durée totale :", total.minutes, "min")
+try:
+    Duration(NEGATIVE_VALUE)
+except ValueError as error:
+    print(f"Durée de {NEGATIVE_VALUE} min refusée :", error)
 ```
 
-## Exercice 2 — Compte bancaire (encapsulation, property, validation)
+## Exercice 2 — Identité ou égalité ?
 
-Reprenez la classe `CompteBancaire` (section 4) et ajoutez :
-
-- un attribut privé `__solde` initialisé dans le constructeur ;
-- une property `solde` en **lecture seule** ;
-- une méthode `retirer(montant)` qui lève une `ValueError` si le solde devient négatif.
-
-**Solution**
+On exécute les lignes suivantes, avec la classe `Duration` de la règle 4, qui définit `__eq__`.
 
 ```python
-class CompteBancaire:
-    def __init__(self, solde):
-        self.__solde = solde
+first = Duration(90)
+second = Duration(90)
+alias = first
+```
+
+1. Que valent `first is second`, `first == second` et `first is alias` ?
+2. Que vaudrait `first == second` si la classe ne définissait pas `__eq__` ?
+
+**Solution.**
+
+`first` et `second` sont deux objets distincts, de même valeur : `first is second` vaut `False`, et `first == second` vaut `True` grâce à `__eq__`.
+
+L'affectation `alias = first` ne crée pas d'objet : le nom `alias` désigne le même objet que `first`, donc `first is alias` vaut `True`. Sans `__eq__`, `==` compare les identités et `first == second` vaut `False`.
+
+::: demonstration
+
+**Données.** Deux appels `Duration(90)` ; une affectation `alias = first`.
+
+**On cherche.** La valeur des trois tests, puis celle de `first == second` sans `__eq__`.
+
+**Raisonnement.** Raisonnement par disjonction de cas : deux noms désignent soit le même objet, soit deux objets différents.
+
+**Étape 1, compter les objets.** Chaque appel à la classe crée un nouvel objet ; une affectation n'en crée aucun.
+
+:::: calcul Objets et comparaisons
+- [3] Deux appels `Duration(90)`, donc deux objets ; `alias` reçoit l'objet de `first`.
+- [3] Cas « deux objets » pour `first` et `second` : `is` compare les identités, qui diffèrent, donc `False`.
+- [4] Avec `__eq__`, `==` compare l'attribut `minutes` : $90 = 90$, donc `True`.
+- [3] Cas « même objet » pour `first` et `alias` : les identités sont les mêmes, donc `is` donne `True`.
+- [4] Sans `__eq__`, Python utilise la comparaison héritée de `object`, qui teste l'identité ; deux objets distincts donnent `False`.
+- [1] Résultat : `False`, `True`, `True`, puis `False` sans `__eq__`.
+
+::::
+
+**Conclusion.** `first is second` vaut `False`, `first == second` vaut `True`, `first is alias` vaut `True` ; sans `__eq__`, `first == second` vaudrait `False`.
+
+:::
+
+```python run
+class RawDuration:
+    def __init__(self, minutes):
+        self.minutes = minutes
+
+
+class Duration:
+    def __init__(self, minutes):
+        self.minutes = minutes
+
+    def __eq__(self, other):
+        return isinstance(other, Duration) and self.minutes == other.minutes
+
+
+first = Duration(90)
+second = Duration(90)
+alias = first
+print("first is second :", first is second)
+print("first == second :", first == second)
+print("first is alias :", first is alias)
+print("Sans __eq__ :", RawDuration(90) == RawDuration(90))
+```
+
+## Exercice 3 — Le bon de travail de la presse (exercice pivot : interface et invariant)
+
+On reprend la classe `WorkOrder` de la règle 3. Le bon `WO-2026-014` de `PRESSE-03` a un budget $B = 480$ min et part vide. On lui demande, dans l'ordre, 90, 150, 120 puis 180 min.
+
+1. Démontrez que, quel que soit le nombre de demandes, le total reste au plus égal au budget.
+2. Donnez le total après chaque demande, puis le reste.
+3. Distinguez l'interface et l'implémentation de cette classe.
+
+**Solution.**
+
+Le total vaut 90, puis 240, puis 360 min. La demande de 180 min mènerait à 540 min : elle est refusée, le total reste 360 min et le reste vaut 120 min.
+
+L'interface comprend le constructeur, `add_intervention` et la lecture `total_minutes`. L'implémentation comprend l'attribut interne `_total_minutes` et le test du budget.
+
+::: demonstration
+
+**Données.** $B = 480$ min ; total de départ $T_0 = 0$ ; demandes $d_1 = 90$, $d_2 = 150$, $d_3 = 120$, $d_4 = 180$ min.
+
+**On cherche.** Une preuve que $T_k \leq B$ pour tout entier $k$, puis les totaux $T_1$ à $T_4$.
+
+**Raisonnement.** Démonstration par récurrence sur le nombre $k$ de demandes traitées, avec la propriété $P(k)$ : $T_k \leq B$. On sait que seule `add_intervention` modifie le total (règle 3).
+
+**Étape 1, initialisation.** Le constructeur met le total à 0, donc $T_0 = 0$. Or $0 \leq 480$, donc $P(0)$ est vraie.
+
+**Étape 2, hérédité.** Supposons que $P(k)$ est vraie : $T_k \leq B$. La méthode traite la demande $d_{k+1}$ ainsi :
+
+$$T_{k+1} = T_k + d_{k+1} \text{ si } T_k + d_{k+1} \leq B, \text{ sinon } T_{k+1} = T_k$$
+
+:::: calcul Les deux cas de l'hérédité
+- [3] Premier cas, la demande est acceptée : $T_{k+1} = T_k + d_{k+1}$.
+- [4] La méthode n'accepte que si $T_k + d_{k+1} \leq B$, donc $T_{k+1} \leq B$.
+- [3] Second cas, la demande est refusée : la méthode lève `BudgetExceededError` avant d'affecter, donc $T_{k+1} = T_k$.
+- [4] Par hypothèse de récurrence, $T_k \leq B$ ; donc $T_{k+1} \leq B$.
+- [1] Résultat : dans les deux cas, $P(k+1)$ est vraie.
+
+::::
+
+**Étape 3, conclusion de la récurrence.** $P(0)$ est vraie et $P(k)$ entraîne $P(k+1)$ : alors $P(k)$ est vraie pour tout entier $k \geq 0$.
+
+**Étape 4, application numérique.** On suit les quatre demandes.
+
+:::: calcul Totaux successifs
+- [3] Première demande : $T_0 + d_1 = 0 + 90 = 90$ et $90 \leq 480$, donc $T_1 = 90$ min.
+- [3] Deuxième demande : $T_1 + d_2 = 90 + 150 = 240$ et $240 \leq 480$, donc $T_2 = 240$ min.
+- [3] Troisième demande : $T_2 + d_3 = 240 + 120 = 360$ et $360 \leq 480$, donc $T_3 = 360$ min.
+- [4] Quatrième demande : $T_3 + d_4 = 360 + 180 = 540$ et $540 > 480$, donc elle est refusée ; $T_4 = T_3 = 360$ min.
+- [4] Le reste est la différence entre le budget et le total : $B - T_4 = 480 - 360 = 120$ min.
+- [1] Résultat :
+
+  $$T_4 = 360 \text{ min} \leq 480 \text{ min, reste } 120 \text{ min}$$
+
+::::
+
+**Conclusion.** Par récurrence, le total reste au plus égal à 480 min après toute suite de demandes. Ici il vaut 360 min, et il reste 120 min.
+
+:::
+
+```python run
+PRESS_BUDGET_MINUTES = 480
+REQUESTS = (90, 150, 120, 180)
+
+
+class BudgetExceededError(Exception):
+    """The intervention would exceed the work order budget."""
+
+
+class WorkOrder:
+    def __init__(self, order_id, budget_minutes):
+        self.order_id = order_id
+        self.budget_minutes = budget_minutes
+        self._total_minutes = 0
 
     @property
-    def solde(self):  # lecture seule : pas de setter
-        return self.__solde
+    def total_minutes(self):
+        return self._total_minutes
 
-    def deposer(self, montant):
-        if montant <= 0:
-            raise ValueError("Le montant doit être positif")
-        self.__solde += montant
+    def add_intervention(self, minutes):
+        new_total = self._total_minutes + minutes
+        if new_total > self.budget_minutes:
+            raise BudgetExceededError(f"{new_total} min")
+        self._total_minutes = new_total
 
-    def retirer(self, montant):
-        if montant > self.__solde:
-            raise ValueError("Solde insuffisant")
-        self.__solde -= montant
 
-compte = CompteBancaire(100)
-compte.deposer(50)
-compte.retirer(30)
-print(compte.solde)      # 120
-compte.solde = 1000000   # AttributeError : lecture seule
+order = WorkOrder("WO-2026-014", PRESS_BUDGET_MINUTES)
+for minutes in REQUESTS:
+    try:
+        order.add_intervention(minutes)
+        print(f"{minutes} min accepté, total {order.total_minutes} min")
+    except BudgetExceededError as error:
+        print(f"{minutes} min refusé : total demandé {error}")
+    assert order.total_minutes <= PRESS_BUDGET_MINUTES
+remaining = PRESS_BUDGET_MINUTES - order.total_minutes
+print(f"Invariant vérifié ; reste {remaining} min")
 ```
 
-## Exercice 3 — Formes et polymorphisme (héritage, abstraction, polymorphisme)
+# Ce qu'il faut retenir
 
-Créez une classe abstraite `Forme` avec une méthode abstraite `aire()`. Implémentez `Cercle` et `Rectangle`, puis écrivez une boucle qui affiche l'aire de chaque forme d'une liste.
+- Une classe définit un type ; un objet est une instance de cette classe, créée en appelant la classe.
 
-**Solution**
+- Le constructeur `__init__` donne leur valeur de départ aux attributs ; `self` désigne l'objet sur lequel agit la méthode.
 
-```python
-from abc import ABC, abstractmethod
+- On accède aux attributs et aux méthodes par la notation pointée : `order.add_intervention(90)`.
 
-class Forme(ABC):
-    @abstractmethod
-    def aire(self):
-        pass
+- L'interface est ce que l'on appelle ; l'implémentation reste interne. Une méthode qui vérifie avant d'agir garde l'invariant.
 
-class Cercle(Forme):
-    def __init__(self, rayon):
-        self.rayon = rayon
+  - $\boldsymbol{T \leq B}$, ici $\boldsymbol{360 \leq 480}$ min
 
-    def aire(self):
-        return 3.14159 * self.rayon ** 2
-
-class Rectangle(Forme):
-    def __init__(self, largeur, hauteur):
-        self.largeur = largeur
-        self.hauteur = hauteur
-
-    def aire(self):
-        return self.largeur * self.hauteur
-
-formes = [Cercle(1), Rectangle(3, 4)]
-for forme in formes:
-    print(f"Aire : {forme.aire():.2f}")
-# Aire : 3.14
-# Aire : 12.00
-```
-
-## Exercice 4 — Chien et propriétaire (composition)
-
-Créez deux classes : `Maitre` (nom) et `Chien` (nom, maitre). Le chien **a un** maître (composition). Ajoutez une méthode `Chien.se_presenter()` qui utilise le nom du maître.
-
-**Solution**
-
-```python
-class Maitre:
-    def __init__(self, nom):
-        self.nom = nom
-
-class Chien:
-    def __init__(self, nom, maitre):
-        self.nom = nom
-        self.maitre = maitre  # composition : le chien "a un" maître
-
-    def se_presenter(self):
-        print(f"Je suis {self.nom}, le chien de {self.maitre.nom}.")
-
-alice = Maitre("Alice")
-rex = Chien("Rex", alice)
-rex.se_presenter()  # Je suis Rex, le chien de Alice.
-```
+- `__eq__` compare par valeur, `is` compare l'identité ; `__repr__` décrit l'objet à l'affichage.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Outil Python | Section |
+| Ce que je veux faire | Outil / règle | Section |
 |---|---|---|
-| Initialiser un objet | `__init__` | 2.2 |
-| Définir un attribut partagé par toutes les instances | attribut de classe (dans le corps de la classe) | 2.4 |
-| Méthode qui agit sur un objet | méthode d'instance (`self`) | 3.1 |
-| Méthode liée à la classe / fabrique | `@classmethod` (`cls`) | 3.2 |
-| Fonction utilitaire sans état | `@staticmethod` | 3.3 |
-| Protéger un attribut | `_attribut` ou `__attribut` + `@property` | 4 |
-| Valider une valeur à l'affectation | property avec setter (ou `__post_init__`) | 4.2, 10.5 |
-| Étendre une classe | héritage + `super()` | 5 |
-| Hériter de plusieurs classes | héritage multiple (attention au MRO) | 5.3 |
-| Réutiliser sans hériter | composition | 5.4 |
-| Même appel, comportements différents | polymorphisme / duck typing | 6 |
-| Imposer un contrat | `abc.ABC` + `@abstractmethod` | 7 |
-| Affichage (`print`, console) | `__str__`, `__repr__` | 8.1 |
-| Opérateurs (`+`, `==`, `len`…) | méthodes magiques | 8.2, 8.3 |
-| Classe de données simple | `@dataclass` | 9 |
-| Types documentés / vérifiés | type hints, isinstance, pydantic | 10 |
-| Inspecter un objet | `vars()`, `__dict__`, `dir()` | 11 |
-| Découpler et tester facilement | injection de dépendance | 12 |
-| Une seule instance garantie | Singleton (`__new__`) | 13 |
+| Définir un type d'objet | `class WorkOrder:` | Règle 1 |
+| Donner les valeurs de départ | `def __init__(self, …)` | Règle 1 |
+| Agir sur un objet | méthode, `order.add_intervention(90)` | Règle 2 |
+| Protéger une donnée | attribut `_total_minutes`, `@property` | Règle 3 |
+| Refuser une opération | lever une exception du métier | Règle 3 |
+| Afficher, comparer par valeur | `__repr__`, `__eq__` | Règle 4 |
+| Écrire un objet-valeur figé | `@dataclass(frozen=True)` | Approfondissement |
+| Prouver qu'un invariant tient | récurrence sur les appels | Exercice 3 |
 
 # Ressources et liens
 
-## Général
-
-- [Documentation officielle](https://docs.python.org/3/index.html)
-- [PythonPool](https://www.pythonpool.com/)
-- [gayerie.dev - Python 3.X](https://gayerie.dev/docs/python/index.html)
-- [Apprendre Python - Dive Into Python](https://diveintopython.org/fr/learn)
-
-## Classes et POO
-
-- [Tutoriel officiel sur la POO en Python](https://docs.python.org/fr/3/tutorial/classes.html)
-- [Guide complet sur la POO en Python - Real Python](https://realpython.com/python3-object-oriented-programming/)
-- [Python Programming/Classes - Wikibooks](https://en.wikibooks.org/wiki/Python_Programming/Classes)
-- [Encapsulation - PythonForge](https://pythonforge.com/attributs-et-methodes-prives/)
-
-## Sujets spécifiques
-
-- [`__new__` - Python Tutorial](https://www.pythontutorial.net/python-oop/python-__new__/)
-- [`cls` - Built In](https://builtin.com/software-engineering-perspectives/python-cls)
-- [args-kwargs-python - GeeksforGeeks](https://www.geeksforgeeks.org/args-kwargs-python/)
-- [`super()` - GeeksforGeeks](https://www.geeksforgeeks.org/python-super/)
-- [Constructeurs multiples - ecoagi.ai](https://ecoagi.ai/fr/topics/Python/python-multiple-constructors)
-- [Polymorphisme - W3Schools](https://www.w3schools.com/PYTHON/python_polymorphism.asp)
-- [Polymorphisme - GeeksforGeeks](https://www.geeksforgeeks.org/polymorphism-in-python/)
-- [Méthodes de classes et statiques - PythonForge](https://pythonforge.com/methodes-de-classes-et-statiques/)
-- [Propriétés - PythonForge](https://pythonforge.com/property/)
-- [Classes abstraites - GeeksforGeeks](https://www.geeksforgeeks.org/abstract-classes-in-python/)
-- [Méthodes magiques - rszalski](https://rszalski.github.io/magicmethods/)
-- [Les méthodes magiques en POO Python - Très Facile](https://www.tresfacile.net/les-methodes-magiques-en-poo-python/)
-- [Magic methods - Analytics Vidhya](https://www.analyticsvidhya.com/blog/2021/08/explore-the-magic-methods-in-python/)
-- [`__str__` vs `__repr__` - Real Python](https://realpython.com/python-repr-vs-str/)
-- [unittest - gayerie.dev](https://gayerie.dev/docs/python/python3/unittest.html)
-- [Pytest - Semaphore CI](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest)
+- [Programme de numérique et sciences informatiques de terminale générale (ministère de l'Éducation nationale)](https://education.gouv.fr/media/11549/download)
+- [Éduscol, ressource « Vocabulaire de la programmation objet » (terminale, numérique et sciences informatiques)](https://eduscol.education.fr/document/7319/download)
+- [Documentation Python : tutoriel, chapitre 9 « Classes »](https://docs.python.org/fr/3/tutorial/classes.html)
+- [Documentation Python : modèle de données et méthodes spéciales](https://docs.python.org/fr/3/reference/datamodel.html)
+- [Documentation Python : `dataclasses`, classes de données](https://docs.python.org/fr/3/library/dataclasses.html)
+- [PEP 557, *Data Classes* (Eric V. Smith, 2017)](https://peps.python.org/pep-0557/)
+- [Martin Fowler, *Value Object* (2016)](https://martinfowler.com/bliki/ValueObject.html)

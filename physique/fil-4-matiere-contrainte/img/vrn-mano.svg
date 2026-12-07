@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pression absolue et pression relative : le manomètre du réseau affiche 6 bar, c'est la pression au-dessus de l'atmosphère ; la pression absolue vaut 6 + 1 = 7 bar, comptée à partir du vide</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<line x1="110.0" y1="190.0" x2="840.0" y2="190.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="182.0" x2="110.0" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<line x1="197.5" y1="182.0" x2="197.5" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="197.5" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="285.0" y1="182.0" x2="285.0" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285.0" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<line x1="372.5" y1="182.0" x2="372.5" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="372.5" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="460.0" y1="182.0" x2="460.0" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<line x1="547.5" y1="182.0" x2="547.5" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.5" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<line x1="635.0" y1="182.0" x2="635.0" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<line x1="722.5" y1="182.0" x2="722.5" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.5" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<line x1="810.0" y1="182.0" x2="810.0" y2="198.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="220" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="220" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">bar</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="244" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">vide</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="197.5" y="244" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">atmosphère</text>
+<rect x="110" y="120" width="87.5" height="26" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="153.75" y="138" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 bar</text>
+<rect x="197.5" y="120" width="525.0" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="138" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pression relative : 6 bar (lue au manomètre)</text>
+<rect x="110" y="70" width="612.5" height="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.25" y="88" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">pression absolue : 7 bar</text>
+<circle cx="722.5" cy="190" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.5" y="266" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">réseau d'atelier</text>
+</svg>

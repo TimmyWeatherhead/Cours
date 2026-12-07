@@ -2,6 +2,7 @@
 titre: Contrôler une tolérance géométrique sur MMT : références, zone et verdict
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, métrologie, MMT, contrôle géométrique, coaxialité, références, moindres carrés, ISO 14253-1]
 ordre: 8
 resume: Sur la machine à mesurer, un cadre ISO 1101 devient un programme en quatre actes. On palpe les références et l'on construit leurs axes et plans parfaits, on ajuste l'élément contrôlé par moindres carrés, on mesure son écart à la zone, puis on décide en tenant compte de l'incertitude.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poussée d'Archimède sur un flotteur : le poids P tire vers le bas, la poussée Π pousse vers le haut ; elle vaut le poids du fluide déplacé par la partie immergée, ρ g V immergé, quelle que soit la profondeur de la cuve</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Flotteur en équilibre</text>
+<rect x="80" y="180" width="440" height="160" fill="#fde68a" opacity="0.8"/>
+<path d="M80,100 L80,340 L520,340 L520,100" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="80.0" y1="180.0" x2="520.0" y2="180.0" stroke="#b45309" stroke-width="2"/>
+<circle cx="300" cy="150" r="60" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M247.9,180 A60,60 0 0 0 352.1,180 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="362" y="214" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">V immergé</text>
+<line x1="300.0" y1="150.0" x2="300.0" y2="242.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="300.0" cy="150.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316" y="262" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">P = m g</text>
+<line x1="300.0" y1="150.0" x2="300.0" y2="58.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316" y="66" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Π = ρ g V immergé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="172" font-size="12" fill="#b45309" text-anchor="start" font-weight="bold">surface libre</text>
+<rect x="580" y="100" width="320" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="136" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Équilibre : Π = P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="176" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Π dépend du volume immergé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="200" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">et de la masse volumique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="240" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">la profondeur de la cuve</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="264" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">ne change rien</text>
+</svg>

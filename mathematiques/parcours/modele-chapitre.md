@@ -2,7 +2,7 @@
 titre: Gabarit de chapitre de maths
 niveau: debutant-avance
 tags: [parcours, gabarit, rédaction]
-ordre: 8
+ordre: 9
 resume: Le squelette Markdown d'un cours de maths, section par section, à copier pour écrire un nouveau chapitre.
 ---
 

@@ -2,6 +2,7 @@
 titre: Arbres couvrants, coloration, couplages : les graphes au service de l'usine
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, graphes, arbre couvrant, Kruskal, coloration, couplage, affectation]
 ordre: 7
 resume: Trois questions d'usine, trois outils de graphes. Relier tous les postes au moindre coût (arbre couvrant, Kruskal), placer des essais incompatibles dans le moins de créneaux possible (coloration), affecter chaque opérateur à une machine qu'il sait conduire (couplage).

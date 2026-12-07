@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Lois des nœuds hydrauliques : en parallèle, une ligne de 25 L/min se partage en deux branches de 15 L/min et de 10 L/min, sous la même pression ; en série, le même débit traverse chaque élément</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Parallèle : les débits s'ajoutent</text>
+<path d="M60,175 L330,175" stroke="#fde68a" stroke-width="26" fill="none"/>
+<path d="M330,175 C400,175 400,110 470,110 L840,110" stroke="#fde68a" stroke-width="20" fill="none"/>
+<path d="M330,175 C400,175 400,240 470,240 L840,240" stroke="#fde68a" stroke-width="16" fill="none"/>
+<circle cx="330" cy="175" r="10" fill="#1f2937"/>
+<line x1="110.0" y1="175.0" x2="200.0" y2="175.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="600.0" y1="110.0" x2="700.0" y2="110.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="600.0" y1="240.0" x2="700.0" y2="240.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="150" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Q = 25 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="86" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Q₁ = 15 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="280" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Q₂ = 10 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="210" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">nœud</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="330" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">Q = Q₁ + Q₂ : 25 = 15 + 10</text>
+</svg>

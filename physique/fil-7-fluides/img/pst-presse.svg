@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Presse hydraulique de Pascal : une force de 100 N sur un petit piston de 1 cm² crée une pression de 10 bar, qui se transmet dans tout le fluide ; sur le grand piston de 100 cm², elle donne 10 000 N ; le petit piston descend de 100 mm quand le grand monte de 1 mm</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Presse de Pascal : la pression se transmet partout</text>
+<path d="M150,120 L150,320 L760,320 L760,150 L520,150 L520,280 L190,280 L190,120" fill="none" stroke="#1f2937" stroke-width="3"/>
+<rect x="152" y="160" width="36" height="160" fill="#fde68a"/>
+<rect x="188" y="282" width="334" height="36" fill="#fde68a"/>
+<rect x="522" y="190" width="236" height="128" fill="#fde68a"/>
+<rect x="150" y="146" width="40" height="14" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<rect x="520" y="176" width="240" height="14" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<line x1="170.0" y1="76.0" x2="170.0" y2="142.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="66" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">F₁ = 100 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215" y="150" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">S₁ = 1 cm²</text>
+<line x1="640.0" y1="172.0" x2="640.0" y2="92.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="80" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">F₂ = 10 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="236" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">S₂ = 100 cm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="304" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">p = 10 bar partout</text>
+<rect x="790" y="110" width="120" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="140" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">courses</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="172" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">d₁ = 100 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="200" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">d₂ = 1 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="236" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">F₁ d₁ = 10 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="260" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">F₂ d₂ = 10 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="372" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">force × 100, course ÷ 100 : le travail se conserve</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flux de puissance de la presse pour une course de 200 mm en 2 s : le moteur fournit 1 674 W à la pompe ; la pompe perd 251 W ; les conduites, à 4,5 bar de perte, 353 W ; la contre-pression 270 W ; 800 W poussent la charge ; pertes 874 W, rendement 0,478</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Course en 2 s : 1 674 W absorbés, 800 W utiles</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="360" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">conduites : 4,5 bar à 47,1 L/min</text>
+<rect x="60.0" y="90.0" width="180.0" height="167.4" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="60.0" y1="90.0" x2="240.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="60.0" y1="257.4" x2="240.0" y2="257.4" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M240.0,232.3 A35.1,35.1 0 0 1 275.1,267.4 L275.1,307.4 L281.1,307.4 L262.5,321.4 L244.0,307.4 L250.0,307.4 L250.0,267.4 A10,10 0 0 0 240.0,257.4 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.54999999999995" y="341.4" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">251 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.54999999999995" y="359.4" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">pompe</text>
+<rect x="240.0" y="90.0" width="210.0" height="142.3" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="240.0" y1="90.0" x2="450.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="240.0" y1="232.3" x2="450.0" y2="232.3" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M450.0,197.0 A45.3,45.3 0 0 1 495.3,242.3 L495.3,282.3 L501.3,282.3 L477.6,296.3 L454.0,282.3 L460.0,282.3 L460.0,242.3 A10,10 0 0 0 450.0,232.3 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.65" y="316.3" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">353 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.65" y="334.3" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">conduites</text>
+<rect x="450.0" y="90.0" width="210.0" height="107.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="450.0" y1="90.0" x2="660.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="450.0" y1="197.0" x2="660.0" y2="197.0" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M660.0,170.0 A37.0,37.0 0 0 1 697.0,207.0 L697.0,247.0 L703.0,247.0 L683.5,261.0 L664.0,247.0 L670.0,247.0 L670.0,207.0 A10,10 0 0 0 660.0,197.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="683.5" y="281.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">270 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="683.5" y="299.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">contre-pression</text>
+<rect x="660.0" y="90.0" width="160.0" height="80.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="660.0" y1="90.0" x2="820.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="660.0" y1="170.0" x2="820.0" y2="170.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="820.0,82.0 846.0,130.0 820.0,178.0" fill="#2563eb" fill-opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">arbre de la pompe : 1 674 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">charge : 800 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="300" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">η = 0,478</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="324" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">pertes : 874 W</text>
+</svg>

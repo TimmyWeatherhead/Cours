@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Touret à meuler monophasé : 736 W absorbés au réseau ; le moteur perd 184 W en chaleur ; 552 W arrivent sur l'arbre ; à 2 850 tr/min, soit 298,5 rad/s, le couple vaut 1,85 N·m</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Touret : 736 W absorbés, 552 W utiles</text>
+<rect x="60.0" y="90.0" width="360.0" height="88.3" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="60.0" y1="90.0" x2="420.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="60.0" y1="178.3" x2="420.0" y2="178.3" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M420.0,156.2 A32.1,32.1 0 0 1 452.1,188.3 L452.1,248.3 L458.1,248.3 L441.0,262.3 L424.0,248.3 L430.0,248.3 L430.0,188.3 A10,10 0 0 0 420.0,178.3 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="441.03999999999996" y="282.32" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">184 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="441.03999999999996" y="300.32" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">chaleur du moteur</text>
+<rect x="420.0" y="90.0" width="280.0" height="66.2" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
+<line x1="420.0" y1="90.0" x2="700.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="420.0" y1="156.2" x2="700.0" y2="156.2" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="700.0,82.0 726.0,123.1 700.0,164.2" fill="#2563eb" fill-opacity="0.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">réseau : 736 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">arbre : 552 W</text>
+<rect x="740" y="150" width="160" height="130" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="182" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ω = 298,5 rad/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="212" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">C = 552 / 298,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="244" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 1,85 N·m</text>
+</svg>

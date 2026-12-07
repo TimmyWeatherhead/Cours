@@ -2,6 +2,7 @@
 titre: État de surface et rugosité : Ra, Rz et ce qu'ils changent
 niveau: avance
 classe: BAC+2
+filiere: [BUT]
 tags: [but-gmp, état de surface, rugosité, Ra, Rz, Rq, rugosimètre, procédé]
 ordre: 7
 resume: Vue de très près, une surface usinée est un relief de sillons et de creux. Le rugosimètre en relève le profil, que l'on résume par Ra, la hauteur moyenne des écarts, et Rz, la hauteur des pics et des creux. Ces paramètres décident du frottement, de l'étanchéité et de la durée de vie, et ils imposent le procédé de finition.

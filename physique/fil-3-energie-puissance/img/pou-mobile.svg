@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poulie mobile : la corde part d'un point fixe du plafond, passe sous une poulie mobile qui porte la charge de 600 N, remonte sur une poulie fixe puis redescend vers la main ; les deux brins qui portent la poulie mobile tirent chacun 300 N ; on tire avec F = 300 N, mais il faut tirer 2h de corde pour monter la charge de h</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="110" y="26" width="250" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="110.0" y1="40.0" x2="360.0" y2="40.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="150.0" y1="40.0" x2="150.0" y2="230.0" stroke="#92400e" stroke-width="3"/>
+<path d="M150.0,230.0 A40,40 0 0 0 230.0,230.0" fill="none" stroke="#92400e" stroke-width="3"/>
+<line x1="230.0" y1="230.0" x2="230.0" y2="100.0" stroke="#92400e" stroke-width="3"/>
+<path d="M230.0,100.0 A40,40 0 0 1 310.0,100.0" fill="none" stroke="#92400e" stroke-width="3"/>
+<line x1="310.0" y1="100.0" x2="310.0" y2="250.0" stroke="#92400e" stroke-width="3"/>
+<line x1="270.0" y1="40.0" x2="270.0" y2="100.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="270.0" cy="100.0" r="40" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="270.0" cy="100.0" r="8.8" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="270.0" cy="100.0" r="2.5" fill="#1f2937"/>
+<circle cx="190.0" cy="230.0" r="40" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="190.0" cy="230.0" r="8.8" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="190.0" cy="230.0" r="2.5" fill="#1f2937"/>
+<line x1="190.0" y1="230.0" x2="190.0" y2="290.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="140" y="290" width="100" height="50" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="319.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">charge</text>
+<line x1="190.0" y1="340.0" x2="190.0" y2="386.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="190.0" cy="340.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178" y="380" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 600 N</text>
+<line x1="150.0" y1="200.0" x2="150.0" y2="154.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="150.0" cy="200.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142" y="178" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">300 N</text>
+<line x1="230.0" y1="200.0" x2="230.0" y2="154.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="230.0" cy="200.0" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="238" y="178" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">300 N</text>
+<line x1="310.0" y1="250.0" x2="310.0" y2="310.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="310.0" cy="250.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320" y="304" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">F = 300 N</text>
+<rect x="480" y="70" width="410" height="270" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="106" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Poulie mobile</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="144" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">deux brins portent la charge :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="176" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">F = P / 2 = 300 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="220" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pour monter la charge de h,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="244" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">chaque brin raccourcit de h :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="268" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">on tire 2h de corde</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685" y="310" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">F × 2h = P × h</text>
+</svg>

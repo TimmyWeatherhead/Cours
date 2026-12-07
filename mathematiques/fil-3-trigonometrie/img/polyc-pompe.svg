@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. La pompe de 20 kg posée sur des plots élastiques : ressort de raideur k = 50 000 N/m et amortisseur c = 560 N·s/m. 2. Les racines de 20r² + cr + 50 000 = 0 pour c = 0, 560, 1 200 et 2 000 N·s/m, toutes sur le cercle de rayon 50</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9ca3af" stroke-width="1.5"/></pattern></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="20.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">1. Le montage</text>
+<rect x="90.0" y="80.0" width="260.0" height="110.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="125.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">pompe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="152.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">m = 20 kg</text>
+<circle cx="305" cy="135" r="22" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="305" cy="135" r="4" fill="#2563eb"/>
+<path d="M160.0,190.0 L160.0,202.0 L174.0,206.8 L146.0,216.5 L174.0,226.2 L146.0,235.8 L174.0,245.5 L146.0,255.2 L174.0,264.8 L146.0,274.5 L174.0,284.2 L146.0,293.8 L174.0,303.5 L146.0,313.2 L160.0,318.0 L160.0,330.0" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="270.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">ressort</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="290.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">k = 50 000 N/m</text>
+<line x1="280.0" y1="190.0" x2="280.0" y2="245.0" stroke="#7c3aed" stroke-width="2.2"/>
+<rect x="264.0" y="235.0" width="32.0" height="60.0" rx="0" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="269.0" y1="245.0" x2="291.0" y2="245.0" stroke="#7c3aed" stroke-width="3"/>
+<line x1="280.0" y1="295.0" x2="280.0" y2="330.0" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="255.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">amortisseur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.0" y="275.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">c = 560 N·s/m</text>
+<rect x="40.0" y="330.0" width="360.0" height="16.0" rx="0" fill="url(#hatch)" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="370.0" font-size="13" fill="#6b7280" text-anchor="middle">bâti (sol de l&#x27;atelier)</text>
+<line x1="60.0" y1="190.0" x2="60.0" y2="70.0" stroke="#1f2937" stroke-width="1.6" marker-end="url(#mk)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="52.0" y="78.0" font-size="14" fill="#1f2937" text-anchor="end" font-style="italic">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="20.0" y="405.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">20r² + cr + 50 000 = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">2. Les racines quand c augmente</text>
+<line x1="528.7" y1="62.0" x2="528.7" y2="392.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="586.1" y1="62.0" x2="586.1" y2="392.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="632.0" y1="62.0" x2="632.0" y2="392.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="500.0" y1="370.5" x2="700.9" y2="370.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="500.0" y1="83.5" x2="700.9" y2="83.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="500.0" y1="227.0" x2="708.9" y2="227.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="672.2" y1="392.0" x2="672.2" y2="54.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
+<line x1="528.7" y1="224.0" x2="528.7" y2="230.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.7" y="243.0" font-size="12" fill="#374151" text-anchor="middle">−50</text>
+<line x1="586.1" y1="224.0" x2="586.1" y2="230.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="586.1" y="243.0" font-size="12" fill="#374151" text-anchor="middle">−30</text>
+<line x1="632.0" y1="224.0" x2="632.0" y2="230.0" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="243.0" font-size="12" fill="#374151" text-anchor="middle">−14</text>
+<line x1="669.2" y1="370.5" x2="675.2" y2="370.5" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.2" y="374.5" font-size="12" fill="#374151" text-anchor="end">−50</text>
+<line x1="669.2" y1="83.5" x2="675.2" y2="83.5" stroke="#1f2937" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.2" y="87.5" font-size="12" fill="#374151" text-anchor="end">50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.2" y="243.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="704.9" y="219.0" font-size="13" fill="#1f2937" text-anchor="end" font-style="italic">Re</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.2" y="60.0" font-size="13" fill="#1f2937" text-anchor="start" font-style="italic">Im</text>
+<path d="M672.2,83.5 A143.5,143.5 0 0 0 672.2,370.5" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Racines de</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.0" y="98.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">20r² + cr + 50 000 = 0</text>
+<circle cx="672.2" cy="83.5" r="5.5" fill="#6b7280" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="672.2" cy="370.5" r="5.5" fill="#6b7280" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="742.0" cy="131.0" r="5.5" fill="#6b7280" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="136.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">c = 0 : ±50i</text>
+<circle cx="632.0" cy="89.3" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="632.0" cy="364.7" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="742.0" cy="157.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="162.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">c = 560 : −14 ± 48i</text>
+<circle cx="586.1" cy="112.2" r="5.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="586.1" cy="341.8" r="5.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="742.0" cy="183.0" r="5.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="188.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">c = 1 200 : −30 ± 40i</text>
+<circle cx="528.7" cy="227.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="528.7" cy="227.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="742.0" cy="209.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="214.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">c = 2 000 : −50 (double)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.0" y="254.0" font-size="12" fill="#6b7280" text-anchor="start">Toutes sur le cercle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.0" y="272.0" font-size="12" fill="#6b7280" text-anchor="start">de rayon √(k/m) = 50</text>
+</svg>

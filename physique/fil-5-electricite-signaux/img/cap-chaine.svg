@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chaîne de mesure : la grandeur physique (force, position, température) est traduite par le capteur en tension, mise en forme par le conditionneur, puis convertie en nombre par le convertisseur analogique-numérique avant d'être lue par l'automate ; chaque étage ajoute sa part d'erreur</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="15" y="90" width="150" height="80" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Grandeur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="150" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">F, x, θ</text>
+<rect x="195" y="90" width="150" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Capteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="150" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">tension</text>
+<rect x="375" y="90" width="150" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Conditionneur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="150" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">amplifie, filtre</text>
+<rect x="555" y="90" width="150" height="80" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Convertisseur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630" y="150" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">en nombre</text>
+<rect x="735" y="90" width="150" height="80" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Automate</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810" y="150" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">lit la valeur</text>
+<line x1="165.0" y1="130.0" x2="195.0" y2="130.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="345.0" y1="130.0" x2="375.0" y2="130.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="525.0" y1="130.0" x2="555.0" y2="130.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="705.0" y1="130.0" x2="735.0" y2="130.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="270.0" y1="170.0" x2="270.0" y2="210.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270" y="230" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">erreur 1</text>
+<line x1="450.0" y1="170.0" x2="450.0" y2="210.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="230" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">erreur 2</text>
+<line x1="630.0" y1="170.0" x2="630.0" y2="210.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630" y="230" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">erreur 3</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="60" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">information : de la grandeur physique au nombre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="270" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">la mesure finale cumule les erreurs de tous les étages</text>
+</svg>

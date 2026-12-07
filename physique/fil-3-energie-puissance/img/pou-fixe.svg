@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Poulie fixe : une corde passe sur une poulie accrochée au plafond ; d'un côté pend une charge de poids P = 600 N, de l'autre on tire vers le bas avec F = 600 N ; la tension est la même tout le long de la corde ; quand on tire la corde de h, la charge monte de h ; la poulie fixe ne change que la direction de l'effort</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="100" y="26" width="240" height="14" fill="url(#hatch)" opacity="0.7"/>
+<line x1="100.0" y1="40.0" x2="340.0" y2="40.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="220.0" y1="40.0" x2="220.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="180.0" y1="110.0" x2="180.0" y2="250.0" stroke="#92400e" stroke-width="3"/>
+<line x1="260.0" y1="110.0" x2="260.0" y2="230.0" stroke="#92400e" stroke-width="3"/>
+<path d="M180.0,110.0 A40,40 0 0 1 260.0,110.0" fill="none" stroke="#92400e" stroke-width="3"/>
+<circle cx="220.0" cy="110.0" r="40" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="220.0" cy="110.0" r="8.8" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="220.0" cy="110.0" r="2.5" fill="#1f2937"/>
+<rect x="130" y="250" width="100" height="60" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="284.68" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">charge</text>
+<line x1="180.0" y1="310.0" x2="180.0" y2="360.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<circle cx="180.0" cy="310.0" r="4.5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="168" y="356" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 600 N</text>
+<line x1="260.0" y1="230.0" x2="260.0" y2="296.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<circle cx="260.0" cy="230.0" r="4.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="272" y="292" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">F = 600 N</text>
+<line x1="110.0" y1="240.0" x2="110.0" y2="180.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102" y="214" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">h</text>
+<line x1="320.0" y1="150.0" x2="320.0" y2="210.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="186" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">h</text>
+<rect x="470" y="70" width="420" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="106" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Poulie fixe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="146" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">une seule corde, une seule tension :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="180" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">F = P = 600 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="224" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">on tire la corde de h,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="248" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">la charge monte de h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680" y="292" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">elle change seulement la direction</text>
+</svg>
