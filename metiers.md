@@ -231,7 +231,6 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - description : Conçoit des sites clairs, accessibles et agréables.
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [Thalès et mise à l'échelle](mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
-- cours : [Un site en une requête](informatique/prompt/site-cours-en-une-requete.md)
 - cours : [HTML sémantique](informatique/developpement-web/html-semantique.md)
 - cours : [CSS et mise en page](informatique/developpement-web/css-mise-en-page.md)
 - cours : [Accessibilité et RGAA](informatique/developpement-web/accessibilite-rgaa.md)
@@ -250,7 +249,6 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 - famille : Numérique
 - description : Développe en s'appuyant sur des assistants d'IA.
-- cours : [Un site en une requête](informatique/prompt/site-cours-en-une-requete.md)
 - cours : [Python : objets](informatique/python/poo.md)
 - cours : [Tests d'abord](informatique/conception-logicielle/tests-d-abord.md)
 - cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
