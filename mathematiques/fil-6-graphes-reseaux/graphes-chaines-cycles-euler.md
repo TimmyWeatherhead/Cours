@@ -10,7 +10,7 @@ resume: Suivre les arêtes sans lever le crayon. Une règle sur les degrés impa
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [sommets, arêtes, degrés](graphes-modeles-relations.md) · [matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md) (fil 2) · **Sert à** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, chaîne fermée, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chaînes de longueur $n$ lu dans $M^n$ · la condition d'Euler sur les chaînes eulériennes et le cycle hamiltonien n'y figurent pas : ils sont donnés en approfondissement
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chemins de longueur $n$ lu dans $M^n$ (démonstration du programme) · la chaîne fermée est un complément de vocabulaire · l'« étude de graphes eulériens » n'est qu'un problème possible, hors contenus : la condition d'Euler est donnée en approfondissement, comme le cycle hamiltonien, absent du programme
 
 # Ce que la notion représente
 
@@ -27,7 +27,32 @@ flowchart TB
     G --> M["Matrice :<br/>le graphe en tableau"]
 ```
 
-Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son sommet de départ s'appelle une **chaîne fermée** (on dit aussi un cycle).
+<!-- zone-niveau chaine-longueur : Seconde → Terminale -->
+::: niveau Seconde
+Imaginons le plan d'un atelier : chaque poste est un point (on dit un **sommet**), et chaque allée qui relie deux postes est une ligne (on dit une **arête**). Ce dessin de points et de lignes s'appelle un **graphe** ; il n'est pas au programme de Seconde, on l'étudie en Terminale, dans l'option mathématiques expertes.
+
+Un trajet qui va de poste en poste en suivant les allées s'appelle une **chaîne**. Sa **longueur** est le nombre d'allées empruntées, pas le nombre de postes visités. Par exemple, le trajet P1 → P2 → P3 → P4 passe par 4 postes mais n'emprunte que 3 allées : sa longueur est 3.
+
+Un trajet qui revient à son poste de départ s'appelle une **chaîne fermée**. Le trajet P1 → P2 → P3 → P1 est une chaîne fermée de longueur 3. Ce mot est un simple complément de vocabulaire : le programme de mathématiques expertes ne parle que de la chaîne et de sa longueur.
+
+Une chaîne fermée qui ne reprend jamais deux fois la même allée s'appelle un **cycle** : P1 → P2 → P3 → P1 en est un, mais pas l'aller-retour P1 → P2 → P1. Le mot « cycle » est au programme de NSI de Terminale, pas à celui de mathématiques.
+:::
+
+::: niveau Première
+Un **graphe** est un ensemble de points, les **sommets**, reliés par des lignes, les **arêtes** : par exemple les postes d'un atelier et les allées qui les relient. Les graphes ne sont pas au programme de Première ; on les étudie en Terminale, dans l'option mathématiques expertes.
+
+Une **chaîne** est une suite de sommets dans laquelle deux sommets qui se suivent sont reliés par une arête. En Python, on peut la ranger dans une liste, par exemple `["P1", "P2", "P3", "P4"]`. Sa **longueur** est le nombre d'arêtes empruntées : une liste de 4 sommets donne une chaîne de longueur $4 - 1 = 3$.
+
+Une chaîne dont le dernier sommet est égal au premier s'appelle une **chaîne fermée** : `["P1", "P2", "P3", "P1"]` est une chaîne fermée de longueur 3. Ce terme est un complément de vocabulaire, que le programme de mathématiques expertes ne cite pas.
+
+Une chaîne fermée qui n'emprunte jamais deux fois la même arête s'appelle un **cycle** : `["P1", "P2", "P3", "P1"]` en est un, mais pas `["P1", "P2", "P1"]`, qui reprend l'arête P1–P2. Le cycle est au programme de NSI de Terminale, pas à celui de mathématiques.
+:::
+
+::: niveau Terminale
+Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son sommet de départ s'appelle une **chaîne fermée** ; ce terme est un complément de vocabulaire, le programme de mathématiques expertes ne citant que la chaîne et sa longueur.
+
+Une chaîne fermée qui n'emprunte jamais deux fois la même arête s'appelle un **cycle** : P1 → P2 → P3 → P1 en est un, mais pas P1 → P2 → P1, qui reprend l'arête P1–P2. Le cycle est une notion du programme de NSI de Terminale, pas de celui de mathématiques expertes.
+:::
 
 ![1. Une chaîne P1, P2, P3, P4 de longueur 3, en orange. 2. Une chaîne fermée P1, P2, P3, P1. 3. Un graphe non connexe : le triangle P1, P2, P3 et l'arête P4-P5 ne sont pas reliés](img/eul-chaine.svg)
 
@@ -47,9 +72,28 @@ Si on revient au départ, la chaîne est **fermée**.
 
 ## Pouvoir aller partout : la connexité
 
+<!-- zone-niveau connexite : Seconde → Terminale -->
+::: niveau Seconde
+Un réseau d'allées est **connexe** quand on peut aller de n'importe quel poste à n'importe quel autre en suivant les allées, c'est-à-dire par une chaîne. Ce mot sera défini en Terminale, avec les graphes.
+
+Dans le dessin 3, l'allée entre P3 et P4 a disparu. Les 5 postes forment alors deux morceaux séparés : le triangle P1, P2, P3 d'un côté, les postes P4 et P5 de l'autre.
+
+Aucun trajet ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
+:::
+
+::: niveau Première
+Un graphe est **connexe** quand, quels que soient les deux sommets choisis, une chaîne les relie. Cette notion sera définie en Terminale, dans l'option mathématiques expertes.
+
+Dans le dessin 3, l'arête P3–P4 a disparu. Les 5 sommets se partagent en deux morceaux : le triangle P1, P2, P3 et l'arête P4–P5.
+
+Pour montrer qu'un graphe n'est pas connexe, un seul contre-exemple suffit : ici, aucune chaîne ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
+:::
+
+::: niveau Terminale
 Un graphe est **connexe** quand deux sommets quelconques sont toujours reliés par une chaîne.
 
 Dans le dessin 3, l'arête P3–P4 a disparu. Le graphe est coupé en deux morceaux, et aucune chaîne ne mène de P1 à P4. Pour un atelier, un réseau non connexe, c'est une zone qu'on ne peut pas atteindre depuis le magasin.
+:::
 
 ::: facile
 On peut aller de chaque sommet à chaque autre sommet.
@@ -59,9 +103,28 @@ Si une arête manque, le graphe peut être coupé en 2 morceaux.
 
 ## Ranger un graphe dans un tableau : la matrice d'adjacence
 
+<!-- zone-niveau matrice-adjacence : Seconde → Terminale -->
+::: niveau Seconde
+Pour qu'un ordinateur travaille sur un réseau, on le range dans un **tableau à double entrée**, comme un tableau croisé : une ligne et une colonne par poste. Dans la case de la ligne C et de la colonne A, on écrit 1 si une allée relie C et A, et 0 sinon.
+
+Par exemple, pour les postes A, B, C, D reliés par les allées A–B, A–C, B–C et C–D, la ligne C contient 1, 1, 0, 1. Sa somme, $1 + 1 + 0 + 1 = 3$, est le nombre d'allées qui partent de C. Ce tableau s'appellera la **matrice d'adjacence** en Terminale, dans l'option mathématiques expertes, où l'on apprendra à multiplier ces tableaux pour **compter des trajets**.
+:::
+
+::: niveau Première
+Pour qu'un ordinateur travaille sur un graphe, on le range dans un tableau carré, une ligne et une colonne par sommet.
+
+En Python, c'est une liste de listes : pour les sommets A, B, C, D et les arêtes A–B, A–C, B–C, C–D, on écrit `M = [[0, 1, 1, 0], [1, 0, 1, 0], [1, 1, 0, 1], [0, 0, 1, 0]]`.
+
+Le terme de la ligne $i$ et de la colonne $j$ vaut 1 si les sommets $i$ et $j$ sont reliés, 0 sinon.
+
+La ligne de C, `M[2]`, a pour somme $1 + 1 + 0 + 1 = 3$ : c'est le nombre d'arêtes qui partent de C. Ce tableau s'appelle une **matrice d'adjacence** ; les matrices et leur produit sont au programme de Terminale, dans l'option mathématiques expertes, où ce produit sert à **compter des trajets**.
+:::
+
+::: niveau Terminale
 Pour qu'un ordinateur travaille sur un graphe, on le range dans un tableau carré. On numérote les $n$ sommets. La **matrice d'adjacence** $M$ a $n$ lignes et $n$ colonnes, et son coefficient $m_{ij}$ dit si les sommets $i$ et $j$ sont adjacents.
 
 Les matrices du [fil 2](../fil-2-geometrie-vecteurs/matrices-rotations.md) servaient à tourner des repères. Ici, le même produit de matrices va **compter des trajets**.
+:::
 
 ::: facile
 Un ordinateur range le graphe dans un tableau.
@@ -77,7 +140,8 @@ Avec ce tableau, on compte les trajets.
 |---|---|---|
 | chaîne | suite de sommets reliés par des arêtes | un trajet entre deux postes |
 | longueur d'une chaîne | nombre d'arêtes empruntées | nombre de travées parcourues |
-| chaîne fermée (cycle) | chaîne qui revient à son départ | une tournée qui boucle |
+| chaîne fermée (complément de vocabulaire) | chaîne qui revient à son départ | une tournée qui boucle |
+| cycle (programme de NSI) | chaîne fermée qui n'emprunte jamais deux fois la même arête | une tournée sans repasser dans une travée |
 | graphe connexe | une chaîne relie deux sommets quelconques | toutes les zones sont accessibles |
 | matrice d'adjacence | tableau des 1 (adjacents) et des 0 | tableau des travées entre zones |
 | chaîne eulérienne (approfondissement) | chaîne qui emprunte chaque arête une fois | une inspection de toutes les travées |
@@ -88,7 +152,7 @@ Avec ce tableau, on compte les trajets.
 
 ## La matrice d'adjacence
 
-Pour un graphe à $n$ sommets numérotés, le coefficient de la ligne $i$ et de la colonne $j$ vaut :
+Pour un graphe à $p$ sommets numérotés, le coefficient de la ligne $i$ et de la colonne $j$ vaut :
 
 $$m_{ij} = \begin{cases} 1 & \text{si les sommets } i \text{ et } j \text{ sont adjacents} \\ 0 & \text{sinon} \end{cases}$$
 
@@ -115,13 +179,13 @@ $$\left(M^n\right)_{ij} = \text{nombre de chaînes de longueur } n \text{ de } i
 
 ::: demonstration Pourquoi M² compte les chaînes de longueur 2
 
-**Données.** Un graphe à $n$ sommets et sa matrice d'adjacence $M$ ; deux sommets $i$ et $j$.
+**Données.** Un graphe à $p$ sommets et sa matrice d'adjacence $M$ ; deux sommets $i$ et $j$.
 
 **Raisonnement.** Démonstration par récurrence : le cas des chaînes de longueur 2, puis le passage de la longueur $n - 1$ à la longueur $n$ par $M^n = M^{n-1} \times M$.
 
 Le coefficient de $M^2$ est le produit de la ligne $i$ par la colonne $j$ :
 
-$$\left(M^2\right)_{ij} = m_{i1} m_{1j} + m_{i2} m_{2j} + \dots + m_{in} m_{nj}$$
+$$\left(M^2\right)_{ij} = m_{i1} m_{1j} + m_{i2} m_{2j} + \dots + m_{ip} m_{pj}$$
 
 Chaque facteur vaut 0 ou 1. Un produit $m_{ik} m_{kj}$ vaut donc 1 quand les deux facteurs valent 1 :
 
@@ -135,7 +199,7 @@ Pour une longueur $n$ quelconque, on écrit $M^n = M^{n-1} \times M$ :
 
 $$\left(M^n\right)_{ij} = \sum_{k} \left(M^{n-1}\right)_{ik} \, m_{kj}$$
 
-Chaque terme compte les chaînes de longueur $n - 1$ de $i$ à $k$, prolongées par l'arête de $k$ à $j$.
+Par hypothèse de récurrence, $\left(M^{n-1}\right)_{ik}$ est le nombre de chaînes de longueur $n - 1$ de $i$ à $k$. Multiplié par $m_{kj}$, il compte celles que l'on prolonge par l'arête de $k$ à $j$. Toute chaîne de longueur $n$ de $i$ à $j$ s'obtient ainsi d'une seule façon, avec pour $k$ son avant-dernier sommet.
 
 **Conclusion.** $\left(M^2\right)_{ij}$ est le nombre de chaînes de longueur 2 de $i$ à $j$, et de proche en proche $\left(M^n\right)_{ij}$ est le nombre de chaînes de longueur $n$.
 
@@ -150,7 +214,7 @@ Chaque terme compte les chaînes de longueur $n - 1$ de $i$ à $k$, prolongées 
 - **Résultat.** Deux reviennent à A, une arrive en B : $\left(M^2\right)_{AA} = 2$ et $\left(M^2\right)_{AB} = 1$.
 - **Interprétation.** Le calcul de la matrice et le comptage sur le dessin donnent les mêmes nombres.
 
-## Approfondissement : la condition d'Euler (hors programme de terminale)
+## Approfondissement : la condition d'Euler (problème possible du programme, hors contenus)
 
 ### Les sept ponts de Königsberg
 
@@ -262,7 +326,7 @@ Le maillon suivant pose une autre question : parmi toutes les chaînes d'un poin
 
 # Exemple travaillé
 
-**Inspecter toutes les travées d'un parc machines.** Un magasinier doit passer dans chaque travée d'un parc. Les travées relient le magasin M et les zones A, B, C, D : M–A, M–B, A–B, A–C, B–C et C–D.
+**Inspecter toutes les travées d'un parc machines.** Un magasinier doit passer dans chaque travée d'un parc, en partant du magasin M et en y revenant. Les travées relient le magasin M et les zones A, B, C, D : M–A, M–B, A–B, A–C, B–C et C–D.
 
 Peut-il tout parcourir sans repasser dans une travée ? Sinon, combien de travées doit-il refaire au minimum ?
 

@@ -10,17 +10,46 @@ resume: Les pièces arrivent au hasard et chaque contrôle dure un temps au hasa
 
 > **Fil rouge 6 (graphes & réseaux), clôture du fil** · **Vient de** : [gestion des stocks et lot de Wilson](gestion-stocks-wilson.md) (un compromis entre deux coûts) · [la loi exponentielle](../fil-4-statistiques/fiabilite.md) (fil 4, les durées au hasard) · [programmation linéaire](programmation-lineaire.md) · **Sert à** : dimensionner un poste de contrôle, une machine partagée, une flotte d'outillages ; trouver le goulot d'une ligne ; [le Lean et la loi de Little](../../management-de-projet/fil-3-qualite-lean/lean.md) (management de projet)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (flux, goulot, dimensionnement des postes) ; outils de probabilités des ressources de mathématiques (loi exponentielle, moyenne) · la théorie des files d'attente est un approfondissement de ces ressources
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4, 2e année), à la suite de R2.09 (semestre 2) ; compétence « Exploiter », critère CE4.01 « En assurant la gestion et la traçabilité des flux physiques et de données » ; situation professionnelle « gérer une ligne de production (planification et ordonnancement) » · la théorie des files d'attente (file M/M/1, loi de Little, goulot) est un approfondissement de ces ressources ; la loi exponentielle vient du cours de fiabilité (fil 4)
 
 # Ce que la notion représente
 
 ## Le hasard fabrique des files
 
+<!-- zone-niveau hasard-files : Terminale → BAC+2 -->
+::: niveau Terminale
+Au poste de contrôle qualité, il arrive en moyenne 8 pièces par heure, et le contrôleur sait en contrôler 10 par heure, soit un contrôle de $60 / 10 = 6$ minutes en moyenne.
+
+Sur le papier, il a de la marge : il travaille $8 \times 6 = 48$ minutes par heure, c'est-à-dire $48 / 60 = 0{,}8$, soit 80 % du temps. Pourtant, il y a souvent 3 ou 4 pièces qui attendent devant lui.
+
+La raison est le **hasard**, et le mot clé est « en moyenne ». Le nombre de pièces qui arrivent en une heure est une **variable aléatoire** : il change d'une heure à l'autre, et son **espérance** vaut 8.
+
+- **Arrivées.** Les pièces n'arrivent pas toutes les $60 / 8 = 7{,}5$ minutes pile : parfois trois arrivent coup sur coup, puis plus rien pendant un quart d'heure.
+- **Contrôles.** Le contrôle ne dure pas exactement 6 minutes : une pièce douteuse demande un second mesurage.
+
+Quand une rafale d'arrivées tombe sur un contrôle long, une file se forme. Le contrôleur ne peut pas rattraper plus tard le temps qu'il a perdu à attendre quand il n'y avait rien. Raisonner seulement sur les moyennes (« 8 est plus petit que 10, donc pas de file ») est donc faux.
+:::
+
+::: niveau BAC+1
+Au poste de contrôle qualité, la **cadence d'arrivée** moyenne vaut 8 pièces par heure et la **cadence de contrôle** moyenne 10 pièces par heure.
+
+Sur le papier, le contrôleur a de la marge : chaque contrôle dure en moyenne $1/10$ h $= 6$ min, il travaille donc $8 \times 6 = 48$ min par heure, soit 80 % du temps. Pourtant, il y a souvent 3 ou 4 pièces qui attendent devant lui.
+
+La raison est le **hasard**. Le temps entre deux arrivées et la durée d'un contrôle sont des **variables aléatoires** ; ce sont seulement leurs espérances qui valent $1/8$ h $= 7{,}5$ min et $1/10$ h $= 6$ min.
+
+- **Arrivées.** Les pièces n'arrivent pas toutes les 7,5 minutes pile : parfois trois arrivent coup sur coup, puis plus rien pendant un quart d'heure.
+- **Contrôles.** Le contrôle ne dure pas exactement 6 minutes : une pièce douteuse demande un second mesurage.
+
+Quand une rafale d'arrivées tombe sur un contrôle long, une file se forme. Le contrôleur ne peut pas rattraper plus tard le temps qu'il a perdu à attendre quand il n'y avait rien : comparer seulement les moyennes ne suffit pas.
+:::
+
+::: niveau BAC+2
 Au poste de contrôle qualité, il arrive en moyenne 8 pièces par heure, et le contrôleur sait en contrôler 10 par heure. Sur le papier, il a de la marge : il est occupé 80 % du temps. Pourtant, il y a souvent 3 ou 4 pièces qui attendent devant lui.
 
 La raison est le **hasard**. Les pièces n'arrivent pas toutes les 7,5 minutes pile : parfois trois arrivent coup sur coup, puis plus rien pendant un quart d'heure. Le contrôle ne dure pas exactement 6 minutes : une pièce douteuse demande un second mesurage.
 
 Quand une rafale d'arrivées tombe sur un contrôle long, une file se forme. Le contrôleur ne peut pas rattraper plus tard le temps qu'il a perdu à attendre quand il n'y avait rien.
+:::
 
 ![Le poste de contrôle : à gauche, les pièces arrivent au hasard, 8 par heure en moyenne ; au milieu, elles attendent dans la file ; à droite, le contrôleur en traite 10 par heure en moyenne ; son occupation vaut ρ = 8 / 10 = 0,8](img/fa-poste.svg)
 
@@ -34,11 +63,28 @@ Parfois, plusieurs pièces arrivent en même temps.
 
 ## Un tirage de quatre heures
 
+<!-- zone-niveau tirage-quatre-heures : Terminale → BAC+2 -->
+::: niveau Terminale
+Le dessin suivant est une **simulation** : un programme a tiré au hasard quatre heures de fonctionnement du poste, avec 8 arrivées et 10 contrôles par heure en moyenne. Le nombre de pièces au poste monte et descend sans cesse : il atteint 7 pièces vers la deuxième heure, puis le poste se vide plusieurs fois.
+
+Sur ce tirage, 33 pièces sont arrivées, pour une espérance de $4 \times 8 = 32$. Le contrôleur a été occupé ≈ 79 % du temps : c'est une **fréquence** observée, très près de la probabilité 0,8 prévue.
+
+D'après la **loi des grands nombres**, vue en spécialité de Terminale, cette fréquence se rapproche de 0,8 quand on simule une durée de plus en plus longue. La simulation de 100 000 pièces, à la fin des exercices, le confirme pour l'attente.
+:::
+
+::: niveau BAC+1
+Le dessin suivant montre une simulation de quatre heures, tirées au hasard avec ces cadences moyennes. Le nombre de pièces au poste monte et descend sans cesse : il atteint 7 pièces vers la deuxième heure, puis le poste se vide plusieurs fois.
+
+Sur ce tirage, 33 pièces sont arrivées (on en attendait $4 \times 8 = 32$ en moyenne) et le contrôleur a été occupé ≈ 79 % du temps. Cette fréquence observée **estime** l'occupation théorique de 80 % ; l'estimation s'améliore quand la durée simulée s'allonge.
+:::
+
+::: niveau BAC+2
 Le dessin suivant montre quatre heures tirées au hasard avec ces cadences moyennes. Le nombre de pièces au poste monte et descend sans cesse : il atteint 7 pièces vers la deuxième heure, puis le poste se vide plusieurs fois.
 
-Sur ce tirage, 33 pièces sont arrivées et le contrôleur a été occupé 79 % du temps, très près des 80 % prévus.
+Sur ce tirage, 33 pièces sont arrivées et le contrôleur a été occupé ≈ 79 % du temps, très près des 80 % prévus.
+:::
 
-![Quatre heures tirées au hasard, 8 arrivées et 10 contrôles par heure en moyenne : le nombre de pièces au poste monte jusqu'à 7 puis redescend ; la bande du bas montre le contrôleur occupé (violet) 79 % du temps ; 33 pièces sont arrivées](img/fa-simulation.svg)
+![Quatre heures tirées au hasard, 8 arrivées et 10 contrôles par heure en moyenne : le nombre de pièces au poste monte jusqu'à 7 puis redescend ; la bande du bas montre le contrôleur occupé (violet) ≈ 79 % du temps ; 33 pièces sont arrivées](img/fa-simulation.svg)
 
 ::: facile
 Le dessin montre 4 heures tirées au hasard.
@@ -48,11 +94,34 @@ Le contrôleur travaille environ 80 % du temps.
 
 ## Le modèle M/M/1
 
+<!-- zone-niveau modele-mm1 : Terminale → BAC+2 -->
+::: niveau Terminale
+Le modèle le plus simple s'appelle **M/M/1**. Il repose sur la **loi exponentielle**, au programme de Terminale dans l'option mathématiques complémentaires (thème « Temps d'attente »), mais pas en spécialité.
+
+Pour un élève de spécialité seule : une durée $T$ (en heures) suit la loi exponentielle de paramètre $\lambda > 0$ quand $P(T \leqslant t) = 1 - e^{-\lambda t}$ pour tout $t \geqslant 0$ ; sa durée moyenne (son espérance) vaut $1/\lambda$. Cette loi est reprise dans le supérieur, par exemple dans le cours de [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4).
+
+- **Le premier M.** Les arrivées sont au hasard : le temps entre deux arrivées suit la loi exponentielle de paramètre $\lambda = 8$, de moyenne $1/8$ h $= 7{,}5$ min.
+- **Les rafales.** La probabilité que la pièce suivante arrive moins de 3 minutes ($0{,}05$ h) après la précédente vaut $1 - e^{-8 \times 0{,}05} = 1 - e^{-0{,}4} \approx 0{,}33$ : une fois sur trois, bien plus vite que 7,5 min. Ce sont ces rafales qui créent la file.
+- **Le second M.** La durée d'un contrôle suit aussi une loi exponentielle, de paramètre $\mu = 10$, de moyenne $1/10$ h $= 6$ min.
+- **Le 1.** Il y a un seul serveur (un contrôleur, une machine).
+:::
+
+::: niveau BAC+1
+Le modèle le plus simple s'appelle **M/M/1** :
+
+- **Le premier M.** Les arrivées sont au hasard : le temps $T$ entre deux arrivées suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\lambda$, de densité $t \mapsto \lambda e^{-\lambda t}$ sur $[0 ; +\infty[$ et d'espérance $E(T) = 1/\lambda$. Avec $\lambda = 8$ par heure, $E(T) = 7{,}5$ min.
+- **Sans mémoire.** Comme la durée de vie d'un composant en vie utile, cette loi est sans mémoire : que la dernière pièce soit arrivée il y a 1 minute ou 10 minutes, la probabilité que la suivante arrive dans les 3 minutes reste $1 - e^{-0{,}4} \approx 0{,}33$.
+- **Le second M.** La durée d'un contrôle suit aussi une loi exponentielle, de paramètre $\mu = 10$ par heure, d'espérance 6 min.
+- **Le 1.** Il y a un seul serveur (un contrôleur, une machine).
+:::
+
+::: niveau BAC+2
 Le modèle le plus simple s'appelle **M/M/1** :
 
 - le premier M dit que les arrivées sont au hasard : le temps entre deux arrivées suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\lambda$, comme la durée de vie d'un composant en vie utile ;
 - le second M dit que la durée d'un contrôle suit aussi une loi exponentielle, de paramètre $\mu$ ;
 - le 1 dit qu'il y a un seul serveur (un contrôleur, une machine).
+:::
 
 ```mermaid
 flowchart TB
@@ -83,7 +152,25 @@ Il y a 1 seul contrôleur.
 | $L$, $W$ | les mêmes, en comptant la pièce en cours de contrôle | 4 pièces, 30 minutes |
 | goulot | poste qui limite le débit de toute la ligne | le poste au $\rho$ le plus grand |
 
+<!-- zone-niveau occupation-explosion : Terminale → BAC+2 -->
+::: niveau Terminale
+**À retenir.** Tout dépend de l'occupation $\rho = \lambda / \mu$, ici $\rho = 8 / 10 = 0{,}8$. Il faut $\rho < 1$ : sinon il arrive plus de travail que le poste ne peut en faire, et la file grandit sans fin.
+
+Même avant 1, l'attente n'est pas proportionnelle à la charge. Le nombre moyen de pièces en attente est $L_q = f(\rho)$ avec $f(\rho) = \dfrac{\rho^2}{1 - \rho}$ (formule admise, voir « Les formules »).
+
+- **Variations.** La fonction $f$ est croissante sur $[0 ; 1[$ et $\lim\limits_{\rho \to 1,\, \rho < 1} f(\rho) = +\infty$.
+- **Valeurs.** $f(0{,}5) = 0{,}5$, $f(0{,}8) = 3{,}2$, $f(0{,}9) = 8{,}1$ et $f(0{,}95) \approx 18$ : la file **explose** quand $\rho$ s'approche de 1.
+:::
+
+::: niveau BAC+1
+**À retenir.** Tout dépend de l'occupation $\rho = \lambda / \mu$ (ici 0,8). Il faut $\rho < 1$, sinon la file grandit sans fin.
+
+Même avant 1, l'attente ne grandit pas en proportion de la charge : le nombre moyen de pièces en attente, $L_q = \rho^2 / (1 - \rho)$, vaut 3,2 à $\rho = 0{,}8$, 8,1 à $\rho = 0{,}9$, environ 18 à $\rho = 0{,}95$. Il tend vers $+\infty$ quand $\rho$ tend vers 1 par valeurs inférieures.
+:::
+
+::: niveau BAC+2
 > **À retenir** : tout dépend de l'occupation $\rho = \lambda / \mu$. Il faut $\rho < 1$, sinon la file grandit sans fin. Et même avant 1, l'attente ne grandit pas en proportion de la charge : elle explose quand $\rho$ s'approche de 1.
+:::
 
 # Les formules
 
@@ -102,7 +189,7 @@ Si $\rho \geq 1$, il arrive plus de travail que le poste ne peut en faire : la f
 - **Données.** Au poste de contrôle, $\lambda = 8$ et $\mu = 10$ pièces par heure.
 - **Méthode.** $\rho = 8 / 10 = 0{,}8$, soit $0{,}8 \times 60 = 48$ minutes de travail par heure.
 - **Résultat.** Le contrôleur est libre $60 - 48 = 12$ minutes par heure en moyenne.
-- **Interprétation.** Dans le tirage de quatre heures, la bande violette couvre 79 % de la durée ; les trous blancs sont ces moments libres.
+- **Interprétation.** Dans le tirage de quatre heures, la bande violette couvre ≈ 79 % de la durée ; les trous blancs sont ces moments libres.
 
 ## Le nombre de pièces en attente
 
@@ -122,11 +209,15 @@ $$L_q = L - \rho = \frac{\rho^2}{1 - \rho}$$
 
 **Raisonnement.** Démonstration directe : la moyenne de la loi géométrique donne $L$, puis on retire la pièce en cours de service.
 
-La moyenne d'une loi géométrique de ce type vaut :
+Le nombre moyen de pièces au poste est l'espérance de $n$ :
 
-$$L = \sum_{n \geq 0} n \, (1 - \rho) \, \rho^n = \frac{\rho}{1 - \rho}$$
+$$L = \sum_{n \geq 0} n \, (1 - \rho) \, \rho^n$$
 
-Le serveur contient une pièce quand il travaille, donc $\rho$ pièce en moyenne. La file seule contient le reste :
+Pour $0 < \rho < 1$, la dérivée de la série géométrique $\sum_{n \geq 0} \rho^n = \dfrac{1}{1 - \rho}$ donne $\sum_{n \geq 1} n \, \rho^{n-1} = \dfrac{1}{(1 - \rho)^2}$, donc :
+
+$$L = (1 - \rho) \, \rho \times \frac{1}{(1 - \rho)^2} = \frac{\rho}{1 - \rho}$$
+
+Le serveur contient une pièce quand il travaille, ce qui arrive avec la probabilité $P(n \geq 1) = 1 - P(0) = \rho$ : il contient donc $\rho$ pièce en moyenne. La file seule contient le reste :
 
 $$L_q = L - \rho$$
 
@@ -150,10 +241,10 @@ $$L_q = \frac{\rho^2}{1 - \rho}$$
 
 - **Données.** Le dénominateur $1 - \rho$ est la marge du poste.
 - **Méthode.** On calcule $L_q = \rho^2 / (1 - \rho)$ pour $\rho = 0{,}5$ ; $0{,}8$ ; $0{,}9$ ; $0{,}95$.
-- **Résultat.** $L_q = 0{,}5$ ; $3{,}2$ ; $8{,}1$ ; $18$ pièces.
-- **Interprétation.** L'occupation est multipliée par $0{,}95 / 0{,}5 = 1{,}9$, mais la file par $18 / 0{,}5 = 36$.
+- **Résultat.** $L_q = 0{,}5$ ; $3{,}2$ ; $8{,}1$ ; $\approx 18$ pièces.
+- **Interprétation.** L'occupation est multipliée par $0{,}95 / 0{,}5 = 1{,}9$, mais la file par $18{,}05 / 0{,}5 \approx 36$.
 
-![Nombre moyen de pièces en attente Lq selon l'occupation ρ : 0,5 pièce à ρ = 0,5 ; 3,2 à 0,8 ; 8,1 à 0,9 ; 18 à 0,95 ; la courbe monte à l'infini quand ρ approche 1 ; au-delà de 0,9, la zone rouge](img/fa-rho.svg)
+![Nombre moyen de pièces en attente Lq selon l'occupation ρ : 0,5 pièce à ρ = 0,5 ; 3,2 à 0,8 ; 8,1 à 0,9 ; ≈ 18 à 0,95 ; la courbe monte à l'infini quand ρ approche 1 ; au-delà de 0,9, la zone rouge](img/fa-rho.svg)
 
 ## Le temps d'attente et la loi de Little
 
@@ -163,11 +254,11 @@ $$L_q = \lambda \, W_q$$
 
 $$L = \lambda \, W$$
 
-On en tire les temps :
+On en tire les temps, en utilisant $\lambda = \rho \mu$, d'où $\lambda (1 - \rho) = \lambda - \rho \lambda = \rho \mu - \rho \lambda = \rho (\mu - \lambda)$ :
 
-$$W_q = \frac{L_q}{\lambda} = \frac{\rho}{\mu - \lambda}$$
+$$W_q = \frac{L_q}{\lambda} = \frac{\rho^2}{\lambda (1 - \rho)} = \frac{\rho}{\mu - \lambda}$$
 
-$$W = \frac{L}{\lambda} = \frac{1}{\mu - \lambda}$$
+$$W = \frac{L}{\lambda} = \frac{\rho}{\lambda (1 - \rho)} = \frac{1}{\mu - \lambda}$$
 
 **Ce que cela représente.**
 
@@ -225,34 +316,36 @@ $$L_q = \frac{0{,}8^2}{1 - 0{,}8} = \frac{0{,}64}{0{,}2} = 3{,}2 \text{ pièces}
 
 $$\rho = \frac{8}{9} \approx 0{,}889$$
 
-$$W_q = \frac{0{,}889}{9 - 8} \approx 0{,}889 \text{ h} \approx 53 \text{ min}$$
+$$W_q \approx \frac{0{,}889}{9 - 8} \approx 0{,}889 \text{ h} \approx 53 \text{ min}$$
 
-$$L_q = \frac{0{,}889^2}{1 - 0{,}889} \approx \frac{0{,}790}{0{,}111} \approx 7{,}1 \text{ pièces}$$
+$$L_q \approx \frac{0{,}889^2}{1 - 0{,}889} \approx \frac{0{,}790}{0{,}111} \approx 7{,}1 \text{ pièces}$$
 
 La cadence n'a baissé que de 10 %, mais l'attente a plus que doublé : la tâche en plus est refusée.
 
-**Étape 3, deux bornes et une file commune.** Avec deux serveurs, chacun reçoit la moitié du flux : son occupation est $\rho = \lambda / (2\mu)$. Pour cette file à deux serveurs (M/M/2), on admet la formule :
+**Étape 3, deux bornes et une file commune.** Avec deux serveurs, chacun reçoit la moitié du flux : son occupation est :
 
-$$\rho = \frac{8}{2 \times 10} = 0{,}4$$
+$$\rho = \frac{\lambda}{2\mu} = \frac{8}{2 \times 10} = 0{,}4$$
+
+Pour cette file à deux serveurs (M/M/2), on admet la formule :
 
 $$L_q = \frac{2 \rho^3}{1 - \rho^2} = \frac{2 \times 0{,}064}{1 - 0{,}16} = \frac{0{,}128}{0{,}84} \approx 0{,}15 \text{ pièce}$$
 
-$$W_q = \frac{L_q}{\lambda} = \frac{0{,}152}{8} \approx 0{,}019 \text{ h} \approx 1{,}1 \text{ min}$$
+$$W_q = \frac{L_q}{\lambda} \approx \frac{0{,}152}{8} \approx 0{,}019 \text{ h} \approx 1{,}1 \text{ min}$$
 
 **Étape 4, décider.** La seconde borne fait presque disparaître la file, mais chaque borne n'est occupée que 40 % du temps. Il reste à comparer le prix de la borne au prix de l'attente gagnée : c'est le même arbitrage que pour le lot de Wilson.
 
-![Exemple : attente moyenne Wq pour les trois choix, 24 minutes pour le poste actuel (μ = 10), 53 minutes pour le contrôleur ralenti (μ = 9), 1,1 minute avec deux bornes ; pièces en attente Lq : 3,2, 7,1 et 0,15](img/fa-graphe-ex.svg)
+![Exemple : attente moyenne Wq pour les trois choix, 24 minutes pour le poste actuel (μ = 10), ≈ 53 minutes pour le contrôleur ralenti (μ = 9), ≈ 1,1 minute avec deux bornes ; pièces en attente Lq : 3,2, ≈ 7,1 et ≈ 0,15](img/fa-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Barre violette.** Le poste actuel : 24 minutes.
-- **Barre rouge.** 53 minutes, pour une baisse de cadence de 10 % seulement.
-- **Barre verte.** 1,1 minute : avec deux bornes, une pièce n'attend presque jamais.
-- **Interprétation.** Le cadre de droite redit les trois situations en pièces en attente : 3,2, 7,1 et 0,15.
+- **Barre rouge.** ≈ 53 minutes, pour une baisse de cadence de 10 % seulement.
+- **Barre verte.** ≈ 1,1 minute : avec deux bornes, une pièce n'attend presque jamais.
+- **Interprétation.** Le cadre de droite redit les trois situations en pièces en attente : 3,2, ≈ 7,1 et ≈ 0,15.
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'un poste chargé à 90 % « passe encore ». De 0,8 à 0,9, la file passe de 3,2 à 8,1 pièces, 2,5 fois plus ; de 0,9 à 0,95, elle est encore multipliée par 2,2, jusqu'à 18 pièces. Au-delà de 90 %, un aléa de quelques minutes devient des heures de file.
+> **Piège classique** : croire qu'un poste chargé à 90 % « passe encore ». De 0,8 à 0,9, la file passe de 3,2 à 8,1 pièces, ≈ 2,5 fois plus ; de 0,9 à 0,95, elle est encore multipliée par ≈ 2,2, jusqu'à ≈ 18 pièces. Au-delà de 90 %, un aléa de quelques minutes devient des heures de file.
 
 > **Piège n°2** : mélanger une cadence et une durée. $\lambda$ et $\mu$ sont des cadences, en pièces **par heure**. Un contrôle de 6 minutes donne $\mu = 60 / 6 = 10$ par heure. Écrire $\mu = 6$ (la durée) donne $\rho = 8/6 > 1$ : on conclurait à tort que la file explose.
 
@@ -288,7 +381,7 @@ Pour $\lambda = 11$ :
 
 $$\rho = \frac{11}{12} \approx 0{,}917$$
 
-$$W_q = \frac{0{,}917}{12 - 11} \text{ h} \approx 55 \text{ min}$$
+$$W_q \approx \frac{0{,}917}{12 - 11} \text{ h} \approx 55 \text{ min}$$
 
 $$L_q \approx \frac{0{,}840}{0{,}083} \approx 10{,}1$$
 
@@ -320,17 +413,21 @@ On compare au cas $\lambda = 6$, où $W_q = 0{,}5 / 6$ h $= 5$ min :
 
 $$\frac{55}{5} = 11$$
 
-**Conclusion.** L'attente vaut 5, 15 et 55 minutes : une charge 1,8 fois plus grande donne une attente 11 fois plus longue.
+**Conclusion.** L'attente vaut 5, 15 et 55 minutes : une charge ≈ 1,8 fois plus grande donne une attente 11 fois plus longue.
 
 :::
 
 ```python run
-mu = 12
-for lam in (6, 9, 11):
-    rho = lam / mu
-    w_q = rho / (mu - lam) * 60
-    l_q = rho ** 2 / (1 - rho)
-    print(f"λ = {lam:2} : ρ = {rho:.3f}, Wq = {w_q:.0f} min, Lq = {l_q:.2f}")
+MINUTES_PER_HOUR = 60
+service_rate = 12                    # pièces par heure
+
+for arrival_rate in (6, 9, 11):
+    rho = arrival_rate / service_rate
+    wait_hours = rho / (service_rate - arrival_rate)
+    wait_minutes = wait_hours * MINUTES_PER_HOUR
+    queue_length = rho ** 2 / (1 - rho)
+    print(f"λ = {arrival_rate:2} : ρ = {rho:.3f}, "
+          f"Wq = {wait_minutes:.0f} min, Lq = {queue_length:.2f}")
 ```
 
 ![Exercice 1 : attente Wq selon λ pour un poste à 12 pièces par heure ; 5 minutes à λ = 6, 15 minutes à λ = 9, 55 minutes à λ = 11, la courbe part à l'infini à λ = 12](img/fa-graphe-ex1.svg)
@@ -360,23 +457,23 @@ $$25 \times 3{,}2 = 80 \text{ € par heure}$$
 
 $$\rho = \frac{8}{12} \approx 0{,}667$$
 
-$$L_q = \frac{0{,}444}{0{,}333} \approx 1{,}33 \text{ pièce}$$
+$$L_q \approx \frac{0{,}444}{0{,}333} \approx 1{,}33 \text{ pièce}$$
 
 $$25 \times 1{,}33 \approx 33 \text{ € par heure}$$
 
-Le gain est de $80 - 33 = 47$ € par heure, pour 5 € par heure de formation : elle est largement rentable.
+Le gain est de $80 - 33{,}3 \approx 47$ € par heure, pour 5 € par heure de formation : elle est largement rentable.
 
 3. Sans formation, $\rho = 9{,}5 / 10 = 0{,}95$ :
 
 $$W_q = \frac{0{,}95}{10 - 9{,}5} = 1{,}9 \text{ h} = 114 \text{ min}$$
 
-$$L_q = \frac{0{,}9025}{0{,}05} \approx 18 \text{ pièces, soit } 451 \text{ € par heure}$$
+$$L_q = \frac{0{,}9025}{0{,}05} \approx 18 \text{ pièces, soit} \approx 451 \text{ € par heure}$$
 
 Avec formation, $\rho = 9{,}5 / 12 \approx 0{,}792$ :
 
-$$W_q = \frac{0{,}792}{12 - 9{,}5} \approx 0{,}317 \text{ h} \approx 19 \text{ min}$$
+$$W_q \approx \frac{0{,}792}{12 - 9{,}5} \approx 0{,}317 \text{ h} \approx 19 \text{ min}$$
 
-$$L_q \approx \frac{0{,}627}{0{,}208} \approx 3{,}0 \text{ pièces, soit } 75 \text{ € par heure}$$
+$$L_q \approx \frac{0{,}627}{0{,}208} \approx 3{,}0 \text{ pièces, soit} \approx 75 \text{ € par heure}$$
 
 Sans formation, l'atelier s'enfonce ; avec elle, la montée en cadence passe. La formation doit être faite **avant** la hausse de cadence.
 
@@ -400,7 +497,7 @@ $$K = 25 \times \frac{4/9}{1/3} = 25 \times \frac{4}{3} \approx 33$$
 
 Le gain horaire est comparé au coût de la formation :
 
-$$80 - 33 = 47 > 5$$
+$$80 - 33{,}3 \approx 47 > 5$$
 
 À $\lambda = 9{,}5$ sans formation, $\rho = 0{,}95$ :
 
@@ -408,30 +505,42 @@ $$K = 25 \times \frac{0{,}9025}{0{,}05} \approx 451$$
 
 À $\lambda = 9{,}5$ avec formation, $\rho = 9{,}5 / 12$ :
 
-$$K = 25 \times \frac{0{,}627}{0{,}208} \approx 75$$
+$$K \approx 25 \times \frac{0{,}627}{0{,}208} \approx 75$$
 
-**Conclusion.** La formation fait gagner 47 € par heure aujourd'hui et 376 € par heure après la hausse de cadence : elle est rentable, et doit précéder la hausse.
+**Conclusion.** La formation fait gagner ≈ 47 € par heure aujourd'hui et ≈ 376 € par heure après la hausse de cadence : elle est rentable, et doit précéder la hausse.
 
 :::
 
 ```python run
-def cout_attente(lam, mu, prix=25):
-    rho = lam / mu
-    return prix * rho ** 2 / (1 - rho)
+COST_PER_PIECE_HOUR = 25             # € par pièce en file et par heure
+RATE_WITHOUT_TRAINING = 10           # contrôles par heure
+RATE_WITH_TRAINING = 12
 
 
-for lam in (8, 9.5):
-    sans, avec = cout_attente(lam, 10), cout_attente(lam, 12)
-    print(f"λ = {lam} : sans formation {sans:.0f} €/h, avec {avec:.0f} €/h, écart {sans - avec:.0f} €/h")
+def waiting_cost(arrival_rate, service_rate):
+    """Coût horaire de l'attente, en euros par heure."""
+    rho = arrival_rate / service_rate
+    if rho >= 1:
+        return float("inf")          # la file grandit sans fin
+    queue_length = rho ** 2 / (1 - rho)
+    return COST_PER_PIECE_HOUR * queue_length
+
+
+for arrival_rate in (8, 9.5):
+    cost_without = waiting_cost(arrival_rate, RATE_WITHOUT_TRAINING)
+    cost_with = waiting_cost(arrival_rate, RATE_WITH_TRAINING)
+    saving = cost_without - cost_with
+    print(f"λ = {arrival_rate} : sans formation {cost_without:.0f} €/h, "
+          f"avec {cost_with:.0f} €/h, écart {saving:.0f} €/h")
 ```
 
-![Exercice 2 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (μ = 10) 80 € à 8 par heure et 451 € à 9,5 ; avec formation (μ = 12) 33 € à 8 et 75 € à 9,5](img/fa-graphe-ex2.svg)
+![Exercice 2 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (μ = 10) 80 € à 8 par heure et ≈ 451 € à 9,5 ; avec formation (μ = 12) ≈ 33 € à 8 et ≈ 75 € à 9,5](img/fa-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **À $\lambda = 8$.** Les deux courbes sont encore proches : 80 € en rouge, 33 € en vert.
-- **À $\lambda = 9{,}5$.** La courbe rouge, presque verticale, est à 451 € ; la verte n'est qu'à 75 €.
-- **Interprétation.** L'écart passe de 47 € à 376 € par heure : la formation vaut d'autant plus que la charge monte.
+- **À $\lambda = 8$.** Les deux courbes sont encore proches : 80 € en rouge, ≈ 33 € en vert.
+- **À $\lambda = 9{,}5$.** La courbe rouge, presque verticale, est à ≈ 451 € ; la verte n'est qu'à ≈ 75 €.
+- **Interprétation.** L'écart passe de ≈ 47 € à ≈ 376 € par heure : la formation vaut d'autant plus que la charge monte.
 
 ## Exercice 3 — Le goulot de la ligne (exercice pivot : gestion de production)
 
@@ -467,7 +576,7 @@ Le goulot est le perçage : son $\rho$ est le plus grand, et c'est devant lui qu
 
 $$W = \frac{1}{15 - 8} + \frac{1}{10 - 8} + \frac{1}{12 - 8} = \frac{1}{7} + \frac{1}{2} + \frac{1}{4} \approx 0{,}893 \text{ h} \approx 54 \text{ min}$$
 
-Le perçage prend à lui seul 30 de ces 54 minutes.
+Le perçage prend à lui seul 30 de ces ≈ 54 minutes.
 
 3. Avec $\mu = 12$ au perçage, il ressemble au contrôle :
 
@@ -505,33 +614,37 @@ On convertit l'écart en minutes :
 
 $$(0{,}893 - 0{,}643) \times 60 \approx 15$$
 
-**Conclusion.** Le perçage est le goulot ; le porter à 12 pièces par heure fait passer la traversée de 54 à 39 minutes.
+**Conclusion.** Le perçage est le goulot ; le porter à 12 pièces par heure fait passer la traversée de ≈ 54 à ≈ 39 minutes.
 
 :::
 
 ```python run
-lam = 8                                  # pièces par heure
-postes = {"détourage": 15, "perçage": 10, "contrôle": 12}
+MINUTES_PER_HOUR = 60
+arrival_rate = 8                     # pièces par heure
+service_rates = {"détourage": 15, "perçage": 10, "contrôle": 12}
 
 
-def traversee(cadences):
-    """Temps passé dans la ligne, en minutes."""
-    return 60 * sum(1 / (mu - lam) for mu in cadences.values())
+def crossing_time(rates):
+    """Temps passé dans la ligne, file et travail compris, en minutes."""
+    if any(rate <= arrival_rate for rate in rates.values()):
+        return float("inf")          # un poste ne suit pas les arrivées
+    hours = sum(1 / (rate - arrival_rate) for rate in rates.values())
+    return MINUTES_PER_HOUR * hours
 
 
-for nom, mu in postes.items():
-    print(f"{nom} : rho = {lam / mu:.2f}")
-print(f"traversée : {traversee(postes):.0f} min")
-postes["perçage"] = 12
-print(f"perçage à 12/h : {traversee(postes):.0f} min")
+for station, rate in service_rates.items():
+    print(f"{station} : rho = {arrival_rate / rate:.2f}")
+print(f"traversée : {crossing_time(service_rates):.0f} min")
+service_rates["perçage"] = 12
+print(f"perçage à 12/h : {crossing_time(service_rates):.0f} min")
 ```
 
-![Exercice 3 : à gauche, occupation de chaque poste, détourage 0,53, perçage 0,8, contrôle 0,67 ; à droite, pièces en attente, 0,6, 3,2 et 1,3 ; tirets verts : le perçage passé à 12 par heure descend à ρ = 0,67 et Lq = 1,3 ; traversée de la ligne : 54 minutes, puis 39 minutes](img/fa-graphe-ex3.svg)
+![Exercice 3 : à gauche, occupation de chaque poste, détourage ≈ 0,53, perçage 0,8, contrôle ≈ 0,67 ; à droite, pièces en attente, ≈ 0,6, 3,2 et ≈ 1,3 ; tirets verts : le perçage passé à 12 par heure descend à ρ ≈ 0,67 et Lq ≈ 1,3 ; traversée de la ligne : ≈ 54 minutes, puis ≈ 39 minutes](img/fa-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Barre rouge.** Le perçage est le plus haut dans les deux dessins : 0,8 d'occupation, 3,2 pièces en attente.
-- **Tirets verts.** Le perçage amélioré descend au niveau du contrôle : 0,67 et 1,3 pièce.
+- **Tirets verts.** Le perçage amélioré descend au niveau du contrôle : ≈ 0,67 et ≈ 1,3 pièce.
 - **Interprétation.** La ligne ne compte plus un poste nettement au-dessus des autres.
 
 Le programme suivant simule 100 000 pièces au poste de contrôle ($\lambda = 8$, $\mu = 10$) et compare l'attente moyenne obtenue à la formule.
@@ -539,21 +652,30 @@ Le programme suivant simule 100 000 pièces au poste de contrôle ($\lambda = 8$
 ```python run
 import random
 
-lam, mu = 8, 10          # arrivées et contrôles par heure
-rng = random.Random(1)
-t, libre, attentes = 0.0, 0.0, []
-for _ in range(100_000):
-    t += rng.expovariate(lam)          # prochaine arrivée
-    debut = max(t, libre)              # le contrôleur est-il libre ?
-    attentes.append(debut - t)         # temps passé dans la file
-    libre = debut + rng.expovariate(mu)
+MINUTES_PER_HOUR = 60
+PIECE_COUNT = 100_000
+SEED = 1                             # le même tirage à chaque exécution
+arrival_rate = 8                     # arrivées par heure
+service_rate = 10                    # contrôles par heure
 
-rho = lam / mu
-print("attente simulée :", round(60 * sum(attentes) / len(attentes), 1), "min")
-print("attente théorique :", round(60 * rho / (mu - lam), 1), "min")
+rng = random.Random(SEED)
+arrival_time = 0.0
+server_free_at = 0.0
+waits = []
+for _ in range(PIECE_COUNT):
+    arrival_time += rng.expovariate(arrival_rate)    # prochaine arrivée
+    start = max(arrival_time, server_free_at)        # contrôleur libre ?
+    waits.append(start - arrival_time)               # temps dans la file
+    server_free_at = start + rng.expovariate(service_rate)
+
+simulated_wait = MINUTES_PER_HOUR * sum(waits) / len(waits)
+rho = arrival_rate / service_rate
+theoretical_wait = MINUTES_PER_HOUR * rho / (service_rate - arrival_rate)
+print("attente simulée :", round(simulated_wait, 1), "min")
+print("attente théorique :", round(theoretical_wait, 1), "min")
 ```
 
-La simulation donne 23,5 minutes, la formule 24 minutes : sur un grand nombre de pièces, le hasard se moyenne et retrouve la théorie.
+La simulation donne ≈ 23,5 minutes, la formule 24 minutes : sur un grand nombre de pièces, le hasard se moyenne et retrouve la théorie.
 
 # Ce qu'il faut retenir
 

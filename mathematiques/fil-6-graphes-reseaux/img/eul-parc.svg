@@ -11,7 +11,7 @@
 <line x1="300.0" y1="260.0" x2="520.0" y2="185.0" stroke="#9ca3af" stroke-width="16"/>
 <line x1="520.0" y1="185.0" x2="760.0" y2="185.0" stroke="#9ca3af" stroke-width="16"/>
 <path d="M90,222 V350 H760 V207" fill="none" stroke="#7c3aed" stroke-width="16"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425" y="340" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">nouvelle travée D–M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425" y="332" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">nouvelle travée D–M</text>
 <rect x="30" y="174" width="120" height="52" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90" y="205" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Magasin M</text>
 <rect x="240" y="84" width="120" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>

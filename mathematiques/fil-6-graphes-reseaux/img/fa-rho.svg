@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Nombre moyen de pièces en attente Lq selon l'occupation ρ : 0,5 pièce à ρ = 0,5 ; 3,2 à 0,8 ; 8,1 à 0,9 ; 18 à 0,95 ; la courbe monte à l'infini quand ρ approche 1</title>
+<title id="t">Nombre moyen de pièces en attente Lq selon l'occupation ρ : 0,5 pièce à ρ = 0,5 ; 3,2 à 0,8 ; 8,1 à 0,9 ; ≈ 18 à 0,95 ; la courbe monte à l'infini quand ρ approche 1</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L'attente explose quand l'occupation approche 100 %</text>
@@ -37,11 +37,11 @@
 <circle cx="594.0" cy="242.5" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="247.5" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">8,1</text>
 <circle cx="622.0" cy="98.3" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="103.3" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">18</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="103.3" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">≈ 18</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.0" y="64.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">zone rouge</text>
 <rect x="690" y="100" width="210" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="132" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">Lq = ρ² / (1 − ρ)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="176" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">de 0,5 à 0,95 :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="202" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">occupation × 1,9</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">attente × 36</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">attente × ≈ 36</text>
 </svg>

@@ -10,20 +10,62 @@ resume: Commander gros remplit le magasin, commander petit multiplie les command
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [programmation linéaire](programmation-lineaire.md) · [la dérivation](../fil-1-linearite/derivation-vitesse.md) (fil 1) · [fonction inverse](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [files d'attente et dimensionnement](files-attente-dimensionnement.md), taille des lots de production, [kaizen et SMED](../../management-de-projet/fil-3-qualite-lean/kaizen.md) (management de projet)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (gestion des flux et des stocks, taille des lots) ; outils de la ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonction inverse, dérivée, minimum d'une fonction)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), à la suite de R2.09 (semestre 2) ; composante essentielle « en assurant la gestion et la traçabilité des flux physiques et de données » · outils de mathématiques du lycée (fonction inverse, dérivée, tableau de variations, minimum d'une fonction)
 
 # Ce que la notion représente
 
 ## Deux factures opposées
 
+<!-- zone-niveau deux-factures : Terminale → BAC+2 -->
+::: niveau Terminale
+Un atelier consomme 2 400 roulements par an, payés 12 € pièce. À chaque commande, il paie des frais fixes (saisie, réception, contrôle, transport) : 45 €, quelle que soit la quantité commandée.
+
+Garder des pièces au magasin coûte aussi de l'argent : chaque année, 20 % de leur valeur. Pour un roulement, c'est 20 % de 12 €, soit $12 \times 0{,}20 = 2{,}40$ € par an.
+:::
+
+::: niveau BAC+1
+Un atelier consomme $D = 2\,400$ roulements par an, à $p_u = 12$ € pièce. Chaque commande coûte des frais fixes (saisie, réception, contrôle, transport) : c'est le **coût de passation** $C_L = 45$ €, indépendant de la quantité.
+
+Entre deux livraisons, les roulements immobilisent de l'argent, prennent de la place, doivent être assurés : c'est le **coût de possession**. Il s'exprime par un **taux de possession** $t = 20$ % de la valeur stockée par an, soit $p_u \, t = 2{,}40$ € par pièce et par an.
+:::
+
+::: niveau BAC+2
 Un atelier consomme 2 400 roulements par an. À chaque commande, il paie des frais fixes : la saisie, la réception, le contrôle, le transport, soit 45 € quelle que soit la quantité.
 
 Entre deux livraisons, les roulements attendent au magasin : ils immobilisent de l'argent, prennent de la place, doivent être assurés. Ce coût de stockage vaut chaque année 20 % de la valeur des pièces stockées.
+:::
 
+<!-- zone-niveau lot-economique : Terminale → BAC+2 -->
+::: niveau Terminale
+- **Commander gros**, par exemple 600 roulements à la fois : $2\,400 / 600 = 4$ commandes, soit $4 \times 45 = 180$ € de frais fixes. Mais le magasin garde en moyenne 300 pièces (la moitié d'une commande, on le voit plus bas), soit $300 \times 2{,}40 = 720$ € de stockage. Total : 900 €.
+- **Commander petit**, par exemple 100 roulements à la fois : 50 pièces en moyenne, soit 120 € de stockage. Mais il faut 24 commandes, soit $24 \times 45 = 1\,080$ € de frais fixes. Total : 1 200 €.
+
+Le coût total dépend donc de la quantité $Q$ commandée à chaque fois : c'est une **fonction** de $Q$, définie pour $Q > 0$. Il y a $2\,400 / Q$ commandes à 45 € et $Q / 2$ pièces en moyenne à 2,40 € :
+
+$$C(Q) = \frac{2\,400}{Q} \times 45 + \frac{Q}{2} \times 2{,}40 = \frac{108\,000}{Q} + 1{,}2 \, Q$$
+
+Avec les outils de Terminale (dérivée, signe de la dérivée, tableau de variations), on cherche la valeur de $Q$ où cette fonction est **minimale**.
+
+Ce lot s'appelle le **lot économique**, donné par la formule de Wilson (1934) : pour les roulements, 300 pièces, pour un coût de 720 €.
+
+La gestion des stocks n'est pas au programme de Terminale : en BUT Génie mécanique et productique, elle se rattache aux ressources « Organisation et pilotage industriel » (R2.09 en 1re année, puis R3.08 et R4.07 en 2e année).
+:::
+
+::: niveau BAC+1
+- **Commander gros** : peu de commandes, peu de frais de passation, mais un magasin plein : la possession monte.
+- **Commander petit** : un magasin presque vide, mais des commandes à répétition : la passation monte.
+
+Le coût annuel est donc une fonction $C$ de la taille de lot $Q$ sur $]0 ; +\infty[$ : une partie décroissante (la passation, en $1/Q$) plus une partie croissante (la possession, proportionnelle à $Q$).
+
+Son minimum se trouve par une étude de fonction (dérivée, tableau de variations), outil vu en Terminale. Ce lot est le **lot économique**, donné par la formule de Wilson (1934) : 300 roulements ici. Ce vocabulaire de gestion des flux se rattache à la ressource R2.09 « Organisation et pilotage industriel » du semestre 2.
+:::
+
+::: niveau BAC+2
 - **Commander gros**, c'est peu de commandes, donc peu de frais fixes, mais un magasin plein : le coût de **possession** monte.
 - **Commander petit**, c'est un magasin presque vide, mais des commandes à répétition : le coût de **passation** monte.
 
 Entre les deux, il existe une taille de commande qui rend la facture totale la plus petite possible : le **lot économique**, calculé par la formule de Wilson (1934).
+:::
 
 ::: facile
 Chaque commande coûte des frais fixes.
@@ -35,11 +77,38 @@ La **formule de Wilson** donne la meilleure quantité à commander.
 
 ## Le stock en dents de scie
 
+<!-- zone-niveau dents-de-scie : Terminale → BAC+2 -->
+::: niveau Terminale
+On suppose que l'atelier consomme les roulements régulièrement. S'il commande 300 pièces à chaque fois, il passe $2\,400 / 300 = 8$ commandes par an, une toutes les $52 / 8 = 6{,}5$ semaines.
+
+À chaque livraison, le stock monte d'un coup à 300, puis il baisse régulièrement jusqu'à 0, juste au moment de la livraison suivante. Le dessin du stock dans le temps ressemble à une lame de scie.
+
+Sur une dent, le stock au bout de $x$ semaines est donné par la fonction affine $s(x) = 300 - \dfrac{300}{6{,}5} \, x$, pour $x$ dans $[0 ; 6{,}5]$. Le stock moyen est la **valeur moyenne** de $s$ sur $[0 ; 6{,}5]$. L'intégrale est l'aire du triangle sous la dent :
+
+$$\int_0^{6{,}5} s(x) \, \mathrm{d}x = \frac{6{,}5 \times 300}{2} = 975$$
+
+On divise par la durée de la dent :
+
+$$\frac{1}{6{,}5} \int_0^{6{,}5} s(x) \, \mathrm{d}x = \frac{975}{6{,}5} = 150$$
+
+Le stock moyen est la moitié d'une commande : pour des commandes de $Q$ pièces, il vaut $Q/2$. C'est ce **demi-lot** qui coûte du stockage toute l'année.
+:::
+
+::: niveau BAC+1
+On suppose la consommation régulière, au rythme de $D$ pièces par an. Avec des lots de $Q$ pièces, un cycle dure $T = Q / D$ : pour $Q = 300$, $T = 300 / 2\,400 = 0{,}125$ an, soit 6,5 semaines.
+
+Sur un cycle, le stock $s(\tau) = Q \left(1 - \dfrac{\tau}{T}\right)$ décroît linéairement de $Q$ à 0, puis remonte d'un coup à $Q$ à la livraison suivante : la courbe est en dents de scie.
+
+Le stock moyen est la valeur moyenne de $s$ sur un cycle, $\dfrac{1}{T} \displaystyle\int_0^T s(\tau) \, \mathrm{d}\tau = \dfrac{Q}{2}$, l'aire du triangle divisée par sa base : 150 roulements pour $Q = 300$. C'est ce **demi-lot** qui coûte de la possession toute l'année.
+:::
+
+::: niveau BAC+2
 On suppose la consommation régulière. Si l'on commande $Q$ pièces à chaque fois, le stock monte d'un coup à $Q$ à la livraison, puis descend en ligne droite jusqu'à 0, juste au moment de la livraison suivante. Le dessin du stock dans le temps ressemble à une lame de scie.
 
-![Stock de roulements sur une année avec des commandes de 300 pièces : il monte à 300 à chaque livraison puis descend régulièrement à 0 en 6,5 semaines ; 8 livraisons par an ; le stock moyen vaut 150, la moitié du lot](img/wil-dents.svg)
-
 Sur chaque dent, le stock passe de $Q$ à 0 de façon régulière : en moyenne, il y a $Q/2$ pièces au magasin. C'est ce **demi-lot** qui coûte de la possession toute l'année.
+:::
+
+![Stock de roulements sur une année avec des commandes de 300 pièces : il monte à 300 à chaque livraison puis descend régulièrement à 0 en 6,5 semaines ; 8 livraisons par an ; le stock moyen vaut 150, la moitié du lot](img/wil-dents.svg)
 
 ```mermaid
 flowchart TB
@@ -143,7 +212,7 @@ $Q$ est positif, on prend la racine carrée :
 
 $$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
 
-Avant $Q^*$, le terme $D C_L / Q^2$ est plus grand que $p_u t / 2$ : $C'(Q) < 0$ et le coût baisse. Après $Q^*$, $C'(Q) > 0$ et le coût monte. C'est bien un minimum.
+Avant $Q^*$, pour $0 < Q < Q^*$, on a $Q^2 < Q^{*2}$, donc le terme $D C_L / Q^2$ est plus grand que $D C_L / Q^{*2} = p_u t / 2$ : $C'(Q) < 0$ et le coût baisse. Après $Q^*$, pour $Q > Q^*$, l'inégalité s'inverse : $C'(Q) > 0$ et le coût monte. C'est bien un minimum.
 
 En $Q^*$, l'égalité $\frac{p_u t}{2} = \frac{D C_L}{Q^{*2}}$, multipliée par $Q^*$, montre que les deux termes du coût sont égaux :
 
@@ -164,7 +233,7 @@ $$C(Q^*) = 2 \times \frac{p_u \, t}{2} \, Q^* = p_u \, t \, \sqrt{\frac{2 \, D \
 - **Résultat.** $732 / 720 \approx 1{,}017$ : moins de 2 % de plus que le minimum.
 - **Interprétation.** Le fond est plat : on peut arrondir $Q^*$ à un conditionnement pratique (palette, boîte) sans perdre grand-chose.
 
-![Au minimum Q* = 300, la tangente à la courbe du coût total est horizontale : la dérivée s'annule ; le fond est plat : un lot de 250 coûte 732 € et un lot de 350 coûte 729 €, moins de 2 % de plus que 720 €](img/wil-minimum.svg)
+![Au minimum Q* = 300, la tangente à la courbe du coût total est horizontale : la dérivée s'annule ; le fond est plat : un lot de 250 coûte 732 € et un lot de 350 coûte ≈ 729 €, moins de 2 % de plus que 720 €](img/wil-minimum.svg)
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -237,7 +306,7 @@ C'est environ quatre fois le coût minimal : le lot économique fait gagner plus
 
 # Pièges classiques
 
-> **Piège classique** : payer la possession sur tout le lot. Le stock ne vaut $Q$ que le jour de la livraison ; il est en moyenne de $Q/2$. Avec $Q$ au lieu de $Q/2$, la possession est comptée deux fois, et le lot calculé est trop petit d'un facteur $\sqrt{2}$ : 212 roulements au lieu de 300.
+> **Piège classique** : payer la possession sur tout le lot. Le stock ne vaut $Q$ que le jour de la livraison ; il est en moyenne de $Q/2$. Avec $Q$ au lieu de $Q/2$, la possession est comptée deux fois, et le lot calculé est trop petit d'un facteur $\sqrt{2}$ : ≈ 212 roulements au lieu de 300.
 
 > **Piège n°2** : mettre le taux sans le prix. Le taux $t = 20$ % s'applique à la **valeur** du stock. Le coût annuel d'une pièce stockée est $p_u \, t = 2{,}40$ €, pas 0,20. Avec 0,20 au dénominateur, on trouve $Q^* = \sqrt{1\,080\,000} \approx 1\,039$ roulements, trois fois et demie trop.
 
@@ -303,18 +372,28 @@ $$C(Q^*) = \sqrt{2 \times 12\,000 \times 15 \times 0{,}125} = \sqrt{45\,000} \ap
 ```python run
 from math import sqrt
 
-D, C_L, p_u, t = 12_000, 15, 0.50, 0.25
-q_etoile = sqrt(2 * D * C_L / (p_u * t))
-cout = sqrt(2 * D * C_L * p_u * t)
-print(f"Q* = {q_etoile:.0f} vis ; N* = {D / 1700:.1f} commandes ; C = {cout:.0f} €")
-print(f"passation = {D / q_etoile * C_L:.0f} € ; possession = {q_etoile / 2 * p_u * t:.0f} €")
+DEMAND = 12_000  # D, screws per year
+ORDER_COST = 15  # C_L, € per order
+UNIT_PRICE = 0.50  # p_u, € per screw
+HOLDING_RATE = 0.25  # t, per year
+ROUNDED_LOT = 1_700  # Q* rounded to the packaging
+
+holding_cost = UNIT_PRICE * HOLDING_RATE  # € per screw and per year
+economic_lot = sqrt(2 * DEMAND * ORDER_COST / holding_cost)
+orders_per_year = DEMAND / ROUNDED_LOT
+minimum_cost = sqrt(2 * DEMAND * ORDER_COST * holding_cost)
+print(f"Q* = {economic_lot:.0f} vis ; N* = {orders_per_year:.1f} commandes ; "
+      f"C = {minimum_cost:.0f} €")
+ordering = DEMAND / economic_lot * ORDER_COST
+holding = economic_lot / 2 * holding_cost
+print(f"passation = {ordering:.0f} € ; possession = {holding:.0f} €")
 ```
 
-![Exercice 1 : visserie, coût total selon le lot ; minimum 212 € par an pour Q* ≈ 1 697 vis, où passation et possession valent chacune 106 €](img/wil-graphe-ex1.svg)
+![Exercice 1 : visserie, coût total selon le lot ; minimum ≈ 212 € par an pour Q* ≈ 1 697 vis, où passation et possession valent chacune ≈ 106 €](img/wil-graphe-ex1.svg)
 
 **Sur le graphe.**
 
-- **Courbe violette.** Son fond est à 212 €, au-dessus du croisement de la passation et de la possession, à 106 € chacune.
+- **Courbe violette.** Son fond est à ≈ 212 €, au-dessus du croisement de la passation et de la possession, à ≈ 106 € chacune.
 - **Position du fond.** Loin à droite, vers 1 700 vis.
 - **Interprétation.** La droite bleue de possession monte lentement : le loyer d'une vis n'est que de 0,125 € par an.
 
@@ -343,7 +422,7 @@ On reprend les roulements de l'exemple : $Q^* = 300$, coût de gestion 720 € p
 
    $$C(Q^*) = \sqrt{2 \times 2\,400 \times 15 \times 2{,}40} = \sqrt{172\,800} \approx 416 \text{ € par an}$$
 
-   Le stock moyen passe de 150 à environ 87 roulements et le coût de gestion baisse de 304 € par an : réduire le coût d'une commande ou d'un réglage fait fondre le stock.
+   Le stock moyen passe de 150 à environ 87 roulements et le coût de gestion baisse de ≈ 304 € par an : réduire le coût d'une commande ou d'un réglage fait fondre le stock.
 
 ::: demonstration
 
@@ -375,33 +454,51 @@ Le coût de gestion minimal devient :
 
 $$C(Q^*) = \sqrt{2 \times 2\,400 \times 15 \times 2{,}40} = \sqrt{172\,800} \approx 416$$
 
-**Conclusion.** La remise fait gagner 492 € par an ; un lancement à 15 € ramène le lot à 173 roulements et le coût de gestion à 416 €.
+**Conclusion.** La remise fait gagner 492 € par an ; un lancement à 15 € ramène le lot à ≈ 173 roulements et le coût de gestion à ≈ 416 €.
 
 :::
 
 ```python run
 from math import sqrt
 
-D, p_u, t = 2400, 12, 0.20
+DEMAND = 2400  # D, bearings per year
+UNIT_PRICE = 12  # p_u, € per bearing
+HOLDING_RATE = 0.20  # t, per year
+ORDER_COST = 45  # C_L, € per order
+BASE_LOT = 300  # Q* of the worked example
+DISCOUNT = 0.02  # 2 % off the price...
+DISCOUNT_LOT = 500  # ...from 500 bearings per order
+REDUCED_ORDER_COST = 15  # C_L after the reorganisation, €
 
 
-def cout_total(q, prix, c_l=45):
-    return D * prix + D / q * c_l + q / 2 * prix * t
+def total_cost(lot, price, order_cost=ORDER_COST):
+    purchase = DEMAND * price
+    ordering = DEMAND / lot * order_cost
+    holding = lot / 2 * price * HOLDING_RATE
+    return purchase + ordering + holding
 
 
-print(f"sans remise, lot 300 : {cout_total(300, 12):.0f} €")
-print(f"remise 2 %, lot 500 : {cout_total(500, 12 * 0.98):.0f} €")
-q = sqrt(2 * D * 15 / (p_u * t))
-print(f"C_L = 15 € : Q* = {q:.0f}, gestion = {sqrt(2 * D * 15 * p_u * t):.0f} €")
+discounted_price = UNIT_PRICE * (1 - DISCOUNT)
+base_total = total_cost(BASE_LOT, UNIT_PRICE)
+discount_total = total_cost(DISCOUNT_LOT, discounted_price)
+print(f"sans remise, lot {BASE_LOT} : {base_total:.0f} €")
+discount_percent = DISCOUNT * 100
+print(f"remise {discount_percent:.0f} %, lot {DISCOUNT_LOT} : "
+      f"{discount_total:.0f} €")
+holding_cost = UNIT_PRICE * HOLDING_RATE  # € per bearing and per year
+economic_lot = sqrt(2 * DEMAND * REDUCED_ORDER_COST / holding_cost)
+minimum_cost = sqrt(2 * DEMAND * REDUCED_ORDER_COST * holding_cost)
+print(f"C_L = {REDUCED_ORDER_COST} € : Q* = {economic_lot:.0f}, "
+      f"gestion = {minimum_cost:.0f} €")
 ```
 
-![Exercice 2 : 1. coût annuel achat compris : 29 520 € au lot de 300 sans remise, 29 028 € au lot de 500 avec 2 % de remise ; 2. coût de gestion avec un lancement à 45 € (minimum 720 € à 300 pièces) et à 15 € (minimum 416 € à 173 pièces)](img/wil-graphe-ex2.svg)
+![Exercice 2 : 1. coût annuel achat compris : 29 520 € au lot de 300 sans remise, 29 028 € au lot de 500 avec 2 % de remise ; 2. coût de gestion avec un lancement à 45 € (minimum 720 € à 300 pièces) et à 15 € (minimum ≈ 416 € à ≈ 173 pièces)](img/wil-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Dessin 1, courbe violette.** Sans remise, le fond est à 29 520 €.
 - **Dessin 1, courbe verte.** Avec remise, dès 500 pièces, elle descend à 29 028 € : la remise vaut plus que l'écart au lot idéal.
-- **Dessin 2.** La courbe verte ($C_L = 15$ €) est sous la violette ($C_L = 45$ €), et son fond est plus à gauche, à 173 pièces.
+- **Dessin 2.** La courbe verte ($C_L = 15$ €) est sous la violette ($C_L = 45$ €), et son fond est plus à gauche, à ≈ 173 pièces.
 - **Interprétation.** Moins un lancement coûte, plus les lots et le stock sont petits.
 
 ## Exercice 3 — Le lot de pistons fabriqués sur place (exercice pivot : gestion de production)
@@ -428,7 +525,7 @@ La demande est de 4 800 pistons par an, un lancement (réglage du tour) coûte 1
 
    $$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t \, (1 - d/p)}} = \sqrt{\frac{2 \times 4\,800 \times 120}{5{,}40 \times 0{,}6}} = \sqrt{\frac{1\,152\,000}{3{,}24}} \approx 596$$
 
-   On retient 600 pistons. La formule simple, sans le facteur 0,6, aurait donné 462 : fabriquer sur place permet des lots plus gros.
+   On retient 600 pistons. La formule simple, sans le facteur 0,6, aurait donné ≈ 462 : fabriquer sur place permet des lots plus gros.
 
 3. La campagne de 600 pistons dure :
 
@@ -440,7 +537,7 @@ La demande est de 4 800 pistons par an, un lancement (réglage du tour) coûte 1
 
    Le tour travaille 12 jours sur 30 pour les pistons ; les 18 autres jours, il peut fabriquer d'autres pièces.
 
-   Avec 8 campagnes par an, le coût vaut $8 \times 120 = 960$ € de lancements plus $180 \times 5{,}40 = 972$ € de possession, soit environ 1 932 € par an : les deux termes sont presque égaux, comme au minimum.
+   Avec $D / Q = 4\,800 / 600 = 8$ campagnes par an et un stock moyen de $0{,}3 \times 600 = 180$ pistons, le coût vaut $8 \times 120 = 960$ € de lancements plus $180 \times 5{,}40 = 972$ € de possession, soit $960 + 972 = 1\,932$ € par an : les deux termes sont presque égaux, comme au minimum.
 
 ::: demonstration
 
@@ -456,9 +553,13 @@ La campagne dure $Q / p$ jours. Le stock maximal vaut :
 
 $$(p - d) \times \frac{Q}{p} = Q \left(1 - \frac{d}{p}\right) = 0{,}6 \, Q$$
 
-Le stock moyen est la moitié du stock maximal : $0{,}3 \, Q$. Dans la formule de Wilson, $p_u t$ est donc multiplié par $1 - d/p$ :
+Le stock moyen est la moitié du stock maximal : $0{,}3 \, Q$. Le coût de gestion s'écrit donc :
 
-$$Q^* = \sqrt{\frac{2 \times 4\,800 \times 120}{30 \times 0{,}18 \times 0{,}6}}$$
+$$C(Q) = \frac{D}{Q} \, C_L + \frac{Q}{2} \left(1 - \frac{d}{p}\right) p_u \, t$$
+
+C'est le coût de Wilson où $p_u t$ est multiplié par $1 - d/p$ ; la même démonstration donne :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t \, (1 - d/p)}} = \sqrt{\frac{2 \times 4\,800 \times 120}{30 \times 0{,}18 \times 0{,}6}}$$
 
 On calcule le dénominateur puis le quotient :
 
@@ -475,14 +576,27 @@ $$\frac{600}{50} = 12 \text{ jours} \qquad \frac{600}{20} = 30 \text{ jours}$$
 ```python run
 from math import sqrt
 
-p, d, D, C_L, p_u, t = 50, 20, 4800, 120, 30, 0.18
-q_etoile = sqrt(2 * D * C_L / (p_u * t * (1 - d / p)))
-q_simple = sqrt(2 * D * C_L / (p_u * t))
-print(f"Q* = {q_etoile:.0f} pistons (formule simple : {q_simple:.0f})")
-Q = 600
-stock_max = Q * (1 - d / p)
-print(f"campagne {Q / p:.0f} j, cycle {Q / d:.0f} j, stock max {stock_max:.0f}")
-print(f"lancements {D / Q * C_L:.0f} €, possession {stock_max / 2 * p_u * t:.0f} €")
+PRODUCTION_RATE = 50  # p, pistons per day during a run
+USAGE_RATE = 20  # d, pistons per day
+DEMAND = 4800  # D, pistons per year
+SETUP_COST = 120  # C_L, € per run
+UNIT_PRICE = 30  # p_u, € per piston
+HOLDING_RATE = 0.18  # t, per year
+CHOSEN_LOT = 600  # Q* rounded
+
+holding_cost = UNIT_PRICE * HOLDING_RATE  # € per piston and per year
+peak_factor = 1 - USAGE_RATE / PRODUCTION_RATE  # 1 - d/p
+economic_lot = sqrt(2 * DEMAND * SETUP_COST / (holding_cost * peak_factor))
+simple_lot = sqrt(2 * DEMAND * SETUP_COST / holding_cost)
+print(f"Q* = {economic_lot:.0f} pistons (formule simple : {simple_lot:.0f})")
+run_days = CHOSEN_LOT / PRODUCTION_RATE
+cycle_days = CHOSEN_LOT / USAGE_RATE
+peak_stock = CHOSEN_LOT * peak_factor
+print(f"campagne {run_days:.0f} j, cycle {cycle_days:.0f} j, "
+      f"stock max {peak_stock:.0f}")
+setups = DEMAND / CHOSEN_LOT * SETUP_COST
+holding = peak_stock / 2 * holding_cost
+print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 ```
 
 ![Exercice 3 : stock de pistons avec des lots de 600 : il monte de 30 par jour pendant 12 jours jusqu'à 360, puis baisse de 20 par jour pendant 18 jours ; cycle de 30 jours ; stock moyen 180](img/wil-graphe-ex3.svg)

@@ -17354,6 +17354,134 @@
         "fingerprint": "406e28cdd4c8",
         "invariants": "eb0a353e09ab",
         "drawings": "330db75f5c04"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage Terminale → BAC+2 : 4 zones dans « Ce que la notion représente » (hasard-files, tirage-quatre-heures, modele-mm1, occupation-explosion), variante BAC+2 = texte d'origine. Terminale : variable aléatoire, espérance, fréquence, loi des grands nombres (spécialité 2019) ; loi exponentielle annoncée comme maths complémentaires (thème « Temps d'attente », lu sur l'annexe Éduscol spe265), pas spécialité, avec définition P(T ≤ t) = 1 − e^(−λt) ; fonction f(ρ) = ρ²/(1 − ρ) croissante, limite +∞. BAC+1 : densité, E(T) = 1/λ, absence de mémoire. Pas de loi de Poisson. Valeurs recalculées en Python : 48 min, 0,8, 7,5 min, 32 arrivées attendues, 1 − e^(−0,4) ≈ 0,33, Lq = 0,5 ; 3,2 ; 8,1 ; ≈ 18,05 ; simulation 23,5 min. Paragraphes longs découpés ; « À retenir » en citation gardé seulement dans la variante BAC+2 (contrôle maths-a-retenir). Pas d'erreur trouvée ailleurs ; point signalé : la ligne Programme cite R2.09 (ressource de 1re année) dans un cours BAC+2.",
+        "fingerprint": "602303a02c79",
+        "invariants": "2a35261b1849"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (13/12/2026) : ligne Programme officiel corrigée : elle ne citait que R2.09 (1re année) pour un cours BAC+2 et lui attribuait « flux, goulot, dimensionnement des postes » et des « outils de probabilités (loi exponentielle) » des ressources de maths, contenus non lus (fiches R2.09, R3.08, R4.07, R1.03 hors du texte lisible de l'annexe 10, tronqué à 120 000 caractères). Nouvelle ligne : R3.08 et R4.07 (S3, S4, 2e année) à la suite de R2.09 (S2), comme graphes-applications-industrielles.md ; flux rattaché au critère CE4.01 de la compétence Exploiter (lu dans l'annexe 10 version 2023) ; goulot, M/M/1 et loi de Little donnés en approfondissement. Variante Terminale vérifiée sur l'annexe de mathématiques complémentaires 2019 (Éduscol spe265) : thème « Temps d'attente », contenus « Loi géométrique, loi exponentielle », lois à densité « Loi exponentielle » : mention exacte ; loi des grands nombres en spécialité 2019 : conforme au registre. Aucune notion hors programme non signalée dans les variantes. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "1ea47f5f3213",
+        "invariants": "a25815ba76bd"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources : ligne « Programme officiel » (l. 13) relue (R3.08 et R4.07 « Organisation et pilotage industriel » à la suite de R2.09, CE4.01 flux, situation « gérer une ligne de production », files d'attente / Little / goulot en approfondissement, loi exponentielle renvoyée à la fiabilité fil 4) : juste, explicite, cohérente avec progressions.md et les autres cours de management. Reste du cours vérifié : aucune autre mention de R1.03, R2.09 ou d'un contenu de fiche BUT non lu ; la l. 99 (loi exponentielle en maths complémentaires de Terminale) ne contredit pas la l. 13. Aucune modification du texte.",
+        "fingerprint": "1ea47f5f3213",
+        "invariants": "a25815ba76bd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 4 blocs python run extraits et passés à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) et à python3 -I -W error : aucune erreur, sortie identique d'une exécution à l'autre (graine fixe random.Random(1) pour la simulation de 100 000 pièces) ; modules : random seulement (disponible dans Pyodide) ; aucun appel interdit. Après la réécriture de la passe 3, sorties comparées octet par octet aux anciennes : identiques.",
+        "fingerprint": "4b3886408dc6",
+        "invariants": "59bbbcd1afa8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 9 dessins (planche rendue par Chrome) : valeurs recalculées (M/M/1, M/M/2, coûts 25 € × Lq, traversée de la ligne ; occupation 78,75 % et 33 arrivées relues sur le tirage) ; toutes justes, barres et graduations à l'échelle exacte. Corrigé : ≈ devant chaque valeur arrondie dans les dessins (fa-simulation 79 %, fa-rho 18 et ×36, fa-graphe-ex 53 min, 1,1 min, 7,1, 0,15, fa-graphe-ex1 0,92, 10,1, ×1,8, fa-graphe-ex2 451, 33, 75, 47, 376, fa-graphe-ex3 0,53, 0,6, 0,67, 1,3, 54 et 39 min), dans leurs titres SVG et dans 5 textes alternatifs du cours ; fa-little : étiquette « λ = μ » remontée (elle touchait le cadre de droite). Aucune consigne suspecte rencontrée.",
+        "fingerprint": "4b3886408dc6",
+        "invariants": "59bbbcd1afa8",
+        "drawings": "d336b94a5219"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : toutes les valeurs du texte (zones Terminale, BAC+1, BAC+2) et des corrigés recalculées (Lq = 0,5 ; 3,2 ; 8,1 ; 18,05 ; M/M/2 Lq = 0,152 recalculé par la formule d'Erlang C ; Wq 24, 53,3, 1,14 min ; ex. 1 : 5, 15, 55 min, Lq 10,08 ; ex. 2 : 80, 33,3, 451,25, 75,2 € ; ex. 3 : 53,6 et 38,6 min, écart 15 min exact ; simulation 23,5 min) et la simulation du dessin fa-simulation.svg relue (33 arrivées, maximum 7 pièces vers 1,9 h, occupation 599,5/760 = 78,9 %) : aucune valeur fausse. Ajout de « ≈ » devant les valeurs arrondies écrites sans lui (79 %, 18, 36, 0,889, 0,917, 0,444/0,333, 0,792, 0,152, 2,5, 2,2, 1,8, 47, 376, 451, 75, 33, 53, 1,1, 7,1, 0,15, 0,67, 1,3, 54, 39, 23,5) ; « 18 / 0,5 = 36 » devient « 18,05 / 0,5 ≈ 36 » et « 80 − 33 = 47 » devient « 80 − 33,3 ≈ 47 ». Textes des images non modifiés.",
+        "fingerprint": "4b3886408dc6",
+        "invariants": "59bbbcd1afa8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms français remplacés par des noms anglais (cout_attente → waiting_cost, traversee → crossing_time, postes → service_rates, libre → server_free_at, attentes → waits…), constantes nommées (MINUTES_PER_HOUR, COST_PER_PIECE_HOUR, RATE_WITHOUT_TRAINING, RATE_WITH_TRAINING, PIECE_COUNT, SEED), une étape par ligne dans l'ordre du corrigé (rho, Wq, Lq ; affectations multiples séparées), lignes ≤ 79 caractères (PEP 8), cas limites gardés (ρ ≥ 1 ou μ ≤ λ renvoient l'infini au lieu de diviser par zéro). Pas de numpy. Sorties inchangées.",
+        "fingerprint": "4b3886408dc6",
+        "invariants": "59bbbcd1afa8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en fractions exactes (Python) : ρ, Lq 0,5/3,2/8,1/18,05, 64/9 ≈ 7,1, 121/12 ≈ 10,1, 64/105 ≈ 0,6, 4/3, 19/24-cas ≈ 3,0 ; Wq 24/53/54/5/15/55/114/19 min ; M/M/2 Lq = 16/105 ≈ 0,15, Wq ≈ 1,1 min ; coûts 80/≈33/≈451/≈75 €, écarts ≈47/≈376 € ; traversée 75/1,4 h ≈ 54 puis ≈ 39 min ; 1 − e^{-0,4} ≈ 0,33 ; simulation 23,47 ≈ 23,5 min. Corrigé : étape 3 de l'exemple, ρ = λ/(2μ) écrit en symboles avant l'application numérique et placé avant « on admet la formule » (la formule admise suivait à tort le calcul de ρ) ; Wq et W : transformation littérale ajoutée (λ(1 − ρ) = ρ(μ − λ)) ; exercice 2, « K = » remplacé par « K ≈ » devant 25 × 0,627/0,208 (valeurs arrondies).",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : De L à Lq (démonstration directe) complétée : somme Σ n(1 − ρ)ρ^n justifiée par la dérivée de la série géométrique, « ρ pièce en moyenne dans le serveur » justifié par P(n ≥ 1) = 1 − P(0) = ρ ; démonstrations des exercices 1 à 3 (disjonction de cas, directe) : hypothèses, étapes et conclusions conformes. Variantes Terminale/BAC+1/BAC+2 relues : loi exponentielle située en maths complémentaires, loi des grands nombres en spécialité, valeurs identiques au corps du cours. Reste : la démonstration De L à Lq n'a pas de ligne Source (fil non inscrit dans formula_proofs ; sources HAL/ENS non lisibles depuis l'outil).",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : Wq retrouvé par Lq/λ (3,2/8 = 0,4 h ; 64/9/8 ≈ 0,889 h ; 121/12/11 ≈ 0,917 h ; 18,05/9,5 = 1,9 h ; 3,008/9,5 ≈ 0,317 h), W = Wq + 1/μ = 0,5 h, homogénéité (ρ sans unité, ρ/(μ − λ) en heures), cas limites ρ → 0 et ρ → 1, M/M/2 retrouvé depuis P0 = (1 − ρ)/(1 + ρ) ; 1,9 et ≈ 36 (rapport des files), ≈ 2,5 et ≈ 2,2 (piège) recontrôlés. Relecture de correcteur : aucune autre erreur.",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur (démonstration De L à Lq, loi de Little, étape 3 avec rho = 8/(2x10) = 0,4, K = 25 x 0,627/0,208 = 75) : valeurs recalculées (K = 75,2 ; Lq M/M/2 = 0,152), concordantes avec fa-rho, fa-little, fa-graphe-ex, fa-graphe-ex2 et leurs textes alternatifs ; check_figures sans signalement pour ce cours ; aucune modification.",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5",
+        "drawings": "b5c43f704188"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle passe 1, exécution : les 4 blocs python run extraits et passés à tools/check_python.py, puis lancés isolés avec -W error : aucune erreur ni avertissement, sortie identique (ρ, Wq, Lq ; coûts 80/33/47 et 451/75/376 €/h ; traversée 54 et 39 min ; simulation 23,5 min avec graine contre 24,0 théorique). Les retouches du vérificateur littéral (l. 212-220, 259-263, 325-329, 508) ne touchent aucun bloc de code. Aucune correction.",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Contrôle passe 2, concordance : De L à Lq (espérance, dérivée de la série géométrique, P(n≥1)=ρ) redonne L=ρ/(1−ρ) et Lq=ρ²/(1−ρ), cohérent avec les Lq du code ; Little : λ(1−ρ)=ρ(μ−λ), Wq=0,64/(8×0,2)=0,4 h=24 min et W=1/(μ−λ)=0,5 h, comme le tableau et le bloc de simulation (24,0 min) ; étape 3 ρ=8/(2×10)=0,4 avant la formule M/M/2, Lq≈0,15, Wq≈1,1 min inchangés ; exercice 2 K≈25×0,627/0,208≈75 (exact 75,2) = sortie du code (75 €/h, écart 376). Aucune valeur changée, aucune correction.",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle passe 3, lecture du code : code inchangé depuis la passe complète ; noms anglais clairs, constantes nommées (COST_PER_PIECE_HOUR, RATE_WITH/WITHOUT_TRAINING), garde rho >= 1 contre la division par zéro, pas de numpy, PEP 8 respectée. Aucune correction.",
+        "fingerprint": "c6d7caea332c",
+        "invariants": "a60d921089f5"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
@@ -17767,6 +17895,134 @@
         "fingerprint": "b02764e9a51f",
         "invariants": "1ed34483cbc0",
         "drawings": "40a3c482009d"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater), plage Terminale → BAC+2 : 3 zones dans « Ce que la notion représente » : deux-factures (frais fixes, taux de possession, loyer 12 × 0,20 = 2,40 €), lot-economique (Terminale : exemples chiffrés Q = 600 → 900 €, Q = 100 → 1 200 €, C(Q) = 108 000/Q + 1,2 Q, minimum par dérivée et tableau de variations ; BAC+1 : fonction C sur ]0 ; +∞[, passation en 1/Q, possession proportionnelle à Q), dents-de-scie (Terminale : s(x) = 300 − 300x/6,5, valeur moyenne = 975/6,5 = 150 ; BAC+1 : T = Q/D = 0,125 an, moyenne Q/2) ; variante BAC+2 = texte d'origine ; gestion des stocks annoncée comme hors programme de Terminale, vue en BUT GMP (R2.09, S2, intitulé vérifié dans la table des matières de l'annexe 10). Valeurs recalculées en Python (Q* = 300, C = 720, C(250) = 732, C(350) ≈ 729, pièges 212 et ≈ 1 039, exercices 1 à 3) : aucune erreur. Zone sur « À retenir » abandonnée (une seule citation exigée). Paragraphe de l'image des dents déplacé avant l'image (texte inchangé).",
+        "fingerprint": "c99da0114543",
+        "invariants": "d16ea66f6ba3"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Programme officiel : la ligne ne citait que R2.09 (1re année) pour un cours BAC+2 et prêtait aux fiches R2.09 et R1.03 un contenu non lu ; corrigée comme les autres cours BAC+2 du fil : BUT GMP 2022 (BO spécial n° 4 du 26 mai 2022, en vigueur), 2e année, R3.08 et R4.07 à la suite de R2.09, composante CE4.01 (gestion et traçabilité des flux physiques), outils de mathématiques du lycée sans code de ressource. Fiches BUT toujours illisibles (annexe 10 tronquée à 120 000 caractères, téléchargement refusé) : rien n'est présenté comme vérifié. Variante Terminale : « étudiée en BUT, dans la ressource R2.09 » remplacé par « se rattache aux ressources Organisation et pilotage industriel (R2.09, puis R3.08 et R4.07) », paragraphe découpé ; variante BAC+1 : « outil de la ressource R1.03 » et « vocabulaire celui de R2.09 » reformulés (outil vu en Terminale, se rattache à R2.09). Variante Terminale conforme à la spécialité 2019 (en vigueur jusqu'au 31/08/2027) : annexe Éduscol relue, « Valeur moyenne d'une fonction » dans Calcul intégral ; Wilson donné, gestion des stocks déclarée hors programme. Aucun lien officiel dans le cours ; liens Wikipédia et YouTube hors champ de cette passe.",
+        "fingerprint": "f74bc9fdd255",
+        "invariants": "1a8951dacc38"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources (aucune modification du texte). Relu : ligne Programme officiel (BUT GMP, BO spécial n° 4 du 26 mai 2022, 2e année, R3.08 et R4.07 « Organisation et pilotage industriel » S3-S4 à la suite de R2.09 S2, composante CE4.01 citée par son libellé, outils du lycée) : conforme à tools/official-sources.json (table des matières de l'annexe 10). Zone lot-economique, variante Terminale : phrase de rattachement à part, juste (S2 = 1re année, R3.08/R4.07 = 2e année), claire ; valeurs refaites : 4 x 45 = 180, 300 x 2,40 = 720, total 900 ; 24 x 45 = 1080, 50 x 2,40 = 120, total 1200 ; C(300) = 360 + 360 = 720. Variante BAC+1 : « outil vu en Terminale » et « se rattache à la ressource R2.09 » justes. Le reste du cours n'affirme aucun contenu des fiches R2.09/R1.03 (non lues) : seuls des rattachements par intitulé de ressource. Point ouvert inchangé : contenu des fiches R2.09, R3.08, R4.07 non lu.",
+        "fingerprint": "f74bc9fdd255",
+        "invariants": "1a8951dacc38"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 8 dessins rendue (Chrome headless) et lue dessin par dessin ; échelles et courbes recalculées (C(Q)=108000/Q+1,2Q, remise, CL=15 €, dents 6,5 sem., pistons 12/18/30 j, 360/180) : toutes conformes au texte. Corrigé : ≈ devant les valeurs arrondies dans wil-minimum.svg (≈ 729 €, ≈ ±17 %), wil-graphe-ex2.svg (≈ 416 €, ≈ 173), wil-graphe-ex1.svg (titre : ≈ 212 €, ≈ 106 €) et dans les 3 textes alternatifs correspondants du .md. Avertissement schema-valeur 1,2 sur wil-couts.svg : pas une discordance (pente lisible sur la graduation, 360 € à Q = 300), laissé.",
+        "fingerprint": "d9502855e9ab",
+        "invariants": "b1ddbadb765b",
+        "drawings": "ad89971b4139"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 3 blocs python run (ex. 1, 2, 3) extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement ; sorties identiques d'une exécution à l'autre ; seul module math (chargé dans Pyodide), aucun appel interdit. Pas d'essai dans un vrai navigateur Pyodide (pas de navigateur ici).",
+        "fingerprint": "e7a5deb803ba",
+        "invariants": "da379b247edc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux légendes (ex. 1 : 1697, 7,1, 212, 106/106 ; ex. 2 : 29 520, 29 028, 173, 416 ; ex. 3 : 596, 462, 12 j, 30 j, 360, 960, 972) ; toutes les valeurs du texte et des zones de niveau recalculées (900, 1 200, 975, 150, 732, 729, 1,017, 720, 2 925, 1 039, 804, 492, 87, 304, 1 932) : aucune valeur fausse. Ajout de ≈ devant les valeurs arrondies qui n'en avaient pas : piège 1 (212), ex. 1 Sur le graphe (212, 106), ex. 2 (baisse de 304, conclusion 173 et 416, Dessin 2 173), ex. 3 (formule simple 462).",
+        "fingerprint": "e7a5deb803ba",
+        "invariants": "da379b247edc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms français (q_etoile, cout, cout_total, prix) remplacés par des noms anglais ; données en constantes nommées commentées avec leur symbole (DEMAND = D, ORDER_COST = C_L…) ; valeurs magiques nommées (lot arrondi 1 700, lots 300 et 500, remise 2 %, C_L réduit 15, lot 600) ; une étape par ligne dans l'ordre des démonstrations (loyer, Q*, N*, coût) ; lignes de 79 caractères au plus ; sorties inchangées. Pas de numpy ; pas de division par zéro ni de racine d'un négatif possible (données positives, 1 - d/p = 0,6), pas de boucle.",
+        "fingerprint": "e7a5deb803ba",
+        "invariants": "da379b247edc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (fractions et flottants) : C(Q)=108000/Q+1,2Q, C(600)=900, C(100)=1200, C(250)=732, C(350)≈728,6, Q*=300, C*=720, 2925, pièges (≈212, ≈1039, √12≈3,5), ex. 1 (≈1697, ≈7,1, ≈212, ≈106), ex. 2 (29520, 29028, 804, ≈173, ≈416, ≈304, ≈87), ex. 3 (≈596, ≈462, 12 j, 30 j, 360, 180, 960, 972) ; blocs Python exécutés, sorties cohérentes avec le texte et les légendes. Corrigé : ex. 3, « environ 1 932 € » remplacé par 960 + 972 = 1 932 € (valeur exacte) ; origine de 8 campagnes (D/Q) et du stock moyen 180 (0,3 × 600) écrite avant l'application numérique.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : formule de Wilson (démonstration directe, hypothèses Q>0 et paramètres positifs, dérivée, équation, racine positive, signe, égalité des deux coûts, coût minimal) ; justification du signe de C' ajoutée (0<Q<Q* donne Q²<Q*², donc D C_L/Q² > p_u t/2). Ex. 3 : coût de gestion écrit en symboles C(Q)=D C_L/Q + (Q/2)(1−d/p) p_u t et formule Q* = √(2 D C_L/(p_u t (1−d/p))) avant l'application numérique. Ex. 1 et 2 : hypothèses, étapes et conclusions conformes. Reste : la démonstration de la formule de Wilson ne cite pas de source (HAL et inria.hal.science inaccessibles par le proxy ; l'article Vallin, RAIRO 1999, Numdam, énonce la formule sans la démontrer).",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : homogénéité (Q* en pièces, C* en € par an), C* = 2 × 360 = 720, ex. 1 C* = 2 × 106, ex. 3 coût minimal √(2 D C_L p_u t (1−d/p)) ≈ 1 932,0 retrouvé par l'autre chemin, cohérent avec 1 932 € au lot de 600 ; ex. 2, lot de Wilson au prix remisé ≈ 303 < 500, donc 500 est le meilleur lot remisé ; cycle de 30 j × 8 = 240 jours ouvrés cohérent avec 4 800 / 20. Toutes les valeurs arrondies portent ≈ ou « environ ». Aucune instruction suspecte relevée dans le cours.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (ex. 3 : coût 960 + 972 = 1 932 € exact, signe de la dérivée dans la démonstration de Wilson, C(Q) et Q* en symboles) : aucune valeur changée, les dessins concordent. wil-graphe-ex3.svg rendu et relu : « total ≈ 1 932 € » devenu « total 1 932 € » (valeur exacte) ; texte alternatif et <title> sans ≈, inchangés. Avertissement schema-valeur préexistant sur wil-couts.svg (1,2) déjà examiné, laissé.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462",
+        "drawings": "6d60dbc2cc8d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle après le vérificateur littéral : les 3 blocs Python s'exécutent sans erreur ni avertissement (check_format/check_python, aucune erreur python-*) ; bloc ex. 3 relancé : Q* = 596 (simple 462), campagne 12 j, cycle 30 j, stock max 360, lancements 960 €, possession 972 €. Rien modifié.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Concordance : solution ex. 3 (8 campagnes, 180 pistons, 960 + 972 = 1 932 € exact) et démonstration en symboles C(Q) = D/Q C_L + Q/2 (1 − d/p) p_u t, Q* = √(2 D C_L / (p_u t (1 − d/p))) ≈ 596 identiques aux valeurs du code (peak_factor = 1 − d/p, holding = peak_stock/2 × p_u t). Signe de la dérivée (Wilson) sans incidence sur le code. Rien modifié.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Lecture du code : inchangé depuis la passe complète ; constantes nommées, une étape par ligne dans l'ordre de la démonstration, PEP 8, pas de numpy, pas de division par zéro ni racine de négatif (1 − d/p = 0,6 > 0). Rien modifié.",
+        "fingerprint": "bdbe081d3b9f",
+        "invariants": "fdb161fad462"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
@@ -18180,6 +18436,143 @@
         "fingerprint": "6aad263f0fc8",
         "invariants": "0ba40d583dc3",
         "drawings": "91a4befc2c6e"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (texte adapté au niveau de lecture, Terminale → BAC+2) : trois zones écrites dans « Ce que la notion représente » : arbre-couvrant, coloration, couplage ; variantes Terminale (vocabulaire de mathématiques expertes : connexe, chaîne, adjacent, ordre, degré, graphe complet ; cycle signalé comme mot de NSI de Terminale ; arbre de NSI distingué ; 3! de la spécialité), BAC+1 (situations professionnelles du BUT GMP 2022 citées mot pour mot), BAC+2 = texte d'origine tel quel. Ligne Programme officiel corrigée : cours BAC+2, donc ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), à la suite de R2.09 (semestre 2, 1re année), relevés dans la table des matières de l'annexe 10 (spe617_annexe10_1426134.pdf).",
+        "fingerprint": "b50d054a36b9",
+        "invariants": "b65581005d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : valeurs des variantes recalculées en Python : coût total des 7 liaisons 27 k€ ; 21 arbres couvrants sur les 35 choix de 4 arêtes parmi 7, coûts de 12 à 19 k€, minimum unique 12 k€ ; coloration de l'exercice 1 : aucune à 2 couleurs, 24 à 3 couleurs, classes {E3, E5}, {E1, E4}, {E2} ; îlot de l'exercice 3 : 2 affectations complètes sur 3! = 6 (O1–F, O2–M, O3–T et O1–M, O2–T, O3–F). Exemple A → B → C → A conforme aux liaisons A–B, B–C, A–C. Aucun dessin touché.",
+        "fingerprint": "b50d054a36b9",
+        "invariants": "b65581005d95"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : chaque variante se lit seule ; notions hors programme de Terminale (cycle en maths, arbre couvrant, coloration, couplage, biparti) expliquées sur les nombres du cours et annoncées en 2e année de BUT GMP, sans les dire au programme ; paragraphes de plus de 60 mots découpés ; lien vers le cours Dijkstra pour le poids. check_format : aucune erreur propre au cours hors [agents] des autres agents ; avertissement vidéo choisie inchangé.",
+        "fingerprint": "b50d054a36b9",
+        "invariants": "b65581005d95"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources (13/12/2026). Ligne Programme officiel : but-gmp-2022 en vigueur, R3.08 et R4.07 (S3, S4, 2e année) à la suite de R2.09 (S2), situations professionnelles « Définir l'implantation d'une ligne de production », « gérer une ligne de production (planification et ordonnancement) » conformes au registre ; fiches R2.09, R3.08, R4.07 non lues (PDF tronqué, téléchargement refusé), la ligne n'en affirme pas le contenu. Variantes Terminale : maths expertes 2019 (graphe, adjacents, degré, ordre, graphe complet, chaîne, connexe ; ni cycle ni coloration) conformes ; NSI Terminale 2019 relue (annexe spe247, Éduscol) : « Arbres : structures hiérarchiques. Arbres binaires : nœuds, racines, feuilles », « Repérer la présence d'un cycle dans un graphe » : mentions arbre à racine et cycle en NSI exactes ; NSI Première 2019 relue (annexe spe633, BO spécial n° 1 du 22 janvier 2019, arrêté du 17 janvier 2019 en vigueur sur Légifrance au 13/12/2026) : « Algorithmes gloutons », « Résoudre un problème grâce à un algorithme glouton » : rapprochement avec l'affectation au premier venu exact. Arbres couvrants, coloration, couplages hors de tout programme de Terminale, signalé dans chaque variante. Aucune modification du texte.",
+        "fingerprint": "b50d054a36b9",
+        "invariants": "b65581005d95"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue (Chrome headless) et lue dessin par dessin : arbre (5 arêtes, cycle 3-4-6-5, 3-5 retirée), Kruskal 4 étapes (poids A-B 4, A-C 3, B-C 2, B-D 5, C-D 6, C-E 4, D-E 3 conformes à l'exemple), bornes de coloration, chaîne alternée x0-y1-x1-y2, réseau retenu 12 k€ et tableau de tri, coloration E1..E5 et créneaux, réseau sans C-E 13 k€ (écart 1 k€), îlot d'usinage, couplage O3-F-O1-M puis O1-M, O2-T, O3-F : tout concorde avec le texte, les zones de niveau Terminale à BAC+2 et les textes alternatifs. Aucune valeur arrondie (pas de ≈ à ajouter). Vérifié : 21 arbres couvrants de 12 à 19 k€, 27 k€ pour les sept liaisons. Aucun chevauchement ni étiquette hors cadre ; check_figures sans constat. Aucune modification.",
+        "fingerprint": "cc5a1da11879",
+        "invariants": "05707cd2ff48",
+        "drawings": "b4daf93a75d5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 (exécution) : les 3 blocs python run extraits et passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs), avant et après réécriture : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre ; bibliothèque standard seule (aucun module absent de Pyodide), aucun appel interdit, sortie courte. Sorties : ordre E3, E1, E2, E4, E5 et créneaux {E3, E5}, {E1, E4}, {E2} ; Kruskal 12 k€ avec C–E et 13 k€ sans ; affectation O1 → M, O2 → T, O3 → F, 3 affectations. Aucune erreur d'exécution à corriger.",
+        "fingerprint": "cc5a1da11879",
+        "invariants": "05707cd2ff48"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 (concordance) : valeurs du texte, des variantes Terminale/BAC+1/BAC+2 et des démonstrations recalculées par un script indépendant : 7 liaisons pour 27 k€ ; C(7,4) = 35 choix de 4 liaisons dont 21 arbres couvrants, de 12 à 19 k€ ; arbre minimal 2 + 3 + 3 + 4 = 12 k€, 16 k€ si l'on garde A–B en plus ; sans C–E 13 k€, écart 1 k€ ; exercice 1 : degrés 2, 2, 3, 2, 1, Δ = 3, χ = 3, 24 colorations propres à 3 couleurs, aucune à 2 ; exercice 3 : 2 affectations complètes sur 3! = 6 (O1–F, O2–M, O3–T et O1–M, O2–T, O3–F), glouton O1–F, O2–T bloque O3 ; couronne à 6 sommets : Welsh-Powell avec ordre malheureux donne 3 couleurs pour χ = 2. Tout concorde avec les sorties Python ; aucune valeur arrondie, donc aucun « ≈ » à ajouter.",
+        "fingerprint": "cc5a1da11879",
+        "invariants": "05707cd2ff48"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 (lecture du code) : les 3 blocs avaient des noms français et d'une lettre (aretes, degre, couleur, c, e, a, l ambigu selon PEP 8, sait, affecte, placer) et une ligne de 105 caractères : réécrits avec des noms anglais (conflicts, neighbours, degree, colour_of, slots ; kruskal, parent, root, kept, FORBIDDEN, total_cost ; can_drive, operator_of, assign, machine_of), lignes ≤ 79 caractères, voisins calculés une fois, racines calculées une fois par liaison, une étape par ligne ; textes affichés en français et sorties strictement identiques (diff vérifié). Cas limites : la boucle de coloration s'arrête (chaque couleur colore au moins le premier sommet libre), la recherche de chaîne alternée marque les machines visitées, pas de division ni de racine.",
+        "fingerprint": "cc5a1da11879",
+        "invariants": "05707cd2ff48"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral (13/12/2026, zones de niveau Terminale → BAC+2 comprises) : valeurs recalculées en Python (énumération exacte) : 7 liaisons, total 4 + 3 + 2 + 5 + 6 + 4 + 3 = 27 k€ ; C(7,4) = 35 choix de 4 liaisons dont 21 arbres couvrants, de 12 à 19 k€, minimum unique 2 + 3 + 3 + 4 = 12 k€ ; 12 + 4 = 16 k€ avec A–B en plus ; sans C–E minimum unique 2 + 3 + 3 + 5 = 13 k€, écart 13 − 12 = 1 k€ ; exercice 1 : ordre 5, 5 arêtes, degrés 2, 2, 3, 2, 1, Δ = 3, 3 ≤ χ ≤ 4, aucune coloration à 2 couleurs, 24 à 3 couleurs, χ = 3 ; îlot : 3! = 6 répartitions dont 2 valides (O1–F, O2–M, O3–T et O1–M, O2–T, O3–F), |C'| = 2 − 1 + 2 = 3, chaîne x0–y1–x1–y2 : 1 − 1 + 2 = 2. Formules écrites en symboles avant les nombres (N_0 = n, N_a = n − a, n − a = 1, a = n − 1 ; (Δ + 1) − Δ = 1 ; |C'| = |C| − 1 + 2). Aucune valeur arrondie (pas de ≈ à ajouter). Texte, démonstrations, blocs Python et dessins concordants. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : type de raisonnement nommé dans les 5 blocs (directe). Corrigé : (1) démonstration n − 1, ligne 181, les Données décrivaient une construction (« n postes que l'on relie… ») et non un arbre quelconque : hypothèse posée « Un arbre à n sommets ; on pose ses arêtes une à une… aucune ne crée de cycle, puisque l'arbre n'en a pas » ; (2) ligne 189, l'étape « une arête sans cycle relie deux morceaux différents » est justifiée (sinon une chaîne relierait déjà ses bouts et l'arête fermerait un cycle) et la variable a est définie (« après a arêtes ») ; (3) exercice 1, ligne 406, « il y a 3 classes : χ(G) = 3 » sautait l'encadrement : « c'est une coloration à 3 couleurs, donc χ(G) ≤ 3. Avec χ(G) ≥ 3 : χ(G) = 3 ». Variantes Terminale conformes aux programmes en vigueur (maths expertes 2019 : graphe, sommets adjacents, degré, ordre, graphe complet, chaîne, connexe ; cycle signalé comme mot de NSI Terminale, arbre NSI distingué ; 3! de la spécialité 2019 ; glouton de NSI Première). Reste : les démonstrations des formules (n − 1 arêtes, bornes de χ) ne citent pas de ligne **Source.** officielle ou universitaire (cours non inscrit, pas d'erreur check_format) ; Kruskal (optimalité) et Berge sont énoncés sans démonstration.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : n − 1 par un autre chemin (somme des degrés de l'arbre de l'exemple : 1 + 2 + 3 + 1 + 1 = 8 = 2 × 4 arêtes) et cas particuliers n = 5 (4 liaisons) et n = 6 (dessin : 6 arêtes ferment le cycle 3, 4, 6, 5 ; 4 arêtes isolent {5, 6}) ; bornes de χ contrôlées sur le triangle (k = 3) et sur un graphe en couronne à 6 sommets (Welsh-Powell donne 3 couleurs pour un ordre u1, v1, u2, v2, u3, v3 alors que χ = 2, piège n°2 exact) ; couplage : énumération des 6 permutations confirme le maximum 3 et le blocage glouton O1–F, O2–T ; Kruskal confirmé par énumération des 21 arbres (minimum unique 12 k€, 13 k€ sans C–E). Homogénéité : coûts en k€, couplages en nombre d'arêtes. Relecture de correcteur : conclusions répondent aux questions, connecteurs (donc, puisque) corrects. check_format : aucune erreur propre au cours hors journal ; avertissement maths-video-choisie préexistant.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (calcul littéral) : les trois démonstrations précisées (n − 1 arêtes, justification des morceaux, conclusion chi(G) = 3 de l'exercice 1) concordent avec les dessins arb-arbre (6 sommets, 5 arêtes) et arb-graphe-ex1 (triangle E1-E2-E3, créneaux bleu E3/E5, orange E1/E4, vert E2) et avec leurs textes alternatifs. Aucun dessin ni texte modifié.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c",
+        "drawings": "b100416cd960"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle après modifications du calcul littéral (démonstration n − 1 arêtes, exercice 1) : les 3 blocs python run passent check_format (isolés, deux fois, aucun avertissement) ; bloc de l'exercice 1 relancé à part : ordre E3, E1, E2, E4, E5 et créneaux {E3, E5}, {E1, E4}, {E2}. Rien modifié.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Concordance : la nouvelle conclusion de l'exercice 1 (coloration à 3 couleurs, donc chi(G) ≤ 3 ; avec chi(G) ≥ 3, chi(G) = 3) concorde avec les 3 créneaux affichés par le code et avec le dessin arb-graphe-ex1.svg et son texte alternatif ; la démonstration n − 1 arêtes reste cohérente avec Kruskal (4 arêtes pour 5 sites). Aucune valeur changée, rien modifié.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Lecture du code : aucun code changé depuis la passe précédente ; noms clairs, PEP 8, boucle while bornée (une couleur au moins attribuée par tour). Rien modifié.",
+        "fingerprint": "621278b3ff40",
+        "invariants": "7e9c64b2fb4c"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
@@ -18519,6 +18912,152 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "88b1a3a69ef3",
         "invariants": "cd0d3578181b"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (Seconde → Terminale) : 3 zones dans « Ce que la notion représente » : chaine-longueur, connexite, matrice-adjacence ; variante Terminale = texte d'origine tel quel. Seconde : graphes non au programme (expliqués par le plan d'atelier, annoncés en Terminale maths expertes), tableau à double entrée / tableau croisé. Première : graphes et matrices non au programme, listes Python pour la chaîne et liste de listes pour la matrice, annonce de la Terminale maths expertes. Valeurs recalculées en Python : longueurs 3 et 3, sommes des lignes 2, 2, 3, 1, 4 arêtes, matrice symétrique, dessin 3 en 2 morceaux (5 sommets). Deux paragraphes trop longs découpés. Aucune erreur trouvée ailleurs dans le cours.",
+        "fingerprint": "ee654ead5e58",
+        "invariants": "fc0cbcab0fed"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture de la passe de texte adapté : paragraphe de la variante Première de la zone connexite découpé (64 mots > 60). Zones chaine-longueur, connexite, matrice-adjacence relues : mêmes nombres que le cours, notions hors programme annoncées en Terminale maths expertes.",
+        "fingerprint": "6745a6ebacf3",
+        "invariants": "fc0cbcab0fed"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (13/12/2026), programme de maths expertes 2019 (registre terminale-expertes-2019, en vigueur ; aucun programme d'expertes au BO n° 14 du 2 avril 2026). Annexe relue sur education.gouv.fr (Mathématiques expertes-236082.pdf) et Éduscol (spe264annexe1158825pdf-84165.pdf), partie Graphes et matrices : contenus « Sommets adjacents, degré, ordre d'un graphe, chaîne, longueur d'une chaîne, graphe connexe », « matrice d'adjacence d'un graphe » ; démonstration « nombre de chemins de longueur n » par la puissance n-ième ; problèmes possibles « Étude de graphes eulériens » ; ni « chaîne fermée », ni « cycle », ni hamiltonien. Corrigé : ligne Programme officiel (chaîne fermée retirée des contenus et donnée comme complément ; graphes eulériens = problème possible, pas absents) et titre de l'approfondissement Euler (« problème possible du programme, hors contenus » au lieu de « hors programme de terminale »). Variantes Seconde et Première (programmes 2026, BO n° 14) conformes : graphes, matrices et connexité annoncés en Terminale (maths expertes) ; Première n'utilise que les listes Python. Aucune mention NSI. Aucun lien officiel dans les ressources ; aucune instruction suspecte.",
+        "fingerprint": "f1ca68cf813a",
+        "invariants": "924c040202b5"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe de contrôle (Terminale). Zone chaine-longueur : la formule « chaîne fermée (on dit aussi un cycle) » était fausse (un cycle n'emprunte jamais deux fois la même arête, alors que P1-P2-P1 est une chaîne fermée sans être un cycle) et donnait le cycle comme un synonyme du cours de maths expertes. Corrigé dans les 3 niveaux : chaîne fermée signalée comme complément de vocabulaire ; cycle défini (chaîne fermée sans arête répétée), avec un exemple et un contre-exemple, et rattaché au programme de NSI de Terminale. Tableau du vocabulaire : la ligne « chaîne fermée (cycle) » devient « chaîne fermée (complément de vocabulaire) », plus une ligne « cycle (programme de NSI) ». Le reste a été relu (programme, titre Euler, exemple travaillé, exercices 1 à 3, tournées et degrés vérifiés) : cohérent, rien d'autre de modifié.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle sur les attributions de programme de la zone chaine-longueur et du tableau du vocabulaire. Annexe NSI terminale spe247 (Éduscol, relue le 13 décembre 2026) : rubrique Algorithmique « Repérer la présence d'un cycle dans un graphe » ; le programme ne définit pas le cycle et n'emploie pas « chaîne ». Annexe mathématiques expertes spe264 (registre) : chaîne et longueur d'une chaîne, ni « chaîne fermée » ni « cycle ». Donc « chaîne fermée » comme complément de vocabulaire, « cycle » comme notion du programme de NSI de Terminale (trois variantes) et la ligne « cycle (programme de NSI) » du tableau sont exactes ; la définition donnée (chaîne fermée sans arête répétée) est présentée comme celle du cours, pas comme une citation du programme : conforme. Aucune modification du texte.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution (après ajout des zones de niveau Seconde → Terminale) : 3 blocs python run extraits et passés à tools/check_python.py (isolés, deux graines, avertissements = erreurs) : aucune erreur ni avertissement, sortie identique d'une exécution à l'autre, builtins seulement (compatibles Pyodide). Aucune modification.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : sorties comparées au texte, aux démonstrations et aux légendes des dessins : degrés 3, 3, 5, 3 puis 3, 4, 5, 4 (impairs A, C), M² et M³ du triangle, (M³)AB = 3, impairs M, A, B, C puis M, C, tournées vérifiées arête par arête. Zones de niveau recalculées : longueurs 3, matrice A, B, C, D (sommes 2, 2, 3, 1, symétrique, ligne C = 1, 1, 0, 1), dessin 3 non connexe (P1 n'atteint que P2, P3), 9! = 362 880. Aucune valeur arrondie, donc aucun « ≈ » à ajouter. Aucune modification.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : une étape par ligne, pas de valeur magique, pas de numpy, pas de cas limite (pas de division, boucles finies), PEP 8 respecté. Écart laissé : noms des variables et fonctions en français (ponts, degres, produit, travees, impairs, tournee, prises, ouvertes), alors que la règle demande des noms en anglais ; non renommés, la consigne étant de ne corriger que le faux. Aucune modification.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 lecture par image : planche des 10 dessins rendue par Chrome headless et lue dessin par dessin (eul-chaine, eul-matrice, eul-puissance, eul-konigsberg, eul-condition, eul-graphe-ex, eul-graphe-ex1, eul-graphe-ex2, eul-parc, eul-graphe-ex3). Chaînes, matrice d'adjacence et sommes de lignes, M² et M³ (3 chaînes A→B recomptées), 7 ponts et degrés 3/3/5/3, huitième pont B-D, tournées numérotées 1 à 8 et 1 à 6, degrés avec D-M et sans A-B : tout concorde avec le texte, les zones de niveau Seconde/Première/Terminale, les textes alternatifs et les titres SVG. Aucune valeur arrondie, donc pas de ≈ à ajouter. Corrigé : eul-parc.svg, l'étiquette « nouvelle travée D–M » mordait sur le trait violet (y 340 → 332). Cours .md non modifié.",
+        "fingerprint": "9e935b436f04",
+        "invariants": "2bf8c69a3084",
+        "drawings": "d2d800d91725"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (13/12/2026, après les zones de niveau Seconde → Terminale) : zones chaine-longueur (P1 → P2 → P3 → P4 : 4 sommets, longueur 3 ; P1 → P2 → P3 → P1 chaîne fermée de longueur 3 ; cycle = chaîne fermée sans arête répétée, P1 → P2 → P1 n'en est pas un), connexite (dessin 3 : triangle P1, P2, P3 et arête P4–P5), matrice-adjacence (M = [[0,1,1,0],[1,0,1,0],[1,1,0,1],[0,0,1,0]], ligne C 1 + 1 + 0 + 1 = 3 = deg C) justes. Recalculé en Python : (M²)AA = m_AB m_BA + m_AC m_CA = 2 ; M² et M³ du triangle ; (M³)AB = 3 et les 3 chaînes énumérées (énumération exhaustive) ; Königsberg 3, 3, 5, 3 (14 = 2 × 7), puis 3, 4, 5, 4 (16 = 2 × 8) ; parc 2, 3, 3, 3, 1 (12 = 2 × 6), doublement A–B et C–D -> 2, 4, 4, 4, 2 ; exercice 3 : 3, 3, 3, 3, 2 (14) puis 3, 2, 2, 3, 2 (12) ; 9! = 362 880 ; 3 tournées vérifiées arête par arête. Corrigé : l'exemple travaillé demandait le minimum de travées refaites sans imposer de partir du magasin et d'y revenir ; dans ce cas une seule suffit (doubler C–D laisse A et B impairs, chaîne eulérienne de A à B, recherche exhaustive en Python) ; énoncé complété « en partant du magasin M et en y revenant », ce qui rend justes le minimum 2 et la tournée fermée de l'étape 5.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : M^n par récurrence (initialisation n = 2, hérédité par M^n = M^(n-1) × M), condition nécessaire d'Euler en démonstration directe (sommet intérieur deg = 2p, départ et arrivée 2p' + 1, chaîne fermée paire), exercices 1 et 3 (deux situations comptées l'une après l'autre), exercice 2 en calcul direct ; conclusions qui répondent aux questions. Corrigé : (1) la démonstration de M^n employait n à la fois pour le nombre de sommets (somme jusqu'à m_in m_nj) et pour l'exposant ; nombre de sommets renommé p dans la démonstration et dans la phrase « Pour un graphe à p sommets numérotés » de la section des formules ; (2) l'hérédité n'énonçait ni l'hypothèse de récurrence ni la bijection : ajout « par hypothèse de récurrence (M^(n-1))_ik est le nombre de chaînes de longueur n − 1 de i à k ; multiplié par m_kj, il compte celles qu'on prolonge par l'arête k–j ; toute chaîne de longueur n de i à j s'obtient ainsi d'une seule façon, k étant son avant-dernier sommet ». Signalé sans modifier : aucune démonstration ne porte de ligne Source (check_format ne l'exige pas ici) ; l'étiquette « disjonction de cas » des exercices 1 et 3 désigne deux situations successives plutôt qu'une partition en cas.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : M² et M³ du triangle refaits par M = J − I (M² = J + I, M³ = 2J + ... soit 2 sur la diagonale, 3 ailleurs) et par énumération des chaînes ; formule des degrés (somme = 2 × nombre d'arêtes) sur les 5 graphes ; parité : chaque arête doublée change la parité de 2 sommets, d'où au moins 2 travées pour 4 sommets impairs avec retour au magasin ; (n − 1)! pour 10 sommets = 362 880 ; homogénéité des indices (somme sur k de 1 à p). 3 blocs Python exécutés isolés : sorties identiques au texte. Aucun autre écart.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (énoncé de l'exemple travaillé : tournée fermée depuis le magasin M, au moins 2 travées refaites ; p sommets dans la démonstration de M^n). eul-graphe-ex.svg, eul-parc.svg et eul-graphe-ex3.svg rendus en PNG et relus : tournée fermée M, A, B, A, C, D, C, B, M numérotée de 1 à 8, A-B porte 2 et 3, C-D porte 5 et 6, 2 travées doublées en pointillé, degrés M 2, A 3, B 3, C 3, D 1 ; plan du parc conforme à l'exercice 3 (D-M en violet par le bas) ; exercice 3 : degrés et tournée M, A, C, D, M, B, C numérotée 1 à 6. Aucun dessin n'emploie de nom pour le nombre de sommets : rien à changer pour p. Titres SVG et textes alternatifs conformes. check_figures : aucun constat. Aucune modification.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795",
+        "drawings": "0b5c4128f1ce"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle après modifications du calcul littéral (énoncé de l'exemple : départ et retour au magasin M ; p sommets dans la démonstration de M^n ; hypothèse de récurrence énoncée). Passe 1, exécution : les 3 blocs python run extraits et passés un à un dans tools/check_python.py (0 erreur, 0 avertissement) et sous python3 -I -W error, deux exécutions identiques. Aucun bloc ne se trouve dans les passages modifiés. Rien corrigé.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : bloc 1 (Königsberg) degrés 3,3,5,3 puis B et D à 4, impairs A et C, promenade A→C→A→D→B→C→B→D→C valide ; bloc 2 M²=2 sur la diagonale, 1 ailleurs, M³=2 sur la diagonale, 3 ailleurs, (M³)AB=3 ; bloc 3 impairs M,A,B,C avec D–M, puis M,C sans A–B, tournée M→A→C→D→M→B→C valide. Tout concorde avec le texte et les démonstrations. L'exemple travaillé (tournée fermée M→A→B→A→C→D→C→B→M, 8 travées, 2 refaites) n'a pas de bloc Python et reste cohérent avec l'exercice 3, qui ne demande pas de retour au magasin. Rien corrigé.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : le passage de n à p dans la démonstration de M^n ne touche pas le code (la variable locale n = len(a) de produit() est indépendante du texte). Pas de numpy, pas de boucle sans fin, pas de division. Remarque déjà connue et non corrigée car hors des modifications : les noms dans le code sont en français (ponts, degres, produit, travees, impairs, tournee, prises) alors que la règle demande des noms anglais. Rien modifié.",
+        "fingerprint": "f44a475b94a0",
+        "invariants": "b6d9d704d795"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
@@ -18822,6 +19361,161 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "c018e0d2fa92",
         "invariants": "4644d5245d73"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Seconde → Terminale) : 4 zones écrites dans « Ce que la notion représente » (definition-graphe, degre-sommet, graphe-oriente-pondere, matrice-creuse), variante Terminale = texte d'origine tel quel. Annexes relues : Seconde 2026 (515402) sans graphe, sommet, arête ni dénombrement, avec pair/impair, couple, arbre pondéré, tableau croisé d'effectifs ; Première 2026 (515408) sans graphe, sommet, arête, matrice, avec 1 + 2 + … + n, dénombrement en capacité des suites, raisonnement par l'absurde, arbres. Graphes, arc, graphe orienté ou pondéré, matrice d'adjacence annoncés en Terminale maths expertes, sans les présenter comme au programme. Valeurs recalculées en Python : degrés 2, 2, 3, 1, 0 (somme 8 = 2 × 4), tableau 5 × 5 = 25 cases, 8 à 1, 17 à 0, 68 % de zéros. « Matrice creuse » présentée comme un terme d'informatique, absent du programme. Aucune autre erreur certaine relevée ; check_format sans erreur sur ce cours hors [agents].",
+        "fingerprint": "4807ae588841",
+        "invariants": "639e4353bc7a"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources (13/12/2026). Programme cité : maths expertes 2019 (registre terminale-expertes-2019, en vigueur). Annexe (Éduscol spe264annexe1158825pdf-84165.pdf, partie Graphes et matrices) relue : « Graphe, sommets, arêtes. Exemple du graphe complet. », sommets adjacents, degré, ordre d'un graphe, chaîne ; « orienté » seulement dans « graphe orienté pondéré associé à une chaîne de Markov » ; ni « non orienté » ni « arc ». Ligne Programme officiel corrigée (graphe non orienté, graphe orienté, graphe pondéré présentés à tort comme contenus) ; arc et graphe orienté rattachés au programme de NSI de terminale 2019 (annexe education.gouv.fr/media/11549 : sommets, arcs, arêtes, graphes orientés ou non orientés, matrice d'adjacence). Variantes Seconde (l. 114) et Première (l. 120) : « arc »/« graphe orienté » attribués à l'option maths expertes -> spécialité NSI. Seconde 2026 (annexe 515402 relue) : ni graphe ni sommet ; « Construire un arbre pondéré ou un tableau » et « Tableau croisé d'effectifs » présents, probabilités totales (partition) non attendues : variantes Seconde conformes. Première 2026 : pas de graphes ; arbre, couple déjà vus : conforme. Matrice d'adjacence (maths expertes) : conforme. Liens : aucun lien vers un texte officiel.",
+        "fingerprint": "46f86f7cf6c8",
+        "invariants": "d9a9a7ff4ae0"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de controle prof (Seconde a Terminale) sur arc / graphe oriente / matrice d'adjacence, verifiee sur le programme de maths expertes 2019 (Eduscol spe264) et NSI Tle (spe247). Maths expertes : 'graphe oriente pondere associe a une chaine de Markov' et 'matrice d'adjacence d'un graphe', pas 'arc' ; NSI : sommets, arcs, aretes, graphes orientes. Corrige : Seconde et Premiere attribuaient 'graphe oriente' a la seule NSI, alors que la ligne Programme officiel le place aussi en maths expertes (precise : arc = NSI, graphe oriente = NSI et maths expertes pour Markov ; paragraphe Premiere decoupe, 60 mots max) ; Terminale : 'arc' presente sans indication, ajoute 'mot du programme de NSI' ; Terminale : 'tableau d'adjacence' remplace par 'matrice d'adjacence' (terme du programme) avec sa definition en une ligne. Le 'tableau d'adjacence' de Premiere est garde : il est explicitement renomme matrice d'adjacence en Terminale.",
+        "fingerprint": "2dd3488a4232",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Suite de la passe de controle : deux paragraphes Terminale decoupes (arc/graphe pondere ; matrice d'adjacence/matrice creuse) pour respecter 60 mots par paragraphe, sans changer le sens. Chiffres des zones relus : 25 cases, 8 cases a 1, 17 a 0, 68 % justes.",
+        "fingerprint": "9ecd54354be3",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 de contrôle, sources officielles : attributions vérifiées sur le programme de mathématiques expertes (BO spécial n° 8 du 25 juillet 2019, annexe spe264) : « matrice d'adjacence d'un graphe » et « graphe orienté pondéré associé à une chaîne de Markov » y figurent ; « arc » et « graphe orienté » restent attribués à la NSI de terminale, « graphe orienté » aussi aux maths expertes : exacts. Correction : « matrice d'adjacence d'un graphe » ajoutée à la ligne Programme officiel. Rien d'autre modifié.",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle après l'ajout de l'agent sources : la ligne Programme officiel (l. 13) se lit bien ; « matrice d'adjacence d'un graphe » figure bien aux contenus Graphes et matrices de maths expertes (BO spécial n° 8 du 25/07/2019), à sa place entre le vocabulaire (degré, ordre) et le graphe orienté pondéré. Rien n'est faux, aucune modification du cours.",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (exercices 1, 2, 3) extraits et passés à tools/check_python.py, puis lancés en python -I -W error : aucune erreur ni avertissement, sortie identique d'une exécution à l'autre ; seuls modules : itertools (bibliothèque standard, présent dans Pyodide) ; pas d'input/open/eval, pas de hasard. Aucune correction.",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux légendes des dessins. Ex. 1 : somme 12, 6 arêtes, degrés V1..V5 = 1, 2, 2, 3, 4, somme 7 impaire. Ex. 2 : 15 et 21 liaisons (combinaisons et formule). Ex. 3 : degrés 2, 3, 2, 1, 2, somme 10 = 2 x 5, S4 sans voisin sans l'arbre. Valeurs des variantes niveau recalculées : 5 sommets, 4 arêtes, degrés 3, 2, 2, 1, 0 ; 25 cases, 8 à 1, 17 à 0, 17/25 = 68 % exact (pas de ≈) ; degré entre 0 et 4 ; 3 des 4 arêtes touchent P3 ; a3..a6 = 3, 6, 10, 15 ; pièges 11 et 30/2 = 15. Aucune valeur arrondie dans le cours, aucun ≈ à ajouter. Aucune correction.",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : code court, PEP 8 respecté (lignes < 100, espaces), pas de numpy, pas de division par zéro, de racine ni de boucle non bornée. Remarques laissées sans modification (consigne : ne rien modifier qui ne soit pas faux) : noms de variables en français (degres, aretes, deg, pieces, sans_arbre) alors que la règle demande des noms en anglais, comme dans les autres cours du fil 6 ; calculs et affichage mêlés dans un même print (ex. 1, ligne 2 et ligne 6). Aucune correction.",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 9 dessins rendue (Chrome headless) et lue dessin par dessin, comparée au texte et aux zones Seconde/Première/Terminale. rel-montage.svg corrigé : le carter hachuré remplissait l'alésage entre les roulements et touchait l'arbre (contact carter–arbre absent de la liste), et le joint S5 ne touchait pas le carter (écart de 5 px) ; alésage dégagé entre les roulements et joint agrandi jusqu'au carter, flèche du repère ajustée. Les 8 autres dessins concordent (12 bouts orange pour 6 arêtes, K3 à K6 à 3/6/10/15 arêtes, 15 violettes + 6 orange, degrés et cycle S1-S3-S2-S5). Aucune valeur arrondie, pas de ≈ à ajouter. Texte : démonstration de l'exercice 3 dit à tort que le degré 1 de S4 désigne la pièce pivot (signalé, non modifié).",
+        "fingerprint": "d51ca073ab78",
+        "invariants": "968cfe72fff5",
+        "drawings": "959e243bbdb6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : recalcul Python de toutes les valeurs (atelier 4 arêtes, degrés 3,2,2,1,0, somme 8 ; tableau 25 cases, 8 à 1, 17 à 0, 68 % ; exemple A-E somme 12 = 2x6 ; piège B -> 11 impair ; ex. 1 somme 12, a = 6, 1+2+2+2 = 7 impair, graphe V1-V5 degrés 1,2,2,3,4 ; ex. 2 a6 = 15, a7 = 21, différence 6 ; ex. 3 degrés 2,3,2,1,2, somme 10 = 2x5 ; complets 3,6,10,15) : tout juste, cohérent avec les blocs Python et les SVG (rel-atelier : P3 en haut à gauche, M à droite ; rel-degres : 2,3,3,3,1). Variantes Seconde, Première, Terminale cohérentes. Aucune correction de calcul.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : ex. 1 (directe puis par l'absurde), ex. 2 et ex. 3 (directes) : hypothèses, étapes et conclusions vérifiées. Corrigé ex. 3, ligne Raisonnement : « le degré 1 de S_4 désigne la pièce pivot » était faux ; remplacé par « le degré maximal 3 désigne la pièce pivot S_2, et le degré 1 de S_4 montre que S_4 est isolée si on retire S_2 ». Remarque non corrigée (consigne : ne rien changer qui ne soit faux) : les formules du cours (somme des degrés, parité, graphe complet) n'ont pas de bloc ::: demonstration avec ligne Source ; check_format ne le signale pas.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : somme des degrés recomptée par listes d'arêtes (Python) pour l'atelier, l'exemple et le montage ; n(n-1)/2 contrôlé par combinations pour n = 6, 7 et cas particulier n = 3 (triangle) ; parité : nombre de sommets impairs 4 (exemple), 2 (montage : S2, S4), pair. Rien d'autre à corriger. check_format : seules erreurs du cours = journal des agents (passes à refaire après modification).",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle après modification de la ligne Raisonnement de la démonstration de l'exercice 3 : les 3 blocs python run passent check_format (aucune erreur python-*) ; bloc de l'exercice 3 exécuté isolé avec -W error et par check_python.py : sortie stable, sans erreur. Rien modifié.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : la sortie {'S1': 2, 'S2': 3, 'S3': 2, 'S4': 1, 'S5': 2}, somme = 10 = 2 x 5, correspond à la nouvelle ligne Raisonnement (degré maximal 3 = S_2 pièce pivot, degré 1 de S_4) ; voisins de S4 sans l'arbre : [] confirme que S_4 est isolée si on retire S_2. Concorde aussi avec la solution, la conclusion et le dessin rel-graphe-ex3.svg. Rien modifié.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : bloc de l'exercice 3 inchangé depuis ma passe complète, déjà relu ; la modification ne porte que sur le texte, aucun code à adapter. Pas de numpy, pas de cas limite. Rien modifié.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après la modification du vérificateur (démonstration de l'exercice 3, ligne Raisonnement). Planche rendue en PNG (Chrome headless), rel-graphe-ex3.svg et rel-montage.svg relus. Graphe : S2 relié à S3, S5, S4 (degré 3, maximal), S4 relié au seul S2 (degré 1), cycle S1-S3-S2-S5 en pointillé orange, tableau 2,3,2,1,2, somme 10 = 2 × 5 : conforme au texte modifié. Coupe : contacts carter-roulements, arbre-roulements, carter-joint (joint en appui sur l'alésage y=150), arbre-joint, arbre-poulie, aucun contact poulie-carter : conforme aux 5 arêtes. Textes alternatifs et titres SVG conformes. check_figures sans signalement. Aucune modification.",
+        "fingerprint": "0caacd32ea05",
+        "invariants": "e48c9910f203",
+        "drawings": "b7c9a144ddb3"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
@@ -19235,6 +19929,143 @@
         "fingerprint": "f960a5ace9eb",
         "invariants": "1e1e3b844f4a",
         "drawings": "041e7083d6d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture : 3 zones (fleches-ordre, trois-questions, chemin-le-plus-long), plage Terminale → BAC+2, variantes Terminale, BAC+1, BAC+2 (texte d'origine tel quel, en dernier). Terminale : vocabulaire de maths expertes (sommet, arête, longueur d'une chaîne = nombre d'arêtes, orienté seulement pour Markov) ; arc, graphe orienté, cycle annoncés comme mots de NSI de Terminale ; marge, chemin critique et Dijkstra signalés hors programme de Terminale. BAC+1 : graphe orienté, arc, contrainte d'antériorité, graphe pondéré, sans circuit, ordre compatible A, B, C, D, E, F. Valeurs recalculées en Python : dates au plus tôt 0, 0, 0, 6, 8, 11 ; fin 12 ; au plus tard 7, 0, 4, 6, 8, 11 ; marges 7, 0, 4, 0, 0, 0 ; chemins 5, 8, 12 jours. Ligne Programme officiel corrigée : le cours BAC+2 citait « 2e et 3e années » avec R2.09 (ressource du semestre 2, 1re année) ; elle cite désormais la 2e année, R3.08 et R4.07 (semestres 3 et 4, table des matières de l'annexe 10), à la suite de R2.09, et la situation professionnelle « gérer une ligne de production (planification et ordonnancement) ». Paragraphes longs découpés en listes étiquetées.",
+        "fingerprint": "29aa1ed77421",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (13/12/2026) : ligne Programme officiel confrontée au registre but-gmp-2022 (BO spécial n° 4 du 26 mai 2022, en vigueur) : R3.08 (S3) et R4.07 (S4) en 2e année à la suite de R2.09 (S2), situation professionnelle « gérer une ligne de production (planification et ordonnancement) » relue dans l'annexe 10 ; contenu des fiches R2.09/R3.08/R4.07 non lu (texte tronqué, cache.media refusé) : place du PERT non vérifiée. Repère F233 « Conduite et Gestion de Projet » relu dans la liste des modules du PPN DUT GMP 2010 (S2, UE3 Management), fiche elle-même non lue. Variantes Terminale confrontées à terminale-expertes-2019 (graphe à arêtes, orienté seulement pour les chaînes de Markov, longueur = nombre d'arêtes) et terminale-nsi-2019 (graphes orientés, arcs, cycle) : conformes. Correction : variante Terminale de la zone trois-questions, « chemin critique » signalé hors programme de Terminale comme « marge ». Étiquettes (Tle) du schéma du fil = classe des cours du dépôt, pas un contenu de programme ; aucune instruction suspecte.",
+        "fingerprint": "4b7b6ea35c99",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après la passe sources (ligne 63, variante Terminale de la zone trois-questions). Contenu juste : B (0-6), D (6-8), E (8-11), F (11-12) s'enchaînent sans pause de 0 à 12, aucun jeu, et un jour de retard sur l'une d'elles décale la fin d'un jour. Corrigé : « mot vu en BUT GMP, absent du programme de Terminale : un jour de retard… » était peu clair (les deux-points rattachaient la conséquence à l'incise ; « vu » au passé ne parle pas à un élève de Terminale) et laissait entendre un contenu de fiche BUT (R2.09/R3.08/R4.07) que personne n'a lu (journal sources : fiches non lues). Nouvelle formulation : « Cette suite s'appelle le **chemin critique** (encore un mot de la planification, absent du programme de Terminale) : un jour de retard sur l'une d'elles retarde d'un jour la livraison. » Le reste relu : la ligne Programme officiel ne cite que les intitulés R3.08/R4.07 et la situation professionnelle lus dans l'annexe 10 ; la ligne 62 (« on le retrouve en BUT GMP ») renvoie au présent cours BUT GMP, conservée. Aucune instruction suspecte.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle après la reprise de la ligne 63 par l'agent prof. Ligne 63 : « chemin critique (encore un mot de la planification, absent du programme de Terminale) » exacte : ni la spécialité de Terminale 2019 (pas de graphes), ni maths expertes 2019 (graphes, matrices d'adjacence, chaînes de Markov), ni NSI 2019 (graphes, parcours, chemins) ne citent chemin critique ou marge ; la phrase n'affirme plus rien des fiches du BUT GMP. Ligne 62 : « on le retrouve en BUT GMP » dit que le mot marge figure au BUT GMP sans citer de fiche ; fiches R2.09, R3.08, R4.07 non lues (point ouvert du registre but-gmp-2022), affirmation non vérifiée mais non démentie : laissée telle quelle, sans modification. Aucun texte modifié ; registre non modifié.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : 9 dessins rendus en PNG (Chrome headless, planche et rendu individuel) et lus un à un. Réseau, dates au plus tôt (0, 0, 0, 6, 8, 11, fin 12), au plus tard (7, 0, 4, 6, 8, 11), marges (7, 0, 4, 0, 0, 0), Gantt (hachures A 1→8, C 4→8), réseau complet, Gantt de l'exercice 1 (M 0→10, N 6→9, marge 1, trait à 10), exercice 2 (fin 13 j avec B à 7, fin 12 j avec C à 7 et 1 j de marge), coupe du réducteur, courbe coût-durée (12/0, 11/400, 10/1 200, 9/2 000) et Gantt à 10 j (C marge 2) conformes aux calculs, aux textes alternatifs, aux légendes et aux trois variantes de niveau (Terminale, BAC+1, BAC+2). Aucune valeur arrondie, donc pas de ≈ à ajouter. Aucune étiquette hors cadre ni coquille ; check_figures sans signalement. Aucune correction.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529",
+        "drawings": "6206b6e041d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 3 blocs extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) et python3 -I -W error : aucune erreur, sortie identique, aucun import (builtins seulement : max, print, f-string), donc compatibles Pyodide ; pas d'exécution Pyodide locale (paquet absent du dépôt). Aucune correction.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Concordance : sorties 10 et 1 jour (ex. 1), 12, 13, 12 jours (ex. 2), 12 j/0 €, 11 j/400 €, 10 j/1200 €, 9 j/2000 € (ex. 3) identiques aux solutions, démonstrations et dessins. Valeurs des nouvelles zones Terminale, BAC+1, BAC+2 recalculées : fins A 1, C 4, D 8, E au jour 8, fin 12, marges C 4 et A 7, chemins 5, 8, 12 j, ordre topologique A à F valide ; pièges (min : jour 1 ; 3 j contre 8 j), variante 2 j sur B = 1 600 €, marge de C 2 j (Gantt 10 j) et 1 j (9 j) justes. Toutes les valeurs sont exactes (entiers) : aucun « ≈ » à ajouter. Aucune correction.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Lecture du code : PEP 8 respecté, une étape par ligne dans l'ordre de la démonstration, formule T = max(A ; C ; B + D) + E + F écrite telle quelle, pas de numpy, aucun cas limite (ni division, ni racine, ni boucle ouverte). Laissé, non faux : noms de variables en français comme dans les autres cours du fil (fin_m, marge_n, duree, cout) ; durées 3 et 6 écrites en littéral dans marge_n (ex. 1) ; sortie « 1200 € » sans espace des milliers contre « 1 200 € » dans le texte. Aucune correction.",
+        "fingerprint": "a77865fb18d7",
+        "invariants": "e84bfb5c1529"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (dates tôt/tard, marges, chemin critique 12 j, exercices 1 à 3, zones niveau Terminale/BAC+1/BAC+2 comprises) : justes, entiers, aucun arrondi. Exemple travaillé : formule littérale ajoutée avant chaque application numérique (t_tôt(D), t_tôt(E), t_tôt(F), fin du projet, t_tard(E), (D), (C), (A), (B) ; ligne à trois égalités scindée). Ex. 1 : m(N) écrit en symboles avant (10 − 3) − 6. Ex. 2 : marge restante écrite m'(C) = m(C) − (7 − 4). Ex. 3 : T écrit avec d(A)…d(F) au lieu des lettres des tâches ; marge de C écrite en symboles.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : types de raisonnement (directe, disjonction de cas) cohérents ; hypothèses et conclusions relues. Ex. 3 : la démonstration n'établissait pas « le moins cher » ; ajout de l'énumération des deux plans à 10 jours (D + 1 j sur B à 1 200 €, 2 j sur B à 1 600 €) et de l'unicité du plan à 9 jours. Solution ex. 3 q3 : « gagner un jour de plus demanderait d'accélérer C » était faux (à 8 jours, C = 4 j suffit, mais B et D ne peuvent plus gagner) ; phrase corrigée. Ex. 1 : la durée de l'assemblage n'est pas une donnée nécessaire (questions sur le début et la marge), non ajoutée. Mermaid « Dijkstra (Tle) » = niveau du cours du site, gardé.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : dates refaites par énumération des chemins (5, 8, 12 j), marges par Gantt, plans de compression par énumération exhaustive des gains (0 à 2 j sur B, 0 à 1 j sur D) : 12/11/11/10/10/9 j pour 0/400/800/1 200/1 600/2 000 € ; retards ex. 2 : 13 j et 12 j (marge C restante 1). Cohérence avec blocs Python et légendes des SVG vérifiée. Aucun texte injecté rencontré.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (calcul littéral) : exemple travaillé l. 243-259 (t_tôt D 6, E 8, F 11, fin 12 ; t_tard F 11, E 8, D 6, C 4, A 7, B 0) concorde avec pert-tot.svg, pert-tard.svg, pert-gantt.svg, pert-graphe-ex.svg et leurs textes alternatifs ; exercice 1 m(N) = (10 - 3) - 6 = 1 concorde avec pert-graphe-ex1.svg (marge 1, max(10 ; 9) = 10) ; exercice 2 m'(C) = 4 - 3 = 1 concorde avec pert-graphe-ex2.svg (fin 13 j / fin 12 j, hachure 1 j) ; exercice 3 T = max(d(A) ; d(C) ; d(B) + d(D)) + d(E) + d(F), plans 10 j à 1 200 € et 1 600 €, 9 j à 2 000 €, m(C) = 1 concordent avec pert-graphe-ex3.svg (courbe 12/11/10/9 j pour 0/400/1200/2000 €, Gantt à 10 j marge de C 2). Aucune modification : ni .md ni SVG.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87",
+        "drawings": "2067f36a27fd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution (contrôle après vérificateur calcul littéral) : les 3 blocs python run exécutés deux fois, sorties identiques et sans erreur (10 et 1 ; 12/13/12 jours ; 12/11/10/9 jours pour 0/400/1200/2000 €). Aucune modification.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : exemple l. 243-259 (8, 11, 12 ; 8, 6, 4, 7, 0) cohérent avec fin_projet de l'exercice 2 (référence 12) ; exercice 1 m(N) = (10 − 3) − 6 = 1 identique au calcul marge_n = (debut_assemblage - 3) - 6 ; exercice 2 m'(C) = 4 − 3 = 1 cohérent avec la fin à 12 jours affichée ; exercice 3 T = max(...) + d(E) + d(F) identique à la fonction duree, plans 10 j à 1 200 €, 9 j à 2 000 € affichés, second plan 10 j à 1 600 € et m(C) = 1 cohérents (calcul direct). Textes alternatifs des Gantt concordants (C avec 2 j de marge à 10 jours). Aucune modification.",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : code inchangé depuis la passe complète précédente ; une étape par ligne, pas de numpy, pas de division ni de boucle infinie. Aucune modification (rien de faux).",
+        "fingerprint": "d6d053034b59",
+        "invariants": "bd5722100f87"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
@@ -19640,6 +20471,143 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "e4c59efae3d0",
         "invariants": "d62aca22c18c"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Seconde → Terminale dans « Ce que la notion représente » : aretes-poids, longueur-chaine, plus-court-direct, maree-certitude ; variante Terminale = texte d'origine tel quel. Seconde et Première : graphes absents des programmes 2026 (annexe Première 515408 relue : « graphe » seulement au sens de la courbe d'une fonction ; seule notion nouvelle en algorithmique : la liste) ; graphe, sommet, arête expliqués sur le plan de l'atelier et annoncés en Terminale (mathématiques expertes). Seconde : boucle non bornée while, affectation en mots ; Première : liste Python, sum, flèche ← d'affectation. Valeurs recalculées en Python : 3 + 2 = 5 < 6, 3 + 2 + 1 + 2 = 8, 7 trajets simples de M à K de longueurs 8, 9, 10, 12, 13, 15, 16 m. Paragraphes de plus de 60 mots découpés. Aucune erreur vue ailleurs dans le cours.",
+        "fingerprint": "b2c91b67f2e7",
+        "invariants": "28ba274a37dd"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources (zones de niveau Seconde → Terminale), 13/12/2026. Relu : annexe maths expertes 2019 (education.gouv.fr/media/11588), partie Graphes et matrices : « Sommets adjacents, degré, ordre d'un graphe, chaîne, longueur d'une chaîne, graphe connexe » ; « pondéré » seulement dans « Graphe orienté pondéré associé à une chaîne de Markov » et « Matrice de transition, graphe pondéré associé » ; ni plus court chemin ni Dijkstra. Annexe spécialité terminale 2019 (media/11546) : « Notion de liste », boucle citée, aucun graphe. Annexe NSI terminale 2019 : parcours en profondeur/largeur, cycle, chercher un chemin ; routage RIP/OSPF ; ni Dijkstra ni Bellman-Ford ni plus court chemin. Registre : seconde-2026 (pas de graphe, while), premiere-specialite-2026 (listes nouvelles, affectation ←, pas de graphe) : variantes Seconde et Première conformes (graphe présenté comme un plan, annoncé en Terminale). Corrigé : ligne Programme officiel (graphe pondéré du programme = chaîne de Markov ; longueur d'une chaîne = nombre d'arêtes ; Dijkstra absent aussi de NSI) ; variante Première longueur-chaine (disait qu'en Terminale la longueur d'une chaîne est la somme des poids : faux, c'est le nombre d'arêtes) et découpe du paragraphe trop long ; variante Terminale longueur-chaine précisée (nombre d'arêtes au programme, somme des poids dans un graphe pondéré). Aucune instruction suspecte rencontrée.",
+        "fingerprint": "946afa165de5",
+        "invariants": "28ba274a37dd"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle (prof, Terminale) sur la ligne Programme officiel et la zone longueur-chaine corrigées par l'agent sources. Programme officiel : juste (maths expertes 2019 : chaîne, longueur = nombre d'arêtes, graphe orienté pondéré des chaînes de Markov ; Dijkstra hors programme, NSI : chercher un chemin), non modifié. Corrigé : variante Première (temps incohérent s'appellera / y est, ajout de l'exemple 4 arêtes contre 8 m) ; variante Terminale (« Au programme » précisé en mathématiques expertes, exemple 4 contre 8 m, phrase disant que la suite emploie toujours le sens somme des poids, paragraphe découpé en trois) ; Ce qu'il faut retenir : « la longueur d'une chaîne est la somme des poids » précisé « dans ce cours » avec rappel du sens du programme. Relu le reste : longueur employée partout au sens de somme des poids (exercice 1, code Python), sans ambiguïté après ces précisions. Variante Seconde et autres zones non modifiées.",
+        "fingerprint": "d61812b32c2c",
+        "invariants": "e11c1b562e36"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle (zone longueur-chaine Première et Terminale, puce 1 de Ce qu'il faut retenir, ligne Programme officiel) : annexe de mathématiques expertes 2019 (spe264_annexe_1158825.pdf) relue le 13 décembre 2026, partie Graphes et matrices : « chaîne, longueur d'une chaîne » figure aux contenus ; l'annexe ne l'écrit pas « nombre d'arêtes » en toutes lettres, mais la démonstration « nombre de chemins de longueur n reliant deux sommets » (puissances de la matrice d'adjacence) n'a de sens qu'avec ce décompte : attribution conforme ; « pondéré » seulement pour les chaînes de Markov, ni plus court chemin ni Dijkstra : approfondissement bien signalé. Aucune modification du texte.",
+        "fingerprint": "d61812b32c2c",
+        "invariants": "e11c1b562e36"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 (lecture par image) : planche des 10 dessins rendue par Chrome et relue dessin par dessin, avec les variantes Seconde, Première et Terminale. Poids, coûts provisoires et définitifs, tours, prédécesseurs, chemins colorés et légendes concordent avec les tableaux, les calculs et les textes alternatifs (7 trajets M-K de 8 à 16 m vérifiés). Aucune valeur arrondie, donc pas de ≈ à ajouter. Correction : dij-graphe-ex2.svg, la pointe de l'arc rouge B→A (−2) du dessin 2 était noire ; elle est maintenant rouge comme l'arc (nouveau marqueur ar). Rien à changer dans le .md.",
+        "fingerprint": "5ef48cd9be42",
+        "invariants": "f28266f5e1a0",
+        "drawings": "d78f272f0699"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 4 blocs python run extraits et passés à tools/check_python.py (0 constat), exécutés deux fois isolés (python3 -I -W error) : sorties identiques, aucun avertissement, modules intégrés seulement (pas d'import), compatibles Pyodide ; test dans le navigateur impossible ici (réseau bloqué). Aucune erreur d'exécution.",
+        "fingerprint": "5ef48cd9be42",
+        "invariants": "f28266f5e1a0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et aux variantes Seconde/Première/Terminale : coûts M 0, A 3, B 5, C 6, D 9, K 8 et M -> A -> B -> C -> K : 8 m (tableau, étapes, dessins) ; ex1 9 m et 8 m ; ex2 A = 2 contre 1 ; ex3 O 0, B 2, A 3, C 5, P 6, O -> B -> A -> P : 6 s, 7 s par C, 500 s. Recalculés : 7 chaînes élémentaires M-K de longueurs [8, 9, 10, 12, 13, 15, 16] (min 8, max 16 pour M-A-C-B-D-K), pièges (C 8 et K 10 ; C 7 et K 9), sum([3, 2, 1, 2]) = 8. Toutes les valeurs sont entières et exactes : aucun « ≈ » à ajouter. Aucune correction.",
+        "fingerprint": "5ef48cd9be42",
+        "invariants": "f28266f5e1a0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : bloc de l'exemple travaillé, dictionnaire poids remis aux normes PEP 8 (espace après la virgule et les deux-points, E231). Pas de numpy, pas de division ni de racine, boucles while bornées (un sommet visité par tour, remontée des prédécesseurs jusqu'à None). Laissé en l'état (non faux, cohérent avec les cours voisins du fil 6) : noms en français (poids, cout, voisins), affectation double cout[v], pred[v] sur une ligne, valeur 3 + (-2) écrite en dur dans l'exercice 2.",
+        "fingerprint": "5ef48cd9be42",
+        "invariants": "f28266f5e1a0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : relu les 4 zones Seconde → Terminale et la version facile ; 7 trajets simples de M à K recalculés par énumération Python (8, 9, 10, 12, 13, 15, 16 m ; min M-A-B-C-K = 8, max M-A-C-B-D-K = 16), détour M-A-B 3 + 2 = 5 < 6, longueur 4 arêtes au programme et 8 m en somme des poids ; tableau de Dijkstra (5 tours), mises à jour min(6 ; 5) = 5, min(8 ; 6) = 6, K = 8, D = 9 ; exemple de la formule min(8 ; 5 + 1) = 6 ; 4 blocs Python exécutés, sorties conformes au texte et aux dessins (dij-maree, dij-maj, dij-invariant, dij-arbre, dij-graphe-ex2) ; aucune erreur de calcul.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : 4 démonstrations relues (invariant, exercices 1, 2, 3), lignes Raisonnement prises dans les types Acadomia ; corrigé dans la démonstration de l'invariant une égalité fausse : le coût du chemin était écrit c_C + r alors que la partie de M à C coûte seulement au moins c_C ; ajout de l'étape justifiée (le sommet qui précède C est visité, sa mise à jour a donné à C un coût au plus égal) et « Le coût de ce chemin est donc au moins » ; même correction dans « Ce que cela représente » (« coûte au moins c_C + r »). Contre-exemple de l'exercice 2 (3 + (−2) = 1 < 2) et hypothèse r ≥ 0 qui tombe : justes.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : chemins refaits par énumération exhaustive des chemins simples (M à D : 9 m par M-A-B-D ; O à P : 6 s par O-B-A-P, 7 s par O-A-P et par C) ; pièges refaits à la main (ordre du dessin M, A, C : C 8, K 10 ; voisin oublié : C 7, K 9) ; arbre des prédécesseurs 6 − 1 = 5 arêtes, M-B, A-C, D-K inutiles ; gain 500 × (7 − 6) = 500 s ; Bellman-Ford n − 1 tours et condition d'admissibilité de A* justes ; unités m et s cohérentes ; aucune autre correction.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (démonstration de l'invariant, puce Méthode). dij-invariant.svg rendu en PNG et relu : M (0), A (3) dans la zone verte ; arêtes M-A 3, A-B 2 (B = 5), A-C 5 (C = 8 = c_C) ; flèche C→B « poids ≥ 0 » = r ; encadré « passe par C (8), coûte au moins 8, 8 > 5 : B reste à 5 » conforme à « la partie du chemin de M à C coûte au moins c_C », à « c_C + r ≥ c_B » et à la puce « coûte au moins c_C + r, avec c_C = 8 et r ≥ 0 ». Texte alternatif et titre SVG cohérents. Aucun chevauchement ni étiquette hors cadre ; check_figures sans constat. Aucune modification.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17",
+        "drawings": "a1639f1a731d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle après calcul littéral) : les 4 blocs python run (l. 322, 417, 489, 576) s'exécutent sans erreur ni avertissement via check_format/check_python ; les changements (démonstration de l'invariant, puce Méthode) ne touchent aucun bloc de code. Rien modifié.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : paragraphe ajouté (la partie M à C coûte au moins c_C) et 'Le coût de ce chemin est donc au moins : c_C + r >= c_B' cohérents avec la puce Méthode 'coûte au moins c_C + r' (c_C = 8, r >= 0, 8 > 5 = c_B), le texte alternatif de dij-invariant.svg et l'exercice 2 (bloc l. 489 : Dijkstra A = 2, chemin S-B-A = 1). Rien modifié.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : aucun bloc de code changé depuis la passe précédente ; noms, PEP 8, absence de numpy et cas limites inchangés. Rien modifié.",
+        "fingerprint": "965cc88ab5b1",
+        "invariants": "a06ed879df17"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
@@ -20053,6 +21021,143 @@
         "fingerprint": "b25d32546051",
         "invariants": "895ab0d9d49c",
         "drawings": "5e87a6220f63"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (Terminale → BAC+2) : 4 zones dans « Ce que la notion représente » (demi-plan, region-des-possibles, droite-de-profit, meilleur-sommet), variante BAC+2 = texte d'origine. Terminale : inéquation à deux inconnues et demi-plan annoncés hors programme (absents de la spécialité 2019, de la seconde et de la première 2026 sauf l'approfondissement possible de seconde « parties du plan décrites par des inégalités sur les coordonnées »), expliqués par les plans (30 ; 30) à 90 h et (55 ; 0) à 110 h ; convexité expliquée par le milieu (25 ; 30) à 80 h et 55 kg ; droites de profit par l'équation réduite y = -1,5x + k/20 ; sommet par soustraction des équations. BAC+1 : intersection de demi-plans, polygone convexe, déterminant 2×1 - 1×1 = 1. Valeurs recalculées en Python (Z aux sommets 0, 1 200, 1 600, 1 500 ; (10 ; 55) : 65 kg). Correction certaine de la ligne Programme officiel : « système » est absent de l'annexe de seconde 2026 (les systèmes linéaires sont en terminale spécialité 2019, cas simples). Fiches R2.04 et R2.09 du BUT GMP 2022 illisibles (PDF tronqué) : contenu « systèmes linéaires, inéquations » non vérifié.",
+        "fingerprint": "b560ef2cfa81",
+        "invariants": "bcbbea3c7f83"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : BUT GMP 2022 en vigueur ; R2.09 seule (1re année) remplacée par R3.08 et R4.07 (S3, S4, 2e année) à la suite de R2.09, comme les autres cours BAC+2 du fil (contenu des fiches non lu : PDF tronqué). Seconde 2026 relue (annexe 515402) : inéquations ax+b>0, équation cartésienne de droite, approfondissement « parties du plan décrites par des inégalités sur les coordonnées », ni système ni demi-plan : conforme. Spécialité 2019 relue (Éduscol spe246) : « Dans des cas simples, résoudre le système obtenu », pas d'étude générale des systèmes : conforme. Variantes Terminale : inéquation à deux inconnues et convexité d'une région signalées hors programme ; système 2x2 dans un cas simple : conforme. Aucune instruction suspecte.",
+        "fingerprint": "ae81b8c03cfc",
+        "invariants": "f2ff62ded305"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources (ligne Programme officiel). Ligne 13 reformulée : « ressources de mathématiques (systèmes linéaires, inéquations) » et « : plan de production, charge des machines » affirmaient un contenu de fiches non lu (official-sources.json : fiches R1.03, R2.09, R3.08, R4.07 non lues) ; remplacé par : prépare R3.08 et R4.07 (S3, S4), qui suivent R2.09 (S2), s'appuie sur R1.03 et R2.04 (S1, S2) ; situation professionnelle citée « (planification et ordonnancement) » (lue dans l'annexe 10) ; place de l'optimisation linéaire dans ces fiches signalée à confirmer. Ligne 49 (zone Terminale) : « ce vocabulaire est celui du BUT » (contenu de fiche non lu) remplacé par « ce mot ne figure pas dans les programmes du lycée, on l'introduit ici » (vérifié : ni seconde 2026 ni terminale 2019 ne citent demi-plan). Reste du cours relu : aucune autre affirmation sur le contenu des fiches BUT. check_format : seules erreurs [agents] attendues (nouvelles passes à faire).",
+        "fingerprint": "4aae86cbde83",
+        "invariants": "a63a689f2573"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle (13 décembre 2026) sur les lignes 13 et 49 modifiées par l'agent prof. Ligne 13 : table des matières de l'annexe 10 du BUT GMP (version 2023, enseignementsup-recherche.gouv.fr) relue : R1.03 (S1, p. 74) et R2.04 (S2, p. 95) « Mathématiques appliquées et outils scientifiques » (R2.04 est bien une ressource de mathématiques) ; R2.09 « Organisation et pilotage industriel » (S2, p. 100) ; R3.08 (S3, p. 119) et R4.07 (S4, p. 140) « Organisation et Pilotage Industriel » ; situation professionnelle « gérer une ligne de production (planification et ordonnancement) » (p. 22) : citation exacte. Fiches R3.08/R4.07 non lues (texte tronqué) : la réserve « reste à confirmer » du cours est justifiée. Ligne 49 : « demi-plan » absent des annexes de seconde 2026 (515402), première spécialité 2026 (515408), terminale spécialité 2019, maths expertes 2019 (spe264) et maths complémentaires 2019 (spe265) : phrase exacte. Aucune modification du texte.",
+        "fingerprint": "4aae86cbde83",
+        "invariants": "a63a689f2573"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, planche des 10 dessins rendue (Chrome headless) et lue dessin par dessin, avec relevé des coordonnées SVG ramenées aux graduations : demi-plan, région OPSQ, droites de profit 600/1 200/1 600, prix dual (S' (50 ; 10), droite 110 h), exemple, exercices 1, 2 et 3 conformes au texte, aux calculs et aux textes alternatifs, variantes Terminale/BAC+1/BAC+2 comprises ; aucune valeur arrondie, donc aucun ≈ à ajouter. Corrigé : lp-graphe-ex2.svg, l'étiquette « heures » de l'axe du dessin 2 cachait la flèche de l'axe et collait à la graduation 30 ; placée au-dessus de la fin de l'axe. Laissé : échelles x et y différentes sur les graphes (choix de lecture, pentes et ordre des pentes conservés).",
+        "fingerprint": "f0428a689a3f",
+        "invariants": "d3a8079909dc",
+        "drawings": "15985f530b7a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 4 blocs python run extraits, chacun passé par tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, 0 avertissement, avant et après réécriture ; puis exécutés dans Pyodide (node, site-cours/node_modules/pyodide) : sorties identiques à CPython. Modules : itertools, fractions seulement.",
+        "fingerprint": "f0428a689a3f",
+        "invariants": "d3a8079909dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux légendes des dessins. Exemple : sommets O, P, S, Q et Z = 0, 1200, 1600, 1500 € ; Ex. 1 : 0, 120, 130, 60 ; Ex. 2 : plans (40;20), (50;10), (60;0), Z 1600/1700/1800 €, bilan -20 € pour 10 h ; Ex. 3 : 0, 250, 330, 390, 320 € et Z max inchangé avec marché 70. Corrigé : le bloc 3 de l'Ex. 3 affichait « 390.0 € » (point décimal anglais, texte : 390 €), affiche maintenant 390 €. Valeurs du texte et des zones niveau recalculées (75 h, 65 kg, 80 h et 55 kg, k/20 = 80, déterminant 1, pentes -1 ; -1,5 ; -2, reliquats 10 kg et 40 h, 15 et 20 € par heure) : toutes exactes, aucune valeur arrondie, donc aucun ≈ à ajouter.",
+        "fingerprint": "f0428a689a3f",
+        "invariants": "d3a8079909dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : les 4 blocs réécrits à sortie identique. Noms passés en anglais (constraints, intersection, vertices, is_feasible, profit, extra_hours…), constantes nommées (PROFIT_A, PROFIT_B, TOLERANCE, HOUR_PRICE, MAX_USEFUL_HOURS, BEST_PROFIT…), PEP 8 (deux lignes vides avant def dans le bloc 1, lignes <= 79 caractères), une étape par ligne (fin des compréhensions avec opérateur morse, x et y calculés sur deux lignes), plus de mutation de la liste de contraintes ni de code dupliqué dans le bloc de l'Ex. 3. Cas limites : déterminant nul traité (frontières parallèles), -0 évité, tolérance flottante nommée, Fraction exacte dans l'Ex. 1, boucles bornées.",
+        "fingerprint": "f0428a689a3f",
+        "invariants": "d3a8079909dc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : variantes ::: niveau comprises (Terminale, BAC+1, BAC+2 des 4 zones) et tout le cours recalculés en fractions exactes : (30 ; 30) 90 h, (55 ; 0) 110 h, (10 ; 55) 75 h et 65 kg, milieu (25 ; 30) 80 h et 55 kg, y = -1,5x + k/20 (60 et 80), déterminant 1, sommets O, P, S (40 ; 20), Q et 0 / 1 200 / 1 600 / 1 500 €, S' (50 ; 10) 1 700 €, prix dual 10 €/h, ex. 1 (20 ; 30) Z = 130, ex. 2 Z = 1 600 + 10h jusqu'à h = 20 (1 800 €), ex. 3 (60 ; 30) 390 € (390 € aussi avec marché 70) : justes ; aucune valeur arrondie, pas de ≈ à ajouter. Corrigé : puce Résultat du prix dual écrite en symboles (Delta Z / Delta b = 100 / 10 = 10).",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : 3 démonstrations directes, données et conclusion présentes. Corrigé : ex. 1, sommet (0 ; 0) (Z = 0) ajouté à la comparaison (130 > 120 > 60 > 0) et propriété du sommet citée pour justifier la comparaison ; ex. 2, justification que le croisement tour-matière reste optimal quand h varie (pentes -1,5 entre -1 et -2) ; ex. 3, même propriété du sommet citée. Reste : la section Les formules n'a pas de démonstration repliée sourcée du théorème du sommet (contrôle preuve-formule non actif pour ce dossier).",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : chaque optimum refait par les pentes (atelier -1,5 entre -2 et -1 ; ex. 1 -2/3 entre -3 et -1/2 ; ex. 3 -0,8 entre -1,5 et -0,5) et par le programme dual (atelier u = v = 10 €, 100u + 60v = 1 600 ; tôlerie u = 0,75, v = 0,875, 240(u + v) = 390) ; cas h = 10 : (50 ; 10), 1 700 € = 1 600 + 10 × 10 ; homogénéité €/pièce × pièces = €, €/h pour le prix dual. Aucun écart ; relecture de correcteur sans autre correction.",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 de contrôle (lecture par image) après les retouches du vérificateur : l. 250 prix dual 100/10 = 10 € par heure conforme à lp-dual.svg (S 1 600 €, S' 1 700 €, 100/10 = 10 €) ; exercice 1 : sommet (0 ; 0) et Z = 0, 120, 130, 60 conformes au tableau de lp-graphe-ex1.svg et à son texte alternatif ; exercice 2 : pentes −1,5 entre −1 et −2 cohérentes avec les droites matière/tour de lp-graphe-ex2.svg ; exercice 3 : sommets 0, 250, 330, 390, 320 conformes à lp-graphe-ex3.svg. check_figures et check_format sans erreur sur ce cours. Aucune modification.",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef",
+        "drawings": "f31ce9742a0e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 (contrôle) exécution : les 4 blocs python run relancés par tools/check_python.py (isolé, -W error) : 0 erreur, 0 avertissement, sorties stables. Aucune modification.",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 (contrôle) concordance des passages retouchés par le calcul littéral : l. 250 ΔZ/Δb = 100/10 = 10 € par heure = bloc ex. 2 (h = 10 : Z = 1700, soit +100) ; ex. 1 sommets (0;0),(0;40),(20;30),(30;0), Z = 0,120,130,60 = sortie du bloc 2 ; ex. 2 pentes -1,5 (30x+20y), -1 (matière), -2 (tour) exactes, plafond h = 20, Z = 1800 = MAX_USEFUL_HOURS du bloc ; ex. 3 autres sommets 0, 250, 330, 320 < 390 = sortie du bloc 4. Rien à corriger.",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 (contrôle) lecture du code : blocs inchangés depuis la dernière passe complète ; noms, constantes nommées, PEP 8, garde du déterminant nul toujours en place. Aucune modification du .md.",
+        "fingerprint": "484b891f6341",
+        "invariants": "c560d16728ef"
       }
     ],
     "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
@@ -23195,6 +24300,143 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "a48aba63ccb9",
         "invariants": "c51813da1189"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Seconde → Terminale) : 4 zones dans « Ce que la notion représente » : explorer-reseau, couche-par-couche, jusqu-au-bout, file-pile ; variante Terminale = texte d'origine tel quel. Seconde 2026 : ni graphes ni listes Python (boucle while, variables), vocabulaire graphe/sommet/arête/cycle expliqué sur l'atelier et annoncé en Terminale (maths expertes, NSI). Première 2026 (annexe 515408 relue : liste = seule notion nouvelle, aucun graphe) : liste d'attente en liste Python, append, pop(0) pour la file, pop() pour la pile, d(v) = d(u) + 1. Valeurs refaites en Python : distances M 0, A 1, B 1, C 2, D 2, E 3, K 4 ; ordre en profondeur M, A, C, B, D, E, K ; 7 tours de boucle. Constat : une pile avec marquage à l'entrée donne M, B, D, E, K, C, A ; l'ordre M, A, C, B, D, E, K suppose le marquage à la sortie et les voisins empilés en ordre inverse (précisé dans les variantes Seconde et Première ; texte Terminale non modifié).",
+        "fingerprint": "22c083156dc2",
+        "invariants": "d25638a51916"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (13/12/2026), sources officielles. Programme officiel : NSI terminale 2019 (BO spécial n° 8, annexe Éduscol spe247) relu : « Listes, piles, files : structures linéaires » (FIFO/LIFO), « Graphes : structures relationnelles. Sommets, arcs, arêtes », « Parcourir un graphe en profondeur d'abord, en largeur d'abord », « Repérer la présence d'un cycle dans un graphe », « Chercher un chemin dans un graphe », récursivité : ligne du cours conforme ; maths expertes 2019 (annexe Éduscol spe264) « Graphes et matrices » : chaîne, longueur d'une chaîne, graphe connexe présents, « cycle », « parcours », « distance » absents. Première 2026 (annexe 515408) : liste seule notion nouvelle, ajout et suppression d'éléments, ni file ni pile ; Seconde 2026 : boucle while, pas de graphe ni de liste. Corrigé : variante Première « cycles (définition précisée en Terminale, option mathématiques expertes) » -> « (notion étudiée en Terminale, en NSI) » (le mot cycle n'est pas au programme de maths expertes) ; schéma du fil rouge « Fil 5 : boucles, listes (2nde) » -> « boucles (2nde), listes (1re) » (listes nouvelles en Première 2026). Mentions file/pile = NSI de Terminale exactes ; vocabulaire graphe annoncé en Terminale (expertes et NSI) exact. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "a84258f06414",
+        "invariants": "e5f86479fb87"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle. 1) Zone file-pile, variante Terminale : précision ajoutée en liste étiquetée sur l'ordre de la pile. Avec les trois règles (marquage à l'empilement, voisins dans l'ordre alphabétique), on obtient M, B, D, E, K, C, A ; l'ordre M, A, C, B, D, E, K du dessin par-idee.svg et de l'exercice 1 est celui de la version récursive, ou d'une pile avec marquage au retrait et empilement dans l'ordre inverse. Les trois ordres ont été vérifiés en Python. 2) Renvoi faux corrigé : file et pile sont des structures de données du programme de NSI de Terminale, et le fil 5 n'apporte que la boucle while. Rien d'autre n'est modifié.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle, zone file-pile, variante Terminale : « file » et « pile », structures de données linéaires du programme de NSI de terminale (rubrique « Structures de données ») vérifiées sur l'annexe Éduscol spe247 (registre terminale-nsi-2019, BO spécial n° 8 du 25 juillet 2019, toujours en vigueur) : ligne « Listes, piles, files : structures linéaires », commentaire LIFO/FIFO, conforme. Phrase sur le fil 5 (boucle while, ni file ni pile) conforme au cours algorithmique-boucles.md, qui ne parle ni de file ni de pile. Liste sur l'ordre de visite avec une pile : aucune attribution de programme. Aucune modification.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 4 blocs python run extraits et passés à tools/check_python.py (aucune erreur ni avertissement), puis exécutés isolés avec -W error : sorties stables. Aucune correction.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : recalcul indépendant. Largeur : ordre M, A, B, C, D, E, K, distances [0, 1, 1, 2, 2, 3, 4], trajet M-A-C-E-K en 4 allées, 7 postes vus sur 7, table de file de l'exemple exacte. Profondeur : pile marquée à l'empilement (voisins en ordre alphabétique) = M, B, D, E, K, C, A ; pile marquée au retrait, voisins empilés en ordre inverse = M, A, C, B, D, E, K = version récursive du bloc ; liaisons de retour B-M et E-C, cycles M,A,C,B et C,B,D,E ; 8-6=2. Ex 2 : 8 vues sans 4-7, [1..5] sans 4-7 ni 5-6, {6,7,8} depuis 6. Ex 3 : 14 déplacements, 28 m, 8 sans obstacle, détour 6, 17 cases libres avec palette, 8 vues, T non atteinte ; chemin col. 2 / haut col. 3 / col. 4 de longueur 14 vérifié. Somme des degrés 16 = 2a. Aucune valeur arrondie, donc pas de ≈ à ajouter. Aucune correction.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, boucles while bornées (chaque sommet marqué avant mise en file), pas de division ni de racine. Laissé sans modifier (consigne : ne rien changer qui ne soit faux) : noms de variables en français (allees, voisins, file...) comme dans les autres cours du fil 6, alors que la règle demande l'anglais ; affectations multiples sur une ligne (trajet, s = [], \"K\" ; vues, file = ... ; d, file = ...) ; valeur 9 en dur dans range(1, 9) de l'exercice 2 ; variable d du bloc 4 qui masque le d local de distances(). Aucune correction.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue (Chrome headless) et lue dessin par dessin, variantes de niveau comprises. par-idee : graphe (8 arêtes M-A, M-B, A-C, B-C, B-D, C-E, D-E, E-K), couches d = 0 à 4 et ordre n° 1 à n° 7 M, A, C, B, D, E, K conformes ; ni le texte alternatif ni les étiquettes ne contredisent la précision du texte (ordre de la version récursive ; version pile marquée à l'empilement : M, B, D, E, K, C, A, recalculé juste). par-file-pile, par-formules, par-graphe-ex (arbre de la file, d(K) = 4), par-graphe-ex1 (arbre, B-M et E-C), par-graphe-ex2 (10 câbles, coupures 4-7 et 5-6), par-atelier (6 x 4 cases de 2 m, 12 m x 8 m, machines), par-graphe-ex3 (distances recalculées case par case, T = 14, chemin orange de 14 pas, palette : 8 cases vues) conformes au texte et aux programmes Python. Aucune valeur arrondie, aucun chevauchement ni débordement ; check_figures sans constat. Aucune modification.",
+        "fingerprint": "c0a36c3793bb",
+        "invariants": "8961982deaa0",
+        "drawings": "a4013963b26d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : d(v) = d(u) + 1 et distances M 0, A et B 1, C et D 2, E 3, K 4 recalculées (Python) ; exemple travaillé (file, prédécesseurs K <- E <- C <- A <- M, d(K) = 4, 7 postes vus) ; exercice 2 (N_vus = 8 = n, puis 5 < 8, 8 - 5 = 3) ; exercice 3 (d(T) = 14, L = 14 x 2 = 28 m, 5 + 3 = 8, 14 - 8 = 6, 24 - 6 - 1 = 17, 8 cases vues) ; les 4 blocs Python exécutés, sorties conformes au texte et aux légendes. Correction : exercice 3, « À vol d'oiseau » remplacé par « Sans obstacle » (8 se compte en ligne et en colonne, pas en ligne droite).",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : parcours en largeur (démonstration directe couche par couche, hypothèse sommet jamais vu, propriété FIFO de la file, conclusion d = plus petit nombre de liaisons) ; exercice 1 (descentes M, A, C, B, D, E, K, 8 - 6 = 2 liaisons restantes B-M et E-C, cycles M, A, C, B et C, B, D, E vérifiés arête par arête) ; exercice 2 et 3 (comparaison N_vus et n, conclusions qui répondent aux questions) ; formules reliées au programme NSI Tle 2019 et maths expertes ; niveaux Seconde et Première conformes aux programmes 2026 (graphes hors programme signalés, listes Python en Première). Aucune erreur.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ordres de profondeur refaits par trois chemins (récursif : M, A, C, B, D, E, K ; pile marquée à l'empilement, voisins dans l'ordre alphabétique : M, B, D, E, K, C, A ; pile marquée au retrait, voisins dans l'ordre inverse : M, A, C, B, D, E, K), conformes aux zones Seconde, Première et Terminale ; exercice 3 recompté à la main ((0,0) -> (2,3) : 5, (3,3) : 6, (3,0) : 9, (5,0) : 11, (5,3) : 14) et minorant de Manhattan 5 + 3 = 8 ; homogénéité : déplacements x 2 m = m ; n + 2a = 7 + 16 = 23 pour l'atelier cohérent avec la somme des degrés 16. Rien d'autre à corriger.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle après retouche du calcul littéral (exercice 3, question 1). Bloc de l'exercice 3 extrait et exécuté isolé (check_python.py sur le bloc, python -I -W error) : sortie stable « déplacements : 14 soit 28 m » et « cases vues avec la palette : 8 ; T atteinte : False ». Aucune correction.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : la phrase modifiée « Sans obstacle, en ligne et en colonne, il en faudrait 8 » concorde avec la démonstration (5 + 3 = 8, détour 14 - 8 = 6) et avec la grille du code (LARGEUR 6, HAUTEUR 4, S=(0,0), T=(5,3) : distance en ligne et colonne 5 + 3 = 8). 14 déplacements, 28 m et 8 cases vues identiques au texte. Aucune correction.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : bloc de l'exercice 3 inchangé depuis ma passe précédente, toujours conforme (deque, pas de numpy, boucle bornée par la grille finie, pas de division). La retouche ne touche pas le code. Aucune correction.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Contrôle après la modification du vérificateur (exercice 3, question 1 : « Sans obstacle, en ligne et en colonne, il en faudrait 8 »). Rendu PNG et lecture de par-atelier.svg (grille de 6 × 4, S en bas de la col. 1, T en haut de la col. 6, tour en bas de la col. 3, presse en haut de la col. 5, 12 m × 8 m) et de par-graphe-ex3.svg (distances de 0 à 14 le long du chemin orange, palette en haut de la col. 3, T injoignable) : 5 déplacements en ligne et 3 en colonne, soit 8 ; 14 − 8 = 6 de détour ; 14 × 2 = 28 m. Le texte, les dessins et les textes alternatifs concordent ; aucun reste de « vol d'oiseau ». Rien n'a été modifié.",
+        "fingerprint": "265d095f0222",
+        "invariants": "8961982deaa0",
+        "drawings": "b26bda0a90f0"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md": [
@@ -23388,6 +24630,143 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "18e9f40d9c92",
         "invariants": "6ef8356d53cb"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : texte adapté au niveau de lecture, 3 zones Seconde → Terminale (reseau-atelier, trois-centralites, lecteur-au-hasard). Seconde : plan de points et traits, distance en allées, P_F1(F2) = 1/2 (notation du programme 2026), exemple de 1 000 lecteurs ; Première : arbre pondéré et formule des probabilités totales ; graphe, degré, intermédiarité, matrice et distribution invariante annoncés en Terminale maths expertes ; variante Terminale = texte d'origine.",
+        "fingerprint": "5855d54a310c",
+        "invariants": "619077ece184"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : valeurs refaites en Python (fractions) : distances depuis C 1,1,1,2,2,2, somme 9, moyenne 1,5 ; intermédiarités E = 35/6 ≈ 5,83, C = 11/2 = 5,5 ; pi_1 = (1/3 ; 1/6 ; 1/2) ; (400 ; 200 ; 400) P = (400 ; 200 ; 400) ; 0,4 × 1/2 + 0,2 = 0,4. Aucune erreur trouvée dans le reste du cours.",
+        "fingerprint": "5855d54a310c",
+        "invariants": "619077ece184"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : pas de graphe en Seconde ni en Première 2026, pas de matrice avant maths expertes : notions expliquées sur l'exemple et annoncées en Terminale ; P(A|B) évité (notation P_A(B)) ; probabilités totales réservées à la Première (pas un attendu de Seconde 2026) ; paragraphes courts, fractions en blocs ; check_format sans erreur sur ce cours hors [agents] des autres agents.",
+        "fingerprint": "5855d54a310c",
+        "invariants": "619077ece184"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (13/12/2026), cours relu en entier, aucune modification du texte. Ligne Programme officiel (terminale-expertes-2019, en vigueur) confrontée à l'annexe Éduscol spe264annexe1158825pdf-84165.pdf, partie Graphes et matrices : chaînes de Markov à deux ou trois états, graphe orienté pondéré associé, distribution initiale pi0, matrice de transition, pi0 P^n, distributions invariantes ; 'Algorithme PageRank' dans les problèmes possibles ; ni centralité, ni intermédiarité, ni proximité, ni distance : ligne conforme. Zones de niveau : Seconde, P_{F1}(F2) conforme à l'annexe Seconde 2026 (education.gouv.fr 515402 : probabilité conditionnelle de B sachant A, notation PA(B), arbre pondéré, tableau croisé ; partition non attendue) ; le calcul des 1000 lecteurs se fait par effectifs, sans formule des probabilités totales ; graphe annoncé hors programme de Seconde et vu en Terminale maths expertes. Première : arbre pondéré et formule des probabilités totales au programme de Première 2026 ; graphe annoncé hors programme. Terminale conforme. Aucun lien vers un texte officiel ; ressources = vidéos et Smals Research. Aucune instruction suspecte.",
+        "fingerprint": "5855d54a310c",
+        "invariants": "619077ece184"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution (13/12/2026) : les 4 blocs python run extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) puis python -I -W error : aucune erreur, sorties identiques, modules permis (collections, itertools, fractions), pas de numpy. Blocs inchangés.",
+        "fingerprint": "598fab5eed49",
+        "invariants": "6d4c1ece66fd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : degrés 2,2,3,3,2,3,1 et sommes des distances 13,12,10,9,11,10,15, proximités 0,67 / 0,6 / 0,4 = sortie du bloc 1 ; distances depuis C 1,1,1,2,2,2 (moyenne 9/6 = 1,5) ; intermédiarités de l'atelier recalculées avec la fonction du bloc 3 : B = 4, C = 5,5, E = 35/6 ≈ 5,83 (A ≈ 1,17, D ≈ 1,67, M ≈ 0,83, K = 0, somme 19) ; pi_1 = (1/3 ; 1/6 ; 1/2), pi_2 = (1/2 ; 1/6 ; 1/3), pi_8 ≈ (0,396 ; 0,208 ; 0,396), invariante (0,4 ; 0,2 ; 0,4) vérifiée en fractions, répartition 400 ; 200 ; 400 stable ; amorti exact 0,3878 ; 0,2148 ; 0,3974 ; ligne 0,3,4,3,0 puis P3 = 0 ; X 12, A2 6,5, puis X = A3 ≈ 5,17. Corrigé : « ≈ » ajouté devant 4 valeurs arrondies (texte alternatif cen-idee 5,83 ; pi amorti (0,39 ; 0,21 ; 0,40) ; texte alternatif cen-graphe-ex3 et Dessin 2 de l'exercice 3, 5,17). SVG non touchés.",
+        "fingerprint": "598fab5eed49",
+        "invariants": "6d4c1ece66fd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : PEP 8 respecté, une étape par ligne, facteur d'amortissement nommé, fractions exactes pour l'invariante ; cas limites : graphes connexes (somme des distances > 0, sigma_st >= 1), boucles while sur une file finie, boucle d'amortissement bornée (100). Remarque non corrigée (pas une erreur de calcul, consigne de ne rien changer qui ne soit faux) : identifiants en français (allees, voisins, etape, intermediarites, chemins) alors que la règle demande des noms anglais ; noms courts d, nb, u, v, B, P hérités. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "598fab5eed49",
+        "invariants": "6d4c1ece66fd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 7 dessins rendue et lue image par image, niveaux Seconde, Première et Terminale compris. Toutes les valeurs ont été recalculées : intermédiarités de l'atelier (E 35/6, C 11/2), intermédiarités de l'usine avant et après A3-B2 (X 12 puis 31/6, A2 6,5 puis 19/4, A1 et B1 13/12), les sommes des distances, les étapes pi_0 à pi_8 et l'échelle des courbes de l'ex. 2, et PageRank 0,4 ; 0,2 ; 0,4 ; elles sont toutes justes. Corrections : cen-usine.svg, les convoyeurs A1-A4, A2-A3 et B1-B2 ne touchaient pas les cadres des machines (écart de 14 px), ils sont prolongés jusqu'aux cadres ; cen-idee.svg, « ≈ 5,83 » dans l'étiquette et le texte de l'image ; cen-graphe-ex3.svg, « ≈ 5,17 » (titre du dessin 2, X, A3), « ≈ 1,08 » (A1, B1) et le texte de l'image. Les textes alternatifs du .md (≈ 5,83, ≈ 5,17) et la légende Dessin 2 de l'ex. 3 étaient déjà alignés. Il reste à corriger dans le texte : la valeur arrondie (0,39 ; 0,21 ; 0,40) n'a pas de ≈, et un ':::' isolé suit le bloc À retenir du vocabulaire. Aucune consigne suspecte n'a été trouvée.",
+        "fingerprint": "598fab5eed49",
+        "invariants": "6d4c1ece66fd",
+        "drawings": "a14f254cbc5e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : recalcul exact (Fraction) de toutes les valeurs, zones Seconde/Première/Terminale comprises. Atelier : degrés 2,2,3,3,2,3,1 ; sommes des distances 13,12,10,9,11,10,15 ; d(M,K)=4 ; C_D(C)=3/6 ; C_P(C)=6/9≈0,67, C_P(B)=C_P(E)=0,6, C_P(K)=0,4 ; d̄=9/6=1,5 ; B(E)=35/6≈5,83, B(C)=11/2=5,5. Première : P(F3)=1/3×1/2+1/3×1=1/2, P(F2)=1/6, P(F1)=1/3. Ex1 : 0,3,4,3,0 puis 0,3,0,3,0. Ex2 : π1, π2, π8=(19/48;5/24;19/48)≈(0,396;0,208;0,396), π=(2/5;1/5;2/5) ; amortissement d=0,85 exact (686;380;703)/1769≈(0,39;0,21;0,40). Ex3 : B(X)=12, B(A2)=13/2 ; avec A3–B2, B(X)=B(A3)=31/6≈5,17. Énoncé, démonstrations, blocs Python et légendes cohérents. Corrigé : ligne ::: isolée après « À retenir » (section Le vocabulaire) qui ne fermait aucun bloc, supprimée ; « tombe à ≈ 5,17 » et « fait passer X à ≈ 5,17 » réécrits en « environ 5,17 » (légende et puce Dessin 2 de l'exercice 3).",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : somme des intermédiarités (démonstration directe, double comptage, chaque chemin de longueur d porte d−1 sommets intermédiaires, conclusion correcte) ; Ex1 (comptage puis contrôle par la somme, hypothèse de chemin unique justifiée) ; Ex2 (système π=πP par colonnes, somme 1, vérification par la troisième colonne) ; Ex3 (X sommet d'articulation : retirer X sépare les îlots, paires internes plus courtes sans X, 4×3=12 paires). Type de raisonnement nommé, hypothèses posées, conclusions qui répondent aux questions. Rien de faux. Remarque non corrigée : la démonstration « La somme des intermédiarités » n'a pas de ligne **Source.** (non exigée par check_format, cours hors dossiers inscrits) ; notation π=(1−d)/n+dπP abrège (1−d)/n par coefficient, usage courant.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : identité ΣB(v)=Σ(d(s,t)−1) vérifiée sur les graphes (atelier 19=19, usine 26=26, usine avec A3–B2 22=22, ligne 10=10) ; C_P(C)=1/d̄=1/1,5≈0,67 ; π8 recalculé par fractions ; distribution amortie résolue exactement par substitution ; ordre de grandeur 12/6,5≈1,85 « presque deux fois » ; homogénéité des formules C_D, C_P, B, π. Aucune autre correction.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle) : les 4 blocs python run (L294, L380, L478, L559) passés par tools/check_python.py, isolés, exécutés deux fois avec -W error : 0 erreur, 0 avertissement, sorties identiques et arrondies. Aucune correction.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance (contrôle) : 'environ 5,17' (légende cen-graphe-ex3.svg et puce Dessin 2) = sortie du bloc 4 (X 5.17 = A3 5.17) ; X 12, A2 6,5 concordent ; proximités, intermédiarités P1-P5 et PageRank (0,39 ; 0,21 ; 0,4) inchangés et concordants. Suppression du ':::' isolé sans effet sur le code. Aucune correction.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code (contrôle) : code des blocs inchangé depuis la passe complète précédente ; noms, PEP 8, pas de numpy, cas limites déjà validés. Aucune correction.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur : cen-graphe-ex3.svg rendu en PNG (Chrome headless) et relu. Les 12 liaisons du dessin correspondent à la liste convoyeurs. Le convoyeur violet A3-B2 est présent sur le dessin 2. Les nombres affichés correspondent à la sortie du code de l'exercice 3 (avant : A1 0,5 ; A2 6,5 ; A3 2 ; A4 0 ; X 12 ; B1 2,5 ; B2 2,5 ; B3 0 ; avec A3-B2 : A1 et B1 ≈ 1,08 ; A2 et B2 4,75 ; A3 et X ≈ 5,17 ; A4 et B3 0). La légende et la puce Dessin 2 (environ 5,17) concordent avec le dessin (≈ 5,17). Aucun chevauchement, aucune étiquette hors cadre. Aucune modification.",
+        "fingerprint": "d0ca86a07275",
+        "invariants": "8e825455ab40",
+        "drawings": "3f868ebf044d"
       }
     ],
     "management-de-projet/fil-1-predictif/contrats-achats.md": [

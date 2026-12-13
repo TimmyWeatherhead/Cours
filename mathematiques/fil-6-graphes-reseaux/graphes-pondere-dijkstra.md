@@ -10,19 +10,63 @@ resume: Quand chaque liaison a une longueur, un temps ou un coût, l'algorithme 
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [chaînes, cycles et connexité](graphes-chaines-cycles-euler.md) · [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT), [arbres couvrants et réseaux](graphes-applications-industrielles.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe orienté, graphe pondéré, chaîne et longueur d'une chaîne ; programme de spécialité (même BO) · algorithmique : boucle, liste · le plus court chemin et l'algorithme de Dijkstra n'y figurent pas : ce cours est un approfondissement, qui prépare le PERT du BUT
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne et longueur d'une chaîne (nombre d'arêtes), graphe orienté pondéré associé à une chaîne de Markov ; programme de spécialité (même BO) · algorithmique : boucle, liste · le graphe pondéré par des distances, la longueur d'une chaîne comme somme des poids, le plus court chemin et l'algorithme de Dijkstra n'y figurent pas, ni au programme de numérique et sciences informatiques (même BO), qui demande seulement de chercher un chemin : ce cours est un approfondissement, qui prépare le PERT du BUT
 
 # Ce que la notion représente
 
 ## Des arêtes qui ont un poids
 
+<!-- zone-niveau aretes-poids : Seconde → Terminale -->
+::: niveau Seconde
+Dans un atelier, le magasin M et les postes A, B, C, D et le contrôle K sont reliés par des allées. Les allées n'ont pas toutes la même longueur : du magasin au poste A, il y a 3 m ; au poste B, 6 m.
+
+On fait un plan simplifié : un point par poste, un trait par allée, et on écrit la longueur de l'allée sur son trait. Ce nombre s'appelle le **poids** de l'allée. Il peut être une distance (ici en m), un temps ou un coût en euros ; il est toujours positif ou nul.
+
+Un tel dessin s'appelle un **graphe pondéré** : les points sont des **sommets**, les traits des **arêtes**. Les graphes ne sont pas au programme de Seconde ; ils sont étudiés en Terminale, dans l'option mathématiques expertes. Pour ce cours, il suffit de lire le dessin comme un plan.
+:::
+
+::: niveau Première
+Dans un atelier, le magasin M et les postes A, B, C, D et le contrôle K sont reliés par des allées. Les allées n'ont pas toutes la même longueur : du magasin au poste A, il y a 3 m ; au poste B, 6 m.
+
+On fait un plan simplifié : un point par poste, un trait par allée, et on écrit la longueur de l'allée sur son trait : c'est le **poids** de l'allée. Il peut être une distance, un temps ou un coût en euros ; il est toujours positif ou nul.
+
+En Python, les huit allées tiennent dans une **liste** : chaque élément donne les deux extrémités de l'allée et sa longueur, par exemple `[("M", "A", 3), ("M", "B", 6), ("A", "B", 2), ...]`.
+
+Un tel dessin s'appelle un **graphe pondéré** : les points sont des **sommets**, les traits des **arêtes**. Les graphes ne sont pas au programme de Première ; ils sont étudiés en Terminale, dans l'option mathématiques expertes. Pour ce cours, il suffit de lire le dessin comme un plan.
+:::
+
+::: niveau Terminale
 Dans les cours précédents, une arête existait ou n'existait pas. Dans un atelier, les allées n'ont pas toutes la même longueur : du magasin au poste A, il y a 3 m ; au poste B, 6 m.
 
 On écrit ce nombre sur l'arête : c'est son **poids**. Un graphe dont les arêtes portent un poids s'appelle un **graphe pondéré**. Le poids peut être une distance, un temps ou un coût en euros ; ici, il est toujours positif ou nul.
+:::
 
 ![1. Plan de l'atelier : magasin M, postes A, B, C, D et contrôle K, reliés par des allées de 1 à 6 m. 2. Le graphe pondéré : M-A 3, M-B 6, A-B 2, A-C 5, B-C 1, B-D 4, C-K 2, D-K 3](img/dij-pondere.svg)
 
-La **longueur d'une chaîne** devient la somme des poids de ses arêtes. La question naturelle est : quel est le trajet le moins long de M à K ?
+<!-- zone-niveau longueur-chaine : Seconde → Terminale -->
+::: niveau Seconde
+Un **trajet** va de poste en poste en suivant des allées. Sa longueur est la **somme** des longueurs des allées traversées. Par exemple, le trajet M → A → B → C → K mesure $3 + 2 + 1 + 2 = 8$ m.
+
+La question naturelle est : quel est le trajet le moins long de M à K ?
+:::
+
+::: niveau Première
+Un **trajet** va de poste en poste en suivant des allées. Sa longueur est la **somme** des poids des allées traversées.
+
+Pour le trajet M → A → B → C → K, les poids forment la liste `[3, 2, 1, 2]` et `sum([3, 2, 1, 2])` donne $3 + 2 + 1 + 2 = 8$ m.
+
+En Terminale, dans l'option mathématiques expertes, un tel trajet s'appellera une **chaîne**, et sa longueur y sera son nombre d'arêtes : 4 pour M → A → B → C → K. Dans ce cours, « longueur » a un autre sens : la somme des poids, ici 8 m.
+
+La question naturelle est : quel est le trajet le moins long de M à K ?
+:::
+
+::: niveau Terminale
+Au programme de mathématiques expertes, la **longueur d'une chaîne** est son nombre d'arêtes : la chaîne M → A → B → C → K a pour longueur 4.
+
+Dans ce cours, sur un graphe pondéré, la longueur d'une chaîne est la **somme des poids** de ses arêtes : $3 + 2 + 1 + 2 = 8$ m. C'est toujours ce second sens que « longueur » a dans la suite.
+
+La question naturelle est : quel est le trajet le moins long de M à K ?
+:::
 
 ::: facile
 Les allées d'un atelier ont des longueurs différentes.
@@ -33,9 +77,28 @@ On cherche le trajet le plus court.
 
 ## Le plus court n'est pas le plus direct
 
+<!-- zone-niveau plus-court-direct : Seconde → Terminale -->
+::: niveau Seconde
+Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que $3 + 2 = 5$ m : le chemin direct n'est pas toujours le plus court.
+
+De M à K, sans repasser deux fois par le même poste, il y a 7 trajets ; leurs longueurs vont de 8 m (M → A → B → C → K) à 16 m (M → A → C → B → D → K). Ici, on peut encore tous les écrire.
+
+Mais dès qu'il y a quelques postes de plus, il en existe des dizaines, puis bien davantage : les essayer tous à la main devient impossible. Il faut une **méthode**, c'est-à-dire un **algorithme**, qui trouve à coup sûr le meilleur trajet sans tout essayer.
+:::
+
+::: niveau Première
+Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que $3 + 2 = 5$ m : le chemin direct n'est pas toujours le plus court.
+
+De M à K, sans repasser deux fois par le même poste, il y a 7 trajets ; leurs longueurs forment la liste `[8, 9, 10, 12, 13, 15, 16]` (en m), dont le plus petit élément est 8. Ici, on peut encore tous les écrire.
+
+Mais le nombre de trajets grandit très vite avec le nombre de postes : les énumérer devient impossible. Il faut un **algorithme** qui trouve à coup sûr le meilleur trajet sans tout essayer.
+:::
+
+::: niveau Terminale
 Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que 3 + 2 = 5 m.
 
 Essayer tous les trajets à la main devient vite impossible : il en existe des dizaines dès qu'il y a quelques postes. Il faut une **méthode** qui trouve à coup sûr le meilleur, sans tout essayer.
+:::
 
 ::: facile
 Le chemin direct peut être plus long.
@@ -46,9 +109,34 @@ Il faut une **méthode**.
 
 ## La marée de certitude
 
+<!-- zone-niveau maree-certitude : Seconde → Terminale -->
+::: niveau Seconde
+L'algorithme d'Edsger Dijkstra (1959) avance comme une marée qui monte depuis le départ. Chaque poste reçoit un **coût provisoire** : la plus petite longueur trouvée jusqu'ici pour y aller depuis M. Au début, M vaut 0 et les autres postes valent $\infty$ (« pas encore atteint »).
+
+C'est une **boucle non bornée** (`while`), comme au cours sur les boucles : **tant qu'il reste** des postes non visités, on fait un tour.
+
+- **Choisir.** On prend le poste non visité qui a le plus petit coût provisoire ; son coût devient **définitif**.
+- **Mettre à jour.** Pour chaque voisin, on compare son coût à « coût du poste choisi + longueur de l'allée », et on garde le plus petit. Au deuxième tour, on choisit A (3) ; B valait 6, mais $3 + 2 = 5$ est plus petit : B prend la valeur 5.
+
+La zone des coûts définitifs grandit d'un poste à chaque tour.
+:::
+
+::: niveau Première
+L'algorithme d'Edsger Dijkstra (1959) avance comme une marée qui monte depuis le départ. Chaque sommet reçoit un **coût provisoire** : la plus petite longueur trouvée jusqu'ici depuis M. Au début, M vaut 0 et les autres valent $\infty$ (« pas encore atteint »).
+
+C'est une boucle non bornée : **tant qu'il reste** des sommets non visités, on fait un tour.
+
+- **Choisir.** On prend le sommet non visité de plus petit coût provisoire ; son coût devient **définitif**.
+- **Mettre à jour.** Pour chaque voisin, on compare son coût à « coût du sommet choisi + poids de l'arête » et on garde le plus petit. Au deuxième tour, on choisit A (3) ; on écrit l'affectation $\text{coût}(B) \leftarrow 5$, car $3 + 2 = 5 < 6$.
+
+La zone des coûts définitifs grandit d'un sommet à chaque tour.
+:::
+
+::: niveau Terminale
 L'algorithme d'Edsger Dijkstra (1959) avance comme une marée qui monte depuis le départ. Au début, on connaît un seul coût sûr : celui du départ, 0.
 
 À chaque tour, on choisit le sommet non encore visité dont le coût provisoire est **le plus petit**. On déclare ce coût **définitif**, puis on regarde si passer par ce sommet améliore ses voisins. La zone des coûts définitifs grandit d'un sommet à chaque tour.
+:::
 
 ![Quatre tours de Dijkstra depuis M : après le tour 1, M est vert (0), A et B sont orange (3 et 6) ; au tour 2, A devient vert, B descend à 5 et C vaut 8 ; au tour 3, B devient vert, C descend à 6 et D vaut 9 ; au tour 4, C devient vert et K vaut 8](img/dij-maree.svg)
 
@@ -118,11 +206,13 @@ Le coût provisoire de $C$ est au moins celui de B, sinon on aurait choisi $C$ :
 
 $$c_C \geq c_B$$
 
+La partie du chemin de M à $C$ coûte au moins $c_C$ : le sommet qui précède $C$ est visité, et quand on l'a marqué, la mise à jour a donné à $C$ un coût au plus égal à celui de ce passage.
+
 La suite du chemin, de $C$ à B, ajoute une somme de poids $r$ positive ou nulle :
 
 $$r \geq 0$$
 
-Le coût de ce chemin est donc :
+Le coût de ce chemin est donc au moins :
 
 $$c_C + r \geq c_B + 0 = c_B$$
 
@@ -133,7 +223,7 @@ $$c_C + r \geq c_B + 0 = c_B$$
 **Ce que cela représente.**
 
 - **Données.** La zone visitée (verte) contient M (0) et A (3) ; B vaut 5 et C vaut 8.
-- **Méthode.** Un chemin vers B qui sort par C coûte $c_C + r$, avec $c_C = 8$ et $r \geq 0$.
+- **Méthode.** Un chemin vers B qui sort par C coûte au moins $c_C + r$, avec $c_C = 8$ et $r \geq 0$.
 - **Résultat.** $c_C + r \geq 8 > 5 = c_B$ : le détour coûte plus, le coût 5 de B est définitif.
 - **Interprétation.** La marée ne redescend jamais : un sommet marqué ne change plus.
 
@@ -230,8 +320,8 @@ $$3 + 2 + 1 + 2 = 8 \text{ m} \quad ✓$$
 C'est bien le coût final de K. On compare avec le trajet « direct » M → B → C → K : 6 + 1 + 2 = 9 m, plus long.
 
 ```python run
-poids = {("M","A"):3, ("M","B"):6, ("A","B"):2, ("A","C"):5,
-         ("B","C"):1, ("B","D"):4, ("C","K"):2, ("D","K"):3}
+poids = {("M", "A"): 3, ("M", "B"): 6, ("A", "B"): 2, ("A", "C"): 5,
+         ("B", "C"): 1, ("B", "D"): 4, ("C", "K"): 2, ("D", "K"): 3}
 voisins = {}
 for (a, b), w in poids.items():
     voisins.setdefault(a, []).append((b, w))
@@ -519,7 +609,7 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 
 # Ce qu'il faut retenir
 
-- Un graphe pondéré porte un poids positif sur chaque arête ; la longueur d'une chaîne est la somme des poids.
+- Un graphe pondéré porte un poids positif sur chaque arête ; dans ce cours, la longueur d'une chaîne est la somme des poids (au programme de mathématiques expertes, c'est son nombre d'arêtes).
 - Dijkstra marque à chaque tour le plus petit coût non visité, puis met à jour ses voisins.
   - $\boldsymbol{\text{coût}(V) \leftarrow \min\big(\text{coût}(V) \,;\, \text{coût}(S) + w(S, V)\big)}$
 - Un sommet marqué a un coût définitif, parce que les poids sont positifs ou nuls.
