@@ -16,11 +16,30 @@ resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et
 
 ## Un engrenage, c'est une poulie dentée
 
+<!-- zone-niveau engrenage-poulie-dentee : Terminale → BAC+2 -->
+::: niveau Terminale
+Avec deux poulies et une courroie, un point de la courroie a la même vitesse sur les deux poulies. Un point du bord d'une roue de rayon $R$ qui tourne à la vitesse angulaire $\omega$ va à la vitesse $v = R\,\omega$ : la petite poulie tourne donc plus vite que la grande. Le défaut, c'est que la courroie peut **glisser**.
+
+Un engrenage remplace la courroie par des **dents** qui s'emboîtent : plus de glissement possible. Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif**. Au point de contact, les deux roues ont la même vitesse $v$.
+
+Le diamètre est proportionnel au nombre de dents : sur le dessin, 20 dents pour 40 mm, 60 dents pour 120 mm. La roue de 60 dents a un rayon 3 fois plus grand, donc elle tourne 3 fois moins vite : $960/3 = 320$ tr/min.
+:::
+
+::: niveau BAC+1
+Avec deux poulies et une courroie, la vitesse de la courroie est la même sur les deux poulies : $R_1\,\omega_1 = R_2\,\omega_2$. La petite tourne vite, la grande lentement. Le défaut, c'est que la courroie peut **glisser** : le rapport de vitesses n'est plus garanti.
+
+Un engrenage remplace la courroie par des **dents** qui s'emboîtent : la puissance est transmise sans glissement. Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif** ; les deux cercles primitifs roulent l'un sur l'autre sans glisser.
+
+On retrouve la loi des poulies en comptant les **dents**, car le diamètre est proportionnel au nombre de dents. Sur le dessin, le pignon de 20 dents, à 960 tr/min, entraîne la roue de 60 dents à 320 tr/min.
+:::
+
+::: niveau BAC+2
 Avec deux poulies et une courroie, la vitesse de la courroie est la même sur les deux poulies : la petite tourne vite, la grande lentement. Le défaut, c'est que la courroie peut **glisser**. Un engrenage remplace la courroie par des **dents** qui s'emboîtent : plus de glissement possible.
 
 Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif**. Les deux cercles primitifs roulent l'un sur l'autre sans glisser : au point de contact, ils ont la même vitesse.
 
 On retrouve exactement la loi des poulies, mais on compte les **dents** au lieu de mesurer les diamètres, car le diamètre est proportionnel au nombre de dents.
+:::
 
 ![Un pignon de 20 dents (diamètre primitif 40 mm) entraîne une roue de 60 dents (120 mm), module 2 mm. Au point de contact, les deux cercles primitifs ont la même vitesse ; le pignon à 960 tr/min fait tourner la roue à 320 tr/min](img/transmissions-engrenage.svg)
 
@@ -35,9 +54,24 @@ La roue avec le plus de dents tourne le plus lentement.
 
 ## Les étages d'un réducteur se multiplient
 
-Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà, la roue devient énorme. On enchaîne donc plusieurs étages. Chaque étage **divise** la vitesse qu'il reçoit : deux étages qui divisent chacun par 3 divisent au total par $3 \times 3 = 9$, pas par 6.
+<!-- zone-niveau etages-se-multiplient : Terminale → BAC+2 -->
+::: niveau Terminale
+Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà, la roue devient énorme. On enchaîne donc plusieurs étages : la roue de sortie d'un étage entraîne l'entrée du suivant. Sur le schéma, chaque étage **divise** par 3 la vitesse qu'il reçoit : 960 tr/min, puis 320 tr/min, puis $320/3 \approx 106{,}7$ tr/min.
 
-![Schéma cinématique d'un réducteur à deux étages : arbre d'entrée à 960 tr/min, pignon 20 dents et roue 60 dents, arbre intermédiaire à 320 tr/min, pignon 25 dents et roue 75 dents, arbre de sortie à 106,7 tr/min](img/transmissions-train.svg)
+Diviser par 3, puis encore par 3, c'est diviser par $3 \times 3 = 9$, et non par $3 + 3 = 6$ : on retrouve bien $960/9 \approx 106{,}7$ tr/min.
+:::
+
+::: niveau BAC+1
+Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà, la roue devient énorme. On enchaîne donc plusieurs étages. Chaque étage **divise** la vitesse qu'il reçoit : les rapports se **multiplient**. Deux étages qui divisent chacun par 3 divisent au total par $3 \times 3 = 9$, pas par 6.
+
+Sur le schéma, 960 tr/min en entrée donnent $960/9 \approx 106{,}7$ tr/min en sortie. En échange, le couple est multiplié, car la puissance $P = C\,\omega$ se conserve aux pertes près.
+:::
+
+::: niveau BAC+2
+Un seul engrenage réduit rarement la vitesse de plus de 5 ou 6 fois : au-delà, la roue devient énorme. On enchaîne donc plusieurs étages. Chaque étage **divise** la vitesse qu'il reçoit : deux étages qui divisent chacun par 3 divisent au total par $3 \times 3 = 9$, pas par 6.
+:::
+
+![Schéma cinématique d'un réducteur à deux étages : arbre d'entrée à 960 tr/min, pignon 20 dents et roue 60 dents, arbre intermédiaire à 320 tr/min, pignon 25 dents et roue 75 dents, arbre de sortie à ≈ 106,7 tr/min](img/transmissions-train.svg)
 
 ::: facile
 Un **réducteur** baisse la vitesse de rotation.
@@ -50,9 +84,26 @@ Attention : on **multiplie** les 2 nombres.
 
 ## Ce qui tourne vibre
 
+<!-- zone-niveau ce-qui-tourne-vibre : Terminale → BAC+2 -->
+::: niveau Terminale
+Un arbre jamais parfaitement équilibré, des dents qui entrent en contact les unes après les autres : tout ce qui tourne secoue la machine **à son rythme**. Un capteur posé sur un palier enregistre ces secousses : c'est un signal périodique.
+
+Le signal le plus simple est l'**ombre d'un point qui tourne** : la hauteur d'un point sur un cercle de rayon $A$, en fonction du temps $t$. C'est la fonction $t \mapsto A\sin(\omega t)$, une sinusoïde.
+
+Sur le dessin, le point fait 100 tours par seconde : la fréquence vaut $f = 100$ Hz et la période, inverse de la fréquence, vaut $T = 0{,}01$ s, soit 10 ms.
+:::
+
+::: niveau BAC+1
+Un arbre jamais parfaitement équilibré, des dents qui entrent en contact les unes après les autres : tout ce qui tourne secoue la machine **à son rythme**. Un capteur posé sur un palier enregistre ces secousses.
+
+Le signal le plus simple est l'**ombre d'un point qui tourne** : sa hauteur $x(t) = A\sin(\omega t)$, avec $\omega = 2\pi f$. Sur le dessin, $f = 100$ Hz, donc $\omega = 200\pi \approx 628$ rad/s et $T = 10$ ms. Elle vérifie l'équation différentielle du second ordre $x'' + \omega^2 x = 0$.
+:::
+
+::: niveau BAC+2
 Un arbre jamais parfaitement équilibré, des dents qui entrent en contact les unes après les autres : tout ce qui tourne secoue la machine **à son rythme**. Un capteur posé sur un palier enregistre ces secousses.
 
 Le signal le plus simple est l'**ombre d'un point qui tourne** : la hauteur d'un point sur un cercle, en fonction du temps. C'est une sinusoïde, et sa fréquence est celle de la rotation.
+:::
 
 ![1. Un point tourne sur un cercle de rayon A = 1 à 100 tours par seconde. 2. Sa hauteur en fonction du temps : la sinusoïde x(t) = A sin(2π × 100 t), de période T = 10 ms et d'amplitude A](img/transmissions-vibration.svg)
 
@@ -66,7 +117,24 @@ La vague va au même rythme que la pièce.
 
 ## Dessiner une forme avec des points de contrôle
 
+<!-- zone-niveau bezier-points-controle : Terminale → BAC+2 -->
+::: niveau Terminale
+En CAO (conception assistée par ordinateur), les profils de forme libre, comme une poignée ou un profil de came, sont des **courbes de Bézier**. On ne donne pas l'équation de la courbe : on place quelques **points de contrôle** qui la tirent vers eux, comme des aimants.
+
+La courbe part du premier point et arrive au dernier, sans passer par ceux du milieu.
+
+Pour l'arche du cours, $P_0(0 \,; 0)$, $P_1(10 \,; 30)$, $P_2(40 \,; 30)$ et $P_3(50 \,; 0)$ : la courbe va de $(0 \,; 0)$ à $(50 \,; 0)$ et son point le plus haut, $(25 \,; 22{,}5)$, reste sous les points du milieu.
+:::
+
+::: niveau BAC+1
+En CAO, les profils et les surfaces de forme libre (poignée, carénage, profil de came) sont des **courbes de Bézier**. On ne donne pas l'équation de la courbe : on place quelques **points de contrôle** qui la tirent vers eux, comme des aimants.
+
+C'est une courbe décrite par un paramètre $t$ qui va de 0 à 1 : chaque point $B(t)$ est une moyenne pondérée des points de contrôle. La courbe part du premier point et arrive au dernier, sans passer par ceux du milieu ; pour l'arche du cours, $B(0{,}5) = (25 \,; 22{,}5)$.
+:::
+
+::: niveau BAC+2
 En CAO, les profils et les surfaces de forme libre (poignée, carénage, profil de came) sont des **courbes de Bézier**. On ne donne pas l'équation de la courbe : on place quelques **points de contrôle** qui la tirent vers eux, comme des aimants. La courbe part du premier point et arrive au dernier, sans passer par ceux du milieu.
+:::
 
 ::: facile
 Un logiciel de dessin de pièces trace des **courbes de Bézier**.
@@ -241,7 +309,7 @@ $$\omega_s = \frac{100{,}5}{9} \approx 11{,}17\text{ rad/s}$$
 
 $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \approx 503 \text{ W} \;✓$$
 
-![1. La vitesse de sortie Ns = 960 / i en fonction du rapport i, de 1 à 12 : 106,7 tr/min pour i = 9. 2. Le couple de sortie Cs = 5 i : 45 N·m pour i = 9](img/transmissions-graphe-ex.svg)
+![1. La vitesse de sortie Ns = 960 / i en fonction du rapport i, de 1 à 12 : ≈ 106,7 tr/min pour i = 9. 2. Le couple de sortie Cs = 5 i : 45 N·m pour i = 9](img/transmissions-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -259,9 +327,9 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 >
 > Écrire $\frac{20}{60}$ ferait croire que la sortie tourne 3 fois plus vite et que le couple est divisé par 3 : l'inverse de la réalité. Réflexe : la roue qui a **le plus de dents tourne le plus lentement**.
 
-> **Piège n°2** : additionner les rapports d'un train. Deux étages de rapport 3 donnent $3 \times 3 = 9$, pas $3 + 3 = 6$. Avec 6, on annoncerait une sortie à 160 tr/min au lieu de 106,7 tr/min.
+> **Piège n°2** : additionner les rapports d'un train. Deux étages de rapport 3 donnent $3 \times 3 = 9$, pas $3 + 3 = 6$. Avec 6, on annoncerait une sortie à 160 tr/min au lieu de ≈ 106,7 tr/min.
 
-> **Piège n°3** : confondre hertz et radians par seconde. Une broche à 6000 tr/min tourne à $f = 100$ Hz, mais à $\omega = 2\pi \times 100 \approx 628$ rad/s. Dans $\sin(\omega t)$, il faut $\omega$ en rad/s ; sinon la sinusoïde tracée a une période 6,28 fois trop longue.
+> **Piège n°3** : confondre hertz et radians par seconde. Une broche à 6000 tr/min tourne à $f = 100$ Hz, mais à $\omega = 2\pi \times 100 \approx 628$ rad/s. Dans $\sin(\omega t)$, il faut $\omega$ en rad/s ; sinon la sinusoïde tracée a une période $2\pi \approx 6{,}28$ fois trop longue.
 
 # Exercices corrigés
 
@@ -354,9 +422,9 @@ $$f_e = \frac{1450}{60} \approx 24{,}2 \text{ Hz} \qquad f_s = \frac{362{,}5}{60
 
 Il passe $Z_e = 17$ dents du pignon à chaque tour d'entrée :
 
-$$f_{\text{eng}} = f_e \times Z_e \approx 24{,}17 \times 17 \approx 410{,}8 \text{ Hz}$$
+$$f_{\text{eng}} = f_e \times Z_e = \frac{1450 \times 17}{60} \approx 410{,}8 \text{ Hz}$$
 
-**Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m, $v \approx 3{,}80$ m/s ; le spectre doit montrer des raies à 6,04 Hz, 24,2 Hz et 410,8 Hz.
+**Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m, $v \approx 3{,}80$ m/s ; le spectre doit montrer des raies à ≈ 6,04 Hz, ≈ 24,2 Hz et ≈ 410,8 Hz.
 
 :::
 
@@ -375,7 +443,7 @@ print(f"Pe = {P_e:.0f} W ; Ps = {P_s:.0f} W ; tapis : {v:.2f} m/s")
 print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 60 * Z_e:.1f} Hz")
 ```
 
-![Le spectre attendu du réducteur : trois raies, à 6,04 Hz (arbre de sortie), 24,2 Hz (arbre moteur) et 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
+![Le spectre attendu du réducteur : trois raies, à ≈ 6,04 Hz (arbre de sortie), ≈ 24,2 Hz (arbre moteur) et ≈ 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -460,11 +528,11 @@ for t in (0.5, 0.25):
     print(f"B({t}) = ({x:.2f} ; {y:.2f})")
 ```
 
-![La courbe de Bézier exacte de points de contrôle P0(0;0), P1(20;0), P2(20;30), P3(50;30), avec son polygone de contrôle ; les points t = 0,25 (12,03 ; 4,69) et t = 0,5 (21,25 ; 15)](img/transmissions-graphe-ex2.svg)
+![La courbe de Bézier exacte de points de contrôle P0(0;0), P1(20;0), P2(20;30), P3(50;30), avec son polygone de contrôle ; les points t = 0,25 (≈ 12,03 ; ≈ 4,69) et t = 0,5 (21,25 ; 15)](img/transmissions-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Courbe.** Tracée à partir de $B(t)$, pour $0 \leq t \leq 1$ : elle reste dans le polygone de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux.
+- **Courbe.** Tracée à partir de $B(t)$, pour $0 \leq t \leq 1$ : elle reste dans l'enveloppe convexe des quatre points de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux.
 - **Points calculés.** $B(0{,}25) \approx (12{,}03 \,; 4{,}69)$ et $B(0{,}5) = (21{,}25 \,; 15)$ sont sur la courbe.
 - **Interprétation.** Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme le prévoient $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$.
 
@@ -492,7 +560,11 @@ for t in (0.5, 0.25):
 
    $$\frac{100}{3} \approx 33{,}3\text{ Hz}$$
 
-   et $33{,}3 \times 90 = 3000$ Hz. L'engrenage n'explique pas un pic à 500 Hz.
+   et
+
+   $$\frac{100}{3} \times 90 = 3000 \text{ Hz}$$
+
+   L'engrenage n'explique pas un pic à 500 Hz.
 
 3. **Origine du pic.** On cherche un multiple de la fréquence de rotation :
 
@@ -542,12 +614,13 @@ $$f_{\text{dents}} = z \, f_{\text{rot}} = 5 \times 100 = 500 \text{ Hz}$$
 
 ```python run
 N, Z_p, Z_r, z = 6000, 30, 90, 5
+f_pic = 500  # measured peak, in Hz
 f_rot = N / 60
 f_eng = Z_p * f_rot
 f_roue = f_rot * Z_p / Z_r
 f_dents = z * f_rot
 print(f"rotation {f_rot:.0f} Hz ; engrènement {f_eng:.0f} Hz (côté roue : {Z_r * f_roue:.0f} Hz)")
-print(f"passage des dents : {f_dents:.0f} Hz ; le pic de 500 Hz vaut {500 / f_rot:.0f} × la rotation")
+print(f"passage des dents : {f_dents:.0f} Hz ; le pic de {f_pic} Hz vaut {f_pic / f_rot:.0f} × la rotation")
 ```
 
 ![1. Le signal x(t) = sin(2π·100 t) + 0,4 sin(2π·500 t) sur 20 ms, soit deux tours de broche : une grande ondulation par tour, avec 5 petites bosses par tour. 2. Le spectre : une raie à 100 Hz (hauteur 1), une raie à 500 Hz (hauteur 0,4), et la position de l'engrènement à 3000 Hz, sans raie](img/transmissions-graphe-ex3.svg)
