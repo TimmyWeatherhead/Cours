@@ -18,9 +18,30 @@ resume: Ajouter toujours la même quantité ou multiplier toujours par le même 
 
 Beaucoup de grandeurs d'atelier ne changent pas en continu, mais **d'une étape à la suivante** : la cadence de l'heure $n$, la valeur d'une machine l'année $n$, le niveau d'une cuve la semaine $n$.
 
+<!-- zone-niveau definition-suite : Seconde → Terminale -->
+::: niveau Seconde
+Une **suite** est une liste de nombres rangés dans l'ordre et numérotés $u_0, u_1, u_2, \dots$ C'est comme une fonction $n \mapsto u_n$ qui n'accepte que les entiers $0, 1, 2, \dots$ Son graphique n'est pas une courbe, mais des **points séparés**, d'abscisses $0, 1, 2, \dots$
+
+Souvent, une même règle fait passer d'un terme au suivant, à partir de $u_0$ :
+
+$$u_0 = 300 \qquad u_1 = 300 + 15 = 315 \qquad u_2 = 315 + 15 = 330$$
+
+:::
+
+::: niveau Première
+Une **suite** $(u_n)$ est une fonction définie sur $\mathbb{N}$ : à chaque entier $n$, elle associe un réel $u_n$, le **terme de rang $n$**. Sa représentation graphique est le **nuage des points** $(n \,;\, u_n)$, et non une courbe.
+
+On la définit de façon **explicite**, par une formule en $n$, ou **par récurrence** : on donne $u_0$ et la règle qui donne $u_{n+1}$ à partir de $u_n$.
+
+$$u_n = 300 + 15n \qquad \text{ou} \qquad u_0 = 300 \text{ et } u_{n+1} = u_n + 15$$
+
+:::
+
+::: niveau Terminale
 Une **suite** est une liste de nombres numérotés $u_0, u_1, u_2, \dots$ : une fonction définie seulement sur les entiers. Sa représentation graphique n'est pas une courbe, mais un **nuage de points** séparés, d'abscisses $0, 1, 2, \dots$
 
 On la décrit souvent par la règle qui fait passer d'un terme au suivant (une **relation de récurrence**), à partir du premier terme $u_0$.
+:::
 
 ::: facile
 Certaines grandeurs changent étape par étape.
@@ -46,12 +67,40 @@ C'est une **suite arithmétique**. Ses points forment une droite.
 
 ## Multiplier toujours par le même nombre : la suite géométrique
 
+<!-- zone-niveau suite-geometrique : Seconde → Terminale -->
+::: niveau Seconde
+On **multiplie** maintenant à chaque étape par le même **coefficient multiplicateur** $q$, comme pour les évolutions en pourcentage du chapitre [proportionnalité](proportionnalite-fonctions.md).
+
+Une cadence de 120 pièces/h augmente de 8 % chaque heure :
+
+$$q = 1 + \frac{8}{100} = 1{,}08 \qquad 120 \times 1{,}08 = 129{,}6 \qquad 129{,}6 \times 1{,}08 = 139{,}968$$
+
+Les hausses **grandissent** : $9{,}6$ puis $10{,}368$.
+
+Une machine de 100 000 € perd 12 % de sa valeur par an :
+
+$$q = 1 - \frac{12}{100} = 0{,}88 \qquad 100\,000 \times 0{,}88 = 88\,000 \qquad 88\,000 \times 0{,}88 = 77\,440$$
+
+Les baisses **rapetissent** : 12 000 € puis 10 560 €. La valeur se rapproche de 0 sans jamais l'atteindre.
+:::
+
+::: niveau Première
+Une suite est **géométrique** de raison $q$ si l'on passe d'un terme au suivant en multipliant par $q$ : $u_{n+1} = q \times u_n$, d'où $u_n = u_0 \times q^n$.
+
+- **$q = 1{,}08$ (+8 % par heure).** $u_n = 120 \times 1{,}08^n$ ; comme $u_0 > 0$ et $q > 1$, la suite est croissante et ses marches **grandissent**.
+- **$q = 0{,}88$ (−12 % par an).** $V_n = 100\,000 \times 0{,}88^n$ ; comme $0 < q < 1$, la suite est décroissante, ses marches **rapetissent** et la valeur s'écrase vers 0.
+
+C'est la répétition des pourcentages composés du chapitre [proportionnalité](proportionnalite-fonctions.md).
+:::
+
+::: niveau Terminale
 On **multiplie** maintenant à chaque étape par un même nombre $q$ :
 
 - **$q = 1{,}08$.** Une cadence de 120 pièces/h augmente de 8 % chaque heure : chaque marche vaut 8 % de la hauteur déjà atteinte, donc les marches **grandissent**.
 - **$q = 0{,}88$.** Une machine perd 12 % de sa valeur par an : les marches **rapetissent**, la valeur s'écrase vers 0 sans jamais l'atteindre.
 
 C'est la répétition des pourcentages composés du chapitre [proportionnalité](proportionnalite-fonctions.md).
+:::
 
 ::: facile
 Cette fois, on **multiplie** toujours par le même nombre $q$.
@@ -64,8 +113,28 @@ Si $q$ est entre 0 et 1, les valeurs se rapprochent de 0.
 
 Pour un processus répété indéfiniment, la question pratique est : **est-ce que ça s'envole, ou est-ce que ça se stabilise ?**
 
+<!-- zone-niveau limite-suite : Seconde → Terminale -->
+::: niveau Seconde
+On calcule les termes pour des rangs $n$ de plus en plus grands. Pour la valeur de la machine, $V_n = 100\,000 \times 0{,}88^n$ :
+
+$$V_5 \approx 52\,773 \qquad V_{10} \approx 27\,850 \qquad V_{37} \approx 883 < 1\,000$$
+
+Les valeurs se rapprochent de 0 autant qu'on veut. Pour la cadence $120 \times 1{,}08^n$, au contraire, les valeurs grandissent sans fin. En terminale, on dira que la première suite **converge** vers sa **limite** 0 et que la seconde **diverge**.
+:::
+
+::: niveau Première
+On observe les termes quand $n$ devient grand, au tableur ou avec un algorithme : c'est une **approche intuitive** de la limite.
+
+- **Limite finie.** Si les termes $u_n$ deviennent aussi proches qu'on veut d'un réel $\ell$, la suite **tend vers** $\ell$. Exemple : $100\,000 \times 0{,}88^n$ tend vers 0.
+- **Limite infinie.** Si les termes finissent par dépasser n'importe quel nombre, la suite tend vers $+\infty$. Exemple : $120 \times 1{,}08^n$.
+
+Les définitions précises sont étudiées en terminale.
+:::
+
+::: niveau Terminale
 - **Convergence.** La suite $(u_n)$ **converge** vers un réel $\ell$, sa **limite**, si tout intervalle ouvert contenant $\ell$ contient tous les termes $u_n$ à partir d'un certain rang. On note $\lim\limits_{n \to +\infty} u_n = \ell$.
 - **Divergence.** Une suite qui ne converge pas **diverge** : elle peut tendre vers $+\infty$ (tout intervalle $]A \,; +\infty[$ contient tous les termes à partir d'un certain rang) ou n'avoir aucune limite.
+:::
 
 ```mermaid
 flowchart TB
@@ -207,17 +276,24 @@ $$u_n = 120 \times 1{,}08^n$$
 
 $$S = 120 \times \frac{1 - 1{,}08^5}{1 - 1{,}08}$$
 
-$$S = 120 \times \frac{1 - 1{,}4693}{-0{,}08} \approx 704 \text{ pièces}$$
+$$S \approx 120 \times \frac{1 - 1{,}4693}{-0{,}08} \approx 704 \text{ pièces}$$
 
 **Étape 4, comparer.** Sans montée en cadence, on produirait $5 \times 120 = 600$ pièces. Les 8 % par heure rapportent **104 pièces** sur la journée de 5 heures : c'est la valeur chiffrée de la formation.
 
 ```python run
-u, total = 120, 0
-for n in range(5):
-    print(f"heure {n + 1} : u{n} = {u:.1f} pièces")
-    total += u
-    u = u * 1.08
-print(f"total sur 5 h : {total:.0f} pièces (contre {5 * 120} sans montée en cadence)")
+FIRST_RATE = 120      # parts in the first hour
+GROWTH_FACTOR = 1.08  # +8 % per hour
+HOURS = 5
+
+rate = FIRST_RATE
+total = 0
+for hour in range(HOURS):
+    print(f"heure {hour + 1} : u{hour} = {rate:.1f} pièces")
+    total += rate
+    rate *= GROWTH_FACTOR
+flat_total = HOURS * FIRST_RATE
+print(f"total sur {HOURS} h : {total:.0f} pièces "
+      f"(contre {flat_total} sans montée en cadence)")
 ```
 
 ![1. Les cadences u(n) = 120 × 1,08ⁿ pour les heures 1 à 5 (120 ; 129,6 ; 140,0 ; 151,2 ; 163,3), au-dessus du niveau constant de 120 ; le gain de chaque heure est hachuré. 2. La production cumulée : 704 pièces contre 600 au bout de 5 h, soit 104 de plus](img/suites-graphe-ex.svg)
@@ -283,9 +359,15 @@ $$u_0 + \dots + u_5 = 6 \times \frac{300 + 375}{2} = 3 \times 675 = 2\,025$$
 :::
 
 ```python run
-u = [300 + 15 * n for n in range(6)]
-print("cadences :", u)
-print("u5 =", u[5], " somme =", sum(u), " formule :", 6 * (u[0] + u[5]) // 2)
+FIRST_RATE = 300  # parts per hour
+STEP = 15         # parts per hour gained each hour
+HOURS = 6
+
+rates = [FIRST_RATE + STEP * n for n in range(HOURS)]
+last_rate = rates[-1]
+formula_total = HOURS * (rates[0] + last_rate) // 2
+print("cadences :", rates)
+print("u5 =", last_rate, " somme =", sum(rates), " formule :", formula_total)
 ```
 
 ![1. Les cadences 300, 315, 330, 345, 360, 375 pièces/h des heures 1 à 6, alignées, marches de 15. 2. La production cumulée : 300, 615, 945, 1290, 1650, 2025 pièces](img/suites-graphe-ex1.svg)
@@ -321,11 +403,15 @@ Un équipement de 100 000 € perd 12 % de sa valeur de revente chaque année.
 3. **Après 12 ans**, $V_{12} \approx 21\,567$ € : l'équipement garde encore 22 % de sa valeur, l'arrondi à 0 € n'est pas cohérent avec le modèle. Pour le seuil de 1 % (1 000 €), on cherche le premier $n$ tel que $V_n < 1\,000$ avec un **algorithme de seuil** :
 
 ```python run
-V, n = 100000, 0
-while V >= 1000:
-    V = V * 0.88
-    n = n + 1
-print(f"n = {n} ans : V = {V:.0f} €")
+INITIAL_VALUE = 100_000  # euros
+KEPT_FRACTION = 0.88     # -12 % per year
+THRESHOLD = 1_000        # 1 % of the purchase value, in euros
+
+value, years = INITIAL_VALUE, 0
+while value >= THRESHOLD:  # ends: 0 < KEPT_FRACTION < 1
+    value *= KEPT_FRACTION
+    years += 1
+print(f"n = {years} ans : V = {value:.0f} €")
 ```
 
    Il faut **37 ans** ($V_{36} \approx 1\,003$ €, $V_{37} \approx 883$ €). La convergence vers 0 est lente.
@@ -367,10 +453,26 @@ $n$ est un entier, donc le premier qui convient est $n = 37$.
 :::
 
 ```python run
-from math import log
-V = lambda n: 100_000 * 0.88**n
-print("V5 =", round(V(5)), " V10 =", round(V(10)), " V12 =", round(V(12)))
-print("seuil :", round(log(0.01) / log(0.88), 2), "→ n = 37 ; V36 =", round(V(36)), " V37 =", round(V(37)))
+from math import floor, log
+
+INITIAL_VALUE = 100_000  # euros
+KEPT_FRACTION = 0.88     # -12 % per year
+THRESHOLD_RATIO = 0.01   # 1 % of the purchase value
+
+
+def value(years):
+    """Resale value in euros after the given number of years."""
+    return INITIAL_VALUE * KEPT_FRACTION**years
+
+
+bound = log(THRESHOLD_RATIO) / log(KEPT_FRACTION)
+first_year = floor(bound) + 1
+print("V5 =", round(value(5)), " V10 =", round(value(10)),
+      " V12 =", round(value(12)))
+year_before = first_year - 1
+print(f"seuil : {bound:.2f} → n = {first_year} ; "
+      f"V{year_before} = {value(year_before):.0f}  "
+      f"V{first_year} = {value(first_year):.0f}")
 ```
 
 ![La valeur V(n) = 100 000 × 0,88ⁿ pour n de 0 à 40 : 52 773 € à 5 ans, 27 850 € à 10 ans, 21 567 € à 12 ans ; elle passe sous 1 000 € (1 %) à 37 ans](img/suites-graphe-ex2.svg)
@@ -414,11 +516,16 @@ print("seuil :", round(log(0.01) / log(0.88), 2), "→ n = 37 ; V36 =", round(V(
 3. **Algorithme de seuil.**
 
 ```python run
-u, n = 500, 0
-while u >= 400:
-    u = 0.96 * u + 15
-    n = n + 1
-print(f"semaine {n} : u = {u:.1f} L")
+INITIAL_VOLUME = 500  # litres
+KEPT_FRACTION = 0.96  # -4 % per week
+WEEKLY_TOP_UP = 15    # litres
+PUMP_MINIMUM = 400    # litres
+
+volume, week = INITIAL_VOLUME, 0
+while volume >= PUMP_MINIMUM:  # ends: the limit 375 L is below 400 L
+    volume = KEPT_FRACTION * volume + WEEKLY_TOP_UP
+    week += 1
+print(f"semaine {week} : u = {volume:.1f} L")
 ```
 
    Le volume passe sous 400 L à la **semaine 40** ($u_{40} \approx 399{,}4$ L). On peut le vérifier : l'écart au niveau d'équilibre est multiplié par 0,96 chaque semaine, donc $u_n = 375 + 125 \times 0{,}96^n$.
@@ -453,7 +560,9 @@ $(v_n)$ est géométrique de raison 0,96 et de premier terme $v_0 = 125$, donc $
 
 $$n > \frac{\ln(0{,}2)}{\ln(0{,}96)} \approx 39{,}4$$
 
-**Étape 4.** Avec un apport $b$, le niveau d'équilibre vaut $\ell = \dfrac{b}{0{,}04}$ et, comme à l'étape 1, $u_n = \ell + (500 - \ell)\,0{,}96^n$. Si $\ell \le 500$, alors $u_n \ge \ell$ pour tout $n$ ; il suffit donc que $\ell \ge 400$, soit $b \ge 16$. Si $b < 16$, $u_n$ tend vers $\ell < 400$ et finit par passer sous le seuil.
+$n$ est un entier, donc le premier qui convient est $n = 40$.
+
+**Étape 4.** Avec un apport $b$, le niveau d'équilibre vaut $\ell = \dfrac{b}{0{,}04}$ et, comme à l'étape 1, $u_n = \ell + (500 - \ell)\,0{,}96^n$. Si $\ell > 500$ (soit $b > 20$), alors $(500 - \ell)\,0{,}96^n \ge 500 - \ell$, donc $u_n \ge 500 > 400$ pour tout $n$. Si $\ell \le 500$, alors $u_n \ge \ell$ pour tout $n$ ; il suffit donc que $\ell \ge 400$, soit $b \ge 16$. Si $b < 16$, $u_n$ tend vers $\ell < 400$ et finit par passer sous le seuil.
 
 **Conclusion.** Le volume tend vers 375 L et passe sous 400 L à la semaine 40 ; il faut un apport d'au moins 16 L par semaine, et 18 L le stabilisent à 450 L avec 50 L de marge.
 
@@ -461,11 +570,33 @@ $$n > \frac{\ln(0{,}2)}{\ln(0{,}96)} \approx 39{,}4$$
 
 ```python run
 from math import log
-u = lambda n, b=15: b / 0.04 + (500 - b / 0.04) * 0.96**n
-print("u1 =", round(u(1), 1), " u2 =", round(u(2), 1), " u39 =", round(u(39), 1), " u40 =", round(u(40), 1))
-print("seuil :", round(log(0.2) / log(0.96), 2))
-for b in (15, 16, 18):
-    print(f"apport {b} L : minimum sur 500 semaines = {min(u(n, b) for n in range(500)):.1f} L, limite {b / 0.04:.0f} L")
+
+INITIAL_VOLUME = 500   # litres
+KEPT_FRACTION = 0.96   # -4 % per week
+LOSS_RATE = 0.04       # 1 - KEPT_FRACTION
+PUMP_MINIMUM = 400     # litres
+WEEKS_SIMULATED = 500
+
+
+def equilibrium(top_up):
+    """Level where the weekly loss equals the top-up, in litres."""
+    return top_up / LOSS_RATE
+
+
+def volume(week, top_up=15):
+    """Volume in litres after the given number of weeks."""
+    level = equilibrium(top_up)
+    return level + (INITIAL_VOLUME - level) * KEPT_FRACTION**week
+
+
+ratio = (PUMP_MINIMUM - equilibrium(15)) / (INITIAL_VOLUME - equilibrium(15))
+print("u1 =", round(volume(1), 1), " u2 =", round(volume(2), 1),
+      " u39 =", round(volume(39), 1), " u40 =", round(volume(40), 1))
+print("seuil :", round(log(ratio) / log(KEPT_FRACTION), 2))
+for top_up in (15, 16, 18):
+    lowest = min(volume(week, top_up) for week in range(WEEKS_SIMULATED))
+    print(f"apport {top_up} L : minimum sur {WEEKS_SIMULATED} semaines"
+          f" = {lowest:.1f} L, limite {equilibrium(top_up):.0f} L")
 ```
 
 ![Volume de la cuve semaine par semaine, de 0 à 80, en partant de 500 L : apport 15 L, il tend vers 375 L et passe sous 400 L à la semaine 40 ; apport 16 L, il tend vers 400 L ; apport 18 L, il tend vers 450 L ; ligne rouge à 400 L, minimum de la pompe](img/suites-graphe-ex3.svg)
