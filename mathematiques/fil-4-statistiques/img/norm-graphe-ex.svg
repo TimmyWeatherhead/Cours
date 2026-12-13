@@ -32,7 +32,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="150.66666666666669" font-size="12" fill="#374151" text-anchor="end">30</text>
 <line x1="57.0" y1="88.9" x2="63.0" y2="88.9" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="92.88888888888891" font-size="12" fill="#374151" text-anchor="end">40</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="233.33333333333334" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">99,73 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="233.33333333333334" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">≈ 99,73 %</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.33333333333331" y="88.88888888888891" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">μ − 3σ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.6666666666667" y="88.88888888888891" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">μ + 3σ</text>
 <rect x="402.2" y="308.4" width="97.8" height="15.6" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="4 3"/>
@@ -59,9 +59,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="134.0" font-size="12" fill="#374151" text-anchor="end">1,5</text>
 <line x1="587.0" y1="70.0" x2="593.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">2,0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="727.5000000000133" y="202.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">hors tolérance : 0,135 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="727.5000000000133" y="202.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">hors tolérance : ≈ 0,135 %</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="46" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">zoom : queue droite (densité jusqu’à 2)</text>
 <path d="M504.0,308.4 C530,250 540,220 572,200" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="548" y="270" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">zoom</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">0,135 % de chaque côté : 0,27 % hors tolérance, environ 27 pièces sur 10 000</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">≈ 0,135 % de chaque côté : ≈ 0,27 % hors tolérance, environ 27 pièces sur 10 000</text>
 </svg>
