@@ -45,5 +45,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="104.62693304105352" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">z : 2 ; 60°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="64.25386608210715" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">z² : 4 ; 120°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175.00000000000003" y="133.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">z³ = −8 (8 ; 180°)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="441.9845356715713" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">z⁴ = −8 − 13,86 i (16 ; 240°)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.0" y="441.9845356715713" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">z⁴ ≈ −8 − 13,86 i (16 ; 240°)</text>
 </svg>

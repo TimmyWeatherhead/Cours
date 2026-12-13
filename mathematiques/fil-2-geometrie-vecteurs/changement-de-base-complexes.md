@@ -10,13 +10,27 @@ resume: Une base, c'est deux flèches ; changer de base, c'est tourner la bousso
 
 > **Fil rouge 2 (géométrie & vecteurs)** et **3 (trigonométrie)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [repères et vecteurs](reperes-vecteurs.md) · [nombres complexes](../fil-3-trigonometrie/nombres-complexes.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [torseurs et statique](torseurs-statique.md), [algèbre linéaire](algebre-lineaire.md), changements de repère en FAO et robotique (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes, point de vue géométrique : image d'un nombre complexe, module et argument, forme exponentielle, formule de Moivre, transformation z ↦ e^{iθ} z (rotation) ; les changements de repère en sont une application
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes, point de vue géométrique : image d'un nombre complexe, affixe, module et arguments, ensemble 𝕌 des complexes de module 1 ; nombres complexes et trigonométrie : notation e^{iθ}, forme exponentielle, formules d'Euler et de Moivre ; utilisation en géométrie : interprétation géométrique du module et d'un argument, calcul d'angles et de longueurs ; la rotation z ↦ e^{iθ} z n'y est pas nommée : les changements de repère en sont un prolongement
 
 # Ce que la notion représente
 
 ## Une base, c'est deux flèches
 
+<!-- zone-niveau base-deux-fleches : Seconde → Terminale -->
+::: niveau Seconde
+Pour lire les coordonnées d'un point, on choisit deux vecteurs $\vec{e}_1$ et $\vec{e}_2$ de norme 1, qui forment un angle droit : c'est une **base orthonormée**. Le point $M$ de coordonnées $(2 \,; 1)$ s'obtient en partant de l'origine, en avançant 2 fois selon $\vec{e}_1$, puis 1 fois selon $\vec{e}_2$ :
+
+$$\overrightarrow{OM} = 2\,\vec{e}_1 + 1\,\vec{e}_2$$
+
+:::
+
+::: niveau Première
+Une **base orthonormée** est formée de deux vecteurs $\vec{e}_1$ et $\vec{e}_2$ de norme 1 et orthogonaux, c'est-à-dire de produit scalaire nul : $\vec{e}_1 \cdot \vec{e}_2 = 0$. Les coordonnées $(x \,; y)$ d'un point $M$ disent combien de fois avancer selon chaque vecteur : $\overrightarrow{OM} = x\,\vec{e}_1 + y\,\vec{e}_2$. La base donne les directions de lecture.
+:::
+
+::: niveau Terminale
 Pour lire les coordonnées d'un point, il faut une **base** : deux flèches de longueur 1, perpendiculaires, $\vec{e}_1$ et $\vec{e}_2$. Les coordonnées $(x \,; y)$ disent combien de fois avancer selon $\vec{e}_1$, puis selon $\vec{e}_2$. Une base est une **boussole** : elle donne les directions de lecture.
+:::
 
 ::: facile
 Une **base** est faite de 2 flèches.
@@ -40,7 +54,26 @@ On passe d'une adresse à l'autre : c'est un **changement de base**.
 
 ## Le nombre i est un quart de tour
 
+<!-- zone-niveau i-quart-de-tour : Seconde → Terminale -->
+::: niveau Seconde
+Prenons la règle « le vecteur $(x \,; y)$ devient $(-y \,; x)$ ». Le vecteur $(1 \,; 2)$ devient $(-2 \,; 1)$. Par le théorème de Pythagore, les deux vecteurs ont la même norme :
+
+$$\sqrt{1^2 + 2^2} = \sqrt{(-2)^2 + 1^2} = \sqrt{5}$$
+
+La distance entre les deux extrémités vaut $\sqrt{(1 - (-2))^2 + (2 - 1)^2} = \sqrt{10}$, et $\left(\sqrt{5}\right)^2 + \left(\sqrt{5}\right)^2 = 10$ : par la réciproque du théorème de Pythagore, l'angle en $O$ est droit. La flèche a tourné d'un **quart de tour**, soit 90°. En Terminale, dans l'option mathématiques expertes, cette règle s'écrit avec les nombres complexes : c'est la multiplication par $i$.
+:::
+
+::: niveau Première
+La règle « $(x \,; y)$ devient $(-y \,; x)$ » envoie $(1 \,; 2)$ sur $(-2 \,; 1)$. Les deux vecteurs ont la même norme $\sqrt{5}$, et leur produit scalaire est nul : ils sont orthogonaux.
+
+$$1 \times (-2) + 2 \times 1 = 0$$
+
+La règle fait donc **tourner de 90°**. En Terminale, dans l'option mathématiques expertes, elle s'écrit avec les nombres complexes : c'est la multiplication par $i$.
+:::
+
+::: niveau Terminale
 Dans le plan complexe, le point $(x \,; y)$ s'écrit $z = x + iy$. Multiplier par $i$ envoie $1$ sur $i$ (la flèche horizontale devient verticale), puis $i$ sur $i^2 = -1$ (encore un quart de tour). Multiplier par $i$, c'est **tourner de 90°**.
+:::
 
 ::: facile
 On écrit un point comme un nombre complexe : $z = x + iy$.
@@ -50,9 +83,24 @@ Le point tourne d'un **quart de tour**, soit 90°.
 
 ## Multiplier par eⁱᶿ : tourner de θ
 
+<!-- zone-niveau tourner-de-theta : Seconde → Terminale -->
+::: niveau Seconde
+Faisons tourner $\vec{e}_1$, de norme 1, d'un angle de 30°. Sa flèche devient l'hypoténuse d'un triangle rectangle : le côté adjacent vaut $\cos 30° \approx 0{,}866$ et le côté opposé $\sin 30° = 0{,}5$. Donc $\vec{e}_1$ arrive en $\approx (0{,}866 \,; 0{,}5)$, toujours à la distance 1 de l'origine.
+
+Tourner de 20°, puis de 40°, revient à tourner de 60° : les angles s'ajoutent.
+:::
+
+::: niveau Première
+Le point du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) associé au réel $\theta$ a pour coordonnées $(\cos\theta \,; \sin\theta)$. Une rotation d'angle $\theta$ envoie $\vec{e}_1 = (1 \,; 0)$ sur ce point ; pour $\theta = 30°$, on obtient $\approx (0{,}866 \,; 0{,}5)$. La norme ne change pas, car $\cos^2\theta + \sin^2\theta = 1$.
+
+Enchaîner deux rotations revient à **additionner les angles** : 20° puis 40° donnent 60°. En Terminale, dans l'option mathématiques expertes, ce calcul s'écrit en une multiplication par le nombre complexe $e^{i\theta}$.
+:::
+
+::: niveau Terminale
 Le complexe $e^{i\theta} = \cos\theta + i\sin\theta$ est le point du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) à l'angle $\theta$. Multiplier par lui fait tourner de $\theta$ sans rien allonger : son module vaut 1.
 
 Comme les arguments s'additionnent, enchaîner deux rotations revient à **additionner les angles**. C'est exactement la [matrice de rotation](matrices-rotations.md), écrite en une seule multiplication.
+:::
 
 ```mermaid
 flowchart TB
@@ -95,12 +143,12 @@ $$z = z' \cdot e^{-i\theta}$$
 - **Données.** Sur le dessin, $\theta = 30°$ ; le point $M$ a pour coordonnées $(2 \,; 1)$ dans la base de la pièce (flèches orange).
 - **Méthode.** On le lit dans la base de la machine (flèches grises) :
 
-  $$z' = (2 + i)(0{,}866 + 0{,}5\,i) = (1{,}732 - 0{,}5) + (1 + 0{,}866)\,i$$
+  $$z' \approx (2 + i)(0{,}866 + 0{,}5\,i) = (1{,}732 - 0{,}5) + (1 + 0{,}866)\,i$$
 
 - **Résultat.** $z' \approx 1{,}232 + 1{,}866\,i$.
 - **Interprétation.** Le point n'a pas bougé : seules les directions de lecture ont changé.
 
-![Les axes de la machine et ceux de la pièce tournés de 30° ; le point M se lit (2 ; 1) en avançant de 2 sur e₁′ puis de 1 sur e₂′, et (1,232 ; 1,866) dans les axes de la machine](img/cb-base.svg)
+![Les axes de la machine et ceux de la pièce tournés de 30° ; le point M se lit (2 ; 1) en avançant de 2 sur e₁′ puis de 1 sur e₂′, et ≈ (1,232 ; 1,866) dans les axes de la machine](img/cb-base.svg)
 
 ## Le nombre i, quart de tour
 
@@ -125,7 +173,7 @@ Multiplier par $r\,e^{i\theta}$ allonge de $r$ et tourne de $\theta$.
 
 - **Données.** Sur le dessin, $z_1 = 2\,e^{i\,20°}$ et $z_2 = 1{,}5\,e^{i\,40°}$.
 - **Méthode.** On multiplie les modules et on additionne les arguments : $2 \times 1{,}5 = 3$ et $20° + 40° = 60°$.
-- **Résultat.** $z_1 z_2 = 3\,e^{i\,60°} = 1{,}5 + 2{,}598\,i$.
+- **Résultat.** $z_1 z_2 = 3\,e^{i\,60°} \approx 1{,}5 + 2{,}598\,i$.
 - **Interprétation.** Multiplier par $z_2$ allonge de 1,5 et tourne de 40°.
 
 ![Les flèches z₁ (module 2, angle 20°), z₂ (module 1,5, angle 40°) et leur produit (module 3, angle 60°)](img/cb-produit.svg)
@@ -241,11 +289,15 @@ $$z^4 = 16\left(-\frac{1}{2} - i\,\frac{\sqrt{3}}{2}\right) = -8 - 8\sqrt{3}\,i$
 :::
 
 ```python run
-import cmath, math
+import cmath
+import math
+
 z = 1 + 1j * math.sqrt(3)
-r, t = cmath.polar(z)
-z4 = z**4
-print(f"module {r:.0f}, argument {math.degrees(t):.0f}° ; z⁴ = {z4.real:.2f} {z4.imag:+.2f} i")
+modulus, argument = cmath.polar(z)
+argument_degrees = math.degrees(argument)
+z_power_4 = z**4
+print(f"module {modulus:.0f}, argument {argument_degrees:.0f}° ; "
+      f"z⁴ = {z_power_4.real:.2f} {z_power_4.imag:+.2f} i")
 ```
 
 ![Les points z, z², z³, z⁴ en spirale : modules 2, 4, 8, 16 et angles 60°, 120°, 180°, 240°](img/cb-graphe-ex1.svg)
@@ -253,7 +305,7 @@ print(f"module {r:.0f}, argument {math.degrees(t):.0f}° ; z⁴ = {z4.real:.2f} 
 **Sur le graphe.**
 
 - **Spirale.** Chaque flèche est deux fois plus longue que la précédente et tournée de 60° de plus.
-- **Points.** $z^3 = 8\,e^{i\pi} = -8$ tombe sur l'axe réel négatif ; $z^4 = (-8 \,; -13{,}86)$ est sous l'axe.
+- **Points.** $z^3 = 8\,e^{i\pi} = -8$ tombe sur l'axe réel négatif ; $z^4 \approx (-8 \,; -13{,}86)$ est sous l'axe.
 - **Interprétation.** Élever à la puissance 4, c'est allonger quatre fois de 2 et tourner quatre fois de 60°.
 
 ## Exercice 2 — Enchaîner deux rotations
@@ -266,7 +318,7 @@ Deux multiplications successives ; les arguments s'additionnent :
 
 $$z'' = z \cdot e^{i\,45°} \cdot e^{-i\,75°} = 5\,e^{i\,(20° + 45° - 75°)} = 5\,e^{-i\,10°}$$
 
-Le point reste à 5 de l'origine et arrive à l'angle $-10°$, soit $(4{,}924 \,; -0{,}868)$. Une seule rotation de $45° - 75° = -30°$ donne le même résultat.
+Le point reste à 5 de l'origine et arrive à l'angle $-10°$, soit $\approx (4{,}924 \,; -0{,}868)$. Une seule rotation de $45° - 75° = -30°$ donne le même résultat.
 
 ::: demonstration
 
@@ -295,10 +347,20 @@ $$45° + (-75°) = -30°$$
 :::
 
 ```python run
-import cmath, math
-z = cmath.rect(5, math.radians(20))
-z2 = z * cmath.exp(1j * math.radians(45)) * cmath.exp(-1j * math.radians(75))
-print(f"arrivée : {z2.real:.3f} {z2.imag:+.3f} i ; angle {math.degrees(cmath.phase(z2)):.0f}°")
+import cmath
+import math
+
+MODULUS = 5
+START_DEGREES = 20
+FIRST_TURN_DEGREES = 45
+SECOND_TURN_DEGREES = -75
+
+z = cmath.rect(MODULUS, math.radians(START_DEGREES))
+after_first = z * cmath.exp(1j * math.radians(FIRST_TURN_DEGREES))
+after_second = after_first * cmath.exp(1j * math.radians(SECOND_TURN_DEGREES))
+final_degrees = math.degrees(cmath.phase(after_second))
+print(f"arrivée : {after_second.real:.3f} {after_second.imag:+.3f} i ; "
+      f"angle {final_degrees:.0f}°")
 ```
 
 ![Le cercle de rayon 5 : le point à 20°, puis à 65° après +45°, puis à −10° après −75° ; la flèche unique de −30° relie directement 20° à −10°](img/cb-graphe-ex2.svg)
@@ -325,23 +387,23 @@ print(f"arrivée : {z2.real:.3f} {z2.imag:+.3f} i ; angle {math.degrees(cmath.ph
 
    $$z\,e^{i\theta} = (10 + 4{,}6\,i)(0{,}866 + 0{,}5\,i)$$
 
-   $$x = 10 \times 0{,}866 - 4{,}6 \times 0{,}5 = 6{,}36 \qquad y = 10 \times 0{,}5 + 4{,}6 \times 0{,}866 = 8{,}98$$
+   $$x \approx 10 \times 0{,}866 - 4{,}6 \times 0{,}5 = 6{,}36 \qquad y \approx 10 \times 0{,}5 + 4{,}6 \times 0{,}866 \approx 8{,}98$$
 
-   $$z' = (6{,}36 + 120) + (8{,}98 + 80)\,i = 126{,}36 + 88{,}98\,i$$
+   $$z' \approx (6{,}36 + 120) + (8{,}98 + 80)\,i = 126{,}36 + 88{,}98\,i$$
 
 2. **Sans la rotation.** Le programmeur obtient $130 + 84{,}6\,i$. L'écart :
 
-   $$\sqrt{(130 - 126{,}36)^2 + (84{,}6 - 88{,}98)^2} = \sqrt{3{,}64^2 + 4{,}38^2} \approx 5{,}7 \text{ mm}$$
+   $$\approx \sqrt{(130 - 126{,}36)^2 + (84{,}6 - 88{,}98)^2} = \sqrt{3{,}64^2 + 4{,}38^2} \approx 5{,}7 \text{ mm}$$
 
-   C'est 57 fois la tolérance.
+   C'est ≈ 57 fois la tolérance.
 
 3. **Dans l'autre sens : retirer l'origine, puis tourner de $-30°$.**
 
-   $$z = (140 + 100\,i - 120 - 80\,i)\,e^{-i\pi/6} = (20 + 20\,i)(0{,}866 - 0{,}5\,i)$$
+   $$z = (140 + 100\,i - 120 - 80\,i)\,e^{-i\pi/6} \approx (20 + 20\,i)(0{,}866 - 0{,}5\,i)$$
 
-   $$z = (17{,}32 + 10) + (17{,}32 - 10)\,i = 27{,}32 + 7{,}32\,i$$
+   $$z \approx (17{,}32 + 10) + (17{,}32 - 10)\,i = 27{,}32 + 7{,}32\,i$$
 
-   Le trou palpé est en $(27{,}32 \,; 7{,}32)$ dans le repère pièce : on peut le comparer directement à la cote du dessin.
+   Le trou palpé est en $\approx (27{,}32 \,; 7{,}32)$ dans le repère pièce : on peut le comparer directement à la cote du dessin.
 
 ::: demonstration
 
@@ -351,15 +413,15 @@ print(f"arrivée : {z2.real:.3f} {z2.imag:+.3f} i ; angle {math.degrees(cmath.ph
 
 On tourne le perçage de $\theta$ ; partie réelle et partie imaginaire du produit :
 
-$$x = 10 \times 0{,}866 - 4{,}6 \times 0{,}5 = 6{,}36 \qquad y = 10 \times 0{,}5 + 4{,}6 \times 0{,}866 \approx 8{,}98$$
+$$x \approx 10 \times 0{,}866 - 4{,}6 \times 0{,}5 = 6{,}36 \qquad y \approx 10 \times 0{,}5 + 4{,}6 \times 0{,}866 \approx 8{,}98$$
 
 On ajoute le décalage d'origine :
 
-$$z' = (6{,}36 + 120) + (8{,}98 + 80)\,i = 126{,}36 + 88{,}98\,i$$
+$$z' \approx (6{,}36 + 120) + (8{,}98 + 80)\,i = 126{,}36 + 88{,}98\,i$$
 
 Sans rotation, on obtiendrait $z + z_O = 130 + 84{,}6\,i$ ; l'écart est le module de la différence :
 
-$$\sqrt{(130 - 126{,}36)^2 + (84{,}6 - 88{,}98)^2} = \sqrt{3{,}64^2 + 4{,}38^2} \approx 5{,}7$$
+$$\approx \sqrt{(130 - 126{,}36)^2 + (84{,}6 - 88{,}98)^2} = \sqrt{3{,}64^2 + 4{,}38^2} \approx 5{,}7$$
 
 Pour le trou palpé, on retire d'abord l'origine :
 
@@ -367,34 +429,45 @@ $$z' - z_O = 20 + 20\,i$$
 
 Puis on tourne de $-30°$ :
 
-$$(20 + 20\,i)(0{,}866 - 0{,}5\,i) = (17{,}32 + 10) + (17{,}32 - 10)\,i = 27{,}32 + 7{,}32\,i$$
+$$(20 + 20\,i)\,e^{-i\pi/6} \approx (20 + 20\,i)(0{,}866 - 0{,}5\,i) = (17{,}32 + 10) + (17{,}32 - 10)\,i = 27{,}32 + 7{,}32\,i$$
 
-**Conclusion.** Perçage en $(126{,}36 \,; 88{,}98)$ machine ; l'oubli de la rotation décale de 5,7 mm ; le trou palpé est en $(27{,}32 \,; 7{,}32)$ dans la pièce.
+**Conclusion.** Perçage en $\approx (126{,}36 \,; 88{,}98)$ machine ; l'oubli de la rotation décale de $\approx 5{,}7$ mm ; le trou palpé est en $\approx (27{,}32 \,; 7{,}32)$ dans la pièce.
 
 :::
 
 ```python run
-import cmath, math
-rot = cmath.exp(1j * math.radians(30))
-zO, z = 120 + 80j, 10 + 4.6j
-bon = z * rot + zO
-print(f"cotes machine : ({bon.real:.2f} ; {bon.imag:.2f})")
-print(f"erreur sans rotation : {abs((z + zO) - bon):.2f} mm")
-palpe = 140 + 100j
-piece = (palpe - zO) / rot
-print(f"trou palpé, repère pièce : ({piece.real:.2f} ; {piece.imag:.2f})")
+import cmath
+import math
+
+ANGLE_DEGREES = 30
+PART_ORIGIN = 120 + 80j  # mm, in the machine frame
+HOLE_IN_PART = 10 + 4.6j  # mm, in the part frame
+PROBED_HOLE = 140 + 100j  # mm, in the machine frame
+
+rotation = cmath.exp(1j * math.radians(ANGLE_DEGREES))
+hole_in_machine = HOLE_IN_PART * rotation + PART_ORIGIN
+print(f"cotes machine : ({hole_in_machine.real:.2f} ; "
+      f"{hole_in_machine.imag:.2f})")
+
+hole_without_rotation = HOLE_IN_PART + PART_ORIGIN
+error = abs(hole_without_rotation - hole_in_machine)
+print(f"erreur sans rotation : {error:.2f} mm")
+
+probed_in_part = (PROBED_HOLE - PART_ORIGIN) / rotation
+print(f"trou palpé, repère pièce : ({probed_in_part.real:.2f} ; "
+      f"{probed_in_part.imag:.2f})")
 ```
 
-![Vue de dessus exacte : l'origine pièce en (120 ; 80), les axes de la pièce à 30°, le perçage en (126,36 ; 88,98) ; le point faux (130 ; 84,6) à 5,7 mm ; le trou palpé (140 ; 100), lu (27,32 ; 7,32) dans la pièce](img/cb-graphe-ex3.svg)
+![Vue de dessus exacte : l'origine pièce en (120 ; 80), les axes de la pièce à 30°, le perçage en ≈ (126,36 ; 88,98) ; le point faux (130 ; 84,6) à ≈ 5,7 mm ; le trou palpé (140 ; 100), lu ≈ (27,32 ; 7,32) dans la pièce](img/cb-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Axes de la pièce (orange).** Ils partent de $(120 \,; 80)$ avec une pente de 30°.
 - **Bon perçage (vert).** Il est au bout du chemin « 10 sur $x$ pièce, puis 4,6 sur $y$ pièce ».
-- **Point faux (rouge).** Calculé sans rotation, il est décalé de 5,7 mm.
-- **Interprétation.** Le trou palpé (violet) se lit 27,32 sur $x$ pièce et 7,32 sur $y$ pièce.
+- **Point faux (rouge).** Calculé sans rotation, il est décalé de ≈ 5,7 mm.
+- **Interprétation.** Le trou palpé (violet) se lit ≈ 27,32 sur $x$ pièce et ≈ 7,32 sur $y$ pièce.
 
-**Décision : on programme les cotes machine avec la rotation et le décalage d'origine, $z' = z\,e^{i\theta} + z_O$ (perçage en 126,36 ; 88,98) ; oublier la rotation coûte 5,7 mm, 57 fois la tolérance, et les palpages se relisent dans le repère pièce par $z = (z' - z_O)\,e^{-i\theta}$.**
+**Décision : on programme les cotes machine avec la rotation et le décalage d'origine, $z' = z\,e^{i\theta} + z_O$ (perçage en ≈ 126,36 ; 88,98) ; oublier la rotation coûte ≈ 5,7 mm, ≈ 57 fois la tolérance, et les palpages se relisent dans le repère pièce par $z = (z' - z_O)\,e^{-i\theta}$.**
 
 # Ce qu'il faut retenir
 
