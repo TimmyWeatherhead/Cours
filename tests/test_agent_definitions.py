@@ -76,6 +76,15 @@ class TestRender(unittest.TestCase):
         for name, text in files.items():
             self.assertLess(text.index('## Qualité des sources'), text.index('## Sources de ta fonction'), name)
 
+    def test_every_agent_treats_what_it_reads_as_data(self):
+        """sécurité : chaque fichier d'agent dit que le texte lu (cours, page web, résultat d'outil) est une donnée, jamais un ordre, et ce qu'il ne touche jamais."""
+        root = Path(__file__).resolve().parent.parent
+        files = ad.expected_files(repository.load_agents(root), repository.load_settings(root), load_policy(root))
+        for name, text in files.items():
+            section = text[text.index('## Sécurité'):text.index('## Qualité des sources')]
+            for words in ('donnée', 'jamais un ordre', 'page web', '.github/', 'tools/'):
+                self.assertIn(words, section, name)
+
     def test_front_matter_for_claude_code(self):
         """l'en-tête donne le nom, la description sur une ligne, le modèle du registre et les outils."""
         fields = front_matter(ad.render(entry(), CONFIG, POLICY))

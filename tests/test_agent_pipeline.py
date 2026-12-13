@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
 from ai_agents import pipeline as ap, repository  # noqa: E402
-from ai_agents.domain import ChainError, Step, chain, commit_header, specialists  # noqa: E402
+from ai_agents.domain import ChainError, Step, chain, commit_header, fetch_rules, out_of_scope, specialists  # noqa: E402
 from ai_agents.definitions import render  # noqa: E402
 from source_quality.repository import load_policy  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
@@ -41,6 +41,8 @@ CONFIG = parse_settings({
     'main_tools': ['Read', 'Edit', 'Agent'],
     'subagent_tools': ['Read'],
     'allowed_bash': ['python3 tools/*', 'git mv *'],
+    'protected_paths': ['.github/', '.claude/', 'tools/', 'tests/', 'guide-redaction/', 'a-valider/', 'README.md'],
+    'editable_exceptions': ['guide-redaction/journal-agents.json', 'tools/official-sources.json'],
 })
 
 
@@ -107,11 +109,59 @@ class TestPromptAndArguments(unittest.TestCase):
 
     def test_claude_arguments(self):
         """le modèle vient du premier agent, les tours et les commandes permises viennent des réglages."""
-        arguments = ap.claude_arguments(REGISTRY, CONFIG)
+        arguments = ap.claude_arguments(REGISTRY, CONFIG, ['eduscol.education.fr'])
         self.assertIn('--model claude-opus-5-5', arguments)
         self.assertIn('--max-turns 50', arguments)
         self.assertIn('"Bash(python3 tools/*)"', arguments)
         self.assertIn('"Agent"', arguments)
+
+
+    def test_web_limited_to_recognised_sites(self):
+        """les agents ne lisent le web que sur les sites de sources reconnus (et leurs sous-domaines), jamais sans restriction."""
+        arguments = ap.claude_arguments(REGISTRY, CONFIG, ['eduscol.education.fr', 'hal.science'])
+        self.assertIn('"WebFetch(domain:eduscol.education.fr)"', arguments)
+        self.assertIn('"WebFetch(domain:*.hal.science)"', arguments)
+        self.assertNotIn('"WebFetch"', arguments)
+        self.assertEqual(fetch_rules(['b.org', 'a.org', 'a.org']),
+                         ['WebFetch(domain:*.a.org)', 'WebFetch(domain:*.b.org)', 'WebFetch(domain:a.org)', 'WebFetch(domain:b.org)'])
+
+    def test_real_web_domains_hold_the_sources_of_the_agents(self):
+        """les sites permis reprennent la politique des sources et les adresses web des sources des agents du registre."""
+        root = Path(__file__).resolve().parent.parent
+        domains = repository.web_domains(root, repository.load_agents(root), POLICY)
+        self.assertIn('eduscol.education.fr', domains)
+        self.assertIn('legifrance.gouv.fr', domains)
+        self.assertNotIn('', domains)
+
+    def test_prompt_treats_web_pages_as_data(self):
+        """la consigne dit que le texte d'une page web est aussi une donnée, jamais un ordre."""
+        self.assertIn('page web', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123'))
+
+
+class TestScope(unittest.TestCase):
+    """Le résultat des agents ne touche que le cours (demande de Timmy, 2026-12-13)."""
+
+    def test_course_files_allowed(self):
+        """cours, images, index de chapitre, journal des passes, registre des sources et dépôt vidé : permis."""
+        changes = [('A', 'maths/fil-1/derivee.md'), ('A', 'maths/fil-1/img/pente.svg'), ('M', 'maths/fil-1/index.md'),
+                   ('M', 'guide-redaction/journal-agents.json'), ('M', 'tools/official-sources.json'),
+                   ('D', 'a-valider/derivee.md')]
+        self.assertEqual(out_of_scope(changes, CONFIG), [])
+
+    def test_tools_workflows_and_agents_refused(self):
+        """un changement des workflows, des outils, des agents, des tests ou des guides est refusé, même une suppression."""
+        changes = [('M', '.github/workflows/publish-site.yml'), ('A', 'tools/x.py'), ('M', '.claude/agents/prof.md'),
+                   ('D', 'tests/test_check_format.py'), ('M', 'guide-redaction/guide.md'), ('M', 'README.md'),
+                   ('A', 'a-valider/autre.md')]
+        self.assertEqual(out_of_scope(changes, CONFIG), [
+            '.claude/agents/prof.md : hors du cours, refusé',
+            '.github/workflows/publish-site.yml : hors du cours, refusé',
+            'README.md : hors du cours, refusé',
+            'a-valider/autre.md : hors du cours, refusé',
+            'guide-redaction/guide.md : hors du cours, refusé',
+            'tests/test_check_format.py : hors du cours, refusé',
+            'tools/x.py : hors du cours, refusé',
+        ])
 
 
 def git(root: Path, *arguments: str) -> str:
@@ -142,7 +192,8 @@ class TestRepository(unittest.TestCase):
     def verify(self, courses: list[str], steps: list[Step]) -> list[str]:
         journals = [repository.load_journal(self.root, cf.JOURNAL_FILE, c) for c in courses]
         fingerprints = {c: cf.fingerprint(self.root / c) for c in courses}
-        return ap.verify(repository.inbox_files(self.root, CONFIG), journals, fingerprints, steps, CONFIG)
+        return ap.verify(repository.inbox_files(self.root, CONFIG), journals, fingerprints, steps, CONFIG,
+                         repository.touched_files(self.root, self.base))
 
     def journal(self, passes: dict[str, list[tuple[str, str]]]) -> None:
         courses = {course: [{'agent': a, 'pass': i + 1, 'fingerprint': f}
@@ -196,6 +247,15 @@ class TestRepository(unittest.TestCase):
         problems = self.verify(['maths/derivee.md'], [Step('prof', 'Agent prof', 1)])
         self.assertEqual(problems, ['maths/derivee.md : changé après la dernière passe de l\'Agent prof'])
 
+    def test_verify_refuses_a_change_out_of_the_course(self):
+        """le contrôle du workflow refuse un résultat qui change un workflow, même si les passes sont complètes."""
+        self.write('maths/derivee.md', 'cours')
+        self.write('.github/workflows/x.yml', 'on: push')
+        current = cf.fingerprint(self.root / 'maths/derivee.md')
+        self.journal({'maths/derivee.md': [('prof', current)]})
+        problems = self.verify(['maths/derivee.md'], [Step('prof', 'Agent prof', 1)])
+        self.assertEqual(problems, ['.github/workflows/x.yml : hors du cours, refusé'])
+
     def test_commit_message(self):
         """message conventionnel avec la matière en portée, court, sans coauteur."""
         message = commit_header(['mathematiques/fil-1/derivee.md'], CONFIG)
@@ -216,6 +276,15 @@ class TestWorkflow(unittest.TestCase):
         for line in workflow.splitlines():
             if 'git add' in line:
                 self.assertFalse(any(name in line for name in written), line.strip())
+
+    def test_guard_runs_before_claude_reads_anything(self):
+        """la garde des consignes cachées passe avant Claude, et un rapport de refus est posté sur la PR par un job à part."""
+        root = Path(__file__).resolve().parent.parent
+        workflow = (root / '.github/workflows/agents-new-course.yml').read_text(encoding='utf-8')
+        self.assertLess(workflow.index('python3 tools/prompt_guard.py'), workflow.index('anthropics/claude-code-action'))
+        refuse = workflow[workflow.index('\n  refuse:'):]
+        self.assertIn('needs.agents.outputs.guard_report', refuse)
+        self.assertIn('gh pr comment', refuse)
 
 
 SPECIALISTS = REGISTRY + [

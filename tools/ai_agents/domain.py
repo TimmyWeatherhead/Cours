@@ -149,9 +149,38 @@ class PipelineSettings:
     subagent_tools: tuple[str, ...]
     main_tools: tuple[str, ...]
     allowed_bash: tuple[str, ...]
+    protected_paths: tuple[str, ...] = ()
+    editable_exceptions: tuple[str, ...] = ()
+
+    def protects(self, path: str) -> bool:
+        """Whether the agents may not change this file (a folder ends with « / »)."""
+        if path in self.editable_exceptions:
+            return False
+        return any(path.startswith(p) if p.endswith('/') else path == p for p in self.protected_paths)
 
     def agent_file(self, agent_id: str) -> str:
         return f'{self.agents_dir}/{agent_id}.md'
+
+
+DELETED = 'D'
+
+
+def out_of_scope(changes: list[tuple[str, str]], settings: PipelineSettings) -> list[str]:
+    """Changes of the agents outside the course (git status letter, path), sorted: workflows, tools, agents, guides…
+
+    Emptying the inbox (a file of it deleted) is the agents' job; anything
+    else in a protected place is refused (asked by Timmy, 2026-12-13).
+    """
+    inbox = settings.inbox + '/'
+    refused = {path for status, path in changes
+               if settings.protects(path) and not (status == DELETED and path.startswith(inbox))}
+    return [f'{path} : hors du cours, refusé' for path in sorted(refused)]
+
+
+def fetch_rules(domains: list[str] | tuple[str, ...]) -> list[str]:
+    """Claude Code rules that let the agents read these sites and their subdomains, and nothing else."""
+    unique = sorted(set(d for d in domains if d))
+    return sorted([f'WebFetch(domain:{d})' for d in unique] + [f'WebFetch(domain:*.{d})' for d in unique])
 
 
 def commit_header(courses: list[str], settings: PipelineSettings) -> str:

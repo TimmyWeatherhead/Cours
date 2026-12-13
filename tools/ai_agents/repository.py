@@ -6,6 +6,8 @@ import json
 import subprocess
 from pathlib import Path
 
+from source_quality.domain import SourcePolicy, host_of
+
 from .domain import AgentProfile, CourseJournal, PassRecord, PipelineSettings
 
 REGISTRY_FILE = 'tools/agents.json'
@@ -48,6 +50,8 @@ def parse_settings(data: dict) -> PipelineSettings:
         subagent_tools=tuple(data['subagent_tools']),
         main_tools=tuple(data['main_tools']),
         allowed_bash=tuple(data['allowed_bash']),
+        protected_paths=tuple(data.get('protected_paths', [])),
+        editable_exceptions=tuple(data.get('editable_exceptions', [])),
     )
 
 
@@ -75,6 +79,25 @@ def changed_files(root: Path, base: str) -> list[str]:
         return subprocess.run(['git', *arguments], cwd=root, capture_output=True, text=True, check=True).stdout.split()
     return sorted(set(git('diff', '--name-only', '--diff-filter=AMR', base))
                   | set(git('ls-files', '--others', '--exclude-standard')))
+
+
+def touched_files(root: Path, base: str) -> list[tuple[str, str]]:
+    """Every change since the base (git status letter, path), deletions and new files included."""
+    def git(*arguments: str) -> str:
+        return subprocess.run(['git', *arguments], cwd=root, capture_output=True, text=True, check=True).stdout
+    changes = set()
+    for line in git('diff', '--name-status', '--no-renames', base).splitlines():
+        status, _, path = line.partition('\t')
+        changes.add((status[:1], path))
+    changes |= {('A', path) for path in git('ls-files', '--others', '--exclude-standard').split()}
+    return sorted(changes, key=lambda change: change[1])
+
+
+def web_domains(root: Path, agents: list[AgentProfile], policy: SourcePolicy) -> list[str]:
+    """Sites the agents may read: every tier of the source policy, and the web sources of the agents."""
+    domains = {domain for tier in policy.tiers for domain in tier.domains}
+    domains |= {host_of(url) for a in agents for url in a.web_sources}
+    return sorted(d for d in domains if d)
 
 
 def inbox_files(root: Path, settings: PipelineSettings) -> list[str]:

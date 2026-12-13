@@ -55,6 +55,46 @@ class TestBlock(unittest.TestCase):
         self.assertIn('python-interdit', codes(cp.check_code('x = input()\nprint(x)\n')))
         self.assertIn('python-interdit', codes(cp.check_code('print(eval("1 + 1"))\n')))
 
+    def test_browser_modules_refused(self):
+        """Python : modules qui ouvrent le navigateur ou installent des paquets (js, pyodide, micropip) refusés."""
+        for code in ('import js\nprint(1)\n', 'from pyodide.http import pyfetch\nprint(1)\n', 'import micropip\nprint(1)\n'):
+            with self.subTest(code=code):
+                self.assertIn('python-module', codes(cp.check_code(code)))
+
+    def test_dynamic_code_refused(self):
+        """Python : code construit à l'exécution (exec, compile, __import__, globals, vars) refusé."""
+        for code in ('exec("print(1)")\n', '__import__("os")\nprint(1)\n', 'print(globals())\n',
+                     'print(vars())\n', 'c = compile("1", "x", "eval")\nprint(1)\n'):
+            with self.subTest(code=code):
+                self.assertIn('python-interdit', codes(cp.check_code(code)))
+
+    def test_escape_through_dunders_refused(self):
+        """Python : détours vers l'intérieur de Python (__subclasses__, __globals__, __builtins__, print.__self__, cadres) refusés."""
+        for code in (
+            'print(().__class__.__base__.__subclasses__())\n',
+            'def f():\n    pass\nprint(f.__globals__)\n',
+            'print(__builtins__)\n',
+            'b = print.__self__\nprint(b)\n',
+            'try:\n    1 / 0\nexcept ZeroDivisionError as e:\n    print(e.__traceback__.tb_frame.f_globals)\n',
+        ):
+            with self.subTest(code=code):
+                self.assertIn('python-interdit', codes(cp.check_code(code)))
+
+    def test_getattr_detour_refused(self):
+        """Python : getattr / setattr avec un nom calculé ou un nom spécial (« ev » + « al », « __globals__ ») refusés."""
+        for code in ('f = getattr(__builtins__, "ev" + "al")\nprint(1)\n',
+                     'name = "x"\nprint(getattr(int, name, 0))\n',
+                     'print(getattr(print, "__self__"))\n',
+                     'class A:\n    pass\nsetattr(A, "__init__", None)\nprint(1)\n'):
+            with self.subTest(code=code):
+                self.assertIn('python-interdit', codes(cp.check_code(code)))
+
+    def test_ordinary_object_code_still_allowed(self):
+        """Python : code objet ordinaire accepté (getattr avec un nom écrit, __name__, __mro__, __init__)."""
+        code = ('class Machine:\n    def __init__(self):\n        self.speed = 2\n'
+                'm = Machine()\nprint(getattr(m, "speed"), type(m).__name__, [c.__name__ for c in Machine.__mro__])\n')
+        self.assertEqual(cp.check_code(code), [])
+
     def test_exception_at_run_time(self):
         """Python : bloc qui lève une exception à l'exécution (division par zéro)."""
         self.assertEqual(codes(cp.check_code('print(1 / 0)\n')), ['python-execution'])

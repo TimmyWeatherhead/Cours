@@ -10,7 +10,8 @@ so the checker runs each one for real, in an isolated Python, and reports:
 
 - errors: syntax (warnings such as « \\s » in a non-raw string count as
   errors, they break the LaTeX), module not loaded in the browser,
-  forbidden call (input, open, eval…), exception or warning at run time,
+  forbidden call (input, open, eval…), way round the guard of the site
+  (inner names and attributes of Python, getattr with a computed name), exception or warning at run time,
   run too long, no output or too long an output, output that changes from
   one run to the next (chance without a seed, order of a set);
 - warnings: number shown with too many decimals, no value of the
@@ -89,6 +90,7 @@ def check_tree(tree: ast.AST) -> list[Finding]:
             imports_random = imports_random or top == RULES['random_module']
             if top not in allowed:
                 findings.append(Finding(ERROR, 'python-module', node.lineno, f'module « {module} » non disponible dans le navigateur ; modules permis : {", ".join(sorted(allowed))}'))
+        findings.extend(detours(node))
         if isinstance(node, ast.Call):
             name = called_name(node.func)
             if name in RULES['forbidden_calls']:
@@ -98,6 +100,26 @@ def check_tree(tree: ast.AST) -> list[Finding]:
     if imports_random and not seeded:
         findings.append(Finding(ERROR, 'python-hasard', 1, f'hasard sans graine : fixer la graine, « random.seed(1) » ou « random.Random(1) », pour que le résultat affiché soit celui du texte'))
     return findings
+
+
+def detours(node: ast.AST) -> list[Finding]:
+    """Ways round the guard of the site: inner names and attributes of Python, attributes named at run time."""
+    refused = '(détour vers l\'intérieur de Python, refusé par la garde du site)'
+    if isinstance(node, ast.Name) and node.id in RULES['forbidden_names']:
+        return [Finding(ERROR, 'python-interdit', node.lineno, f'« {node.id} » est interdit dans un cours {refused}')]
+    if isinstance(node, ast.Attribute) and node.attr in RULES['forbidden_attributes']:
+        return [Finding(ERROR, 'python-interdit', node.lineno, f'l\'attribut « .{node.attr} » est interdit dans un cours {refused}')]
+    if isinstance(node, ast.Call) and called_name(node.func) in RULES['attribute_calls'] and isinstance(node.func, ast.Name):
+        name = node.args[1] if len(node.args) > 1 else None
+        written = isinstance(name, ast.Constant) and isinstance(name.value, str)
+        if not written or is_special(name.value):
+            return [Finding(ERROR, 'python-interdit', node.lineno, f'« {node.func.id}() » doit recevoir un nom d\'attribut ordinaire, écrit tel quel entre guillemets {refused}')]
+    return []
+
+
+def is_special(name: str) -> bool:
+    """A name such as __init__ or __globals__."""
+    return name.startswith('__') and name.endswith('__')
 
 
 def called_name(function: ast.expr) -> str:
