@@ -44,7 +44,7 @@
 <circle cx="792.7" cy="247.8" r="5" fill="#2563eb"/>
 <circle cx="656.4" cy="247.8" r="5" fill="#6b7280"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.3636363636364" y="276.6666666666667" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">gris : départ 40,00,</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.3636363636364" y="292.6666666666667" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">1,33 dès 500 pièces</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.3636363636364" y="292.6666666666667" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">≈ 1,33 dès 500 pièces</text>
 <line x1="516.0" y1="320.0" x2="834.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="520.0" y1="324.0" x2="520.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="836" y="325.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">pièces</text>

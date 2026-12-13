@@ -3729,6 +3729,124 @@
         "fingerprint": "f5ec02147889",
         "invariants": "33d1ad79b414",
         "drawings": "ce402129d20d"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Première → BAC+1) : 3 zones dans « Ce que la notion représente » : decider-echantillon, intervalle-confiance, test-decision ; variante BAC+1 = texte d'origine. Programmes relus le 13 décembre 2026 : annexe Première 2026 (BO n° 14, 515408) : simulation de N échantillons de taille n, proportion des cas où |m − μ| ≤ 2σ/√n, principe de l'estimation de l'espérance ; ni échantillonnage, ni fluctuation, ni intervalle de confiance, ni test, ni loi binomiale/normale. Terminale 2019 (media/11546) : sommes de variables aléatoires, M_n, Bienaymé-Tchebychev, inégalité de concentration, loi des grands nombres, simulation comparant à σ/√n ; ni intervalle de confiance, ni test, ni loi normale. Valeurs vérifiées en Python : σ/√36 = 0,002 ; 2σ/√36 = 0,004 ; 1,96 × 0,002 = 0,00392 ; borne de concentration V/(nδ²) = 0,25 (au moins 75 %) ; simulation 20 000 échantillons : ≈ 95,3 % (théorie 2Φ(2) − 1 ≈ 0,9545). Erreurs corrigées : schéma du fil rouge « Loi normale, σ/√n (Tle) » → « (F115) » (loi normale hors programme de terminale 2019) ; ligne Programme officiel : parenthèse F115 remplacée par l'intitulé exact de la fiche du PPN GMP 2010 (« Échantillonnage, estimation et tests d'hypothèse », avec un tableur), relu sur le PDF du PPN. Calculs de fractions des variantes mis en blocs $$ (maths-fraction).",
+        "fingerprint": "07af4a2897a8",
+        "invariants": "269c2a582a5d"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : ligne Programme officiel : BUT GMP 2022 (but-gmp-2022, R1.03) en premier, PPN DUT GMP 2010 en repère remplacé (dut-gmp-2010) : conforme. Erreur corrigée : « Échantillonnage, estimation et tests d'hypothèse » n'est pas l'intitulé de F115 mais une partie (55 %) de la fiche « Mathématiques : probabilités / statistiques » (PDF du PPN relu) ; parenthèse réécrite. Zones decider-echantillon, intervalle-confiance, test-decision : Première 2026 (annexe 515408, « Expérimentations » : N échantillons, |m − μ| ≤ 2σ/√n, principe de l'estimation de l'espérance ; ni intervalle de confiance, ni test, ni loi normale) et Terminale spé 2019 (annexe Éduscol 1158907 : M_n, Bienaymé-Tchebychev, concentration, loi des grands nombres ; ni loi normale, ni intervalle de confiance, ni test) : conformes. Registre mis à jour (dut-gmp-2010, premiere-specialite-2026, terminale-specialite-2019).",
+        "fingerprint": "9bc61276aa76",
+        "invariants": "269c2a582a5d"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture de la ligne Programme officiel (l. 13) : intitulé de la fiche F115 du PPN GMP 2010 « Mathématiques : probabilités / statistiques », partie « Échantillonnage, estimation et tests d'hypothèse », BO spécial n° 4 du 26 mai 2022, DUT remplacé par le BUT en 2021 : tout est exact, rien à corriger.",
+        "fingerprint": "9bc61276aa76",
+        "invariants": "269c2a582a5d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 6 blocs python run exécutés isolés deux fois (check_python.py + check_format), aucune erreur, sorties stables, modules permis (math, statistics), aucun hasard dans les blocs.",
+        "fingerprint": "1942f16b1589",
+        "invariants": "51f12516175d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties conformes au texte (0,002 mm ; IC [25,026 ; 25,034] ; Z = 15 ; IC [0,045 ; 0,095] ; 1601 ; Z = 2,5 ; 0,0124 ; IC X/Y ; 6s = 0,060/0,036). Zones niveau vérifiées : 2σ/√36 = 0,004, 1,96×0,002 = 0,00392, Tchebychev 0,25 donc au moins 75 %, simulation graine 1 de 20 000 échantillons 0,9534 contre théorie 0,9545, cohérent avec « ≈ 95 % ». Corrigé : √0,000163 -> √0,00016275 (valeur exacte) et « = 0,2501 » -> « ≈ 0,2501 » (exercice 1).",
+        "fingerprint": "1942f16b1589",
+        "invariants": "51f12516175d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms français renommés en anglais (cible -> target, nom -> name) ; probabilité critique de l'exercice 2 (2e bloc) calculée sur abs(Z) comme le test bilatéral ; pas de numpy, pas de division par zéro ni de boucle infinie.",
+        "fingerprint": "1942f16b1589",
+        "invariants": "51f12516175d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : tout recalculé (Fraction/NormalDist). Ex.1 0,07×0,93/400 = 651/4000000 = 0,00016275 exact, √ ≈ 0,012757, 1,96²×0,0651 = 0,25008816 ≈ 0,2501, n ≈ 1600,56 → 1601 : justes. Ex.2 2(1−Φ(2,5)) ≈ 0,01242 ; ex.3 IC, Z_X ≈ 1,41, Z_Y ≈ 14,1 justes. Ajout de ≈ : 0,795 / 0,994 (texte + alt), ±0,004 / ±0,024 (piège 1, avec 1,96×0,012), Student ≈ 2,78, ≈ 1,2 %, ≈ 0,62 %, alt ex.1 et ex.2.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations directes (raisonnement nommé, données, étapes, conclusion qui répond). Variantes niveau relues : Première (simulation, 2σ/√n, pas d'IC ni de test : renvoyés au BUT), Terminale (LGN, concentration P ≥ 1 − 1/4 = 75 % pour δ = 2σ/√n, tests hors programme) conformes et justes ; BAC+1 cohérente. Rien de faux.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : demi-largeurs 1,96√(0,0651/n) pour n = 100/400/1600 ≈ 0,0500/0,0250/0,0125 (loi en 1/√n, ×4 pièces ⇒ ÷2) ; Z = 0,03/0,002 = 15 ; 6s ; IC_Y via 0,0017 ; ordres de grandeur et unités cohérents avec Python et dessins. Aucune autre erreur.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 14, exécution : 6 blocs python run extraits et passés à check_python.py et python3 -I -W error : sans erreur, sortie stable ; check_format ne signale aucune erreur python sur ce cours. Rien corrigé.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 15, concordance : les ≈ ajoutés (0,795, 0,994, ±0,004 mm, ±0,024 mm, 2,78, ±0,0500/±0,0250/±0,0125, n ≈ 1600, 1,2 %, 0,62 %, 0,0062) restent cohérents avec les sorties : IC [25,026 ; 25,034], Z = 15,0 ; [0,045 ; 0,095], n mini 1601 ; Z = 2,50, p = 0,0124 ; IC X/Y [17,9992 ; 18,0048] / [18,0103 ; 18,0137], Z 1,4 / 14,1, 6s 0,060 / 0,036 mm. Rien corrigé.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 16, lecture du code : code inchangé depuis les passes 11-13 ; pas de numpy, pas de division par zéro, pas de boucle infinie ; aucune modification nécessaire.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 : planche des 8 dessins rendue (Chrome headless) et lue. Concordance texte/dessin vérifiée (IC 20 échantillons, demi-largeur ≈ 0,0039 ; variance ≈ 0,795/≈ 0,994 ; ±1,96 et 2,5 % ; σ/√n = 0,002 et IC [25,026 ; 25,034] ; demi-largeurs f = 0,07 ; Z = 2,5 et P ≈ 0,0062 ; pièce 18,000 ± 0,030, X/Y ; IC X/Y et 6s). Corrigé : ≈ ajouté devant 0,795 et 0,994 (est-variance.svg) et devant ±0,0500/±0,0250/±0,0125 (est-graphe-ex1.svg, étiquette n = 1600 décalée à gauche pour rester dans le cadre). <title> sans valeur arrondie. Schéma mermaid du fil rouge conforme. Texte du cours non modifié.",
+        "fingerprint": "49e9f89e4cda",
+        "invariants": "c89b18f228de",
+        "drawings": "a3ec83f8a3d3"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -4144,6 +4262,160 @@
         "fingerprint": "956e98764256",
         "invariants": "a73cedf57cb8",
         "drawings": "265bedc106cb"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : texte adapté au niveau (guide § 4 quater), 3 zones Terminale → BAC+2 dans « Ce que la notion représente » : cote-au-temps, courbe-baignoire, sans-memoire ; variantes Terminale (proportion de 100 machines, R' = −λR, probabilité conditionnelle, sans loi exponentielle ni densité, conformément à l'annexe du programme de terminale 2019), BAC+1 (T variable aléatoire continue, R(t) = P(T > t), loi exponentielle, P_{T>s}(T>s+t) = P(T>t)), BAC+2 = texte d'origine.",
+        "fingerprint": "91dde458342b",
+        "invariants": "bd678523ae9c"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : valeurs recalculées en Python : e^(−1) ≈ 0,37, e^(−0,1) ≈ 0,90, e^(−0,2)/e^(−0,1) = e^(−0,1), 1/0,0001 = 10 000 h. Erreur corrigée : système en série, 0,607 × 0,368 = 0,223376 et e^(−1,5) ≈ 0,22313 écrits avec « = » ; remplacés par « ≈ ».",
+        "fingerprint": "91dde458342b",
+        "invariants": "bd678523ae9c"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : variante Terminale sans capabilité, loi exponentielle (nommée comme vue après le bac), densité ni intégrale impropre ; variante BAC+1 sans capabilité (remplacée par conformité avec lien vers la loi normale) ; paragraphes ≤ 60 mots ; ligne Programme officiel (PPN BUT GMP 2022) vérifiée.",
+        "fingerprint": "91dde458342b",
+        "invariants": "bd678523ae9c"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (sources officielles, zones de niveau cote-au-temps, courbe-baignoire, sans-memoire). Terminale spé 2019 relue sur Éduscol (spe246annexe1158907pdf-84159.pdf) : fonction exponentielle, y' = ay et y' = ay + b, intégrale sur un segment [a, b], probabilités conditionnelles présentes ; ni loi exponentielle, ni densité, ni variable aléatoire continue : variantes Terminale conformes (« loi exponentielle ; on l'étudie après le bac » exact). PPN DUT GMP 2010 relu (enseignementsup-recherche.gouv.fr) : F115 « Mathématiques : probabilités / statistiques » = statistique descriptive et probabilités, loi binomiale, loi normale, échantillonnage-estimation-tests ; pas de loi exponentielle ni de lois continues autres que la normale : ligne « Programme officiel » corrigée. F334 « Qualité - Maintenance » : fiche elle-même non lisible (PDF tronqué), seul le module Management cité (« comprendre les conséquences des défaillances ») ; fiabilité, MTBF, Weibull non confirmés : retirés de la parenthèse. BUT GMP 2022 annexe 10 : compétence Exploiter, niveau 2 « Utiliser les outils permettant d'évaluer les performances » citée exactement ; fiche R1.03 (p. 74) toujours illisible (texte tronqué vers la p. 28, téléchargement refusé par le proxy) : point ouvert, le cours ne cite pas R1.03.",
+        "fingerprint": "889886302d81",
+        "invariants": "3da87b4e4dbf"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Relecture ligne 13 Programme officiel (BUT GMP BO spécial n°4 2022, Exploiter niv. 2, F115 lois binomiale et normale sans loi exponentielle, F334 Qualité - Maintenance) : conforme, non modifiée. Variantes BAC+1/BAC+2 sur la loi exponentielle : aucune n'attribue la loi à un programme officiel précis. Variante Terminale : retrait de « on l'étudie après le bac », affirmation inexacte (loi exponentielle en mathématiques complémentaires de Terminale). Aucune autre modification.",
+        "fingerprint": "05947f971ed3",
+        "invariants": "3da87b4e4dbf"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle, variante Terminale (sans mémoire) : la phrase « on l'étudie après le bac » avait été retirée. J'ai vérifié l'annexe du programme de l'option mathématiques complémentaires de Terminale générale (BO spécial n° 8 du 25 juillet 2019, education.gouv.fr) : section « Lois à densité », « Loi exponentielle. Fonction densité, fonction de répartition. Espérance, propriété d'absence de mémoire. », et thème « Temps d'attente ». La loi n'est pas au programme de spécialité. Le projet d'aménagement de juin 2025, qui n'engage pas le ministère, la garde aussi. J'ai ajouté : « on la voit en Terminale dans l'option mathématiques complémentaires, pas en spécialité ». Rien d'autre n'est modifié.",
+        "fingerprint": "1c5729c3f5d1",
+        "invariants": "3da87b4e4dbf"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle : relu la phrase ajoutée par l'agent sources (variante Terminale, l. 98) : exacte (loi exponentielle au programme de l'option mathématiques complémentaires, BO spécial n° 8 du 25/07/2019, absente de la spécialité). Aucune modification.",
+        "fingerprint": "1c5729c3f5d1",
+        "invariants": "3da87b4e4dbf"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 6 blocs python run exécutés isolés deux fois (python3 -I -W error), sorties identiques, aucun avertissement ni erreur ; check_format sans erreur python ; aucun bloc dans les nouvelles zones niveau.",
+        "fingerprint": "6b0b2f52168d",
+        "invariants": "1c59810c383f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : MTBF 5 000/20 000/10 000 h, R(1000)=0,819, R(5000)=0,368, R(2000)=0,905, F=0,095, parts 40/10/50 %, F(4000)=0,401, F(2000)=0,062, cycles 1 969 et 4 465 h, C=0,49 et 1,79 EUR/h, optimum 1 610 h 0,467 : conformes au texte ; série 0,607x0,368=0,223=e^-1,5 vérifié. Ajout de ≈ : F ≈ 1 − 0,37 (l. 157), F(2000) ≈ 1 − 0,905 (solution et graphe ex. 1), conclusion ex. 3 (≈ 1,79, ≈ 0,47), textes alternatifs fia-R, fia-serie, fia-weibull, fia-graphe-ex1, fia-graphe-ex2.",
+        "fingerprint": "6b0b2f52168d",
+        "invariants": "1c59810c383f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms français ou ambigus remplacés (nom/l -> name/rate, aire -> area), lambdas assignées remplacées par def (PEP 8 E731), constantes nommées ETA, BETA, PREVENTIVE_COST, FAILURE_COST, HORIZON dans les deux blocs Weibull, calcul du dernier bloc découpé en étapes ; sorties inchangées ; pas de numpy, pas de division par zéro ni boucle infinie.",
+        "fingerprint": "6b0b2f52168d",
+        "invariants": "1c59810c383f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : toutes les valeurs recalculées en Python (e^-1, e^-0,1, e^-0,2, série 0,607×0,368≈0,223, creux/queue e^-1/λ≈3 679 h, Weibull F(4000)≈0,401, F(2000)≈0,062, aire 0..2000≈1 969 h, MTBF Weibull ηΓ(4/3)≈4 465 h, C(2000)≈0,490, sans préventif ≈1,792, optimum 1 610 h ≈0,467 €/h, écart 2000/optimum ≈4,9 %) : toutes justes. Ajout de ≈/environ devant les valeurs arrondies : C(2000) ≈ fraction (entrées arrondies 0,938, 1 969), C ≈ 8000/4465, 1 969 h, 4 465 h, 3,7 fois, 0,47 €/h (l.481), 82/100, 37/100, 63 %, 40 %, 6,2 %, 5 %, texte alternatif fia-graphe-ex3 et décision finale.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : démonstrations directes Ex1/Ex2 et disjonction de cas Ex3 relues (hypothèses λ>0, indépendance, intégrale sur [0,A] puis limite). Zones niveau : Terminale sans-memoire, division par R(1000) justifiée (tenir 2 000 h implique avoir tenu 1 000 h) ; BAC+1, quantificateurs s,t ≥ 0 ajoutés à la propriété sans mémoire ; Weibull : point (5 000 ; e^-1) avec e^-1 ≈ 0,37. Programme Terminale respecté (loi exponentielle signalée en maths complémentaires). Reste : les formules du cours (MTBF = 1/λ, série) n'ont pas de bloc demonstration titré avec ligne Source (non signalé par check_format).",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : MTBF Weibull par ηΓ(1+1/β) = 4 464,9 h (accord avec l'intégrale numérique) ; aire creux = queue vérifiée par calcul exact (1/λ − (1−e^-1)/λ = e^-1/λ) ; série vérifiée par e^-0,5·e^-1 = e^-1,5 ; β=1 redonne λ=1/η=0,0002 ; homogénéité : λt sans dimension, MTBF en h, C en €/h ; rapports 1,79/0,49 ≈ 3,7 et 1,79/0,47 ≈ 3,8 (« presque quatre fois ») cohérents.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 (exécution) : les 6 blocs python run tournent isolés (python3 -I) et check_format ne signale aucune erreur python-* sur ce cours ; sorties stables. Rien à corriger.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 (concordance), après les ajouts de ≈/environ : MTBF 5000 h, R(1000)=0,819≈0,82, R(5000)=0,368≈0,37 ; 0,905/0,095/20000 h ; λ=1e-4, 10000 h, 0,905, capteur 50 % ; F(4000)=0,401≈0,40 (40 %), F(2000)=0,062 (6,2 %), cycle 1969 h, 4465 h, C(2000)=0,490≈0,49 (469+496), sans préventif 1,792≈1,79, ratio 3,66≈3,7, optimum T=1610 h ≈ 1600 h à 0,467≈0,47 €/h, +5 % à 2000 h, 63 % = 1−e⁻¹. Tout concorde avec le texte, les démonstrations et les légendes des SVG. Rien à corriger.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 (lecture du code) : code inchangé depuis les passes 11-13 ; constantes nommées (ETA, BETA, PREVENTIVE_COST, FAILURE_COST, HORIZON), pas de numpy, pas de division par zéro (area(T) > 0 pour T ≥ 500), boucles bornées. Rien de faux, aucune modification.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 10 dessins rendue en PNG et relue. Valeurs vérifiées par calcul : courbes de Weibull λ(t) (écart < 0,2 px), C(T) (optimum 1 610 h ≈ 0,467 €/h, C(2 000) ≈ 0,490, 8 000/4 465 ≈ 1,79), F(2 000) ≈ 0,062, F(4 000) ≈ 0,40. Corrigé : flèches F/R de fia-R et fia-graphe-ex1 décalées de 14 px replacées à l'abscisse exacte (10 000 h, 2 000 h) ; « ≈ » ajouté aux valeurs arrondies (fia-R, fia-graphe-ex1, fia-serie, fia-graphe-ex2, fia-graphe-ex3) ; λ = 0,0001 affiché dans fia-R et fia-mtbf (avertissements schema-valeur) ; étiquette R de fia-R et étiquette 2 000 h de fia-graphe-ex3 déplacées pour ne plus être traversées par la courbe ; « optimum vers 1 600 h », « divise par environ 3,8 ». Le .md n'a pas été touché.",
+        "fingerprint": "8cec12f59cf2",
+        "invariants": "1679c3677928",
+        "drawings": "b37902660952"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -5165,6 +5437,161 @@
         "fingerprint": "5dfddd8de8f2",
         "invariants": "aa721bd7da2c",
         "drawings": "4ee4ba799be9"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau : 3 zones (deux-questions, cloche-dans-tolerance, carte-de-controle), Terminale → BAC+2 ; variante BAC+2 = texte d'origine ; Terminale sans loi normale (Bienaymé-Tchebychev : au moins 8/9 ≈ 89 % dans μ ± 3σ ; écart type de la moyenne σ/√n par la concentration) ; BAC+1 avec loi normale (99,73 %) ; exemples repris du cours (IT 0,10 mm, σ 0,012, 6σ 0,072 ; σ 0,04, n 5, σ/√5 ≈ 0,0179, limites ≈ 29,946 et ≈ 30,054) vérifiés en Python.",
+        "fingerprint": "75ed044f2887",
+        "invariants": "ae775205c320"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de relecture : paragraphe Terminale de la zone cloche-dans-tolerance découpé (62 mots > 60) ; fractions en ligne remplacées (maths-fraction) ; valeurs revérifiées.",
+        "fingerprint": "c5d7b26f94a6",
+        "invariants": "ae775205c320"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : compétence Exploiter niveau 3 (3e année) remplacée par niveau 2 (2e année) « Utiliser les outils permettant d'évaluer les performances », niveau 3 cité comme 3e année (annexe 10 du BO spécial n° 4 du 26 mai 2022 : intitulés des niveaux et codes AC14/AC24/AC34 ; annexe 10 de 2021, 1re année, tableaux du semestre 2 « Niveau 1 de la compétence »). Schéma du fil rouge corrigé : écart type en seconde (pas en 3e), loi normale en BUT 1 (absente du programme de terminale 2019), σ/√n en terminale. Zones Terminale conformes au programme de spécialité 2019 (sommes de variables aléatoires, Bienaymé-Tchebychev, concentration, variance de M_n ; pas de loi normale). Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "59b9da12a086",
+        "invariants": "d9553ea124ae"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Relu ligne Programme officiel (Exploiter niv. 2 en 2e année, niv. 3 en 3e année) et schéma fil rouge (moyenne 3e, écart type 2de, sigma/racine n Tle, loi normale BUT 1) : conformes, non modifiés. Piège classique : C_p = 1,39 corrigé en C_p ≈ 1,39 (0,10/0,072 = 1,3889).",
+        "fingerprint": "8758e0b8c3da",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 7, sources officielles : seul changement du prof depuis la passe 6 (C_p ≈ 1,39 au premier piège) vérifié, 0,10/0,072 = 1,389, cohérent avec l'exemple, aucune référence officielle touchée. Ligne Programme officiel : contenus attribués à la fiche F334 du PPN GMP 2010 (fiabilité, MSP, cartes de contrôle, capabilité) non confirmés dans le texte de la fiche, retirés ; seul le titre exact F334 « Qualité - Maintenance » est gardé, comme dans fiabilite.md. BUT GMP (BO spécial n° 4 du 26 mai 2022) inchangé.",
+        "fingerprint": "0e2c01d93d29",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "prof",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle après passe 21 : ligne 13 relue (fiche F334 réduite à son titre exact « Qualité - Maintenance » par l'agent sources), citation cohérente avec F115, BO spécial n° 4 du 26 mai 2022 et compétence Exploiter niveaux 2 et 3 ; rien de faux, aucune modification.",
+        "fingerprint": "0e2c01d93d29",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 5 blocs python run passent check_format (isolés, deux graines, aucun avertissement) ; sorties stables ; modules standard (statistics) disponibles dans Pyodide ; aucune correction.",
+        "fingerprint": "0e2c01d93d29",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : nouvelles zones niveau (deux-questions, cloche-dans-tolerance, carte-de-controle) recalculées : 8/9 ≈ 0,889 (≈ 89 %), IT = 0,10 mm, 6σ = 0,072 mm, Cp ≈ 1,39, σ/√5 ≈ 0,0179 mm, limites ≈ 29,946 et ≈ 30,054 mm ; sorties des blocs = texte et démonstrations (Cp 1,39, Cpk 1,11, UCL 30,054, LCL 29,946, surveillance 30,036, 429/0,3/15/31 ppm, rapport ≈ 14, Cp 2, 500 et 1000 pièces), f(25,05) ≈ 0,129 et ≈ 0,006 du dessin vérifiés ; « ≈ » présent devant les valeurs arrondies ; aucune correction.",
+        "fingerprint": "0e2c01d93d29",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : blocs inchangés (aucun bloc dans les nouvelles zones), pas de numpy, pas de division par zéro ni de boucle infinie ; noms courts (s, e) et affectations multiples laissés tels quels (consigne : pas de retouche de style) ; aucune correction.",
+        "fingerprint": "0e2c01d93d29",
+        "invariants": "d09c91140bc0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : recalcul Python de Cp = 0,10/0,072 ≈ 1,39, Cpk ≈ 1,11, sigma/racine(5) ≈ 0,0179, limites ≈ 29,946/30,054, surveillance ≈ 30,036, ppm (≈ 429 ; ≈ 0,3 ; ≈ 15,45 par queue, ≈ 31 au total ; rapport ≈ 13,9), ≈ 4,55 %, ≈ 0,27 %, ≈ 63 ppm, ≈ 0,135 %, exercice 3 exact. Corrigé : z écrit en fraction exacte 10/3 et 25/6 (avec z arrondi 4,17 on obtient ≈ 30 ppm et non 31) ; bloc Python ex. 2 affiché en .1f des deux côtés (15 et 15,5 ppm trompeur, maintenant ≈ 15,5 et ≈ 15,5) ; « ≈ » ajouté devant toutes les valeurs arrondies (texte, alt, deux étiquettes SVG msp-graphe-ex et msp-graphe-ex2) ; UCL/LCL ex. 1 passés de = à ≈.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : Bienaymé-Tchebychev (Terminale) rendu explicite, P(|X-mu| >= 3 sigma) <= sigma²/(3 sigma)² = 1/9 donc >= 8/9 ≈ 0,89, conforme au programme de Terminale spé 2019 (sans loi normale) ; variante Terminale de la carte : Var(moyenne) = sigma²/n du programme de Terminale ; démonstrations ex. 1 à 3 : type nommé, données, étapes et conclusions vérifiées ; notation T_s/T_i harmonisée en IT_max/IT_min, IT en \\text. Cp, Cpk, UCL/LCL sont des définitions (pas de démonstration à replier).",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : Cp par 8 sigma/6 sigma, Cpk par distances en sigma (3,33 sigma/3 et 5 sigma/3), recentrage 0,05/0,036 = 0,10/0,072, limites carte par 3 x 0,04/2,236, ppm par symétrie et loi normale centrée réduite, durée outil par 0,02/0,00002 ; ordres de grandeur et unités cohérents entre énoncés, démonstrations, Python et dessins ; zones niveau deux-questions, cloche-dans-tolerance, carte-de-controle relues pour Terminale/BAC+1/BAC+2 : claires. Aucune instruction suspecte.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 6 blocs python run exécutés par check_format/check_python (isolés, deux fois) et à part : aucune erreur ni avertissement python, sorties stables, statistics seul module (disponible dans Pyodide). Aucune correction.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : Cp 1,39 / Cpk 1,11 / recentrée 1,39 ; UCL 30,054, LCL 29,946, surveillance 30,036, point 6 hors limites ; ex. 2 : 429,1 et 0,3 ppm, 15,5 + 15,5 ppm (≈ 31), rapport 13,9 ≈ 14, 429/15,5 ≈ 28 ; f(25,05) ≈ 0,129 et ≈ 0,006, pic ≈ 33 ; ex. 3 : Cp 2, zone [39,99 ; 40,01], 500 et 1000 pièces : tout concorde avec texte et démonstrations. Note : texte alternatif de msp-graphe-ex2 dit ≈ 15 ppm (pas faux, laissé à l'agent schémas). Aucune correction.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : étapes dans l'ordre des démonstrations, pas de numpy, pas de division par zéro ni racine de négatif ni boucle infinie ; noms courts (s, e, X, lo/hi) acceptables, rien de faux : aucune modification.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 (lecture par image, 8 dessins msp-* rendus en PNG) : valeurs concordantes avec le texte (Cp ≈ 1,39, Cpk ≈ 1,11, UCL/LCL ≈ 30,054/29,946, limite ≈ 30,036, z ≈ 3,33/4,17, f(25,05) ≈ 0,129/0,006 recalculées). Ajout de ≈ devant les valeurs arrondies : msp-cp (Cp ≈ 0,67/1,33, σ ≈ 0,0167, ≈ 4,55 %, ≈ 0,27 %, ≈ 63 ppm, title), msp-cpk (≈ 1,67, ≈ 1,33, min(1 ; 5/3), ≈ 0,135 %), msp-carte (UCL/LCL, ≈ 99,73 %), msp-graphe-ex (≈ 429, ≈ 31), msp-graphe-ex1 (UCL/LCL, ≈ 30,036), msp-graphe-ex2 (≈ 429 ppm, 15 ppm corrigé en ≈ 15,5 ppm comme le texte, hauteurs, ≈ 33, ≈ 28, ≈ 14), msp-graphe-ex3 (≈ 1,33 dès 500 pièces). msp-pivot : ajout de « 39,97 à 40,03 » sous la cote. Aucun chevauchement ni débordement après rendu.",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b",
+        "drawings": "9fc36f280134"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 (suite) : étiquette « 39,97 à 40,03 » de msp-pivot passée à 12 px (règle svg-texte-petit) ; reste un avertissement schema-valeur sur msp-graphe-ex2 (25,045 = début d'axe non gradué, 25,07 gradué 25,070).",
+        "fingerprint": "770229e389e2",
+        "invariants": "397de4e44d8b",
+        "drawings": "a47606c5be1a"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [

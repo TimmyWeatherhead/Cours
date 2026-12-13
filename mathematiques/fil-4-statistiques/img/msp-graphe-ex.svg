@@ -14,7 +14,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.714285714288" y="52" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">IT max 25,05</text>
 <line x1="447.1" y1="310.0" x2="447.1" y2="102.2" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
 <line x1="447.1" y1="85.0" x2="635.7" y2="85.0" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="541.4285714285762" y="77.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,04 = 3,33σ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="541.4285714285762" y="77.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,04 ≈ 3,33σ</text>
 <line x1="164.3" y1="85.0" x2="447.1" y2="85.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.7142857142881" y="77.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">0,06 = 5σ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.2857142857119" y="206.8702680265567" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">recentrée sur 25,00</text>
@@ -42,5 +42,5 @@
 <line x1="67.0" y1="122.5" x2="73.0" y2="122.5" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">30</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="380" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Cpk = min(0,04 ; 0,06) / (3 × 0,012) = 0,04 / 0,036 ≈ 1,11 ; recentrée : 0,05 / 0,036 ≈ 1,39 = Cp</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="402" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">Avant : 429 pièces par million au-dessus de 25,05 (queue rouge, à peine visible) ; après : 31</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="402" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">Avant : ≈ 429 pièces par million au-dessus de 25,05 (queue rouge, à peine visible) ; après : ≈ 31</text>
 </svg>
