@@ -7738,6 +7738,115 @@
         "findings": "Passe 3, lecture du code : noms anglais clairs (speed, midpoint_sum, press_energy, saving_per_cycle), PEP 8 respectée, constantes nommées (DURATION, SLICES, KJ_PER_KWH, PRICE_PER_KWH, BATCH_CYCLES, CYCLES_PER_YEAR), une étape par ligne dans l'ordre de la démonstration, pas de numpy ; cas limites : boucles bornées par range, divisions par des constantes non nulles, pas de racine. Texte inchangé depuis les passes 10 à 12 ; aucune correction.",
         "fingerprint": "c18e87d3f98f",
         "invariants": "2c3410e48686"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater) : 3 zones ajoutées dans « Ce que la notion représente », de Seconde à Terminale : additionner-ce-qui-varie, definition-integrale, integrer-deriver-envers. Seconde : aires de rectangles, vitesse = d/t, position F(b) − F(a), sans dérivée ; Première : somme de rectangles de largeur h, dérivée F' = v, théorème fondamental annoncé pour la terminale ; Terminale = texte d'origine. Valeurs refaites en Python (200 m, 120 kJ, 200/10 = 20 m/min, sommes 206,25 ; 201 ; 200,0625). Démonstrations et reste du cours inchangés.",
+        "fingerprint": "1691c8c12e6a",
+        "invariants": "f268562370fa"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : spécialité terminale BO spécial n° 8 du 25 juillet 2019, conforme au registre (terminale-specialite-2019, applicable jusqu'au 2027-08-31, remplacant 2026 applicable rentrée 2027, vérifié 2026-12-13) : en vigueur aujourd'hui. Zones niveau (3 zones Seconde/Première/Terminale) : intégrale, notation ∫, primitives et théorème fondamental en terminale (programme 2019, annexe Éduscol spe246) ; dérivée en première (programme de première 2026, BO n° 14, MENE2602917A ; projet d'aménagement education.gouv.fr relu : dérivation, pas d'intégrale ni de primitive) : affirmations exactes, aucun changement. Sources des démonstrations : annexe Éduscol (domaine officiel) + polycopié J.-C. Breton, Rennes 1 (universitaire) : conformes. Aucune instruction suspecte relevée.",
+        "fingerprint": "1691c8c12e6a",
+        "invariants": "f268562370fa"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 4 blocs python run extraits et passés à tools/check_python.py (aucune erreur ni avertissement), exécutés deux fois avec -W error : sorties identiques d'une exécution à l'autre ; seul le module math est importé (présent dans Pyodide), aucun appel interdit. Aucune correction nécessaire.",
+        "fingerprint": "49ff6b853c8d",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : sorties comparées au texte, aux démonstrations, aux zones niveau (Seconde/Première/Terminale/facile : 200 m, 120 kJ, 20 m/min) et aux légendes des dessins : 206,25 / 201 / 200,06 / 20 m/min (exemple), 4 / 1,264 / 4 (ex. 1), arrêt 3 min, 25 / 45 / 20 / 65 m (ex. 2), 29,45 kJ, 81,8 kWh, 12,3 €, 4 fois, 3,7 kW, 19,99 kJ, 9,46 kJ, 2 627 kWh, 394 € (ex. 3). Tout concorde, unités présentes ; texte non modifié.",
+        "fingerprint": "49ff6b853c8d",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : navette, constantes nommées START_SPEED et DECELERATION au lieu de 30 et 10 ; presse, constantes PRESS_DECAY, SERVO_PEAK_POWER, SERVO_DECAY et amplitudes de primitive nommées au lieu de 30*(1-exp(-4)) et 20*(1-exp(-8)) ; rapport d'estimation sorti du print (overestimate) pour une ligne de moins de 80 caractères ; commentaire sur la somme fine réutilisée pour la vitesse moyenne. Sorties identiques octet pour octet avant/après. Pas de numpy, pas de division par zéro ni de boucle non bornée.",
+        "fingerprint": "49ff6b853c8d",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : 3 zones niveau (Seconde, Première, Terminale) relues ; 20×10 = 200 m, 15×8 = 120 kJ, 200/10 = 20 m/min ; S2 = 206,25, S5 = 201, S20 = 200,0625 recalculés en fractions exactes (erreur du point milieu 0,25 h²) ; 4,226 min ; ex1 4, 2(1 − e⁻¹) ≈ 1,264, 4 ; ex2 25, 45, −20, 65 ; ex3 29,45, 81,8 kWh, 12,3 €, 3,7 kW, 4,07, 19,99, 9,457…, 2 627 kWh, 394 € ; 4 blocs Python exécutés, sorties conformes au texte et aux légendes ; aucune égalité avec une valeur arrondie. Correction texte (zone integrer-deriver-envers, variante Seconde) : F(b) − F(a) n'est la distance que si le plateau ne recule pas (sinon c'est le déplacement, cf. exercice 2) ; précision ajoutée.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : 8 blocs repliés relus (somme de rectangles par encadrement s_n ≤ S_n, I ≤ T_n et gendarmes ; théorème fondamental cas h > 0 et h < 0, F = A + C ; primitives du tableau ; linéarité et Chasles ; valeur moyenne par positivité et TVI ; aire négative ; ex1, ex2, ex3) : raisonnement direct nommé, hypothèses posées, étapes justifiées, conclusions répondant à la question ; sources Éduscol + Breton (Rennes 1) citées. Variantes de niveau cohérentes avec ces démonstrations (Première : F' = f ⟹ F(b) − F(a), théorème vu en terminale). Aucune erreur.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : S_n par la formule exacte 200 + 25/n² (n = 2, 5, 20) ; 200 m par l'aire sous v = moyenne 20 × 10 ; W − W2 = 10 − 30e⁻⁴ + 20e⁻⁸ ; ex2 par aires de triangles (3×30/2 = 45, 2×20/2 = 20) ; ex1 rapports 4/(2π) ≈ 0,64 et 1,264/2 ≈ 0,63 ; borne 300/n = 15 pour n = 20 ; homogénéité (m/min × min = m, kW × s = kJ). Tout concorde ; aucune autre correction.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : les 4 blocs python run sont passés dans check_python.check_code (isolés, deux graines, avertissements = erreurs) : 0 constat, sorties stables. Seul changement depuis les passes 16-18 : « s'il avance sans jamais reculer, » ajouté dans la variante Seconde (l. 114), sans bloc Python touché. Aucune correction.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : sorties relues contre le texte, la démonstration et les dessins. Bloc 1 : 206,25/201/200,06 m et 20 m/min. Bloc 2 : 4 ; 1,264 ; 4. Bloc 3 : t = 3 min, 25 m, 45 m + 20 m = 65 m. Bloc 4 : 29,45 kJ, 81,8 kWh, 12,3 €, 4 fois, 3,7 kW, 19,99 kJ, 9,46 kJ, 2 627 kWh, 394 €. Arrondis et unités conformes. Aucune correction.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : code inchangé depuis la passe 18. Noms anglais clairs, PEP 8, constantes nommées avec unité, pas de numpy, aucune division par zéro (DURATION, SLICES, DECELERATION, CYCLE_DURATION non nuls), boucles bornées. Aucune correction.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 7 dessins (planche rendue par Chrome headless). Valeurs vérifiées par le calcul : S2 = 206,25, S5 = 201, S20 ≈ 200,06 (hauteurs des rectangles conformes), v = 20 en t ≈ 4,2, X(5) = 62,5, pente 22,5, X(3) = 45, X(5) = 25, e^(−1) ≈ 0,37, P(2) ≈ 5,5, croisement des deux puissances en t ≈ 0,58, 29,45 et 19,99 kJ. Corrigé integ-graphe-ex.svg : la graduation « 87,5 » de l'axe des positions ne correspondait à rien (le point en t = 5 est à X(5) = 62,5) ; remplacée par 62,5 à la hauteur du point. Corrigé integ-graphe-ex.svg et integ-graphe-ex2.svg : la flèche de l'axe des temps du panneau 2 recouvrait l'étiquette « t (min) » ; axe et quadrillage raccourcis, étiquette décalée dans le cadre. Texte et zones niveau (200 m, 120 kJ, 20 m/min, 2/5/20 rectangles) conformes aux dessins ; aucune modification du texte.",
+        "fingerprint": "048ab4ac56b7",
+        "invariants": "18af60c9df8e",
+        "drawings": "086587ed1843"
       }
     ],
     "mathematiques/fil-1-linearite/derivees-differentielles.md": [
