@@ -9728,6 +9728,115 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "e2eb2683f755",
         "invariants": "69e93a6d76ad"
+      },
+      {
+        "agent": "prof",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones ajoutées dans « Ce que la notion représente » — par-parties, changement-variable, integrale-impropre (Première → BAC+1) ; variante BAC+1 = texte d'origine inchangé. Première sans intégrale (règle du produit vérifiée en dérivant F(t) = -10t e^(-t/10) - 100 e^(-t/10) ; regraduation x→u avec bornes 0→0, 2→4 ; aires 1 - 1/N vues comme limite de suite). Terminale : intégration par parties, primitive de u'e^u, limites avec ln N. Valeurs vérifiées en Python : F(30)-F(0) = 100 - 400e^(-3) ≈ 80,09 ; (e^4-1)/2 ≈ 26,8 ; ln 10, 100, 1000 ≈ 2,3 ; 4,6 ; 6,9 ; cohérentes avec l'exemple travaillé et les dessins. Fractions en blocs $$, paragraphes ≤ 60 mots. Reste du cours inchangé.",
+        "fingerprint": "05f1c6ce49f3",
+        "invariants": "195a0edf11ff"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : BUT GMP (BO spécial n° 4 du 26 mai 2022) en vigueur, R1.03/R2.04 ; DUT GMP 2010 cité comme repère remplacé ; CPGE 2021 et RNCP40113 en vigueur, conformes au registre. Zones niveau relues : aucune intégrale ni primitive en première (annexe 2026 relue, seule l'aire de Monte-Carlo) ; primitives et intégration par parties au programme de terminale spécialité 2019, en vigueur jusqu'au 31 août 2027 (annexe Éduscol relue : contenu, capacité et démonstration « Intégration par parties ») ; intégrale impropre absente du lycée, donc après le bac : exact. Aucun texte modifié dans le cours ; notes du registre complétées (terminale-specialite-2019, premiere-specialite-2026).",
+        "fingerprint": "05f1c6ce49f3",
+        "invariants": "195a0edf11ff"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 5 blocs python run extraits et passés à tools/check_python.py, exécutés isolés deux fois (python -I -W error, deux graines de hachage) : aucune erreur ni avertissement, sorties identiques ; aucun module hors bibliothèque standard (math seul), compatible Pyodide.",
+        "fingerprint": "20010260d354",
+        "invariants": "80be9cf5bcfe"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : F(30) − F(0) = 80,09, W ≈ 32 030 J ≈ 32 kJ, P(10) ≈ 1 472 W ; I ≈ 2,10, J = (e⁴ − 1)/2 ≈ 26,8 ; 360 000 et 40 000 mm⁴, rapport 9 ; aires R1/R2/R3 (8 000, divergence, 1 000) ; survies 0,37/0,11/0,012 (37 %, 11 %, 1,2 %) : conformes au texte, aux démonstrations et aux zones niveau. Valeurs des variantes sans bloc vérifiées à la main : 0,9/0,99/0,999 et ln 10, ln 100, ln 1000 ≈ 2,3/4,6/6,9. Sorties désormais arrondies comme le texte (avant : 32034 J contre 32 030 J, 2.0973, 0.3679, séparateur de milliers anglais). Texte non modifié.",
+        "fingerprint": "20010260d354",
+        "invariants": "80be9cf5bcfe"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : lambdas affectées (E731) remplacées par des def nommées (power, antiderivative, midpoint_integral, survival_1..3, second_moment) ; constantes nommées (POWER_FACTOR, TIME_CONSTANT, STEP_COUNT, MTBF_1, SCALE, CHECK_TIME) ; exemple travaillé calculé par la primitive F(30) − F(0) comme dans le texte ; une étape par ligne ; pas de numpy ; pas de division par zéro (bornes et pas fixes), boucles bornées.",
+        "fingerprint": "20010260d354",
+        "invariants": "80be9cf5bcfe"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Calcul littéral : formules puis applications numériques relues dans les 3 zones niveau (Première, Terminale, BAC+1) et les exercices ; valeurs recalculées (100 − 400e⁻³ ≈ 80,09 ; W ≈ 32 030 J ; P(10) ≈ 1 472 W ; (e²+1)/4 ≈ 2,10 ; (e⁴−1)/2 ≈ 26,8 ; (e²−1)/2 ≈ 3,19 ; bh³/12 ; 1/9, 1/81 ; 1000(e⁸−1) ≈ 3·10⁶) ; les 5 blocs Python exécutés, sorties conformes au texte ; aucun écart.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations : types de raisonnement, hypothèses (C¹, bijection), étapes et conclusions relues. Corrigé (texte) : étape 5 de l'exemple, justification « t e^(−t/10) → 0 » remplacée par le calcul sur [0 ; N] et la croissance comparée N e^(−N/10) → 0 ; exercice 3, phrase fausse « une partie des capteurs ne tombera jamais en panne » (R₂ → 0) remplacée par la vraie raison de la divergence (queue trop lente).",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Contre-calcul : F' redérivée (variante Première), ∫₀^∞ t e^(−t/10) = 100 par quadrature, rapport 9 = (h/b)², part 32 034/40 000 ≈ 80 %, ∫₁² x e^(x²) ≈ 97 % de J, ln 10/100/1000 ≈ 2,3/4,6/6,9 ; homogénéité (W, J, mm⁴, h) contrôlée ; blocs Python non modifiés.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 5 blocs python run passés par check_python.check_code (isolé, deux fois, avertissements = erreurs) : 0 constat, sorties stables ; aucun bloc modifié depuis les passes 17-19, donc comportement Pyodide inchangé. Rien corrigé.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : étape 5 refaite à la main, ∫₀^N t e^(−t/10) dt = [−10t e^(−t/10)]₀^N + 100(1 − e^(−N/10)) = 100 − (10N + 100) e^(−N/10), limite 100, d'où 40 000 J ; en N = 30, 100 − 400 e^(−3) ≈ 80,09 = sortie du bloc 1, et 32 030/40 000 ≈ 80 % comme le texte. Exercice 3 : la phrase sur R₂ (tend vers 0 trop lentement, durée de vie moyenne infinie) concorde avec les blocs 4 et 5 (aire sous R₂ 2398, 4615, 6909, 9210, 11513, 13816 h, croît sans borne) et avec 1000 ln(1 + N/1000). Rien corrigé.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : blocs inchangés depuis la passe 19 (noms clairs, PEP 8, constantes nommées, pas de numpy, pas de division par zéro ni de boucle infinie) ; rien à reprendre. Aucune instruction suspecte dans le texte.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue en PNG (Chrome headless) et lue dessin par dessin. Valeurs recalculées et positions relevées à l'échelle : calc-chgt (2e⁴ ≈ 109, ½e⁴ ≈ 27,3, bornes 0→0 et 2→4, aire 26,8, conformes aux variantes Première/Terminale/BAC+1) ; calc-impropre (points ln 10 ≈ 2,3, ln 100 ≈ 4,6, ln 1000 ≈ 6,9 aux bonnes abscisses, 1 − 1/N → 1, conformes à la variante Première 0,9/0,99/0,999) ; calc-graphe-ex (pic 1 472 W à 10 s, 32 kJ = 80 % de 40 kJ, conforme à l'étape 5) ; calc-graphe-ex1 (e² ≈ 7,4, 2,10, 26,8) ; calc-graphe-ex2 (18 000 et 6 000, 360 000 et 40 000 mm⁴, rapport 9, section 20 × 60 à l'échelle 1:3) ; calc-capteurs (trois formules = énoncé) ; calc-graphe-ex3 (37 %, 11 %, 1,2 % à 8 000 h ; croisement R₂ = 8 000 h vers N ≈ 3·10⁶, plateaux 8 000 et 1 000, conformes à l'exercice 3 précisé). calc-parties juste. Aucune étiquette hors cadre ni chevauchement gênant, aucune coquille ; contrôle automatique sans constat. Aucune correction nécessaire, ni dessin ni texte.",
+        "fingerprint": "1d380579940c",
+        "invariants": "2e6b7cffba15",
+        "drawings": "6997aee43d45"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [

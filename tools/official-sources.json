@@ -94,7 +94,7 @@
       "applies_until": null,
       "replaced_by": null,
       "verified": "2026-12-13",
-      "note": "Arrêté du 26 février 2026 (NOR MENE2602917A, JORFTEXT000053723235, BO n° 14 du 2 avril 2026) : remplace l'annexe de l'arrêté du 17 janvier 2019 (art. 1), applicable à la rentrée 2026-2027 (art. 2). Relu sur Légifrance le 13 décembre 2026 : en vigueur à cette date. Le contenu de l'annexe (dérivation) n'est pas reproduit sur la page Légifrance ; la page du BO reste la référence. Le 13 décembre 2026 : l'annexe du programme de terminale de 2026 (BO n° 14) parle de la « fonction réciproque de la fonction exponentielle étudiée en classe de première », ce qui confirme que l'exponentielle est au programme de première et le logarithme en terminale (le projet d'aménagement de juin 2025 donne pour la première : définition par f' = f et f(0) = 1, relation fonctionnelle, dérivée de t ↦ e^(at))."
+      "note": "Arrêté du 26 février 2026 (NOR MENE2602917A, JORFTEXT000053723235, BO n° 14 du 2 avril 2026) : remplace l'annexe de l'arrêté du 17 janvier 2019 (art. 1), applicable à la rentrée 2026-2027 (art. 2). Relu sur Légifrance le 13 décembre 2026 : en vigueur à cette date. Le contenu de l'annexe (dérivation) n'est pas reproduit sur la page Légifrance ; la page du BO reste la référence. Le 13 décembre 2026 : l'annexe du programme de terminale de 2026 (BO n° 14) parle de la « fonction réciproque de la fonction exponentielle étudiée en classe de première », ce qui confirme que l'exponentielle est au programme de première et le logarithme en terminale (le projet d'aménagement de juin 2025 donne pour la première : définition par f' = f et f(0) = 1, relation fonctionnelle, dérivée de t ↦ e^(at)). Le 13 décembre 2026 : l'annexe (PDF education.gouv.fr, 515408) ne contient ni primitive, ni intégrale ; seule mention d'aire : « Méthode de Monte-Carlo : estimation de l'aire sous la parabole »."
     },
     {
       "id": "premiere-techno-2026",
@@ -130,7 +130,7 @@
       "applies_until": "2027-08-31",
       "replaced_by": "terminale-specialite-2026",
       "verified": "2026-12-13",
-      "note": "L'arrêté du 26 février 2026 remplace l'annexe de l'arrêté du 19 juillet 2019 ; il s'applique à la rentrée 2027-2028 (article 2). Jusque-là, le programme de 2019 reste celui des élèves de terminale. Lien : page Éduscol des programmes de mathématiques de la voie générale et technologique, qui renvoie au texte du BO."
+      "note": "L'arrêté du 26 février 2026 remplace l'annexe de l'arrêté du 19 juillet 2019 ; il s'applique à la rentrée 2027-2028 (article 2). Jusque-là, le programme de 2019 reste celui des élèves de terminale. Lien : page Éduscol des programmes de mathématiques de la voie générale et technologique, qui renvoie au texte du BO. Relu le 13 décembre 2026 (annexe sur Éduscol, spe246annexe1158907pdf-84159.pdf) : partie « Calcul intégral », contenus « Intégration par parties », capacité « Calculer une intégrale à l'aide d'une primitive, à l'aide d'une intégration par parties », démonstration « Intégration par parties » ; aucune intégrale impropre (intégrale définie sur un segment [a, b])."
     },
     {
       "id": "terminale-specialite-2026",
