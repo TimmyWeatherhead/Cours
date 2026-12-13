@@ -12911,6 +12911,178 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "b9466f23940f",
         "invariants": "374e45609677"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones dans « Ce que la notion représente » (troisieme-cote, pythagore-deux-fois, plan-point-normal, distance-point-plan), Seconde → Terminale ; la variante Terminale reprend le texte d'origine. Seconde : coordonnées, arrivée moins départ, distance du plan, équation de droite, projeté orthogonal ; Première : produit scalaire xx'+yy', norme, vecteur normal d'une droite, projection ; ce qui est propre à l'espace est annoncé comme vu en Terminale. Valeurs reprises de l'exemple travaillé et du dessin de la boîte, vérifiées en Python : AB(2;0;-1), n·AB = 3, 2-0+3-5 = 0, sqrt(25) = 5, sqrt(169) = 13, 3/sqrt(6) ≈ 1,22 = BH. Reste du cours inchangé.",
+        "fingerprint": "d00ee02a118c",
+        "invariants": "0288262f3e28"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : zones niveau confrontées aux annexes (seconde 2026 BO n°14, première 2026 BO n°14, terminale 2019 BO spécial n°8). Vecteur directeur et équation cartésienne en seconde : exacts. Produit scalaire du plan et vecteur normal d'une droite en première : exacts. Plan, vecteur normal, projeté sur un plan et distance point-plan en terminale 2019 : exacts ; ligne Programme officiel exacte. Faux corrigé : le projeté orthogonal n'est pas au programme de seconde 2026 (aucune occurrence) mais en première (Géométrie repérée) ; zone Seconde distance-point-plan reformulée (pied de la perpendiculaire, nom de projeté orthogonal en première). Registre mis à jour (3 notes).",
+        "fingerprint": "cf4f8d0547c7",
+        "invariants": "dbec0e05b2f7"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 5 (relecture variante Seconde, zone distance-point-plan) : 1re phrase « pied de la perpendiculaire » juste et au niveau ; 2e paragraphe disait encore « a pour projeté H », remplacé par « le pied de la perpendiculaire au plan passant par B est H ». Calcul refait en Python : H(2 ; 0,5 ; 1,5), BH = 3/sqrt(6) ≈ 1,22 cm, cohérent avec les variantes Première et Terminale.",
+        "fingerprint": "01541d3b3326",
+        "invariants": "dbec0e05b2f7"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (relecture ciblée) : variante Seconde de distance-point-plan, « pied de la perpendiculaire au plan passant par B est H » confronté au programme de seconde 2026 (BO n° 14 du 2 avril 2026) : pas de « projeté » (absent du programme), perpendiculaire = acquis du cycle 3, le cas du plan reste présenté comme annonce de Terminale ; rien de faux, cours inchangé ; note seconde-2026 du registre complétée.",
+        "fingerprint": "01541d3b3326",
+        "invariants": "dbec0e05b2f7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (ex. 1, 2, 3) extraits et passés à tools/check_python.py, puis exécutés isolés deux fois (python -I -W error) : aucune erreur ni aucun avertissement, sortie identique d'une exécution à l'autre, modules math seulement. Les 4 zones niveau n'ont aucun bloc Python ; leurs valeurs ont été recalculées à la main (AB(2;0;-1), n.AB = 3, boîte 5 puis 13, plan 2x - y + z - 5 = 0, H(2;0,5;1,5), 3/racine(6) = 1,2247, soit 1,22 cm) : toutes justes.",
+        "fingerprint": "580ea374fd61",
+        "invariants": "5b2f0c7634d9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : ex. 1 d = -1, B donne 6, distance 1,90, H(3,4;5;-0,8), identiques au texte, à la démonstration et au dessin ; ex. 2 n(-1;-1;2000), d = -20000, D donne 0, écart 0,09 mm, identiques ; ex. 3 normale 500 N, tangentielle 447 N, bridage 2481 N, identiques. Écart corrigé dans le texte (solution et démonstration de l'ex. 3) : 447/0,15 - 500 vaut exactement 2480, pas environ 2481 ; on écrit maintenant racine(200000)/0,15 - 500, environ 2481, et l'inéquation porte sur F_parallèle au lieu de 447.",
+        "fingerprint": "580ea374fd61",
+        "invariants": "5b2f0c7634d9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs sont réécrits avec des noms clairs en anglais (NORMAL, POINT_A, offset, value_at_b, foot, normal_part, tangential_part, clamping), des constantes nommées (C_CHOSEN, FRICTION_COEFFICIENT), une fonction dot() avec sa docstring, une étape par ligne dans l'ordre de la démonstration, PEP 8 respecté, pas de numpy, une virgule décimale dans la sortie. Ex. 2 : abs() empêche l'affichage de -0. Cas limites : aucune division par une valeur qui peut être nulle (normes non nulles, écarts de 100 et 80 mm) et aucune boucle ouverte. Les valeurs affichées n'ont pas changé.",
+        "fingerprint": "580ea374fd61",
+        "invariants": "5b2f0c7634d9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : 4 zones niveau (AB=(2;0;-1), n.AB=3, 3-4-12 -> 5 -> 13, plan 2x-y+z-5=0, H(2;0,5;1,5), 3/rac6 ≈ 1,2247), exemple, ex.1 (d=6/rac10 ≈ 1,897, H(3,4;5;-0,8)), ex.2 (n(-1;-1;2000), d=-20000, D vérifie), ex.3 (F.n=1500, F_perp=500, F_par=rac200000 ≈ 447,2, F_b ≥ ≈ 2481,4) recalculés en Python, concordants avec les 3 blocs. Ajout de ≈ : texte (lignes Sur le graphe ex., ex.1, ex.3, décision, conclusions ex.1 et ex.3, texte alternatif ex.3) et étiquettes SVG esp-graphe-ex3 (≈ 447 N, ≈ 670,8 N, ≈ 670,8²).",
+        "fingerprint": "855aa14c1b9e",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations directes, hypothèses et étapes justifiées, conclusions répondent aux questions. Corrigé (texte) : zone Seconde distance-point-plan disait que le projeté orthogonal arrive en Première, or il est au programme de Seconde (2019) ; zone Terminale distance-point-plan : ajout de la valeur absolue. Constat non corrigé : les formules de la section Les formules (distance, équation de plan, distance point-plan) n'ont pas de démonstration dépliable sourcée.",
+        "fingerprint": "855aa14c1b9e",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : ex.3 par vecteurs (F_par=(133,3;266,7;-333,3), norme ≈ 447,2 ; F_par.n=0), H vérifie l'équation dans exemple et ex.1, point (2;1;1) sur l'appui, ex.2 par z=10+(x+y)/2000 (écart max 0,09 en D), homogénéité N et cm/dm ; frottement seul 0,15x500=75 N. Aucune autre erreur.",
+        "fingerprint": "855aa14c1b9e",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 6 (relecture des corrections du vérificateur) : zone distance-point-plan relue aux trois niveaux. Seconde : « pied de la perpendiculaire » + « prendra en Première le nom de projeté orthogonal » conforme au programme de seconde 2026 (BO n° 14). Terminale : « pris en valeur absolue » juste et cohérent avec le piège n° 3. Exercice 3 recalculé : sqrt(200 000) ≈ 447,2 N, bridage sqrt(200 000)/0,15 − 500 ≈ 2 481 N, 500² + 447² ≈ 450 000 ; « ≈ » placés à bon escient, conclusion 2,5 kN cohérente. Aucun changement du texte.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 4 (contrôle des derniers changements) : programme cité (BO spécial n° 8 du 25 juillet 2019, terminale spécialité) inchangé et conforme au registre ; variante Seconde « prendra en Première le nom de projeté orthogonal » conforme au programme de seconde 2026 vérifié en passe 3 ; « ≈ », valeur absolue et exercice 3 (≈ 447 N, ≈ 2 481 N) sans texte officiel en jeu, valeurs recalculées justes. Aucune correction.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 10 (calcul littéral) : seule la phrase de la variante Seconde de distance-point-plan a changé (H prendra en Première le nom de projeté orthogonal, programme de seconde 2026 BO n° 14). Recalcul exact : d(B,P) = |2·3 − 0 + 2 − 5|/√6 = 3/√6 ≈ 1,22 ; H = B − (3/6)n = (2 ; 0,5 ; 1,5), H dans le plan. Aucune correction.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 11 (démonstrations) : la variante Seconde ne présente le projeté orthogonal que comme nom vu en Première, conforme au programme de seconde 2026 ; « pied de la perpendiculaire » et « point le plus proche » cohérents avec la propriété de la distance. Les démonstrations Terminale inchangées et sourcées. Aucune correction.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 12 (contre-calcul) : BH recalculé par la distance euclidienne de B(3 ; 0 ; 2) à H(2 ; 0,5 ; 1,5) = √(1 + 0,25 + 0,25) = √1,5 ≈ 1,2247, égal à 3/√6 ; cohérence avec les variantes Première et Terminale et le dessin esp-graphe-ex.svg. Aucune correction.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 8 dessins rendue en PNG et lue dessin par dessin. esp-plan.svg : étiquette M cachée sous « AM dans le plan : n · AM = 0 », remontée au-dessus du point M (y 290 -> 264). Valeurs recalculées et conformes au texte, aux textes alternatifs et aux 4 zones niveau : boîte 3 x 4 x 12 (5 puis 13) ; plan 2x - y + z - 5 = 0, A(1;0;3), B(3;0;2), H(2;0,5;1,5), BH = 3/racine(6) ≈ 1,22 (projection du dessin cohérente, points vérifiés) ; x + 3z - 1 = 0, H(3,4;5;-0,8), BH ≈ 1,90 ; palpage 10,00/10,05/10,04/10,09 sur -x - y + 2000z - 20000 = 0 (0,05 et 0,04 se lisent par les cotes de B et C, avertissement schema-valeur accepté) ; exercice 3 : normale 500 N, tangentielle ≈ 447 N, F ≈ 670,8 N, parallélogramme fermé (normale + tangentielle = F au pixel près), bridage ≈ 2 481 N. Aucun texte du cours modifié.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3",
+        "drawings": "b3e17dd5fbc4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution) : les 3 blocs python run extraits et passés à tools/check_python.py (0 erreur), puis lancés deux fois en isolé avec -W error : sorties identiques, sans avertissement. Blocs inchangés depuis les passes 7-9. Rien corrigé.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance) : ex. 1 d = -1, B donne 6, distance 1,90, H(3,4 ; 5 ; -0,8) = texte, démonstration, SVG esp-graphe-ex1. Ex. 2 n(-1 ; -1 ; 2000), d = -20000, D donne 0, écart 0,09 mm = texte et SVG ex2. Ex. 3 500 N, ≈ 447 N, ≈ 2 481 N (2,5 kN) = texte modifié, démonstration, SVG ex3 et appui ; point (2 ; 1 ; 1) bien dans l'appui. Rien corrigé.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code) : blocs inchangés ; noms clairs en anglais, PEP 8, constantes nommées, pas de numpy, une étape par ligne ; pas de division par zéro (normes non nulles, coefficient 0,15) ni de racine d'un négatif (450000 - 250000 > 0). Rien corrigé.",
+        "fingerprint": "e53ed18758da",
+        "invariants": "d0f1794569d3"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/matrices-rotations.md": [
