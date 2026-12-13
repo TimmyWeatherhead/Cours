@@ -16,6 +16,34 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 
 ## Additionner ce qui varie
 
+<!-- zone-niveau additionner-ce-qui-varie : Seconde → Terminale -->
+::: niveau Seconde
+Un plateau roule à 20 m/min pendant 10 min. La distance parcourue vaut :
+
+$$d = v \times t = 20 \times 10 = 200 \text{ m}$$
+
+Sur le graphique de la vitesse en fonction du temps, c'est l'**aire d'un rectangle** de hauteur 20 et de largeur 10. Une presse de 15 kW qui tourne 8 s consomme de même :
+
+$$E = P \times t = 15 \times 8 = 120 \text{ kJ}$$
+
+Quand la vitesse change, on fait trois gestes :
+
+- **Découper** le temps en tranches très fines : dans chacune, la vitesse change à peine.
+- **Multiplier** : vitesse × durée de la tranche donne l'aire d'un petit rectangle.
+- **Additionner** toutes ces aires : on obtient l'**aire sous la courbe**, c'est-à-dire la distance.
+:::
+
+::: niveau Première
+À vitesse constante, la distance est l'aire du rectangle sous la courbe de la vitesse : $20 \times 10 = 200$ m. À puissance constante, l'énergie aussi : $15 \times 8 = 120$ kJ.
+
+Quand la vitesse $v(t)$ varie sur $[a \,; b]$, on découpe cet intervalle en $n$ tranches de même largeur $h$. Dans chaque tranche, la vitesse est presque constante, d'où un petit rectangle :
+
+$$d \approx h \times v(t_1) + h \times v(t_2) + \dots + h \times v(t_n)$$
+
+Cette somme approche l'**aire sous la courbe** ; plus $n$ est grand, meilleure est l'approximation.
+:::
+
+::: niveau Terminale
 Un plateau roule à 20 m/min pendant 10 min : il parcourt $20 \times 10 = 200$ m. Sur la courbe représentative de la vitesse, ce produit est l'**aire du rectangle** de hauteur 20 et de largeur 10. Une presse qui absorbe 15 kW pendant 8 s consomme $15 \times 8 = 120$ kJ : encore un rectangle.
 
 Mais à l'atelier, la vitesse et la puissance changent sans cesse : on ne peut plus multiplier « une » vitesse par la durée. L'idée de l'intégrale tient en trois gestes :
@@ -23,6 +51,7 @@ Mais à l'atelier, la vitesse et la puissance changent sans cesse : on ne peut p
 - **Découper.** On partage la durée en tranches si fines que, dans chacune, la vitesse est presque constante.
 - **Multiplier.** Dans chaque tranche, vitesse × durée donne un petit rectangle.
 - **Additionner.** La somme de toutes les tranches est l'**aire sous la courbe**.
+:::
 
 ::: facile
 Un plateau roule à 20 m/min pendant 10 min.
@@ -36,6 +65,27 @@ On obtient l'**aire sous la courbe**.
 
 ## Plus les tranches sont fines, plus c'est exact
 
+<!-- zone-niveau definition-integrale : Seconde → Terminale -->
+::: niveau Seconde
+Avec 2 rectangles, l'erreur se voit : des coins dépassent de la courbe, d'autres manquent. Avec 5 rectangles, l'erreur diminue ; avec 20, on ne la voit plus. Les sommes se rapprochent de l'**aire exacte** sous la courbe.
+
+Pour une fonction $f$ positive sur $[a \,; b]$, cette aire est celle du domaine limité par la courbe de $f$, l'axe des abscisses et les droites verticales d'équations $x = a$ et $x = b$. En terminale, on l'appelle l'**intégrale** de $f$ et on la note :
+
+$$\int_a^b f(x)\,\mathrm{d}x$$
+
+:::
+
+::: niveau Première
+Avec 2, puis 5, puis 20 rectangles, l'erreur diminue : les sommes des aires des rectangles se rapprochent d'une valeur, comme une suite qui converge. Cette valeur est l'**aire exacte**, en unités d'aire, sous la courbe.
+
+Pour $f$ continue et positive sur $[a \,; b]$, c'est l'aire du domaine entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On l'appelle l'**intégrale** de $f$ de $a$ à $b$ :
+
+$$\int_a^b f(x)\,\mathrm{d}x$$
+
+Le signe $\int$ est un S allongé, pour « somme ».
+:::
+
+::: niveau Terminale
 Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini.
 
 En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
@@ -43,6 +93,7 @@ En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
 Le signe $\int$ est un S allongé, pour « somme » ; $f(x)\,\mathrm{d}x$ rappelle un rectangle de hauteur $f(x)$ et de largeur minuscule $\mathrm{d}x$.
+:::
 
 ::: facile
 Avec des tranches larges, on fait une erreur.
@@ -54,7 +105,27 @@ Le signe $\int$ est un S, comme « somme ».
 
 ## Intégrer, c'est dériver à l'envers
 
+<!-- zone-niveau integrer-deriver-envers : Seconde → Terminale -->
+::: niveau Seconde
+Si l'on connaît la distance et la durée, on trouve la vitesse moyenne en divisant :
+
+$$v = \frac{d}{t} = \frac{200}{10} = 20 \text{ m/min}$$
+
+L'intégrale fait le **chemin inverse** : en additionnant vitesse × durée, tranche après tranche, on retrouve la distance. Si l'on connaît la position $F(t)$ du plateau à chaque instant, inutile d'additionner une infinité de rectangles : s'il avance sans jamais reculer, la distance parcourue entre les instants $a$ et $b$ vaut $F(b) - F(a)$.
+:::
+
+::: niveau Première
+Dériver la position donne la vitesse : $F'(t) = v(t)$. Intégrer fait le **chemin inverse** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue.
+
+Le **théorème fondamental**, vu en terminale, évite d'additionner une infinité de rectangles. Il suffit de trouver une fonction $F$ dont la dérivée est $f$, appelée **primitive** de $f$ :
+
+$$F' = f \quad \Longrightarrow \quad \int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
+
+:::
+
+::: niveau Terminale
 Dériver faisait **descendre** : de la position à la vitesse. Intégrer fait **remonter** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue. Ce lien, le **théorème fondamental**, rend le calcul possible sans additionner une infinité de rectangles : il suffit de trouver une fonction $F$ dont la dérivée est $f$, une **primitive**.
+:::
 
 ```mermaid
 flowchart TB
@@ -515,6 +586,7 @@ for slices in [2, 5, 20, 100]:
     distance = width * sum(speed((i + 0.5) * width) for i in range(slices))
     print(f"{slices:>4} rectangles : {distance:.3f} m")
 
+# distance holds the finest sum, with 100 rectangles
 mean_speed = distance / DURATION
 print(f"vitesse moyenne : {mean_speed:.1f} m/min")
 ```
@@ -678,14 +750,16 @@ $$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\ma
 
 ```python run
 DURATION = 5  # min
+START_SPEED = 30  # m/min
+DECELERATION = 10  # m/min per min
 SLICES = 100_000
 
 
 def speed(t):
-    return 30 - 10 * t
+    return START_SPEED - DECELERATION * t
 
 
-stop_time = 30 / 10
+stop_time = START_SPEED / DECELERATION
 width = DURATION / SLICES
 midpoints = [(i + 0.5) * width for i in range(SLICES)]
 displacement = width * sum(speed(t) for t in midpoints)
@@ -772,24 +846,30 @@ from math import exp
 
 CYCLE_DURATION = 8  # s
 PEAK_POWER = 15  # kW
+PRESS_DECAY = 0.5  # 1/s, P(t) = 15 e^(-t/2)
+SERVO_PEAK_POWER = 20  # kW
+SERVO_DECAY = 1  # 1/s, P2(t) = 20 e^(-t)
 KJ_PER_KWH = 3600
 PRICE_PER_KWH = 0.15  # €
 BATCH_CYCLES = 10_000
 CYCLES_PER_YEAR = 1_000_000
 
-press_energy = 30 * (1 - exp(-4))  # kJ per cycle
+press_amplitude = PEAK_POWER / PRESS_DECAY  # kJ, primitive -30 e^(-t/2)
+press_energy = press_amplitude * (1 - exp(-PRESS_DECAY * CYCLE_DURATION))
 batch_kwh = press_energy * BATCH_CYCLES / KJ_PER_KWH
 batch_cost = batch_kwh * PRICE_PER_KWH
 peak_estimate = PEAK_POWER * CYCLE_DURATION  # kJ
+overestimate = peak_estimate / press_energy
 mean_power = press_energy / CYCLE_DURATION
-servo_energy = 20 * (1 - exp(-8))  # kJ per cycle
+servo_amplitude = SERVO_PEAK_POWER / SERVO_DECAY  # kJ, primitive -20 e^(-t)
+servo_energy = servo_amplitude * (1 - exp(-SERVO_DECAY * CYCLE_DURATION))
 saving_per_cycle = press_energy - servo_energy
 yearly_kwh = saving_per_cycle * CYCLES_PER_YEAR / KJ_PER_KWH
 yearly_euros = yearly_kwh * PRICE_PER_KWH
 
 print(f"presse : W = {press_energy:.2f} kJ par cycle")
 print(f"10 000 cycles : {batch_kwh:.1f} kWh, {batch_cost:.1f} €")
-print(f"estimation {peak_estimate} kJ, environ {peak_estimate / press_energy:.0f} fois trop")
+print(f"estimation {peak_estimate} kJ, environ {overestimate:.0f} fois trop")
 print(f"puissance moyenne : {mean_power:.1f} kW")
 print(f"servo-presse : W2 = {servo_energy:.2f} kJ par cycle")
 print(f"écart : {saving_per_cycle:.2f} kJ par cycle")

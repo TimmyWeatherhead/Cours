@@ -30,10 +30,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.79245283018867" y="259.0909090909091" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">aire 200</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="83.58490566037736" y="164.4242424242424" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">moyenne 20</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Position X(t) = 3t² − 0,1t³</text>
-<line x1="560.0" y1="270.9" x2="890.0" y2="270.9" stroke="#e5e7eb" stroke-width="1"/>
-<line x1="560.0" y1="211.8" x2="890.0" y2="211.8" stroke="#e5e7eb" stroke-width="1"/>
-<line x1="560.0" y1="152.7" x2="890.0" y2="152.7" stroke="#e5e7eb" stroke-width="1"/>
-<line x1="560.0" y1="93.6" x2="890.0" y2="93.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="270.9" x2="880.0" y2="270.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="211.8" x2="880.0" y2="211.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="152.7" x2="880.0" y2="152.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="93.6" x2="880.0" y2="93.6" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="622.3" y1="330.0" x2="622.3" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="684.5" y1="330.0" x2="684.5" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="746.8" y1="330.0" x2="746.8" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
@@ -43,16 +43,16 @@
 <line x1="653.4" y1="309.3" x2="777.9" y2="203.0" stroke="#7c3aed" stroke-width="2.5"/>
 <circle cx="715.7" cy="256.1" r="6" fill="#7c3aed"/>
 <circle cx="871.3" cy="93.6" r="6" fill="#2563eb"/>
-<line x1="556.0" y1="330.0" x2="904.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="556.0" y1="330.0" x2="884.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="560.0" y1="334.0" x2="560.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="891.2" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">t (min)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="887" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">t (min)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="568.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">m</text>
 <line x1="715.7" y1="327.0" x2="715.7" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.6603773584906" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
 <line x1="871.3" y1="327.0" x2="871.3" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="871.3207547169811" y="348.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
-<line x1="557.0" y1="226.6" x2="563.0" y2="226.6" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="230.5909090909091" font-size="12" fill="#374151" text-anchor="end">87,5</text>
+<line x1="557.0" y1="256.1" x2="563.0" y2="256.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="260.1" font-size="12" fill="#374151" text-anchor="end">62,5</text>
 <line x1="557.0" y1="93.6" x2="563.0" y2="93.6" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="97.63636363636365" font-size="12" fill="#374151" text-anchor="end">200</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="781.9245283018868" y="206.95454545454544" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">pente v(5) = 22,5</text>
