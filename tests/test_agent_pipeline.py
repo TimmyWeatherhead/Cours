@@ -23,7 +23,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
 import check_format as cf  # noqa: E402
 from ai_agents import pipeline as ap, repository  # noqa: E402
-from ai_agents.domain import ChainError, Step, chain, commit_header, fetch_rules, out_of_scope, specialists  # noqa: E402
+from ai_agents.domain import (ChainError, Step, chain, commit_header, fetch_rules, out_of_scope,  # noqa: E402
+                              search_refusal, specialists)  # noqa: E402
 from ai_agents.definitions import render  # noqa: E402
 from source_quality.repository import load_policy  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
@@ -41,6 +42,7 @@ CONFIG = parse_settings({
     'main_tools': ['Read', 'Edit', 'Agent'],
     'subagent_tools': ['Read'],
     'allowed_bash': ['python3 tools/*', 'git mv *'],
+    'ci_settings': 'tools/agents-ci-settings.json',
     'protected_paths': ['.github/', '.claude/', 'tools/', 'tests/', 'guide-redaction/', 'a-valider/', 'README.md'],
     'editable_exceptions': ['guide-redaction/journal-agents.json', 'tools/official-sources.json'],
 })
@@ -136,6 +138,58 @@ class TestPromptAndArguments(unittest.TestCase):
     def test_prompt_treats_web_pages_as_data(self):
         """la consigne dit que le texte d'une page web est aussi une donnée, jamais un ordre."""
         self.assertIn('page web', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123'))
+
+
+class TestReachOfTheAgents(unittest.TestCase):
+    """Lecture limitée au dépôt et recherche web limitée aux sites reconnus (accord de Timmy, 2026-12-13)."""
+
+    ROOT = Path(__file__).resolve().parent.parent
+
+    def test_claude_gets_the_settings_of_the_workflow(self):
+        """Claude reçoit le fichier de réglages du workflow (lecture bloquée hors du dépôt, garde de la recherche)."""
+        self.assertIn('--settings tools/agents-ci-settings.json', ap.claude_arguments(REGISTRY, CONFIG, ['a.org']))
+
+    def test_reads_and_writes_blocked_outside_the_repository(self):
+        """les réglages du workflow bloquent la lecture et l'écriture des outils de fichiers hors du dépôt Cours."""
+        settings = json.loads((self.ROOT / 'tools/agents-ci-settings.json').read_text(encoding='utf-8'))
+        self.assertIs(settings['permissions']['blockReadsOutsideWorkingDirectories'], True)
+        self.assertIs(settings['permissions']['blockWritesOutsideWorkingDirectories'], True)
+
+    def test_no_shell_command_that_reads_any_file(self):
+        """aucune commande shell permise ne lit un fichier quelconque (cat, head, tail, grep, find…) : la lecture passe par les outils de fichiers, bloqués hors du dépôt."""
+        settings = repository.load_settings(self.ROOT)
+        readers = ('cat ', 'head ', 'tail ', 'grep ', 'find ', 'ls ', 'wc ', 'diff ', 'sha256sum ', 'less ', 'more ')
+        self.assertFalse([c for c in settings.allowed_bash if c.startswith(readers)])
+
+    def test_every_web_search_goes_through_the_guard(self):
+        """chaque recherche web passe par la garde (crochet PreToolUse sur WebSearch)."""
+        settings = json.loads((self.ROOT / 'tools/agents-ci-settings.json').read_text(encoding='utf-8'))
+        groups = [g for g in settings['hooks']['PreToolUse'] if g['matcher'] == 'WebSearch']
+        self.assertEqual(len(groups), 1)
+        command = groups[0]['hooks'][0]['command']
+        self.assertIn('tools/web_search_guard.py', command)
+        self.assertTrue((self.ROOT / 'tools/web_search_guard.py').is_file())
+
+    def test_search_limited_to_recognised_sites(self):
+        """une recherche n'est permise que si elle se limite (allowed_domains) à des sites reconnus ou à leurs sous-domaines."""
+        recognised = ['eduscol.education.fr', 'hal.science']
+        self.assertIsNone(search_refusal({'query': 'q', 'allowed_domains': ['hal.science', 'theses.hal.science']}, recognised))
+        self.assertIn('allowed_domains', search_refusal({'query': 'q'}, recognised))
+        self.assertIn('allowed_domains', search_refusal({'query': 'q', 'allowed_domains': []}, recognised))
+        self.assertIn('example.com', search_refusal({'query': 'q', 'allowed_domains': ['hal.science', 'example.com']}, recognised))
+        self.assertIn('evilhal.science', search_refusal({'query': 'q', 'allowed_domains': ['evilhal.science']}, recognised))
+
+    def test_guard_command_blocks_with_exit_code_2(self):
+        """la garde, appelée par Claude Code, refuse avec le code 2 et dit pourquoi ; elle laisse passer une recherche limitée aux sites reconnus."""
+        script = self.ROOT / 'tools/web_search_guard.py'
+        def run(tool_input: dict) -> subprocess.CompletedProcess:
+            event = {'hook_event_name': 'PreToolUse', 'tool_name': 'WebSearch', 'tool_input': tool_input}
+            return subprocess.run([sys.executable, str(script)], input=json.dumps(event), capture_output=True,
+                                  text=True, cwd=self.ROOT)
+        refused = run({'query': 'dérivée'})
+        self.assertEqual(refused.returncode, 2)
+        self.assertIn('allowed_domains', refused.stderr)
+        self.assertEqual(run({'query': 'dérivée', 'allowed_domains': ['eduscol.education.fr']}).returncode, 0)
 
 
 class TestScope(unittest.TestCase):

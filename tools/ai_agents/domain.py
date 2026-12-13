@@ -149,6 +149,7 @@ class PipelineSettings:
     subagent_tools: tuple[str, ...]
     main_tools: tuple[str, ...]
     allowed_bash: tuple[str, ...]
+    ci_settings: str = ''
     protected_paths: tuple[str, ...] = ()
     editable_exceptions: tuple[str, ...] = ()
 
@@ -181,6 +182,21 @@ def fetch_rules(domains: list[str] | tuple[str, ...]) -> list[str]:
     """Claude Code rules that let the agents read these sites and their subdomains, and nothing else."""
     unique = sorted(set(d for d in domains if d))
     return sorted([f'WebFetch(domain:{d})' for d in unique] + [f'WebFetch(domain:*.{d})' for d in unique])
+
+
+SEARCH_DOMAINS = 'allowed_domains'
+
+
+def search_refusal(tool_input: dict, recognised: list[str] | tuple[str, ...]) -> str | None:
+    """Why a web search of an agent is refused, None when it keeps to recognised sites (or their subdomains)."""
+    domains = tool_input.get(SEARCH_DOMAINS) or []
+    if not domains:
+        return (f'recherche refusée : donne « {SEARCH_DOMAINS} » avec les sites de sources reconnus '
+                '(tools/source-quality.json, tools/official-sources.json)')
+    unknown = [d for d in domains if not any(d == r or d.endswith('.' + r) for r in recognised)]
+    if unknown:
+        return f'recherche refusée : sites non reconnus dans « {SEARCH_DOMAINS} » : {", ".join(unknown)}'
+    return None
 
 
 def commit_header(courses: list[str], settings: PipelineSettings) -> str:

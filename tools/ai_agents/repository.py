@@ -50,6 +50,7 @@ def parse_settings(data: dict) -> PipelineSettings:
         subagent_tools=tuple(data['subagent_tools']),
         main_tools=tuple(data['main_tools']),
         allowed_bash=tuple(data['allowed_bash']),
+        ci_settings=data.get('ci_settings', ''),
         protected_paths=tuple(data.get('protected_paths', [])),
         editable_exceptions=tuple(data.get('editable_exceptions', [])),
     )
