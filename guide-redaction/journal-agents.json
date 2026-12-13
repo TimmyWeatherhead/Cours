@@ -36855,6 +36855,115 @@
         "findings": "Exécution répétée : sortie stable, arrondis comme le texte.",
         "fingerprint": "d68c2e347b2b",
         "invariants": "09cf0c6ff8e9"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater) : 3 zones ajoutées dans « Ce que la notion représente » (energie-plusieurs-deplacements, bol-ou-selle, fonctions-de-forme), variantes BAC+2, BAC+3, BAC+4 (BAC+4 = texte d'origine). Éléments finis annoncés comme vus au niveau du cours. Valeurs vérifiées en Python : q(1,0)=1, q(0,1)=-1 pour x²-y², valeurs propres de diag(1;-1), N1(0)=1, N1(1)=0, N1(1/2)=N2(1/2)=1/2 (cohérent avec le panneau 1 du dessin des fonctions de forme). Paragraphes de 60 mots au plus, fractions en blocs $$. Reste du cours inchangé.",
+        "fingerprint": "ddb607a7e82a",
+        "invariants": "654b7d47b3e7"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel relue : RNCP39416 (bloc BC05) et Cnam CYC9403A (RNCP 39056 puis 42534, MEC101) conformes au registre, en vigueur (vérifiés le 2026-12-13, échéance 31-08-2029), liens France compétences seulement. Les 3 zones niveau BAC+2 à BAC+4 relues : formes quadratiques, hessienne, valeurs propres et interpolation de Lagrange cohérentes avec les programmes de CPGE et de licence ; Hermite et éléments finis renvoyés au niveau du cours (MEC101, BAC+4), conforme. Aucune affirmation fausse, texte inchangé.",
+        "fingerprint": "ddb607a7e82a",
+        "invariants": "654b7d47b3e7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 5 blocs python run extraits et passés à tools/check_python.py (isolés, deux graines, avertissements = erreurs) : 0 erreur ; deux exécutions python3 -I identiques ; modules math et fractions seulement, disponibles dans Pyodide, pas de numpy, pas d'appel interdit.",
+        "fingerprint": "edc2d68bc33e",
+        "invariants": "b754fe6c8fac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : k1 = 164 934, k2 = 105 558 N/mm, u2 = 0,0297, u3 = 0,0762 mm, Δ1 = 270 491, Δ2 = 1,741 × 10^10, valeurs propres 54 072 et 321 976, Π = -186,9 N·mm ; ex. 1 Δ 6/12, -6/-12, f = -2, 2, -18 ; ex. 2 Δ 1/-3, valeurs propres 3 et -1, q(1 ; 0) = 1, q(1 ; -1) = -2 ; ex. 3 tableau des 16 conditions, 4/27 ≈ 0,148 ; ex. 4 k = 345,71, Δ1 = 4 149, Δ2 = 5,737 × 10^12, v2 = -4,73 mm, θ2 = -3,55 × 10^-3 rad, U = 11 599 N·mm, -1,48 mm : tout conforme au texte, aux démonstrations, aux légendes et aux zones niveau (q(1,0) = 1 repris par le bloc 3). Aucune valeur fausse, texte inchangé.",
+        "fingerprint": "edc2d68bc33e",
+        "invariants": "b754fe6c8fac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : bloc 2, le mineur Δ2 était calculé deux fois (dans nature et dans la boucle) : fonction leading_minors ajoutée ; bloc 3, q écrit avec les coefficients nommés A11, A12, A22 au lieu de constantes en dur. Sorties identiques avant/après. Autres blocs : constantes nommées avec unités, pas de division par zéro possible (dénominateurs constants non nuls), racine d'un discriminant toujours positif (matrice symétrique), aucune boucle non bornée.",
+        "fingerprint": "edc2d68bc33e",
+        "invariants": "b754fe6c8fac"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : relu tout le cours, y compris les 3 zones niveau (BAC+2, BAC+3, BAC+4) d'energie-plusieurs-deplacements, bol-ou-selle, fonctions-de-forme : formules et valeurs justes. Recalculé en Python : dim R_k, Taylor de e^x cos y (1,0831 ; 1,085), réduction 6X²+Y², k1, k2, u2, u3, Δ1, Δ2, valeurs propres 54 072 et 321 976, Π_min, Hermite (4/27), potence (k = 345,71 ; v2 = −4,73 ; θ2 = −3,55e-3 ; U = 11 599 ; mi-longueur −1,48 ; w = −7,09 ; 8 ± √52). Les 5 blocs Python (dont les 2 retouchés) donnent les valeurs du texte. Corrigé (texte seulement) : « ≈ » ajouté devant les valeurs arrondies (résumé, textes alternatifs de pfq-ellipses, pfq-fonctions-forme, pfq-ressorts, pfq-ex2, pfq-ex3, pfq-ex4 ; étape 7 et graphe de l'exemple travaillé ; exercice 4 : application numérique, U, Clapeyron, mi-longueur, conclusion, graphe).",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : Sylvester n = 2 (q(−b, a) = a(ac − b²), forme canonique), partition de l'unité (unicité de l'interpolation), K barre par intégration de BᵀESB, exercices 1 à 4 : raisonnement nommé (directe), hypothèses, étapes justifiées, conclusions qui répondent. Variantes niveau cohérentes avec le cours (diag(1 ; −1), N1(1/2) = N2(1/2) = 1/2). Aucune erreur. Remarque pour l'agent sources : les blocs demonstration n'ont pas de ligne Source ; Sylvester, spectral et hessienne ne citent que Bibm@th (complément seulement).",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : Δ2 = k1 k2 = det K ; somme des valeurs propres = trace (376 049) ; Π_min = −F u3/2 = −186,9 recoupe l'évaluation directe ; U = F²/(6k) = ½ F|v2| (Clapeyron) ; v2 = −FL³/(3EI) = −4,73 mm ; discriminant (a − c)² + 4b² ; pentes −2 ± √3 du niveau 0 ; homogénéité N², N²/mm², N·mm vérifiée. Rien d'autre à corriger.",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 10 dessins rendue (Chrome headless, chaque SVG aussi rendu seul : sur la planche, les clipPath id clip1/clip2 identiques entre SVG insérés masquent des courbes, artefact de planche et non du cours). Valeurs vérifiées par calcul : niveaux des 20 tracés de pfq-ex2 (q = ±1, ±4, 0 à 0,03 près), demi-axes 0,41/1,22, ±0,58, 4/27, −0,125, k1, k2, M et Pi des ressorts, fleche 4,73 et 1,48 mm (5/16), M (−4,73 ; −7,09). Corrigé : pfq-fonctions-forme (panneau 1 : point au croisement N1 = N2 = 1/2 avec étiquette 1/2, lu par la zone BAC+2 ; panneau 3 : étiquette H2/l : 0,148 déplacée sous la courbe, elle était barrée par H3) ; pfq-ex2 (q = 4 du panneau 1 posée sur la courbe q = 1, déplacée près de q = 4 ; panneau 2 : q = 1 étiquetait la zone extérieure, remplacée par q = 4 à droite de la branche extérieure et q = 1 contre la branche intérieure) ; pfq-ellipses (panneau 2 : étiquettes q = 1, 4, 9 collées aux graduations 1, 2, 3, passées à droite de l'axe Y). Titres SVG de pfq-ellipses, fonctions-forme, ressorts, ex2, ex3, ex4 alignés sur les textes alternatifs (les approx. ajoutés par le vérificateur). Texte du cours et zones niveau BAC+2 a BAC+4 justes, non modifiés.",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a",
+        "drawings": "858f32dfacac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 7, exécution : 5 blocs python run extraits et passés à tools/check_python.py (0 constat), exécutés deux fois isolés avec -W error : sorties identiques, sans avertissement ; modules math, fractions, re seulement (disponibles dans Pyodide). Aucune correction.",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 8, concordance : après l'ajout des ≈ dans le texte et les textes alternatifs, chaque valeur affichée concorde avec le texte, les démonstrations littérales et les dessins (k1 ≈ 164 934, k2 ≈ 105 558, u2 ≈ 0,0297, u3 ≈ 0,0762, Δ1 ≈ 270 491, Δ2 ≈ 1,741e10, valeurs propres ≈ 54 072 et 321 976, Πmin ≈ -186,9 ; f = -2, 2, -18 ; Δ1 = 1, Δ2 = -3, valeurs propres 3 et -1 ; 4/27 ≈ 0,148 ; k ≈ 345,71, Δ1 ≈ 4 149, Δ2 ≈ 5,737e12, v2 ≈ -4,73 mm, θ2 ≈ -3,55e-3 rad, U ≈ 11 599 N·mm, flèche à mi-longueur ≈ -1,48 mm, Lθ2 ≈ -7,09 mm), mêmes arrondis et unités. Aucune correction.",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 9, lecture du code : blocs inchangés depuis les passes 4-6 ; noms clairs en anglais, PEP 8, une étape par ligne, constantes nommées, pas de numpy, pas de division par zéro ni de racine d'un négatif. Aucune correction.",
+        "fingerprint": "faca45c70b26",
+        "invariants": "9f50c93bf15a"
       }
     ],
     "informatique/python/poo.md": [
