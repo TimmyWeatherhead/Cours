@@ -30,12 +30,12 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="124.0" font-size="12" fill="#374151" text-anchor="end">0,06</text>
 <circle cx="121.0" cy="155.0" r="6" fill="#7c3aed"/>
 <line x1="121.0" y1="330.0" x2="121.0" y2="155.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="131.0" y="144.9691467197854" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 100 : ± 0,0500</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="131.0" y="144.9691467197854" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 100 : ≈ ±0,0500</text>
 <circle cx="214.0" cy="242.5" r="6" fill="#7c3aed"/>
 <line x1="214.0" y1="330.0" x2="214.0" y2="242.5" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="224.0" y="232.4845733598927" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 400 : ± 0,0250</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="224.0" y="232.4845733598927" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 400 : ≈ ±0,0250</text>
 <circle cx="586.0" cy="286.2" r="6" fill="#7c3aed"/>
 <line x1="586.0" y1="330.0" x2="586.0" y2="286.2" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596.0" y="276.24228667994635" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 1600 : ± 0,0125</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="276.24228667994635" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">n = 1600 : ≈ ±0,0125</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">f = 0,07 : quatre fois plus de pièces divisent la demi-largeur par deux (√4 = 2).</text>
 </svg>
