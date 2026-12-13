@@ -5,7 +5,7 @@ classe: BAC+4
 filiere: [master, ingénieur]
 tags: [master, BC05, MEC101, polynômes de plusieurs variables, formes quadratiques, hessienne, critère de Sylvester, théorème spectral, fonctions de forme, polynômes de Lagrange, polynômes d'Hermite, matrice de rigidité, potence]
 ordre: 13
-resume: Un polynôme de plusieurs variables se range par degré total ; à l'ordre 2, la formule de Taylor en donne un, piloté par la hessienne. Une forme quadratique s'écrit xᵀAx avec A symétrique ; le critère de Sylvester et le théorème spectral disent si c'est un bol ou une selle. Les fonctions de forme de Lagrange et d'Hermite décrivent le déplacement dans un élément fini ; l'énergie de déformation devient ½ uᵀKu. Application : la rigidité du bras de potence est définie positive, et la flèche de 4,73 mm se retrouve.
+resume: Un polynôme de plusieurs variables se range par degré total ; à l'ordre 2, la formule de Taylor en donne un, piloté par la hessienne. Une forme quadratique s'écrit xᵀAx avec A symétrique ; le critère de Sylvester et le théorème spectral disent si c'est un bol ou une selle. Les fonctions de forme de Lagrange et d'Hermite décrivent le déplacement dans un élément fini ; l'énergie de déformation devient ½ uᵀKu. Application : la rigidité du bras de potence est définie positive, et la flèche de ≈ 4,73 mm se retrouve.
 ---
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [Fonctions de plusieurs variables](fonctions-plusieurs-variables.md) (gradient, dérivées partielles) · [Polynômes d'interpolation et d'ajustement](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) (fil 5, interpolation de Lagrange) · [Algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2, valeurs et vecteurs propres) · **Sert à** : [Éléments finis de barre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-barres.md) (RDM, fil 6) · [Éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md) (RDM, fil 6)
@@ -18,11 +18,26 @@ resume: Un polynôme de plusieurs variables se range par degré total ; à l'ord
 
 Le cours de RDM sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md) calcule la potence d'atelier avec quelques inconnues : les déplacements et les rotations des nœuds. L'énergie stockée dans le bras dépend de **toutes** ces inconnues à la fois.
 
+<!-- zone-niveau energie-plusieurs-deplacements : BAC+2 → BAC+4 -->
+::: niveau BAC+2
+Notons $u_1, u_2, \dots, u_n$ les déplacements et rotations des nœuds. L'énergie stockée est une fonction de ces $n$ variables. Elle ne contient que des termes comme $u_1^2$ ou $u_1 u_2$ : c'est un **polynôme de degré 2**.
+
+Trois outils servent dans ce cours. Les **polynômes de plusieurs variables** décrivent le déplacement dans un morceau de la structure. Les **formes quadratiques**, sommes de termes de degré 2, mesurent l'énergie. La **hessienne**, matrice des dérivées partielles secondes, dit si l'équilibre est un minimum de l'énergie. Leur emploi en éléments finis est vu au niveau de ce cours.
+:::
+
+::: niveau BAC+3
+L'énergie de déformation est une fonction des inconnues nodales $u_1, \dots, u_n$, et même un **polynôme de degré 2** en ces inconnues. Ses termes de degré 2 forment une forme quadratique, de matrice symétrique.
+
+Le calcul par éléments finis, vu au niveau de ce cours, s'appuie sur trois objets : les **polynômes de plusieurs variables** (le déplacement dans un élément), les **formes quadratiques** (l'énergie, toujours positive) et la **hessienne** (un équilibre est stable s'il minimise l'énergie).
+:::
+
+::: niveau BAC+4
 Cette énergie est une fonction de plusieurs variables. Mieux : c'est un **polynôme de degré 2** en ces variables. Tout le calcul par éléments finis repose sur trois objets mathématiques :
 
 - **Polynômes de plusieurs variables.** Ils décrivent le déplacement à l'intérieur d'un élément.
 - **Formes quadratiques.** Elles mesurent l'énergie de déformation, toujours positive.
 - **Hessienne.** Elle dit si un équilibre est un minimum de l'énergie, donc stable.
+:::
 
 ::: facile
 Une structure a plusieurs nœuds.
@@ -45,9 +60,24 @@ On obtient le degré du monôme.
 
 ## Un bol ou une selle
 
+<!-- zone-niveau bol-ou-selle : BAC+2 → BAC+4 -->
+::: niveau BAC+2
+Comparons deux fonctions de deux variables. La première, $q(x, y) = x^2 + y^2$, vaut 0 en $(0, 0)$ et est strictement positive ailleurs : sa surface est un **bol**. La seconde, $q(x, y) = x^2 - y^2$, donne $q(1, 0) = 1$ et $q(0, 1) = -1$ : sa surface est une **selle**, ou **col**.
+
+Pour une énergie, la différence compte. Avec un bol, tout déplacement fait monter l'énergie : l'équilibre est **stable**. Avec une selle, il existe une direction où l'énergie baisse : la structure peut partir dans cette direction.
+:::
+
+::: niveau BAC+3
+Une forme quadratique de deux variables est un **bol** quand sa matrice symétrique a deux valeurs propres strictement positives, comme $x^2 + y^2$. Elle est une **selle**, ou **col**, quand ses valeurs propres sont de signes opposés, comme $x^2 - y^2$, de matrice $\mathrm{diag}(1 \,; -1)$.
+
+Pour une énergie mécanique, un bol autour d'un équilibre signifie que tout déplacement coûte de l'énergie : l'équilibre est **stable**. Une selle signale une direction où la structure part sans résistance.
+:::
+
+::: niveau BAC+4
 Une forme quadratique de deux variables a deux allures typiques. Le **bol** est positif partout, sauf au centre où il vaut 0. La **selle**, ou **col**, monte dans une direction et descend dans une autre, comme un col de montagne.
 
 Pour une énergie mécanique, la différence est décisive. Si l'énergie forme un bol autour d'un équilibre, tout déplacement coûte de l'énergie : l'équilibre est **stable**. Une selle signale au contraire une direction où la structure peut partir sans résistance.
+:::
 
 ::: facile
 Un bol monte dans toutes les directions.
@@ -57,9 +87,30 @@ Une structure stable a une énergie en forme de bol.
 
 ## Des polynômes qui valent 1 en un nœud
 
+<!-- zone-niveau fonctions-de-forme : BAC+2 → BAC+4 -->
+::: niveau BAC+2
+Une barre est coupée en morceaux, les **éléments** ; on ne calcule le déplacement qu'aux extrémités, les **nœuds**. Sur un élément de longueur $\ell$, posons $\xi = x/\ell$, qui va de 0 à 1. Entre les nœuds, on relie les deux déplacements $u_1$ et $u_2$ par une droite :
+
+$$u(\xi) = (1 - \xi)\,u_1 + \xi\,u_2$$
+
+Les deux polynômes $N_1(\xi) = 1 - \xi$ et $N_2(\xi) = \xi$ sont les **fonctions de forme**, notion vue au niveau de ce cours. $N_1$ vaut 1 au nœud 1 et 0 au nœud 2 ; $N_2$ fait l'inverse. Les deux droites se croisent au milieu :
+
+$$N_1\left(\frac{1}{2}\right) = N_2\left(\frac{1}{2}\right) = \frac{1}{2}$$
+
+Une poutre fléchit et tourne : il faut aussi respecter la pente aux nœuds, avec des polynômes de degré 3 appelés polynômes d'**Hermite**.
+:::
+
+::: niveau BAC+3
+Dans un élément fini, notion vue au niveau de ce cours, le déplacement n'est connu qu'aux nœuds. Entre eux, on l'interpole par des polynômes, les **fonctions de forme** : chacune vaut 1 à son nœud et 0 aux autres, comme la base de Lagrange de l'[interpolation](../fil-5-algorithmique/polynomes-interpolation-ajustement.md).
+
+Pour une barre, seul le déplacement aux nœuds compte : les polynômes de Lagrange suffisent. Une poutre fléchit et tourne : il faut aussi la pente aux nœuds, d'où les polynômes d'**Hermite**, de degré 3.
+:::
+
+::: niveau BAC+4
 Dans un élément fini, on ne connaît le déplacement qu'aux nœuds. Entre les nœuds, on l'interpole par des polynômes appelés **fonctions de forme**. Chacune vaut 1 à son nœud et 0 aux autres, comme la base de Lagrange du cours sur l'[interpolation](../fil-5-algorithmique/polynomes-interpolation-ajustement.md).
 
 Une barre n'a besoin que du déplacement aux nœuds : des polynômes de Lagrange suffisent. Une poutre fléchit et tourne : il faut aussi tenir la pente aux nœuds, avec les polynômes d'**Hermite**.
+:::
 
 ```mermaid
 flowchart TB
@@ -273,7 +324,7 @@ La forme est définie positive si et seulement si toutes les valeurs propres $\l
 
 ::::
 
-![1. Lignes de niveau q = 1, 4 et 9 de la forme définie positive q(x, y) = 5x² + 4xy + 2y² : des ellipses de même centre ; axes propres u₁ = (2 ; 1)/√5 (valeur propre 6, orange) et u₂ = (1 ; −2)/√5 (valeur propre 1, violet). 2. Dans la base propre, q = 6X² + Y² : demi-axes √(c/6) sur X et √c sur Y, soit 0,41 et 1 pour q = 1, 1,22 et 3 pour q = 9](img/pfq-ellipses.svg)
+![1. Lignes de niveau q = 1, 4 et 9 de la forme définie positive q(x, y) = 5x² + 4xy + 2y² : des ellipses de même centre ; axes propres u₁ = (2 ; 1)/√5 (valeur propre 6, orange) et u₂ = (1 ; −2)/√5 (valeur propre 1, violet). 2. Dans la base propre, q = 6X² + Y² : demi-axes √(c/6) sur X et √c sur Y, soit ≈ 0,41 et 1 pour q = 1, ≈ 1,22 et 3 pour q = 9](img/pfq-ellipses.svg)
 
 **Sur le graphe.**
 
@@ -388,7 +439,7 @@ Le cours sur les [éléments finis de poutre](../../resistance-des-materiaux/fil
 | $H_3$ | 0 | 0 | 1 | 0 |
 | $H_4$ | 0 | 0 | 0 | 1 |
 
-![Fonctions de forme sur l'élément de référence ξ ∈ [0 ; 1]. 1. Lagrange linéaires : N₁ = 1 − ξ et N₂ = ξ. 2. Lagrange quadratiques, nœuds 0, 1/2 et 1 : N₁ = (1 − ξ)(1 − 2ξ), N₂ = 4ξ(1 − ξ), N₃ = ξ(2ξ − 1) ; minimum de N₁ et de N₃ : −0,125. 3. Hermite cubiques : H₁ = 1 − 3ξ² + 2ξ³, H₃ = 3ξ² − 2ξ³, H₂/ℓ = ξ − 2ξ² + ξ³ (maximum 0,148 en ξ = 1/3), H₄/ℓ = −ξ² + ξ³ (minimum −0,148 en ξ = 2/3)](img/pfq-fonctions-forme.svg)
+![Fonctions de forme sur l'élément de référence ξ ∈ [0 ; 1]. 1. Lagrange linéaires : N₁ = 1 − ξ et N₂ = ξ. 2. Lagrange quadratiques, nœuds 0, 1/2 et 1 : N₁ = (1 − ξ)(1 − 2ξ), N₂ = 4ξ(1 − ξ), N₃ = ξ(2ξ − 1) ; minimum de N₁ et de N₃ : −0,125. 3. Hermite cubiques : H₁ = 1 − 3ξ² + 2ξ³, H₃ = 3ξ² − 2ξ³, H₂/ℓ = ξ − 2ξ² + ξ³ (maximum 4/27 ≈ 0,148 en ξ = 1/3), H₄/ℓ = −ξ² + ξ³ (minimum −4/27 ≈ −0,148 en ξ = 2/3)](img/pfq-fonctions-forme.svg)
 
 **Sur le graphe.**
 
@@ -532,7 +583,7 @@ Les deux sont strictement positifs : $K$ est définie positive. Le point critiqu
 
 $$\Pi_{\min} = -\frac{1}{2}\,F\,u_3 \approx -\frac{1}{2} \times 4\,905 \times 0{,}0762 \approx -186{,}9 \text{ N·mm}$$
 
-**Étape 7, comparer.** Le cours de RDM trouve $u_2 = 0{,}0297$ mm et $u_3 = 0{,}0762$ mm : mêmes valeurs. La hessienne a pour valeurs propres environ $54\,072$ et $321\,976$ N/mm, toutes deux positives, comme Sylvester l'annonçait.
+**Étape 7, comparer.** Le cours de RDM trouve $u_2 \approx 0{,}0297$ mm et $u_3 \approx 0{,}0762$ mm : mêmes valeurs. La hessienne a pour valeurs propres environ $54\,072$ et $321\,976$ N/mm, toutes deux positives, comme Sylvester l'annonçait.
 
 ```python run
 import math
@@ -575,15 +626,15 @@ print(f"valeurs propres : {fr(trace / 2 - root, 0)} et {fr(trace / 2 + root, 0)}
 print(f"énergie au minimum : {fr(energy, 1)} N·mm ; -F u3 / 2 = {fr(-0.5 * LOAD * u3, 1)} N·mm")
 ```
 
-![Exemple travaillé : la tige de suspension étagée vue comme deux ressorts. 1. Tige fixée au plafond (nœud 1), tronçon Ø 20 mm de 400 mm (ressort k₁ = 164 934 N/mm), nœud 2, tronçon Ø 16 mm de 400 mm (ressort k₂ = 105 558 N/mm), nœud 3, charge F = 4 905 N vers le bas ; déplacements u₂ et u₃ comptés vers le bas. 2. Lignes de niveau de l'énergie potentielle Π(u₂, u₃) = −150, −100, −50 et 0 N·mm : ellipses centrées au minimum M (0,0297 ; 0,0762), où Π = −186,9 N·mm ; le niveau 0 passe par l'origine O ; axes propres de la hessienne en pointillés](img/pfq-ressorts.svg)
+![Exemple travaillé : la tige de suspension étagée vue comme deux ressorts. 1. Tige fixée au plafond (nœud 1), tronçon Ø 20 mm de 400 mm (ressort k₁ ≈ 164 934 N/mm), nœud 2, tronçon Ø 16 mm de 400 mm (ressort k₂ ≈ 105 558 N/mm), nœud 3, charge F = 4 905 N vers le bas ; déplacements u₂ et u₃ comptés vers le bas. 2. Lignes de niveau de l'énergie potentielle Π(u₂, u₃) = −150, −100, −50 et 0 N·mm : ellipses centrées au minimum M ≈ (0,0297 ; 0,0762), où Π ≈ −186,9 N·mm ; le niveau 0 passe par l'origine O ; axes propres de la hessienne en pointillés](img/pfq-ressorts.svg)
 
 **Sur le graphe.**
 
 - **Panneau 1.** Les deux tronçons travaillent en série : la même force $F$ traverse $k_1$ et $k_2$.
 - **Ellipses.** Les lignes de niveau de $\Pi$ se referment autour de M : la hessienne est définie positive.
-- **Point M.** Le minimum est en $(0{,}0297 \,;\, 0{,}0762)$, avec $\Pi_{\min} \approx -186{,}9$ N·mm.
+- **Point M.** Le minimum est en $(u_2, u_3) \approx (0{,}0297 \,;\, 0{,}0762)$, avec $\Pi_{\min} \approx -186{,}9$ N·mm.
 - **Niveau 0.** L'ellipse violette passe par O : la tige non chargée a une énergie nulle, $\Pi(0, 0) = 0$.
-- **Interprétation.** Le grand axe des ellipses suit la plus petite valeur propre, 54 072 N/mm : c'est la direction où la tige est la plus souple.
+- **Interprétation.** Le grand axe des ellipses suit la plus petite valeur propre, ≈ 54 072 N/mm : c'est la direction où la tige est la plus souple.
 
 # Pièges classiques
 
@@ -668,9 +719,14 @@ def hessian(x, y):
     return [[6 * x, 0.0], [0.0, 2.0]]
 
 
-def nature(h):
+def leading_minors(h):
     minor_1 = h[0][0]
     minor_2 = h[0][0] * h[1][1] - h[0][1] * h[1][0]
+    return minor_1, minor_2
+
+
+def nature(h):
+    minor_1, minor_2 = leading_minors(h)
     if minor_2 < 0:
         return "col"
     if minor_2 > 0 and minor_1 > 0:
@@ -682,8 +738,8 @@ def nature(h):
 
 for point in [(1, 0), (-1, 0)]:
     h = hessian(*point)
-    minor_2 = h[0][0] * h[1][1] - h[0][1] * h[1][0]
-    print(f"{point} : Δ1 = {h[0][0]:g}, Δ2 = {minor_2:g}, {nature(h)}, f = {f(*point):g}")
+    minor_1, minor_2 = leading_minors(h)
+    print(f"{point} : Δ1 = {minor_1:g}, Δ2 = {minor_2:g}, {nature(h)}, f = {f(*point):g}")
 print(f"f(-3, 0) = {f(-3, 0):g}")
 ```
 
@@ -765,14 +821,14 @@ lambda_2 = trace / 2 - root
 print(f"Δ1 = {minor_1:g}, Δ2 = {minor_2:g}")
 print(f"valeurs propres : {lambda_1:g} et {lambda_2:g}")
 for x, y in [(1, 0), (1, -1), (0.3, 1.7)]:
-    q = x ** 2 + 4 * x * y + y ** 2
+    q = A11 * x ** 2 + 2 * A12 * x * y + A22 * y ** 2
     big_x = (x + y) / math.sqrt(2)
     big_y = (x - y) / math.sqrt(2)
     reduced = lambda_1 * big_x ** 2 + lambda_2 * big_y ** 2
     print(f"q({x:g} ; {y:g}) = {round(q, 6):g}, forme réduite : {round(reduced, 6):g}".replace(".", ","))
 ```
 
-![Exercice 2 : q(x, y) = x² + 4xy + y², matrice de valeurs propres 3 et −1. 1. Lignes de niveau q = 1 et 4 (orange) et q = −1 et −4 (bleu) : des hyperboles d'axes portés par u₁ = (1 ; 1)/√2 (valeur propre 3) et u₂ = (1 ; −1)/√2 (valeur propre −1) ; tirets gris : le niveau 0, droites y = (−2 ± √3)x. 2. Dans la base propre, q = 3X² − Y² : sommets en X = ±0,58 pour q = 1 et Y = ±1 pour q = −1](img/pfq-ex2.svg)
+![Exercice 2 : q(x, y) = x² + 4xy + y², matrice de valeurs propres 3 et −1. 1. Lignes de niveau q = 1 et 4 (orange) et q = −1 et −4 (bleu) : des hyperboles d'axes portés par u₁ = (1 ; 1)/√2 (valeur propre 3) et u₂ = (1 ; −1)/√2 (valeur propre −1) ; tirets gris : le niveau 0, droites y = (−2 ± √3)x. 2. Dans la base propre, q = 3X² − Y² : sommets en X = ±1/√3 ≈ ±0,58 pour q = 1 et Y = ±1 pour q = −1](img/pfq-ex2.svg)
 
 **Sur le graphe.**
 
@@ -872,7 +928,7 @@ print(f"rotation en 1/3 : {h[1] + h[2] + h[3]} (attendu ξ = {third})")
 print(f"maximum de H2/ℓ : {h[1]} ≈ {round(float(h[1]), 3)}".replace(".", ","))
 ```
 
-![Exercice 3 : conditions aux nœuds des fonctions d'Hermite. 1. H₁ = 1 − 3ξ² + 2ξ³ (bleu) et H₃ = 3ξ² − 2ξ³ (orange) valent 1 ou 0 aux nœuds, avec une tangente horizontale (traits épais) ; leur somme vaut 1 (tirets gris). 2. H₂/ℓ = ξ − 2ξ² + ξ³ (vert) et H₄/ℓ = −ξ² + ξ³ (violet) sont nulles aux nœuds ; pente 1 en ξ = 0 pour H₂/ℓ et en ξ = 1 pour H₄/ℓ, pente 0 à l'autre nœud ; extrêmes ±0,148](img/pfq-ex3.svg)
+![Exercice 3 : conditions aux nœuds des fonctions d'Hermite. 1. H₁ = 1 − 3ξ² + 2ξ³ (bleu) et H₃ = 3ξ² − 2ξ³ (orange) valent 1 ou 0 aux nœuds, avec une tangente horizontale (traits épais) ; leur somme vaut 1 (tirets gris). 2. H₂/ℓ = ξ − 2ξ² + ξ³ (vert) et H₄/ℓ = −ξ² + ξ³ (violet) sont nulles aux nœuds ; pente 1 en ξ = 0 pour H₂/ℓ et en ξ = 1 pour H₄/ℓ, pente 0 à l'autre nœud ; extrêmes ±4/27 ≈ ±0,148](img/pfq-ex3.svg)
 
 **Sur le graphe.**
 
@@ -951,7 +1007,7 @@ Un vecteur non nul a une image nulle, donc $\det K_e = 0$.
 
   $$v_2 = -\frac{F}{3k} = -\frac{F\,L^3}{3\,E\,I_{Gz}}$$
 
-- [4] Application numérique : $v_2 = -4\,905/(3 \times 345{,}71)$ ; puis $\theta_2 = 3\,v_2/(2 \times 2\,000)$.
+- [4] Application numérique : $v_2 \approx -4\,905/(3 \times 345{,}71)$ ; puis $\theta_2 = 3\,v_2/(2 \times 2\,000)$.
 - [1] Résultat :
 
   $$v_2 \approx -4{,}73 \text{ mm} \qquad \theta_2 \approx -3{,}55 \times 10^{-3} \text{ rad}$$
@@ -964,15 +1020,15 @@ $$U = \frac{k}{2}\left(12\,v_2^2 - 12\,v_2\,w + 4\,w^2\right)$$
 
 On remplace $v_2$ et $w$ ; la parenthèse vaut $\left(\frac{4}{3} - 2 + 1\right) \frac{F^2}{k^2} = \frac{F^2}{3\,k^2}$, donc :
 
-$$U = \frac{F^2}{6k} = \frac{4\,905^2}{6 \times 345{,}71} \approx 11\,599 \text{ N·mm}$$
+$$U = \frac{F^2}{6k} \approx \frac{4\,905^2}{6 \times 345{,}71} \approx 11\,599 \text{ N·mm}$$
 
-C'est bien $\frac{1}{2}\,F\,|v_2| = \frac{1}{2} \times 4\,905 \times 4{,}729$ : le théorème de Clapeyron.
+C'est bien $\frac{1}{2}\,F\,|v_2| \approx \frac{1}{2} \times 4\,905 \times 4{,}729$ : le théorème de Clapeyron.
 
 **Étape 5, la flèche à mi-longueur.** En $\xi = 1/2$, $H_3 = \frac{3}{4} - \frac{2}{8} = \frac{1}{2}$ et $H_4 = L\left(-\frac{1}{4} + \frac{1}{8}\right) = -\frac{L}{8}$. On remplace :
 
-$$v\left(\frac{L}{2}\right) = \frac{1}{2} \times (-4{,}729) - \frac{2\,000}{8} \times (-3{,}547 \times 10^{-3}) \approx -1{,}48 \text{ mm}$$
+$$v\left(\frac{L}{2}\right) \approx \frac{1}{2} \times (-4{,}729) - \frac{2\,000}{8} \times (-3{,}547 \times 10^{-3}) \approx -1{,}48 \text{ mm}$$
 
-**Conclusion.** $K_e$ est singulière, mais $K_r$ est définie positive ($\Delta_1 \approx 4\,149$ N/mm, $\Delta_2 \approx 5{,}737 \times 10^{12}$ N²). La flèche du bout vaut $v_2 \approx -4{,}73$ mm, l'énergie $U \approx 11\,599$ N·mm et la flèche à mi-longueur $-1{,}48$ mm.
+**Conclusion.** $K_e$ est singulière, mais $K_r$ est définie positive ($\Delta_1 \approx 4\,149$ N/mm, $\Delta_2 \approx 5{,}737 \times 10^{12}$ N²). La flèche du bout vaut $v_2 \approx -4{,}73$ mm, l'énergie $U \approx 11\,599$ N·mm et la flèche à mi-longueur $\approx -1{,}48$ mm.
 
 :::
 
@@ -1017,15 +1073,15 @@ mid = 0.5 * v2 - LENGTH / 8 * theta2
 print(f"flèche à mi-longueur : {fr(mid)} mm")
 ```
 
-![Exercice pivot, résultats exacts. 1. Lignes de niveau de l'énergie potentielle Π = ½ uᵀKu + F v₂ du bras, en fonction de v₂ et de w = L θ₂ (en mm) : ellipses centrées au minimum M (−4,73 ; −7,09), où Π = −11 599 N·mm ; le niveau 0 passe par l'origine O. 2. Déformée v(x) = H₃ v₂ + H₄ θ₂ du bras : −1,48 mm à mi-longueur, −4,73 mm au bout B](img/pfq-ex4.svg)
+![Exercice pivot, résultats exacts. 1. Lignes de niveau de l'énergie potentielle Π = ½ uᵀKu + F v₂ du bras, en fonction de v₂ et de w = L θ₂ (en mm) : ellipses centrées au minimum M ≈ (−4,73 ; −7,09), où Π ≈ −11 599 N·mm ; le niveau 0 passe par l'origine O. 2. Déformée v(x) = H₃ v₂ + H₄ θ₂ du bras : ≈ −1,48 mm à mi-longueur, ≈ −4,73 mm au bout B](img/pfq-ex4.svg)
 
 **Sur le graphe.**
 
 - **Panneau 1.** Les lignes de niveau de $\Pi$ sont des ellipses fermées autour de M : la hessienne $K_r$ est définie positive.
 - **Point M.** Le minimum est en $v_2 \approx -4{,}73$ mm et $L\,\theta_2 \approx -7{,}09$ mm, avec $\Pi_{\min} = -U \approx -11\,599$ N·mm.
 - **Ellipses allongées.** En variables $(v_2, w)$, les valeurs propres de $\begin{pmatrix} 12 & -6 \\ -6 & 4 \end{pmatrix}$ valent $8 \pm \sqrt{52}$, soit environ $15{,}2$ et $0{,}79$.
-- **Panneau 2.** La déformée cubique d'Hermite passe par $-1{,}48$ mm au milieu et $-4{,}73$ mm au bout, les valeurs de la RDM.
-- **Interprétation.** Le critère de Sylvester garantit l'unicité avant tout calcul ; la flèche de 4,73 mm est ensuite le minimum d'un polynôme de degré 2.
+- **Panneau 2.** La déformée cubique d'Hermite passe par $\approx -1{,}48$ mm au milieu et $\approx -4{,}73$ mm au bout, les valeurs de la RDM.
+- **Interprétation.** Le critère de Sylvester garantit l'unicité avant tout calcul ; la flèche de ≈ 4,73 mm est ensuite le minimum d'un polynôme de degré 2.
 
 **Décision : le modèle à un élément est exact pour cette console chargée au bout, car la déformée de RDM est un polynôme de degré 3, que les polynômes d'Hermite contiennent. On peut s'y fier pour vérifier la flèche admissible du bras.**
 
