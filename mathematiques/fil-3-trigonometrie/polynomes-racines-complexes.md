@@ -16,9 +16,24 @@ resume: Un polynôme qui s'annule en a se factorise par z − a ; il a au plus a
 
 ## Le second degré, revu dans ℂ
 
+<!-- zone-niveau second-degre-dans-c : Seconde → Terminale -->
+::: niveau Seconde
+En Seconde, vous résolvez des équations produit nul : $(x + 1)(x - 3) = 0$ équivaut à $x + 1 = 0$ ou $x - 3 = 0$, soit $x = -1$ ou $x = 3$. **Chaque facteur du premier degré donne une solution.** En développant, $(x + 1)(x - 3) = x^2 - 2x - 3$.
+
+Certaines équations n'ont aucune solution réelle : $x^2 = -1$, par exemple, car un carré est toujours positif ou nul. En Terminale, option mathématiques expertes, le cours [Nombres complexes](nombres-complexes.md) crée de nouveaux nombres où elle a deux solutions. Ce cours va ensuite au-delà de $x^2$ : $x^3$, $x^4$, et ainsi de suite.
+:::
+
+::: niveau Première
+En Première, vous factorisez une fonction polynôme du second degré : si elle a deux racines $x_1$ et $x_2$, alors $f(x) = a(x - x_1)(x - x_2)$. Par exemple, $x^2 - 2x - 3 = (x + 1)(x - 3)$, de racines $-1$ et $3$. **Chaque racine donne un facteur du premier degré.**
+
+Quand $\Delta < 0$, il n'y a pas de racine réelle : $x^2 - 2x + 2$ a $\Delta = 4 - 8 = -4$. En Terminale, option mathématiques expertes, le cours [Nombres complexes](nombres-complexes.md) lève cet obstacle : l'équation a alors deux racines complexes **conjuguées**. Ce cours passe ensuite du degré 2 à un degré $n$ quelconque.
+:::
+
+::: niveau Terminale
 En première, vous avez factorisé une fonction polynôme du second degré : si elle a deux racines $x_1$ et $x_2$, alors $f(x) = a(x - x_1)(x - x_2)$. **Chaque racine donne un facteur du premier degré.** Le cours [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) l'a démontré.
 
 Quand $\Delta < 0$, il n'y avait pas de racine réelle. Le cours [Nombres complexes](nombres-complexes.md) a levé cet obstacle : dans $\mathbb{C}$, l'équation a deux racines **conjuguées**. Ce cours fait le pas suivant : il passe du degré 2 à un degré $n$ quelconque.
+:::
 
 ::: facile
 En première, une racine donne un facteur.
@@ -47,7 +62,18 @@ Une racine est un nombre qui donne 0.
 
 ## Une racine, un facteur
 
+<!-- zone-niveau une-racine-un-facteur : Seconde → Terminale -->
+::: niveau Seconde
+Vous savez développer : $(x - 1)(x^2 - 2x + 2) = x^3 - 3x^2 + 4x - 2$. Le théorème central du cours fait le chemin inverse : **si un nombre $a$ annule l'expression, on peut la factoriser par $x - a$**. Ici, $1$ l'annule, car $1 - 3 + 4 - 2 = 0$. Il reste une équation produit nul, plus simple à résoudre.
+:::
+
+::: niveau Première
+Le théorème central du cours prolonge la Première : **si $P(a) = 0$, alors $P(x) = (x - a)\,Q(x)$**, où $Q$ est un polynôme de degré un de moins. On cherche ensuite les racines de $Q$, qui est plus simple. Pour un degré 3, il reste un second degré, que l'on résout avec le discriminant $\Delta$.
+:::
+
+::: niveau Terminale
 Le théorème central du cours prolonge la première : **si $P(a) = 0$, alors $P(z) = (z - a)\,Q(z)$**, où $Q$ est un polynôme de degré $n - 1$. On cherche ensuite les racines de $Q$, qui est plus simple. Pour un degré 3, il reste un second degré, que l'on sait résoudre.
+:::
 
 **Ce que cela représente.**
 
@@ -70,7 +96,20 @@ Pour un degré 3, il reste un degré 2.
 
 ## Pas plus de racines que le degré
 
+<!-- zone-niveau au-plus-n-racines : Seconde → Terminale -->
+::: niveau Seconde
+Chaque solution « consomme » un facteur $x - a$, et chaque facteur fait baisser de 1 la plus grande puissance de $x$, le **degré**. Une expression de degré $n$ s'annule donc au plus $n$ fois. Par exemple, $x^2 - 2x - 3 = 0$ a au plus 2 solutions : ce sont $-1$ et $3$. On sait alors qu'on les a **toutes** trouvées.
+:::
+
+::: niveau Première
+Chaque racine « consomme » un facteur $x - a$, et chaque facteur fait baisser le degré de 1. Vous le savez pour le second degré : au plus 2 racines. De même, un polynôme de degré $n$ a au plus $n$ racines.
+
+C'est ce qui permet d'écrire « on a trouvé **toutes** les solutions » à la fin d'une résolution.
+:::
+
+::: niveau Terminale
 Chaque racine « consomme » un facteur $z - a$, et chaque facteur fait baisser le degré de 1. Un polynôme de degré $n$ ne peut donc pas avoir plus de $n$ racines. C'est ce qui permet d'écrire « on a trouvé **toutes** les solutions » à la fin d'une résolution.
+:::
 
 ```mermaid
 flowchart TB
@@ -81,7 +120,18 @@ flowchart TB
     D --> C["Δ < 0, coefficients réels<br/>racines conjuguées"]
 ```
 
+<!-- zone-niveau racines-conjuguees : Seconde → Terminale -->
+::: niveau Seconde
+Une dernière propriété se voit sur tous les dessins de ce cours. Quand les nombres de l'expression sont **réels**, les solutions complexes de Terminale vont **par paires** : leurs points sont symétriques par rapport à l'axe des abscisses. Par exemple, $1 + i$ et $1 - i$ sont placés aux points $(1 \,; 1)$ et $(1 \,; -1)$.
+:::
+
+::: niveau Première
+Une dernière propriété se voit sur tous les dessins de ce cours. Quand les coefficients sont **réels**, les racines complexes non réelles vont **par paires conjuguées** : $1 + i$ et $1 - i$, aux points $(1 \,; 1)$ et $(1 \,; -1)$, symétriques par rapport à l'axe des abscisses. C'est le cas des deux racines d'un second degré à $\Delta < 0$.
+:::
+
+::: niveau Terminale
 Une dernière propriété se voit sur tous les dessins de ce cours. Quand les coefficients sont **réels**, les racines non réelles vont **par paires conjuguées**, symétriques par rapport à l'axe réel : $1 + i$ et $1 - i$, par exemple.
+:::
 
 > **À retenir** : une racine $a$ donne un facteur $z - a$. Un polynôme de degré $n$ a au plus $n$ racines. À coefficients réels, ses racines non réelles sont conjuguées deux à deux.
 
@@ -725,7 +775,7 @@ Soit $P(z) = z^3 - 3z^2 + z + 5$.
 
 ::::
 
-**Étape 4, le dernier facteur.** $P$ s'annule en $2 + i$ ; on le factorise par $z - (2 + i)$, puis le quotient par $z - (2 - i)$. Le second quotient est de degré 1 et de coefficient dominant 1. On l'écrit $z + d$ et on développe :
+**Étape 4, le dernier facteur.** $P$ s'annule en $2 + i$ ; on le factorise par $z - (2 + i)$. Le quotient s'annule en $2 - i$, car $P(2 - i) = 0$ et $(2 - i) - (2 + i) = -2i \neq 0$ ; on le factorise donc par $z - (2 - i)$. Le second quotient est de degré 1 et de coefficient dominant 1. On l'écrit $z + d$ et on développe :
 
 $$(z^2 - 4z + 5)(z + d) = z^3 + (d - 4)z^2 + (5 - 4d)z + 5d$$
 
@@ -825,9 +875,9 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 
 :::: calcul Lecture des racines
 - [3] On identifie $r = -\lambda \pm i\omega$ avec $-14 \pm 48i$ : $\lambda = 14$ et $\omega = 48$.
-- [4] La période est l'inverse de la fréquence ; on remplace $\omega$ par 48 :
+- [4] La période est l'inverse de la fréquence $f$, et la pulsation vaut $\omega = 2\pi f$ ; donc $T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}$. On remplace $\omega$ par 48 :
 
-  $$T = \frac{2\pi}{\omega} = \frac{2\pi}{48} \approx 0{,}131$$
+  $$T = \frac{2\pi}{\omega} = \frac{2\pi}{48} \approx 0{,}131 \text{ s}$$
 
 - [3] Le module des racines :
 
@@ -863,7 +913,7 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 
 ::::
 
-**Conclusion.** Les racines sont $-14 \pm 48i$ : amortissement 14 s⁻¹, pulsation 48 rad/s, période 0,131 s, module $50 = \sqrt{k/m}$. La pompe revient sans osciller seulement si $c \ge 2\,000$ N·s/m ; avec $c = 1\,200$ N·s/m, elle oscille encore.
+**Conclusion.** Les racines sont $-14 \pm 48i$ : amortissement 14 s⁻¹, pulsation 48 rad/s, période $T \approx 0{,}131$ s, module $50 = \sqrt{k/m}$. La pompe revient sans osciller seulement si $c \ge 2\,000$ N·s/m ; avec $c = 1\,200$ N·s/m, elle oscille encore.
 
 :::
 

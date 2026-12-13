@@ -38039,6 +38039,115 @@
         "findings": "Blocs Python exécutés deux fois (type complex), sorties arrondies identiques au texte.",
         "fingerprint": "6d1667480b23",
         "invariants": "06620a4d90f5"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Seconde → Terminale dans « Ce que la notion représente » (second-degre-dans-c, une-racine-un-facteur, au-plus-n-racines, racines-conjuguees) ; variante Terminale = texte d'origine inchangé. Programmes relus : Seconde 2026 (annexe BO n° 14 du 2 avril 2026 : identités remarquables, équation produit nul, pas de second degré factorisé, ni discriminant, ni radian, ni complexes) ; Première 2026 spécialité (forme factorisée, discriminant, somme et produit des racines ; degré 3 et xⁿ − aⁿ en approfondissement ; pas de complexes) ; maths expertes 2019 « Équations polynomiales » : ligne Programme officiel conforme. Valeurs reprises et vérifiées en Python : (x + 1)(x − 3) = x² − 2x − 3, (x − 1)(x² − 2x + 2) = x³ − 3x² + 4x − 2, P(1) = 0, Δ = −4, racines 1 ± i. Paragraphe Première découpé (62 → ≤ 60 mots). Aucune erreur trouvée dans le reste du cours.",
+        "fingerprint": "bf9714b40a90",
+        "invariants": "8f926397c23c"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : annexe de maths expertes 2019 relue (education.gouv.fr, spe264_annexe_1158825.pdf), rubrique Équations polynomiales : la démonstration « Factorisation de P(z) par z − a si P(a) = 0. » figure mot pour mot (tiret simple dans le PDF) ; contenus, capacités, démonstration sur le nombre de solutions, Viète en problème possible, conjugaison et racines n-ièmes : conformes. Zones niveau (second-degre-dans-c, une-racine-un-facteur, au-plus-n-racines, racines-conjuguees) : Seconde (produit nul, développement, pas de discriminant) et Première (forme factorisée, discriminant, complexes renvoyés à la Terminale) conformes. Aucune modification du cours ; registre terminale-expertes-2019 complété. Remarque : le programme parle de polynômes à coefficients réels, le cours définit des coefficients complexes (extension, non fausse).",
+        "fingerprint": "bf9714b40a90",
+        "invariants": "8f926397c23c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 8 blocs python run exécutés isolés (-I, -W error), deux fois via check_format.py : aucune erreur, sortie stable, modules cmath/math disponibles dans Pyodide, aucun appel interdit.",
+        "fingerprint": "53e58e68a778",
+        "invariants": "4c6ad5189d68"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : zones niveau second-degre-dans-c, une-racine-un-facteur, au-plus-n-racines, racines-conjuguees vérifiées ((x+1)(x-3)=x²-2x-3, racines -1 et 3 ; (x-1)(x²-2x+2)=x³-3x²+4x-2 ; P(1)=0 ; Δ=-4, racines 1±i). Sorties des blocs conformes au texte (P(1)=0, écarts nuls, -6 en -i, -0,5 ± 0,866i, T≈0,131 s, facteur ≈0,160). Corrigé : conclusion de l'exemple 3, « période 0,131 s » devient « période T ≈ 0,131 s ».",
+        "fingerprint": "53e58e68a778",
+        "invariants": "4c6ad5189d68"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : noms anglais clairs, PEP 8, pas de numpy, pas de division par zéro ni de boucle infinie (Δ=0 géré par cmath.sqrt). Remarque non bloquante : dernier bloc, 48 et 14 écrits en dur pour T et le facteur au lieu d'être tirés de r1 ; laissé tel quel (valeurs justes).",
+        "fingerprint": "53e58e68a778",
+        "invariants": "4c6ad5189d68"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : zones niveau (second-degre-dans-c, une-racine-un-facteur, au-plus-n-racines, racines-conjuguees) relues, développements (x−1)(x²−2x+2), (x+1)(x−3), Δ = −4 justes ; toutes les factorisations recontrôlées numériquement en Python (7 identités), racines −14 ± 48i, −30 ± 40i, T = 2π/48 ≈ 0,131 s, e^(−14T) ≈ 0,160, x(T) ≈ 0,32 mm justes, « ≈ » présent partout y compris textes alternatifs. Corrigé : unité s ajoutée à T ≈ 0,131 dans le calcul de l'exercice 3.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : identité zⁿ − aⁿ (directe), factorisation par z − a (directe), au plus n racines (récurrence, initialisation et hérédité), racines conjuguées (directe), 𝕌n (directe + comptage), exercices 1 à 3 : hypothèses, justifications et conclusions conformes. Corrigé : exercice 3, T = 2π/ω justifiée par T = 1/f et ω = 2πf (l'étape ne citait que T = 1/f) ; exercice 2, étape 4, justification ajoutée que le quotient s'annule en 2 − i (P(2 − i) = 0 et 2 − i ≠ 2 + i). Remarque : les blocs demonstration n'ont pas de ligne **Source.** (titre absent, non contrôlé par check_format) ; le programme BO 2019 est cité en tête.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : T par la fréquence f = 48/(2π) ≈ 7,64 Hz, T = 1/f ≈ 0,131 s ; module des racines par le produit c/a = 2 500 = 50² ; c = 2 000 donne Δ = 0, racine double −50 ; contrôle en z = 0 du piège n°2 (−16 contre −8) ; Viète vérifié sur l'exemple et l'exercice 2 ; facteur d'amplitude 1/0,160 ≈ 6,25, cohérent avec « divisée par environ 6 ». Aucune autre erreur.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle, exécution) : 8 blocs python run exécutés isolés deux fois (-I -W error) puis via check_format (contrôles python) : aucune erreur, aucun avertissement, sorties identiques d'une exécution à l'autre. Aucune modification.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle, concordance) : après ajout des justifications (ex. 3 : omega = 2 pi f, T = 2 pi/omega ~ 0,131 s ; ex. 2 étape 4 : P(2 - i) = 0 et 2 - i différent de 2 + i), sorties toujours conformes au texte : bloc 7 racines -1, 2 + i, 2 - i, facteur z² - 4z + 5, somme 3 ; bloc 8 -14 ± 48i, -30 ± 40i, -50 double, module 50, T = 0,131 s, facteur 0,160 (x(T) ~ 0,32 mm). Blocs 1-6 inchangés et concordants. Aucune modification.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle, lecture du code) : code des 8 blocs inchangé depuis les passes 4-6 ; rien de faux, pas de retouche de style conformément à la consigne. Aucune modification.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 10 dessins rendus en PNG (Chrome headless, zoom x2 sur les détails). Concordance vérifiée avec le texte et les zones niveau : racines -1 et 3, minimum (1 ; -4) ; P(x) = x³ - 3x² + 4x - 2 avec P(0) = -2, P(2) = 2, seule racine réelle 1 ; 1 ± i aux points (1 ; 1) et (1 ; -1) ; tableau d'identification b = -2, c = 2 ; z³ = 8 ; z⁴ = 16 ; racines de l'unité ; pompe : ±50i, -14 ± 48i, -30 ± 40i, -50 double, tous sur le cercle de rayon 50, même échelle sur Re et Im (143 px pour 50) ; vibration : racines -14 ± 48i à même échelle (139 px pour 50), T ≈ 0,131 s et x(T) ≈ 0,32 portent bien « ≈ », point x(T) placé à t = 0,131. Corrigé : polyc-unite.svg, légende « angles 0°, 120°, 240° » qui chevauchait l'axe imaginaire, descendue sous l'axe (y = 330). Texte du cours non modifié.",
+        "fingerprint": "432f43c22dfd",
+        "invariants": "02149d03d563",
+        "drawings": "61ca46cd2ab0"
       }
     ],
     "mathematiques/fil-5-algorithmique/polynomes-interpolation-ajustement.md": [
