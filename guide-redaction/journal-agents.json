@@ -6957,6 +6957,178 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "2a8921c6ad27",
         "invariants": "9647c703aa17"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones Seconde → Terminale dans « Ce que la notion représente » : exponentielle-continue (1,08^n prolongé par e^(0,077 t)), definition-exponentielle (f' = f, f(0) = 1, pente = valeur), definition-logarithme (ln y solution unique de e^x = y). Variantes Terminale = texte d'origine ; Seconde sans dérivée ni suite (coefficient multiplicateur, antécédent) ; Première avec nombre dérivé et (e^k)^n = e^(kn), ln annoncé pour la terminale. Valeurs recalculées en Python : e^0,077 ≈ 1,0800 ; e^0,154 ≈ 1,1665 et 1,08^2 = 1,1664 ; ln 1,08 ≈ 0,0770 ; ln 2 ≈ 0,693. Paragraphes ≤ 60 mots. Reste du cours inchangé.",
+        "fingerprint": "2b2122e01d13",
+        "invariants": "c9c7097b4423"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel : terminale 2019 (BO spécial n° 8) encore applicable jusqu'au 31 août 2027 (remplacé par celui de 2026 à la rentrée 2027), première 2026 (BO n° 14) en vigueur, toutes deux conformes au registre. Zones niveau Seconde/Première/Terminale relues : exponentielle définie en première (f' = f, f(0) = 1), logarithme réciproque en terminale, confirmé par l'annexe du programme de terminale 2026 sur education.gouv.fr ; la variante Seconde n'affirme rien sur la classe d'étude. Aucun texte du cours corrigé ; note du registre premiere-specialite-2026 complétée.",
+        "fingerprint": "2b2122e01d13",
+        "invariants": "c9c7097b4423"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Calcul littéral, y compris les 3 zones niveau : valeurs recalculées en Python (ln 1,08 = 0,07696, e^0,077 = 1,0800, e^0,154 = 1,1665, 1,08² = 1,1664, ln 2 = 0,6931, demi-vie 34,66 min, T(60) = 254,9, t = 113,9 min, k = 0,010536, 38,48 min, T(30) = 263,9, T(120) = 36,4, 82,8 et 99,4 min, T(90) = 60,3 et 83,2, T(120) = 49,9). Texte corrigé : « 2 × 34,7 = 69,3 » (faux, 69,4) devient 2 t½ = 2 ln 2 / 0,02 ≈ 69,3 ; « ln 2/|k| = 0,693/0,02 » (égalité avec une valeur arrondie) devient ln 2 / 0,02 ≈ 34,7 ; Exercice 2 « 0,405/0,0105 ≈ 38,5 » (donne 38,6) devient 0,4055/0,01054 ≈ 38,5. Blocs Python justes, inchangés.",
+        "fingerprint": "8f967a2eed51",
+        "invariants": "3c1708ffe27a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Démonstrations : Raisonnement nommé, hypothèses et étapes justifiées dans les 3 démonstrations. Texte corrigé : zone definition-logarithme Seconde, « la courbe monte toujours, donc un seul antécédent » ne prouvait que l'unicité ; ajout de « et prend toutes les valeurs strictement positives » (existence). Exercice 2 : signe de -k justifié (k > 0 car ln 0,9 < 0). Zone exponentielle-continue Terminale : « exactement la même chose » était faux avec 0,077 arrondi ; écrit e^(kt) avec k = ln 1,08 ≈ 0,077. Remarque : les formules du cours (e^(a+b), ln(ab), ln(a^n)) n'ont pas de démonstration dépliable sourcée (non ajoutée : rien de faux).",
+        "fingerprint": "8f967a2eed51",
+        "invariants": "3c1708ffe27a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : 69,3 = 34,657 × 2 et 104 = 3 × 34,657 ; 9,75 = 780/80 et 4,38 = ln 80 = 6,66 − 0,02 × 114 ; 38,5 min vérifié par 6 e^(−0,01054 × 38,5) ≈ 4,00 ; 1/12 = 50/600 ; marge 90 − 82,8 = 7,2 min ; homogénéité : k en 1/min, kt sans dimension. Variantes Seconde, Première, Terminale : mêmes nombres d'une classe à l'autre. Aucun autre écart.",
+        "fingerprint": "8f967a2eed51",
+        "invariants": "3c1708ffe27a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Contre-calcul (reprise) : fraction de la ligne 177 écrite 2 ln 2 / 0,02 ≈ 69,3 (règle maths-fraction) ; valeurs inchangées, recalculées : 69,31 et 103,97 min.",
+        "fingerprint": "38ac896864bb",
+        "invariants": "5b41041c821e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 4 blocs python run extraits et passés à tools/check_python.py, puis exécutés deux fois en Python isolé (-I -W error) : aucune erreur ni aucun avertissement, sorties identiques d'une exécution à l'autre (même empreinte md5), module math seul (disponible dans Pyodide). La vérification dans le navigateur (Pyodide) n'a pas été faite : pas de navigateur ici.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : ex. 1 8,66 h / 9,01 h / 1,0833 = texte et démonstration ; ex. 2 k = 0,01054, t = 38,5 min, p(t) = 4,000, p(10) = 5,40 = texte corrigé (ln 1,5/0,01054 ≈ 38,5) ; ex. 3 264, 36, 60, 83, 50 °C, seuils 82,8 et 99,4 min = texte, démonstration et dessin. Écart corrigé dans le code : le bloc 3 affichait « mesurable après 99 min » alors que la conclusion dit 100 min ; il affiche maintenant le seuil 99,4 et la première minute entière (ceil) 83 / 100. Zones niveau et demi-vie : aucun bloc Python, rien à comparer. Texte non modifié.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : constantes nommées avec leurs unités (taux, pressions, températures), fonctions pressure(time, rate) et temperature(time, rate) à la place d'une lambda (PEP 8 E731) et du nom T en majuscule, ratio 600/50 calculé à partir des constantes au lieu du 12 magique, une étape par ligne dans l'ordre de la démonstration, lignes de moins de 100 caractères, pas de numpy. Cas limites : pas de division par zéro (taux non nuls fixés), pas de log d'une valeur négative, pas de boucle sans fin.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral (blocs Python réécrits) : 4 blocs exécutés ; sorties identiques aux calculs littéraux et applications numériques : ln2/0,08 = 8,66 h, ln2/ln1,08 = 9,01, e^0,08 = 1,0833 ; k = ln(6/5,4)/10 = 0,01054, t = ln1,5/k = 38,5 min, p(t) = 4,000, p(10) = 5,40 ; rapport 600/50 = 12, seuils ln12/0,03 = 82,8 -> 83 min et ln12/0,025 = 99,4 -> 100 min, T(30) = 264, T(90) = 60 et 83, T(120) = 36 et 50. Aucune correction.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : les blocs suivent les étapes des démonstrations (ratio (T0-Ta)/(Tmax-Ta) = 50/600 inversé, ceil du seuil = première minute entière 83 et 100 min, cohérent avec la conclusion de l'exercice 3) ; types de raisonnement, hypothèses (k > 0, division par -k change le sens), conclusions inchangées et justes. Aucune correction.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : règle des 70 (70/8 = 8,75 h, proche de 8,66) ; 0,9^3,85 = 2/3 donne 38,5 min ; demi-vie ln2/k = 65,8 min, p(60) = 3,19 bar (légende 3,2) ; e^-2,485 = 1/12 ; marge 90 - 82,8 = 7 min ; homogénéité k en min^-1 et t en min. Aucune correction, texte non modifié.",
+        "fingerprint": "78124b316b8c",
+        "invariants": "8407b37cb30e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "8 dessins rendus (Chrome headless) et lus : abscisses, ordonnées et échelles recalculées (demi-vie 34,7/69,3/104 ; T(60)=255, t=114 ; ln 780=6,66, ln 80=4,38 ; 8,66 h et 9 h ; 5,4/4/3,2 bar à 10/38,5/60 min ; 83 et 99,4 min, 60/83 °C à 90 min, 36/50 °C à 120 min ; cadre du zoom 60-150 min, 20-140 °C) : tous justes, conformes au texte, aux variantes Seconde/Première/Terminale ((0;1), (1;e), symétrie y = x à échelle égale, 1,08^n et e^(0,077 t)) et aux seuils Python (99,4 donc 100 min). Corrigé : texte faux sous l'exercice 1 (« les points franchissent y = 2 à 9 h » alors que 1,08^9 ≈ 1,999) et alt « 9,0 h » -> « vers 9 h » ; étiquette « 1 » de l'axe y (expo-continu, panneau 2) décalée, elle touchait le point orange. Avertissement restant : 0,0105 seulement dans le titre SVG de expo-graphe-ex2 (formule, pas une valeur lue).",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d",
+        "drawings": "61750953422a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral (exercice 1, phrase modifiée par schémas + texte alternatif) : 1,08^9 = 1,99900 (Python, et Fraction exacte 1,08^9 < 2), donc ≈ 1,999 juste ; n = ln 2 / ln 1,08 = 9,006 ≈ 9,01 cohérent avec l'étape 2, le bloc Python (9,01 h) et le dessin (repère 9). Aucune correction.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations (exercice 1) : déduction de la phrase valide (1,08^9 légèrement < 2 et suite croissante, donc n solution légèrement > 9, soit 9,01) ; démonstration directe inchangée, étapes justifiées par ln(a^n) = n ln a et ln 1,08 > 0 ; conclusion « 9 h environ par bonds » cohérente avec le texte alternatif « vers 9 h par bonds ». Aucune correction.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul (exercice 1) : autre chemin, 1,08^10 = 2,159 > 2 > 1,08^9, encadrement 9 < n < 10 ; ln 2 / 0,08 = 8,664 < 9,006 cohérent avec e^0,08 = 1,0833 > 1,08 ; libellés du SVG (8,66 ; 9) conformes. Aucune correction.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 4 blocs python run extraits et passés à tools/check_python.py (isolé, deux fois) puis exécutés en python3 -I : aucune erreur ni avertissement, sorties stables. Rien corrigé.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : exercice 1, bloc affiche 8.66 h, 9.01 h, 1.0833 ; texte (étapes 1-3, conclusion, Sur le graphe) et dessin concordent ; phrase modifiée vérifiée : 1,08^9 = 1,99900 ≈ 1,999 et ln2/ln1,08 = 9,006 ≈ 9,01. Autres blocs inchangés et concordants. Rien corrigé.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : blocs inchangés ; noms clairs en anglais, constantes nommées (CONTINUOUS_RATE, HOURLY_FACTOR), une étape par ligne dans l'ordre de la démonstration, PEP 8, pas de numpy, pas de division par zéro ni log de négatif. Rien corrigé.",
+        "fingerprint": "d282f0f5e1da",
+        "invariants": "303d76f7050d"
       }
     ],
     "mathematiques/fil-1-linearite/integrales.md": [
