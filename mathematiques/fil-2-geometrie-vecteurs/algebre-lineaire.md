@@ -16,9 +16,30 @@ resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque
 
 ## Une matrice est une machine à transformer les vecteurs
 
+<!-- zone-niveau matrice-lineaire : Première → BAC+1 -->
+::: niveau Première
+Prenons la règle « nouvelle abscisse $2x + y$, nouvelle ordonnée $x + 2y$ ». Elle change chaque vecteur $(x \,; y)$ en un autre vecteur : $(1 \,; 0)$ devient $(2 \,; 1)$. On range ses nombres 2, 1, 1 et 2 dans un tableau : c'est une **matrice**. Les matrices sont étudiées en Terminale, dans l'option mathématiques expertes.
+
+Si on double le vecteur de départ, le résultat double :
+
+$$(2 \,; 0) \mapsto (2 \times 2 + 0 \,; 2 + 2 \times 0) = (4 \,; 2) = 2 \times (2 \,; 1)$$
+
+Une telle règle est dite **linéaire** ; ce mot est défini après le bac. En mécanique élastique, deux fois plus de charge donne deux fois plus de réaction.
+
+:::
+
+::: niveau Terminale
+Une **matrice** est un tableau de nombres qui transforme un vecteur en un autre. Avec $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, le produit $A \begin{pmatrix} 1 \\ 0 \end{pmatrix}$ vaut $\begin{pmatrix} 2 \\ 1 \end{pmatrix}$ et $A \begin{pmatrix} 0 \\ 1 \end{pmatrix}$ vaut $\begin{pmatrix} 1 \\ 2 \end{pmatrix}$, comme en mathématiques expertes.
+
+Cette transformation respecte les combinaisons linéaires : l'image de $(1 \,; 1)$, somme des deux vecteurs de base, est la somme des images, $(2 \,; 1) + (1 \,; 2) = (3 \,; 3)$. Le nom d'application **linéaire** vient après le bac. En mécanique élastique, deux fois plus de charge donne deux fois plus de réaction.
+:::
+
+::: niveau BAC+1
 Une **matrice** est un tableau de nombres. Ce tableau n'est pas là pour être joli : il décrit une **transformation**. On lui donne un vecteur, elle en rend un autre. La matrice de rotation du cours précédent faisait tourner les flèches ; d'autres matrices les étirent, les écrasent, les penchent.
 
 Ces transformations sont dites **linéaires** : doubler l'entrée double la sortie, et la sortie d'une somme est la somme des sorties. C'est exactement le comportement de la plupart des lois de la mécanique tant qu'on reste dans le domaine élastique : deux fois plus de charge, deux fois plus de réaction, deux fois plus de contrainte.
+:::
+
 
 ::: facile
 Une **matrice** transforme un vecteur en un autre vecteur.
@@ -29,11 +50,30 @@ Beaucoup de lois de la mécanique marchent ainsi.
 
 ## Un système d'équations est une matrice qu'on fait marcher à l'envers
 
+<!-- zone-niveau systeme-envers : Première → BAC+1 -->
+::: niveau Première
+L'équilibre d'une pièce donne des équations dont les inconnues sont les réactions d'appui. Avec la règle « $2x + y$, $x + 2y$ », chercher le vecteur de départ qui donne $(3 \,; 3)$, c'est résoudre :
+
+$$\begin{cases} 2x + y = 3 \\ x + 2y = 3 \end{cases}$$
+
+En soustrayant les deux lignes, on obtient $x - y = 0$, donc $x = y$. Alors $3x = 3$, d'où $x = y = 1$. On fait marcher la règle à l'envers.
+
+:::
+
+::: niveau Terminale
+L'équilibre d'une pièce donne un système d'équations dont les inconnues sont les réactions d'appui. En mathématiques expertes, on l'écrit $AX = B$, avec $X$ la colonne des inconnues et $B$ celle des données. Pour $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ et $B = \begin{pmatrix} 3 \\ 3 \end{pmatrix}$, on cherche quel vecteur $A$ transforme en $B$.
+
+Si $A$ est inversible, on multiplie à gauche par $A^{-1}$ : $X = A^{-1}B$. On trouve $X = \begin{pmatrix} 1 \\ 1 \end{pmatrix}$, et on vérifie les deux lignes : $2 \times 1 + 1 \times 1 = 3$ et $1 \times 1 + 2 \times 1 = 3$.
+:::
+
+::: niveau BAC+1
 Quand on écrit l'équilibre d'une pièce, on obtient plusieurs équations qui relient les inconnues (les réactions d'appui) aux données (les charges). Rangées dans un tableau, ces équations deviennent
 
 $$A\,\vec{x} = \vec{b}$$
 
 $\vec{x}$ regroupe les inconnues, $\vec{b}$ les données, et $A$ les coefficients qui viennent de la géométrie (bras de levier, angles). Résoudre le système, c'est chercher **quel vecteur la machine $A$ transforme en $\vec{b}$** : on fait marcher la machine à l'envers.
+:::
+
 
 ::: facile
 On écrit l'équilibre d'une pièce.
@@ -45,6 +85,24 @@ C'est **résoudre le système**.
 
 ## Le déterminant dit si on peut revenir en arrière
 
+<!-- zone-niveau determinant-retour : Première → BAC+1 -->
+::: niveau Première
+Avec la règle « $2x + y$, $x + 2y$ », les vecteurs $(1 \,; 0)$ et $(0 \,; 1)$ arrivent en $(2 \,; 1)$ et $(1 \,; 2)$. Leur déterminant, vu en Seconde, vaut :
+
+$$\det\big((2 \,; 1), (1 \,; 2)\big) = 2 \times 2 - 1 \times 1 = 3$$
+
+Il n'est pas nul : ces deux vecteurs ne sont pas colinéaires. La règle n'écrase aucune direction, et le système du paragraphe précédent a une seule solution.
+
+Avec la règle « $x + 2y$, $2x + 4y$ », les images $(1 \,; 2)$ et $(2 \,; 4)$ ont pour déterminant $1 \times 4 - 2 \times 2 = 0$ : elles sont colinéaires, tout est aplati sur une droite. On ne peut plus revenir en arrière.
+:::
+
+::: niveau Terminale
+Une matrice qui écrase une direction envoie deux vecteurs différents sur le même résultat : on ne peut plus revenir en arrière, elle n'est pas inversible. Pour une matrice $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$, le nombre $ad - bc$ décide : s'il n'est pas nul, la matrice est inversible.
+
+Pour $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $ad - bc = 2 \times 2 - 1 \times 1 = 3$ : le système $AX = B$ a une seule solution. Ce nombre s'appelle le **déterminant** ; il mesure le changement des aires et se définit en général après le bac.
+:::
+
+::: niveau BAC+1
 Une machine qui **écrase** une direction perd de l'information : deux vecteurs différents peuvent donner le même résultat, et on ne sait plus lequel était au départ.
 
 Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux volumes (en 3D) : il les multiplie par $\det A$.
@@ -53,6 +111,8 @@ Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux vo
 - Si $\det A \ne 0$, la machine est **inversible** et le système a **une seule** solution.
 
 En mécanique, un déterminant nul n'est jamais un hasard : il signale un système **hyperstatique** (trop d'appuis pour les équations disponibles) ou une liaison mal modélisée.
+:::
+
 
 ::: facile
 Le **déterminant** est un nombre calculé avec la matrice.
@@ -63,9 +123,25 @@ Alors on peut perdre la solution du système.
 
 ## Diagonaliser, c'est trouver le bon repère
 
+<!-- zone-niveau directions-propres : Première → BAC+1 -->
+::: niveau Première
+Avec la règle « $2x + y$, $x + 2y$ », le vecteur $(1 \,; 1)$ arrive en $(3 \,; 3) = 3 \times (1 \,; 1)$ : il garde sa direction et devient 3 fois plus long. Le vecteur $(1 \,; -1)$ arrive en $(2 - 1 \,; 1 - 2) = (1 \,; -1)$ : il ne bouge pas.
+
+Le vecteur $(1 \,; 0)$, lui, arrive en $(2 \,; 1)$. Le déterminant $1 \times 1 - 0 \times 2 = 1$ n'est pas nul : ces deux vecteurs ne sont pas colinéaires, la direction a changé. Ces directions spéciales s'appellent **vecteurs propres** après le bac.
+:::
+
+::: niveau Terminale
+Pour $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, le produit $A \begin{pmatrix} 1 \\ 1 \end{pmatrix}$ vaut $\begin{pmatrix} 3 \\ 3 \end{pmatrix} = 3 \begin{pmatrix} 1 \\ 1 \end{pmatrix}$ et $A \begin{pmatrix} 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 1 \\ -1 \end{pmatrix}$ : ces directions sont seulement multipliées par 3 et par 1.
+
+Dans la base formée de ces deux vecteurs, la matrice devient diagonale, $\begin{pmatrix} 3 & 0 \\ 0 & 1 \end{pmatrix}$, et ses puissances, vues en mathématiques expertes, se calculent case par case. Les mots **vecteur propre** et **valeur propre** viennent après le bac.
+:::
+
+::: niveau BAC+1
 Certaines directions sont spéciales : la matrice ne les fait pas tourner, elle se contente de les **allonger** (ou de les raccourcir, ou de les retourner). Ce sont les **vecteurs propres**, et le coefficient d'allongement est la **valeur propre** $\lambda$.
 
 Si on prend ces directions comme repère, la matrice devient **diagonale** : chaque axe est seulement multiplié par son $\lambda$, sans mélange entre les axes. Tous les calculs deviennent simples.
+:::
+
 
 ```mermaid
 flowchart TB
@@ -360,7 +436,7 @@ print("A⁵ =", P)
 - une contrainte normale de **80 MPa** selon l'axe de l'arbre, due à la flexion (la fibre du dessus est tirée) ;
 - une contrainte de cisaillement de **30 MPa**, due à la torsion (les sections glissent les unes sur les autres).
 
-![1. Arbre encastré, chargé par une force F (flexion) et un couple C (torsion), avec le point M à la surface. 2. Élément de matière en M : traction de 80 MPa selon x et cisaillement de 30 MPa. 3. Le même élément tourné de 18,4° : traction de 90 MPa et compression de 10 MPa](img/algebre-lineaire-contraintes.svg)
+![1. Arbre encastré, chargé par une force F (flexion) et un couple C (torsion), avec le point M à la surface. 2. Élément de matière en M : traction de 80 MPa selon x et cisaillement de 30 MPa. 3. Le même élément tourné d'environ 18,4° : traction de 90 MPa et compression de 10 MPa](img/algebre-lineaire-contraintes.svg)
 
 Dans le repère du dessin, l'état de contraintes en M s'écrit avec une matrice, le **tenseur des contraintes** (MPa) :
 
@@ -382,7 +458,7 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    Contrôle rapide : la somme des valeurs propres vaut la trace, $90 + (-10) = 80$ ✓, et leur produit vaut le déterminant, $90 \times (-10) = -900$ ✓.
 
-2. **Direction de $\sigma_1$** : l'angle de 18,4° se calcule en trois temps.
+2. **Direction de $\sigma_1$** : l'angle d'environ 18,4° se calcule en trois temps.
 
    **Ce qu'on cherche.** La direction principale est celle où la matière est seulement tirée, sans glisser. Dans cette direction, la matrice se contente de **multiplier** le vecteur par 90 : c'est un **vecteur propre** $\vec{v} = (x \,; y)$, qui vérifie
 
@@ -414,7 +490,7 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    Les deux méthodes donnent le même angle : la formule de RDM n'est que le calcul du vecteur propre, fait une fois pour toutes.
 
-   C'est le dessin 3 : dans un repère tourné de 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
+   C'est le dessin 3 : dans un repère tourné d'environ 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
 
 ::: demonstration
 
@@ -455,17 +531,17 @@ from math import sqrt, atan, degrees
 sx, sy, t = 80, 0, 30
 centre, rayon = (sx + sy) / 2, sqrt(((sx - sy) / 2) ** 2 + t**2)
 s1, s2 = centre + rayon, centre - rayon
-print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f}° ; sécurité = {120 / s1:.2f}")
+print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f}° ; sécurité = {120 / s1:.1f}")
 ```
 
-![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ = 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
+![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ ≈ 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Parabole.** À gauche, $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe aux deux contraintes principales, $-10$ et $90$ ; son sommet est en $\lambda = 40$, la moitié de la trace.
 - **Cercle de Mohr.** À droite, son centre est en $(80 + 0)/2 = 40$ ; il passe par $(80 \,; 30)$, donc son rayon vaut $R = \sqrt{40^2 + 30^2} = 50$.
 - **Intersections.** Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres.
-- **Angle.** Au centre, $\tan 2\theta = 30/40 = 0{,}75$, soit $2\theta \approx 36{,}9°$, le double de 18,4°.
+- **Angle.** Au centre, $\tan 2\theta = 30/40 = 0{,}75$, soit $2\theta \approx 36{,}9°$, le double de $\theta \approx 18{,}4°$.
 - **Interprétation.** Sur le cercle de Mohr, les angles sont doublés : c'est pour cela que la formule de RDM donne $2\theta$.
 
 3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa admis. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
