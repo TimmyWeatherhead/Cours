@@ -36,7 +36,7 @@
 <line x1="264.2" y1="230.0" x2="331.1" y2="86.5" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
 <line x1="264.2" y1="230.0" x2="420.1" y2="257.5" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382.9513316244355" y="197.84681064010246" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">20°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="341.08122477561074" y="78.50126705253047" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">65° (après +45°)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="348.0" y="52.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">65° (après +45°)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0945608935996" y="279.49429479726393" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">−10° (après −75°)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="364.269012617254" y="224.89222488286975" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">−30°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="445" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">cercle de rayon 5 : le module ne change pas</text>

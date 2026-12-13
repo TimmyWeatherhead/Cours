@@ -34,5 +34,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.55673653615975" y="327.5034231216416" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">20°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.3153532995459" y="278.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">40°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254.55946886608476" y="212.2403557835358" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">60° = 20° + 40°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="405" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">module : 2 × 1,5 = 3 ; point (1,5 ; 2,598)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520" y="405" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">module : 2 × 1,5 = 3 ; point ≈ (1,5 ; 2,598)</text>
 </svg>

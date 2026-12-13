@@ -12361,6 +12361,124 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "a45526c8348d",
         "invariants": "99f5c726bb01"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones Seconde → Terminale ajoutées dans « Ce que la notion représente » (base-deux-fleches, i-quart-de-tour, tourner-de-theta). Seconde 2026 : base orthonormée, coordonnées, norme par Pythagore, cos/sin du triangle rectangle, sans cercle trigonométrique ni complexes. Première 2026 : produit scalaire nul, cercle trigonométrique, cos²+sin²=1. Complexes annoncés en Terminale maths expertes (ligne Programme officiel). Variante Terminale = texte d'origine. Valeurs vérifiées en Python : i(1+2i) = -2+i, |1+2i| = √5 ≈ 2,236, produit scalaire (1;2)·(-2;1) = 0, cos 30° ≈ 0,866, 20°+40° = 60° (cohérent avec les exemples et dessins). Reste du cours inchangé.",
+        "fingerprint": "422ab411bbe4",
+        "invariants": "fe9aff0e9b0e"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Zones niveau relues : Seconde 2026 (base orthonormée, lignes trigonométriques du triangle rectangle) et Première 2026 (produit scalaire en base orthonormée, cercle trigonométrique, cosinus et sinus d'un réel) conformes ; cos²θ + sin²θ = 1 non écrit dans l'annexe de première mais conséquence directe du cercle de rayon 1 (texte juste, gardé) ; complexes et e^{iθ} bien en maths expertes 2019 (en vigueur). Ligne Programme officiel corrigée : la rotation z ↦ e^{iθ} z n'est pas un contenu du programme (mot « rotation » absent de l'annexe) ; contenus exacts des trois parties complexes reportés. Registre terminale-expertes-2019 complété.",
+        "fingerprint": "b2f7b5b7a01d",
+        "invariants": "a50c48b5c813"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture de la ligne Programme officiel (maths expertes, BO spécial n° 8 du 25/07/2019) remplacée par l'agent sources : cohérente avec le cours, qui utilise la rotation z -> e^{i theta} z comme application (l. 96 : calcul écrit en multiplication par e^{i theta}) sans la présenter comme contenu du programme ; aucune modification du texte.",
+        "fingerprint": "b2f7b5b7a01d",
+        "invariants": "a50c48b5c813"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 3 blocs python run (ex. 1, 2, 3) extraits et lancés par tools/check_python.py puis deux fois en Python isolé (-I, -W error) : aucune erreur ni avertissement, sortie identique d'une exécution à l'autre, modules cmath et math seuls (disponibles dans Pyodide). Les 3 zones niveau ajoutées ne contiennent pas de bloc Python.",
+        "fingerprint": "b2f7b5b7a01d",
+        "invariants": "a50c48b5c813"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : ex. 1 module 2, argument 60°, z⁴ = -8,00 -13,86 i (texte -8 - 13,86 i) ; ex. 2 arrivée 4,924 -0,868 i, angle -10° (texte et démonstration) ; ex. 3 (126,36 ; 88,98), erreur 5,70 mm (texte 5,7), trou palpé (27,32 ; 7,32) : identiques au texte, aux démonstrations et aux légendes des graphes. Valeurs des zones niveau recalculées : √5 ≈ 2,236 ; i(1+2i) = -2+i ; produit scalaire 1×(-2)+2×1 = 0 ; cos 30° ≈ 0,866 ; e^{i20°}e^{i40°} = e^{i60°} : justes. Aucune correction.",
+        "fingerprint": "b2f7b5b7a01d",
+        "invariants": "a50c48b5c813"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : les 3 blocs réécrits sans changer leur sortie (relancés deux fois, isolés, sortie identique) : un import par ligne (PEP 8, au lieu de 'import cmath, math') ; noms en anglais et explicites (modulus, argument_degrees, z_power_4 ; after_first, after_second ; rotation, hole_in_machine, hole_without_rotation, probed_in_part au lieu de r, t, z4, z2, rot, zO, bon, palpe, piece) ; constantes nommées avec unités (MODULUS, START_DEGREES, FIRST_TURN_DEGREES, SECOND_TURN_DEGREES, ANGLE_DEGREES, PART_ORIGIN, HOLE_IN_PART, PROBED_HOLE) ; une rotation par ligne dans l'ordre de la démonstration (ex. 2) ; lignes de 79 caractères au plus. Pas de numpy, pas de boucle ; la seule division (par e^{iθ}, module 1) ne peut pas être nulle. Texte du cours non modifié.",
+        "fingerprint": "2e763621bacd",
+        "invariants": "e05598b4911f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : formules (base tournée, z'=z e^{iθ}, x',y', i quart de tour, produit en forme exponentielle), 3 variantes de niveau, exemple travaillé et exercices 1-3 recalculés en Python (valeurs exactes : 1,2321+1,8660i ; 1,5+2,5981i ; -8-8√3 i ; 4,9240-0,8682i ; 126,3603+88,9837i ; écart 5,698 mm ; 27,3205+7,3205i ; cos 30 rad ≈ 0,154). Aucune valeur fausse. Texte corrigé : « ≈ » ajouté devant les valeurs arrondies (z' de M, 3e^{i60°}, z⁴ sur le graphe, 5e^{-i10°}, exercice 3 : x, y, z', écart, 57 fois, trou palpé, conclusion, décision, alt des images cb-base et cb-graphe-ex3).",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : 3 blocs demonstration (exercices 1-3) en démonstration directe nommée, données posées, étapes justifiées (module, Moivre, addition des arguments, translation puis rotation inverse), conclusions répondant aux questions. Corrigé (texte, niveau Seconde, i-quart-de-tour) : l'égalité des normes ne prouvait pas le quart de tour ; ajout de la réciproque du théorème de Pythagore (distance √10, 5+5=10, angle droit en O). Variantes Première (produit scalaire nul) et Terminale correctes. Pas de démonstration repliée de formule du cours dans ce cours (comme le reste du fil 2) : non ajoutée, à signaler.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : z'=z e^{iθ} recontrôlé par les lignes de R(θ) et par |z'|=|z| ; écart de l'exercice 3 recalculé par 2|z| sin 15° ≈ 5,698 mm ; trou palpé par 10√3+10 et 10√3-10 ; exemple à 90° par e1'=(0;1), e2'=(-1;0) ; sorties des 3 blocs Python (module 2, 60°, -8,00-13,86i ; 4,924-0,868i, -10° ; 126,36 ; 88,98, 5,70 mm, 27,32 ; 7,32) concordantes avec le texte et les textes alternatifs. Blocs Python non modifiés.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue en PNG (Chrome headless) et lue dessin par dessin ; valeurs, échelles (x = y), flèches et positions vérifiées contre le texte, les textes alternatifs et les variantes Seconde/Première/Terminale (2e1 + e2, (1 ; 2) -> (-2 ; 1), 30°, 20° + 40° = 60°). Étiquettes de valeurs arrondies alignées sur le texte avec « ≈ » : cb-base (machine : ≈ (1,232 ; 1,866)), cb-produit (point ≈ (1,5 ; 2,598)), cb-graphe-ex1 (z⁴ ≈ −8 − 13,86 i), cb-graphe-ex3 (perçage ≈ (126,36 ; 88,98), ≈ 5,7 mm, pièce : ≈ (27,32 ; 7,32)). Chevauchements corrigés : cb-graphe-ex3 l'étiquette du perçage masquait la graduation 90 (placée au-dessus du point), « ≈ 5,7 mm » ne coupe plus l'axe x pièce ; cb-graphe-ex2 « 65° (après +45°) » sortie de la flèche de l'arc vert ; cb-graphe-ex1 étiquette de z⁴ décalée de la pointe. Texte du cours juste, non modifié.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506",
+        "drawings": "45c552555998"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 10, exécution : 3 blocs python run extraits, chacun passé par tools/check_python.py (isolé, deux fois) et par python3 -I -W error : aucune erreur ni avertissement, sorties stables ; modules math et cmath seuls (bibliothèque standard, chargés par Pyodide). Blocs inchangés depuis les passes 7-9 ; rien corrigé.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 11, concordance : sorties comparées au texte, aux démonstrations et aux SVG retouchés : ex. 1 module 2, 60°, z⁴ = -8,00 - 13,86 i (cb-graphe-ex1 : ≈ −8 − 13,86 i) ; ex. 2 (4,924 ; -0,868), -10° (cb-graphe-ex2 : 20°, 65°, −10°, −30°) ; ex. 3 (126,36 ; 88,98), 5,70 mm, (27,32 ; 7,32) (cb-graphe-ex3 identique). Les « ≈ » ajoutés sont justes ; arrondis et unités concordent. Rien corrigé.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 12, lecture du code : noms anglais clairs, constantes nommées (MODULUS, ANGLE_DEGREES, PART_ORIGIN...), PEP 8, une étape par ligne dans l'ordre des démonstrations, pas de numpy ; pas de division par zéro (division par rotation de module 1), pas de boucle ni de racine de négatif. Rien corrigé.",
+        "fingerprint": "32715d097e1f",
+        "invariants": "a7d64f694506"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/courbes-parametrees.md": [

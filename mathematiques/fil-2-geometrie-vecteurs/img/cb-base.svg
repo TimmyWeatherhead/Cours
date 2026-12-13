@@ -36,5 +36,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.3653347947321" y="360.25" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">1,232</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.0" y="148.31733260263397" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">1,866</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="400" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">pièce : (2 ; 1)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="424" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">machine : (1,232 ; 1,866)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560" y="424" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">machine : ≈ (1,232 ; 1,866)</text>
 </svg>
