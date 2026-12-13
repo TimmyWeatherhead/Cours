@@ -225,6 +225,115 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "1b238d310876",
         "invariants": "ff5f7b22afe0"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau : 3 zones Seconde → Terminale (point-tourne-deux-fois, angles-additionnent-cosinus-non, deux-vibrations-une-seule) ; variante Terminale = texte d'origine. Programmes vérifiés sur les annexes : Seconde 2026 et Première 2026 (BO n° 14 du 2 avril 2026) sans formules d'addition ni fonctions cos/sin ; Terminale spé 2019 : fonctions sinus et cosinus, pas de formules d'addition ; maths expertes 2019, rubrique « Nombres complexes et trigonométrie » : formules d'addition et de duplication à partir du produit scalaire. Erreur corrigée dans la ligne Programme officiel (rubrique « point de vue géométrique » remplacée par « nombres complexes et trigonométrie »). Valeurs vérifiées en Python : cos 75° ≈ 0,259 ; 2 cos 30° ≈ 1,732 ; cos 60° = 0,5 ; cos 0 + cos 0 = 2 ; √(3² + 4²) = 5. Mention STI2D terminale non vérifiée.",
+        "fingerprint": "028951d6b831",
+        "invariants": "f416fd80e83e"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources : ligne Programme officiel confrontée à l'annexe de maths expertes 2019 (spe264_annexe_1158825.pdf) : « Formules d'addition et de duplication à partir du produit scalaire » dans « Nombres complexes et trigonométrie », conforme. Terminale STI2D (spe261_annexe_1158935.pdf, BO spécial n° 8 du 25/07/2019) : « Formules d'addition et de duplication des sinus et des cosinus » et capacité a cos(ωt) + b sin(ωt) → A cos(ωt + φ) : mention STI2D exacte, pas de correction. Zones de niveau : Seconde 2026 (registre, annexe 515402) seulement lignes trigonométriques dans le triangle rectangle, pas de cercle trigonométrique ; Première 2026 (annexe 515408) cercle trigonométrique, radian, cos et sin d'un réel, valeurs remarquables, sans formules d'addition ni fonctions cos/sin : variantes conformes. Aucune modification du cours ; registre mis à jour (terminale-sti2d-2019, terminale-expertes-2019, premiere-specialite-2026).",
+        "fingerprint": "028951d6b831",
+        "invariants": "f416fd80e83e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés à check_python.py (isolé, deux graines, avertissements = erreurs) : 0 erreur, sorties identiques ; modules math seuls, compatibles Pyodide.",
+        "fingerprint": "ddd7963ffb46",
+        "invariants": "3c82a486ee4a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : zones niveau point-tourne-deux-fois, angles-additionnent-cosinus-non, deux-vibrations-une-seule vérifiées (cos 75° ≈ 0,259 ; cos 30° ≈ 0,866 ; 2 cos 30° ≈ 1,732 ; cos 60° = 0,5 ; cos 0 + cos 0 = 2 ; √(3² + 4²) = 5) ; sorties Python = texte (0,966 ; 0,259 ; 0,60/0,96/0,28 ; R = 5 ; φ ≈ 53,1°). Corrigé : « 0,612 − 0,354 = 0,259 » faux (= 0,258) remplacé par ≈ 0,6124 − 0,3536 ≈ 0,259 (formule et texte alternatif) ; ≈ ajouté devant 5 cos(ωt − 53,1°) (3 endroits), φ ≈ 53,1° et coordonnées arrondies des textes alternatifs.",
+        "fingerprint": "ddd7963ffb46",
+        "invariants": "3c82a486ee4a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms clairs, PEP 8, pas de numpy, pas de division par zéro ni boucle infinie ; constantes 3 et 4 de l'énoncé lisibles dans le contexte, rien à changer.",
+        "fingerprint": "ddd7963ffb46",
+        "invariants": "3c82a486ee4a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : zones niveau (Seconde, Première, Terminale) et tout le cours recalculés en Python : cos30·cos45 ≈ 0,6124, sin30·sin45 ≈ 0,3536, cos75 = (√6−√2)/4 ≈ 0,259, sin75 = cos15 = (√6+√2)/4 ≈ 0,966, 2cos30 ≈ 1,732, cos45−cos30 ≈ −0,159, R = 5, φ = atan2(4,3) ≈ 53,1°, a ≈ 36,9°, 2a ≈ 73,7°, sin2a = 0,96, cos2a = 0,28 : tout juste. Corrigé « cos 30° = 0,866 » en « cos 30° ≈ 0,866 » (Interprétation, section Addition).",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : formules d'addition (images de i et j par la rotation, linéarité), soustraction, duplication, linéarisation, somme de sinusoïdes et démonstrations des exercices 1 à 3 relues : raisonnement direct nommé, hypothèses (angle aigu, R > 0), étapes justifiées, conclusions qui répondent. Zones niveau conformes aux programmes 2026 (Seconde sans cercle trigonométrique, angles aigus en triangle rectangle ; Première sans formules d'addition). Rien à corriger.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : cos75 refait par sin15 = sin(45−30) ; cos2a refait par 2cos²a−1 et 1−2sin²a (0,28) ; point (0,28 ; 0,96) sur le cercle ; φ par tan φ = 4/3 ; triangle 3-4-5 ; opposition 3−4 → amplitude 1 ; homogénéité R en µm ; cas a = b = 0 et a = b = 45°. Aucune autre erreur.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : les 3 blocs python run (sin/cos 75°, duplication cos a = 0,8, vibrations 3 cos + 4 sin) tournent isolés avec -W error, sans erreur, sortie stable ; aucune modification.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : 0,9659/0,2588, 0,60/0,96/0,28, R = 5,0 µm et φ = 53,1° identiques au texte, aux démonstrations et aux dessins ; le seul changement (cos 30° ≈ 0,866) est hors bloc et correct ; rien corrigé.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : pas de numpy, pas de division par zéro ni boucle infinie, arrondis cohérents ; noms somme/forme du bloc 3 en français signalés mais laissés (hors du périmètre demandé) ; rien corrigé.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue. formules.svg : 'cos 75° = 0,612 − 0,354 = 0,259' remplacé par 'cos 75° ≈ 0,6124 − 0,3536 ≈ 0,259' (title et légende), 'φ = 53,1°' par 'φ ≈ 53,1°' (title et légende), étiquette '0,259' -> '≈ 0,259'. graphe-ex.svg : étiquettes 0,966/0,866/0,707 précédées de ≈. graphe-ex1.svg : étiquettes d'axes 0,259/0,966 précédées de ≈. vibrations.svg : title 'angle de 53,1°' -> 'angle φ ≈ 53,1°'. rotations, graphe-ex2 (valeurs exactes 0,28/0,96), graphe-ex3 vérifiés sans changement ; échelles x/y égales sur cercles et triangles 3-4-5, flèches à la bonne abscisse, aucun chevauchement. Texte du cours non modifié.",
+        "fingerprint": "a4fbb502c366",
+        "invariants": "b44f2d7cde40",
+        "drawings": "444fa98e1461"
       }
     ],
     "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
