@@ -68,6 +68,10 @@ def language_rules(language: str) -> dict | None:
 # --- Reading the course ----------------------------------------------------------
 
 
+# A hidden line (« <!-- … --> »), such as a level-text zone marker: never shown, never prose.
+HIDDEN_COMMENT = re.compile(r'^\s*<!--.*-->\s*$')
+
+
 def body_lines(text: str) -> list[tuple[int, str, str]]:
     """Every line after the header with its number and its kind: « code », « display » ($$ block) or « text »."""
     lines = text.split('\n')
@@ -141,7 +145,7 @@ def review(text: str, language: str) -> list[Finding]:
     maximum = rules['sentence_max_words']
     rhythm = rules['uniform_rhythm']
     for number, line, kind in body_lines(text):
-        if kind != 'text':
+        if kind != 'text' or HIDDEN_COMMENT.match(line):
             continue
         words = prose(line)
         for pattern, tic in tics:
