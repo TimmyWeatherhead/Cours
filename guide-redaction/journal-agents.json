@@ -13683,6 +13683,115 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "3ca76b5d10a0",
         "invariants": "bbd305f4999b"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones 3ème → Seconde dans « Ce que la notion représente » (repere-adresse, vecteur-deplacement, chasles-bout-a-bout, colinearite-multiple). Variantes 3ème au vocabulaire du cycle 4 (abscisse, ordonnée, translation, Pythagore, proportionnalité, Thalès) ; vecteur, Chasles et colinéarité annoncés comme vus en Seconde. Valeurs reprises du cours et vérifiées en Python (70 ; 60 ; racine de 8 500 ≈ 92,2 ; 20 ; 65 ; 2×1,5 = 3, 3×1,5 = 4,5 ≠ 4). Variantes Seconde = texte d'origine. Paragraphe de 63 mots découpé.",
+        "fingerprint": "d5f0a4ca87f1",
+        "invariants": "1d5956623e80"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Zones niveau 3ème → Seconde relues contre le programme de cycle 4 de 2020 (annexe 3 de l'arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020), qui reste celui de la 3e jusqu'en 2027-2028 (arrêté du 18 février 2026, article 3), et contre les repères annuels Éduscol : repère et coordonnées (5e), translation, Pythagore et Thalès (4e, Thalès complété en 3e) sont acquis en fin de 3e ; le vecteur n'y est qu'une notation, « aucune connaissance n'est attendue sur l'objet vecteur », donc vecteur, Chasles et colinéarité relèvent bien de la Seconde. Ligne Programme officiel conforme au registre (seconde-2026, en vigueur depuis la rentrée 2026) ; le contenu de l'annexe PDF n'a pas pu être relu (le BO refuse la lecture automatique). Aucune correction du texte. Registre : la note et l'intitulé de cycle4-2026 (« classe de 3e à la rentrée 2026 ») sont inexacts, la 3e passe au programme 2026 à la rentrée 2028, signalé et non modifié.",
+        "fingerprint": "d5f0a4ca87f1",
+        "invariants": "1d5956623e80"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run (exercices 1, 2, 3) passés par tools/check_python.py, isolés, deux graines, avertissements = erreurs : 0 erreur, sorties identiques d'une exécution à l'autre ; seul module math (présent dans Pyodide), aucun appel interdit. Les 4 zones niveau n'ont pas de bloc Python.",
+        "fingerprint": "8d17c38ed5e1",
+        "invariants": "cbe5ca74763d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : PQ = (40 ; 60), PR = (60 ; 90), 72,1 mm et 108,2 mm, déterminant 0 ; AB = DC = (60 ; 10), milieux (45 ; 35) ; positions (40 ; 0), (40 ; 30), (10 ; 30), (0 ; 5), contour corrigé 131,6 mm, retour OB 50 mm au lieu de 70 : conformes au texte, aux démonstrations et aux dessins. Variantes niveau recalculées à la main : M(120 ; 45), 70 et 60, racine de 8 500 = 92,195 donc 92,2 mm, 20 et 65, 2 x 1,5 = 3, 3 x 1,5 = 4,5, w = (3 ; 4) non colinéaire (det = -1) : justes. Texte non modifié.",
+        "fingerprint": "8d17c38ed5e1",
+        "invariants": "cbe5ca74763d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits, sorties inchangées. Noms anglais explicites (point_p, vector_pq, length_pq, determinant, moves, contour_length) au lieu de P, Q, PQ, programme ; lambda nommée milieu (PEP 8 E731, nom français) remplacée par une fonction midpoint documentée ; une étape par ligne dans l'ordre de la démonstration (vecteurs, longueurs, déterminant ; x et y mis à jour séparément ; if/else au lieu d'une expression conditionnelle longue) ; origine en constante ORIGIN ; ajout de l'affichage du retour O -> B (50 mm au lieu de 70) pour couvrir la question 4. Lignes de 79 caractères au plus ; pas de division par zéro ni de boucle infinie possible.",
+        "fingerprint": "8d17c38ed5e1",
+        "invariants": "cbe5ca74763d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : formules littérales puis AN relues dans tout le cours, y compris les 4 zones niveau 3ème/Seconde (repere-adresse, vecteur-deplacement, chasles-bout-a-bout, colinearite-multiple). Valeurs recalculées en Python : sqrt(8500)≈92,195, AB+BC≈152,195, AC=sqrt(21700)≈143,178, sqrt(5200)≈72,11, sqrt(11700)≈108,17, 100+sqrt(1000)≈131,62, OB=50, det(u,w)=-1, milieux (45;35). Les 3 blocs Python exécutés : sorties conformes au texte (dont retour O -> B : 50 mm au lieu de 70 mm). Corrigé (texte) : exemple travaillé « 92,2 + 60 = 152,2 » remplacé par AB + BC = sqrt(8500) + 60 ≈ 152,2 (somme d'un arrondi écrite avec =).",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations (Ex1 colinéarité par déterminant, Ex2 parallélogramme par égalité de vecteurs et milieux, Ex3 Chasles + Pythagore) : raisonnement direct nommé, données posées, étapes justifiées (arrivée moins départ, Pythagore, déterminant nul, P commun => alignés), conclusions qui répondent aux questions. Variantes 3ème cohérentes avec les variantes Seconde (mêmes valeurs 70, 60, 92,2 ; 20 ; 65 ; 1,5). Corrigé (texte) : conclusion Ex3 « environ 131,6 mm » écrite L ≈ 131,6 mm ; décision Ex3 « contour fermé de 131,6 mm » -> ≈ 131,6 mm.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : AC par Chasles (130;60) recoupé par C - A ; inégalité triangulaire 152,2 > 143,2 ; PR = 1,5 PQ recoupé par 1,5 x sqrt(5200) = sqrt(11700) exact ; OB = 50 par triplet 3-4-5 ; fermeture recoupée par somme des composantes ; homogénéité (mm). Corrigé (textes alternatifs et dessin) : alt de vec-coord.svg « environ 92,2 » -> « ≈ 92,2 mm » ; alt de vec-graphe-ex.svg complété par AB ≈ 92,2 mm et AC ≈ 143,2 mm ; étiquettes de img/vec-graphe-ex.svg « 92,2 mm » et « 143,2 mm » -> « ≈ 92,2 mm », « ≈ 143,2 mm ». Aucune instruction suspecte rencontrée.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 (lecture par image, planche de 8 dessins rendue par Chromium) : valeurs, échelles (x et y identiques sur les 7 repères), angles et textes alternatifs conformes au texte, aux 4 zones niveau 3ème/Seconde et aux calculs (M(120 ; 45) ; 70 et 60, √8 500 ≈ 92,2 ; 20 et 65 ; u, 1,5u, −u, w = (3 ; 4), det = −1 ; ≈ 143,2 ; ≈ 131,6 ; 50 mm). Corrigé : vec-chasles.svg étiquette AC qui chevauchait l'axe y et la graduation 40 ; vec-graphe-ex.svg étiquette AB qui touchait la graduation 45 ; vec-graphe-ex3.svg étiquette du retour rapide qui coupait la flèche AB, A collé à la graduation 40, flèche AB passée en violet (le vert reste réservé à la ligne corrigée, comme dit le texte), pointes rouges pour la ligne 4 ; vec-detourage.svg pointes de flèche ajoutées (le texte alternatif parle de flèches) et ligne 2 en violet comme sur le graphe de l'exercice 3. Texte du cours inchangé.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f",
+        "drawings": "40d3fd064f3b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (reprise après retouches texte et 4 SVG) : les 3 blocs python run extraits et passés à tools/check_python.py (0 constat), exécutés isolés (-I -W error) deux fois, sorties identiques ; aucun bloc modifié depuis passes 7-9. Rien à corriger.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : PQ ≈ 72,1 mm, PR ≈ 108,2 mm, alignés ; AB = DC = (60 ; 10), milieu (45 ; 35) ; écart (0 ; 5), L ≈ 131,6 mm, retour 50 mm au lieu de 70 : identiques au texte, aux démonstrations et aux SVG ex1, ex2, ex3, detourage, chasles (AB + BC = AC cohérent). Nouveau texte vérifié : √8 500 + 60 = 152,195 ≈ 152,2 mm, √(130² + 60²) ≈ 143,2 mm. Rien à corriger.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : blocs inchangés, relus de nouveau (noms anglais clairs, PEP 8, une étape par ligne, constantes nommées, pas de numpy, pas de division par zéro ni boucle infinie). Rien à corriger.",
+        "fingerprint": "37fc2b7e7c3c",
+        "invariants": "a1bb5d8db22f"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md": [
