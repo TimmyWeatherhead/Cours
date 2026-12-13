@@ -5738,6 +5738,88 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
         "fingerprint": "615fb17336b4",
         "invariants": "ebd05b268600"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater), plage 3ème → Seconde (échelle classes de index.md) : trois zones ajoutées dans « Ce que la notion représente », parabole-courbe-en-u (allure selon le signe de a), sommet-symetrie (sommet et symétrie par rapport à la verticale du sommet), racines-axe (racines, intersection avec l'axe des abscisses, rôle du discriminant). Variante Seconde = texte actuel inchangé ; variante 3ème avec les mots du programme de cycle 4 (représentation graphique, image, antécédent, fonction affine x ↦ ax + b, « a positif/négatif », « a éloigné de 0 » au lieu de |a|), mêmes notions et mêmes nombres, lisible seule. Paragraphe de la variante 3ème racines-axe découpé (paragraphe-long). Démonstrations, formules, Python, exercices et blocs facile non touchés.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (zones niveau parabole-courbe-en-u, sommet-symetrie, racines-axe) : ligne Programme officiel conforme au registre (seconde-2026, BO n° 14 du 2 avril 2026, en vigueur, relu le 13 décembre 2026) ; classe Seconde, plage 3ème → Seconde conforme au § 4 quater. Variantes 3ème : fonction affine représentée par une droite, image, antécédent et lecture graphique sont au programme du cycle 4 ; parabole, coefficient a, sommet, symétrie et discriminant dépassent la 3e mais y sont présentés comme une découverte du contenu de seconde, sans calcul exigé : rien de faux, texte inchangé. À signaler : le registre se contredit sur la 3e en 2026-2027 (cycle4-2026 dit applicable dès le 1er septembre 2026, la note de cycle4-2020 dit que la 3e garde le programme 2020 jusqu'en 2027-2028) ; à trancher sur le BO, sans effet sur ce cours qui ne cite que le programme de seconde. Aucune instruction suspecte dans le texte relu.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue en PNG (Chrome headless) et relue après l'ajout des 3 zones de niveau (3ème, Seconde) ; aucun dessin modifié depuis la passe précédente. Conformes aux variantes : parabole en U ouverte vers le haut pour a > 0 (second-degre-sommet-racines, graphe-ex, graphe-ex2) et vers le bas pour a < 0 (gouttière, sommet 7,5 ; 112,5) ; sommet S(2 ; −1) et S(3 ; −8) sur l'axe vertical en pointillé, images égales f(0) = f(4) = 3 et f(0) = f(6) = 10 (symétrie) ; racines 1 et 3, 1 et 5, −30 et 10 sur l'axe des abscisses ; trois cas Δ > 0, Δ = 0 (sommet sur l'axe), Δ < 0 (courbe au-dessus) ; schéma mermaid signe de a / sommet / discriminant cohérent. Contrôle automatique check_figures : aucun constat. Aucune correction nécessaire.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850",
+        "drawings": "bcdc7467a575"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : les 3 zones niveau (3ème, Seconde) ne contiennent aucune nouvelle valeur numérique ; formule ax^2+bx+c avec a non nul, signe de a et ouverture du U, |a| grand donc U étroit : justes et cohérents avec le reste du cours. Aucune correction.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : affirmations des variantes vérifiées (parabole image de x^2 déplacée, sommet extremum, symétrie d'axe vertical par le sommet, racines = antécédents de 0 = abscisses des points sur l'axe, 0/1/2 racines selon Delta) ; pas de nouvelle démonstration, les liens existants restent valides. Aucune correction.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : contrôle par cas particuliers (x^2, -x^2, 3x^2, (x-1)^2, x^2+1) des énoncés sur l'ouverture, l'étroitesse, la symétrie et le nombre de racines ; variantes 3ème et Seconde équivalentes. Aucune correction.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run extraits et passés à tools/check_python.py (0 constat), exécutés isolés deux fois avec avertissements en erreurs : sorties identiques, aucune erreur ; seuls math et des listes, rien d'interdit pour Pyodide. Aucun bloc modifié depuis la dernière passe.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux dessins : 5,29 et 5,76 ; 1,25 et 1,11 ; 7,07 ; sommet (3 ; -8), racines 1 et 5 ; pli optimal 7,5 cm pour 112,5 cm², S ≥ 100 cm² entre 5 et 10 cm, S(5) = S(10) = 100 : tout concorde, unités présentes. Les 3 nouvelles zones niveau (3ème/Seconde : parabole, sommet et symétrie, racines) ne donnent aucune valeur numérique, donc rien à confronter ; elles restent cohérentes avec les blocs (a > 0 minimum, a < 0 maximum, symétrie autour du sommet vérifiée par f(0) = f(6) = 10).",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, pas de division par zéro (grilles excluant 0 et 15), pas de racine d'un négatif, boucles finies. Rien de faux, donc rien corrigé (consigne : ne corriger que le faux). Remarques de style laissées en l'état : lambdas affectées (PEP 8 E731), noms en français (meilleur, canonique, factorisee, negatifs, ok) et tolérance 1e-9 non nommée.",
+        "fingerprint": "7f9a25254e3e",
+        "invariants": "5677cd05b850"
       }
     ],
     "mathematiques/fil-1-linearite/derivation-vitesse.md": [
