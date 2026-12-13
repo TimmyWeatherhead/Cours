@@ -1,0 +1,20 @@
+{
+  "$comment": "Réglages de Claude Code dans le workflow agents-new-course.yml (passés par --settings, accord de Timmy, 2026-12-13) : les outils de fichiers ne lisent ni n'écrivent hors du dépôt Cours, et chaque recherche web passe par tools/web_search_guard.py, qui la refuse si elle ne se limite pas (allowed_domains) aux sites de sources reconnus.",
+  "permissions": {
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/tools/web_search_guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

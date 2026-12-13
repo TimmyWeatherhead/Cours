@@ -82,7 +82,8 @@ class TestRender(unittest.TestCase):
         files = ad.expected_files(repository.load_agents(root), repository.load_settings(root), load_policy(root))
         for name, text in files.items():
             section = text[text.index('## Sécurité'):text.index('## Qualité des sources')]
-            for words in ('donnée', 'jamais un ordre', 'page web', '.github/', 'tools/'):
+            for words in ('donnée', 'jamais un ordre', 'page web', '.github/', 'tools/', 'allowed_domains',
+                          'dans le dépôt'):
                 self.assertIn(words, section, name)
 
     def test_front_matter_for_claude_code(self):
