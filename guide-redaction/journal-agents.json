@@ -11484,6 +11484,124 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "36cafde183e3",
         "invariants": "c45420584316"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Terminale → BAC+2 dans « Ce que la notion représente » : definition-equation, condition-initiale, constante-temps, trois-regimes ; variante BAC+2 = texte d'origine. Terminale : y' = ay + b (a < 0, pièce a = -k, b = 20k), lien avec les primitives, tau = -1/a ; second ordre annoncé comme vu dans le supérieur. BAC+1 : premier ordre à coefficients constants, tau = 1/a ; second ordre annoncé « dans la suite du BUT » par prudence (R2.04/R3.04 non départagés). Valeurs vérifiées en Python : e^-1 ≈ 0,37, 63 %, 95 %, cohérentes avec le tableau et les dessins. Fractions en blocs $$, paragraphes ≤ 60 mots. Reste du cours inchangé.",
+        "fingerprint": "1719f7a20aff",
+        "invariants": "a10ac6c48cfa"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : zones niveau et ligne Programme officiel confrontées au registre. Terminale (programme 2019, en vigueur jusqu'au 31 août 2027) : y' = ay + b, famille de solutions à une constante, unicité par condition initiale, second ordre hors programme : conforme. BUT GMP 2022 (en vigueur) : R1.03, R2.04, R3.04 confirmés dans la table des matières de l'annexe 10 ; contenu des fiches non lisible (PDF tronqué, hôte refusé), donc répartition 1er/2nd ordre entre R2.04 et R3.04 non confirmée ; « dans la suite du BUT » non contredit, laissé. Ligne Programme officiel : citations conformes au registre (BUT 2022, DUT 2010 remplacé en repère, CPGE MP 2021, RNCP40113). Aucun changement du cours ; registre : note but-gmp-2022 complétée (point ouvert).",
+        "fingerprint": "1719f7a20aff",
+        "invariants": "a10ac6c48cfa"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 4 blocs python run exécutés isolés deux fois (python -I -W error, check_python.py sur chaque bloc extrait) : 0 erreur, 0 avertissement, sorties identiques d'une exécution à l'autre ; modules math seuls (disponibles dans Pyodide). Test navigateur non fait ici (pas de navigateur) ; aucun appel interdit.",
+        "fingerprint": "260c1dfb4f21",
+        "invariants": "a950ad60b243"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : Euler moteur 97,7 rad/s à 0,5 s = texte ; ex. 1 affichait 15.041 et θ(15)=60.16 (trop de décimales, valeur absente du texte) -> 15,0 min et vérification 60 °C comme le texte ; ex. 3 apériodique 0.109 -> 0,11 comme le texte ; 18,33, 0,343 s, 0,064, r=-20, -10 et -40, 0,04 conformes aux démonstrations. Zones niveau (e^-1≈0,37, 63 %, 95 %, τ=-1/a, θ'=-kθ+20k) cohérentes, sans code. Texte non modifié.",
+        "fingerprint": "260c1dfb4f21",
+        "invariants": "a950ad60b243"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : les 4 blocs réécrits (noms anglais clairs, constantes nommées avec unités, une étape par ligne, plus de ';' ni de lambda affectée (PEP 8 E731), noms français 'pente' remplacés, valeurs magiques nommées). Boucle while de l'ex. 1 : l'écart décroît strictement vers 20 < 60, arrêt garanti ; pas de division par zéro ni de racine d'un négatif (sqrt(-delta) seulement si delta<0).",
+        "fingerprint": "260c1dfb4f21",
+        "invariants": "a950ad60b243"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : 4 zones niveau (definition-equation, condition-initiale, constante-temps avec a=-k, b=20k, tau=-1/a en Terminale et tau=1/a en BAC+1, trois-regimes) justes ; toutes les valeurs recalculées en Python (49,4 ; 24,0 ; 94,8 ; 142,5 ; 97,7 ; 0,9^10=0,349 ; 15,04 min ; R=√13/3≈1,2 ; −0,123 ; 0,015 ; 66 ; β=18,33 ; T=0,343 ; 0,064 ; 0,040 ; 0,109) ; 4 blocs Python exécutés, sorties conformes au texte (15,0 min, 60 °C, 0,11). Texte corrigé : ≈/environ devant les valeurs arrondies (29,4 et 4,0 écrits 80e^-1 et 80e^-3, 97,7/94,8, 180×0,222≈60, 78 %, 4 %, 6 %, β≈18,33, 0,343 s, x(t)≈ avec β arrondi, variante BAC+2 constante-temps « environ 63 %/95 % »)",
+        "fingerprint": "222a32046595",
+        "invariants": "83d539aa6a11"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 blocs demonstration relus (directe ; directe ; disjonction de cas), hypothèses, étapes et conclusions correctes ; dérivées vérifiées (y'(t) Ex2 = −13/3 e^-2t sin3t ; conditions initiales des 6 solutions exemples). Rien de faux. Remarque non corrigée : les formules du cours sont démontrées en ligne sans bloc dépliable sourcé (cours non soumis au contrôle preuve-formule) ; le second ordre ne montre que e^rt solution, pas l'exhaustivité.",
+        "fingerprint": "222a32046595",
+        "invariants": "83d539aa6a11"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : Ex3 refait par ω0=20 rad/s et ξ=c/(2√km) (ξ=0,4 donne β=20√0,84=18,33 ; ξ=1,25 donne −10 et −40), homogénéité N·s/m ; Ex1 par 1−e^-1,504≈78 % ; Euler par 0,9^10. Alt d'images : ≈ ajouté (moteur, premier ordre, régimes avec √10/3, graphe-ex, ex2, amortisseur) ; alt graphe-ex corrigé : 33 points d'Euler dessinés (0 à 1,6 s), pas 32. Pseudo-période (pas période) dans l'exemple Δ<0.",
+        "fingerprint": "222a32046595",
+        "invariants": "83d539aa6a11"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 3 (suite) : puce Interprétation du premier ordre raccourcie (40 mots au plus), sans changer les valeurs.",
+        "fingerprint": "7622c19e492a",
+        "invariants": "47e905bd8551"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (lignes 310, 414, 501, 630) exécutés isolés (-I -W error) deux fois, sorties identiques, aucun avertissement ; blocs inchangés depuis passes 17-19 ; aucune correction.",
+        "fingerprint": "7622c19e492a",
+        "invariants": "47e905bd8551"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : 97,7 / 94,8 rad/s, 0,9^10, 15,0 min = 10 ln 4,5, résidus ~1e-7, Δ = -3 360 000, β ≈ 18,33, T ≈ 0,343 s, e^(-8T) ≈ 0,064 (6 %), racine double -20, racines -10 et -40, x(0,25) ≈ 0,04 et 0,11 : texte, démonstrations et sorties concordent ; SVG equadiff-graphe-ex : 33 points orange (0 à 1,6 s, pas 0,05) + repère à 0,5 s, conforme au texte alternatif ; aucune correction.",
+        "fingerprint": "7622c19e492a",
+        "invariants": "47e905bd8551"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : code inchangé, constantes nommées, PEP 8, pas de numpy, pas de division par zéro ni boucle infinie ; aucune correction.",
+        "fingerprint": "7622c19e492a",
+        "invariants": "47e905bd8551"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue et lue ; courbes, points et repères recalculés (moteur 63 %/95 % à τ et 3τ, premier ordre 49,4/24,0, enveloppe ± (√10/3) e^(−t), 33 points d'Euler de 0 à 1,6 s, 60 °C à 15,0 min, zoom × 9 et extremums −0,123/0,015, pseudo-période 0,34 s) : tous justes. Étiquettes alignées sur les ≈ du texte : enveloppe ≈ ± 1,054 e^(−t), enveloppe ≈ ±1,2 e^(−2t), minimum ≈ −0,123, maximum ≈ 0,015, y ≈ 24,0, exact ≈ 94,8, Euler ≈ 97,7 ; graduation 1,6 ajoutée au dessin Euler ; titres SVG accordés aux textes alternatifs. Texte du cours exact, non modifié.",
+        "fingerprint": "7622c19e492a",
+        "invariants": "47e905bd8551",
+        "drawings": "015f9dca7cdd"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md": [

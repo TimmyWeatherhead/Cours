@@ -20,7 +20,22 @@ Jusqu'ici, on connaissait une grandeur (une position, une température) et on ca
 
 Les lois physiques ne donnent pas directement la grandeur, elles disent **comment elle change** : la loi de Newton donne l'accélération, la loi du refroidissement donne la vitesse à laquelle la température baisse.
 
+<!-- zone-niveau definition-equation : Terminale → BAC+2 -->
+::: niveau Terminale
+Une **équation différentielle** a pour inconnue une **fonction** $y$, et non un nombre : elle relie $y$ à sa dérivée $y'$. Par exemple, $y' = ay + b$, avec $a$ et $b$ réels.
+
+La résoudre, c'est trouver toutes les fonctions $y$, dérivables, qui la vérifient. Retrouver $y$ à partir de $y'$ ressemble à la recherche d'une primitive : on **prévoit** l'évolution du système.
+:::
+
+::: niveau BAC+1
+Une **équation différentielle** a pour inconnue une fonction $y$ du temps : elle relie $y$ à ses dérivées $y'$, $y''$.
+
+La résoudre, c'est trouver toutes les fonctions qui la vérifient sur un intervalle. On retrouve ainsi la grandeur elle-même, au cours du temps : c'est **prévoir** comment le système va évoluer.
+:::
+
+::: niveau BAC+2
 Une **équation différentielle** est une équation qui relie une grandeur inconnue à ses dérivées. La résoudre, c'est retrouver la grandeur elle-même, au cours du temps : c'est **prévoir** comment le système va évoluer.
+:::
 
 Exemple : « plus la pièce est chaude, plus elle refroidit vite ». L'écart à la température de l'atelier (20 °C) est $\theta - 20$ ; la vitesse de refroidissement lui est proportionnelle :
 
@@ -48,7 +63,22 @@ On peut alors **prévoir** ce qui va se passer.
 
 La loi du refroidissement est la même pour une pièce sortie à 200 °C et pour une pièce sortie à 80 °C, mais les deux courbes sont différentes.
 
+<!-- zone-niveau condition-initiale : Terminale → BAC+2 -->
+::: niveau Terminale
+Une équation différentielle a donc **une infinité** de solutions, comme une fonction a une infinité de primitives. Pour l'équation $y' = ay + b$, chaque solution dépend d'une constante réelle.
+
+La **condition initiale** fixe cette constante : on donne $y(0)$, la valeur au départ. Il reste alors **une seule** solution : la prévision.
+:::
+
+::: niveau BAC+1
+Une équation différentielle a donc **une infinité** de solutions : une famille de courbes qui dépend d'une constante.
+
+Pour obtenir **la** prévision, on ajoute la **condition initiale** $y(0) = y_0$, la valeur de la grandeur à l'instant 0. Elle fixe la constante : une seule courbe reste.
+:::
+
+::: niveau BAC+2
 Une équation différentielle a donc **une infinité** de solutions, une par état de départ. Pour obtenir **la** prévision, il faut ajouter la **condition initiale** : la valeur de la grandeur à l'instant 0.
+:::
 
 ::: facile
 1 pièce sort à 200 °C, 1 autre sort à 80 °C.
@@ -64,11 +94,34 @@ Beaucoup de systèmes **tendent vers un équilibre** : un moteur vers sa vitesse
 
 Ils s'en approchent vite au début, puis de plus en plus lentement, parce que ce qui les pousse est l'**écart** à l'équilibre, et que cet écart diminue.
 
+<!-- zone-niveau constante-temps : Terminale → BAC+2 -->
+::: niveau Terminale
+Ces systèmes obéissent à une équation $y' = ay + b$ avec $a < 0$. Pour la pièce, $\theta' = -k\theta + 20k$ : ici $a = -k$ et $b = 20k$. L'écart à l'équilibre est alors une fonction $t \mapsto C\,e^{at}$ qui tend vers 0.
+
+On pose
+
+$$\tau = -\frac{1}{a}$$
+
+En une durée $\tau$, l'écart est multiplié par $e^{-1} \approx 0{,}37$ : le système a fait environ 63 % du chemin. En $3\tau$, il en a fait environ 95 % : en pratique, il est arrivé.
+:::
+
+::: niveau BAC+1
+Ces systèmes obéissent à une équation du **premier ordre** à coefficients constants, $y' + a\,y = b$ avec $a > 0$ : seule la dérivée première apparaît. L'écart à l'équilibre décroît en **exponentielle**, $e^{-at}$.
+
+La **constante de temps** résume tout :
+
+$$\tau = \frac{1}{a}$$
+
+En une durée $\tau$, l'écart est multiplié par $e^{-1} \approx 0{,}37$, donc environ 63 % du chemin est fait ; en $3\tau$, environ 95 %.
+:::
+
+::: niveau BAC+2
 Ces systèmes obéissent à une équation du **premier ordre** (seule la dérivée première apparaît). La solution a toujours la même forme : l'écart à l'équilibre décroît en **exponentielle**.
 
-Une seule durée résume tout le comportement : la **constante de temps** $\tau$. En une durée $\tau$, le système fait 63 % du chemin ; en $3\tau$, 95 %, et en pratique on considère qu'il est arrivé.
+Une seule durée résume tout le comportement : la **constante de temps** $\tau$. En une durée $\tau$, le système fait environ 63 % du chemin ; en $3\tau$, environ 95 %, et en pratique on considère qu'il est arrivé.
+:::
 
-![1. Un moteur entraîne une charge (un volant) : le couple l'accélère, les frottements la freinent. 2. La vitesse part de 0 et monte vers 150 rad/s ; elle atteint 63 % à τ = 0,5 s et 95 % à 3τ = 1,5 s, et la tangente au départ atteint 150 en τ](img/equadiff-moteur.svg)
+![1. Un moteur entraîne une charge (un volant) : le couple l'accélère, les frottements la freinent. 2. La vitesse part de 0 et monte vers 150 rad/s ; elle atteint ≈ 63 % à τ = 0,5 s et ≈ 95 % à 3τ = 1,5 s, et la tangente au départ atteint 150 en τ](img/equadiff-moteur.svg)
 
 ::: facile
 Une pièce chaude se rapproche de la température de l'atelier.
@@ -105,7 +158,18 @@ Selon le réglage de l'amortisseur, la machine revient au repos de trois façons
 - **très amortie**, elle revient **lentement**, sans osciller, comme dans du miel (régime apériodique) ;
 - entre les deux, un réglage précis, le **critique**, la ramène **le plus vite possible sans osciller**.
 
+<!-- zone-niveau trois-regimes : Terminale → BAC+2 -->
+::: niveau Terminale
+Une équation avec la dérivée seconde n'est pas au programme de terminale : on la résout dans le supérieur. On y verra que le régime se lit sur une équation du second degré, comme celles de première, et sur le signe de son discriminant.
+:::
+
+::: niveau BAC+1
+Ces équations du second ordre se résolvent dans la suite du BUT. Le régime se lit alors sur une équation du second degré et le signe de son discriminant $\Delta$ : $\Delta < 0$ donne les oscillations, $\Delta > 0$ le retour lent, $\Delta = 0$ le réglage critique.
+:::
+
+::: niveau BAC+2
 Le calcul dira lequel des trois on obtient avec un simple second degré, et son discriminant.
+:::
 
 > **À retenir** : une équation différentielle a une **infinité** de solutions. C'est la **condition initiale** (l'état au départ) qui choisit la bonne.
 
@@ -145,9 +209,9 @@ La grandeur part de $y_0$ et rejoint $y_\infty$. À $t = \tau$, l'écart est mul
 - **Données.** $y(t) = 20 + 80\,e^{-t/2}$ : départ $y_0 = 100$, équilibre $y_\infty = 20$, constante de temps $\tau = 2$.
 - **Méthode.** La tangente au départ (en orange) a pour pente $y'(0) = -80/2 = -40$ : à cette vitesse, la grandeur atteindrait l'équilibre exactement en $t = \tau$.
 - **Résultat.** En $t = \tau$, $y(2) = 20 + 80\,e^{-1} \approx 49{,}4$ ; en $t = 3\tau$, $y(6) = 20 + 80\,e^{-3} \approx 24{,}0$.
-- **Interprétation.** L'écart passe de 80 à 29,4 (il en reste 37 % : 63 % du chemin est fait), puis à 4 (il reste 5 %). La vraie courbe ralentit, car sa vitesse est proportionnelle à l'écart qui diminue.
+- **Interprétation.** L'écart passe de 80 à $80\,e^{-1} \approx 29{,}4$ (il en reste environ 37 %), puis à $80\,e^{-3} \approx 4{,}0$ (environ 5 %). La vraie courbe ralentit, car sa vitesse est proportionnelle à l'écart qui diminue.
 
-![Premier ordre : y(t) = 20 + 80 e^(−t/2) part de 100 et rejoint l'équilibre 20 ; la tangente au départ atteint 20 en t = τ = 2 ; y(2) ≈ 49,4 (63 % du chemin) et y(6) ≈ 24,0 (95 %)](img/equadiff-premier-ordre.svg)
+![Premier ordre : y(t) = 20 + 80 e^(−t/2) part de 100 et rejoint l'équilibre 20 ; la tangente au départ atteint 20 en t = τ = 2 ; y(2) ≈ 49,4 (≈ 63 % du chemin) et y(6) ≈ 24,0 (≈ 95 %)](img/equadiff-premier-ordre.svg)
 
 ## Second ordre : $a\,y'' + b\,y' + c\,y = 0$
 
@@ -177,9 +241,9 @@ Pourquoi des oscillations quand $\Delta < 0$ ? Les racines sont complexes, $r = 
 
   $$y = \frac{4\,e^{-t} - e^{-4t}}{3} \qquad y = (1 + 2t)\,e^{-2t} \qquad y = e^{-t}\left(\cos 3t + \frac{1}{3}\sin 3t\right)$$
 
-- **Interprétation.** La verte revient lentement sans passer sous l'axe ; la violette revient le plus vite sans dépasser. L'orange oscille, de période $2\pi/3 \approx 2{,}09$, entre $\pm 1{,}054\,e^{-t}$ : la partie réelle $-1$ la resserre, la partie imaginaire 3 la fait osciller.
+- **Interprétation.** La verte revient lentement sans passer sous l'axe ; la violette revient le plus vite sans dépasser. L'orange oscille, de pseudo-période $2\pi/3 \approx 2{,}09$, entre $\pm \frac{\sqrt{10}}{3}\,e^{-t} \approx \pm 1{,}054\,e^{-t}$ : la partie réelle $-1$ la resserre, la partie imaginaire 3 la fait osciller.
 
-![Second ordre, départ y(0) = 1 et vitesse nulle : Δ > 0, y = (4e^(−t) − e^(−4t))/3 (vert) ; Δ = 0, y = (1 + 2t) e^(−2t) (violet) ; Δ < 0, y = e^(−t)(cos 3t + ⅓ sin 3t) (orange) qui oscille dans l'enveloppe ± 1,054 e^(−t)](img/equadiff-regimes.svg)
+![Second ordre, départ y(0) = 1 et vitesse nulle : Δ > 0, y = (4e^(−t) − e^(−4t))/3 (vert) ; Δ = 0, y = (1 + 2t) e^(−2t) (violet) ; Δ < 0, y = e^(−t)(cos 3t + ⅓ sin 3t) (orange) qui oscille dans l'enveloppe ± (√10/3) e^(−t) ≈ ± 1,054 e^(−t)](img/equadiff-regimes.svg)
 
 Les deux constantes ($C_1$ et $C_2$, ou $A$ et $B$) se fixent avec **deux** conditions initiales : la position de départ $y(0)$ et la vitesse de départ $y'(0)$.
 
@@ -244,18 +308,24 @@ $$0{,}5\,\omega' + \omega = 150\,e^{-2t} + 150 - 150\,e^{-2t} = 150 \;✓$$
 Le même calcul pas à pas, par la méthode d'Euler (fil 5) : on avance de $h$ en suivant la pente que donne l'équation.
 
 ```python run
-h = 0.05          # pas de temps (s)
-w = 0.0           # vitesse au départ (rad/s)
-for k in range(1, 31):
-    pente = (150 - w) / 0.5      # ω′ tiré de l'équation
-    w = w + h * pente
-    if k % 10 == 0:
-        print(f"t = {k*h:.1f} s : ω ≈ {w:.1f} rad/s")
+TIME_CONSTANT = 0.5  # τ, en s (coefficient de ω′)
+FINAL_SPEED = 150.0  # ω∞, en rad/s
+STEP = 0.05  # h, pas de temps en s
+STEP_COUNT = 30  # 30 pas : jusqu'à 1,5 s
+PRINT_EVERY = 10  # un affichage toutes les 0,5 s
+
+speed = 0.0  # ω(0), en rad/s : le moteur part de l'arrêt
+for step_number in range(1, STEP_COUNT + 1):
+    slope = (FINAL_SPEED - speed) / TIME_CONSTANT  # ω′ tirée de l'équation
+    speed = speed + STEP * slope
+    if step_number % PRINT_EVERY == 0:
+        time = step_number * STEP
+        print(f"t = {time:.1f} s : ω ≈ {speed:.1f} rad/s")
 ```
 
-Euler donne 97,7 rad/s à 0,5 s, au lieu de 94,8 : la méthode approche la courbe exacte, de mieux en mieux quand $h$ diminue.
+Euler donne ≈ 97,7 rad/s à 0,5 s, au lieu de ≈ 94,8 : la méthode approche la courbe exacte, de mieux en mieux quand $h$ diminue.
 
-![Courbe exacte ω(t) = 150 (1 − e^(−2t)) en bleu et les 32 points de la méthode d'Euler (pas 0,05 s) en orange : à 0,5 s, 94,8 rad/s pour la courbe exacte et 97,7 pour Euler ; les deux tendent vers 150](img/equadiff-graphe-ex.svg)
+![Courbe exacte ω(t) = 150 (1 − e^(−2t)) en bleu et les 33 points de la méthode d'Euler (pas 0,05 s, de 0 à 1,6 s) en orange : à 0,5 s, ≈ 94,8 rad/s pour la courbe exacte et ≈ 97,7 pour Euler ; les deux tendent vers 150](img/equadiff-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -307,7 +377,7 @@ Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température 
 
    $$-0{,}1\,t = \ln\frac{2}{9} \iff t = 10\,\ln\frac{9}{2} \approx 15{,}0 \text{ min}$$
 
-   Vérification : $20 + 180\,e^{-1{,}504} \approx 20 + 180 \times 0{,}222 = 60$ °C ✓. Ordre de grandeur cohérent : un peu plus d'une constante de temps et demie, pour faire 78 % du chemin.
+   Vérification : $20 + 180\,e^{-1{,}504} \approx 20 + 180 \times 0{,}222 \approx 60$ °C ✓. Ordre de grandeur cohérent : un peu plus d'une constante de temps et demie, pour faire environ 78 % du chemin.
 
 ::: demonstration
 
@@ -343,12 +413,28 @@ Comme $\theta$ est strictement décroissante, c'est le seul instant où $\theta 
 
 ```python run
 from math import exp, log
-t, th, dt = 0.0, 200.0, 1e-4
-while th > 60:
-    th += -0.1 * (th - 20) * dt   # méthode d'Euler
-    t += dt
-print(f"Euler : 60 °C atteints à t ≈ {t:.3f} min ; formule : {10 * log(4.5):.3f} min")
-print("θ(15) =", round(20 + 180 * exp(-1.5), 2), "°C")
+
+ROOM_TEMPERATURE = 20.0  # °C
+START_TEMPERATURE = 200.0  # °C
+TARGET_TEMPERATURE = 60.0  # °C
+RATE = 0.1  # k, par minute
+STEP = 1e-4  # pas de temps de la méthode d'Euler, en min
+
+time = 0.0
+temperature = START_TEMPERATURE
+while temperature > TARGET_TEMPERATURE:
+    slope = -RATE * (temperature - ROOM_TEMPERATURE)  # θ′ tirée de l'équation
+    temperature = temperature + STEP * slope
+    time = time + STEP
+
+start_gap = START_TEMPERATURE - ROOM_TEMPERATURE
+target_gap = TARGET_TEMPERATURE - ROOM_TEMPERATURE
+exact_time = log(start_gap / target_gap) / RATE  # t = 10 ln(9/2)
+check = ROOM_TEMPERATURE + start_gap * exp(-RATE * exact_time)
+
+print(f"Euler : 60 °C atteints à t ≈ {time:.1f} min")
+print(f"formule : t = 10 ln(9/2) ≈ {exact_time:.1f} min")
+print(f"vérification : θ({exact_time:.1f}) ≈ {check:.0f} °C")
 ```
 
 ![Courbe θ(t) = 20 + 180 e^(−0,1 t) de 0 à 50 min : part de 200 °C, passe à 60 °C en t ≈ 15 min et tend vers 20 °C ; la tangente au départ atteint 20 °C en t = 10 min](img/equadiff-graphe-ex1.svg)
@@ -413,16 +499,30 @@ $$r = \frac{-4 \pm 6i}{2} = -2 \pm 3i$$
 :::
 
 ```python run
-from math import exp, cos, sin
-y = lambda t: exp(-2 * t) * (cos(3 * t) + 2 / 3 * sin(3 * t))
-h = 1e-4
+from math import cos, exp, sin
+
+STEP = 1e-4  # h, pour les dérivées approchées
+
+
+def y(t):
+    return exp(-2 * t) * (cos(3 * t) + 2 / 3 * sin(3 * t))
+
+
+def first_derivative(t):
+    return (y(t + STEP) - y(t - STEP)) / (2 * STEP)
+
+
+def second_derivative(t):
+    return (y(t + STEP) - 2 * y(t) + y(t - STEP)) / STEP**2
+
+
 for t in (0.3, 1.0):
-    d1 = (y(t + h) - y(t - h)) / (2 * h); d2 = (y(t + h) - 2 * y(t) + y(t - h)) / h**2
-    print(f"t = {t} : y'' + 4y' + 13y ≈ {d2 + 4 * d1 + 13 * y(t):.1e}")
-print("y(0) =", y(0), " y'(0) ≈", round((y(h) - y(-h)) / (2 * h), 6))
+    residual = second_derivative(t) + 4 * first_derivative(t) + 13 * y(t)
+    print(f"t = {t} : y'' + 4y' + 13y ≈ {residual:.0e} (zéro aux arrondis près)")
+print(f"y(0) = {y(0):.0f} ; y'(0) ≈ {abs(first_derivative(0)):.0f}")
 ```
 
-![1. Courbe de y(t) = e^(−2t) (cos 3t + 2/3 sin 3t) de t = 0 à 3, entre les enveloppes ±1,2 e^(−2t), partant de 1 avec une tangente horizontale. 2. Zoom vertical × 9 : minimum −0,123 en t ≈ 1,05, maximum 0,015 en t ≈ 2,09](img/equadiff-graphe-ex2.svg)
+![1. Courbe de y(t) = e^(−2t) (cos 3t + 2/3 sin 3t) de t = 0 à 3, entre les enveloppes ≈ ±1,2 e^(−2t), partant de 1 avec une tangente horizontale. 2. Zoom vertical × 9 : minimum ≈ −0,123 en t ≈ 1,05, maximum ≈ 0,015 en t ≈ 2,09](img/equadiff-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -441,7 +541,7 @@ print("y(0) =", y(0), " y'(0) ≈", round((y(h) - y(-h)) / (2 * h), 6))
 
 $$50\,x'' + c\,x' + 20\,000\,x = 0$$
 
-![1. La machine de 50 kg repose sur un ressort de raideur k et un amortisseur c ; x est son déplacement vertical. 2. Après un choc : avec c = 800 elle oscille (pseudo-période 0,34 s), avec c = 2 000 elle revient au repos le plus vite sans osciller, avec c = 2 500 elle revient plus lentement](img/equadiff-amortisseur.svg)
+![1. La machine de 50 kg repose sur un ressort de raideur k et un amortisseur c ; x est son déplacement vertical. 2. Après un choc : avec c = 800 elle oscille (pseudo-période ≈ 0,34 s), avec c = 2 000 elle revient au repos le plus vite sans osciller, avec c = 2 500 elle revient plus lentement](img/equadiff-amortisseur.svg)
 
 1. Pour quelle valeur $c_c$ le régime est-il critique ?
 2. Avec $c = 800$ : quel régime ? Donner la pseudo-période et dire de combien l'amplitude a diminué après une oscillation.
@@ -461,7 +561,7 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
 
    $$r = -\frac{2\,000}{2 \times 50} = -20$$
 
-   La machine revient au repos comme $(1 + 20t)\,e^{-20t}$ : en 0,25 s, il ne reste que 4 % du choc (courbe verte).
+   La machine revient au repos comme $(1 + 20t)\,e^{-20t}$ : en 0,25 s, il ne reste qu'environ 4 % du choc (courbe verte).
 
 2. **$c = 800$.**
 
@@ -471,7 +571,7 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
 
    $$r = \frac{-800 \pm i\sqrt{3\,360\,000}}{100} \approx -8 \pm 18{,}33\,i$$
 
-   La pulsation des oscillations est $\beta = 18{,}33$ rad/s, d'où la pseudo-période :
+   La pulsation des oscillations est $\beta \approx 18{,}33$ rad/s, d'où la pseudo-période :
 
    $$T = \frac{2\pi}{18{,}33} \approx 0{,}343 \text{ s}$$
 
@@ -496,7 +596,7 @@ $$\Delta = c^2 - 4 \times 50 \times 20\,000 = c^2 - 4\,000\,000$$
 **Sur le graphe.**
 
 - **Données.** Dessin 2 : les solutions exactes, avec un déplacement de départ de 1 (en unités du choc) et une vitesse de départ nulle.
-- **$c = 800$ (orange).** $x(t) = e^{-8t}\left(\cos 18{,}33\,t + \frac{8}{18{,}33}\sin 18{,}33\,t\right)$ passe sous l'axe : la machine dépasse sa position de repos, chaque oscillation dure 0,343 s.
+- **$c = 800$ (orange).** $x(t) \approx e^{-8t}\left(\cos 18{,}33\,t + \frac{8}{18{,}33}\sin 18{,}33\,t\right)$ passe sous l'axe : la machine dépasse sa position de repos, chaque oscillation dure ≈ 0,343 s.
 - **$c = 2\,000$ (vert).** $x(t) = (1 + 20\,t)\,e^{-20t}$ descend sans passer sous l'axe : $x(0{,}25) = 6\,e^{-5} \approx 0{,}04$.
 - **$c = 2\,500$ (violet).** $x(t) = (4\,e^{-10t} - e^{-40t})/3$ ne passe pas sous l'axe non plus, mais $x(0{,}25) \approx (4 \times 0{,}082 - 0)/3 \approx 0{,}11$, presque trois fois plus.
 - **Interprétation.** Ce que disent les racines se voit : la verte est la plus rapide des courbes qui ne dépassent pas.
@@ -523,20 +623,36 @@ et l'enveloppe est multipliée par $e^{-8T} \approx 0{,}064$ à chaque pseudo-p�
 
 **Étape 3.** Pour $c = 2\,500$, $\Delta = 2\,250\,000 > 0$, $\sqrt{\Delta} = 1\,500$, $r_1 = -10$ et $r_2 = -40$ : régime apériodique, $x(t) = A\,e^{-10t} + B\,e^{-40t}$. Pour $t$ grand, $x(t)$ se comporte comme $A\,e^{-10t}$, qui décroît moins vite que $e^{-20t}$ du régime critique.
 
-**Conclusion.** $c_c = 2\,000$ N·s/m ; avec $c = 800$, la machine oscille (pseudo-période 0,343 s, il reste 6 % du choc après une oscillation) ; avec $c = 2\,500$, elle n'oscille pas mais revient au repos plus lentement qu'au réglage critique.
+**Conclusion.** $c_c = 2\,000$ N·s/m ; avec $c = 800$, la machine oscille (pseudo-période ≈ 0,343 s, il reste environ 6 % du choc après une oscillation) ; avec $c = 2\,500$, elle n'oscille pas mais revient au repos plus lentement qu'au réglage critique.
 
 :::
 
 ```python run
-from math import sqrt, pi, exp
-for c in (800, 2000, 2500):
-    D = c * c - 4 * 50 * 20000
-    if D < 0:
-        b = sqrt(-D) / 100; T = 2 * pi / b
-        print(f"c = {c} : Δ = {D}, r = {-c / 100} ± {b:.2f} i, T = {T:.3f} s, e^(-8T) = {exp(-c / 100 * T):.3f}")
+from math import exp, pi, sqrt
+
+MASS = 50  # m, en kg
+STIFFNESS = 20_000  # k, en N/m
+DAMPINGS = (800, 2_000, 2_500)  # c, en N·s/m
+TIME = 0.25  # s, instant de comparaison des réglages
+
+for damping in DAMPINGS:
+    delta = damping**2 - 4 * MASS * STIFFNESS
+    real_part = -damping / (2 * MASS)
+    if delta < 0:
+        pulsation = sqrt(-delta) / (2 * MASS)  # β
+        period = 2 * pi / pulsation  # pseudo-période T
+        decay = exp(real_part * period)  # e^(−8T)
+        print(f"c = {damping} : Δ = {delta}, r ≈ {real_part:.0f} ± {pulsation:.2f} i, "
+              f"T ≈ {period:.3f} s, e^(-8T) ≈ {decay:.3f}")
+    elif delta == 0:
+        print(f"c = {damping} : Δ = 0, racine double r = {real_part:.0f}")
     else:
-        print(f"c = {c} : Δ = {D}, racines {(-c + sqrt(D)) / 100}, {(-c - sqrt(D)) / 100}")
-print("x(0,25) critique =", round(6 * exp(-5), 3), " apériodique =", round((4 * exp(-2.5) - exp(-10)) / 3, 3))
+        half_gap = sqrt(delta) / (2 * MASS)
+        print(f"c = {damping} : Δ = {delta}, racines {real_part + half_gap:.0f} et {real_part - half_gap:.0f}")
+
+critical = (1 + 20 * TIME) * exp(-20 * TIME)  # 6 e^(−5)
+overdamped = (4 * exp(-10 * TIME) - exp(-40 * TIME)) / 3
+print(f"x(0,25) : critique ≈ {critical:.2f}, apériodique ≈ {overdamped:.2f}")
 ```
 
 

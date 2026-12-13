@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Courbe exacte ω(t) = 150 (1 − e^(−2t)) et points de la méthode d'Euler avec un pas de 0,05 s : Euler donne 97,7 rad/s à 0,5 s au lieu de 94,8, et les deux se rejoignent vers 150</title>
+<title id="t">Courbe exacte ω(t) = 150 (1 − e^(−2t)) et les 33 points de la méthode d'Euler (pas 0,05 s, de 0 à 1,6 s) : Euler donne ≈ 97,7 rad/s à 0,5 s au lieu de ≈ 94,8, et les deux se rejoignent vers 150</title>
 <rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Solution exacte et méthode d'Euler</text>
@@ -50,6 +50,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
 <line x1="710.0" y1="327.0" x2="710.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
+<line x1="750.0" y1="327.0" x2="750.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1,6</text>
 <line x1="107.0" y1="254.2" x2="113.0" y2="254.2" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="258.24242424242425" font-size="12" fill="#374151" text-anchor="end">50</text>
 <line x1="107.0" y1="178.5" x2="113.0" y2="178.5" stroke="#1f2937" stroke-width="1.2"/>
@@ -59,8 +61,8 @@
 <circle cx="310.0" cy="186.3" r="6" fill="#2563eb"/>
 <circle cx="310.0" cy="182.0" r="6" fill="#ea580c"/>
 <line x1="310.0" y1="330.0" x2="310.0" y2="182.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="204.33623662987327" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">exact : 94,8</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="171.97237275" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">Euler : 97,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="204.33623662987327" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">exact ≈ 94,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="171.97237275" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">Euler ≈ 97,7</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="140" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">courbe exacte</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="164" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">Euler (h = 0,05)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="188" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">équilibre 150</text>
