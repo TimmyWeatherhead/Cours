@@ -16,9 +16,30 @@ resume: Dans l'espace, chaque point a trois cotes (x ; y ; z), comme sur une mac
 
 ## Une troisième cote
 
+<!-- zone-niveau troisieme-cote : Seconde → Terminale -->
+::: niveau Seconde
+Dans un repère du plan, un point a **deux** coordonnées $(x \,; y)$. Une fraiseuse trois axes déplace aussi son outil vers le haut ou le bas, selon l'axe Z : chaque position a donc **trois** coordonnées $(x \,; y \,; z)$. Ce repère de l'espace est étudié en Terminale.
+
+La règle « arrivée moins départ » reste la même, avec une coordonnée de plus. Pour $A(1 \,; 0 \,; 3)$ et $B(3 \,; 0 \,; 2)$ :
+
+$$\vec{AB}\,(3 - 1 \,; 0 - 0 \,; 2 - 3) = (2 \,; 0 \,; -1)$$
+
+:::
+
+::: niveau Première
+Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est repérée par **trois** nombres $(x \,; y \,; z)$ : c'est le repère de l'espace, vu en Terminale.
+
+Les règles du plan continuent de marcher. Un vecteur a trois coordonnées (arrivée moins départ). Le produit scalaire $x\,x' + y\,y'$ de Première gagne un troisième terme $z\,z'$. Pour $\vec{n}(2 \,; -1 \,; 1)$ et $\vec{AB}(2 \,; 0 \,; -1)$ :
+
+$$\vec{n} \cdot \vec{AB} = 2 \times 2 + (-1) \times 0 + 1 \times (-1) = 3$$
+
+:::
+
+::: niveau Terminale
 Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est donc repérée par **trois** nombres $(x \,; y \,; z)$.
 
 Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
+:::
 
 ::: facile
 Une machine déplace son outil sur 3 axes : X, Y et Z.
@@ -29,7 +50,28 @@ On ajoute seulement la 3e coordonnée.
 
 ## La distance : Pythagore deux fois
 
+<!-- zone-niveau pythagore-deux-fois : Seconde → Terminale -->
+::: niveau Seconde
+Une boîte mesure 3 sur 4 au fond et 12 de haut. Pour aller d'un coin au coin opposé, on applique d'abord Pythagore sur le fond :
+
+$$\sqrt{3^2 + 4^2} = \sqrt{25} = 5$$
+
+Puis on applique encore Pythagore avec la hauteur :
+
+$$\sqrt{5^2 + 12^2} = \sqrt{169} = 13$$
+
+La formule de distance du plan, à deux carrés, devient en Terminale une formule à trois carrés : $\sqrt{3^2 + 4^2 + 12^2} = 13$.
+:::
+
+::: niveau Première
+Pour aller d'un coin d'une boîte de 3 × 4 × 12 au coin opposé, on fait Pythagore sur le fond, $\sqrt{3^2 + 4^2} = 5$, puis Pythagore avec la hauteur, $\sqrt{5^2 + 12^2} = 13$.
+
+En Première, $\lVert \vec{u} \rVert^2 = \vec{u} \cdot \vec{u} = x^2 + y^2$. En Terminale, la même égalité gagne un terme : $\lVert \vec{u} \rVert^2 = x^2 + y^2 + z^2$, d'où $\sqrt{3^2 + 4^2 + 12^2} = 13$.
+:::
+
+::: niveau Terminale
 Pour aller d'un coin d'une boîte au coin opposé, on fait d'abord Pythagore sur le fond (longueur et largeur), puis encore Pythagore avec la hauteur. Les deux étapes se résument en une formule à trois carrés.
+:::
 
 ::: facile
 On cherche la distance entre 2 coins opposés d'une boîte.
@@ -40,9 +82,24 @@ On obtient une formule avec 3 carrés.
 
 ## Un plan : un point et une flèche perpendiculaire
 
+<!-- zone-niveau plan-point-normal : Seconde → Terminale -->
+::: niveau Seconde
+Dans le plan, une droite est décrite par un point et un vecteur directeur ; elle a une équation $a\,x + b\,y + c = 0$.
+
+Dans l'espace (vu en Terminale), une face plate d'une pièce est un **plan**. On le décrit par un point $A$ du plan et une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**. Un point $M$ est dans le plan quand la flèche $\vec{AM}$ reste « à plat », perpendiculaire à $\vec{n}$.
+:::
+
+::: niveau Première
+En Première, la droite passant par $A$ et de vecteur normal $\vec{n}(a \,; b)$ est l'ensemble des points $M$ tels que $\vec{n} \cdot \vec{AM} = 0$ ; son équation est $a\,x + b\,y + c = 0$.
+
+En Terminale, la même condition $\vec{n} \cdot \vec{AM} = 0$ décrit, dans l'espace, un **plan**. Avec $\vec{n}(2 \,; -1 \,; 1)$ et $A(1 \,; 0 \,; 3)$, on obtient $2x - y + z - 5 = 0$, et $A$ la vérifie : $2 - 0 + 3 - 5 = 0$.
+:::
+
+::: niveau Terminale
 Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**.
 
 Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire orthogonal à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
+:::
 
 ::: facile
 Une face plate d'une pièce est un **plan**.
@@ -53,7 +110,25 @@ Cette flèche s'appelle le **vecteur normal**.
 
 ## La distance d'un point à un plan
 
-Si $M$ n'est pas dans le plan, $\vec{n} \cdot \vec{AM}$ n'est plus nul : il mesure de combien $M$ dépasse du plan, dans la direction de $\vec{n}$. Divisé par la longueur de $\vec{n}$, c'est la **distance** de $M$ au plan, celle qu'un comparateur mesurerait perpendiculairement à la surface.
+<!-- zone-niveau distance-point-plan : Seconde → Terminale -->
+::: niveau Seconde
+Dans le plan, le point $H$ d'une droite le plus proche d'un point $M$ est le pied de la perpendiculaire à la droite passant par $M$ ; la distance de $M$ à la droite est $MH$. Ce point $H$ prendra en Première le nom de **projeté orthogonal** de $M$ sur la droite.
+
+Dans l'espace, c'est pareil avec un plan. Pour l'appui de l'exemple travaillé, le pied de la perpendiculaire au plan passant par le point $B(3 \,; 0 \,; 2)$ est $H(2 \,; 0{,}5 \,; 1{,}5)$, et un comparateur mesure $BH \approx 1{,}22$ cm. Ce calcul se fait en Terminale.
+:::
+
+::: niveau Première
+En Première, $\vec{n} \cdot \vec{AM}$ est la longueur de l'ombre de $\vec{AM}$ sur la direction de $\vec{n}$, multipliée par $\lVert \vec{n} \rVert$ (au signe près). Cette ombre est la distance $MH$ de $M$ au plan.
+
+Dans l'exemple travaillé (Terminale), $\vec{n} \cdot \vec{AB} = 3$ et $\lVert \vec{n} \rVert = \sqrt{6}$ :
+
+$$d(B, P) = \frac{3}{\sqrt{6}} \approx 1{,}22 \text{ cm}$$
+
+:::
+
+::: niveau Terminale
+Si $M$ n'est pas dans le plan, $\vec{n} \cdot \vec{AM}$ n'est plus nul : il mesure de combien $M$ dépasse du plan, dans la direction de $\vec{n}$. Pris en valeur absolue et divisé par la longueur de $\vec{n}$, c'est la **distance** de $M$ au plan, celle qu'un comparateur mesurerait perpendiculairement à la surface.
+:::
 
 ```mermaid
 flowchart TB
@@ -180,7 +255,7 @@ Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
 
 - **Plan.** Il est tracé à partir de son équation : $z = 5 - 2x + y$.
 - **Parallèles.** Le vecteur normal en $A$ et le segment $[BH]$ ont la même direction.
-- **Interprétation.** La distance se mesure dans la direction de $\vec{n}$ : $H$ est sur la plaque, à 1,22 cm de $B$.
+- **Interprétation.** La distance se mesure dans la direction de $\vec{n}$ : $H$ est sur la plaque, à $\approx 1{,}22$ cm de $B$.
 
 # Pièges classiques
 
@@ -245,18 +320,32 @@ Le projeté s'obtient en reculant de $B$ de $\frac{6}{10}$ fois $\vec{n}$ :
 
 $$H = (4 - 0{,}6 \,; 5 \,; 1 - 1{,}8) = (3{,}4 \,; 5 \,; -0{,}8)$$
 
-**Conclusion.** Le plan a pour équation $x + 3z - 1 = 0$ ; $B$ n'y est pas, il est à environ 1,90 du plan, de projeté $H(3{,}4 \,; 5 \,; -0{,}8)$.
+**Conclusion.** Le plan a pour équation $x + 3z - 1 = 0$ ; $B$ n'y est pas, il est à $\approx 1{,}90$ du plan, de projeté $H(3{,}4 \,; 5 \,; -0{,}8)$.
 
 :::
 
 ```python run
 from math import sqrt
-n, A, B = (1, 0, 3), (1, 2, 0), (4, 5, 1)
-d = -sum(a * b for a, b in zip(n, A))
-valeur = sum(a * b for a, b in zip(n, B)) + d
-nn2 = sum(a * a for a in n)
-H = tuple(round(b - valeur / nn2 * a, 2) for a, b in zip(n, B))
-print(f"d = {d} ; B donne {valeur} ; distance = {abs(valeur) / sqrt(nn2):.2f} ; H = {H}")
+
+NORMAL = (1, 0, 3)
+POINT_A = (1, 2, 0)
+POINT_B = (4, 5, 1)
+
+
+def dot(u, v):
+    """Dot product of two vectors of space."""
+    return sum(u_i * v_i for u_i, v_i in zip(u, v))
+
+
+offset = -dot(NORMAL, POINT_A)
+value_at_b = dot(NORMAL, POINT_B) + offset
+normal_squared = dot(NORMAL, NORMAL)
+distance = abs(value_at_b) / sqrt(normal_squared)
+step = value_at_b / normal_squared
+foot = [b_i - step * n_i for b_i, n_i in zip(POINT_B, NORMAL)]
+foot_text = " ; ".join(f"{h_i:g}" for h_i in foot)
+print(f"d = {offset} ; B donne {value_at_b}".replace(".", ","))
+print(f"distance = {distance:.2f} ; H = ({foot_text})".replace(".", ","))
 ```
 
 ![Le plan x + 3z − 1 = 0 en perspective (parallèle à l'axe des y), le point A, le point B(4 ; 5 ; 1) et son projeté H(3,4 ; 5 ; −0,8) ; BH ≈ 1,90](img/esp-graphe-ex1.svg)
@@ -264,8 +353,8 @@ print(f"d = {d} ; B donne {valeur} ; distance = {abs(valeur) / sqrt(nn2):.2f} ; 
 **Sur le graphe.**
 
 - **Plan.** L'équation ne contient pas $y$ : le plan est « debout » le long de l'axe des $y$, comme une tôle inclinée.
-- **Segment.** $[BH]$ est parallèle au vecteur normal et mesure 1,90.
-- **Interprétation.** $B$ est à 1,90 du plan, du côté où pointe $\vec{n}$.
+- **Segment.** $[BH]$ est parallèle au vecteur normal et mesure $\approx 1{,}90$.
+- **Interprétation.** $B$ est à $\approx 1{,}90$ du plan, du côté où pointe $\vec{n}$.
 
 ## Exercice 2 — Quatre points palpés sont-ils dans un même plan ?
 
@@ -332,13 +421,20 @@ $$-100 - 80 + 2\,000 \times 10{,}09 - 20\,000 = 0$$
 :::
 
 ```python run
-A, B, C, D = (0, 0, 10), (100, 0, 10.05), (0, 80, 10.04), (100, 80, 10.09)
-c = 2000
-a = -(B[2] - A[2]) * c / (B[0] - A[0])
-b = -(C[2] - A[2]) * c / (C[1] - A[1])
-d = -(a * A[0] + b * A[1] + c * A[2])
-print(f"n = ({a:.0f} ; {b:.0f} ; {c}) ; d = {d:.0f}")
-print(f"D donne {a * D[0] + b * D[1] + c * D[2] + d:.6f} ; écart maxi : {D[2] - A[2]:.2f} mm")
+POINT_A = (0, 0, 10)
+POINT_B = (100, 0, 10.05)
+POINT_C = (0, 80, 10.04)
+POINT_D = (100, 80, 10.09)
+C_CHOSEN = 2000
+
+a = -(POINT_B[2] - POINT_A[2]) * C_CHOSEN / (POINT_B[0] - POINT_A[0])
+b = -(POINT_C[2] - POINT_A[2]) * C_CHOSEN / (POINT_C[1] - POINT_A[1])
+normal = (a, b, C_CHOSEN)
+offset = -sum(n_i * p_i for n_i, p_i in zip(normal, POINT_A))
+value_at_d = sum(n_i * p_i for n_i, p_i in zip(normal, POINT_D)) + offset
+max_gap = POINT_D[2] - POINT_A[2]
+print(f"n = ({a:.0f} ; {b:.0f} ; {C_CHOSEN}) ; d = {offset:.0f}")
+print(f"D donne {abs(value_at_d):.0f} ; écart maxi : {max_gap:.2f} mm".replace(".", ","))
 ```
 
 ![Les quatre points palpés et le plan qui les contient, avec les hauteurs exagérées 1 000 fois : le plan monte de 0,05 mm en X et de 0,04 mm en Y ; écart de 0,09 mm au coin D](img/esp-graphe-ex2.svg)
@@ -381,7 +477,7 @@ print(f"D donne {a * D[0] + b * D[1] + c * D[2] + d:.6f} ; écart maxi : {D[2] -
 
 3. **Non-glissement.** Avec un bridage normal $F_b$, il faut
 
-   $$447 \leq 0{,}15 \times (500 + F_b) \quad \text{donc} \quad F_b \geq \frac{447}{0{,}15} - 500 \approx 2\,481 \text{ N}$$
+   $$F_\parallel \leq 0{,}15 \times (500 + F_b) \quad \text{donc} \quad F_b \geq \frac{\sqrt{200\,000}}{0{,}15} - 500 \approx 2\,481 \text{ N}$$
 
 ::: demonstration
 
@@ -403,35 +499,47 @@ $$F_\parallel = \sqrt{450\,000 - 500^2} = \sqrt{200\,000} \approx 447$$
 
 La pièce ne glisse pas si le frottement retient l'effort tangentiel :
 
-$$447 \leq 0{,}15 \times (500 + F_b)$$
+$$F_\parallel \leq 0{,}15 \times (500 + F_b)$$
 
 On divise par 0,15, puis on retire 500 :
 
-$$F_b \geq \frac{447}{0{,}15} - 500 \approx 2\,481$$
+$$F_b \geq \frac{\sqrt{200\,000}}{0{,}15} - 500 \approx 2\,481$$
 
-**Conclusion.** Composante normale 500 N, tangentielle environ 447 N ; il faut un bridage normal d'au moins 2 481 N, environ 2,5 kN.
+**Conclusion.** Composante normale 500 N, tangentielle $\approx 447$ N ; il faut un bridage normal d'au moins $\approx 2\,481$ N, soit environ 2,5 kN.
 
 :::
 
 ```python run
 from math import sqrt
-n, F = (1, 2, 2), (300, 600, 0)
-nn = sqrt(sum(c*c for c in n))
-Fn = sum(a*b for a, b in zip(F, n)) / nn
-Ft = sqrt(sum(c*c for c in F) - Fn**2)
-print(f"normale : {Fn:.0f} N ; tangentielle : {Ft:.0f} N")
-print(f"bridage mini (f = 0,15) : {Ft / 0.15 - Fn:.0f} N")
+
+NORMAL = (1, 2, 2)
+FORCE = (300, 600, 0)
+FRICTION_COEFFICIENT = 0.15
+
+
+def dot(u, v):
+    """Dot product of two vectors of space."""
+    return sum(u_i * v_i for u_i, v_i in zip(u, v))
+
+
+normal_norm = sqrt(dot(NORMAL, NORMAL))
+force_squared = dot(FORCE, FORCE)
+normal_part = dot(FORCE, NORMAL) / normal_norm
+tangential_part = sqrt(force_squared - normal_part**2)
+clamping = tangential_part / FRICTION_COEFFICIENT - normal_part
+print(f"normale : {normal_part:.0f} N ; tangentielle : {tangential_part:.0f} N")
+print(f"bridage mini (f = 0,15) : {clamping:.0f} N")
 ```
 
-![L'effort F = (300 ; 600 ; 0) décomposé en perspective au point (2 ; 1 ; 1) de l'appui : composante normale de 500 N le long de n, composante tangentielle de 447 N couchée dans le plan](img/esp-graphe-ex3.svg)
+![L'effort F = (300 ; 600 ; 0) décomposé en perspective au point (2 ; 1 ; 1) de l'appui : composante normale de 500 N le long de n, composante tangentielle de ≈ 447 N couchée dans le plan](img/esp-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Rectangle.** L'effort (bleu) en est la diagonale : un côté le long de $\vec{n}$ (vert, 500 N, repris par l'appui), l'autre couché dans l'appui (orange, 447 N, qui fait glisser).
+- **Rectangle.** L'effort (bleu) en est la diagonale : un côté le long de $\vec{n}$ (vert, 500 N, repris par l'appui), l'autre couché dans l'appui (orange, $\approx 447$ N, qui fait glisser).
 - **Pythagore.** $500^2 + 447^2 \approx 450\,000 = \lVert \vec{F} \rVert^2$.
 - **Interprétation.** La composante qui fait glisser est presque aussi grande que celle qui plaque la pièce.
 
-**Décision : l'appui seul ne tient pas la pièce (447 N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
+**Décision : l'appui seul ne tient pas la pièce ($\approx 447$ N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
 
 # Ce qu'il faut retenir
 
