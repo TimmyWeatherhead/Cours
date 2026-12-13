@@ -76,7 +76,7 @@ Une démonstration de formule se replie dans un bloc `::: demonstration <titre>`
 - https://www.enseignementsup-recherche.gouv.fr/fr/bulletin-officiel
 - https://eduscol.education.gouv.fr/
 - https://www.francecompetences.fr/recherche_certificationprofessionnelle/
-- https://www.service-public.fr/
+- https://www.service-public.gouv.fr/
 - https://eur-lex.europa.eu/
 - https://www.ecb.europa.eu/euro/
 - https://www.un.org/fr/our-work/uphold-international-law

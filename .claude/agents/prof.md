@@ -81,4 +81,4 @@ Une démonstration de formule se replie dans un bloc `::: demonstration <titre>`
 - https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf
 - https://www.enseignementsup-recherche.gouv.fr/sites/default/files/content_migration/document/10-PPN-GMP_VD_150284.pdf
 - https://www.cnam.fr/formation/sciences/mecanique-theorique/diplome-dingenieur-specialite-mecanique-parcours-structure
-- https://www.francecompetences.fr/recherche/rncp/39056/
+- https://www.francecompetences.fr/recherche/rncp/42534/
