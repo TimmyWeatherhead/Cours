@@ -16,7 +16,22 @@ resume: Une action mécanique pousse (résultante) et fait tourner (moment) ; le
 
 ## Pousser et tourner
 
+<!-- zone-niveau pousser-tourner : Première → BAC+1 -->
+::: niveau Première
+En physique, depuis la Seconde, une action sur une pièce se modélise par une **force**, représentée par un vecteur : une norme (en newtons, N), une direction et un sens. Une clé sur un écrou montre qu'une action fait deux choses : elle **pousse** la pièce et elle la **fait tourner**.
+
+La poussée totale est la somme des vecteurs forces, la **résultante** $\vec{R}$ (un mot vu en première STI2D). L'effet qui fait tourner s'appelle le **moment** $\vec{M}$, un mot vu en terminale STI2D ou après le bac.
+:::
+
+::: niveau Terminale
+Une action mécanique se modélise par une force, c'est-à-dire un vecteur : norme en newtons (N), direction, sens. Sur une clé, un écrou ou une bride, elle fait deux choses : elle **pousse** le solide et elle le **fait tourner** autour d'un point.
+
+La somme des vecteurs forces donne la poussée : c'est la **résultante** $\vec{R}$. La tendance à tourner est le **moment** $\vec{M}$ ; ce vecteur se définit après le bac.
+:::
+
+::: niveau BAC+1
 Une clé sur un écrou, une bride sur une pièce, un outil qui coupe : chaque action mécanique fait deux choses. Elle **pousse** le solide dans une direction, et elle le **fait tourner** autour d'un point. La poussée est la **résultante** $\vec{R}$, la somme des forces. La tendance à tourner est le **moment** $\vec{M}$.
+:::
 
 ::: facile
 Une force fait 2 choses sur une pièce.
@@ -28,9 +43,28 @@ L'effet de rotation s'appelle le **moment**.
 
 ## Le moment : force × bras de levier
 
+<!-- zone-niveau moment-levier : Première → BAC+1 -->
+::: niveau Première
+Plus on tient une clé loin de l'écrou, plus on serre facilement. On mesure cet effet par la force multipliée par le **bras de levier** $d$, la distance entre l'écrou et la droite qui porte la force. Ce produit s'appelle le **moment** de la force, un mot vu en terminale STI2D ou après le bac.
+
+Avec une clé de 0,25 m et une force de 80 N perpendiculaire au manche : $0{,}25 \times 80 = 20$ N·m. Si la force est inclinée de 60° sur le manche, le triangle rectangle donne $d = 0{,}25 \times \sin 60° \approx 0{,}217$ m, donc un effet $\approx 17{,}3$ N·m.
+
+Une force dont la droite passe par l'écrou ne le fait pas tourner : $d = 0$.
+:::
+
+::: niveau Terminale
+Plus on tient une clé loin de l'écrou, plus on serre facilement. Cet effet vaut la force multipliée par le **bras de levier** $d$, la distance entre le point de calcul et la droite d'action de la force ; c'est le **moment** de la force, vu en terminale STI2D ou après le bac.
+
+Clé de 0,25 m, force de 80 N perpendiculaire au manche : $0{,}25 \times 80 = 20$ N·m. Inclinée de 60° sur le manche, seule la partie perpendiculaire, $80 \times \sin 60° \approx 69{,}3$ N, fait tourner : $0{,}25 \times 69{,}3 \approx 17{,}3$ N·m.
+
+En 3D, le moment devient un vecteur porté par l'axe de rotation ; il se calcule par le **produit vectoriel** $\vec{r} \wedge \vec{F}$, vu après le bac.
+:::
+
+::: niveau BAC+1
 Plus on tient une clé loin de l'écrou, plus on serre facilement. Le moment d'une force mesure cet effet : c'est la force multipliée par le **bras de levier**, la distance entre le point de calcul et la droite d'action de la force.
 
 Une force dont la droite d'action passe par le point ne fait pas tourner autour de lui. En 3D, le moment est un vecteur, porté par l'axe de rotation : c'est le **produit vectoriel** $\vec{r} \wedge \vec{F}$.
+:::
 
 ::: facile
 On serre un écrou avec une clé.
@@ -41,9 +75,24 @@ Le moment = force × **bras de levier**.
 
 ## Le torseur, et pourquoi le point compte
 
+<!-- zone-niveau torseur-point : Première → BAC+1 -->
+::: niveau Première
+Une potence fixée en $O$ porte 500 N à son bout, à 0,4 m de $O$. Autour de $O$, l'effet qui fait tourner vaut $0{,}4 \times 500 = 200$ N·m. Autour du point $P$ situé à 0,1 m de $O$, le bras de levier n'est plus que 0,3 m : $0{,}3 \times 500 = 150$ N·m.
+
+La force est la même, mais l'effet de rotation dépend du point choisi : au bout de la potence, il est nul. On donne donc toujours le point de calcul. Après le bac, la force et cet effet réunis forment un **torseur**.
+:::
+
+::: niveau Terminale
+La force de 500 N au bout d'une potence, à 0,4 m de l'encastrement $O$, reste la même partout. Son effet de rotation, si : $0{,}4 \times 500 = 200$ N·m autour de $O$, $0{,}3 \times 500 = 150$ N·m autour du point $P$ situé à 0,1 m de $O$, et 0 autour du bout.
+
+On précise donc toujours le point de calcul. Après le bac, la force et le moment en un point réunis s'appellent un **torseur**, et une formule **transporte** le moment d'un point à un autre.
+:::
+
+::: niveau BAC+1
 Le **torseur** réunit la résultante et le moment calculé en un point $O$. La résultante ne dépend pas du point, mais le moment, si : la même force fait tourner fort autour d'un point éloigné de sa droite d'action, et pas du tout autour d'un point situé sur elle.
 
 On précise donc toujours le point de calcul, et une formule permet de **transporter** le moment d'un point à un autre.
+:::
 
 ::: facile
 Le **torseur** regroupe la résultante et le moment.
@@ -54,7 +103,22 @@ On écrit donc toujours le point de calcul.
 
 ## Le principe fondamental de la statique
 
+<!-- zone-niveau pfs-equilibre : Première → BAC+1 -->
+::: niveau Première
+Le principe d'inertie, vu en physique en Seconde, dit qu'une pièce immobile subit des forces qui se compensent. Pour qu'elle ne tourne pas non plus, les effets de rotation doivent aussi se compenser, autour d'un même point.
+
+Une plaque de 0,8 m posée sur deux appuis porte 900 N à 0,3 m de l'appui $A$. Les appuis donnent 562,5 N et 337,5 N : $562{,}5 + 337{,}5 = 900$. Autour de $A$ : $0{,}3 \times 900 = 270$ et $0{,}8 \times 337{,}5 = 270$ N·m. On résout un système de deux équations, comme en [algèbre linéaire](algebre-lineaire.md).
+:::
+
+::: niveau Terminale
+Une pièce immobile vérifie le principe d'inertie : la somme des vecteurs forces est nulle. Pour qu'elle ne tourne pas, la somme des moments, **calculés au même point**, est nulle aussi. Dans l'espace, cela fait six équations ; dans un problème plan, trois.
+
+Plaque de 0,8 m sur deux appuis, 900 N à 0,3 m de $A$ : $562{,}5 + 337{,}5 = 900$ N, et autour de $A$, $0{,}3 \times 900 = 0{,}8 \times 337{,}5 = 270$ N·m. Ce système linéaire se résout comme en [algèbre linéaire](algebre-lineaire.md).
+:::
+
+::: niveau BAC+1
 Un solide en équilibre ne se déplace pas et ne tourne pas : la somme des résultantes est nulle, et la somme des moments, **calculés au même point**, est nulle. En 3D, cela fait six équations ; dans un problème plan, trois. Leur résolution est un système linéaire, comme en [algèbre linéaire](algebre-lineaire.md).
+:::
 
 ```mermaid
 flowchart TB
@@ -96,7 +160,7 @@ $$\lVert \vec{M}(O) \rVert = d \times \lVert \vec{F} \rVert = \lVert \vec{OA} \r
 - **Résultat.** Force perpendiculaire au manche : $M = 0{,}25 \times 80 = 20$ N·m. Inclinée à 60° : $d = 0{,}25 \times \sin 60° \approx 0{,}217$ m et $M \approx 17{,}3$ N·m.
 - **Interprétation.** Seule la partie de la force perpendiculaire au manche fait tourner.
 
-![Une clé de 0,25 m : force de 80 N perpendiculaire au manche, bras de levier 0,25 m, moment 20 N·m ; la même force inclinée de 60°, bras de levier 0,217 m, moment 17,3 N·m](img/tor-levier.svg)
+![Une clé de 0,25 m : force de 80 N perpendiculaire au manche, bras de levier 0,25 m, moment 20 N·m ; la même force inclinée de 60°, bras de levier ≈ 0,217 m, moment ≈ 17,3 N·m](img/tor-levier.svg)
 
 ## Le produit vectoriel
 
@@ -239,7 +303,7 @@ Une clé de 0,25 m, de centre $O$ (l'axe de la vis est $z$), reçoit une force �
 
    $$\vec{r} \wedge \vec{F}_3 = (0 \,; 0 \,; 0{,}25 \times (-69{,}28)) = (0 \,; 0 \,; -17{,}32) \text{ N·m}$$
 
-   Seule la composante perpendiculaire au manche (69,28 N) serre : $0{,}25 \times 80 \times \sin 120° = 17{,}32$ N·m.
+   Seule la composante perpendiculaire au manche (69,28 N) serre : $0{,}25 \times 80 \times \sin 120° \approx 17{,}32$ N·m.
 
 ::: demonstration
 
@@ -272,14 +336,34 @@ $$0{,}25 \times 80 \times \sin 120° \approx 17{,}32$$
 :::
 
 ```python run
+import math
+
+
 def cross(a, b):
-    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
-r = (0.25, 0, 0)
-for nom, F in {"F1": (0, -80, 0), "F2": (0, 0, -80), "F3": (-40, -69.28, 0)}.items():
-    print(nom, ":", tuple(round(m, 2) for m in cross(r, F)), "N·m")
+    """Return the cross product a ∧ b of two 3D vectors."""
+    return (
+        a[1] * b[2] - a[2] * b[1],
+        a[2] * b[0] - a[0] * b[2],
+        a[0] * b[1] - a[1] * b[0],
+    )
+
+
+WRENCH_LENGTH = 0.25  # m
+FORCE_NORM = 80  # N
+lever_arm = (WRENCH_LENGTH, 0, 0)
+forces = {"F1": (0, -80, 0), "F2": (0, 0, -80), "F3": (-40, -69.28, 0)}
+
+for name, force in forces.items():
+    moment = cross(lever_arm, force)
+    # + 0.0 turns a possible -0.0 into 0
+    shown = " ; ".join(f"{round(m, 2) + 0.0:g}" for m in moment)
+    print(f"{name} : r ∧ F = ({shown}) N·m")
+
+check = WRENCH_LENGTH * FORCE_NORM * math.sin(math.radians(120))
+print(f"contrôle : 0.25 × 80 × sin 120° ≈ {check:.2f} N·m")
 ```
 
-![Le moment de serrage 0,25 × 80 × sin α en fonction de l'angle α entre la force et le manche, de 0° à 180° : maximum 20 N·m à 90°, 17,32 N·m à 60° et à 120°, nul à 0° et 180°](img/tor-graphe-ex1.svg)
+![Le moment de serrage 0,25 × 80 × sin α en fonction de l'angle α entre la force et le manche, de 0° à 180° : maximum 20 N·m à 90°, ≈ 17,32 N·m à 60° et à 120°, nul à 0° et 180°](img/tor-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -342,8 +426,14 @@ $$M_z(P) = -200 + 500 \times 0{,}1 = -150$$
 :::
 
 ```python run
+LOAD_Y = -500  # N, component R_y of the load
+TIP_X = 0.4  # m, abscissa of the tip A
+
+moment_at_o = TIP_X * LOAD_Y  # M_z(O) = x_A × R_y
 for x in (0, 0.1, 0.2, 0.4):
-    print(f"x = {x:.1f} m : M_z = {-200 + 500 * x:.0f} N·m")
+    transport = (-x) * LOAD_Y  # (PO ∧ R)_z with PO = (-x ; 0 ; 0)
+    moment_at_p = moment_at_o + transport
+    print(f"x = {x:.1f} m : M_z = {moment_at_p:.0f} N·m")
 ```
 
 ![Le moment M_z(x) = −200 + 500 x le long de la potence, de x = 0 à 0,4 m : −200 N·m à l'encastrement, −150 N·m en x = 0,1, nul au bout](img/tor-graphe-ex2.svg)
@@ -391,7 +481,7 @@ L'outil exerce $\vec{F}_u = (600 \,; 0 \,; -200)$ N au point $C(0{,}15 \,; 0 \,;
 
    $$50 - 0{,}18\,S \leq 0 \quad \text{donc} \quad S \geq \frac{50}{0{,}18} \approx 278 \text{ N}$$
 
-   Avec un coefficient de sécurité de 2 : $S \approx 560$ N.
+   Avec un coefficient de sécurité de 2 : $S \approx 2 \times 278 = 556$ N.
 
 4. **Bride près de l'arête.** Le bras de levier tombe à 0,01 m :
 
@@ -429,30 +519,39 @@ Avec la bride en $x = 0{,}19$, le bras de levier devient $0{,}2 - 0{,}19 = 0{,}0
 
 $$S \geq \frac{50}{0{,}01} = 5\,000$$
 
-**Conclusion.** Moment de basculement 50 N·m ; bride en $x = 0{,}02$ : au moins 278 N, réglée à environ 560 N ; en $x = 0{,}19$ : au moins 5 000 N, soit 10 000 N avec la sécurité.
+**Conclusion.** Moment de basculement 50 N·m ; bride en $x = 0{,}02$ : au moins ≈ 278 N, réglée à environ 556 N ; en $x = 0{,}19$ : au moins 5 000 N, soit 10 000 N avec la sécurité.
 
 :::
 
 ```python run
-Fu, C = (600, 0, -200), (0.15, 0, 0.10)
-E = (0.2, 0, 0)
-r = tuple(c - e for c, e in zip(C, E))
-M_coupe = r[2]*Fu[0] - r[0]*Fu[2]
-print(f"moment de basculement en E : {M_coupe:.0f} N·m")
-for xA in (0.02, 0.10, 0.19):
-    S = M_coupe / (E[0] - xA)
-    print(f"bride en x = {xA:.2f} m : S mini = {S:.0f} N, à régler à {2*S:.0f} N")
+SAFETY_FACTOR = 2
+cutting_force = (600, 0, -200)  # N
+cutting_point = (0.15, 0, 0.10)  # m, point C
+edge = (0.2, 0, 0)  # m, point E of the tipping edge
+
+edge_to_cut = tuple(c - e for c, e in zip(cutting_point, edge))  # vector EC
+# M_y = r_z F_x - r_x F_z
+tipping_moment = (edge_to_cut[2] * cutting_force[0]
+                  - edge_to_cut[0] * cutting_force[2])
+print(f"moment de basculement en E : {tipping_moment:.0f} N·m")
+
+for clamp_x in (0.02, 0.10, 0.19):
+    lever = edge[0] - clamp_x  # m, never zero: the clamp stays left of E
+    minimum = tipping_moment / lever
+    setting = SAFETY_FACTOR * minimum
+    print(f"bride en x = {clamp_x:.2f} m : S mini ≈ {minimum:.0f} N, "
+          f"à régler à ≈ {setting:.0f} N")
 ```
 
-![L'effort de bridage minimal S = 50 / (0,2 − x) en fonction de la position x de la bride, de 0 à 0,19 m : 278 N en x = 0,02, 500 N en x = 0,1, 5 000 N en x = 0,19 ; la courbe s'envole près de l'arête](img/tor-graphe-ex3.svg)
+![L'effort de bridage minimal S = 50 / (0,2 − x) en fonction de la position x de la bride, de 0 à 0,19 m : ≈ 278 N en x = 0,02, 500 N en x = 0,1, 5 000 N en x = 0,19 ; la courbe s'envole près de l'arête](img/tor-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Hyperbole.** L'effort minimal $S = 50 / (0{,}2 - x)$ reste modéré loin de l'arête : 278 N à 2 cm du bord gauche, 500 N au milieu.
+- **Hyperbole.** L'effort minimal $S = 50 / (0{,}2 - x)$ reste modéré loin de l'arête : ≈ 278 N à 2 cm du bord gauche, 500 N au milieu.
 - **Près de $E$.** Il s'envole : 5 000 N à 1 cm de l'arête.
 - **Interprétation.** Le bras de levier, pas le serrage, fait l'efficacité d'une bride.
 
-**Décision : on place la bride au plus loin de l'arête de basculement, en $x = 0{,}02$ m, et on la règle à 560 N (278 N minimum × 2) ; une bride posée près de la butée demanderait 5 000 N pour le même effet.**
+**Décision : on place la bride au plus loin de l'arête de basculement, en $x = 0{,}02$ m, et on la règle à environ 556 N (≈ 278 N minimum × 2) ; une bride posée près de la butée demanderait 10 000 N (5 000 N minimum × 2) pour le même effet.**
 
 # Ce qu'il faut retenir
 

@@ -15050,6 +15050,133 @@
         "fingerprint": "c78c2a1d2ecb",
         "invariants": "7d0acf657904",
         "drawings": "b47dd11425e5"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Première → BAC+1 ajoutées dans « Ce que la notion représente » (pousser-tourner, moment-levier, torseur-point, pfs-equilibre) ; variante BAC+1 = texte d'origine inchangé ; blocs facile, mermaid et reste du cours inchangés. Valeurs reprises du cours et vérifiées en Python : 0,25 × 80 = 20 N·m ; 0,25 × sin 60° ≈ 0,217 m ; 80 × sin 60° ≈ 69,3 N ; ≈ 17,3 N·m ; 0,4 × 500 = 200 et 0,3 × 500 = 150 N·m ; 562,5 + 337,5 = 900 N ; 0,3 × 900 = 0,8 × 337,5 = 270 N·m. Programme vérifié : physique-chimie de Seconde (force représentée par un vecteur, principe d'inertie) ; moment, résultante, torseur, produit vectoriel annoncés comme vus après le bac. Paragraphes ≤ 60 mots. Aucune erreur trouvée dans le texte existant.",
+        "fingerprint": "7f7c9ddcc3b7",
+        "invariants": "2abaa54a4c3b"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel (BUT GMP, BO spécial n° 4 du 26 mai 2022) conforme au registre, en vigueur. Physique-chimie de seconde GT : toujours l'arrêté du 17 janvier 2019 (Légifrance, en vigueur au 13/12/2026, pas de modification ; Éduscol n'annonce aucun nouveau programme en 2026, le BO n° 14 du 2 avril 2026 ne porte que les mathématiques) ; force = vecteur (norme, direction, sens) et principe d'inertie y figurent : affirmations exactes. Torseur et produit vectoriel absents des programmes de lycée en vigueur : exact. Faux corrigé : « résultante des forces » est au programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019) et « moment d'une force, couple » à celui de terminale STI2D (BO spécial n° 8 du 25 juillet 2019) ; zones pousser-tourner (Première) et moment-levier (Première, Terminale) reformulées (vu en STI2D ou après le bac).",
+        "fingerprint": "9d3fa04406d9",
+        "invariants": "66fa5eb88c61"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture des 3 phrases corrigées par l'agent sources (zones pousser-tourner et moment-levier) : justes et cohérentes avec le BO spécial n° 8 du 25/07/2019. Seule correction : Première moment-levier, tournure « : en terminale STI2D, ou après le bac » remplacée par « , un mot vu en terminale STI2D ou après le bac », comme dans pousser-tourner. Rien d'autre modifié.",
+        "fingerprint": "c6459010c37a",
+        "invariants": "66fa5eb88c61"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle après la retouche de la variante Première de la zone moment-levier (l. 48) : la tournure « un mot vu en terminale STI2D ou après le bac » ne cite aucun nouveau texte officiel. Elle concorde avec les lignes 23 et 56 et avec le programme de terminale STI2D (BO spécial n° 8 du 25 juillet 2019) déjà vérifié dans le registre à la passe 4. Rien à corriger, registre inchangé.",
+        "fingerprint": "c6459010c37a",
+        "invariants": "66fa5eb88c61"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (exercices 1, 2, 3) exécutés par check_python.py (isolé, deux fois, avertissements = erreurs) et par python3 -I -W error : aucune erreur, sortie identique d'une exécution à l'autre, modules standard seulement (math). Aucun -0 affiché (ajout de + 0.0 dans l'exercice 1). Zones niveau pousser-tourner, moment-levier, torseur-point, pfs-equilibre sans code ; valeurs recalculées : 0,25 × 80 = 20 N·m ; 0,25 sin 60° ≈ 0,2165 ≈ 0,217 m ; 80 sin 60° ≈ 69,28 ≈ 69,3 N ; ≈ 17,32 ≈ 17,3 N·m ; potence 200 N·m en O, 150 N·m en P ; plaque 270/0,8 = 337,5, 900 − 337,5 = 562,5 N, 270 N·m autour de A.",
+        "fingerprint": "a539239a9aa1",
+        "invariants": "52edd0f36d5d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : exercice 1 (0 ; 0 ; −20), (0 ; 20 ; 0), (0 ; 0 ; −17,32) identiques au texte et à la démonstration ; exercice 2 −200, −150, −100, 0 N·m identiques au texte et au graphe ; exercice 3 50 N·m, 278 N, 500 N, 5 000 N identiques. Corrigé : le texte donnait un serrage de 560 N « 278 N minimum × 2 » alors que 2 × 278 = 556 N et que Python affiche 556 : remplacé par ≈ 556 N à l'étape 3, dans la conclusion de la démonstration et dans la décision. Ajout de « ≈ » devant 0,25 × 80 × sin 120° ≈ 17,32 (valeur arrondie de 17,3205). 1 125 c, 450 N, sin 120° ≈ 87 %, rapport 18 vérifiés.",
+        "fingerprint": "a539239a9aa1",
+        "invariants": "52edd0f36d5d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : exercice 1, cross() découpée sur plusieurs lignes (ligne de 95 caractères, PEP 8), docstring, lignes vides PEP 8, nom français nom → name, constantes WRENCH_LENGTH et FORCE_NORM, sortie au format r ∧ F = (… ; … ; …) et contrôle bras × force × sin 120° comme dans la démonstration. Exercice 2 : valeurs magiques −200 et 500 remplacées par LOAD_Y et TIP_X, une étape par ligne (M_z(O), transport (PO ∧ R)_z, somme) dans l'ordre de la démonstration. Exercice 3 : affectations multiples séparées, noms anglais (cutting_force, edge_to_cut, tipping_moment, clamp_x), espaces autour des opérateurs, coefficient 2 nommé SAFETY_FACTOR, ≈ devant les valeurs arrondies ; division sûre (bras de levier jamais nul pour les positions testées, toutes à gauche de E). Pas de numpy, pas de boucle sans fin.",
+        "fingerprint": "a539239a9aa1",
+        "invariants": "52edd0f36d5d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : chaque calcul relu formule puis application (Fractions/float) : 0,25 sin 60° ≈ 0,2165, 80 sin 60° ≈ 69,28, 17,32 ; transport -200 + 500x ; R_B = 270/0,8 = 337,5, R_A = 562,5, R_B = 1 125c ; ex. 3 M_y(E) = 0,10×600 − (−0,05)(−200) = 50, bride −0,18 S, S ≥ 50/0,18 = 2500/9 ≈ 277,8 ≈ 278 N, serrage 2 × 2500/9 = 5000/9 ≈ 555,6 ≈ 556 N : le passage de 560 à ≈ 556 N est juste ; x = 0,19 : 5 000 N, 10 000 N avec sécurité, rapport 18. Corrigé : ≈ ajouté devant 278 N (conclusion de la démonstration, Sur le graphe, décision) et dans 3 textes alternatifs (≈ 0,217 m, ≈ 17,3 N·m, ≈ 17,32 N·m, ≈ 278 N).",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : 3 démonstrations directes nommées, données posées, chaque étape justifiée (composantes du produit vectoriel, formule de transport, PFS en E avec actions de contact de moment nul en E), conclusions qui répondent aux questions. Incohérence corrigée dans la décision de l'ex. 3 : on comparait un réglage avec sécurité (556 N) à un minimum sans sécurité (5 000 N) ; désormais 10 000 N (5 000 N minimum × 2), cohérent avec la conclusion de la démonstration. Signe du basculement vérifié (M_y > 0 soulève le bord gauche). Reste : les formules du cours (moment, transport) n'ont pas de démonstration dépliable sourcée ; non ajoutée (rien de faux).",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : bras de levier contre produit vectoriel (0,3 × 500 = 150 contre -200 + 50 ; 0,25 × 80 × sin 120° contre 0,25 × 69,28), cas particuliers (x = 0,4 : moment nul au bout ; c = 0,4 : 450/450 N), homogénéité m × N = N·m, ordre de grandeur 50 N·m / 0,18 m ≈ 280 N ; zones niveau Première/Terminale/BAC+1 cohérentes avec les sections formules (mêmes 20 ; ≈ 17,3 ; 200/150 ; 562,5/337,5/270). Dessins tor-bridage et tor-graphe-ex3 cohérents avec ≈ 278 N ; étiquettes SVG « d = 0,217 m » et « 278 N » sans ≈ signalées à l'agent schémas (non modifiées).",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 lecture par image : planche des 9 dessins rendue (Chrome headless) et lue. Ajout de « ≈ » devant les valeurs arrondies : tor-levier.svg (d ≈ 0,217 m, M ≈ 0,217 × 80 ≈ 17,3 N·m), tor-graphe-ex3.svg (≈ 278 N en x = 0,02), tor-graphe-ex1.svg (≈ 17,32 aux deux points). tor-bridage.svg ne porte pas 278 N (cotes 0,18 / 0,05 / 0,10 m conformes : moment 600 × 0,1 − 200 × 0,05 = 50 N·m). Titres <title> sans valeur arrondie. Autres dessins (vectoriel, transport, pfs, graphe-ex, graphe-ex2) conformes au texte ; pas de chevauchement. Texte du cours inchangé.",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012",
+        "drawings": "533b7d44f3cc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés à check_python.py (isolés, deux fois) puis lancés avec -W error : 0 erreur, 0 avertissement, sorties stables. Rien à corriger.",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées aux passages modifiés : 17,32 N·m (F3, conclusion ex. 1 et texte alternatif du graphe), ≈ 0,217 m = 0,25 × sin 60° et ≈ 17,3 N·m (dessin du levier), ≈ 278 N et 556 N (ex. 3), 5 000 N minimum et 10 000 N avec sécurité en x = 0,19 (décision ex. 3) : tout concorde. Rien corrigé.",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : code inchangé depuis les passes 11-13 ; noms clairs, PEP 8, constantes nommées, pas de numpy, pas de division par zéro (x < 0,2). Rien corrigé.",
+        "fingerprint": "bcaade354c43",
+        "invariants": "6401471ac012"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md": [

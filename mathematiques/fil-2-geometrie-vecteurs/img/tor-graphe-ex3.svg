@@ -76,7 +76,7 @@
 <circle cx="140.7" cy="276.7" r="6" fill="#7c3aed"/>
 <line x1="140.7" y1="360.0" x2="140.7" y2="276.7" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
 <line x1="90.0" y1="276.7" x2="140.7" y2="276.7" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.66666666666666" y="300.66666666666663" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">278 N en x = 0,02</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.66666666666666" y="300.66666666666663" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">≈ 278 N en x = 0,02</text>
 <circle cx="343.3" cy="210.0" r="6" fill="#7c3aed"/>
 <line x1="343.3" y1="360.0" x2="343.3" y2="210.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
 <line x1="90.0" y1="210.0" x2="343.3" y2="210.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
