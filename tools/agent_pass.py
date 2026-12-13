@@ -17,10 +17,13 @@ agent) also records the fingerprint of the course and of its drawings.
 
 from __future__ import annotations
 
+import contextlib
 import datetime
 import json
+import os
 import subprocess
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 
 import check_format as cf
@@ -33,6 +36,13 @@ def record(root: Path, agent_id: str, course: str, findings: str, date: str | No
     if not findings.strip():
         raise ValueError('une passe doit dire ce que l\'agent a relu et corrigé')
     path = root / cf.JOURNAL_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with journal_lock(path):
+        return append_pass(root, path, entry, agent_id, course, findings, date)
+
+
+def append_pass(root: Path, path: Path, entry: dict, agent_id: str, course: str, findings: str, date: str | None) -> dict:
+    """Read the journal, add the pass and write it back whole (the caller holds the journal's lock)."""
     journal = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {'courses': {}}
     passes = journal.setdefault('courses', {}).setdefault(course, [])
     backfill_invariants(root, course, passes)
@@ -49,9 +59,32 @@ def record(root: Path, agent_id: str, course: str, findings: str, date: str | No
     if entry.get('watches') == cf.WATCHES_DRAWINGS:
         new['drawings'] = cf.drawings_fingerprint(root, course)
     passes.append(new)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(journal, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    written = path.with_name(path.name + f'.{os.getpid()}.tmp')
+    written.write_text(json.dumps(journal, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    os.replace(written, path)
     return new
+
+
+@contextlib.contextmanager
+def journal_lock(path: Path) -> Iterator[None]:
+    """Hold an exclusive lock on the journal, so that agents working at the same time on other courses never lose a pass."""
+    with open(path.with_name(path.name + '.lock'), 'a+b') as lock:
+        if os.name == 'nt':
+            import msvcrt
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+            try:
+                yield
+            finally:
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            try:
+                yield
+            finally:
+                fcntl.flock(lock, fcntl.LOCK_UN)
 
 
 def backfill_invariants(root: Path, course: str, passes: list[dict]) -> None:

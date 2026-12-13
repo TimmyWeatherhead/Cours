@@ -1718,6 +1718,19 @@ class TestAgents(BaseTest):
             agent_pass.record(repo.root, 'inconnu', name, 'x')
 
 
+    def test_parallel_passes_are_all_kept(self):
+        """Agents IA : des passes enregistrées en même temps par plusieurs agents (sur des cours différents) sont toutes gardées dans le journal."""
+        import agent_pass
+        from concurrent.futures import ProcessPoolExecutor
+        repo = self.repo()
+        write_journal(repo.root, passes=0)
+        name = f'{WRITTEN_FOLDER}/integrales.md'
+        with ProcessPoolExecutor(max_workers=4) as pool:
+            list(pool.map(agent_pass.record, [repo.root] * 8, ['prof'] * 8, [name] * 8, [f'Passe {i}.' for i in range(8)], ['2026-12-13'] * 8))
+        journal = json.loads((repo.root / cf.JOURNAL_FILE).read_text(encoding='utf-8'))
+        mine = [p for p in journal['courses'][name] if p['agent'] == 'prof']
+        self.assertEqual(sorted(p['pass'] for p in mine), list(range(1, 9)))
+
 class TestHumanizer(BaseTest):
     """The humanizer agent: AI tics and long sentences in its folders, its passes after the professor's, meaning kept."""
 
