@@ -180,6 +180,7 @@ MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
 READING = RULES['reading']
 LEVEL_TEXT = RULES['level_text']
+ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
 GRADE_FIELD = READING['grade_field']
@@ -1086,8 +1087,8 @@ def grade_scale(root: Path) -> level_text.GradeScale:
 
 def check_level_text(course: Course, scale: level_text.GradeScale, report: Report) -> None:
     """Passages written once per school year (« ::: niveau <classe> »), in every course: the site shows the one of the reader's year."""
-    found, problems = level_text.passages(course.text, LEVEL_TEXT['opening'], LEVEL_TEXT['closing'])
-    for finding in problems + level_text.review(found, scale, course.header.get(GRADE_FIELD)):
+    found, problems = level_text.passages(course.text, LEVEL_TEXT['opening'], LEVEL_TEXT['closing'], ZONE_MARKER)
+    for finding in problems + level_text.review(found, scale, course.header.get(GRADE_FIELD), LEVEL_TEXT['lowest_offset']):
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
