@@ -2,36 +2,36 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1670 tests**, tous verts le 2026-12-07. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1798 tests**, tous verts le 2026-12-13. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
-| Dépôt | Suite | Tests | Lancer | En CI |
-|---|---|---|---|---|
-| Cours | vérificateur de mise en forme `tests/test_check_format.py` | 270 | `python3 -m unittest discover -s tests -v` | `check-format.yml`, à chaque PR et push sur main |
-| Cours | outils du humaniseur `tests/test_humanizer.py` | 22 | même commande | `check-format.yml` |
-| Cours | outils de l'agent texte français `tests/test_french_text.py` | 32 | même commande | `check-format.yml` |
-| Cours | lecture des dessins par l'agent schémas `tests/test_figure_reading.py` | 17 | même commande | `check-format.yml` |
-| Cours | planche de lecture de l'agent schémas `tools/check_figures.py` | tous les dessins d'un cours | `python3 tools/check_figures.py <cours.md> --sheet planche.html` | non (outil de l'agent, rendu par un navigateur) |
-| Cours | vérificateur de Python `tests/test_check_python.py` | 32 | même commande | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois, après refus des détours : `__subclasses__`, `__globals__`, getattr à nom calculé…) |
-| Cours | garde des consignes cachées dans un cours déposé `tests/test_prompt_guard.py` | 10 | même commande | `check-format.yml` ; la garde elle-même tourne dans `agents-new-course.yml` avant Claude |
-| Cours | vérificateur de liens `tests/test_check_links.py` | 17 | même commande | `check-format.yml` |
-| Cours | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 61 | même commande | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`) |
-| Cours | messages des commits `tests/test_check_commits.py` | 8 | même commande | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur) |
-| Cours | qualité des sources (officielle, sinon universitaire) `tests/test_source_quality.py` | 11 | même commande | `check-format.yml` |
-| Cours | agent des sources officielles `tests/test_official_sources.py` | 24 | même commande | `check-format.yml` |
-| Cours | filières des cours `tests/test_tracks.py` | 16 | même commande | `check-format.yml` |
-| Cours | texte adapté au niveau de lecture `tests/test_level_text.py` | 7 | même commande | `check-format.yml` |
-| Cours | bibliothèque des prompts `tests/test_prompt_library.py` | 17 | même commande | `check-format.yml` (chaque prompt du dépôt listé dans `prompts.md`) |
-| Cours | relevé des sources officielles `tools/check_sources.py` | tous les textes du registre | `python3 tools/check_sources.py .` | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier ») |
-| Cours | liens externes `tools/check_links.py` | tous les liens web | `python3 tools/check_links.py .` (`--repair` le lundi) | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket) |
-| Cours | vérification des cours `tools/check_format.py` | tous les cours et leurs dessins (règles dans `tools/format-rules.json`) | `python3 tools/check_format.py .` | `check-format.yml` |
-| site-cours | tests unitaires et de composants (Vitest) | 1149 dans 171 fichiers | `npm test` | `ci.yml`, à chaque PR et push |
-| site-cours | construction stricte du contenu | tous les cours | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams` | `deploy.yml` |
-| site-cours | affichage sur chaque écran `tools/check-screens.ts` | toutes les pages, aux 6 tailles de `tools/screens.json` (360 à 1920 px), au chargement, après rechargement et en changeant la taille de la fenêtre sans recharger : en-tête, menu et contenu bien placés, rien ne dépasse le bord de l'écran | `npm run screens -- http://localhost:4173/` (après `npm run build-only` et `npx vite preview`) | `ci.yml`, à chaque PR et push |
-| site-cours | réglages et secrets `tools/check-config.ts` | chaque fichier de `config/` validé, aucun jeton ni clé dans le dépôt | `npm run check:config` | `ci.yml` et le crochet de commit (dans `npm run check`) |
-| site-cours | fichiers réservés à l'admin `tools/check-owners.ts` | une PR qui touche `config/` ou `.github/` vient du propriétaire (CODEOWNERS lu sur la branche de base) | `node tools/check-owners.ts origin/main <compte>` | `ci.yml`, à chaque PR |
-| site-cours | types et style du code | tout le code, `src/` et `tools/` | `npm run check` (lint, format, types, tests) | `ci.yml`, et le crochet de commit |
-| site-cours | voix libres `tools/voices.ts` | licences relues, empreintes MD5, genre mesuré de chaque voix | `npm run voices -- check`, `fetch voix-local`, `pitch voix-local --survey` | `ci.yml` (job voices) à chaque PR ; `deploy.yml` (check + fetch) |
-| site-cours | messages des commits | chaque commit | crochet `commit-msg` et `node tools/check-commits.mjs origin/main` | `ci.yml`, à chaque PR |
+| Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cours      | vérificateur de mise en forme `tests/test_check_format.py`                                                                              | 270                                                                                                                                                                                                                                          | `python3 -m unittest discover -s tests -v`                                                     | `check-format.yml`, à chaque PR et push sur main                                                                                                            |
+| Cours      | outils du humaniseur `tests/test_humanizer.py`                                                                                          | 22                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | outils de l'agent texte français `tests/test_french_text.py`                                                                            | 32                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | lecture des dessins par l'agent schémas `tests/test_figure_reading.py`                                                                  | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | planche de lecture de l'agent schémas `tools/check_figures.py`                                                                          | tous les dessins d'un cours                                                                                                                                                                                                                  | `python3 tools/check_figures.py <cours.md> --sheet planche.html`                               | non (outil de l'agent, rendu par un navigateur)                                                                                                             |
+| Cours      | vérificateur de Python `tests/test_check_python.py`                                                                                     | 32                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` (chaque bloc ```python run exécuté, isolé, deux fois, après refus des détours : `__subclasses__`, `__globals__`, getattr à nom calculé…) |
+| Cours      | garde des consignes cachées dans un cours déposé `tests/test_prompt_guard.py`                                                           | 10                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` ; la garde elle-même tourne dans `agents-new-course.yml` avant Claude                                                                    |
+| Cours      | vérificateur de liens `tests/test_check_links.py`                                                                                       | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | agents dans Claude Code et GitHub `tests/test_agent_definitions.py`, `tests/test_agent_pipeline.py`, `tests/test_agents_maintenance.py` | 61                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` (et `agents-new-course.yml`, `check-sources.yml`)                                                                                        |
+| Cours      | messages des commits `tests/test_check_commits.py`                                                                                      | 8                                                                                                                                                                                                                                            | même commande                                                                                  | `check-format.yml` (les commits de chaque PR : en-tête conventionnel, Marklhor seul auteur)                                                                 |
+| Cours      | qualité des sources (officielle, sinon universitaire) `tests/test_source_quality.py`                                                    | 11                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | agent des sources officielles `tests/test_official_sources.py`                                                                          | 24                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | filières des cours `tests/test_tracks.py`                                                                                               | 16                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | texte adapté au niveau de lecture `tests/test_level_text.py`                                                                            | 7                                                                                                                                                                                                                                            | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
+| Cours      | bibliothèque des prompts `tests/test_prompt_library.py`                                                                                 | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` (chaque prompt du dépôt listé dans `prompts.md`)                                                                                         |
+| Cours      | relevé des sources officielles `tools/check_sources.py`                                                                                 | tous les textes du registre                                                                                                                                                                                                                  | `python3 tools/check_sources.py .`                                                             | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier »)                                                                                 |
+| Cours      | liens externes `tools/check_links.py`                                                                                                   | tous les liens web                                                                                                                                                                                                                           | `python3 tools/check_links.py .` (`--repair` le lundi)                                         | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket)                                                                                     |
+| Cours      | vérification des cours `tools/check_format.py`                                                                                          | tous les cours et leurs dessins (règles dans `tools/format-rules.json`)                                                                                                                                                                      | `python3 tools/check_format.py .`                                                              | `check-format.yml`                                                                                                                                          |
+| site-cours | tests unitaires et de composants (Vitest)                                                                                               | 1254 dans 187 fichiers                                                                                                                                                                                                                       | `npm test`                                                                                     | `ci.yml`, à chaque PR et push                                                                                                                               |
+| site-cours | construction stricte du contenu                                                                                                         | tous les cours                                                                                                                                                                                                                               | `node tools/build-content.ts ../Cours /tmp/out --strict --check-diagrams`                      | `deploy.yml`                                                                                                                                                |
+| site-cours | affichage sur chaque écran `tools/check-screens.ts`                                                                                     | toutes les pages, aux 6 tailles de `tools/screens.json` (360 à 1920 px), au chargement, après rechargement et en changeant la taille de la fenêtre sans recharger : en-tête, menu et contenu bien placés, rien ne dépasse le bord de l'écran | `npm run screens -- http://localhost:4173/` (après `npm run build-only` et `npx vite preview`) | `ci.yml`, à chaque PR et push                                                                                                                               |
+| site-cours | réglages et secrets `tools/check-config.ts`                                                                                             | chaque fichier de `config/` validé, aucun jeton ni clé dans le dépôt                                                                                                                                                                         | `npm run check:config`                                                                         | `ci.yml` et le crochet de commit (dans `npm run check`)                                                                                                     |
+| site-cours | fichiers réservés à l'admin `tools/check-owners.ts`                                                                                     | une PR qui touche `config/` ou `.github/` vient du propriétaire (CODEOWNERS lu sur la branche de base)                                                                                                                                       | `node tools/check-owners.ts origin/main <compte>`                                              | `ci.yml`, à chaque PR                                                                                                                                       |
+| site-cours | types et style du code                                                                                                                  | tout le code, `src/` et `tools/`                                                                                                                                                                                                             | `npm run check` (lint, format, types, tests)                                                   | `ci.yml`, et le crochet de commit                                                                                                                           |
+| site-cours | voix libres `tools/voices.ts`                                                                                                           | licences relues, empreintes MD5, genre mesuré de chaque voix                                                                                                                                                                                 | `npm run voices -- check`, `fetch voix-local`, `pitch voix-local --survey`                     | `ci.yml` (job voices) à chaque PR ; `deploy.yml` (check + fetch)                                                                                            |
+| site-cours | messages des commits                                                                                                                    | chaque commit                                                                                                                                                                                                                                | crochet `commit-msg` et `node tools/check-commits.mjs origin/main`                             | `ci.yml`, à chaque PR                                                                                                                                       |
 
 ## Mots utilisés
 
@@ -60,505 +60,504 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 
 Puis le test **abîme un seul point** du modèle (enlève une section, met une fraction au milieu d'une phrase, écrit un texte en 11 px…) et vérifie que le vérificateur signale **exactement ce code**, et rien d'autre. Le premier test vérifie que le modèle intact ne déclenche rien : c'est ce qui garantit que chaque test ne mesure qu'une seule règle.
 
-
 ### Le chapitre modèle passe sans rien signaler ; code de sortie (2)
 
-| Test | Code vérifié |
-|---|---|
-| Le chapitre modèle ne déclenche rien | — |
-| Code de sortie | — |
+| Test                                 | Code vérifié |
+| ------------------------------------ | ------------ |
+| Le chapitre modèle ne déclenche rien | —            |
+| Code de sortie                       | —            |
 
 ### Règles communes à tous les cours (dont les liens entre cours) (16)
 
-| Test | Code vérifié |
-|---|---|
-| Champ obligatoire absent | `en-tete-champ` |
-| En tête absent | `en-tete-absent` |
-| Niveau dans le titre | `titre-niveau` |
-| Titre repete en tête du texte | `titre-repete` |
-| Saut de niveau de titre | `titre-saut` |
-| Pourcent dans text | `katex-pourcent` |
-| Pourcent échappé permis | — |
-| Bloc KaTeX non fermé | `katex-bloc-ouvert` |
-| Commande LaTeX précédée de deux barres obliques inverses (\\boldsymbol) : le site affiche « boldsymboltext… ». | `katex-commande` |
-| Commande LaTeX à accolade écrite sans barre oblique inverse (boldsymbol{…}) refusée. | `katex-commande` |
-| Saut de ligne KaTeX suivi d'une commande (\\ \text, \\\text) permis. | — |
-| Image sans texte alternatif | `image-alt` |
-| Lien vers un cours introuvable | `lien-cours` |
-| Lien avec ancre vers un cours present | — |
-| Lien externe non verifie ici | — |
-| Case de schéma cliquable vers un cours introuvable | `mermaid-lien` |
-| Lien de schéma posé sur une case qui n'existe pas | `mermaid-lien` |
-| Case de schéma cliquable vers un cours present | — |
-| Un bloc de code n'est pas lu comme du texte | — |
+| Test                                                                                                           | Code vérifié        |
+| -------------------------------------------------------------------------------------------------------------- | ------------------- |
+| Champ obligatoire absent                                                                                       | `en-tete-champ`     |
+| En tête absent                                                                                                 | `en-tete-absent`    |
+| Niveau dans le titre                                                                                           | `titre-niveau`      |
+| Titre repete en tête du texte                                                                                  | `titre-repete`      |
+| Saut de niveau de titre                                                                                        | `titre-saut`        |
+| Pourcent dans text                                                                                             | `katex-pourcent`    |
+| Pourcent échappé permis                                                                                        | —                   |
+| Bloc KaTeX non fermé                                                                                           | `katex-bloc-ouvert` |
+| Commande LaTeX précédée de deux barres obliques inverses (\\boldsymbol) : le site affiche « boldsymboltext… ». | `katex-commande`    |
+| Commande LaTeX à accolade écrite sans barre oblique inverse (boldsymbol{…}) refusée.                           | `katex-commande`    |
+| Saut de ligne KaTeX suivi d'une commande (\\ \text, \\\text) permis.                                           | —                   |
+| Image sans texte alternatif                                                                                    | `image-alt`         |
+| Lien vers un cours introuvable                                                                                 | `lien-cours`        |
+| Lien avec ancre vers un cours present                                                                          | —                   |
+| Lien externe non verifie ici                                                                                   | —                   |
+| Case de schéma cliquable vers un cours introuvable                                                             | `mermaid-lien`      |
+| Lien de schéma posé sur une case qui n'existe pas                                                              | `mermaid-lien`      |
+| Case de schéma cliquable vers un cours present                                                                 | —                   |
+| Un bloc de code n'est pas lu comme du texte                                                                    | —                   |
 
 ### Détail des calculs (« :::: calcul ») (8)
 
-| Test | Code vérifié |
-|---|---|
-| Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier | — |
-| Bloc « :::: calcul » jamais refermé par « :::: » | `calcul` |
-| Ligne d'un calcul qui n'est pas une étape « - [niveau] … » | `calcul` |
-| Niveau de détail hors de la liste (1 à 4) | `calcul` |
-| La dernière étape d'un calcul n'est pas le résultat (niveau 1) | `calcul` |
-| Calcul sans aucune étape au niveau « Toutes les étapes » | `calcul` |
-| Étape sans texte ni formule | `calcul` |
-| Un calcul dans une démonstration ne referme pas la démonstration | — |
+| Test                                                                                     | Code vérifié |
+| ---------------------------------------------------------------------------------------- | ------------ |
+| Bloc « :::: calcul » bien formé : une puce par étape, niveaux 1 à 4, résultat en dernier | —            |
+| Bloc « :::: calcul » jamais refermé par « :::: »                                         | `calcul`     |
+| Ligne d'un calcul qui n'est pas une étape « - [niveau] … »                               | `calcul`     |
+| Niveau de détail hors de la liste (1 à 4)                                                | `calcul`     |
+| La dernière étape d'un calcul n'est pas le résultat (niveau 1)                           | `calcul`     |
+| Calcul sans aucune étape au niveau « Toutes les étapes »                                 | `calcul`     |
+| Étape sans texte ni formule                                                              | `calcul`     |
+| Un calcul dans une démonstration ne referme pas la démonstration                         | —            |
 
 ### En-tête des cours de maths (8)
 
-| Test | Code vérifié |
-|---|---|
-| Classe absente en première étiquette | `maths-classe` |
-| Niveau incohérent avec la classe | `maths-niveau` |
-| Plage de niveaux qui commence au bon niveau | — |
-| Fiche du titre absente des étiquettes | `maths-fiche` |
-| KaTeX dans le résumé | `maths-entete-katex` |
-| Ligne fil rouge absente | `maths-fil-rouge` |
-| Ligne fil rouge sans vient de | `maths-fil-rouge` |
-| Premier maillon point de départ | — |
+| Test                                        | Code vérifié         |
+| ------------------------------------------- | -------------------- |
+| Classe absente en première étiquette        | `maths-classe`       |
+| Niveau incohérent avec la classe            | `maths-niveau`       |
+| Plage de niveaux qui commence au bon niveau | —                    |
+| Fiche du titre absente des étiquettes       | `maths-fiche`        |
+| KaTeX dans le résumé                        | `maths-entete-katex` |
+| Ligne fil rouge absente                     | `maths-fil-rouge`    |
+| Ligne fil rouge sans vient de               | `maths-fil-rouge`    |
+| Premier maillon point de départ             | —                    |
 
 ### Les 9 sections des cours de maths (13)
 
-| Test | Code vérifié |
-|---|---|
-| Section manquante | `maths-sections` |
-| Sections dans le désordre | `maths-sections` |
-| Une seule sous partie dans représentation | `maths-representation` |
-| Pas de mermaid dans représentation | `maths-representation` |
-| Deux à retenir | `maths-a-retenir` |
-| Citation non prévue | `maths-citation` |
-| Formules sans ce que cela représente | `maths-formules` |
-| Formules sans dessin | `maths-formules` |
-| Formules sans tableau des symboles est un avertissement | `maths-symboles` |
-| Lien fil rouge sans schéma | `maths-lien-fil` |
-| Exemple sans étapes | `maths-exemple` |
-| Exemple sans sur le graphe | `maths-exemple` |
-| Deux pièges seulement | `maths-pieges` |
+| Test                                                    | Code vérifié           |
+| ------------------------------------------------------- | ---------------------- |
+| Section manquante                                       | `maths-sections`       |
+| Sections dans le désordre                               | `maths-sections`       |
+| Une seule sous partie dans représentation               | `maths-representation` |
+| Pas de mermaid dans représentation                      | `maths-representation` |
+| Deux à retenir                                          | `maths-a-retenir`      |
+| Citation non prévue                                     | `maths-citation`       |
+| Formules sans ce que cela représente                    | `maths-formules`       |
+| Formules sans dessin                                    | `maths-formules`       |
+| Formules sans tableau des symboles est un avertissement | `maths-symboles`       |
+| Lien fil rouge sans schéma                              | `maths-lien-fil`       |
+| Exemple sans étapes                                     | `maths-exemple`        |
+| Exemple sans sur le graphe                              | `maths-exemple`        |
+| Deux pièges seulement                                   | `maths-pieges`         |
 
 ### Les trois exercices et l'exercice pivot (10)
 
-| Test | Code vérifié |
-|---|---|
-| Phrase d'introduction absente | `maths-exercices` |
-| Titre d'exercice mal formé | `maths-exercices` |
-| Exercices mal numérotés | `maths-exercices` |
-| Dernier exercice pas pivot | `maths-pivot` |
-| Pivot sans dessin avant la solution | `maths-pivot` |
-| Correction sans graphe | `maths-graphe-exact` |
-| Graphe dans le dessin de l'énoncé | — |
-| Correction sans sur le graphe | `maths-graphe-exact` |
-| Texte alternatif avec crochets et graphes au pluriel | — |
-| Exercice sans solution | `maths-solution` |
+| Test                                                 | Code vérifié         |
+| ---------------------------------------------------- | -------------------- |
+| Phrase d'introduction absente                        | `maths-exercices`    |
+| Titre d'exercice mal formé                           | `maths-exercices`    |
+| Exercices mal numérotés                              | `maths-exercices`    |
+| Dernier exercice pas pivot                           | `maths-pivot`        |
+| Pivot sans dessin avant la solution                  | `maths-pivot`        |
+| Correction sans graphe                               | `maths-graphe-exact` |
+| Graphe dans le dessin de l'énoncé                    | —                    |
+| Correction sans sur le graphe                        | `maths-graphe-exact` |
+| Texte alternatif avec crochets et graphes au pluriel | —                    |
+| Exercice sans solution                               | `maths-solution`     |
 
 ### « Ce qu'il faut retenir », antisèche, ressources (11)
 
-| Test | Code vérifié |
-|---|---|
-| Formule pas en gras | `maths-retenir-gras` |
-| Formule dans la phrase d'une puce | `maths-retenir-ligne` |
-| Texte à côté de la formule en gras est un avertissement | `maths-retenir-ligne` |
-| Antisèche sans son tableau | `maths-antiseche` |
-| Annuaire pas en dernière ligne | `maths-ressources` |
-| Vidéo dans le corps du cours | `maths-video` |
-| Vidéo intégrée | `maths-video` |
+| Test                                                                              | Code vérifié          |
+| --------------------------------------------------------------------------------- | --------------------- |
+| Formule pas en gras                                                               | `maths-retenir-gras`  |
+| Formule dans la phrase d'une puce                                                 | `maths-retenir-ligne` |
+| Texte à côté de la formule en gras est un avertissement                           | `maths-retenir-ligne` |
+| Antisèche sans son tableau                                                        | `maths-antiseche`     |
+| Annuaire pas en dernière ligne                                                    | `maths-ressources`    |
+| Vidéo dans le corps du cours                                                      | `maths-video`         |
+| Vidéo intégrée                                                                    | `maths-video`         |
 | Ressources sans vidéo choisie (seulement des recherches YouTube) : avertissement. | `maths-video-choisie` |
-| Vidéo choisie sans « Vidéo — Auteur » : non reconnue. | `maths-video-choisie` |
-| Vidéo choisie hébergée par l'Université de Lille (Exo7, Lille.Pod) : reconnue. | — |
-| Vidéo choisie hébergée ailleurs que sur YouTube ou Lille.Pod : non reconnue. | `maths-video-choisie` |
+| Vidéo choisie sans « Vidéo — Auteur » : non reconnue.                             | `maths-video-choisie` |
+| Vidéo choisie hébergée par l'Université de Lille (Exo7, Lille.Pod) : reconnue.    | —                     |
+| Vidéo choisie hébergée ailleurs que sur YouTube ou Lille.Pod : non reconnue.      | `maths-video-choisie` |
 
 ### Mise en forme des formules (7)
 
-| Test | Code vérifié |
-|---|---|
-| Calcul à fraction dans la phrase | `maths-fraction` |
-| Fraction qui nomme une fonction permise | — |
-| Est calcul à fraction | — |
-| Question d'énoncé permise | — |
-| Bloc collé au texte | `maths-espace` |
-| Bloc suivi sans ligne vide | `maths-espace` |
-| Point décimal | `maths-virgule` |
+| Test                                    | Code vérifié     |
+| --------------------------------------- | ---------------- |
+| Calcul à fraction dans la phrase        | `maths-fraction` |
+| Fraction qui nomme une fonction permise | —                |
+| Est calcul à fraction                   | —                |
+| Question d'énoncé permise               | —                |
+| Bloc collé au texte                     | `maths-espace`   |
+| Bloc suivi sans ligne vide              | `maths-espace`   |
+| Point décimal                           | `maths-virgule`  |
 
 ### Schémas Mermaid (4)
 
-| Test | Code vérifié |
-|---|---|
-| Schéma de gauche à droite | `mermaid-sens` |
-| KaTeX dans une étiquette | `mermaid-katex` |
+| Test                                               | Code vérifié           |
+| -------------------------------------------------- | ---------------------- |
+| Schéma de gauche à droite                          | `mermaid-sens`         |
+| KaTeX dans une étiquette                           | `mermaid-katex`        |
 | Ligne d'étiquette trop longue est un avertissement | `mermaid-ligne-longue` |
-| Parcours aussi de haut en bas | `mermaid-sens` |
+| Parcours aussi de haut en bas                      | `mermaid-sens`         |
 
 ### Dessins SVG (10)
 
-| Test | Code vérifié |
-|---|---|
-| Dessin introuvable | `svg-absent` |
-| SVG mal formé | `svg-invalide` |
-| SVG sans titre | `svg-titre` |
-| SVG sans fond blanc | `svg-fond` |
-| SVG avec lien externe | `svg-externe` |
-| Texte trop petit | `svg-texte-petit` |
-| Indice plus petit permis | — |
-| Texte trop clair | `svg-texte-clair` |
-| Couleur héritée d'un groupe | `svg-texte-clair` |
-| Texte blanc sur forme colorée permis | — |
+| Test                                 | Code vérifié      |
+| ------------------------------------ | ----------------- |
+| Dessin introuvable                   | `svg-absent`      |
+| SVG mal formé                        | `svg-invalide`    |
+| SVG sans titre                       | `svg-titre`       |
+| SVG sans fond blanc                  | `svg-fond`        |
+| SVG avec lien externe                | `svg-externe`     |
+| Texte trop petit                     | `svg-texte-petit` |
+| Indice plus petit permis             | —                 |
+| Texte trop clair                     | `svg-texte-clair` |
+| Couleur héritée d'un groupe          | `svg-texte-clair` |
+| Texte blanc sur forme colorée permis | —                 |
 
 ### Niveaux de lecture : classe des cours, glossaire, approfondissements (14)
 
-| Test | Code vérifié |
-|---|---|
-| Classe d'un cours absente de la liste « classes » de index.md | `classe-inconnue` |
-| Classe d'un cours prise dans la liste : rien à signaler | — |
-| Cours de maths sans champ « classe » | `maths-classe-lecture` |
-| Classe de lecture incohérente avec la classe en étiquette | `maths-classe-lecture` |
-| Mot du glossaire sans « apprise en » | `glossaire-apprise` |
-| Définition écrite pour une classe inconnue | `glossaire-classe` |
-| Mot du glossaire sans aucune définition | `glossaire-definition` |
-| Même forme de mot dans deux entrées du glossaire | `glossaire-doublon` |
-| Ligne de liste du glossaire sans « clé : valeur » | `glossaire-ligne` |
-| Mot du glossaire sans la norme qui le définit (ligne « source ») | `glossaire-source` |
-| Mot du glossaire sans le lien vers la norme qui le définit (ligne « lien ») | `glossaire-lien` |
-| Lien vers la norme qui n'est pas une adresse https | `glossaire-lien` |
-| Section « Approfondissement : titre » acceptée | — |
-| Section d'approfondissement sans « : titre » | `approfondissement-titre` |
+| Test                                                                        | Code vérifié              |
+| --------------------------------------------------------------------------- | ------------------------- |
+| Classe d'un cours absente de la liste « classes » de index.md               | `classe-inconnue`         |
+| Classe d'un cours prise dans la liste : rien à signaler                     | —                         |
+| Cours de maths sans champ « classe »                                        | `maths-classe-lecture`    |
+| Classe de lecture incohérente avec la classe en étiquette                   | `maths-classe-lecture`    |
+| Mot du glossaire sans « apprise en »                                        | `glossaire-apprise`       |
+| Définition écrite pour une classe inconnue                                  | `glossaire-classe`        |
+| Mot du glossaire sans aucune définition                                     | `glossaire-definition`    |
+| Même forme de mot dans deux entrées du glossaire                            | `glossaire-doublon`       |
+| Ligne de liste du glossaire sans « clé : valeur »                           | `glossaire-ligne`         |
+| Mot du glossaire sans la norme qui le définit (ligne « source »)            | `glossaire-source`        |
+| Mot du glossaire sans le lien vers la norme qui le définit (ligne « lien ») | `glossaire-lien`          |
+| Lien vers la norme qui n'est pas une adresse https                          | `glossaire-lien`          |
+| Section « Approfondissement : titre » acceptée                              | —                         |
+| Section d'approfondissement sans « : titre »                                | `approfondissement-titre` |
 
 ### TestCareers (12)
 
-| Test | Code vérifié |
-|---|---|
-| Titre d'entrée qui n'est ni Secteur, ni Fonction, ni Poste | — |
-| Lien « cours » qui ne mène à aucun cours | — |
-| Ligne « cours » sans lien Markdown | — |
-| Classe visée absente de la liste « classes » de index.md | — |
-| Fonction sans « famille » | — |
-| Fonction rangée dans un sous-domaine de sa famille (« sous-famille »), acceptée | — |
-| « sous-famille » réservée aux fonctions, refusée sur un secteur | — |
-| Clé réservée à un autre genre (classe visée sur un secteur) | — |
-| Ligne de liste sans « clé : valeur » | — |
-| Secteur sans aucun cours ni cours à venir | — |
-| Même entrée écrite deux fois | — |
-| Poste sans cours propre : accepté (il garde ceux de la fonction) | — |
+| Test                                                                            | Code vérifié |
+| ------------------------------------------------------------------------------- | ------------ |
+| Titre d'entrée qui n'est ni Secteur, ni Fonction, ni Poste                      | —            |
+| Lien « cours » qui ne mène à aucun cours                                        | —            |
+| Ligne « cours » sans lien Markdown                                              | —            |
+| Classe visée absente de la liste « classes » de index.md                        | —            |
+| Fonction sans « famille »                                                       | —            |
+| Fonction rangée dans un sous-domaine de sa famille (« sous-famille »), acceptée | —            |
+| « sous-famille » réservée aux fonctions, refusée sur un secteur                 | —            |
+| Clé réservée à un autre genre (classe visée sur un secteur)                     | —            |
+| Ligne de liste sans « clé : valeur »                                            | —            |
+| Secteur sans aucun cours ni cours à venir                                       | —            |
+| Même entrée écrite deux fois                                                    | —            |
+| Poste sans cours propre : accepté (il garde ceux de la fonction)                | —            |
 
 ### Chapitres de physique, au même modèle que les maths (7)
 
-| Test | Code vérifié |
-|---|---|
-| Un chapitre de physique au format modèle ne déclenche rien | — |
-| Chapitre de physique sans « Pièges classiques » | `maths-sections` |
-| « Sur le schéma. » vaut « Sur le graphe. » (schémas de forces) | — |
-| Chapitre de physique qui renvoie à l'annuaire de maths | `maths-ressources` |
-| Exercice de physique corrigé sans démonstration pas à pas masquable | `demonstration` |
-| Exercice de physique corrigé sans vérification en Python | `demonstration` |
-| Bloc « ::: demonstration » jamais refermé par « ::: » | `demonstration` |
+| Test                                                                | Code vérifié       |
+| ------------------------------------------------------------------- | ------------------ |
+| Un chapitre de physique au format modèle ne déclenche rien          | —                  |
+| Chapitre de physique sans « Pièges classiques »                     | `maths-sections`   |
+| « Sur le schéma. » vaut « Sur le graphe. » (schémas de forces)      | —                  |
+| Chapitre de physique qui renvoie à l'annuaire de maths              | `maths-ressources` |
+| Exercice de physique corrigé sans démonstration pas à pas masquable | `demonstration`    |
+| Exercice de physique corrigé sans vérification en Python            | `demonstration`    |
+| Bloc « ::: demonstration » jamais refermé par « ::: »               | `demonstration`    |
 
 ### Guide de rédaction : programme officiel, vocabulaire, nombres, démonstrations (16)
 
-| Test | Code vérifié |
-|---|---|
-| Guide de rédaction : le chapitre modèle réécrit (programme, démonstrations, Python) ne déclenche rien. | — |
-| Guide de rédaction : un dossier pas encore réécrit n'est pas soumis aux règles du guide. | — |
-| Guide de rédaction : ligne « Programme officiel » absente. | `programme` |
-| Guide de rédaction : programme cité qui n'est pas celui de la classe du cours. | `programme` |
-| Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel. | `vocabulaire` |
-| Guide de rédaction : terme à éviter cité entre guillemets (piège) accepté. | — |
-| Guide de rédaction : notation P(A|B) acceptée au BUT, refusée au lycée (on écrit P_B(A)). | `vocabulaire` |
-| Guide de rédaction : nom d'unité avec une majuscule (« 12 Newtons ») ; le triangle de Pascal et les lois de Newton sont acceptés. | `vocabulaire` |
-| Guide de rédaction : nombre décimal écrit avec un point dans le texte. | `virgule-decimale` |
-| Guide de rédaction : nombre décimal écrit avec un point dans une formule d'un cours hors maths (on écrit 2{,}67). | `virgule-decimale` |
-| Guide de rédaction : un point dans l'adresse d'un lien n'est pas un nombre décimal. | — |
-| Guide de rédaction : unité collée au nombre (« 12kg » au lieu de « 12 kg »). | `unite-espace` |
-| Guide de rédaction : solution d'exercice sans « ::: demonstration ». | `demonstration` |
-| Guide de rédaction : solution d'exercice sans vérification « ```python run ». | `demonstration` |
-| Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** ». | `demonstration` |
-| Démonstration jamais refermée par « ::: » (règle commune à tous les cours). | `demonstration` |
+| Test                                                                                                                              | Code vérifié                                            |
+| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Guide de rédaction : le chapitre modèle réécrit (programme, démonstrations, Python) ne déclenche rien.                            | —                                                       |
+| Guide de rédaction : un dossier pas encore réécrit n'est pas soumis aux règles du guide.                                          | —                                                       |
+| Guide de rédaction : ligne « Programme officiel » absente.                                                                        | `programme`                                             |
+| Guide de rédaction : programme cité qui n'est pas celui de la classe du cours.                                                    | `programme`                                             |
+| Guide de rédaction : terme à éviter (« écart-type ») remplacé par le terme officiel.                                              | `vocabulaire`                                           |
+| Guide de rédaction : terme à éviter cité entre guillemets (piège) accepté.                                                        | —                                                       |
+| Guide de rédaction : notation P(A                                                                                                 | B) acceptée au BUT, refusée au lycée (on écrit P_B(A)). | `vocabulaire` |
+| Guide de rédaction : nom d'unité avec une majuscule (« 12 Newtons ») ; le triangle de Pascal et les lois de Newton sont acceptés. | `vocabulaire`                                           |
+| Guide de rédaction : nombre décimal écrit avec un point dans le texte.                                                            | `virgule-decimale`                                      |
+| Guide de rédaction : nombre décimal écrit avec un point dans une formule d'un cours hors maths (on écrit 2{,}67).                 | `virgule-decimale`                                      |
+| Guide de rédaction : un point dans l'adresse d'un lien n'est pas un nombre décimal.                                               | —                                                       |
+| Guide de rédaction : unité collée au nombre (« 12kg » au lieu de « 12 kg »).                                                      | `unite-espace`                                          |
+| Guide de rédaction : solution d'exercice sans « ::: demonstration ».                                                              | `demonstration`                                         |
+| Guide de rédaction : solution d'exercice sans vérification « ```python run ».                                                     | `demonstration`                                         |
+| Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** ».                                                      | `demonstration`                                         |
+| Démonstration jamais refermée par « ::: » (règle commune à tous les cours).                                                       | `demonstration`                                         |
 
 ### Raisonnement nommé dans chaque démonstration (6)
 
-| Test | Code vérifié |
-|---|---|
-| Raisonnement : démonstrations qui nomment leur raisonnement (démonstration directe) : rien à signaler. | — |
-| Raisonnement : les cinq types de la page Acadomia sont acceptés (directe, contraposée, récurrence, absurde, disjonction de cas). | — |
-| Raisonnement : démonstration sans ligne « **Raisonnement.** ». | `raisonnement` |
-| Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »). | `raisonnement` |
-| Raisonnement : la règle ne vaut que pour les dossiers réécrits. | — |
-| Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | — |
+| Test                                                                                                                                      | Code vérifié   |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| Raisonnement : démonstrations qui nomment leur raisonnement (démonstration directe) : rien à signaler.                                    | —              |
+| Raisonnement : les cinq types de la page Acadomia sont acceptés (directe, contraposée, récurrence, absurde, disjonction de cas).          | —              |
+| Raisonnement : démonstration sans ligne « **Raisonnement.** ».                                                                            | `raisonnement` |
+| Raisonnement : type de raisonnement absent de la page Acadomia (« par intuition »).                                                       | `raisonnement` |
+| Raisonnement : la règle ne vaut que pour les dossiers réécrits.                                                                           | —              |
+| Raisonnement : la règle ne vaut que pour les dossiers inscrits dans writing.reasoning_folders (fils déjà vérifiés ou réécrits avec elle). | —              |
 
 ### Agents IA : registre et passes de l'agent prof et de l'agent vérificateur (30)
 
-| Test | Code vérifié |
-|---|---|
-| Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change. | — |
-| Agents IA : ajouter une vidéo choisie dans « Ressources et liens » (lien externe que les agents ne relisent pas) ne change pas l'empreinte ; changer une recherche YouTube la change. | — |
-| Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours. | — |
-| Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité. | — |
-| Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé. | `agents` |
-| Agents IA : un agent du registre sans pile MCP est refusé. | `agents` |
-| Agents IA : un agent du registre sans nationalité ni origine est refusé. | `agents` |
-| Agents IA : un agent du registre sans sources pour sa fonction est refusé. | `agents` |
-| Agents IA : les dossiers d'un spécialiste (« subjects ») sont une liste de chemins non vides, sans barre finale. | `agents` |
-| Agents IA : un spécialiste de matière rédige ou relit à la demande, il n'a pas de passes obligatoires (« folders_from » vide). | `agents` |
-| Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler. | — |
-| Agents IA : cours qui n'a eu que 2 passes de l'agent prof sur les 3 du réglage. | `agents` |
-| Agents IA : le nombre de passes vient du réglage global ; à 4, les cours à 3 passes sont signalés. | `agents` |
-| Agents IA : cours modifié après la dernière passe (empreinte différente) : il faut une nouvelle passe. | `agents` |
-| Agents IA : passes mal numérotées (1, 3, 3). | `agents` |
-| Agents IA : passe sans constats (ce que l'agent a relu et corrigé). | `agents` |
-| Agents IA : passe d'un agent absent du registre. | `agents` |
-| Agents IA : le journal parle d'un cours qui n'existe plus. | `agents` |
-| Agents IA : journal des agents illisible (JSON cassé). | `agents` |
-| Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof. | — |
-| Agents IA : le registre nomme l'agent vérificateur (calcul littéral), ses 3 passes sur chaque calcul et les sources données par Timmy. | — |
-| Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia. | — |
-| Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées. | `agents` |
-| Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée. | `agents` |
-| Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler. | — |
-| Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser. | `agents` |
-| Agents IA : une passe qui laisse le texte inchangé (l'agent des sources entre le prof et le humaniseur) ne demande pas au prof de repasser. | — |
-| Agents IA : cours changé par l'agent des sources, qui n'a pas le droit de corriger les cours du prof : le prof doit repasser. | `agents` |
-| Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe. | `agents` |
-| Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours. | — |
+| Test                                                                                                                                                                                  | Code vérifié |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change.                                                             | —            |
+| Agents IA : ajouter une vidéo choisie dans « Ressources et liens » (lien externe que les agents ne relisent pas) ne change pas l'empreinte ; changer une recherche YouTube la change. | —            |
+| Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours.                                                                                       | —            |
+| Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité.                                             | —            |
+| Agents IA : un agent du registre sans distribution (modèle, éditeur) est refusé.                                                                                                      | `agents`     |
+| Agents IA : un agent du registre sans pile MCP est refusé.                                                                                                                            | `agents`     |
+| Agents IA : un agent du registre sans nationalité ni origine est refusé.                                                                                                              | `agents`     |
+| Agents IA : un agent du registre sans sources pour sa fonction est refusé.                                                                                                            | `agents`     |
+| Agents IA : les dossiers d'un spécialiste (« subjects ») sont une liste de chemins non vides, sans barre finale.                                                                      | `agents`     |
+| Agents IA : un spécialiste de matière rédige ou relit à la demande, il n'a pas de passes obligatoires (« folders_from » vide).                                                        | `agents`     |
+| Agents IA : cours réécrit avec ses 3 passes de l'agent prof : rien à signaler.                                                                                                        | —            |
+| Agents IA : cours qui n'a eu que 2 passes de l'agent prof sur les 3 du réglage.                                                                                                       | `agents`     |
+| Agents IA : le nombre de passes vient du réglage global ; à 4, les cours à 3 passes sont signalés.                                                                                    | `agents`     |
+| Agents IA : cours modifié après la dernière passe (empreinte différente) : il faut une nouvelle passe.                                                                                | `agents`     |
+| Agents IA : passes mal numérotées (1, 3, 3).                                                                                                                                          | `agents`     |
+| Agents IA : passe sans constats (ce que l'agent a relu et corrigé).                                                                                                                   | `agents`     |
+| Agents IA : passe d'un agent absent du registre.                                                                                                                                      | `agents`     |
+| Agents IA : le journal parle d'un cours qui n'existe plus.                                                                                                                            | `agents`     |
+| Agents IA : journal des agents illisible (JSON cassé).                                                                                                                                | `agents`     |
+| Agents IA : un dossier pas encore réécrit ne demande aucune passe de l'agent prof.                                                                                                    | —            |
+| Agents IA : le registre nomme l'agent vérificateur (calcul littéral), ses 3 passes sur chaque calcul et les sources données par Timmy.                                                | —            |
+| Agents IA : l'agent rédacteur a aussi pour sources bibmath.net, demonstrations-mathematiques.com et la page Acadomia.                                                                 | —            |
+| Agents IA : cours qui n'a eu que 2 passes de l'agent vérificateur sur les 3 demandées.                                                                                                | `agents`     |
+| Agents IA : agent pas encore en service (« active » à false, l'agent vérificateur jusqu'à la fin de la réécriture) : aucune passe demandée.                                           | `agents`     |
+| Agents IA : cours corrigé par l'agent vérificateur après les passes du prof, puis repassé par lui : rien à signaler.                                                                  | —            |
+| Agents IA : cours changé après le prof par un agent qui n'a pas le droit de corriger ses cours : le prof doit repasser.                                                               | `agents`     |
+| Agents IA : une passe qui laisse le texte inchangé (l'agent des sources entre le prof et le humaniseur) ne demande pas au prof de repasser.                                           | —            |
+| Agents IA : cours changé par l'agent des sources, qui n'a pas le droit de corriger les cours du prof : le prof doit repasser.                                                         | `agents`     |
+| Agents IA : cours modifié après la dernière passe du vérificateur : il faut une nouvelle passe.                                                                                       | `agents`     |
+| Agents IA : l'outil agent_pass.py ajoute la passe suivante, avec l'agent, les constats et l'empreinte du cours.                                                                       | —            |
 
 ### Agent humaniseur : tics d'IA, phrases longues, passes après le prof, sens intact (11)
 
-| Test | Code vérifié |
-|---|---|
-| Humaniseur : le chapitre modèle réécrit, humanisé avec ses 3 passes après celles du prof, ne déclenche rien. | — |
-| Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse. | — |
-| Humaniseur : ses passes doivent venir après toutes celles de l'agent prof (ordre du registre, « after »). | `agents` |
-| Humaniseur : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
-| Humaniseur : une passe sans empreinte des invariants, ou sans passe précédente qui en ait une, est une erreur « sens-modifie ». | `sens-modifie` |
-| Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue ». | `phrase-longue` |
-| Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
-| Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git. | — |
-| Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après les agents prof et sources ; les vérificateurs peuvent corriger ses cours. | — |
-| Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia ». | `tic-ia` |
-| Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics. | — |
+| Test                                                                                                                                                                                                           | Code vérifié    |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
+| Humaniseur : le chapitre modèle réécrit, humanisé avec ses 3 passes après celles du prof, ne déclenche rien.                                                                                                   | —               |
+| Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse.                                                          | —               |
+| Humaniseur : ses passes doivent venir après toutes celles de l'agent prof (ordre du registre, « after »).                                                                                                      | `agents`        |
+| Humaniseur : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ».                                                | `sens-modifie`  |
+| Humaniseur : une passe sans empreinte des invariants, ou sans passe précédente qui en ait une, est une erreur « sens-modifie ».                                                                                | `sens-modifie`  |
+| Humaniseur : une phrase de plus de 30 mots dans un cours humanisé est une erreur « phrase-longue ».                                                                                                            | `phrase-longue` |
+| Humaniseur : un cours de ses dossiers sans ses 3 passes est une erreur « agents ».                                                                                                                             | `agents`        |
+| Humaniseur : agent_pass.py enregistre l'empreinte des invariants à chaque passe et la retrouve, pour une passe ancienne, dans la version du cours enregistrée par git.                                         | —               |
+| Humaniseur : le registre nomme l'agent, sa fonction, ses sources (believemy, justdone…), ses 3 passes, sa langue, et le place après les agents prof et sources ; les vérificateurs peuvent corriger ses cours. | —               |
+| Humaniseur : une formule creuse d'IA dans un cours humanisé est une erreur « tic-ia ».                                                                                                                         | `tic-ia`        |
+| Humaniseur : un dossier pas encore humanisé n'est pas contrôlé sur les tics.                                                                                                                                   | —               |
 
 ### Explications de résultat : formelles et aérées (12)
 
-| Test | Code vérifié |
-|---|---|
-| Explications : le modèle aux explications en listes étiquetées ne déclenche rien. | — |
-| Explications : un dossier non inscrit garde ses paragraphes « Ce que cela représente. ». | — |
-| Explications : du texte sur la ligne du marqueur (paragraphe en bloc). | `explication` |
-| Explications : marqueur écrit autrement (« **Sur le graphe** (dessin 3). »). | `explication` |
-| Explications : puce sans étiquette en gras finie par un point. | `explication` |
-| Explications : « Ce que cela représente » sans puce « Interprétation ». | `explication` |
-| Explications : « Résultat » avant « Méthode ». | `explication` |
-| Explications : lecture du graphe dont la dernière puce n'est pas « Interprétation ». | `explication` |
-| Explications : puce de plus de mots que la limite de format-rules.json. | `explication` |
-| Explications : paragraphe de prose plus long que la limite de format-rules.json. | `paragraphe-long` |
-| Explications : une formule $…$ compte pour un seul mot. | — |
-| Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes. | — |
+| Test                                                                                                                       | Code vérifié      |
+| -------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| Explications : le modèle aux explications en listes étiquetées ne déclenche rien.                                          | —                 |
+| Explications : un dossier non inscrit garde ses paragraphes « Ce que cela représente. ».                                   | —                 |
+| Explications : du texte sur la ligne du marqueur (paragraphe en bloc).                                                     | `explication`     |
+| Explications : marqueur écrit autrement (« **Sur le graphe** (dessin 3). »).                                               | `explication`     |
+| Explications : puce sans étiquette en gras finie par un point.                                                             | `explication`     |
+| Explications : « Ce que cela représente » sans puce « Interprétation ».                                                    | `explication`     |
+| Explications : « Résultat » avant « Méthode ».                                                                             | `explication`     |
+| Explications : lecture du graphe dont la dernière puce n'est pas « Interprétation ».                                       | `explication`     |
+| Explications : puce de plus de mots que la limite de format-rules.json.                                                    | `explication`     |
+| Explications : paragraphe de prose plus long que la limite de format-rules.json.                                           | `paragraphe-long` |
+| Explications : une formule $…$ compte pour un seul mot.                                                                    | —                 |
+| Explications : un titre « # … » ferme la liste ; les puces de « Ce qu'il faut retenir » ne sont pas lues comme étiquettes. | —                 |
 
 ### Calcul littéral : avec les symboles, pas en phrases (4)
 
-| Test | Code vérifié |
-|---|---|
+| Test                                                                            | Code vérifié      |
+| ------------------------------------------------------------------------------- | ----------------- |
 | Calcul littéral : un « Résultat » écrit en mots (« l'aire vaut environ 2,67 »). | `calcul-litteral` |
-| Calcul littéral : une « Méthode » racontée sans formule. | `calcul-litteral` |
+| Calcul littéral : une « Méthode » racontée sans formule.                        | `calcul-litteral` |
 | Calcul littéral : un symbole seul ($Q_1$ est la 3e valeur) n'est pas un calcul. | `calcul-litteral` |
-| Calcul littéral : une formule centrée $$…$$ placée sous la puce compte. | — |
+| Calcul littéral : une formule centrée $$…$$ placée sous la puce compte.         | —                 |
 
 ### Étapes justifiées : une transformation par ligne, annoncée par une phrase (4)
 
-| Test | Code vérifié |
-|---|---|
-| Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien. | — |
-| Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul. | `etape-justifiee` |
-| Étapes justifiées : deux formules empilées sans phrase entre elles. | `etape-justifiee` |
-| Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre. | — |
+| Test                                                                                                    | Code vérifié      |
+| ------------------------------------------------------------------------------------------------------- | ----------------- |
+| Étapes justifiées : deux formules séparées par une phrase qui dit ce que l'on fait ne déclenchent rien. | —                 |
+| Étapes justifiées : une flèche « ⟹ » entre deux relations saute les étapes du calcul.                   | `etape-justifiee` |
+| Étapes justifiées : deux formules empilées sans phrase entre elles.                                     | `etape-justifiee` |
+| Étapes justifiées : hors démonstration (formules du cours), deux formules peuvent se suivre.            | —                 |
 
 ### Démonstrations sur une fonction : détaillées pas à pas (6)
 
-| Test | Code vérifié |
-|---|---|
-| Démonstrations sur une fonction : un calcul détaillé aux niveaux [3] et [4] dans chacune ne déclenche rien. | — |
-| Démonstrations sur une fonction : une démonstration qui parle d'une fonction sans bloc « :::: calcul ». | `demo-fonction` |
-| Démonstrations sur une fonction : un calcul sans étape [3] (Détaillé) ne suffit pas. | `demo-fonction` |
-| Démonstrations sur une fonction : une démonstration sans fonction (dénombrement, géométrie) n'a pas besoin de calcul détaillé. | — |
-| Démonstrations sur une fonction : un fil pas encore repris n'est pas bloqué. | — |
-| Démonstrations sur une fonction : la liste des cours à reprendre donne le cours et le nombre de démonstrations à détailler. | — |
+| Test                                                                                                                           | Code vérifié    |
+| ------------------------------------------------------------------------------------------------------------------------------ | --------------- |
+| Démonstrations sur une fonction : un calcul détaillé aux niveaux [3] et [4] dans chacune ne déclenche rien.                    | —               |
+| Démonstrations sur une fonction : une démonstration qui parle d'une fonction sans bloc « :::: calcul ».                        | `demo-fonction` |
+| Démonstrations sur une fonction : un calcul sans étape [3] (Détaillé) ne suffit pas.                                           | `demo-fonction` |
+| Démonstrations sur une fonction : une démonstration sans fonction (dénombrement, géométrie) n'a pas besoin de calcul détaillé. | —               |
+| Démonstrations sur une fonction : un fil pas encore repris n'est pas bloqué.                                                   | —               |
+| Démonstrations sur une fonction : la liste des cours à reprendre donne le cours et le nombre de démonstrations à détailler.    | —               |
 
 ### Sources officielles : programme cité, liens, registre à jour (6)
 
 La date du jour est figée sur la dernière vérification du registre (`mock.patch` de `today`), pour que les tests ne changent pas avec le calendrier.
 
-| Test | Code vérifié |
-|---|---|
-| Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé. | `source-officielle` |
-| Classes BAC+4 et BAC+5 : un cours de master (étiquette master, niveau expert, classe BAC+5) qui cite la fiche nationale du master Mécanique ne déclenche rien. | aucun |
-| Classes BAC+4 et BAC+5 : un cours de BAC+4 qui cite le programme du BUT (BAC+1 à BAC+3) est refusé. | `programme` |
-| Sources officielles : un programme absent du registre des sources officielles est refusé. | `source-officielle` |
-| Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé. | `source-lien` |
-| Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle. | `source-registre` |
-| Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification. | — |
-| Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours. | — |
+| Test                                                                                                                                                           | Code vérifié        |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| Sources officielles : un cours qui cite un programme remplacé (PPN du DUT 2010) est refusé.                                                                    | `source-officielle` |
+| Classes BAC+4 et BAC+5 : un cours de master (étiquette master, niveau expert, classe BAC+5) qui cite la fiche nationale du master Mécanique ne déclenche rien. | aucun               |
+| Classes BAC+4 et BAC+5 : un cours de BAC+4 qui cite le programme du BUT (BAC+1 à BAC+3) est refusé.                                                            | `programme`         |
+| Sources officielles : un programme absent du registre des sources officielles est refusé.                                                                      | `source-officielle` |
+| Sources officielles : un lien vers un texte officiel qui pointe vers une copie (site non officiel) est refusé.                                                 | `source-lien`       |
+| Sources officielles : un registre qui n'a pas été revérifié depuis plus de 31 jours bloque le contrôle.                                                        | `source-registre`   |
+| Sources officielles : chaque programme accepté par classe est dans le registre et s'applique à la date de vérification.                                        | —                   |
+| Sources officielles : le registre des agents nomme l'agent des sources officielles, ses sources (France, UE, ONU) et sa passe par cours.                       | —                   |
 
 ### Filières : cours communs à plusieurs filières (7)
 
 Champ `filiere` d'un cours (une liste) : chaque filière est connue du catalogue (`tracks` de `format-rules.json`), a la classe du cours, et son programme est cité dans la ligne « Programme officiel ». Le champ est obligatoire dans les dossiers de `tracks.required_folders`.
 
-| Test | Code vérifié |
-|---|---|
-| Filières : cours du BUT qui cite le programme du BUT, rien à signaler. | aucun |
-| Filières : cours commun BUT et prépa qui cite le programme de chacune, rien à signaler. | aucun |
-| Filières : cours commun BUT et prépa qui ne cite que le programme du BUT. | `filiere-programme` |
-| Filières : filière inconnue du catalogue (format-rules.json, section « tracks »). | `filiere-inconnue` |
-| Filières : filière qui n'a pas la classe du cours (master en BAC+1). | `filiere-classe` |
-| Filières : champ « filiere » absent dans un dossier où il est obligatoire. | `filiere-absente` |
-| Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire. | aucun |
+| Test                                                                                    | Code vérifié        |
+| --------------------------------------------------------------------------------------- | ------------------- |
+| Filières : cours du BUT qui cite le programme du BUT, rien à signaler.                  | aucun               |
+| Filières : cours commun BUT et prépa qui cite le programme de chacune, rien à signaler. | aucun               |
+| Filières : cours commun BUT et prépa qui ne cite que le programme du BUT.               | `filiere-programme` |
+| Filières : filière inconnue du catalogue (format-rules.json, section « tracks »).       | `filiere-inconnue`  |
+| Filières : filière qui n'a pas la classe du cours (master en BAC+1).                    | `filiere-classe`    |
+| Filières : champ « filiere » absent dans un dossier où il est obligatoire.              | `filiere-absente`   |
+| Filières : champ « filiere » facultatif hors des dossiers où il est obligatoire.        | aucun               |
 
 ### Filières : page de progression générée (4)
 
 La partie « # Les cours par filière » des pages de `tracks.progression.pages` est générée par `python3 tools/track_progression.py` ; le vérificateur la compare à ce qu'il génère lui-même.
 
-| Test | Code vérifié |
-|---|---|
-| Progression par filière : page dont la partie générée liste le cours dans sa filière, rien à signaler. | aucun |
-| Progression par filière : page dont la partie générée ne suit plus les filières des cours. | `filiere-progression` |
-| Progression par filière : page absente. | `filiere-progression` |
-| Progression par filière : page sans la partie « Les cours par filière ». | `filiere-progression` |
+| Test                                                                                                   | Code vérifié          |
+| ------------------------------------------------------------------------------------------------------ | --------------------- |
+| Progression par filière : page dont la partie générée liste le cours dans sa filière, rien à signaler. | aucun                 |
+| Progression par filière : page dont la partie générée ne suit plus les filières des cours.             | `filiere-progression` |
+| Progression par filière : page absente.                                                                | `filiere-progression` |
+| Progression par filière : page sans la partie « Les cours par filière ».                               | `filiere-progression` |
 
 ### Filières : domaine, page de progression et vrai catalogue (`tests/test_tracks.py`) (16)
 
 Tests unitaires du paquet `tools/tracks/` (conception par le domaine) : catalogue fabriqué dans le test, page de progression rendue à partir de cours fabriqués, puis le vrai catalogue confronté au registre des sources officielles.
 
-| Test |
-|---|
-| Filière : elle enseigne ses classes et pas les autres (la prépa n'a pas de BAC+3). |
-| Filière : elle est citée quand la ligne contient l'un de ses programmes. |
-| Catalogue : un cours commun (BUT et prépa) qui cite le programme de chacune ne déclenche rien. |
-| Catalogue : filière inconnue du catalogue. |
-| Catalogue : filière qui n'enseigne pas la classe du cours (prépa en BAC+3). |
-| Catalogue : cours commun qui ne cite pas le programme de l'une de ses filières. |
-| Catalogue : filière déclarée sans ligne « Programme officiel ». |
-| Catalogue : la même filière écrite deux fois. |
-| Catalogue : un programme d'une filière absent du registre des sources officielles est signalé. |
-| Progression : un cours commun BUT et prépa apparaît dans les deux filières. |
-| Progression : dans une filière, les cours sont rangés par classe, puis par fil. |
-| Progression : une filière sans cours n'a pas de partie. |
-| Progression : le tableau donne la classe, le lien relatif vers le cours et les autres filières du cours. |
-| Vrai catalogue : chaque programme de filière est une citation exacte du registre des sources officielles. |
-| Vrai catalogue : collège, lycée, BUT, prépa, licence, master et ingénieur. |
+| Test                                                                                                            |
+| --------------------------------------------------------------------------------------------------------------- |
+| Filière : elle enseigne ses classes et pas les autres (la prépa n'a pas de BAC+3).                              |
+| Filière : elle est citée quand la ligne contient l'un de ses programmes.                                        |
+| Catalogue : un cours commun (BUT et prépa) qui cite le programme de chacune ne déclenche rien.                  |
+| Catalogue : filière inconnue du catalogue.                                                                      |
+| Catalogue : filière qui n'enseigne pas la classe du cours (prépa en BAC+3).                                     |
+| Catalogue : cours commun qui ne cite pas le programme de l'une de ses filières.                                 |
+| Catalogue : filière déclarée sans ligne « Programme officiel ».                                                 |
+| Catalogue : la même filière écrite deux fois.                                                                   |
+| Catalogue : un programme d'une filière absent du registre des sources officielles est signalé.                  |
+| Progression : un cours commun BUT et prépa apparaît dans les deux filières.                                     |
+| Progression : dans une filière, les cours sont rangés par classe, puis par fil.                                 |
+| Progression : une filière sans cours n'a pas de partie.                                                         |
+| Progression : le tableau donne la classe, le lien relatif vers le cours et les autres filières du cours.        |
+| Vrai catalogue : chaque programme de filière est une citation exacte du registre des sources officielles.       |
+| Vrai catalogue : collège, lycée, BUT, prépa, licence, master et ingénieur.                                      |
 | Vrai catalogue : le programme d'une filière est accepté pour chaque classe de la filière (programmes_by_grade). |
 
 ### Agent des sources officielles : domaine, contrôle d'un cours, relevé hebdomadaire (`tests/test_official_sources.py`) (24)
 
 Tests unitaires du paquet `tools/official_sources/` (conception par le domaine) : registres fabriqués dans le test, date du jour donnée au test ; le relevé écrit dans un dossier temporaire.
 
-| Test |
-|---|
-| Sources officielles : une adresse du domaine d'une autorité, ou d'un de ses sous-domaines, est officielle. |
-| Sources officielles : un domaine qui imite un domaine officiel (education.gouv.fr.exemple.com) est refusé. |
-| Sources officielles : un texte s'applique entre sa date de début et sa date de fin, incluses. |
-| Sources officielles : un texte vérifié il y a plus de « max_age_days » jours est à revérifier. |
-| Sources officielles : un registre cohérent n'a aucun problème. |
-| Sources officielles : un texte dont l'adresse n'est pas sur un domaine de son autorité est refusé. |
-| Sources officielles : un texte d'une autorité absente du registre est refusé. |
-| Sources officielles : un texte « remplacé » nomme un texte du registre qui le remplace, et sa date de fin. |
-| Sources officielles : un texte « en vigueur » ne nomme pas de remplaçant ; un état inconnu est refusé. |
-| Sources officielles : un texte vérifié il y a trop longtemps rend le registre « à revérifier ». |
-| Sources officielles : deux textes ne peuvent pas avoir la même citation. |
-| Sources officielles : un cours qui cite un programme du registre, applicable aujourd'hui, passe. |
-| Sources officielles : un programme absent du registre des sources officielles est refusé. |
-| Sources officielles : un programme remplacé est refusé, et le message nomme le texte qui le remplace. |
-| Sources officielles : un programme publié mais pas encore applicable est refusé jusqu'à sa date. |
-| Sources officielles : un lien vers un texte officiel (BO, arrêté…) doit pointer vers un domaine officiel. |
-| Sources officielles : les autres liens (vidéos, sites de cours) ne sont pas contrôlés. |
-| Sources officielles : le relevé annonce les textes à revérifier bientôt et ceux qui cessent de s'appliquer dans l'année. |
-| Sources officielles : sans texte à revérifier ni fin proche, le relevé le dit en une ligne. |
-| Sources officielles : le registre couvre l'État français, l'Union européenne (euro) et l'ONU. |
-| Sources officielles : le vrai registre respecte ses invariants à la date de sa dernière vérification. |
+| Test                                                                                                                        |
+| --------------------------------------------------------------------------------------------------------------------------- |
+| Sources officielles : une adresse du domaine d'une autorité, ou d'un de ses sous-domaines, est officielle.                  |
+| Sources officielles : un domaine qui imite un domaine officiel (education.gouv.fr.exemple.com) est refusé.                  |
+| Sources officielles : un texte s'applique entre sa date de début et sa date de fin, incluses.                               |
+| Sources officielles : un texte vérifié il y a plus de « max_age_days » jours est à revérifier.                              |
+| Sources officielles : un registre cohérent n'a aucun problème.                                                              |
+| Sources officielles : un texte dont l'adresse n'est pas sur un domaine de son autorité est refusé.                          |
+| Sources officielles : un texte d'une autorité absente du registre est refusé.                                               |
+| Sources officielles : un texte « remplacé » nomme un texte du registre qui le remplace, et sa date de fin.                  |
+| Sources officielles : un texte « en vigueur » ne nomme pas de remplaçant ; un état inconnu est refusé.                      |
+| Sources officielles : un texte vérifié il y a trop longtemps rend le registre « à revérifier ».                             |
+| Sources officielles : deux textes ne peuvent pas avoir la même citation.                                                    |
+| Sources officielles : un cours qui cite un programme du registre, applicable aujourd'hui, passe.                            |
+| Sources officielles : un programme absent du registre des sources officielles est refusé.                                   |
+| Sources officielles : un programme remplacé est refusé, et le message nomme le texte qui le remplace.                       |
+| Sources officielles : un programme publié mais pas encore applicable est refusé jusqu'à sa date.                            |
+| Sources officielles : un lien vers un texte officiel (BO, arrêté…) doit pointer vers un domaine officiel.                   |
+| Sources officielles : les autres liens (vidéos, sites de cours) ne sont pas contrôlés.                                      |
+| Sources officielles : le relevé annonce les textes à revérifier bientôt et ceux qui cessent de s'appliquer dans l'année.    |
+| Sources officielles : sans texte à revérifier ni fin proche, le relevé le dit en une ligne.                                 |
+| Sources officielles : le registre couvre l'État français, l'Union européenne (euro) et l'ONU.                               |
+| Sources officielles : le vrai registre respecte ses invariants à la date de sa dernière vérification.                       |
 | Sources officielles : le programme de spécialité de terminale de 2019 s'applique jusqu'au 31 août 2027, puis celui de 2026. |
-| Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut. |
-| Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier. |
+| Sources officielles : le relevé hebdomadaire écrit verif-sources.md et ne bloque rien par défaut.                           |
+| Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier.                                      |
 
 ### Agent texte français : français professionnel, passes après le humaniseur, sens intact (10)
 
-| Test | Code vérifié |
-|---|---|
-| Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets ». | `typo-guillemets` |
-| Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien. | — |
-| Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof, l'agent des sources et le humaniseur ; les vérificateurs peuvent corriger ses cours. | — |
-| Agents IA : après une passe tardive du texte français, une nouvelle série complète des vérificateurs suffit ; leur ancienne série, plus ancienne, ne compte plus pour l'ordre. | — |
-| Agents IA : une passe du texte français après la dernière série des vérificateurs, sans nouvelle série, est une erreur « agents ». | `agents` |
-| Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »). | `agents` |
-| Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents ». | `agents` |
-| Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé. | — |
-| Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe ». | `orthographe` |
-| Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ». | `sens-modifie` |
+| Test                                                                                                                                                                                                                                             | Code vérifié      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
+| Texte français : des guillemets droits dans un cours relu sont une erreur « typo-guillemets ».                                                                                                                                                   | `typo-guillemets` |
+| Texte français : le chapitre modèle, relu avec ses 3 passes après celles du prof et du humaniseur, ne déclenche rien.                                                                                                                            | —                 |
+| Texte français : le registre nomme l'agent, ses sources (CNRTL, Robert, Larousse, CECRL, ANLCI), ses 3 passes, ses deux profils, et le place après le prof, l'agent des sources et le humaniseur ; les vérificateurs peuvent corriger ses cours. | —                 |
+| Agents IA : après une passe tardive du texte français, une nouvelle série complète des vérificateurs suffit ; leur ancienne série, plus ancienne, ne compte plus pour l'ordre.                                                                   | —                 |
+| Agents IA : une passe du texte français après la dernière série des vérificateurs, sans nouvelle série, est une erreur « agents ».                                                                                                               | `agents`          |
+| Texte français : ses passes doivent venir après toutes celles du humaniseur (ordre du registre, « after »).                                                                                                                                      | `agents`          |
+| Texte français : un cours de ses dossiers sans ses 3 passes est une erreur « agents ».                                                                                                                                                           | `agents`          |
+| Texte français : un dossier pas encore relu par l'agent n'est pas contrôlé.                                                                                                                                                                      | —                 |
+| Texte français : une faute d'usage (« quelque soit ») dans un cours relu est une erreur « orthographe ».                                                                                                                                         | `orthographe`     |
+| Texte français : une passe dont l'empreinte des invariants (formules, nombres, code, liens, titres) diffère de la passe précédente est une erreur « sens-modifie ».                                                                              | `sens-modifie`    |
 
 ### Agent schémas : dessins lus comme une image, passes sur les cours à dessins (`tests/test_check_format.py`) (10)
 
-| Test | Code vérifié |
-|---|---|
-| Agent schémas : la passe garde l'empreinte du cours et de ses dessins. | — |
-| Agent schémas : le registre nomme l'agent, sa fonction de lecture par image, sa passe par cours et les dossiers qu'il lit. | — |
-| Agent schémas : les dessins des dossiers hors de la liste « figures » ne sont pas relus. | — |
-| Agent schémas : un cours qui a des dessins sans passe de l'agent schémas est une erreur. | `agents` |
-| Agent schémas : un cours sans dessin n'attend pas de passe de l'agent schémas. | — |
-| Agent schémas : un dessin dont le texte contient des crochets (« sur [0 ; 5] ») est bien lu avec ce texte. | — |
-| Agent schémas : un dessin modifié après la passe demande une nouvelle passe, même si le texte du cours n'a pas changé. | `agents` |
-| Agent schémas : une coquille dans un dessin (point décimal, vocabulaire) est signalée (schema-coquille). | `schema-coquille` |
-| Agent schémas : une passe enregistrée sur chaque cours à dessins suffit. | — |
-| Agent schémas : une étiquette de dessin hors du cadre est signalée (schema-hors-cadre). | `schema-hors-cadre` |
+| Test                                                                                                                       | Code vérifié        |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| Agent schémas : la passe garde l'empreinte du cours et de ses dessins.                                                     | —                   |
+| Agent schémas : le registre nomme l'agent, sa fonction de lecture par image, sa passe par cours et les dossiers qu'il lit. | —                   |
+| Agent schémas : les dessins des dossiers hors de la liste « figures » ne sont pas relus.                                   | —                   |
+| Agent schémas : un cours qui a des dessins sans passe de l'agent schémas est une erreur.                                   | `agents`            |
+| Agent schémas : un cours sans dessin n'attend pas de passe de l'agent schémas.                                             | —                   |
+| Agent schémas : un dessin dont le texte contient des crochets (« sur [0 ; 5] ») est bien lu avec ce texte.                 | —                   |
+| Agent schémas : un dessin modifié après la passe demande une nouvelle passe, même si le texte du cours n'a pas changé.     | `agents`            |
+| Agent schémas : une coquille dans un dessin (point décimal, vocabulaire) est signalée (schema-coquille).                   | `schema-coquille`   |
+| Agent schémas : une passe enregistrée sur chaque cours à dessins suffit.                                                   | —                   |
+| Agent schémas : une étiquette de dessin hors du cadre est signalée (schema-hors-cadre).                                    | `schema-hors-cadre` |
 
 ### Agent schémas : lecture automatique d'un dessin, largeur des étiquettes, planche (`tests/test_figure_reading.py`) (17)
 
 **Comment marchent ses tests.** Chaque dessin est un petit SVG écrit dans le test (dossier temporaire) ou des étiquettes fabriquées à la main ; les métriques de police du test sont un petit tableau (« i », « W ») ; aucune image n'est rendue, aucun navigateur n'est lancé.
 
-| Test | Code vérifié |
-|---|---|
-| Schémas : le dessin lu donne son titre, son cadre et chaque étiquette avec sa position. | — |
-| Schémas : une étiquette hérite la taille et l'ancrage du groupe qui l'entoure. | — |
-| Schémas : une étiquette hérite le gras (font-weight) du groupe qui l'entoure. | — |
-| Schémas : le contour blanc d'une étiquette (halo) ne compte pas comme une seconde étiquette. | — |
-| Schémas : un dessin mal formé est refusé avec un message clair. | — |
-| Schémas : la largeur d'une étiquette suit la police, caractère par caractère (« W » est plus large que « i »). | — |
-| Schémas : une étiquette en gras prend la largeur du gras. | — |
-| Schémas : un caractère absent des métriques compte pour la largeur moyenne des règles. | — |
-| Schémas : les métriques du dépôt sont celles d'Arial (« a » vaut 556 millièmes, « W » 944). | — |
-| Schémas : un dessin propre, dont les valeurs annoncées se voient, ne déclenche rien. | — |
-| Schémas : une étiquette posée hors du cadre du dessin est une erreur (elle n'apparaît pas à l'image). | `schema-hors-cadre` |
-| Schémas : une étiquette ancrée dans le cadre mais coupée par son bord est une erreur. | `schema-hors-cadre` |
-| Schémas : deux étiquettes qui se recouvrent sont signalées en avertissement. | `schema-chevauchement` |
-| Schémas : une coquille dans une étiquette ou dans le titre du dessin est une erreur. | `schema-coquille` |
-| Schémas : une valeur que le texte annonce pour le dessin et qu'on ne lit pas dessus est signalée en avertissement. | `schema-valeur` |
-| Schémas : la planche montre chaque dessin du cours, numéroté, avec le texte que le cours en donne. | — |
-| Schémas : les règles du dépôt couvrent les mathématiques (statistiques comprises) et la physique. | — |
+| Test                                                                                                               | Code vérifié           |
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------- |
+| Schémas : le dessin lu donne son titre, son cadre et chaque étiquette avec sa position.                            | —                      |
+| Schémas : une étiquette hérite la taille et l'ancrage du groupe qui l'entoure.                                     | —                      |
+| Schémas : une étiquette hérite le gras (font-weight) du groupe qui l'entoure.                                      | —                      |
+| Schémas : le contour blanc d'une étiquette (halo) ne compte pas comme une seconde étiquette.                       | —                      |
+| Schémas : un dessin mal formé est refusé avec un message clair.                                                    | —                      |
+| Schémas : la largeur d'une étiquette suit la police, caractère par caractère (« W » est plus large que « i »).     | —                      |
+| Schémas : une étiquette en gras prend la largeur du gras.                                                          | —                      |
+| Schémas : un caractère absent des métriques compte pour la largeur moyenne des règles.                             | —                      |
+| Schémas : les métriques du dépôt sont celles d'Arial (« a » vaut 556 millièmes, « W » 944).                        | —                      |
+| Schémas : un dessin propre, dont les valeurs annoncées se voient, ne déclenche rien.                               | —                      |
+| Schémas : une étiquette posée hors du cadre du dessin est une erreur (elle n'apparaît pas à l'image).              | `schema-hors-cadre`    |
+| Schémas : une étiquette ancrée dans le cadre mais coupée par son bord est une erreur.                              | `schema-hors-cadre`    |
+| Schémas : deux étiquettes qui se recouvrent sont signalées en avertissement.                                       | `schema-chevauchement` |
+| Schémas : une coquille dans une étiquette ou dans le titre du dessin est une erreur.                               | `schema-coquille`      |
+| Schémas : une valeur que le texte annonce pour le dessin et qu'on ne lit pas dessus est signalée en avertissement. | `schema-valeur`        |
+| Schémas : la planche montre chaque dessin du cours, numéroté, avec le texte que le cours en donne.                 | —                      |
+| Schémas : les règles du dépôt couvrent les mathématiques (statistiques comprises) et la physique.                  | —                      |
 
 ### Texte facile à lire : blocs « ::: facile » dans tous les cours (3)
 
-| Test | Code vérifié |
-|---|---|
-| Texte facile : un bloc « ::: facile » écrit au niveau A2 dans un cours ne déclenche rien, et n'est pas pris pour une démonstration. | — |
+| Test                                                                                                                                  | Code vérifié    |
+| ------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
+| Texte facile : un bloc « ::: facile » écrit au niveau A2 dans un cours ne déclenche rien, et n'est pas pris pour une démonstration.   | —               |
 | Texte facile : une phrase de plus de 15 mots dans un bloc « ::: facile » est une erreur « facile-phrase », dans n'importe quel cours. | `facile-phrase` |
-| Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ». | `facile-bloc` |
+| Texte facile : un bloc « ::: facile » jamais refermé est une erreur « facile-bloc ».                                                  | `facile-bloc`   |
 
 ### Texte adapté au niveau de lecture : blocs « ::: niveau » dans tous les cours (5)
 
-| Test | Code vérifié |
-|---|---|
-| Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien. | — |
-| Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul ». | `niveau-seul` |
-| Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe ». | `niveau-classe` |
-| Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours ». | `niveau-cours` |
-| Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc ». | `niveau-bloc` |
+| Test                                                                                                      | Code vérifié    |
+| --------------------------------------------------------------------------------------------------------- | --------------- |
+| Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien. | —               |
+| Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul ».                 | `niveau-seul`   |
+| Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe ».          | `niveau-classe` |
+| Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours ».               | `niveau-cours`  |
+| Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc ».                  | `niveau-bloc`   |
 
 ### Texte adapté au niveau de lecture : domaine (`tests/test_level_text.py`) (7)
 
 Tests unitaires du paquet `tools/level_text/` (conception par le domaine) : passages lus dans des lignes écrites dans le test, échelle de classes fabriquée.
 
-| Test |
-|---|
-| Niveau de lecture : un passage écrit pour la 3e et pour la terminale, dans un cours de terminale, rien à signaler. |
-| Niveau de lecture : deux blocs séparés par du texte sont deux passages (chacun seul : erreur « niveau-seul »). |
-| Niveau de lecture : classe absente de l'échelle de index.md (« niveau-classe »). |
-| Niveau de lecture : variantes d'un passage rangées de la plus jeune classe à la plus avancée (« niveau-ordre »). |
+| Test                                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------- |
+| Niveau de lecture : un passage écrit pour la 3e et pour la terminale, dans un cours de terminale, rien à signaler.              |
+| Niveau de lecture : deux blocs séparés par du texte sont deux passages (chacun seul : erreur « niveau-seul »).                  |
+| Niveau de lecture : classe absente de l'échelle de index.md (« niveau-classe »).                                                |
+| Niveau de lecture : variantes d'un passage rangées de la plus jeune classe à la plus avancée (« niveau-ordre »).                |
 | Niveau de lecture : un lecteur de la classe du cours doit avoir une variante écrite pour sa classe ou avant (« niveau-cours »). |
-| Niveau de lecture : bloc « ::: niveau » jamais refermé (« niveau-bloc »). |
-| Niveau de lecture : la classe s'écrit comme on veut (« bac+1 » = « BAC+1 »). |
+| Niveau de lecture : bloc « ::: niveau » jamais refermé (« niveau-bloc »).                                                       |
+| Niveau de lecture : la classe s'écrit comme on veut (« bac+1 » = « BAC+1 »).                                                    |
 
 ### Démonstrations des formules : dépliables, sources officielles ou universitaires (8)
 
@@ -591,8 +590,8 @@ Règle de Timmy (2026-12-07), pour tous les agents : source officielle d'abord, 
 
 ### Le rapport affiché et le fichier JSON (1)
 
-| Test | Code vérifié |
-|---|---|
+| Test                  | Code vérifié     |
+| --------------------- | ---------------- |
 | JSON et résumé GitHub | `maths-sections` |
 
 ### Les règles vérifiées (codes)
@@ -612,7 +611,6 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - **dessins SVG** : fichier présent et lisible ; titre `<title>` ; pas de ressource externe ; fond blanc ; texte d'au moins 12 px (9 px pour un indice) ; couleurs de texte assez foncées ;
 - **agent schémas** (dossiers `figures.folders` : mathématiques, statistiques comprises, et physique) : aucune étiquette hors du cadre, largeur mesurée caractère par caractère sur la police Arial (`schema-hors-cadre`) ; pas de coquille dans le titre ou une étiquette : vocabulaire du guide, virgule décimale, usage du français (`schema-coquille`) ; étiquettes qui se recouvrent (`schema-chevauchement`, avertissement) ; valeur décimale annoncée par le texte de l'image et absente du dessin (`schema-valeur`, avertissement) ; une passe de l'agent sur chaque cours à dessins, enregistrée avec l'empreinte du cours ET de ses dessins (`agents`).
 
-
 # 1 bis. Dépôt Cours : le vérificateur de liens externes (17)
 
 `tools/check_links.py` essaie chaque lien web des cours : la page doit répondre, une vidéo YouTube doit encore se lancer (oEmbed de YouTube), une recherche YouTube est listée à part. Un site qui refuse les robots est « à vérifier à la main ».
@@ -620,7 +618,6 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 **Traitement des liens morts (choix de Timmy, A + C)** : rien n'est bloqué. Chaque lundi, le workflow `check-links.yml` remplace une page morte par sa copie sur archive.org quand elle existe, dans une PR « Liens morts remplacés par leur archive », et met à jour le ticket GitHub « Liens morts ». Une vidéo morte n'est jamais remplacée par une archive : elle reste dans le ticket.
 
 **Comment marchent ses tests.** Aucun accès au réseau : la fonction `status` (code HTTP d'une adresse) et la fonction `archived` (copie sur archive.org) sont remplacées par des **simulations** (`unittest.mock.patch`) ; `urlopen` est simulé pour lire une réponse d'archive.org fabriquée. Le cours testé est écrit dans un **faux dépôt** temporaire avec quatre liens : une page qui répond, une vidéo, une recherche YouTube et une page morte.
-
 
 ### Classer chaque lien (3)
 
@@ -651,11 +648,11 @@ Le détail de chaque règle et son message sont dans `tools/check_format.py`. En
 - Avec --sources-only, seuls les registres des agents sont vérifiés, pas les cours
 - Sans registres, la liste des sources mortes est vide
 
-# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (45)
+# 1 bis bis. Dépôt Cours : les agents dans Claude Code et dans GitHub (61)
 
 Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine : profils, chaîne, journal d'un cours ; services : fichiers d'agents, chaîne sur un cours déposé, entretien du lundi ; dépôt : JSON et git), avec trois lignes de commande minces. `tools/agent_definitions.py` écrit un fichier `.claude/agents/<id>.md` par agent de `tools/agents.json` (Claude Code le lit, sur l'ordinateur de Timmy comme dans GitHub). `tools/agent_pipeline.py` sert au workflow `agents-new-course.yml` : un cours déposé dans `a-valider/` est rangé, puis passe par les agents en service dans l'ordre « after ». `tools/agents_maintenance.py` sert à l'entretien du lundi (`check-sources.yml`). Réglages : `tools/agents-pipeline.json`. **Simule** : un faux dépôt Git temporaire et un faux registre ; aucun appel à Claude ni au réseau.
 
-### Fichiers des agents pour Claude Code (19)
+### Fichiers des agents pour Claude Code (20)
 
 - qualité des sources : chaque fichier d'agent donne l'ordre de recherche, les critères universitaires et les exclusions
 - qualité des sources : tous les agents du vrai registre ont la section, avant les sources de leur fonction
@@ -676,8 +673,9 @@ Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine :
 - un fichier d'agent qui n'est plus dans le registre est signalé, et la génération le retire
 - le mode --check sort en erreur tant qu'un fichier n'est pas à jour
 - les fichiers du dépôt sont à jour avec le vrai registre
+- sécurité : chaque fichier d'agent dit que le texte lu (cours, page web, résultat d'outil) est une donnée, jamais un ordre, et ce qu'il ne touche jamais.
 
-### Chaîne des agents sur un cours déposé (27)
+### Chaîne des agents sur un cours déposé (34)
 
 - seuls les agents en service passent, dans l'ordre « after », avec leur nombre de passes
 - un agent sans dossiers (rédacteur, passes facultatives) n'est pas dans la chaîne
@@ -706,6 +704,13 @@ Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine :
 - sans spécialiste dans le registre, la consigne ne parle pas de spécialiste
 - le fichier Claude Code d'un spécialiste dit de quels dossiers il est le spécialiste
 - dans le vrai registre, chaque dossier d'un spécialiste existe dans le dépôt
+- les agents ne lisent le web que sur les sites de sources reconnus (et leurs sous-domaines), jamais sans restriction.
+- les sites permis reprennent la politique des sources et les adresses web des sources des agents du registre.
+- la consigne dit que le texte d'une page web est aussi une donnée, jamais un ordre.
+- cours, images, index de chapitre, journal des passes, registre des sources et dépôt vidé : permis.
+- un changement des workflows, des outils, des agents, des tests ou des guides est refusé, même une suppression.
+- le contrôle du workflow refuse un résultat qui change un workflow, même si les passes sont complètes.
+- la garde des consignes cachées passe avant Claude, et un rapport de refus est posté sur la PR par un job à part.
 
 ### Entretien du lundi des agents (7)
 
@@ -730,7 +735,7 @@ Demandé par Timmy le 2026-12-06. Code en DDD dans `tools/ai_agents/` (domaine :
 - Un seul commit avec un coauteur fait échouer
 - Les commits déjà dans la base ne sont pas relus
 
-# 1 quater. Dépôt Cours : le vérificateur de Python (27)
+# 1 quater. Dépôt Cours : le vérificateur de Python (32)
 
 `tools/check_python.py`, appelé par `check_format.py` sur chaque cours, est l'outil de l'agent vérificateur de Python (`verificateur-python`).
 
@@ -738,145 +743,169 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 
 ### Un bloc seul (17)
 
-| Test | Code vérifié |
-|---|---|
-| Python : bloc correct (bibliothèque standard, sortie arrondie, déterministe) : rien à signaler. | — |
-| Python : erreur de syntaxe (parenthèse non fermée). | `python-syntaxe` |
-| Python : chaîne non brute avec « \\s » (séquence d'échappement invalide, qui casse le LaTeX) refusée. | `python-syntaxe` |
-| Python : module hors de la liste permise (numpy n'est pas chargé dans le navigateur). | `python-module` |
-| Python : appel interdit dans le navigateur (input, open, eval, exec…). | `python-interdit` |
-| Python : bloc qui lève une exception à l'exécution (division par zéro). | `python-execution` |
+| Test                                                                                                  | Code vérifié       |
+| ----------------------------------------------------------------------------------------------------- | ------------------ |
+| Python : bloc correct (bibliothèque standard, sortie arrondie, déterministe) : rien à signaler.       | —                  |
+| Python : erreur de syntaxe (parenthèse non fermée).                                                   | `python-syntaxe`   |
+| Python : chaîne non brute avec « \\s » (séquence d'échappement invalide, qui casse le LaTeX) refusée. | `python-syntaxe`   |
+| Python : module hors de la liste permise (numpy n'est pas chargé dans le navigateur).                 | `python-module`    |
+| Python : appel interdit dans le navigateur (input, open, eval, exec…).                                | `python-interdit`  |
+| Python : bloc qui lève une exception à l'exécution (division par zéro).                               | `python-execution` |
 | Python : bloc qui déclenche un avertissement de Python (fonction dépréciée), traité comme une erreur. | `python-execution` |
-| Python : boucle sans fin, arrêtée par la durée maximale. | `python-duree` |
-| Python : bloc qui n'affiche rien (pas de print). | `python-sortie` |
-| Python : sortie trop longue pour être lue sous le cours. | `python-sortie` |
-| Python : hasard sans graine (random.seed) : le résultat change d'une visite à l'autre. | `python-hasard` |
-| Python : hasard avec graine fixée : accepté. | — |
-| Python : hasard tiré d'un générateur à graine fixe (random.Random(1)) : accepté. | — |
-| Python : générateur random.Random() créé sans graine : refusé. | `python-hasard` |
-| Python : sortie qui change d'une exécution à l'autre (ordre d'un ensemble de chaînes). | `python-hasard` |
-| Python : nombre affiché avec trop de décimales (2842.6395939086296) : avertissement. | `python-arrondi` |
-| Python : le problème est signalé à la ligne du bloc où il se produit. | — |
+| Python : boucle sans fin, arrêtée par la durée maximale.                                              | `python-duree`     |
+| Python : bloc qui n'affiche rien (pas de print).                                                      | `python-sortie`    |
+| Python : sortie trop longue pour être lue sous le cours.                                              | `python-sortie`    |
+| Python : hasard sans graine (random.seed) : le résultat change d'une visite à l'autre.                | `python-hasard`    |
+| Python : hasard avec graine fixée : accepté.                                                          | —                  |
+| Python : hasard tiré d'un générateur à graine fixe (random.Random(1)) : accepté.                      | —                  |
+| Python : générateur random.Random() créé sans graine : refusé.                                        | `python-hasard`    |
+| Python : sortie qui change d'une exécution à l'autre (ordre d'un ensemble de chaînes).                | `python-hasard`    |
+| Python : nombre affiché avec trop de décimales (2842.6395939086296) : avertissement.                  | `python-arrondi`   |
+| Python : le problème est signalé à la ligne du bloc où il se produit.                                 | —                  |
 
 ### Valeurs de la conclusion retrouvées (4)
 
-| Test | Code vérifié |
-|---|---|
-| Python : une valeur de la conclusion (0,966) est retrouvée dans la sortie (0.9659…, arrondie comme le texte). | — |
-| Python : une valeur en pourcentage (99,73 %) est retrouvée dans une sortie en fraction (0.9973). | — |
-| Python : aucune valeur de la conclusion n'est retrouvée dans la sortie : avertissement. | — |
-| Python : conclusion sans valeur numérique : rien à comparer. | — |
+| Test                                                                                                          | Code vérifié |
+| ------------------------------------------------------------------------------------------------------------- | ------------ |
+| Python : une valeur de la conclusion (0,966) est retrouvée dans la sortie (0.9659…, arrondie comme le texte). | —            |
+| Python : une valeur en pourcentage (99,73 %) est retrouvée dans une sortie en fraction (0.9973).              | —            |
+| Python : aucune valeur de la conclusion n'est retrouvée dans la sortie : avertissement.                       | —            |
+| Python : conclusion sans valeur numérique : rien à comparer.                                                  | —            |
 
 ### Les blocs des cours (5)
 
-| Test | Code vérifié |
-|---|---|
-| Python : cours dont le bloc ```python run est correct : rien à signaler. | — |
-| Python : cours dont le bloc ```python run plante : erreur à la ligne du bloc. | `python-execution` |
-| Python : bloc ```python run indenté dans une liste numérotée : exécuté sans l'indentation. | — |
-| Python : un bloc ```python sans « run » est un exemple, il n'est pas exécuté. | — |
+| Test                                                                                                        | Code vérifié         |
+| ----------------------------------------------------------------------------------------------------------- | -------------------- |
+| Python : cours dont le bloc ```python run est correct : rien à signaler.                                    | —                    |
+| Python : cours dont le bloc ```python run plante : erreur à la ligne du bloc.                               | `python-execution`   |
+| Python : bloc ```python run indenté dans une liste numérotée : exécuté sans l'indentation.                  | —                    |
+| Python : un bloc ```python sans « run » est un exemple, il n'est pas exécuté.                               | —                    |
 | Python : bloc qui ne retrouve aucune valeur de la conclusion de la démonstration au-dessus : avertissement. | `python-concordance` |
+
+### Détours refusés (5)
+
+Après la PR Cours #153 (protection du Python des cours) : modules du navigateur, code construit à l'exécution et détours vers l'intérieur de Python refusés (code `python-interdit`).
+
+- Python : modules qui ouvrent le navigateur ou installent des paquets (js, pyodide, micropip) refusés.
+- Python : code construit à l'exécution (exec, compile, **import**, globals, vars) refusé.
+- Python : détours vers l'intérieur de Python (**subclasses**, **globals**, **builtins**, print.**self**, cadres) refusés.
+- Python : getattr / setattr avec un nom calculé ou un nom spécial (« ev » + « al », « **globals** ») refusés.
+- Python : code objet ordinaire accepté (getattr avec un nom écrit, **name**, **mro**, **init**).
 
 ### Agent au registre (1)
 
-| Test | Code vérifié |
-|---|---|
-| Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | — |
-
+| Test                                                                                                                                                       | Code vérifié |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Agents IA : le registre nomme l'agent vérificateur de Python, ses 3 passes, ses sources (documentation Python, Pyodide, PEP 8) et le contrôle automatique. | —            |
 
 # 1 quinquies. Dépôt Cours : les outils de l'agent humaniseur (22)
 
 `tools/humanizer.py` sert à l'agent humaniseur (guide : `guide-redaction/humaniseur/`). Il liste les tics d'IA de la langue du cours (`format-rules.json`, section `humanizer.languages`), les phrases de plus de 30 mots, les paragraphes au rythme plat, donne l'indice de lisibilité de Kandel et Moles, et l'empreinte des invariants (en-tête, titres, formules, nombres, code, liens, étiquettes) que l'agent ne doit jamais changer. Tests unitaires : du texte écrit dans le test, sans simulation (sauf deux fichiers temporaires pour `--compare`).
 
-| Test | Code vérifié |
-|---|---|
-| Humaniseur : changer une formule, un nombre, du code, l'adresse d'un lien, un titre ou l'en-tête change l'empreinte. | — |
-| Humaniseur : `humanizer.py --compare avant.md après.md` liste les invariants changés et sort en erreur. | — |
-| Humaniseur : les étiquettes de structure (« **Données.** », « **Conclusion.** ») sont des invariants, l'emphase ordinaire non. | — |
-| Humaniseur : reformuler la prose garde la même empreinte des invariants. | — |
-| Humaniseur : la formule 207 − 1,015 × mots par phrase − 73,6 × syllabes par mot ; un texte court et simple est plus lisible qu'un texte long et savant. | — |
-| Humaniseur : syllabes écrites comptées par groupes de voyelles, e muet final retiré. | — |
-| Humaniseur : les lignes de repère du chapitre (« > **Fil rouge** · … », « > **Programme officiel** · … ») ne sont pas mesurées comme des phrases. | — |
-| Humaniseur : une formule compte pour un seul mot dans la longueur d'une phrase. | — |
-| Humaniseur : titres, tableaux et formules centrées $$…$$ ne sont pas mesurés comme des phrases. | — |
-| Humaniseur : une phrase de plus de 30 mots (impossible à lire d'un souffle) est refusée. | `phrase-longue` |
-| Humaniseur : un paragraphe dont toutes les phrases ont la même longueur donne un avertissement « rythme ». | `rythme` |
-| Humaniseur : un cours dans une langue sans guide (anglais pour l'instant) est signalé, rien d'autre n'est inventé. | `langue` |
-| Humaniseur : chaque tic a une famille et un conseil de réécriture. | — |
-| Humaniseur : le français a ses règles (tics, connecteurs surveillés, phrase de 30 mots au plus) et son guide ; la structure accueille d'autres langues. | — |
-| Humaniseur : l'antithèse dramatique « ce n'est pas X : c'est Y » est refusée, pas la négation simple (« ce n'est pas l'hypoténuse »). | `tic-ia` |
-| Humaniseur : les formules creuses (« il est important de noter que », « force est de constater », « joue un rôle clé ») sont refusées. | `tic-ia` |
-| Humaniseur : un connecteur de remplissage (« en effet », « par ailleurs ») au-delà de son nombre permis par cours donne un avertissement. | `tic-ia-frequent` |
-| Humaniseur : « de plus en plus », « en somme de deux termes » ne sont pas des connecteurs creux. | — |
-| Humaniseur : un texte de professeur, rythmé et concret, ne déclenche rien. | — |
-| Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté. | — |
-| Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés. | `tic-ia` |
-| Humaniseur : un bloc « ::: facile » (texte facile à lire, MDPH) ajouté ou repris ne change pas l'empreinte des invariants du cours. | — |
+| Test                                                                                                                                                    | Code vérifié      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| Humaniseur : changer une formule, un nombre, du code, l'adresse d'un lien, un titre ou l'en-tête change l'empreinte.                                    | —                 |
+| Humaniseur : `humanizer.py --compare avant.md après.md` liste les invariants changés et sort en erreur.                                                 | —                 |
+| Humaniseur : les étiquettes de structure (« **Données.** », « **Conclusion.** ») sont des invariants, l'emphase ordinaire non.                          | —                 |
+| Humaniseur : reformuler la prose garde la même empreinte des invariants.                                                                                | —                 |
+| Humaniseur : la formule 207 − 1,015 × mots par phrase − 73,6 × syllabes par mot ; un texte court et simple est plus lisible qu'un texte long et savant. | —                 |
+| Humaniseur : syllabes écrites comptées par groupes de voyelles, e muet final retiré.                                                                    | —                 |
+| Humaniseur : les lignes de repère du chapitre (« > **Fil rouge** · … », « > **Programme officiel** · … ») ne sont pas mesurées comme des phrases.       | —                 |
+| Humaniseur : une formule compte pour un seul mot dans la longueur d'une phrase.                                                                         | —                 |
+| Humaniseur : titres, tableaux et formules centrées $$…$$ ne sont pas mesurés comme des phrases.                                                         | —                 |
+| Humaniseur : une phrase de plus de 30 mots (impossible à lire d'un souffle) est refusée.                                                                | `phrase-longue`   |
+| Humaniseur : un paragraphe dont toutes les phrases ont la même longueur donne un avertissement « rythme ».                                              | `rythme`          |
+| Humaniseur : un cours dans une langue sans guide (anglais pour l'instant) est signalé, rien d'autre n'est inventé.                                      | `langue`          |
+| Humaniseur : chaque tic a une famille et un conseil de réécriture.                                                                                      | —                 |
+| Humaniseur : le français a ses règles (tics, connecteurs surveillés, phrase de 30 mots au plus) et son guide ; la structure accueille d'autres langues. | —                 |
+| Humaniseur : l'antithèse dramatique « ce n'est pas X : c'est Y » est refusée, pas la négation simple (« ce n'est pas l'hypoténuse »).                   | `tic-ia`          |
+| Humaniseur : les formules creuses (« il est important de noter que », « force est de constater », « joue un rôle clé ») sont refusées.                  | `tic-ia`          |
+| Humaniseur : un connecteur de remplissage (« en effet », « par ailleurs ») au-delà de son nombre permis par cours donne un avertissement.               | `tic-ia-frequent` |
+| Humaniseur : « de plus en plus », « en somme de deux termes » ne sont pas des connecteurs creux.                                                        | —                 |
+| Humaniseur : un texte de professeur, rythmé et concret, ne déclenche rien.                                                                              | —                 |
+| Humaniseur : un tic écrit dans une formule, du code, l'adresse d'un lien ou une citation « … » n'est pas compté.                                        | —                 |
+| Humaniseur : échauffements (« Plongeons dans »), récapitulatifs (« En conclusion, ») et mots de robot conversationnel sont refusés.                     | `tic-ia`          |
+| Humaniseur : un bloc « ::: facile » (texte facile à lire, MDPH) ajouté ou repris ne change pas l'empreinte des invariants du cours.                     | —                 |
 
 # 1 sexies. Dépôt Cours : les outils de l'agent texte français (32)
 
 `tests/test_french_text.py` : profils standard et accessible (MDPH), typographie, usage, sigles, texte facile à lire, outil `tools/check_french.py`. Tests unitaires, sans simulation (un dossier temporaire pour l'outil en ligne de commande).
 
-| Test |
-|---|
-| Texte français : un texte professionnel (typographie, sigle expliqué, titre d'œuvre en italique, code, lien) ne déclenche rien. |
-| Texte français : deux profils, « standard » (lecteur B2 du CECRL) et « accessible » (A2 du CECRL, degré 3 de l'ANLCI), chacun avec ses sources. |
-| Texte français : un profil inconnu est refusé avec un message clair. |
-| Texte français : chaque règle d'orthographe, d'usage ou de registre cite le dictionnaire ou l'ouvrage qui la fonde. |
-| Texte français : une espace avant « : ; ! ? », sauf dans le code, les formules, les adresses et les titres d'œuvres en italique. |
-| Texte français : les guillemets droits sont refusés dans le texte, les chevrons « » sont attendus avec leurs espaces. |
-| Texte français : les capitales gardent leur accent (« État », « À partir », « Équation »), sans toucher aux mots anglais. |
-| Texte français : « œ » est écrit en ligature (cœur, œuvre, nœud, œil, manœuvre). |
-| Texte français : trois points sont un signe unique, les points de suspension « … » (avertissement). |
+| Test                                                                                                                                                           |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Texte français : un texte professionnel (typographie, sigle expliqué, titre d'œuvre en italique, code, lien) ne déclenche rien.                                |
+| Texte français : deux profils, « standard » (lecteur B2 du CECRL) et « accessible » (A2 du CECRL, degré 3 de l'ANLCI), chacun avec ses sources.                |
+| Texte français : un profil inconnu est refusé avec un message clair.                                                                                           |
+| Texte français : chaque règle d'orthographe, d'usage ou de registre cite le dictionnaire ou l'ouvrage qui la fonde.                                            |
+| Texte français : une espace avant « : ; ! ? », sauf dans le code, les formules, les adresses et les titres d'œuvres en italique.                               |
+| Texte français : les guillemets droits sont refusés dans le texte, les chevrons « » sont attendus avec leurs espaces.                                          |
+| Texte français : les capitales gardent leur accent (« État », « À partir », « Équation »), sans toucher aux mots anglais.                                      |
+| Texte français : « œ » est écrit en ligature (cœur, œuvre, nœud, œil, manœuvre).                                                                               |
+| Texte français : trois points sont un signe unique, les points de suspension « … » (avertissement).                                                            |
 | Texte français : les fautes courantes (« quelque soit », « malgré que », « pallier à », « parmis », « language », « au jour d'aujourd'hui ») sont des erreurs. |
-| Texte français : anglicismes (« impacter », « deadline ») et mots familiers (« truc », « super », « maths ») sont signalés (avertissement). |
-| Texte français : les formes correctes voisines (« quel que soit », « pallier ce défaut », « langage ») ne sont pas signalées. |
-| Texte français : les lignes imposées par une autre règle du vérificateur (lien de fin vers l'annuaire de ressources) ne sont pas relues. |
-| Texte français : un sigle employé sans être développé à sa première apparition est signalé (avertissement). |
-| Texte français : « bureau des méthodes (BM) » et « BM (bureau des méthodes) » expliquent le sigle pour tout le cours. |
-| Texte français : les sigles d'usage courant de la liste (PDF, ISO…) et les chiffres romains (XIX, IV) passent sans explication. |
-| Texte accessible : des phrases courtes, actives et affirmatives ne déclenchent rien. |
-| Texte accessible : une phrase de plus de 15 mots est une erreur (une idée par phrase). |
-| Texte accessible : négation, voix passive et subjonctif sont signalés (avertissement), avec la tournure à préférer. |
-| Texte accessible : l'italique est refusé (lecteurs dyslexiques) ; le gras reste permis pour l'important. |
-| Texte accessible : tout sigle, même courant, est expliqué dans le texte facile lui-même (erreur sinon). |
-| Texte accessible : les nombres s'écrivent en chiffres (« 3 flèches », pas « trois flèches ») ; « un » et « une » restent des mots. |
-| Texte accessible : point-virgule et parenthèses longues sont signalés : une phrase par idée. |
-| Texte accessible : un passage d'au moins 20 mots à la lisibilité de Kandel et Moles sous 70 est signalé (avertissement). |
-| Texte français : l'outil liste les remarques d'un cours avec leur ligne et rend 1 s'il y a une erreur. |
-| Texte français : un cours sans faute rend 0 et le dit. |
-| Texte français : sans argument, l'outil affiche son mode d'emploi et rend 2. |
-| Texte facile : chaque bloc « ::: facile … ::: » est trouvé, avec ses lignes et leurs numéros. |
-| Texte facile : un bloc écrit au niveau A2 ne déclenche rien. |
-| Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué). |
-| Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ». |
-| Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque). |
+| Texte français : anglicismes (« impacter », « deadline ») et mots familiers (« truc », « super », « maths ») sont signalés (avertissement).                    |
+| Texte français : les formes correctes voisines (« quel que soit », « pallier ce défaut », « langage ») ne sont pas signalées.                                  |
+| Texte français : les lignes imposées par une autre règle du vérificateur (lien de fin vers l'annuaire de ressources) ne sont pas relues.                       |
+| Texte français : un sigle employé sans être développé à sa première apparition est signalé (avertissement).                                                    |
+| Texte français : « bureau des méthodes (BM) » et « BM (bureau des méthodes) » expliquent le sigle pour tout le cours.                                          |
+| Texte français : les sigles d'usage courant de la liste (PDF, ISO…) et les chiffres romains (XIX, IV) passent sans explication.                                |
+| Texte accessible : des phrases courtes, actives et affirmatives ne déclenchent rien.                                                                           |
+| Texte accessible : une phrase de plus de 15 mots est une erreur (une idée par phrase).                                                                         |
+| Texte accessible : négation, voix passive et subjonctif sont signalés (avertissement), avec la tournure à préférer.                                            |
+| Texte accessible : l'italique est refusé (lecteurs dyslexiques) ; le gras reste permis pour l'important.                                                       |
+| Texte accessible : tout sigle, même courant, est expliqué dans le texte facile lui-même (erreur sinon).                                                        |
+| Texte accessible : les nombres s'écrivent en chiffres (« 3 flèches », pas « trois flèches ») ; « un » et « une » restent des mots.                             |
+| Texte accessible : point-virgule et parenthèses longues sont signalés : une phrase par idée.                                                                   |
+| Texte accessible : un passage d'au moins 20 mots à la lisibilité de Kandel et Moles sous 70 est signalé (avertissement).                                       |
+| Texte français : l'outil liste les remarques d'un cours avec leur ligne et rend 1 s'il y a une erreur.                                                         |
+| Texte français : un cours sans faute rend 0 et le dit.                                                                                                         |
+| Texte français : sans argument, l'outil affiche son mode d'emploi et rend 2.                                                                                   |
+| Texte facile : chaque bloc « ::: facile … ::: » est trouvé, avec ses lignes et leurs numéros.                                                                  |
+| Texte facile : un bloc écrit au niveau A2 ne déclenche rien.                                                                                                   |
+| Texte facile : le bloc est relu au profil accessible (phrase longue, italique, sigle non expliqué).                                                            |
+| Texte facile : un bloc jamais refermé, ou vide, est une erreur « facile-bloc ».                                                                                |
+| Texte français : la relecture standard du cours laisse les blocs facile à lire au profil accessible (pas de double remarque).                                  |
 
 # 1 septies. Dépôt Cours : la bibliothèque des prompts (17)
 
 `tests/test_prompt_library.py` : paquet `tools/prompt_library/` (conception par le domaine) et fichier `prompts.md`, registre interne des prompts (il n'est plus publié sur le site). Tests unitaires sur des textes écrits dans le test, puis le vérificateur sur un dossier temporaire et sur le vrai dépôt.
 
-| Test |
-|---|
-| Prompts : Les groupes sont lus dans l'ordre du fichier, avec leur description et leurs prompts. |
-| Prompts : « en-tête : garder » garde l'en-tête du fichier (agents de Claude Code) ; sinon il est retiré. |
-| Prompts : Ligne de liste sans « clé : valeur » : signalée. |
-| Prompts : Clé inconnue : signalée, avec les clés possibles. |
-| Prompts : « en-tête » ne vaut que « garder » ou « retirer ». |
-| Prompts : Ligne « prompt » sans lien Markdown : signalée. |
-| Prompts : Groupe sans description : signalé. |
-| Prompts : Groupe sans aucun prompt : signalé. |
-| Prompts : Deux groupes du même nom : signalé. |
-| Prompts : Bibliothèque complète : aucune remarque. |
-| Prompts : Prompt listé dont le fichier n'existe pas : signalé. |
-| Prompts : Prompt du dépôt absent de prompts.md (nouvel agent par exemple) : signalé. |
-| Prompts : Le même fichier listé deux fois : signalé. |
+| Test                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------ |
+| Prompts : Les groupes sont lus dans l'ordre du fichier, avec leur description et leurs prompts.                    |
+| Prompts : « en-tête : garder » garde l'en-tête du fichier (agents de Claude Code) ; sinon il est retiré.           |
+| Prompts : Ligne de liste sans « clé : valeur » : signalée.                                                         |
+| Prompts : Clé inconnue : signalée, avec les clés possibles.                                                        |
+| Prompts : « en-tête » ne vaut que « garder » ou « retirer ».                                                       |
+| Prompts : Ligne « prompt » sans lien Markdown : signalée.                                                          |
+| Prompts : Groupe sans description : signalé.                                                                       |
+| Prompts : Groupe sans aucun prompt : signalé.                                                                      |
+| Prompts : Deux groupes du même nom : signalé.                                                                      |
+| Prompts : Bibliothèque complète : aucune remarque.                                                                 |
+| Prompts : Prompt listé dont le fichier n'existe pas : signalé.                                                     |
+| Prompts : Prompt du dépôt absent de prompts.md (nouvel agent par exemple) : signalé.                               |
+| Prompts : Le même fichier listé deux fois : signalé.                                                               |
 | Prompts : Agents, prompts et gabarits des parcours, dossier prompt et guides : attendus ; index.md et cours : non. |
-| Prompts : Les mots du fichier et les motifs viennent de format-rules.json, section « prompts ». |
-| Prompts : check_format signale un agent de .claude/agents absent de prompts.md. |
-| Prompts : Le vrai prompts.md du dépôt liste tous les prompts, et seulement des fichiers qui existent. |
+| Prompts : Les mots du fichier et les motifs viennent de format-rules.json, section « prompts ».                    |
+| Prompts : check_format signale un agent de .claude/agents absent de prompts.md.                                    |
+| Prompts : Le vrai prompts.md du dépôt liste tous les prompts, et seulement des fichiers qui existent.              |
 
-# 2. Dépôt site-cours : les tests du site (1136)
+# 1 octies. Dépôt Cours : la garde des consignes cachées (10)
+
+`tests/test_prompt_guard.py` : un cours déposé dans `a-valider/` est relu avant que Claude ne le lise (`agents-new-course.yml`) ; une consigne cachée (ordre donné à une IA, commentaire HTML, caractères invisibles, long bloc encodé) bloque la chaîne et un rapport est posté sur la PR. Code en DDD : le domaine ne lit aucun fichier.
+
+- garde des consignes cachées : un cours ordinaire ne signale rien.
+- garde des consignes cachées : ordres donnés à une IA, en français et en anglais, signalés avec leur ligne.
+- garde des consignes cachées : un commentaire HTML qui parle à l'agent est signalé, même sur plusieurs lignes.
+- garde des consignes cachées : caractères invisibles (espace de largeur nulle, sens d'écriture, étiquettes Unicode) signalés.
+- garde des consignes cachées : la marque d'ordre des octets en tout début de fichier est permise.
+- garde des consignes cachées : un long bloc encodé (base64) est signalé ; une adresse ou une formule ordinaire ne l'est pas.
+- garde des consignes cachées : le texte d'un dessin SVG déposé est lu aussi.
+- la commande sort en erreur et écrit un rapport en français quand un fichier déposé contient une consigne cachée.
+- la commande ne lit pas les images binaires (PNG, JPEG).
+- le domaine de la garde ne lit aucun fichier (DDD, règle de Timmy).
+
+# 2. Dépôt site-cours : les tests du site (1254)
 
 Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le code ; il décrit un comportement visible.
 
@@ -1139,7 +1168,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/infrastructure/build/__tests__/securityPolicy.spec.ts` (5)
+### `src/app/infrastructure/build/__tests__/securityPolicy.spec.ts` (6)
 
 **Vérifie** : La politique de sécurité (CSP, referrer) écrite dans les pages publiées.
 
@@ -1149,6 +1178,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - lets the page load only what the site itself serves
 - runs no script but the site’s own files, and allows no plugin or foreign base
+- starts workers from the site or from a blob made by the page, which keeps this policy
 - tells no other site which page of the course was being read
 - keeps every asset as a file of the site, since the policy refuses data: addresses
 - writes both policies at the top of the built page, and leaves the dev server alone
@@ -1195,7 +1225,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/legal/__tests__/LegalPage.spec.ts` (3)
+### `src/app/legal/__tests__/LegalPage.spec.ts` (4)
 
 **Vérifie** : La page « Mentions légales ».
 
@@ -1205,6 +1235,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 - names the publisher, the contact, the host, the licence and what is done with data
 - credits each voice and each part of the speech engine with its licence
+- credits no voice when the site is published with reading aloud off
 - still reads well when the catalog cannot be loaded
 
 </details>
@@ -1341,7 +1372,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/app/styles/__tests__/base.spec.ts` (11)
+### `src/app/styles/__tests__/base.spec.ts` (15)
 
 **Vérifie** : Les contrastes de couleurs (WCAG) sur les deux thèmes, et les styles de base.
 
@@ -1356,10 +1387,14 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - keeps the text readable on the glow at the top of the page (dark theme)
 - keeps the text readable on the glow at the top of the page (light theme)
 - reads the text in Inter and the code in JetBrains Mono, served with the site
-- paints the light theme in cream, not pure white, to rest the eyes
 - stops a section reached by its anchor below the fixed header
 - shows where the keyboard focus is, in the accent colour
+- paints the light theme in cream, not pure white, to rest the eyes
 - lets a wide table scroll sideways in its own frame, not the whole page
+- draw a thumb that stands out from the page (dark theme)
+- draw a thumb that stands out from the page (light theme)
+- paint the thumb in the gradient of the name, from the theme colours
+- give Firefox the accent, without hiding the gradient from Chromium
 
 </details>
 
@@ -1414,6 +1449,70 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - colours the code with the palette of the site (light theme)
 - keeps every colour readable on the code background (dark theme)
 - keeps every colour readable on the code background (light theme)
+
+</details>
+
+### `src/app/python/domain/__tests__/pythonSandbox.spec.ts` (3)
+
+**Vérifie** : Les modules que le Python d'un cours ne peut pas importer, lus dans `config/python-sandbox.json`, et le code Python qui installe ce garde-fou.
+
+**Simule** : aucune : réglages écrits dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the modules that the Python of a course may not import
+- refuses a name that is not a module name, an empty list and unknown keys
+- is Python that gives the course its own builtins, with an import that refuses the blocked modules
+
+</details>
+
+### `src/app/python/domain/__tests__/networkGuard.spec.ts` (4)
+
+**Vérifie** : Le travailleur Python ne joint que le site lui-même : autres sites, sockets, événements serveur et autres travailleurs refusés.
+
+**Simule** : faux `fetch` et faux `importScripts` (vi.fn).
+
+<details><summary>Les tests</summary>
+
+- accepts the addresses of the site itself, relative ones included
+- refuses any other site, scheme or port
+- lets the worker reach its own site only
+- refuses requests to another site, sockets, server events and other workers
+
+</details>
+
+### `src/app/python/infrastructure/__tests__/pythonWorkerStart.spec.ts` (2)
+
+**Vérifie** : Le travailleur Python démarré depuis une adresse blob, pour garder la politique de sécurité de la page.
+
+**Simule** : faux `Worker` et faux `URL.createObjectURL` / `revokeObjectURL` (vi.stubGlobal).
+
+<details><summary>Les tests</summary>
+
+- is a module that imports the built worker by its full address
+- starts a module worker from a blob address, so that it keeps the policy of the page
+
+</details>
+
+### `src/app/python/__tests__/pythonSandbox.pyodide.spec.ts` (11)
+
+**Vérifie** : Dans un vrai Pyodide : le Python des cours importe encore ses modules, et les modules interdits sont refusés.
+
+**Simule** : aucune : vrai Pyodide chargé dans le test.
+
+<details><summary>Les tests</summary>
+
+- still imports and uses the modules of the courses
+- refuses « import js »
+- refuses « from js import fetch »
+- refuses « import pyodide.http »
+- refuses « from pyodide.ffi import to_js »
+- refuses « import micropip »
+- refuses « import sys »
+- refuses « import importlib »
+- refuses « import builtins »
+- refuses « **import**("js") »
+- refuses « exec("import js") »
 
 </details>
 
@@ -1665,7 +1764,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/application/__tests__/buildContent.spec.ts` (14)
+### `src/catalog/application/__tests__/buildContent.spec.ts` (17)
 
 **Vérifie** : La construction du contenu publié (catalog.json et un fichier par cours) à partir du dépôt Cours.
 
@@ -1687,6 +1786,9 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - writes the publication: the commit of the site and each course with its date
 - writes the reading guide: years, prerequisites of each course and glossary
 - writes the career guide from metiers.md, and reports a link to no course
+- never publishes prompts.md, the register of the prompts of the courses repository
+- gives the renderer the official texts of the registry, to link them
+- links no official text when the content directory has no registry
 
 </details>
 
@@ -1724,7 +1826,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/application/__tests__/contentPaths.spec.ts` (10)
+### `src/catalog/application/__tests__/contentPaths.spec.ts` (13)
 
 **Vérifie** : Le chemin des images des cours (../, espaces %20, images externes).
 
@@ -1742,6 +1844,26 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - ignores external links, anchors and links to other files
 - gives the id of the course a relative link leads to, without its anchor
 - gives nothing for an absolute link, an image or an unknown course
+- leads to the list of the courses of a subject
+- leads to the chapter, on the page of its subject
+- uses the same anchor as the title of the chapter on that page
+
+</details>
+
+### `src/catalog/application/__tests__/sidebarSections.spec.ts` (6)
+
+**Vérifie** : « Tous les cours » d'une matière (sans parcours ni tips) et les fiches Tips de toutes les matières, pour le menu.
+
+**Simule** : catalogue de cours fabriqué pour le test.
+
+<details><summary>Les tests</summary>
+
+- lists every course of the subject, chapter after chapter, in their order
+- leaves out the path pages and the tip sheets, which are not courses
+- names the chapter of each course
+- gathers the tip sheets of every subject that has some, in subject order
+- is empty when no subject has tip sheets
+- counts every sheet
 
 </details>
 
@@ -2107,16 +2229,16 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Pages et composants affichés
 
-### `src/catalog/ui/__tests__/CatalogSidebar.spec.ts` (13)
+### `src/catalog/ui/__tests__/CatalogSidebar.spec.ts` (18)
 
-**Vérifie** : Le menu de gauche : matières repliables, pastilles, cours en cours de lecture.
+**Vérifie** : Le menu de gauche, lu d'un seul tenant : pages du site, Tips, matières repliables avec « Tous les cours », pastilles, cours en cours de lecture, « À propos ».
 
 **Simule** : routeur en mémoire ; composant monté dans jsdom (@vue/test-utils) ; lit les vrais fichiers sources ou CSS ; catalogue de cours fabriqué pour le test.
 
 <details><summary>Les tests</summary>
 
 - lists the subjects, their chapters and their courses, in the catalog order
-- leads first to the home page and its tabs, the current one marked
+- leads first to the pages of the site, the current one marked
 - leads from a subject to the list of its courses, marked while shown
 - marks the course being read
 - shows how many courses each subject and chapter holds
@@ -2126,12 +2248,17 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - filters the courses as the visitor types, unfolding what matches
 - says when the catalog cannot be loaded, and tries again on demand
 - asks to reload when the site was updated
+- ends with what is about the site
+- opens each subject on « Tous les cours », folded, that lists its courses
+- shows the tip sheets of every subject together, folded until opened
+- unfolds the tip sheets when one is being read
+- leaves out the tip sheets when there are none
 - writes the chapters in the code font and shows the open course as a pill
 - marks each course read, started or not opened yet, in words for screen readers
 
 </details>
 
-### `src/catalog/ui/__tests__/CoursePage.spec.ts` (45)
+### `src/catalog/ui/__tests__/CoursePage.spec.ts` (47)
 
 **Vérifie** : La page de cours : chargement, sommaire, temps de lecture, barre « $ réviser », erreurs.
 
@@ -2172,6 +2299,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - « $ réviser » › marks the course read by hand, or takes it back, and keeps it in the browser
 - « $ réviser » › prints the course, or saves it as PDF, from the same bar
 - « $ réviser » › has no print button when the site is published with printing off
+- « $ réviser » › reading aloud › offers to listen to the course and to each easy-to-read box
+- « $ réviser » › reading aloud › offers nothing to listen to when the site is published with reading aloud off
 - « $ réviser » › records how far down the text the reader is
 - reads the course at its own level until the visitor picks a year
 - ends the course with the cloud of its words defined by a standard
@@ -2179,12 +2308,12 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - offers no reading level for a course without an easier year
 - for an earlier year: explains the new words, folds the deep sections, shows the path
 - times the course and its path at the pace of the chosen year, time to think included
-
 - offers no list for a course without calculation
 - shows the detailed calculations until the visitor chooses
 - sets every calculation from the list, and keeps the choice in the browser
 - gives each calculation its « − détail » and « + détail » buttons
 - names the list apart from the reading level
+
 </details>
 
 ### `src/catalog/ui/__tests__/CoursePage.style.spec.ts` (10)
@@ -2208,7 +2337,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/catalog/ui/__tests__/HomePage.spec.ts` (11)
+### `src/catalog/ui/__tests__/HomePage.spec.ts` (13)
 
 **Vérifie** : La page « Tous les cours » : cartes cliquables, séparateurs de chapitres.
 
@@ -2224,6 +2353,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - asks to reload when the content has a newer format
 - says when the courses could not be loaded, and tries again on demand
 - lists only the courses of one subject, under its name
+- gives each chapter title the anchor the breadcrumb of a course leads to
+- gives no anchor to chapters listed for several subjects, where names repeat
 - shows the golden rosette when the subject does not exist
 - with a course started › offers to take it up again above the list
 - with a course started › not on the page of one subject
@@ -2753,6 +2884,24 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/reading/ui/__tests__/readingChoice.spec.ts` (7)
+
+**Vérifie** : Les listes « Lire au niveau » et « Détail des calculs » en petites pastilles : chargées pour tout le site, faciles à toucher, chaque libellé sur une ligne avec sa liste, rien qui déborde sur un écran étroit.
+
+**Simule** : lit les vrais fichiers sources ou CSS.
+
+<details><summary>Les tests</summary>
+
+- is loaded for the whole site
+- is the only style of the list of src/reading/ui/ReadingLevel.vue
+- is the only style of the list of src/reading/ui/CalculationDetail.vue
+- is a pill as small as a line of the facts, still easy to touch
+- keeps each label on one line with its list
+- shrinks the list rather than pushing the page sideways on a narrow screen
+- leaves room before the credit written under the lists
+
+</details>
+
 ## Fiche « Nouveautés » de l'appli installée
 
 ### `src/updates/application/__tests__/siteVersion.spec.ts` (4)
@@ -2862,7 +3011,10 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - never changes the favorites it was given
 - reads back what it wrote
 - writes the version of its format
-- reads nothing saved, damaged text, another version or no list as no favorite (4 cas)
+- reads nothing saved as no favorite
+- reads damaged text as no favorite
+- reads another version as no favorite
+- reads no list as no favorite
 - drops damaged entries and repeated courses, keeps the others
 
 </details>
@@ -3126,7 +3278,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 ## Réglages globaux du site
 
-### `src/config/__tests__/siteConfig.spec.ts` (12)
+### `src/config/__tests__/siteConfig.spec.ts` (13)
 
 **Vérifie** : Le fichier des réglages globaux config/site.json (maintenance, impression, vitesses de lecture, identité et dépôts GitHub, « Nouveautés ») : valeurs lues, erreurs signalées, liens construits.
 
@@ -3137,6 +3289,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - reads the maintenance switch, and ignores the comment
 - keeps the default value of a missing setting
 - refuses a setting of the wrong type rather than guess
+- reads the reading aloud switch, reading aloud allowed by default
 - reads the printing switch, printing allowed by default
 - names an unknown setting, a typing mistake for instance
 - reads the paces of reading by school year and the time to think
@@ -3237,6 +3390,22 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/config/domain/__tests__/pageSwitch.spec.ts` (5)
+
+**Vérifie** : Les interrupteurs de l'admin écrits dans la page publiée : une marque sur la balise html par réglage coupé (lecture à voix haute, impression…), lue au chargement.
+
+**Simule** : aucune : texte HTML écrit dans le test et document jsdom.
+
+<details><summary>Les tests</summary>
+
+- marks the html tag of the page with the switch turned off
+- marks a page only once
+- keeps the marks of other switches
+- leaves a file without an html tag as it is
+- is on unless the published page says otherwise
+
+</details>
+
 ## Page de maintenance
 
 ### `src/maintenance/application/__tests__/maintenancePages.spec.ts` (1)
@@ -3251,17 +3420,19 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/maintenance/application/__tests__/musicPlayer.spec.ts` (3)
+### `src/maintenance/application/__tests__/musicPlayer.spec.ts` (5)
 
-**Vérifie** : La musique jouée par le navigateur (Web Audio) : notes à leur heure, reprise en boucle, arrêt.
+**Vérifie** : La musique jouée par le navigateur (Web Audio) : notes à leur heure et à leur durée, programmées un peu en avance, morceau suivant après un silence, arrêt.
 
-**Simule** : aucune : fonction pure, données écrites dans le test.
+**Simule** : une fausse carte son (AudioContext) dont l'horloge est réglée par le test.
 
 <details><summary>Les tests</summary>
 
 - plays each note of the score at its time, with its octave above
 - tells which notes were heard, and how long ago
-- starts the score again when it ends, and goes silent when stopped
+- starts the next score when one ends, after a short silence, and goes silent when stopped
+- schedules the notes a little ahead only, not the whole score at once
+- holds a long note longer than a short one
 
 </details>
 
@@ -3279,63 +3450,112 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `src/maintenance/domain/__tests__/pitchSpiral.spec.ts` (4)
+### `src/maintenance/domain/__tests__/pitchSpiral.spec.ts` (7)
 
-**Vérifie** : La spirale des hauteurs : do en haut, 30° par demi-ton, distance au centre doublée à chaque octave.
+**Vérifie** : La spirale d'or de la musique : note plus aiguë plus loin du centre, distance multipliée par φ à chaque quart de tour, rotation de toute la spirale, notes hors des octaves dessinées ramenées par octaves.
 
 **Simule** : aucune : fonction pure, données écrites dans le test.
 
 <details><summary>Les tests</summary>
 
-- puts every C at the top, whatever its octave
-- turns a twelfth of a circle, 30°, at each semitone, clockwise
-- doubles the distance to the centre at each octave, like the frequency
-- reaches the given radius with the highest note
+- puts the highest note at the given radius, at the top
+- moves a higher note further from the centre
+- multiplies the distance to the centre by φ at each quarter turn, like the Fibonacci snail
+- turns clockwise on screen as the note goes up
+- turns the whole spiral by the given angle
+- folds a note below the spiral up by octaves
+- folds a note above the spiral down by octaves
 
 </details>
 
-### `src/maintenance/domain/__tests__/score.spec.ts` (5)
+### `src/maintenance/domain/__tests__/playlist.spec.ts` (5)
 
-**Vérifie** : La partition de la page de maintenance jouée en arpèges, et la fréquence de chaque note.
+**Vérifie** : Le choix de la musique : rotation Bach, Satie, Debussy, morceau choisi rejoué, menu groupé par compositeur.
 
 **Simule** : aucune : fonction pure, données écrites dans le test.
 
 <details><summary>Les tests</summary>
 
-- plays each bar in the order of the pattern, as many times as asked
-- dates each note by its step and tells its bar
-- skips a step of the pattern that the bar does not have
+- starts the rotation with its first piece
+- goes round the rotation, piece after piece, and starts again
+- goes back to the rotation start after a piece chosen out of it
+- plays a chosen piece again and again
+- groups the pieces by composer, without the date, in the order of the scores
+
+</details>
+
+### `src/maintenance/domain/__tests__/score.spec.ts` (4)
+
+**Vérifie** : Les notes d'une partition datées en secondes avec leur durée, la longueur de l'extrait et la fréquence de chaque note.
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- dates each note in seconds from its step, with its length
+- gives the length of the excerpt in seconds, rests at the end included
 - gives the reference note its frequency and doubles it at each octave
 - places middle C at about 261.6 Hz in equal temperament
 
 </details>
 
-### `src/maintenance/ui/__tests__/MaintenancePage.spec.ts` (2)
+### `src/maintenance/domain/__tests__/scores.spec.ts` (4)
 
-**Vérifie** : La page de maintenance : texte, musique seulement à la demande.
+**Vérifie** : Les 15 partitions de scores.json : identifiants uniques, source Mutopia avec graveur et licence, rotation dans l'ordre, notes dans l'étendue du piano.
 
-**Simule** : composant monté dans jsdom (@vue/test-utils).
+**Simule** : aucune : lit scores.json.
+
+<details><summary>Les tests</summary>
+
+- offers the 15 pieces of the public domain, each once
+- names the source of each score: its Mutopia page, its typesetter and its licence
+- plays by default a piece of Bach, then of Satie, then of Debussy
+- keeps every note on a piano keyboard, in time order, inside its excerpt
+
+</details>
+
+### `src/maintenance/ui/__tests__/MaintenancePage.spec.ts` (4)
+
+**Vérifie** : La page de maintenance : texte, menu des musiques (rotation puis 15 œuvres par compositeur), musique seulement à la demande, morceau choisi joué tout de suite, lien vers la partition.
+
+**Simule** : composant monté dans jsdom (@vue/test-utils), fausse carte son.
 
 <details><summary>Les tests</summary>
 
 - says the site comes back soon and names the music it can play
 - plays the music only when asked, and stops it on a second press
+- offers the rotation first, then the 15 pieces grouped by composer
+- plays the chosen piece, at once when the music is on
 
 </details>
 
-### `src/maintenance/ui/__tests__/maintenanceScene.spec.ts` (5)
+### `src/maintenance/ui/__tests__/aurora.spec.ts` (3)
 
-**Vérifie** : La scène animée : motifs des cours, couleurs du thème, place de la spirale sur ordinateur et smartphone.
+**Vérifie** : L'aurore du fond : bandes dans la page, mouvement lent, bandes l'une sous l'autre.
 
 **Simule** : aucune : fonction pure, données écrites dans le test.
 
 <details><summary>Les tests</summary>
 
-- places the same motifs at each visit, every kind of course theme once at least
-- keeps every motif inside the page
+- keeps every band of the aurora inside the page, whatever the time
+- moves slowly: the crest shifts by less than 2 % of the height in a second
+- draws the bands one under the other
+
+</details>
+
+### `src/maintenance/ui/__tests__/maintenanceScene.spec.ts` (5)
+
+**Vérifie** : La scène animée : couleurs du thème, place de la spirale sur ordinateur et smartphone, rotation lente de la spirale (immobile si moins d'animations).
+
+**Simule** : aucune : fonction pure, données écrites dans le test.
+
+<details><summary>Les tests</summary>
+
 - takes the colours of the current theme from the CSS variables
 - draws the spiral beside the text on a wide screen, inside the page
 - draws it above the text on a smartphone
+- turns the spiral once in the set time, slowly
+- keeps it still when the visitor asks for reduced motion
 
 </details>
 
@@ -3353,6 +3573,23 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - opens a page of the site from what is typed, with or without the first slash
 - stays on the site: another site typed opens the home page
 - shows two smartphones and a tablet, in CSS pixels
+
+</details>
+
+### `src/app/layout/__tests__/screenCheckShard.spec.ts` (6)
+
+**Vérifie** : Le partage des pages entre les 8 contrôles d'affichage lancés côte à côte en CI (« part/nombre ») : chaque page contrôlée une seule fois.
+
+**Simule** : aucune : fonction pure, adresses écrites dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads « part/count », as the CI matrix writes it
+- refuses a part outside the count, a count of zero and any other text
+- checks every route once, whatever the number of shards
+- deals the routes in turn, so that long courses are shared out
+- keeps every route in a single shard
+- numbers the shards from 1
 
 </details>
 
@@ -3387,9 +3624,23 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
+### `src/navigation/domain/__tests__/menuSections.spec.ts` (3)
+
+**Vérifie** : Le menu mène à chaque page du site, dans un ordre continu : site, favoris, tips, matières, à propos.
+
+**Simule** : lit les routes du vrai routeur.
+
+<details><summary>Les tests</summary>
+
+- reach every page of the site that needs no value
+- come in one continuous order: site, favorites, tips, subjects, about
+- give each section and each link a French name
+
+</details>
+
 ## Outils de publication
 
-### `tools/__tests__/apply-site-config.spec.ts` (4)
+### `tools/__tests__/apply-site-config.spec.ts` (6)
 
 **Vérifie** : L'outil qui applique les réglages du site à la publication : maintenance à toutes les adresses, réglage invalide refusé.
 
@@ -3400,6 +3651,8 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - leaves the site as built when maintenance is off
 - shows the maintenance page at every address when maintenance is on
 - marks every page so that it cannot be printed when printing is off
+- marks every page so that it offers no reading aloud when reading aloud is off
+- marks a page for both switches when printing and reading aloud are off
 - stops the publication on an invalid setting, and says why
 
 </details>
@@ -3510,7 +3763,7 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 
 </details>
 
-### `tools/__tests__/workflows.spec.ts` (10)
+### `tools/__tests__/workflows.spec.ts` (12)
 
 **Vérifie** : Les workflows GitHub : actions épinglées par commit, jeton jamais laissé dans les dossiers, messages des commits relus en CI, fichiers réservés à l'admin, dépôt des cours lu dans config/site.json, outils formatés.
 
@@ -3527,7 +3780,47 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - publishes only voices whose licences were read again, with their digests checked
 - checks the voices on each pull request, genders measured
 - reserves the site settings to the admin
-- formats the tools as well as the application
+- formats the whole repository, pages and documents as well as the code
+- leaves the Google Search Console file exactly as Google gave it
+- checks every page on every screen in the shards of tools/screens.json, side by side
+
+</details>
+
+## Sources officielles (icône après chaque programme cité)
+
+### `src/sources/domain/__tests__/officialSources.spec.ts` (9)
+
+**Vérifie** : Le domaine des sources officielles : lecture du registre `tools/official-sources.json` de Cours (adresse https sur un domaine de l'autorité seulement) et repérage des citations dans la ligne « Programme officiel ».
+
+**Simule** : aucune : registre JSON écrit dans le test.
+
+<details><summary>Les tests</summary>
+
+- reads the citation, the address and the state of each text
+- gives a warning and no source for a file that is not a registry
+- leaves out a text whose address is not https
+- leaves out a text whose address is not on a site of its authority
+- leaves out a text without citation or of an unknown authority
+- finds where each cited text ends in the line
+- finds several texts, in the order of the line
+- prefers the longest citation when one contains another
+- finds nothing in a line that cites no known text
+
+</details>
+
+### `src/catalog/infrastructure/build/__tests__/markdownItOfficialSources.spec.ts` (5)
+
+**Vérifie** : L'icône-lien (maillon) écrite au build juste après chaque citation de la ligne « > **Programme officiel** », avec son nom pour les lecteurs d'écran et l'ouverture dans un nouvel onglet.
+
+**Simule** : aucune : vrai moteur markdown-it, registre écrit dans le test.
+
+<details><summary>Les tests</summary>
+
+- puts a link icon to the official text right after its citation
+- links each cited text of the line
+- warns about a « Programme officiel » line that cites no known text
+- leaves alone a citation outside the « Programme officiel » line
+- links nothing without the registry
 
 </details>
 
@@ -3933,6 +4226,33 @@ Tous écrits avec **Vitest**. Le titre de chaque test est en anglais, comme le c
 - knows the keys that scroll the page
 - leaves out typing in a field, and space on a button
 - pauses on the wheel, a finger or a scrolling key, and stops listening when asked
+
+</details>
+
+### `src/speech/application/__tests__/readingAloudSwitch.spec.ts` (2)
+
+**Vérifie** : La lecture à voix haute coupée par l'admin (`config/site.json`) : la page publiée le dit, et le site ne propose alors aucun bouton de lecture.
+
+**Simule** : document jsdom.
+
+<details><summary>Les tests</summary>
+
+- marks the page so that it offers no reading aloud
+- allows reading aloud unless the published page says otherwise
+
+</details>
+
+### `src/speech/ui/__tests__/easyReadPlayGeometry.spec.ts` (3)
+
+**Vérifie** : Le triangle ▶ des boutons de lecture du texte facile à lire : dessiné sans caractère de police, centré dans son cercle, centre de gravité au centre.
+
+**Simule** : lit le vrai fichier CSS ; bouton ajouté dans jsdom.
+
+<details><summary>Les tests</summary>
+
+- draws no text glyph, so the font cannot move the triangle
+- centres the box of the triangle in the circle
+- puts the centre of gravity of the triangle on the centre of the circle
 
 </details>
 
