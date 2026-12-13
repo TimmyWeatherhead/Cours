@@ -18,11 +18,33 @@ resume: Le nombre dérivé est la pente de la tangente, limite des pentes des s�
 
 Un chariot avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
 
+<!-- zone-niveau vitesse-moyenne-secante : 3ème → Première -->
+::: niveau 3ème
+La vitesse moyenne est une distance divisée par une durée :
+
+$$v_{\text{moy}} = \frac{24 - 10}{3 - 2} = \frac{14}{1} = 14 \text{ m/s}$$
+
+Sur le graphique de la position, on trace la droite qui passe par les points $(2 \,; 10)$ et $(3 \,; 24)$.
+
+- **Pente.** Quand le temps avance de 1, cette droite monte de 14 : la vitesse moyenne est sa « pente », comme le coefficient $a$ d'une fonction affine $t \mapsto at + b$.
+- **Sécante.** Cette droite coupe la courbe en deux points : on l'appelle une **sécante**.
+:::
+
+::: niveau Seconde
+Sur la courbe de la position, la vitesse moyenne est le **coefficient directeur** de la droite qui passe par $A(2 \,; 10)$ et $B(3 \,; 24)$ :
+
+$$m = \frac{y_B - y_A}{x_B - x_A} = \frac{24 - 10}{3 - 2} = 14$$
+
+Cette droite, qui coupe la courbe en deux points, s'appelle une **sécante**. Son coefficient directeur dit de combien la position augmente quand le temps augmente de 1 : c'est le $a$ d'une fonction affine, vu au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md).
+:::
+
+::: niveau Première
 Sur la courbe représentative de la position, ce calcul a un sens très simple : c'est le **coefficient directeur** (la **pente**) **de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$.
 
 - **Sécante.** Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**.
 - **Taux de variation.** Le quotient est le **taux de variation** de $x$ entre 2 et 3.
 - **Lien.** C'est le coefficient directeur $a$ d'une fonction affine, vu au chapitre [proportionnalité et fonctions](proportionnalite-fonctions.md) : « de combien monte-t-on quand on avance de 1 ».
+:::
 
 ::: facile
 Un chariot roule sur un rail.
@@ -39,7 +61,24 @@ Mais la vitesse change sans cesse : le chariot accélère. La vitesse moyenne su
 
 Pour s'en approcher, on raccourcit la durée de mesure : entre 2 s et 2,5 s, puis 2,1 s, puis 2,01 s. Les vitesses moyennes valent 12,5 m/s, 11,3 m/s, 11,03 m/s : elles se rapprochent de **11 m/s**.
 
+<!-- zone-niveau tangente-nombre-derive : 3ème → Première -->
+::: niveau 3ème
+Sur le graphique, la droite qui relie les deux points **tourne** autour du point $(2 \,; 10)$ quand le second point s'en approche. Elle finit par « frôler » la courbe en ce point : c'est la **tangente**.
+
+Sa pente, 11, est la vitesse du chariot **à l'instant** $t = 2$ s : 11 m/s, la **vitesse instantanée**. Au lycée, ce nombre s'appellera le **nombre dérivé** et se notera $x'(2)$.
+:::
+
+::: niveau Seconde
+Sur le graphe, la sécante **pivote** autour du point $A(2 \,; 10)$ quand le second point se rapproche de $A$. Elle se rapproche d'une droite qui « frôle » la courbe en $A$ : la **tangente**. Son coefficient directeur est la **vitesse instantanée** à $t = 2$ :
+
+$$\text{vitesses moyennes (m/s)} : \quad 12{,}5 \;\to\; 11{,}3 \;\to\; 11{,}03 \;\to\; 11$$
+
+Ce nombre s'appelle le **nombre dérivé** de $x$ en 2, noté $x'(2) = 11$ ; on l'étudie en première.
+:::
+
+::: niveau Première
 Sur le graphe, la sécante **pivote** autour du point $(2 \,; 10)$ et se rapproche d'une droite qui touche la courbe en ce seul point, en la « frôlant » : la **tangente**. La pente de la tangente est la **vitesse instantanée** à $t = 2$. On l'appelle le **nombre dérivé** de $x$ en 2, noté $x'(2)$.
+:::
 
 ::: facile
 Le chariot accélère.
@@ -52,11 +91,30 @@ Sa pente est le **nombre dérivé**.
 
 ## La dérivée dit si la fonction monte ou descend
 
+<!-- zone-niveau derivee-variations : 3ème → Première -->
+::: niveau 3ème
+En chaque point de la courbe, on peut tracer la tangente et lire sa pente. Le **signe** de cette pente dit comment évolue la fonction :
+
+- **Pente positive.** La courbe monte : la fonction augmente.
+- **Pente négative.** La courbe descend : la fonction diminue.
+- **Pente nulle.** La tangente est horizontale : la courbe peut passer par un **sommet** ou un **creux**.
+:::
+
+::: niveau Seconde
+En chaque point, la tangente a un coefficient directeur : on obtient une nouvelle fonction, la **fonction dérivée** $x'$, étudiée en première. Son **signe** donne le sens de variation vu en seconde :
+
+- **Coefficient positif.** La fonction est croissante.
+- **Coefficient négatif.** La fonction est décroissante.
+- **Coefficient nul qui change de signe.** La fonction atteint un **maximum** ou un **minimum**.
+:::
+
+::: niveau Première
 En chaque point, la tangente a une pente : on obtient ainsi une nouvelle fonction, la **fonction dérivée** $x'$. Son **signe** dit tout du sens de variation :
 
 - **Pente positive.** La courbe monte.
 - **Pente négative.** La courbe descend.
 - **Pente nulle qui change de signe.** La courbe passe par un **sommet** ou un **creux**.
+:::
 
 Lire les variations sur un graphique devient un **calcul**.
 
@@ -211,9 +269,10 @@ $$\frac{x(3) - x(2)}{3 - 2} = \frac{14}{1} = 14 \text{ m/s}$$
 def x(t):
     return 3 * t**2 - t
 
+
 for h in [1, 0.5, 0.1, 0.01, 0.001]:
-    pente = (x(2 + h) - x(2)) / h
-    print(f"h = {h:<6} vitesse moyenne = {pente:.4f} m/s")
+    slope = (x(2 + h) - x(2)) / h
+    print(f"h = {h:<6} vitesse moyenne = {slope:.4f} m/s")
 ```
 
 Les vitesses moyennes descendent vers 11 m/s.
@@ -303,13 +362,32 @@ $$g\left(\frac{2}{7}\right) = \frac{8}{7} - 7 \times \frac{4}{49} = \frac{8}{7} 
 :::
 
 ```python run
-from fractions import Fraction as F
-g = lambda t: 4 * t - 7 * t**2
-t0 = F(4, 14)
-print("t0 =", t0, "≈", round(float(t0), 3), " g(t0) =", g(t0), "≈", round(float(g(t0)), 3))
-eps = 1e-6
-for nom, f, x, d in [("f", lambda x: 5 * x**3, 1.5, 15 * 1.5**2), ("h", lambda x: 3 - x**4 / 2, 1.5, -2 * 1.5**3)]:
-    print(nom, "' (1,5) : taux de variation", round((f(x + eps) - f(x)) / eps, 3), "formule", d)
+from fractions import Fraction
+
+
+def f(x):
+    return 5 * x**3
+
+
+def g(t):
+    return 4 * t - 7 * t**2
+
+
+def h(x):
+    return 3 - x**4 / 2
+
+
+STEP = 1e-6   # pas du taux de variation
+POINT = 1.5
+
+t_max = Fraction(4, 14)
+g_max = g(t_max)
+print(f"t = {t_max} ≈ {float(t_max):.3f}")
+print(f"g(t) = {g_max} ≈ {float(g_max):.3f}")
+checks = [("f", f, 15 * POINT**2), ("h", h, -2 * POINT**3)]
+for name, function, formula in checks:
+    rate = (function(POINT + STEP) - function(POINT)) / STEP
+    print(f"{name}'(1,5) : taux de variation {rate:.3f}, formule {formula}")
 ```
 
 ![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
@@ -370,12 +448,34 @@ $$y = -2(x - 1) = -2x + 2$$
 :::
 
 ```python run
-f = lambda x: x**2 - 4 * x + 3
-h = 1e-6
-print("f'(1) ≈", round((f(1 + h) - f(1)) / h, 4), " tangente en 1 : y =", round((f(1 + h) - f(1)) / h), "x +", round(f(1) + 2))
-xs = [k / 100 for k in range(-200, 601)]
-xm = min(xs, key=f)
-print("minimum sur la grille : f(", xm, ") =", f(xm))
+def f(x):
+    return x**2 - 4 * x + 3
+
+
+STEP = 1e-6   # pas du taux de variation
+POINT = 1     # abscisse du point de tangence
+
+
+def derivative(x):
+    """Taux de variation de f entre x et x + STEP, arrondi à l'entier."""
+    return round((f(x + STEP) - f(x)) / STEP)
+
+
+def affine(a, b):
+    """Écrit ax + b avec le bon signe : « -2x + 2 »."""
+    sign = "+" if b >= 0 else "-"
+    return f"{a}x {sign} {abs(b)}"
+
+
+constant = derivative(0)
+coefficient = derivative(1) - derivative(0)
+print(f"f'(x) = {affine(coefficient, constant)}")
+slope = derivative(POINT)
+intercept = f(POINT) - slope * POINT
+print(f"tangente en {POINT} : y = {affine(slope, intercept)}")
+grid = [k / 100 for k in range(-200, 601)]
+x_min = min(grid, key=f)
+print(f"minimum sur la grille : f({x_min:g}) = {f(x_min):g}")
 ```
 
 ![1. La parabole f(x) = x² − 4x + 3, la tangente y = −2x + 2 au point (1 ; 0) et le minimum (2 ; −1). 2. La droite f′(x) = 2x − 4, négative avant 2, positive après, qui vaut −2 en x = 1](img/deriv-graphe-ex2.svg)
@@ -433,9 +533,9 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
 
    $$v_{\max} = \frac{150}{1{,}5} = 100 \text{ mm/s} > 83{,}3$$
 
-   La vitesse dépasse la limite : **refusé**. **Durée la plus courte** : il faut les deux conditions.
+   La vitesse dépasse la limite : **refusé** (l'accélération aussi : $\frac{600}{1{,}5^2} \approx 266{,}7 > 200$ mm/s²). **Durée la plus courte** : il faut les deux conditions.
 
-   $$\frac{150}{T} \le 83{,}3 \;\Longrightarrow\; T \ge \frac{150}{83{,}3} = 1{,}8 \text{ s}$$
+   $$\frac{150}{T} \le \frac{250}{3} \;\Longrightarrow\; T \ge \frac{3 \times 150}{250} = 1{,}8 \text{ s}$$
 
    $$\frac{600}{T^2} \le 200 \;\Longrightarrow\; T \ge \sqrt{3} \approx 1{,}73 \text{ s}$$
 
@@ -444,11 +544,18 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
    $$a_{\max} = \frac{600}{3{,}24} \approx 185\text{ mm/s²}$$
 
 ```python run
-for T in [2, 1.8, 1.5]:
-    vmax = 150 / T          # mm/s, atteinte à t = T/2
-    amax = 600 / T**2       # mm/s², au départ et à l'arrivée
-    ok = vmax <= 5000 / 60 + 1e-9 and amax <= 200
-    print(f"T = {T} s : vmax = {vmax:.1f} mm/s, amax = {amax:.1f} mm/s² -> {'conforme' if ok else 'refusé'}")
+SPEED_LIMIT = 5000 / 60      # mm/s (5 m/min)
+ACCELERATION_LIMIT = 200     # mm/s² (0,2 m/s²)
+TOLERANCE = 1e-9             # 150 / 1,8 = 5000 / 60 aux arrondis près
+
+for duration in [2, 1.8, 1.5]:
+    max_speed = 150 / duration              # mm/s, atteinte à t = T/2
+    max_acceleration = 600 / duration**2    # mm/s², aux extrémités
+    compliant = (max_speed <= SPEED_LIMIT + TOLERANCE
+                 and max_acceleration <= ACCELERATION_LIMIT)
+    verdict = "conforme" if compliant else "refusé"
+    print(f"T = {duration} s : vmax = {max_speed:.1f} mm/s, "
+          f"amax = {max_acceleration:.1f} mm/s² -> {verdict}")
 ```
 
 ::: demonstration
@@ -471,7 +578,11 @@ $$v(t) = 150t - 75t^2 \qquad a(t) = 150 - 150t$$
 
 $$\frac{5000}{60} = \frac{250}{3} \approx 83{,}3 \text{ mm/s}$$
 
-Pour une durée $T$, le même profil s'écrit $x(t) = 100\left[3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3\right]$ ; pour $T = 2$, on retrouve $75t^2 - 25t^3$. En dérivant comme aux étapes 1 à 3, la vitesse est maximale au milieu et l'accélération aux extrémités :
+Pour une durée $T$, le même profil s'écrit $x(t) = 100\left[3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3\right]$ ; pour $T = 2$, on retrouve $75t^2 - 25t^3$. En dérivant comme aux étapes 1 et 3 :
+
+$$v(t) = \frac{600\,t}{T^2} - \frac{600\,t^2}{T^3} \qquad a(t) = \frac{600}{T^2} - \frac{1200\,t}{T^3}$$
+
+$a$ est affine décroissante et s'annule en $t = \frac{T}{2}$ : $v$ est maximale au milieu, $v\left(\frac{T}{2}\right) = \frac{300}{T} - \frac{150}{T}$, et $|a|$ est maximale aux extrémités, $a(0) = \frac{600}{T^2}$ et $a(T) = -\frac{600}{T^2}$ :
 
 $$v_{\max} = \frac{150}{T} \qquad a_{\max} = \frac{600}{T^2}$$
 
@@ -502,14 +613,35 @@ Comme $\sqrt{3} \approx 1{,}73 < 1{,}8$, la condition sur la vitesse est la plus
 :::
 
 ```python run
-x = lambda t: 75 * t**2 - 25 * t**3
-v = lambda t: 150 * t - 75 * t**2
-a = lambda t: 150 - 150 * t
-ts = [k / 1000 for k in range(2001)]
-print("x(2) =", x(2), " v(0) =", v(0), " v(2) =", v(2))
-print("vmax =", max(v(t) for t in ts), "mm/s, |a|max =", max(abs(a(t)) for t in ts), "mm/s²")
-vlim = 5000 / 60
-print("Tmin vitesse =", round(150 / vlim, 3), "s ; Tmin accélération =", round(3**0.5, 3), "s")
+import math
+
+
+def position(t):
+    return 75 * t**2 - 25 * t**3
+
+
+def speed(t):
+    return 150 * t - 75 * t**2
+
+
+def acceleration(t):
+    return 150 - 150 * t
+
+
+DURATION = 2                 # s
+SPEED_LIMIT = 5000 / 60      # mm/s (5 m/min)
+ACCELERATION_LIMIT = 200     # mm/s² (0,2 m/s²)
+
+times = [k / 1000 for k in range(DURATION * 1000 + 1)]   # pas de 1 ms
+print(f"x(2) = {position(DURATION)} mm")
+print(f"v(0) = {speed(0)}, v(2) = {speed(DURATION)}")
+max_speed = max(speed(t) for t in times)
+max_acceleration = max(abs(acceleration(t)) for t in times)
+print(f"vmax = {max_speed} mm/s, |a|max = {max_acceleration} mm/s²")
+t_min_speed = 150 / SPEED_LIMIT
+t_min_acceleration = math.sqrt(600 / ACCELERATION_LIMIT)
+print(f"Tmin vitesse = {t_min_speed:.3g} s")
+print(f"Tmin accélération = {t_min_acceleration:.3f} s")
 ```
 
 ![Trois graphes pour T = 2 s (trait plein) et T = 1,8 s (pointillés) : 1. la position monte de 0 à 100 mm ; 2. la vitesse, maximale à 75 mm/s (T = 2) et 83,3 mm/s (T = 1,8), sous la limite de 83,3 mm/s ; 3. l'accélération, droite de 150 à −150 mm/s² (T = 2) et de 185 à −185 (T = 1,8), entre les limites ±200](img/deriv-graphe-ex3.svg)

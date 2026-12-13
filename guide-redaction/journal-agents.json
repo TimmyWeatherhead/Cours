@@ -6147,6 +6147,162 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes du second degré » ajouté (et ordre décalé) ; reste du cours inchangé, relu.",
         "fingerprint": "f56f8bf130f3",
         "invariants": "d95bce307398"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater) : trois zones ajoutées dans « Ce que la notion représente », 3ème → Première : vitesse-moyenne-secante (vitesse moyenne = distance/durée, coefficient directeur (yB−yA)/(xB−xA) en seconde), tangente-nombre-derive (sécante qui pivote, vitesse instantanée 11 m/s, nombre dérivé annoncé pour la première), derivee-variations (signe de la pente, croissante/décroissante, maximum/minimum en seconde). Variante Première = texte d'origine. Valeurs refaites en Python : taux 14 ; 12,5 ; 11,3 ; 11,03 → 11, aucune nouvelle valeur. Deux paragraphes de 3ème découpés (paragraphe-long). Reste du cours inchangé.",
+        "fingerprint": "3a50ff9cfc63",
+        "invariants": "3f3ac6d68c92"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : ligne Programme officiel (spécialité maths première générale, BO n° 14 du 2 avril 2026) conforme au registre premiere-specialite-2026 ; arrêté du 26 février 2026 relu sur Légifrance (JORFTEXT000053723235) : en vigueur au 13/12/2026, applicable rentrée 2026-2027, remplace l'annexe de l'arrêté du 17 janvier 2019 ; note du registre complétée. Trois zones niveau (vitesse-moyenne-secante, tangente-nombre-derive, derivee-variations) relues : aucun texte officiel cité, renvois de classe (nombre dérivé et fonction dérivée en première, variations en seconde) cohérents avec les programmes 2026 du registre. Aucun lien officiel dans le cours ; texte du cours non modifié. Aucune instruction suspecte.",
+        "fingerprint": "3a50ff9cfc63",
+        "invariants": "3f3ac6d68c92"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : planche des 7 dessins rendue en PNG (Chrome headless) et lue dessin par dessin. deriv-secantes : points (2 ; 10), (2,5 ; 16,25), (2,1 ; 11,13), (3 ; 24) à leur place (échelle y régulière, 11,4 px/m), pentes 14 ; 12,5 ; 11,3 et tangente 11 conformes au texte et aux 3 zones niveau ajoutées (3ème, Seconde, Première : sécante par (2 ; 10) et (3 ; 24), pente 14 ; suite 12,5 → 11,3 → 11,03 → 11 vérifiée par 11 + 3h ; tangente de pente 11). deriv-carre, deriv-graphe-ex (sécante pente 14, tangente 11, v(2)=11, v(2,5)=14, v(3)=17, aire 14 m), deriv-graphe-ex1, deriv-graphe-ex2, deriv-axe, deriv-graphe-ex3 justes et lisibles, sans chevauchement. Avertissement schema-valeur 3,5 (borne de l'axe non graduée) laissé : le tracé va bien jusqu'à 3,5. Aucune correction nécessaire.",
+        "fingerprint": "3a50ff9cfc63",
+        "invariants": "3f3ac6d68c92",
+        "drawings": "01de0b938012"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : 3 zones niveau (vitesse-moyenne-secante, tangente-nombre-derive, derivee-variations) relues dans chaque variante 3ème/Seconde/Première : (24−10)/(3−2)=14, suite 12,5 ; 11,3 ; 11,03 → 11 = 11+3h, x'(2)=11, recalculées en fractions exactes. Correction : en 3ème, fonction affine notée t ↦ at + b (et non x ↦ ax + b, x désignant déjà la position). Reste recalculé (x(2,5)=65/4, tangente 11t−12, g(2/7)=4/7, f(2)=−1, vmax=150/T, amax=600/T², 5000/60=250/3, T=1,8 s, 600/3,24≈185, gain 10 %) : juste. Python ex. 2 : ordonnée à l'origine de la tangente calculée (f(1) − f'(1)×1) au lieu du « + 2 » écrit en dur, sorties entières.",
+        "fingerprint": "3fc073804508",
+        "invariants": "0500cc5ce75b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : variantes de niveau sans démonstration (conforme § 4 quater). Exercices 1 à 3 : raisonnement direct nommé, données, étapes justifiées, conclusion qui répond. Correction ex. 3, étape 4 : le cas général « en dérivant comme aux étapes 1 à 3 » est maintenant écrit : v(t)=600t/T²−600t²/T³, a(t)=600/T²−1200t/T³, a affine décroissante nulle en T/2, d'où vmax=v(T/2)=150/T et |a|max=600/T² aux extrémités. Formules du cours : cours hors formula_proofs.folders, pas de démonstration repliée exigée.",
+        "fingerprint": "3fc073804508",
+        "invariants": "0500cc5ce75b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : pentes par 11+3h et par x(2+h) direct ; tangente vérifiée en t=2 (y=10) ; sommet de g par −b/(2a)=2/7 ; tangente ex. 2 en x=1 (y=0) ; vmax par dérivée numérique du profil 100[3(t/T)²−2(t/T)³] pour T=2 ; 1,8 ; 1,5 (75 ; 83,3 ; 100 mm/s) ; homogénéité mm/s et mm/s² ; variantes de niveau cohérentes entre elles (mêmes nombres, nuance « pente nulle qui change de signe »). Rien d'autre à corriger. Aucune instruction suspecte dans le texte lu.",
+        "fingerprint": "3fc073804508",
+        "invariants": "0500cc5ce75b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 5 blocs python run exécutés isolément deux fois (python -I -W error, check_python.py) : aucune erreur, sorties identiques d'une exécution à l'autre, bibliothèque standard seulement (fractions, math), compatible Pyodide.",
+        "fingerprint": "6b69e97287c8",
+        "invariants": "9a3d6b5c9b2f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs comparées au texte, aux démonstrations et aux 3 zones niveau (14 ; 12,5 ; 11,3 ; 11,03 ; 11 m/s ; 2/7 ≈ 0,286 ; 4/7 ≈ 0,571 ; y = -2x + 2 ; minimum -1 en 2 ; 75 mm/s ; 150 mm/s² ; 83,3 ; 185 ; 1,8 s ; 1,732 s) : toutes justes. Avertissement python-concordance du bloc de l'exercice 2 (seul nombre non ignoré de la conclusion : 4 de f'(x) = 2x - 4, absent de la sortie) : le bloc calcule maintenant f'(x) par taux de variation et affiche f'(x) = 2x - 4 et y = -2x + 2 avec leurs signes ; avertissement levé.",
+        "fingerprint": "6b69e97287c8",
+        "invariants": "9a3d6b5c9b2f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : lambdas affectées remplacées par des def (PEP 8 E731), noms anglais explicites (slope, intercept, max_speed, duration...), alias Fraction as F supprimé, constantes nommées (STEP, POINT, SPEED_LIMIT, ACCELERATION_LIMIT, TOLERANCE, DURATION), math.sqrt au lieu de 3**0.5, lignes ≤ 79 caractères, une étape par ligne. Cas limites : aucune division par zéro (pas fixe non nul, durées > 0), pas de racine de négatif, boucles bornées.",
+        "fingerprint": "6b69e97287c8",
+        "invariants": "9a3d6b5c9b2f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et relue après les retouches du vérificateur (notation t ↦ at + b, étape 4 de l'exercice 3 en T quelconque, blocs Python réécrits). Dessins conformes, aucune correction : sécantes pentes 14 / 12,5 / 11,3 et tangente 11 en (2 ; 10) ; carré 4 + 0,25 ; v(2) = 11, v(3) = 17, moyenne 14 à t = 2,5 ; sommet (0,286 ; 0,571) ; tangente y = −2x + 2 et f′(1) = −2 ; axe 100 mm, limites 5 m/min et 0,2 m/s² ; ex. 3 : vmax = 150/T (75 et 83,3), |a|max = 600/T² (150 et 185), limites 83,3 et ±200, cohérents avec v(t) et a(t) de l'étape 4 (dérivées vérifiées). Avertissement check_figures « 3,5 absent » du dessin 3 : borne de l'intervalle tracé, pas une graduation, rien à changer.",
+        "fingerprint": "6b69e97287c8",
+        "invariants": "9a3d6b5c9b2f",
+        "drawings": "e06fb5a2ed0b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) après réécriture des 5 blocs Python : sorties relancées et comparées au texte, calcul exact (Fraction) : taux 11+3h (14 ; 12,5 ; 11,3 ; 11,03), x(2,5)=16,25, tangente 11t-12, g(2/7)=4/7, f'(x)=2x-4 et tangente y=-2x+2 (bloc 3), minimum f(2)=-1, x(2)=100, vmax=150/T, amax=600/T², Tmin=9/5 et sqrt(3), 600/1,8²=185,2 ; variantes 3ème/Seconde/Première concordantes. Corrigé : T >= 150/83,3 = 1,8 (égalité fausse avec la valeur arrondie) remplacé par T >= 3x150/250 = 1,8. Aucun bloc Python modifié.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 (démonstrations) : exercices 1, 2, 3 en démonstration directe nommée, données, étapes justifiées (règles de dérivation, signe d'une fonction affine, multiplication par un positif, racine croissante), conclusions qui répondent aux questions. Ajouté à la question 4 de l'exercice 3 que l'accélération dépasse aussi pour T=1,5 s (266,7 > 200 mm/s², valeur affichée par le bloc 4).",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : aire du trapèze 14 m = x(3)-x(2) ; v(T/2)=300/T-150/T=150/T ; homogénéité 150 = 1,5x100 mm et 600 = 6x100 mm ; gain (2-1,8)/2 = 10 % ; carré 2xh=4, h²=0,25 ; sommet -b/(2a)=2/7 ; tolérance du bloc 4 justifiée (150/1,8 = 5000/60). Rien d'autre à corriger.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 13, exécution : les 5 blocs python run extraits, exécutés isolés (-I, -W error) deux fois chacun, sorties identiques, code retour 0 ; check_python.py sans constat sur chaque bloc. Aucun bloc modifié depuis les passes 10-12. Rien corrigé.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 14, concordance après le nouveau texte de la question 4 de l'exercice 3 : bloc 4 affiche T = 1.5 s, vmax = 100.0 mm/s, amax = 266.7 mm/s² -> refusé (texte : 100 > 83,3 et 600/1,5² ≈ 266,7 > 200) ; T = 1.8 s, 83.3 mm/s, 185.2 mm/s² -> conforme (texte 185) ; T = 2 s, 75 et 150 conforme. Bloc 5 : Tmin vitesse = 1.8 s (texte 3×150/250 = 1,8), Tmin accélération = 1.732 s (texte √3 ≈ 1,73), vmax 75, |a|max 150, x(2) = 100. Démonstration et légende du dessin concordantes. Rien corrigé.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 15, lecture du code : blocs 4 et 5 inchangés, noms anglais clairs, constantes nommées (SPEED_LIMIT, ACCELERATION_LIMIT, TOLERANCE commentée), PEP 8, pas de numpy, pas de division par zéro (durées non nulles), boucles bornées. Rien à corriger.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 7 : dessin de l'exercice 3 (img/deriv-axe.svg) rendu en PNG et relu après la reprise de la question 4 (T >= 3x150/250 = 1,8 s ; 600/1,5² ≈ 266,7 > 200 mm/s²). Le dessin ne porte que la course 100 mm, t = 0 / t = T, x(t) = 75t² − 25t³ pour T = 2 s et les limites 5 m/min et 0,2 m/s² : tout concorde avec l'énoncé et la solution, aucune étiquette hors cadre ni recouvrement. Aucune correction.",
+        "fingerprint": "4776c19dd380",
+        "invariants": "2557d33982c1",
+        "drawings": "a38f566149d2"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [
