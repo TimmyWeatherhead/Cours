@@ -49,30 +49,31 @@
 <line x1="674.0" y1="237.8" x2="674.0" y2="340.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="665.0" y1="228.8" x2="683.0" y2="246.8" stroke="#7c3aed" stroke-width="3"/>
 <line x1="665.0" y1="246.8" x2="683.0" y2="228.8" stroke="#7c3aed" stroke-width="3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="259.7857142857141" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">point moyen (150 ; 2,2825)</text>
-<line x1="530.0" y1="147.1" x2="784.9" y2="147.1" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ao)"/>
-<line x1="784.9" y1="147.1" x2="784.9" y2="338.0" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ao)"/>
-<circle cx="784.9" cy="147.1" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="687" y="268" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">point moyen</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="687" y="285" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">(150 ; 2,2825)</text>
+<line x1="530.0" y1="147.1" x2="785.2" y2="147.1" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ao)"/>
+<line x1="785.2" y1="147.1" x2="785.2" y2="338.0" stroke="#ea580c" stroke-width="2.2" marker-end="url(#ao)"/>
+<circle cx="785.2" cy="147.1" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.8799999999999" y="137.1428571428572" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">lecture 2,40 V</text>
 <line x1="526.0" y1="340.0" x2="904.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="530.0" y1="344.0" x2="530.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="906" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">F (N)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">U (V)</text>
 <line x1="602.0" y1="337.0" x2="602.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">145</text>
 <line x1="674.0" y1="337.0" x2="674.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">150</text>
-<line x1="784.9" y1="337.0" x2="784.9" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="784.8799999999999" y="358.0" font-size="12" fill="#374151" text-anchor="middle">157,7</text>
+<line x1="785.2" y1="337.0" x2="785.2" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785.2" y="358.0" font-size="12" fill="#374151" text-anchor="middle">≈ 157,7</text>
 <line x1="890.0" y1="337.0" x2="890.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="890.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">165</text>
 <line x1="527.0" y1="301.4" x2="533.0" y2="301.4" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="305.4285714285712" font-size="12" fill="#374151" text-anchor="end">2,20</text>
 <line x1="527.0" y1="237.8" x2="533.0" y2="237.8" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="241.7857142857141" font-size="12" fill="#374151" text-anchor="end">2,28</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="241.7857142857141" font-size="12" fill="#374151" text-anchor="end">2,2825</text>
 <line x1="527.0" y1="147.1" x2="533.0" y2="147.1" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="151.1428571428572" font-size="12" fill="#374151" text-anchor="end">2,40</text>
 <line x1="527.0" y1="70.0" x2="533.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">2,50</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="425" font-size="13" fill="#374151" text-anchor="middle">Le point moyen est sur la droite ; la lecture de 2,40 V est un autre point, un peu plus haut : 157,7 N.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470" y="425" font-size="13" fill="#374151" text-anchor="middle">Le point moyen est sur la droite ; la lecture de 2,40 V est un autre point, un peu plus haut : ≈ 157,7 N.</text>
 </svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">S(a) = 0,042 + 5 (a − 2,04)² : parabole de sommet (2,04 ; 0,042) ; S(2) = 0,05, S(2,5) ≈ 1,1</title>
+<title id="t">S(a) = 0,042 + 5 (a − 2,04)² : parabole de sommet (2,04 ; 0,042) ; S(2) = 0,05, S(2,5) = 1,1</title>
 <rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="100.0" y1="277.0" x2="720.0" y2="277.0" stroke="#e5e7eb" stroke-width="1"/>
@@ -15,26 +15,28 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="147.69230769230774" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
 <line x1="386.2" y1="337.0" x2="386.2" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.15384615384613" y="358.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
-<line x1="405.2" y1="337.0" x2="405.2" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.2307692307692" y="358.0" font-size="12" fill="#374151" text-anchor="middle"></text>
 <line x1="624.6" y1="337.0" x2="624.6" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="624.6153846153845" y="358.0" font-size="12" fill="#374151" text-anchor="middle">2,5</text>
 <line x1="97.0" y1="277.0" x2="103.0" y2="277.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="280.95652173913044" font-size="12" fill="#374151" text-anchor="end">0,5</text>
 <line x1="97.0" y1="213.9" x2="103.0" y2="213.9" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="217.91304347826087" font-size="12" fill="#374151" text-anchor="end">1</text>
-<line x1="97.0" y1="201.3" x2="103.0" y2="201.3" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="205.30434782608694" font-size="12" fill="#374151" text-anchor="end"></text>
 <line x1="97.0" y1="150.9" x2="103.0" y2="150.9" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="154.8695652173913" font-size="12" fill="#374151" text-anchor="end">1,5</text>
 <line x1="97.0" y1="87.8" x2="103.0" y2="87.8" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="91.82608695652172" font-size="12" fill="#374151" text-anchor="end">2</text>
 <circle cx="405.2" cy="334.7" r="6" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="419.2307692307692" y="302.17391304347825" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">sommet : a = 2,04 ; S = 0,042</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.2" y="245" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">sommet : a = 2,04 ; S = 0,042</text>
 <circle cx="624.6" cy="201.3" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="614.6153846153845" y="197.30434782608697" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">a = 2,5 : S ≈ 1,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="614.6153846153845" y="197.30434782608697" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">a = 2,5 : S = 1,1</text>
 <circle cx="386.2" cy="333.7" r="6" fill="#6b7280"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="372.15384615384613" y="302.17391304347825" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">a = 2 : S = 0,05</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="282" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">a = 2 : S = 0,05</text>
 <line x1="405.2" y1="340.0" x2="405.2" y2="334.7" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="405.2" y1="252" x2="405.2" y2="327" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="383" y1="288" x2="386.2" y2="326" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="337.0" x2="100.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1,4</text>
+<line x1="720.0" y1="337.0" x2="720.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">2,7</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="385" font-size="13" fill="#374151" text-anchor="middle">La meilleure pente est l'abscisse du sommet de la parabole.</text>
 </svg>

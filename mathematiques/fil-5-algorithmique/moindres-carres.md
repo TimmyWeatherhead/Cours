@@ -10,15 +10,36 @@ resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à r�
 
 > **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [polynômes d'interpolation et d'ajustement](polynomes-interpolation-ajustement.md) · [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.07 « Métrologie » ; repère : fiche F115 (statistiques : ajustement affine par la méthode des moindres carrés, coefficient de détermination) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.07 « Métrologie » ; repère : fiche F115 « Mathématiques : probabilités / statistiques » (statistique descriptive ; l'ajustement affine n'y est pas nommé) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
 ## Des mesures qui ne s'alignent jamais tout à fait
 
+<!-- zone-niveau mesures-presque-alignees : Première → BAC+1 -->
+::: niveau Première
+Pour étalonner un capteur de force, on lui applique des forces connues, 0, 100, 200 et 300 N, et on lit la tension qu'il affiche : 0 ; 1,52 ; 3,05 et 4,56 V.
+
+On place ces quatre points dans un repère, la force en abscisse et la tension en ordonnée, comme pour un tableau de valeurs. Ces points isolés, qu'aucune courbe ne relie, forment ce qu'on appelle un **nuage de points**.
+
+Si la tension était proportionnelle à la force, elle augmenterait de la même quantité à chaque palier de 100 N. Or elle augmente de 1,52 V, puis de 1,53 V, puis de 1,51 V : chaque lecture a une petite erreur. Les points sont **presque** alignés, mais aucune droite ne passe par les quatre.
+
+On cherche donc la droite qui passe **au plus près** de tous les points à la fois. Il faut alors dire précisément ce que veut dire « au plus près ».
+:::
+
+::: niveau Terminale
+Pour étalonner un capteur de force, on applique 0, 100, 200 et 300 N et on lit 0 ; 1,52 ; 3,05 et 4,56 V. En théorie, la tension est proportionnelle à la force, $U = aF$ : les quatre points placés dans un repère, la force en abscisse et la tension en ordonnée, devraient être **alignés**.
+
+En pratique, les accroissements valent 1,52 V, 1,53 V puis 1,51 V au lieu d'être égaux : chaque lecture porte une petite erreur (bruit électrique, frottement, arrondi de l'appareil). Aucune droite ne passe par les quatre points : le problème n'a pas de solution exacte.
+
+On cherche un **compromis** : la droite la plus proche de tous les points à la fois, en précisant ce que « la plus proche » veut dire.
+:::
+
+::: niveau BAC+1
 Pour étalonner un capteur de force, on lui applique des efforts connus (0, 100, 200, 300 N) et on lit la tension qu'il donne. En théorie, la tension est proportionnelle à la force : les points devraient être **alignés**. En pratique, chaque lecture a une petite erreur (bruit électrique, frottement, arrondi de l'appareil) : les points sont **presque** alignés.
 
 Aucune droite ne passe par tous les points. On ne peut donc plus « résoudre » ; on cherche la droite qui passe **au plus près** de tous les points à la fois. C'est un **compromis**, et il faut dire précisément ce qu'on appelle « au plus près ».
+:::
 
 ::: facile
 On mesure plusieurs points.
@@ -29,11 +50,30 @@ On cherche la droite la plus proche de tous les points.
 
 ## Mesurer l'écart : le résidu
 
+<!-- zone-niveau residu : Première → BAC+1 -->
+::: niveau Première
+Prenons quatre points simples, $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$ et $(4 ; 8{,}2)$, et une droite. Pour chaque point, on calcule l'ordonnée du point moins l'ordonnée de la droite à la même abscisse : c'est l'écart **vertical**, appelé **résidu**. Il est positif si le point est au-dessus de la droite, négatif s'il est en dessous.
+
+Additionner les résidus ne suffit pas. Pour la droite mal placée $y = 2{,}5x - 1{,}2$, ils valent 0,7 ; 0,3 ; −0,4 et −0,6 : leur somme est nulle, alors que la droite passe loin des points. On élève donc chaque résidu **au carré** : $0{,}49 + 0{,}09 + 0{,}16 + 0{,}36 = 1{,}1$.
+
+Sur le dessin, chaque carré est tracé entre le point et la droite. La meilleure droite est celle dont la **surface totale des carrés** est la plus petite : d'où le nom de **moindres carrés**. Pour la droite $y = 2{,}04x - 0{,}05$, cette somme tombe à 0,042.
+:::
+
+::: niveau Terminale
+Pour un point $(x_i ; y_i)$ et une droite $y = ax + b$, le **résidu** est l'écart vertical $e_i = y_i - (ax_i + b)$ : positif si le point est au-dessus de la droite, négatif s'il est en dessous.
+
+La somme des résidus ne mesure rien. Pour les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$ et la droite mal placée $y = 2{,}5x - 1{,}2$, les résidus 0,7 ; 0,3 ; −0,4 et −0,6 ont une somme nulle. On additionne donc leurs carrés : $S = e_1^2 + e_2^2 + e_3^2 + e_4^2 = 1{,}1$.
+
+On cherche les réels $a$ et $b$ qui rendent $S$ **minimale** : c'est un problème d'optimisation. Sur le dessin, $S$ est la surface totale des carrés, d'où le nom de **moindres carrés** ; pour $y = 2{,}04x - 0{,}05$, elle tombe à 0,042.
+:::
+
+::: niveau BAC+1
 Pour chaque point, on mesure l'écart **vertical** entre la valeur mesurée et la valeur que donne la droite. C'est le **résidu**. Il est positif si le point est au-dessus de la droite, négatif s'il est en dessous.
 
 On ne peut pas simplement additionner les résidus : les positifs et les négatifs se compenseraient, et une très mauvaise droite pourrait avoir une somme nulle. On les élève donc **au carré** avant d'additionner.
 
 Géométriquement, chaque résidu devient un **carré** dessiné entre le point et la droite. On cherche la droite qui rend la **surface totale des carrés** la plus petite possible : d'où le nom de **moindres carrés**.
+:::
 
 ![1. Une droite mal placée, y = 2,5x − 1,2 : les carrés des résidus sont grands, leur somme vaut 1,1. 2. La droite des moindres carrés, y = 2,04x − 0,05 : les carrés sont minuscules, leur somme vaut 0,042](img/mc-residus.svg)
 
@@ -47,7 +87,22 @@ On cherche la droite qui donne la plus petite somme.
 
 ## Pourquoi le carré
 
+<!-- zone-niveau pourquoi-le-carre : Première → BAC+1 -->
+::: niveau Première
+Le carré rend deux services. D'abord, un carré est toujours positif ou nul : les écarts au-dessus et au-dessous de la droite **ne se compensent plus**.
+
+Ensuite, il punit les **gros écarts**. Avec la droite mal placée, le point situé 0,6 sous la droite est deux fois plus loin que celui situé 0,3 au-dessus, mais $(-0{,}6)^2 = 0{,}36$ vaut quatre fois $0{,}3^2 = 0{,}09$. La méthode réduit donc surtout les grands écarts.
+:::
+
+::: niveau Terminale
+Le carré rend deux services. Un carré est positif ou nul, donc les résidus positifs et négatifs **ne se compensent plus**. Et les **gros écarts** pèsent plus lourd : un résidu doublé, de 0,3 à 0,6 en valeur absolue, a un carré quadruplé, de 0,09 à 0,36.
+
+C'est le même choix que pour la variance d'une série : la moyenne des carrés des écarts à la moyenne.
+:::
+
+::: niveau BAC+1
 Le carré rend service deux fois. Les écarts positifs et négatifs **ne se compensent plus**, puisqu'un carré est toujours positif. Et les **gros écarts** sont punis plus fort : un écart deux fois plus grand pèse quatre fois plus. C'est le même choix que pour l'écart type, au fil 4.
+:::
 
 ```mermaid
 flowchart TB
@@ -61,8 +116,8 @@ flowchart TB
 > **À retenir** : la droite des moindres carrés est celle dont **la somme des carrés des résidus** est la plus petite. Elle passe toujours par le point moyen $(\bar{x} ; \bar{y})$, et sa pente se calcule avec les écarts aux moyennes.
 
 ::: facile
-Un carré est toujours positif.
-Les écarts ont donc tous le même signe.
+Un carré est toujours positif ou nul.
+Les carrés ne se compensent donc pas.
 Un grand écart donne un très grand carré.
 La méthode corrige donc surtout les grands écarts.
 :::
@@ -103,10 +158,10 @@ $$S(a) = 0{,}042 + 5\,(a - 2{,}04)^2$$
 
 - **Données.** La courbe de $S(a) = 0{,}042 + 5\,(a - 2{,}04)^2$, une **parabole** tournée vers le haut.
 - **Méthode.** Un carré est positif ou nul, donc $S(a) \geq 0{,}042$, avec égalité pour $a = 2{,}04$.
-- **Résultat.** Le sommet est $(2{,}04 \,;\, 0{,}042)$ ; la droite mal placée du premier dessin donne $S(2{,}5) = 0{,}042 + 5 \times 0{,}46^2 \approx 1{,}1$.
+- **Résultat.** Le sommet est $(2{,}04 \,;\, 0{,}042)$ ; la droite mal placée du premier dessin donne $S(2{,}5) = 0{,}042 + 5 \times 0{,}46^2 = 1{,}1$.
 - **Interprétation.** La pente des moindres carrés est l'abscisse du sommet de cette parabole, comme au [second degré](../fil-1-linearite/fonctions-reference-second-degre.md).
 
-![La somme des carrés S(a) = 0,042 + 5 (a − 2,04)² pour a de 1,4 à 2,7 : une parabole de sommet (2,04 ; 0,042) ; S(2) = 0,05 et S(2,5) ≈ 1,1](img/mc-parabole.svg)
+![La somme des carrés S(a) = 0,042 + 5 (a − 2,04)² pour a de 1,4 à 2,7 : une parabole de sommet (2,04 ; 0,042) ; S(2) = 0,05 et S(2,5) = 1,1](img/mc-parabole.svg)
 
 ## La qualité de l'ajustement
 
@@ -199,7 +254,7 @@ print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N")
 - **Panneau 1.** Les points sont si proches de la droite qu'on ne voit pas les résidus (le plus grand vaut 7 mV).
 - **Panneau 2.** Zoom sur le rectangle violet : la droite passe par le point moyen $(150 \,;\, 2{,}2825)$, marqué d'une croix.
 - **Lecture.** On part de $U = 2{,}40$ V, on rejoint la droite, on descend : $F = (2{,}40 - 0{,}001) / 0{,}01521 \approx 157{,}7$ N.
-- **Interprétation.** C'est la droite lue **à l'envers**. Le point moyen n'est pas la lecture : $157{,}7 - 150 = 7{,}7$ N d'écart.
+- **Interprétation.** C'est la droite lue **à l'envers**. Le point moyen n'est pas la lecture : $157{,}7 - 150 \approx 7{,}7$ N d'écart.
 
 **Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que le capteur est presque parfaitement linéaire sur 0 à 300 N. Le décalage $b = 0{,}001$ V correspond à
 
@@ -213,7 +268,7 @@ négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
 >
 > On met en $x$ la grandeur qu'on impose (la force connue), en $y$ celle qu'on mesure (la tension).
 
-> **Piège n°2** : extrapoler hors de la plage. $r^2 = 0{,}99999$ sur 0 à 300 N ne dit rien de ce qui se passe à 500 N : le capteur peut saturer. La droite d'étalonnage ne vaut **que** sur la plage étalonnée.
+> **Piège n°2** : extrapoler hors de la plage. $r^2 \approx 0{,}99999$ sur 0 à 300 N ne dit rien de ce qui se passe à 500 N : le capteur peut saturer. La droite d'étalonnage ne vaut **que** sur la plage étalonnée.
 
 > **Piège n°3** : forcer $b = 0$. Un capteur n'a jamais exactement 0 V à vide. Imposer une droite qui passe par l'origine, « parce que c'est plus simple », reporte ce décalage dans la pente et fausse **toutes** les mesures. On laisse les moindres carrés calculer $b$, puis on décide s'il est négligeable.
 
@@ -244,7 +299,7 @@ On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
    $$a = \frac{10{,}2}{5} = 2{,}04 \qquad b = 5{,}05 - 2{,}04 \times 2{,}5 = -0{,}05$$
 
-   La droite est $y = 2{,}04x - 0{,}05$. L'estimation à vue était à 1,5 % près : estimer avant de calculer permet de repérer une erreur de saisie.
+   La droite est $y = 2{,}04x - 0{,}05$. L'estimation à vue, $6{,}2 / 3 \approx 2{,}07$, s'écarte d'environ 1,3 % de la pente calculée : estimer avant de calculer permet de repérer une erreur de saisie.
 
 ::: demonstration
 
@@ -283,7 +338,7 @@ print(f"y = {a:.2f} x {b:+.2f}")
 print("résidus :", [round(yi - (a * xi + b), 2) for xi, yi in zip(x, y)])
 ```
 
-![Les quatre points, la droite des moindres carrés y = 2,04x − 0,05 en bleu et la droite à vue passant par le premier et le dernier point, de pente 2,07, en pointillés ; les résidus 0,01 ; 0,07 ; −0,17 ; 0,09](img/mc-graphe-ex1.svg)
+![Les quatre points, la droite des moindres carrés y = 2,04x − 0,05 en bleu et la droite à vue passant par le premier et le dernier point, de pente ≈ 2,07, en pointillés ; les résidus 0,01 ; 0,07 ; −0,17 ; 0,09](img/mc-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -343,7 +398,7 @@ $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 F = [0, 100, 200, 300]
 U = [0.000, 1.520, 3.050, 4.560]
 res = [u - (0.01521 * f + 0.001) for f, u in zip(F, U)]
-print("résidus (mV) :", [round(1000 * r) for r in res], " somme :", round(sum(res), 9))
+print("résidus (mV) :", [round(1000 * r) for r in res], " somme (mV) :", round(1000 * sum(res)))
 mU = sum(U) / 4
 r2 = 1 - sum(r * r for r in res) / sum((u - mU) ** 2 for u in U)
 print("r² =", round(r2, 6))
@@ -408,7 +463,7 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
    $$\frac{2{,}12}{750} \approx 0{,}28\,\%$$
 
-   de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (2,4 N) et l'erreur de linéarité (0,28 %).
+   de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (≈ 2,4 N) et l'erreur de linéarité (≈ 0,28 %).
 
 ::: demonstration
 
@@ -442,9 +497,9 @@ On divise par l'étendue de mesure, 750 N, pour obtenir l'erreur de linéarité 
 
 $$\frac{2{,}12}{750} \approx 0{,}0028$$
 
-c'est-à-dire 0,28 % de la pleine échelle, inférieur à 0,5 %.
+c'est-à-dire ≈ 0,28 % de la pleine échelle, inférieur à 0,5 %.
 
-**Conclusion.** $U = 0{,}008016\,F + 0{,}019$ ; 3,10 V correspond à 384,4 N ; le décalage à vide vaut 2,4 N ; l'erreur de linéarité, 0,28 %, respecte le cahier des charges : le capteur est conforme.
+**Conclusion.** $U = 0{,}008016\,F + 0{,}019$ ; 3,10 V correspond à ≈ 384,4 N ; le décalage à vide vaut ≈ 2,4 N ; l'erreur de linéarité, ≈ 0,28 %, respecte le cahier des charges : le capteur est conforme.
 
 :::
 
@@ -463,7 +518,7 @@ e = max(abs(r) for r in res) / a
 print("erreur de linéarité :", round(e, 2), "N, soit", round(100 * e / 750, 2), "%")
 ```
 
-![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
+![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne ≈ 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
 
 **Sur le graphe.**
 

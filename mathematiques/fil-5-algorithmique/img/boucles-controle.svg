@@ -9,8 +9,7 @@
 <line x1="382.0" y1="150.0" x2="420.0" y2="150.0" stroke="#6b7280" stroke-width="1"/>
 <line x1="382.0" y1="230.0" x2="420.0" y2="230.0" stroke="#6b7280" stroke-width="1"/>
 <line x1="410.0" y1="152.0" x2="410.0" y2="228.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="195" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Ø 25 ± 0,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="195" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Ø 25 ± 0,2 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="310" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">mini : 25 − 0,2 = 24,8 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="332" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">maxi : 25 + 0,2 = 25,2 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220" y="360" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">bornes comprises : 24,8 ≤ c ≤ 25,2</text>

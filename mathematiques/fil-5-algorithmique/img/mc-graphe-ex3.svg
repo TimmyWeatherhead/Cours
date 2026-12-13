@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Cellule : points et droite U = 0,008016 F + 0,019 ; décalage 0,019 V ; 3,10 V donne 384,4 N ; encart des résidus +1, +7, −17, +9 mV</title>
+<title id="t">Cellule : points et droite U = 0,008016 F + 0,019 ; décalage 0,019 V ; 3,10 V donne ≈ 384,4 N ; encart des résidus +1, +7, −17, +9 mV</title>
 <rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="100.0" y1="314.5" x2="520.0" y2="314.5" stroke="#e5e7eb" stroke-width="1"/>
@@ -39,8 +39,9 @@
 <circle cx="493.8" cy="85.5" r="6" fill="#1f2937"/>
 <line x1="100.0" y1="219.1" x2="301.8" y2="219.1" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
 <line x1="301.8" y1="219.1" x2="301.8" y2="358.0" stroke="#ea580c" stroke-width="2" marker-end="url(#ao)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="309.81" y="350.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">384,4 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="349.1363636363636" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">b = 0,019 V (2,4 N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="309.81" y="350.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">≈ 384,4 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="115" y="80" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">U = 0,008016 F + 0,019</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134" y="353" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">b = 0,019 V (≈ 2,4 N)</text>
 <circle cx="100.0" cy="359.1" r="5" fill="#7c3aed"/>
 <rect x="580" y="90" width="226" height="250" rx="10" fill="#ffffff" stroke="#d1d5db"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693" y="110" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">résidus (mV)</text>
