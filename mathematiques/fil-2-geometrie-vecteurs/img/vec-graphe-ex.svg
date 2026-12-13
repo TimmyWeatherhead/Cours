@@ -61,7 +61,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.55555555555554" y="305.6666666666667" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A(20 ; 15)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.11111111111114" y="76.33333333333331" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">B(90 ; 75)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="559.4444444444445" y="74.33333333333331" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C(150 ; 75)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="241.33333333333334" y="185.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">AB = (70 ; 60) ; 92,2 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="152.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">AB = (70 ; 60) ; ≈ 92,2 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.7777777777778" y="76.33333333333331" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">BC = (60 ; 0)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.33333333333337" y="219.88888888888889" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">AC = (130 ; 60) ; 143,2 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.33333333333337" y="219.88888888888889" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">AC = (130 ; 60) ; ≈ 143,2 mm</text>
 </svg>

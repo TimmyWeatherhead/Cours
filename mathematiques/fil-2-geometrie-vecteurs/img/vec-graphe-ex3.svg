@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Trajet programmé, écart de fermeture et correction</title>
 <rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
 <line x1="420.1" y1="360.0" x2="420.1" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="494.5" y1="360.0" x2="494.5" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="569.0" y1="360.0" x2="569.0" y2="40.0" stroke="#eef0f3" stroke-width="1"/>
@@ -35,17 +35,17 @@
 <line x1="420.1" y1="337.7" x2="717.8" y2="114.4" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
 <line x1="494.5" y1="114.4" x2="420.1" y2="337.7" stroke="#059669" stroke-width="2.5" stroke-dasharray="5 4"/>
 <line x1="420.1" y1="337.7" x2="717.8" y2="337.7" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
-<line x1="717.8" y1="337.7" x2="717.8" y2="114.4" stroke="#059669" stroke-width="3.5" marker-end="url(#ag)"/>
+<line x1="717.8" y1="337.7" x2="717.8" y2="114.4" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <line x1="717.8" y1="114.4" x2="494.5" y2="114.4" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
-<line x1="494.5" y1="114.4" x2="420.1" y2="300.5" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ak)"/>
+<line x1="494.5" y1="114.4" x2="420.1" y2="300.5" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
 <circle cx="717.8" cy="337.7" r="4" fill="#1f2937"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.7906976744187" y="357.6744186046512" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.0" y="329.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
 <circle cx="717.8" cy="114.4" r="4" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.7906976744187" y="108.41860465116278" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
 <circle cx="494.5" cy="114.4" r="4" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.5348837209302" y="106.41860465116278" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">C</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.1162790697674" y="357.6744186046512" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">O</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="583.8372093023256" y="255.81395348837208" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">retour rapide OB : 50 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="515.0" y="298.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">retour rapide OB : 50 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.3023255813953" y="58.604651162790674" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">ligne 4 programmée : (−10 ; −25)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.3023255813953" y="80.93023255813955" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">ligne 4 corrigée : (−10 ; −30)</text>
 <clipPath id="zc"><rect x="40" y="90" width="240" height="240"/></clipPath>
@@ -83,7 +83,7 @@
 <line x1="160.0" y1="255.0" x2="880.0" y2="-285.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
 <line x1="340.0" y1="-285.0" x2="160.0" y2="255.0" stroke="#059669" stroke-width="2.5" stroke-dasharray="5 4"/>
 <line x1="160.0" y1="255.0" x2="340.0" y2="255.0" stroke="#2563eb" stroke-width="3.5"/>
-<line x1="340.0" y1="-285.0" x2="160.0" y2="165.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ak)"/>
+<line x1="340.0" y1="-285.0" x2="160.0" y2="165.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
 </g>
 <circle cx="160.0" cy="255.0" r="6" fill="#1f2937"/>
 <circle cx="160.0" cy="165.0" r="6" fill="#dc2626"/>

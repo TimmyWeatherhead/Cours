@@ -18,7 +18,14 @@ resume: Un repère donne une adresse à chaque point, un vecteur décrit un dép
 
 Sur une fraiseuse à commande numérique, la table se déplace selon deux axes perpendiculaires, X et Y. On choisit un point zéro, l'**origine** $O$. Chaque position de l'outil se repère alors par deux nombres : la cote en X et la cote en Y.
 
+<!-- zone-niveau repere-adresse : 3ème → Seconde -->
+::: niveau 3ème
+Le point $M(120 \,; 45)$ a pour **abscisse** 120 et pour **ordonnée** 45 : on avance de 120 mm sur l'axe X, puis de 45 mm sur l'axe Y. Un **repère**, c'est une origine et deux axes gradués : chaque point reçoit deux nombres, ses **coordonnées**, comme une adresse.
+:::
+
+::: niveau Seconde
 Le point $M(120 \,; 45)$ est à 120 mm de l'origine selon X et à 45 mm selon Y. Un **repère**, c'est cela : une origine, deux axes gradués, et chaque point reçoit une adresse.
+:::
 
 ::: facile
 Une machine déplace son outil sur 2 axes : X et Y.
@@ -29,11 +36,27 @@ Ces 2 nombres sont comme l'adresse du point.
 
 ## Un vecteur est un déplacement
 
+<!-- zone-niveau vecteur-deplacement : 3ème → Seconde -->
+::: niveau 3ème
+Pour aller de $A(20 \,; 15)$ à $B(90 \,; 75)$, l'outil avance en X puis monte en Y. On calcule chaque écart : arrivée moins départ.
+
+$$90 - 20 = 70 \qquad 75 - 15 = 60$$
+
+Ce glissement est une **translation**, dessinée par une flèche de $A$ vers $B$. En Seconde, cette flèche s'appelle un **vecteur**, noté $\vec{AB}$.
+
+La longueur $AB$ se calcule avec Pythagore : les écarts 70 et 60 sont les côtés de l'angle droit, et $AB$ est l'hypoténuse.
+
+$$AB = \sqrt{70^2 + 60^2} = \sqrt{8\,500} \approx 92{,}2 \text{ mm}$$
+
+:::
+
+::: niveau Seconde
 Aller de $A$ à $B$, c'est avancer d'une certaine quantité en X et d'une certaine quantité en Y. Ce déplacement est le **vecteur** $\vec{AB}$ ; on le dessine comme une flèche. Ses coordonnées sont les **différences** de coordonnées : arrivée moins départ.
 
 Un vecteur ne dépend pas du point de départ : « avancer de 70 en X et monter de 60 en Y » est le même déplacement, qu'on parte de $A$ ou d'ailleurs.
 
 La **longueur** de ce déplacement (sa **norme**) se calcule avec Pythagore : les deux écarts $\Delta x$ et $\Delta y$ sont les côtés d'un triangle rectangle dont le déplacement est l'hypoténuse.
+:::
 
 ::: facile
 On va du point $A$ au point $B$.
@@ -45,7 +68,16 @@ Sa longueur s'appelle la **norme**.
 
 ## Enchaîner des déplacements : la relation de Chasles
 
+<!-- zone-niveau chasles-bout-a-bout : 3ème → Seconde -->
+::: niveau 3ème
+L'outil avance de 30 en X et 40 en Y pour aller de $A$ à $B$, puis de $-10$ en X et 25 en Y pour aller de $B$ à $C$.
+
+Au total, il a avancé de $30 + (-10) = 20$ en X et de $40 + 25 = 65$ en Y : c'est le trajet direct de $A$ à $C$. En Seconde, cette règle s'appelle la **relation de Chasles**.
+:::
+
+::: niveau Seconde
 Aller de $A$ à $B$, puis de $B$ à $C$, revient à aller de $A$ à $C$. On met les flèches **bout à bout**, la fin de l'une au début de la suivante, et on additionne leurs coordonnées. C'est exactement ce que fait une machine qui exécute un programme ligne par ligne.
+:::
 
 ::: facile
 On va de $A$ à $B$, puis de $B$ à $C$.
@@ -56,7 +88,16 @@ C'est la **relation de Chasles**.
 
 ## Deux vecteurs de même direction : la colinéarité
 
+<!-- zone-niveau colinearite-multiple : 3ème → Seconde -->
+::: niveau 3ème
+Un déplacement de 2 en X et 3 en Y, et un autre de 3 en X et 4,5 en Y : les écarts sont **proportionnels**, car $2 \times 1{,}5 = 3$ et $3 \times 1{,}5 = 4{,}5$. Les deux flèches sont alors parallèles, comme dans [Thalès](thales-mise-a-lechelle.md). Un déplacement de 3 en X et 4 en Y ne l'est pas, car $3 \times 1{,}5 = 4{,}5 \neq 4$.
+
+En Seconde, on dira que ces vecteurs sont **colinéaires**.
+:::
+
+::: niveau Seconde
 Deux vecteurs sont **colinéaires** quand l'un est un multiple de l'autre : $\vec{v} = k\,\vec{u}$. Ils ont la même direction (ils sont parallèles), dans le même sens si $k > 0$, en sens contraire si $k < 0$. C'est [Thalès](thales-mise-a-lechelle.md) écrit en coordonnées, et c'est le test d'alignement de trois points.
+:::
 
 ```mermaid
 flowchart TB
@@ -93,7 +134,7 @@ $$AB = \lVert \vec{AB} \rVert = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$$
 - **Résultat.** L'hypoténuse : $AB = \sqrt{70^2 + 60^2} = \sqrt{8\,500} \approx 92{,}2$ mm.
 - **Interprétation.** La longueur d'un vecteur, c'est Pythagore appliqué aux écarts de coordonnées.
 
-![Les points A(20 ; 15) et B(90 ; 75) dans un repère ; le vecteur AB et le triangle rectangle de côtés Δx = 70 et Δy = 60 ; la longueur AB vaut environ 92,2](img/vec-coord.svg)
+![Les points A(20 ; 15) et B(90 ; 75) dans un repère ; le vecteur AB et le triangle rectangle de côtés Δx = 70 et Δy = 60 ; la longueur AB vaut ≈ 92,2 mm](img/vec-coord.svg)
 
 ## La relation de Chasles
 
@@ -181,9 +222,9 @@ $$\vec{AC} = \vec{AB} + \vec{BC} = \begin{pmatrix} 130 \\ 60 \end{pmatrix}$$
 
 On retrouve bien $C$ : $20 + 130 = 150$ et $15 + 60 = 75$.
 
-Le chemin $A \to B \to C$ mesure $92{,}2 + 60 = 152{,}2$ mm, alors que la ligne droite $A \to C$ ne mesure que $\sqrt{130^2 + 60^2} \approx 143{,}2$ mm.
+Le chemin $A \to B \to C$ mesure $AB + BC = \sqrt{8\,500} + 60 \approx 152{,}2$ mm, alors que la ligne droite $A \to C$ ne mesure que $\sqrt{130^2 + 60^2} \approx 143{,}2$ mm.
 
-![Le repère de la pièce avec les trous A(20 ; 15), B(90 ; 75), C(150 ; 75) ; les vecteurs AB = (70 ; 60) et BC = (60 ; 0) ; le vecteur AC = (130 ; 60) en pointillés](img/vec-graphe-ex.svg)
+![Le repère de la pièce avec les trous A(20 ; 15), B(90 ; 75), C(150 ; 75) ; les vecteurs AB = (70 ; 60) et BC = (60 ; 0) ; le vecteur AC = (130 ; 60) en pointillés ; AB ≈ 92,2 mm et AC ≈ 143,2 mm](img/vec-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -248,11 +289,25 @@ Le déterminant est nul : les vecteurs sont colinéaires. Ils ont le point $P$ e
 
 ```python run
 from math import hypot
-P, Q, R = (10, 20), (50, 80), (70, 110)
-PQ = (Q[0] - P[0], Q[1] - P[1])
-PR = (R[0] - P[0], R[1] - P[1])
-print(f"PQ = {hypot(*PQ):.1f} mm ; PR = {hypot(*PR):.1f} mm")
-print("déterminant :", PQ[0] * PR[1] - PQ[1] * PR[0])
+
+point_p = (10, 20)  # mm
+point_q = (50, 80)
+point_r = (70, 110)
+
+# Coordonnées des vecteurs : arrivée moins départ
+vector_pq = (point_q[0] - point_p[0], point_q[1] - point_p[1])
+vector_pr = (point_r[0] - point_p[0], point_r[1] - point_p[1])
+print("PQ =", vector_pq, "; PR =", vector_pr)
+
+# Longueurs (Pythagore)
+length_pq = hypot(*vector_pq)
+length_pr = hypot(*vector_pr)
+print(f"PQ ≈ {length_pq:.1f} mm ; PR ≈ {length_pr:.1f} mm")
+
+# Déterminant : nul si les vecteurs sont colinéaires
+determinant = vector_pq[0] * vector_pr[1] - vector_pq[1] * vector_pr[0]
+print("déterminant :", determinant)
+print("P, Q, R alignés :", determinant == 0)
 ```
 
 ![Les trous P(10 ; 20), Q(50 ; 80) et R(70 ; 110) sur une même droite ; le vecteur PR est 1,5 fois le vecteur PQ](img/vec-graphe-ex1.svg)
@@ -309,12 +364,26 @@ $$I_{BD} = \left(\frac{70 + 20}{2} \,; \frac{20 + 50}{2}\right) = (45 \,; 35)$$
 :::
 
 ```python run
-A, B, C, D = (10, 10), (70, 20), (80, 60), (20, 50)
-AB = (B[0] - A[0], B[1] - A[1])
-DC = (C[0] - D[0], C[1] - D[1])
-milieu = lambda P, Q: ((P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2)
-print("AB =", AB, "; DC =", DC, "; égaux :", AB == DC)
-print("milieu de [AC] :", milieu(A, C), "; milieu de [BD] :", milieu(B, D))
+def midpoint(start, end):
+    """Milieu d'un segment : moyenne des coordonnées des extrémités."""
+    return ((start[0] + end[0]) / 2, (start[1] + end[1]) / 2)
+
+
+point_a = (10, 10)  # mm
+point_b = (70, 20)
+point_c = (80, 60)
+point_d = (20, 50)
+
+# Vecteurs AB et DC : arrivée moins départ
+vector_ab = (point_b[0] - point_a[0], point_b[1] - point_a[1])
+vector_dc = (point_c[0] - point_d[0], point_c[1] - point_d[1])
+print("AB =", vector_ab, "; DC =", vector_dc)
+print("AB = DC :", vector_ab == vector_dc)
+
+# Milieux des deux diagonales
+midpoint_ac = midpoint(point_a, point_c)
+midpoint_bd = midpoint(point_b, point_d)
+print("milieu de [AC] :", midpoint_ac, "; milieu de [BD] :", midpoint_bd)
 ```
 
 ![Les quatre trous A, B, C, D formant un parallélogramme ; les vecteurs égaux AB et DC ; les deux diagonales se coupent en leur milieu commun (45 ; 35)](img/vec-graphe-ex2.svg)
@@ -395,20 +464,38 @@ Le retour rapide a pour norme :
 
 $$OB = \sqrt{40^2 + 30^2} = \sqrt{2\,500} = 50$$
 
-**Conclusion.** L'outil s'arrête en $(0 \,; 5)$ ; la dernière ligne corrigée est `X-10 Y-30`, le contour mesure environ 131,6 mm, et le retour $O \to B$ fait 50 mm au lieu de 70.
+**Conclusion.** L'outil s'arrête en $(0 \,; 5)$ ; la dernière ligne corrigée est `X-10 Y-30`, le contour mesure $L \approx 131{,}6$ mm, et le retour $O \to B$ fait 50 mm au lieu de 70.
 
 :::
 
 ```python run
 from math import hypot
-programme = [(40, 0), (0, 30), (-30, 0), (-10, -25)]
-x, y = 0, 0
-for dx, dy in programme:
-    x, y = x + dx, y + dy
+
+ORIGIN = (0, 0)
+# Programme en mode relatif (G91) : un déplacement (dx ; dy) par ligne, en mm
+moves = [(40, 0), (0, 30), (-30, 0), (-10, -25)]
+
+# Chasles : on ajoute chaque déplacement à la position de l'outil
+x, y = ORIGIN
+for dx, dy in moves:
+    x = x + dx
+    y = y + dy
     print(f"déplacement ({dx:>4} ; {dy:>4})  ->  outil en ({x} ; {y})")
-print("contour fermé" if (x, y) == (0, 0) else f"NON fermé : écart ({x} ; {y})")
-programme[-1] = (-10, -30)
-print(f"longueur corrigée : {sum(hypot(dx, dy) for dx, dy in programme):.1f} mm")
+
+if (x, y) == ORIGIN:
+    print("contour fermé")
+else:
+    print(f"NON fermé : écart ({x} ; {y})")
+
+# Correction : la dernière ligne ramène de C(10 ; 30) à O
+moves[-1] = (-10, -30)
+contour_length = sum(hypot(dx, dy) for dx, dy in moves)
+print(f"longueur corrigée : {contour_length:.1f} mm")
+
+# Retour rapide en ligne droite de O à B(40 ; 30), au lieu de O -> A -> B
+direct_return = hypot(40, 30)
+return_via_a = 40 + 30
+print(f"retour O -> B : {direct_return:.0f} mm au lieu de {return_via_a} mm")
 ```
 
 ![Le trajet programmé, à l'échelle : O, A, B, C, puis la dernière flèche qui s'arrête en (0 ; 5) au lieu de O ; un zoom montre l'écart de 5 mm ; la ligne corrigée CO = (−10 ; −30) en vert ; le retour rapide OB de 50 mm en pointillés](img/vec-graphe-ex3.svg)
@@ -420,7 +507,7 @@ print(f"longueur corrigée : {sum(hypot(dx, dy) for dx, dy in programme):.1f} mm
 - **Flèche verte.** La ligne corrigée revient exactement en $O$ ; le trait gris en pointillés est le retour rapide $O \to B$, de 50 mm.
 - **Interprétation.** Sur la machine, cet écart de 5 mm laisse une vraie marche sur la pièce.
 
-**Décision : on ne lance pas le programme tel quel ; on corrige la dernière ligne en `X-10 Y-30` (somme des vecteurs nulle, contour fermé de 131,6 mm), sinon le détourage laisse une marche de 5 mm, et on programme le retour rapide en ligne droite O → B (50 mm au lieu de 70).**
+**Décision : on ne lance pas le programme tel quel ; on corrige la dernière ligne en `X-10 Y-30` (somme des vecteurs nulle, contour fermé de ≈ 131,6 mm), sinon le détourage laisse une marche de 5 mm, et on programme le retour rapide en ligne droite O → B (50 mm au lieu de 70).**
 
 # Ce qu'il faut retenir
 
