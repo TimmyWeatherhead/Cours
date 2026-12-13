@@ -63,9 +63,18 @@ On double $x$.
 
 ## La parabole, une courbe en U qu'on déplace
 
+<!-- zone-niveau parabole-courbe-en-u : 3ème → Seconde -->
+::: niveau 3ème
+Une fonction affine $x \mapsto ax + b$ a pour représentation graphique une droite. Quand la formule contient un carré, comme $f(x) = ax^2 + bx + c$ avec un nombre $a$ différent de 0, la représentation graphique n'est plus une droite : c'est une courbe en U, appelée **parabole**. C'est la même courbe que celle de $x \mapsto x^2$, mais déplacée, étirée et parfois retournée.
+
+Le nombre $a$, qui multiplie $x^2$, décide de l'allure : si $a$ est positif, le U s'ouvre vers le haut et la courbe a un **point le plus bas** ; si $a$ est négatif, le U est retourné et la courbe a un **point le plus haut**. Plus $a$ est éloigné de 0, plus le U est étroit.
+:::
+
+::: niveau Seconde
 Le **second degré** (étudié en détail en classe de première) généralise le carré : toute fonction $f(x) = ax^2 + bx + c$ (avec $a \ne 0$) dessine une **parabole**. C'est la même courbe en U que $x^2$, mais déplacée, étirée et parfois retournée.
 
 Le nombre $a$ décide de l'allure : si $a > 0$, le U s'ouvre vers le haut et la courbe a un **point le plus bas** ; si $a < 0$, le U est retourné et la courbe a un **point le plus haut**. Plus $|a|$ est grand, plus le U est étroit.
+:::
 
 ::: facile
 La fonction $ax^2 + bx + c$ dessine une **parabole**.
@@ -76,9 +85,18 @@ Si $a$ est négatif, le U s'ouvre vers le bas.
 
 ## Le sommet, le meilleur point
 
+<!-- zone-niveau sommet-symetrie : 3ème → Seconde -->
+::: niveau 3ème
+Le point le plus bas (ou le plus haut) de la courbe s'appelle le **sommet**. En conception, c'est souvent la réponse cherchée : la section la plus grande, le coût le plus faible, la hauteur maximale d'un jet.
+
+Si on plie la feuille le long de la droite verticale qui passe par le sommet, les deux moitiés de la parabole se superposent : la courbe est **symétrique** par rapport à cette droite. Deux nombres placés à la même distance du sommet, l'un à gauche et l'autre à droite, ont donc la même image.
+:::
+
+::: niveau Seconde
 Le point le plus bas (ou le plus haut) s'appelle le **sommet**. En conception, c'est souvent la réponse cherchée : la section la plus grande, le coût le plus faible, la hauteur maximale d'un jet.
 
 La parabole est **symétrique** par rapport à la droite verticale qui passe par son sommet : deux valeurs de $x$ à égale distance du sommet donnent le même résultat.
+:::
 
 Près du sommet, la courbe est presque **plate**. Conséquence pratique : s'écarter un peu du meilleur réglage ne coûte presque rien. C'est ce qui rend les tolérances de fabrication possibles.
 
@@ -91,7 +109,18 @@ Près du sommet, la courbe est presque plate.
 
 ## Les racines, là où la courbe coupe l'axe
 
+<!-- zone-niveau racines-axe : 3ème → Seconde -->
+::: niveau 3ème
+Résoudre l'équation $ax^2 + bx + c = 0$, c'est chercher les antécédents de 0 par la fonction, c'est-à-dire les points où la parabole **coupe l'axe des abscisses** (l'axe horizontal). Ces nombres s'appellent les **racines**.
+
+Selon la position de la courbe, il y a deux points, un seul (le sommet touche l'axe) ou aucun (la parabole passe entièrement au-dessus ou au-dessous de l'axe).
+
+Un nombre calculé à partir de $a$, $b$ et $c$, le **discriminant** $\Delta$, dit lequel des trois cas on a, avant même de résoudre.
+:::
+
+::: niveau Seconde
 Résoudre $ax^2 + bx + c = 0$, c'est chercher où la parabole **coupe l'axe des abscisses**. Selon sa position, il y a deux points, un seul (le sommet touche l'axe) ou aucun (la parabole passe entièrement au-dessus ou au-dessous). Le **discriminant** $\Delta$ dit lequel des trois cas on a, avant même de calculer.
+:::
 
 ```mermaid
 flowchart TB
